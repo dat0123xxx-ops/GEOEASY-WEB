@@ -1,0 +1,111 @@
+import { GradeNumber } from './index';
+
+export type ContentReviewStatus = 'draft' | 'needs_source' | 'in_review' | 'published';
+
+export type SectionContentType = 
+  | 'text'
+  | 'objectives'
+  | 'concept_list'
+  | 'key_takeaways'
+  | 'simulation_embed'
+  | 'activity_group'
+  | 'references';
+
+export interface ConceptItem {
+  term: string;
+  definition: string;
+  note?: string;
+  keyCharacteristic?: string;
+}
+
+export interface DetailedSectionContent {
+  paragraphs?: string[];
+  concepts?: ConceptItem[];
+  keyTakeaways?: string[];
+}
+
+export interface SummarySectionContent {
+  summaryPoints?: string[];
+  quickTable?: {
+    headers: string[];
+    rows: string[][];
+  };
+  coreRule?: string;
+}
+
+export interface LessonSection {
+  id: string;
+  order: number;
+  title: string;
+  contentType: SectionContentType;
+  reviewStatus: ContentReviewStatus;
+  curriculumSourceNote?: string;
+  unverifiedNotice?: string;
+  paragraphs?: string[];
+  concepts?: ConceptItem[];
+  keyTakeaways?: string[];
+  simulationId?: string;
+  detailedContent?: DetailedSectionContent;
+  summaryContent?: SummarySectionContent;
+}
+
+export type ActivityType = 'multiple_choice' | 'true_false' | 'geo_identification';
+
+export interface ActivityOption {
+  id: string;
+  label: string;
+  text: string;
+}
+
+export interface LearningActivity {
+  id: string;
+  type: ActivityType;
+  question: string;
+  options?: ActivityOption[];
+  correctAnswer: string | boolean;
+  explanation: string;
+  reviewStatus: ContentReviewStatus;
+  verificationSource?: string;
+  hint?: string;
+  unverifiedWarning?: string;
+}
+
+export interface LessonReference {
+  title: string;
+  authorOrPublisher: string;
+  type: 'textbook' | 'curriculum_doc' | 'atlas' | 'official_standard';
+  year?: string;
+  note?: string;
+}
+
+export interface LessonDetailContent {
+  lessonId: string;
+  grade: GradeNumber;
+  chapterId: string;
+  chapterTitle: string;
+  title: string;
+  subtitle?: string;
+  objectives: string[];
+  sections: LessonSection[];
+  relatedSimulationIds?: string[];
+  relatedAtlasIds?: string[];
+  questionBankIds?: string[];
+  activities: LearningActivity[];
+  sources: string[];
+  references: LessonReference[];
+  reviewStatus: ContentReviewStatus;
+  publishedAt?: string;
+  estimatedMinutes?: number;
+}
+
+export interface StoredLearningProgress {
+  version: number;
+  openedLessons: Record<string, { lastOpenedAt: number; count: number }>;
+  completedSections: Record<string, string[]>;
+  quizResults: Record<string, {
+    answeredAt: number;
+    score: number;
+    total: number;
+    answers: Record<string, string | boolean>;
+  }>;
+}

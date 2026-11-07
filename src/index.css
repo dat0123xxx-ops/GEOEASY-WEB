@@ -1,0 +1,265 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --color-bg: #F9FBFA;
+    --color-surface: #FFFFFF;
+    --color-heading: #3B5374;
+    --color-text: #17202B;
+    --color-muted: #607284;
+    --color-primary: #367EC7;
+    --color-primary-hover: #2968aa;
+    --color-accent-lime: #B8FF70;
+    --color-accent-lime-muted: #95df4a;
+    --color-mist: #EAF6F1;
+    --color-pale-blue: #E0F0F6;
+    --color-border: #DDE6EA;
+    --color-surface-hover: #F2F7F9;
+  }
+
+  .dark {
+    --color-bg: #0C1F31;
+    --color-surface: #152E45;
+    --color-heading: #E9F4FC;
+    --color-text: #E4EEF6;
+    --color-muted: #B1C6D6;
+    --color-primary: #79B9F2;
+    --color-primary-hover: #99ccf6;
+    --color-accent-lime: #B8FF70;
+    --color-accent-lime-muted: #95df4a;
+    --color-mist: #16364a;
+    --color-pale-blue: #1c3d5a;
+    --color-border: #315066;
+    --color-surface-hover: #1b3954;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Accessible focus indicators */
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle topographical and flow water curve background inspired by Canva presentation */
+.bg-topo-pattern {
+  background-image: 
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(224, 240, 246, 0.5) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(234, 246, 241, 0.45) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(224, 240, 246, 0.4) 0%, transparent 60%);
+}
+
+.dark .bg-topo-pattern {
+  background-image: 
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(28, 61, 90, 0.4) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(22, 54, 74, 0.35) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(28, 61, 90, 0.3) 0%, transparent 60%);
+}
+
+/* Flow line contours */
+.contour-lines {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 48px,
+    rgba(59, 83, 116, 0.02) 48px,
+    rgba(59, 83, 116, 0.02) 49px
+  );
+}
+
+.dark .contour-lines {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 48px,
+    rgba(233, 244, 252, 0.025) 48px,
+    rgba(233, 244, 252, 0.025) 49px
+  );
+}
+
+/* Smooth motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ==========================================================================
+   GEOEASY FROSTED GLASS 1.0 PILOT STYLES (Light & Dark, Fallback resilient)
+   ========================================================================== */
+
+:root {
+  --ge-glass-bg: rgba(255, 255, 255, 0.86);
+  --ge-glass-bg-hover: rgba(255, 255, 255, 0.94);
+  --ge-glass-border: rgba(255, 255, 255, 0.95);
+  --ge-glass-border-muted: rgba(221, 230, 234, 0.75);
+  --ge-glass-shadow: 0 4px 20px -2px rgba(59, 83, 116, 0.06), 0 2px 6px -1px rgba(59, 83, 116, 0.03);
+  --ge-glass-shadow-hover: 0 12px 30px -4px rgba(59, 83, 116, 0.10), 0 4px 10px -2px rgba(59, 83, 116, 0.05);
+  --ge-glass-fallback-bg: #FFFFFF;
+}
+
+.dark {
+  --ge-glass-bg: rgba(18, 38, 58, 0.84);
+  --ge-glass-bg-hover: rgba(23, 48, 73, 0.92);
+  --ge-glass-border: rgba(255, 255, 255, 0.12);
+  --ge-glass-border-muted: rgba(49, 80, 102, 0.7);
+  --ge-glass-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.35);
+  --ge-glass-shadow-hover: 0 12px 30px -4px rgba(0, 0, 0, 0.45);
+  --ge-glass-fallback-bg: #152E45;
+}
+
+/* Frosted Header */
+.ge-frosted-header {
+  background-color: var(--ge-glass-fallback-bg);
+  border-bottom: 1px solid var(--ge-glass-border-muted);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02);
+}
+@supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
+  .ge-frosted-header {
+    background-color: var(--ge-glass-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--ge-glass-border-muted);
+  }
+}
+
+/* Frosted Card - Primary interactive cards */
+.ge-frosted-card {
+  background-color: var(--ge-glass-fallback-bg);
+  border: 1px solid var(--ge-glass-border-muted);
+  box-shadow: var(--ge-glass-shadow);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
+  .ge-frosted-card {
+    background-color: var(--ge-glass-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-color: var(--ge-glass-border);
+  }
+  .ge-frosted-card:hover {
+    background-color: var(--ge-glass-bg-hover);
+    box-shadow: var(--ge-glass-shadow-hover);
+  }
+}
+
+/* Frosted Panel - Subtle static container */
+.ge-frosted-panel {
+  background-color: var(--ge-glass-fallback-bg);
+  border: 1px solid var(--ge-glass-border-muted);
+  box-shadow: var(--ge-glass-shadow);
+}
+@supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
+  .ge-frosted-panel {
+    background-color: var(--ge-glass-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-color: var(--ge-glass-border);
+  }
+}
+
+/* Frosted Pill - Badges and chips */
+.ge-frosted-pill {
+  background-color: var(--ge-glass-fallback-bg);
+  border: 1px solid var(--ge-glass-border-muted);
+}
+@supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
+  .ge-frosted-pill {
+    background-color: var(--ge-glass-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-color: var(--ge-glass-border);
+  }
+}
+
+
+/* ========================================================================
+   GEOEASY FROSTED GLASS 1.1 / SOFT MOTION – HOMEPAGE ONLY
+   Isolated to .ge-home; no impact on map canvases, earth3d or lesson pages.
+   ======================================================================== */
+.ge-home {
+  --ge-home-hairline: rgba(58, 93, 119, .11);
+}
+.dark .ge-home {
+  --ge-home-hairline: rgba(180, 207, 226, .13);
+}
+.ge-home-hero {
+  isolation: isolate;
+  background: radial-gradient(ellipse 55% 55% at 95% 8%, rgba(175, 218, 221, .15), transparent 75%),
+              linear-gradient(180deg, rgba(249, 251, 250, .95), transparent 80%);
+}
+.dark .ge-home-hero {
+  background: radial-gradient(ellipse 55% 55% at 95% 8%, rgba(78, 131, 154, .14), transparent 75%),
+              linear-gradient(180deg, rgba(12, 31, 49, .92), transparent 80%);
+}
+.ge-home-hero::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: repeating-linear-gradient(90deg, transparent 0, transparent calc(25% - 1px), var(--ge-home-hairline) calc(25% - 1px), var(--ge-home-hairline) 25%);
+  opacity: .17;
+}
+.ge-home-hero-title {
+  letter-spacing: -.038em;
+  text-wrap: balance;
+}
+.ge-home-graphic {
+  box-shadow: 0 18px 65px -30px rgba(31, 71, 91, .28), inset 0 1px 0 rgba(255, 255, 255, .4);
+  background-image: linear-gradient(140deg, rgba(227, 240, 239, .93), rgba(211, 230, 235, .84) 56%, rgba(246, 249, 245, .96));
+}
+.dark .ge-home-graphic {
+  box-shadow: 0 18px 65px -30px rgba(0, 0, 0, .58), inset 0 1px 0 rgba(255, 255, 255, .06);
+  background-image: linear-gradient(140deg, rgba(24, 55, 72, .96), rgba(25, 64, 82, .91) 56%, rgba(13, 31, 47, .98));
+}
+.ge-home-levels,
+.ge-home-method {
+  border-color: var(--ge-home-hairline);
+}
+.ge-home .ge-frosted-card {
+  transition-property: transform, border-color, background-color, box-shadow;
+  transition-duration: 220ms;
+  transition-timing-function: cubic-bezier(.2, .7, .2, 1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .ge-home .ge-frosted-card:hover {
+    transform: translateY(-3px);
+  }
+}
+.ge-home .ge-frosted-panel {
+  border-radius: 20px;
+}
+.ge-home-feature-card { min-height: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .ge-home .ge-soft-in {
+    animation: ge-home-enter 540ms cubic-bezier(.2, .7, .2, 1) both;
+  }
+  .ge-home .ge-soft-in-delayed { animation-delay: 110ms; }
+  @keyframes ge-home-enter {
+    from { opacity: 0; transform: translateY(13px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ge-home .ge-soft-in { opacity: 1; transform: none; }
+  .ge-home .ge-frosted-card { transition: none; }
+}
