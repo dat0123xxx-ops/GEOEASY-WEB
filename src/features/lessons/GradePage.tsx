@@ -233,7 +233,7 @@ export const GradePage: React.FC = () => {
 
           {/* Search Result Counter when searching */}
           {searchQuery && (
-            <div className="flex items-center justify-between text-xs text-[#607284] dark:text-[#B1C6D6]">
+            <div role="status" aria-live="polite" className="ge-content-switch flex items-center justify-between text-xs text-[#607284] dark:text-[#B1C6D6]">
               <div className="flex items-center gap-1.5 font-medium">
                 <Filter size={13} />
                 <span>
@@ -311,7 +311,7 @@ export const GradePage: React.FC = () => {
                     return (
                       <div
                         key={lesson.id}
-                        className={`group rounded-2xl p-5 border transition-all duration-200 flex flex-col justify-between ${
+                        className={`ge-lift-card group relative rounded-2xl p-5 border flex flex-col justify-between ${
                           hasEarth3D
                             ? 'bg-gradient-to-br from-white via-[#F4F9FD] to-[#E9F4FC] dark:from-[#152E45] dark:via-[#132C42] dark:to-[#0F2436] border-[#367EC7]/40 dark:border-[#79B9F2]/40 shadow-[0_4px_16px_rgba(54,126,199,0.08)] ring-1 ring-[#367EC7]/20'
                             : 'bg-[#F9FBFA] dark:bg-[#0C1F31] border-[#DDE6EA] dark:border-[#315066] hover:border-[#367EC7]/50 dark:hover:border-[#79B9F2]/50 hover:bg-white dark:hover:bg-[#152E45] shadow-[0_2px_8px_rgba(0,0,0,0.02)]'
@@ -327,7 +327,7 @@ export const GradePage: React.FC = () => {
                             
                             {hasEarth3D ? (
                               <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#B8FF70] text-[#0C1F31] shadow-xs">
-                                <Globe size={12} className="animate-pulse" />
+                                <Globe size={12} />
                                 Địa cầu 3D
                               </span>
                             ) : (
@@ -354,7 +354,8 @@ export const GradePage: React.FC = () => {
                           
                           <Link
                             to={`/lop/${curriculum.grade}/${lesson.id}`}
-                            className="inline-flex items-center gap-1.5 text-xs font-bold text-[#367EC7] dark:text-[#79B9F2] group-hover:underline"
+                            aria-label={`Xem bài: ${lesson.title}`}
+                            className="ge-stretched-link inline-flex items-center gap-1.5 text-xs font-bold text-[#367EC7] dark:text-[#79B9F2] group-hover:underline"
                           >
                             <span>Xem chi tiết</span>
                             <ArrowRight size={13} className="transition-transform group-hover:translate-x-0.5" />
@@ -363,7 +364,7 @@ export const GradePage: React.FC = () => {
                           {hasEarth3D && (
                             <Link
                               to="/trai-dat-3d"
-                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-[#367EC7] hover:bg-[#2968aa] text-white dark:bg-[#79B9F2] dark:hover:bg-[#99ccf6] dark:text-[#0C1F31] transition-colors shadow-xs"
+                              className="relative z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-[#367EC7] hover:bg-[#2968aa] text-white dark:bg-[#79B9F2] dark:hover:bg-[#99ccf6] dark:text-[#0C1F31] transition-colors shadow-xs"
                               title="Mở quả địa cầu 3D tương tác"
                             >
                               <Globe size={12} />

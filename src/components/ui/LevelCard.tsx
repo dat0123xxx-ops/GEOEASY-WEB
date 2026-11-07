@@ -15,7 +15,7 @@ export const LevelCard: React.FC<LevelCardProps> = ({ level, className = '' }) =
 
   return (
     <div
-      className={`group relative flex flex-col justify-between p-6 sm:p-8 rounded-[24px] ge-frosted-card ${className}`}
+      className={`ge-level-card group relative flex flex-col justify-between p-6 sm:p-8 rounded-[24px] ge-frosted-card ${className}`}
     >
       <div>
         <div className="flex items-start justify-between gap-4 mb-4">
@@ -51,7 +51,7 @@ export const LevelCard: React.FC<LevelCardProps> = ({ level, className = '' }) =
               <Link
                 key={grade}
                 to={`/lop/${grade}`}
-                className="inline-flex items-center justify-center px-3.5 py-1.5 rounded-xl text-sm font-semibold ge-frosted-pill text-[#3B5374] dark:text-[#E9F4FC] hover:bg-[#367EC7] hover:text-white dark:hover:bg-[#79B9F2] dark:hover:text-[#0C1F31] transition-all min-h-[38px] shadow-xs"
+                className="ge-grade-chip inline-flex items-center justify-center px-3.5 py-1.5 rounded-xl text-sm font-semibold ge-frosted-pill text-[#3B5374] dark:text-[#E9F4FC] hover:bg-[#367EC7] hover:text-white dark:hover:bg-[#79B9F2] dark:hover:text-[#0C1F31] transition-all shadow-xs"
                 aria-label={`Vào xem Địa lí Lớp ${grade}`}
               >
                 Lớp {grade}

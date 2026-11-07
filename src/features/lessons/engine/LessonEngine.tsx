@@ -40,6 +40,7 @@ import {
 } from '../../../utils/learningProgress';
 import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
+import { useFeedback } from '../../../components/ui/InteractionFeedback';
 
 interface LessonEngineProps {
   lesson: LessonDetailContent;
@@ -72,6 +73,7 @@ function getOverallStatusBadge(status: ContentReviewStatus) {
 }
 
 export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
+  const { notify, reducedMotion } = useFeedback();
   const curriculum = getGradeCurriculum(lesson.grade);
   const levelMeta = LEVEL_METADATA[curriculum.level];
   const gradeNotice = getGradeNotice(lesson.grade);
@@ -103,16 +105,18 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
   const handleToggleSectionCompleted = useCallback(
     (sectionId: string) => {
       toggleSectionCompleted(lesson.lessonId, sectionId);
-      setCompletedSectionIds(getCompletedSectionsForLesson(lesson.lessonId));
+      const completed = getCompletedSectionsForLesson(lesson.lessonId);
+      setCompletedSectionIds(completed);
+      notify(completed.includes(sectionId) ? 'Đã đánh dấu hoàn thành mục học.' : 'Đã bỏ đánh dấu hoàn thành.');
     },
-    [lesson.lessonId]
+    [lesson.lessonId, notify]
   );
 
   const handleNavigateTo = (elementId: string) => {
     setActiveSectionId(elementId);
     const el = document.getElementById(elementId);
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      el.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'start' });
     }
   };
 
@@ -191,10 +195,11 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
               <Sparkles size={16} className="text-[#367EC7] dark:text-[#79B9F2]" />
               <span>Chế độ hiển thị bài học:</span>
             </div>
-            <div className="flex items-center gap-1.5 w-full sm:w-auto">
+            <div role="group" aria-label="Chế độ hiển thị bài học" className="flex items-center gap-1.5 w-full sm:w-auto">
               <button
                 type="button"
                 onClick={() => setLearningMode('detailed')}
+                aria-pressed={learningMode === 'detailed'}
                 className={`flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all ${
                   learningMode === 'detailed'
                     ? 'bg-[#367EC7] text-white shadow-xs'
@@ -207,6 +212,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
               <button
                 type="button"
                 onClick={() => setLearningMode('summary')}
+                aria-pressed={learningMode === 'summary'}
                 className={`flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all ${
                   learningMode === 'summary'
                     ? 'bg-[#1E7051] text-white shadow-xs'

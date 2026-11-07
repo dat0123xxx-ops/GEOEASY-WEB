@@ -8,6 +8,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { ThemeProvider } from './components/layout/ThemeProvider';
 import { Layout } from './components/layout/Layout';
 import { ScrollToTop } from './components/layout/ScrollToTop';
+import { InteractionFeedback } from './components/ui/InteractionFeedback';
 
 import { HomePage } from './features/home/HomePage';
 import { LevelPage } from './features/curriculum/LevelPage';
@@ -22,6 +23,7 @@ import { NotFoundPage } from './features/home/NotFoundPage';
 export default function App() {
   return (
     <ThemeProvider>
+      <InteractionFeedback>
       <BrowserRouter>
         <ScrollToTop />
         <Routes>
@@ -65,6 +67,7 @@ export default function App() {
           </Route>
         </Routes>
       </BrowserRouter>
+      </InteractionFeedback>
     </ThemeProvider>
   );
 }

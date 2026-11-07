@@ -266,6 +266,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
                       key={String(opt.id)}
                       type="button"
                       disabled={isChecked}
+                      aria-pressed={isOptionSelected}
                       onClick={() => handleSelectOption(act.id, opt.id)}
                       className={`w-full flex items-start gap-3 p-3.5 rounded-xl border text-left text-xs sm:text-sm transition-all ${optionStyle}`}
                     >
@@ -273,6 +274,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
                         {opt.label}
                       </span>
                       <span className="flex-1">{opt.text}</span>
+                      {isOptionSelected && <CheckCircle2 size={16} className="ge-success-icon shrink-0" aria-hidden="true" />}
                     </button>
                   );
                 })}
@@ -291,7 +293,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
                     <span>Kiểm tra kết quả</span>
                   </button>
                 ) : (
-                  <div className="flex items-center gap-2">
+                  <div role="status" className="ge-content-switch flex items-center gap-2">
                     {isCorrect ? (
                       <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400">
                         <CheckCircle2 size={16} />
@@ -323,7 +325,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
 
               {/* Explanation Reveal */}
               {isChecked && (
-                <div className="p-4 rounded-xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] space-y-1.5 text-xs animate-in fade-in duration-200">
+                <div className="ge-content-switch p-4 rounded-xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] space-y-1.5 text-xs">
                   <div className="font-bold text-[#3B5374] dark:text-[#E9F4FC] flex items-center gap-1.5">
                     <Sparkles size={13} className="text-[#367EC7] dark:text-[#79B9F2]" />
                     <span>Giải thích chi tiết:</span>

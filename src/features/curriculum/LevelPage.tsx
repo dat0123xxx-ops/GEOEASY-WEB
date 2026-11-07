@@ -3,6 +3,7 @@ import { useParams, Link, Navigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, BookOpen, Sparkles } from 'lucide-react';
 import { Breadcrumb } from '../../components/ui/Breadcrumb';
 import { GradeCard } from '../../components/ui/GradeCard';
+import { Reveal } from '../../components/ui/Reveal';
 import { LEVEL_METADATA, GRADES_DATA } from '../../content/curriculumData';
 import { EducationLevel } from '../../types';
 
@@ -93,8 +94,8 @@ export const LevelPage: React.FC<LevelPageProps> = ({ levelProp }) => {
 
         {/* Grades Grid: 4 cards for THCS (6, 7, 8, 9) or 3 cards for THPT (10, 11, 12) */}
         <div className={`grid grid-cols-1 ${activeLevel === 'thcs' ? 'sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-2 lg:grid-cols-3'} gap-6`}>
-          {gradesList.map((curriculum) => (
-            <GradeCard key={curriculum.grade} curriculum={curriculum} />
+          {gradesList.map((curriculum, index) => (
+            <Reveal key={curriculum.grade} delay={index * 65}><GradeCard curriculum={curriculum} /></Reveal>
           ))}
         </div>
 

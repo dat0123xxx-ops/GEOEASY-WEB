@@ -133,7 +133,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
       {/* ================= CHẾ ĐỘ 2: GHI NHỚ NHANH ================= */}
       {learningMode === 'summary' && (
-        <div className="space-y-6">
+        <div key="summary" className="ge-content-switch space-y-6">
           {/* Summary Box */}
           <div className="p-5 rounded-2xl bg-[#EAF6F1]/80 dark:bg-[#123023]/60 border border-[#A5DEC4] dark:border-[#1E5039] space-y-3">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1E7051] dark:text-[#78D3AB]">
@@ -203,7 +203,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
       {/* ================= CHẾ ĐỘ 1: HỌC CHI TIẾT ================= */}
       {learningMode === 'detailed' && (
-        <div className="space-y-6">
+        <div key="detailed" className="ge-content-switch space-y-6">
           {/* Concepts definition list if present */}
           {activeConcepts && activeConcepts.length > 0 && (
             <div className="space-y-3 pt-1">
@@ -273,6 +273,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         <button
           type="button"
           onClick={() => onToggleCompleted(section.id)}
+          aria-pressed={isCompleted}
           className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all ${
             isCompleted
               ? 'bg-emerald-600 text-white hover:bg-emerald-700 shadow-xs'
@@ -281,7 +282,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         >
           {isCompleted ? (
             <>
-              <CheckCircle2 size={14} />
+              <CheckCircle2 size={14} className="ge-success-icon" />
               <span>Đã hoàn thành</span>
             </>
           ) : (

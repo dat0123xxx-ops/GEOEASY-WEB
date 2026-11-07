@@ -12,8 +12,10 @@ export const GradeCard: React.FC<GradeCardProps> = ({ curriculum, className = ''
   const paddedGrade = curriculum.grade < 10 ? `0${curriculum.grade}` : `${curriculum.grade}`;
 
   return (
-    <div
-      className={`group relative flex flex-col justify-between p-6 sm:p-7 rounded-[22px] bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] shadow-[0_4px_16px_rgba(59,83,116,0.05)] hover:shadow-[0_12px_28px_rgba(59,83,116,0.12)] transition-all duration-300 ${className}`}
+    <Link
+      to={`/lop/${curriculum.grade}`}
+      aria-label={`Xem chi tiết ${curriculum.title}`}
+      className={`ge-lift-card h-full group relative flex flex-col justify-between p-6 sm:p-7 rounded-[22px] bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] shadow-[0_4px_16px_rgba(59,83,116,0.05)] hover:shadow-[0_12px_28px_rgba(59,83,116,0.12)] ${className}`}
     >
       <div>
         {/* Top header with large grade number and level info */}
@@ -66,14 +68,13 @@ export const GradeCard: React.FC<GradeCardProps> = ({ curriculum, className = ''
         <span className="text-xs sm:text-sm font-semibold text-[#3B5374] dark:text-[#E9F4FC] group-hover:text-[#367EC7] dark:group-hover:text-[#79B9F2] transition-colors">
           Xem khung chương trình
         </span>
-        <Link
-          to={`/lop/${curriculum.grade}`}
+        <span
           className="w-10 h-10 rounded-full flex items-center justify-center bg-[#367EC7] text-white dark:bg-[#79B9F2] dark:text-[#0C1F31] group-hover:scale-110 shadow-sm transition-transform"
-          aria-label={`Xem chi tiết ${curriculum.title}`}
+          aria-hidden="true"
         >
           <ArrowRight size={18} />
-        </Link>
+        </span>
       </div>
-    </div>
+    </Link>
   );
 };
