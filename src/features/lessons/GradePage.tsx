@@ -22,6 +22,7 @@ import {
 } from '../../utils/curriculum';
 import { LEVEL_METADATA } from '../../content/curriculumData';
 import { ContentType } from '../../types';
+import { isLessonAuthored, getGradeContentStats } from '../../content/contentIndex';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
   const isPractice = title?.toLowerCase().includes('thực hành');
@@ -68,6 +69,7 @@ export const GradePage: React.FC = () => {
   const gradeNotice = getGradeNotice(curriculum.grade);
   const chapterGroups = getChapterGroupsByGrade(curriculum.grade);
 
+  const contentStats = getGradeContentStats(curriculum.grade);
   const paddedGrade = curriculum.grade < 10 ? `0${curriculum.grade}` : `${curriculum.grade}`;
 
   // Filter lessons based on search query
@@ -185,6 +187,7 @@ export const GradePage: React.FC = () => {
 
         </div>
 
+        <div className="ge-review-promo ge-grade-review-promo"><div><div className="ge-eyebrow">NỘI DUNG & ÔN TẬP LỚP {curriculum.grade}</div><h2>{contentStats.lessons} bản biên soạn · chờ giáo viên duyệt</h2><p>{contentStats.mcq} câu 4 lựa chọn · {contentStats.cases} cụm dữ kiện đúng–sai. Học chi tiết hoặc ghi nhớ nhanh, rồi chọn phạm vi để tự kiểm tra.</p></div><Link to={`/on-tap?lop=${curriculum.grade}`} className="ge-button ge-button-primary">Ôn giữa kỳ / cuối kỳ<ArrowRight size={16} /></Link></div>
         {/* Curriculum Chapters and Lessons Section */}
         <div className="space-y-8">
           
@@ -305,7 +308,9 @@ export const GradePage: React.FC = () => {
                 {/* Lesson Cards Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                   {group.lessons.map((lesson) => {
-                    const badge = getContentTypeBadge(lesson.contentType, lesson.lessonNumber, lesson.title);
+                    const badge = lesson.catalogRole === 'supplement'
+                      ? { label: 'Bài bổ trợ', bg: 'bg-[#EBF5FB] text-[#2968aa] dark:bg-[#1B3B59] dark:text-[#99ccf6]' }
+                      : getContentTypeBadge(lesson.contentType, lesson.lessonNumber, lesson.title);
                     const hasEarth3D = lesson.simulationId === 'trai-dat-3d';
 
                     return (
@@ -332,7 +337,7 @@ export const GradePage: React.FC = () => {
                               </span>
                             ) : (
                               <span className="text-[11px] font-medium text-[#607284] dark:text-[#B1C6D6]">
-                                Đang biên soạn
+                                {lesson.catalogRole === 'supplement' ? 'Học liệu bổ trợ' : isLessonAuthored(lesson.id) ? 'Đã biên soạn · chờ duyệt' : 'Đang biên soạn'}
                               </span>
                             )}
                           </div>

@@ -40,6 +40,7 @@ export interface LessonSection {
   contentType: SectionContentType;
   reviewStatus: ContentReviewStatus;
   curriculumSourceNote?: string;
+  sourceReferences?: { title: string; url?: string }[];
   unverifiedNotice?: string;
   paragraphs?: string[];
   concepts?: ConceptItem[];
@@ -76,6 +77,7 @@ export interface LessonReference {
   type: 'textbook' | 'curriculum_doc' | 'atlas' | 'official_standard';
   year?: string;
   note?: string;
+  url?: string;
 }
 
 export interface LessonDetailContent {
@@ -96,6 +98,8 @@ export interface LessonDetailContent {
   reviewStatus: ContentReviewStatus;
   publishedAt?: string;
   estimatedMinutes?: number;
+  contentUpdatedAt?: string;
+  keyTakeaways?: string[];
 }
 
 export interface StoredLearningProgress {
@@ -107,5 +111,6 @@ export interface StoredLearningProgress {
     score: number;
     total: number;
     answers: Record<string, string | boolean>;
+    checkedIds?: string[];
   }>;
 }

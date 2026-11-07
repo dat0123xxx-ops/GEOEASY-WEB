@@ -1,0 +1,3284 @@
+{
+  "grade": 7,
+  "sources": [
+    {
+      "id": "g7-plan",
+      "title": "Kế hoạch giáo dục phân môn Địa lí 7 (KNTT), 2026–2027",
+      "publisher": "Tài liệu giáo viên do người dùng cung cấp",
+      "kind": "curriculum_doc",
+      "note": "Đã đọc đủ 5 trang, Library libfile_51ef988a053481919a4156ab9374d919. Là bản dự thảo phục vụ đối chiếu thứ tự và mốc kiểm tra, không phải xác nhận phê duyệt nội dung."
+    },
+    {
+      "id": "g7-sgk",
+      "title": "Lịch sử và Địa lí 7 – Kết nối tri thức với cuộc sống, phần Địa lí",
+      "publisher": "NXB Giáo dục Việt Nam",
+      "kind": "textbook",
+      "note": "Đã xác minh đường dẫn sách chính thức qua kho học liệu giáo dục; trang đọc yêu cầu JavaScript. Chưa kiểm tra từng trang; nội dung mới cần giáo viên đối chiếu SGK, không sao chép lời giải.",
+      "url": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/lich-su-va-dia-li-7-11002"
+    },
+    {
+      "id": "g7-nxbgd",
+      "title": "Giới thiệu và tập huấn Lịch sử và Địa lí 7",
+      "publisher": "NXB Giáo dục Việt Nam",
+      "kind": "curriculum_doc",
+      "note": "Đối chiếu được trang danh mục SGK, SGV và tài liệu bồi dưỡng trong chỉ mục công khai; không nhận là đã đọc toàn bộ tài liệu bên trong.",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/lich-su-va-dia-li-7-940044442.940044442"
+    },
+    {
+      "id": "g7-pop",
+      "title": "World Population Prospects 2024",
+      "publisher": "UN DESA Population Division",
+      "kind": "official_standard",
+      "note": "Dùng khái niệm quy mô, gia tăng và cơ cấu tuổi; không đưa số dân hiện tại hoặc dự báo thành sự thật chắc chắn.",
+      "url": "https://population.un.org/wpp"
+    },
+    {
+      "id": "g7-urban",
+      "title": "World Urbanization Prospects 2025",
+      "publisher": "UN DESA Population Division",
+      "kind": "official_standard",
+      "note": "Đối chiếu chủ đề đô thị hóa; không trộn số liệu đô thị theo các định nghĩa khác nhau hoặc đưa tỉ lệ hiện hành chưa định nghĩa.",
+      "url": "https://www.un.org/development/desa/pd/node/4443"
+    },
+    {
+      "id": "g7-eu",
+      "title": "About the EU – A short guide",
+      "publisher": "Liên minh châu Âu",
+      "kind": "official_standard",
+      "note": "Đối chiếu liên kết kinh tế–chính trị và thị trường chung; bỏ số thành viên và tỉ lệ GDP có thể thay đổi.",
+      "url": "https://op.europa.eu/webpub/com/short-guide-eu/en/about-eu.html"
+    },
+    {
+      "id": "g7-euro",
+      "title": "EU countries and the euro",
+      "publisher": "Ủy ban châu Âu",
+      "kind": "official_standard",
+      "note": "Đối chiếu phân biệt EU với khu vực dùng đồng euro; không dùng số thành viên khu vực euro hiện tại.",
+      "url": "https://economy-finance.ec.europa.eu/euro/eu-countries-and-euro_en"
+    },
+    {
+      "id": "g7-europe-nature",
+      "title": "Nature in Europe",
+      "publisher": "European Environment Agency",
+      "kind": "official_standard",
+      "note": "Đối chiếu sức ép môi trường và bảo tồn thiên nhiên; không khái quát rằng mọi quốc gia đã giải quyết ô nhiễm.",
+      "url": "https://www.eea.europa.eu/en/topics/at-a-glance/nature"
+    },
+    {
+      "id": "g7-europe-water",
+      "title": "Water in Europe",
+      "publisher": "European Environment Agency",
+      "kind": "official_standard",
+      "note": "Đối chiếu sử dụng, ô nhiễm, xử lí nước và hợp tác quản lí; không dẫn quy định pháp luật cụ thể.",
+      "url": "https://www.eea.europa.eu/en/topics/in-depth/water"
+    },
+    {
+      "id": "g7-europe-forest",
+      "title": "Forests and forestry",
+      "publisher": "European Environment Agency",
+      "kind": "official_standard",
+      "note": "Đối chiếu chức năng rừng và sức ép khai thác; không sử dụng tỉ lệ che phủ cập nhật.",
+      "url": "https://www.eea.europa.eu/en/topics/in-depth/forests-and-forestry"
+    },
+    {
+      "id": "g7-biome",
+      "title": "Mission: Biomes",
+      "publisher": "NASA",
+      "kind": "official_standard",
+      "note": "Đối chiếu quan hệ nhiệt–ẩm–thảm thực vật, kết hợp bản đồ SGK khi giáo viên rà soát phân bố cụ thể.",
+      "url": "https://science.nasa.gov/kids/earth/mission-biomes/"
+    },
+    {
+      "id": "g7-current",
+      "title": "What is a current?",
+      "publisher": "NOAA National Ocean Service",
+      "kind": "official_standard",
+      "note": "Đối chiếu dòng biển vận chuyển nhiệt và tác động khí hậu ven biển, không coi dòng biển là nhân tố duy nhất.",
+      "url": "https://oceanservice.noaa.gov/facts/current.html"
+    },
+    {
+      "id": "g7-asia-climate",
+      "title": "Atlas – IPCC AR6 Working Group I",
+      "publisher": "IPCC",
+      "kind": "official_standard",
+      "note": "Đối chiếu gió mùa và sự khác biệt khí hậu khu vực; biên soạn ở mức khái quát lớp 7, không đưa dự báo định lượng.",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/atlas/"
+    },
+    {
+      "id": "g7-gdp",
+      "title": "GDP per capita – metadata",
+      "publisher": "World Bank",
+      "kind": "official_standard",
+      "note": "GDP/người là GDP chia dân số; khi dùng số liệu phải nhất quán năm, giá và đơn vị. Không coi đây là thu nhập bằng nhau của từng người.",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.PCAP.KD"
+    },
+    {
+      "id": "g7-density",
+      "title": "Population density – metadata",
+      "publisher": "World Bank",
+      "kind": "official_standard",
+      "note": "Dùng công thức mật độ dân số cho các bảng giả định luyện tập.",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/EN.POP.DNST"
+    },
+    {
+      "id": "g7-africa-land",
+      "title": "Annex I: Africa",
+      "publisher": "UNCCD",
+      "kind": "official_standard",
+      "note": "Đối chiếu khô hạn, thoái hóa đất và quản lí đất bền vững ở châu Phi; không sử dụng thống kê hiện thời.",
+      "url": "https://www.unccd.int/convention/regions/annex-i-africa"
+    },
+    {
+      "id": "g7-africa-forest",
+      "title": "Reversing Environmental Degradation – Central Africa",
+      "publisher": "United Nations University",
+      "kind": "official_standard",
+      "note": "Đối chiếu bảo vệ rừng lưu vực Công-gô và sinh kế cộng đồng; không áp dụng một đặc điểm cho mọi nước châu Phi.",
+      "url": "https://unu.edu/publication/scoping-study-reversing-environmental-degradation-africa-and-asia-central-africa"
+    },
+    {
+      "id": "g7-southafrica",
+      "title": "History of South Africa",
+      "publisher": "Chính phủ Nam Phi",
+      "kind": "official_standard",
+      "note": "Đối chiếu cuộc bầu cử dân chủ năm 1994 và di sản của phân biệt chủng tộc; tránh thứ hạng kinh tế thời sự chưa kiểm chứng.",
+      "url": "https://www.gov.za/about-sa/history"
+    },
+    {
+      "id": "g7-columbus",
+      "title": "Columbus and the Taíno",
+      "publisher": "Library of Congress",
+      "kind": "official_standard",
+      "note": "Đối chiếu chuyến đi năm 1492 và sự hiện diện của cư dân bản địa; phát kiến được diễn đạt trong bối cảnh lịch sử hàng hải châu Âu.",
+      "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino.html"
+    },
+    {
+      "id": "g7-voyages",
+      "title": "1492: An Ongoing Voyage",
+      "publisher": "Library of Congress",
+      "kind": "official_standard",
+      "note": "Đối chiếu giao lưu và hậu quả của tiếp xúc xuyên Đại Tây Dương; không trình bày châu Mĩ như vùng đất không có người trước đó.",
+      "url": "https://www.loc.gov/exhibits/1492/"
+    },
+    {
+      "id": "g7-navigation-history",
+      "title": "Voyages of Discovery",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "official_standard",
+      "note": "Đối chiếu hành trình 1519–1522 gắn với Ma-gien-lăng và En-ca-nô; không nói Ma-gien-lăng sống để hoàn thành vòng quanh thế giới.",
+      "url": "https://www.dhm.de/archiv/ausstellungen/neue-welten/en/entdeckungsreisen.html"
+    },
+    {
+      "id": "g7-northamerica",
+      "title": "Physiographic Regions of Canada",
+      "publisher": "Natural Resources Canada",
+      "kind": "official_standard",
+      "note": "Đối chiếu địa hình Bắc Mĩ gồm Coóc-đi-e, đồng bằng nội địa, Khiên Ca-na-đa và các miền phía đông.",
+      "url": "https://atlas.gc.ca/phys/en/index.html"
+    },
+    {
+      "id": "g7-plains",
+      "title": "Great Plains Province",
+      "publisher": "US National Park Service",
+      "kind": "official_standard",
+      "note": "Đối chiếu vị trí đồng bằng lớn ở phía đông Rốc-ki, dùng tên theo cách phiên âm SGK.",
+      "url": "https://www.nps.gov/articles/greatplainsprovince.htm"
+    },
+    {
+      "id": "g7-america-grass",
+      "title": "America’s Grasslands: Great Plains and Pothole Prairies",
+      "publisher": "USGS",
+      "kind": "official_standard",
+      "note": "Đối chiếu biến đổi sinh cảnh đồng cỏ và nhu cầu bảo tồn; không khái quát mọi cách khai thác tại Bắc Mĩ đều bền vững.",
+      "url": "https://www.usgs.gov/programs/land-management-research-program/americas-grasslands-great-plains-and-pothole-prairies"
+    },
+    {
+      "id": "g7-andes",
+      "title": "Looking Down on the Andes",
+      "publisher": "NASA Earth Observatory",
+      "kind": "official_standard",
+      "note": "Đối chiếu tương phản rừng A-ma-dôn, dãy An-đét và hoang mạc A-ta-ca-ma; chú ý nhiều nhân tố tạo khô hạn.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/looking-down-on-the-andes-151670/"
+    },
+    {
+      "id": "g7-amazon",
+      "title": "Human Activities Are Drying Out the Amazon",
+      "publisher": "NASA",
+      "kind": "official_standard",
+      "note": "Đối chiếu vai trò rừng và tác động con người; không sử dụng số liệu mất rừng chưa ghi năm.",
+      "url": "https://www.nasa.gov/earth-and-climate/human-activities-are-drying-out-the-amazon-nasa-study/"
+    },
+    {
+      "id": "g7-australia-land",
+      "title": "The long history of Australian landforms",
+      "publisher": "Geoscience Australia",
+      "kind": "official_standard",
+      "note": "Đối chiếu ba miền địa hình và dãy đông Ô-xtrây-li-a, không dùng con số kích thước chưa cần thiết.",
+      "url": "https://www.ga.gov.au/scientific-topics/national-location-information/geography/history-of-australian-landforms"
+    },
+    {
+      "id": "g7-australia-climate",
+      "title": "Australian climate zones",
+      "publisher": "Australian Bureau of Meteorology",
+      "kind": "official_standard",
+      "note": "Đối chiếu nội địa khô hạn, khí hậu ven biển và ảnh hưởng dãy núi phía đông.",
+      "url": "https://www.bom.gov.au/resources/learn-and-explore/climate-knowledge-centre/australian-climate-zones"
+    },
+    {
+      "id": "g7-antarctica",
+      "title": "Antarctic factsheet",
+      "publisher": "British Antarctic Survey",
+      "kind": "official_standard",
+      "note": "Dùng đặc điểm tự nhiên ổn định và không có cư dân bản địa thường trú; không lấy các số liệu khách, trạm, diện tích lỗi hiển thị trên trang.",
+      "url": "https://www.bas.ac.uk/about/education-and-schools/antarctic-factsheet/"
+    },
+    {
+      "id": "g7-antarctica-geo",
+      "title": "Antarctic geography",
+      "publisher": "Australian Antarctic Program",
+      "kind": "official_standard",
+      "note": "Đối chiếu lục địa phủ băng và vị trí quanh cực Nam; phân biệt băng lục địa với băng biển.",
+      "url": "https://www.antarctica.gov.au/about-antarctica/geography-and-geology/geography/"
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "geo7-b01",
+      "overview": "Vị trí ở phía tây lục địa Á–Âu và ảnh hưởng biển góp phần tạo thiên nhiên châu Âu phân hóa đa dạng.",
+      "objectives": [
+        "Xác định vị trí và giới hạn châu Âu.",
+        "So sánh các miền địa hình chính.",
+        "Liên hệ khí hậu, sông và thảm thực vật."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b01-t1",
+          "title": "Vị trí và bờ biển",
+          "body": "Châu Âu nằm ở phía tây lục địa Á–Âu, phần lớn thuộc bán cầu Bắc và có bờ biển bị chia cắt mạnh. Nhiều biển ăn sâu vào đất liền làm tăng khả năng tiếp xúc với biển của các khu vực.",
+          "summary": "Châu Âu nằm ở phía tây lục địa Á–Âu.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-current"
+          ]
+        },
+        {
+          "id": "geo7-b01-t2",
+          "title": "Địa hình",
+          "body": "Đồng bằng phân bố rộng ở phía đông và trung tâm, xen các miền núi già và cao nguyên. Núi trẻ cao, hiểm trở tập trung nhiều ở phía nam; khi đọc bản đồ cần kết hợp màu độ cao với tên dãy núi.",
+          "summary": "Núi trẻ cao tập trung nhiều ở phía nam châu Âu.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-current"
+          ]
+        },
+        {
+          "id": "geo7-b01-t3",
+          "title": "Khí hậu",
+          "body": "Phần lớn châu Âu có khí hậu ôn đới, phân hóa từ phía tây chịu ảnh hưởng biển sang phía đông mang tính lục địa hơn. Phía nam có kiểu Địa Trung Hải, còn phía bắc lạnh; dòng biển, gió và địa hình cùng tác động.",
+          "summary": "Khí hậu châu Âu phân hóa theo hướng tây–đông.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-current"
+          ]
+        },
+        {
+          "id": "geo7-b01-t4",
+          "title": "Nước và sinh vật",
+          "body": "Sông, hồ có vai trò giao thông, cấp nước và sinh thái; chế độ nước thay đổi theo nguồn cấp và khí hậu. Thảm thực vật từ đài nguyên, rừng lá kim tới rừng lá rộng và cây bụi lá cứng phản ánh khác biệt nhiệt ẩm.",
+          "summary": "Thảm thực vật phản ánh sự phân hóa nhiệt ẩm.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-current"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc vị trí kết hợp ảnh hưởng biển.",
+        "Không đồng nhất châu Âu với một kiểu khí hậu.",
+        "Giải thích tự nhiên bằng nhiều nhân tố."
+      ],
+      "application": {
+        "title": "So sánh hai miền",
+        "text": "Trên bản đồ SGK, chọn một địa điểm phía tây và một địa điểm sâu trong lục địa. So sánh khí hậu bằng dữ kiện được cung cấp, rồi liên hệ gió và biển trước khi kết luận.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-biome",
+          "g7-current"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b02",
+      "overview": "Dân cư châu Âu gắn với quá trình già hóa, đô thị hóa và di cư, nhưng đặc điểm giữa các quốc gia không giống nhau.",
+      "objectives": [
+        "Nhận biết biểu hiện già hóa dân số.",
+        "Giải thích vai trò đô thị và di cư.",
+        "Đọc bảng dân cư đúng thời điểm."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b02-t1",
+          "title": "Cơ cấu tuổi",
+          "body": "Nhiều quốc gia châu Âu có mức sinh thấp và tỉ trọng người cao tuổi lớn, dẫn tới xu hướng già hóa. Điều này đặt ra nhu cầu về chăm sóc, an sinh và lực lượng lao động; mức độ và tốc độ khác nhau giữa các nước.",
+          "summary": "Già hóa làm tăng nhu cầu chăm sóc người cao tuổi.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-urban"
+          ]
+        },
+        {
+          "id": "geo7-b02-t2",
+          "title": "Đô thị hóa",
+          "body": "Mạng lưới đô thị phát triển gắn với lịch sử công nghiệp, dịch vụ và giao thông. Dân cư đô thị tập trung trong thành phố và vùng đô thị mở rộng; quy hoạch cần chú ý nhà ở, đi lại, không gian xanh và môi trường sống.",
+          "summary": "Đô thị gắn với công nghiệp, dịch vụ và giao thông.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-urban"
+          ]
+        },
+        {
+          "id": "geo7-b02-t3",
+          "title": "Di cư và đa dạng xã hội",
+          "body": "Di cư góp phần thay đổi quy mô, cơ cấu tuổi và nhu cầu dịch vụ ở nơi đến và nơi đi. Châu Âu có nhiều ngôn ngữ, truyền thống và cộng đồng; khi mô tả cần tôn trọng sự đa dạng, không đồng nhất một đặc điểm cho mọi người.",
+          "summary": "Di cư có thể làm thay đổi cơ cấu dân cư.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-urban"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Già hóa khác với dân số đông.",
+        "Đô thị hóa cần hạ tầng đi kèm.",
+        "Đọc năm và phạm vi của số liệu."
+      ],
+      "application": {
+        "title": "Đọc tháp tuổi",
+        "text": "Dùng tháp tuổi có ghi năm do giáo viên cung cấp, so sánh đáy và phần tuổi cao. Nhận xét dựa trên hình dạng và tỉ trọng đã cho; không tự suy ra số dân hoặc chính sách của từng quốc gia.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-pop",
+          "g7-urban"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b03",
+      "overview": "Khai thác thiên nhiên ở châu Âu đi cùng nhu cầu giảm ô nhiễm, quản lí tài nguyên và phục hồi hệ sinh thái.",
+      "objectives": [
+        "Phân tích sức ép lên không khí và nước.",
+        "Nêu cách bảo vệ rừng và sinh vật.",
+        "Liên hệ biện pháp với tác động cụ thể."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b03-t1",
+          "title": "Không khí và năng lượng",
+          "body": "Giao thông, công nghiệp và sử dụng nhiên liệu gây sức ép lên chất lượng không khí và khí hậu. Phát triển giao thông công cộng, tiết kiệm năng lượng và nguồn năng lượng phù hợp giúp giảm phát thải, nhưng kết quả còn phụ thuộc cách thực hiện.",
+          "summary": "Giao thông và công nghiệp có thể gây ô nhiễm không khí.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-europe-nature",
+            "g7-europe-water",
+            "g7-europe-forest"
+          ]
+        },
+        {
+          "id": "geo7-b03-t2",
+          "title": "Nguồn nước",
+          "body": "Nước được dùng cho sinh hoạt, nông nghiệp, công nghiệp và giao thông nên dễ chịu sức ép khai thác, chất thải. Xử lí nước thải, tiết kiệm nước và quản lí theo lưu vực giúp bảo vệ nguồn, đặc biệt khi sông chảy qua nhiều lãnh thổ.",
+          "summary": "Bảo vệ nước cần quản lí cả lưu vực.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-europe-nature",
+            "g7-europe-water",
+            "g7-europe-forest"
+          ]
+        },
+        {
+          "id": "geo7-b03-t3",
+          "title": "Rừng và đa dạng sinh học",
+          "body": "Rừng cung cấp gỗ và nhiều dịch vụ như giữ đất, điều hòa nước, lưu giữ các-bon và nơi sống của sinh vật. Khai thác hợp lí, phục hồi nơi sống và liên kết khu bảo tồn giúp bảo vệ thiên nhiên; không phải mọi nơi đã giải quyết xong suy thoái.",
+          "summary": "Rừng cung cấp nhiều dịch vụ hệ sinh thái.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-europe-nature",
+            "g7-europe-water",
+            "g7-europe-forest"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chọn biện pháp theo nguồn sức ép.",
+        "Sông xuyên biên giới cần hợp tác.",
+        "Bảo tồn đi cùng sử dụng có trách nhiệm."
+      ],
+      "application": {
+        "title": "Thiết kế thông điệp",
+        "text": "Chọn vấn đề ô nhiễm nước trong tư liệu, nối nguồn gây sức ép với một biện pháp và dấu hiệu đánh giá hiệu quả. Tránh dùng khẩu hiệu bảo vệ chung chung mà không chỉ rõ tác dụng.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-europe-nature",
+          "g7-europe-water",
+          "g7-europe-forest"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b04",
+      "overview": "Liên minh châu Âu là một hình thức liên kết khu vực về kinh tế và chính trị với các cơ chế hợp tác chung.",
+      "objectives": [
+        "Phân biệt EU với châu Âu.",
+        "Nêu ý nghĩa thị trường chung.",
+        "Phân biệt EU và khu vực đồng euro."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b04-t1",
+          "title": "Phạm vi liên kết",
+          "body": "Liên minh châu Âu, viết tắt EU, là liên kết của một số quốc gia châu Âu chứ không phải tên của cả châu lục. Hình thức này phát triển qua quá trình hợp tác và các hiệp ước; khi đọc bản đồ thành viên cần kiểm tra năm xuất bản.",
+          "summary": "EU không bao gồm toàn bộ các quốc gia châu Âu.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-eu",
+            "g7-euro"
+          ]
+        },
+        {
+          "id": "geo7-b04-t2",
+          "title": "Thị trường chung",
+          "body": "Thị trường chung tạo điều kiện lưu chuyển hàng hóa, dịch vụ, vốn và con người trong khuôn khổ chung. Hợp tác giúp mở rộng không gian kinh tế và giải quyết một số vấn đề xuyên biên giới, song lợi ích và khó khăn giữa các vùng có thể khác nhau.",
+          "summary": "Thị trường chung thúc đẩy lưu chuyển kinh tế.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-eu",
+            "g7-euro"
+          ]
+        },
+        {
+          "id": "geo7-b04-t3",
+          "title": "Đồng euro và vai trò",
+          "body": "Một bộ phận các nước EU sử dụng đồng euro; tư cách thành viên EU không đồng nghĩa tự động dùng đồng tiền này. EU có vai trò lớn trong kinh tế và thương mại thế giới, nhưng đánh giá bằng số liệu phải nêu năm, chỉ tiêu và nguồn.",
+          "summary": "Không phải mọi nước EU đều dùng đồng euro.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-eu",
+            "g7-euro"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Châu Âu và EU có phạm vi khác nhau.",
+        "Liên kết cần cơ chế hợp tác chung.",
+        "Số liệu về EU phải gắn thời điểm."
+      ],
+      "application": {
+        "title": "Đọc hai bản đồ",
+        "text": "So sánh bản đồ thành viên EU và bản đồ khu vực dùng euro cùng thời điểm nếu được cung cấp. Tìm ví dụ khác biệt theo chú giải, không dùng một bản đồ để suy toàn bộ nội dung của bản đồ kia.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-eu",
+          "g7-euro"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b05",
+      "overview": "Diện tích rộng và địa hình phức tạp làm thiên nhiên châu Á phân hóa mạnh theo vĩ độ, khoảng cách tới biển và độ cao.",
+      "objectives": [
+        "Xác định vị trí châu Á trên bản đồ.",
+        "Mô tả địa hình và hướng sông.",
+        "Giải thích khác biệt nhiệt ẩm."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b05-t1",
+          "title": "Vị trí và phạm vi",
+          "body": "Châu Á trải rộng từ vùng cực Bắc tới gần Xích đạo, tiếp giáp Bắc Băng Dương, Thái Bình Dương và Ấn Độ Dương. Phạm vi rộng làm các khu vực nhận nhiệt và chịu ảnh hưởng biển rất khác nhau.",
+          "summary": "Châu Á trải rộng qua nhiều vĩ độ.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b05-t2",
+          "title": "Địa hình",
+          "body": "Núi và sơn nguyên cao tập trung nhiều ở vùng trung tâm, xen các bồn địa và đồng bằng rộng. Địa hình chia cắt và độ cao lớn ảnh hưởng giao thông, khí hậu, hướng chảy và khả năng sử dụng đất.",
+          "summary": "Trung tâm châu Á có nhiều núi và sơn nguyên cao.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b05-t3",
+          "title": "Khí hậu",
+          "body": "Khí hậu châu Á phân hóa thành nhiều đới và kiểu do lãnh thổ rộng, kéo dài và địa hình phức tạp. Gió mùa nổi bật ở một số miền phía đông và nam, còn sâu trong nội địa thường khô hơn do xa nguồn ẩm biển.",
+          "summary": "Khí hậu gió mùa nổi bật ở một số miền đông và nam.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b05-t4",
+          "title": "Sông và cảnh quan",
+          "body": "Nhiều sông lớn bắt nguồn từ miền núi cao, tỏa về các biển hoặc kết thúc trong nội địa. Rừng, thảo nguyên, hoang mạc và đài nguyên phân bố theo điều kiện nhiệt ẩm; chế độ nước sông còn phụ thuộc mưa, tuyết và băng tan.",
+          "summary": "Chế độ nước sông phụ thuộc nguồn cấp nước.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Vị trí rộng tạo nhiều điều kiện tự nhiên.",
+        "Địa hình ảnh hưởng khí hậu và sông.",
+        "Không coi toàn châu Á đều có gió mùa."
+      ],
+      "application": {
+        "title": "Lập bảng so sánh",
+        "text": "Dựa trên bản đồ và biểu đồ được cấp, so sánh một miền ven biển gió mùa với một miền nội địa. Nêu bằng chứng về mưa và địa hình, không giải thích sự khác biệt chỉ bằng vĩ độ.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-asia-climate",
+          "g7-biome"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b06",
+      "overview": "Châu Á có quy mô dân số lớn và nền văn hóa đa dạng, với sự phân bố dân cư và đô thị khác nhau rõ rệt.",
+      "objectives": [
+        "Nhận biết sự phân bố không đều.",
+        "Phân tích quan hệ tự nhiên–kinh tế–dân cư.",
+        "Tôn trọng sự đa dạng văn hóa."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b06-t1",
+          "title": "Quy mô và cơ cấu",
+          "body": "Châu Á có quy mô dân số rất lớn nhưng tốc độ gia tăng và cơ cấu tuổi khác nhau giữa các quốc gia. Một số nơi già hóa nhanh trong khi nơi khác còn nhiều người trẻ; số liệu phải được đọc đúng năm và phạm vi.",
+          "summary": "Cơ cấu tuổi giữa các quốc gia châu Á khác nhau.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-urban"
+          ]
+        },
+        {
+          "id": "geo7-b06-t2",
+          "title": "Phân bố và đô thị",
+          "body": "Dân cư tập trung đông ở nhiều đồng bằng, ven biển và khu vực có hoạt động kinh tế phát triển tại Đông Á, Nam Á, Đông Nam Á. Núi cao, hoang mạc và miền rất lạnh thường thưa hơn; việc làm và hạ tầng cũng ảnh hưởng sự tập trung.",
+          "summary": "Dân cư châu Á phân bố không đều.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-urban"
+          ]
+        },
+        {
+          "id": "geo7-b06-t3",
+          "title": "Văn hóa và xã hội",
+          "body": "Châu Á là nơi hình thành nhiều nền văn minh, tôn giáo và truyền thống ngôn ngữ phong phú. Sự đa dạng hiện diện cả trong mỗi quốc gia; khi tìm hiểu cần dùng thông tin có nguồn và tránh gán một tập quán cho toàn châu lục.",
+          "summary": "Châu Á có nhiều nền văn minh và truyền thống văn hóa.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-urban"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Quy mô lớn không có nghĩa mọi nơi đông.",
+        "Tự nhiên và kinh tế cùng ảnh hưởng phân bố.",
+        "Tránh khái quát văn hóa thiếu căn cứ."
+      ],
+      "application": {
+        "title": "Giải thích phân bố",
+        "text": "Chọn một đồng bằng đông dân và một vùng nội địa thưa dân trên bản đồ có thời điểm. Kết hợp địa hình, nước và hoạt động kinh tế để đề xuất giải thích, rồi tìm thêm nguồn kiểm chứng.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-pop",
+          "g7-urban"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b07",
+      "overview": "Bản đồ chính trị cho biết các lãnh thổ, còn phân chia khu vực giúp hệ thống hóa sự khác biệt trong thiên nhiên châu Á.",
+      "objectives": [
+        "Đọc bản đồ chính trị có thời điểm.",
+        "Xác định sáu khu vực theo SGK.",
+        "So sánh đặc điểm tự nhiên tiêu biểu."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b07-t1",
+          "title": "Bản đồ chính trị",
+          "body": "Bản đồ chính trị thể hiện quốc gia, lãnh thổ và ranh giới theo nội dung, thời điểm của bản đồ. Khi đọc phải kiểm tra chú giải, tên gọi và nguồn; cách chia khu vực trong bài không phải một hệ thống duy nhất cho mọi tổ chức.",
+          "summary": "Bản đồ chính trị cần được đọc cùng thời điểm và nguồn.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b07-t2",
+          "title": "Bắc Á và Trung Á",
+          "body": "Theo cách chia của bài học, Bắc Á nổi bật với lãnh thổ vĩ độ cao, mùa đông lạnh và cảnh quan rừng lá kim rộng. Trung Á nằm sâu trong nội địa, có nhiều miền khô hạn, thảo nguyên và hoang mạc xen núi cao.",
+          "summary": "Trung Á có nhiều miền khô hạn trong nội địa.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b07-t3",
+          "title": "Đông Á và Đông Nam Á",
+          "body": "Đông Á có sự khác nhau giữa miền nội địa và duyên hải; phía đông chịu ảnh hưởng gió mùa rõ hơn. Đông Nam Á gồm phần lục địa và hải đảo, nhiều nơi nóng ẩm; địa hình và tác động biển làm thiên nhiên tiếp tục phân hóa.",
+          "summary": "Đông Nam Á gồm phần lục địa và hải đảo.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b07-t4",
+          "title": "Nam Á và Tây Nam Á",
+          "body": "Nam Á có miền núi Hi-ma-lay-a, đồng bằng và sơn nguyên, với ảnh hưởng gió mùa nổi bật ở nhiều nơi. Tây Nam Á có nhiều miền khô hạn, nguồn nước phân bố hạn chế; không thể đồng nhất toàn khu vực chỉ với dầu khí.",
+          "summary": "Nhiều miền Tây Nam Á có khí hậu khô hạn.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-asia-climate",
+            "g7-biome"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Dùng cách chia sáu khu vực của bài học.",
+        "Bản đồ chính trị khác bản đồ tự nhiên.",
+        "Nêu khác biệt trong từng khu vực."
+      ],
+      "application": {
+        "title": "Bảng khu vực",
+        "text": "Chọn hai khu vực trong bản đồ SGK, ghi vị trí và một đặc điểm nhiệt ẩm, địa hình. Nêu nguồn và phạm vi bản đồ; với thông tin chưa rõ ranh giới, dùng đúng chú giải được cung cấp.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-plan",
+          "g7-asia-climate",
+          "g7-biome"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b08",
+      "overview": "Tìm hiểu một nền kinh tế cần kết hợp vị trí, điều kiện phát triển và số liệu có cùng thời điểm, đơn vị và định nghĩa.",
+      "objectives": [
+        "Lập đề cương báo cáo kinh tế.",
+        "Chọn chỉ tiêu so sánh phù hợp.",
+        "Giải thích kết quả có nguồn."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b08-t1",
+          "title": "Chọn đối tượng và câu hỏi",
+          "body": "Theo kế hoạch học tập, có thể chọn Trung Quốc, Nhật Bản, Hàn Quốc hoặc Xin-ga-po làm đối tượng tìm hiểu. Tên nhóm nền kinh tế lớn hoặc mới nổi cần được dùng trong bối cảnh bài học, không tự coi đó là thứ hạng hay nhãn phân loại vĩnh viễn.",
+          "summary": "Báo cáo cần xác định rõ nền kinh tế được tìm hiểu.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-gdp"
+          ]
+        },
+        {
+          "id": "geo7-b08-t2",
+          "title": "Thu thập và so sánh",
+          "body": "Thu thập vị trí, ngành kinh tế nổi bật, GDP hoặc GDP/người từ nguồn chính thức và ghi năm, đơn vị. Quy mô GDP khác với GDP/người; so sánh phải thống nhất giá hiện hành hay giá cố định, tránh ghép chỉ tiêu không tương đương.",
+          "summary": "GDP và GDP/người phản ánh hai khía cạnh khác nhau.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-gdp"
+          ]
+        },
+        {
+          "id": "geo7-b08-t3",
+          "title": "Trình bày báo cáo",
+          "body": "Báo cáo gồm giới thiệu, bằng chứng về hoạt động kinh tế, điều kiện phát triển và thách thức. Phân biệt dữ liệu với nhận xét của người viết; nếu chưa có số liệu đáng tin cậy thì ghi cần bổ sung, không tự dựng thành tích hoặc kết quả khảo sát.",
+          "summary": "Nhận xét kinh tế cần dựa trên dữ liệu có nguồn.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-gdp"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Xác định năm và nguồn của từng chỉ tiêu.",
+        "Không đồng nhất GDP với mức sống mọi người.",
+        "Báo cáo cần nêu cả điều kiện và thách thức."
+      ],
+      "application": {
+        "title": "Dàn ý thực hành",
+        "text": "Chọn một đối tượng được giáo viên giao rồi tạo bảng nguồn, năm, chỉ tiêu và nội dung dự kiến. Chỉ điền số liệu sau khi kiểm chứng; viết nhận xét so sánh tương ứng đúng loại chỉ tiêu.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-plan",
+          "g7-gdp"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b09",
+      "overview": "Châu Phi nằm hai bên Xích đạo, có nhiều sơn nguyên và khí hậu nóng, nhưng nước và cảnh quan phân bố rất khác nhau.",
+      "objectives": [
+        "Xác định vị trí châu Phi.",
+        "Mô tả đặc điểm địa hình.",
+        "Liên hệ nhiệt ẩm với sông và cảnh quan."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b09-t1",
+          "title": "Vị trí",
+          "body": "Châu Phi nằm ở cả hai phía Xích đạo, phần lớn lãnh thổ ở giữa hai chí tuyến và tiếp giáp Đại Tây Dương, Ấn Độ Dương. Bờ biển tương đối ít chia cắt nên nhiều miền nội địa ở xa ảnh hưởng trực tiếp của biển.",
+          "summary": "Xích đạo đi qua châu Phi.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-africa-land"
+          ]
+        },
+        {
+          "id": "geo7-b09-t2",
+          "title": "Địa hình",
+          "body": "Châu Phi có nhiều sơn nguyên và bồn địa, với độ cao và mức chia cắt khác nhau giữa các miền. Phía đông có những miền nâng cao, thung lũng tách giãn và hồ dài; núi cao không phân bố đều khắp châu lục.",
+          "summary": "Sơn nguyên và bồn địa là những dạng địa hình phổ biến.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-africa-land"
+          ]
+        },
+        {
+          "id": "geo7-b09-t3",
+          "title": "Khí hậu và nước",
+          "body": "Phần lớn châu Phi nhận nhiều nhiệt; lượng mưa phân hóa từ miền xích đạo ẩm tới hoang mạc khô và các miền cận nhiệt. Sông, hồ là nguồn nước quan trọng, nhưng khả năng khai thác phụ thuộc lượng nước, mùa và điều kiện từng lưu vực.",
+          "summary": "Lượng mưa châu Phi phân hóa mạnh giữa các miền.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-africa-land"
+          ]
+        },
+        {
+          "id": "geo7-b09-t4",
+          "title": "Môi trường tự nhiên",
+          "body": "Rừng xích đạo, xa van, hoang mạc và môi trường cận nhiệt thể hiện sự thay đổi nhiệt ẩm. Sự phân bố có nét tương ứng hai phía Xích đạo nhưng không đối xứng hoàn toàn do địa hình, dòng biển và hình dạng lãnh thổ.",
+          "summary": "Môi trường không đối xứng hoàn toàn qua Xích đạo.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-biome",
+            "g7-africa-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Châu Phi không chỉ có hoang mạc.",
+        "Phần lớn nóng nhưng độ ẩm rất khác nhau.",
+        "Địa hình và nguồn nước cần đọc theo khu vực."
+      ],
+      "application": {
+        "title": "Đọc tuyến bắc–nam",
+        "text": "Theo một tuyến trên bản đồ, ghi thứ tự môi trường từ Bắc Phi qua Xích đạo xuống phía nam. Dùng chú giải để kiểm tra và chỉ ra nơi địa hình hoặc biển làm quy luật khái quát thay đổi.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-biome",
+          "g7-africa-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b10",
+      "overview": "Dân cư và xã hội châu Phi đa dạng, với dân số trẻ ở nhiều nơi và những cơ hội, khó khăn phát triển khác nhau.",
+      "objectives": [
+        "Mô tả cơ cấu dân số qua tư liệu.",
+        "Liên hệ tăng dân số với dịch vụ.",
+        "Tránh khái quát hóa vấn đề xã hội."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b10-t1",
+          "title": "Gia tăng và cơ cấu tuổi",
+          "body": "Nhiều quốc gia châu Phi có dân số trẻ và mức gia tăng tự nhiên tương đối cao, nhưng có khác biệt rõ giữa các nước. Nguồn lao động tương lai là cơ hội nếu giáo dục, y tế và việc làm phát triển tương ứng.",
+          "summary": "Dân số trẻ tạo nhu cầu lớn về giáo dục và việc làm.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-africa-land"
+          ]
+        },
+        {
+          "id": "geo7-b10-t2",
+          "title": "Phân bố và di sản",
+          "body": "Dân cư thường tập trung hơn ở nơi có nguồn nước, đất phù hợp và hoạt động kinh tế, còn các hoang mạc rộng thưa dân. Châu Phi có nhiều cộng đồng, ngôn ngữ và di sản lịch sử, không thể mô tả bằng một nền văn hóa duy nhất.",
+          "summary": "Dân cư phân bố gắn với nước và hoạt động kinh tế.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-africa-land"
+          ]
+        },
+        {
+          "id": "geo7-b10-t3",
+          "title": "Vấn đề phát triển",
+          "body": "Ở một số nơi, nghèo đói, thiếu lương thực, dịch bệnh hoặc xung đột gây khó khăn, nhưng mức độ không giống nhau trên toàn châu lục. Giải thích cần xét kinh tế, quản trị, lịch sử, môi trường và khả năng tiếp cận dịch vụ thay vì quy cho đặc tính con người.",
+          "summary": "Vấn đề xã hội cần được xem xét theo từng nơi.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-pop",
+            "g7-africa-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Cơ cấu trẻ vừa là cơ hội vừa tạo nhu cầu.",
+        "Tôn trọng sự đa dạng cộng đồng.",
+        "Không đồng nhất mọi quốc gia châu Phi."
+      ],
+      "application": {
+        "title": "Phân tích nhu cầu",
+        "text": "Dùng bảng cơ cấu tuổi có ghi năm của một lãnh thổ được cung cấp. Nêu hai nhu cầu dịch vụ gắn với nhóm tuổi, chỉ rõ dữ kiện làm căn cứ và giới hạn khi áp dụng cho nơi khác.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-pop",
+          "g7-africa-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b11",
+      "overview": "Cách khai thác thiên nhiên ở châu Phi cần phù hợp điều kiện của từng môi trường và khả năng phục hồi đất, nước, sinh vật.",
+      "objectives": [
+        "Liên hệ môi trường với cách sử dụng.",
+        "Phân tích nguyên nhân suy thoái đất.",
+        "Đề xuất bảo vệ gắn với sinh kế."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b11-t1",
+          "title": "Miền ẩm và xa van",
+          "body": "Ở miền rừng ẩm, sản xuất và khai thác gỗ cần hạn chế phá rừng, giữ đất và bảo vệ đa dạng sinh học. Ở xa van, trồng trọt và chăn nuôi cần phù hợp mùa mưa, nguồn nước, khả năng tái sinh đồng cỏ và sức chịu tải đất.",
+          "summary": "Sử dụng xa van cần phù hợp nguồn nước và đồng cỏ.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-africa-land",
+            "g7-africa-forest"
+          ]
+        },
+        {
+          "id": "geo7-b11-t2",
+          "title": "Miền khô hạn",
+          "body": "Tại hoang mạc và vùng khô, dân cư có thể sử dụng ốc đảo, chăn nuôi thích nghi hoặc khai thác tài nguyên theo điều kiện. Bơm nước quá mức, mất lớp phủ và canh tác không hợp lí có thể làm thoái hóa đất nặng hơn bên cạnh tác động hạn hán.",
+          "summary": "Nguồn nước là giới hạn quan trọng ở miền khô hạn.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-africa-land",
+            "g7-africa-forest"
+          ]
+        },
+        {
+          "id": "geo7-b11-t3",
+          "title": "Quản lí bền vững",
+          "body": "Bảo vệ rừng, phục hồi đất, quản lí chăn thả và dùng nước tiết kiệm cần được kết hợp với nhu cầu cộng đồng. Không có một biện pháp áp dụng giống nhau cho mọi miền; đánh giá cần theo dõi chất lượng đất, nước và lợi ích sinh kế.",
+          "summary": "Bảo vệ thiên nhiên cần gắn với sinh kế cộng đồng.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-africa-land",
+            "g7-africa-forest"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chọn cách khai thác theo môi trường.",
+        "Hạn hán và sử dụng đất có thể cùng tác động.",
+        "Phục hồi cần phù hợp điều kiện địa phương."
+      ],
+      "application": {
+        "title": "Ghép biện pháp",
+        "text": "Chọn vấn đề quá tải chăn thả trong một tình huống học tập, nối với quản lí bãi chăn và phục hồi lớp phủ. Nêu dữ liệu cần theo dõi trước khi đánh giá hiệu quả.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-africa-land",
+          "g7-africa-forest"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b12",
+      "overview": "Báo cáo về Cộng hòa Nam Phi cần kết hợp vị trí, đặc điểm kinh tế và bối cảnh xã hội với nguồn thông tin đáng tin cậy.",
+      "objectives": [
+        "Xác định vị trí Nam Phi.",
+        "Lập báo cáo có nguồn.",
+        "Phân biệt dữ liệu lịch sử và hiện tại."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b12-t1",
+          "title": "Vị trí và điều kiện",
+          "body": "Cộng hòa Nam Phi nằm ở phần cực nam châu Phi, tiếp giáp Đại Tây Dương và Ấn Độ Dương. Khi tìm hiểu, cần đọc bản đồ để liên hệ vị trí, địa hình, tài nguyên và hoạt động kinh tế, không chỉ liệt kê tên địa danh.",
+          "summary": "Nam Phi nằm ở phần cực nam châu Phi.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-southafrica",
+            "g7-gdp"
+          ]
+        },
+        {
+          "id": "geo7-b12-t2",
+          "title": "Kinh tế và xã hội",
+          "body": "Báo cáo có thể chọn khai khoáng, công nghiệp, nông nghiệp hoặc dịch vụ để làm rõ điều kiện phát triển và thách thức. Cuộc bầu cử dân chủ năm 1994 là mốc lịch sử quan trọng sau chế độ phân biệt chủng tộc; di sản bất bình đẳng cần được xem xét có bối cảnh.",
+          "summary": "Năm 1994 là mốc bầu cử dân chủ quan trọng.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-southafrica",
+            "g7-gdp"
+          ]
+        },
+        {
+          "id": "geo7-b12-t3",
+          "title": "Phương pháp thực hành",
+          "body": "Lập bảng nội dung, nguồn, năm và thông tin chính từ tài liệu chính thức được giáo viên chọn. So sánh chỉ tiêu kinh tế theo cùng định nghĩa và thời điểm; không tự gắn thứ hạng hiện nay hoặc đưa số liệu chưa xác minh vào kết luận.",
+          "summary": "Báo cáo cần ghi nguồn và năm của thông tin.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-plan",
+            "g7-southafrica",
+            "g7-gdp"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Vị trí tạo điều kiện cho hoạt động kinh tế.",
+        "Thông tin xã hội cần bối cảnh lịch sử.",
+        "Tránh thứ hạng không có năm và nguồn."
+      ],
+      "application": {
+        "title": "Khung báo cáo",
+        "text": "Chuẩn bị ba mục: vị trí–tự nhiên, kinh tế và một vấn đề xã hội. Bổ sung ảnh hoặc bản đồ có nguồn rồi viết nhận xét từ bằng chứng; nếu chưa có dữ liệu thì đánh dấu phần cần tìm thêm.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-plan",
+          "g7-southafrica",
+          "g7-gdp"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b13",
+      "overview": "Châu Mĩ trải dài qua nhiều vĩ độ ở bán cầu Tây; chuyến đi năm 1492 mở ra giai đoạn tiếp xúc xuyên Đại Tây Dương sâu rộng.",
+      "objectives": [
+        "Xác định vị trí và phạm vi châu Mĩ.",
+        "Đọc hành trình hàng hải trên lược đồ.",
+        "Giải thích đúng bối cảnh từ phát kiến."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b13-t1",
+          "title": "Vị trí và phạm vi",
+          "body": "Châu Mĩ nằm chủ yếu ở bán cầu Tây, kéo dài từ vùng gần cực Bắc xuống gần vùng cực Nam. Lãnh thổ gồm Bắc Mĩ, Trung Mĩ và Nam Mĩ theo cách phân chia địa lí của bài, nằm giữa Đại Tây Dương và Thái Bình Dương.",
+          "summary": "Châu Mĩ nằm chủ yếu ở bán cầu Tây.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-columbus",
+            "g7-voyages"
+          ]
+        },
+        {
+          "id": "geo7-b13-t2",
+          "title": "Hành trình năm 1492",
+          "body": "Năm 1492, đoàn thuyền do Cô-lôm-bô chỉ huy đi từ châu Âu qua Đại Tây Dương tới các đảo vùng Ca-ri-bê. Khi đọc lược đồ, xác định nơi xuất phát, hướng đi, đại dương và điểm đến, không nhầm rằng đoàn đã đi qua Thái Bình Dương trong chuyến này.",
+          "summary": "Chuyến đi năm 1492 vượt Đại Tây Dương tới Ca-ri-bê.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-columbus",
+            "g7-voyages"
+          ]
+        },
+        {
+          "id": "geo7-b13-t3",
+          "title": "Bối cảnh và hệ quả",
+          "body": "Cư dân bản địa đã sinh sống và xây dựng nhiều xã hội ở châu Mĩ từ trước khi người châu Âu tới. Thuật ngữ phát kiến phản ánh bối cảnh lịch sử hàng hải châu Âu; tiếp xúc sau đó mở rộng trao đổi nhưng cũng gắn chinh phục, dịch bệnh và tổn thất lớn.",
+          "summary": "Châu Mĩ đã có cư dân bản địa trước năm 1492.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-columbus",
+            "g7-voyages"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc phạm vi theo chú giải bài học.",
+        "Không coi năm 1492 là lúc châu Mĩ bắt đầu có người.",
+        "Nhìn nhận cả giao lưu và hậu quả."
+      ],
+      "application": {
+        "title": "Đọc hành trình",
+        "text": "Trên lược đồ, dùng mũi tên xác định hành trình từ châu Âu qua Đại Tây Dương tới Ca-ri-bê. Viết một câu về ý nghĩa địa lí và một câu về giới hạn của cách gọi phát kiến.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-columbus",
+          "g7-voyages"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b14",
+      "overview": "Thiên nhiên Bắc Mĩ phân hóa theo vĩ độ và theo ba miền địa hình chủ yếu từ tây sang đông.",
+      "objectives": [
+        "Mô tả các miền địa hình Bắc Mĩ.",
+        "Giải thích phân hóa khí hậu.",
+        "Liên hệ sông, hồ với nguồn nước."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b14-t1",
+          "title": "Miền phía tây",
+          "body": "Phía tây nổi bật với hệ thống Coóc-đi-e, gồm nhiều dãy núi, cao nguyên và bồn địa. Địa hình cao làm khí hậu phân hóa theo độ cao và sườn đón, khuất gió; không phải mọi nơi phía tây có cùng lượng mưa.",
+          "summary": "Coóc-đi-e là hệ thống núi nổi bật ở phía tây.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-northamerica",
+            "g7-plains",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b14-t2",
+          "title": "Trung tâm và phía đông",
+          "body": "Miền trung tâm có các đồng bằng rộng, còn phía đông có Khiên Ca-na-đa và dãy A-pa-lát cổ hơn ở những phần khác nhau. Sự sắp xếp địa hình ảnh hưởng đường di chuyển của khối khí và điều kiện giao thông, sản xuất.",
+          "summary": "Đồng bằng rộng nằm ở miền trung tâm Bắc Mĩ.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-northamerica",
+            "g7-plains",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b14-t3",
+          "title": "Khí hậu và sinh vật",
+          "body": "Bắc Mĩ trải từ vùng cực tới vĩ độ thấp nên có nhiều đới khí hậu. Trong từng đới, biển, dòng biển và núi tiếp tục tạo khác biệt; cảnh quan từ đài nguyên, rừng tới đồng cỏ và hoang mạc phản ánh nhiệt ẩm.",
+          "summary": "Bắc Mĩ có nhiều đới khí hậu theo vĩ độ.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-northamerica",
+            "g7-plains",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b14-t4",
+          "title": "Sông và hồ",
+          "body": "Bắc Mĩ có các hệ thống sông lớn và nhiều hồ, trong đó vùng Ngũ Hồ là đặc điểm nổi bật trên bản đồ. Nguồn nước có giá trị giao thông, sản xuất và sinh thái nhưng chế độ, chất lượng nước khác nhau giữa các lưu vực.",
+          "summary": "Ngũ Hồ là vùng hồ nổi bật của Bắc Mĩ.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-northamerica",
+            "g7-plains",
+            "g7-biome"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc ba miền theo hướng tây–đông.",
+        "Khí hậu chịu tác động của vĩ độ và địa hình.",
+        "Nguồn nước cần xem theo lưu vực."
+      ],
+      "application": {
+        "title": "Đọc lát cắt",
+        "text": "Dựa vào bản đồ và lát cắt được cấp, ghi ba miền địa hình theo thứ tự tây–đông. Liên hệ một sự khác biệt khí hậu với địa hình; chỉ dùng những dữ kiện thật sự có trên tư liệu.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-northamerica",
+          "g7-plains",
+          "g7-biome"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b15",
+      "overview": "Dân cư, đô thị và kinh tế Bắc Mĩ gắn với lịch sử bản địa, nhập cư và nhu cầu sử dụng tài nguyên bền vững.",
+      "objectives": [
+        "Phân tích vai trò nhập cư và đô thị.",
+        "Liên hệ kinh tế với hạ tầng và lao động.",
+        "Đánh giá cách khai thác tài nguyên."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b15-t1",
+          "title": "Dân cư và xã hội",
+          "body": "Bắc Mĩ có các cộng đồng bản địa cùng nhiều luồng nhập cư qua những giai đoạn lịch sử khác nhau. Dân cư và văn hóa đa dạng, mức sống và cơ hội không đồng đều; không thể lấy một quốc gia hoặc một thành phố đại diện cho toàn khu vực.",
+          "summary": "Bắc Mĩ có cả cộng đồng bản địa và cộng đồng nhập cư.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-voyages",
+            "g7-urban",
+            "g7-america-grass"
+          ]
+        },
+        {
+          "id": "geo7-b15-t2",
+          "title": "Đô thị và kinh tế",
+          "body": "Các đô thị, vùng đô thị và trung tâm kinh tế phát triển nhờ kết hợp thị trường, lao động, công nghệ và hạ tầng. Sự tập trung hoạt động tạo cơ hội việc làm nhưng cũng gây sức ép nhà ở, giao thông, năng lượng và môi trường.",
+          "summary": "Đô thị tập trung đồng thời cơ hội và sức ép hạ tầng.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-voyages",
+            "g7-urban",
+            "g7-america-grass"
+          ]
+        },
+        {
+          "id": "geo7-b15-t3",
+          "title": "Khai thác bền vững",
+          "body": "Quản lí đất, nước, rừng và khoáng sản cần kết hợp hiệu quả kinh tế với bảo vệ hệ sinh thái. Canh tác bảo vệ đất, sử dụng nước hợp lí và phục hồi nơi sống là hướng cần thiết; không nên khẳng định mọi hoạt động ở Bắc Mĩ đều đã bền vững.",
+          "summary": "Khai thác bền vững cần bảo vệ chức năng hệ sinh thái.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-voyages",
+            "g7-urban",
+            "g7-america-grass"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Nhập cư góp phần tạo đa dạng xã hội.",
+        "Công nghệ cần đi cùng quản lí tài nguyên.",
+        "Đánh giá biện pháp bằng kết quả cụ thể."
+      ],
+      "application": {
+        "title": "Đánh giá biện pháp",
+        "text": "Với tình huống nông trại được cung cấp, xác định vấn đề đất hoặc nước rồi chọn biện pháp phù hợp. Ghi một chỉ tiêu theo dõi để đánh giá, tránh coi năng suất tăng là bằng chứng duy nhất của bền vững.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-voyages",
+          "g7-urban",
+          "g7-america-grass"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b16",
+      "overview": "Trung và Nam Mĩ có sự phân hóa thiên nhiên theo vĩ độ, theo hướng đông–tây và theo độ cao của dãy An-đét.",
+      "objectives": [
+        "Mô tả các miền địa hình chính.",
+        "Giải thích tương phản nhiệt ẩm.",
+        "Nhận biết phân hóa theo độ cao."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b16-t1",
+          "title": "Trung Mĩ và các đảo",
+          "body": "Trung Mĩ có phần đất hẹp nối hai khối lục địa cùng các đảo vùng Ca-ri-bê. Địa hình núi, hướng gió và vị trí biển làm điều kiện mưa khác nhau giữa các sườn và đảo, dù phần lớn nằm ở vĩ độ thấp.",
+          "summary": "Trung Mĩ gồm phần đất hẹp và các đảo Ca-ri-bê.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-andes",
+            "g7-biome",
+            "g7-current"
+          ]
+        },
+        {
+          "id": "geo7-b16-t2",
+          "title": "Địa hình Nam Mĩ",
+          "body": "Phía tây Nam Mĩ là dãy An-đét cao, kéo dài; giữa có những đồng bằng rộng và phía đông có sơn nguyên. Đồng bằng A-ma-dôn gắn với hệ thống sông lớn, còn các miền khác có điều kiện địa hình, nước và sinh vật riêng.",
+          "summary": "Dãy An-đét nằm ở phía tây Nam Mĩ.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-andes",
+            "g7-biome",
+            "g7-current"
+          ]
+        },
+        {
+          "id": "geo7-b16-t3",
+          "title": "Phân hóa nhiệt ẩm",
+          "body": "Thiên nhiên thay đổi từ miền xích đạo ẩm qua các miền nhiệt đới, cận nhiệt tới ôn đới ở phía nam. Theo hướng đông–tây, rừng ẩm A-ma-dôn tương phản với miền khô ven bờ tây; núi, gió và dòng biển cùng ảnh hưởng.",
+          "summary": "A-ma-dôn ẩm khác với nhiều miền khô ở bờ tây.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-andes",
+            "g7-biome",
+            "g7-current"
+          ]
+        },
+        {
+          "id": "geo7-b16-t4",
+          "title": "Đai cao An-đét",
+          "body": "Nhiệt độ nhìn chung giảm theo độ cao nên cây trồng và thảm thực vật thay đổi khi lên núi. Các đai còn phụ thuộc vĩ độ và sườn núi; không nên áp dụng một mốc độ cao cố định cho toàn dãy An-đét.",
+          "summary": "Thiên nhiên An-đét thay đổi theo độ cao.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-andes",
+            "g7-biome",
+            "g7-current"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc ba hướng phân hóa thiên nhiên.",
+        "An-đét tác động cả khí hậu và cảnh quan.",
+        "Không quy khô hạn cho một nguyên nhân duy nhất."
+      ],
+      "application": {
+        "title": "So sánh hai sườn",
+        "text": "Dùng lát cắt có chú thích của một đoạn An-đét, mô tả sự thay đổi cảnh quan từ thấp lên cao. Nêu rõ đoạn và sườn được chọn trước khi giải thích, không mở rộng thành kết luận toàn dãy.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-andes",
+          "g7-biome",
+          "g7-current"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b17",
+      "overview": "Trung và Nam Mĩ có dân cư, văn hóa đa dạng; đô thị hóa và sử dụng rừng A-ma-dôn đặt ra yêu cầu phát triển gắn bảo tồn.",
+      "objectives": [
+        "Nhận biết các nguồn gốc văn hóa.",
+        "Phân tích sức ép đô thị hóa.",
+        "Giải thích vai trò bảo vệ A-ma-dôn."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b17-t1",
+          "title": "Dân cư và văn hóa",
+          "body": "Lịch sử khu vực gắn với cư dân bản địa, người châu Âu, người gốc Phi và nhiều cộng đồng khác. Ngôn ngữ, tôn giáo và tập quán có sự giao thoa nhưng khác nhau giữa các nơi; không nên mô tả toàn khu vực bằng một nền văn hóa duy nhất.",
+          "summary": "Văn hóa khu vực có nhiều nguồn gốc và sự giao thoa.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-voyages",
+            "g7-urban",
+            "g7-amazon"
+          ]
+        },
+        {
+          "id": "geo7-b17-t2",
+          "title": "Đô thị hóa",
+          "body": "Dân cư tập trung mạnh ở nhiều đô thị và vùng ven biển, còn phân bố bên trong khác nhau theo điều kiện tự nhiên, việc làm và lịch sử. Đô thị tăng nhanh có thể làm nhà ở, cấp nước và giao thông phát triển không kịp nhu cầu.",
+          "summary": "Đô thị hóa nhanh có thể gây sức ép lên dịch vụ.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-voyages",
+            "g7-urban",
+            "g7-amazon"
+          ]
+        },
+        {
+          "id": "geo7-b17-t3",
+          "title": "Rừng A-ma-dôn",
+          "body": "A-ma-dôn là vùng rừng nhiệt đới rộng lớn, có vai trò với đa dạng sinh học, các-bon và tuần hoàn nước. Mở đất, khai thác và cháy có thể làm rừng suy giảm; bảo vệ cần giám sát, phục hồi và tôn trọng quyền, sinh kế cộng đồng bản địa.",
+          "summary": "Rừng A-ma-dôn quan trọng với sinh vật và tuần hoàn nước.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-voyages",
+            "g7-urban",
+            "g7-amazon"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Văn hóa cần được mô tả có bối cảnh.",
+        "Đô thị hóa cần dịch vụ tương ứng.",
+        "Bảo vệ rừng gắn với cộng đồng và nguồn sống."
+      ],
+      "application": {
+        "title": "Phân tích bản đồ rừng",
+        "text": "So sánh hai bản đồ cùng phạm vi và chú giải có thời điểm do giáo viên cung cấp. Xác định thay đổi diện tích theo dữ liệu; để kết luận nguyên nhân cần thêm thông tin sử dụng đất và phương pháp lập bản đồ.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-voyages",
+          "g7-urban",
+          "g7-amazon"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b18",
+      "overview": "Châu Đại Dương gồm lục địa Ô-xtrây-li-a và nhiều đảo Thái Bình Dương, với sự khác biệt rõ về tự nhiên và cư trú.",
+      "objectives": [
+        "Xác định phạm vi châu Đại Dương.",
+        "Mô tả thiên nhiên Ô-xtrây-li-a.",
+        "Liên hệ điều kiện tự nhiên với cư trú."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b18-t1",
+          "title": "Phạm vi và các đảo",
+          "body": "Châu Đại Dương gồm lục địa Ô-xtrây-li-a cùng các quần đảo, đảo trên Thái Bình Dương theo cách chia của bài học. Các đảo khác nhau về nguồn gốc, độ cao và điều kiện nước ngọt; không thể áp dụng đặc điểm lục địa cho mọi đảo.",
+          "summary": "Châu Đại Dương gồm lục địa và nhiều đảo.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-australia-land",
+            "g7-australia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b18-t2",
+          "title": "Địa hình Ô-xtrây-li-a",
+          "body": "Ô-xtrây-li-a có miền cao nguyên phía tây, đồng bằng và bồn địa trung tâm, dãy núi phía đông. Các miền địa hình khác nhau về độ cao, nguồn nước và điều kiện khai thác; dãy phía đông ảnh hưởng phân bố mưa.",
+          "summary": "Dãy núi phía đông ảnh hưởng phân bố mưa.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-australia-land",
+            "g7-australia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b18-t3",
+          "title": "Khí hậu và sinh vật",
+          "body": "Nội địa rộng lớn khô hạn, trong khi một số miền bắc, đông và tây nam có điều kiện ẩm hơn tùy mùa và địa điểm. Sự cách biệt lâu dài góp phần tạo nhiều loài đặc hữu; bảo tồn cần chú ý cháy, mất nơi sống và loài ngoại lai.",
+          "summary": "Nội địa Ô-xtrây-li-a có nhiều miền khô hạn.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-australia-land",
+            "g7-australia-climate",
+            "g7-biome"
+          ]
+        },
+        {
+          "id": "geo7-b18-t4",
+          "title": "Dân cư và kinh tế",
+          "body": "Dân cư Ô-xtrây-li-a tập trung nhiều ở ven biển thuận lợi hơn cho sinh sống và hoạt động kinh tế. Xã hội có cộng đồng bản địa và nguồn gốc nhập cư đa dạng; sản xuất, đô thị và khai khoáng cần sử dụng nước, đất và sinh vật có trách nhiệm.",
+          "summary": "Dân cư Ô-xtrây-li-a tập trung nhiều ở ven biển.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-australia-land",
+            "g7-australia-climate",
+            "g7-biome"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không đồng nhất mọi đảo với lục địa.",
+        "Nước là giới hạn quan trọng ở nội địa.",
+        "Bảo vệ loài đặc hữu cần giữ nơi sống."
+      ],
+      "application": {
+        "title": "Giải thích cư trú",
+        "text": "Đối chiếu bản đồ mưa và dân cư Ô-xtrây-li-a cùng phạm vi. Nêu mối liên hệ quan sát được rồi bổ sung vai trò việc làm và giao thông, tránh kết luận nước là nhân tố duy nhất.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-australia-land",
+          "g7-australia-climate",
+          "g7-biome"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-b19",
+      "overview": "Châu Nam Cực là lục địa quanh cực Nam, phủ băng rộng, có điều kiện khắc nghiệt và giá trị lớn đối với nghiên cứu Trái Đất.",
+      "objectives": [
+        "Phân biệt Nam Cực với Bắc Cực.",
+        "Mô tả tự nhiên và sinh vật.",
+        "Giải thích nhu cầu nghiên cứu, bảo vệ."
+      ],
+      "topics": [
+        {
+          "id": "geo7-b19-t1",
+          "title": "Vị trí và băng",
+          "body": "Châu Nam Cực nằm quanh cực Nam, gồm lục địa và các đảo liên quan theo phạm vi bài học, xung quanh là đại dương. Phần lớn bề mặt lục địa được băng phủ; cần phân biệt khối băng trên đất với băng biển hình thành từ nước biển đóng băng.",
+          "summary": "Băng lục địa khác với băng biển.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-antarctica",
+            "g7-antarctica-geo"
+          ]
+        },
+        {
+          "id": "geo7-b19-t2",
+          "title": "Khí hậu và sự sống",
+          "body": "Khí hậu rất lạnh, khô và nhiều gió; lượng tuyết tích tụ lâu dài tạo lớp băng dày dù giáng thủy không lớn. Sinh vật trên đất hạn chế, còn nhiều loài như chim cánh cụt gắn với chuỗi thức ăn biển; không có gấu Bắc Cực bản địa ở đây.",
+          "summary": "Nam Cực lạnh và khô dù có lớp băng rất dày.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-antarctica",
+            "g7-antarctica-geo"
+          ]
+        },
+        {
+          "id": "geo7-b19-t3",
+          "title": "Nghiên cứu và bảo vệ",
+          "body": "Nam Cực không có cư dân bản địa thường trú như các châu lục khác, nhưng có nhà khoa học làm việc theo đợt. Băng, biển và khí quyển nơi đây lưu giữ thông tin khí hậu; hoạt động nghiên cứu, du lịch cần hạn chế chất thải và tác động tới hệ sinh thái.",
+          "summary": "Băng Nam Cực lưu giữ thông tin về khí hậu.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-antarctica",
+            "g7-antarctica-geo"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Nam Cực là lục địa, không phải chỉ là biển băng.",
+        "Ít mưa tuyết không đồng nghĩa không có băng.",
+        "Nghiên cứu phải đi cùng bảo vệ môi trường."
+      ],
+      "application": {
+        "title": "Đọc ảnh vệ tinh",
+        "text": "Với ảnh có ngày chụp và chú giải, phân biệt băng trên đất và băng biển nếu thông tin cho phép. Muốn đánh giá thay đổi cần so nhiều thời điểm cùng mùa và cùng phương pháp, tránh suy xu thế từ một ảnh.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-antarctica",
+          "g7-antarctica-geo"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo7-chude-51",
+      "overview": "Các cuộc đại phát kiến địa lí gắn với nhu cầu hàng hải, mở rộng trao đổi và những hệ quả sâu sắc đối với các cộng đồng.",
+      "objectives": [
+        "Đọc hành trình trên lược đồ.",
+        "Phân biệt các chuyến đi tiêu biểu.",
+        "Đánh giá ý nghĩa và hệ quả có bối cảnh."
+      ],
+      "topics": [
+        {
+          "id": "geo7-chude-51-t1",
+          "title": "Điều kiện hàng hải",
+          "body": "Nhu cầu tìm tuyến buôn bán và sự phát triển hiểu biết địa lí, tàu thuyền, công cụ định hướng góp phần thúc đẩy các chuyến đi. Đọc hành trình cần chú ý gió, dòng biển, đại dương và đường vòng qua các lục địa, không chỉ nhớ tên nhà hàng hải.",
+          "summary": "Các chuyến đi liên quan nhu cầu tuyến buôn bán.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-columbus",
+            "g7-navigation-history",
+            "g7-voyages"
+          ]
+        },
+        {
+          "id": "geo7-chude-51-t2",
+          "title": "Hành trình tiêu biểu",
+          "body": "Chuyến đi Cô-lôm-bô năm 1492 vượt Đại Tây Dương đến Ca-ri-bê. Đoàn thám hiểm khởi hành dưới sự chỉ huy của Ma-gien-lăng năm 1519 và được En-ca-nô đưa về năm 1522 đã hoàn thành chuyến đi vòng quanh thế giới; Ma-gien-lăng không sống tới lúc hoàn tất.",
+          "summary": "En-ca-nô đưa đoàn hoàn thành hành trình năm 1522.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-columbus",
+            "g7-navigation-history",
+            "g7-voyages"
+          ]
+        },
+        {
+          "id": "geo7-chude-51-t3",
+          "title": "Ý nghĩa và hệ quả",
+          "body": "Những hành trình mở rộng hiểu biết, giao lưu và mạng lưới trao đổi giữa các khu vực thế giới. Đồng thời, quá trình tiếp xúc gắn với chinh phục thuộc địa, cưỡng bức lao động, dịch bệnh và tổn thất của cư dân bản địa; cần nhìn nhận từ nhiều cộng đồng chịu tác động.",
+          "summary": "Giao lưu mở rộng đi cùng những hệ quả nặng nề.",
+          "sourceIds": [
+            "g7-sgk",
+            "g7-columbus",
+            "g7-navigation-history",
+            "g7-voyages"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Dùng bản đồ để hiểu hướng và khoảng cách.",
+        "Không nói Ma-gien-lăng tự hoàn thành vòng quanh thế giới.",
+        "Nhận xét cả ý nghĩa và tổn thất lịch sử."
+      ],
+      "application": {
+        "title": "Bảng so sánh hành trình",
+        "text": "Lập bảng năm, nơi xuất phát, đại dương và kết quả của hai hành trình đã học. Dẫn tư liệu khi giải thích hệ quả, dùng từ phát kiến trong đúng bối cảnh lịch sử hàng hải châu Âu.",
+        "sourceIds": [
+          "g7-sgk",
+          "g7-columbus",
+          "g7-navigation-history",
+          "g7-voyages"
+        ]
+      }
+    }
+  ],
+  "mcq": [
+    {
+      "id": "g7-mcq-001",
+      "lessonIds": [
+        "geo7-b01"
+      ],
+      "question": "Miền núi trẻ cao của châu Âu tập trung nhiều ở đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn bộ phía bắc chỉ có núi trẻ."
+        },
+        {
+          "id": "B",
+          "text": "Phía nam."
+        },
+        {
+          "id": "C",
+          "text": "Giữa mọi đồng bằng thấp."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ trên mặt biển."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Các dãy núi trẻ cao tập trung nhiều ở phía nam châu Âu.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-biome",
+        "g7-current"
+      ]
+    },
+    {
+      "id": "g7-mcq-002",
+      "lessonIds": [
+        "geo7-b01"
+      ],
+      "question": "Yếu tố nào góp phần làm phía tây châu Âu có ảnh hưởng hải dương rõ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hoàn toàn bị ngăn cách với biển."
+        },
+        {
+          "id": "B",
+          "text": "Nằm sâu trong hoang mạc châu Á."
+        },
+        {
+          "id": "C",
+          "text": "Gần Đại Tây Dương kết hợp tác động gió và dòng biển."
+        },
+        {
+          "id": "D",
+          "text": "Không nhận năng lượng Mặt Trời."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Biển, gió và dòng biển cùng góp phần làm khí hậu phía tây có tính hải dương.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-biome",
+        "g7-current"
+      ]
+    },
+    {
+      "id": "g7-mcq-003",
+      "lessonIds": [
+        "geo7-b02"
+      ],
+      "question": "Già hóa dân số thường làm tăng nhu cầu nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm mọi nhu cầu y tế."
+        },
+        {
+          "id": "B",
+          "text": "Xóa bỏ toàn bộ hạ tầng đô thị."
+        },
+        {
+          "id": "C",
+          "text": "Không cần lao động ở mọi ngành."
+        },
+        {
+          "id": "D",
+          "text": "Dịch vụ chăm sóc người cao tuổi."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tỉ trọng người cao tuổi lớn làm tăng nhu cầu chăm sóc và an sinh.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-pop",
+        "g7-urban"
+      ]
+    },
+    {
+      "id": "g7-mcq-004",
+      "lessonIds": [
+        "geo7-b02"
+      ],
+      "question": "Khi đọc bản đồ dân cư châu Âu, cần chú ý điều gì trước khi so sánh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Năm và phạm vi thống kê."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ hình dáng khung bản đồ."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ màu yêu thích."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ số lượng chữ ở tiêu đề."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dân cư thay đổi theo thời gian và cách xác định phạm vi.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-pop",
+        "g7-urban"
+      ]
+    },
+    {
+      "id": "g7-mcq-005",
+      "lessonIds": [
+        "geo7-b03"
+      ],
+      "question": "Biện pháp nào tác động trực tiếp tới ô nhiễm do nước thải chưa xử lí?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ đổi tên dòng sông."
+        },
+        {
+          "id": "B",
+          "text": "Thu gom và xử lí nước thải phù hợp."
+        },
+        {
+          "id": "C",
+          "text": "Xả thêm chất thải xuống sông."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ mọi điểm quan trắc."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Xử lí làm giảm chất ô nhiễm trước khi nước được xả ra nguồn.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-europe-nature",
+        "g7-europe-water",
+        "g7-europe-forest"
+      ]
+    },
+    {
+      "id": "g7-mcq-006",
+      "lessonIds": [
+        "geo7-b03"
+      ],
+      "question": "Vì sao bảo vệ sông chảy qua nhiều quốc gia cần hợp tác?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi đoạn sông hoàn toàn không liên hệ đoạn khác."
+        },
+        {
+          "id": "B",
+          "text": "Nước luôn đứng yên ở biên giới."
+        },
+        {
+          "id": "C",
+          "text": "Sử dụng và ô nhiễm ở thượng nguồn có thể ảnh hưởng hạ lưu."
+        },
+        {
+          "id": "D",
+          "text": "Tên quốc gia quyết định hướng nước chảy."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dòng nước và chất trong nước có thể truyền qua nhiều lãnh thổ trong lưu vực.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-europe-nature",
+        "g7-europe-water",
+        "g7-europe-forest"
+      ]
+    },
+    {
+      "id": "g7-mcq-007",
+      "lessonIds": [
+        "geo7-b04"
+      ],
+      "question": "Nhận định nào đúng về EU?",
+      "options": [
+        {
+          "id": "A",
+          "text": "EU đồng nghĩa với toàn bộ châu Âu."
+        },
+        {
+          "id": "B",
+          "text": "EU là tên một đại dương."
+        },
+        {
+          "id": "C",
+          "text": "Mọi nước châu Âu luôn dùng cùng một đồng tiền."
+        },
+        {
+          "id": "D",
+          "text": "EU là liên kết của một số quốc gia châu Âu."
+        }
+      ],
+      "answer": "D",
+      "explanation": "EU có phạm vi thành viên, không bao gồm tự động toàn châu lục.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-eu",
+        "g7-euro"
+      ]
+    },
+    {
+      "id": "g7-mcq-008",
+      "lessonIds": [
+        "geo7-b04"
+      ],
+      "question": "Một nước là thành viên EU thì có thể khẳng định ngay điều nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nước đó thuộc liên kết EU."
+        },
+        {
+          "id": "B",
+          "text": "Nước đó chắc chắn dùng đồng euro."
+        },
+        {
+          "id": "C",
+          "text": "Nước đó có khí hậu giống mọi nước EU."
+        },
+        {
+          "id": "D",
+          "text": "Nước đó có GDP/người bằng mọi nước EU."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tư cách EU không đồng nghĩa dùng euro hoặc giống nhau về tự nhiên, kinh tế.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-eu",
+        "g7-euro"
+      ]
+    },
+    {
+      "id": "g7-mcq-009",
+      "lessonIds": [
+        "geo7-b05"
+      ],
+      "question": "Nhóm nhân tố nào giải thích khí hậu châu Á rất đa dạng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi nơi cùng độ cao và lượng mưa."
+        },
+        {
+          "id": "B",
+          "text": "Lãnh thổ rộng, nhiều vĩ độ và địa hình phức tạp."
+        },
+        {
+          "id": "C",
+          "text": "Toàn châu lục chỉ có đảo nhỏ."
+        },
+        {
+          "id": "D",
+          "text": "Không có ảnh hưởng của biển."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Phạm vi rộng và địa hình làm khác biệt nhiệt, ẩm và ảnh hưởng gió.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-asia-climate",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-010",
+      "lessonIds": [
+        "geo7-b05"
+      ],
+      "question": "Nhận định nào đúng về khí hậu châu Á?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn châu Á có cùng một kiểu gió mùa."
+        },
+        {
+          "id": "B",
+          "text": "Mọi miền nội địa đều ẩm quanh năm."
+        },
+        {
+          "id": "C",
+          "text": "Khí hậu gió mùa nổi bật ở một số miền phía đông và nam."
+        },
+        {
+          "id": "D",
+          "text": "Không nơi nào có khí hậu lạnh."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Châu Á có nhiều đới và kiểu, gió mùa không bao phủ toàn châu lục.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-asia-climate",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-011",
+      "lessonIds": [
+        "geo7-b06"
+      ],
+      "question": "Vùng nào thường thuận lợi cho tập trung dân cư ở châu Á?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi hoang mạc đều đông nhất."
+        },
+        {
+          "id": "B",
+          "text": "Mọi đỉnh núi cao đều đông nhất."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ nơi không có đường giao thông."
+        },
+        {
+          "id": "D",
+          "text": "Đồng bằng có nước và hoạt động kinh tế phát triển."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Điều kiện tự nhiên thuận lợi kết hợp việc làm và hạ tầng thu hút dân cư.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-pop",
+        "g7-urban"
+      ]
+    },
+    {
+      "id": "g7-mcq-012",
+      "lessonIds": [
+        "geo7-b06"
+      ],
+      "question": "Cách trình bày nào phù hợp sự đa dạng văn hóa châu Á?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nêu đặc điểm từng cộng đồng theo tư liệu có nguồn."
+        },
+        {
+          "id": "B",
+          "text": "Gán một tập quán cho tất cả mọi người."
+        },
+        {
+          "id": "C",
+          "text": "Coi mọi quốc gia có cùng ngôn ngữ."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ qua khác biệt trong mỗi nước."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Châu Á đa dạng cả giữa các quốc gia lẫn trong từng quốc gia.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-pop",
+        "g7-urban"
+      ]
+    },
+    {
+      "id": "g7-mcq-013",
+      "lessonIds": [
+        "geo7-b07"
+      ],
+      "question": "Theo bài học, Đông Nam Á gồm những bộ phận nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ các lãnh thổ vùng cực."
+        },
+        {
+          "id": "B",
+          "text": "Phần lục địa và phần hải đảo."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ một hoang mạc nội địa."
+        },
+        {
+          "id": "D",
+          "text": "Toàn bộ châu Âu và châu Phi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đông Nam Á gồm phần nằm trên lục địa và phần đảo, quần đảo.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-plan",
+        "g7-asia-climate",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-014",
+      "lessonIds": [
+        "geo7-b07"
+      ],
+      "question": "Khi dùng bản đồ chính trị châu Á, thao tác nào phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ dựa màu sắc để kết luận chủ quyền."
+        },
+        {
+          "id": "B",
+          "text": "Coi mọi hệ phân chia khu vực đều giống hệt nhau."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm tra thời điểm, nguồn và chú giải."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ qua tên và ranh giới được ghi."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Thông tin chính trị và cách chia khu vực cần được đọc trong phạm vi bản đồ.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-plan",
+        "g7-asia-climate",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-015",
+      "lessonIds": [
+        "geo7-b08"
+      ],
+      "question": "Để so sánh GDP của hai nền kinh tế, cách nào phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dùng GDP năm bất kì ghép với dân số khác năm."
+        },
+        {
+          "id": "B",
+          "text": "So tổng GDP với tỉ lệ dân đô thị."
+        },
+        {
+          "id": "C",
+          "text": "Bỏ qua giá hiện hành và giá cố định."
+        },
+        {
+          "id": "D",
+          "text": "Dùng cùng năm và cách tính, kiểm tra đơn vị."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Chỉ tiêu phải tương đương về thời điểm, định nghĩa và đơn vị mới so sánh có ý nghĩa.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-plan",
+        "g7-gdp"
+      ]
+    },
+    {
+      "id": "g7-mcq-016",
+      "lessonIds": [
+        "geo7-b09"
+      ],
+      "question": "Vĩ tuyến nào đi qua châu Phi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xích đạo."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ vòng cực Bắc."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ vòng cực Nam."
+        },
+        {
+          "id": "D",
+          "text": "Không có vĩ tuyến nào đi qua."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Châu Phi nằm cả hai phía của Xích đạo.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-biome",
+        "g7-africa-land"
+      ]
+    },
+    {
+      "id": "g7-mcq-017",
+      "lessonIds": [
+        "geo7-b09"
+      ],
+      "question": "Nhận định nào đúng về thiên nhiên châu Phi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ có một hoang mạc đồng nhất."
+        },
+        {
+          "id": "B",
+          "text": "Có rừng xích đạo, xa van, hoang mạc và các miền cận nhiệt."
+        },
+        {
+          "id": "C",
+          "text": "Mọi nơi đều có băng phủ quanh năm."
+        },
+        {
+          "id": "D",
+          "text": "Mọi nơi có lượng mưa bằng nhau."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nhiệt và nhất là lượng mưa khác nhau tạo nhiều môi trường tự nhiên.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-biome",
+        "g7-africa-land"
+      ]
+    },
+    {
+      "id": "g7-mcq-018",
+      "lessonIds": [
+        "geo7-b10"
+      ],
+      "question": "Dân số trẻ ở nhiều nước châu Phi tạo nhu cầu lớn nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không cần trường học."
+        },
+        {
+          "id": "B",
+          "text": "Không cần đào tạo kĩ năng."
+        },
+        {
+          "id": "C",
+          "text": "Giáo dục, y tế và việc làm trong tương lai."
+        },
+        {
+          "id": "D",
+          "text": "Mọi người đều cần cùng một loại dịch vụ."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Các thế hệ trẻ cần được học, chăm sóc và có việc làm khi bước vào tuổi lao động.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-pop",
+        "g7-africa-land"
+      ]
+    },
+    {
+      "id": "g7-mcq-019",
+      "lessonIds": [
+        "geo7-b10"
+      ],
+      "question": "Khi giải thích một khó khăn xã hội tại châu Phi, cách nào phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy cho mọi người trên châu lục cùng một đặc tính."
+        },
+        {
+          "id": "B",
+          "text": "Coi mọi quốc gia giống hệt nhau."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ dùng một ảnh không rõ nguồn."
+        },
+        {
+          "id": "D",
+          "text": "Xét dữ liệu và bối cảnh cụ thể của từng nơi."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Các điều kiện lịch sử, kinh tế, môi trường và dịch vụ khác nhau giữa các nơi.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-pop",
+        "g7-africa-land"
+      ]
+    },
+    {
+      "id": "g7-mcq-020",
+      "lessonIds": [
+        "geo7-b11"
+      ],
+      "question": "Biện pháp nào phù hợp với chăn thả ở miền khô hạn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Điều chỉnh đàn và bãi chăn theo nước, khả năng phục hồi đồng cỏ."
+        },
+        {
+          "id": "B",
+          "text": "Tăng đàn không giới hạn trong mọi mùa."
+        },
+        {
+          "id": "C",
+          "text": "Phá toàn bộ lớp phủ đất."
+        },
+        {
+          "id": "D",
+          "text": "Bơm nước không theo dõi nguồn."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cần tránh vượt sức chịu tải của đất và nguồn nước.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-africa-land",
+        "g7-africa-forest"
+      ]
+    },
+    {
+      "id": "g7-mcq-021",
+      "lessonIds": [
+        "geo7-b11"
+      ],
+      "question": "Vì sao bảo vệ rừng lưu vực Công-gô cần gắn với sinh kế?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rừng không có quan hệ với con người."
+        },
+        {
+          "id": "B",
+          "text": "Cộng đồng sử dụng tài nguyên và tham gia bảo vệ rừng."
+        },
+        {
+          "id": "C",
+          "text": "Sinh kế luôn chỉ có một cách duy nhất."
+        },
+        {
+          "id": "D",
+          "text": "Không cần xét quyền tiếp cận tài nguyên."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Biện pháp khả thi cần hiểu nhu cầu và vai trò của người sống cùng hệ sinh thái.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-africa-land",
+        "g7-africa-forest"
+      ]
+    },
+    {
+      "id": "g7-mcq-022",
+      "lessonIds": [
+        "geo7-b12"
+      ],
+      "question": "Trong báo cáo về Nam Phi, thông tin nào cần ghi kèm một số liệu GDP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ tên phông chữ."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ màu nền trang."
+        },
+        {
+          "id": "C",
+          "text": "Năm, đơn vị và nguồn."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ số ảnh minh họa."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Số liệu kinh tế chỉ có nghĩa khi biết thời điểm, đơn vị và cách thu thập.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-plan",
+        "g7-southafrica",
+        "g7-gdp"
+      ]
+    },
+    {
+      "id": "g7-mcq-023",
+      "lessonIds": [
+        "geo7-b13"
+      ],
+      "question": "Chuyến đi năm 1492 của Cô-lôm-bô vượt đại dương nào từ châu Âu tới Ca-ri-bê?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ấn Độ Dương."
+        },
+        {
+          "id": "B",
+          "text": "Bắc Băng Dương."
+        },
+        {
+          "id": "C",
+          "text": "Thái Bình Dương."
+        },
+        {
+          "id": "D",
+          "text": "Đại Tây Dương."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Chuyến đi này vượt Đại Tây Dương, không phải Thái Bình Dương.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-columbus",
+        "g7-voyages"
+      ]
+    },
+    {
+      "id": "g7-mcq-024",
+      "lessonIds": [
+        "geo7-b13"
+      ],
+      "question": "Cách hiểu nào đúng về châu Mĩ trước năm 1492?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đã có cư dân bản địa và nhiều xã hội phát triển."
+        },
+        {
+          "id": "B",
+          "text": "Là vùng đất hoàn toàn không có người."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ hình thành sau chuyến đi của Cô-lôm-bô."
+        },
+        {
+          "id": "D",
+          "text": "Không có nền văn hóa nào."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cư dân bản địa đã có lịch sử lâu dài trước khi người châu Âu đến.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-columbus",
+        "g7-voyages"
+      ]
+    },
+    {
+      "id": "g7-mcq-025",
+      "lessonIds": [
+        "geo7-b14"
+      ],
+      "question": "Trật tự địa hình khái quát từ tây sang đông Bắc Mĩ là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A-pa-lát – Coóc-đi-e – An-đét."
+        },
+        {
+          "id": "B",
+          "text": "Coóc-đi-e – đồng bằng trung tâm – các miền phía đông."
+        },
+        {
+          "id": "C",
+          "text": "A-ma-dôn – Hoang mạc Xa-ha-ra – An-pơ."
+        },
+        {
+          "id": "D",
+          "text": "Đồng bằng trung tâm – An-đét – Hi-ma-lay-a."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bắc Mĩ có miền núi cao phía tây, đồng bằng trung tâm và các miền địa hình phía đông.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-northamerica",
+        "g7-plains",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-026",
+      "lessonIds": [
+        "geo7-b14"
+      ],
+      "question": "Vì sao cùng một đới khí hậu, hai sườn núi ở Bắc Mĩ có thể khác lượng mưa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vì mọi sườn núi có tên khác nhau."
+        },
+        {
+          "id": "B",
+          "text": "Vì bản đồ luôn làm thay đổi mưa."
+        },
+        {
+          "id": "C",
+          "text": "Địa hình ảnh hưởng đón gió và khuất gió."
+        },
+        {
+          "id": "D",
+          "text": "Vì vĩ độ không tồn tại ở vùng núi."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Không khí mang ẩm và địa hình tạo khác biệt lượng mưa giữa các sườn.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-northamerica",
+        "g7-plains",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-027",
+      "lessonIds": [
+        "geo7-b15"
+      ],
+      "question": "Nhận định nào phù hợp lịch sử dân cư Bắc Mĩ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ có một nguồn gốc dân cư."
+        },
+        {
+          "id": "B",
+          "text": "Không có dân cư trước người châu Âu."
+        },
+        {
+          "id": "C",
+          "text": "Mọi người có cùng trải nghiệm lịch sử."
+        },
+        {
+          "id": "D",
+          "text": "Có cộng đồng bản địa và nhiều luồng nhập cư."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Dân cư Bắc Mĩ hình thành từ nhiều cộng đồng và quá trình lịch sử.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-voyages",
+        "g7-urban",
+        "g7-america-grass"
+      ]
+    },
+    {
+      "id": "g7-mcq-028",
+      "lessonIds": [
+        "geo7-b15"
+      ],
+      "question": "Chỉ tiêu nào cần xét thêm khi đánh giá tính bền vững của một nông trại?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Biến đổi chất lượng đất và mức sử dụng nước."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ sản lượng tăng trong một vụ."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ kích thước biển quảng cáo."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ số chữ trong tên nông trại."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bền vững cần xét tác động tài nguyên và hệ sinh thái cùng kết quả kinh tế.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-voyages",
+        "g7-urban",
+        "g7-america-grass"
+      ]
+    },
+    {
+      "id": "g7-mcq-029",
+      "lessonIds": [
+        "geo7-b16"
+      ],
+      "question": "Dãy An-đét nằm ở phần nào Nam Mĩ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phía đông châu Phi."
+        },
+        {
+          "id": "B",
+          "text": "Phía tây."
+        },
+        {
+          "id": "C",
+          "text": "Trung tâm châu Âu."
+        },
+        {
+          "id": "D",
+          "text": "Cực bắc châu Á."
+        }
+      ],
+      "answer": "B",
+      "explanation": "An-đét chạy dọc phía tây Nam Mĩ.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-andes",
+        "g7-biome",
+        "g7-current"
+      ]
+    },
+    {
+      "id": "g7-mcq-030",
+      "lessonIds": [
+        "geo7-b16"
+      ],
+      "question": "Sự thay đổi thảm thực vật khi lên cao ở An-đét chủ yếu phản ánh điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi độ cao có nhiệt độ giống nhau."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ sự thay đổi tên địa phương."
+        },
+        {
+          "id": "C",
+          "text": "Khí hậu thay đổi theo độ cao, kết hợp điều kiện từng sườn."
+        },
+        {
+          "id": "D",
+          "text": "Sự biến mất của trọng lực trên núi."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nhiệt độ thường giảm theo độ cao, độ ẩm và sườn cũng góp phần phân hóa.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-andes",
+        "g7-biome",
+        "g7-current"
+      ]
+    },
+    {
+      "id": "g7-mcq-031",
+      "lessonIds": [
+        "geo7-b17"
+      ],
+      "question": "Vai trò nào của rừng A-ma-dôn liên quan trực tiếp hệ thống tự nhiên?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo ra mọi khoáng sản trên thế giới."
+        },
+        {
+          "id": "B",
+          "text": "Ngăn mọi hiện tượng thời tiết cực đoan."
+        },
+        {
+          "id": "C",
+          "text": "Làm mọi nơi có khí hậu giống nhau."
+        },
+        {
+          "id": "D",
+          "text": "Lưu giữ các-bon, hỗ trợ tuần hoàn nước và đa dạng sinh học."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Rừng có các chức năng quan trọng nhưng không kiểm soát toàn bộ mọi hiện tượng tự nhiên.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-voyages",
+        "g7-urban",
+        "g7-amazon"
+      ]
+    },
+    {
+      "id": "g7-mcq-032",
+      "lessonIds": [
+        "geo7-b17"
+      ],
+      "question": "Khi đô thị phát triển nhanh hơn hạ tầng, vấn đề nào có thể xuất hiện?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sức ép nhà ở, cấp nước và giao thông."
+        },
+        {
+          "id": "B",
+          "text": "Mọi nhu cầu dịch vụ đều biến mất."
+        },
+        {
+          "id": "C",
+          "text": "Tự động không còn chất thải."
+        },
+        {
+          "id": "D",
+          "text": "Mọi khu dân cư có điều kiện bằng nhau."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tăng dân số và hoạt động cần dịch vụ tương ứng; nếu chậm sẽ tạo sức ép.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-voyages",
+        "g7-urban",
+        "g7-amazon"
+      ]
+    },
+    {
+      "id": "g7-mcq-033",
+      "lessonIds": [
+        "geo7-b18"
+      ],
+      "question": "Đặc điểm nào đúng với nội địa Ô-xtrây-li-a?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn bộ là rừng mưa quanh năm."
+        },
+        {
+          "id": "B",
+          "text": "Có nhiều miền khô hạn rộng."
+        },
+        {
+          "id": "C",
+          "text": "Bị băng lục địa phủ hoàn toàn."
+        },
+        {
+          "id": "D",
+          "text": "Không có sự khác biệt với mọi bờ biển."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ảnh hưởng khí hậu và địa hình khiến nhiều miền nội địa khô hạn.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-australia-land",
+        "g7-australia-climate",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-034",
+      "lessonIds": [
+        "geo7-b18"
+      ],
+      "question": "Vì sao cần thận trọng khi khái quát châu Đại Dương từ Ô-xtrây-li-a?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi đảo có cùng diện tích với lục địa."
+        },
+        {
+          "id": "B",
+          "text": "Không có đảo nào thuộc khu vực."
+        },
+        {
+          "id": "C",
+          "text": "Các đảo khác lục địa về địa hình, nguồn nước và điều kiện sống."
+        },
+        {
+          "id": "D",
+          "text": "Mọi nơi đều có một kiểu địa hình."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Châu Đại Dương có nhiều loại đảo và điều kiện tự nhiên khác nhau.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-australia-land",
+        "g7-australia-climate",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-mcq-035",
+      "lessonIds": [
+        "geo7-b19"
+      ],
+      "question": "Mô tả nào đúng về châu Nam Cực?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ là biển băng không có đất bên dưới."
+        },
+        {
+          "id": "B",
+          "text": "Là vùng nhiệt đới mưa nhiều quanh năm."
+        },
+        {
+          "id": "C",
+          "text": "Là nơi có gấu Bắc Cực bản địa."
+        },
+        {
+          "id": "D",
+          "text": "Là lục địa có phần lớn bề mặt phủ băng."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Nam Cực có khối lục địa dưới lớp băng, khác với biển băng vùng Bắc Cực.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-antarctica",
+        "g7-antarctica-geo"
+      ]
+    },
+    {
+      "id": "g7-mcq-036",
+      "lessonIds": [
+        "geo7-b19"
+      ],
+      "question": "Muốn đánh giá xu thế băng từ ảnh vệ tinh, cần làm gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "So nhiều thời điểm tương đương và kiểm tra phương pháp."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ dùng một ảnh bất kì rồi kết luận."
+        },
+        {
+          "id": "C",
+          "text": "So ảnh khác mùa mà bỏ qua mùa."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ qua phần băng trên đất và băng biển."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Băng thay đổi theo mùa và cách đo; so sánh cần thống nhất để rút kết luận có căn cứ.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-antarctica",
+        "g7-antarctica-geo"
+      ]
+    },
+    {
+      "id": "g7-mcq-037",
+      "lessonIds": [
+        "geo7-chude-51"
+      ],
+      "question": "Nhận định nào đúng về hành trình vòng quanh thế giới năm 1519–1522?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ma-gien-lăng sống để tự hoàn tất toàn bộ hành trình."
+        },
+        {
+          "id": "B",
+          "text": "Khởi hành dưới Ma-gien-lăng và được En-ca-nô đưa về hoàn tất."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ đi trong Đại Tây Dương rồi quay về."
+        },
+        {
+          "id": "D",
+          "text": "Là chuyến đi đầu tiên đưa con người tới châu Mĩ năm 1492."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ma-gien-lăng mất trước khi chuyến đi kết thúc; En-ca-nô đưa đoàn trở về năm 1522.",
+      "sourceIds": [
+        "g7-sgk",
+        "g7-columbus",
+        "g7-navigation-history",
+        "g7-voyages"
+      ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "g7-case-01",
+      "lessonIds": [
+        "geo7-b02"
+      ],
+      "title": "Cơ cấu tuổi ở hai lãnh thổ mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Bảng trình bày tỉ trọng ba nhóm tuổi của hai lãnh thổ cùng năm theo cùng cách thống kê, tổng mỗi hàng là 100%. Già hóa trong bài được nhận biết qua tỉ trọng người từ 65 tuổi trở lên. Không có số dân tuyệt đối của hai lãnh thổ.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Lãnh thổ",
+          "Dưới 15 tuổi (%)",
+          "15–64 tuổi (%)",
+          "Từ 65 tuổi (%)"
+        ],
+        "rows": [
+          [
+            "P",
+            14,
+            61,
+            25
+          ],
+          [
+            "Q",
+            22,
+            65,
+            13
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "P có tỉ trọng từ 65 tuổi lớn hơn Q.",
+          "answer": true,
+          "explanation": "25% lớn hơn 13%."
+        },
+        {
+          "id": "b",
+          "text": "P chắc chắn có số trẻ dưới 15 tuổi ít hơn Q.",
+          "answer": false,
+          "explanation": "Chỉ biết tỉ trọng, chưa biết tổng dân số mỗi nơi."
+        },
+        {
+          "id": "c",
+          "text": "Theo tiêu chí trong đoạn dẫn, P già hóa rõ hơn Q.",
+          "answer": true,
+          "explanation": "P có tỉ trọng người cao tuổi lớn hơn."
+        },
+        {
+          "id": "d",
+          "text": "Bảng đủ chứng minh P và Q có cùng tổng dân số.",
+          "answer": false,
+          "explanation": "Không có số dân tuyệt đối để kết luận."
+        }
+      ],
+      "sourceIds": [
+        "g7-pop"
+      ]
+    },
+    {
+      "id": "g7-case-02",
+      "lessonIds": [
+        "geo7-b05",
+        "geo7-b06"
+      ],
+      "title": "Ven biển và nội địa trong mô hình châu Á",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai địa điểm giả định A, B được chọn ở gần cùng vĩ độ để luyện so sánh. A nằm ven biển thuộc miền có gió mùa, B sâu trong nội địa; bảng là số liệu năm mô hình. Chưa có dữ kiện độ cao, hướng núi hoặc hoạt động kinh tế.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Điểm",
+          "Mưa năm (mm)",
+          "Nhiệt độ tháng thấp nhất (°C)",
+          "Nhiệt độ tháng cao nhất (°C)"
+        ],
+        "rows": [
+          [
+            "A",
+            1600,
+            18,
+            29
+          ],
+          [
+            "B",
+            250,
+            -5,
+            27
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mưa năm ở A lớn hơn B 1 350 mm.",
+          "answer": true,
+          "explanation": "1 600 − 250 = 1 350 mm."
+        },
+        {
+          "id": "b",
+          "text": "Biên độ nhiệt năm của B nhỏ hơn A.",
+          "answer": false,
+          "explanation": "B là 27 − (−5) = 32°C, A là 11°C."
+        },
+        {
+          "id": "c",
+          "text": "Bảng phù hợp nhận xét hai miền có điều kiện nhiệt ẩm khác nhau.",
+          "answer": true,
+          "explanation": "A mưa nhiều hơn và có biên độ nhiệt nhỏ hơn B."
+        },
+        {
+          "id": "d",
+          "text": "Bảng đủ xác định chính xác số dân của A cao hơn B.",
+          "answer": false,
+          "explanation": "Không có dữ liệu dân số hoặc diện tích; điều kiện tự nhiên chưa quyết định quy mô dân số."
+        }
+      ],
+      "sourceIds": [
+        "g7-asia-climate",
+        "g7-pop"
+      ]
+    },
+    {
+      "id": "g7-case-03",
+      "lessonIds": [
+        "geo7-b09",
+        "geo7-b11"
+      ],
+      "title": "Mùa mưa và chăn thả ở xa van mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Bảng cho lượng mưa đủ mười hai tháng của một điểm giả định. Quy ước luyện tập: tháng có từ 100 mm trở lên thuộc mùa mưa; hộ chăn nuôi cần điều chỉnh đàn theo nước và khả năng phục hồi đồng cỏ. Bảng không cho số vật nuôi phù hợp hay kết quả đo đồng cỏ.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Tháng",
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "rows": [
+          [
+            "Mưa (mm)",
+            10,
+            10,
+            20,
+            50,
+            100,
+            160,
+            220,
+            200,
+            140,
+            70,
+            20,
+            10
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Theo quy ước, mùa mưa gồm tháng 5 đến tháng 9.",
+          "answer": true,
+          "explanation": "Năm tháng này có lượng mưa từ 100 mm trở lên."
+        },
+        {
+          "id": "b",
+          "text": "Tháng 7 có lượng mưa cao nhất trong bảng.",
+          "answer": true,
+          "explanation": "220 mm là giá trị lớn nhất."
+        },
+        {
+          "id": "c",
+          "text": "Tổng mưa năm bằng riêng lượng mưa tháng 7.",
+          "answer": false,
+          "explanation": "Tổng mưa phải cộng đủ 12 tháng, được 1 010 mm."
+        },
+        {
+          "id": "d",
+          "text": "Chỉ từ bảng mưa có thể xác định chính xác số gia súc tối đa bền vững.",
+          "answer": false,
+          "explanation": "Còn cần dữ liệu đồng cỏ, nguồn nước, đất và nhu cầu vật nuôi."
+        }
+      ],
+      "sourceIds": [
+        "g7-africa-land",
+        "g7-biome"
+      ]
+    },
+    {
+      "id": "g7-case-04",
+      "lessonIds": [
+        "geo7-b08",
+        "geo7-b12"
+      ],
+      "title": "Quy mô kinh tế và GDP bình quân",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai nền kinh tế giả định dùng GDP cùng năm, cùng cách tính và cùng đơn vị. GDP/người được tính bằng GDP chia dân số; bảng không đo mức phân phối thu nhập, môi trường hay dịch vụ xã hội. Hai nền kinh tế chỉ dùng để luyện phương pháp, không gán số liệu cho quốc gia có thật.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Nền kinh tế",
+          "GDP (tỉ USD)",
+          "Dân số (triệu người)"
+        ],
+        "rows": [
+          [
+            "M",
+            600,
+            60
+          ],
+          [
+            "N",
+            300,
+            10
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "GDP của M gấp hai lần N.",
+          "answer": true,
+          "explanation": "600 : 300 = 2."
+        },
+        {
+          "id": "b",
+          "text": "GDP/người của M là 10 000 USD/người.",
+          "answer": true,
+          "explanation": "600 tỉ USD : 60 triệu người = 10 000 USD/người."
+        },
+        {
+          "id": "c",
+          "text": "N có GDP/người thấp hơn M vì tổng GDP nhỏ hơn.",
+          "answer": false,
+          "explanation": "N đạt 30 000 USD/người, cao hơn M."
+        },
+        {
+          "id": "d",
+          "text": "Bảng chứng minh mọi người ở N đều nhận đúng 30 000 USD thu nhập mỗi năm.",
+          "answer": false,
+          "explanation": "GDP/người là chỉ tiêu bình quân, không phải thu nhập bằng nhau của từng người."
+        }
+      ],
+      "sourceIds": [
+        "g7-gdp"
+      ]
+    },
+    {
+      "id": "g7-case-05",
+      "lessonIds": [
+        "geo7-b15"
+      ],
+      "title": "Nông trại bảo vệ đất ở Bắc Mĩ mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai lô được mô hình hóa có cùng diện tích, loại đất, độ dốc và lượng mưa. Lô A duy trì cây che phủ, lô B để đất trống giữa hai vụ; bảng ghi kết quả trong cùng thời gian. Chưa có số liệu chi phí và thu nhập để kết luận hiệu quả kinh tế toàn diện.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Lô",
+          "Biện pháp",
+          "Đất bị cuốn trôi (tấn)",
+          "Nước tưới (m³)"
+        ],
+        "rows": [
+          [
+            "A",
+            "Có lớp phủ",
+            2,
+            800
+          ],
+          [
+            "B",
+            "Đất trống",
+            8,
+            1000
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lô A bị cuốn trôi đất ít hơn B trong mô hình.",
+          "answer": true,
+          "explanation": "2 tấn nhỏ hơn 8 tấn."
+        },
+        {
+          "id": "b",
+          "text": "Nước tưới ở A nhiều hơn B 200 m³.",
+          "answer": false,
+          "explanation": "A ít hơn B 1 000 − 800 = 200 m³."
+        },
+        {
+          "id": "c",
+          "text": "Theo hai chỉ tiêu đã cho, A giữ đất và sử dụng nước thuận lợi hơn B.",
+          "answer": true,
+          "explanation": "A mất đất ít hơn và dùng ít nước tưới hơn trong các điều kiện đã nêu."
+        },
+        {
+          "id": "d",
+          "text": "Chỉ bảng này đã chứng minh A có lợi nhuận cao hơn B.",
+          "answer": false,
+          "explanation": "Thiếu chi phí và doanh thu nên không kết luận lợi nhuận."
+        }
+      ],
+      "sourceIds": [
+        "g7-america-grass"
+      ]
+    },
+    {
+      "id": "g7-case-06",
+      "lessonIds": [
+        "geo7-b17"
+      ],
+      "title": "Diện tích lớp phủ trong vùng rừng mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai bản đồ giả định cùng phương pháp, chú giải và phạm vi vùng 10 000 km², chụp cùng mùa. Các nhóm lớp phủ không chồng lặp và bao phủ toàn vùng. Bảng không xác định nguyên nhân từng thay đổi, không phải số liệu thực tế của rừng A-ma-dôn.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Lớp phủ",
+          "Thời điểm 1 (km²)",
+          "Thời điểm 2 (km²)"
+        ],
+        "rows": [
+          [
+            "Rừng",
+            8000,
+            7400
+          ],
+          [
+            "Nông nghiệp và đồng cỏ sử dụng",
+            1500,
+            2000
+          ],
+          [
+            "Khác",
+            500,
+            600
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Diện tích rừng giảm 600 km².",
+          "answer": true,
+          "explanation": "8 000 − 7 400 = 600 km²."
+        },
+        {
+          "id": "b",
+          "text": "Tỉ lệ rừng ở thời điểm 2 là 74% diện tích vùng.",
+          "answer": true,
+          "explanation": "7 400 : 10 000 × 100 = 74%."
+        },
+        {
+          "id": "c",
+          "text": "Tỉ lệ rừng giảm đúng 6% so với diện tích rừng ban đầu.",
+          "answer": false,
+          "explanation": "Giảm 6 điểm phần trăm diện tích vùng; so với rừng ban đầu là 600 : 8 000 = 7,5%."
+        },
+        {
+          "id": "d",
+          "text": "Bảng đủ kết luận mọi diện tích rừng mất đều do cùng một hoạt động.",
+          "answer": false,
+          "explanation": "Dữ liệu lớp phủ chưa xác định nguyên nhân chuyển đổi cụ thể."
+        }
+      ],
+      "sourceIds": [
+        "g7-amazon"
+      ]
+    },
+    {
+      "id": "g7-case-07",
+      "lessonIds": [
+        "geo7-b18"
+      ],
+      "title": "Khí hậu và cư trú Ô-xtrây-li-a mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai miền giả định có diện tích bằng nhau là 10 000 km², thống kê dân số cùng thời điểm. Miền V ven biển, miền I nội địa; số liệu chỉ nhằm luyện liên hệ và tính toán. Không có dữ kiện việc làm, giao thông hoặc lịch sử định cư.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Miền",
+          "Mưa năm (mm)",
+          "Dân số (người)"
+        ],
+        "rows": [
+          [
+            "V",
+            900,
+            600000
+          ],
+          [
+            "I",
+            180,
+            50000
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mật độ V là 60 người/km².",
+          "answer": true,
+          "explanation": "600 000 : 10 000 = 60 người/km²."
+        },
+        {
+          "id": "b",
+          "text": "Miền I có mật độ 50 người/km².",
+          "answer": false,
+          "explanation": "50 000 : 10 000 = 5 người/km²."
+        },
+        {
+          "id": "c",
+          "text": "Miền V vừa mưa nhiều hơn vừa có mật độ lớn hơn I trong bảng.",
+          "answer": true,
+          "explanation": "900 > 180 mm và 60 > 5 người/km²."
+        },
+        {
+          "id": "d",
+          "text": "Chỉ bảng này đã chứng minh lượng mưa là nguyên nhân duy nhất của phân bố dân cư.",
+          "answer": false,
+          "explanation": "Cần xét thêm kinh tế, hạ tầng, lịch sử và các điều kiện tự nhiên khác."
+        }
+      ],
+      "sourceIds": [
+        "g7-australia-climate",
+        "g7-density"
+      ]
+    },
+    {
+      "id": "g7-case-08",
+      "lessonIds": [
+        "geo7-b19"
+      ],
+      "title": "Quan trắc băng biển trong mô hình Nam Cực",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Bảng ghi diện tích băng biển mô phỏng của cùng vùng biển, bằng cùng phương pháp. Mỗi thời điểm chỉ thuộc một năm; băng biển là nước biển đóng băng, khác khối băng trên lục địa. Không có chuỗi nhiều năm hoặc số liệu thể tích băng lục địa.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Thời điểm",
+          "Diện tích băng biển (triệu km²)"
+        ],
+        "rows": [
+          [
+            "Tháng 2",
+            3
+          ],
+          [
+            "Tháng 9",
+            15
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Diện tích băng biển tháng 9 lớn hơn tháng 2 trong bảng.",
+          "answer": true,
+          "explanation": "15 triệu km² lớn hơn 3 triệu km²."
+        },
+        {
+          "id": "b",
+          "text": "Bảng chứng minh toàn bộ băng trên lục địa tăng gấp năm.",
+          "answer": false,
+          "explanation": "Bảng đo băng biển, không đo băng lục địa."
+        },
+        {
+          "id": "c",
+          "text": "Chênh lệch diện tích băng biển giữa hai thời điểm là 12 triệu km².",
+          "answer": true,
+          "explanation": "15 − 3 = 12 triệu km²."
+        },
+        {
+          "id": "d",
+          "text": "Hai thời điểm trong một năm đủ xác định xu thế khí hậu dài hạn.",
+          "answer": false,
+          "explanation": "Cần chuỗi nhiều năm, cùng mùa và cách đo tương đương để xét xu thế."
+        }
+      ],
+      "sourceIds": [
+        "g7-antarctica",
+        "g7-antarctica-geo"
+      ]
+    }
+  ],
+  "examScopes": [
+    {
+      "period": "mid1",
+      "lessonIds": [
+        "geo7-b01",
+        "geo7-b02",
+        "geo7-b03",
+        "geo7-b04",
+        "geo7-b05",
+        "geo7-b06",
+        "geo7-b07"
+      ],
+      "note": "Ôn Bài 1–6 và phần Bài 7 đã học. Bài 7 được dạy qua mốc giữa kỳ, không mặc định kiểm tra toàn bài.",
+      "sourceIds": [
+        "g7-plan"
+      ]
+    },
+    {
+      "period": "final1",
+      "lessonIds": [
+        "geo7-b01",
+        "geo7-b02",
+        "geo7-b03",
+        "geo7-b04",
+        "geo7-b05",
+        "geo7-b06",
+        "geo7-b07",
+        "geo7-b08",
+        "geo7-b09",
+        "geo7-b10",
+        "geo7-b11",
+        "geo7-b12",
+        "geo7-b13",
+        "geo7-b14"
+      ],
+      "note": "Gợi ý ôn tích lũy Bài 1–14. Chọn lại theo tiến độ lớp và đề cương giáo viên.",
+      "sourceIds": [
+        "g7-plan"
+      ]
+    },
+    {
+      "period": "mid2",
+      "lessonIds": [
+        "geo7-b15",
+        "geo7-b16",
+        "geo7-b17"
+      ],
+      "note": "Ôn trọng tâm Bài 15–17; có thể thêm kiến thức nền Bài 13–14 theo yêu cầu giáo viên.",
+      "sourceIds": [
+        "g7-plan"
+      ]
+    },
+    {
+      "period": "final2",
+      "lessonIds": [
+        "geo7-b15",
+        "geo7-b16",
+        "geo7-b17",
+        "geo7-b18",
+        "geo7-b19",
+        "geo7-chude-51"
+      ],
+      "note": "Ôn Bài 15–19 và phần Địa lí của Chủ đề chung 1. Phạm vi cuối cùng theo hướng dẫn giáo viên.",
+      "sourceIds": [
+        "g7-plan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5236 @@
+{
+  "grade": 10,
+  "sources": [
+    {
+      "id": "g10-plan",
+      "title": "PHỤ LỤC 1 ĐỊA LÍ 10 – Kế hoạch dạy học năm học 2026–2027",
+      "publisher": "Tài liệu giáo viên do người dùng cung cấp",
+      "url": "https://chatgpt.com/library?file_id=libfile_0b9cae00ad4881919375675566f0481d&account_id=personal",
+      "kind": "curriculum_doc",
+      "note": "Đọc văn bản 18 trang, đặc biệt tr. 4–12: yêu cầu cần đạt và mốc kiểm tra. Là kế hoạch dự thảo của giáo viên, không phải văn bản chương trình quốc gia; nội dung biên soạn đang chờ kiểm duyệt."
+    },
+    {
+      "id": "g10-nxbgd",
+      "title": "SGV Địa lí 10 – thư viện số",
+      "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+      "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/sgv-dia-li-10.4496061278",
+      "kind": "textbook",
+      "note": "Nguồn NXBGD đã tra cứu; đối chiếu mục lục và mục tiêu sử dụng bản đồ. Không thay thế việc giáo viên đối chiếu từng trang SGK Kết nối tri thức trước khi xuất bản."
+    },
+    {
+      "id": "g10-gps",
+      "title": "How Does GPS Work?",
+      "publisher": "NASA",
+      "url": "https://spaceplace.nasa.gov/gps/en/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-earth",
+      "title": "Facts About Earth",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/earth/facts/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-tectonics",
+      "title": "Understanding plate motions – This Dynamic Earth",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-plate-map",
+      "title": "Tectonic plate boundaries",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/media/images/tectonic-plate-boundaries",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-rocks",
+      "title": "Chemical compositions of rock types as factors in our environment",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/publications/chemical-compositions-rock-types-factors-our-environment",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-erosion",
+      "title": "Weathering and Erosion",
+      "publisher": "U.S. National Park Service",
+      "url": "https://home.nps.gov/articles/000/weathering-erosion.htm",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-weather",
+      "title": "Weather observations",
+      "publisher": "NOAA",
+      "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-observations",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-pressure",
+      "title": "Learning Lesson: Drawing Conclusions – Surface Air Pressure Map",
+      "publisher": "NOAA",
+      "url": "https://www.noaa.gov/jetstream/analyze-appair-pressure-map",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-water",
+      "title": "Water cycle processes",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/publication/gip235",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-ocean",
+      "title": "Ocean and Climate Literacy",
+      "publisher": "NOAA",
+      "url": "https://oceanservice.noaa.gov/education/literacy.html",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-soil",
+      "title": "How is soil formed?",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/soil-biodiversity/the-nature-of-soil/how-is-soil-formed/en/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-biome",
+      "title": "Biome: Rainforest",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-biome-method",
+      "title": "Great Graph Match",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/stem-content/great-graph-match/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-land",
+      "title": "Sustainable land management",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/land-water/Land/sustainable-land-management/en",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-pop",
+      "title": "UNdata glossary: Population",
+      "publisher": "United Nations Population Division",
+      "url": "https://data.un.org/Glossary.aspx?q=Population",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-gdp",
+      "title": "GDP (current US$): metadata",
+      "publisher": "World Bank",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.CD/~/home",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-gni",
+      "title": "WDI – Economy",
+      "publisher": "World Bank",
+      "url": "https://datatopics.worldbank.org/world-development-indicators/themes/economy.html",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-crop",
+      "title": "Crop water needs",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/s2022e/s2022e02.htm",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-agro",
+      "title": "Agronomic factors",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/x5648e/x5648e0e.htm",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-forest",
+      "title": "Mangrove ecosystem restoration and management",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/sustainable-forest-management-toolbox/modules/mangrove-ecosystem-restoration-and-management/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-agri",
+      "title": "Building a common vision for sustainable food and agriculture",
+      "publisher": "FAO",
+      "url": "https://elearning.fao.org/course/view.php?id=338",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-industry",
+      "title": "Industrial Parks Overview",
+      "publisher": "UNIDO",
+      "url": "https://ipp.unido.org/industrial-parks-overview",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-eco-industry",
+      "title": "Eco-industrial parks: resource efficiency and industrial symbiosis",
+      "publisher": "UNIDO",
+      "url": "https://www.unido.org/stories/eco-industrial-parks-resource-efficiency-and-industrial-symbiosis",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-renew",
+      "title": "Renewable energy explained – types and usage",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/renewable-sources/types-and-usage.php",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-transport",
+      "title": "Railways, goods transported: metadata",
+      "publisher": "World Bank",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/IS.RRS.GOOD.MT.K6",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-digital",
+      "title": "Universal and Meaningful Connectivity",
+      "publisher": "International Telecommunication Union",
+      "url": "https://www.itu.int/itu-d/sites/projectumc/aboutumc/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-tourism",
+      "title": "Sustainable Tourism – Glossary",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/glossary/376",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-finance",
+      "title": "Financial Inclusion",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/ext/en/topic/financial-sector/financial-inclusion",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-trade",
+      "title": "Umbrella Facility for Trade – What We Do",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/programs/umbrella-facility-for-trade/what-we-do",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-sdg",
+      "title": "Transforming our world: the 2030 Agenda for Sustainable Development",
+      "publisher": "United Nations",
+      "url": "https://sdgs.un.org/2030agenda",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-green",
+      "title": "Green Growth",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/policy-support/policy-themes/green-growth/en/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-stream",
+      "title": "Streamflow and the Water Cycle",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-currents",
+      "title": "What is a current?",
+      "publisher": "NOAA",
+      "url": "https://oceanservice.noaa.gov/facts/current.html",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    },
+    {
+      "id": "g10-urban",
+      "title": "Population density and urbanization",
+      "publisher": "United Nations Statistics Division",
+      "url": "https://unstats.un.org/unsd/demographic/sconcerns/densurb/default.htm",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan chuyên môn; tra cứu ngày 07/11/2026. Chỉ sử dụng kiến thức nền, không lấy số liệu thời sự."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "geo10-b01",
+      "overview": "Địa lí tìm hiểu sự phân bố, các quá trình và mối liên hệ giữa tự nhiên với đời sống xã hội theo không gian.",
+      "objectives": [
+        "Nhận biết đặc điểm môn Địa lí.",
+        "Giải thích vai trò của kiến thức địa lí.",
+        "Liên hệ năng lực địa lí với nghề nghiệp."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b01-t1",
+          "title": "Góc nhìn không gian",
+          "body": "Học Địa lí bắt đầu bằng câu hỏi đối tượng ở đâu, phân bố như thế nào và vì sao. Bản đồ, số liệu và quan sát giúp kiểm tra lời giải thích thay vì chỉ ghi nhớ địa danh.",
+          "summary": "Câu hỏi về vị trí và phân bố là điểm khởi đầu của tìm hiểu địa lí.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b01-t2",
+          "title": "Kết nối tự nhiên và xã hội",
+          "body": "Nguồn nước ảnh hưởng đến sản xuất, còn hoạt động sản xuất có thể làm thay đổi chất lượng nước. Phân tích hai chiều giúp lựa chọn cách sử dụng lãnh thổ phù hợp với điều kiện cụ thể.",
+          "summary": "Con người và tự nhiên có tác động hai chiều.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b01-t3",
+          "title": "Định hướng nghề nghiệp",
+          "body": "Năng lực đọc bản đồ và xử lí dữ liệu có ích trong quy hoạch, logistics, du lịch và quản lí môi trường. Mỗi nghề còn cần chuyên môn riêng, kĩ năng giao tiếp và trách nhiệm với cộng đồng.",
+          "summary": "Năng lực địa lí hỗ trợ nhiều nhóm nghề nghiệp.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Tìm hiểu địa lí cần bằng chứng.",
+        "Địa lí kết nối tự nhiên với xã hội.",
+        "Nghề nghiệp cần nhiều năng lực phối hợp."
+      ],
+      "application": {
+        "title": "Hồ sơ nghề nghiệp",
+        "text": "Chọn một nghề em quan tâm, mô tả một công việc cần bản đồ hoặc số liệu và nêu năng lực bản thân cần rèn luyện.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b02",
+      "overview": "Cách biểu hiện trên bản đồ phải phù hợp với đặc điểm phân bố và thuộc tính của đối tượng địa lí.",
+      "objectives": [
+        "Phân biệt các phương pháp biểu hiện bản đồ.",
+        "Đọc kí hiệu dựa vào chú giải.",
+        "Lựa chọn phương pháp cho một đối tượng."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b02-t1",
+          "title": "Kí hiệu và đường chuyển động",
+          "body": "Phương pháp kí hiệu thể hiện đối tượng tại vị trí cụ thể, như cảng hoặc nhà máy. Kí hiệu đường chuyển động thể hiện hướng di chuyển; độ rộng hay màu chỉ biểu thị lượng khi chú giải quy định.",
+          "summary": "Đường chuyển động giúp biểu hiện hướng di chuyển.",
+          "sourceIds": [
+            "g10-nxbgd",
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b02-t2",
+          "title": "Chấm điểm và khoanh vùng",
+          "body": "Chấm điểm dùng các điểm có giá trị quy ước để biểu hiện phân bố của hiện tượng. Khoanh vùng xác định phạm vi tồn tại của đối tượng; không được tự suy ra số lượng chỉ từ diện tích khoanh.",
+          "summary": "Mỗi chấm có giá trị do chú giải quy định.",
+          "sourceIds": [
+            "g10-nxbgd",
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b02-t3",
+          "title": "Bản đồ – biểu đồ",
+          "body": "Biểu đồ đặt trên bản đồ có thể cho thấy quy mô và cơ cấu ở từng đơn vị lãnh thổ. Khi so sánh phải đọc cùng lúc vị trí, đơn vị và quy tắc về kích thước biểu đồ.",
+          "summary": "Bản đồ – biểu đồ kết hợp vị trí với thông tin định lượng.",
+          "sourceIds": [
+            "g10-nxbgd",
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Luôn đọc chú giải.",
+        "Chọn cách biểu hiện theo đối tượng.",
+        "Kích thước kí hiệu cần quy ước rõ."
+      ],
+      "application": {
+        "title": "Chọn cách thể hiện",
+        "text": "Đề xuất cách thể hiện vị trí sân bay, hướng gió và cơ cấu sản xuất của các vùng; giải thích lựa chọn cho từng đối tượng.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-nxbgd"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b03",
+      "overview": "Sử dụng bản đồ số hiệu quả đòi hỏi hiểu thông tin bản đồ, khả năng định vị và giới hạn của dữ liệu.",
+      "objectives": [
+        "Thực hiện các bước đọc bản đồ.",
+        "Phân biệt GPS với bản đồ số.",
+        "Lựa chọn tuyến đi dựa trên nhiều tiêu chí."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b03-t1",
+          "title": "Quy trình đọc bản đồ",
+          "body": "Trước hết đọc tên, tỉ lệ, chú giải và thời điểm dữ liệu để xác định bản đồ phù hợp. Sau đó xác định vị trí, so sánh đối tượng và kết hợp các lớp thông tin để giải thích.",
+          "summary": "Thời điểm dữ liệu cần được kiểm tra khi đọc bản đồ.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b03-t2",
+          "title": "Định vị bằng GPS",
+          "body": "Máy thu GPS dùng tín hiệu thời gian từ nhiều vệ tinh để tính vị trí. Nhà cao tầng, vật cản và điều kiện thu tín hiệu có thể làm giảm độ chính xác; dấu định vị không phải kết quả tuyệt đối.",
+          "summary": "GPS tính vị trí từ tín hiệu của nhiều vệ tinh.",
+          "sourceIds": [
+            "g10-gps"
+          ]
+        },
+        {
+          "id": "geo10-b03-t3",
+          "title": "Bản đồ số trong quyết định",
+          "body": "Bản đồ số có thể hiển thị nhiều lớp và hỗ trợ tìm đường khi có dữ liệu tương ứng. Tuyến ngắn nhất chưa chắc nhanh hoặc an toàn nhất vì còn phụ thuộc loại đường, giao thông và điều kiện thực tế.",
+          "summary": "Tuyến ngắn nhất chưa chắc nhanh nhất.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "GPS hỗ trợ định vị.",
+        "Bản đồ số cần dữ liệu cập nhật.",
+        "Kiểm tra thực tế trước khi di chuyển."
+      ],
+      "application": {
+        "title": "So sánh tuyến đường",
+        "text": "Dùng bản đồ chọn hai tuyến đến một địa điểm quen thuộc, so sánh quãng đường, loại đường và khả năng tiếp cận rồi giải thích lựa chọn.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-gps"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b04",
+      "overview": "Trái Đất hình thành trong lịch sử hệ Mặt Trời; vỏ rắn bên ngoài được cấu tạo chủ yếu từ khoáng vật và đá.",
+      "objectives": [
+        "Trình bày khái quát sự hình thành Trái Đất.",
+        "Phân biệt vỏ lục địa và vỏ đại dương.",
+        "Nhận biết ba nhóm đá theo nguồn gốc."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b04-t1",
+          "title": "Sự hình thành Trái Đất",
+          "body": "Theo mô hình khoa học hiện nay, Trái Đất hình thành do vật chất bụi và khí trong hệ Mặt Trời bồi tụ dưới tác dụng của trọng lực. Quá trình phân dị tạo nên cấu trúc gồm nhân, manti và vỏ.",
+          "summary": "Trái Đất có cấu trúc gồm nhân, manti và vỏ.",
+          "sourceIds": [
+            "g10-earth"
+          ]
+        },
+        {
+          "id": "geo10-b04-t2",
+          "title": "Vỏ Trái Đất",
+          "body": "Vỏ là lớp rắn ngoài cùng, gồm vỏ lục địa và vỏ đại dương. Vỏ lục địa nhìn chung dày hơn và có thành phần khác vỏ đại dương; ranh giới địa chất không trùng hoàn toàn với đường bờ biển.",
+          "summary": "Vỏ lục địa nhìn chung dày hơn vỏ đại dương.",
+          "sourceIds": [
+            "g10-earth",
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b04-t3",
+          "title": "Khoáng vật và đá",
+          "body": "Khoáng vật là thành phần cấu tạo nên đá; đá được phân thành macma, trầm tích và biến chất theo nguồn gốc. Đá trầm tích có thể hình thành từ vật liệu được vận chuyển, lắng đọng rồi gắn kết.",
+          "summary": "Ba nhóm đá theo nguồn gốc là macma, trầm tích và biến chất.",
+          "sourceIds": [
+            "g10-rocks",
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Trái Đất có lịch sử hình thành lâu dài.",
+        "Vỏ là lớp ngoài cùng.",
+        "Nguồn gốc quyết định cách phân nhóm đá."
+      ],
+      "application": {
+        "title": "Đọc mẫu vật",
+        "text": "Quan sát ảnh ba mẫu đá có mô tả nguồn gốc, xếp nhóm và chỉ ra bằng chứng; không kết luận chỉ bằng màu sắc.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-rocks"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b05",
+      "overview": "Tự quay và chuyển động quanh Mặt Trời tạo nên nhịp ngày đêm, sự khác biệt thời gian và chu kì mùa.",
+      "objectives": [
+        "Giải thích ngày đêm luân phiên.",
+        "Tính giờ theo chênh lệch múi giờ đã cho.",
+        "Giải thích mùa và độ dài ngày đêm."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b05-t1",
+          "title": "Tự quay và giờ",
+          "body": "Trái Đất tự quay từ tây sang đông nên các địa điểm lần lượt đi qua phần được chiếu sáng. Trong bài tập múi giờ, nơi có độ lệch UTC lớn hơn có giờ sớm hơn; cần đổi ngày khi vượt quá 24 giờ.",
+          "summary": "Tự quay làm ngày và đêm luân phiên.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b05-t2",
+          "title": "Nguyên nhân mùa",
+          "body": "Trục Trái Đất nghiêng so với mặt phẳng quỹ đạo và hướng nghiêng gần như giữ nguyên trong một vòng chuyển động quanh Mặt Trời. Vì vậy góc chiếu sáng và thời gian chiếu sáng thay đổi, làm hai bán cầu có mùa trái nhau.",
+          "summary": "Hai bán cầu có mùa trái nhau.",
+          "sourceIds": [
+            "g10-earth"
+          ]
+        },
+        {
+          "id": "geo10-b05-t3",
+          "title": "Ngày đêm theo vĩ độ",
+          "body": "Độ dài ngày đêm thay đổi theo mùa và vĩ độ, khác biệt tăng về phía cực. Gần xích đạo, ngày đêm ít chênh lệch hơn; trong phạm vi vòng cực có thể xuất hiện ngày hoặc đêm kéo dài.",
+          "summary": "Chênh lệch độ dài ngày đêm có tính mùa và vĩ độ.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Tự quay tạo nhịp ngày đêm.",
+        "Độ nghiêng trục góp phần tạo mùa.",
+        "Cần kiểm tra ngày khi tính giờ."
+      ],
+      "application": {
+        "title": "Tính giờ liên lạc",
+        "text": "Khi UTC là 20 giờ thứ Hai, tính giờ của địa điểm UTC+7 và UTC−5; ghi cả thứ để tránh nhầm ngày.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b06",
+      "overview": "Thuyết kiến tạo mảng giải thích chuyển động của thạch quyển và nhiều hiện tượng địa chất tập trung ở ranh giới mảng.",
+      "objectives": [
+        "Phân biệt thạch quyển với vỏ Trái Đất.",
+        "Nhận biết các kiểu tiếp xúc mảng.",
+        "Liên hệ ranh giới mảng với động đất và núi lửa."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b06-t1",
+          "title": "Thạch quyển và mảng",
+          "body": "Thạch quyển gồm vỏ Trái Đất và phần trên cứng của manti, bị chia thành các mảng kiến tạo. Một mảng có thể mang cả phần lục địa và đại dương, nên không thể đồng nhất mảng với châu lục.",
+          "summary": "Thạch quyển gồm vỏ và phần trên cứng của manti.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-tectonics"
+          ]
+        },
+        {
+          "id": "geo10-b06-t2",
+          "title": "Tách giãn và hội tụ",
+          "body": "Tại ranh giới tách giãn, các mảng xa nhau và vật chất nóng có thể tạo vỏ mới. Tại ranh giới hội tụ, hút chìm hoặc va chạm lục địa có thể tạo rãnh sâu, núi lửa hay các dãy núi.",
+          "summary": "Tách giãn có thể tạo vỏ mới.",
+          "sourceIds": [
+            "g10-tectonics"
+          ]
+        },
+        {
+          "id": "geo10-b06-t3",
+          "title": "Trượt ngang và hoạt động địa chất",
+          "body": "Hai mảng trượt ngang gây biến dạng và tích lũy ứng suất dọc đứt gãy. Khi ứng suất được giải phóng đột ngột có thể phát sinh động đất; không phải mọi nơi có động đất đều có núi lửa.",
+          "summary": "Động đất và núi lửa không luôn xuất hiện cùng nhau.",
+          "sourceIds": [
+            "g10-tectonics"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Mảng không đồng nhất với châu lục.",
+        "Ranh giới mảng có nhiều kiểu.",
+        "Quan hệ địa chất cần giải thích theo cơ chế."
+      ],
+      "application": {
+        "title": "Đọc sơ đồ mảng",
+        "text": "Vẽ mũi tên cho hai mảng đang hội tụ và mô tả một kết quả có thể xảy ra, kèm điều kiện loại vỏ tham gia.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-tectonics"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b07",
+      "overview": "Địa hình được hình thành và biến đổi bởi sự phối hợp của các quá trình bên trong và bên ngoài Trái Đất.",
+      "objectives": [
+        "Phân biệt nội lực và ngoại lực.",
+        "Nhận biết phong hóa, bóc mòn và bồi tụ.",
+        "Giải thích địa hình từ chuỗi quá trình."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b07-t1",
+          "title": "Tác động nội lực",
+          "body": "Nội lực có nguồn năng lượng từ bên trong Trái Đất và gây vận động kiến tạo, động đất, núi lửa. Uốn nếp và đứt gãy làm biến dạng đá, góp phần nâng cao hoặc hạ thấp những bộ phận lãnh thổ.",
+          "summary": "Uốn nếp và đứt gãy là biểu hiện của biến dạng kiến tạo.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-tectonics"
+          ]
+        },
+        {
+          "id": "geo10-b07-t2",
+          "title": "Phong hóa và bóc mòn",
+          "body": "Phong hóa làm đá biến đổi hoặc vỡ vụn tại chỗ, còn bóc mòn lấy vật liệu khỏi vị trí ban đầu. Nước chảy, gió, băng và trọng lực tham gia vận chuyển vật liệu với mức độ khác nhau.",
+          "summary": "Phong hóa diễn ra tại chỗ, bóc mòn lấy vật liệu đi.",
+          "sourceIds": [
+            "g10-erosion"
+          ]
+        },
+        {
+          "id": "geo10-b07-t3",
+          "title": "Vận chuyển và bồi tụ",
+          "body": "Khi khả năng vận chuyển giảm, vật liệu có thể tích tụ thành bãi bồi hoặc các dạng địa hình khác. Một con sông có thể đồng thời xói lở ở đoạn này và bồi tụ ở đoạn khác.",
+          "summary": "Xói lở và bồi tụ có thể xảy ra ở các đoạn khác nhau của sông.",
+          "sourceIds": [
+            "g10-erosion"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Nội lực làm biến dạng vỏ.",
+        "Ngoại lực biến đổi bề mặt.",
+        "Địa hình phản ánh nhiều quá trình phối hợp."
+      ],
+      "application": {
+        "title": "Giải thích ảnh địa hình",
+        "text": "Từ ảnh một vách đá và bãi bồi có chú thích, chỉ ra dấu hiệu phong hóa, vận chuyển và bồi tụ; tách quan sát khỏi suy luận.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-erosion"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b08",
+      "overview": "Thực hành sử dụng bản đồ để nhận xét sự phân bố các vành đai động đất, núi lửa và giải thích bằng kiến tạo mảng.",
+      "objectives": [
+        "Đọc bản đồ hiện tượng địa chất.",
+        "Đối chiếu phân bố với ranh giới mảng.",
+        "Nêu giới hạn của nhận xét từ bản đồ."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b08-t1",
+          "title": "Chuẩn bị bản đồ",
+          "body": "Chọn bản đồ ranh giới mảng và bản đồ động đất, núi lửa có nguồn, chú giải và phạm vi rõ ràng. Phân biệt kí hiệu tâm chấn với kí hiệu núi lửa để không gộp hai loại hiện tượng.",
+          "summary": "Cần phân biệt kí hiệu động đất và núi lửa.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-plate-map"
+          ]
+        },
+        {
+          "id": "geo10-b08-t2",
+          "title": "Nhận xét phân bố",
+          "body": "Đọc theo từng khu vực, tìm nơi tập trung thành dải rồi đối chiếu với ranh giới mảng. Dải quanh Thái Bình Dương và các sống núi giữa đại dương là những ví dụ quan trọng để kiểm tra trên bản đồ.",
+          "summary": "Cần đối chiếu các dải địa chất với ranh giới mảng.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-tectonics"
+          ]
+        },
+        {
+          "id": "geo10-b08-t3",
+          "title": "Giải thích và giới hạn",
+          "body": "Dùng cơ chế hút chìm, tách giãn hoặc trượt ngang để giải thích từng khu vực đã xác định. Một số núi lửa nằm trong mảng; bản đồ phân bố không cho phép dự báo chính xác thời điểm một trận động đất.",
+          "summary": "Bản đồ phân bố không dự báo được chính xác thời điểm động đất.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-tectonics"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc đúng kí hiệu.",
+        "Nhận xét trước rồi giải thích.",
+        "Không coi mọi núi lửa đều ở ranh giới mảng."
+      ],
+      "application": {
+        "title": "Bảng đối chiếu",
+        "text": "Lập bảng khu vực, kiểu ranh giới, hiện tượng và bằng chứng bản đồ; ghi chưa đủ thông tin nếu bản đồ không thể hiện chi tiết cần thiết.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-plate-map"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b09",
+      "overview": "Khí quyển bao quanh Trái Đất; nhiệt độ, khí áp, gió và mưa liên hệ với nhau trong hệ thống khí hậu.",
+      "objectives": [
+        "Giải thích sự phân bố nhiệt độ.",
+        "Phân tích quan hệ khí áp và gió.",
+        "Giải thích các nhân tố ảnh hưởng đến mưa."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b09-t1",
+          "title": "Khí quyển và nhiệt độ",
+          "body": "Phần lớn hiện tượng thời tiết diễn ra trong tầng đối lưu của khí quyển. Nhiệt độ không khí thay đổi theo vĩ độ, tính chất lục địa hoặc đại dương và địa hình; không thể giải thích chỉ bằng một nhân tố.",
+          "summary": "Nhiệt độ chịu tác động đồng thời của nhiều nhân tố.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-weather"
+          ]
+        },
+        {
+          "id": "geo10-b09-t2",
+          "title": "Khí áp và gió",
+          "body": "Khí áp là áp lực của không khí lên một đơn vị diện tích và thay đổi theo độ cao, nhiệt độ cùng trạng thái không khí. Chênh lệch khí áp tạo chuyển động không khí; lực Côriôlit và ma sát làm hướng gió thực tế phức tạp hơn.",
+          "summary": "Chênh lệch khí áp góp phần tạo gió.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-pressure"
+          ]
+        },
+        {
+          "id": "geo10-b09-t3",
+          "title": "Mưa và hoàn lưu",
+          "body": "Không khí ẩm đi lên thường lạnh dần, có thể ngưng tụ tạo mây và mưa. Hoàn lưu khí quyển, khoảng cách tới biển, dòng biển và địa hình cùng tác động đến phân bố mưa; sườn đón gió ẩm thường mưa nhiều hơn sườn khuất gió.",
+          "summary": "Địa hình có thể làm lượng mưa khác nhau giữa hai sườn.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-pressure"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Khí hậu có nhiều yếu tố liên hệ.",
+        "Gió liên quan đến chênh lệch khí áp.",
+        "Giải thích mưa cần xét nguồn ẩm."
+      ],
+      "application": {
+        "title": "Giải thích hai sườn núi",
+        "text": "Vẽ sơ đồ gió ẩm vượt núi, chỉ rõ sườn đón gió và giải thích vì sao hai sườn có thể nhận lượng mưa khác nhau.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b10",
+      "overview": "Thực hành kết hợp bản đồ khí hậu với biểu đồ nhiệt độ, lượng mưa để nhận diện đặc điểm và sự phân hóa khí hậu.",
+      "objectives": [
+        "Đọc bản đồ đới và kiểu khí hậu.",
+        "Tính chỉ tiêu cơ bản từ biểu đồ.",
+        "Nhận diện kiểu khí hậu bằng nhiều dấu hiệu."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b10-t1",
+          "title": "Đọc bản đồ khí hậu",
+          "body": "Dùng chú giải xác định tên đới, kiểu khí hậu và phạm vi phân bố trên từng lục địa. So sánh khu vực cùng vĩ độ để thấy ảnh hưởng của vị trí gần biển, địa hình và hoàn lưu.",
+          "summary": "Cùng vĩ độ vẫn có thể có các kiểu khí hậu khác nhau.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b10-t2",
+          "title": "Đọc biểu đồ tháng",
+          "body": "Xác định đúng trục nhiệt độ và trục lượng mưa trước khi đọc các tháng cực trị. Biên độ nhiệt năm bằng nhiệt độ tháng cao nhất trừ thấp nhất; lượng mưa năm bằng tổng lượng mưa các tháng.",
+          "summary": "Lượng mưa năm là tổng lượng mưa của 12 tháng.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-biome-method"
+          ]
+        },
+        {
+          "id": "geo10-b10-t3",
+          "title": "Lập nhận xét có căn cứ",
+          "body": "Nhận xét mức nhiệt, biên độ nhiệt, tổng mưa và sự phân mùa mưa trước khi đề xuất kiểu khí hậu. Nếu thiếu vị trí hay có chuỗi số liệu ngắn, cần nêu giới hạn thay vì khẳng định tên kiểu khí hậu chỉ từ một dấu hiệu.",
+          "summary": "Nhận diện khí hậu cần kết hợp nhiệt độ và lượng mưa.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-biome-method"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc đơn vị trước khi tính.",
+        "Phân biệt tổng mưa và biên độ nhiệt.",
+        "Dùng nhiều dấu hiệu để nhận diện."
+      ],
+      "application": {
+        "title": "Phiếu phân tích",
+        "text": "Lập phiếu gồm nhiệt độ cao nhất, thấp nhất, biên độ nhiệt và tổng mưa; ghi rõ thời kì số liệu rồi liên hệ bản đồ để kết luận.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-biome-method"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b11",
+      "overview": "Nước trên lục địa gồm sông, hồ, băng tuyết và nước ngầm; các bộ phận liên hệ qua vòng tuần hoàn nước.",
+      "objectives": [
+        "Giải thích chế độ nước sông.",
+        "Phân biệt các dạng nước trên lục địa.",
+        "Đề xuất cách bảo vệ nguồn nước ngọt."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b11-t1",
+          "title": "Thủy quyển và sông",
+          "body": "Thủy quyển gồm nước ở các trạng thái khác nhau trên Trái Đất. Chế độ nước sông chịu ảnh hưởng của mưa, băng tuyết tan, nước ngầm, địa hình, thảm thực vật và hoạt động điều tiết của con người.",
+          "summary": "Chế độ sông có thể chịu tác động của hoạt động điều tiết.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-water"
+          ]
+        },
+        {
+          "id": "geo10-b11-t2",
+          "title": "Hồ, băng và nước ngầm",
+          "body": "Hồ có thể phân theo nguồn gốc như kiến tạo, miệng núi lửa hoặc do con người tạo ra. Nước ngầm nằm trong khe nứt và lỗ rỗng của đất đá, có quan hệ trao đổi với nước mặt; không phải mọi tầng nước ngầm đều bổ cập nhanh.",
+          "summary": "Nước ngầm có quan hệ trao đổi với nước mặt.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-stream"
+          ]
+        },
+        {
+          "id": "geo10-b11-t3",
+          "title": "Bảo vệ nước ngọt",
+          "body": "Khai thác quá mức và thải chất ô nhiễm có thể làm giảm khả năng sử dụng nguồn nước. Bảo vệ lưu vực, sử dụng tiết kiệm, xử lí nước thải và theo dõi chất lượng cần được thực hiện đồng thời.",
+          "summary": "Bảo vệ nước cần kết hợp tiết kiệm và kiểm soát ô nhiễm.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Các bộ phận thủy quyển liên hệ nhau.",
+        "Chế độ sông phụ thuộc nhiều nhân tố.",
+        "Nước ngầm cần được khai thác phù hợp."
+      ],
+      "application": {
+        "title": "Sơ đồ lưu vực",
+        "text": "Vẽ đường đi của nước từ mưa đến sông và nước ngầm, đánh dấu hai vị trí có nguy cơ ô nhiễm và đề xuất biện pháp kiểm soát.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-water"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b12",
+      "overview": "Nước biển có tính chất và chuyển động đa dạng, tham gia điều hòa khí hậu và cung cấp nhiều nguồn lực phát triển.",
+      "objectives": [
+        "Giải thích biến đổi nhiệt độ và độ muối.",
+        "Phân biệt sóng, thủy triều và dòng biển.",
+        "Liên hệ vai trò biển với khai thác bền vững."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b12-t1",
+          "title": "Nhiệt độ và độ muối",
+          "body": "Nhiệt độ nước biển thay đổi theo vĩ độ, mùa, độ sâu và sự trao đổi nước. Độ muối chịu tác động của bốc hơi, mưa, nước sông và quá trình đóng hoặc tan băng; không đồng nhất trên toàn đại dương.",
+          "summary": "Độ muối nước biển không đồng nhất trong không gian.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-ocean"
+          ]
+        },
+        {
+          "id": "geo10-b12-t2",
+          "title": "Các chuyển động",
+          "body": "Sóng mặt biển phổ biến được tạo bởi gió, còn thủy triều gắn với tác động hấp dẫn của Mặt Trăng và Mặt Trời. Dòng biển là chuyển động có hướng của nước, chịu ảnh hưởng của gió, chênh lệch mật độ và thủy triều.",
+          "summary": "Gió và chênh lệch mật độ góp phần tạo dòng biển.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-currents"
+          ]
+        },
+        {
+          "id": "geo10-b12-t3",
+          "title": "Vai trò của đại dương",
+          "body": "Biển lưu trữ và phân phối nhiệt, ảnh hưởng đến khí hậu các vùng ven bờ. Giao thông, thủy sản và du lịch biển cần đi cùng bảo vệ hệ sinh thái, kiểm soát chất thải và sử dụng thông tin thời tiết biển.",
+          "summary": "Đại dương tham gia lưu trữ và phân phối nhiệt.",
+          "sourceIds": [
+            "g10-ocean",
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Độ muối chịu nhiều tác động.",
+        "Sóng, triều và dòng biển khác nhau.",
+        "Khai thác biển cần bảo vệ hệ sinh thái."
+      ],
+      "application": {
+        "title": "Lựa chọn thông tin",
+        "text": "Giải thích vì sao lập kế hoạch hoạt động ven biển cần xem cả dự báo gió, sóng và thủy triều thay vì chỉ nhiệt độ không khí.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-currents"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b13",
+      "overview": "Thực hành xử lí lưu lượng trung bình tháng để mô tả chế độ nước sông Hồng theo đúng trạm và thời kì được cung cấp.",
+      "objectives": [
+        "Vẽ biểu đồ lưu lượng tháng.",
+        "Xác định mùa nước theo tiêu chí thống nhất.",
+        "Phân biệt nhận xét số liệu với giải thích nguyên nhân."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b13-t1",
+          "title": "Kiểm tra đầu vào",
+          "body": "Bảng lưu lượng phải ghi tên trạm, đơn vị m³/s và thời kì thống kê trước khi tính toán. Không ghép các trạm hoặc thời kì khác nhau rồi coi đó là một chuỗi năm thống nhất.",
+          "summary": "Lưu lượng cần gắn với trạm và thời kì thống kê.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-stream"
+          ]
+        },
+        {
+          "id": "geo10-b13-t2",
+          "title": "Biểu đồ và chỉ tiêu",
+          "body": "Đặt 12 tháng trên trục ngang, lưu lượng trên trục đứng và dùng đường hoặc cột có tỉ lệ rõ ràng. Theo quy ước bài học, có thể so sánh từng tháng với trung bình của 12 giá trị tháng để nhận diện mùa nước cao và thấp.",
+          "summary": "Phải công bố tiêu chí khi xác định mùa nước.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b13-t3",
+          "title": "Nhận xét và giải thích",
+          "body": "Nêu tháng lớn nhất, nhỏ nhất, độ tương phản và chuỗi tháng nước cao từ bảng đã cho. Muốn giải thích sâu cần thêm thông tin mưa và điều tiết hồ chứa; không biến một bảng giả định thành số liệu quan trắc sông Hồng.",
+          "summary": "Giải thích chế độ nước cần thêm thông tin ngoài lưu lượng.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-stream"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không bỏ tên trạm và thời kì.",
+        "Mùa nước phụ thuộc tiêu chí sử dụng.",
+        "Dữ liệu giả định phải được ghi rõ."
+      ],
+      "application": {
+        "title": "Bản nhận xét có nguồn",
+        "text": "Dùng bảng SGK hoặc nguồn thủy văn được giáo viên cung cấp, ghi nguồn dưới biểu đồ và viết ba nhận xét có dẫn giá trị cụ thể.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b14",
+      "overview": "Đất hình thành từ sự tác động lâu dài của nhiều nhân tố; độ phì là thuộc tính quan trọng đối với sự sinh trưởng của cây.",
+      "objectives": [
+        "Phân biệt đất và vỏ phong hóa.",
+        "Phân tích các nhân tố hình thành đất.",
+        "Giải thích ý nghĩa của bảo vệ đất."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b14-t1",
+          "title": "Đất và vật liệu phong hóa",
+          "body": "Vỏ phong hóa là lớp vật chất hình thành do đá bị biến đổi, còn đất là thể tự nhiên có thành phần khoáng, hữu cơ, nước và không khí. Độ phì thể hiện khả năng cung cấp điều kiện cần thiết cho cây trong hoàn cảnh cụ thể.",
+          "summary": "Đất có cả thành phần khoáng và hữu cơ.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-soil"
+          ]
+        },
+        {
+          "id": "geo10-b14-t2",
+          "title": "Các nhân tố tạo đất",
+          "body": "Đá mẹ cung cấp vật chất khoáng, khí hậu chi phối quá trình phong hóa và vận chuyển chất. Sinh vật cung cấp, phân giải chất hữu cơ; địa hình và thời gian cũng góp phần tạo tính chất đất.",
+          "summary": "Khí hậu, sinh vật, địa hình và thời gian cùng tham gia tạo đất.",
+          "sourceIds": [
+            "g10-soil"
+          ]
+        },
+        {
+          "id": "geo10-b14-t3",
+          "title": "Con người và đất",
+          "body": "Canh tác thiếu che phủ trên đất dốc có thể làm tăng dòng chảy và xói mòn. Che phủ đất, canh tác theo đường đồng mức và bổ sung hữu cơ phù hợp giúp duy trì khả năng sản xuất, nhưng phải xét điều kiện địa phương.",
+          "summary": "Che phủ đất góp phần hạn chế xói mòn.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đất khác vỏ phong hóa.",
+        "Tạo đất là quá trình phối hợp lâu dài.",
+        "Sử dụng đất cần duy trì độ phì."
+      ],
+      "application": {
+        "title": "Nhận diện nguy cơ",
+        "text": "Từ sơ đồ một sườn dốc canh tác, xác định vị trí dễ bị rửa trôi và đề xuất cách che phủ hoặc bố trí cây trồng phù hợp.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b15",
+      "overview": "Sinh quyển là phần Trái Đất có sự sống; phân bố sinh vật phản ánh điều kiện môi trường và tác động của con người.",
+      "objectives": [
+        "Trình bày khái niệm sinh quyển.",
+        "Phân tích nhân tố phân bố sinh vật.",
+        "Liên hệ bảo tồn với điều kiện sống."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b15-t1",
+          "title": "Phạm vi sinh quyển",
+          "body": "Sinh vật tồn tại trong một phần khí quyển, thủy quyển và lớp đất đá gần bề mặt. Giới hạn sự sống thay đổi theo điều kiện môi trường và khả năng thích nghi, không phải một mặt ranh giới phẳng hoàn toàn.",
+          "summary": "Sinh quyển có liên hệ với khí, nước và đất đá.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b15-t2",
+          "title": "Khí hậu và môi trường sống",
+          "body": "Nhiệt, nước và ánh sáng ảnh hưởng đến sinh trưởng và phân bố sinh vật. Rừng mưa nhiệt đới gắn với môi trường nóng ẩm, nhưng phân bố từng loài còn phụ thuộc đất, địa hình và quan hệ sinh học.",
+          "summary": "Rừng mưa nhiệt đới gắn với môi trường nóng ẩm.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-biome"
+          ]
+        },
+        {
+          "id": "geo10-b15-t3",
+          "title": "Tác động của con người",
+          "body": "Chuyển đổi sinh cảnh, khai thác quá mức và ô nhiễm có thể làm suy giảm đa dạng sinh học. Bảo vệ cần duy trì môi trường sống và sự kết nối giữa các sinh cảnh, kết hợp sử dụng tài nguyên có trách nhiệm.",
+          "summary": "Bảo tồn cần chú ý đến môi trường sống.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-sdg"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Sinh quyển gắn với nhiều quyển.",
+        "Phân bố loài chịu nhiều nhân tố.",
+        "Bảo vệ sinh cảnh hỗ trợ bảo tồn."
+      ],
+      "application": {
+        "title": "Đọc môi trường sống",
+        "text": "Chọn một sinh cảnh quen thuộc, ghi các điều kiện nước, nhiệt và che phủ; đề xuất giả thuyết về sinh vật có thể sống ở đó và cách kiểm chứng.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b16",
+      "overview": "Thực hành chồng ghép thông tin đất, sinh vật và khí hậu để nhận xét phân bố và giải thích mối liên hệ giữa chúng.",
+      "objectives": [
+        "Đọc bản đồ đất và thảm thực vật.",
+        "So sánh các khu vực cùng vĩ độ.",
+        "Giải thích bằng nhiều lớp thông tin."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b16-t1",
+          "title": "Đọc từng lớp bản đồ",
+          "body": "Đọc tên nhóm đất và kiểu thảm thực vật theo đúng chú giải của từng bản đồ. Xác định phạm vi lớn trước, sau đó ghi các khu vực tiêu biểu; không coi màu giống nhau ở hai bản đồ là cùng ý nghĩa.",
+          "summary": "Màu bản đồ chỉ có nghĩa trong chú giải tương ứng.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b16-t2",
+          "title": "Đối chiếu không gian",
+          "body": "So sánh các dải theo vĩ độ và các khu vực từ ven biển vào nội địa. Dùng bản đồ khí hậu và địa hình để tìm bằng chứng cho sự tương ứng hoặc khác biệt giữa đất và thảm thực vật.",
+          "summary": "Có thể đối chiếu phân bố theo vĩ độ và từ biển vào lục địa.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-biome-method"
+          ]
+        },
+        {
+          "id": "geo10-b16-t3",
+          "title": "Giải thích có giới hạn",
+          "body": "Khí hậu vừa tác động tới sinh vật vừa ảnh hưởng quá trình hình thành đất. Sự tương ứng trên bản đồ không có nghĩa đất chỉ do khí hậu quyết định; đá mẹ, địa hình, thời gian và con người còn làm phân hóa đất.",
+          "summary": "Đất chịu tác động của nhiều nhân tố ngoài khí hậu.",
+          "sourceIds": [
+            "g10-soil",
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc độc lập từng chú giải.",
+        "Dùng vị trí để đối chiếu các bản đồ.",
+        "Không rút nguyên nhân từ một lớp dữ liệu."
+      ],
+      "application": {
+        "title": "Bảng so sánh lãnh thổ",
+        "text": "Chọn hai khu vực có khí hậu khác nhau, lập bảng đất, thảm thực vật, điều kiện nhiệt ẩm và nguồn bản đồ; nêu một điểm cần kiểm chứng thêm.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-biome-method"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b17",
+      "overview": "Vỏ địa lí là nơi các thành phần tự nhiên tác động lẫn nhau; thay đổi một thành phần có thể lan truyền tới các thành phần khác.",
+      "objectives": [
+        "Phân biệt vỏ địa lí và vỏ Trái Đất.",
+        "Phân tích biểu hiện tính thống nhất.",
+        "Vận dụng quan hệ tự nhiên khi sử dụng lãnh thổ."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b17-t1",
+          "title": "Vỏ địa lí",
+          "body": "Vỏ địa lí bao gồm các bộ phận gần bề mặt của khí quyển, thạch quyển cùng thủy quyển, đất và sinh vật trong quan hệ tương tác. Nó không đồng nghĩa với vỏ Trái Đất, vốn là một lớp cấu trúc địa chất.",
+          "summary": "Vỏ địa lí khác vỏ Trái Đất.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b17-t2",
+          "title": "Quy luật thống nhất",
+          "body": "Các thành phần liên hệ qua trao đổi vật chất và năng lượng, tạo thành một hệ thống. Khi thảm thực vật suy giảm, điều kiện giữ nước và bảo vệ đất có thể thay đổi, kéo theo biến đổi dòng chảy và môi trường sống.",
+          "summary": "Thay đổi thảm thực vật có thể tác động đến đất và nước.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-land"
+          ]
+        },
+        {
+          "id": "geo10-b17-t3",
+          "title": "Ý nghĩa thực tiễn",
+          "body": "Đánh giá một dự án cần xét chuỗi tác động và phạm vi lan truyền, không chỉ lợi ích tại điểm xây dựng. Mức độ tác động phụ thuộc quy mô, vị trí và biện pháp quản lí nên cần chứng cứ cụ thể.",
+          "summary": "Đánh giá dự án cần xem chuỗi tác động giữa các thành phần.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-sdg"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Tự nhiên có tính hệ thống.",
+        "Tác động có thể lan truyền.",
+        "Quản lí cần xét nhiều thành phần liên quan."
+      ],
+      "application": {
+        "title": "Sơ đồ tác động",
+        "text": "Lập sơ đồ giả thuyết về mất che phủ thực vật trên sườn dốc, liên hệ đến đất, dòng chảy và sinh cảnh; ghi rõ điều kiện để kiểm chứng.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b18",
+      "overview": "Tự nhiên phân hóa vừa theo vĩ độ vừa theo độ cao và sự thay đổi từ biển vào lục địa.",
+      "objectives": [
+        "Giải thích quy luật địa đới.",
+        "Phân biệt địa ô với đai cao.",
+        "Vận dụng nhiều quy luật để đọc cảnh quan."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b18-t1",
+          "title": "Quy luật địa đới",
+          "body": "Bức xạ Mặt Trời và cân bằng nhiệt thay đổi theo vĩ độ góp phần tạo sự phân hóa thành các đới. Sự phân bố đới khí hậu, nhóm đất và thảm thực vật thể hiện quy luật này nhưng không tạo các dải hoàn toàn đều đặn.",
+          "summary": "Quy luật địa đới gắn với sự phân hóa theo vĩ độ.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b18-t2",
+          "title": "Quy luật phi địa đới",
+          "body": "Sự phân hóa đai cao gắn với thay đổi nhiệt ẩm theo độ cao địa hình. Sự phân hóa địa ô gắn với tính chất lục địa, đại dương và sự phân bố đất liền, biển; không được hiểu là cứ khác kinh độ thì chắc chắn khác cảnh quan.",
+          "summary": "Đai cao là sự phân hóa tự nhiên theo độ cao.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b18-t3",
+          "title": "Phối hợp các quy luật",
+          "body": "Một vùng núi nhiệt đới vừa có nền nhiệt đới theo vĩ độ vừa có các vành đai theo độ cao. Muốn giải thích cảnh quan phải kết hợp vĩ độ, địa hình, vị trí đối với biển và hoạt động của con người.",
+          "summary": "Cảnh quan một khu vực có thể biểu hiện đồng thời nhiều quy luật.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-soil"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Địa đới gắn với vĩ độ.",
+        "Phi địa đới gồm đai cao và địa ô.",
+        "Các quy luật có thể tác động đồng thời."
+      ],
+      "application": {
+        "title": "So sánh lát cắt",
+        "text": "Trên hai lát cắt từ chân lên đỉnh núi và từ biển vào nội địa, xác định quy luật nổi bật và nêu dữ liệu nhiệt ẩm cần có để giải thích.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b19",
+      "overview": "Biến động dân số phụ thuộc sinh, tử và di cư; cơ cấu dân số giúp hiểu nhu cầu và nguồn lực xã hội.",
+      "objectives": [
+        "Tính gia tăng tự nhiên và thực tế.",
+        "Phân biệt các loại cơ cấu dân số.",
+        "Đọc tháp dân số có căn cứ."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b19-t1",
+          "title": "Quy mô và gia tăng",
+          "body": "Gia tăng tự nhiên là chênh lệch giữa sinh và tử, còn gia tăng cơ học là chênh lệch giữa nhập cư và xuất cư. Gia tăng thực tế của một lãnh thổ kết hợp hai bộ phận này; phải dùng cùng đơn vị và thời kì.",
+          "summary": "Gia tăng thực tế kết hợp gia tăng tự nhiên và cơ học.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-pop"
+          ]
+        },
+        {
+          "id": "geo10-b19-t2",
+          "title": "Cơ cấu dân số",
+          "body": "Cơ cấu sinh học gồm tuổi và giới tính, còn cơ cấu xã hội có thể xét theo lao động và trình độ học vấn. Các loại cơ cấu phản ánh những khía cạnh khác nhau, vì vậy không thể thay thế lẫn nhau.",
+          "summary": "Tuổi và giới tính thuộc cơ cấu sinh học.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-pop"
+          ]
+        },
+        {
+          "id": "geo10-b19-t3",
+          "title": "Đọc tháp dân số",
+          "body": "Đọc trục tuổi, quy mô hoặc tỉ lệ từng giới trước khi so sánh đáy, thân và đỉnh tháp. Hình dạng tháp gợi ý cơ cấu tuổi; muốn kết luận về nguyên nhân hay dự báo phải có thêm chuỗi số liệu và bối cảnh.",
+          "summary": "Hình dạng tháp dân số cung cấp thông tin về cơ cấu tuổi.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đổi đơn vị trước khi tính tỉ suất.",
+        "Di cư làm thay đổi dân số lãnh thổ.",
+        "Tháp tuổi cần được đọc cùng chú giải."
+      ],
+      "application": {
+        "title": "Tính biến động giả định",
+        "text": "Một địa phương giả định có sinh 18‰, tử 7‰ và gia tăng cơ học −2‰. Tính gia tăng thực tế, sau đó đổi kết quả sang phần trăm.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-pop"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b20",
+      "overview": "Dân cư phân bố không đều; đô thị hóa gắn với thay đổi phân bố dân số, hoạt động kinh tế và lối sống.",
+      "objectives": [
+        "Tính và giải thích mật độ dân số.",
+        "Phân tích các nhân tố phân bố dân cư.",
+        "Đánh giá tác động của đô thị hóa."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b20-t1",
+          "title": "Mật độ và phân bố",
+          "body": "Mật độ dân số bằng dân số chia diện tích, thường biểu thị bằng người/km². Mật độ bình quân không cho biết đầy đủ sự tập trung ở từng điểm; cần đọc thêm bản đồ và phạm vi đơn vị thống kê.",
+          "summary": "Mật độ bình quân có thể che khuất khác biệt bên trong lãnh thổ.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-urban"
+          ]
+        },
+        {
+          "id": "geo10-b20-t2",
+          "title": "Nhân tố tác động",
+          "body": "Nước, địa hình và khí hậu tác động đến điều kiện cư trú, trong khi việc làm, hạ tầng và lịch sử khai thác lãnh thổ định hình sức hút dân cư. Khoa học kĩ thuật có thể giảm một số trở ngại tự nhiên nhưng không xóa mọi giới hạn.",
+          "summary": "Phân bố dân cư chịu tác động cả tự nhiên và kinh tế xã hội.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b20-t3",
+          "title": "Đô thị hóa và quản lí",
+          "body": "Đô thị hóa thể hiện ở thay đổi dân số đô thị, mạng lưới đô thị và sự phổ biến lối sống đô thị. Đô thị tạo cơ hội việc làm, dịch vụ và đổi mới; thiếu quy hoạch có thể gây quá tải nhà ở, giao thông và môi trường.",
+          "summary": "Đô thị hóa cần đi cùng phát triển hạ tầng và quản lí.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-urban"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Mật độ cần đơn vị diện tích thống nhất.",
+        "Dân cư tập trung vì nhiều nguyên nhân.",
+        "Đô thị hóa có cả cơ hội và sức ép."
+      ],
+      "application": {
+        "title": "Đọc bản đồ dân cư",
+        "text": "Đối chiếu bản đồ mật độ với mạng lưới giao thông, nêu hai giả thuyết về nơi tập trung dân cư và dữ liệu cần để kiểm tra từng giả thuyết.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b21",
+      "overview": "Nguồn lực là các yếu tố có thể huy động cho phát triển; hiệu quả phụ thuộc cách phối hợp và sử dụng chúng.",
+      "objectives": [
+        "Phân loại nguồn lực theo hai căn cứ.",
+        "Phân tích vai trò của từng nhóm nguồn lực.",
+        "Đề xuất cách kết hợp nguồn lực địa phương."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b21-t1",
+          "title": "Phân loại theo nguồn gốc",
+          "body": "Có thể xem xét vị trí địa lí, nguồn lực tự nhiên và nguồn lực kinh tế xã hội. Nguồn lực kinh tế xã hội gồm dân cư, lao động, vốn, công nghệ và thể chế; các nhóm hỗ trợ nhau trong quá trình phát triển.",
+          "summary": "Lao động và công nghệ thuộc nguồn lực kinh tế xã hội.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b21-t2",
+          "title": "Bên trong và bên ngoài",
+          "body": "Theo phạm vi lãnh thổ, phân biệt nguồn lực trong nước với nguồn lực từ bên ngoài. Thu hút vốn hay công nghệ bên ngoài chỉ phát huy tốt khi năng lực tiếp nhận, hạ tầng và quản lí trong nước đáp ứng.",
+          "summary": "Nguồn lực bên ngoài cần khả năng tiếp nhận trong nước.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b21-t3",
+          "title": "Khai thác có lựa chọn",
+          "body": "Tài nguyên phong phú không tự động bảo đảm thu nhập cao hoặc phát triển bền vững. Đầu tư giáo dục, kết nối thị trường và bảo vệ môi trường giúp chuyển tiềm năng thành kết quả đồng thời hạn chế tổn thất dài hạn.",
+          "summary": "Tài nguyên phong phú không tự động bảo đảm phát triển bền vững.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-sdg"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phân loại phải nêu căn cứ.",
+        "Các nguồn lực cần được phối hợp.",
+        "Tiềm năng khác với kết quả phát triển."
+      ],
+      "application": {
+        "title": "Bản đồ nguồn lực",
+        "text": "Chọn một hoạt động kinh tế ở địa phương, lập bảng điều kiện tự nhiên, lao động, hạ tầng và thị trường; chỉ ra yếu tố còn hạn chế và cách cải thiện.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b22",
+      "overview": "Cơ cấu kinh tế mô tả các bộ phận và quan hệ của nền kinh tế; GDP và GNI đo những khía cạnh khác nhau.",
+      "objectives": [
+        "Phân biệt ba cách xem cơ cấu kinh tế.",
+        "So sánh GDP với GNI.",
+        "Tính chỉ tiêu bình quân và cơ cấu."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b22-t1",
+          "title": "Các loại cơ cấu",
+          "body": "Cơ cấu kinh tế có thể xem theo ngành, thành phần kinh tế hoặc lãnh thổ. Khi tính tỉ trọng một bộ phận, chia giá trị bộ phận cho tổng cùng phạm vi, thời kì và hệ thống phân loại rồi nhân 100.",
+          "summary": "Tỉ trọng phải tính từ bộ phận và tổng tương ứng.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b22-t2",
+          "title": "GDP và GNI",
+          "body": "GDP phản ánh giá trị sản xuất trong lãnh thổ kinh tế, tránh cộng trùng giá trị trung gian. GNI bằng GDP cộng thu nhập sơ cấp ròng từ nước ngoài; tiêu chí cư trú kinh tế không đồng nhất với quốc tịch.",
+          "summary": "GNI khác GDP do thu nhập sơ cấp ròng từ nước ngoài.",
+          "sourceIds": [
+            "g10-gdp",
+            "g10-gni"
+          ]
+        },
+        {
+          "id": "geo10-b22-t3",
+          "title": "So sánh có điều kiện",
+          "body": "Chỉ tiêu bình quân đầu người bằng tổng giá trị chia dân số tương ứng. Khi so sánh phải kiểm tra đồng tiền, giá hiện hành hay giá so sánh và phương pháp quy đổi; bình quân không thể hiện đầy đủ phân phối thu nhập hoặc chất lượng sống.",
+          "summary": "Chỉ tiêu bình quân không thể hiện đầy đủ phân phối thu nhập.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-gdp"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Cơ cấu có nhiều góc xem xét.",
+        "GDP và GNI có phạm vi khác nhau.",
+        "So sánh cần thống nhất đơn vị và cách tính."
+      ],
+      "application": {
+        "title": "Bảng kinh tế giả định",
+        "text": "Nền kinh tế giả định có GDP 200, thu nhập sơ cấp nhận từ ngoài 15 và trả ra ngoài 20, cùng đơn vị. Tính GNI và giải thích chênh lệch.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-gni"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b23",
+      "overview": "Nông nghiệp, lâm nghiệp và thủy sản khai thác quá trình sinh học để cung cấp thực phẩm, nguyên liệu và nhiều giá trị sinh thái.",
+      "objectives": [
+        "Trình bày vai trò của ba ngành.",
+        "Giải thích đặc điểm sản xuất sinh học.",
+        "Phân tích nhân tố phân bố sản xuất."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b23-t1",
+          "title": "Vai trò và tư liệu sản xuất",
+          "body": "Ba ngành cung cấp lương thực, thực phẩm, nguyên liệu và sinh kế, đồng thời liên hệ chặt với môi trường. Đất, rừng và mặt nước là tư liệu sản xuất quan trọng nên sử dụng cần bảo vệ khả năng tái tạo của hệ sinh thái.",
+          "summary": "Sản xuất gắn với đất, rừng và mặt nước.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-agri"
+          ]
+        },
+        {
+          "id": "geo10-b23-t2",
+          "title": "Đặc điểm sinh học",
+          "body": "Đối tượng sản xuất là sinh vật có chu kì sinh trưởng và yêu cầu sinh thái khác nhau. Tính mùa vụ và rủi ro tự nhiên vẫn tồn tại dù công nghệ có thể điều chỉnh một phần điều kiện nhiệt, nước và dinh dưỡng.",
+          "summary": "Chu kì sinh trưởng góp phần tạo tính mùa vụ.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-crop"
+          ]
+        },
+        {
+          "id": "geo10-b23-t3",
+          "title": "Nhân tố phân bố",
+          "body": "Khí hậu, đất và nước tạo điều kiện sinh thái, trong khi thị trường, lao động, vốn và hạ tầng tác động đến quy mô, hình thức sản xuất. Điều kiện tự nhiên thuận lợi vẫn cần kết nối chế biến và tiêu thụ để nâng giá trị sản phẩm.",
+          "summary": "Thị trường và hạ tầng tác động đến hình thức sản xuất.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-agri"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ba ngành có vai trò kinh tế và sinh thái.",
+        "Sản xuất phải phù hợp yêu cầu sinh học.",
+        "Phân bố chịu cả tự nhiên và thị trường."
+      ],
+      "application": {
+        "title": "Giải thích lựa chọn sản phẩm",
+        "text": "Chọn một cây trồng hoặc vật nuôi, liệt kê yêu cầu nhiệt, nước, thức ăn hay đất; sau đó kiểm tra thêm điều kiện tiêu thụ trước khi đề xuất sản xuất.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-crop"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b24",
+      "overview": "Phân bố cây trồng và vật nuôi thể hiện sự kết hợp giữa yêu cầu sinh thái, cơ sở thức ăn, kĩ thuật và thị trường.",
+      "objectives": [
+        "Giải thích phân bố một số cây trồng.",
+        "Phân tích cơ sở phát triển chăn nuôi.",
+        "Đọc bản đồ và số liệu nông nghiệp."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b24-t1",
+          "title": "Cây lương thực",
+          "body": "Lúa gạo thường gắn với môi trường ấm và đủ nước, còn lúa mì có thể phát triển trong mùa mát hơn. Ngô có phạm vi sinh thái rộng; từng giống và mùa vụ vẫn cần được đối chiếu với điều kiện đất, nhiệt và nước cụ thể.",
+          "summary": "Yêu cầu sinh thái khác nhau góp phần làm cây trồng phân bố khác nhau.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-agro",
+            "g10-crop"
+          ]
+        },
+        {
+          "id": "geo10-b24-t2",
+          "title": "Cây công nghiệp",
+          "body": "Cây công nghiệp cung cấp nguyên liệu cho chế biến và có yêu cầu sinh thái, thời gian thu hoạch khác nhau. Bố trí vùng nguyên liệu cần xét cơ sở chế biến, vận chuyển, lao động và rủi ro thị trường cùng điều kiện tự nhiên.",
+          "summary": "Vùng cây công nghiệp cần liên kết với chế biến và thị trường.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b24-t3",
+          "title": "Chăn nuôi",
+          "body": "Cơ sở thức ăn, con giống, thú y và thị trường ảnh hưởng mạnh đến phân bố chăn nuôi. Đồng cỏ hỗ trợ chăn thả gia súc, còn nguồn thức ăn chế biến tạo điều kiện nuôi tập trung; cả hai cần kiểm soát dịch bệnh và chất thải.",
+          "summary": "Cơ sở thức ăn ảnh hưởng mạnh đến phân bố chăn nuôi.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-agri"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chọn cây phải xét giống và mùa vụ.",
+        "Chế biến nâng giá trị vùng nguyên liệu.",
+        "Chăn nuôi cần thức ăn và quản lí môi trường."
+      ],
+      "application": {
+        "title": "Đọc bản đồ nông nghiệp",
+        "text": "Chọn hai vùng trồng cây khác nhau trên bản đồ có nguồn; giải thích bằng điều kiện sinh thái rồi nêu thêm một nhân tố kinh tế xã hội cần kiểm tra.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b25",
+      "overview": "Lâm nghiệp và thủy sản tạo sinh kế, nguyên liệu và thực phẩm; duy trì hệ sinh thái là điều kiện để phát triển lâu dài.",
+      "objectives": [
+        "Phân biệt hoạt động lâm nghiệp và thủy sản.",
+        "Giải thích các nhân tố phân bố.",
+        "Đề xuất cách sử dụng tài nguyên bền vững."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b25-t1",
+          "title": "Lâm nghiệp",
+          "body": "Lâm nghiệp gồm quản lí, bảo vệ, trồng và khai thác rừng theo điều kiện cho phép. Rừng cung cấp lâm sản đồng thời giữ đất, tham gia điều hòa nước và tạo sinh cảnh; tăng sản lượng gỗ không thể thay thế mọi chức năng này.",
+          "summary": "Rừng có cả chức năng sản xuất và sinh thái.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-forest"
+          ]
+        },
+        {
+          "id": "geo10-b25-t2",
+          "title": "Khai thác và nuôi trồng thủy sản",
+          "body": "Khai thác dựa vào nguồn lợi tự nhiên, còn nuôi trồng chủ động hơn về đối tượng và môi trường sản xuất. Cả hai chịu tác động của chất lượng nước, nguồn giống, kĩ thuật, bảo quản và thị trường; nuôi trồng không mặc nhiên không gây ô nhiễm.",
+          "summary": "Nuôi trồng thủy sản cần kiểm soát chất lượng nước.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-agri"
+          ]
+        },
+        {
+          "id": "geo10-b25-t3",
+          "title": "Liên hệ rừng và thủy sản",
+          "body": "Rừng ngập mặn là sinh cảnh quan trọng và góp phần bảo vệ bờ biển. Chuyển rừng thành ao nuôi thiếu kiểm soát có thể làm mất các giá trị ấy; quản lí tích hợp cần cân nhắc sinh kế cùng chức năng hệ sinh thái.",
+          "summary": "Chuyển đổi rừng ngập mặn có thể làm mất chức năng sinh thái.",
+          "sourceIds": [
+            "g10-forest"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Rừng có nhiều chức năng.",
+        "Khai thác và nuôi trồng khác nhau.",
+        "Sản xuất thủy sản phải bảo vệ sinh cảnh."
+      ],
+      "application": {
+        "title": "Đánh giá phương án",
+        "text": "So sánh phương án giữ rừng ven biển kết hợp sinh kế phù hợp với phương án chuyển toàn bộ sang ao nuôi, dựa trên lợi ích và tác động cần khảo sát.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-forest"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b26",
+      "overview": "Tổ chức lãnh thổ nông nghiệp phối hợp các hoạt động theo không gian để sử dụng nguồn lực và kết nối chuỗi sản xuất.",
+      "objectives": [
+        "Phân biệt một số hình thức tổ chức.",
+        "Giải thích lợi ích của liên kết sản xuất.",
+        "Đánh giá định hướng nông nghiệp hiện đại."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b26-t1",
+          "title": "Hình thức tổ chức",
+          "body": "Trang trại là đơn vị sản xuất hàng hóa; vùng nông nghiệp có những nét tương đồng về điều kiện và hướng chuyên môn hóa. Thể tổng hợp nông nghiệp liên kết hoạt động sản xuất với chế biến và dịch vụ trong lãnh thổ thích hợp.",
+          "summary": "Vùng nông nghiệp gắn với điều kiện và hướng chuyên môn hóa.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b26-t2",
+          "title": "Liên kết và hiện đại hóa",
+          "body": "Liên kết người sản xuất với cung ứng vật tư, chế biến và tiêu thụ có thể giảm tổn thất và nâng chất lượng. Cơ giới hóa, dữ liệu và tưới chính xác chỉ hiệu quả khi phù hợp quy mô, khả năng chi trả và năng lực người dùng.",
+          "summary": "Công nghệ cần phù hợp điều kiện người sản xuất.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-agri"
+          ]
+        },
+        {
+          "id": "geo10-b26-t3",
+          "title": "Định hướng tương lai",
+          "body": "Nông nghiệp bền vững kết hợp hiệu quả kinh tế với sử dụng tiết kiệm tài nguyên, bảo vệ hệ sinh thái và sinh kế. Đa dạng hóa, thích ứng khí hậu và quản lí rủi ro giúp tăng sức chống chịu; sản lượng cao chưa đủ để kết luận bền vững.",
+          "summary": "Nông nghiệp bền vững cần xét cả kinh tế, xã hội và môi trường.",
+          "sourceIds": [
+            "g10-agri",
+            "g10-green"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Tổ chức lãnh thổ gắn các khâu sản xuất.",
+        "Đổi mới cần khả năng tiếp nhận.",
+        "Hiệu quả không chỉ là sản lượng."
+      ],
+      "application": {
+        "title": "Sơ đồ chuỗi sản phẩm",
+        "text": "Vẽ chuỗi từ đầu vào đến thu gom, chế biến và người mua cho một sản phẩm; tìm điểm có thể giảm lãng phí nước hoặc tổn thất sau thu hoạch.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-agri"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b27",
+      "overview": "Thực hành vẽ biểu đồ từ bảng sản lượng lương thực, phân biệt thay đổi quy mô với chuyển dịch cơ cấu.",
+      "objectives": [
+        "Kiểm tra và xử lí bảng số liệu.",
+        "Chọn biểu đồ phù hợp yêu cầu.",
+        "Viết nhận xét có dẫn chứng số học."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b27-t1",
+          "title": "Kiểm tra bảng số liệu",
+          "body": "Đọc tên chỉ tiêu, đơn vị, năm và phạm vi các loại lương thực trước khi tính tổng. Nếu bảng chỉ có một số loại cây, tổng của bảng không được gọi là tổng mọi loại lương thực trên thế giới.",
+          "summary": "Tổng một số loại cây không đồng nghĩa tổng lương thực thế giới.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b27-t2",
+          "title": "Chọn và vẽ biểu đồ",
+          "body": "Biểu đồ cột thuận tiện so sánh sản lượng; đường phù hợp nhấn mạnh biến động theo chuỗi thời gian. Muốn thể hiện cơ cấu phải tính tỉ trọng từ tổng tương ứng và lựa chọn dạng biểu đồ phù hợp số mốc.",
+          "summary": "Biểu đồ thể hiện cơ cấu cần dùng tỉ trọng.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b27-t3",
+          "title": "Nhận xét và giải thích",
+          "body": "Nêu xu hướng chung, loại lớn nhất và mức tăng bằng giá trị hoặc tỉ lệ, kèm đơn vị. Bảng sản lượng không tự chứng minh nguyên nhân; cần thêm diện tích, năng suất và bối cảnh sản xuất nếu muốn giải thích.",
+          "summary": "Sản lượng một mình không đủ giải thích nguyên nhân biến động.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Kiểm tra phạm vi chỉ tiêu.",
+        "Chọn biểu đồ theo câu hỏi.",
+        "Nhận xét cần dẫn giá trị cụ thể."
+      ],
+      "application": {
+        "title": "Phiếu kiểm tra biểu đồ",
+        "text": "Dùng bảng có nguồn do giáo viên cung cấp; rà tên, trục, đơn vị, tỉ lệ và chú giải rồi viết hai nhận xét phân biệt quy mô với cơ cấu.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b28",
+      "overview": "Công nghiệp tạo tư liệu sản xuất và hàng tiêu dùng, đồng thời hình thành những liên kết giữa nhiều ngành và lãnh thổ.",
+      "objectives": [
+        "Trình bày vai trò và đặc điểm công nghiệp.",
+        "Phân biệt một số nhóm ngành.",
+        "Phân tích lựa chọn địa điểm sản xuất."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b28-t1",
+          "title": "Vai trò và đặc điểm",
+          "body": "Công nghiệp khai thác tài nguyên, chế biến vật liệu và tạo sản phẩm phục vụ sản xuất, đời sống. Sản xuất thường có mức độ chuyên môn hóa và hợp tác cao; các khâu có thể phân bố ở nhiều địa điểm trong chuỗi cung ứng.",
+          "summary": "Các khâu công nghiệp có thể phân bố ở nhiều địa điểm.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b28-t2",
+          "title": "Cơ cấu ngành",
+          "body": "Có thể phân công nghiệp thành khai khoáng, chế biến chế tạo, sản xuất phân phối điện và các hoạt động liên quan theo hệ thống thống kê. Phân nhóm theo công dụng sản phẩm là một cách khác; khi đọc bảng cần dùng đúng cách phân loại đã nêu.",
+          "summary": "Cơ cấu công nghiệp phụ thuộc căn cứ phân loại.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b28-t3",
+          "title": "Các nhân tố phân bố",
+          "body": "Nguyên liệu, năng lượng và nước tạo điều kiện đầu vào, còn lao động, vốn, công nghệ, thị trường và hạ tầng chi phối hiệu quả. Mức quan trọng của từng nhân tố khác nhau theo ngành và thay đổi cùng tiến bộ công nghệ.",
+          "summary": "Các ngành công nghiệp không có cùng yêu cầu địa điểm.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-industry"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Công nghiệp có nhiều liên kết.",
+        "Nêu rõ căn cứ khi phân nhóm ngành.",
+        "Chọn địa điểm phải xét yêu cầu ngành."
+      ],
+      "application": {
+        "title": "Đánh giá địa điểm",
+        "text": "So sánh hai vị trí giả định đặt cơ sở chế biến thực phẩm theo nguyên liệu, nước, đường vận chuyển, thị trường và khả năng xử lí chất thải.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b29",
+      "overview": "Mỗi ngành công nghiệp có yêu cầu đầu vào và liên kết thị trường riêng, tạo nên đặc điểm phân bố khác nhau.",
+      "objectives": [
+        "Giải thích phân bố một số ngành chủ yếu.",
+        "Phân biệt khai thác, chế biến và sản xuất điện.",
+        "Đọc bản đồ công nghiệp có chú giải."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b29-t1",
+          "title": "Khai thác khoáng sản",
+          "body": "Khai thác than, dầu khí và quặng kim loại phụ thuộc mạnh vào vị trí, chất lượng và điều kiện khai thác mỏ. Có tài nguyên chưa đủ để mở mỏ nếu chi phí, hạ tầng hoặc yêu cầu bảo vệ môi trường không phù hợp.",
+          "summary": "Khai khoáng phụ thuộc vị trí và điều kiện mỏ.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b29-t2",
+          "title": "Công nghiệp điện lực",
+          "body": "Điện có thể được sản xuất từ nhiên liệu hóa thạch, thủy năng, năng lượng hạt nhân và các nguồn tái tạo khác. Địa điểm nhà máy phải xét nguồn năng lượng, nước, kết nối lưới và tác động môi trường; nguồn điện khác nhau có yêu cầu khác nhau.",
+          "summary": "Nguồn điện khác nhau có yêu cầu địa điểm khác nhau.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-renew"
+          ]
+        },
+        {
+          "id": "geo10-b29-t3",
+          "title": "Điện tử và tin học",
+          "body": "Ngành điện tử, tin học gắn với lao động có kĩ năng, nghiên cứu, công nghệ và mạng lưới cung ứng linh kiện. Một thiết bị có thể qua nhiều nơi thiết kế, sản xuất và lắp ráp nên không thể suy toàn bộ chuỗi từ nơi lắp ráp cuối.",
+          "summary": "Chuỗi điện tử có thể gồm nhiều địa điểm chuyên môn hóa.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b29-t4",
+          "title": "Hàng tiêu dùng và thực phẩm",
+          "body": "Sản xuất hàng tiêu dùng chịu tác động của lao động, thiết kế, thị trường và chuỗi cung ứng. Chế biến thực phẩm còn cần nguyên liệu phù hợp, bảo quản và an toàn thực phẩm; gần nguồn nguyên liệu không thay thế được các điều kiện ấy.",
+          "summary": "Chế biến thực phẩm cần cả nguyên liệu và bảo quản.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Mỏ tạo ràng buộc cho khai thác.",
+        "Điện lực cần nguồn và lưới.",
+        "Chuỗi sản xuất có nhiều công đoạn."
+      ],
+      "application": {
+        "title": "Bảng so sánh ngành",
+        "text": "Lập bảng so sánh khai thác than, điện gió và chế biến thực phẩm theo đầu vào quan trọng cùng một yêu cầu môi trường của mỗi ngành.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-renew"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b30",
+      "overview": "Tổ chức lãnh thổ công nghiệp sắp xếp sản xuất và hạ tầng theo không gian để tăng liên kết và sử dụng nguồn lực hiệu quả.",
+      "objectives": [
+        "Phân biệt các hình thức tổ chức công nghiệp.",
+        "Giải thích lợi ích của tập trung sản xuất.",
+        "Đánh giá liên kết kinh tế với môi trường."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b30-t1",
+          "title": "Điểm và khu công nghiệp",
+          "body": "Điểm công nghiệp thường gắn với một hoặc vài cơ sở tại một địa điểm, quan hệ giữa các cơ sở có thể hạn chế. Khu công nghiệp có phạm vi và hạ tầng được tổ chức cho sản xuất; định nghĩa pháp lí cụ thể cần tra văn bản đang áp dụng.",
+          "summary": "Khu công nghiệp có sự tổ chức về không gian và hạ tầng.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-industry"
+          ]
+        },
+        {
+          "id": "geo10-b30-t2",
+          "title": "Trung tâm và vùng công nghiệp",
+          "body": "Trung tâm công nghiệp tập trung nhiều cơ sở, ngành và liên kết sản xuất, thường gắn với đô thị cùng dịch vụ hỗ trợ. Vùng công nghiệp có quy mô lãnh thổ rộng hơn và những nét tương đồng hoặc liên kết trong chuyên môn hóa.",
+          "summary": "Vùng công nghiệp có quy mô lãnh thổ rộng hơn trung tâm.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b30-t3",
+          "title": "Lợi ích và yêu cầu quản lí",
+          "body": "Dùng chung hạ tầng và dịch vụ có thể giảm chi phí, nhưng tập trung cũng làm tăng nhu cầu nước, giao thông và xử lí chất thải. Mô hình khu công nghiệp sinh thái thúc đẩy hiệu quả tài nguyên và hợp tác giữa doanh nghiệp khi đáp ứng điều kiện kĩ thuật.",
+          "summary": "Tập trung công nghiệp cần hạ tầng môi trường tương ứng.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-eco-industry"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Tổ chức lãnh thổ có nhiều quy mô.",
+        "Liên kết là tiêu chí cần phân tích.",
+        "Hạ tầng chung cần được quản lí hiệu quả."
+      ],
+      "application": {
+        "title": "Sơ đồ liên kết",
+        "text": "Vẽ sơ đồ một cơ sở sản xuất sử dụng phụ phẩm phù hợp của cơ sở khác; nêu điều kiện chất lượng, khoảng cách và xử lí cần kiểm tra.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-eco-industry"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b31",
+      "overview": "Phát triển công nghiệp cần giảm ô nhiễm, sử dụng hiệu quả tài nguyên và chuyển đổi năng lượng phù hợp điều kiện lãnh thổ.",
+      "objectives": [
+        "Phân tích tác động môi trường công nghiệp.",
+        "Giải thích nhu cầu phát triển năng lượng tái tạo.",
+        "Đề xuất định hướng công nghiệp bền vững."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b31-t1",
+          "title": "Nguồn gây tác động",
+          "body": "Khai thác và chế biến có thể gây biến đổi bề mặt, phát sinh khí thải, nước thải và chất thải rắn. Tác động khác nhau theo công nghệ, quy mô và quản lí; phải kiểm soát cả đầu vào và chất thải trong vòng đời sản phẩm.",
+          "summary": "Công nghệ và quản lí ảnh hưởng mức tác động môi trường.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-eco-industry"
+          ]
+        },
+        {
+          "id": "geo10-b31-t2",
+          "title": "Năng lượng tái tạo",
+          "body": "Điện mặt trời chuyển bức xạ thành điện, còn điện gió dùng chuyển động không khí làm quay tuabin. Nguồn gió và nắng biến đổi nên cần phối hợp lưới, nguồn linh hoạt hoặc lưu trữ; dự án vẫn phải đánh giá đất, sinh thái và vật liệu.",
+          "summary": "Gió và nắng biến đổi làm phát sinh yêu cầu phối hợp hệ thống điện.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-renew"
+          ]
+        },
+        {
+          "id": "geo10-b31-t3",
+          "title": "Định hướng phát triển",
+          "body": "Công nghiệp tương lai chú trọng công nghệ phù hợp, hiệu suất năng lượng và sử dụng lại tài nguyên. Đổi mới cần đi cùng đào tạo lao động và quản lí môi trường; tăng giá trị sản xuất không tự bảo đảm giảm tổng phát thải.",
+          "summary": "Hiệu suất cao không tự bảo đảm tổng phát thải giảm.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-eco-industry",
+            "g10-sdg"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Kiểm soát tác động theo vòng đời.",
+        "Tái tạo vẫn cần đánh giá dự án.",
+        "Chuyển đổi công nghiệp cần đào tạo lao động."
+      ],
+      "application": {
+        "title": "Đề xuất cải tiến",
+        "text": "Chọn một quy trình sản xuất quen thuộc, chỉ ra nơi tiêu hao nước hoặc năng lượng và đề xuất một cải tiến kèm chỉ tiêu có thể đo để đánh giá.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-eco-industry"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b32",
+      "overview": "Thực hành xây dựng báo cáo công nghiệp dựa trên câu hỏi rõ ràng, nguồn kiểm chứng được và kết luận phù hợp bằng chứng.",
+      "objectives": [
+        "Xây dựng câu hỏi và đề cương.",
+        "Thu thập, đánh giá tài liệu công nghiệp.",
+        "Trình bày báo cáo có nguồn và giới hạn."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b32-t1",
+          "title": "Giới hạn chủ đề",
+          "body": "Chọn một vấn đề cụ thể như phân bố cơ sở chế biến hoặc sử dụng nước trong một ngành, xác định phạm vi và thời kì. Câu hỏi hẹp giúp lựa chọn tài liệu phù hợp và tránh liệt kê mọi đặc điểm của ngành.",
+          "summary": "Câu hỏi nghiên cứu cần có phạm vi rõ.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b32-t2",
+          "title": "Thu thập bằng chứng",
+          "body": "Ưu tiên dữ liệu cơ quan thống kê, cơ quan quản lí và báo cáo có phương pháp rõ ràng. Ghi tên nguồn, năm, đơn vị và phạm vi; phân biệt thông tin doanh nghiệp tự công bố với kết quả được kiểm tra độc lập.",
+          "summary": "Mỗi dữ liệu cần năm, đơn vị và phạm vi.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b32-t3",
+          "title": "Viết và trình bày",
+          "body": "Báo cáo gồm mục tiêu, nguồn và phương pháp, kết quả, giải thích cùng đề xuất. Bảng hoặc bản đồ cần chú giải; số liệu giả định phải ghi rõ, còn khẳng định về nguyên nhân cần bằng chứng vượt ngoài sự trùng hợp.",
+          "summary": "Kết luận báo cáo phải phù hợp bằng chứng thu thập.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chọn vấn đề vừa sức.",
+        "Ghi nguồn ngay khi thu thập.",
+        "Phân biệt dữ liệu với nhận định."
+      ],
+      "application": {
+        "title": "Đề cương báo cáo",
+        "text": "Soạn đề cương một trang với câu hỏi, ba loại dữ liệu cần tìm, sản phẩm trực quan và một giới hạn dự kiến; chưa có dữ liệu thì không viết kết quả giả.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b33",
+      "overview": "Dịch vụ hỗ trợ sản xuất và đời sống, kết nối các hoạt động kinh tế thông qua mạng lưới cung ứng đa dạng.",
+      "objectives": [
+        "Trình bày vai trò và cơ cấu dịch vụ.",
+        "Giải thích đặc điểm cung ứng dịch vụ.",
+        "Phân tích nhân tố phân bố dịch vụ."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b33-t1",
+          "title": "Cơ cấu và vai trò",
+          "body": "Dịch vụ có thể phân thành nhóm phục vụ sản xuất, tiêu dùng và công cộng theo mục đích sử dụng. Phân loại có tính tương đối vì một hoạt động như vận tải có thể phục vụ đồng thời doanh nghiệp và hộ gia đình.",
+          "summary": "Một hoạt động dịch vụ có thể phục vụ nhiều nhóm người dùng.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-trade"
+          ]
+        },
+        {
+          "id": "geo10-b33-t2",
+          "title": "Đặc điểm sản phẩm",
+          "body": "Nhiều dịch vụ khó lưu kho và đòi hỏi tương tác giữa bên cung cấp với người sử dụng. Công nghệ số mở rộng cách cung ứng từ xa, nhưng chất lượng vẫn phụ thuộc hạ tầng, kĩ năng và khả năng tiếp cận.",
+          "summary": "Công nghệ số mở rộng khả năng cung ứng dịch vụ từ xa.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-digital"
+          ]
+        },
+        {
+          "id": "geo10-b33-t3",
+          "title": "Các nhân tố phân bố",
+          "body": "Quy mô và mức sống dân cư ảnh hưởng đến nhu cầu, còn đô thị, giao thông và kết nối số tạo điều kiện cung ứng. Tài nguyên tự nhiên hoặc văn hóa đặc thù có vai trò riêng với du lịch; không phải mọi dịch vụ đều tập trung giống nhau.",
+          "summary": "Nhu cầu và hạ tầng tác động đến phân bố dịch vụ.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Dịch vụ kết nối sản xuất và đời sống.",
+        "Phân nhóm phụ thuộc mục đích xem xét.",
+        "Tiếp cận dịch vụ cần cả hạ tầng và kĩ năng."
+      ],
+      "application": {
+        "title": "Khảo sát mạng lưới dịch vụ",
+        "text": "Lập danh sách dịch vụ quanh trường, phân loại theo mục đích phục vụ và giải thích một điểm tập trung dựa trên người dùng cùng khả năng tiếp cận.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b34",
+      "overview": "Giao thông vận tải kết nối lãnh thổ; lựa chọn phương thức phải xét hàng hóa, cự li, chi phí, thời gian và điều kiện tự nhiên.",
+      "objectives": [
+        "So sánh ưu thế của các phương thức.",
+        "Tính khối lượng luân chuyển và cự li.",
+        "Phân tích nhân tố phát triển mạng lưới."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b34-t1",
+          "title": "Vai trò và mạng lưới",
+          "body": "Vận tải di chuyển người và hàng hóa, kết nối nơi sản xuất với nơi tiêu dùng. Địa hình, khí hậu và sông biển ảnh hưởng tuyến, trong khi nhu cầu kinh tế, công nghệ và đầu tư quyết định năng lực khai thác.",
+          "summary": "Nhu cầu kinh tế và điều kiện tự nhiên cùng tác động mạng lưới vận tải.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b34-t2",
+          "title": "Các phương thức",
+          "body": "Đường bộ linh hoạt, đường sắt phù hợp nhiều luồng hàng lớn trên tuyến cố định, còn đường biển thuận lợi cho hàng khối lượng lớn cự li xa. Hàng không có ưu thế về tốc độ nhưng thường chi phí cao; vận tải đa phương thức phối hợp ưu thế từng chặng.",
+          "summary": "Phối hợp phương thức có thể khai thác ưu thế từng chặng.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-transport"
+          ]
+        },
+        {
+          "id": "geo10-b34-t3",
+          "title": "Đọc chỉ tiêu vận tải",
+          "body": "Khối lượng vận chuyển hàng hóa thường tính bằng tấn, còn khối lượng luân chuyển tính bằng tấn.km. Với từng chuyến, luân chuyển bằng khối lượng nhân cự li; cự li vận chuyển bình quân bằng tổng luân chuyển chia tổng vận chuyển với đơn vị tương thích.",
+          "summary": "Tấn.km đo lượng hàng kết hợp cự li vận chuyển.",
+          "sourceIds": [
+            "g10-transport",
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không có phương thức tối ưu cho mọi chuyến.",
+        "Tấn khác tấn.km.",
+        "Đơn vị phải thống nhất trước khi tính."
+      ],
+      "application": {
+        "title": "Tính chuyến hàng",
+        "text": "Một chuyến giả định chở 20 tấn qua 150 km tạo bao nhiêu tấn.km? Đề xuất thêm hai thông tin cần biết để chọn phương thức vận tải.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-transport"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b35",
+      "overview": "Bưu chính và viễn thông kết nối con người, hàng hóa và thông tin; phát triển mạng lưới cần chú ý khả năng tiếp cận.",
+      "objectives": [
+        "Phân biệt bưu chính và viễn thông.",
+        "Phân tích nhân tố phát triển mạng lưới.",
+        "Giải thích yêu cầu thu hẹp khoảng cách số."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b35-t1",
+          "title": "Hai nhóm hoạt động",
+          "body": "Bưu chính tổ chức tiếp nhận, vận chuyển và phát thư, bưu gửi; viễn thông truyền thông tin qua các hệ thống kĩ thuật. Hai nhóm liên kết trong thương mại điện tử nhưng không đồng nhất vì đối tượng chuyển giao và công nghệ khác nhau.",
+          "summary": "Bưu chính và viễn thông có đối tượng chuyển giao khác nhau.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b35-t2",
+          "title": "Phân bố mạng lưới",
+          "body": "Dân cư, nhu cầu giao dịch, hạ tầng và khả năng đầu tư ảnh hưởng đến mật độ điểm phục vụ, trạm và tuyến kết nối. Địa hình khó khăn có thể tăng chi phí xây dựng; công nghệ không làm mọi lãnh thổ tự động có chất lượng dịch vụ như nhau.",
+          "summary": "Chi phí hạ tầng thay đổi theo điều kiện lãnh thổ.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-digital"
+          ]
+        },
+        {
+          "id": "geo10-b35-t3",
+          "title": "Tiếp cận có ý nghĩa",
+          "body": "Có tín hiệu mạng chưa đủ để mọi người sử dụng hiệu quả nếu thiếu thiết bị, khả năng chi trả hoặc kĩ năng. Chất lượng, an toàn và kĩ năng số cần được xem cùng phạm vi phủ sóng khi đánh giá khả năng tiếp cận.",
+          "summary": "Khả năng tiếp cận mạng còn phụ thuộc thiết bị và kĩ năng.",
+          "sourceIds": [
+            "g10-digital"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phân biệt bưu gửi và thông tin.",
+        "Mạng lưới cần đầu tư phù hợp lãnh thổ.",
+        "Phủ sóng chưa đủ để xóa khoảng cách số."
+      ],
+      "application": {
+        "title": "Đánh giá tiếp cận",
+        "text": "Thiết kế phiếu khảo sát giả định về chất lượng mạng, thiết bị và kĩ năng sử dụng; không thu thập mật khẩu hay dữ liệu cá nhân không cần thiết.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-digital"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b36",
+      "overview": "Du lịch kết hợp tài nguyên, dịch vụ và nhu cầu trải nghiệm; phát triển lâu dài cần bảo vệ điểm đến và cộng đồng sở tại.",
+      "objectives": [
+        "Giải thích các nhân tố phát triển du lịch.",
+        "Phân tích tính liên ngành và mùa vụ.",
+        "Đề xuất cách phát triển du lịch bền vững."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b36-t1",
+          "title": "Tài nguyên và điều kiện phục vụ",
+          "body": "Cảnh quan, khí hậu, di sản và đời sống văn hóa tạo sức hấp dẫn cho điểm đến. Khả năng tiếp cận, cơ sở lưu trú, lao động và an toàn ảnh hưởng đến việc biến tiềm năng thành hoạt động du lịch thực tế.",
+          "summary": "Tài nguyên hấp dẫn cần kết hợp điều kiện phục vụ.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-tourism"
+          ]
+        },
+        {
+          "id": "geo10-b36-t2",
+          "title": "Liên ngành và mùa vụ",
+          "body": "Du lịch liên kết vận tải, lưu trú, ăn uống và nhiều dịch vụ trải nghiệm. Mùa du lịch chịu ảnh hưởng của khí hậu, lịch nghỉ và thị trường khách; lượng khách tăng nhanh có thể vượt khả năng phục vụ tại một thời điểm.",
+          "summary": "Mùa vụ du lịch phụ thuộc cả khí hậu và nhu cầu xã hội.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b36-t3",
+          "title": "Phát triển bền vững",
+          "body": "Du lịch bền vững cần bảo vệ môi trường, tôn trọng văn hóa và tạo lợi ích phù hợp cho cộng đồng. Quản lí khách, nước thải và hoạt động dịch vụ phải dựa trên điều kiện cụ thể của điểm đến, thay vì chỉ theo đuổi số khách.",
+          "summary": "Số khách không phải tiêu chí duy nhất đánh giá du lịch.",
+          "sourceIds": [
+            "g10-tourism",
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Du lịch cần nhiều dịch vụ phối hợp.",
+        "Điểm đến có giới hạn phục vụ.",
+        "Cộng đồng cần hưởng lợi và tham gia."
+      ],
+      "application": {
+        "title": "Phiếu đánh giá điểm đến",
+        "text": "Chọn một điểm du lịch, đề xuất chỉ tiêu về trải nghiệm, lợi ích cộng đồng, nước và rác; nêu cách thu thập dữ liệu trước khi nhận xét chất lượng phát triển.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-tourism"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b37",
+      "overview": "Thương mại nối sản xuất với tiêu dùng, còn tài chính ngân hàng hỗ trợ luân chuyển vốn, thanh toán và quản lí rủi ro.",
+      "objectives": [
+        "Phân biệt nội thương và ngoại thương.",
+        "Tính cán cân và tổng kim ngạch.",
+        "Giải thích vai trò của dịch vụ tài chính."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b37-t1",
+          "title": "Thương mại",
+          "body": "Nội thương diễn ra trong phạm vi một nước, còn ngoại thương là trao đổi với bên ngoài. Nhu cầu, sản xuất, hạ tầng và khả năng kết nối thị trường ảnh hưởng đến quy mô, hướng giao dịch; thương mại số vẫn cần logistics cho hàng hóa vật chất.",
+          "summary": "Thương mại hàng hóa vật chất vẫn cần vận tải và giao nhận.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-trade"
+          ]
+        },
+        {
+          "id": "geo10-b37-t2",
+          "title": "Đọc số liệu ngoại thương",
+          "body": "Tổng kim ngạch xuất nhập khẩu bằng xuất khẩu cộng nhập khẩu; cán cân bằng xuất khẩu trừ nhập khẩu cùng thời kì và phạm vi. Cán cân dương thể hiện xuất siêu, âm thể hiện nhập siêu; riêng chỉ tiêu này không đủ kết luận nền kinh tế mạnh hay yếu.",
+          "summary": "Cán cân ngoại thương bằng xuất khẩu trừ nhập khẩu.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b37-t3",
+          "title": "Tài chính và ngân hàng",
+          "body": "Các dịch vụ thanh toán, tiết kiệm, tín dụng và bảo hiểm hỗ trợ giao dịch, huy động vốn và phân chia rủi ro. Phân bố chịu tác động của hoạt động kinh tế, hạ tầng và thể chế; dịch vụ số mở rộng tiếp cận nhưng vẫn cần bảo vệ người sử dụng.",
+          "summary": "Dịch vụ tài chính gồm thanh toán, tiết kiệm, tín dụng và bảo hiểm.",
+          "sourceIds": [
+            "g10-finance",
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Thương mại kết nối thị trường.",
+        "Cộng và trừ phản ánh hai chỉ tiêu khác nhau.",
+        "Tài chính hỗ trợ vốn và giao dịch."
+      ],
+      "application": {
+        "title": "Tính ngoại thương giả định",
+        "text": "Một nền kinh tế giả định xuất khẩu 120 và nhập khẩu 150 cùng đơn vị. Tính tổng kim ngạch, cán cân và nêu một thông tin khác cần để đánh giá tình hình.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b38",
+      "overview": "Thực hành tìm hiểu một ngành dịch vụ bằng câu hỏi địa lí, dữ liệu rõ phạm vi và cách trình bày có thể kiểm tra.",
+      "objectives": [
+        "Chọn ngành và câu hỏi tìm hiểu.",
+        "Đánh giá nguồn và chỉ tiêu dịch vụ.",
+        "Viết báo cáo có bằng chứng và đề xuất."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b38-t1",
+          "title": "Đặt câu hỏi",
+          "body": "Chọn một ngành như vận tải, bưu chính hoặc du lịch và xác định lãnh thổ, thời kì cần nghiên cứu. Câu hỏi nên hướng vào vai trò, phân bố hoặc thay đổi cụ thể thay vì thu thập mọi thông tin tìm được.",
+          "summary": "Câu hỏi rõ giúp chọn đúng dữ liệu ngành dịch vụ.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b38-t2",
+          "title": "Chuẩn hóa dữ liệu",
+          "body": "Ghi định nghĩa chỉ tiêu, đơn vị và phạm vi để tránh gộp lượt khách với số người hoặc doanh thu với sản lượng. Đối chiếu ít nhất các nguồn phù hợp có phương pháp rõ; khi chỉ có một nguồn, nêu giới hạn kiểm chứng.",
+          "summary": "Lượt khách không đồng nhất với số người duy nhất.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        },
+        {
+          "id": "geo10-b38-t3",
+          "title": "Báo cáo và minh chứng",
+          "body": "Trình bày mục tiêu, nguồn, kết quả bằng bảng hay bản đồ rồi phân tích nhân tố và tác động. Mọi đề xuất cần gắn với vấn đề đã chứng minh; dữ liệu giả định phải tách rõ khỏi quan sát thực tế.",
+          "summary": "Đề xuất cần gắn với vấn đề có bằng chứng.",
+          "sourceIds": [
+            "g10-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chủ đề cần giới hạn.",
+        "Không trộn chỉ tiêu khác định nghĩa.",
+        "Ghi rõ độ tin cậy và giới hạn."
+      ],
+      "application": {
+        "title": "Khung báo cáo",
+        "text": "Soạn khung một trang về một ngành dịch vụ địa phương, gồm câu hỏi, ba chỉ tiêu, nguồn dự kiến, dạng trực quan và cách kiểm tra thông tin.",
+        "sourceIds": [
+          "g10-plan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b39",
+      "overview": "Môi trường tạo điều kiện sống và sản xuất; tài nguyên thiên nhiên cần được sử dụng trong giới hạn của các hệ sinh thái.",
+      "objectives": [
+        "Phân biệt môi trường và tài nguyên.",
+        "Phân loại tài nguyên theo khả năng phục hồi.",
+        "Giải thích vai trò và giới hạn môi trường."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b39-t1",
+          "title": "Môi trường và chức năng",
+          "body": "Môi trường gồm các yếu tố tự nhiên và nhân tạo có quan hệ với đời sống con người. Nó cung cấp không gian sống, đầu vào sản xuất và nhiều chức năng sinh thái; khả năng tiếp nhận chất thải có giới hạn.",
+          "summary": "Môi trường có giới hạn tiếp nhận chất thải.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-sdg"
+          ]
+        },
+        {
+          "id": "geo10-b39-t2",
+          "title": "Phân loại tài nguyên",
+          "body": "Theo khả năng phục hồi trong thời gian con người quan tâm, có thể phân tài nguyên tái tạo và không tái tạo. Rừng có thể tái tạo nhưng vẫn suy thoái nếu khai thác vượt phục hồi; khoáng sản hình thành lâu dài nên không được coi là tái tạo theo thời gian sử dụng thông thường.",
+          "summary": "Tài nguyên tái tạo vẫn có thể suy thoái.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-land"
+          ]
+        },
+        {
+          "id": "geo10-b39-t3",
+          "title": "Sử dụng trong hệ thống",
+          "body": "Giá trị tài nguyên phụ thuộc điều kiện kĩ thuật, kinh tế và nhu cầu xã hội, không chỉ trữ lượng tự nhiên. Tiết kiệm, tái sử dụng, phục hồi và giảm chất thải giúp giảm sức ép; phải xét tác động chuyển từ nơi này sang nơi khác.",
+          "summary": "Giá trị sử dụng tài nguyên liên hệ với công nghệ và nhu cầu.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-sdg"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Môi trường có nhiều chức năng.",
+        "Tái tạo không đồng nghĩa khai thác vô hạn.",
+        "Dùng tài nguyên cần xét toàn hệ thống."
+      ],
+      "application": {
+        "title": "Kiểm kê sử dụng tài nguyên",
+        "text": "Theo dõi một hoạt động tại trường, lập bảng đầu vào, sản phẩm và chất thải; chọn một thay đổi có thể giảm tiêu hao rồi xác định cách đo kết quả.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-sdg"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo10-b40",
+      "overview": "Phát triển bền vững gắn kết kinh tế, xã hội và môi trường; tăng trưởng xanh hướng tới hiệu quả tài nguyên và giảm tác động.",
+      "objectives": [
+        "Giải thích sự cần thiết của phát triển bền vững.",
+        "Nhận biết biểu hiện tăng trưởng xanh.",
+        "Đánh giá giải pháp bằng chỉ tiêu phù hợp."
+      ],
+      "topics": [
+        {
+          "id": "geo10-b40-t1",
+          "title": "Phát triển bền vững",
+          "body": "Đáp ứng nhu cầu hiện tại cần đi cùng bảo vệ khả năng đáp ứng nhu cầu của các thế hệ sau. Mục tiêu kinh tế, công bằng xã hội và môi trường có quan hệ với nhau nên quyết định phát triển phải xét cả lợi ích trước mắt và lâu dài.",
+          "summary": "Phát triển cần xét nhu cầu của thế hệ hiện tại và tương lai.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-sdg"
+          ]
+        },
+        {
+          "id": "geo10-b40-t2",
+          "title": "Tăng trưởng xanh",
+          "body": "Tăng trưởng xanh chú trọng sử dụng hiệu quả tài nguyên, giảm ô nhiễm và duy trì các chức năng hệ sinh thái. Tiết kiệm năng lượng, sản xuất sạch hơn và tiêu dùng có trách nhiệm là những hướng thực hiện, cần phù hợp điều kiện của từng cộng đồng.",
+          "summary": "Tăng trưởng xanh gắn với hiệu quả tài nguyên và chức năng hệ sinh thái.",
+          "sourceIds": [
+            "g10-green"
+          ]
+        },
+        {
+          "id": "geo10-b40-t3",
+          "title": "Đánh giá kết quả",
+          "body": "Một hoạt động tiết kiệm điện trên mỗi sản phẩm vẫn có thể làm tổng điện tăng nếu sản lượng tăng mạnh. Vì vậy cần theo dõi cả chỉ tiêu trên đơn vị sản phẩm lẫn tổng mức sử dụng, đồng thời xét chi phí và khả năng tiếp cận của người dân.",
+          "summary": "Cần phân biệt hiệu suất trên sản phẩm với tổng tiêu hao.",
+          "sourceIds": [
+            "g10-plan",
+            "g10-sdg"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ba mặt phát triển cần kết nối.",
+        "Giải pháp xanh cần bằng chứng đo lường.",
+        "Hiệu suất và tổng tác động cần theo dõi cùng nhau."
+      ],
+      "application": {
+        "title": "Kế hoạch hành động ở trường",
+        "text": "Đề xuất một hoạt động giảm lãng phí nước hoặc điện, nêu đường cơ sở cần đo, người thực hiện và chỉ tiêu so sánh; chưa đo thì không khẳng định đã tiết kiệm.",
+        "sourceIds": [
+          "g10-plan",
+          "g10-green"
+        ]
+      }
+    }
+  ],
+  "mcq": [
+    {
+      "id": "geo10-b01-q1",
+      "lessonIds": [
+        "geo10-b01"
+      ],
+      "question": "Công việc nào thể hiện rõ việc sử dụng năng lực địa lí trong logistics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thiết kế công thức hóa học của vật liệu đóng gói."
+        },
+        {
+          "id": "B",
+          "text": "Chẩn đoán bệnh của người lái xe từ triệu chứng."
+        },
+        {
+          "id": "C",
+          "text": "Phân tích mạng lưới đường và vị trí kho để lựa chọn tuyến giao hàng."
+        },
+        {
+          "id": "D",
+          "text": "Phân tích cấu trúc ngữ pháp trong hợp đồng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Lựa chọn tuyến và vị trí kho cần phân tích không gian, mạng lưới và khả năng tiếp cận.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b02-q1",
+      "lessonIds": [
+        "geo10-b02"
+      ],
+      "question": "Muốn thể hiện hướng di chuyển của các luồng hàng trên bản đồ, phương pháp nào phù hợp nhất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chấm điểm dân số."
+        },
+        {
+          "id": "B",
+          "text": "Khoanh vùng đất trồng."
+        },
+        {
+          "id": "C",
+          "text": "Tô nền độ cao địa hình."
+        },
+        {
+          "id": "D",
+          "text": "Kí hiệu đường chuyển động."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kí hiệu đường chuyển động thể hiện hướng di chuyển; lượng chỉ được đọc khi có quy ước trong chú giải.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-nxbgd"
+      ]
+    },
+    {
+      "id": "geo10-b02-q2",
+      "lessonIds": [
+        "geo10-b02"
+      ],
+      "question": "Một bản đồ quy ước mỗi chấm tương ứng 2.000 người. Khu vực có 15 chấm biểu thị bao nhiêu người theo quy ước?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7.500 người."
+        },
+        {
+          "id": "B",
+          "text": "30.000 người."
+        },
+        {
+          "id": "C",
+          "text": "17.000 người."
+        },
+        {
+          "id": "D",
+          "text": "20.000 người."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Theo quy ước, 15 × 2.000 = 30.000 người; cần dùng đúng giá trị của mỗi chấm.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-nxbgd"
+      ]
+    },
+    {
+      "id": "geo10-b03-q1",
+      "lessonIds": [
+        "geo10-b03"
+      ],
+      "question": "Phát biểu nào mô tả đúng quan hệ giữa GPS và bản đồ số?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GPS tự tạo đầy đủ dữ liệu đường mới ngay khi đường được xây."
+        },
+        {
+          "id": "B",
+          "text": "Bản đồ số luôn cho vị trí chính xác tuyệt đối dù không có tín hiệu."
+        },
+        {
+          "id": "C",
+          "text": "GPS là tên chung của mọi bản đồ có thể phóng to."
+        },
+        {
+          "id": "D",
+          "text": "GPS hỗ trợ tính vị trí; bản đồ số cung cấp các lớp thông tin không gian."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Định vị bằng tín hiệu vệ tinh và thể hiện dữ liệu bản đồ là hai chức năng khác nhau, dù có thể kết hợp trong một ứng dụng.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-gps"
+      ]
+    },
+    {
+      "id": "geo10-b03-q2",
+      "lessonIds": [
+        "geo10-b03"
+      ],
+      "question": "Khi hai tuyến có cự li khác nhau, thông tin nào cần bổ sung để lựa chọn tuyến đi nhanh hơn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Điều kiện giao thông và tốc độ có thể đi trên từng tuyến."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ màu nền của giao diện bản đồ."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ số lượng biểu tượng trên màn hình."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ tên gọi của hai tuyến."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Thời gian phụ thuộc cự li và điều kiện di chuyển, nên tuyến ngắn hơn chưa chắc nhanh hơn.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b04-q1",
+      "lessonIds": [
+        "geo10-b04"
+      ],
+      "question": "Đặc điểm nào đúng khi so sánh vỏ lục địa với vỏ đại dương ở mức khái quát?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vỏ lục địa luôn mỏng hơn vỏ đại dương."
+        },
+        {
+          "id": "B",
+          "text": "Hai loại vỏ có bề dày hoàn toàn bằng nhau ở mọi nơi."
+        },
+        {
+          "id": "C",
+          "text": "Vỏ đại dương chính là toàn bộ manti bên dưới biển."
+        },
+        {
+          "id": "D",
+          "text": "Vỏ lục địa nhìn chung dày hơn vỏ đại dương."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Vỏ lục địa nhìn chung dày hơn, còn manti là lớp nằm dưới vỏ chứ không phải một dạng vỏ.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-earth"
+      ]
+    },
+    {
+      "id": "geo10-b04-q2",
+      "lessonIds": [
+        "geo10-b04"
+      ],
+      "question": "Mẫu đá được mô tả hình thành từ vật liệu lắng đọng rồi gắn kết. Mẫu đó thuộc nhóm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đá macma phun trào."
+        },
+        {
+          "id": "B",
+          "text": "Đá macma xâm nhập."
+        },
+        {
+          "id": "C",
+          "text": "Đá trầm tích."
+        },
+        {
+          "id": "D",
+          "text": "Đá biến chất do nhiệt và áp suất."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nguồn gốc lắng đọng, gắn kết vật liệu là dấu hiệu phù hợp với đá trầm tích.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-rocks"
+      ]
+    },
+    {
+      "id": "geo10-b05-q1",
+      "lessonIds": [
+        "geo10-b05"
+      ],
+      "question": "Khi UTC là 20 giờ thứ Hai, địa điểm UTC+7 có thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13 giờ thứ Hai."
+        },
+        {
+          "id": "B",
+          "text": "3 giờ thứ Ba."
+        },
+        {
+          "id": "C",
+          "text": "3 giờ thứ Hai."
+        },
+        {
+          "id": "D",
+          "text": "27 giờ thứ Hai."
+        }
+      ],
+      "answer": "B",
+      "explanation": "20 + 7 = 27 giờ, tức 3 giờ ngày kế tiếp là thứ Ba.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b05-q2",
+      "lessonIds": [
+        "geo10-b05"
+      ],
+      "question": "Nguyên nhân chủ yếu tạo chu kì mùa trong năm là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trái Đất lần lượt đi gần rồi xa Mặt Trời là nguyên nhân duy nhất."
+        },
+        {
+          "id": "B",
+          "text": "Trục nghiêng và hướng nghiêng gần như giữ nguyên khi Trái Đất chuyển động quanh Mặt Trời."
+        },
+        {
+          "id": "C",
+          "text": "Trục Trái Đất đổi hướng hoàn toàn sau mỗi tháng."
+        },
+        {
+          "id": "D",
+          "text": "Mặt Trời chỉ chiếu sáng bán cầu Bắc trong suốt cả năm."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Độ nghiêng trục làm góc và thời gian chiếu sáng thay đổi theo năm; hai bán cầu có mùa trái nhau.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-earth"
+      ]
+    },
+    {
+      "id": "geo10-b06-q1",
+      "lessonIds": [
+        "geo10-b06"
+      ],
+      "question": "Thạch quyển gồm những bộ phận nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn bộ khí quyển và thủy quyển."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ lớp đất có độ phì trên lục địa."
+        },
+        {
+          "id": "C",
+          "text": "Toàn bộ manti và nhân Trái Đất."
+        },
+        {
+          "id": "D",
+          "text": "Vỏ Trái Đất và phần trên cứng của manti."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Thạch quyển bao gồm vỏ và phần trên cứng của manti, nên rộng hơn khái niệm vỏ Trái Đất.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-tectonics"
+      ]
+    },
+    {
+      "id": "geo10-b06-q2",
+      "lessonIds": [
+        "geo10-b06"
+      ],
+      "question": "Tại ranh giới tách giãn, quá trình nào có thể xảy ra?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi loại vỏ đều bị hút chìm vào nhân."
+        },
+        {
+          "id": "B",
+          "text": "Vật chất nóng đi lên tạo vỏ mới khi các mảng xa nhau."
+        },
+        {
+          "id": "C",
+          "text": "Hai mảng chỉ trượt ngang và luôn ngừng biến dạng."
+        },
+        {
+          "id": "D",
+          "text": "Các châu lục mất khả năng chuyển động tương đối."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Các mảng xa nhau tại ranh giới tách giãn, tạo điều kiện vật chất nóng đi lên và hình thành vỏ mới.",
+      "sourceIds": [
+        "g10-tectonics"
+      ]
+    },
+    {
+      "id": "geo10-b07-q1",
+      "lessonIds": [
+        "geo10-b07"
+      ],
+      "question": "Đá vỡ vụn nhưng vật liệu vẫn ở vị trí ban đầu là biểu hiện trực tiếp của quá trình nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phong hóa."
+        },
+        {
+          "id": "B",
+          "text": "Vận chuyển."
+        },
+        {
+          "id": "C",
+          "text": "Bồi tụ."
+        },
+        {
+          "id": "D",
+          "text": "Hút chìm."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Phong hóa làm đá biến đổi hoặc vỡ tại chỗ; vận chuyển và bồi tụ liên quan đến di chuyển hoặc tích tụ vật liệu.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-erosion"
+      ]
+    },
+    {
+      "id": "geo10-b07-q2",
+      "lessonIds": [
+        "geo10-b07"
+      ],
+      "question": "Một dòng nước giảm khả năng mang vật liệu và để lại cát sỏi. Quá trình được mô tả là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bồi tụ."
+        },
+        {
+          "id": "B",
+          "text": "Uốn nếp."
+        },
+        {
+          "id": "C",
+          "text": "Đứt gãy."
+        },
+        {
+          "id": "D",
+          "text": "Biến chất sâu."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bồi tụ xảy ra khi vật liệu được tích tụ, thường do khả năng vận chuyển của tác nhân giảm.",
+      "sourceIds": [
+        "g10-erosion"
+      ]
+    },
+    {
+      "id": "geo10-b08-q1",
+      "lessonIds": [
+        "geo10-b08"
+      ],
+      "question": "Kết luận nào phù hợp khi một bản đồ cho thấy nhiều động đất nằm gần ranh giới mảng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể xác định chính xác ngày xảy ra mọi trận động đất tiếp theo."
+        },
+        {
+          "id": "B",
+          "text": "Mọi động đất đều phải đi kèm núi lửa."
+        },
+        {
+          "id": "C",
+          "text": "Toàn bộ phần bên trong các mảng không thể có động đất."
+        },
+        {
+          "id": "D",
+          "text": "Có mối liên hệ phân bố cần giải thích bằng tương tác mảng."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bản đồ cho bằng chứng về phân bố, không cho dự báo chính xác thời điểm hoặc chứng minh các mệnh đề tuyệt đối.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-plate-map",
+        "g10-tectonics"
+      ]
+    },
+    {
+      "id": "geo10-b09-q1",
+      "lessonIds": [
+        "geo10-b09"
+      ],
+      "question": "Hai sườn núi cùng độ cao nhưng sườn đón gió ẩm mưa nhiều hơn. Giải thích phù hợp nhất là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi sườn quay về hướng đông đều luôn có mưa lớn."
+        },
+        {
+          "id": "B",
+          "text": "Độ cao không thể tác động đến quá trình ngưng tụ."
+        },
+        {
+          "id": "C",
+          "text": "Không khí ẩm bị nâng lên, lạnh đi và có thể ngưng tụ gây mưa."
+        },
+        {
+          "id": "D",
+          "text": "Nước biển trực tiếp chảy qua không khí lên đỉnh núi."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Địa hình nâng không khí ẩm; không khí lạnh dần tạo điều kiện ngưng tụ và mưa.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-pressure"
+      ]
+    },
+    {
+      "id": "geo10-b09-q2",
+      "lessonIds": [
+        "geo10-b09"
+      ],
+      "question": "Nhóm nào gồm toàn bộ các yếu tố quan trắc khí tượng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhiệt độ, độ ẩm, khí áp, gió và lượng mưa."
+        },
+        {
+          "id": "B",
+          "text": "Nhiệt độ, cơ cấu ngành kinh tế và nhập cư."
+        },
+        {
+          "id": "C",
+          "text": "Lượng mưa, trữ lượng mỏ và xuất khẩu."
+        },
+        {
+          "id": "D",
+          "text": "Khí áp, quốc tịch và doanh thu."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nhiệt độ, độ ẩm, khí áp, gió và lượng mưa là những yếu tố quan trắc khí quyển.",
+      "sourceIds": [
+        "g10-weather"
+      ]
+    },
+    {
+      "id": "geo10-b10-q1",
+      "lessonIds": [
+        "geo10-b10"
+      ],
+      "question": "Biểu đồ giả định có nhiệt độ tháng cao nhất 28°C, thấp nhất 16°C. Biên độ nhiệt năm bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12°C."
+        },
+        {
+          "id": "B",
+          "text": "22°C."
+        },
+        {
+          "id": "C",
+          "text": "44°C."
+        },
+        {
+          "id": "D",
+          "text": "1,75°C."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Biên độ nhiệt năm = 28 − 16 = 12°C; không phải nhiệt độ trung bình.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b11-q1",
+      "lessonIds": [
+        "geo10-b11"
+      ],
+      "question": "Vì sao không nên giải thích chế độ nước sông chỉ từ lượng mưa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sông còn nhận nước ngầm, băng tuyết tan và chịu điều tiết của lưu vực, con người."
+        },
+        {
+          "id": "B",
+          "text": "Lượng mưa hoàn toàn không có quan hệ với nước sông."
+        },
+        {
+          "id": "C",
+          "text": "Mọi con sông nhận một lượng nước giống nhau mỗi tháng."
+        },
+        {
+          "id": "D",
+          "text": "Hồ chứa không bao giờ làm thay đổi phân bố dòng chảy theo thời gian."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Ngoài mưa còn nhiều nguồn cấp và yếu tố điều tiết, nên cần xem đặc điểm của từng lưu vực.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-stream"
+      ]
+    },
+    {
+      "id": "geo10-b11-q2",
+      "lessonIds": [
+        "geo10-b11"
+      ],
+      "question": "Biện pháp nào trực tiếp kết hợp sử dụng hợp lí và bảo vệ nước ngọt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng bơm nước ngầm liên tục mà không theo dõi bổ cập."
+        },
+        {
+          "id": "B",
+          "text": "Chuyển toàn bộ chất thải rắn vào lòng sông."
+        },
+        {
+          "id": "C",
+          "text": "Tiết kiệm nước và xử lí nước thải trước khi xả phù hợp yêu cầu."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ xây thêm giếng mà bỏ qua chất lượng nước."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tiết kiệm giảm áp lực khai thác, còn xử lí nước thải giúp kiểm soát nguồn ô nhiễm.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-land"
+      ]
+    },
+    {
+      "id": "geo10-b12-q1",
+      "lessonIds": [
+        "geo10-b12"
+      ],
+      "question": "Phát biểu nào đúng về độ muối nước biển?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Độ muối biến đổi do bốc hơi, mưa, nước sông và băng."
+        },
+        {
+          "id": "B",
+          "text": "Độ muối giống hệt nhau ở mọi vùng và mọi độ sâu."
+        },
+        {
+          "id": "C",
+          "text": "Độ muối chỉ phụ thuộc số tàu qua lại."
+        },
+        {
+          "id": "D",
+          "text": "Độ muối không chịu ảnh hưởng của nước ngọt từ lục địa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cân bằng nước ngọt và bốc hơi cùng các quá trình băng ảnh hưởng độ muối, nên độ muối không đồng nhất.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-ocean"
+      ]
+    },
+    {
+      "id": "geo10-b12-q2",
+      "lessonIds": [
+        "geo10-b12"
+      ],
+      "question": "Tác nhân nào có thể góp phần tạo dòng biển?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ hoạt động tự quay của Mặt Trăng."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ số lượng sinh vật đáy biển."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ sự thay đổi tên gọi các đại dương."
+        },
+        {
+          "id": "D",
+          "text": "Gió, chênh lệch mật độ nước và thủy triều."
+        }
+      ],
+      "answer": "D",
+      "explanation": "NOAA nêu gió, chênh lệch mật độ và thủy triều là các tác nhân tạo dòng biển.",
+      "sourceIds": [
+        "g10-currents"
+      ]
+    },
+    {
+      "id": "geo10-b13-q1",
+      "lessonIds": [
+        "geo10-b13"
+      ],
+      "question": "Trước khi dùng bảng lưu lượng tháng để nhận xét chế độ nước sông Hồng, cần kiểm tra thông tin nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên trạm, đơn vị và thời kì thống kê."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ màu của các cột trong bảng."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ tên người gõ lại dữ liệu."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ số trang in của bảng."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cùng một sông nhưng khác trạm hoặc thời kì có thể có chế độ nước khác nhau, nên phải giữ đủ siêu dữ liệu.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-stream"
+      ]
+    },
+    {
+      "id": "geo10-b14-q1",
+      "lessonIds": [
+        "geo10-b14"
+      ],
+      "question": "Nhóm nào gồm các nhân tố tự nhiên chủ yếu tham gia hình thành đất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đá mẹ, khí hậu, sinh vật, địa hình và thời gian."
+        },
+        {
+          "id": "B",
+          "text": "Vốn đầu tư, mạng viễn thông, tỉ giá và xuất khẩu."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ độ cao và số lượng nhà máy."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ ranh giới hành chính và dân số."
+        }
+      ],
+      "answer": "A",
+      "explanation": "FAO xác định đá mẹ, khí hậu, sinh vật, địa hình và thời gian là năm nhân tố tạo đất.",
+      "sourceIds": [
+        "g10-soil"
+      ]
+    },
+    {
+      "id": "geo10-b14-q2",
+      "lessonIds": [
+        "geo10-b14"
+      ],
+      "question": "Vì sao che phủ thực vật phù hợp giúp bảo vệ đất dốc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm mọi dạng đá mẹ biến mất ngay lập tức."
+        },
+        {
+          "id": "B",
+          "text": "Bảo đảm đất không bao giờ cần bổ sung dinh dưỡng."
+        },
+        {
+          "id": "C",
+          "text": "Loại bỏ hoàn toàn tác động của địa hình."
+        },
+        {
+          "id": "D",
+          "text": "Giảm tác động trực tiếp của mưa và góp phần hạn chế dòng chảy, xói mòn."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Che phủ giúp giảm tác động mưa và vận chuyển vật liệu; hiệu quả cụ thể còn phụ thuộc độ dốc và biện pháp quản lí.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-land"
+      ]
+    },
+    {
+      "id": "geo10-b15-q1",
+      "lessonIds": [
+        "geo10-b15"
+      ],
+      "question": "Phát biểu nào đúng về sinh quyển?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sinh quyển chỉ gồm rừng trên lục địa."
+        },
+        {
+          "id": "B",
+          "text": "Sinh quyển chỉ gồm động vật mà không có thực vật."
+        },
+        {
+          "id": "C",
+          "text": "Sinh quyển hoàn toàn tách khỏi nước và đất."
+        },
+        {
+          "id": "D",
+          "text": "Sinh vật có mặt trong một phần khí quyển, thủy quyển và đất đá gần bề mặt."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Sinh quyển là phần có sự sống và có quan hệ với khí, nước, đất đá.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b15-q2",
+      "lessonIds": [
+        "geo10-b15"
+      ],
+      "question": "Nhận định nào phù hợp về phân bố sinh vật?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi loài có cùng yêu cầu nhiệt và nước."
+        },
+        {
+          "id": "B",
+          "text": "Đất và địa hình không ảnh hưởng sinh vật."
+        },
+        {
+          "id": "C",
+          "text": "Nhiệt và nước có vai trò lớn nhưng từng loài còn chịu nhiều nhân tố khác."
+        },
+        {
+          "id": "D",
+          "text": "Con người chỉ có thể làm tăng đa dạng sinh học."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Sinh vật có yêu cầu sinh thái khác nhau; khí hậu, đất, địa hình và tác động con người cùng ảnh hưởng phân bố.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-biome"
+      ]
+    },
+    {
+      "id": "geo10-b16-q1",
+      "lessonIds": [
+        "geo10-b16"
+      ],
+      "question": "Khi đối chiếu bản đồ đất và thảm thực vật, thao tác nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coi mọi màu xanh ở hai bản đồ đều chỉ cùng một đối tượng."
+        },
+        {
+          "id": "B",
+          "text": "Đọc riêng chú giải từng bản đồ rồi so sánh cùng vị trí."
+        },
+        {
+          "id": "C",
+          "text": "Bỏ qua vị trí vì hai bản đồ có cùng khổ giấy."
+        },
+        {
+          "id": "D",
+          "text": "Kết luận mọi loại đất chỉ do khí hậu tạo ra."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Màu chỉ có ý nghĩa theo chú giải riêng; đối chiếu phải dựa trên vị trí và nhiều nhân tố.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-soil"
+      ]
+    },
+    {
+      "id": "geo10-b17-q1",
+      "lessonIds": [
+        "geo10-b17"
+      ],
+      "question": "Điểm khác nhau cơ bản giữa vỏ địa lí và vỏ Trái Đất là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vỏ địa lí chỉ gồm các loại đá macma."
+        },
+        {
+          "id": "B",
+          "text": "Vỏ địa lí là hệ tương tác gần bề mặt, còn vỏ Trái Đất là một lớp cấu trúc địa chất."
+        },
+        {
+          "id": "C",
+          "text": "Vỏ Trái Đất gồm toàn bộ khí quyển và thủy quyển."
+        },
+        {
+          "id": "D",
+          "text": "Hai thuật ngữ hoàn toàn đồng nghĩa trong mọi trường hợp."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Vỏ địa lí nhấn mạnh tương tác giữa nhiều thành phần tự nhiên, khác với khái niệm lớp vỏ địa chất.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b17-q2",
+      "lessonIds": [
+        "geo10-b17"
+      ],
+      "question": "Mất che phủ thực vật trên đất dốc có thể kéo theo thay đổi đất và dòng chảy. Ví dụ minh họa điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sự độc lập tuyệt đối của các thành phần tự nhiên."
+        },
+        {
+          "id": "B",
+          "text": "Mọi thay đổi tự nhiên chỉ do vĩ độ."
+        },
+        {
+          "id": "C",
+          "text": "Mọi dòng sông đều có cùng chế độ nước."
+        },
+        {
+          "id": "D",
+          "text": "Tính thống nhất và hoàn chỉnh của vỏ địa lí."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Chuỗi thay đổi giữa sinh vật, đất và nước thể hiện mối liên hệ trong hệ thống tự nhiên.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-land"
+      ]
+    },
+    {
+      "id": "geo10-b18-q1",
+      "lessonIds": [
+        "geo10-b18"
+      ],
+      "question": "Sự phân hóa tự nhiên từ chân núi lên đỉnh núi thể hiện rõ quy luật nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy luật đai cao."
+        },
+        {
+          "id": "B",
+          "text": "Quy luật múi giờ."
+        },
+        {
+          "id": "C",
+          "text": "Quy luật luân phiên ngày đêm."
+        },
+        {
+          "id": "D",
+          "text": "Quy luật gia tăng dân số."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đai cao gắn với sự thay đổi điều kiện nhiệt ẩm và tự nhiên theo độ cao.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b18-q2",
+      "lessonIds": [
+        "geo10-b18"
+      ],
+      "question": "Nhận định nào đúng về các quy luật địa lí?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Địa đới loại bỏ hoàn toàn ảnh hưởng địa hình."
+        },
+        {
+          "id": "B",
+          "text": "Cứ cùng vĩ độ thì khí hậu, đất và sinh vật luôn giống hệt nhau."
+        },
+        {
+          "id": "C",
+          "text": "Một vùng có thể đồng thời chịu tác động của địa đới và phi địa đới."
+        },
+        {
+          "id": "D",
+          "text": "Địa ô chỉ là tên khác của sự thay đổi ngày đêm."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Các quy luật cùng tác động; địa hình và tính lục địa làm phân hóa tự nhiên ngay trong cùng đới.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b19-q1",
+      "lessonIds": [
+        "geo10-b19"
+      ],
+      "question": "Lãnh thổ giả định có tỉ suất sinh 18‰, tử 7‰ và gia tăng cơ học −2‰. Gia tăng thực tế là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "13‰, tương đương 1,3%."
+        },
+        {
+          "id": "B",
+          "text": "9‰, tương đương 0,9%."
+        },
+        {
+          "id": "C",
+          "text": "27‰, tương đương 2,7%."
+        },
+        {
+          "id": "D",
+          "text": "9%, tương đương 90‰."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gia tăng thực tế = 18 − 7 − 2 = 9‰; chia 10 để đổi sang phần trăm được 0,9%.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-pop"
+      ]
+    },
+    {
+      "id": "geo10-b19-q2",
+      "lessonIds": [
+        "geo10-b19"
+      ],
+      "question": "Nhóm nào thuộc cơ cấu sinh học của dân số?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cơ cấu tuổi và giới tính."
+        },
+        {
+          "id": "B",
+          "text": "Cơ cấu ngành và thành phần kinh tế."
+        },
+        {
+          "id": "C",
+          "text": "Cơ cấu thu nhập và xuất khẩu."
+        },
+        {
+          "id": "D",
+          "text": "Cơ cấu nghề nghiệp và trình độ học vấn."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tuổi và giới tính thuộc cơ cấu sinh học; lao động và học vấn thường được xét trong cơ cấu xã hội.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b20-q1",
+      "lessonIds": [
+        "geo10-b20"
+      ],
+      "question": "Một vùng giả định có 1.200.000 người trên diện tích 4.000 km². Mật độ bình quân bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 người/km²."
+        },
+        {
+          "id": "B",
+          "text": "3.000 người/km²."
+        },
+        {
+          "id": "C",
+          "text": "0,003 người/km²."
+        },
+        {
+          "id": "D",
+          "text": "300 người/km²."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mật độ = 1.200.000 ÷ 4.000 = 300 người/km².",
+      "sourceIds": [
+        "g10-plan",
+        "g10-urban"
+      ]
+    },
+    {
+      "id": "geo10-b20-q2",
+      "lessonIds": [
+        "geo10-b20"
+      ],
+      "question": "Vì sao tỉ lệ dân số đô thị của các nguồn có thể khác nhau ngay cả khi cùng năm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tỉ lệ dân số đô thị không bao giờ có định nghĩa."
+        },
+        {
+          "id": "B",
+          "text": "Các nguồn có thể sử dụng định nghĩa đô thị và phạm vi thống kê khác nhau."
+        },
+        {
+          "id": "C",
+          "text": "Mọi quốc gia luôn dùng một ngưỡng dân số duy nhất."
+        },
+        {
+          "id": "D",
+          "text": "Số dân đô thị không cần gắn với tổng dân số."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cần kiểm tra định nghĩa và phạm vi; UN lưu ý các quốc gia có tiêu chí đô thị khác nhau.",
+      "sourceIds": [
+        "g10-urban"
+      ]
+    },
+    {
+      "id": "geo10-b21-q1",
+      "lessonIds": [
+        "geo10-b21"
+      ],
+      "question": "Nguồn lực nào thuộc nhóm kinh tế xã hội khi phân loại theo nguồn gốc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lao động có kĩ năng và công nghệ."
+        },
+        {
+          "id": "B",
+          "text": "Bức xạ Mặt Trời và lượng mưa."
+        },
+        {
+          "id": "C",
+          "text": "Trữ lượng quặng và địa hình."
+        },
+        {
+          "id": "D",
+          "text": "Diện tích rừng tự nhiên và nước ngầm."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Lao động và công nghệ là nguồn lực kinh tế xã hội; các lựa chọn khác là yếu tố tự nhiên.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b21-q2",
+      "lessonIds": [
+        "geo10-b21"
+      ],
+      "question": "Vì sao có tài nguyên phong phú chưa đủ bảo đảm phát triển bền vững?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài nguyên tự nhiên hoàn toàn không có giá trị sử dụng."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ cần khai thác nhanh nhất sẽ tự bảo đảm công bằng xã hội."
+        },
+        {
+          "id": "C",
+          "text": "Vốn và hạ tầng không liên quan đến hoạt động sản xuất."
+        },
+        {
+          "id": "D",
+          "text": "Kết quả còn phụ thuộc công nghệ, con người, thị trường và quản lí tài nguyên."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tiềm năng chỉ trở thành kết quả khi được phối hợp với các nguồn lực khác và quản lí tác động dài hạn.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-sdg"
+      ]
+    },
+    {
+      "id": "geo10-b22-q1",
+      "lessonIds": [
+        "geo10-b22"
+      ],
+      "question": "Nền kinh tế giả định có GDP 200, thu nhập sơ cấp nhận từ ngoài 15 và trả ra ngoài 20, cùng đơn vị. GNI bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "205."
+        },
+        {
+          "id": "B",
+          "text": "235."
+        },
+        {
+          "id": "C",
+          "text": "195."
+        },
+        {
+          "id": "D",
+          "text": "165."
+        }
+      ],
+      "answer": "C",
+      "explanation": "GNI = GDP + thu nhập sơ cấp ròng từ ngoài = 200 + 15 − 20 = 195.",
+      "sourceIds": [
+        "g10-gni",
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b22-q2",
+      "lessonIds": [
+        "geo10-b22"
+      ],
+      "question": "Lưu ý nào cần thiết khi so sánh GDP bình quân đầu người giữa hai thời điểm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ cần hai giá trị đều có nhiều chữ số."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm tra đơn vị tiền và sử dụng giá hiện hành hay giá so sánh."
+        },
+        {
+          "id": "C",
+          "text": "Bỏ qua dân số vì đó là chỉ tiêu bình quân."
+        },
+        {
+          "id": "D",
+          "text": "Mặc định mọi mức tăng danh nghĩa đều là tăng sản lượng thực."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Biến động giá và cách quy đổi có thể làm thay đổi chỉ tiêu, nên cần thống nhất cơ sở so sánh.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-gdp"
+      ]
+    },
+    {
+      "id": "geo10-b23-q1",
+      "lessonIds": [
+        "geo10-b23"
+      ],
+      "question": "Đặc điểm nào tạo nên tính mùa vụ rõ trong nhiều hoạt động nông nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi sản phẩm đều được tạo ra ngay sau khi đầu tư."
+        },
+        {
+          "id": "B",
+          "text": "Sản xuất hoàn toàn không chịu điều kiện tự nhiên."
+        },
+        {
+          "id": "C",
+          "text": "Đối tượng sản xuất có chu kì sinh trưởng và yêu cầu sinh thái."
+        },
+        {
+          "id": "D",
+          "text": "Cây trồng và vật nuôi không cần nước hay dinh dưỡng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chu kì sinh học kết hợp điều kiện thời tiết làm thời điểm sản xuất khác nhau trong năm.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-crop"
+      ]
+    },
+    {
+      "id": "geo10-b23-q2",
+      "lessonIds": [
+        "geo10-b23"
+      ],
+      "question": "Một vùng có điều kiện sinh thái tốt nhưng sản phẩm khó tiêu thụ. Nhân tố nào cần được chú ý thêm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ tên gọi hành chính của vùng."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ số lần xuất hiện trên bản đồ."
+        },
+        {
+          "id": "C",
+          "text": "Thị trường, bảo quản và kết nối chế biến, vận chuyển."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ khoảng cách tới đường xích đạo mà bỏ qua mọi nhân tố khác."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Điều kiện tự nhiên tốt chưa bảo đảm hiệu quả nếu thiếu các khâu đưa sản phẩm đến người mua.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b24-q1",
+      "lessonIds": [
+        "geo10-b24"
+      ],
+      "question": "Yếu tố nào ảnh hưởng trực tiếp đến cơ sở phát triển chăn nuôi ở quy mô lớn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ bề rộng ranh giới hành chính."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ số múi giờ của địa phương."
+        },
+        {
+          "id": "C",
+          "text": "Nguồn thức ăn ổn định cùng giống, thú y và thị trường."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ màu của đất trên bản đồ khái quát."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chăn nuôi cần thức ăn, giống, phòng dịch và tiêu thụ; vị trí phải được đánh giá theo các điều kiện ấy.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b24-q2",
+      "lessonIds": [
+        "geo10-b24"
+      ],
+      "question": "Vì sao vùng cây công nghiệp thường cần liên kết với cơ sở chế biến?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để bảo đảm xử lí nguyên liệu, chất lượng và khả năng tiêu thụ phù hợp."
+        },
+        {
+          "id": "B",
+          "text": "Để loại bỏ hoàn toàn nhu cầu nước và đất."
+        },
+        {
+          "id": "C",
+          "text": "Để mọi cây đều có cùng chu kì sinh trưởng."
+        },
+        {
+          "id": "D",
+          "text": "Để không cần quan tâm khoảng cách vận chuyển."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Chế biến và tiêu thụ là các khâu quan trọng giúp vùng nguyên liệu tạo giá trị và giảm tổn thất.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b25-q1",
+      "lessonIds": [
+        "geo10-b25"
+      ],
+      "question": "Điểm khác nhau trực tiếp giữa khai thác và nuôi trồng thủy sản là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khai thác luôn không cần lao động, nuôi trồng luôn không cần thức ăn."
+        },
+        {
+          "id": "B",
+          "text": "Khai thác dựa nguồn lợi tự nhiên, nuôi trồng tổ chức nuôi đối tượng trong điều kiện quản lí."
+        },
+        {
+          "id": "C",
+          "text": "Nuôi trồng tuyệt đối không chịu chất lượng nước."
+        },
+        {
+          "id": "D",
+          "text": "Khai thác chỉ diễn ra trên đất, nuôi trồng chỉ diễn ra trong rừng."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sự khác nhau nằm ở cách tạo và thu sản phẩm; cả hai vẫn cần quản lí nguồn nước và tác động môi trường.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b25-q2",
+      "lessonIds": [
+        "geo10-b25"
+      ],
+      "question": "Giải pháp nào phù hợp với bảo vệ chức năng của rừng ngập mặn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chuyển toàn bộ rừng thành ao nuôi không đánh giá tác động."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ tính giá trị gỗ mà bỏ các chức năng khác."
+        },
+        {
+          "id": "C",
+          "text": "Quản lí sinh kế ven biển kết hợp giữ sinh cảnh và khả năng bảo vệ bờ."
+        },
+        {
+          "id": "D",
+          "text": "Coi mọi loài sinh vật trong rừng đều không liên quan thủy sản."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Rừng ngập mặn cung cấp sinh cảnh và bảo vệ ven biển; quy hoạch cần tính cả các chức năng ấy.",
+      "sourceIds": [
+        "g10-forest",
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b26-q1",
+      "lessonIds": [
+        "geo10-b26"
+      ],
+      "question": "Tổ chức lãnh thổ nông nghiệp có vai trò nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm mọi vùng trồng một loại cây bất kể sinh thái."
+        },
+        {
+          "id": "B",
+          "text": "Phối hợp hoạt động theo không gian để sử dụng nguồn lực và liên kết sản xuất."
+        },
+        {
+          "id": "C",
+          "text": "Tách sản xuất khỏi chế biến và tiêu thụ."
+        },
+        {
+          "id": "D",
+          "text": "Loại bỏ nhu cầu dịch vụ hỗ trợ nông nghiệp."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Sắp xếp không gian và liên kết các khâu giúp sử dụng nguồn lực phù hợp, không áp đặt một mô hình cho mọi vùng.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b26-q2",
+      "lessonIds": [
+        "geo10-b26"
+      ],
+      "question": "Tiêu chí nào phù hợp nhất khi đánh giá một công nghệ nông nghiệp mới?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ giá mua thiết bị càng cao càng tốt."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ sản lượng tối đa, bỏ qua nước và chi phí."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ số lượng màn hình trong khu sản xuất."
+        },
+        {
+          "id": "D",
+          "text": "Hiệu quả tài nguyên, sinh kế và khả năng áp dụng cùng kết quả sản xuất."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Công nghệ cần phù hợp người dùng và nhiều mặt bền vững; sản lượng hoặc giá thiết bị riêng lẻ chưa đủ.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-agri"
+      ]
+    },
+    {
+      "id": "geo10-b27-q1",
+      "lessonIds": [
+        "geo10-b27"
+      ],
+      "question": "Một bảng chỉ liệt kê lúa gạo, lúa mì và ngô. Cách gọi nào chính xác nhất cho tổng ba hàng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn bộ lương thực của thế giới."
+        },
+        {
+          "id": "B",
+          "text": "Toàn bộ sản lượng nông nghiệp của thế giới."
+        },
+        {
+          "id": "C",
+          "text": "Tổng lương thực và mọi loại thực phẩm."
+        },
+        {
+          "id": "D",
+          "text": "Tổng sản lượng ba loại cây trong bảng."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Phạm vi tổng chỉ gồm các loại được liệt kê, không được mở rộng thành mọi lương thực hoặc nông sản.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b28-q1",
+      "lessonIds": [
+        "geo10-b28"
+      ],
+      "question": "Vì sao nhân tố phân bố có mức quan trọng khác nhau giữa các ngành công nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mỗi ngành có yêu cầu khác nhau về đầu vào, kĩ năng và thị trường."
+        },
+        {
+          "id": "B",
+          "text": "Mọi ngành dùng đầu vào và công nghệ hoàn toàn giống nhau."
+        },
+        {
+          "id": "C",
+          "text": "Thị trường không liên quan công nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Địa điểm sản xuất chỉ do tên doanh nghiệp quyết định."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Phân bố phụ thuộc yêu cầu cụ thể của ngành, nên không có một thứ tự nhân tố phù hợp cho tất cả.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b28-q2",
+      "lessonIds": [
+        "geo10-b28"
+      ],
+      "question": "Để đọc đúng bảng cơ cấu công nghiệp, trước tiên cần biết điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ thứ tự màu của các ô."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ độ dài tên mỗi nhóm."
+        },
+        {
+          "id": "C",
+          "text": "Căn cứ và hệ thống phân loại ngành được sử dụng."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ số trang xuất hiện của bảng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Các cách phân loại theo hoạt động hay công dụng có thể tạo nhóm khác nhau; phải biết căn cứ trước khi tính và nhận xét.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b29-q1",
+      "lessonIds": [
+        "geo10-b29"
+      ],
+      "question": "Ngành nào chịu ràng buộc trực tiếp mạnh bởi vị trí và điều kiện của mỏ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khai thác quặng kim loại."
+        },
+        {
+          "id": "B",
+          "text": "Thiết kế phần mềm ứng dụng."
+        },
+        {
+          "id": "C",
+          "text": "May mặc từ nguyên liệu nhập."
+        },
+        {
+          "id": "D",
+          "text": "Lắp ráp đồ dùng từ linh kiện vận chuyển đến."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Khai thác phải diễn ra tại nơi có thân quặng và chỉ khả thi khi điều kiện mỏ, chi phí, hạ tầng phù hợp.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b29-q2",
+      "lessonIds": [
+        "geo10-b29"
+      ],
+      "question": "Thông tin nào giúp đánh giá địa điểm nhà máy điện gió?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ khoảng cách đến mỏ than gần nhất."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ tên gọi của vùng."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ quy mô dân số thế giới."
+        },
+        {
+          "id": "D",
+          "text": "Nguồn gió, khả năng kết nối lưới và tác động môi trường."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Điện gió cần điều kiện gió phù hợp, đưa điện lên lưới và đánh giá tác động tại địa điểm dự kiến.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-renew"
+      ]
+    },
+    {
+      "id": "geo10-b30-q1",
+      "lessonIds": [
+        "geo10-b30"
+      ],
+      "question": "Lợi ích có thể có khi các doanh nghiệp dùng chung hạ tầng trong khu công nghiệp là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo đảm không còn phát sinh chất thải ở mọi nhà máy."
+        },
+        {
+          "id": "B",
+          "text": "Giảm một số chi phí và thuận lợi phối hợp dịch vụ."
+        },
+        {
+          "id": "C",
+          "text": "Loại bỏ hoàn toàn nhu cầu quản lí nước."
+        },
+        {
+          "id": "D",
+          "text": "Làm mọi doanh nghiệp có cùng công nghệ và sản phẩm."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hạ tầng chung có thể nâng hiệu quả, nhưng không tự loại bỏ nhu cầu quản lí tài nguyên và môi trường.",
+      "sourceIds": [
+        "g10-industry",
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b30-q2",
+      "lessonIds": [
+        "geo10-b30"
+      ],
+      "question": "Một nhà máy dùng phụ phẩm phù hợp của cơ sở bên cạnh làm đầu vào minh họa hướng nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cắt đứt mọi liên kết sản xuất."
+        },
+        {
+          "id": "B",
+          "text": "Bỏ qua điều kiện chất lượng nguyên liệu."
+        },
+        {
+          "id": "C",
+          "text": "Hợp tác sử dụng tài nguyên và cộng sinh công nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Tăng chất thải mà không thay đổi đầu vào."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Trao đổi đầu vào, phụ phẩm phù hợp là một hướng cộng sinh công nghiệp; vẫn phải kiểm tra kĩ thuật và an toàn.",
+      "sourceIds": [
+        "g10-eco-industry"
+      ]
+    },
+    {
+      "id": "geo10-b31-q1",
+      "lessonIds": [
+        "geo10-b31"
+      ],
+      "question": "Nhận định nào đúng về điện gió và điện mặt trời?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể phát cùng công suất vào mọi thời điểm."
+        },
+        {
+          "id": "B",
+          "text": "Đầu vào phụ thuộc thời tiết nên cần phối hợp vận hành hệ thống điện."
+        },
+        {
+          "id": "C",
+          "text": "Không cần lưới điện hoặc phương án sử dụng điện."
+        },
+        {
+          "id": "D",
+          "text": "Mọi dự án đều hoàn toàn không tác động đến đất và sinh thái."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gió và bức xạ thay đổi theo thời gian; hệ thống cần phối hợp nguồn, lưới hoặc lưu trữ và đánh giá tác động dự án.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-renew"
+      ]
+    },
+    {
+      "id": "geo10-b31-q2",
+      "lessonIds": [
+        "geo10-b31"
+      ],
+      "question": "Cách nào giúp đánh giá đúng tác động của đổi mới công nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ xem tốc độ tăng sản lượng."
+        },
+        {
+          "id": "B",
+          "text": "Mặc định máy mới luôn làm tổng phát thải bằng không."
+        },
+        {
+          "id": "C",
+          "text": "Theo dõi cả hiệu suất trên sản phẩm và tổng tài nguyên, phát thải."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ qua giai đoạn khai thác và xử lí sản phẩm."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Giảm tiêu hao trên mỗi sản phẩm vẫn có thể đi cùng tăng tổng tiêu hao nếu quy mô tăng mạnh.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-sdg"
+      ]
+    },
+    {
+      "id": "geo10-b32-q1",
+      "lessonIds": [
+        "geo10-b32"
+      ],
+      "question": "Một báo cáo chỉ có số liệu do doanh nghiệp tự công bố. Cách xử lí phù hợp là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đổi tên nguồn thành cơ quan thống kê để tăng độ tin cậy."
+        },
+        {
+          "id": "B",
+          "text": "Tự bổ sung kết quả khảo sát chưa thực hiện."
+        },
+        {
+          "id": "C",
+          "text": "Ghi rõ nguồn và giới hạn kiểm chứng, tìm nguồn phù hợp để đối chiếu."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ năm và phương pháp để người đọc không thắc mắc."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Báo cáo cần minh bạch nguồn và độ tin cậy; không được biến công bố của một bên thành dữ liệu đã kiểm tra độc lập.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b33-q1",
+      "lessonIds": [
+        "geo10-b33"
+      ],
+      "question": "Một tuyến vận tải chở cả hàng của doanh nghiệp và hành khách thể hiện điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi dịch vụ chỉ phục vụ một nhóm người dùng."
+        },
+        {
+          "id": "B",
+          "text": "Một hoạt động dịch vụ có thể phục vụ nhiều nhóm nhu cầu."
+        },
+        {
+          "id": "C",
+          "text": "Vận tải không thuộc hoạt động dịch vụ."
+        },
+        {
+          "id": "D",
+          "text": "Dịch vụ không có quan hệ với sản xuất."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Phân loại theo mục đích có tính tương đối; vận tải có thể phục vụ sản xuất lẫn tiêu dùng.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b33-q2",
+      "lessonIds": [
+        "geo10-b33"
+      ],
+      "question": "Nhân tố nào thường làm tăng nhu cầu về nhiều dịch vụ tiêu dùng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ độ sâu của một mỏ không khai thác."
+        },
+        {
+          "id": "B",
+          "text": "Quy mô dân cư và mức sống."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ loại đá dưới đáy đại dương."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ khoảng cách giữa hai kinh tuyến ở cực."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nhiều người dùng và khả năng chi trả ảnh hưởng đến quy mô, sự đa dạng nhu cầu dịch vụ.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b34-q1",
+      "lessonIds": [
+        "geo10-b34"
+      ],
+      "question": "Một chuyến hàng giả định chở 20 tấn đi 150 km tạo khối lượng luân chuyển bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "170 tấn.km."
+        },
+        {
+          "id": "B",
+          "text": "3.000 tấn.km."
+        },
+        {
+          "id": "C",
+          "text": "7,5 tấn.km."
+        },
+        {
+          "id": "D",
+          "text": "3.000 tấn."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Khối lượng luân chuyển = 20 × 150 = 3.000 tấn.km; tấn và tấn.km là hai đơn vị khác nhau.",
+      "sourceIds": [
+        "g10-transport",
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b34-q2",
+      "lessonIds": [
+        "geo10-b34"
+      ],
+      "question": "Lựa chọn phương thức vận tải hàng hóa nên dựa vào nhóm thông tin nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đặc tính hàng, cự li, chi phí, thời gian và khả năng kết nối."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ màu sơn phương tiện."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ phương thức có tốc độ lớn nhất mà bỏ chi phí."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ đường thẳng trên bản đồ mà bỏ điều kiện tuyến."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Không có phương thức tốt nhất cho mọi chuyến; cần cân nhắc yêu cầu hàng và mạng lưới từng chặng.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-transport"
+      ]
+    },
+    {
+      "id": "geo10-b35-q1",
+      "lessonIds": [
+        "geo10-b35"
+      ],
+      "question": "Hoạt động nào thuộc bưu chính theo mô tả bài học?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiếp nhận, vận chuyển và phát một bưu gửi."
+        },
+        {
+          "id": "B",
+          "text": "Truyền tín hiệu cuộc gọi qua mạng di động."
+        },
+        {
+          "id": "C",
+          "text": "Phát sóng dữ liệu truyền hình trực tuyến."
+        },
+        {
+          "id": "D",
+          "text": "Định tuyến gói dữ liệu qua cáp quang."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bưu chính chuyển bưu gửi; các hoạt động truyền tín hiệu thông tin thuộc viễn thông.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b35-q2",
+      "lessonIds": [
+        "geo10-b35"
+      ],
+      "question": "Một khu vực đã có sóng mạng nhưng nhiều người thiếu thiết bị và kĩ năng. Đánh giá nào phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoảng cách số chắc chắn đã được xóa hoàn toàn."
+        },
+        {
+          "id": "B",
+          "text": "Thiết bị và kĩ năng không ảnh hưởng tiếp cận."
+        },
+        {
+          "id": "C",
+          "text": "Phủ sóng chưa đủ bảo đảm mọi người sử dụng mạng hiệu quả."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ cần đếm số trạm, không cần xem người dùng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tiếp cận có ý nghĩa cần chất lượng, thiết bị, khả năng chi trả, kĩ năng và an toàn.",
+      "sourceIds": [
+        "g10-digital"
+      ]
+    },
+    {
+      "id": "geo10-b36-q1",
+      "lessonIds": [
+        "geo10-b36"
+      ],
+      "question": "Nhóm yếu tố nào kết hợp đúng giữa tài nguyên và điều kiện phục vụ du lịch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ có cảnh quan là tự động đủ để đón mọi lượng khách."
+        },
+        {
+          "id": "B",
+          "text": "Cảnh quan, văn hóa cùng giao thông, lưu trú và lao động."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ số phòng mà không cần xem sức hấp dẫn điểm đến."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ khoảng cách đến cực Bắc của Trái Đất."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tài nguyên tạo hấp dẫn, còn giao thông, lưu trú và lao động tạo khả năng phục vụ.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-tourism"
+      ]
+    },
+    {
+      "id": "geo10-b36-q2",
+      "lessonIds": [
+        "geo10-b36"
+      ],
+      "question": "Chỉ tiêu nào cần bổ sung khi số lượt khách đến điểm du lịch tăng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ số lượng ảnh quảng cáo."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ độ dài tên điểm đến."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ số lần nhắc tên trong bài viết."
+        },
+        {
+          "id": "D",
+          "text": "Áp lực nước, chất thải và lợi ích của cộng đồng."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Đánh giá bền vững phải xét môi trường và xã hội cùng hoạt động kinh tế, không chỉ lượng khách.",
+      "sourceIds": [
+        "g10-tourism"
+      ]
+    },
+    {
+      "id": "geo10-b37-q1",
+      "lessonIds": [
+        "geo10-b37"
+      ],
+      "question": "Nền kinh tế giả định xuất khẩu 120 và nhập khẩu 150, cùng đơn vị. Kết quả nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tổng kim ngạch 30, cán cân 270."
+        },
+        {
+          "id": "B",
+          "text": "Tổng kim ngạch 270, cán cân 30."
+        },
+        {
+          "id": "C",
+          "text": "Tổng kim ngạch 270, cán cân −30."
+        },
+        {
+          "id": "D",
+          "text": "Tổng kim ngạch −30, cán cân 270."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tổng = 120 + 150 = 270; cán cân = 120 − 150 = −30, thể hiện nhập siêu.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b37-q2",
+      "lessonIds": [
+        "geo10-b37"
+      ],
+      "question": "Nhóm nào gồm các dịch vụ tài chính điển hình?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khai thác than, luyện quặng và kéo sợi."
+        },
+        {
+          "id": "B",
+          "text": "Thanh toán, tiết kiệm, tín dụng và bảo hiểm."
+        },
+        {
+          "id": "C",
+          "text": "Trồng rừng, đánh bắt và tưới tiêu."
+        },
+        {
+          "id": "D",
+          "text": "Đo địa hình, phong hóa và bồi tụ."
+        }
+      ],
+      "answer": "B",
+      "explanation": "World Bank xác định thanh toán, tín dụng, tiết kiệm và bảo hiểm là các dịch vụ hỗ trợ tiếp cận tài chính.",
+      "sourceIds": [
+        "g10-finance"
+      ]
+    },
+    {
+      "id": "geo10-b38-q1",
+      "lessonIds": [
+        "geo10-b38"
+      ],
+      "question": "Khi một báo cáo ghi 10.000 lượt khách, cách hiểu nào thận trọng và đúng nhất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chắc chắn có đúng 10.000 người khác nhau."
+        },
+        {
+          "id": "B",
+          "text": "Chắc chắn toàn bộ là khách quốc tế."
+        },
+        {
+          "id": "C",
+          "text": "Một người có thể tạo nhiều lượt, cần kiểm tra định nghĩa trước khi suy ra số người."
+        },
+        {
+          "id": "D",
+          "text": "Chắc chắn doanh thu bằng 10.000 đơn vị tiền."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Lượt là số lần được thống kê, không mặc nhiên bằng số cá nhân duy nhất hoặc doanh thu.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "id": "geo10-b39-q1",
+      "lessonIds": [
+        "geo10-b39"
+      ],
+      "question": "Phát biểu nào đúng về tài nguyên có khả năng tái tạo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có thể suy thoái nếu mức khai thác vượt khả năng phục hồi."
+        },
+        {
+          "id": "B",
+          "text": "Luôn có thể khai thác vô hạn mà không cần quản lí."
+        },
+        {
+          "id": "C",
+          "text": "Luôn phục hồi tức thời sau mọi tác động."
+        },
+        {
+          "id": "D",
+          "text": "Không chịu ảnh hưởng của chất lượng môi trường."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Khả năng tái tạo phụ thuộc điều kiện và thời gian; khai thác vượt phục hồi vẫn gây suy giảm.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-land"
+      ]
+    },
+    {
+      "id": "geo10-b39-q2",
+      "lessonIds": [
+        "geo10-b39"
+      ],
+      "question": "Vì sao không nên chỉ đánh giá môi trường bằng lượng tài nguyên khai thác được?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Môi trường chỉ gồm các mỏ khoáng sản."
+        },
+        {
+          "id": "B",
+          "text": "Chất lượng nước và sinh cảnh không liên quan đời sống."
+        },
+        {
+          "id": "C",
+          "text": "Mọi chất thải đều được hấp thụ vô hạn."
+        },
+        {
+          "id": "D",
+          "text": "Môi trường còn cung cấp không gian sống và các chức năng sinh thái có giới hạn."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Môi trường có nhiều chức năng ngoài cung cấp vật liệu; suy giảm chức năng có thể ảnh hưởng sản xuất và sức khỏe.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-sdg"
+      ]
+    },
+    {
+      "id": "geo10-b40-q1",
+      "lessonIds": [
+        "geo10-b40"
+      ],
+      "question": "Một cơ sở giả định giảm điện trên sản phẩm từ 10 xuống 8 kWh nhưng tăng sản lượng từ 100 lên 150 sản phẩm. Tổng điện thay đổi thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giảm từ 1.000 xuống 800 kWh."
+        },
+        {
+          "id": "B",
+          "text": "Không đổi ở 1.000 kWh."
+        },
+        {
+          "id": "C",
+          "text": "Giảm từ 1.500 xuống 1.200 kWh."
+        },
+        {
+          "id": "D",
+          "text": "Tăng từ 1.000 lên 1.200 kWh."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tổng ban đầu = 10 × 100 = 1.000; sau đó = 8 × 150 = 1.200 kWh. Hiệu suất cải thiện nhưng tổng điện tăng.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-sdg"
+      ]
+    },
+    {
+      "id": "geo10-b40-q2",
+      "lessonIds": [
+        "geo10-b40"
+      ],
+      "question": "Giải pháp nào thể hiện đúng tinh thần phát triển bền vững?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ tối đa hóa sản lượng hiện tại bất kể hậu quả."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ giảm chi phí bằng cách chuyển chất thải sang nơi khác."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ tăng tiêu dùng tài nguyên vì tài nguyên luôn vô hạn."
+        },
+        {
+          "id": "D",
+          "text": "Cân nhắc hiệu quả kinh tế, công bằng xã hội và bảo vệ môi trường trong dài hạn."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Phát triển bền vững cần gắn nhu cầu hiện tại với khả năng đáp ứng của tương lai và kết hợp các mặt kinh tế, xã hội, môi trường.",
+      "sourceIds": [
+        "g10-plan",
+        "g10-sdg"
+      ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "geo10-mid1-case1",
+      "lessonIds": [
+        "geo10-b02",
+        "geo10-b03"
+      ],
+      "title": "Lựa chọn tuyến đường trên bản đồ",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Bản đồ có tỉ lệ 1:100.000. Hai tuyến A và B nối cùng hai địa điểm; độ dài được đo dọc tuyến trên bản đồ. Giả sử tốc độ trong bảng không đổi, không có thời gian dừng và cả hai tuyến đều cho phép phương tiện đi qua. Bài toán chỉ so sánh quãng đường và thời gian, chưa cung cấp dữ liệu để đánh giá đầy đủ an toàn.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Tuyến",
+          "Độ dài trên bản đồ (cm)",
+          "Tốc độ giả định (km/h)"
+        ],
+        "rows": [
+          [
+            "A",
+            5,
+            10
+          ],
+          [
+            "B",
+            8,
+            40
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Theo tỉ lệ bản đồ, tuyến A dài 5 km ngoài thực tế.",
+          "answer": true,
+          "explanation": "1 cm ứng với 100.000 cm = 1 km, nên 5 cm ứng với 5 km."
+        },
+        {
+          "id": "b",
+          "text": "Tuyến ngắn hơn chắc chắn cũng có thời gian đi ngắn hơn trong tình huống này.",
+          "answer": false,
+          "explanation": "Tuyến A dài 5 km, đi mất 5/10 giờ = 30 phút; tuyến B dài 8 km, đi mất 8/40 giờ = 12 phút."
+        },
+        {
+          "id": "c",
+          "text": "Theo giả thiết tốc độ không đổi, đi tuyến B mất 12 phút.",
+          "answer": true,
+          "explanation": "Thời gian = 8 ÷ 40 = 0,2 giờ = 12 phút."
+        },
+        {
+          "id": "d",
+          "text": "Chỉ từ bảng có thể kết luận tuyến B an toàn hơn trong mọi điều kiện.",
+          "answer": false,
+          "explanation": "Bảng không có thông tin về tai nạn, mặt đường, thời tiết hoặc các điều kiện an toàn khác."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-nxbgd"
+      ]
+    },
+    {
+      "id": "geo10-mid1-case2",
+      "lessonIds": [
+        "geo10-b06",
+        "geo10-b07",
+        "geo10-b08"
+      ],
+      "title": "Nhận diện kiểu tiếp xúc mảng",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Bảng mô tả ba ranh giới mảng trong một mô hình học tập. Tách giãn tạo điều kiện vật chất nóng đi lên và hình thành vỏ mới; hút chìm đưa một phần thạch quyển xuống dưới mảng khác. Tại ranh giới trượt ngang, hai mảng trượt qua nhau và có thể phát sinh động đất khi ứng suất được giải phóng. Bảng không cung cấp dự báo thời điểm động đất.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Khu vực",
+          "Chuyển động tương đối",
+          "Thông tin mô hình"
+        ],
+        "rows": [
+          [
+            "P",
+            "Hai mảng xa nhau",
+            "Có vật chất nóng đi lên"
+          ],
+          [
+            "Q",
+            "Mảng đại dương hội tụ với mảng lục địa",
+            "Mảng đại dương hút chìm"
+          ],
+          [
+            "R",
+            "Hai mảng trượt ngang",
+            "Có biến dạng dọc đứt gãy"
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khu vực P thể hiện ranh giới tách giãn và có thể hình thành vỏ mới.",
+          "answer": true,
+          "explanation": "Hai mảng xa nhau cùng vật chất nóng đi lên là mô tả phù hợp với ranh giới tách giãn."
+        },
+        {
+          "id": "b",
+          "text": "Khu vực Q cho thấy hai mảng đang tách xa nhau.",
+          "answer": false,
+          "explanation": "Q được mô tả là hội tụ và có hút chìm, trái với chuyển động tách giãn."
+        },
+        {
+          "id": "c",
+          "text": "Vì R có thể xảy ra động đất nên mọi vị trí ở R nhất thiết đều có núi lửa.",
+          "answer": false,
+          "explanation": "Động đất tại ranh giới trượt ngang không đòi hỏi phải đồng thời có núi lửa."
+        },
+        {
+          "id": "d",
+          "text": "Bảng giúp nhận diện quan hệ giữa chuyển động mảng và hiện tượng địa chất nhưng không cho ngày xảy ra động đất.",
+          "answer": true,
+          "explanation": "Thông tin là mô tả cơ chế và không chứa dữ liệu dự báo thời điểm."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-tectonics",
+        "g10-plate-map"
+      ]
+    },
+    {
+      "id": "geo10-final1-case1",
+      "lessonIds": [
+        "geo10-b11",
+        "geo10-b13"
+      ],
+      "title": "Phân tích lưu lượng sông A",
+      "passage": "Dữ liệu giả định phục vụ luyện tập; đây không phải số liệu quan trắc sông Hồng hay một trạm thực tế. Bảng cho lưu lượng trung bình các tháng của sông A trong một năm mô hình. Trong bài này, lấy trung bình cộng 12 giá trị tháng làm ngưỡng; tháng lớn hơn ngưỡng thuộc mùa nước cao. Không có thông tin về lượng mưa, băng tuyết hoặc vận hành hồ chứa.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Tháng",
+          "Lưu lượng (m³/s)"
+        ],
+        "rows": [
+          [
+            "I",
+            20
+          ],
+          [
+            "II",
+            20
+          ],
+          [
+            "III",
+            30
+          ],
+          [
+            "IV",
+            40
+          ],
+          [
+            "V",
+            70
+          ],
+          [
+            "VI",
+            120
+          ],
+          [
+            "VII",
+            200
+          ],
+          [
+            "VIII",
+            180
+          ],
+          [
+            "IX",
+            120
+          ],
+          [
+            "X",
+            70
+          ],
+          [
+            "XI",
+            40
+          ],
+          [
+            "XII",
+            30
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Theo quy ước của bài, ngưỡng trung bình là khoảng 86,7 m³/s.",
+          "answer": true,
+          "explanation": "Tổng 12 giá trị là 1.040, chia 12 được khoảng 86,7 m³/s."
+        },
+        {
+          "id": "b",
+          "text": "Mùa nước cao theo tiêu chí đã cho kéo dài từ tháng V đến tháng X.",
+          "answer": false,
+          "explanation": "Tháng V và X đều chỉ có 70 m³/s, thấp hơn ngưỡng; các tháng vượt ngưỡng là VI–IX."
+        },
+        {
+          "id": "c",
+          "text": "Lưu lượng tháng VII lớn gấp 10 lần lưu lượng tháng I.",
+          "answer": true,
+          "explanation": "200 ÷ 20 = 10 lần, tính từ các giá trị trong bảng."
+        },
+        {
+          "id": "d",
+          "text": "Bảng đủ để khẳng định hồ chứa là nguyên nhân duy nhất tạo chế độ nước này.",
+          "answer": false,
+          "explanation": "Không có dữ liệu vận hành hồ hay các nguồn cấp nước nên không thể xác định nguyên nhân duy nhất."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-stream"
+      ]
+    },
+    {
+      "id": "geo10-final1-case2",
+      "lessonIds": [
+        "geo10-b14",
+        "geo10-b15",
+        "geo10-b17",
+        "geo10-b18"
+      ],
+      "title": "Che phủ và mất đất trong mô hình sườn dốc",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai ô mô hình A và B có cùng diện tích, độ dốc, loại đất và nhận cùng một trận mưa. Chúng chỉ khác mức che phủ thực vật như bảng; vật liệu mất khỏi ô được thu và cân sau mưa. Trong mô hình, che phủ làm giảm tác động trực tiếp của mưa và góp phần hạn chế dòng chảy mặt. Kết quả chỉ mô tả hai ô dưới các điều kiện đã nêu, không đại diện cho mọi sườn dốc thực tế.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Ô mô hình",
+          "Che phủ thực vật (%)",
+          "Đất mất sau trận mưa (kg/ô)"
+        ],
+        "rows": [
+          [
+            "A",
+            80,
+            5
+          ],
+          [
+            "B",
+            20,
+            20
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Ô B mất lượng đất gấp bốn lần ô A trong trận mưa mô hình.",
+          "answer": true,
+          "explanation": "20 ÷ 5 = 4 lần; đây là so sánh trong cùng một trận mưa giả định."
+        },
+        {
+          "id": "b",
+          "text": "Bảng chứng minh trồng cây sẽ loại bỏ mọi loại thiên tai ở mọi nơi.",
+          "answer": false,
+          "explanation": "Phạm vi mô hình chỉ xét mất đất trong điều kiện xác định, không bao quát tất cả thiên tai."
+        },
+        {
+          "id": "c",
+          "text": "Quan hệ giữa che phủ, dòng chảy và đất trong tình huống minh họa tính thống nhất của các thành phần tự nhiên.",
+          "answer": true,
+          "explanation": "Thay đổi thành phần sinh vật liên hệ với quá trình nước và mất đất, phù hợp tính hệ thống của vỏ địa lí."
+        },
+        {
+          "id": "d",
+          "text": "Vì cùng độ dốc nên khác biệt giữa hai ô là một ví dụ trực tiếp về sự phân hóa theo đai cao.",
+          "answer": false,
+          "explanation": "Hai ô không khác độ cao trong mô tả; khác biệt được đặt ở che phủ thực vật, không phải sự thay đổi theo độ cao."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-land",
+        "g10-soil"
+      ]
+    },
+    {
+      "id": "geo10-mid2-case1",
+      "lessonIds": [
+        "geo10-b19",
+        "geo10-b20"
+      ],
+      "title": "Biến động dân số lãnh thổ A",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Lãnh thổ A có dân số đầu năm 100.000 người và diện tích không đổi 200 km². Các số liệu sinh, tử, nhập cư và xuất cư trong bảng thuộc cùng năm, không trùng nhau; bỏ qua sai số thống kê và thay đổi địa giới. Dân số cuối năm bằng dân số đầu năm cộng sinh, trừ tử, cộng nhập cư, trừ xuất cư.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Sự kiện trong năm",
+          "Số người"
+        ],
+        "rows": [
+          [
+            "Sinh",
+            1800
+          ],
+          [
+            "Tử",
+            700
+          ],
+          [
+            "Nhập cư",
+            4000
+          ],
+          [
+            "Xuất cư",
+            2100
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Gia tăng tự nhiên của A là 1.100 người.",
+          "answer": true,
+          "explanation": "Gia tăng tự nhiên về số người = 1.800 − 700 = 1.100."
+        },
+        {
+          "id": "b",
+          "text": "Gia tăng cơ học của A là −1.900 người.",
+          "answer": false,
+          "explanation": "Nhập cư trừ xuất cư = 4.000 − 2.100 = +1.900 người."
+        },
+        {
+          "id": "c",
+          "text": "Dân số cuối năm của A là 103.000 người.",
+          "answer": true,
+          "explanation": "100.000 + 1.100 + 1.900 = 103.000 người."
+        },
+        {
+          "id": "d",
+          "text": "Mật độ cuối năm của A vẫn bằng 500 người/km² vì diện tích không đổi.",
+          "answer": false,
+          "explanation": "Dân số tăng trong khi diện tích không đổi, nên mật độ cuối năm = 103.000/200 = 515 người/km²."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-pop",
+        "g10-urban"
+      ]
+    },
+    {
+      "id": "geo10-mid2-case2",
+      "lessonIds": [
+        "geo10-b22",
+        "geo10-b23",
+        "geo10-b24",
+        "geo10-b26",
+        "geo10-b27"
+      ],
+      "title": "Sản lượng và hiệu quả nước tưới",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai vùng A và B cùng sản xuất một loại nông sản trong cùng thời kì; bảng chỉ xét sản lượng thu hoạch và nước tưới, chưa có giá bán, chi phí, chất lượng sản phẩm hay tác động khác. Trong bài này, hiệu quả nước được đo bằng tấn sản phẩm trên 1.000 m³ nước tưới. Dữ liệu không phải thống kê của địa phương thực tế.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Vùng",
+          "Sản lượng (tấn)",
+          "Nước tưới (nghìn m³)"
+        ],
+        "rows": [
+          [
+            "A",
+            600,
+            120
+          ],
+          [
+            "B",
+            800,
+            200
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Vùng B chiếm khoảng 57,1% tổng sản lượng của hai vùng.",
+          "answer": true,
+          "explanation": "Tổng sản lượng = 600 + 800 = 1.400 tấn; B chiếm 800/1.400 × 100 ≈ 57,1%."
+        },
+        {
+          "id": "b",
+          "text": "Hiệu quả nước của A là 5 tấn trên 1.000 m³, cao hơn B là 4 tấn trên 1.000 m³.",
+          "answer": true,
+          "explanation": "A: 600/120 = 5; B: 800/200 = 4, theo đúng đơn vị đã quy ước."
+        },
+        {
+          "id": "c",
+          "text": "Vì B có sản lượng cao hơn nên chắc chắn có lợi nhuận cao hơn và bền vững hơn A.",
+          "answer": false,
+          "explanation": "Thiếu doanh thu, chi phí và các tác động khác nên không thể suy lợi nhuận hay kết luận toàn diện về bền vững."
+        },
+        {
+          "id": "d",
+          "text": "Biểu đồ cơ cấu sản lượng hai vùng nên dùng trực tiếp lượng nước tưới làm tỉ trọng sản lượng.",
+          "answer": false,
+          "explanation": "Tỉ trọng sản lượng phải lấy sản lượng từng vùng chia tổng sản lượng, không dùng lượng nước tưới làm tử số."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-crop",
+        "g10-agri"
+      ]
+    },
+    {
+      "id": "geo10-final2-case1",
+      "lessonIds": [
+        "geo10-b28",
+        "geo10-b30",
+        "geo10-b31",
+        "geo10-b39",
+        "geo10-b40"
+      ],
+      "title": "Hiệu suất và tổng tiêu thụ của cơ sở A",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Cơ sở A sản xuất cùng một loại sản phẩm ở hai kì. Bảng chỉ ghi điện sử dụng và sản lượng; tổng điện bằng sản lượng nhân điện trên sản phẩm. Để so sánh lượng phát thải từ điện trong riêng bài này, giả sử hệ số phát thải không đổi ở cả hai kì. Chưa có thông tin về chi phí đầu tư, nguyên liệu hoặc các loại chất thải khác.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Kì",
+          "Sản lượng (sản phẩm)",
+          "Điện trên sản phẩm (kWh)"
+        ],
+        "rows": [
+          [
+            "1",
+            100,
+            10
+          ],
+          [
+            "2",
+            150,
+            8
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Điện trên một sản phẩm giảm 20% từ kì 1 sang kì 2.",
+          "answer": true,
+          "explanation": "Mức giảm = (10 − 8)/10 × 100 = 20%."
+        },
+        {
+          "id": "b",
+          "text": "Tổng điện ở kì 2 giảm 20% so với kì 1.",
+          "answer": false,
+          "explanation": "Tổng điện tăng từ 100 × 10 = 1.000 lên 150 × 8 = 1.200 kWh, tức tăng 20%."
+        },
+        {
+          "id": "c",
+          "text": "Với hệ số phát thải không đổi, phát thải từ điện trong mô hình tăng cùng tỉ lệ với tổng điện.",
+          "answer": true,
+          "explanation": "Phát thải bằng điện nhân hệ số cố định, nên tổng điện tăng 20% thì phát thải từ điện cũng tăng 20%."
+        },
+        {
+          "id": "d",
+          "text": "Chỉ từ bảng có thể kết luận cơ sở đã đạt mọi tiêu chí phát triển bền vững.",
+          "answer": false,
+          "explanation": "Bảng không có đủ thông tin kinh tế, xã hội, nguyên liệu và các tác động môi trường khác."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-eco-industry",
+        "g10-sdg"
+      ]
+    },
+    {
+      "id": "geo10-final2-case2",
+      "lessonIds": [
+        "geo10-b33",
+        "geo10-b34",
+        "geo10-b35",
+        "geo10-b36",
+        "geo10-b37",
+        "geo10-b38"
+      ],
+      "title": "Du lịch và dịch vụ hỗ trợ ở điểm đến A",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Điểm đến A thống kê lượt khách và tổng lượng nước sử dụng của cơ sở lưu trú trong hai mùa cùng độ dài. Một khách có thể tạo nhiều lượt; bảng không cho số người duy nhất. Một chuyến xe phục vụ điểm đến chở 20 tấn hàng đi 50 km. Ngoài ra, cơ sở có mạng Internet nhưng nhân viên cho biết một số người dùng còn thiếu thiết bị và kĩ năng. Không có dữ liệu doanh thu, chi phí hay xuất nhập khẩu.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Mùa",
+          "Lượt khách",
+          "Nước sử dụng (m³)"
+        ],
+        "rows": [
+          [
+            "1",
+            1000,
+            100
+          ],
+          [
+            "2",
+            2000,
+            160
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Nước sử dụng trên lượt khách giảm từ 0,10 xuống 0,08 m³/lượt, dù tổng nước tăng.",
+          "answer": true,
+          "explanation": "100/1.000 = 0,10; 160/2.000 = 0,08 m³/lượt, còn tổng nước tăng từ 100 lên 160 m³."
+        },
+        {
+          "id": "b",
+          "text": "Chuyến xe nêu trong tình huống tạo khối lượng luân chuyển 1.000 tấn.km.",
+          "answer": true,
+          "explanation": "20 tấn × 50 km = 1.000 tấn.km, khác với khối lượng vận chuyển 20 tấn."
+        },
+        {
+          "id": "c",
+          "text": "Có mạng Internet đồng nghĩa mọi người chắc chắn tiếp cận dịch vụ số hiệu quả.",
+          "answer": false,
+          "explanation": "Tình huống còn nêu thiếu thiết bị và kĩ năng; phủ sóng chưa đủ bảo đảm tiếp cận có ý nghĩa."
+        },
+        {
+          "id": "d",
+          "text": "Lượt khách mùa 2 đủ để tính cán cân xuất nhập khẩu và lợi nhuận du lịch của điểm đến.",
+          "answer": false,
+          "explanation": "Thiếu xuất khẩu, nhập khẩu, doanh thu và chi phí; lượt khách không thể thay thế các chỉ tiêu ấy."
+        }
+      ],
+      "sourceIds": [
+        "g10-plan",
+        "g10-transport",
+        "g10-digital",
+        "g10-tourism"
+      ]
+    }
+  ],
+  "examScopes": [
+    {
+      "period": "mid1",
+      "lessonIds": [
+        "geo10-b01",
+        "geo10-b02",
+        "geo10-b03",
+        "geo10-b04",
+        "geo10-b05",
+        "geo10-b06",
+        "geo10-b07",
+        "geo10-b08"
+      ],
+      "note": "Gợi ý ôn Bài 1–8 theo kế hoạch đã cung cấp. Giáo viên có thể điều chỉnh phạm vi và mức yêu cầu.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "period": "final1",
+      "lessonIds": [
+        "geo10-b01",
+        "geo10-b02",
+        "geo10-b03",
+        "geo10-b04",
+        "geo10-b05",
+        "geo10-b06",
+        "geo10-b07",
+        "geo10-b08",
+        "geo10-b09",
+        "geo10-b10",
+        "geo10-b11",
+        "geo10-b12",
+        "geo10-b13",
+        "geo10-b14",
+        "geo10-b15",
+        "geo10-b16",
+        "geo10-b17",
+        "geo10-b18"
+      ],
+      "note": "Ôn Bài 1–18: nhập môn, bản đồ và địa lí tự nhiên. Phạm vi theo đề cương của lớp.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "period": "mid2",
+      "lessonIds": [
+        "geo10-b19",
+        "geo10-b20",
+        "geo10-b21",
+        "geo10-b22",
+        "geo10-b23",
+        "geo10-b24",
+        "geo10-b25",
+        "geo10-b26",
+        "geo10-b27"
+      ],
+      "note": "Ôn Bài 19–27: dân cư, nguồn lực và nông nghiệp, lâm nghiệp, thủy sản. Chọn theo bài đã học.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    },
+    {
+      "period": "final2",
+      "lessonIds": [
+        "geo10-b19",
+        "geo10-b20",
+        "geo10-b21",
+        "geo10-b22",
+        "geo10-b23",
+        "geo10-b24",
+        "geo10-b25",
+        "geo10-b26",
+        "geo10-b27",
+        "geo10-b28",
+        "geo10-b29",
+        "geo10-b30",
+        "geo10-b31",
+        "geo10-b32",
+        "geo10-b33",
+        "geo10-b34",
+        "geo10-b35",
+        "geo10-b36",
+        "geo10-b37",
+        "geo10-b38",
+        "geo10-b39",
+        "geo10-b40"
+      ],
+      "note": "Ôn Bài 19–40: nội dung học kỳ II từ dân cư đến phát triển bền vững. Có thể thêm kiến thức nền theo yêu cầu giáo viên.",
+      "sourceIds": [
+        "g10-plan"
+      ]
+    }
+  ]
+}

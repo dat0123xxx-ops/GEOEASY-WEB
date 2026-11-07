@@ -164,7 +164,8 @@ export function saveQuizResult(
   lessonId: string,
   score: number,
   total: number,
-  answers: Record<string, string | boolean>
+  answers: Record<string, string | boolean>,
+  checkedIds: string[] = Object.keys(answers)
 ): void {
   if (!lessonId) return;
   const progress = getStoredProgress();
@@ -177,7 +178,8 @@ export function saveQuizResult(
         answeredAt: Date.now(),
         score,
         total,
-        answers
+        answers,
+        checkedIds
       }
     }
   };

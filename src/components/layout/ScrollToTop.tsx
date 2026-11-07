@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
 export const ScrollToTop = () => {
-  const { pathname, hash, key } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
     if (hash) {
@@ -13,7 +13,7 @@ export const ScrollToTop = () => {
       }
     }
     window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [pathname, hash, key]);
+  }, [pathname, hash]);
 
   return null;
 };

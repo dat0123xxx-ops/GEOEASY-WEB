@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { Header } from './Header';
 import { Footer } from './Footer';
@@ -12,7 +12,7 @@ export const Layout: React.FC = () => {
       <a href="#main-content" className="ge-skip-link">Đến nội dung chính</a>
       <main id="main-content" className="flex-1 w-full contour-lines" tabIndex={-1}>
         <div key={pathname} className={isCanvasPage ? undefined : 'ge-page-enter'}>
-          <Outlet />
+          <Suspense fallback={<div className="ge-route-loading" role="status"><span /><p>Đang mở không gian học tập…</p></div>}><Outlet /></Suspense>
         </div>
       </main>
       <Footer />

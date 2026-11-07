@@ -422,3 +422,17 @@
   .ge-stretched-link:focus-visible::after { outline: 3px solid var(--color-primary); outline-offset: 3px; }
   .ge-stretched-link { min-height: 32px; }
 }
+
+@layer components {
+  .ge-route-loading { min-height:45vh; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:17px; color:var(--color-muted); font-size:13px; }
+  .ge-route-loading > span { width:24px; height:24px; border:2px solid var(--color-border); border-top-color:var(--ge-teal); border-radius:50%; animation:ge-loading-spin .8s linear infinite; }
+  .ge-review-promo { display:flex; align-items:center; justify-content:space-between; gap:25px; background:var(--ge-tint); border:1px solid var(--color-border); border-radius:22px; padding:30px; }
+  .ge-home-review { margin-top:45px; }
+  .ge-review-promo h2 { color:var(--ge-ink); font-size:25px; font-weight:600; letter-spacing:-.035em; line-height:1.4; margin-top:10px; }
+  .ge-review-promo p { max-width:650px; font-size:12px; line-height:1.9; color:var(--color-muted); margin-top:10px; }
+  .ge-review-promo > .ge-button { flex-shrink:0; font-size:12px; }
+  .ge-grade-review-promo { margin-bottom:35px; }
+  .ge-grade-review-promo h2 { font-size:21px; }
+  @media (max-width:767px) { .ge-review-promo { flex-direction:column; align-items:flex-start; padding:23px; gap:20px; } .ge-review-promo h2 { font-size:23px; } .ge-grade-review-promo h2 {font-size:19px;} }
+}
+@keyframes ge-loading-spin { to { transform:rotate(360deg); } }

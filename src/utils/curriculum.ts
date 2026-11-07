@@ -57,7 +57,7 @@ export function getLessonsByGrade(grade: GradeNumber): LessonItem[] {
 }
 
 /**
- * Retrieves all 194 lessons across Grades 6 to 12.
+ * Retrieves all lessons across Grades 6 to 12.
  */
 export function getAllLessons(): LessonItem[] {
   const grades: GradeNumber[] = [6, 7, 8, 9, 10, 11, 12];

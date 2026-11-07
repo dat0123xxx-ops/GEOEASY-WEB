@@ -16,6 +16,7 @@ export const Header: React.FC = () => {
     { label: 'Trang chủ', to: '/' },
     { label: 'Khối THCS', to: '/cap-hoc/thcs' },
     { label: 'Khối THPT', to: '/cap-hoc/thpt' },
+    { label: 'Ôn tập', to: '/on-tap' },
     { label: 'Trái Đất 3D', to: '/trai-dat-3d' },
     { label: 'Atlat Địa lí', to: '/atlat' },
   ];

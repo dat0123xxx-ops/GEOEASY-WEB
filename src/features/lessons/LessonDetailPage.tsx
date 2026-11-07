@@ -2,6 +2,8 @@ import React from 'react';
 import { useParams, Navigate } from 'react-router-dom';
 import { getLessonDetailContent } from '../../content/lessonData';
 import { LessonEngine } from './engine/LessonEngine';
+import { parseGradeParam } from '../../utils/curriculum';
+import './lesson.css';
 
 export const LessonDetailPage: React.FC = () => {
   const { grade: gradeParam, lessonId: paramLessonId } = useParams<{
@@ -17,5 +19,6 @@ export const LessonDetailPage: React.FC = () => {
     return <Navigate to="/404" replace />;
   }
 
+  if (gradeParam && parseGradeParam(gradeParam) !== lessonDetail.grade) return <Navigate to={`/lop/${lessonDetail.grade}/${lessonDetail.lessonId}`} replace />;
   return <LessonEngine lesson={lessonDetail} />;
 };

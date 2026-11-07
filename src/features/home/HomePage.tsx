@@ -1,9 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, BookOpen, Compass, Globe, Layers, MousePointer2, ScanLine } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BookOpen, Compass, Globe, Layers, MousePointer2, ScanLine, ClipboardCheck } from 'lucide-react';
 import { LevelCard } from '../../components/ui/LevelCard';
 import { Reveal } from '../../components/ui/Reveal';
 import { ExplorePreview } from './ExplorePreview';
+import { getAllContentStats } from '../../content/contentIndex';
+const contentStats = getAllContentStats();
 
 export const HomePage: React.FC = () => (
   <div className="w-full ge-home">
@@ -46,6 +48,10 @@ export const HomePage: React.FC = () => (
         </div>
         <Reveal className="ge-curriculum-note mt-6" delay={120}><BookOpen size={15} aria-hidden="true" /><span>Các bài học có nhãn trạng thái biên soạn. Danh mục lớp 11–12 đang được tinh chỉnh.</span></Reveal>
       </div>
+    </section>
+
+    <section className="ge-home-review max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Reveal><div className="ge-review-promo"><div><div className="ge-eyebrow"><ClipboardCheck size={15} />ÔN TẬP GIỮA KỲ & CUỐI KỲ</div><h2>Học xong, thử sức ngay.</h2><p>{contentStats.mcq} câu 4 lựa chọn và {contentStats.cases} cụm dữ kiện đúng–sai cho lớp 6–12. Tự chọn phạm vi, làm đề và xem lời giải.</p></div><Link to="/on-tap" className="ge-button ge-button-primary">Vào khu ôn tập<ArrowRight size={18} /></Link></div></Reveal>
     </section>
 
     <section className="ge-home-features py-14 sm:py-20 lg:py-24">

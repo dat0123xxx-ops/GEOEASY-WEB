@@ -1,70 +1,15 @@
 import React from 'react';
-import { BookOpen, ExternalLink, Bookmark } from 'lucide-react';
+import { BookOpen, ExternalLink } from 'lucide-react';
 import { LessonReference } from '../../../types/lessonEngine';
-
-interface LessonReferencesProps {
-  references: LessonReference[];
-  sources: string[];
+function readableNote(note:string) {
+  if (/JavaScript|\bJS\b|\b502\b|\bOCR\b|fetch/i.test(note)) return 'Nguồn dùng để đối chiếu cấu trúc hoặc kiến thức; cần giáo viên rà soát theo ấn bản đang sử dụng.';
+  return note.replace(/Library ID[^.;]*/g, '').replace(/libfile_[a-z0-9]+/g, '').replace(/;\s*\./g, '.');
 }
-
-export const LessonReferences: React.FC<LessonReferencesProps> = ({
-  references,
-  sources
-}) => {
-  return (
-    <footer
-      id="section-references"
-      aria-labelledby="heading-references"
-      className="p-6 sm:p-8 rounded-[24px] bg-[#F9FBFA] dark:bg-[#0C1F31] border border-[#DDE6EA] dark:border-[#315066] space-y-4"
-    >
-      <div className="flex items-center gap-2 pb-3 border-b border-[#DDE6EA]/70 dark:border-[#315066]/70">
-        <div className="p-2 rounded-xl bg-[#367EC7]/10 dark:bg-[#79B9F2]/20 text-[#367EC7] dark:text-[#79B9F2]">
-          <BookOpen size={16} />
-        </div>
-        <h3
-          id="heading-references"
-          className="text-base sm:text-lg font-bold text-[#3B5374] dark:text-[#E9F4FC]"
-        >
-          Tài liệu tham khảo & Căn cứ thẩm định
-        </h3>
-      </div>
-
-      <div className="space-y-3">
-        {references.map((ref, idx) => (
-          <div
-            key={idx}
-            className="p-3.5 rounded-xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] flex items-start gap-3 text-xs"
-          >
-            <Bookmark size={15} className="text-[#367EC7] dark:text-[#79B9F2] shrink-0 mt-0.5" />
-            <div className="space-y-0.5 flex-1">
-              <div className="font-bold text-[#3B5374] dark:text-[#E9F4FC]">
-                {ref.title}
-              </div>
-              <p className="text-[#607284] dark:text-[#B1C6D6]">
-                {ref.authorOrPublisher} {ref.year ? `· ${ref.year}` : ''}
-              </p>
-              {ref.note && (
-                <p className="text-[11px] text-[#2968aa] dark:text-[#99ccf6] italic">
-                  Ghi chú: {ref.note}
-                </p>
-              )}
-            </div>
-          </div>
-        ))}
-      </div>
-
-      {sources.length > 0 && (
-        <div className="pt-2 text-[11px] text-[#607284] dark:text-[#B1C6D6] space-y-1">
-          <div className="font-semibold uppercase tracking-wider text-[#3B5374] dark:text-[#E9F4FC]">
-            Nguồn dữ liệu kế hoạch giảng dạy:
-          </div>
-          <ul className="list-disc list-inside space-y-0.5">
-            {sources.map((src, i) => (
-              <li key={i}>{src}</li>
-            ))}
-          </ul>
-        </div>
-      )}
-    </footer>
-  );
-};
+export const LessonReferences: React.FC<{references:LessonReference[];sources:string[]}> = ({references,sources}) => (
+  <footer id="section-references" aria-labelledby="heading-references" className="ge-lesson-references">
+    <h3 id="heading-references"><BookOpen size={19} />Nguồn đối chiếu & tài liệu tham khảo</h3>
+    <p>Nguồn được ghi kèm mục đích sử dụng. Số liệu lịch sử và mục tiêu chính sách cần đọc đúng mốc thời gian.</p>
+    <div>{references.map((ref,index)=><article key={index}>{ref.url?<a href={ref.url} target="_blank" rel="noreferrer">{ref.title}<ExternalLink size={13} /></a>:<strong>{ref.title}</strong>}<p>{ref.authorOrPublisher}{ref.year?` · ${ref.year}`:''}</p>{ref.note&&<small>{readableNote(ref.note)}</small>}</article>)}</div>
+    {sources.length>0&&<details><summary>Nguồn danh mục và kế hoạch dạy học</summary><ul>{sources.map((source,index)=><li key={index}>{source}</li>)}</ul></details>}
+  </footer>
+);

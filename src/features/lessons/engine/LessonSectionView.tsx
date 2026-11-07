@@ -29,7 +29,7 @@ function getStatusBadge(status: ContentReviewStatus) {
       };
     case 'in_review':
       return {
-        label: 'Khung đề mục chuẩn (Đang đối chiếu SGK)',
+        label: 'Chờ giáo viên duyệt',
         bg: 'bg-sky-50 text-sky-700 dark:bg-sky-950/40 dark:text-sky-300 border-sky-200 dark:border-sky-800'
       };
     case 'needs_source':
@@ -116,7 +116,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       </div>
 
       {/* Mandatory Unverified/Needs Source Notice Callout */}
-      {section.reviewStatus !== 'published' && (
+      {(section.reviewStatus === 'needs_source' || section.reviewStatus === 'draft') && (
         <div className="p-4 rounded-xl bg-[#F0F7FB] dark:bg-[#0E253A] border border-[#CDE5F6] dark:border-[#1E4566] text-xs text-[#3B5374] dark:text-[#B8D5EB] flex items-start gap-2.5">
           <Info size={16} className="text-[#367EC7] dark:text-[#79B9F2] shrink-0 mt-0.5" />
           <div className="space-y-1">
@@ -265,6 +265,9 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         </div>
       )}
 
+      {section.sourceReferences && section.sourceReferences.length > 0 && (
+        <div className="ge-section-sources"><span>Nguồn đối chiếu:</span>{section.sourceReferences.map((source, index) => source.url ? <a key={index} href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a> : <span key={index}>{source.title}</span>)}</div>
+      )}
       {/* Footer completion action */}
       <div className="pt-4 border-t border-[#DDE6EA]/70 dark:border-[#315066]/70 flex items-center justify-between">
         <span className="text-xs text-[#607284] dark:text-[#B1C6D6]">

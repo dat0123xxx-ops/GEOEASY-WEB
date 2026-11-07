@@ -1,0 +1,4066 @@
+{
+  "grade": 11,
+  "sources": [
+    {
+      "id": "g11-sgk",
+      "title": "Địa lí 11 – cổng sách và tài liệu tập huấn",
+      "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/chi-tiet-sach/dia-li-11-939832163.939832163",
+      "kind": "textbook",
+      "note": "Đã tìm thấy cổng chính thức ngày 07/11/2026, có mục SGK và cập nhật. Chưa đọc được toàn bộ bản sách điện tử 2026 qua công cụ tra cứu; không dùng nguồn này để tuyên bố đã xác minh từng trang hay mọi tên bài. Nội dung biên soạn mới còn chờ giáo viên duyệt."
+    },
+    {
+      "id": "g11-moet-guide",
+      "title": "Tài liệu hướng dẫn dạy học lớp 11, môn Địa lí – GDTX, 2024",
+      "publisher": "Bộ Giáo dục và Đào tạo",
+      "url": "https://moet.gov.vn/content/vanban/Lists/VBDH/Attachments/3713/4-mon-dia-li-gdtx-11-ban-chinh-thuc-chot-ngay-30-8-2024signed.pdf",
+      "kind": "curriculum_doc",
+      "note": "Nguồn chính thức về chủ đề, năng lực đọc bản đồ, xử lí dữ liệu và báo cáo. Đây là hướng dẫn GDTX 2024, không thay cho kế hoạch dạy học THPT hoặc mục lục SGK 2026."
+    },
+    {
+      "id": "g11-income",
+      "title": "How does the World Bank classify countries?",
+      "publisher": "World Bank",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries",
+      "kind": "official_standard",
+      "note": "Căn cứ phân nhóm thu nhập theo GNI/người, phương pháp Atlas. Không đưa ngưỡng tiền hay danh sách nhóm nước biến đổi theo năm."
+    },
+    {
+      "id": "g11-hdi",
+      "title": "Human Development Index",
+      "publisher": "UNDP",
+      "url": "https://hdr.undp.org/data-center/human-development-index",
+      "kind": "official_standard",
+      "note": "Ba chiều sức khỏe, giáo dục và mức sống; giới hạn của chỉ số tổng hợp. Không sử dụng bảng xếp hạng hiện hành."
+    },
+    {
+      "id": "g11-gvc",
+      "title": "World Development Report 2020: Trading for Development in the Age of Global Value Chains",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/publication/wdr2020",
+      "kind": "official_standard",
+      "note": "Nguồn năm 2020 về phân công công đoạn, cơ hội và rủi ro của chuỗi giá trị toàn cầu; không coi dữ liệu 2020 là số liệu 2026."
+    },
+    {
+      "id": "g11-gvc-topic",
+      "title": "Global Value Chains",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/ext/en/topic/trade/global-value-chains",
+      "kind": "official_standard",
+      "note": "Cơ chế phân bố sản xuất, liên kết doanh nghiệp và nâng cao giá trị gia tăng; dùng cho giải thích, không trích thứ hạng."
+    },
+    {
+      "id": "g11-un",
+      "title": "Global Issues",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/global-issues",
+      "kind": "official_standard",
+      "note": "Nguồn chính thức về các vấn đề xuyên biên giới và vai trò hợp tác quốc tế; không dùng số thành viên hoặc số liệu tình hình xung đột."
+    },
+    {
+      "id": "g11-wto",
+      "title": "What is the WTO?",
+      "publisher": "World Trade Organization",
+      "url": "https://www.wto.org/english/thewto_e/Whatis_e/whatis_e.htm",
+      "kind": "official_standard",
+      "note": "Vai trò của WTO đối với quy tắc thương mại; không khẳng định mọi rào cản thương mại đều bị xóa bỏ."
+    },
+    {
+      "id": "g11-imf",
+      "title": "About the IMF",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/about",
+      "kind": "official_standard",
+      "note": "Vai trò ổn định tài chính và hợp tác tiền tệ; không nêu số thành viên hiện hành."
+    },
+    {
+      "id": "g11-knowledge",
+      "title": "The Knowledge-Based Economy, 1996",
+      "publisher": "OECD",
+      "url": "https://one.oecd.org/document/OCDE/GD%2896%29102/En/pdf",
+      "kind": "official_standard",
+      "note": "Nguồn khái niệm kinh tế tri thức, học tập và đổi mới. Đây là tài liệu nền tảng 1996, không phải dữ liệu thống kê hiện nay."
+    },
+    {
+      "id": "g11-andes",
+      "title": "Looking Down on the Andes",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/looking-down-on-the-andes-151670/",
+      "kind": "official_standard",
+      "note": "Nguồn giải thích tương phản ẩm giữa lưu vực A-ma-dôn, dãy An-đét và vùng A-ta-ca-ma; không suy rộng mọi nơi có cùng khí hậu."
+    },
+    {
+      "id": "g11-lac-resources",
+      "title": "Natural Resources Outlook in Latin America and the Caribbean, 2023",
+      "publisher": "ECLAC / United Nations",
+      "url": "https://www.cepal.org/en/publications/69139-natural-resources-outlook-latin-america-and-caribbean-2023",
+      "kind": "official_standard",
+      "note": "Vai trò tài nguyên và yêu cầu chuyển đổi bền vững tại Mỹ La-tinh; phạm vi LAC của nguồn không hoàn toàn đồng nhất với mọi định nghĩa văn hóa Mỹ La-tinh."
+    },
+    {
+      "id": "g11-lac-inequality",
+      "title": "The trap of high inequality and low social mobility in Latin America and the Caribbean",
+      "publisher": "ECLAC / United Nations",
+      "url": "https://www.cepal.org/en/publications/80945-trap-high-inequality-and-low-social-mobility-latin-america-and-caribbean-obstacle",
+      "kind": "official_standard",
+      "note": "Nguồn về bất bình đẳng cơ cấu và khả năng tiếp cận cơ hội; không quy nguyên nhân cho đặc tính dân tộc."
+    },
+    {
+      "id": "g11-brazil",
+      "title": "Nosso Território",
+      "publisher": "IBGE",
+      "url": "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/19639-nosso-territorio.html",
+      "kind": "official_standard",
+      "note": "Cơ quan thống kê và địa lí Bra-xin; dùng để định hướng đọc bản đồ lãnh thổ, không tạo số liệu mới."
+    },
+    {
+      "id": "g11-brazil-urban",
+      "title": "87% da população brasileira vivia em áreas urbanas",
+      "publisher": "IBGE",
+      "url": "https://educa.ibge.gov.br/jovens/materias-especiais/22550-87-da-populacao-brasileira-vivia-em-areas-urbanas.html",
+      "kind": "official_standard",
+      "note": "Kết quả Tổng điều tra dân số 2022; khi nêu đặc điểm đô thị hóa ghi rõ mốc điều tra 2022, không thay bằng 2026."
+    },
+    {
+      "id": "g11-eu-market",
+      "title": "Single market, capital markets union",
+      "publisher": "European Union",
+      "url": "https://european-union.europa.eu/priorities-and-actions/actions-topic/single-market_en",
+      "kind": "official_standard",
+      "note": "Bốn quyền tự do lưu chuyển; không đồng nhất EU, khu vực đồng euro và Schengen."
+    },
+    {
+      "id": "g11-eu-facts",
+      "title": "Key facts and figures",
+      "publisher": "European Union",
+      "url": "https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_en",
+      "kind": "official_standard",
+      "note": "Trang ghi cập nhật 01/01/2026, EU có 27 thành viên. Chỉ dùng mốc xác định này; không dùng dự báo dân số như kết quả thực tế."
+    },
+    {
+      "id": "g11-germany",
+      "title": "Production in December 2024: -2.4% on the previous month",
+      "publisher": "Destatis",
+      "url": "https://www.destatis.de/EN/Press/2025/02/PE25_049_421.html",
+      "kind": "official_standard",
+      "note": "Số liệu chính thức công bố 2025 cho năm 2024; lưu ý chỉ số sản xuất đã điều chỉnh giá và phân biệt tháng/năm."
+    },
+    {
+      "id": "g11-germany-industry",
+      "title": "Germany’s industry: the most important facts and figures",
+      "publisher": "deutschland.de / Cổng thông tin của Bộ Ngoại giao Đức",
+      "url": "https://www.deutschland.de/en/topic/business/germanys-industry-the-most-important-facts-and-figures",
+      "kind": "official_standard",
+      "note": "Cổng thông tin đối ngoại Đức; nhận diện ô tô, cơ khí, hóa chất, điện. Không sử dụng số nhân công hoặc tỷ trọng không gắn năm."
+    },
+    {
+      "id": "g11-mekong",
+      "title": "Climate – Mekong River Commission",
+      "publisher": "Mekong River Commission",
+      "url": "https://www.mrcmekong.org/basin-climate/",
+      "kind": "official_standard",
+      "note": "Cơ chế gió mùa và mùa mưa–khô của hạ lưu Mê Công; không áp dụng nguyên xi cho toàn bộ Đông Nam Á."
+    },
+    {
+      "id": "g11-asean-env",
+      "title": "About ASEAN and the Environment",
+      "publisher": "ASEAN Environment Knowledge Hub",
+      "url": "https://environment.asean.org/abouts/about-asean-and-the-environment",
+      "kind": "official_standard",
+      "note": "Tài nguyên, môi trường, đô thị và hợp tác phát triển bền vững của khu vực; tránh số liệu tổng hợp có phạm vi thành viên khác nhau."
+    },
+    {
+      "id": "g11-asean-econ",
+      "title": "Economic Community",
+      "publisher": "ASEAN Secretariat",
+      "url": "https://asean.org/our-communities/economic-community-2/",
+      "kind": "official_standard",
+      "note": "Mục tiêu liên kết, đầu tư và chuỗi cung ứng; mục tiêu tự do hóa không có nghĩa đã bỏ mọi thủ tục hoặc có quyền lao động vô điều kiện."
+    },
+    {
+      "id": "g11-asean-member",
+      "title": "Forging a New Era: Timor-Leste Admitted into ASEAN",
+      "publisher": "ASEAN Secretariat",
+      "url": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+      "kind": "official_standard",
+      "note": "Thông báo chính thức: ngày 26/10/2025 Timor-Leste được kết nạp là thành viên thứ 11. Đã đối chiếu sự thay đổi để tránh thông tin 10 thành viên lỗi thời."
+    },
+    {
+      "id": "g11-water-arab",
+      "title": "ESCWA Water Development Report 10",
+      "publisher": "UN ESCWA",
+      "url": "https://www.unescwa.org/sites/default/files/pubs/pdf/escwa-water-development-report-10-english.pdf",
+      "kind": "official_standard",
+      "note": "Nguồn về khô hạn, quản lí nước và liên kết nước–nông nghiệp. Phạm vi Arab không trùng toàn bộ Tây Nam Á; chỉ dùng cơ chế và ví dụ phần lãnh thổ tương ứng, không quy đổi tổng vùng."
+    },
+    {
+      "id": "g11-oil-routes",
+      "title": "World Oil Transit Chokepoints",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+      "kind": "official_standard",
+      "note": "Định nghĩa điểm nghẽn và vai trò của Hormuz, Malacca; chỉ dùng quan hệ địa lí ổn định, không đưa lưu lượng hoặc diễn biến thời sự chưa gắn năm."
+    },
+    {
+      "id": "g11-us-relief",
+      "title": "Physiographic Provinces of the United States – article series",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/series.htm?id=12C422BC-1DD8-B71B-0B1552CA902E5909",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan quốc gia về miền núi phía tây, đồng bằng nội địa và A-pa-lát. Phân vùng trong bài là khái quát, không thay cho mọi cấp phân vùng địa mạo."
+    },
+    {
+      "id": "g11-us-pop",
+      "title": "Around Four-Fifths of All U.S. Metro Areas Grew Between 2010 and 2020",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/library/stories/2021/08/more-than-half-of-united-states-counties-were-smaller-in-2020-than-in-2010.html",
+      "kind": "official_standard",
+      "note": "Kết quả Tổng điều tra 2020 về phân bố và tăng trưởng đô thị; không đồng nhất vùng đô thị thống kê với ranh giới hành chính thành phố."
+    },
+    {
+      "id": "g11-us-gdp",
+      "title": "Industry Economic Accounts",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "url": "https://bea.gov/data/economic-accounts/industry",
+      "kind": "official_standard",
+      "note": "Định nghĩa giá trị gia tăng và liên kết giữa các ngành. Dùng cơ cấu ngành theo nghĩa khái quát, không tạo tỷ trọng GDP mới."
+    },
+    {
+      "id": "g11-us-farm",
+      "title": "Corn and Other Feed Grains – Feed Grains Sector at a Glance",
+      "publisher": "USDA Economic Research Service",
+      "url": "https://www.ers.usda.gov/topics/crops/corn-and-other-feed-grains/feed-grains-sector-at-a-glance",
+      "kind": "official_standard",
+      "note": "Đặc điểm chuyên môn hóa ngô, thức ăn chăn nuôi và chế biến; không dùng số diện tích đang thay đổi."
+    },
+    {
+      "id": "g11-russia-relief",
+      "title": "Water Report 15 – Regional overview",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/W6240E/w6240e03.htm",
+      "kind": "official_standard",
+      "note": "Nguồn địa hình và khí hậu nền tảng; số liệu kinh tế, dân số cũ trong báo cáo không được dùng làm hiện trạng."
+    },
+    {
+      "id": "g11-russia-pop",
+      "title": "Russian Federation country profile",
+      "publisher": "WHO Regional Office for Europe",
+      "url": "https://gateway.euro.who.int/en/country-profiles/russian-federation/",
+      "kind": "official_standard",
+      "note": "Nguồn nền tảng về lãnh thổ trải Á–Âu, khí hậu khắc nghiệt, mật độ không đều. Không đưa con số dân số động trên trang."
+    },
+    {
+      "id": "g11-russia-oil",
+      "title": "Country Analysis Brief: Russia, 2025",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/international/content/analysis/countries_long/russia/",
+      "kind": "official_standard",
+      "note": "Bản phân tích năng lượng 2025, dùng vị trí Tây Xi-bia và quan hệ khai thác–đường ống–cảng; không dùng dự báo hay dữ liệu 2026 tự suy diễn."
+    },
+    {
+      "id": "g11-russia-minerals",
+      "title": "Russia – Minerals Yearbook",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/russia/",
+      "kind": "official_standard",
+      "note": "Nguồn cơ quan địa chất quốc gia về nguồn lực khoáng sản và công nghiệp; không nêu thứ hạng thiếu mốc năm."
+    },
+    {
+      "id": "g11-japan",
+      "title": "Statistical Handbook of Japan 2024",
+      "publisher": "Statistics Bureau of Japan, MIC",
+      "url": "https://www.stat.go.jp/english/data/handbook/pdf/2024half_1.pdf",
+      "kind": "official_standard",
+      "note": "Các chương đất đai, dân số, kinh tế và công nghiệp; số liệu cơ bản có đến 30/04/2024. Chỉ dùng đặc điểm cơ cấu, không gọi là số liệu 2026."
+    },
+    {
+      "id": "g11-japan-quake",
+      "title": "Seismic Activity in and around Japan",
+      "publisher": "Japan Meteorological Agency",
+      "url": "https://www.jma.go.jp/jma/en/Activities/jishintsunami/jishintsunami_low.pdf",
+      "kind": "official_standard",
+      "note": "Cơ chế hút chìm và động đất quanh Nhật Bản; không nêu dự báo thời gian xảy ra động đất cụ thể."
+    },
+    {
+      "id": "g11-japan-trade",
+      "title": "Time Series Data – Trade Statistics of Japan",
+      "publisher": "Ministry of Finance, Japan Customs",
+      "url": "https://www.customs.go.jp/toukei/suii/html/time_e.htm",
+      "kind": "official_standard",
+      "note": "Nguồn thực hành tra cứu chuỗi xuất–nhập khẩu; phân biệt năm dương lịch, năm tài chính, hàng hóa và dịch vụ."
+    },
+    {
+      "id": "g11-china-relief",
+      "title": "Geological Features of China",
+      "publisher": "China Geological Survey",
+      "url": "https://en.cgs.gov.cn/Facts/201603/t20160309_266151.html",
+      "kind": "official_standard",
+      "note": "Nguồn về địa thế cao ở tây, thấp dần về đông và đa dạng địa chất. Không dùng số độ cao cũ hoặc thông tin ranh giới lãnh thổ."
+    },
+    {
+      "id": "g11-china-climate",
+      "title": "中国的气候 – Khí hậu Trung Quốc",
+      "publisher": "Institute of Geographic Sciences and Natural Resources Research, CAS",
+      "url": "https://www.igsnrr.cas.cn/cbkx/kpyd/zgdl/cnqh/202009/t20200910_5692399.html",
+      "kind": "official_standard",
+      "note": "Nguồn học thuật quốc gia về hoàn lưu gió mùa và các nhân tố khí hậu. Chỉ dùng cơ chế địa lí ổn định."
+    },
+    {
+      "id": "g11-china-econ",
+      "title": "Statistical Communiqué on the 2024 National Economic and Social Development",
+      "publisher": "National Bureau of Statistics of China",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202502/t20250228_1958822.html",
+      "kind": "official_standard",
+      "note": "Thông cáo cho năm 2024, có số liệu sơ bộ và phạm vi thống kê. Bài học không dùng số sơ bộ thay số đã hiệu chỉnh hoặc đánh đồng các phạm vi lãnh thổ."
+    },
+    {
+      "id": "g11-china-coast",
+      "title": "China Economic Update – December 2020",
+      "publisher": "World Bank",
+      "url": "https://thedocs.worldbank.org/en/doc/264421608625565168-0070022020/original/ceuDecember2020Final.pdf",
+      "kind": "official_standard",
+      "note": "Nguồn phân tích lịch sử mở cửa, đặc khu và chênh lệch vùng; không dùng tỷ trọng năm 2020 như hiện trạng 2026."
+    },
+    {
+      "id": "g11-australia-industry",
+      "title": "Australian Industry, 2023–24 financial year",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/industry/industry-overview/australian-industry/2023-24",
+      "kind": "official_standard",
+      "note": "Nguồn chính thức phân tích ngành theo năm tài chính 2023–24; ghi rõ phạm vi doanh nghiệp khi sử dụng bảng."
+    },
+    {
+      "id": "g11-australia-farm",
+      "title": "Snapshot of Australian Agriculture",
+      "publisher": "Australian Government, ABARES",
+      "url": "https://www.agriculture.gov.au/abares/products/insights/snapshot-of-australian-agriculture",
+      "kind": "official_standard",
+      "note": "Nguồn về nông nghiệp hàng hóa, thương mại và tác động biến động khí hậu. Không dùng số dự báo hoặc số liệu mới không ghi năm."
+    },
+    {
+      "id": "g11-australia-trade",
+      "title": "Trade in goods and services",
+      "publisher": "Australian Government, DFAT",
+      "url": "https://www.dfat.gov.au/trade/trade-and-investment-data-information-and-publications/trade-statistics/trade-in-goods-and-services",
+      "kind": "official_standard",
+      "note": "Nguồn so sánh hàng hóa với dịch vụ, năm tài chính với năm dương lịch; dùng phương pháp khai thác bảng, không đưa tổng số 2026."
+    },
+    {
+      "id": "g11-sa-relief",
+      "title": "Geography and climate",
+      "publisher": "Government of South Africa",
+      "url": "https://www.gov.za/about-sa/geography-and-climate",
+      "kind": "official_standard",
+      "note": "Nguồn địa lí nền tảng dựa South Africa Yearbook 2015/16; chỉ dùng vị trí, cao nguyên và dòng biển, không dùng số di sản hoặc đơn vị hành chính đã cũ."
+    },
+    {
+      "id": "g11-sa-pop",
+      "title": "Census 2022 Population Count Results",
+      "publisher": "Statistics South Africa",
+      "url": "https://www.statssa.gov.za/?p=16716",
+      "kind": "official_standard",
+      "note": "Kết quả điều tra 2022, công bố 10/10/2023; không coi dân số 2022 là dân số 2026."
+    },
+    {
+      "id": "g11-sa-water",
+      "title": "National State of Water Report",
+      "publisher": "Department of Water and Sanitation, South Africa",
+      "url": "https://www.dws.gov.za/Projects/National%20State%20of%20Water%20Report/default.aspx",
+      "kind": "official_standard",
+      "note": "Đặc điểm khác biệt mưa phía đông–tây và vấn đề nước; không áp dụng một mùa mưa duy nhất cho toàn quốc."
+    },
+    {
+      "id": "g11-sa-econ",
+      "title": "SA economy grows in the fourth quarter – 2024",
+      "publisher": "Statistics South Africa",
+      "url": "https://www.statssa.gov.za/?p=18124",
+      "kind": "official_standard",
+      "note": "Nguồn chính thức cho cơ cấu và tăng trưởng kinh tế năm 2024; không suy từ tăng một quý ra tăng cả năm."
+    },
+    {
+      "id": "g11-sa-minerals",
+      "title": "South Africa – Minerals Yearbook",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/south-africa",
+      "kind": "official_standard",
+      "note": "Nguồn chính thức về khoáng sản và liên hệ công nghiệp; không nêu thứ hạng hoặc tỷ trọng không có năm."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "geo11-b01",
+      "overview": "Trình độ phát triển cần được nhận diện bằng nhiều chỉ tiêu có cùng mốc thời gian.",
+      "objectives": [
+        "Phân biệt nhóm chỉ tiêu phát triển.",
+        "Giải thích khác biệt cơ cấu ngành.",
+        "Đọc bảng so sánh quốc gia."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b01-t1",
+          "title": "Thu nhập và quy mô",
+          "body": "GNI bình quân đầu người phản ánh mức thu nhập trung bình, còn tổng GDP phản ánh quy mô kinh tế. Một nước đông dân có tổng GDP lớn vẫn có thể có thu nhập bình quân thấp.",
+          "summary": "Tổng GDP và thu nhập bình quân phản ánh hai khía cạnh khác nhau.",
+          "sourceIds": [
+            "g11-income"
+          ]
+        },
+        {
+          "id": "geo11-b01-t2",
+          "title": "Cơ cấu kinh tế",
+          "body": "Quá trình công nghiệp hóa thường chuyển lao động và giá trị gia tăng từ nông nghiệp sang công nghiệp, dịch vụ. Tỷ trọng ngành cần được đọc cùng năng suất và chất lượng việc làm.",
+          "summary": "Cơ cấu ngành cần được xem cùng năng suất.",
+          "sourceIds": [
+            "g11-us-gdp"
+          ]
+        },
+        {
+          "id": "geo11-b01-t3",
+          "title": "Phát triển con người",
+          "body": "HDI tổng hợp sức khỏe, giáo dục và mức sống, giúp bổ sung góc nhìn cho thu nhập. Giá trị trung bình chưa thể hiện đầy đủ chênh lệch giữa các nhóm dân cư.",
+          "summary": "HDI kết hợp sức khỏe, giáo dục và mức sống.",
+          "sourceIds": [
+            "g11-hdi"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Kết hợp nhiều chỉ tiêu.",
+        "So sánh cùng năm và đơn vị.",
+        "Tránh đồng nhất giàu tài nguyên với phát triển."
+      ],
+      "application": {
+        "title": "Đọc hai hồ sơ nước",
+        "text": "Lập bảng GNI/người, cơ cấu ngành và HDI cùng năm cho hai nước; giải thích một điểm giống và một điểm khác, kèm giới hạn dữ liệu.",
+        "sourceIds": [
+          "g11-income",
+          "g11-hdi"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b02",
+      "overview": "Toàn cầu hóa và khu vực hóa làm tăng liên kết giữa các nền kinh tế qua nhiều luồng trao đổi.",
+      "objectives": [
+        "Nhận biết biểu hiện liên kết.",
+        "Phân biệt hai phạm vi liên kết.",
+        "Giải thích tác động chuỗi giá trị."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b02-t1",
+          "title": "Phân công công đoạn",
+          "body": "Một sản phẩm có thể được thiết kế, cung cấp linh kiện và lắp ráp ở nhiều nước. Doanh nghiệp lựa chọn địa điểm theo chi phí, kỹ năng, hạ tầng và khả năng tiếp cận thị trường.",
+          "summary": "Một sản phẩm có thể qua nhiều nước trong quá trình sản xuất.",
+          "sourceIds": [
+            "g11-gvc"
+          ]
+        },
+        {
+          "id": "geo11-b02-t2",
+          "title": "Liên kết khu vực",
+          "body": "Khu vực hóa hình thành các thỏa thuận hợp tác giữa một nhóm nền kinh tế. Việc thuận lợi hóa trao đổi trong khu vực có thể đồng thời hỗ trợ tham gia thị trường toàn cầu.",
+          "summary": "Liên kết khu vực có thể hỗ trợ hội nhập toàn cầu.",
+          "sourceIds": [
+            "g11-asean-econ"
+          ]
+        },
+        {
+          "id": "geo11-b02-t3",
+          "title": "Cơ hội và sự phụ thuộc",
+          "body": "Mở rộng thị trường tạo điều kiện chuyên môn hóa và tiếp nhận công nghệ. Sự phụ thuộc vào ít nhà cung cấp hoặc thị trường cũng làm cú sốc lan truyền nhanh hơn.",
+          "summary": "Liên kết sản xuất có thể truyền cả cơ hội và rủi ro.",
+          "sourceIds": [
+            "g11-gvc-topic"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Theo dõi luồng hàng, vốn và tri thức.",
+        "Hai quá trình có quan hệ tương hỗ.",
+        "Đánh giá cả lợi ích và khả năng chống chịu."
+      ],
+      "application": {
+        "title": "Theo dấu một sản phẩm",
+        "text": "Chọn một sản phẩm, tìm nguồn chính thức về ba công đoạn và địa điểm; nêu lý do phân bố, ghi rõ phần nào đã có bằng chứng.",
+        "sourceIds": [
+          "g11-gvc",
+          "g11-asean-econ"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b03",
+      "overview": "Bài thực hành dùng bằng chứng để cân nhắc cơ hội và thách thức của hội nhập trong một tình huống cụ thể.",
+      "objectives": [
+        "Chọn câu hỏi nghiên cứu hẹp.",
+        "Phân biệt bằng chứng và suy luận.",
+        "Đề xuất giải pháp có căn cứ."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b03-t1",
+          "title": "Xây dựng tình huống",
+          "body": "Chọn một ngành hoặc doanh nghiệp giả định thay vì kết luận chung cho mọi nền kinh tế. Lập hai nhóm tác động: mở rộng cơ hội và tăng yêu cầu thích ứng.",
+          "summary": "Một nghiên cứu cần xác định rõ đối tượng.",
+          "sourceIds": [
+            "g11-gvc"
+          ]
+        },
+        {
+          "id": "geo11-b03-t2",
+          "title": "Đọc bằng chứng",
+          "body": "Đối chiếu quy định thương mại với thông tin về công nghệ, lao động và vận tải. Thuế giảm chỉ tạo cơ hội; khả năng tận dụng còn phụ thuộc năng lực đáp ứng tiêu chuẩn.",
+          "summary": "Giảm thuế không tự bảo đảm doanh nghiệp có thêm đơn hàng.",
+          "sourceIds": [
+            "g11-wto"
+          ]
+        },
+        {
+          "id": "geo11-b03-t3",
+          "title": "Viết kết luận",
+          "body": "Mỗi nhận định nên nối bằng chứng, cơ chế tác động và hệ quả dự kiến. Đề xuất đào tạo, đa dạng hóa nguồn cung hoặc cải thiện logistics phải gắn đúng thách thức đã phân tích.",
+          "summary": "Giải pháp cần tương ứng với thách thức.",
+          "sourceIds": [
+            "g11-gvc-topic"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không suy nguyên nhân từ một biến động.",
+        "Ghi năm và nguồn tư liệu.",
+        "Tách cơ hội với kết quả thực tế."
+      ],
+      "application": {
+        "title": "Bản tư vấn ngắn",
+        "text": "Với xưởng may giả định muốn xuất khẩu, lập bảng cơ hội–thách thức–bằng chứng–giải pháp; chỉ ra dữ liệu còn thiếu trước khi khuyến nghị.",
+        "sourceIds": [
+          "g11-wto",
+          "g11-gvc"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b04",
+      "overview": "Các vấn đề xuyên biên giới đòi hỏi phối hợp quốc tế, nhưng mỗi tổ chức có chức năng khác nhau.",
+      "objectives": [
+        "Phân biệt vai trò tổ chức.",
+        "Giải thích tính toàn cầu của an ninh.",
+        "Liên hệ các dạng rủi ro."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b04-t1",
+          "title": "Hợp tác và thể chế",
+          "body": "Liên hợp quốc tạo diễn đàn hợp tác về hòa bình, phát triển và quyền con người. Tổ chức quốc tế hỗ trợ phối hợp nhưng không xóa trách nhiệm của từng quốc gia.",
+          "summary": "Liên hợp quốc có vai trò diễn đàn hợp tác quốc tế.",
+          "sourceIds": [
+            "g11-un"
+          ]
+        },
+        {
+          "id": "geo11-b04-t2",
+          "title": "Thương mại và tài chính",
+          "body": "WTO tập trung vào quy tắc thương mại giữa các nền kinh tế, còn IMF hỗ trợ hợp tác tiền tệ và ổn định tài chính. Phân biệt chức năng giúp chọn đúng nguồn khi nghiên cứu một vấn đề.",
+          "summary": "WTO và IMF có trọng tâm hoạt động khác nhau.",
+          "sourceIds": [
+            "g11-wto",
+            "g11-imf"
+          ]
+        },
+        {
+          "id": "geo11-b04-t3",
+          "title": "An ninh liên thông",
+          "body": "Thiếu nước, mất mùa và gián đoạn năng lượng có thể ảnh hưởng sức khỏe, sinh kế và trao đổi hàng hóa. Các rủi ro có thể vượt biên giới nên cần chia sẻ thông tin và phối hợp ứng phó.",
+          "summary": "Rủi ro nước, lương thực và năng lượng có thể liên thông.",
+          "sourceIds": [
+            "g11-un",
+            "g11-water-arab"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ghép đúng tổ chức với chức năng.",
+        "An ninh gắn với đời sống con người.",
+        "Hợp tác cần dữ liệu đáng tin cậy."
+      ],
+      "application": {
+        "title": "Vẽ chuỗi tác động",
+        "text": "Giải thích chuỗi hạn hán → thiếu nước → giảm sản xuất → sức ép lương thực; đề xuất một biện pháp địa phương và một nội dung hợp tác quốc tế.",
+        "sourceIds": [
+          "g11-un",
+          "g11-water-arab"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b05",
+      "overview": "Kinh tế tri thức được tìm hiểu qua vai trò của học tập, nghiên cứu và đổi mới trong tạo giá trị.",
+      "objectives": [
+        "Nhận diện hoạt động dựa vào tri thức.",
+        "Chọn chỉ báo phù hợp.",
+        "Viết báo cáo có dẫn chứng."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b05-t1",
+          "title": "Tri thức tạo giá trị",
+          "body": "Tri thức giúp cải tiến quy trình, sản phẩm và cách tổ chức sản xuất. Vai trò này xuất hiện trong cả nông nghiệp, công nghiệp và dịch vụ, chứ không chỉ ở ngành phần mềm.",
+          "summary": "Tri thức có thể nâng hiệu quả của nhiều ngành.",
+          "sourceIds": [
+            "g11-knowledge"
+          ]
+        },
+        {
+          "id": "geo11-b05-t2",
+          "title": "Chọn bằng chứng",
+          "body": "Có thể tìm chỉ tiêu về nghiên cứu, kỹ năng lao động hoặc ứng dụng công nghệ. Cần ghi định nghĩa, năm và phạm vi vì chi nghiên cứu không đồng nghĩa ngay với kết quả đổi mới.",
+          "summary": "Chỉ tiêu đầu vào không tự phản ánh kết quả đổi mới.",
+          "sourceIds": [
+            "g11-knowledge"
+          ]
+        },
+        {
+          "id": "geo11-b05-t3",
+          "title": "Tổ chức báo cáo",
+          "body": "Báo cáo nên gồm câu hỏi, bằng chứng, giải thích cơ chế và kết luận có giới hạn. Ví dụ cảm biến tưới cần làm rõ thông tin được dùng ra sao để điều chỉnh nước và lao động.",
+          "summary": "Báo cáo phải giải thích cách tri thức tác động đến sản xuất.",
+          "sourceIds": [
+            "g11-moet-guide"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Xem trọng kỹ năng và học tập.",
+        "Phân biệt đầu vào với kết quả.",
+        "Dẫn nguồn cho từng bằng chứng."
+      ],
+      "application": {
+        "title": "Nông trại dùng cảm biến",
+        "text": "Với tình huống giả định, mô tả cảm biến độ ẩm hỗ trợ quyết định tưới; nêu dữ liệu cần có để kiểm tra liệu năng suất và lượng nước dùng có thay đổi.",
+        "sourceIds": [
+          "g11-knowledge"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b06",
+      "overview": "Mỹ La-tinh có thiên nhiên và xã hội đa dạng; cần phân tích quan hệ giữa không gian, tài nguyên và cơ hội sống.",
+      "objectives": [
+        "Nhận diện phân hóa tự nhiên.",
+        "Giải thích một hệ quả địa hình.",
+        "Phân tích bất bình đẳng cơ hội."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b06-t1",
+          "title": "Không gian và tài nguyên",
+          "body": "Lãnh thổ trải qua nhiều vĩ độ, địa hình và môi trường tự nhiên nên có nguồn lực đa dạng. Điều kiện khai thác khác nhau giữa đồng bằng, vùng núi và khu vực rừng nhiệt đới.",
+          "summary": "Môi trường tự nhiên đa dạng tạo nhiều loại nguồn lực.",
+          "sourceIds": [
+            "g11-lac-resources"
+          ]
+        },
+        {
+          "id": "geo11-b06-t2",
+          "title": "Địa hình và khí hậu",
+          "body": "Dãy An-đét tác động đường đi của không khí ẩm và làm khí hậu phân hóa theo sườn núi. Sự tương phản giữa lưu vực A-ma-dôn ẩm và vùng A-ta-ca-ma khô cho thấy cần đọc đồng thời địa hình và gió.",
+          "summary": "An-đét góp phần phân hóa lượng mưa theo không gian.",
+          "sourceIds": [
+            "g11-andes"
+          ]
+        },
+        {
+          "id": "geo11-b06-t3",
+          "title": "Dân cư và cơ hội",
+          "body": "Lịch sử cư trú tạo nên đời sống văn hóa đa dạng, là nguồn lực cho giao lưu và du lịch. Bất bình đẳng về thu nhập và tiếp cận dịch vụ làm khả năng hưởng lợi từ tăng trưởng không đồng đều.",
+          "summary": "Bất bình đẳng làm cơ hội hưởng lợi khác nhau.",
+          "sourceIds": [
+            "g11-lac-inequality"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc tự nhiên theo quan hệ.",
+        "Tôn trọng sự đa dạng văn hóa.",
+        "Tránh quy kết đặc điểm cho mọi quốc gia."
+      ],
+      "application": {
+        "title": "Giải thích một tuyến tham quan",
+        "text": "Chọn tuyến giả định từ đồng bằng lên núi; dự kiến sự thay đổi khí hậu, giao thông và sinh kế, sau đó chỉ rõ thông tin bản đồ cần kiểm tra.",
+        "sourceIds": [
+          "g11-andes",
+          "g11-lac-resources"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b07",
+      "overview": "Kinh tế Mỹ La-tinh cần được phân tích qua cơ cấu sản xuất, liên kết thị trường và cách sử dụng tài nguyên.",
+      "objectives": [
+        "Nhận diện thế mạnh nguồn lực.",
+        "Giải thích rủi ro phụ thuộc.",
+        "Đề xuất hướng nâng giá trị."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b07-t1",
+          "title": "Sản xuất dựa vào nguồn lực",
+          "body": "Tài nguyên đất, nước và khoáng sản tạo điều kiện cho nông nghiệp hàng hóa, khai khoáng và chế biến. Lợi ích kinh tế phụ thuộc cả công nghệ, hạ tầng và cách quản lí tác động môi trường.",
+          "summary": "Tài nguyên chỉ là một phần điều kiện phát triển.",
+          "sourceIds": [
+            "g11-lac-resources"
+          ]
+        },
+        {
+          "id": "geo11-b07-t2",
+          "title": "Cơ cấu và thị trường",
+          "body": "Xuất khẩu nguyên liệu có thể đem lại ngoại tệ nhưng dễ chịu tác động khi giá thế giới biến động. Chế biến sâu và phát triển dịch vụ liên quan có thể giữ lại nhiều giá trị hơn trong nền kinh tế.",
+          "summary": "Phụ thuộc nguyên liệu làm kinh tế nhạy với biến động giá.",
+          "sourceIds": [
+            "g11-gvc-topic",
+            "g11-lac-resources"
+          ]
+        },
+        {
+          "id": "geo11-b07-t3",
+          "title": "Tăng trưởng bao trùm",
+          "body": "Tăng quy mô sản xuất chưa bảo đảm mọi nhóm dân cư cải thiện sinh kế như nhau. Đầu tư kỹ năng, hạ tầng và dịch vụ cơ bản giúp mở rộng cơ hội tham gia thị trường.",
+          "summary": "Tăng trưởng cần đi cùng mở rộng cơ hội.",
+          "sourceIds": [
+            "g11-lac-inequality"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phân tích cơ cấu thay vì chỉ tổng GDP.",
+        "Xem xét biến động thị trường quốc tế.",
+        "Kết hợp hiệu quả và tính bền vững."
+      ],
+      "application": {
+        "title": "Hai con đường xuất khẩu",
+        "text": "So sánh xuất hạt thô với chế biến thành sản phẩm đóng gói trong tình huống giả định; nêu thêm yêu cầu về vốn, kỹ năng, tiêu chuẩn và môi trường.",
+        "sourceIds": [
+          "g11-gvc-topic",
+          "g11-lac-resources"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b08",
+      "overview": "Báo cáo về Bra-xin cần kết nối bản đồ lãnh thổ với chỉ tiêu kinh tế và điều kiện sống có mốc năm.",
+      "objectives": [
+        "Chọn dữ liệu Bra-xin từ IBGE.",
+        "Mô tả phân hóa bằng bằng chứng.",
+        "Tổng hợp báo cáo ngắn."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b08-t1",
+          "title": "Đọc lãnh thổ",
+          "body": "Xác định các vùng, mạng lưới đô thị và những trục giao thông trên bản đồ chính thức. Dùng bản đồ để đặt câu hỏi về sự khác biệt giữa các địa bàn trước khi tìm số liệu.",
+          "summary": "Bản đồ giúp xác định câu hỏi về phân hóa lãnh thổ.",
+          "sourceIds": [
+            "g11-brazil"
+          ]
+        },
+        {
+          "id": "geo11-b08-t2",
+          "title": "Đô thị và xã hội",
+          "body": "Kết quả điều tra 2022 của IBGE cho thấy dân cư Bra-xin tập trung chủ yếu ở đô thị. Khi phân tích, cần xem thêm nhà ở, việc làm và dịch vụ vì tỷ lệ đô thị cao chưa đủ chứng minh chất lượng sống.",
+          "summary": "Đô thị hóa cao chưa tự chứng minh chất lượng sống cao.",
+          "sourceIds": [
+            "g11-brazil-urban"
+          ]
+        },
+        {
+          "id": "geo11-b08-t3",
+          "title": "Xử lí và trình bày",
+          "body": "Chọn cùng năm cho các chỉ tiêu và giữ nguyên đơn vị khi so sánh vùng. Nếu tính tỷ trọng, lấy giá trị bộ phận chia tổng tương ứng rồi nhân 100, đồng thời kiểm tra tổng các phần.",
+          "summary": "Tỷ trọng phải dùng bộ phận và tổng cùng phạm vi.",
+          "sourceIds": [
+            "g11-moet-guide"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ưu tiên số liệu IBGE.",
+        "Gắn mọi con số với năm.",
+        "Kết luận vừa sức với dữ liệu."
+      ],
+      "application": {
+        "title": "Đề cương báo cáo Bra-xin",
+        "text": "Tạo một trang gồm bản đồ định vị, bảng ba chỉ tiêu cùng năm, hai nhận xét và một giới hạn; ghi riêng dữ liệu điều tra và dữ liệu ước tính.",
+        "sourceIds": [
+          "g11-brazil",
+          "g11-brazil-urban"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b09",
+      "overview": "EU thể hiện mức liên kết khu vực sâu qua thị trường chung, thể chế và hợp tác giữa các thành viên.",
+      "objectives": [
+        "Giải thích bốn quyền lưu chuyển.",
+        "Phân biệt các phạm vi liên kết.",
+        "Đánh giá tác động thị trường chung."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b09-t1",
+          "title": "Thị trường chung",
+          "body": "Thị trường chung hỗ trợ lưu chuyển hàng hóa, dịch vụ, vốn và con người giữa các thành viên. Giảm trở ngại giúp doanh nghiệp mở rộng thị trường và tổ chức chuỗi cung ứng xuyên biên giới.",
+          "summary": "Thị trường chung dựa trên bốn quyền lưu chuyển.",
+          "sourceIds": [
+            "g11-eu-market"
+          ]
+        },
+        {
+          "id": "geo11-b09-t2",
+          "title": "Các phạm vi khác nhau",
+          "body": "Trang EU cập nhật ngày 01/01/2026 ghi nhận 27 nước thành viên. EU, khu vực đồng euro và Schengen có phạm vi khác nhau; không thể dùng một danh sách thay cho cả ba.",
+          "summary": "EU, khu vực đồng euro và Schengen không đồng nhất.",
+          "sourceIds": [
+            "g11-eu-facts"
+          ]
+        },
+        {
+          "id": "geo11-b09-t3",
+          "title": "Hợp tác và chênh lệch",
+          "body": "Thị trường rộng tạo điều kiện chuyên môn hóa, đầu tư và nghiên cứu chung. Khác biệt về nguồn lực và trình độ giữa các vùng vẫn đòi hỏi chính sách phối hợp và điều chỉnh.",
+          "summary": "Liên kết không tự xóa chênh lệch phát triển.",
+          "sourceIds": [
+            "g11-eu-market"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Nhớ cơ chế bốn quyền lưu chuyển.",
+        "Ghi ngày cho số thành viên.",
+        "Không đồng nhất EU với toàn châu Âu."
+      ],
+      "application": {
+        "title": "Theo dấu một linh kiện",
+        "text": "Giải thích vì sao xưởng ở một nước EU có thể dùng linh kiện từ nước thành viên khác; chỉ ra lợi ích về thị trường và yêu cầu phối hợp tiêu chuẩn.",
+        "sourceIds": [
+          "g11-eu-market",
+          "g11-eu-facts"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b10",
+      "overview": "Bài thực hành về công nghiệp Đức kết hợp nhận diện ngành, phân bố và cách đọc chuỗi số liệu.",
+      "objectives": [
+        "Nhận diện các ngành tiêu biểu.",
+        "Đọc đúng chỉ số sản xuất.",
+        "Viết báo cáo có giải thích."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b10-t1",
+          "title": "Cơ cấu công nghiệp",
+          "body": "Ô tô, cơ khí, hóa chất và điện là những ngành công nghiệp tiêu biểu của Đức. Cần phân tích mạng lưới cung ứng, kỹ năng và nghiên cứu để giải thích sức mạnh ngành.",
+          "summary": "Đức có thế mạnh ở ô tô, cơ khí, hóa chất và điện.",
+          "sourceIds": [
+            "g11-germany-industry"
+          ]
+        },
+        {
+          "id": "geo11-b10-t2",
+          "title": "Đọc biến động",
+          "body": "Chỉ số sản xuất đã điều chỉnh giá giúp xem thay đổi về lượng tốt hơn doanh thu danh nghĩa. So sánh theo tháng với so sánh cả năm trả lời hai câu hỏi khác nhau.",
+          "summary": "Biến động tháng không tương đương biến động cả năm.",
+          "sourceIds": [
+            "g11-germany"
+          ]
+        },
+        {
+          "id": "geo11-b10-t3",
+          "title": "Hoàn thiện báo cáo",
+          "body": "Dùng bản đồ xác định trung tâm công nghiệp, sau đó ghép dữ liệu ngành theo cùng kỳ. Mỗi nhận xét cần nêu xu hướng, dẫn chứng và yếu tố có thể giải thích, tránh kết luận một nguyên nhân duy nhất.",
+          "summary": "Báo cáo cần nối phân bố với cơ cấu và biến động.",
+          "sourceIds": [
+            "g11-moet-guide"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chọn chỉ tiêu đúng câu hỏi.",
+        "Phân biệt giá trị với sản lượng.",
+        "Đọc kỹ kỳ so sánh."
+      ],
+      "application": {
+        "title": "Một biểu đồ, hai nhận xét",
+        "text": "Chọn chuỗi chỉ số sản xuất Đức có năm gốc rõ; vẽ biểu đồ đường, nhận xét xu hướng dài hơn và một biến động ngắn hạn, ghi nguồn Destatis.",
+        "sourceIds": [
+          "g11-germany",
+          "g11-germany-industry"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b11",
+      "overview": "Đông Nam Á có liên hệ chặt giữa vị trí giao thương, môi trường gió mùa và sự đa dạng dân cư.",
+      "objectives": [
+        "Giải thích lợi thế vị trí.",
+        "Liên hệ mùa mưa với sinh kế.",
+        "Phân tích sức ép môi trường."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b11-t1",
+          "title": "Vị trí kết nối",
+          "body": "Các tuyến biển qua khu vực nối Ấn Độ Dương với Thái Bình Dương và các thị trường lớn. Eo Ma-lắc-ca cho thấy lợi thế giao thương cũng đi cùng yêu cầu bảo đảm an toàn và năng lực cảng.",
+          "summary": "Ma-lắc-ca nối các tuyến hàng hải giữa hai đại dương.",
+          "sourceIds": [
+            "g11-oil-routes"
+          ]
+        },
+        {
+          "id": "geo11-b11-t2",
+          "title": "Gió mùa và nước",
+          "body": "Ở hạ lưu Mê Công, gió mùa tạo mùa mưa và mùa khô rõ, tác động lịch canh tác và dòng chảy. Không thể lấy chế độ này đại diện mọi đảo hoặc mọi địa điểm Đông Nam Á.",
+          "summary": "Mùa mưa–khô chi phối sinh kế ở hạ lưu Mê Công.",
+          "sourceIds": [
+            "g11-mekong"
+          ]
+        },
+        {
+          "id": "geo11-b11-t3",
+          "title": "Dân cư và môi trường",
+          "body": "Đô thị hóa và hoạt động sản xuất mở rộng nhu cầu đất, nước, năng lượng và dịch vụ. Quản lí rác, bảo vệ hệ sinh thái và giảm rủi ro thiên tai cần gắn với quy hoạch dân cư.",
+          "summary": "Phát triển đô thị làm tăng nhu cầu tài nguyên và dịch vụ.",
+          "sourceIds": [
+            "g11-asean-env"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phân tích vị trí qua kết nối.",
+        "Tôn trọng khác biệt trong khu vực.",
+        "Xem dân cư trong quan hệ môi trường."
+      ],
+      "application": {
+        "title": "Giải thích mùa vụ",
+        "text": "Với một điểm ở hạ lưu Mê Công, nêu vì sao mùa khô cần dự trữ nước; chỉ rõ dữ liệu mưa và dòng chảy cần tìm để kiểm tra.",
+        "sourceIds": [
+          "g11-mekong",
+          "g11-asean-env"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b12",
+      "overview": "Kinh tế Đông Nam Á phát triển nhờ phối hợp nguồn lực trong nước với liên kết sản xuất và thị trường quốc tế.",
+      "objectives": [
+        "Nhận diện liên kết các ngành.",
+        "Giải thích vai trò logistics.",
+        "Đánh giá yêu cầu phát triển bền vững."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b12-t1",
+          "title": "Nông nghiệp và chế biến",
+          "body": "Điều kiện nước và mùa vụ ảnh hưởng sản xuất nông nghiệp ở nhiều địa bàn trong khu vực. Kết nối chế biến, bảo quản và vận tải giúp sản phẩm đến thị trường với chất lượng ổn định hơn.",
+          "summary": "Nông nghiệp cần liên kết với bảo quản và chế biến.",
+          "sourceIds": [
+            "g11-mekong",
+            "g11-gvc-topic"
+          ]
+        },
+        {
+          "id": "geo11-b12-t2",
+          "title": "Công nghiệp và dịch vụ",
+          "body": "Tham gia chuỗi cung ứng tạo cơ hội phát triển chế tạo và các dịch vụ như logistics, tài chính, thông tin. Năng lực lao động và doanh nghiệp trong nước quyết định khả năng chuyển sang công đoạn có giá trị cao hơn.",
+          "summary": "Nâng kỹ năng hỗ trợ chuyển sang công đoạn giá trị cao.",
+          "sourceIds": [
+            "g11-asean-econ",
+            "g11-gvc-topic"
+          ]
+        },
+        {
+          "id": "geo11-b12-t3",
+          "title": "Không gian và bền vững",
+          "body": "Cảng biển, đô thị và hạ tầng kết nối có thể thu hút sản xuất nhưng cũng gia tăng sức ép tài nguyên. Cần phối hợp đầu tư với kiểm soát ô nhiễm và bảo tồn hệ sinh thái.",
+          "summary": "Tập trung sản xuất cần đi cùng quản lí môi trường.",
+          "sourceIds": [
+            "g11-asean-env"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc các ngành trong mối liên kết.",
+        "Phân biệt vốn đầu tư với hiệu quả.",
+        "Kết hợp tăng trưởng và môi trường."
+      ],
+      "application": {
+        "title": "Chuỗi sản phẩm nông nghiệp",
+        "text": "Vẽ chuỗi giả định từ nông trại tới người mua; chọn một khâu làm hao hụt sản phẩm, giải thích cách kho lạnh hoặc chế biến có thể cải thiện.",
+        "sourceIds": [
+          "g11-gvc-topic",
+          "g11-asean-econ"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b13",
+      "overview": "ASEAN thúc đẩy hợp tác khu vực; học về tổ chức cần cập nhật thành viên và hiểu đúng mức độ hội nhập.",
+      "objectives": [
+        "Nêu mục tiêu hợp tác ASEAN.",
+        "Cập nhật thay đổi thành viên có nguồn.",
+        "Phân tích cơ hội của Việt Nam."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b13-t1",
+          "title": "Thành viên và thời điểm",
+          "body": "Thông báo ASEAN ghi ngày 26/10/2025 Timor-Leste được kết nạp là thành viên thứ 11. Vì vậy, tư liệu nói ASEAN có 10 thành viên cần được đọc theo mốc trước thay đổi này.",
+          "summary": "Timor-Leste trở thành thành viên thứ 11 ngày 26/10/2025.",
+          "sourceIds": [
+            "g11-asean-member"
+          ]
+        },
+        {
+          "id": "geo11-b13-t2",
+          "title": "Liên kết kinh tế",
+          "body": "Cộng đồng kinh tế hướng tới khu vực tích hợp và có sức cạnh tranh, thúc đẩy hàng hóa, dịch vụ và đầu tư. Các thỏa thuận có điều kiện thực hiện; không có nghĩa mọi người được tự do lao động vô điều kiện ở mọi nước.",
+          "summary": "Hội nhập ASEAN được thực hiện qua các thỏa thuận cụ thể.",
+          "sourceIds": [
+            "g11-asean-econ"
+          ]
+        },
+        {
+          "id": "geo11-b13-t3",
+          "title": "Cơ hội và phối hợp",
+          "body": "Thị trường liên kết giúp doanh nghiệp mở rộng đối tác và tham gia mạng lưới sản xuất. Khác biệt về kỹ năng, hạ tầng và môi trường đòi hỏi hợp tác cùng năng lực thích ứng trong từng nước.",
+          "summary": "Lợi ích liên kết phụ thuộc năng lực thích ứng.",
+          "sourceIds": [
+            "g11-asean-econ",
+            "g11-asean-env"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Luôn ghi mốc cho thành viên.",
+        "Phân biệt mục tiêu với mức thực hiện.",
+        "Liên hệ hội nhập với năng lực trong nước."
+      ],
+      "application": {
+        "title": "Kiểm tra một tấm áp phích",
+        "text": "Nếu áp phích ghi ASEAN có 10 nước mà không có năm, hãy sửa chú thích bằng nguồn ASEAN và giải thích vì sao tư liệu lịch sử vẫn có thể dùng.",
+        "sourceIds": [
+          "g11-asean-member"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b14",
+      "overview": "Phân tích kinh tế đối ngoại Đông Nam Á cần phân biệt thương mại hàng hóa, dịch vụ và luồng đầu tư.",
+      "objectives": [
+        "Tính cán cân thương mại.",
+        "Phân tích cơ cấu đối tác.",
+        "Viết nhận xét đúng phạm vi."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b14-t1",
+          "title": "Chuẩn bị dữ liệu",
+          "body": "Chọn bảng có cùng năm, đơn vị và phạm vi thành viên trước khi cộng hoặc so sánh. Dữ liệu ASEAN ở các thời kỳ có thể khác phạm vi nên phải đọc chú giải, nhất là sau thay đổi thành viên.",
+          "summary": "So sánh cần thống nhất phạm vi thành viên.",
+          "sourceIds": [
+            "g11-asean-member",
+            "g11-asean-econ"
+          ]
+        },
+        {
+          "id": "geo11-b14-t2",
+          "title": "Tính và nhận xét",
+          "body": "Cán cân hàng hóa bằng trị giá xuất khẩu trừ nhập khẩu trong cùng kỳ. Tổng kim ngạch bằng xuất khẩu cộng nhập khẩu; hai phép tính thể hiện hai khía cạnh khác nhau.",
+          "summary": "Cán cân là xuất khẩu trừ nhập khẩu.",
+          "sourceIds": [
+            "g11-moet-guide"
+          ]
+        },
+        {
+          "id": "geo11-b14-t3",
+          "title": "Giải thích đối ngoại",
+          "body": "Đối chiếu cơ cấu hàng, đối tác và vị trí trong chuỗi cung ứng để giải thích biến động. Xuất siêu riêng hàng hóa không đủ kết luận toàn bộ kinh tế đối ngoại hoặc chất lượng tăng trưởng.",
+          "summary": "Một cán cân hàng hóa chưa mô tả toàn bộ kinh tế đối ngoại.",
+          "sourceIds": [
+            "g11-gvc"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ghi rõ hàng hóa hay dịch vụ.",
+        "Đọc năm và chú giải trước tính.",
+        "Dùng số liệu để dẫn chứng nhận xét."
+      ],
+      "application": {
+        "title": "Tính từ dữ liệu giả định",
+        "text": "Dữ liệu giả định phục vụ luyện tập: xuất khẩu 120, nhập khẩu 100 đơn vị tiền; tính tổng kim ngạch 220 và cán cân +20, rồi giải thích ý nghĩa từng kết quả.",
+        "sourceIds": [
+          "g11-moet-guide"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b15",
+      "overview": "Tây Nam Á có vị trí giao thương quan trọng nhưng sự khô hạn làm nước trở thành nguồn lực cần quản lí thận trọng.",
+      "objectives": [
+        "Giải thích vai trò vị trí.",
+        "Liên hệ nước với phân bố hoạt động.",
+        "Phân tích đa dạng sinh kế."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b15-t1",
+          "title": "Vị trí và kết nối",
+          "body": "Tây Nam Á nằm trên các tuyến nối châu Á với châu Âu và châu Phi. Tuyến qua vịnh Péc-xích và eo Hormuz thể hiện mối liên hệ giữa vị trí, vận tải và năng lượng.",
+          "summary": "Hormuz là cửa ngõ hàng hải của vịnh Péc-xích.",
+          "sourceIds": [
+            "g11-oil-routes"
+          ]
+        },
+        {
+          "id": "geo11-b15-t2",
+          "title": "Khí hậu và nước",
+          "body": "Ở nhiều địa bàn khô hạn, mưa ít và bốc hơi lớn làm nguồn nước trở thành hạn chế đối với sản xuất. Quản lí nước ngầm, tưới tiết kiệm và hợp tác lưu vực phải xét khả năng bổ cập và nhu cầu sử dụng.",
+          "summary": "Khô hạn làm tăng yêu cầu quản lí nguồn nước.",
+          "sourceIds": [
+            "g11-water-arab"
+          ]
+        },
+        {
+          "id": "geo11-b15-t3",
+          "title": "Cư trú và xã hội",
+          "body": "Các đô thị, vùng có nước và đầu mối giao thông thu hút hoạt động kinh tế theo những cách khác nhau. Không nên xem mọi quốc gia hoặc cộng đồng trong khu vực có cùng nguồn lực, thu nhập hay sinh kế.",
+          "summary": "Điều kiện nguồn lực và sinh kế khác nhau trong khu vực.",
+          "sourceIds": [
+            "g11-water-arab",
+            "g11-un"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đặt nước trong quan hệ với sinh kế.",
+        "Đọc vị trí qua các tuyến kết nối.",
+        "Tránh đồng nhất cả khu vực."
+      ],
+      "application": {
+        "title": "Chọn địa điểm nông nghiệp",
+        "text": "So sánh hai địa điểm giả định có nước mặt ổn định và có nước ngầm bổ cập chậm; nêu dữ liệu cần biết trước khi mở rộng diện tích tưới.",
+        "sourceIds": [
+          "g11-water-arab"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b16",
+      "overview": "Kinh tế Tây Nam Á phân hóa theo nguồn lực, kết nối thị trường và khả năng đa dạng hóa hoạt động sản xuất.",
+      "objectives": [
+        "Giải thích chuỗi giá trị dầu khí.",
+        "Phân tích hạn chế tài nguyên nước.",
+        "Đánh giá hướng đa dạng hóa."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b16-t1",
+          "title": "Năng lượng và liên kết",
+          "body": "Ở những nước giàu dầu khí, khai thác tạo liên hệ với lọc hóa dầu, vận tải và dịch vụ kỹ thuật. Giá trị thu được còn phụ thuộc chi phí, công nghệ và điều kiện thị trường.",
+          "summary": "Khai thác dầu khí liên kết với chế biến và dịch vụ.",
+          "sourceIds": [
+            "g11-oil-routes"
+          ]
+        },
+        {
+          "id": "geo11-b16-t2",
+          "title": "Nông nghiệp và nước",
+          "body": "Khô hạn hạn chế mở rộng trồng trọt ở nhiều địa bàn, nên sử dụng nước hiệu quả có ý nghĩa kinh tế. Thâm canh hoặc khử mặn cần tính chi phí năng lượng và khả năng duy trì lâu dài.",
+          "summary": "Lựa chọn sản xuất phải xét đồng thời nước và chi phí.",
+          "sourceIds": [
+            "g11-water-arab"
+          ]
+        },
+        {
+          "id": "geo11-b16-t3",
+          "title": "Đa dạng hóa và rủi ro",
+          "body": "Phát triển logistics, du lịch hoặc dịch vụ có thể giảm phụ thuộc một nguồn thu. Mỗi hướng vẫn cần nhân lực, hạ tầng và điều kiện ổn định; không tự thành công chỉ nhờ có vốn.",
+          "summary": "Đa dạng hóa đòi hỏi nhiều điều kiện ngoài vốn.",
+          "sourceIds": [
+            "g11-gvc-topic",
+            "g11-un"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phân biệt các nền kinh tế trong vùng.",
+        "Theo dõi quan hệ nước–năng lượng.",
+        "Xem cả lợi ích và tính dễ tổn thương."
+      ],
+      "application": {
+        "title": "Đánh giá một dự án giả định",
+        "text": "Với dự án rau tưới nhỏ giọt, lập bảng nhu cầu nước, năng lượng, lao động và thị trường; chỉ ra tiêu chí cần đo để đánh giá hiệu quả.",
+        "sourceIds": [
+          "g11-water-arab"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b17",
+      "overview": "Báo cáo dầu mỏ Tây Nam Á cần phân biệt trữ lượng, khai thác, tiêu dùng và xuất khẩu theo từng mốc năm.",
+      "objectives": [
+        "Phân biệt các đại lượng dầu mỏ.",
+        "Đọc tuyến vận chuyển năng lượng.",
+        "Trình bày rủi ro có căn cứ."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b17-t1",
+          "title": "Các khái niệm cần tách",
+          "body": "Trữ lượng là nguồn có thể thu hồi theo điều kiện đánh giá, còn sản lượng là lượng khai thác trong một kỳ. Nước có trữ lượng lớn không tất yếu khai thác nhiều nhất hoặc xuất khẩu toàn bộ sản lượng.",
+          "summary": "Trữ lượng và sản lượng là hai đại lượng khác nhau.",
+          "sourceIds": [
+            "g11-oil-routes"
+          ]
+        },
+        {
+          "id": "geo11-b17-t2",
+          "title": "Từ mỏ tới thị trường",
+          "body": "Trên bản đồ, nối vùng khai thác với nhà máy, đường ống, cảng và thị trường sử dụng. Điểm nghẽn hàng hải làm tuyến vận chuyển nhạy với gián đoạn, nên cần xem khả năng có tuyến thay thế.",
+          "summary": "Đường ống và cảng nối khai thác với thị trường.",
+          "sourceIds": [
+            "g11-oil-routes"
+          ]
+        },
+        {
+          "id": "geo11-b17-t3",
+          "title": "Viết báo cáo",
+          "body": "Giữ thống nhất đơn vị như thùng/ngày hoặc tấn/năm khi so sánh. Kết luận cần nêu lợi ích kinh tế, rủi ro phụ thuộc và vấn đề môi trường, đồng thời ghi giới hạn của dữ liệu.",
+          "summary": "So sánh sản lượng phải thống nhất đơn vị thời gian.",
+          "sourceIds": [
+            "g11-moet-guide"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không đánh đồng trữ lượng với dòng sản xuất.",
+        "Gắn dữ liệu với năm và đơn vị.",
+        "Đọc dầu mỏ trong mạng lưới vận tải."
+      ],
+      "application": {
+        "title": "Kiểm tra một bảng dầu mỏ",
+        "text": "Tạo bảng nguồn–năm–đơn vị cho ba chỉ tiêu đã chọn; nếu một cột là tấn/năm và cột khác là thùng/ngày, giải thích vì sao chưa thể so trực tiếp.",
+        "sourceIds": [
+          "g11-oil-routes",
+          "g11-moet-guide"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b18",
+      "overview": "Lãnh thổ Hoa Kỳ cần được xem cùng sự phân hóa địa hình và mạng lưới dân cư để giải thích nguồn lực phát triển.",
+      "objectives": [
+        "Nhận diện các miền địa hình.",
+        "Giải thích tính đa dạng nguồn lực.",
+        "Đọc phân bố đô thị có thời điểm."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b18-t1",
+          "title": "Phân hóa địa hình",
+          "body": "Ở phần lãnh thổ liền kề tại Bắc Mỹ, miền núi phía tây, đồng bằng nội địa và A-pa-lát phía đông tạo khác biệt tự nhiên. Địa hình tác động chi phí giao thông, khả năng sử dụng đất và tổ chức sản xuất.",
+          "summary": "Địa hình Hoa Kỳ phân hóa thành nhiều miền.",
+          "sourceIds": [
+            "g11-us-relief"
+          ]
+        },
+        {
+          "id": "geo11-b18-t2",
+          "title": "Không gian và kết nối",
+          "body": "Đồng bằng nội địa tạo không gian cho sản xuất và các trục vận tải, còn núi chia cắt làm hạ tầng khó xây dựng hơn. Lợi thế vị trí chỉ được phát huy khi gắn với đầu tư và công nghệ.",
+          "summary": "Địa hình vừa tạo thuận lợi vừa làm tăng chi phí kết nối.",
+          "sourceIds": [
+            "g11-us-relief"
+          ]
+        },
+        {
+          "id": "geo11-b18-t3",
+          "title": "Dân cư và đô thị",
+          "body": "Kết quả Tổng điều tra 2020 cho thấy dân cư tập trung mạnh trong các vùng đô thị thống kê. Các vùng tăng và giảm dân khác nhau nên không thể dùng mức tăng toàn quốc mô tả mọi địa bàn.",
+          "summary": "Tăng dân số không đồng đều giữa các địa bàn.",
+          "sourceIds": [
+            "g11-us-pop"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không áp một miền cho toàn lãnh thổ.",
+        "Giải thích bằng quan hệ tự nhiên–hạ tầng.",
+        "Ghi mốc khi dùng dữ liệu dân cư."
+      ],
+      "application": {
+        "title": "Đọc hai lớp bản đồ",
+        "text": "Đặt bản đồ địa hình cạnh bản đồ dân cư 2020; chọn một khu vực, nêu một quan hệ có thể giải thích và một yếu tố kinh tế cần tìm thêm.",
+        "sourceIds": [
+          "g11-us-relief",
+          "g11-us-pop"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b19",
+      "overview": "Sức mạnh kinh tế Hoa Kỳ gắn với liên kết giữa công nghệ, thị trường, dịch vụ và các vùng sản xuất chuyên môn hóa.",
+      "objectives": [
+        "Phân tích liên kết ngành.",
+        "Giải thích chuyên môn hóa nông nghiệp.",
+        "Đọc đúng giá trị gia tăng."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b19-t1",
+          "title": "Dịch vụ và sản xuất",
+          "body": "Tài chính, thông tin, nghiên cứu và vận tải phục vụ cả tiêu dùng lẫn sản xuất. Khi tính đóng góp GDP, giá trị gia tăng giúp tránh cộng lặp toàn bộ doanh thu qua các công đoạn.",
+          "summary": "Giá trị gia tăng giúp tránh tính trùng đầu vào trung gian.",
+          "sourceIds": [
+            "g11-us-gdp"
+          ]
+        },
+        {
+          "id": "geo11-b19-t2",
+          "title": "Nông nghiệp hàng hóa",
+          "body": "Ngô tập trung ở vùng nội địa thuận lợi và liên kết với thức ăn chăn nuôi, chế biến, nhiên liệu. Sự chuyên môn hóa phản ánh cả điều kiện tự nhiên lẫn thị trường và hạ tầng.",
+          "summary": "Ngô gắn với nhiều ngành chế biến và sử dụng khác nhau.",
+          "sourceIds": [
+            "g11-us-farm"
+          ]
+        },
+        {
+          "id": "geo11-b19-t3",
+          "title": "Mạng lưới và đổi mới",
+          "body": "Các công đoạn sản xuất có thể phân bố ở nhiều địa bàn hoặc quốc gia theo lợi thế khác nhau. Kỹ năng, nghiên cứu và kết nối doanh nghiệp hỗ trợ giữ lại những hoạt động có giá trị cao.",
+          "summary": "Mạng lưới sản xuất liên kết các lợi thế địa điểm.",
+          "sourceIds": [
+            "g11-gvc-topic"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc ngành qua các liên kết.",
+        "Không nhầm doanh thu với đóng góp GDP.",
+        "Chuyên môn hóa có nhiều nguyên nhân."
+      ],
+      "application": {
+        "title": "Theo dấu hạt ngô",
+        "text": "Lập chuỗi giả định nông trại–kho–nhà máy thức ăn–trang trại chăn nuôi; giải thích vì sao nguồn nguyên liệu và giao thông ảnh hưởng vị trí nhà máy.",
+        "sourceIds": [
+          "g11-us-farm",
+          "g11-us-gdp"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b20",
+      "overview": "Lãnh thổ rộng và khí hậu phân hóa làm nguồn lực, khả năng kết nối và cư trú của Liên bang Nga khác nhau rõ theo không gian.",
+      "objectives": [
+        "Nhận diện phạm vi Á–Âu.",
+        "Liên hệ khí hậu với khai thác.",
+        "Giải thích dân cư không đều."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b20-t1",
+          "title": "Địa hình và lãnh thổ",
+          "body": "Liên bang Nga trải trên phần phía đông châu Âu và phía bắc châu Á. Đồng bằng ở phần châu Âu và Tây Xi-bia tương phản với nhiều vùng cao hơn ở phía đông.",
+          "summary": "Nga có lãnh thổ trải trên hai châu lục.",
+          "sourceIds": [
+            "g11-russia-relief",
+            "g11-russia-pop"
+          ]
+        },
+        {
+          "id": "geo11-b20-t2",
+          "title": "Khí hậu và nguồn lực",
+          "body": "Khí hậu lạnh ở phần lớn lãnh thổ làm thời gian sinh trưởng và điều kiện xây dựng bị hạn chế. Tài nguyên phong phú chỉ trở thành lợi thế kinh tế khi giải quyết được công nghệ, lao động và vận tải.",
+          "summary": "Khí hậu lạnh có thể tăng chi phí khai thác.",
+          "sourceIds": [
+            "g11-russia-relief",
+            "g11-russia-minerals"
+          ]
+        },
+        {
+          "id": "geo11-b20-t3",
+          "title": "Phân bố dân cư",
+          "body": "Lãnh thổ rộng không dẫn tới dân cư phân bố đều, nhất là tại các vùng lạnh và xa trung tâm. Khi phân tích mật độ, cần xem thêm lịch sử phát triển và mạng lưới đô thị, không quy mọi khác biệt cho khí hậu.",
+          "summary": "Mật độ dân cư chịu tác động của nhiều yếu tố.",
+          "sourceIds": [
+            "g11-russia-pop"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đặt nguồn lực trong điều kiện khai thác.",
+        "Xem khí hậu cùng hạ tầng.",
+        "Tránh lấy trung bình mô tả mọi vùng."
+      ],
+      "application": {
+        "title": "Đánh giá địa điểm giả định",
+        "text": "So sánh hai điểm khai khoáng gần đường sắt và xa hạ tầng trong vùng lạnh; nêu các chi phí phải khảo sát trước khi kết luận điểm nào thuận lợi hơn.",
+        "sourceIds": [
+          "g11-russia-relief",
+          "g11-russia-minerals"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b21",
+      "overview": "Kinh tế Liên bang Nga được phân tích qua nguồn lực công nghiệp, lãnh thổ sản xuất và kết nối thị trường.",
+      "objectives": [
+        "Giải thích vai trò tài nguyên.",
+        "Phân tích tác động khoảng cách.",
+        "Đánh giá đa dạng hóa cơ cấu."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b21-t1",
+          "title": "Công nghiệp và nguồn lực",
+          "body": "Nguồn khoáng sản và năng lượng tạo cơ sở cho khai thác, luyện kim và các ngành chế biến liên quan. Hiệu quả phụ thuộc cả kỹ thuật, giá thị trường và khả năng đưa sản phẩm tới nơi sử dụng.",
+          "summary": "Nguồn lực khoáng sản liên kết với công nghiệp chế biến.",
+          "sourceIds": [
+            "g11-russia-minerals"
+          ]
+        },
+        {
+          "id": "geo11-b21-t2",
+          "title": "Phân bố và giao thông",
+          "body": "Khoảng cách lớn giữa mỏ, trung tâm công nghiệp và thị trường làm giao thông có vai trò quan trọng. Đường ống, đường sắt và cảng nối các khâu nhưng đòi hỏi đầu tư và bảo dưỡng.",
+          "summary": "Khoảng cách làm tăng vai trò của mạng lưới vận tải.",
+          "sourceIds": [
+            "g11-russia-oil"
+          ]
+        },
+        {
+          "id": "geo11-b21-t3",
+          "title": "Rủi ro và chuyển dịch",
+          "body": "Phụ thuộc mạnh vào hàng nguyên liệu làm nguồn thu nhạy với giá và điều kiện thị trường. Đa dạng hóa sản phẩm, nâng chế biến và kỹ năng là những hướng cần đánh giá bằng bằng chứng cụ thể.",
+          "summary": "Phụ thuộc nguyên liệu làm tăng nhạy cảm với biến động.",
+          "sourceIds": [
+            "g11-gvc-topic",
+            "g11-russia-oil"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phân biệt nguồn lực với hiệu quả.",
+        "Đọc công nghiệp theo chuỗi kết nối.",
+        "Gắn nhận xét biến động với mốc năm."
+      ],
+      "application": {
+        "title": "Giải thích một tuyến sản xuất",
+        "text": "Chọn chuỗi giả định mỏ–nhà máy–cảng; phân tích một lợi ích và một hạn chế của khoảng cách, đồng thời nêu dữ liệu cần có về chi phí vận tải.",
+        "sourceIds": [
+          "g11-russia-oil",
+          "g11-russia-minerals"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b22",
+      "overview": "Thực hành dầu khí Nga tập trung đọc quan hệ giữa vùng khai thác, hạ tầng vận chuyển và thị trường theo cùng kỳ dữ liệu.",
+      "objectives": [
+        "Đọc bản đồ dầu khí.",
+        "Phân biệt các dòng năng lượng.",
+        "Tính chỉ tiêu tăng trưởng đúng."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b22-t1",
+          "title": "Xác định vùng khai thác",
+          "body": "Tây Xi-bia là một vùng quan trọng trong mạng lưới dầu khí Nga được EIA phân tích năm 2025. Đọc bản đồ cần xác định đồng thời mỏ, đường ống và cửa ngõ xuất sản phẩm.",
+          "summary": "Tây Xi-bia có vai trò quan trọng trong dầu khí Nga.",
+          "sourceIds": [
+            "g11-russia-oil"
+          ]
+        },
+        {
+          "id": "geo11-b22-t2",
+          "title": "Tách các đại lượng",
+          "body": "Khai thác, tiêu dùng trong nước và xuất khẩu là các dòng khác nhau nên cần bảng riêng. Không cộng trực tiếp dầu và khí nếu khác đơn vị hoặc chưa có hệ số quy đổi phù hợp.",
+          "summary": "Dầu và khí khác đơn vị không được cộng trực tiếp.",
+          "sourceIds": [
+            "g11-russia-oil"
+          ]
+        },
+        {
+          "id": "geo11-b22-t3",
+          "title": "Phân tích chuỗi thời gian",
+          "body": "Chỉ số phát triển bằng giá trị năm sau chia năm gốc rồi nhân 100. Mức tăng phần trăm phải trừ 100 khỏi chỉ số này, tránh gọi chỉ số 120% là tăng 120%.",
+          "summary": "Chỉ số 120% tương ứng tăng 20% so với năm gốc.",
+          "sourceIds": [
+            "g11-moet-guide"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ghi rõ mốc của sơ đồ.",
+        "Không trộn sản lượng và xuất khẩu.",
+        "Phân biệt chỉ số với mức tăng."
+      ],
+      "application": {
+        "title": "Tính từ dữ liệu giả định",
+        "text": "Dữ liệu giả định phục vụ luyện tập: sản lượng hai kỳ 80 và 100 đơn vị; tính chỉ số 125%, mức tăng 25%, rồi nêu vì sao chưa suy ra xuất khẩu.",
+        "sourceIds": [
+          "g11-moet-guide",
+          "g11-russia-oil"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b23",
+      "overview": "Nhật Bản cho thấy tác động đồng thời của lãnh thổ hải đảo, hoạt động kiến tạo và cơ cấu dân số đến phát triển.",
+      "objectives": [
+        "Giải thích nguy cơ kiến tạo.",
+        "Liên hệ địa hình với cư trú.",
+        "Phân tích tác động già hóa."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b23-t1",
+          "title": "Hải đảo và địa hình",
+          "body": "Nhật Bản có lãnh thổ hải đảo, nhiều núi và không gian đồng bằng hạn chế. Điều này làm đất đai cho cư trú, nông nghiệp và hạ tầng cần được sử dụng cẩn trọng.",
+          "summary": "Địa hình nhiều núi hạn chế không gian đồng bằng.",
+          "sourceIds": [
+            "g11-japan"
+          ]
+        },
+        {
+          "id": "geo11-b23-t2",
+          "title": "Kiến tạo và thiên tai",
+          "body": "Các mảng kiến tạo tương tác quanh Nhật Bản tạo nguy cơ động đất và sóng thần. Quan trắc, cảnh báo, quy chuẩn xây dựng và luyện tập ứng phó giúp giảm thiệt hại nhưng không loại bỏ hoàn toàn nguy cơ.",
+          "summary": "Tương tác mảng kiến tạo gây nguy cơ động đất.",
+          "sourceIds": [
+            "g11-japan-quake"
+          ]
+        },
+        {
+          "id": "geo11-b23-t3",
+          "title": "Dân số và xã hội",
+          "body": "Già hóa dân số làm tăng nhu cầu chăm sóc và tạo sức ép với cung lao động. Phân tích cần kết hợp cơ cấu tuổi với năng suất, kỹ năng và sự tham gia lao động của các nhóm dân cư.",
+          "summary": "Già hóa tác động cả lao động và nhu cầu dịch vụ.",
+          "sourceIds": [
+            "g11-japan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Gắn thiên tai với cơ chế kiến tạo.",
+        "Không suy thời điểm động đất từ bài học.",
+        "Xem cơ cấu dân số cùng năng lực thích ứng."
+      ],
+      "application": {
+        "title": "Thiết kế khu dân cư giả định",
+        "text": "Nêu ba loại thông tin cần biết trước khi đặt khu dân cư ven biển Nhật Bản: địa hình, bản đồ nguy cơ và tuyến sơ tán; giải thích chức năng từng loại.",
+        "sourceIds": [
+          "g11-japan-quake",
+          "g11-japan"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b24",
+      "overview": "Kinh tế Nhật Bản cần được nhìn qua năng lực công nghệ, liên kết sản xuất và sử dụng hiệu quả nguồn lực hạn chế.",
+      "objectives": [
+        "Giải thích vai trò công nghệ.",
+        "Phân tích liên kết nhập khẩu–chế biến.",
+        "Đánh giá yêu cầu bền vững."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b24-t1",
+          "title": "Công nghiệp và tri thức",
+          "body": "Công nghệ, kỹ năng và tổ chức sản xuất giúp tạo sản phẩm có giá trị cao. Phân tích công nghiệp cần xem chất lượng, mạng lưới cung ứng và năng suất, không chỉ số lượng sản phẩm.",
+          "summary": "Kỹ năng và tổ chức sản xuất góp phần tạo giá trị.",
+          "sourceIds": [
+            "g11-knowledge",
+            "g11-gvc-topic"
+          ]
+        },
+        {
+          "id": "geo11-b24-t2",
+          "title": "Liên kết với thị trường",
+          "body": "Với nền sản xuất chế tạo, nguyên liệu nhập khẩu và hàng xuất khẩu có thể nằm trong cùng chuỗi giá trị. Cảng, vận tải và dịch vụ hỗ trợ vì vậy ảnh hưởng hoạt động công nghiệp.",
+          "summary": "Nhập khẩu có thể cung cấp đầu vào cho xuất khẩu.",
+          "sourceIds": [
+            "g11-japan-trade",
+            "g11-gvc"
+          ]
+        },
+        {
+          "id": "geo11-b24-t3",
+          "title": "Hiệu quả nguồn lực",
+          "body": "Không gian đất sản xuất hạn chế làm việc nâng năng suất và giảm thất thoát có ý nghĩa. Đánh giá phát triển còn cần xem tiêu hao năng lượng, môi trường và nhu cầu của xã hội già hóa.",
+          "summary": "Hiệu quả cần xét cả sử dụng tài nguyên và nhu cầu xã hội.",
+          "sourceIds": [
+            "g11-japan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Giải thích sức mạnh bằng năng lực.",
+        "Đọc nhập khẩu trong quan hệ sản xuất.",
+        "Không chỉ dùng thứ hạng để mô tả kinh tế."
+      ],
+      "application": {
+        "title": "Hai nhà máy giả định",
+        "text": "So sánh nhà máy chỉ tăng số lao động với nhà máy cải tiến quy trình; nêu các chỉ tiêu năng suất, chất lượng và năng lượng cần đo trước khi kết luận hiệu quả.",
+        "sourceIds": [
+          "g11-knowledge",
+          "g11-gvc-topic"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b25",
+      "overview": "Báo cáo kinh tế đối ngoại Nhật Bản cần chọn đúng phạm vi và kỳ thống kê trước khi tính toán.",
+      "objectives": [
+        "Tra cứu nguồn hải quan Nhật Bản.",
+        "Tính và đọc cán cân thương mại.",
+        "Phân biệt thương mại và đầu tư."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b25-t1",
+          "title": "Lựa chọn chuỗi dữ liệu",
+          "body": "Thống kê hải quan Nhật Bản cung cấp chuỗi xuất–nhập khẩu hàng hóa theo thời gian. Phải phân biệt năm dương lịch với năm tài chính, đồng yên với ngoại tệ và số sơ bộ với số cố định.",
+          "summary": "Kỳ năm tài chính khác kỳ năm dương lịch.",
+          "sourceIds": [
+            "g11-japan-trade"
+          ]
+        },
+        {
+          "id": "geo11-b25-t2",
+          "title": "Đọc hàng và đối tác",
+          "body": "So sánh cơ cấu hàng và thị trường để nhận diện liên kết sản xuất, nguồn đầu vào và đầu ra. Trị giá thương mại thay đổi có thể do lượng hàng, giá hoặc tỷ giá nên chưa đủ xác định một nguyên nhân.",
+          "summary": "Trị giá thương mại chịu tác động của cả lượng và giá.",
+          "sourceIds": [
+            "g11-japan-trade"
+          ]
+        },
+        {
+          "id": "geo11-b25-t3",
+          "title": "Kết luận có giới hạn",
+          "body": "Thương mại hàng hóa, dịch vụ và đầu tư trực tiếp phản ánh các dạng quan hệ khác nhau. Báo cáo nên trình bày riêng từng dạng và chỉ tổng hợp khi định nghĩa, đơn vị và phạm vi phù hợp.",
+          "summary": "Không đồng nhất thương mại hàng hóa với mọi hoạt động đối ngoại.",
+          "sourceIds": [
+            "g11-gvc"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chọn cùng kỳ và tiền tệ.",
+        "Không suy lượng từ trị giá.",
+        "Dẫn nguồn dưới bảng và biểu đồ."
+      ],
+      "application": {
+        "title": "Kiểm tra phép tính",
+        "text": "Dữ liệu giả định phục vụ luyện tập: xuất khẩu 90, nhập khẩu 100 đơn vị tiền; cán cân bằng −10, chưa đủ kết luận nền kinh tế suy thoái hoặc mọi ngành kém cạnh tranh.",
+        "sourceIds": [
+          "g11-japan-trade"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b26",
+      "overview": "Trung Quốc có sự phân hóa tự nhiên lớn, làm điều kiện sử dụng đất, nước và kết nối lãnh thổ khác nhau.",
+      "objectives": [
+        "Giải thích địa thế tây–đông.",
+        "Liên hệ gió mùa với nước.",
+        "Đọc dân cư từ dữ liệu cùng phạm vi."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b26-t1",
+          "title": "Địa thế và sông ngòi",
+          "body": "Địa thế nhìn chung cao ở phía tây và thấp dần về phía đông. Sự chênh cao tạo khác biệt địa hình, hướng dòng chảy và điều kiện giao thông giữa các địa bàn.",
+          "summary": "Địa thế Trung Quốc thấp dần từ tây sang đông.",
+          "sourceIds": [
+            "g11-china-relief"
+          ]
+        },
+        {
+          "id": "geo11-b26-t2",
+          "title": "Khí hậu phân hóa",
+          "body": "Vị trí lục địa, khoảng cách tới biển và địa hình làm khí hậu khác nhau rõ theo không gian. Gió mùa ảnh hưởng nguồn ẩm phía đông, trong khi nhiều vùng nội địa khô hơn và cần quản lí nước thận trọng.",
+          "summary": "Khoảng cách tới biển góp phần phân hóa nguồn ẩm.",
+          "sourceIds": [
+            "g11-china-climate"
+          ]
+        },
+        {
+          "id": "geo11-b26-t3",
+          "title": "Dân cư và không gian",
+          "body": "Khi đọc dữ liệu dân cư, cần xác định năm, địa bàn và phương pháp thống kê trước khi so sánh. Giải thích phân bố phải kết hợp điều kiện tự nhiên với việc làm, hạ tầng và lịch sử phát triển.",
+          "summary": "So sánh dân cư cần thống nhất phạm vi thống kê.",
+          "sourceIds": [
+            "g11-china-econ",
+            "g11-china-coast"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không xem tự nhiên toàn quốc đồng nhất.",
+        "Nối địa hình với nước và giao thông.",
+        "Đọc chú thích phạm vi dân số."
+      ],
+      "application": {
+        "title": "Giải thích khác biệt địa điểm",
+        "text": "So sánh hai địa điểm giả định ở đồng bằng ẩm và cao nguyên khô; đề xuất loại hình sản xuất cần kiểm tra thêm, dựa trên đất, nước, nhiệt và kết nối.",
+        "sourceIds": [
+          "g11-china-relief",
+          "g11-china-climate"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b27",
+      "overview": "Phát triển kinh tế Trung Quốc cần được phân tích qua chuyển dịch ngành, mạng lưới sản xuất và khác biệt lãnh thổ.",
+      "objectives": [
+        "Phân biệt cơ cấu với tăng trưởng.",
+        "Giải thích tác động mở cửa.",
+        "Đánh giá thách thức phát triển."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b27-t1",
+          "title": "Cơ cấu kinh tế",
+          "body": "Nông nghiệp, công nghiệp–xây dựng và dịch vụ đóng những vai trò khác nhau trong kinh tế. Tỷ trọng cho biết cơ cấu tại một thời điểm; tốc độ tăng phản ánh thay đổi giữa các thời kỳ.",
+          "summary": "Tỷ trọng và tốc độ tăng trả lời hai câu hỏi khác nhau.",
+          "sourceIds": [
+            "g11-china-econ"
+          ]
+        },
+        {
+          "id": "geo11-b27-t2",
+          "title": "Mở cửa và mạng lưới",
+          "body": "Các chính sách mở cửa và đặc khu ven biển đã góp phần thu hút đầu tư, công nghệ và thị trường trong quá trình phát triển. Lợi thế cảng và kết nối được phát huy cùng thể chế, lao động và hạ tầng.",
+          "summary": "Mở cửa kết hợp lợi thế vị trí với chính sách và hạ tầng.",
+          "sourceIds": [
+            "g11-china-coast"
+          ]
+        },
+        {
+          "id": "geo11-b27-t3",
+          "title": "Chất lượng phát triển",
+          "body": "Quy mô sản xuất lớn cần được xem cùng năng suất, phân hóa vùng và tác động môi trường. Nâng công nghệ và hiệu quả tài nguyên có thể hỗ trợ tăng giá trị nhưng cần bằng chứng về kết quả thực hiện.",
+          "summary": "Đánh giá kinh tế cần xét cả chất lượng tăng trưởng.",
+          "sourceIds": [
+            "g11-gvc-topic",
+            "g11-china-econ"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc GDP cùng cơ cấu và chất lượng.",
+        "Giải thích bằng nhiều điều kiện.",
+        "Không thay số cũ bằng nhãn năm mới."
+      ],
+      "application": {
+        "title": "Đọc một bảng cơ cấu",
+        "text": "Chọn bảng cùng năm về ba khu vực kinh tế; tính tỷ trọng từng phần rồi viết nhận xét về cơ cấu, tránh suy tốc độ tăng từ một bảng chỉ có một năm.",
+        "sourceIds": [
+          "g11-china-econ"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b28",
+      "overview": "Nghiên cứu vùng duyên hải Trung Quốc cần làm rõ thay đổi theo thời gian và quan hệ giữa cảng, chính sách với sản xuất.",
+      "objectives": [
+        "Chọn ranh giới vùng nhất quán.",
+        "Tính thay đổi cơ cấu.",
+        "Giải thích sự chuyển dịch ngành."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b28-t1",
+          "title": "Thiết kế so sánh",
+          "body": "Xác định rõ các địa bàn được xem là vùng duyên hải trong bài báo cáo. Dùng cùng phạm vi cho hai năm vì thay đổi ranh giới thống kê có thể làm sai nhận xét tăng trưởng.",
+          "summary": "So sánh thời gian phải giữ nhất quán phạm vi vùng.",
+          "sourceIds": [
+            "g11-china-econ"
+          ]
+        },
+        {
+          "id": "geo11-b28-t2",
+          "title": "Cơ chế phát triển",
+          "body": "Trong lịch sử mở cửa, cảng biển, đặc khu và mạng lưới đô thị hỗ trợ thu hút doanh nghiệp và giao thương. Sự tập trung sản xuất tạo lợi thế liên kết nhưng có thể gây chênh lệch với vùng nội địa.",
+          "summary": "Cảng và chính sách mở cửa hỗ trợ liên kết sản xuất ven biển.",
+          "sourceIds": [
+            "g11-china-coast"
+          ]
+        },
+        {
+          "id": "geo11-b28-t3",
+          "title": "Xử lí kết quả",
+          "body": "Lập bảng giá trị và tỷ trọng ngành cho hai mốc, rồi chọn biểu đồ phù hợp câu hỏi. Chênh lệch giữa hai tỷ trọng tính bằng điểm phần trăm, không gọi trực tiếp là tốc độ tăng của giá trị ngành.",
+          "summary": "Chênh lệch tỷ trọng được biểu đạt bằng điểm phần trăm.",
+          "sourceIds": [
+            "g11-moet-guide"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ghi ranh giới vùng sử dụng.",
+        "Tách thay đổi giá trị với cơ cấu.",
+        "Giải thích cả lợi thế và sức ép."
+      ],
+      "application": {
+        "title": "Tính từ dữ liệu giả định",
+        "text": "Dữ liệu giả định phục vụ luyện tập: tỷ trọng dịch vụ tăng từ 40% lên 50%; mức chuyển dịch là 10 điểm phần trăm, chưa suy ra dịch vụ tăng bao nhiêu tiền.",
+        "sourceIds": [
+          "g11-moet-guide",
+          "g11-china-coast"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b29",
+      "overview": "Kinh tế Ô-xtrây-li-a được tìm hiểu bằng cách đối chiếu các ngành trong nước với cơ cấu hàng hóa, dịch vụ trao đổi quốc tế.",
+      "objectives": [
+        "Chọn nguồn thống kê phù hợp.",
+        "Phân biệt GDP với xuất khẩu.",
+        "Liên hệ nông nghiệp và khí hậu."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b29-t1",
+          "title": "Cơ cấu trong nước",
+          "body": "Thống kê ngành cung cấp giá trị gia tăng, việc làm và hoạt động doanh nghiệp theo phạm vi cụ thể. Ngành xuất khẩu nổi bật chưa chắc là ngành có đóng góp GDP hoặc sử dụng lao động lớn nhất.",
+          "summary": "Cơ cấu xuất khẩu khác cơ cấu GDP.",
+          "sourceIds": [
+            "g11-australia-industry"
+          ]
+        },
+        {
+          "id": "geo11-b29-t2",
+          "title": "Nông nghiệp và tự nhiên",
+          "body": "Nông nghiệp hàng hóa cần kết nối đất, nước, công nghệ và thị trường. Biến động khí hậu làm sản lượng thay đổi, nên phân tích chuỗi nhiều năm có ý nghĩa hơn chỉ chọn một năm thuận lợi.",
+          "summary": "Biến động khí hậu có thể làm thay đổi sản xuất nông nghiệp.",
+          "sourceIds": [
+            "g11-australia-farm"
+          ]
+        },
+        {
+          "id": "geo11-b29-t3",
+          "title": "Trao đổi quốc tế",
+          "body": "Dữ liệu DFAT cho phép đối chiếu xuất khẩu hàng hóa với dịch vụ và thị trường đối tác. Cần giữ nhất quán năm tài chính hoặc năm dương lịch khi tính cơ cấu và so sánh.",
+          "summary": "So sánh thương mại cần thống nhất kỳ năm.",
+          "sourceIds": [
+            "g11-australia-trade"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ưu tiên ABS, ABARES và DFAT.",
+        "Đọc chú giải trước phép tính.",
+        "Không suy GDP từ danh sách xuất khẩu."
+      ],
+      "application": {
+        "title": "Báo cáo một trang",
+        "text": "Tạo hai bảng riêng: cơ cấu ngành trong nước và nhóm xuất khẩu cùng kỳ; viết một nhận xét về khác biệt, kèm một giới hạn so sánh và nguồn dưới bảng.",
+        "sourceIds": [
+          "g11-australia-industry",
+          "g11-australia-trade",
+          "g11-australia-farm"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b30",
+      "overview": "Cộng hòa Nam Phi có vị trí ở cực nam châu Phi, thiên nhiên phân hóa và xã hội cần được phân tích bằng dữ liệu có năm.",
+      "objectives": [
+        "Giải thích ảnh hưởng dòng biển.",
+        "Liên hệ nguồn nước với sinh kế.",
+        "Đọc dữ liệu dân cư thận trọng."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b30-t1",
+          "title": "Địa hình và vị trí",
+          "body": "Cao nguyên nội địa và dải đất xuống ven biển tạo khác biệt về độ cao và điều kiện kết nối. Vị trí giáp Đại Tây Dương và Ấn Độ Dương mở cơ hội kinh tế biển nhưng không thay thế yêu cầu hạ tầng.",
+          "summary": "Nam Phi có cao nguyên nội địa và các vùng ven biển.",
+          "sourceIds": [
+            "g11-sa-relief"
+          ]
+        },
+        {
+          "id": "geo11-b30-t2",
+          "title": "Khí hậu và nước",
+          "body": "Dòng biển lạnh Ben-ghê-la phía tây và dòng ấm A-gun-hát phía đông góp phần tạo tương phản khí hậu. Phân bố mưa không đều làm lựa chọn cây trồng và quản lí nước khác nhau theo vùng.",
+          "summary": "Dòng biển góp phần phân hóa khí hậu đông–tây.",
+          "sourceIds": [
+            "g11-sa-relief",
+            "g11-sa-water"
+          ]
+        },
+        {
+          "id": "geo11-b30-t3",
+          "title": "Dân cư và dịch vụ",
+          "body": "Tổng điều tra 2022 cung cấp căn cứ về dân cư và các mặt xã hội của Nam Phi. Khi liên hệ điều kiện sống, cần xem tiếp cận giáo dục, nhà ở và việc làm, tránh dùng một tổng dân số để kết luận mức sống.",
+          "summary": "Tổng dân số chưa đủ phản ánh điều kiện sống.",
+          "sourceIds": [
+            "g11-sa-pop"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Xem tự nhiên theo các vùng.",
+        "Không áp một mùa mưa cho toàn quốc.",
+        "Ghi năm và phạm vi dữ liệu xã hội."
+      ],
+      "application": {
+        "title": "Giải thích lựa chọn cây trồng",
+        "text": "Với hai địa điểm giả định có mùa mưa khác nhau, nêu vì sao cần lịch mưa theo tháng và khả năng tưới trước khi chọn thời vụ hoặc mở rộng sản xuất.",
+        "sourceIds": [
+          "g11-sa-water",
+          "g11-sa-relief"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo11-b31",
+      "overview": "Kinh tế Nam Phi cần được nhìn qua liên kết khai khoáng, chế biến, dịch vụ và các điều kiện hỗ trợ sản xuất.",
+      "objectives": [
+        "Nhận diện các liên kết ngành.",
+        "Phân biệt cơ cấu với biến động.",
+        "Đề xuất hướng nâng hiệu quả."
+      ],
+      "topics": [
+        {
+          "id": "geo11-b31-t1",
+          "title": "Khoáng sản và công nghiệp",
+          "body": "Tài nguyên khoáng sản tạo cơ sở cho khai thác, luyện kim và chuỗi cung ứng liên quan. Khai thác phải gắn với quản lí đất, nước và phục hồi môi trường để giảm chi phí dài hạn.",
+          "summary": "Khai khoáng liên kết với chế biến và sử dụng tài nguyên.",
+          "sourceIds": [
+            "g11-sa-minerals"
+          ]
+        },
+        {
+          "id": "geo11-b31-t2",
+          "title": "Dịch vụ và tăng trưởng",
+          "body": "Tài chính, thương mại, vận tải và các dịch vụ khác hỗ trợ cả doanh nghiệp và dân cư. Tăng trưởng riêng một ngành hoặc một quý không đại diện mức tăng của toàn nền kinh tế trong cả năm.",
+          "summary": "Tăng một ngành không đồng nghĩa mọi ngành đều tăng.",
+          "sourceIds": [
+            "g11-sa-econ"
+          ]
+        },
+        {
+          "id": "geo11-b31-t3",
+          "title": "Điều kiện phát triển",
+          "body": "Hạ tầng điện, vận tải, kỹ năng và khả năng tiếp cận việc làm ảnh hưởng hiệu quả sử dụng nguồn lực. Nâng chế biến và đa dạng hóa sản phẩm cần được đánh giá cùng chi phí và lợi ích xã hội.",
+          "summary": "Nguồn lực cần được hỗ trợ bằng hạ tầng và kỹ năng.",
+          "sourceIds": [
+            "g11-sa-minerals",
+            "g11-gvc-topic"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phân tích liên kết giữa các ngành.",
+        "Đọc đúng kỳ tăng trưởng.",
+        "Xem hiệu quả cùng cơ hội việc làm."
+      ],
+      "application": {
+        "title": "Chuỗi giá trị khoáng sản",
+        "text": "Trong tình huống giả định, so sánh bán quặng với sản xuất bán thành phẩm; nêu thêm yêu cầu về điện, kỹ năng, vốn, nước và thị trường trước khi lựa chọn.",
+        "sourceIds": [
+          "g11-sa-minerals",
+          "g11-gvc-topic"
+        ]
+      }
+    }
+  ],
+  "mcq": [
+    {
+      "id": "geo11-b01-q1",
+      "lessonIds": [
+        "geo11-b01"
+      ],
+      "question": "Để bổ sung góc nhìn về sức khỏe và giáo dục bên cạnh thu nhập, nên dùng chỉ tiêu nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tổng kim ngạch hàng hóa."
+        },
+        {
+          "id": "B",
+          "text": "HDI."
+        },
+        {
+          "id": "C",
+          "text": "Diện tích lãnh thổ."
+        },
+        {
+          "id": "D",
+          "text": "Sản lượng dầu mỏ."
+        }
+      ],
+      "answer": "B",
+      "explanation": "HDI kết hợp sức khỏe, giáo dục và mức sống, giúp xem phát triển ngoài quy mô kinh tế.",
+      "sourceIds": [
+        "g11-hdi"
+      ]
+    },
+    {
+      "id": "geo11-b01-q2",
+      "lessonIds": [
+        "geo11-b01"
+      ],
+      "question": "Hai nước có cùng tổng GDP nhưng số dân khác nhau. Kết luận nào có cơ sở?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GNI/người chắc chắn bằng nhau."
+        },
+        {
+          "id": "B",
+          "text": "Chất lượng sống chắc chắn bằng nhau."
+        },
+        {
+          "id": "C",
+          "text": "Chưa thể coi thu nhập bình quân của hai nước bằng nhau."
+        },
+        {
+          "id": "D",
+          "text": "Cơ cấu ngành chắc chắn giống nhau."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Quy mô tổng và chỉ tiêu bình quân khác nhau; cần thêm dữ liệu dân số, thu nhập và xã hội.",
+      "sourceIds": [
+        "g11-income",
+        "g11-hdi"
+      ]
+    },
+    {
+      "id": "geo11-b02-q1",
+      "lessonIds": [
+        "geo11-b02"
+      ],
+      "question": "Thiết kế ở nước M, linh kiện ở nước N và lắp ráp ở nước P thể hiện rõ nhất điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sản xuất hoàn toàn tự cung tự cấp."
+        },
+        {
+          "id": "B",
+          "text": "Mọi nước có cơ cấu ngành giống nhau."
+        },
+        {
+          "id": "C",
+          "text": "Không còn trao đổi quốc tế."
+        },
+        {
+          "id": "D",
+          "text": "Phân công công đoạn trong chuỗi giá trị toàn cầu."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Các công đoạn của một sản phẩm phân bố ở nhiều nước và liên kết với nhau. Các ký hiệu nước chỉ là ví dụ.",
+      "sourceIds": [
+        "g11-gvc"
+      ]
+    },
+    {
+      "id": "geo11-b02-q2",
+      "lessonIds": [
+        "geo11-b02"
+      ],
+      "question": "Vì sao liên kết kinh tế khu vực có thể hỗ trợ toàn cầu hóa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thuận lợi hóa trao đổi có thể giúp doanh nghiệp tham gia mạng lưới sản xuất rộng hơn."
+        },
+        {
+          "id": "B",
+          "text": "Mọi nhóm khu vực đều cấm giao thương bên ngoài."
+        },
+        {
+          "id": "C",
+          "text": "Mọi thành viên phải sản xuất giống nhau."
+        },
+        {
+          "id": "D",
+          "text": "Liên kết khu vực xóa nhu cầu vận tải."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Liên kết khu vực và hội nhập toàn cầu có thể bổ sung cho nhau thông qua thị trường, đầu tư và chuỗi cung ứng.",
+      "sourceIds": [
+        "g11-asean-econ"
+      ]
+    },
+    {
+      "id": "geo11-b03-q1",
+      "lessonIds": [
+        "geo11-b03"
+      ],
+      "question": "Một báo cáo thấy thuế nhập khẩu giảm và kết luận mọi doanh nghiệp sẽ tăng xuất khẩu. Cách sửa phù hợp nhất là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giữ nguyên vì giảm thuế bảo đảm có người mua."
+        },
+        {
+          "id": "B",
+          "text": "Bổ sung bằng chứng về tiêu chuẩn, năng lực sản xuất và khả năng tiếp cận khách hàng."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ thêm diện tích lãnh thổ của nước xuất khẩu."
+        },
+        {
+          "id": "D",
+          "text": "Xóa toàn bộ phần bằng chứng."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Giảm thuế là cơ hội; kết quả còn phụ thuộc năng lực tận dụng và yêu cầu thị trường.",
+      "sourceIds": [
+        "g11-wto",
+        "g11-gvc"
+      ]
+    },
+    {
+      "id": "geo11-b04-q1",
+      "lessonIds": [
+        "geo11-b04"
+      ],
+      "question": "Cặp tổ chức–chức năng nào phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IMF – dự báo động đất hằng ngày."
+        },
+        {
+          "id": "B",
+          "text": "WTO – cấp chứng chỉ thời tiết địa phương."
+        },
+        {
+          "id": "C",
+          "text": "WTO – quy tắc thương mại giữa các nền kinh tế."
+        },
+        {
+          "id": "D",
+          "text": "Liên hợp quốc – chỉ quản lí một tuyến cảng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "WTO tập trung vào quy tắc thương mại; IMF tập trung hợp tác tiền tệ và ổn định tài chính.",
+      "sourceIds": [
+        "g11-wto",
+        "g11-imf"
+      ]
+    },
+    {
+      "id": "geo11-b04-q2",
+      "lessonIds": [
+        "geo11-b04"
+      ],
+      "question": "Vì sao an ninh nguồn nước có thể là vấn đề hợp tác quốc tế?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi nguồn nước chỉ nằm trong một xã."
+        },
+        {
+          "id": "B",
+          "text": "Nước không liên quan lương thực."
+        },
+        {
+          "id": "C",
+          "text": "Thiếu nước luôn được giải quyết bằng tăng khai thác."
+        },
+        {
+          "id": "D",
+          "text": "Nguồn nước và hệ quả thiếu nước có thể vượt phạm vi một quốc gia."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Lưu vực và tác động sinh kế có thể xuyên biên giới; chia sẻ thông tin và phối hợp quản lí là cần thiết.",
+      "sourceIds": [
+        "g11-un",
+        "g11-water-arab"
+      ]
+    },
+    {
+      "id": "geo11-b05-q1",
+      "lessonIds": [
+        "geo11-b05"
+      ],
+      "question": "Bằng chứng nào phù hợp nhất để tìm hiểu vai trò tri thức trong một nông trại?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mô tả cách dữ liệu cảm biến được dùng để điều chỉnh tưới và kiểm tra hiệu quả."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ đếm số biển tên của nông trại."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ ghi diện tích sân để xe."
+        },
+        {
+          "id": "D",
+          "text": "Khẳng định mọi máy mới đều tăng năng suất."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cần làm rõ tri thức được chuyển thành quyết định sản xuất và có kiểm tra kết quả.",
+      "sourceIds": [
+        "g11-knowledge"
+      ]
+    },
+    {
+      "id": "geo11-b06-q1",
+      "lessonIds": [
+        "geo11-b06"
+      ],
+      "question": "Quan hệ nào góp phần giải thích tương phản mưa ở khu vực An-đét–A-ma-dôn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi sườn núi nhận lượng mưa bằng nhau."
+        },
+        {
+          "id": "B",
+          "text": "Địa hình núi tương tác với luồng không khí ẩm."
+        },
+        {
+          "id": "C",
+          "text": "Độ cao không ảnh hưởng điều kiện khí hậu."
+        },
+        {
+          "id": "D",
+          "text": "Toàn Nam Mỹ là một hoang mạc."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dãy núi ảnh hưởng đường đi của không khí ẩm, góp phần tạo sự phân hóa theo không gian.",
+      "sourceIds": [
+        "g11-andes"
+      ]
+    },
+    {
+      "id": "geo11-b06-q2",
+      "lessonIds": [
+        "geo11-b06"
+      ],
+      "question": "Khi đánh giá ảnh hưởng xã hội đến phát triển Mỹ La-tinh, cách tiếp cận nào phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy mọi khó khăn cho nguồn gốc dân tộc."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ dùng diện tích vùng rừng."
+        },
+        {
+          "id": "C",
+          "text": "Xem chênh lệch tiếp cận giáo dục, việc làm và dịch vụ giữa các nhóm."
+        },
+        {
+          "id": "D",
+          "text": "Coi mọi quốc gia có mức sống giống nhau."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bất bình đẳng cơ cấu tác động cơ hội phát triển; cần dữ liệu cụ thể và tránh quy kết dân tộc.",
+      "sourceIds": [
+        "g11-lac-inequality"
+      ]
+    },
+    {
+      "id": "geo11-b07-q1",
+      "lessonIds": [
+        "geo11-b07"
+      ],
+      "question": "Nền kinh tế dựa nhiều vào xuất khẩu nguyên liệu dễ chịu tác động trực tiếp của yếu tố nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Số trang của bản đồ hành chính."
+        },
+        {
+          "id": "B",
+          "text": "Màu bìa niên giám thống kê."
+        },
+        {
+          "id": "C",
+          "text": "Thứ tự tên nước trong danh sách chữ cái."
+        },
+        {
+          "id": "D",
+          "text": "Biến động giá và nhu cầu hàng nguyên liệu trên thị trường quốc tế."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Giá và nhu cầu tác động nguồn thu xuất khẩu khi cơ cấu phụ thuộc ít nhóm nguyên liệu.",
+      "sourceIds": [
+        "g11-lac-resources",
+        "g11-gvc-topic"
+      ]
+    },
+    {
+      "id": "geo11-b07-q2",
+      "lessonIds": [
+        "geo11-b07"
+      ],
+      "question": "Biện pháp nào có thể tăng giá trị giữ lại từ sản phẩm nông nghiệp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đầu tư chế biến, kiểm soát chất lượng và kết nối thị trường."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ bán thô trong mọi hoàn cảnh."
+        },
+        {
+          "id": "C",
+          "text": "Bỏ khâu bảo quản để giảm chất lượng."
+        },
+        {
+          "id": "D",
+          "text": "Ngừng đào tạo kỹ năng chế biến."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Chế biến và dịch vụ liên quan có thể nâng giá trị, nhưng cần vốn, kỹ năng và thị trường phù hợp.",
+      "sourceIds": [
+        "g11-gvc-topic"
+      ]
+    },
+    {
+      "id": "geo11-b08-q1",
+      "lessonIds": [
+        "geo11-b08"
+      ],
+      "question": "Dữ liệu giả định phục vụ luyện tập: một vùng có giá trị 30, cả nước có tổng 120 cùng đơn vị và năm. Tỷ trọng vùng bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4%."
+        },
+        {
+          "id": "B",
+          "text": "25%."
+        },
+        {
+          "id": "C",
+          "text": "90%."
+        },
+        {
+          "id": "D",
+          "text": "400%."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tỷ trọng = 30 / 120 × 100 = 25%; bộ phận và tổng phải cùng phạm vi thống kê.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    },
+    {
+      "id": "geo11-b09-q1",
+      "lessonIds": [
+        "geo11-b09"
+      ],
+      "question": "Bốn quyền lưu chuyển của thị trường chung EU gồm những gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dầu mỏ, than đá, khí đốt và điện."
+        },
+        {
+          "id": "B",
+          "text": "Đất, nước, khí hậu và địa hình."
+        },
+        {
+          "id": "C",
+          "text": "Hàng hóa, dịch vụ, vốn và con người."
+        },
+        {
+          "id": "D",
+          "text": "Thuế, phí, biên giới và cảng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bốn quyền lưu chuyển là nền tảng vận hành thị trường chung EU.",
+      "sourceIds": [
+        "g11-eu-market"
+      ]
+    },
+    {
+      "id": "geo11-b09-q2",
+      "lessonIds": [
+        "geo11-b09"
+      ],
+      "question": "Nhận xét nào chính xác về phạm vi liên kết ở châu Âu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi nước châu Âu đều thuộc EU."
+        },
+        {
+          "id": "B",
+          "text": "Mọi nước EU đều dùng một tiền tệ trong mọi giai đoạn."
+        },
+        {
+          "id": "C",
+          "text": "Schengen là tên khác của toàn bộ châu Âu."
+        },
+        {
+          "id": "D",
+          "text": "EU, khu vực đồng euro và Schengen có phạm vi thành viên khác nhau."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Các cơ chế liên kết có tiêu chí tham gia khác nhau, cần dùng đúng bản đồ và mốc thời gian.",
+      "sourceIds": [
+        "g11-eu-facts"
+      ]
+    },
+    {
+      "id": "geo11-b10-q1",
+      "lessonIds": [
+        "geo11-b10"
+      ],
+      "question": "Khi nghiên cứu công nghiệp Đức, vì sao không nên đồng nhất chỉ số sản xuất thực với doanh thu danh nghĩa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Doanh thu còn chịu tác động giá, còn chỉ số thực đã điều chỉnh giá."
+        },
+        {
+          "id": "B",
+          "text": "Hai chỉ tiêu luôn có cùng đơn vị."
+        },
+        {
+          "id": "C",
+          "text": "Doanh thu không bao giờ thay đổi."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ số thực chỉ phản ánh diện tích nhà xưởng."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Điều chỉnh giá giúp phân biệt thay đổi lượng hoạt động với thay đổi do giá.",
+      "sourceIds": [
+        "g11-germany"
+      ]
+    },
+    {
+      "id": "geo11-b11-q1",
+      "lessonIds": [
+        "geo11-b11"
+      ],
+      "question": "Tác động nào gắn trực tiếp với mùa mưa–khô ở hạ lưu Mê Công?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi địa điểm có lượng mưa bằng nhau quanh năm."
+        },
+        {
+          "id": "B",
+          "text": "Lịch canh tác và nhu cầu dự trữ nước thay đổi theo mùa."
+        },
+        {
+          "id": "C",
+          "text": "Sông không thay đổi dòng chảy theo mùa."
+        },
+        {
+          "id": "D",
+          "text": "Không cần theo dõi hạn và lũ."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gió mùa tạo khác biệt nguồn nước theo mùa; canh tác và quản lí nước phải thích ứng.",
+      "sourceIds": [
+        "g11-mekong"
+      ]
+    },
+    {
+      "id": "geo11-b11-q2",
+      "lessonIds": [
+        "geo11-b11"
+      ],
+      "question": "Vị trí eo Ma-lắc-ca có ý nghĩa nổi bật nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nối trực tiếp Bắc Băng Dương với Nam Cực."
+        },
+        {
+          "id": "B",
+          "text": "Là đồng bằng nội địa không có tàu biển."
+        },
+        {
+          "id": "C",
+          "text": "Kết nối tuyến biển giữa Ấn Độ Dương với Thái Bình Dương."
+        },
+        {
+          "id": "D",
+          "text": "Ngăn mọi trao đổi giữa châu Á và thế giới."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Eo biển nằm trên tuyến hàng hải quốc tế quan trọng; lợi thế đi cùng yêu cầu an toàn và kết nối cảng.",
+      "sourceIds": [
+        "g11-oil-routes"
+      ]
+    },
+    {
+      "id": "geo11-b12-q1",
+      "lessonIds": [
+        "geo11-b12"
+      ],
+      "question": "Cải thiện kho lạnh và vận tải có thể hỗ trợ nông nghiệp bằng cách nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm sản phẩm không cần người mua."
+        },
+        {
+          "id": "B",
+          "text": "Xóa mọi rủi ro khí hậu."
+        },
+        {
+          "id": "C",
+          "text": "Thay toàn bộ đất canh tác bằng kho."
+        },
+        {
+          "id": "D",
+          "text": "Giảm hao hụt và giữ chất lượng khi đưa sản phẩm tới thị trường."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Logistics và bảo quản nối sản xuất với người mua, giúp giảm tổn thất sau thu hoạch.",
+      "sourceIds": [
+        "g11-gvc-topic"
+      ]
+    },
+    {
+      "id": "geo11-b12-q2",
+      "lessonIds": [
+        "geo11-b12"
+      ],
+      "question": "Để chuyển sang công đoạn giá trị cao hơn trong chuỗi cung ứng, điều kiện nào phù hợp nhất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nâng kỹ năng, công nghệ và năng lực doanh nghiệp trong nước."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ tăng số lượng biển quảng cáo."
+        },
+        {
+          "id": "C",
+          "text": "Giảm mọi hoạt động học nghề."
+        },
+        {
+          "id": "D",
+          "text": "Không hợp tác với nhà cung cấp."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kỹ năng, công nghệ và liên kết giúp doanh nghiệp làm những công đoạn có hàm lượng tri thức cao hơn.",
+      "sourceIds": [
+        "g11-asean-econ",
+        "g11-gvc-topic"
+      ]
+    },
+    {
+      "id": "geo11-b13-q1",
+      "lessonIds": [
+        "geo11-b13"
+      ],
+      "question": "Theo thông báo chính thức của ASEAN, thay đổi ngày 26/10/2025 là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ASEAN chuyển thành một quốc gia."
+        },
+        {
+          "id": "B",
+          "text": "Timor-Leste được kết nạp thành viên thứ 11."
+        },
+        {
+          "id": "C",
+          "text": "ASEAN xóa toàn bộ thành viên cũ."
+        },
+        {
+          "id": "D",
+          "text": "Tất cả nước châu Á gia nhập cùng ngày."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Thông báo ASEAN ghi rõ việc kết nạp Timor-Leste tại Hội nghị cấp cao lần thứ 47 ngày 26/10/2025.",
+      "sourceIds": [
+        "g11-asean-member"
+      ]
+    },
+    {
+      "id": "geo11-b13-q2",
+      "lessonIds": [
+        "geo11-b13"
+      ],
+      "question": "Cách hiểu nào đúng về hội nhập kinh tế ASEAN?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi loại lao động được di chuyển vô điều kiện."
+        },
+        {
+          "id": "B",
+          "text": "Tất cả quy định quốc gia tự động biến mất."
+        },
+        {
+          "id": "C",
+          "text": "Các thỏa thuận thúc đẩy trao đổi nhưng vẫn có điều kiện và quy định thực hiện."
+        },
+        {
+          "id": "D",
+          "text": "Các nước không còn cần nâng kỹ năng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mục tiêu hội nhập không có nghĩa mọi rào cản và điều kiện thực hiện đã bị xóa bỏ.",
+      "sourceIds": [
+        "g11-asean-econ"
+      ]
+    },
+    {
+      "id": "geo11-b14-q1",
+      "lessonIds": [
+        "geo11-b14"
+      ],
+      "question": "Dữ liệu giả định phục vụ luyện tập: xuất khẩu 150, nhập khẩu 130 cùng đơn vị. Cán cân hàng hóa bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "280."
+        },
+        {
+          "id": "B",
+          "text": "−20."
+        },
+        {
+          "id": "C",
+          "text": "150."
+        },
+        {
+          "id": "D",
+          "text": "+20."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cán cân = 150 − 130 = +20; 280 là tổng kim ngạch, không phải cán cân.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    },
+    {
+      "id": "geo11-b15-q1",
+      "lessonIds": [
+        "geo11-b15"
+      ],
+      "question": "Ở địa bàn khô hạn, trước khi mở rộng diện tích tưới, thông tin nào cần ưu tiên?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguồn cấp nước, khả năng bổ cập và nhu cầu sử dụng."
+        },
+        {
+          "id": "B",
+          "text": "Màu trang bìa của bản đồ."
+        },
+        {
+          "id": "C",
+          "text": "Số lần đổi tên địa phương."
+        },
+        {
+          "id": "D",
+          "text": "Thứ tự địa danh theo chữ cái."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Khả năng duy trì nguồn nước quyết định tính bền vững của mở rộng tưới.",
+      "sourceIds": [
+        "g11-water-arab"
+      ]
+    },
+    {
+      "id": "geo11-b15-q2",
+      "lessonIds": [
+        "geo11-b15"
+      ],
+      "question": "Mối liên hệ địa lí nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hormuz là hồ nước kín trong lục địa."
+        },
+        {
+          "id": "B",
+          "text": "Eo Hormuz kết nối vịnh Péc-xích với tuyến biển bên ngoài."
+        },
+        {
+          "id": "C",
+          "text": "Hormuz nối trực tiếp Địa Trung Hải với Bắc Băng Dương."
+        },
+        {
+          "id": "D",
+          "text": "Hormuz nằm giữa châu Nam Cực và châu Đại Dương."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hormuz là cửa ngõ hàng hải quan trọng của vịnh Péc-xích.",
+      "sourceIds": [
+        "g11-oil-routes"
+      ]
+    },
+    {
+      "id": "geo11-b16-q1",
+      "lessonIds": [
+        "geo11-b16"
+      ],
+      "question": "Lợi ích nào có thể đến từ phát triển lọc hóa dầu gần hoạt động khai thác?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm dầu mỏ trở thành nguồn vô tận."
+        },
+        {
+          "id": "B",
+          "text": "Xóa hoàn toàn chi phí môi trường."
+        },
+        {
+          "id": "C",
+          "text": "Tạo thêm công đoạn chế biến và dịch vụ liên quan."
+        },
+        {
+          "id": "D",
+          "text": "Bảo đảm giá bán luôn tăng."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chế biến mở rộng chuỗi giá trị nhưng vẫn có chi phí, yêu cầu công nghệ và rủi ro thị trường.",
+      "sourceIds": [
+        "g11-oil-routes",
+        "g11-gvc-topic"
+      ]
+    },
+    {
+      "id": "geo11-b16-q2",
+      "lessonIds": [
+        "geo11-b16"
+      ],
+      "question": "Để đánh giá một dự án khử mặn phục vụ sản xuất, cần xem xét đồng thời yếu tố nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ chiều cao cột cờ nhà máy."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ tên gọi của dự án."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ khoảng cách tới một điểm không liên quan."
+        },
+        {
+          "id": "D",
+          "text": "Lượng nước cung cấp, chi phí năng lượng và tác động môi trường."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Khử mặn liên kết nước với năng lượng và môi trường nên cần đánh giá nhiều mặt.",
+      "sourceIds": [
+        "g11-water-arab"
+      ]
+    },
+    {
+      "id": "geo11-b17-q1",
+      "lessonIds": [
+        "geo11-b17"
+      ],
+      "question": "Kết luận nào đúng khi một nước có trữ lượng dầu mỏ lớn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chưa thể suy ra nước đó xuất khẩu nhiều nhất trong năm đang xét."
+        },
+        {
+          "id": "B",
+          "text": "Chắc chắn nước đó khai thác nhiều nhất mọi năm."
+        },
+        {
+          "id": "C",
+          "text": "Toàn bộ trữ lượng đã được xuất khẩu."
+        },
+        {
+          "id": "D",
+          "text": "Sản lượng hằng năm chính là toàn bộ trữ lượng."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Trữ lượng là nguồn có thể thu hồi theo điều kiện đánh giá; xuất khẩu còn phụ thuộc sản xuất, tiêu dùng và hạ tầng.",
+      "sourceIds": [
+        "g11-oil-routes"
+      ]
+    },
+    {
+      "id": "geo11-b18-q1",
+      "lessonIds": [
+        "geo11-b18"
+      ],
+      "question": "Cặp phân bố địa hình nào phù hợp với phần lãnh thổ Hoa Kỳ liền kề tại Bắc Mỹ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A-pa-lát ở bờ tây, toàn bộ núi cao ở bờ đông."
+        },
+        {
+          "id": "B",
+          "text": "Miền núi ở phía tây, A-pa-lát ở phía đông."
+        },
+        {
+          "id": "C",
+          "text": "Toàn lãnh thổ chỉ có một đồng bằng."
+        },
+        {
+          "id": "D",
+          "text": "Mọi miền đều là hoang mạc bằng phẳng."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Phân vùng khái quát gồm miền núi phía tây, đồng bằng nội địa và hệ A-pa-lát phía đông.",
+      "sourceIds": [
+        "g11-us-relief"
+      ]
+    },
+    {
+      "id": "geo11-b18-q2",
+      "lessonIds": [
+        "geo11-b18"
+      ],
+      "question": "Từ kết quả dân số toàn Hoa Kỳ tăng, có thể kết luận mọi địa phương đều tăng không?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có; mức trung bình áp dụng cho mọi địa phương."
+        },
+        {
+          "id": "B",
+          "text": "Có; vì dân cư luôn phân bố đều."
+        },
+        {
+          "id": "C",
+          "text": "Không; cần dữ liệu riêng cho từng địa bàn và cùng kỳ."
+        },
+        {
+          "id": "D",
+          "text": "Có; vì ranh giới vùng đô thị và thành phố luôn giống nhau."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tổng điều tra 2020 ghi nhận tăng, giảm khác nhau giữa các địa bàn.",
+      "sourceIds": [
+        "g11-us-pop"
+      ]
+    },
+    {
+      "id": "geo11-b19-q1",
+      "lessonIds": [
+        "geo11-b19"
+      ],
+      "question": "Vì sao không cộng toàn bộ doanh thu các công đoạn để tính GDP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Doanh thu không được đo bằng tiền."
+        },
+        {
+          "id": "B",
+          "text": "Mọi công đoạn đều không tạo sản phẩm."
+        },
+        {
+          "id": "C",
+          "text": "GDP chỉ tính diện tích nông nghiệp."
+        },
+        {
+          "id": "D",
+          "text": "Có thể tính lặp giá trị đầu vào trung gian."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Giá trị gia tăng giúp tránh cộng lặp các đầu vào mua từ công đoạn trước.",
+      "sourceIds": [
+        "g11-us-gdp"
+      ]
+    },
+    {
+      "id": "geo11-b19-q2",
+      "lessonIds": [
+        "geo11-b19"
+      ],
+      "question": "Mối liên kết nào phù hợp với ngô ở Hoa Kỳ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngô cung cấp đầu vào cho thức ăn chăn nuôi và chế biến."
+        },
+        {
+          "id": "B",
+          "text": "Ngô chỉ dùng làm vật liệu đường sắt."
+        },
+        {
+          "id": "C",
+          "text": "Ngô không liên quan thị trường trong nước."
+        },
+        {
+          "id": "D",
+          "text": "Ngô chỉ trồng trên mọi đỉnh núi tuyết."
+        }
+      ],
+      "answer": "A",
+      "explanation": "USDA mô tả ngô là nguồn thức ăn chăn nuôi và nguyên liệu cho nhiều sản phẩm chế biến.",
+      "sourceIds": [
+        "g11-us-farm"
+      ]
+    },
+    {
+      "id": "geo11-b20-q1",
+      "lessonIds": [
+        "geo11-b20"
+      ],
+      "question": "Khí hậu lạnh có thể ảnh hưởng khai thác tài nguyên ở Nga như thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tự động xóa mọi chi phí vận tải."
+        },
+        {
+          "id": "B",
+          "text": "Làm tăng yêu cầu kỹ thuật, chi phí xây dựng và vận hành."
+        },
+        {
+          "id": "C",
+          "text": "Làm mọi vùng trồng được cây nhiệt đới quanh năm."
+        },
+        {
+          "id": "D",
+          "text": "Bảo đảm dân cư phân bố hoàn toàn đều."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Điều kiện lạnh hạn chế thời gian hoạt động và đòi hỏi giải pháp kỹ thuật phù hợp.",
+      "sourceIds": [
+        "g11-russia-relief"
+      ]
+    },
+    {
+      "id": "geo11-b20-q2",
+      "lessonIds": [
+        "geo11-b20"
+      ],
+      "question": "Cách giải thích dân cư Nga không đều nào phù hợp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ dựa màu kí hiệu bản đồ."
+        },
+        {
+          "id": "B",
+          "text": "Coi diện tích lớn bảo đảm mọi nơi đông dân."
+        },
+        {
+          "id": "C",
+          "text": "Kết hợp khí hậu, việc làm, hạ tầng và lịch sử phát triển."
+        },
+        {
+          "id": "D",
+          "text": "Dùng một mật độ trung bình thay mọi địa phương."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Phân bố dân cư là kết quả nhiều yếu tố tự nhiên và kinh tế–xã hội, không chỉ diện tích.",
+      "sourceIds": [
+        "g11-russia-pop"
+      ]
+    },
+    {
+      "id": "geo11-b21-q1",
+      "lessonIds": [
+        "geo11-b21"
+      ],
+      "question": "Tại sao mạng lưới vận tải quan trọng với các vùng khai thác ở Nga?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tài nguyên luôn nằm ngay cạnh mọi người mua."
+        },
+        {
+          "id": "B",
+          "text": "Đường ống làm mọi mỏ có cùng trữ lượng."
+        },
+        {
+          "id": "C",
+          "text": "Vận tải không cần đầu tư hoặc bảo dưỡng."
+        },
+        {
+          "id": "D",
+          "text": "Khoảng cách giữa mỏ, nơi chế biến và thị trường có thể rất lớn."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Mạng lưới đường ống, đường sắt và cảng nối các khâu cách xa nhau.",
+      "sourceIds": [
+        "g11-russia-oil"
+      ]
+    },
+    {
+      "id": "geo11-b21-q2",
+      "lessonIds": [
+        "geo11-b21"
+      ],
+      "question": "Một hướng giảm phụ thuộc xuất khẩu nguyên liệu là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phát triển chế biến, kỹ năng và sản phẩm đa dạng hơn."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ dựa vào một mặt hàng trong mọi điều kiện."
+        },
+        {
+          "id": "C",
+          "text": "Dừng mọi đào tạo kỹ thuật."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ thông tin về chi phí và thị trường."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Đa dạng hóa và nâng giá trị là hướng cần cân nhắc cùng điều kiện công nghệ, chi phí và thị trường.",
+      "sourceIds": [
+        "g11-gvc-topic",
+        "g11-russia-minerals"
+      ]
+    },
+    {
+      "id": "geo11-b22-q1",
+      "lessonIds": [
+        "geo11-b22"
+      ],
+      "question": "Dữ liệu giả định phục vụ luyện tập: sản lượng từ 80 lên 100 đơn vị. Mức tăng so với kỳ đầu bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "125%."
+        },
+        {
+          "id": "B",
+          "text": "25%."
+        },
+        {
+          "id": "C",
+          "text": "20%."
+        },
+        {
+          "id": "D",
+          "text": "80%."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Mức tăng = (100 − 80) / 80 × 100 = 25%; chỉ số phát triển tương ứng 125%.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    },
+    {
+      "id": "geo11-b23-q1",
+      "lessonIds": [
+        "geo11-b23"
+      ],
+      "question": "Cơ chế nào góp phần tạo nguy cơ động đất quanh Nhật Bản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lượng khách du lịch tăng theo mùa."
+        },
+        {
+          "id": "B",
+          "text": "Mọi sông đổi hướng cùng lúc."
+        },
+        {
+          "id": "C",
+          "text": "Sự tương tác và hút chìm của các mảng kiến tạo."
+        },
+        {
+          "id": "D",
+          "text": "Tỷ lệ người cao tuổi thay đổi."
+        }
+      ],
+      "answer": "C",
+      "explanation": "JMA giải thích hoạt động mảng quanh Nhật Bản tích lũy biến dạng và gây động đất.",
+      "sourceIds": [
+        "g11-japan-quake"
+      ]
+    },
+    {
+      "id": "geo11-b23-q2",
+      "lessonIds": [
+        "geo11-b23"
+      ],
+      "question": "Già hóa dân số có thể đồng thời tạo hai tác động nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xóa nhu cầu y tế và làm mọi người trẻ hơn."
+        },
+        {
+          "id": "B",
+          "text": "Làm diện tích lãnh thổ tăng nhanh."
+        },
+        {
+          "id": "C",
+          "text": "Bảo đảm mọi doanh nghiệp có thêm lao động."
+        },
+        {
+          "id": "D",
+          "text": "Tăng nhu cầu chăm sóc và gây sức ép với cung lao động."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cơ cấu tuổi ảnh hưởng nhu cầu dịch vụ và số người tham gia lao động.",
+      "sourceIds": [
+        "g11-japan"
+      ]
+    },
+    {
+      "id": "geo11-b24-q1",
+      "lessonIds": [
+        "geo11-b24"
+      ],
+      "question": "Điều gì giải thích vai trò kỹ năng và công nghệ trong công nghiệp Nhật Bản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chúng có thể nâng chất lượng, năng suất và giá trị của công đoạn."
+        },
+        {
+          "id": "B",
+          "text": "Chúng thay mọi điều kiện thị trường."
+        },
+        {
+          "id": "C",
+          "text": "Chúng bảo đảm mọi sản phẩm bán được cùng giá."
+        },
+        {
+          "id": "D",
+          "text": "Chúng làm nguyên liệu tự sinh ra vô hạn."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Năng lực tri thức hỗ trợ tạo giá trị nhưng vẫn cần thị trường, nguồn lực và tổ chức phù hợp.",
+      "sourceIds": [
+        "g11-knowledge",
+        "g11-gvc-topic"
+      ]
+    },
+    {
+      "id": "geo11-b24-q2",
+      "lessonIds": [
+        "geo11-b24"
+      ],
+      "question": "Vì sao nhập khẩu nguyên liệu không nhất thiết mâu thuẫn với xuất khẩu hàng chế tạo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi hàng nhập được tính thành xuất khẩu ngay lập tức."
+        },
+        {
+          "id": "B",
+          "text": "Nguyên liệu nhập có thể là đầu vào để sản xuất hàng xuất."
+        },
+        {
+          "id": "C",
+          "text": "Nhập khẩu và sản xuất không thể cùng tồn tại."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ nước tự cung mọi nguyên liệu mới được xuất khẩu."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Chuỗi giá trị có thể liên kết đầu vào nhập khẩu với hoạt động chế tạo và xuất khẩu.",
+      "sourceIds": [
+        "g11-gvc"
+      ]
+    },
+    {
+      "id": "geo11-b25-q1",
+      "lessonIds": [
+        "geo11-b25"
+      ],
+      "question": "Hai bảng thương mại Nhật Bản lần lượt dùng năm tài chính và năm dương lịch. Bước phù hợp trước khi so sánh là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coi chúng tự động cùng thời kỳ."
+        },
+        {
+          "id": "B",
+          "text": "Đổi tên cột nhưng giữ nguyên phạm vi khác nhau."
+        },
+        {
+          "id": "C",
+          "text": "Thống nhất kỳ thống kê hoặc nêu rõ sự khác biệt và giới hạn."
+        },
+        {
+          "id": "D",
+          "text": "Cộng hai tổng rồi gọi là một năm."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Các kỳ có tháng bắt đầu, kết thúc khác nhau nên không so trực tiếp như cùng một năm.",
+      "sourceIds": [
+        "g11-japan-trade"
+      ]
+    },
+    {
+      "id": "geo11-b26-q1",
+      "lessonIds": [
+        "geo11-b26"
+      ],
+      "question": "Nhận xét khái quát nào đúng về địa thế Trung Quốc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cao đều như nhau ở mọi nơi."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ có đồng bằng ven biển, không có cao nguyên."
+        },
+        {
+          "id": "C",
+          "text": "Thấp ở tây và tăng đều tới mọi bờ biển phía đông."
+        },
+        {
+          "id": "D",
+          "text": "Cao ở phía tây và thấp dần về phía đông."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Địa thế tây cao, đông thấp là đặc điểm nền tảng được China Geological Survey mô tả.",
+      "sourceIds": [
+        "g11-china-relief"
+      ]
+    },
+    {
+      "id": "geo11-b26-q2",
+      "lessonIds": [
+        "geo11-b26"
+      ],
+      "question": "Nhân tố nào góp phần làm khí hậu Trung Quốc phân hóa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khoảng cách tới biển, địa hình và hoàn lưu gió mùa."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ tên gọi các tỉnh."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ số trang bản đồ."
+        },
+        {
+          "id": "D",
+          "text": "Màu bìa sách giáo khoa."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Vị trí lục địa, biển, địa hình và hoàn lưu cùng tác động đến tổ hợp nhiệt–ẩm.",
+      "sourceIds": [
+        "g11-china-climate"
+      ]
+    },
+    {
+      "id": "geo11-b27-q1",
+      "lessonIds": [
+        "geo11-b27"
+      ],
+      "question": "Một bảng chỉ có tỷ trọng ba khu vực kinh tế trong một năm cho phép kết luận trực tiếp điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tốc độ tăng từng ngành qua hai năm."
+        },
+        {
+          "id": "B",
+          "text": "Cơ cấu kinh tế ở năm đó."
+        },
+        {
+          "id": "C",
+          "text": "Mọi nguyên nhân chuyển dịch trong một thập kỷ."
+        },
+        {
+          "id": "D",
+          "text": "Sản lượng vật chất của mọi sản phẩm."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cơ cấu tại một mốc khác với tốc độ thay đổi theo thời gian, vốn cần thêm dữ liệu.",
+      "sourceIds": [
+        "g11-china-econ"
+      ]
+    },
+    {
+      "id": "geo11-b27-q2",
+      "lessonIds": [
+        "geo11-b27"
+      ],
+      "question": "Cách giải thích phát triển vùng duyên hải Trung Quốc nào có cơ sở?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ cần giáp biển là mọi nơi phát triển giống nhau."
+        },
+        {
+          "id": "B",
+          "text": "Không cần doanh nghiệp hoặc thị trường."
+        },
+        {
+          "id": "C",
+          "text": "Kết hợp lợi thế cảng với chính sách mở cửa, hạ tầng và lao động."
+        },
+        {
+          "id": "D",
+          "text": "Mọi vùng nội địa đều không thể có công nghiệp."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Lợi thế địa lí được phát huy cùng chính sách và đầu tư; không phải một yếu tố tự quyết định.",
+      "sourceIds": [
+        "g11-china-coast"
+      ]
+    },
+    {
+      "id": "geo11-b28-q1",
+      "lessonIds": [
+        "geo11-b28"
+      ],
+      "question": "Dữ liệu giả định phục vụ luyện tập: tỷ trọng dịch vụ từ 40% lên 50%. Chênh lệch tỷ trọng là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 điểm phần trăm."
+        },
+        {
+          "id": "B",
+          "text": "40 điểm phần trăm."
+        },
+        {
+          "id": "C",
+          "text": "90 điểm phần trăm."
+        },
+        {
+          "id": "D",
+          "text": "10 điểm phần trăm."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Chênh lệch = 50 − 40 = 10 điểm phần trăm; không đồng nhất với tốc độ tăng giá trị dịch vụ.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    },
+    {
+      "id": "geo11-b29-q1",
+      "lessonIds": [
+        "geo11-b29"
+      ],
+      "question": "Vì sao danh sách hàng xuất khẩu hàng đầu chưa đủ mô tả cơ cấu GDP Ô-xtrây-li-a?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xuất khẩu và giá trị gia tăng trong nước là hai phạm vi chỉ tiêu khác nhau."
+        },
+        {
+          "id": "B",
+          "text": "Mọi ngành có cùng giá trị xuất khẩu và GDP."
+        },
+        {
+          "id": "C",
+          "text": "Dịch vụ không thể tạo giá trị gia tăng."
+        },
+        {
+          "id": "D",
+          "text": "Mọi hàng xuất đều do một ngành duy nhất làm ra."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Cần bảng GDP hoặc giá trị gia tăng theo ngành, không suy cơ cấu toàn nền kinh tế từ xuất khẩu.",
+      "sourceIds": [
+        "g11-australia-industry",
+        "g11-australia-trade"
+      ]
+    },
+    {
+      "id": "geo11-b30-q1",
+      "lessonIds": [
+        "geo11-b30"
+      ],
+      "question": "Cặp dòng biển nào góp phần giải thích tương phản đông–tây Nam Phi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cả hai dòng đều nằm sâu trong lục địa."
+        },
+        {
+          "id": "B",
+          "text": "Ben-ghê-la lạnh ở phía tây và A-gun-hát ấm ở phía đông."
+        },
+        {
+          "id": "C",
+          "text": "Ben-ghê-la ấm ở phía đông và A-gun-hát lạnh ở phía tây."
+        },
+        {
+          "id": "D",
+          "text": "Không có dòng biển nào ảnh hưởng Nam Phi."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Hai dòng có nhiệt độ và vị trí khác nhau, góp phần tạo khác biệt khí hậu và sinh vật biển.",
+      "sourceIds": [
+        "g11-sa-relief"
+      ]
+    },
+    {
+      "id": "geo11-b30-q2",
+      "lessonIds": [
+        "geo11-b30"
+      ],
+      "question": "Vì sao không nên dùng một mùa mưa đại diện toàn Nam Phi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi địa phương luôn có cùng lượng mưa."
+        },
+        {
+          "id": "B",
+          "text": "Địa hình không tồn tại ở Nam Phi."
+        },
+        {
+          "id": "C",
+          "text": "Phân bố và thời gian mưa khác nhau giữa các vùng."
+        },
+        {
+          "id": "D",
+          "text": "Nước chỉ ảnh hưởng vận tải, không ảnh hưởng nông nghiệp."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nguồn nước cần được đọc theo vùng và theo tháng, vì chế độ mưa không đồng nhất.",
+      "sourceIds": [
+        "g11-sa-water"
+      ]
+    },
+    {
+      "id": "geo11-b31-q1",
+      "lessonIds": [
+        "geo11-b31"
+      ],
+      "question": "Chuỗi liên kết nào phù hợp với tài nguyên khoáng sản Nam Phi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khai thác – bỏ mọi hạ tầng – không cần thị trường."
+        },
+        {
+          "id": "B",
+          "text": "Khoáng sản – tự thành dịch vụ không cần lao động."
+        },
+        {
+          "id": "C",
+          "text": "Giá bán – không liên quan bất kỳ chi phí nào."
+        },
+        {
+          "id": "D",
+          "text": "Khai thác – chế biến – vận tải – thị trường."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Nguồn lực cần công nghệ, hạ tầng và thị trường để tạo giá trị qua chuỗi hoạt động.",
+      "sourceIds": [
+        "g11-sa-minerals"
+      ]
+    },
+    {
+      "id": "geo11-b31-q2",
+      "lessonIds": [
+        "geo11-b31"
+      ],
+      "question": "Một ngành dịch vụ tăng trong một quý. Kết luận nào thận trọng nhất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cần dữ liệu các ngành và các quý khác để kết luận tăng trưởng cả năm."
+        },
+        {
+          "id": "B",
+          "text": "Toàn nền kinh tế chắc chắn tăng cùng tốc độ."
+        },
+        {
+          "id": "C",
+          "text": "Mọi ngành công nghiệp đều giảm."
+        },
+        {
+          "id": "D",
+          "text": "GDP cả năm chính bằng mức tăng quý đó."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tăng trưởng toàn nền kinh tế và cả năm có phạm vi rộng hơn một ngành trong một quý.",
+      "sourceIds": [
+        "g11-sa-econ"
+      ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "geo11-case-mid1-1",
+      "lessonIds": [
+        "geo11-b01",
+        "geo11-b03",
+        "geo11-b05"
+      ],
+      "title": "Thu nhập và phát triển con người",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai lãnh thổ M và N có cùng GNI/người theo một phương pháp thống kê và cùng năm. Bảng cho thêm tuổi thọ, số năm đi học trung bình. Không có dữ liệu bất bình đẳng hay đủ thành phần để tự tính HDI; không gán M và N cho quốc gia thật.",
+      "simulated": true,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hai lãnh thổ có cùng GNI/người chưa bảo đảm kết quả sức khỏe và giáo dục giống nhau.",
+          "answer": true,
+          "explanation": "Bảng cho tuổi thọ và số năm đi học khác nhau dù thu nhập bình quân bằng nhau."
+        },
+        {
+          "id": "b",
+          "text": "Có thể tính chính xác HDI chỉ từ ba cột trong bảng này.",
+          "answer": false,
+          "explanation": "Thiếu số năm đi học kỳ vọng và các thông tin chuẩn hóa cần thiết; không đủ để tự tính HDI chính xác."
+        },
+        {
+          "id": "c",
+          "text": "Tuổi thọ của M cao hơn N 5 năm.",
+          "answer": true,
+          "explanation": "Hiệu 78 − 73 = 5 năm."
+        },
+        {
+          "id": "d",
+          "text": "Thu nhập bình quân bằng nhau chứng minh mọi cư dân của hai lãnh thổ có thu nhập như nhau.",
+          "answer": false,
+          "explanation": "Chỉ tiêu bình quân không phản ánh đầy đủ phân bố thu nhập trong từng lãnh thổ."
+        }
+      ],
+      "sourceIds": [
+        "g11-income",
+        "g11-hdi"
+      ],
+      "table": {
+        "columns": [
+          "Lãnh thổ",
+          "GNI/người (đơn vị tiền/người)",
+          "Tuổi thọ (năm)",
+          "Số năm đi học trung bình (năm)"
+        ],
+        "rows": [
+          [
+            "M",
+            10000,
+            78,
+            11
+          ],
+          [
+            "N",
+            10000,
+            73,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo11-case-mid1-2",
+      "lessonIds": [
+        "geo11-b02",
+        "geo11-b03",
+        "geo11-b04"
+      ],
+      "title": "Một mạng lưới sản xuất bị gián đoạn",
+      "passage": "Tình huống giả định phục vụ luyện tập. Doanh nghiệp X thiết kế sản phẩm ở M, mua toàn bộ linh kiện chính từ một nhà cung cấp ở N rồi lắp ráp tại P. Một đợt gián đoạn vận tải tại N làm linh kiện tới P chậm. X đang cân nhắc thêm nhà cung cấp ở Q và đào tạo nhân viên kiểm định linh kiện. Chưa có số liệu chi phí của phương án mới.",
+      "simulated": true,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Mạng lưới M–N–P minh họa phân công công đoạn qua nhiều địa điểm.",
+          "answer": true,
+          "explanation": "Thiết kế, cung ứng và lắp ráp diễn ra ở ba địa điểm và có liên kết với nhau."
+        },
+        {
+          "id": "b",
+          "text": "Gián đoạn ở N có thể tác động hoạt động lắp ráp tại P.",
+          "answer": true,
+          "explanation": "P phụ thuộc linh kiện chính từ N, nên chậm vận tải có thể làm chậm lắp ráp."
+        },
+        {
+          "id": "c",
+          "text": "Bổ sung Q chắc chắn làm tổng chi phí của X giảm.",
+          "answer": false,
+          "explanation": "Chưa có dữ liệu chi phí; đa dạng nguồn cung có thể tăng khả năng chống chịu nhưng cũng phát sinh chi phí."
+        },
+        {
+          "id": "d",
+          "text": "Đào tạo kiểm định không liên quan việc tận dụng nguồn cung mới.",
+          "answer": false,
+          "explanation": "Kỹ năng kiểm định giúp đánh giá chất lượng, một điều kiện để tiếp nhận linh kiện từ nguồn mới."
+        }
+      ],
+      "sourceIds": [
+        "g11-gvc",
+        "g11-gvc-topic"
+      ]
+    },
+    {
+      "id": "geo11-case-final1-1",
+      "lessonIds": [
+        "geo11-b09",
+        "geo11-b10",
+        "geo11-b13",
+        "geo11-b14"
+      ],
+      "title": "Đọc đúng hai cơ chế liên kết",
+      "passage": "Tư liệu cho biết thị trường chung EU hỗ trợ lưu chuyển hàng hóa, dịch vụ, vốn và con người. Trang EU cập nhật 01/01/2026 ghi 27 thành viên. ASEAN thông báo Timor-Leste được kết nạp là thành viên thứ 11 ngày 26/10/2025. Cộng đồng kinh tế ASEAN thúc đẩy hội nhập qua các thỏa thuận có quy định thực hiện. Số thành viên là thông tin gắn với các mốc nêu trên.",
+      "simulated": false,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Bốn quyền lưu chuyển là nội dung cốt lõi của thị trường chung EU.",
+          "answer": true,
+          "explanation": "Thông tin đầu đoạn nêu đủ hàng hóa, dịch vụ, vốn và con người."
+        },
+        {
+          "id": "b",
+          "text": "Tư liệu ASEAN có 10 thành viên có thể cần chú thích mốc trước 26/10/2025.",
+          "answer": true,
+          "explanation": "Mốc kết nạp Timor-Leste làm thông tin 10 thành viên không còn phù hợp cho thời điểm sau đó."
+        },
+        {
+          "id": "c",
+          "text": "Đoạn tư liệu đủ chứng minh mọi người được lao động vô điều kiện ở mọi nước ASEAN.",
+          "answer": false,
+          "explanation": "Hội nhập qua thỏa thuận có điều kiện thực hiện không đồng nghĩa quyền lao động vô điều kiện."
+        },
+        {
+          "id": "d",
+          "text": "Có thể dùng danh sách EU thay luôn danh sách khu vực đồng euro và Schengen.",
+          "answer": false,
+          "explanation": "Các phạm vi liên kết khác nhau; số thành viên EU không xác định danh sách của hai cơ chế còn lại."
+        }
+      ],
+      "sourceIds": [
+        "g11-eu-market",
+        "g11-eu-facts",
+        "g11-asean-member",
+        "g11-asean-econ"
+      ]
+    },
+    {
+      "id": "geo11-case-final1-2",
+      "lessonIds": [
+        "geo11-b08",
+        "geo11-b12",
+        "geo11-b14"
+      ],
+      "title": "Đọc cán cân và cơ cấu thương mại",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Một nền kinh tế H có các trị giá hàng hóa cùng đơn vị tiền và cùng phương pháp ở hai kỳ. Bảng chỉ gồm thương mại hàng hóa, không có dịch vụ, đầu tư hay GDP. Không gán H cho nước hoặc khu vực thật.",
+      "simulated": true,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tổng kim ngạch hàng hóa kỳ I bằng 220 đơn vị tiền.",
+          "answer": true,
+          "explanation": "Tổng = xuất khẩu + nhập khẩu = 120 + 100 = 220."
+        },
+        {
+          "id": "b",
+          "text": "Cán cân hàng hóa kỳ II bằng −20 đơn vị tiền.",
+          "answer": true,
+          "explanation": "Cán cân = 150 − 170 = −20, thể hiện nhập siêu hàng hóa."
+        },
+        {
+          "id": "c",
+          "text": "Giá trị xuất khẩu giảm từ kỳ I sang kỳ II.",
+          "answer": false,
+          "explanation": "Xuất khẩu tăng từ 120 lên 150 đơn vị tiền."
+        },
+        {
+          "id": "d",
+          "text": "Bảng đủ chứng minh GDP kỳ II giảm.",
+          "answer": false,
+          "explanation": "Bảng không có GDP và chỉ phản ánh một phần quan hệ kinh tế đối ngoại."
+        }
+      ],
+      "sourceIds": [
+        "g11-moet-guide",
+        "g11-gvc"
+      ],
+      "table": {
+        "columns": [
+          "Kỳ",
+          "Xuất khẩu",
+          "Nhập khẩu"
+        ],
+        "rows": [
+          [
+            "I",
+            120,
+            100
+          ],
+          [
+            "II",
+            150,
+            170
+          ]
+        ],
+        "unit": "đơn vị tiền giả định"
+      }
+    },
+    {
+      "id": "geo11-case-mid2-1",
+      "lessonIds": [
+        "geo11-b15",
+        "geo11-b16",
+        "geo11-b17"
+      ],
+      "title": "Nước và lựa chọn sản xuất",
+      "passage": "Tình huống giả định phục vụ luyện tập. Ở địa bàn khô hạn R, nguồn nước ngầm đang được khai thác cho sinh hoạt và tưới; chưa biết tốc độ bổ cập. Dự án A đề nghị tăng diện tích tưới, dự án B đề nghị thí điểm tưới nhỏ giọt và đo lượng nước, sản lượng trong cùng vụ. Địa phương chưa có kết quả thí điểm và không biết chi phí vận hành của hai dự án.",
+      "simulated": true,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Muốn đánh giá tính bền vững của khai thác cần biết khả năng bổ cập nước ngầm.",
+          "answer": true,
+          "explanation": "Chưa biết tốc độ bổ cập nên chưa xác định được quan hệ giữa lượng khai thác và tái tạo nguồn."
+        },
+        {
+          "id": "b",
+          "text": "Chỉ cần biết R khô hạn là có thể khẳng định A hiệu quả hơn B.",
+          "answer": false,
+          "explanation": "Còn thiếu nguồn nước, sản lượng, chi phí và tác động của từng phương án."
+        },
+        {
+          "id": "c",
+          "text": "Thiết kế của B có thể tạo dữ liệu để so sánh hiệu quả dùng nước.",
+          "answer": true,
+          "explanation": "Đo nước và sản lượng trong cùng vụ cung cấp căn cứ tính và đối chiếu, dù chưa có kết quả."
+        },
+        {
+          "id": "d",
+          "text": "Tưới nhỏ giọt bảo đảm mọi cây trồng ở R có năng suất bằng nhau.",
+          "answer": false,
+          "explanation": "Năng suất còn phụ thuộc cây trồng, đất, thời tiết, kỹ thuật và các điều kiện khác."
+        }
+      ],
+      "sourceIds": [
+        "g11-water-arab"
+      ]
+    },
+    {
+      "id": "geo11-case-mid2-2",
+      "lessonIds": [
+        "geo11-b18",
+        "geo11-b19",
+        "geo11-b20",
+        "geo11-b21",
+        "geo11-b22"
+      ],
+      "title": "Tuyến vận chuyển từ mỏ tới nhà máy",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai tuyến A và B đều nối cùng mỏ với cùng nhà máy, có đủ năng lực vận chuyển. Tổng chi phí một kỳ gồm chi phí vận tải biến đổi nhân khối lượng cộng phí cố định của tuyến. Mỗi tuyến cần chở 10 đơn vị hàng/kỳ. Chưa có dữ liệu thời gian, độ tin cậy hoặc tác động môi trường; không gán tuyến cho quốc gia thật.",
+      "simulated": true,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tổng chi phí một kỳ của tuyến A bằng 70 đơn vị tiền.",
+          "answer": true,
+          "explanation": "A = 5 × 10 + 20 = 70."
+        },
+        {
+          "id": "b",
+          "text": "Tổng chi phí một kỳ của tuyến B bằng 60 đơn vị tiền.",
+          "answer": false,
+          "explanation": "B = 3 × 10 + 50 = 80."
+        },
+        {
+          "id": "c",
+          "text": "Với các giả định đã cho, A có chi phí một kỳ thấp hơn B.",
+          "answer": true,
+          "explanation": "A là 70, B là 80; so sánh đã dùng cùng khối lượng và kỳ."
+        },
+        {
+          "id": "d",
+          "text": "Từ bảng có thể kết luận A tốt hơn B về mọi tiêu chí.",
+          "answer": false,
+          "explanation": "Chưa có thời gian, độ tin cậy và môi trường; chi phí là một tiêu chí trong nhiều tiêu chí."
+        }
+      ],
+      "sourceIds": [
+        "g11-russia-oil",
+        "g11-gvc-topic"
+      ],
+      "table": {
+        "columns": [
+          "Tuyến",
+          "Chi phí biến đổi/đơn vị hàng",
+          "Phí cố định/kỳ"
+        ],
+        "rows": [
+          [
+            "A",
+            5,
+            20
+          ],
+          [
+            "B",
+            3,
+            50
+          ]
+        ],
+        "unit": "đơn vị tiền giả định"
+      }
+    },
+    {
+      "id": "geo11-case-final2-1",
+      "lessonIds": [
+        "geo11-b23",
+        "geo11-b24",
+        "geo11-b25",
+        "geo11-b26",
+        "geo11-b27",
+        "geo11-b28"
+      ],
+      "title": "Thay đổi cơ cấu trong một vùng sản xuất",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Vùng K giữ nguyên ranh giới và phương pháp thống kê qua hai kỳ; các trị giá đều theo cùng mặt bằng giá. Tổng gồm đúng ba khu vực kinh tế trong bảng. Không gán K cho Nhật Bản, Trung Quốc hoặc vùng duyên hải thật. Tỷ trọng bằng giá trị khu vực chia tổng của cùng kỳ rồi nhân 100.",
+      "simulated": true,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tổng giá trị kỳ I bằng 100, kỳ II bằng 200 đơn vị.",
+          "answer": true,
+          "explanation": "Kỳ I: 10 + 50 + 40 = 100; kỳ II: 10 + 90 + 100 = 200."
+        },
+        {
+          "id": "b",
+          "text": "Tỷ trọng dịch vụ tăng 10 điểm phần trăm.",
+          "answer": true,
+          "explanation": "Dịch vụ từ 40/100 = 40% lên 100/200 = 50%; chênh 10 điểm phần trăm."
+        },
+        {
+          "id": "c",
+          "text": "Giá trị công nghiệp–xây dựng giảm vì tỷ trọng ngành giảm.",
+          "answer": false,
+          "explanation": "Giá trị tăng từ 50 lên 90, dù tỷ trọng giảm từ 50% xuống 45%."
+        },
+        {
+          "id": "d",
+          "text": "Bảng chứng minh đặc khu là nguyên nhân duy nhất tạo thay đổi.",
+          "answer": false,
+          "explanation": "Không có dữ liệu nguyên nhân; bảng chỉ cho biến đổi giá trị và cơ cấu."
+        }
+      ],
+      "sourceIds": [
+        "g11-moet-guide",
+        "g11-china-coast"
+      ],
+      "table": {
+        "columns": [
+          "Khu vực kinh tế",
+          "Kỳ I",
+          "Kỳ II"
+        ],
+        "rows": [
+          [
+            "Nông, lâm nghiệp và thủy sản",
+            10,
+            10
+          ],
+          [
+            "Công nghiệp–xây dựng",
+            50,
+            90
+          ],
+          [
+            "Dịch vụ",
+            40,
+            100
+          ]
+        ],
+        "unit": "đơn vị giá trị giả định, cùng mặt bằng giá"
+      }
+    },
+    {
+      "id": "geo11-case-final2-2",
+      "lessonIds": [
+        "geo11-b29",
+        "geo11-b30",
+        "geo11-b31"
+      ],
+      "title": "Xuất khẩu khoáng sản và phát triển vùng",
+      "passage": "Tình huống giả định phục vụ luyện tập. Vùng S có mỏ, nhà máy chế biến và cảng. Phương án A bán quặng; phương án B chế biến thành bán thành phẩm trước khi bán. B cần thêm điện, nước, nhân lực kỹ thuật và xử lí chất thải. Chưa có giá bán, chi phí, chất lượng sản phẩm hay nhu cầu của người mua. Không gán S cho Ô-xtrây-li-a hoặc Nam Phi thật.",
+      "simulated": true,
+      "statements": [
+        {
+          "id": "a",
+          "text": "B mở rộng chuỗi hoạt động so với chỉ bán quặng.",
+          "answer": true,
+          "explanation": "B bổ sung công đoạn chế biến và cần thêm đầu vào, nhân lực cùng quản lí chất thải."
+        },
+        {
+          "id": "b",
+          "text": "Vì có thêm chế biến nên B chắc chắn có lợi nhuận cao hơn A.",
+          "answer": false,
+          "explanation": "Thiếu giá, chi phí và thị trường nên chưa thể xác định lợi nhuận."
+        },
+        {
+          "id": "c",
+          "text": "Đánh giá B cần xem khả năng cung cấp nước và xử lí chất thải.",
+          "answer": true,
+          "explanation": "Nước và chất thải được nêu là điều kiện bổ sung của phương án B."
+        },
+        {
+          "id": "d",
+          "text": "Nếu xuất khẩu quặng lớn thì có thể kết luận khai khoáng luôn chiếm tỷ trọng lớn nhất trong GDP.",
+          "answer": false,
+          "explanation": "Cơ cấu xuất khẩu và cơ cấu giá trị gia tăng trong nước là các phạm vi khác nhau."
+        }
+      ],
+      "sourceIds": [
+        "g11-australia-industry",
+        "g11-australia-trade",
+        "g11-sa-minerals"
+      ]
+    }
+  ],
+  "examScopes": [
+    {
+      "period": "mid1",
+      "lessonIds": [
+        "geo11-b01",
+        "geo11-b02",
+        "geo11-b03",
+        "geo11-b04",
+        "geo11-b05",
+        "geo11-b06",
+        "geo11-b07",
+        "geo11-b08"
+      ],
+      "note": "Gợi ý Bài 1–8: vấn đề kinh tế–xã hội thế giới và Mỹ La-tinh. Chưa chốt theo kế hoạch trường; chọn theo hướng dẫn giáo viên.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    },
+    {
+      "period": "final1",
+      "lessonIds": [
+        "geo11-b01",
+        "geo11-b02",
+        "geo11-b03",
+        "geo11-b04",
+        "geo11-b05",
+        "geo11-b06",
+        "geo11-b07",
+        "geo11-b08",
+        "geo11-b09",
+        "geo11-b10",
+        "geo11-b11",
+        "geo11-b12",
+        "geo11-b13",
+        "geo11-b14"
+      ],
+      "note": "Gợi ý Bài 1–14: vấn đề thế giới, Mỹ La-tinh, EU và Đông Nam Á. Điều chỉnh theo tiến độ lớp.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    },
+    {
+      "period": "mid2",
+      "lessonIds": [
+        "geo11-b15",
+        "geo11-b16",
+        "geo11-b17",
+        "geo11-b18",
+        "geo11-b19",
+        "geo11-b20",
+        "geo11-b21",
+        "geo11-b22"
+      ],
+      "note": "Gợi ý Bài 15–22: Tây Nam Á, Hoa Kỳ và Liên bang Nga; kết hợp đọc bản đồ, xử lí số liệu. Điều chỉnh theo bài đã học.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    },
+    {
+      "period": "final2",
+      "lessonIds": [
+        "geo11-b15",
+        "geo11-b16",
+        "geo11-b17",
+        "geo11-b18",
+        "geo11-b19",
+        "geo11-b20",
+        "geo11-b21",
+        "geo11-b22",
+        "geo11-b23",
+        "geo11-b24",
+        "geo11-b25",
+        "geo11-b26",
+        "geo11-b27",
+        "geo11-b28",
+        "geo11-b29",
+        "geo11-b30",
+        "geo11-b31"
+      ],
+      "note": "Gợi ý Bài 15–31: Tây Nam Á, Hoa Kỳ, Nga, Nhật Bản, Trung Quốc, Ô-xtrây-li-a và Nam Phi. Có thể mở rộng cả năm theo đề cương giáo viên.",
+      "sourceIds": [
+        "g11-moet-guide"
+      ]
+    }
+  ]
+}

@@ -78,3 +78,11 @@ test('resetLessonProgress cleans up completed sections and quiz results', () => 
   assert.equal(getCompletedSectionsForLesson(lessonId).length, 0);
   assert.equal(getSavedQuizResult(lessonId), undefined);
 });
+
+test('tentative answers are restored separately from checked questions and resets persist', () => {
+  saveQuizResult('draft-test', 1, 2, {q1:'A',q2:'B'}, ['q1']);
+  assert.deepEqual(getSavedQuizResult('draft-test')?.checkedIds,['q1']);
+  saveQuizResult('draft-test',0,2,{q2:'B'},[]);
+  assert.deepEqual(getSavedQuizResult('draft-test')?.checkedIds,[]);
+  assert.equal(getSavedQuizResult('draft-test')?.answers.q1,undefined);
+});

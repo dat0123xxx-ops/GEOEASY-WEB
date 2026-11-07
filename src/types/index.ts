@@ -20,6 +20,8 @@ export interface LessonItem {
   contentType: ContentType;
   simulationId?: string; // leave empty if none verified
   curriculumNote?: string;
+  catalogRole?: 'textbook' | 'supplement';
+  sourceUrl?: string;
 }
 
 export interface ChapterGroup {
@@ -67,7 +69,7 @@ export interface GradeCurriculum {
   subjectDomain: string;
   statusNotice: string;
   chapters: ChapterSummary[]; // Kept for backward compatibility
-  groups: ChapterGroup[];      // Structured groups with 194 lessons
+  groups: ChapterGroup[];
   totalLessons: number;
   upcomingHighlights: string[];
 }

@@ -46,7 +46,7 @@ function getReviewStatusMeta(status: ContentReviewStatus) {
       };
     case 'in_review':
       return {
-        label: 'Bản thẩm định chờ đối chiếu SGK',
+        label: 'Chờ giáo viên duyệt',
         bg: 'bg-sky-100 text-sky-800 dark:bg-sky-900/60 dark:text-sky-200'
       };
     case 'needs_source':
@@ -66,72 +66,40 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string | boolean>>({});
   const [checkedQuestions, setCheckedQuestions] = useState<Record<string, boolean>>({});
 
-  // Restore saved quiz results on mount if available
   useEffect(() => {
     const saved = getSavedQuizResult(lessonId);
-    if (saved && saved.answers) {
-      setSelectedAnswers(saved.answers);
-      const checked: Record<string, boolean> = {};
-      Object.keys(saved.answers).forEach((k) => {
-        checked[k] = true;
-      });
-      setCheckedQuestions(checked);
-    }
-  }, [lessonId]);
+    const validIds = new Set(activities.map(activity => activity.id));
+    const answers = Object.fromEntries(Object.entries(saved?.answers || {}).filter(([id]) => validIds.has(id)));
+    setSelectedAnswers(answers);
+    setCheckedQuestions(Object.fromEntries((saved?.checkedIds || Object.keys(answers)).filter(id => validIds.has(id)).map(id => [id, true])));
+  }, [lessonId, activities]);
 
-  if (activities.length === 0) {
-    return null;
-  }
+  if (activities.length === 0) return null;
 
-  const handleSelectOption = (activityId: string, optionId: string | boolean) => {
-    // If already checked, prevent modification until reset
-    if (checkedQuestions[activityId]) return;
-
-    setSelectedAnswers((prev) => ({
-      ...prev,
-      [activityId]: optionId
-    }));
+  const persist = (answers: Record<string, string | boolean>, checked: Record<string, boolean>) => {
+    const ids = activities.filter(activity => checked[activity.id]).map(activity => activity.id);
+    const score = activities.filter(activity => checked[activity.id] && String(answers[activity.id]) === String(activity.correctAnswer)).length;
+    saveQuizResult(lessonId, score, activities.length, answers, ids);
   };
-
+  const handleSelectOption = (id: string, option: string | boolean) => {
+    if (checkedQuestions[id]) return;
+    const answers = { ...selectedAnswers, [id]: option };
+    setSelectedAnswers(answers);
+    persist(answers, checkedQuestions);
+  };
   const handleCheckQuestion = (activity: LearningActivity) => {
-    const currentAnswer = selectedAnswers[activity.id];
-    if (currentAnswer === undefined) return;
-
-    const nextChecked = {
-      ...checkedQuestions,
-      [activity.id]: true
-    };
-    setCheckedQuestions(nextChecked);
-
-    // Calculate score across all checked
-    let score = 0;
-    activities.forEach((act) => {
-      const ans = selectedAnswers[act.id];
-      if (ans !== undefined && String(ans) === String(act.correctAnswer)) {
-        score++;
-      }
-    });
-
-    saveQuizResult(lessonId, score, activities.length, selectedAnswers);
+    if (selectedAnswers[activity.id] === undefined) return;
+    const checked = { ...checkedQuestions, [activity.id]: true };
+    setCheckedQuestions(checked);
+    persist(selectedAnswers, checked);
   };
-
-  const handleResetQuestion = (activityId: string) => {
-    setSelectedAnswers((prev) => {
-      const next = { ...prev };
-      delete next[activityId];
-      return next;
-    });
-    setCheckedQuestions((prev) => {
-      const next = { ...prev };
-      delete next[activityId];
-      return next;
-    });
+  const handleResetQuestion = (id: string) => {
+    const answers = { ...selectedAnswers }, checked = { ...checkedQuestions };
+    delete answers[id]; delete checked[id];
+    setSelectedAnswers(answers); setCheckedQuestions(checked); persist(answers, checked);
   };
-
   const handleResetAll = () => {
-    setSelectedAnswers({});
-    setCheckedQuestions({});
-    saveQuizResult(lessonId, 0, activities.length, {});
+    setSelectedAnswers({}); setCheckedQuestions({}); persist({}, {});
   };
 
   // Calculate overall completion & score
@@ -164,7 +132,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
             </h3>
           </div>
           <p className="text-xs text-[#607284] dark:text-[#B1C6D6] pl-4">
-            Khung 3 dạng hoạt động học tập: Trắc nghiệm, Đúng/Sai, và Nhận biết khái niệm.
+            Chọn một đáp án cho mỗi câu, sau đó kiểm tra và đọc phần giải thích.
           </p>
         </div>
 
@@ -195,7 +163,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
       <div className="p-4 rounded-xl bg-[#F0F7FB] dark:bg-[#0E253A] border border-[#CDE5F6] dark:border-[#1E4566] text-xs text-[#3B5374] dark:text-[#B8D5EB] flex items-start gap-2.5">
         <Info size={16} className="text-[#367EC7] dark:text-[#79B9F2] shrink-0 mt-0.5" />
         <p className="leading-relaxed">
-          <strong>Lưu ý kiểm duyệt:</strong> Mọi câu hỏi luyện tập đều được gắn nhãn trạng thái thẩm định rõ ràng kèm nguồn tài liệu đối chiếu. GEOEASY tuân thủ nguyên tắc không tạo câu hỏi giả định chưa được kiểm định sư phạm.
+          <strong>Lưu ý kiểm duyệt:</strong> Mọi câu hỏi luyện tập đều được gắn nhãn trạng thái thẩm định rõ ràng kèm nguồn tài liệu đối chiếu. Bộ câu hỏi này là bản tự luyện đang chờ giáo viên duyệt; không phải đề kiểm tra chính thức.
         </p>
       </div>
 

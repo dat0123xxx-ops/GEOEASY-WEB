@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React from 'react';
+import React, { lazy } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { ThemeProvider } from './components/layout/ThemeProvider';
 import { Layout } from './components/layout/Layout';
@@ -11,14 +11,16 @@ import { ScrollToTop } from './components/layout/ScrollToTop';
 import { InteractionFeedback } from './components/ui/InteractionFeedback';
 
 import { HomePage } from './features/home/HomePage';
-import { LevelPage } from './features/curriculum/LevelPage';
-import { GradePage } from './features/lessons/GradePage';
-import { LessonDetailPage } from './features/lessons/LessonDetailPage';
+const LevelPage = lazy(() => import('./features/curriculum/LevelPage').then(module => ({ default: module.LevelPage })));
+const GradePage = lazy(() => import('./features/lessons/GradePage').then(module => ({ default: module.GradePage })));
+const LessonDetailPage = lazy(() => import('./features/lessons/LessonDetailPage').then(module => ({ default: module.LessonDetailPage })));
 import { ThreeDLibraryPlaceholder } from './features/simulations/ThreeDLibraryPlaceholder';
 import { AtlasPlaceholder } from './features/atlas/AtlasPlaceholder';
-import { G01MapPage } from './features/atlas/maps/G01/G01MapPage';
-import { EarthExplorePage } from './features/earth3d/EarthExplorePage';
+const G01MapPage = lazy(() => import('./features/atlas/maps/G01/G01MapPage').then(module => ({ default: module.G01MapPage })));
+const EarthExplorePage = lazy(() => import('./features/earth3d/EarthExplorePage').then(module => ({ default: module.EarthExplorePage })));
 import { NotFoundPage } from './features/home/NotFoundPage';
+
+const ReviewPage = lazy(() => import('./features/review/ReviewPage').then(module => ({ default: module.ReviewPage })));
 
 export default function App() {
   return (
@@ -60,6 +62,8 @@ export default function App() {
             <Route path="atlat" element={<G01MapPage />} />
             <Route path="atlat/g01" element={<G01MapPage />} />
             <Route path="atlat/lo-trinh" element={<AtlasPlaceholder />} />
+
+            <Route path="on-tap" element={<ReviewPage />} />
 
             {/* 404 Không tìm thấy */}
             <Route path="404" element={<NotFoundPage />} />

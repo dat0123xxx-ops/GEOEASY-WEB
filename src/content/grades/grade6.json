@@ -1,0 +1,4233 @@
+{
+  "grade": 6,
+  "sources": [
+    {
+      "id": "g6-plan",
+      "title": "Kế hoạch giáo dục Địa lí 6 (KNTT), năm học 2026–2027",
+      "publisher": "Tài liệu giáo viên do người dùng cung cấp",
+      "kind": "curriculum_doc",
+      "note": "Bản dự thảo, Library libfile_511f11413a808191b0c9eafe0c7f1672. Đã đọc phần trích xuất trang 1–5; cuối kế hoạch chưa đầy đủ. Dùng để đối chiếu thứ tự và mốc kiểm tra, không thay thế phê duyệt của giáo viên."
+    },
+    {
+      "id": "g6-sgk",
+      "title": "Lịch sử và Địa lí 6 – Kết nối tri thức với cuộc sống, phần Địa lí",
+      "publisher": "NXB Giáo dục Việt Nam",
+      "kind": "textbook",
+      "note": "Đường dẫn sách chính thức đã xác minh qua kho học liệu giáo dục. Trang đọc sách yêu cầu JavaScript; chưa xác minh từng trang. Bài viết là nội dung biên soạn mới theo danh mục, chờ giáo viên đối chiếu SGK.",
+      "url": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/lich-su-va-dia-li-6-10771"
+    },
+    {
+      "id": "g6-sgv",
+      "title": "SGV Lịch sử và Địa lí 6 – mục lục phần Địa lí",
+      "publisher": "NXB Giáo dục Việt Nam",
+      "kind": "textbook",
+      "note": "Đối chiếu được mục lục công khai; không dẫn số trang hoặc nhận là đã đọc toàn bộ sách.",
+      "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/sgv-lich-su-va-dia-li-6.4496193929"
+    },
+    {
+      "id": "g6-map",
+      "title": "Finding Your Way with Map and Compass",
+      "publisher": "USGS",
+      "kind": "official_standard",
+      "note": "Nguồn hướng dẫn đọc bản đồ và la bàn; khái niệm được diễn đạt lại ở mức lớp 6.",
+      "url": "https://pubs.usgs.gov/publication/fs03501"
+    },
+    {
+      "id": "g6-topo",
+      "title": "Topographic Mapping",
+      "publisher": "USGS",
+      "kind": "official_standard",
+      "note": "Đối chiếu đường đồng mức, độ cao và tỉ lệ; ví dụ số trong bài là bài toán tự biên soạn.",
+      "url": "https://www.usgs.gov/educational-resources/topographic-mapping"
+    },
+    {
+      "id": "g6-earth",
+      "title": "Facts About Earth",
+      "publisher": "NASA",
+      "kind": "official_standard",
+      "note": "Đối chiếu vị trí Trái Đất, chuyển động, hình dạng và cấu trúc; dùng số gần đúng phù hợp học sinh.",
+      "url": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "g6-seasons",
+      "title": "Changing of the Seasons",
+      "publisher": "NOAA NESDIS",
+      "kind": "official_standard",
+      "note": "Mùa liên quan trục nghiêng và chuyển động quanh Mặt Trời; không giải thích mùa bằng khoảng cách đến Mặt Trời.",
+      "url": "https://www.nesdis.noaa.gov/our-environment/solar-phenomena/changing-of-the-seasons"
+    },
+    {
+      "id": "g6-plates",
+      "title": "Educational Resources: Plate Tectonics",
+      "publisher": "USGS",
+      "kind": "official_standard",
+      "note": "Đối chiếu thạch quyển, chuyển động mảng và sự tập trung động đất, núi lửa gần ranh giới mảng.",
+      "url": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12"
+    },
+    {
+      "id": "g6-weather",
+      "title": "JetStream – Weather Education",
+      "publisher": "NOAA",
+      "kind": "official_standard",
+      "note": "Khung kiến thức khí quyển, nhiệt độ, mây, mưa và gió; không sử dụng dự báo thời tiết thời gian thực.",
+      "url": "https://www.noaa.gov/jetstream"
+    },
+    {
+      "id": "g6-wind",
+      "title": "Origin of Wind",
+      "publisher": "NOAA",
+      "kind": "official_standard",
+      "note": "Đối chiếu chênh lệch khí áp và gió; phân biệt hướng gió với hướng gió thổi tới.",
+      "url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind"
+    },
+    {
+      "id": "g6-climate",
+      "title": "Weather vs. Climate",
+      "publisher": "NOAA NCEI",
+      "kind": "official_standard",
+      "note": "Đối chiếu sự khác nhau về thang thời gian và cách tổng hợp số liệu; không suy xu thế khí hậu từ một ngày.",
+      "url": "https://www.ncei.noaa.gov/news/weather-vs-climate"
+    },
+    {
+      "id": "g6-water",
+      "title": "The Water Cycle",
+      "publisher": "USGS Water Science School",
+      "kind": "official_standard",
+      "note": "Đối chiếu các kho chứa và quá trình vận chuyển nước, nước ngầm, sông, hồ, băng; diễn đạt lại bằng tiếng Việt.",
+      "url": "https://www.usgs.gov/water-science-school/water-cycle"
+    },
+    {
+      "id": "g6-ocean",
+      "title": "Currents, Tides and Waves – Ocean Facts",
+      "publisher": "NOAA National Ocean Service",
+      "kind": "official_standard",
+      "note": "Phân biệt sóng, thủy triều và dòng biển; tránh khẳng định mọi sóng đều do gió.",
+      "url": "https://oceanservice.noaa.gov/facts/oceanfacts-tidescurrents.html"
+    },
+    {
+      "id": "g6-soil",
+      "title": "How is soil formed?",
+      "publisher": "FAO",
+      "kind": "official_standard",
+      "note": "Đối chiếu nhân tố hình thành đất; không đồng nhất đất với đá vụn.",
+      "url": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/soil-biodiversity/the-nature-of-soil/how-is-soil-formed/en/"
+    },
+    {
+      "id": "g6-biome",
+      "title": "Mission: Biomes",
+      "publisher": "NASA",
+      "kind": "official_standard",
+      "note": "Đối chiếu quan hệ khí hậu–sinh vật và các môi trường; các đới thiên nhiên được khái quát ở mức lớp 6.",
+      "url": "https://science.nasa.gov/kids/earth/mission-biomes/"
+    },
+    {
+      "id": "g6-pop",
+      "title": "World Population Prospects 2024",
+      "publisher": "UN DESA Population Division",
+      "kind": "official_standard",
+      "note": "Dùng khái niệm dân số và gia tăng dân số; không đưa số dân hiện tại hay số liệu quốc gia chưa kiểm chứng.",
+      "url": "https://population.un.org/wpp"
+    },
+    {
+      "id": "g6-density",
+      "title": "Population density – metadata",
+      "publisher": "World Bank",
+      "kind": "official_standard",
+      "note": "Mật độ dân số bằng dân số chia diện tích; ví dụ toán học không phải thống kê địa phương.",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/EN.POP.DNST"
+    },
+    {
+      "id": "g6-land",
+      "title": "Land overview",
+      "publisher": "FAO",
+      "kind": "official_standard",
+      "note": "Đối chiếu sử dụng bền vững tài nguyên, bảo vệ và phục hồi hệ sinh thái.",
+      "url": "https://www.fao.org/land-water/land/en/"
+    },
+    {
+      "id": "g6-quake-safe",
+      "title": "What should I do DURING an earthquake?",
+      "publisher": "USGS",
+      "kind": "official_standard",
+      "note": "Đối chiếu cúi thấp, che chắn, bám giữ; luyện tập thực hiện theo hướng dẫn giáo viên và cơ quan có trách nhiệm.",
+      "url": "https://www.usgs.gov/faqs/what-should-i-do-during-earthquake/"
+    },
+    {
+      "id": "g6-climate-evidence",
+      "title": "Evidence for Climate Change",
+      "publisher": "NASA",
+      "kind": "official_standard",
+      "note": "Đối chiếu vai trò hoạt động con người và khí nhà kính đối với nóng lên hiện nay; không đưa số liệu thời sự chưa kiểm chứng.",
+      "url": "https://science.nasa.gov/climate-change/evidence/"
+    },
+    {
+      "id": "g6-noaa-lat",
+      "title": "What is latitude?",
+      "publisher": "NOAA – National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/latitude.html",
+      "kind": "official_standard",
+      "note": "Đối chiếu Xích đạo, vĩ tuyến, phạm vi vĩ độ và các bán cầu."
+    },
+    {
+      "id": "g6-noaa-lon",
+      "title": "What is longitude?",
+      "publisher": "NOAA – National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/longitude.html",
+      "kind": "official_standard",
+      "note": "Đối chiếu kinh độ, kinh tuyến gốc và kinh tuyến 180°."
+    },
+    {
+      "id": "g6-greenwich",
+      "title": "What is the Prime Meridian, and why is it in Greenwich?",
+      "publisher": "Royal Museums Greenwich – Royal Observatory",
+      "url": "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich",
+      "kind": "official_standard",
+      "note": "Đối chiếu quy ước kinh tuyến gốc lịch sử qua Greenwich."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "geo6-mo-dau",
+      "overview": "Địa lí giúp em hiểu nơi mình sống và giải thích mối liên hệ giữa thiên nhiên với con người.",
+      "objectives": [
+        "Nêu đối tượng học tập của Địa lí.",
+        "Đặt câu hỏi về một hiện tượng gần gũi.",
+        "Chọn công cụ phù hợp để tìm hiểu."
+      ],
+      "topics": [
+        {
+          "id": "geo6-mo-dau-t1",
+          "title": "Địa lí quanh em",
+          "body": "Địa lí tìm hiểu các thành phần tự nhiên, hoạt động con người và sự phân bố của chúng trên Trái Đất. Một câu hỏi như vì sao khu dân cư thường gần đường giao thông có thể mở đầu một cuộc tìm hiểu địa lí.",
+          "summary": "Địa lí tìm hiểu tự nhiên và con người trên Trái Đất.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv"
+          ]
+        },
+        {
+          "id": "geo6-mo-dau-t2",
+          "title": "Công cụ học tập",
+          "body": "Bản đồ cho biết vị trí và phân bố; bảng số liệu giúp so sánh và tính toán. Tranh ảnh, mô hình và quan sát thực tế bổ sung thông tin nhưng phải xác định nguồn, thời gian và giới hạn của từng tư liệu.",
+          "summary": "Bản đồ giúp xác định vị trí và phân bố.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv"
+          ]
+        },
+        {
+          "id": "geo6-mo-dau-t3",
+          "title": "Cách học chủ động",
+          "body": "Khi tìm hiểu, em nêu câu hỏi, thu thập thông tin, đối chiếu rồi trình bày kết luận. Cần phân biệt điều quan sát trực tiếp với lời giải thích của mình và tôn trọng quy tắc an toàn khi học ngoài lớp.",
+          "summary": "Kết luận cần dựa trên thông tin đã đối chiếu.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Bắt đầu từ câu hỏi cụ thể.",
+        "Kết hợp nhiều loại tư liệu.",
+        "Ghi nguồn và kiểm tra thông tin."
+      ],
+      "application": {
+        "title": "Nhật kí địa lí",
+        "text": "Chọn một địa điểm quen thuộc, ghi vị trí, một đặc điểm tự nhiên và một hoạt động con người. Viết thêm câu hỏi cần tìm hiểu; chưa biến phỏng đoán thành kết luận.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-sgv"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b01",
+      "overview": "Kinh tuyến và vĩ tuyến tạo lưới tham chiếu để mô tả vị trí một điểm trên bề mặt Trái Đất.",
+      "objectives": [
+        "Phân biệt kinh tuyến với vĩ tuyến.",
+        "Xác định các bán cầu.",
+        "Đọc tọa độ có nhãn rõ ràng."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b01-t1",
+          "title": "Kinh tuyến",
+          "body": "Kinh tuyến là những nửa đường tròn nối cực Bắc với cực Nam trên quả địa cầu, có độ dài bằng nhau và chỉ hướng Bắc–Nam. Kinh tuyến gốc mang số đo 0°, theo quy ước học trong bài là kinh tuyến đi qua Greenwich (Luân Đôn, Vương quốc Anh). Kinh tuyến gốc cùng kinh tuyến 180° chia quả địa cầu thành bán cầu Đông và bán cầu Tây; kinh độ được tính từ 0° đến 180° về phía Đông hoặc Tây.",
+          "summary": "Kinh tuyến nối hai cực, chỉ hướng Bắc–Nam; kinh tuyến gốc 0° qua Greenwich. Kinh tuyến 0° và 180° phân chia bán cầu Đông–Tây.",
+          "sourceIds": [
+            "g6-noaa-lon",
+            "g6-greenwich"
+          ]
+        },
+        {
+          "id": "geo6-b01-t2",
+          "title": "Vĩ tuyến",
+          "body": "Vĩ tuyến là các vòng tròn bao quanh quả địa cầu, song song với Xích đạo và vuông góc với các kinh tuyến. Xích đạo là vĩ tuyến lớn nhất, mang số đo 0°, chia Trái Đất thành bán cầu Bắc và bán cầu Nam; các vòng vĩ tuyến nhỏ dần về hai cực. Vĩ độ được tính từ 0° ở Xích đạo đến 90°B ở cực Bắc hoặc 90°N ở cực Nam.",
+          "summary": "Vĩ tuyến song song với Xích đạo, nhỏ dần về hai cực. Xích đạo 0° chia bán cầu Bắc–Nam; hai cực có vĩ độ 90°.",
+          "sourceIds": [
+            "g6-noaa-lat"
+          ]
+        },
+        {
+          "id": "geo6-b01-t3",
+          "title": "Đọc tọa độ",
+          "body": "Tọa độ địa lí gồm kinh độ và vĩ độ của một điểm. Kinh độ là số độ tính từ kinh tuyến gốc đến kinh tuyến qua điểm, kèm hướng Đông (Đ) hoặc Tây (T); vĩ độ là số độ tính từ Xích đạo đến vĩ tuyến qua điểm, kèm hướng Bắc (B) hoặc Nam (N). Khi đọc lưới, tìm kinh tuyến và vĩ tuyến qua điểm rồi ghi đủ giá trị và hướng; khi dùng phần mềm, kiểm tra nhãn vì thứ tự nhập có thể khác nhau. Ví dụ giả định: kinh độ 105°Đ, vĩ độ 20°B; đây không phải tọa độ được gán cho một thành phố cụ thể.",
+          "summary": "Tìm giao điểm kinh tuyến–vĩ tuyến; đọc đủ kinh độ (Đ/T) và vĩ độ (B/N), đúng số độ và nhãn.",
+          "sourceIds": [
+            "g6-noaa-lat",
+            "g6-noaa-lon"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Kinh tuyến gốc 0° qua Greenwich; kinh tuyến 0° và 180° chia bán cầu Đông–Tây.",
+        "Xích đạo 0° là vĩ tuyến lớn nhất, chia bán cầu Bắc–Nam.",
+        "Đọc tọa độ đủ số độ và hướng; kiểm tra nhãn kinh độ, vĩ độ khi dùng công cụ."
+      ],
+      "application": {
+        "title": "Định vị trên lưới",
+        "text": "Với điểm có kinh độ 30°T, vĩ độ 10°N, hãy tìm giao điểm kinh tuyến 30°T và vĩ tuyến 10°N. Kiểm tra điểm nằm ở bán cầu Tây và bán cầu Nam.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-map"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b02",
+      "overview": "Bản đồ biểu hiện bề mặt cong lên mặt phẳng, vì vậy cần đọc lưới tham chiếu và phương hướng của từng bản đồ.",
+      "objectives": [
+        "Nêu đặc điểm cơ bản của bản đồ.",
+        "Nhận biết sự khác nhau giữa các lưới.",
+        "Xác định hướng từ chỉ dẫn bản đồ."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b02-t1",
+          "title": "Bản đồ và sự thu nhỏ",
+          "body": "Bản đồ là hình biểu hiện thu nhỏ, có lựa chọn và sử dụng kí hiệu của một phần hoặc toàn bộ bề mặt Trái Đất. Đưa mặt cong lên mặt phẳng làm xuất hiện biến dạng nên bản đồ cần được dùng đúng mục đích.",
+          "summary": "Bản đồ sử dụng kí hiệu để biểu hiện bề mặt Trái Đất.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        },
+        {
+          "id": "geo6-b02-t2",
+          "title": "Lưới kinh, vĩ tuyến",
+          "body": "Trên những phép chiếu khác nhau, kinh tuyến và vĩ tuyến có thể là đường thẳng hoặc đường cong. Không thể lấy hình dạng của lưới trên một bản đồ để áp dụng cho mọi bản đồ khác.",
+          "summary": "Kinh, vĩ tuyến trên bản đồ có thể thẳng hoặc cong.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        },
+        {
+          "id": "geo6-b02-t3",
+          "title": "Đọc phương hướng",
+          "body": "Trước hết đọc mũi tên chỉ Bắc hoặc lưới kinh, vĩ tuyến để xác định phương hướng. Quy ước phía trên là Bắc chỉ dùng khi bản đồ được bố trí theo hướng đó; bản đồ xoay cần đọc lại chỉ dẫn.",
+          "summary": "Mũi tên chỉ Bắc giúp xác định phương hướng.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Bản đồ luôn có sự lựa chọn thông tin.",
+        "Phép chiếu ảnh hưởng hình dạng lưới.",
+        "Đọc chỉ hướng trước khi mô tả vị trí."
+      ],
+      "application": {
+        "title": "Mô tả hai điểm",
+        "text": "Chọn hai điểm A và B trên bản đồ có mũi tên Bắc. Từ A, xác định B ở hướng nào, sau đó kiểm tra lại bằng lưới tọa độ hoặc chỉ dẫn phương hướng.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-map"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b03",
+      "overview": "Tỉ lệ giúp đổi độ dài đo trên bản đồ thành khoảng cách ngoài thực tế khi dùng cùng đơn vị.",
+      "objectives": [
+        "Đọc tỉ lệ số và thước tỉ lệ.",
+        "Đổi thống nhất đơn vị đo.",
+        "Tính khoảng cách từ một ví dụ."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b03-t1",
+          "title": "Ý nghĩa tỉ lệ",
+          "body": "Tỉ lệ số 1:n cho biết một đơn vị trên bản đồ tương ứng n đơn vị ngoài thực tế. Với cùng phạm vi giấy, bản đồ có mẫu số nhỏ hơn thường biểu hiện khu vực hẹp hơn và chi tiết hơn.",
+          "summary": "Tỉ lệ 1:n biểu thị mức thu nhỏ n lần.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo"
+          ]
+        },
+        {
+          "id": "geo6-b03-t2",
+          "title": "Tính khoảng cách",
+          "body": "Khoảng cách thực tế bằng khoảng cách đo trên bản đồ nhân mẫu số tỉ lệ khi cùng đơn vị. Ví dụ tự đặt: 3 cm trên bản đồ 1:100 000 tương ứng 300 000 cm, tức 3 km.",
+          "summary": "Phải thống nhất đơn vị trước khi tính khoảng cách.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo"
+          ]
+        },
+        {
+          "id": "geo6-b03-t3",
+          "title": "Đo đúng mục đích",
+          "body": "Thước tỉ lệ cho phép đọc khoảng cách bằng đoạn thước đã chia sẵn. Đo đường thẳng cho khoảng cách thẳng; muốn ước tính chiều dài tuyến đường cong phải chia tuyến thành đoạn nhỏ hoặc dùng dụng cụ phù hợp.",
+          "summary": "Khoảng cách đường đi có thể khác khoảng cách thẳng.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Mẫu số nhỏ nghĩa là tỉ lệ lớn.",
+        "Đổi cm sang km sau khi nhân.",
+        "Chọn cách đo theo dạng tuyến đường."
+      ],
+      "application": {
+        "title": "Tự kiểm tra phép tính",
+        "text": "Đo 4 cm trên bản đồ 1:50 000 rồi tính được 2 km. Nếu ảnh bản đồ bị phóng to, hãy dùng thước tỉ lệ đi kèm thay vì áp dụng máy móc tỉ lệ số cũ.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-topo"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b04",
+      "overview": "Kí hiệu và bảng chú giải giúp chuyển các dấu vẽ trên bản đồ thành thông tin để định vị và chọn đường.",
+      "objectives": [
+        "Đọc kí hiệu qua bảng chú giải.",
+        "Phân biệt biểu hiện điểm, đường, diện tích.",
+        "Lập tuyến đi theo điều kiện đã cho."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b04-t1",
+          "title": "Kí hiệu bản đồ",
+          "body": "Các đối tượng nhỏ như trạm quan trắc thường biểu hiện bằng kí hiệu điểm, đường giao thông bằng kí hiệu đường. Đối tượng có diện tích lớn có thể được tô màu hoặc trải nét; ý nghĩa phải đọc theo chú giải cụ thể.",
+          "summary": "Chú giải giải thích ý nghĩa kí hiệu.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        },
+        {
+          "id": "geo6-b04-t2",
+          "title": "Đọc thông tin có thứ tự",
+          "body": "Hãy đọc tên bản đồ, phạm vi, tỉ lệ và chú giải trước khi tìm địa điểm. Màu sắc giống nhau trên hai bản đồ không bảo đảm cùng ý nghĩa vì mỗi bản đồ có hệ thống chú giải riêng.",
+          "summary": "Cần đọc chú giải của từng bản đồ.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        },
+        {
+          "id": "geo6-b04-t3",
+          "title": "Tìm đường đi",
+          "body": "Xác định điểm xuất phát và đích, nhận biết đường nối và các chướng ngại rồi so sánh các tuyến. Tuyến ngắn nhất chưa chắc phù hợp nhất nếu có đoạn cấm đi, thiếu cầu hoặc điều kiện giao thông không an toàn.",
+          "summary": "Chọn tuyến đi cần xét cả khoảng cách và điều kiện.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không đoán ý nghĩa kí hiệu.",
+        "Xác định đúng điểm đầu và điểm cuối.",
+        "Nêu lí do lựa chọn tuyến đường."
+      ],
+      "application": {
+        "title": "Chọn lối tới thư viện",
+        "text": "Trên sơ đồ có hai tuyến, ghi độ dài và điểm qua đường của từng tuyến. Chọn tuyến theo yêu cầu giáo viên, đồng thời kiểm tra chú giải về cầu, lối đi và khu vực hạn chế.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-map"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b05",
+      "overview": "Lược đồ trí nhớ thể hiện cách em ghi nhớ một không gian quen thuộc qua đường đi và các mốc dễ nhận biết.",
+      "objectives": [
+        "Nêu đặc điểm lược đồ trí nhớ.",
+        "Chọn mốc và tuyến quan trọng.",
+        "Vẽ, kiểm tra và chỉnh sửa lược đồ."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b05-t1",
+          "title": "Không gian trong trí nhớ",
+          "body": "Lược đồ trí nhớ là hình vẽ phác lại không gian theo hiểu biết và sự ghi nhớ của người vẽ. Nó giúp mô tả đường đi, nhưng độ dài và góc có thể chưa chính xác như bản đồ đo đạc.",
+          "summary": "Lược đồ trí nhớ dựa vào sự ghi nhớ không gian.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv"
+          ]
+        },
+        {
+          "id": "geo6-b05-t2",
+          "title": "Chọn nội dung",
+          "body": "Bắt đầu bằng điểm xuất phát, điểm đích và những mốc dễ nhận ra như ngã ba hoặc cổng trường. Chỉ giữ thông tin phục vụ mục đích để người đọc không bị rối bởi quá nhiều chi tiết.",
+          "summary": "Mốc dễ nhận biết giúp mô tả đường đi.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv"
+          ]
+        },
+        {
+          "id": "geo6-b05-t3",
+          "title": "Vẽ và đối chiếu",
+          "body": "Sắp xếp các mốc theo vị trí tương đối, nối tuyến rồi thêm tên và chú giải đơn giản. Sau đó đối chiếu với quan sát an toàn hoặc bản đồ phù hợp để sửa những chỗ thiếu, nhầm hướng hay sai thứ tự.",
+          "summary": "Đối chiếu giúp sửa lược đồ trí nhớ.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Xác định mục đích trước khi vẽ.",
+        "Giữ đúng thứ tự các mốc.",
+        "Lược đồ cần được kiểm tra lại."
+      ],
+      "application": {
+        "title": "Phác tuyến quen thuộc",
+        "text": "Vẽ tuyến từ lớp học tới thư viện bằng ba hoặc bốn mốc trong trường. Nhờ bạn đọc thử chỉ dẫn rồi chỉnh lại các chỗ bạn chưa xác định được.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-sgv"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b06",
+      "overview": "Trái Đất là một hành tinh của hệ Mặt Trời, có điều kiện tự nhiên thuận lợi cho sự sống.",
+      "objectives": [
+        "Xác định vị trí Trái Đất trong hệ.",
+        "Mô tả hình dạng gần hình cầu.",
+        "Nêu một số điều kiện cho sự sống."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b06-t1",
+          "title": "Vị trí trong hệ Mặt Trời",
+          "body": "Hệ Mặt Trời gồm Mặt Trời và các thiên thể chuyển động dưới tác dụng hấp dẫn của nó. Trái Đất là hành tinh thứ ba tính từ Mặt Trời và nhận năng lượng ánh sáng, nhiệt từ ngôi sao này.",
+          "summary": "Trái Đất là hành tinh thứ ba từ Mặt Trời.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-earth"
+          ]
+        },
+        {
+          "id": "geo6-b06-t2",
+          "title": "Hình dạng và mô hình",
+          "body": "Trái Đất có dạng gần hình cầu, hơi dẹt ở hai cực và phình ở Xích đạo. Quả địa cầu mô phỏng hình dạng và vị trí tương đối, nhưng kích thước của nó đã được thu nhỏ rất nhiều.",
+          "summary": "Trái Đất có dạng gần hình cầu.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-earth"
+          ]
+        },
+        {
+          "id": "geo6-b06-t3",
+          "title": "Điều kiện sống",
+          "body": "Nước ở thể lỏng, khí quyển và nguồn năng lượng Mặt Trời góp phần tạo điều kiện cho sự sống. Những yếu tố này tương tác với nhau; không thể giải thích sự sống chỉ bằng khoảng cách của Trái Đất tới Mặt Trời.",
+          "summary": "Nước lỏng và khí quyển góp phần duy trì sự sống.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-earth"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Mặt Trời là ngôi sao của hệ.",
+        "Trái Đất có dạng gần hình cầu.",
+        "Các điều kiện sống có quan hệ với nhau."
+      ],
+      "application": {
+        "title": "Đọc mô hình hệ Mặt Trời",
+        "text": "Xác định Mặt Trời, Trái Đất và hai hành tinh kề Trái Đất trên mô hình. Kiểm tra chú thích vì nhiều hình minh họa không thể hiện kích thước và khoảng cách theo cùng tỉ lệ.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-earth"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b07",
+      "overview": "Chuyển động tự quay tạo nhịp ngày đêm và sự khác nhau về giờ giữa các khu vực trên Trái Đất.",
+      "objectives": [
+        "Mô tả hướng và thời gian tự quay.",
+        "Giải thích ngày đêm luân phiên.",
+        "Tính giờ theo độ lệch đã cho."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b07-t1",
+          "title": "Hướng tự quay",
+          "body": "Trái Đất tự quay quanh trục theo hướng từ Tây sang Đông. Thời gian một vòng gắn với chu kì ngày đêm gần 24 giờ; nhìn từ phía cực Bắc, chuyển động này ngược chiều kim đồng hồ.",
+          "summary": "Trái Đất tự quay từ Tây sang Đông.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-earth"
+          ]
+        },
+        {
+          "id": "geo6-b07-t2",
+          "title": "Ngày và đêm",
+          "body": "Tại một thời điểm, Mặt Trời chiếu sáng khoảng một nửa Trái Đất, nửa còn lại ở trong bóng tối. Sự tự quay làm các địa điểm lần lượt đi vào vùng sáng và vùng tối, tạo ngày đêm luân phiên.",
+          "summary": "Sự tự quay làm ngày đêm luân phiên.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-earth"
+          ]
+        },
+        {
+          "id": "geo6-b07-t3",
+          "title": "Giờ và sự lệch hướng",
+          "body": "Các nơi khác kinh độ có giờ địa phương khác nhau; giờ pháp lí còn theo quy định từng nơi. Chuyển động tự quay cũng làm vật chuyển động trên quy mô lớn có biểu hiện lệch hướng, sang phải ở bán cầu Bắc và sang trái ở bán cầu Nam.",
+          "summary": "Giờ pháp lí tuân theo quy định của từng nơi.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-earth"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Hướng tự quay là Tây sang Đông.",
+        "Luân phiên sáng tối tạo nhịp ngày đêm.",
+        "Dùng độ lệch giờ được đề bài quy định."
+      ],
+      "application": {
+        "title": "Bài toán giờ",
+        "text": "Giả sử địa điểm A dùng UTC+7 và B dùng UTC+2, khi A là 15 giờ thì B là 10 giờ cùng ngày. Ghi rõ độ lệch được cho, không suy giờ pháp lí chỉ từ vị trí trên bản đồ.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-earth"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b08",
+      "overview": "Trục nghiêng kết hợp chuyển động quanh Mặt Trời làm thay đổi sự nhận nhiệt và độ dài ngày đêm theo mùa.",
+      "objectives": [
+        "Mô tả chuyển động quanh Mặt Trời.",
+        "Giải thích sự hình thành mùa.",
+        "So sánh mùa giữa hai bán cầu."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b08-t1",
+          "title": "Chuyển động quanh Mặt Trời",
+          "body": "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo gần tròn, thực chất là elip, trong khoảng một năm. Trong quá trình đó, hướng nghiêng của trục Trái Đất gần như giữ nguyên so với các sao ở xa.",
+          "summary": "Trái Đất đi quanh Mặt Trời trong khoảng một năm.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-seasons"
+          ]
+        },
+        {
+          "id": "geo6-b08-t2",
+          "title": "Vì sao có mùa",
+          "body": "Trục Trái Đất nghiêng so với mặt phẳng quỹ đạo nên góc chiếu và thời gian được chiếu sáng thay đổi theo năm. Bán cầu nghiêng về phía Mặt Trời nhận nhiều năng lượng hơn; mùa không do khoảng cách tới Mặt Trời quyết định.",
+          "summary": "Mùa liên quan trục nghiêng và chuyển động quanh Mặt Trời.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-seasons"
+          ]
+        },
+        {
+          "id": "geo6-b08-t3",
+          "title": "Ngày đêm và hai bán cầu",
+          "body": "Khi bán cầu Bắc có mùa hạ thì bán cầu Nam có mùa đông và ngược lại. Càng xa Xích đạo, sự chênh lệch độ dài ngày đêm theo mùa thường càng rõ; vùng cực có thời kì ngày hoặc đêm kéo dài.",
+          "summary": "Mùa ở hai bán cầu diễn ra trái ngược nhau.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-seasons"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Hướng nghiêng của trục gần như giữ nguyên.",
+        "Mức nhận năng lượng thay đổi theo mùa.",
+        "Độ dài ngày đêm thay đổi theo vĩ độ."
+      ],
+      "application": {
+        "title": "Giải thích bằng mô hình",
+        "text": "Dùng nguồn sáng và quả địa cầu có trục nghiêng để so sánh hai vị trí đối diện trên quỹ đạo. Giữ nguyên hướng trục trong thao tác và quan sát bán cầu nào được chiếu sáng lâu hơn.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-seasons"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b09",
+      "overview": "Phương hướng ngoài thực tế cần được xác định bằng công cụ và dấu hiệu đã kiểm tra, kết hợp quy tắc an toàn.",
+      "objectives": [
+        "Sử dụng la bàn đúng cách.",
+        "Nhận biết giới hạn của dấu hiệu Mặt Trời.",
+        "Đối chiếu hướng với mốc thực địa."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b09-t1",
+          "title": "Dùng la bàn",
+          "body": "Đặt la bàn tương đối nằm ngang, tránh gần vật sắt lớn hoặc nguồn từ làm lệch kim. Đợi kim ổn định rồi đọc đầu chỉ Bắc theo hướng dẫn của dụng cụ; Bắc từ có thể khác Bắc địa lí.",
+          "summary": "Kim la bàn cần ổn định trước khi đọc.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        },
+        {
+          "id": "geo6-b09-t2",
+          "title": "Dấu hiệu Mặt Trời",
+          "body": "Vị trí mọc và lặn của Mặt Trời thay đổi theo mùa và nơi quan sát. Có thể dùng phía mọc gần Đông, phía lặn gần Tây để ước hướng, nhưng không coi đó là phép xác định chính xác trong mọi ngày.",
+          "summary": "Vị trí Mặt Trời mọc thay đổi theo mùa.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        },
+        {
+          "id": "geo6-b09-t3",
+          "title": "Đối chiếu ngoài thực địa",
+          "body": "Sau khi biết một hướng, xác định các hướng còn lại rồi so với bản đồ và mốc dễ nhận biết. Điện thoại cần được hiệu chỉnh và có thể mất tín hiệu; không nên chỉ dựa vào một dấu hiệu khi tìm đường.",
+          "summary": "Cần đối chiếu phương hướng bằng nhiều thông tin.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-map"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Tránh nguồn từ khi dùng la bàn.",
+        "Dấu hiệu Mặt Trời chỉ giúp ước hướng.",
+        "Xác định hướng đi trong khu vực an toàn."
+      ],
+      "application": {
+        "title": "Thực hành trong sân trường",
+        "text": "Đứng tại vị trí giáo viên quy định, xác định Bắc bằng la bàn rồi chỉ các hướng còn lại. Ghi hướng của hai mốc, so sánh giữa các nhóm và tìm nguyên nhân nếu kết quả khác nhau.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-map"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b10",
+      "overview": "Trái Đất có cấu trúc phân lớp, còn phần rắn ngoài cùng gồm những mảng chuyển động rất chậm.",
+      "objectives": [
+        "Kể tên ba lớp cấu tạo chính.",
+        "Phân biệt vỏ với thạch quyển.",
+        "Nêu các dạng tiếp xúc giữa mảng."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b10-t1",
+          "title": "Ba lớp cấu tạo",
+          "body": "Theo cách chia khái quát, Trái Đất gồm vỏ, man-ti và nhân. Vỏ là lớp ngoài mỏng; man-ti nằm dưới vỏ, còn nhân ở trung tâm và gồm phần ngoài lỏng, phần trong rắn.",
+          "summary": "Trái Đất gồm vỏ, man-ti và nhân.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates"
+          ]
+        },
+        {
+          "id": "geo6-b10-t2",
+          "title": "Các mảng kiến tạo",
+          "body": "Thạch quyển gồm vỏ và phần trên cùng cứng của man-ti, bị chia thành các mảng kiến tạo. Mảng có thể mang cả lục địa lẫn đáy đại dương và dịch chuyển chậm trong thời gian địa chất.",
+          "summary": "Mảng kiến tạo có thể mang lục địa và đáy đại dương.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates"
+          ]
+        },
+        {
+          "id": "geo6-b10-t3",
+          "title": "Ranh giới mảng",
+          "body": "Hai mảng có thể tách xa, xô vào hoặc trượt ngang so với nhau. Chuyển động tại ranh giới liên quan sự hình thành núi, động đất và nhiều núi lửa, nhưng không phải mọi hiện tượng đều chỉ xảy ra đúng trên ranh giới.",
+          "summary": "Mảng có thể tách xa, xô vào hoặc trượt ngang.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Vỏ và thạch quyển không hoàn toàn giống nhau.",
+        "Mảng kiến tạo chuyển động chậm.",
+        "Ranh giới mảng là nơi hoạt động địa chất mạnh."
+      ],
+      "application": {
+        "title": "Đọc sơ đồ mảng",
+        "text": "Quan sát mũi tên trên sơ đồ ranh giới mảng và phân loại ba kiểu chuyển động. Sau đó liên hệ vị trí các đới núi lửa, động đất trên bản đồ, không suy ra dự báo thời điểm xảy ra thiên tai.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-plates"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b11",
+      "overview": "Địa hình hình thành và biến đổi dưới tác động đồng thời của quá trình bên trong và bên ngoài Trái Đất.",
+      "objectives": [
+        "Phân biệt nội sinh với ngoại sinh.",
+        "Nêu các khâu của quá trình ngoại sinh.",
+        "Giải thích khái quát sự tạo núi."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b11-t1",
+          "title": "Quá trình nội sinh",
+          "body": "Nội sinh có nguồn năng lượng từ bên trong Trái Đất, làm nâng hạ, uốn nếp hoặc đứt gãy các lớp đá. Hoạt động magma và chuyển động kiến tạo cũng góp phần tạo nên các dạng địa hình khác nhau.",
+          "summary": "Nội sinh sử dụng năng lượng từ bên trong Trái Đất.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates",
+            "g6-topo"
+          ]
+        },
+        {
+          "id": "geo6-b11-t2",
+          "title": "Quá trình ngoại sinh",
+          "body": "Ngoại sinh tác động trên bề mặt qua phong hóa, bóc mòn, vận chuyển và bồi tụ. Nước, gió, băng và trọng lực làm biến đổi đá, di chuyển vật liệu rồi tích tụ ở nơi có điều kiện thích hợp.",
+          "summary": "Bồi tụ là sự tích tụ vật liệu được vận chuyển đến.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates",
+            "g6-topo"
+          ]
+        },
+        {
+          "id": "geo6-b11-t3",
+          "title": "Sự tạo núi",
+          "body": "Nhiều dãy núi hình thành khi các mảng xô vào nhau, làm đá bị nén ép và nâng lên. Trong khi nội sinh nâng địa hình, ngoại sinh tiếp tục bào mòn; hình dạng núi hiện tại là kết quả của nhiều quá trình lâu dài.",
+          "summary": "Địa hình núi tiếp tục bị ngoại sinh biến đổi.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates",
+            "g6-topo"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Nội sinh có thể nâng và hạ địa hình.",
+        "Ngoại sinh vừa phá hủy vừa bồi đắp.",
+        "Địa hình biến đổi liên tục theo thời gian."
+      ],
+      "application": {
+        "title": "Nhận diện quá trình",
+        "text": "Với ảnh sườn núi và bãi bồi, hãy chỉ ra dấu hiệu bóc mòn, vận chuyển, bồi tụ. Chỉ mô tả điều thấy trong ảnh; muốn kết luận nguồn gốc nâng núi cần thêm sơ đồ hoặc tài liệu địa chất.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-plates",
+          "g6-topo"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b12",
+      "overview": "Núi lửa và động đất là hiện tượng địa chất có thể gây thiệt hại, cần hiểu cơ chế và biết cách ứng phó.",
+      "objectives": [
+        "Mô tả núi lửa và động đất.",
+        "Liên hệ phân bố với ranh giới mảng.",
+        "Chọn hành động an toàn phù hợp."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b12-t1",
+          "title": "Núi lửa",
+          "body": "Núi lửa là nơi vật chất nóng chảy, khí và tro từ bên trong có thể thoát ra bề mặt. Magma khi ra ngoài gọi là dung nham; nhiều núi lửa tập trung gần ranh giới mảng, một số hình thành ở điểm nóng.",
+          "summary": "Magma ra bề mặt được gọi là dung nham.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates"
+          ]
+        },
+        {
+          "id": "geo6-b12-t2",
+          "title": "Động đất",
+          "body": "Động đất là sự rung chuyển của mặt đất do năng lượng được giải phóng đột ngột, thường liên quan trượt trên đứt gãy. Sóng địa chấn truyền đi có thể làm hư hại công trình; không phải mọi động đất dưới biển đều tạo sóng thần.",
+          "summary": "Động đất thường liên quan trượt trên đứt gãy.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-plates"
+          ]
+        },
+        {
+          "id": "geo6-b12-t3",
+          "title": "Giảm thiệt hại",
+          "body": "Theo dõi hướng dẫn của cơ quan có trách nhiệm và biết nơi trú, lối thoát đã được hướng dẫn trước. Khi đang trong nhà có rung lắc, thực hiện cúi thấp, che chắn và bám giữ theo hướng dẫn an toàn, tránh kính và đồ có thể rơi.",
+          "summary": "Chuẩn bị trước giúp giảm rủi ro động đất.",
+          "sourceIds": [
+            "g6-quake-safe"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không đồng nhất magma với dung nham.",
+        "Nhiều động đất xảy ra gần ranh giới mảng.",
+        "Thực hành ứng phó theo hướng dẫn địa phương."
+      ],
+      "application": {
+        "title": "Nhận diện nguy cơ",
+        "text": "Xem sơ đồ lớp học và đánh dấu vị trí có kính, tủ cao hoặc vật treo dễ rơi. Cùng giáo viên lập quy trình trú an toàn và tập luyện có tổ chức; không tự chạy ra ngoài khi đang rung lắc.",
+        "sourceIds": [
+          "g6-quake-safe"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b13",
+      "overview": "Địa hình và khoáng sản thể hiện sự đa dạng của vỏ Trái Đất, đồng thời tạo điều kiện và giới hạn cho hoạt động con người.",
+      "objectives": [
+        "Phân biệt các dạng địa hình chính.",
+        "Nhận biết đặc điểm cao nguyên và đồng bằng.",
+        "Nêu cách sử dụng hợp lí khoáng sản."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b13-t1",
+          "title": "Núi và đồi",
+          "body": "Núi thường có độ cao và độ chia cắt lớn, sườn tương đối dốc; đồi thường thấp hơn và có đỉnh tròn, sườn thoải. Khi nhận dạng, cần kết hợp độ cao, hình dạng và mức chia cắt, không chỉ nhìn một con số đơn lẻ.",
+          "summary": "Nhận dạng địa hình cần kết hợp nhiều đặc điểm.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b13-t2",
+          "title": "Đồng bằng và cao nguyên",
+          "body": "Đồng bằng có bề mặt tương đối bằng phẳng hoặc gợn sóng nhẹ, thuận lợi cho nhiều hoạt động sinh sống. Cao nguyên cũng tương đối bằng phẳng nhưng nằm cao và thường có sườn khá dốc ở rìa.",
+          "summary": "Cao nguyên có bề mặt tương đối bằng phẳng ở độ cao lớn.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b13-t3",
+          "title": "Khoáng sản",
+          "body": "Khoáng sản là các khoáng vật, đá có ích được con người khai thác và sử dụng. Có thể phân nhóm năng lượng, kim loại và phi kim; nhiều loại hình thành rất lâu nên cần tiết kiệm, tái chế và hạn chế tác động khai thác.",
+          "summary": "Nhiều khoáng sản cần thời gian địa chất để hình thành.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo",
+            "g6-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Bằng phẳng không đồng nghĩa với thấp.",
+        "Địa hình ảnh hưởng cách sử dụng đất.",
+        "Khai thác khoáng sản phải gắn bảo vệ môi trường."
+      ],
+      "application": {
+        "title": "Đọc ảnh cảnh quan",
+        "text": "So sánh ảnh đồng bằng và cao nguyên bằng ba tiêu chí: bề mặt, độ cao, sườn rìa. Nếu ảnh không có dữ kiện độ cao, ghi rõ chưa đủ thông tin thay vì đoán tên dạng địa hình.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-topo",
+          "g6-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b14",
+      "overview": "Đọc đường đồng mức và lát cắt giúp hình dung độ cao, độ dốc và hình dạng địa hình từ bản đồ.",
+      "objectives": [
+        "Đọc trị số và khoảng cao đều.",
+        "So sánh độ dốc trên cùng lược đồ.",
+        "Mô tả lát cắt theo đúng trục."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b14-t1",
+          "title": "Đường đồng mức",
+          "body": "Đường đồng mức nối các điểm có cùng độ cao theo mốc quy định của bản đồ. Trước khi đọc, xác định đơn vị độ cao và khoảng cao đều giữa hai đường liên tiếp, không nhầm với khoảng cách nằm ngang.",
+          "summary": "Đường đồng mức nối các điểm có cùng độ cao.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo"
+          ]
+        },
+        {
+          "id": "geo6-b14-t2",
+          "title": "Suy ra độ dốc",
+          "body": "Trên cùng lược đồ và cùng khoảng cao đều, đường đồng mức càng sít thì sườn thường càng dốc. Đường thưa cho thấy độ cao thay đổi chậm hơn theo khoảng cách nằm ngang; cần kiểm tra trị số để biết chiều lên hoặc xuống.",
+          "summary": "Đường đồng mức sít thường biểu hiện sườn dốc.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo"
+          ]
+        },
+        {
+          "id": "geo6-b14-t3",
+          "title": "Đọc lát cắt",
+          "body": "Lát cắt địa hình mô tả sự thay đổi độ cao dọc một tuyến đã chọn. Đọc vị trí điểm đầu, điểm cuối, chiều dài và trục độ cao rồi nêu đỉnh, thung lũng; tỉ lệ đứng có thể khác tỉ lệ ngang.",
+          "summary": "Lát cắt cho thấy độ cao thay đổi dọc một tuyến.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-topo"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đọc khoảng cao đều trước khi nhận xét.",
+        "So sánh độ dốc trong cùng điều kiện bản đồ.",
+        "Kiểm tra cả hai trục của lát cắt."
+      ],
+      "application": {
+        "title": "Thực hành đọc tuyến",
+        "text": "Chọn tuyến A–B trên lược đồ giáo viên cung cấp, ghi độ cao các điểm cắt đường đồng mức. Dựa vào thứ tự điểm để mô tả lên xuống và nêu đoạn dốc; chưa có lược đồ thì không tự tạo kết quả quan sát.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-topo"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b15",
+      "overview": "Khí quyển bao quanh Trái Đất; sự chênh lệch khí áp cùng chuyển động của Trái Đất góp phần tạo nên các hệ thống gió.",
+      "objectives": [
+        "Nêu vai trò và cấu trúc cơ bản khí quyển.",
+        "Giải thích khái niệm khí áp.",
+        "Nhận biết hướng và các loại gió chính."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b15-t1",
+          "title": "Lớp vỏ khí",
+          "body": "Khí quyển là lớp khí bao quanh Trái Đất, chứa chủ yếu nitơ và ôxy cùng một lượng nhỏ các khí khác. Phần lớn hiện tượng thời tiết diễn ra trong tầng đối lưu, nơi có nhiều hơi nước và không khí chuyển động mạnh.",
+          "summary": "Phần lớn hiện tượng thời tiết diễn ra trong tầng đối lưu.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-weather",
+            "g6-wind"
+          ]
+        },
+        {
+          "id": "geo6-b15-t2",
+          "title": "Khí áp",
+          "body": "Khí áp là sức ép của không khí lên một đơn vị diện tích bề mặt. Khí áp nhìn chung giảm theo độ cao; sự phân bố nhiệt và chuyển động không khí góp phần tạo các khu vực áp cao, áp thấp.",
+          "summary": "Khí áp nhìn chung giảm theo độ cao.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-weather",
+            "g6-wind"
+          ]
+        },
+        {
+          "id": "geo6-b15-t3",
+          "title": "Gió trên Trái Đất",
+          "body": "Chênh lệch khí áp tạo lực làm không khí chuyển động từ nơi áp cao về nơi áp thấp, đồng thời hướng còn chịu tác động khác. Các loại gió thường xuyên gồm Tín phong, Tây ôn đới và Đông cực; hướng gió được gọi theo phía gió thổi tới từ đó.",
+          "summary": "Hướng gió được gọi theo phía gió thổi tới từ đó.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-weather",
+            "g6-wind"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đối lưu là tầng gần mặt đất.",
+        "Gió liên quan chênh lệch khí áp.",
+        "Gió đông thổi từ phía đông tới."
+      ],
+      "application": {
+        "title": "Đọc mũi tên gió",
+        "text": "Quan sát mũi tên gió từ Đông Bắc xuống Tây Nam và gọi tên gió theo nơi xuất phát. Dùng bản đồ khí áp để giải thích khái quát chuyển động; không lấy sơ đồ đơn giản làm dự báo thời tiết địa phương.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-weather",
+          "g6-wind"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b16",
+      "overview": "Nhiệt độ, hơi nước và sự ngưng tụ liên quan chặt chẽ trong quá trình hình thành mây và mưa.",
+      "objectives": [
+        "Đọc và tính nhiệt độ trung bình.",
+        "Giải thích ngưng tụ tạo mây.",
+        "Tính lượng mưa theo số liệu."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b16-t1",
+          "title": "Nhiệt độ không khí",
+          "body": "Nhiệt độ cho biết mức nóng lạnh của không khí và thường đo bằng độ C. Khi so sánh các nơi, cần dùng số đo cùng cách và thời điểm; nhiệt độ trung bình được tính từ các giá trị theo quy trình quan trắc đã chọn.",
+          "summary": "Nhiệt độ không khí thường đo bằng độ C.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-weather",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b16-t2",
+          "title": "Mây và mưa",
+          "body": "Hơi nước có thể ngưng tụ khi không khí lạnh đi đến điều kiện thích hợp, tạo giọt nước nhỏ hoặc tinh thể băng trong mây. Khi các hạt lớn đủ và rơi tới mặt đất, chúng tạo giáng thủy như mưa hoặc tuyết.",
+          "summary": "Mây gồm những giọt nước nhỏ hoặc tinh thể băng.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-weather",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b16-t3",
+          "title": "Đọc lượng mưa",
+          "body": "Lượng mưa thường biểu thị bằng độ dày lớp nước đo được, đơn vị milimét. Tổng lượng mưa của một thời kì bằng cộng lượng mưa các khoảng thành phần; cần kiểm tra đủ số ngày hoặc số tháng trước khi cộng.",
+          "summary": "Lượng mưa thường tính bằng milimét.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-weather",
+            "g6-water"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đo nhiệt độ cần đúng điều kiện.",
+        "Ngưng tụ khác với bốc hơi.",
+        "Tổng mưa là phép cộng theo thời gian."
+      ],
+      "application": {
+        "title": "Tính từ dữ liệu",
+        "text": "Với ba số đo nhiệt độ được cho 24°C, 27°C và 30°C, trung bình ba lần đo là 27°C. Chỉ gọi đó là trung bình ngày nếu đề bài xác nhận quy trình và các số đo đại diện cho ngày.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-weather",
+          "g6-water"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b17",
+      "overview": "Thời tiết mô tả trạng thái ngắn hạn; khí hậu cho biết đặc trưng lâu dài và biến đổi của hệ thống khí hậu.",
+      "objectives": [
+        "Phân biệt thời tiết với khí hậu.",
+        "Nêu biểu hiện của biến đổi khí hậu.",
+        "Phân biệt giảm nhẹ với thích ứng."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b17-t1",
+          "title": "Thời tiết và khí hậu",
+          "body": "Thời tiết là trạng thái khí quyển tại một nơi trong thời gian ngắn, thể hiện qua nhiệt độ, mưa, gió và các yếu tố khác. Khí hậu tổng hợp đặc trưng và sự biến thiên thời tiết qua thời gian dài, thường xét nhiều thập kỉ.",
+          "summary": "Khí hậu được xác định từ thông tin thời gian dài.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-climate",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b17-t2",
+          "title": "Biến đổi khí hậu",
+          "body": "Biến đổi khí hậu là sự thay đổi kéo dài của các đặc trưng khí hậu. Sự gia tăng khí nhà kính do hoạt động con người là nguyên nhân chủ yếu của nóng lên toàn cầu hiện nay; một đợt lạnh riêng lẻ không phủ nhận xu thế này.",
+          "summary": "Một ngày bất thường không đủ chứng minh xu thế khí hậu.",
+          "sourceIds": [
+            "g6-climate-evidence"
+          ]
+        },
+        {
+          "id": "geo6-b17-t3",
+          "title": "Hành động phù hợp",
+          "body": "Giảm nhẹ gồm các việc hạn chế phát thải và tăng hấp thụ khí nhà kính như tiết kiệm năng lượng, bảo vệ rừng. Thích ứng là điều chỉnh để giảm tổn thương, chẳng hạn chuẩn bị chống ngập hoặc thay đổi lịch sản xuất phù hợp.",
+          "summary": "Thích ứng nhằm giảm tổn thương trước tác động khí hậu.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-climate",
+            "g6-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Khí hậu không phải thời tiết một ngày.",
+        "Xu thế cần chuỗi số liệu dài.",
+        "Cần phối hợp giảm nhẹ và thích ứng."
+      ],
+      "application": {
+        "title": "Phân loại hành động",
+        "text": "Xếp sử dụng điện tiết kiệm vào nhóm giảm nhẹ và chuẩn bị nơi tránh lũ vào nhóm thích ứng. Giải thích bằng tác dụng của mỗi việc, đồng thời nhận ra một hành động có thể đem lại nhiều lợi ích.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-climate",
+          "g6-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b18",
+      "overview": "Biểu đồ khí hậu giúp nhận ra nhịp nóng lạnh và mưa khô trong năm khi đọc đúng hai đại lượng.",
+      "objectives": [
+        "Đọc đúng các trục và đơn vị.",
+        "Tính biên độ nhiệt và tổng mưa.",
+        "Rút nhận xét có dẫn chứng."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b18-t1",
+          "title": "Đọc cấu trúc biểu đồ",
+          "body": "Biểu đồ nhiệt độ, lượng mưa thường có trục ngang là tháng, đường biểu diễn nhiệt độ và cột thể hiện lượng mưa. Trước khi đọc số, kiểm tra chú giải vì cách bố trí hai trục tung và thang đo có thể khác nhau.",
+          "summary": "Cần kiểm tra chú giải và thang đo của biểu đồ.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-climate",
+            "g6-weather"
+          ]
+        },
+        {
+          "id": "geo6-b18-t2",
+          "title": "Tính các đại lượng",
+          "body": "Biên độ nhiệt năm bằng nhiệt độ trung bình tháng cao nhất trừ tháng thấp nhất. Tổng lượng mưa năm bằng tổng của mười hai tháng; không cộng nhiệt độ mười hai tháng rồi gọi kết quả là nhiệt độ trung bình năm.",
+          "summary": "Biên độ nhiệt năm bằng nhiệt độ tháng cao nhất trừ thấp nhất.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-climate",
+            "g6-weather"
+          ]
+        },
+        {
+          "id": "geo6-b18-t3",
+          "title": "Nhận xét có căn cứ",
+          "body": "Nêu tháng nóng, lạnh, mưa nhiều, mưa ít cùng các trị số minh họa. Chỉ kết luận mùa mưa, mùa khô theo tiêu chí được yêu cầu; một biểu đồ không có vị trí và thời kì chưa đủ để xác định chắc chắn địa danh.",
+          "summary": "Nhận xét cần đi kèm trị số minh họa.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-climate",
+            "g6-weather"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đường nhiệt và cột mưa có đơn vị khác nhau.",
+        "Cộng mưa, lấy hiệu để tính biên độ nhiệt.",
+        "Không đoán địa danh chỉ từ dáng biểu đồ."
+      ],
+      "application": {
+        "title": "Thực hành theo bước",
+        "text": "Dùng biểu đồ giáo viên cung cấp, lập bảng tháng cao nhất và thấp nhất cho từng yếu tố rồi tính toán. Viết hai nhận xét có số liệu; ghi rõ những thông tin còn thiếu trước khi suy luận về kiểu khí hậu.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-climate",
+          "g6-weather"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b19",
+      "overview": "Nước tồn tại ở nhiều kho chứa và luôn trao đổi qua các quá trình của vòng tuần hoàn nước.",
+      "objectives": [
+        "Kể các thành phần thủy quyển.",
+        "Mô tả các khâu tuần hoàn nước.",
+        "Giải thích liên hệ nước và sinh hoạt."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b19-t1",
+          "title": "Thủy quyển",
+          "body": "Thủy quyển gồm toàn bộ nước trên Trái Đất ở thể lỏng, rắn và khí. Nước có trong đại dương, sông hồ, băng, lòng đất, không khí và sinh vật; phần lớn tổng lượng nước là nước mặn trong đại dương.",
+          "summary": "Thủy quyển gồm nước ở thể lỏng, rắn và khí.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b19-t2",
+          "title": "Vòng tuần hoàn lớn",
+          "body": "Năng lượng Mặt Trời thúc đẩy bốc hơi, còn trọng lực góp phần đưa nước trở lại và chảy về nơi thấp. Hơi nước được vận chuyển, ngưng tụ, tạo giáng thủy; nước trên đất chảy tràn hoặc thấm xuống rồi có thể trở về đại dương.",
+          "summary": "Nước trên đất có thể chảy tràn hoặc thấm xuống.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b19-t3",
+          "title": "Vai trò đối với đời sống",
+          "body": "Các kho nước liên hệ với nhau nên ô nhiễm hoặc khai thác ở một nơi có thể ảnh hưởng nơi khác. Lượng nước có thể sử dụng phụ thuộc chất lượng, mùa và khả năng tiếp cận, không chỉ tổng nước trong tự nhiên.",
+          "summary": "Khả năng dùng nước còn phụ thuộc chất lượng và mùa.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-water"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Nước liên tục trao đổi giữa các kho chứa.",
+        "Bốc hơi và ngưng tụ là hai quá trình khác nhau.",
+        "Bảo vệ nước cần xét cả lưu vực."
+      ],
+      "application": {
+        "title": "Theo dấu một giọt nước",
+        "text": "Vẽ đường đi giả định từ biển qua mây, mưa, đất và sông trở về biển. Thêm một nhánh thấm xuống nước ngầm để thấy nước không chỉ di chuyển theo một tuyến duy nhất.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-water"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b20",
+      "overview": "Sông, hồ, nước ngầm và băng hà là các thành phần nước trên lục địa có vai trò và đặc điểm khác nhau.",
+      "objectives": [
+        "Phân biệt sông với hồ.",
+        "Mô tả nước ngầm và băng hà.",
+        "Liên hệ khai thác với bảo vệ nước."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b20-t1",
+          "title": "Sông và hồ",
+          "body": "Sông là dòng nước chảy tương đối thường xuyên trong lòng dẫn; hệ thống sông gồm sông chính, phụ lưu và chi lưu. Hồ là vùng nước đọng trong chỗ trũng, có thể tự nhiên hoặc nhân tạo, chứa nước ngọt hoặc nước mặn.",
+          "summary": "Hệ thống sông gồm sông chính, phụ lưu và chi lưu.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b20-t2",
+          "title": "Nước ngầm",
+          "body": "Một phần nước mưa và nước mặt thấm xuống, tích trữ trong các lỗ rỗng, khe nứt của đất đá. Nước ngầm có thể cấp nước cho sông, hồ và giếng; khai thác quá mức hoặc ô nhiễm từ mặt đất có thể làm suy giảm nguồn này.",
+          "summary": "Nước ngầm nằm trong lỗ rỗng và khe nứt đất đá.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b20-t3",
+          "title": "Băng hà và chế độ nước",
+          "body": "Băng hà hình thành từ tuyết tích tụ, nén chặt lâu dài và có thể dịch chuyển dưới trọng lực. Nước sông thay đổi theo nguồn cấp như mưa, băng tuyết tan và nước ngầm; cần hiểu mùa lũ, mùa cạn để sử dụng an toàn.",
+          "summary": "Chế độ nước sông phụ thuộc các nguồn cấp nước.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-water"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Phụ lưu đưa nước vào sông chính.",
+        "Nước ngầm cần được bảo vệ khỏi ô nhiễm.",
+        "Băng hà là kho nước ngọt quan trọng."
+      ],
+      "application": {
+        "title": "Đọc hệ thống sông",
+        "text": "Trên sơ đồ giáo viên cung cấp, tô riêng sông chính, phụ lưu và chi lưu, đánh dấu hướng chảy. Dùng số liệu theo tháng để nêu mùa nước lớn; không suy chế độ nước chỉ từ chiều dài sông.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-water"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b21",
+      "overview": "Biển và đại dương liên thông, có nước mặn và những dạng vận động ảnh hưởng tới khí hậu, sinh vật và đời sống ven bờ.",
+      "objectives": [
+        "Nhận biết các đại dương trên bản đồ.",
+        "Phân biệt sóng, triều, dòng biển.",
+        "Nêu yêu cầu bảo vệ môi trường biển."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b21-t1",
+          "title": "Không gian nước mặn",
+          "body": "Đại dương là các bộ phận lớn của đại dương thế giới liên thông với nhau, còn biển thường là bộ phận của đại dương. Độ muối và nhiệt độ nước thay đổi theo nơi và thời gian, liên quan bốc hơi, mưa, sông và băng.",
+          "summary": "Các đại dương liên thông với nhau.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-ocean"
+          ]
+        },
+        {
+          "id": "geo6-b21-t2",
+          "title": "Sóng và thủy triều",
+          "body": "Sóng biển là sự lan truyền dao động; sóng mặt thường do gió, trong khi sóng thần có cơ chế khác. Thủy triều là sự thay đổi mực nước có tính chu kì, chủ yếu do tác động hấp dẫn của Mặt Trăng và Mặt Trời.",
+          "summary": "Thủy triều liên quan lực hấp dẫn của Mặt Trăng và Mặt Trời.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-ocean"
+          ]
+        },
+        {
+          "id": "geo6-b21-t3",
+          "title": "Dòng biển và sử dụng",
+          "body": "Dòng biển là sự chuyển động có hướng của nước biển, chịu tác động của gió, chênh lệch mật độ và các yếu tố khác. Biển cung cấp tài nguyên, đường giao thông và góp phần điều hòa khí hậu, cần khai thác gắn bảo tồn.",
+          "summary": "Dòng biển là chuyển động có hướng của nước biển.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-ocean"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không đồng nhất sóng với thủy triều.",
+        "Dòng biển vận chuyển nhiệt và nước.",
+        "Tài nguyên biển cần được bảo vệ."
+      ],
+      "application": {
+        "title": "Đọc bản đồ dòng biển",
+        "text": "Chọn một dòng biển có chú giải nóng hoặc lạnh, mô tả hướng trên bản đồ. Liên hệ khả năng vận chuyển nhiệt và kiểm tra thêm gió, địa hình trước khi giải thích khí hậu của một bờ biển.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-ocean"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b22",
+      "overview": "Đất là một thành phần tự nhiên có độ phì, hình thành lâu dài nhờ tương tác của đá, khí hậu, sinh vật và các nhân tố khác.",
+      "objectives": [
+        "Nêu thành phần và độ phì đất.",
+        "Giải thích các nhân tố hình thành đất.",
+        "Đề xuất cách hạn chế thoái hóa đất."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b22-t1",
+          "title": "Thành phần đất",
+          "body": "Đất gồm phần khoáng, chất hữu cơ, nước, không khí và sinh vật. Độ phì là khả năng cung cấp các điều kiện như nước, dinh dưỡng và không khí cho cây; không chỉ phụ thuộc màu sắc hoặc lượng phân bón.",
+          "summary": "Đất gồm cả vật chất khoáng và chất hữu cơ.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-soil",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b22-t2",
+          "title": "Hình thành đất",
+          "body": "Đá mẹ cung cấp vật chất khoáng, khí hậu tác động phong hóa và chế độ nước, sinh vật tạo và phân giải chất hữu cơ. Địa hình, thời gian và hoạt động con người cũng ảnh hưởng, vì vậy đất các nơi khác nhau về đặc tính.",
+          "summary": "Nhiều nhân tố cùng tham gia hình thành đất.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-soil",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b22-t3",
+          "title": "Sử dụng và bảo vệ",
+          "body": "Mất lớp phủ, canh tác không phù hợp hoặc ô nhiễm có thể làm đất bị xói mòn và suy giảm độ phì. Giữ cây che phủ, canh tác theo điều kiện địa hình và sử dụng chất bổ sung hợp lí giúp duy trì chức năng của đất.",
+          "summary": "Giữ lớp phủ thực vật giúp hạn chế xói mòn đất.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-soil",
+            "g6-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Đất không chỉ là đá vụn.",
+        "Độ phì là đặc tính quan trọng của đất.",
+        "Hình thành đất thường chậm hơn làm mất đất."
+      ],
+      "application": {
+        "title": "Quan sát có phương pháp",
+        "text": "Theo hướng dẫn giáo viên, quan sát mẫu đất an toàn về màu, độ ẩm và vật hữu cơ nhìn thấy. Ghi mô tả; không kết luận đất ô nhiễm hay đủ dinh dưỡng chỉ bằng mắt thường.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-soil",
+          "g6-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b23",
+      "overview": "Sinh vật đa dạng và phân bố theo điều kiện sống, đồng thời chính sinh vật cũng làm biến đổi môi trường.",
+      "objectives": [
+        "Nêu biểu hiện đa dạng sinh vật.",
+        "Giải thích ảnh hưởng của điều kiện sống.",
+        "Nhận biết vai trò bảo vệ đa dạng sinh học."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b23-t1",
+          "title": "Sự đa dạng sự sống",
+          "body": "Sinh vật sống trong nhiều môi trường từ đất, nước đến không khí gần mặt đất và trong cơ thể khác. Sự đa dạng thể hiện ở loài, đặc điểm và cách thích nghi; không thể đánh giá đầy đủ chỉ bằng những loài dễ nhìn thấy.",
+          "summary": "Sinh vật thích nghi với nhiều môi trường sống.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b23-t2",
+          "title": "Điều kiện phân bố",
+          "body": "Nhiệt, nước, ánh sáng, đất và quan hệ giữa các loài ảnh hưởng đến phân bố sinh vật. Khí hậu có vai trò lớn trên phạm vi rộng, còn địa hình và nguồn nước có thể làm sinh vật khác nhau trong cùng một khu vực.",
+          "summary": "Khí hậu ảnh hưởng lớn đến phân bố sinh vật.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b23-t3",
+          "title": "Quan hệ và bảo tồn",
+          "body": "Thực vật, động vật và vi sinh vật liên hệ qua thức ăn, nơi ở và các quá trình vật chất. Phá nơi sống hoặc đưa loài ngoại lai không phù hợp có thể làm mất cân bằng, vì vậy bảo vệ sinh vật cần bảo vệ cả môi trường sống.",
+          "summary": "Bảo vệ sinh vật cần bảo vệ môi trường sống.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome",
+            "g6-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Sự sống đa dạng ở nhiều cấp độ.",
+        "Phân bố sinh vật có quy luật và khác biệt địa phương.",
+        "Các loài có quan hệ trong hệ sinh thái."
+      ],
+      "application": {
+        "title": "Khảo sát quanh trường",
+        "text": "Lập bảng các sinh vật quan sát được trong khu vực cho phép, ghi nơi gặp và điều kiện bóng râm, ẩm hoặc khô. Chỉ nhận xét trong phạm vi khảo sát; không tự ý bắt hay di chuyển sinh vật.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-biome",
+          "g6-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b24",
+      "overview": "Rừng nhiệt đới phát triển ở môi trường nóng, có đủ ẩm, với cấu trúc và thành phần sinh vật rất đa dạng.",
+      "objectives": [
+        "Mô tả điều kiện phát triển rừng.",
+        "Phân biệt rừng mưa với rừng gió mùa.",
+        "Giải thích ý nghĩa bảo vệ rừng."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b24-t1",
+          "title": "Điều kiện và phân bố",
+          "body": "Rừng nhiệt đới thường gắn với vùng có nhiệt độ cao và lượng mưa khá lớn. Nơi mưa nhiều quanh năm thuận lợi cho rừng mưa xanh quanh năm; nơi mưa theo mùa có thể xuất hiện rừng nhiệt đới gió mùa với đặc điểm khác.",
+          "summary": "Rừng nhiệt đới gắn với điều kiện nóng và đủ ẩm.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b24-t2",
+          "title": "Cấu trúc và sinh vật",
+          "body": "Rừng mưa nhiệt đới thường có nhiều tầng cây, tán dày, dây leo và thực vật sống bám. Nhiều loài động vật sử dụng các tầng rừng khác nhau, tạo nên mạng lưới quan hệ sống phong phú.",
+          "summary": "Rừng mưa nhiệt đới thường có nhiều tầng cây.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b24-t3",
+          "title": "Vai trò và sức ép",
+          "body": "Rừng lưu giữ các-bon, góp phần điều hòa nước, giữ đất và bảo vệ nơi sống của nhiều loài. Chặt phá hoặc làm rừng bị chia cắt có thể suy giảm những chức năng này; bảo vệ rừng cần gắn sinh kế phù hợp của cộng đồng.",
+          "summary": "Rừng góp phần giữ đất và điều hòa nước.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome",
+            "g6-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không phải mọi rừng nhiệt đới đều giống nhau.",
+        "Cấu trúc nhiều tầng tạo nhiều nơi sống.",
+        "Giữ rừng giúp bảo vệ đất, nước và sinh vật."
+      ],
+      "application": {
+        "title": "Đọc ảnh rừng",
+        "text": "Quan sát ảnh có chú thích nguồn và xác định tầng cây, dây leo hoặc khoảng rừng bị chia cắt. Phân biệt dấu hiệu nhìn thấy với giả thuyết về nguyên nhân; cần thêm thông tin trước khi kết luận tình trạng toàn khu rừng.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-biome",
+          "g6-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b25",
+      "overview": "Các đới thiên nhiên phân bố khái quát theo vĩ độ nhưng còn chịu ảnh hưởng của địa hình và nhiều yếu tố địa phương.",
+      "objectives": [
+        "Xác định đới nóng, ôn hòa, lạnh.",
+        "Liên hệ nhiệt ẩm với cảnh quan.",
+        "Nhận ra giới hạn của sơ đồ đới."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b25-t1",
+          "title": "Đới nóng",
+          "body": "Đới nóng nằm khái quát giữa hai chí tuyến, nhận nhiều năng lượng Mặt Trời trong năm. Do lượng mưa khác nhau, trong đới có thể gặp rừng mưa, xa van hoặc hoang mạc, nên nóng không đồng nghĩa với nơi nào cũng ẩm.",
+          "summary": "Đới nóng có nhiều cảnh quan khác nhau.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome"
+          ]
+        },
+        {
+          "id": "geo6-b25-t2",
+          "title": "Đới ôn hòa và lạnh",
+          "body": "Đới ôn hòa nằm khái quát giữa chí tuyến và vòng cực, có sự thay đổi theo mùa khá rõ. Đới lạnh ở phía cực của vòng cực có nhiệt độ thấp, mùa sinh trưởng ngắn; sinh vật có những cách thích nghi với giá lạnh.",
+          "summary": "Đới ôn hòa có sự thay đổi theo mùa khá rõ.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome"
+          ]
+        },
+        {
+          "id": "geo6-b25-t3",
+          "title": "Phân hóa thực tế",
+          "body": "Ranh giới thiên nhiên không luôn trùng chính xác các đường vĩ tuyến trên sơ đồ. Độ cao, khoảng cách tới biển và dòng biển làm nhiệt ẩm khác nhau; trên núi cao có thể xuất hiện những cảnh quan lạnh dù ở vĩ độ thấp.",
+          "summary": "Độ cao có thể làm thay đổi cảnh quan thiên nhiên.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-biome"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Vĩ độ là cơ sở phân đới khái quát.",
+        "Mưa tạo khác biệt trong cùng đới.",
+        "Cần xét cả địa hình và ảnh hưởng biển."
+      ],
+      "application": {
+        "title": "So sánh hai cảnh quan",
+        "text": "Chọn hai cảnh quan cùng đới nóng nhưng khác lượng mưa từ tư liệu được cung cấp. Mô tả khác biệt thực vật và giải thích bằng nguồn nước, tránh suy rằng mọi nơi gần Xích đạo đều giống hệt nhau.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-biome"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b26",
+      "overview": "Tìm hiểu tự nhiên địa phương cần câu hỏi rõ, thông tin có nguồn và cách khảo sát phù hợp với điều kiện an toàn.",
+      "objectives": [
+        "Lập kế hoạch khảo sát nhỏ.",
+        "Ghi thông tin theo tiêu chí thống nhất.",
+        "Trình bày nhận xét có giới hạn."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b26-t1",
+          "title": "Lập kế hoạch",
+          "body": "Chọn phạm vi nhỏ và vấn đề cụ thể như cây xanh hoặc đặc điểm nguồn nước gần trường. Xác định câu hỏi, thời gian, công cụ, phân công và tuyến khảo sát được giáo viên cho phép, đồng thời dự kiến cách ghi kết quả.",
+          "summary": "Khảo sát cần câu hỏi và phạm vi cụ thể.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b26-t2",
+          "title": "Thu thập thông tin",
+          "body": "Ghi vị trí, ngày giờ, điều kiện quan sát và nguồn tài liệu cho mỗi thông tin. Dùng ảnh, bản đồ hoặc bảng ghi theo cùng tiêu chí; không lấy một lần nhìn thấy nước đục làm bằng chứng chắc chắn về nguyên nhân ô nhiễm.",
+          "summary": "Mỗi quan sát cần ghi vị trí và thời gian.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b26-t3",
+          "title": "Giải thích và báo cáo",
+          "body": "Sắp xếp dữ liệu theo địa hình, khí hậu, nước, đất hoặc sinh vật tùy câu hỏi. Trình bày điều đã thấy, giải thích có căn cứ và nêu phần chưa xác định; nếu chưa khảo sát thì chỉ lập kế hoạch, không viết kết quả như thật.",
+          "summary": "Báo cáo cần phân biệt quan sát với suy luận.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv",
+            "g6-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Chọn phạm vi vừa sức.",
+        "Ghi bằng chứng và nguồn.",
+        "Không tạo kết quả khảo sát khi chưa làm."
+      ],
+      "application": {
+        "title": "Phiếu khảo sát",
+        "text": "Thiết kế bảng gồm địa điểm, thời gian, đặc điểm tự nhiên và bằng chứng. Hoàn thiện kế hoạch cùng giáo viên rồi mới thu thập; sau khảo sát chọn hai nhận xét có dữ liệu hỗ trợ.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-sgv",
+          "g6-land"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b27",
+      "overview": "Dân số và mật độ cho biết những mặt khác nhau của quy mô và phân bố con người trên Trái Đất.",
+      "objectives": [
+        "Phân biệt dân số với mật độ.",
+        "Tính mật độ từ dữ liệu đã cho.",
+        "Giải thích phân bố dân cư không đều."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b27-t1",
+          "title": "Quy mô và biến động",
+          "body": "Dân số là số người cư trú trong một lãnh thổ tại thời điểm xác định. Dân số biến đổi do sinh, tử và di cư; khi so sánh số liệu phải kiểm tra cùng thời điểm, phạm vi và cách thống kê.",
+          "summary": "Dân số gắn với lãnh thổ và thời điểm xác định.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-pop",
+            "g6-density"
+          ]
+        },
+        {
+          "id": "geo6-b27-t2",
+          "title": "Mật độ dân số",
+          "body": "Mật độ dân số được tính bằng dân số chia diện tích lãnh thổ, thường dùng người trên kilômét vuông. Một nơi đông dân chưa chắc có mật độ cao hơn nơi ít dân nếu diện tích của nó lớn hơn nhiều.",
+          "summary": "Mật độ dân số bằng dân số chia diện tích.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-pop",
+            "g6-density"
+          ]
+        },
+        {
+          "id": "geo6-b27-t3",
+          "title": "Phân bố dân cư",
+          "body": "Dân cư phân bố không đều do tác động kết hợp của tự nhiên, lịch sử, kinh tế và hạ tầng. Đồng bằng, ven biển hoặc nơi nhiều việc làm thường thu hút dân cư; công nghệ và giao thông có thể thay đổi sức hấp dẫn của một nơi.",
+          "summary": "Phân bố dân cư chịu nhiều nhóm nhân tố.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-pop",
+            "g6-density"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ghi năm của mọi số liệu dân số.",
+        "Quy mô và mật độ là hai chỉ tiêu khác nhau.",
+        "Không giải thích phân bố chỉ bằng tự nhiên."
+      ],
+      "application": {
+        "title": "Bài toán mật độ",
+        "text": "Với lãnh thổ giả định có 60 000 người và diện tích 200 km², mật độ là 300 người/km². Giải thích vì sao kết quả này không cho biết mọi điểm trong lãnh thổ đều đông như nhau.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-pop",
+          "g6-density"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b28",
+      "overview": "Thiên nhiên cung cấp điều kiện sống và tài nguyên, còn hoạt động con người có thể làm môi trường thay đổi theo nhiều hướng.",
+      "objectives": [
+        "Nêu vai trò thiên nhiên với con người.",
+        "Phân tích tác động hai chiều.",
+        "Nhận biết cách ứng xử phù hợp."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b28-t1",
+          "title": "Thiên nhiên cung cấp điều kiện",
+          "body": "Không khí, nước, đất, sinh vật và các nguồn năng lượng tạo điều kiện sống, sản xuất của con người. Điều kiện tự nhiên vừa đem lại thuận lợi vừa có giới hạn và rủi ro, nên sử dụng tài nguyên cần hiểu đặc điểm từng nơi.",
+          "summary": "Thiên nhiên cung cấp điều kiện sống và sản xuất.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-land",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b28-t2",
+          "title": "Con người làm biến đổi",
+          "body": "Xây dựng, canh tác, khai thác và tiêu dùng có thể làm thay đổi địa hình, nước, đất và nơi sống của sinh vật. Con người cũng có thể phục hồi rừng, xử lí nước thải và bảo vệ đất; tác động phụ thuộc cách tổ chức hoạt động.",
+          "summary": "Hoạt động con người có thể cải thiện hoặc làm suy giảm môi trường.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-land",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b28-t3",
+          "title": "Quan hệ nhân quả",
+          "body": "Một thay đổi như giảm cây xanh có thể ảnh hưởng giữ nước, nhiệt độ và nơi sống của sinh vật. Khi giải thích cần nêu quá trình trung gian và dữ liệu, tránh khẳng định hai hiện tượng cùng xuất hiện thì chắc chắn là nguyên nhân của nhau.",
+          "summary": "Giải thích quan hệ cần có quá trình và bằng chứng.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-land",
+            "g6-water"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Con người phụ thuộc hệ tự nhiên.",
+        "Tác động môi trường có thể lan sang nơi khác.",
+        "Lựa chọn hoạt động quyết định mức ảnh hưởng."
+      ],
+      "application": {
+        "title": "Chuỗi tác động",
+        "text": "Vẽ chuỗi từ mất cây che phủ tới tăng dòng chảy mặt và nguy cơ xói mòn trong điều kiện mưa phù hợp. Bổ sung biện pháp giữ cây, đồng thời ghi những yếu tố khác như độ dốc và loại đất cần kiểm tra.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-land",
+          "g6-water"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b29",
+      "overview": "Phát triển bền vững cần sử dụng tài nguyên có trách nhiệm, bảo vệ hệ sinh thái và cân nhắc lợi ích lâu dài.",
+      "objectives": [
+        "Phân biệt tài nguyên tái tạo và không tái tạo.",
+        "Giải thích khai thác thông minh.",
+        "Đề xuất hành động có thể theo dõi."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b29-t1",
+          "title": "Giới hạn tài nguyên",
+          "body": "Tài nguyên không tái tạo như nhiều khoáng sản hình thành rất lâu so với đời người. Tài nguyên tái tạo như rừng hoặc nước cũng có thể suy giảm nếu khai thác vượt khả năng phục hồi hoặc làm ô nhiễm nguồn.",
+          "summary": "Tài nguyên tái tạo vẫn có thể bị suy giảm.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-land",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b29-t2",
+          "title": "Khai thác thông minh",
+          "body": "Khai thác thông minh là dùng hiểu biết và công nghệ phù hợp để tiết kiệm tài nguyên, giảm chất thải và hạn chế tổn hại hệ sinh thái. Tái sử dụng, tái chế và phục hồi cần được kết hợp với giảm tiêu dùng lãng phí ngay từ đầu.",
+          "summary": "Giảm lãng phí giúp tiết kiệm tài nguyên.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-land",
+            "g6-water"
+          ]
+        },
+        {
+          "id": "geo6-b29-t3",
+          "title": "Phát triển bền vững",
+          "body": "Phát triển bền vững đáp ứng nhu cầu hiện tại và bảo vệ khả năng đáp ứng nhu cầu của các thế hệ sau. Cần cân nhắc đồng thời môi trường, xã hội và kinh tế, không chỉ lợi ích thu được ngay trong một hoạt động.",
+          "summary": "Phát triển bền vững quan tâm cả các thế hệ sau.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-land",
+            "g6-water"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Không coi tài nguyên tái tạo là vô hạn.",
+        "Tiết kiệm đi cùng phục hồi tự nhiên.",
+        "Theo dõi kết quả của hành động bảo vệ."
+      ],
+      "application": {
+        "title": "Kế hoạch tiết kiệm nước",
+        "text": "Đề xuất kiểm tra vòi rò rỉ và ghi lượng nước sử dụng theo thời gian nếu có số đo phù hợp. So sánh trước sau trong cùng điều kiện, rồi nêu giới hạn để tránh kết luận hiệu quả chỉ từ cảm giác.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-land",
+          "g6-water"
+        ]
+      }
+    },
+    {
+      "lessonId": "geo6-b30",
+      "overview": "Điều tra mối quan hệ con người và thiên nhiên ở địa phương cần nối hoạt động, tác động và bằng chứng trong một phạm vi cụ thể.",
+      "objectives": [
+        "Chọn vấn đề điều tra vừa sức.",
+        "Thu thập bằng chứng có nguồn.",
+        "Viết báo cáo và đề xuất phù hợp."
+      ],
+      "topics": [
+        {
+          "id": "geo6-b30-t1",
+          "title": "Chọn câu hỏi",
+          "body": "Có thể tìm hiểu quan hệ giữa cây xanh với sân trường hoặc sử dụng nước trong khu vực được cho phép. Câu hỏi cần xác định hoạt động con người, thành phần tự nhiên liên quan và phạm vi để tránh khảo sát quá rộng.",
+          "summary": "Câu hỏi điều tra cần giới hạn phạm vi.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b30-t2",
+          "title": "Thiết kế thu thập",
+          "body": "Kết hợp quan sát, bản đồ, số liệu và phỏng vấn có sự đồng ý phù hợp. Ghi ngày, nơi, nguồn, cách đo và tránh thu thập thông tin riêng tư không cần thiết; các điểm so sánh nên được ghi bằng cùng tiêu chí.",
+          "summary": "Thông tin cần ghi rõ nguồn và cách thu thập.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv",
+            "g6-land"
+          ]
+        },
+        {
+          "id": "geo6-b30-t3",
+          "title": "Báo cáo có trách nhiệm",
+          "body": "Tách kết quả quan sát khỏi nhận định về nguyên nhân và đối chiếu thêm tư liệu trước khi kết luận. Báo cáo nêu mặt thuận lợi, tác động, biện pháp khả thi và điều chưa rõ; tuyệt đối không dựng số liệu hay lời người được hỏi.",
+          "summary": "Không được dựng số liệu hoặc lời phỏng vấn.",
+          "sourceIds": [
+            "g6-sgk",
+            "g6-sgv",
+            "g6-land"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Câu hỏi rõ giúp chọn đúng dữ liệu.",
+        "Đối chiếu để tránh suy diễn nhân quả.",
+        "Đề xuất phải phù hợp bằng chứng."
+      ],
+      "application": {
+        "title": "Khung báo cáo",
+        "text": "Lập dàn ý: câu hỏi, phạm vi, phương pháp, kết quả, giải thích và đề xuất. Nếu mới chuẩn bị, ghi rõ đây là kế hoạch chưa có kết quả; chỉ điền phần kết quả sau khi đã thu thập thông tin.",
+        "sourceIds": [
+          "g6-sgk",
+          "g6-sgv",
+          "g6-land"
+        ]
+      }
+    }
+  ],
+  "mcq": [
+    {
+      "id": "g6-mcq-001",
+      "lessonIds": [
+        "geo6-mo-dau"
+      ],
+      "question": "Cách nào giúp một nhận xét địa lí có căn cứ hơn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đối chiếu quan sát với bản đồ và nguồn rõ ràng."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ chọn ý kiến mình thích."
+        },
+        {
+          "id": "C",
+          "text": "Xem một ảnh rồi khái quát cho cả thế giới."
+        },
+        {
+          "id": "D",
+          "text": "Bỏ qua thời gian của số liệu."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kết hợp tư liệu và kiểm tra nguồn giúp giảm nhận định thiếu căn cứ.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-sgv"
+      ]
+    },
+    {
+      "id": "g6-mcq-002",
+      "lessonIds": [
+        "geo6-b01"
+      ],
+      "question": "Đường nào có vĩ độ 0°?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kinh tuyến gốc."
+        },
+        {
+          "id": "B",
+          "text": "Xích đạo."
+        },
+        {
+          "id": "C",
+          "text": "Chí tuyến Bắc."
+        },
+        {
+          "id": "D",
+          "text": "Vòng cực Nam."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Xích đạo là vĩ tuyến gốc, có vĩ độ 0°.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-map"
+      ]
+    },
+    {
+      "id": "g6-mcq-003",
+      "lessonIds": [
+        "geo6-b01"
+      ],
+      "question": "Điểm có kinh độ 40°T, vĩ độ 15°B nằm trong các bán cầu nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bán cầu Đông và bán cầu Bắc."
+        },
+        {
+          "id": "B",
+          "text": "Bán cầu Tây và bán cầu Nam."
+        },
+        {
+          "id": "C",
+          "text": "Bán cầu Tây và bán cầu Bắc."
+        },
+        {
+          "id": "D",
+          "text": "Bán cầu Đông và bán cầu Nam."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Chữ T chỉ phía Tây kinh tuyến gốc, B chỉ phía Bắc Xích đạo.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-map"
+      ]
+    },
+    {
+      "id": "g6-mcq-004",
+      "lessonIds": [
+        "geo6-b02"
+      ],
+      "question": "Để xác định hướng trên một bản đồ đã xoay, cần ưu tiên thông tin nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cạnh trên màn hình."
+        },
+        {
+          "id": "B",
+          "text": "Màu nền bản đồ."
+        },
+        {
+          "id": "C",
+          "text": "Vị trí tiêu đề trang."
+        },
+        {
+          "id": "D",
+          "text": "Mũi tên Bắc hoặc lưới kinh, vĩ tuyến."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bản đồ có thể xoay; chỉ hướng và lưới mới cung cấp căn cứ phù hợp.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-map"
+      ]
+    },
+    {
+      "id": "g6-mcq-005",
+      "lessonIds": [
+        "geo6-b02"
+      ],
+      "question": "Vì sao không thể biểu hiện toàn bộ bề mặt Trái Đất trên mặt phẳng mà hoàn toàn không biến dạng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bề mặt cong được chuyển lên mặt phẳng."
+        },
+        {
+          "id": "B",
+          "text": "Trái Đất không có đại dương."
+        },
+        {
+          "id": "C",
+          "text": "Mọi bản đồ đều vẽ bằng tay."
+        },
+        {
+          "id": "D",
+          "text": "Kinh tuyến chỉ tồn tại trên giấy."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Phép chiếu mặt cong lên mặt phẳng luôn làm biến dạng một số đặc tính.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-map"
+      ]
+    },
+    {
+      "id": "g6-mcq-006",
+      "lessonIds": [
+        "geo6-b03"
+      ],
+      "question": "Trên bản đồ 1:100 000, đoạn dài 5 cm tương ứng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,5 km."
+        },
+        {
+          "id": "B",
+          "text": "5 km."
+        },
+        {
+          "id": "C",
+          "text": "50 km."
+        },
+        {
+          "id": "D",
+          "text": "500 km."
+        }
+      ],
+      "answer": "B",
+      "explanation": "5 × 100 000 = 500 000 cm = 5 km.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-topo"
+      ]
+    },
+    {
+      "id": "g6-mcq-007",
+      "lessonIds": [
+        "geo6-b03"
+      ],
+      "question": "Trong các tỉ lệ sau, tỉ lệ nào lớn nhất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1:50 000."
+        },
+        {
+          "id": "B",
+          "text": "1:100 000."
+        },
+        {
+          "id": "C",
+          "text": "1:10 000."
+        },
+        {
+          "id": "D",
+          "text": "1:1 000 000."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Với tử số 1, mẫu số càng nhỏ thì tỉ lệ càng lớn.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-topo"
+      ]
+    },
+    {
+      "id": "g6-mcq-008",
+      "lessonIds": [
+        "geo6-b04"
+      ],
+      "question": "Muốn biết một hình tam giác trên bản đồ biểu hiện đối tượng gì, em đọc ở đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên người dùng máy tính."
+        },
+        {
+          "id": "B",
+          "text": "Mép giấy bất kì."
+        },
+        {
+          "id": "C",
+          "text": "Độ sáng của màn hình."
+        },
+        {
+          "id": "D",
+          "text": "Bảng chú giải."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ý nghĩa cụ thể của kí hiệu do bảng chú giải giải thích.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-map"
+      ]
+    },
+    {
+      "id": "g6-mcq-009",
+      "lessonIds": [
+        "geo6-b04"
+      ],
+      "question": "Khi chọn đường đi trên bản đồ, thông tin nào cần xét cùng độ dài?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Điều kiện và hạn chế của tuyến."
+        },
+        {
+          "id": "B",
+          "text": "Số chữ trong tên đường."
+        },
+        {
+          "id": "C",
+          "text": "Màu yêu thích của người đi."
+        },
+        {
+          "id": "D",
+          "text": "Kích thước nhan đề."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tuyến ngắn có thể không đi được hoặc không an toàn.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-map"
+      ]
+    },
+    {
+      "id": "g6-mcq-010",
+      "lessonIds": [
+        "geo6-b05"
+      ],
+      "question": "Một lược đồ trí nhớ dễ sử dụng nên ưu tiên điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vẽ mọi chi tiết nhìn thấy."
+        },
+        {
+          "id": "B",
+          "text": "Đúng thứ tự các mốc và tuyến cần đi."
+        },
+        {
+          "id": "C",
+          "text": "Bỏ tên điểm xuất phát."
+        },
+        {
+          "id": "D",
+          "text": "Tự coi mọi độ dài đều chính xác."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Các mốc đúng thứ tự giúp người đọc định hướng trong không gian quen thuộc.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-sgv"
+      ]
+    },
+    {
+      "id": "g6-mcq-011",
+      "lessonIds": [
+        "geo6-b06"
+      ],
+      "question": "Trái Đất đứng thứ mấy tính từ Mặt Trời?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thứ nhất."
+        },
+        {
+          "id": "B",
+          "text": "Thứ năm."
+        },
+        {
+          "id": "C",
+          "text": "Thứ ba."
+        },
+        {
+          "id": "D",
+          "text": "Thứ tám."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-earth"
+      ]
+    },
+    {
+      "id": "g6-mcq-012",
+      "lessonIds": [
+        "geo6-b06"
+      ],
+      "question": "Mô tả nào đúng về hình dạng Trái Đất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình đĩa phẳng."
+        },
+        {
+          "id": "B",
+          "text": "Hình lập phương."
+        },
+        {
+          "id": "C",
+          "text": "Hình trụ có hai đáy phẳng."
+        },
+        {
+          "id": "D",
+          "text": "Gần hình cầu, hơi dẹt ở hai cực."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Trái Đất không phải một quả cầu hoàn hảo nhưng có dạng gần hình cầu.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-earth"
+      ]
+    },
+    {
+      "id": "g6-mcq-013",
+      "lessonIds": [
+        "geo6-b07"
+      ],
+      "question": "Hệ quả trực tiếp nào liên quan sự tự quay của Trái Đất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngày đêm luân phiên."
+        },
+        {
+          "id": "B",
+          "text": "Mọi nơi có bốn mùa giống nhau."
+        },
+        {
+          "id": "C",
+          "text": "Mặt Trời quay quanh Trái Đất."
+        },
+        {
+          "id": "D",
+          "text": "Mọi quốc gia dùng cùng một giờ pháp lí."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tự quay đưa các địa điểm lần lượt qua vùng sáng và tối.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-earth"
+      ]
+    },
+    {
+      "id": "g6-mcq-014",
+      "lessonIds": [
+        "geo6-b07"
+      ],
+      "question": "Giả sử A dùng UTC+7, B dùng UTC+2. A là 18 giờ thì B là mấy giờ cùng ngày?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11 giờ."
+        },
+        {
+          "id": "B",
+          "text": "13 giờ."
+        },
+        {
+          "id": "C",
+          "text": "18 giờ."
+        },
+        {
+          "id": "D",
+          "text": "23 giờ."
+        }
+      ],
+      "answer": "B",
+      "explanation": "B chậm hơn A 5 giờ nên 18 − 5 = 13 giờ.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-earth"
+      ]
+    },
+    {
+      "id": "g6-mcq-015",
+      "lessonIds": [
+        "geo6-b08"
+      ],
+      "question": "Nguyên nhân chủ yếu hình thành mùa là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trái Đất lúc có lúc không tự quay."
+        },
+        {
+          "id": "B",
+          "text": "Mặt Trăng che Mặt Trời mỗi tháng."
+        },
+        {
+          "id": "C",
+          "text": "Trục nghiêng kết hợp chuyển động quanh Mặt Trời."
+        },
+        {
+          "id": "D",
+          "text": "Mọi nơi thay đổi độ cao theo năm."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Hai yếu tố làm thay đổi góc chiếu và thời gian chiếu sáng theo năm.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-seasons"
+      ]
+    },
+    {
+      "id": "g6-mcq-016",
+      "lessonIds": [
+        "geo6-b08"
+      ],
+      "question": "Khi bán cầu Bắc có mùa hạ, bán cầu Nam có mùa nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mùa hạ."
+        },
+        {
+          "id": "B",
+          "text": "Mùa xuân ở mọi nơi."
+        },
+        {
+          "id": "C",
+          "text": "Mùa thu ở mọi nơi."
+        },
+        {
+          "id": "D",
+          "text": "Mùa đông."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Hai bán cầu nhận năng lượng theo mùa trái ngược nhau.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-seasons"
+      ]
+    },
+    {
+      "id": "g6-mcq-017",
+      "lessonIds": [
+        "geo6-b09"
+      ],
+      "question": "Thao tác nào phù hợp khi đọc la bàn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tránh vật sắt lớn và chờ kim ổn định."
+        },
+        {
+          "id": "B",
+          "text": "Đặt sát nam châm để kim quay nhanh."
+        },
+        {
+          "id": "C",
+          "text": "Lắc mạnh khi đọc hướng."
+        },
+        {
+          "id": "D",
+          "text": "Luôn coi cạnh trên điện thoại là Bắc."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Vật có từ tính có thể làm kim lệch, còn kim chưa ổn định dễ đọc sai.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-map"
+      ]
+    },
+    {
+      "id": "g6-mcq-018",
+      "lessonIds": [
+        "geo6-b10"
+      ],
+      "question": "Cách chia cấu tạo Trái Đất khái quát gồm những lớp nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đối lưu, bình lưu và ô-dôn."
+        },
+        {
+          "id": "B",
+          "text": "Vỏ, man-ti và nhân."
+        },
+        {
+          "id": "C",
+          "text": "Lục địa, biển và đảo."
+        },
+        {
+          "id": "D",
+          "text": "Đất, rừng và nước."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Ba lớp cấu tạo bên trong là vỏ, man-ti và nhân.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-plates"
+      ]
+    },
+    {
+      "id": "g6-mcq-019",
+      "lessonIds": [
+        "geo6-b10"
+      ],
+      "question": "Mô tả nào đúng về một mảng kiến tạo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luôn trùng với biên giới một quốc gia."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ gồm nước biển."
+        },
+        {
+          "id": "C",
+          "text": "Có thể mang cả lục địa và đáy đại dương."
+        },
+        {
+          "id": "D",
+          "text": "Không bao giờ chuyển động."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mảng là phần thạch quyển, ranh giới không theo biên giới quốc gia.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-plates"
+      ]
+    },
+    {
+      "id": "g6-mcq-020",
+      "lessonIds": [
+        "geo6-b11"
+      ],
+      "question": "Quá trình nào là bồi tụ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đá nứt do thay đổi nhiệt độ."
+        },
+        {
+          "id": "B",
+          "text": "Mảng kiến tạo xô vào nhau."
+        },
+        {
+          "id": "C",
+          "text": "Magma đi lên trong lòng đất."
+        },
+        {
+          "id": "D",
+          "text": "Vật liệu do sông mang tới tích lại thành bãi."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bồi tụ là tích tụ vật liệu sau khi được vận chuyển.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-plates",
+        "g6-topo"
+      ]
+    },
+    {
+      "id": "g6-mcq-021",
+      "lessonIds": [
+        "geo6-b11"
+      ],
+      "question": "Phát biểu nào đúng về nội sinh và ngoại sinh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chúng cùng tác động làm biến đổi địa hình."
+        },
+        {
+          "id": "B",
+          "text": "Ngoại sinh chỉ tạo núi do nén ép."
+        },
+        {
+          "id": "C",
+          "text": "Nội sinh chỉ xảy ra trong không khí."
+        },
+        {
+          "id": "D",
+          "text": "Một nơi chỉ có một trong hai quá trình."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nâng kiến tạo và bào mòn, bồi tụ có thể đồng thời tác động.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-plates",
+        "g6-topo"
+      ]
+    },
+    {
+      "id": "g6-mcq-022",
+      "lessonIds": [
+        "geo6-b12"
+      ],
+      "question": "Magma đã thoát ra bề mặt Trái Đất được gọi là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nước ngầm."
+        },
+        {
+          "id": "B",
+          "text": "Dung nham."
+        },
+        {
+          "id": "C",
+          "text": "Phù sa."
+        },
+        {
+          "id": "D",
+          "text": "Khí áp."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Dung nham là tên vật chất nóng chảy khi đã phun ra bề mặt.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-plates"
+      ]
+    },
+    {
+      "id": "g6-mcq-023",
+      "lessonIds": [
+        "geo6-b12"
+      ],
+      "question": "Khi đang ở trong lớp và có rung lắc mạnh, hành động phù hợp theo hướng dẫn an toàn là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chạy ngay sát cửa kính."
+        },
+        {
+          "id": "B",
+          "text": "Đứng cạnh tủ cao không được cố định."
+        },
+        {
+          "id": "C",
+          "text": "Cúi thấp, che chắn và bám giữ, tránh vật có thể rơi."
+        },
+        {
+          "id": "D",
+          "text": "Dùng thang máy để rời nhà."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Cần giảm nguy cơ do vật rơi và kính vỡ; thực hiện theo phương án đã được hướng dẫn.",
+      "sourceIds": [
+        "g6-quake-safe"
+      ]
+    },
+    {
+      "id": "g6-mcq-024",
+      "lessonIds": [
+        "geo6-b13"
+      ],
+      "question": "Đặc điểm nào phân biệt cao nguyên với đồng bằng điển hình?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luôn là vùng trũng dưới nước."
+        },
+        {
+          "id": "B",
+          "text": "Không có bề mặt tương đối bằng."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ được cấu tạo bởi băng."
+        },
+        {
+          "id": "D",
+          "text": "Bề mặt tương đối bằng phẳng nhưng ở cao, thường có sườn rìa dốc."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Cao nguyên có vị trí cao và đặc điểm sườn rìa, còn đồng bằng thường thấp hơn.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-topo",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-025",
+      "lessonIds": [
+        "geo6-b13"
+      ],
+      "question": "Vì sao cần tiết kiệm nhiều loại khoáng sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chúng hình thành rất lâu so với thời gian khai thác."
+        },
+        {
+          "id": "B",
+          "text": "Chúng tự sinh thêm ngay sau mỗi lần đào."
+        },
+        {
+          "id": "C",
+          "text": "Chúng không có ích trong sản xuất."
+        },
+        {
+          "id": "D",
+          "text": "Tái chế luôn làm tăng lượng rác."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nhiều khoáng sản là tài nguyên không tái tạo trên thang thời gian của con người.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-topo",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-026",
+      "lessonIds": [
+        "geo6-b14"
+      ],
+      "question": "Trên cùng bản đồ có khoảng cao đều như nhau, nơi đường đồng mức sít hơn thường thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luôn thấp hơn mực biển."
+        },
+        {
+          "id": "B",
+          "text": "Sườn dốc hơn."
+        },
+        {
+          "id": "C",
+          "text": "Hoàn toàn bằng phẳng."
+        },
+        {
+          "id": "D",
+          "text": "Chắc chắn là lòng hồ."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Cùng chênh cao xảy ra trên khoảng cách ngang ngắn hơn nên độ dốc lớn hơn.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-topo"
+      ]
+    },
+    {
+      "id": "g6-mcq-027",
+      "lessonIds": [
+        "geo6-b15"
+      ],
+      "question": "Phần lớn hiện tượng thời tiết diễn ra ở tầng nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong nhân Trái Đất."
+        },
+        {
+          "id": "B",
+          "text": "Trong vỏ đại dương."
+        },
+        {
+          "id": "C",
+          "text": "Tầng đối lưu."
+        },
+        {
+          "id": "D",
+          "text": "Bên ngoài khí quyển."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Tầng đối lưu gần mặt đất có phần lớn hơi nước và các hoạt động thời tiết.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-weather",
+        "g6-wind"
+      ]
+    },
+    {
+      "id": "g6-mcq-028",
+      "lessonIds": [
+        "geo6-b15"
+      ],
+      "question": "Gió đông là gió có hướng thổi như thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luôn thổi tới phía đông."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ thổi thẳng lên cao."
+        },
+        {
+          "id": "C",
+          "text": "Luôn thổi từ cực Bắc."
+        },
+        {
+          "id": "D",
+          "text": "Từ phía đông tới."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Tên hướng gió chỉ phía xuất phát, không phải phía nó thổi tới.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-weather",
+        "g6-wind"
+      ]
+    },
+    {
+      "id": "g6-mcq-029",
+      "lessonIds": [
+        "geo6-b16"
+      ],
+      "question": "Các giọt nước nhỏ và tinh thể băng trong mây chủ yếu liên quan quá trình nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngưng tụ hoặc tạo băng trong không khí lạnh thích hợp."
+        },
+        {
+          "id": "B",
+          "text": "Đá biến thành kim loại."
+        },
+        {
+          "id": "C",
+          "text": "Nước sông biến thành đất."
+        },
+        {
+          "id": "D",
+          "text": "Không khí biến mất hoàn toàn."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Khi điều kiện nhiệt ẩm thích hợp, hơi nước tạo giọt nước hoặc tinh thể băng.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-weather",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-030",
+      "lessonIds": [
+        "geo6-b16"
+      ],
+      "question": "Ba ngày có lượng mưa lần lượt 10, 0 và 25 mm. Tổng mưa là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 mm."
+        },
+        {
+          "id": "B",
+          "text": "35 mm."
+        },
+        {
+          "id": "C",
+          "text": "25 mm."
+        },
+        {
+          "id": "D",
+          "text": "350 mm."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tổng lượng mưa bằng 10 + 0 + 25 = 35 mm.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-weather",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-031",
+      "lessonIds": [
+        "geo6-b17"
+      ],
+      "question": "Nhận định nào mô tả khí hậu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trời mưa lúc 8 giờ sáng nay."
+        },
+        {
+          "id": "B",
+          "text": "Gió đổi hướng trong mười phút."
+        },
+        {
+          "id": "C",
+          "text": "Đặc trưng thời tiết được tổng hợp qua nhiều thập kỉ."
+        },
+        {
+          "id": "D",
+          "text": "Nhiệt độ lúc này ở sân trường."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Khí hậu dựa trên đặc trưng và biến thiên trong khoảng thời gian dài.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-climate",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-032",
+      "lessonIds": [
+        "geo6-b17"
+      ],
+      "question": "Hoạt động nào chủ yếu là thích ứng với nguy cơ ngập?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng dùng than không kiểm soát."
+        },
+        {
+          "id": "B",
+          "text": "Bỏ toàn bộ hệ thống cảnh báo."
+        },
+        {
+          "id": "C",
+          "text": "Xả rác làm tắc cống."
+        },
+        {
+          "id": "D",
+          "text": "Chuẩn bị phương án sơ tán và nơi tránh ngập."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Thích ứng điều chỉnh để giảm tổn thương trước tác động có thể xảy ra.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-climate",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-033",
+      "lessonIds": [
+        "geo6-b18"
+      ],
+      "question": "Nhiệt độ trung bình tháng cao nhất 29°C, thấp nhất 18°C. Biên độ nhiệt năm là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "11°C."
+        },
+        {
+          "id": "B",
+          "text": "47°C."
+        },
+        {
+          "id": "C",
+          "text": "23,5°C."
+        },
+        {
+          "id": "D",
+          "text": "7°C."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Biên độ nhiệt bằng 29 − 18 = 11°C.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-climate",
+        "g6-weather"
+      ]
+    },
+    {
+      "id": "g6-mcq-034",
+      "lessonIds": [
+        "geo6-b19"
+      ],
+      "question": "Trong vòng tuần hoàn nước, quá trình nào đưa nước từ mặt đất vào đất đá?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngưng tụ."
+        },
+        {
+          "id": "B",
+          "text": "Thấm."
+        },
+        {
+          "id": "C",
+          "text": "Bốc hơi."
+        },
+        {
+          "id": "D",
+          "text": "Nén ép kiến tạo."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nước thấm vào lỗ rỗng, khe nứt đất đá và có thể bổ sung nước ngầm.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-035",
+      "lessonIds": [
+        "geo6-b19"
+      ],
+      "question": "Nguồn năng lượng chủ yếu thúc đẩy bốc hơi trong vòng tuần hoàn nước là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Âm thanh của sông."
+        },
+        {
+          "id": "B",
+          "text": "Ánh sáng Mặt Trăng."
+        },
+        {
+          "id": "C",
+          "text": "Năng lượng Mặt Trời."
+        },
+        {
+          "id": "D",
+          "text": "Màu sắc của đất."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bức xạ Mặt Trời cung cấp năng lượng cho bốc hơi trên phạm vi toàn cầu.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-036",
+      "lessonIds": [
+        "geo6-b20"
+      ],
+      "question": "Phụ lưu là thành phần nào của hệ thống sông?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sông tách nước từ sông chính ra."
+        },
+        {
+          "id": "B",
+          "text": "Một đường chia nước."
+        },
+        {
+          "id": "C",
+          "text": "Một lớp băng ở cực."
+        },
+        {
+          "id": "D",
+          "text": "Sông đưa nước vào sông chính."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Phụ lưu đổ vào sông chính, còn chi lưu tách nước khỏi sông chính.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-037",
+      "lessonIds": [
+        "geo6-b20"
+      ],
+      "question": "Biện pháp nào giúp bảo vệ nước ngầm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hạn chế chất ô nhiễm ngấm từ mặt đất."
+        },
+        {
+          "id": "B",
+          "text": "Đổ hóa chất cạnh giếng."
+        },
+        {
+          "id": "C",
+          "text": "Bơm nước vô hạn không theo dõi."
+        },
+        {
+          "id": "D",
+          "text": "Chôn rác độc hại không xử lí."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nước ngầm liên hệ với nước thấm từ bề mặt nên dễ chịu ảnh hưởng ô nhiễm.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-038",
+      "lessonIds": [
+        "geo6-b21"
+      ],
+      "question": "Sự thay đổi mực nước có tính chu kì chủ yếu do lực hấp dẫn của Mặt Trăng và Mặt Trời gọi là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phong hóa."
+        },
+        {
+          "id": "B",
+          "text": "Thủy triều."
+        },
+        {
+          "id": "C",
+          "text": "Mưa đối lưu."
+        },
+        {
+          "id": "D",
+          "text": "Đứt gãy."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Đó là đặc điểm và nguyên nhân cơ bản của thủy triều.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-ocean"
+      ]
+    },
+    {
+      "id": "g6-mcq-039",
+      "lessonIds": [
+        "geo6-b21"
+      ],
+      "question": "Dòng biển là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi dao động sóng nhỏ tại bờ."
+        },
+        {
+          "id": "B",
+          "text": "Một lớp đất nằm dưới rừng."
+        },
+        {
+          "id": "C",
+          "text": "Sự chuyển động có hướng của nước biển."
+        },
+        {
+          "id": "D",
+          "text": "Sự ngưng tụ của hơi nước."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Dòng biển vận chuyển nước theo hướng, khác với dao động sóng.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-ocean"
+      ]
+    },
+    {
+      "id": "g6-mcq-040",
+      "lessonIds": [
+        "geo6-b22"
+      ],
+      "question": "Thành phần nào của đất chủ yếu có nguồn gốc từ vật chất sinh vật được phân giải?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn bộ hạt khoáng."
+        },
+        {
+          "id": "B",
+          "text": "Mọi hạt cát từ đá mẹ."
+        },
+        {
+          "id": "C",
+          "text": "Mọi khe rỗng."
+        },
+        {
+          "id": "D",
+          "text": "Chất hữu cơ."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Chất hữu cơ liên quan xác và sản phẩm của sinh vật bị phân giải.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-soil",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-041",
+      "lessonIds": [
+        "geo6-b22"
+      ],
+      "question": "Trên đất dốc, việc nào thường giúp hạn chế xói mòn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Duy trì lớp phủ thực vật phù hợp."
+        },
+        {
+          "id": "B",
+          "text": "Để đất trống hoàn toàn trong mùa mưa."
+        },
+        {
+          "id": "C",
+          "text": "Tăng dòng chảy tập trung không kiểm soát."
+        },
+        {
+          "id": "D",
+          "text": "Loại bỏ toàn bộ rễ cây."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Lớp phủ giúp giảm tác động hạt mưa và dòng chảy mặt lên đất.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-soil",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-042",
+      "lessonIds": [
+        "geo6-b23"
+      ],
+      "question": "Nhóm nhân tố nào tác động trực tiếp đến điều kiện sống của sinh vật?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ tên hành chính."
+        },
+        {
+          "id": "B",
+          "text": "Nhiệt, nước, ánh sáng và đất."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ màu kí hiệu bản đồ."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ số trang sách."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Các điều kiện này chi phối khả năng sinh trưởng và phân bố sinh vật.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-biome",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-043",
+      "lessonIds": [
+        "geo6-b23"
+      ],
+      "question": "Cách bảo tồn nào phù hợp với quan hệ giữa sinh vật và nơi sống?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ giữ tên loài trong danh sách."
+        },
+        {
+          "id": "B",
+          "text": "Phá nơi sống rồi ngừng quan sát."
+        },
+        {
+          "id": "C",
+          "text": "Bảo vệ cả loài và môi trường sống của chúng."
+        },
+        {
+          "id": "D",
+          "text": "Đưa loài lạ vào mọi hệ sinh thái."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Loài phụ thuộc nơi sống và quan hệ với các thành phần khác.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-biome",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-044",
+      "lessonIds": [
+        "geo6-b24"
+      ],
+      "question": "Cảnh quan nào thường phù hợp nơi nhiệt đới nóng, mưa nhiều quanh năm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Băng phủ thường xuyên toàn bộ."
+        },
+        {
+          "id": "B",
+          "text": "Hoang mạc lạnh quanh năm."
+        },
+        {
+          "id": "C",
+          "text": "Đài nguyên chỉ có mùa sinh trưởng rất ngắn."
+        },
+        {
+          "id": "D",
+          "text": "Rừng mưa nhiệt đới nhiều tầng."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Nhiệt và ẩm dồi dào thuận lợi cho rừng mưa nhiệt đới phát triển.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-biome",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-045",
+      "lessonIds": [
+        "geo6-b24"
+      ],
+      "question": "Chức năng nào của rừng giúp bảo vệ nước và đất?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giữ đất và điều hòa dòng nước."
+        },
+        {
+          "id": "B",
+          "text": "Làm mất mọi khả năng thấm nước."
+        },
+        {
+          "id": "C",
+          "text": "Biến mọi nước mặn thành nước ngọt ngay lập tức."
+        },
+        {
+          "id": "D",
+          "text": "Ngăn toàn bộ mưa rơi."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Thảm thực vật và hệ rễ góp phần giữ đất, điều hòa nước, không triệt tiêu mưa.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-biome",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-046",
+      "lessonIds": [
+        "geo6-b25"
+      ],
+      "question": "Vì sao trong đới nóng có cả rừng mưa và hoang mạc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mọi nơi có độ ẩm giống nhau."
+        },
+        {
+          "id": "B",
+          "text": "Lượng mưa và điều kiện địa phương khác nhau."
+        },
+        {
+          "id": "C",
+          "text": "Vĩ độ không liên quan nhận nhiệt."
+        },
+        {
+          "id": "D",
+          "text": "Hoang mạc chỉ có ở vùng cực."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Nóng là đặc trưng khái quát; độ ẩm tạo nhiều cảnh quan trong cùng đới.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-biome"
+      ]
+    },
+    {
+      "id": "g6-mcq-047",
+      "lessonIds": [
+        "geo6-b25"
+      ],
+      "question": "Yếu tố nào giúp giải thích cảnh quan lạnh trên núi cao ở vĩ độ thấp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tên của ngọn núi."
+        },
+        {
+          "id": "B",
+          "text": "Tỉ lệ in bản đồ."
+        },
+        {
+          "id": "C",
+          "text": "Độ cao địa hình."
+        },
+        {
+          "id": "D",
+          "text": "Thứ tự trang mục lục."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Nhiệt độ thường giảm theo độ cao nên núi cao có thể có điều kiện lạnh.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-biome"
+      ]
+    },
+    {
+      "id": "g6-mcq-048",
+      "lessonIds": [
+        "geo6-b26"
+      ],
+      "question": "Nếu chưa đi khảo sát, phần nào em có thể trình bày trung thực?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kết quả đo đã tự nghĩ ra."
+        },
+        {
+          "id": "B",
+          "text": "Lời phỏng vấn chưa thực hiện."
+        },
+        {
+          "id": "C",
+          "text": "Ảnh hiện trường không rõ nguồn nhận là ảnh mình chụp."
+        },
+        {
+          "id": "D",
+          "text": "Kế hoạch và phiếu thu thập dự kiến."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Có thể chuẩn bị phương pháp; kết quả chỉ được ghi khi đã có dữ liệu thật.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-sgv",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-mcq-049",
+      "lessonIds": [
+        "geo6-b27"
+      ],
+      "question": "Lãnh thổ giả định có 120 000 người trên 400 km². Mật độ là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "300 người/km²."
+        },
+        {
+          "id": "B",
+          "text": "30 người/km²."
+        },
+        {
+          "id": "C",
+          "text": "480 người/km²."
+        },
+        {
+          "id": "D",
+          "text": "3 000 người/km²."
+        }
+      ],
+      "answer": "A",
+      "explanation": "120 000 : 400 = 300 người/km².",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-pop",
+        "g6-density"
+      ]
+    },
+    {
+      "id": "g6-mcq-050",
+      "lessonIds": [
+        "geo6-b27"
+      ],
+      "question": "Khi so sánh dân số hai nơi, cần kiểm tra điều gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ độ dài tên địa điểm."
+        },
+        {
+          "id": "B",
+          "text": "Thời điểm, phạm vi và cách thống kê."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ màu nền biểu đồ."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ vị trí đặt bảng."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Khác thời điểm hoặc phạm vi có thể làm so sánh thiếu chính xác.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-pop",
+        "g6-density"
+      ]
+    },
+    {
+      "id": "g6-mcq-051",
+      "lessonIds": [
+        "geo6-b28"
+      ],
+      "question": "Nhận định nào thể hiện quan hệ hai chiều giữa con người và thiên nhiên?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con người không cần nước."
+        },
+        {
+          "id": "B",
+          "text": "Mọi hoạt động đều có tác động hoàn toàn giống nhau."
+        },
+        {
+          "id": "C",
+          "text": "Con người dùng tài nguyên và có thể làm môi trường biến đổi."
+        },
+        {
+          "id": "D",
+          "text": "Thiên nhiên không ảnh hưởng sản xuất."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Thiên nhiên cung cấp điều kiện, hoạt động con người lại tác động các thành phần tự nhiên.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-land",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-052",
+      "lessonIds": [
+        "geo6-b28"
+      ],
+      "question": "Khi hai hiện tượng cùng xuất hiện, kết luận phù hợp là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chắc chắn hiện tượng thứ nhất gây hiện tượng thứ hai."
+        },
+        {
+          "id": "B",
+          "text": "Không cần xét thời gian xảy ra."
+        },
+        {
+          "id": "C",
+          "text": "Bỏ qua mọi nhân tố khác."
+        },
+        {
+          "id": "D",
+          "text": "Cần thêm bằng chứng để xác định quan hệ nguyên nhân."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Sự đồng thời chưa đủ chứng minh nhân quả; cần xét quá trình và nhân tố khác.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-land",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-053",
+      "lessonIds": [
+        "geo6-b29"
+      ],
+      "question": "Vì sao rừng là tài nguyên tái tạo nhưng vẫn cần khai thác hợp lí?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mất rừng có thể nhanh hơn khả năng phục hồi."
+        },
+        {
+          "id": "B",
+          "text": "Rừng không thể bị suy giảm."
+        },
+        {
+          "id": "C",
+          "text": "Mọi cây phục hồi ngay sau khi chặt."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ khoáng sản mới cần bảo vệ."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tái tạo phụ thuộc thời gian và điều kiện, không có nghĩa là vô hạn.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-land",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-054",
+      "lessonIds": [
+        "geo6-b29"
+      ],
+      "question": "Lựa chọn nào phù hợp phát triển bền vững?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ tối đa lợi nhuận trong một ngày."
+        },
+        {
+          "id": "B",
+          "text": "Cân nhắc môi trường, xã hội và kinh tế lâu dài."
+        },
+        {
+          "id": "C",
+          "text": "Bỏ qua nhu cầu thế hệ sau."
+        },
+        {
+          "id": "D",
+          "text": "Chấp nhận mọi mức ô nhiễm nếu sản lượng tăng."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bền vững cần xem đồng thời nhiều mặt và khả năng đáp ứng nhu cầu tương lai.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-land",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-mcq-055",
+      "lessonIds": [
+        "geo6-b30"
+      ],
+      "question": "Kết luận nào phù hợp khi mới quan sát một lần nước ở mương có màu đục?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khẳng định ngay một hộ dân gây ô nhiễm."
+        },
+        {
+          "id": "B",
+          "text": "Tự điền kết quả xét nghiệm hóa học."
+        },
+        {
+          "id": "C",
+          "text": "Ghi hiện tượng và tìm thêm dữ liệu về nguyên nhân."
+        },
+        {
+          "id": "D",
+          "text": "Coi đó là đặc điểm mọi dòng sông."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Một quan sát chưa xác định được nguồn gây đục hay tính chất ô nhiễm.",
+      "sourceIds": [
+        "g6-sgk",
+        "g6-sgv",
+        "g6-land"
+      ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "g6-case-01",
+      "lessonIds": [
+        "geo6-b01",
+        "geo6-b02",
+        "geo6-b03",
+        "geo6-b04"
+      ],
+      "title": "Đọc sơ đồ đường đi",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Sơ đồ đặt Bắc ở phía trên, tỉ lệ số 1:50 000. Trường T nằm tại điểm xuất phát; thư viện ở phía đông trường. Hai tuyến trong bảng đều đi được, đã tính toàn bộ chiều dài tuyến. Không có dữ kiện nào khác về thời gian đi.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Tuyến",
+          "Độ dài trên sơ đồ (cm)",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "T–A–Thư viện",
+            6,
+            "Có cầu"
+          ],
+          [
+            "T–B–Thư viện",
+            8,
+            "Qua công viên"
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Thư viện ở phía đông trường T.",
+          "answer": true,
+          "explanation": "Đoạn dẫn cho biết trực tiếp vị trí này."
+        },
+        {
+          "id": "b",
+          "text": "Tuyến qua A dài 3 km ngoài thực tế.",
+          "answer": true,
+          "explanation": "6 × 50 000 cm = 3 km."
+        },
+        {
+          "id": "c",
+          "text": "Tuyến qua B dài hơn tuyến qua A 2 km.",
+          "answer": false,
+          "explanation": "Chênh 2 cm ứng với 1 km, không phải 2 km."
+        },
+        {
+          "id": "d",
+          "text": "Bảng đủ chứng minh tuyến qua A luôn mất ít thời gian nhất.",
+          "answer": false,
+          "explanation": "Không có dữ kiện tốc độ, thời gian chờ hoặc điều kiện đi lại."
+        }
+      ],
+      "sourceIds": [
+        "g6-map",
+        "g6-topo"
+      ]
+    },
+    {
+      "id": "g6-case-02",
+      "lessonIds": [
+        "geo6-b06",
+        "geo6-b07",
+        "geo6-b08"
+      ],
+      "title": "Chiếu sáng và giờ trong mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Trong mô hình tháng 6, trục Trái Đất nghiêng và giữ hướng khi đi quanh Mặt Trời; bán cầu Bắc nghiêng về phía nguồn sáng. Hai địa điểm A, B dùng các độ lệch UTC cố định trong bảng, không đổi giờ mùa hạ. Cùng một thời điểm, đồng hồ A chỉ 16 giờ ngày 10.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Điểm",
+          "Bán cầu",
+          "Giờ quy ước"
+        ],
+        "rows": [
+          [
+            "A",
+            "Bắc",
+            "UTC+7"
+          ],
+          [
+            "B",
+            "Nam",
+            "UTC+2"
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Trong mô hình, bán cầu Bắc nhận điều kiện chiếu sáng thuận lợi cho mùa hạ.",
+          "answer": true,
+          "explanation": "Bán cầu Bắc đang nghiêng về phía nguồn sáng."
+        },
+        {
+          "id": "b",
+          "text": "Khi A chỉ 16 giờ, B chỉ 11 giờ cùng ngày.",
+          "answer": true,
+          "explanation": "Độ lệch giữa hai nơi là 5 giờ."
+        },
+        {
+          "id": "c",
+          "text": "Bán cầu Nam cũng có mùa hạ cùng thời kì với bán cầu Bắc.",
+          "answer": false,
+          "explanation": "Mùa giữa hai bán cầu trái ngược nhau."
+        },
+        {
+          "id": "d",
+          "text": "Chỉ cần Trái Đất tự quay, dù trục không nghiêng, vẫn giải thích đầy đủ mùa trong mô hình.",
+          "answer": false,
+          "explanation": "Mùa được giải thích bằng trục nghiêng kết hợp chuyển động quanh Mặt Trời."
+        }
+      ],
+      "sourceIds": [
+        "g6-earth",
+        "g6-seasons"
+      ]
+    },
+    {
+      "id": "g6-case-03",
+      "lessonIds": [
+        "geo6-b11",
+        "geo6-b13",
+        "geo6-b14"
+      ],
+      "title": "Đi bộ qua các đường đồng mức",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Một lược đồ dùng khoảng cao đều 20 m, cùng một tỉ lệ trên toàn lược đồ. Tuyến A–B và C–D đều tăng từ độ cao 100 m lên 160 m. Bảng cho chiều dài nằm ngang ngoài thực tế; không có vách dựng đứng hoặc biển cấm trong mô hình.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Tuyến",
+          "Độ cao đầu (m)",
+          "Độ cao cuối (m)",
+          "Chiều dài ngang (m)"
+        ],
+        "rows": [
+          [
+            "A–B",
+            100,
+            160,
+            300
+          ],
+          [
+            "C–D",
+            100,
+            160,
+            600
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cả hai tuyến đều chênh cao 60 m.",
+          "answer": true,
+          "explanation": "160 − 100 = 60 m."
+        },
+        {
+          "id": "b",
+          "text": "Tuyến A–B có độ dốc trung bình lớn hơn C–D.",
+          "answer": true,
+          "explanation": "Cùng chênh cao nhưng chiều dài ngang chỉ bằng một nửa."
+        },
+        {
+          "id": "c",
+          "text": "Đường đồng mức 120 m nối các điểm có độ cao khác nhau.",
+          "answer": false,
+          "explanation": "Mọi điểm trên đường này có cùng độ cao 120 m theo mốc bản đồ."
+        },
+        {
+          "id": "d",
+          "text": "Bảng chứng minh toàn bộ khu vực là đồng bằng thấp.",
+          "answer": false,
+          "explanation": "Bảng chỉ cung cấp hai tuyến, chưa đủ để phân loại toàn bộ khu vực."
+        }
+      ],
+      "sourceIds": [
+        "g6-topo"
+      ]
+    },
+    {
+      "id": "g6-case-04",
+      "lessonIds": [
+        "geo6-b16",
+        "geo6-b17",
+        "geo6-b18",
+        "geo6-b19",
+        "geo6-b20"
+      ],
+      "title": "Bảng nhiệt và mưa của trạm luyện tập",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Bảng chỉ trình bày bốn tháng được chọn của một năm. Giáo viên xác nhận tháng 1 lạnh nhất và tháng 7 nóng nhất trong đủ mười hai tháng của năm đó; chưa cung cấp lượng mưa các tháng còn lại. Không có chuỗi số liệu nhiều năm.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Tháng",
+          "Nhiệt độ trung bình (°C)",
+          "Lượng mưa (mm)"
+        ],
+        "rows": [
+          [
+            1,
+            18,
+            20
+          ],
+          [
+            4,
+            24,
+            80
+          ],
+          [
+            7,
+            30,
+            240
+          ],
+          [
+            10,
+            25,
+            100
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Biên độ nhiệt năm theo dữ kiện bổ sung là 12°C.",
+          "answer": true,
+          "explanation": "30 − 18 = 12°C vì đoạn dẫn xác nhận hai tháng cực trị."
+        },
+        {
+          "id": "b",
+          "text": "Tổng mưa của bốn tháng đã cho là 440 mm.",
+          "answer": true,
+          "explanation": "20 + 80 + 240 + 100 = 440 mm."
+        },
+        {
+          "id": "c",
+          "text": "Tổng mưa năm chắc chắn bằng 440 mm.",
+          "answer": false,
+          "explanation": "Thiếu lượng mưa của tám tháng còn lại."
+        },
+        {
+          "id": "d",
+          "text": "Bảng một năm này đủ chứng minh xu thế biến đổi khí hậu lâu dài.",
+          "answer": false,
+          "explanation": "Muốn xác định xu thế cần chuỗi thời gian dài và phương pháp phù hợp."
+        }
+      ],
+      "sourceIds": [
+        "g6-weather",
+        "g6-climate",
+        "g6-water"
+      ]
+    },
+    {
+      "id": "g6-case-05",
+      "lessonIds": [
+        "geo6-b21"
+      ],
+      "title": "Nhận diện vận động nước biển",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Nhóm học sinh ghi ba tình huống theo bảng. Trong tình huống II, số đo được mô tả là sự lên xuống có chu kì của mực biển; ở III, dụng cụ quan trắc theo dõi khối nước chuyển động có hướng. Đây là các tình huống mô hình hóa, không dùng để quyết định ra khơi.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Tình huống",
+          "Quan sát"
+        ],
+        "rows": [
+          [
+            "I",
+            "Mặt nước dao động thành sóng khi gió thổi"
+          ],
+          [
+            "II",
+            "Mực biển tăng rồi giảm có chu kì"
+          ],
+          [
+            "III",
+            "Nước di chuyển liên tục về một hướng qua nhiều điểm"
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tình huống I phù hợp với sóng mặt do gió.",
+          "answer": true,
+          "explanation": "Đoạn dẫn nêu dao động mặt nước khi gió thổi."
+        },
+        {
+          "id": "b",
+          "text": "Tình huống II mô tả thủy triều.",
+          "answer": true,
+          "explanation": "Thủy triều là sự lên xuống mực nước có tính chu kì."
+        },
+        {
+          "id": "c",
+          "text": "Tình huống III chỉ là hơi nước ngưng tụ.",
+          "answer": false,
+          "explanation": "Nó mô tả nước biển chuyển động có hướng, phù hợp dòng biển."
+        },
+        {
+          "id": "d",
+          "text": "Ba tình huống đều là cùng một dạng vận động và có cùng nguyên nhân duy nhất.",
+          "answer": false,
+          "explanation": "Sóng, triều và dòng biển khác nhau về biểu hiện và cơ chế."
+        }
+      ],
+      "sourceIds": [
+        "g6-ocean"
+      ]
+    },
+    {
+      "id": "g6-case-06",
+      "lessonIds": [
+        "geo6-b22",
+        "geo6-b23",
+        "geo6-b24",
+        "geo6-b25",
+        "geo6-b26"
+      ],
+      "title": "Che phủ đất trong thí nghiệm mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai khay có cùng loại đất, khối lượng ban đầu, độ dốc và lượng nước rót. Khay P có lớp cỏ che phủ, khay Q để trống; nước chảy ra được thu trong cùng thời gian. Bảng ghi kết quả một lần thí nghiệm, chưa đại diện cho mọi loại đất ngoài tự nhiên.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Khay",
+          "Lớp phủ",
+          "Đất bị cuốn ra (g)"
+        ],
+        "rows": [
+          [
+            "P",
+            "Cỏ",
+            5
+          ],
+          [
+            "Q",
+            "Để trống",
+            20
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khay Q mất đất nhiều hơn P trong lần thí nghiệm này.",
+          "answer": true,
+          "explanation": "20 g lớn hơn 5 g."
+        },
+        {
+          "id": "b",
+          "text": "Lượng đất bị cuốn ở Q gấp bốn lần P.",
+          "answer": true,
+          "explanation": "20 : 5 = 4."
+        },
+        {
+          "id": "c",
+          "text": "Kết quả đủ chứng minh mọi nơi có cỏ đều hoàn toàn không xói mòn.",
+          "answer": false,
+          "explanation": "Khay P vẫn mất 5 g; một thí nghiệm không đại diện mọi nơi."
+        },
+        {
+          "id": "d",
+          "text": "Việc giữ các điều kiện còn lại giống nhau giúp so sánh ảnh hưởng lớp phủ.",
+          "answer": true,
+          "explanation": "Cùng đất, dốc, nước và thời gian giúp giảm ảnh hưởng yếu tố khác."
+        }
+      ],
+      "sourceIds": [
+        "g6-soil",
+        "g6-land"
+      ]
+    },
+    {
+      "id": "g6-case-07",
+      "lessonIds": [
+        "geo6-b27"
+      ],
+      "title": "Quy mô và mật độ của hai lãnh thổ",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai lãnh thổ giả định được thống kê cùng ngày theo cùng cách. Diện tích trong bảng đều là diện tích dùng cho phép tính mật độ của bài. Không có dữ liệu về phân bố bên trong mỗi lãnh thổ.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Lãnh thổ",
+          "Dân số (người)",
+          "Diện tích (km²)"
+        ],
+        "rows": [
+          [
+            "X",
+            120000,
+            400
+          ],
+          [
+            "Y",
+            90000,
+            150
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "X có dân số lớn hơn Y.",
+          "answer": true,
+          "explanation": "120 000 người lớn hơn 90 000 người."
+        },
+        {
+          "id": "b",
+          "text": "Mật độ X là 300 người/km².",
+          "answer": true,
+          "explanation": "120 000 : 400 = 300 người/km²."
+        },
+        {
+          "id": "c",
+          "text": "Y có mật độ thấp hơn X vì dân số ít hơn.",
+          "answer": false,
+          "explanation": "Y có mật độ 90 000 : 150 = 600 người/km², cao hơn X."
+        },
+        {
+          "id": "d",
+          "text": "Mỗi kilômét vuông trong Y chắc chắn đều có đúng 600 người.",
+          "answer": false,
+          "explanation": "Mật độ là giá trị trung bình, không mô tả phân bố chi tiết."
+        }
+      ],
+      "sourceIds": [
+        "g6-pop",
+        "g6-density"
+      ]
+    },
+    {
+      "id": "g6-case-08",
+      "lessonIds": [
+        "geo6-b28",
+        "geo6-b29",
+        "geo6-b30"
+      ],
+      "title": "Theo dõi sử dụng nước ở trường mô hình",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Trường thực hành sửa vòi rò rỉ và nhắc tiết kiệm nước giữa hai đợt ghi. Mỗi đợt gồm năm ngày học với cùng 400 học sinh; bảng ghi tổng lượng nước đo được. Chưa có thông tin thời tiết và các hoạt động sử dụng nước khác nên chưa tách riêng tác dụng từng biện pháp.",
+      "simulated": true,
+      "table": {
+        "columns": [
+          "Đợt",
+          "Số ngày",
+          "Số học sinh mỗi ngày",
+          "Nước dùng (m³)"
+        ],
+        "rows": [
+          [
+            "Trước",
+            5,
+            400,
+            100
+          ],
+          [
+            "Sau",
+            5,
+            400,
+            80
+          ]
+        ]
+      },
+      "statements": [
+        {
+          "id": "a",
+          "text": "Lượng nước đo được giảm 20 m³ giữa hai đợt.",
+          "answer": true,
+          "explanation": "100 − 80 = 20 m³."
+        },
+        {
+          "id": "b",
+          "text": "Lượng nước đợt sau bằng 80% đợt trước.",
+          "answer": true,
+          "explanation": "80 : 100 × 100 = 80%."
+        },
+        {
+          "id": "c",
+          "text": "Chỉ bảng này đã xác định chính xác phần nước tiết kiệm do riêng hoạt động tuyên truyền.",
+          "answer": false,
+          "explanation": "Hai biện pháp cùng triển khai và chưa kiểm tra mọi yếu tố khác."
+        },
+        {
+          "id": "d",
+          "text": "Ghi cách đo và điều kiện sử dụng giúp đánh giá kết quả đáng tin cậy hơn.",
+          "answer": true,
+          "explanation": "Thông tin phương pháp và điều kiện cho phép đối chiếu hai đợt."
+        }
+      ],
+      "sourceIds": [
+        "g6-land",
+        "g6-water"
+      ]
+    }
+  ],
+  "examScopes": [
+    {
+      "period": "mid1",
+      "lessonIds": [
+        "geo6-mo-dau",
+        "geo6-b01",
+        "geo6-b02",
+        "geo6-b03",
+        "geo6-b04",
+        "geo6-b05",
+        "geo6-b06",
+        "geo6-b07",
+        "geo6-b08",
+        "geo6-b09",
+        "geo6-b10",
+        "geo6-b11"
+      ],
+      "note": "Gợi ý từ Mở đầu đến Bài 11 theo kế hoạch đã cung cấp. Điều chỉnh theo bài giáo viên đã dạy.",
+      "sourceIds": [
+        "g6-plan"
+      ]
+    },
+    {
+      "period": "final1",
+      "lessonIds": [
+        "geo6-mo-dau",
+        "geo6-b01",
+        "geo6-b02",
+        "geo6-b03",
+        "geo6-b04",
+        "geo6-b05",
+        "geo6-b06",
+        "geo6-b07",
+        "geo6-b08",
+        "geo6-b09",
+        "geo6-b10",
+        "geo6-b11",
+        "geo6-b12",
+        "geo6-b13",
+        "geo6-b14",
+        "geo6-b15",
+        "geo6-b16",
+        "geo6-b17",
+        "geo6-b18",
+        "geo6-b19",
+        "geo6-b20"
+      ],
+      "note": "Ôn tích lũy từ Mở đầu đến Bài 20. Bài 21 chuyển tiếp giữa hai học kỳ; chỉ thêm khi giáo viên yêu cầu.",
+      "sourceIds": [
+        "g6-plan"
+      ]
+    },
+    {
+      "period": "mid2",
+      "lessonIds": [
+        "geo6-b21",
+        "geo6-b22",
+        "geo6-b23",
+        "geo6-b24",
+        "geo6-b25",
+        "geo6-b26"
+      ],
+      "note": "Ôn Bài 21–26. Với Bài 21 chuyển tiếp giữa hai kỳ, chọn theo phần thực tế đã học.",
+      "sourceIds": [
+        "g6-plan"
+      ]
+    },
+    {
+      "period": "final2",
+      "lessonIds": [
+        "geo6-b21",
+        "geo6-b22",
+        "geo6-b23",
+        "geo6-b24",
+        "geo6-b25",
+        "geo6-b26",
+        "geo6-b27",
+        "geo6-b28",
+        "geo6-b29",
+        "geo6-b30"
+      ],
+      "note": "Gợi ý ôn Bài 21–30. Giáo viên xác nhận phạm vi học kỳ II và bổ sung kiến thức nền khi cần.",
+      "sourceIds": [
+        "g6-plan",
+        "g6-sgv"
+      ]
+    }
+  ]
+}

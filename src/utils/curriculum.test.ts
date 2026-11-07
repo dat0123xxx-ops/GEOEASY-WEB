@@ -67,11 +67,11 @@ test('getGradeCurriculum returns verified data with bookSeries and status notice
   assert.equal(formatGradeTitle(6), 'Địa lí Lớp 6');
 });
 
-test('curriculum dataset has exactly 194 lessons with correct distribution across grades', () => {
+test('curriculum dataset has exactly 195 lessons with correct distribution across grades', () => {
   const allLessons = getAllLessons();
-  assert.equal(allLessons.length, 194, 'Total lessons must be exactly 194');
+  assert.equal(allLessons.length, 195, 'Total lessons must be exactly 195');
 
-  const expectedCounts = { 6: 31, 7: 20, 8: 14, 9: 23, 10: 40, 11: 31, 12: 35 };
+  const expectedCounts = { 6: 31, 7: 20, 8: 14, 9: 24, 10: 40, 11: 31, 12: 35 };
   for (const [gradeStr, expected] of Object.entries(expectedCounts)) {
     const g = Number(gradeStr) as GradeNumber;
     const lessons = getLessonsByGrade(g);
@@ -91,7 +91,7 @@ test('curriculum dataset has exactly 194 lessons with correct distribution acros
   assert.equal(notice11.title, 'Thông báo cập nhật nội dung');
   assert.equal(
     notice11.content,
-    'Nội dung Địa lí lớp 11 đang được rà soát, đối chiếu với sách giáo khoa và tiếp tục tinh chỉnh. Bạn có thể tham khảo danh sách bài học; các phần kiến thức chi tiết sẽ được cập nhật sau khi kiểm duyệt.'
+    'Nội dung Địa lí lớp 11 đang được rà soát, đối chiếu với sách giáo khoa và tiếp tục tinh chỉnh. Đã có bản biên soạn và câu hỏi tự luyện; nội dung vẫn chờ giáo viên đối chiếu ấn bản sử dụng và phê duyệt.'
   );
 
   // Grade 12 notice test
@@ -101,7 +101,7 @@ test('curriculum dataset has exactly 194 lessons with correct distribution acros
   assert.equal(notice12.title, 'Thông báo cập nhật nội dung');
   assert.equal(
     notice12.content,
-    'Danh mục và nội dung Địa lí lớp 12 đang được tiếp tục đối chiếu, tinh chỉnh theo SGK hiện hành. Một số tên bài, nội dung hoặc dữ liệu địa lí có thể được cập nhật trong quá trình hoàn thiện.'
+    'Nội dung Địa lí lớp 12 đã có bản biên soạn theo định hướng bản chỉnh sửa 2026, đang chờ giáo viên duyệt. Số liệu thực tế cần đọc cùng năm và nguồn; bài tập số liệu giả định được ghi nhãn riêng.'
   );
 
   // Grades 6-10 must NOT have mandatory grade notices
@@ -125,16 +125,27 @@ test('curriculum dataset has exactly 194 lessons with correct distribution acros
   assert.equal(simulationLessons[0].id, 'geo6-b01');
   assert.equal(simulationLessons[0].simulationId, 'trai-dat-3d');
 
-  // Verify all 194 IDs are unique
+  // Verify all 195 IDs are unique
   const idSet = new Set(allLessons.map((l) => l.id));
-  assert.equal(idSet.size, 194, 'All 194 IDs must be strictly unique');
+  assert.equal(idSet.size, 195, 'All 195 IDs must be strictly unique');
 
-  // Verify general topics in Grades 7, 8, 9 (1 in Grade 7, 2 in Grade 8, 2 in Grade 9)
+  // Verify general topics in Grades 7, 8, 9 (1 in Grade 7, 2 in Grade 8, 3 in Grade 9)
   const generalTopics = allLessons.filter((l) => l.contentType === 'general_topic');
-  assert.equal(generalTopics.length, 5, 'There are 5 general topics across grades 7, 8, 9');
+  assert.equal(generalTopics.length, 6, 'There are 5 textbook general topics and 1 teacher-plan supplement');
   for (const gt of generalTopics) {
     assert.ok([7, 8, 9].includes(gt.grade));
     assert.equal(gt.lessonNumber, null);
   }
 });
 
+
+
+test('grade9 catalog includes current urban topic and distinguishes the teacher supplement', () => {
+  assert.equal(getLessonById('geo9-b09')?.title, 'Thực hành: Xác định các trung tâm công nghiệp chính ở nước ta');
+  assert.equal(getLessonById('geo9-b16')?.title, 'Vùng Duyên hải Nam Trung Bộ và Tây Nguyên');
+  assert.equal(getLessonById('geo9-chude-do-thi')?.catalogRole, 'textbook');
+  assert.equal(getLessonById('geo9-chude-88')?.catalogRole, 'supplement');
+  const groups = getChapterGroupsByGrade(9);
+  assert.equal(groups.filter(group => group.isGeneralTopic).flatMap(group => group.lessons).length, 2);
+  assert.ok(groups.find(group => group.lessons.some(lesson => lesson.id === 'geo9-chude-88'))?.title.includes('BỔ TRỢ'));
+});

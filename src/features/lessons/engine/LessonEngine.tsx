@@ -55,7 +55,7 @@ function getOverallStatusBadge(status: ContentReviewStatus) {
       };
     case 'in_review':
       return {
-        label: 'Khung đề mục chuẩn (Đang đối chiếu SGK)',
+        label: 'Bản biên soạn · chờ giáo viên duyệt',
         bg: 'bg-sky-50 text-sky-700 dark:bg-sky-950/40 dark:text-sky-300 border-sky-200 dark:border-sky-800'
       };
     case 'needs_source':
@@ -99,13 +99,13 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
   // Mark lesson opened & sync completed sections
   useEffect(() => {
     markLessonOpened(lesson.lessonId);
-    setCompletedSectionIds(getCompletedSectionsForLesson(lesson.lessonId));
+    setCompletedSectionIds(getCompletedSectionsForLesson(lesson.lessonId).filter(id => lesson.sections.some(section => section.id === id)));
   }, [lesson.lessonId]);
 
   const handleToggleSectionCompleted = useCallback(
     (sectionId: string) => {
       toggleSectionCompleted(lesson.lessonId, sectionId);
-      const completed = getCompletedSectionsForLesson(lesson.lessonId);
+      const completed = getCompletedSectionsForLesson(lesson.lessonId).filter(id => lesson.sections.some(section => section.id === id));
       setCompletedSectionIds(completed);
       notify(completed.includes(sectionId) ? 'Đã đánh dấu hoàn thành mục học.' : 'Đã bỏ đánh dấu hoàn thành.');
     },
@@ -126,7 +126,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
   const prevLesson = currentIndex > 0 ? gradeLessons[currentIndex - 1] : null;
   const nextLesson = currentIndex >= 0 && currentIndex < gradeLessons.length - 1 ? gradeLessons[currentIndex + 1] : null;
 
-  const progressPercent = calculateLessonProgressPercentage(lesson.lessonId, lesson.sections.length);
+  const progressPercent = lesson.sections.length ? Math.round(completedSectionIds.length / lesson.sections.length * 100) : 0;
   const hasSimulation = lesson.relatedSimulationIds?.includes('trai-dat-3d');
   const atlasPreset = getPresetByLessonId(lesson.lessonId);
   const lessonLink = getLessonLink(lesson.lessonId);
@@ -189,6 +189,9 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
             )}
           </div>
 
+          <div className="ge-lesson-review-note"><ShieldAlert size={16} /><p>Nội dung do GEOEASY biên soạn từ các nguồn đối chiếu, đang chờ giáo viên duyệt; không phải bản chép nguyên văn sách giáo khoa.</p></div>
+          {lesson.keyTakeaways && <div className="ge-lesson-takeaways"><h2>Ba ý cần nắm</h2><ul>{lesson.keyTakeaways.map((point, index) => <li key={index}><CheckCircle2 size={15} /><span>{point}</span></li>)}</ul></div>}
+          <div className="ge-lesson-review-actions"><Link className="ge-button ge-button-primary" to={`/on-tap?lop=${lesson.grade}&bai=${lesson.lessonId}`}><FileCheck2 size={16} />Ôn tập bài này</Link><Link className="ge-button ge-button-quiet" to={`/on-tap?lop=${lesson.grade}`}>Ôn giữa kỳ / cuối kỳ<ArrowRight size={15} /></Link>{lesson.contentUpdatedAt && <span>Cập nhật: 07/11/2026</span>}</div>
           {/* Learning Mode Switcher Bar (Canva-inspired aesthetic) */}
           <div className="p-3.5 rounded-2xl bg-[#F0F5F8] dark:bg-[#0C1F31] border border-[#DDE6EA] dark:border-[#315066] flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2 text-xs font-bold text-[#3B5374] dark:text-[#E9F4FC]">
@@ -277,7 +280,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Main Content Column */}
-          <main className="lg:col-span-8 space-y-8">
+          <div className="lg:col-span-8 space-y-8">
             
             {/* 1. Objectives */}
             <LessonObjectives
@@ -353,10 +356,10 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
               )}
             </div>
 
-          </main>
+          </div>
 
           {/* Sticky Sidebar Column */}
-          <aside className="lg:col-span-4 sticky top-6 space-y-6">
+          <aside className="lg:col-span-4 sticky top-28 space-y-6">
             <TableOfContents
               sections={lesson.sections}
               activities={lesson.activities}

@@ -7,7 +7,7 @@ import {
 } from "../types";
 
 export const OFFICIAL_BOOK_SERIES = "Kết nối tri thức với cuộc sống";
-export const CURRICULUM_STATUS_NOTICE = "Nội dung theo SGK Kết nối tri thức đang được biên soạn và kiểm duyệt";
+export const CURRICULUM_STATUS_NOTICE = "Nội dung theo định hướng SGK Kết nối tri thức đã có bản biên soạn, đang chờ giáo viên duyệt";
 
 /**
  * Mandatory notices for Grades 11 and 12
@@ -17,13 +17,13 @@ export const GRADE_NOTICES: Partial<Record<GradeNumber, GradeNoticeConfig>> = {
     shortLabel: "Đang tinh chỉnh nội dung",
     title: "Thông báo cập nhật nội dung",
     content:
-      "Nội dung Địa lí lớp 11 đang được rà soát, đối chiếu với sách giáo khoa và tiếp tục tinh chỉnh. Bạn có thể tham khảo danh sách bài học; các phần kiến thức chi tiết sẽ được cập nhật sau khi kiểm duyệt."
+      "Nội dung Địa lí lớp 11 đang được rà soát, đối chiếu với sách giáo khoa và tiếp tục tinh chỉnh. Đã có bản biên soạn và câu hỏi tự luyện; nội dung vẫn chờ giáo viên đối chiếu ấn bản sử dụng và phê duyệt."
   },
   12: {
     shortLabel: "Đang tinh chỉnh nội dung",
     title: "Thông báo cập nhật nội dung",
     content:
-      "Danh mục và nội dung Địa lí lớp 12 đang được tiếp tục đối chiếu, tinh chỉnh theo SGK hiện hành. Một số tên bài, nội dung hoặc dữ liệu địa lí có thể được cập nhật trong quá trình hoàn thiện."
+      "Nội dung Địa lí lớp 12 đã có bản biên soạn theo định hướng bản chỉnh sửa 2026, đang chờ giáo viên duyệt. Số liệu thực tế cần đọc cùng năm và nguồn; bài tập số liệu giả định được ghi nhãn riêng."
   }
 };
 
@@ -83,7 +83,7 @@ export const GRADE_METAS: Record<GradeNumber, {
     levelTitle: "Trung học cơ sở",
     title: "Địa lí Lớp 9",
     subtitle: "Địa lí kinh tế - xã hội Việt Nam & Các vùng kinh tế",
-    description: "Nghiên cứu dân cư, các ngành kinh tế nông nghiệp, công nghiệp, dịch vụ và sự phân hóa lãnh thổ qua các vùng kinh tế trọng điểm.",
+    description: "Nghiên cứu dân cư, các ngành kinh tế nông nghiệp, công nghiệp, dịch vụ và sự phân hóa lãnh thổ qua các vùng kinh tế – xã hội.",
     subjectDomain: "Địa lí kinh tế - xã hội Việt Nam",
     upcomingHighlights: [
       "Địa lí dân cư và nguồn lao động Việt Nam",
@@ -130,7 +130,7 @@ export const GRADE_METAS: Record<GradeNumber, {
     upcomingHighlights: [
       "Đặc điểm nổi bật của tự nhiên Việt Nam và vấn đề bảo vệ môi trường",
       "Chuyển dịch cơ cấu kinh tế theo ngành và theo lãnh thổ",
-      "Chiến lược phát triển 6 vùng kinh tế trọng điểm",
+      "Sự phân hoá lãnh thổ và các vùng kinh tế – xã hội",
       "Phát triển kinh tế biển, an ninh quốc phòng biển đảo quê hương"
     ]
   }
@@ -1286,13 +1286,14 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "grade": 9,
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 9,
-          "title": "Thực hành: Xác định 1 số hình thức tổ chức lãnh thổ công nghiệp ở nước ta",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
+          "title": "Thực hành: Xác định các trung tâm công nghiệp chính ở nước ta",
+          "source": "SGK điện tử Lịch sử và Địa lí 9 – bản cập nhật 2026, NXBGD Việt Nam",
           "reviewStatus": "draft",
           "publicationStatus": "draft",
           "contentStatus": "draft",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Tên bài đối chiếu sách điện tử Lịch sử và Địa lí 9 cập nhật 2026 của NXBGD.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b10",
@@ -1386,13 +1387,14 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "grade": 9,
           "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
           "lessonNumber": 16,
-          "title": "Vùng Nam Trung Bộ và Tây Nguyên",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
+          "title": "Vùng Duyên hải Nam Trung Bộ và Tây Nguyên",
+          "source": "SGK điện tử Lịch sử và Địa lí 9 – bản cập nhật 2026, NXBGD Việt Nam",
           "reviewStatus": "draft",
           "publicationStatus": "draft",
           "contentStatus": "draft",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Tên vùng đối chiếu sách điện tử Lịch sử và Địa lí 9 cập nhật 2026 của NXBGD.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b17",
@@ -1469,6 +1471,21 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
       "isGeneralTopic": true,
       "lessons": [
         {
+          "id": "geo9-chude-do-thi",
+          "grade": 9,
+          "group": "CHỦ ĐỀ CHUNG",
+          "lessonNumber": null,
+          "title": "Chủ đề 1. Đô thị: Lịch sử và hiện tại (2)",
+          "source": "SGK điện tử Lịch sử và Địa lí 9 – bản cập nhật 2026, NXBGD Việt Nam",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589",
+          "reviewStatus": "draft",
+          "publicationStatus": "draft",
+          "contentStatus": "draft",
+          "contentType": "general_topic",
+          "catalogRole": "textbook",
+          "curriculumNote": "Bổ sung theo mục lục sách điện tử hiện hành; thời điểm dạy cần giáo viên bố trí."
+        },
+        {
           "id": "geo9-chude-87",
           "grade": 9,
           "group": "CHỦ ĐỀ CHUNG",
@@ -1480,19 +1497,28 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "contentStatus": "draft",
           "contentType": "general_topic",
           "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+        }
+      ]
+    },
+    {
+      "id": "geo9-bo-tro",
+      "order": 5,
+      "title": "HỌC LIỆU BỔ TRỢ",
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo9-chude-88",
           "grade": 9,
-          "group": "CHỦ ĐỀ CHUNG",
+          "group": "HỌC LIỆU BỔ TRỢ",
           "lessonNumber": null,
-          "title": "Chủ đề chung 3. Bảo vệ chủ quyền , các quyền và các lợi ích hợp pháp của Việt Nam ở Biển Đông (2)",
+          "title": "Bài bổ trợ: Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
           "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
           "reviewStatus": "draft",
           "publicationStatus": "draft",
           "contentStatus": "draft",
           "contentType": "general_topic",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Bài bổ trợ theo kế hoạch giáo viên; không coi là Chủ đề chung 3 trong SGK điện tử 2026 đã đối chiếu.",
+          "catalogRole": "supplement"
         }
       ]
     }
