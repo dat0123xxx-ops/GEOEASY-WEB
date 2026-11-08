@@ -1,4 +1,5 @@
 import { GradeNumber } from './index';
+import { TextbookAlignment } from './learning';
 
 export type ContentReviewStatus = 'draft' | 'needs_source' | 'in_review' | 'published';
 
@@ -48,6 +49,8 @@ export interface LessonSection {
   simulationId?: string;
   detailedContent?: DetailedSectionContent;
   summaryContent?: SummarySectionContent;
+  subsections?: { title: string; paragraphs: string[]; summaryPoints: string[] }[];
+  isApplication?: boolean;
 }
 
 export type ActivityType = 'multiple_choice' | 'true_false' | 'geo_identification';
@@ -100,6 +103,8 @@ export interface LessonDetailContent {
   estimatedMinutes?: number;
   contentUpdatedAt?: string;
   keyTakeaways?: string[];
+  textbookAlignment?: TextbookAlignment;
+  textbookLinks?: {title: string; url: string}[];
 }
 
 export interface StoredLearningProgress {

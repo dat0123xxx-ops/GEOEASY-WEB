@@ -50,7 +50,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
           >
             <div className="flex items-center gap-2 truncate">
               <BookOpen size={14} className="shrink-0 text-[#367EC7]" />
-              <span className="truncate">Mục tiêu bài học</span>
+              <span className="truncate">Bài này giúp em hiểu gì?</span>
             </div>
             <ChevronRight size={13} className="shrink-0 opacity-60" />
           </button>
@@ -72,13 +72,13 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
                     : 'text-[#607284] dark:text-[#B1C6D6] hover:bg-[#F9FBFA] dark:hover:bg-[#0C1F31] hover:text-[#3B5374] dark:hover:text-[#E9F4FC]'
                 }`}
               >
-                <div className="flex items-center gap-2 truncate">
+                <div className="flex items-start gap-2 min-w-0">
                   {isDone ? (
                     <CheckCircle2 size={14} className="shrink-0 text-emerald-500" />
                   ) : (
                     <Circle size={14} className="shrink-0 text-[#607284]/40" />
                   )}
-                  <span className="truncate">{sec.title}</span>
+                  <span className="leading-relaxed">{sec.isApplication?'Vận dụng: ':''}{sec.title}</span>
                 </div>
                 <ChevronRight size={13} className="shrink-0 opacity-60" />
               </button>
@@ -125,7 +125,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
             >
               <div className="flex items-center gap-2 truncate">
                 <HelpCircle size={14} className="shrink-0 text-amber-500" />
-                <span className="truncate">Hoạt động luyện tập</span>
+                <span className="truncate">Em tự kiểm tra</span>
               </div>
               <span className="text-[11px] font-semibold text-[#607284]">
                 {activities.length} câu

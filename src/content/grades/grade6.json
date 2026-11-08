@@ -20,8 +20,8 @@
       "id": "g6-sgv",
       "title": "SGV Lịch sử và Địa lí 6 – mục lục phần Địa lí",
       "publisher": "NXB Giáo dục Việt Nam",
-      "kind": "textbook",
-      "note": "Đối chiếu được mục lục công khai; không dẫn số trang hoặc nhận là đã đọc toàn bộ sách.",
+      "kind": "curriculum_doc",
+      "note": "Sách giáo viên chỉ dùng đối chiếu bổ sung; không dùng thay SGK học sinh để xác minh đề mục.",
       "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/sgv-lich-su-va-dia-li-6.4496193929"
     },
     {
@@ -183,1732 +183,1896 @@
       "url": "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich",
       "kind": "official_standard",
       "note": "Đối chiếu quy ước kinh tuyến gốc lịch sử qua Greenwich."
+    },
+    {
+      "id": "g6-reader-h26",
+      "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+      "publisher": "Nhà xuất bản Giáo dục Việt Nam; bản đọc trong thư viện OLM của trường",
+      "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334",
+      "kind": "textbook",
+      "note": "Đã đọc đề mục phần Địa lí theo trang 98–190; đối chiếu ảnh các trang mở đầu 98–100 và trang xuất bản 200. Trang xuất bản ghi mã G1HH6U001h26 và số ĐKXB 7-2026/CXBIPH/55-09/GD, ngày in để trống. Các đoạn học tập được viết lại ngắn gọn, không chép nguyên văn SGK. Cần đối chiếu với bản in trường đang sử dụng khi phê duyệt."
     }
   ],
   "lessons": [
     {
       "lessonId": "geo6-mo-dau",
-      "overview": "Địa lí giúp em hiểu nơi mình sống và giải thích mối liên hệ giữa thiên nhiên với con người.",
+      "overview": "Địa lí giúp em tìm hiểu Trái Đất và nhận ra thiên nhiên gắn với cuộc sống hằng ngày như thế nào.",
       "objectives": [
-        "Nêu đối tượng học tập của Địa lí.",
-        "Đặt câu hỏi về một hiện tượng gần gũi.",
-        "Chọn công cụ phù hợp để tìm hiểu."
+        "Địa lí tìm hiểu những gì?",
+        "Em sử dụng bản đồ, hình ảnh và số liệu như thế nào?",
+        "Kiến thức địa lí giúp ích gì cho cuộc sống?"
       ],
       "topics": [
         {
-          "id": "geo6-mo-dau-t1",
-          "title": "Địa lí quanh em",
-          "body": "Địa lí tìm hiểu các thành phần tự nhiên, hoạt động con người và sự phân bố của chúng trên Trái Đất. Một câu hỏi như vì sao khu dân cư thường gần đường giao thông có thể mở đầu một cuộc tìm hiểu địa lí.",
-          "summary": "Địa lí tìm hiểu tự nhiên và con người trên Trái Đất.",
+          "title": "Những khái niệm cơ bản và kĩ năng chủ yếu của môn Địa lí",
+          "body": "Ở lớp 6, em tìm hiểu Trái Đất, địa hình, khí hậu, nước, đất, sinh vật và con người. Mỗi khái niệm giúp gọi tên, phân biệt một sự vật hoặc hiện tượng. Đọc bản đồ, sơ đồ, ảnh và bảng số liệu giúp em biết vị trí, so sánh đặc điểm và tìm mối liên hệ giữa chúng.",
+          "summary": "Nắm khái niệm và dùng bản đồ, hình ảnh, số liệu để hiểu sự vật địa lí.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv"
-          ]
+            "g6-reader-h26",
+            "g6-map"
+          ],
+          "id": "geo6-mo-dau-sgk-1",
+          "headingLabel": "1. Những khái niệm cơ bản và kĩ năng chủ yếu của môn Địa lí"
         },
         {
-          "id": "geo6-mo-dau-t2",
-          "title": "Công cụ học tập",
-          "body": "Bản đồ cho biết vị trí và phân bố; bảng số liệu giúp so sánh và tính toán. Tranh ảnh, mô hình và quan sát thực tế bổ sung thông tin nhưng phải xác định nguồn, thời gian và giới hạn của từng tư liệu.",
-          "summary": "Bản đồ giúp xác định vị trí và phân bố.",
+          "title": "Môn Địa lí và những điều lí thú",
+          "body": "Vì sao nơi có rừng rậm, nơi lại có hoang mạc? Vì sao có ngày đêm và các mùa? Những câu hỏi về thế giới quanh em là điểm bắt đầu của việc học Địa lí. Khi quan sát, em chú ý sự khác nhau giữa các nơi và tìm nguyên nhân, thay vì chỉ ghi nhớ tên gọi.",
+          "summary": "Đặt câu hỏi “ở đâu, như thế nào, vì sao” để khám phá thế giới.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv"
-          ]
+            "g6-reader-h26",
+            "g6-earth"
+          ],
+          "id": "geo6-mo-dau-sgk-2",
+          "headingLabel": "2. Môn Địa lí và những điều lí thú"
         },
         {
-          "id": "geo6-mo-dau-t3",
-          "title": "Cách học chủ động",
-          "body": "Khi tìm hiểu, em nêu câu hỏi, thu thập thông tin, đối chiếu rồi trình bày kết luận. Cần phân biệt điều quan sát trực tiếp với lời giải thích của mình và tôn trọng quy tắc an toàn khi học ngoài lớp.",
-          "summary": "Kết luận cần dựa trên thông tin đã đối chiếu.",
+          "title": "Địa lí và cuộc sống",
+          "body": "Kiến thức địa lí giúp em đọc dự báo thời tiết, chọn quần áo theo mùa, tìm đường và sử dụng tài nguyên tiết kiệm. Ví dụ, biết mưa lớn có thể làm ngập chỗ trũng giúp em chọn đường đi phù hợp. Học Địa lí vì thế gắn với những lựa chọn cụ thể trong sinh hoạt.",
+          "summary": "Vận dụng hiểu biết địa lí để sống phù hợp với thiên nhiên.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv"
-          ]
+            "g6-reader-h26",
+            "g6-weather"
+          ],
+          "id": "geo6-mo-dau-sgk-3",
+          "headingLabel": "3. Địa lí và cuộc sống"
         }
       ],
       "takeaways": [
-        "Bắt đầu từ câu hỏi cụ thể.",
-        "Kết hợp nhiều loại tư liệu.",
-        "Ghi nguồn và kiểm tra thông tin."
+        "Địa lí tìm hiểu thiên nhiên, con người và mối liên hệ giữa chúng.",
+        "Bản đồ, sơ đồ, ảnh và số liệu là công cụ học tập.",
+        "Quan sát thực tế giúp kiến thức dễ hiểu và dễ nhớ."
       ],
       "application": {
-        "title": "Nhật kí địa lí",
-        "text": "Chọn một địa điểm quen thuộc, ghi vị trí, một đặc điểm tự nhiên và một hoạt động con người. Viết thêm câu hỏi cần tìm hiểu; chưa biến phỏng đoán thành kết luận.",
+        "title": "Địa lí quanh em",
+        "text": "Chọn một hiện tượng gần nhà như mưa, ngập, nắng nóng hoặc đường đi đến trường. Viết hai điều em quan sát được và một câu hỏi em muốn giải thích.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-sgv"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 98–100. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b01",
-      "overview": "Kinh tuyến và vĩ tuyến tạo lưới tham chiếu để mô tả vị trí một điểm trên bề mặt Trái Đất.",
+      "overview": "Kinh tuyến và vĩ tuyến tạo thành lưới để xác định vị trí một điểm trên Trái Đất.",
       "objectives": [
-        "Phân biệt kinh tuyến với vĩ tuyến.",
-        "Xác định các bán cầu.",
-        "Đọc tọa độ có nhãn rõ ràng."
+        "Kinh tuyến và vĩ tuyến khác nhau thế nào?",
+        "Hai đường gốc chia các bán cầu ra sao?",
+        "Cặp toạ độ cho em biết vị trí một điểm như thế nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b01-t1",
-          "title": "Kinh tuyến",
-          "body": "Kinh tuyến là những nửa đường tròn nối cực Bắc với cực Nam trên quả địa cầu, có độ dài bằng nhau và chỉ hướng Bắc–Nam. Kinh tuyến gốc mang số đo 0°, theo quy ước học trong bài là kinh tuyến đi qua Greenwich (Luân Đôn, Vương quốc Anh). Kinh tuyến gốc cùng kinh tuyến 180° chia quả địa cầu thành bán cầu Đông và bán cầu Tây; kinh độ được tính từ 0° đến 180° về phía Đông hoặc Tây.",
-          "summary": "Kinh tuyến nối hai cực, chỉ hướng Bắc–Nam; kinh tuyến gốc 0° qua Greenwich. Kinh tuyến 0° và 180° phân chia bán cầu Đông–Tây.",
+          "title": "Hệ thống kinh, vĩ tuyến",
+          "body": "Kinh tuyến là nửa đường tròn nối cực Bắc với cực Nam. Các kinh tuyến có độ dài bằng nhau. Kinh tuyến gốc 0° đi qua Grin-uých; đường 0° cùng đường 180° chia bán cầu Đông và Tây. Vĩ tuyến là các vòng tròn vuông góc với kinh tuyến. Xích đạo 0° là vĩ tuyến lớn nhất, chia bán cầu Bắc và Nam; càng gần cực, vĩ tuyến càng nhỏ.",
+          "summary": "Kinh tuyến nối hai cực; vĩ tuyến là các vòng tròn. Kinh tuyến 0° và 180° chia bán cầu Đông–Tây; Xích đạo 0° chia Bắc–Nam.",
           "sourceIds": [
+            "g6-reader-h26",
+            "g6-noaa-lat",
             "g6-noaa-lon",
             "g6-greenwich"
-          ]
+          ],
+          "id": "geo6-b01-sgk-1",
+          "headingLabel": "1. Hệ thống kinh, vĩ tuyến"
         },
         {
-          "id": "geo6-b01-t2",
-          "title": "Vĩ tuyến",
-          "body": "Vĩ tuyến là các vòng tròn bao quanh quả địa cầu, song song với Xích đạo và vuông góc với các kinh tuyến. Xích đạo là vĩ tuyến lớn nhất, mang số đo 0°, chia Trái Đất thành bán cầu Bắc và bán cầu Nam; các vòng vĩ tuyến nhỏ dần về hai cực. Vĩ độ được tính từ 0° ở Xích đạo đến 90°B ở cực Bắc hoặc 90°N ở cực Nam.",
-          "summary": "Vĩ tuyến song song với Xích đạo, nhỏ dần về hai cực. Xích đạo 0° chia bán cầu Bắc–Nam; hai cực có vĩ độ 90°.",
+          "title": "Kinh độ, vĩ độ và toạ độ địa lí",
+          "body": "Kinh độ cho biết một điểm nằm cách kinh tuyến gốc bao nhiêu độ về phía đông hoặc tây. Vĩ độ cho biết điểm cách Xích đạo bao nhiêu độ về phía bắc hoặc nam. Kinh độ có trị số từ 0° đến 180°; vĩ độ từ 0° đến 90°. Toạ độ địa lí gồm kinh độ và vĩ độ của điểm. Ví dụ giả định: 105°Đ, 20°B là điểm ở phía đông kinh tuyến gốc và phía bắc Xích đạo. Cần đọc cả số độ lẫn chữ chỉ hướng.",
+          "summary": "Kinh độ 0°–180° Đ/T; vĩ độ 0°–90° B/N. Toạ độ gồm cả hai thành phần, luôn ghi kí hiệu hướng.",
           "sourceIds": [
-            "g6-noaa-lat"
-          ]
-        },
-        {
-          "id": "geo6-b01-t3",
-          "title": "Đọc tọa độ",
-          "body": "Tọa độ địa lí gồm kinh độ và vĩ độ của một điểm. Kinh độ là số độ tính từ kinh tuyến gốc đến kinh tuyến qua điểm, kèm hướng Đông (Đ) hoặc Tây (T); vĩ độ là số độ tính từ Xích đạo đến vĩ tuyến qua điểm, kèm hướng Bắc (B) hoặc Nam (N). Khi đọc lưới, tìm kinh tuyến và vĩ tuyến qua điểm rồi ghi đủ giá trị và hướng; khi dùng phần mềm, kiểm tra nhãn vì thứ tự nhập có thể khác nhau. Ví dụ giả định: kinh độ 105°Đ, vĩ độ 20°B; đây không phải tọa độ được gán cho một thành phố cụ thể.",
-          "summary": "Tìm giao điểm kinh tuyến–vĩ tuyến; đọc đủ kinh độ (Đ/T) và vĩ độ (B/N), đúng số độ và nhãn.",
-          "sourceIds": [
+            "g6-reader-h26",
             "g6-noaa-lat",
             "g6-noaa-lon"
-          ]
+          ],
+          "id": "geo6-b01-sgk-2",
+          "headingLabel": "2. Kinh độ, vĩ độ và toạ độ địa lí"
         }
       ],
       "takeaways": [
-        "Kinh tuyến gốc 0° qua Greenwich; kinh tuyến 0° và 180° chia bán cầu Đông–Tây.",
-        "Xích đạo 0° là vĩ tuyến lớn nhất, chia bán cầu Bắc–Nam.",
-        "Đọc tọa độ đủ số độ và hướng; kiểm tra nhãn kinh độ, vĩ độ khi dùng công cụ."
+        "Kinh tuyến gốc 0° và kinh tuyến 180° chia bán cầu Đông–Tây.",
+        "Xích đạo 0° chia bán cầu Bắc–Nam.",
+        "Đọc toạ độ phải có trị số và hướng."
       ],
       "application": {
-        "title": "Định vị trên lưới",
-        "text": "Với điểm có kinh độ 30°T, vĩ độ 10°N, hãy tìm giao điểm kinh tuyến 30°T và vĩ tuyến 10°N. Kiểm tra điểm nằm ở bán cầu Tây và bán cầu Nam.",
+        "title": "Xác định bán cầu",
+        "text": "Điểm giả định A có toạ độ 30°T, 15°N. A thuộc những bán cầu nào? Giải thích dựa vào hai chữ chỉ hướng.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-map"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 102–103. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b02",
-      "overview": "Bản đồ biểu hiện bề mặt cong lên mặt phẳng, vì vậy cần đọc lưới tham chiếu và phương hướng của từng bản đồ.",
+      "overview": "Bản đồ thể hiện bề mặt Trái Đất trên mặt phẳng. Đọc đúng lưới kinh, vĩ tuyến giúp em xác định phương hướng.",
       "objectives": [
-        "Nêu đặc điểm cơ bản của bản đồ.",
-        "Nhận biết sự khác nhau giữa các lưới.",
-        "Xác định hướng từ chỉ dẫn bản đồ."
+        "Bản đồ khác quả Địa Cầu ở điểm nào?",
+        "Vì sao lưới kinh, vĩ tuyến trên các bản đồ khác nhau?",
+        "Làm thế nào để xác định hướng trên bản đồ?"
       ],
       "topics": [
         {
-          "id": "geo6-b02-t1",
-          "title": "Bản đồ và sự thu nhỏ",
-          "body": "Bản đồ là hình biểu hiện thu nhỏ, có lựa chọn và sử dụng kí hiệu của một phần hoặc toàn bộ bề mặt Trái Đất. Đưa mặt cong lên mặt phẳng làm xuất hiện biến dạng nên bản đồ cần được dùng đúng mục đích.",
-          "summary": "Bản đồ sử dụng kí hiệu để biểu hiện bề mặt Trái Đất.",
+          "title": "Khái niệm bản đồ",
+          "body": "Bản đồ là hình biểu hiện thu nhỏ một phần hoặc toàn bộ bề mặt Trái Đất lên mặt phẳng theo những quy tắc nhất định. Bản đồ sử dụng tỉ lệ và hệ thống kí hiệu để thể hiện các đối tượng. Quả Địa Cầu là mô hình dạng cầu, còn bản đồ là hình biểu hiện trên mặt phẳng.",
+          "summary": "Bản đồ là hình biểu hiện thu nhỏ trên mặt phẳng, có tỉ lệ và kí hiệu.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-map"
-          ]
+          ],
+          "id": "geo6-b02-sgk-1",
+          "headingLabel": "1. Khái niệm bản đồ"
         },
         {
-          "id": "geo6-b02-t2",
-          "title": "Lưới kinh, vĩ tuyến",
-          "body": "Trên những phép chiếu khác nhau, kinh tuyến và vĩ tuyến có thể là đường thẳng hoặc đường cong. Không thể lấy hình dạng của lưới trên một bản đồ để áp dụng cho mọi bản đồ khác.",
-          "summary": "Kinh, vĩ tuyến trên bản đồ có thể thẳng hoặc cong.",
+          "title": "Một số lưới kinh, vĩ tuyến của bản đồ thế giới",
+          "body": "Khi chuyển mặt cầu sang mặt phẳng, hình dạng lưới kinh, vĩ tuyến có thể khác nhau theo phép chiếu. Có bản đồ kinh tuyến, vĩ tuyến là các đường thẳng; có bản đồ chúng là các đường cong hoặc cung tròn. Vì vậy hình dạng và diện tích thể hiện trên bản đồ có thể bị biến dạng.",
+          "summary": "Lưới kinh, vĩ tuyến thay đổi theo phép chiếu; bản đồ có thể bị biến dạng.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-map"
-          ]
+          ],
+          "id": "geo6-b02-sgk-2",
+          "headingLabel": "2. Một số lưới kinh, vĩ tuyến của bản đồ thế giới"
         },
         {
-          "id": "geo6-b02-t3",
-          "title": "Đọc phương hướng",
-          "body": "Trước hết đọc mũi tên chỉ Bắc hoặc lưới kinh, vĩ tuyến để xác định phương hướng. Quy ước phía trên là Bắc chỉ dùng khi bản đồ được bố trí theo hướng đó; bản đồ xoay cần đọc lại chỉ dẫn.",
-          "summary": "Mũi tên chỉ Bắc giúp xác định phương hướng.",
+          "title": "Phương hướng trên bản đồ",
+          "body": "Trên lưới thông thường, chiều về cực Bắc là bắc, về cực Nam là nam; chiều đông và tây được xác định theo vĩ tuyến. Nếu bản đồ có mũi tên chỉ bắc, hãy lấy mũi tên làm căn cứ rồi xác định các hướng còn lại. Không mặc định mép trên mọi bản đồ luôn là phía bắc.",
+          "summary": "Xác định hướng theo lưới kinh, vĩ tuyến hoặc mũi tên chỉ bắc.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-map"
-          ]
+          ],
+          "id": "geo6-b02-sgk-3",
+          "headingLabel": "3. Phương hướng trên bản đồ"
         }
       ],
       "takeaways": [
-        "Bản đồ luôn có sự lựa chọn thông tin.",
-        "Phép chiếu ảnh hưởng hình dạng lưới.",
-        "Đọc chỉ hướng trước khi mô tả vị trí."
+        "Bản đồ thể hiện bề mặt trên mặt phẳng.",
+        "Các phép chiếu làm hình dạng lưới khác nhau.",
+        "Đọc mũi tên hoặc lưới trước khi xác định hướng."
       ],
       "application": {
-        "title": "Mô tả hai điểm",
-        "text": "Chọn hai điểm A và B trên bản đồ có mũi tên Bắc. Từ A, xác định B ở hướng nào, sau đó kiểm tra lại bằng lưới tọa độ hoặc chỉ dẫn phương hướng.",
+        "title": "Tìm hướng",
+        "text": "Trên sơ đồ giả định có mũi tên bắc quay sang phải trang giấy, hướng tây nằm về phía nào của trang?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-map"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 104–105. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b03",
-      "overview": "Tỉ lệ giúp đổi độ dài đo trên bản đồ thành khoảng cách ngoài thực tế khi dùng cùng đơn vị.",
+      "overview": "Tỉ lệ bản đồ giúp chuyển khoảng cách đo trên bản đồ thành khoảng cách ngoài thực tế.",
       "objectives": [
-        "Đọc tỉ lệ số và thước tỉ lệ.",
-        "Đổi thống nhất đơn vị đo.",
-        "Tính khoảng cách từ một ví dụ."
+        "Tỉ lệ 1 : n có nghĩa gì?",
+        "Tính khoảng cách thực tế ra sao?",
+        "Vì sao phải đổi về cùng đơn vị?"
       ],
       "topics": [
         {
-          "id": "geo6-b03-t1",
-          "title": "Ý nghĩa tỉ lệ",
-          "body": "Tỉ lệ số 1:n cho biết một đơn vị trên bản đồ tương ứng n đơn vị ngoài thực tế. Với cùng phạm vi giấy, bản đồ có mẫu số nhỏ hơn thường biểu hiện khu vực hẹp hơn và chi tiết hơn.",
-          "summary": "Tỉ lệ 1:n biểu thị mức thu nhỏ n lần.",
+          "title": "Tỉ lệ bản đồ",
+          "body": "Tỉ lệ cho biết mức độ thu nhỏ khoảng cách so với thực tế. Tỉ lệ số 1 : 100 000 nghĩa là 1 đơn vị trên bản đồ ứng với 100 000 đơn vị ngoài thực tế. Tỉ lệ thước biểu hiện khoảng cách bằng một thước chia sẵn. Với cùng một khu vực và kích thước bản đồ, tỉ lệ lớn thường thể hiện chi tiết hơn.",
+          "summary": "Tỉ lệ số và tỉ lệ thước cùng cho biết mức độ thu nhỏ.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-topo"
-          ]
+            "g6-reader-h26",
+            "g6-map"
+          ],
+          "id": "geo6-b03-sgk-1",
+          "headingLabel": "1. Tỉ lệ bản đồ"
         },
         {
-          "id": "geo6-b03-t2",
-          "title": "Tính khoảng cách",
-          "body": "Khoảng cách thực tế bằng khoảng cách đo trên bản đồ nhân mẫu số tỉ lệ khi cùng đơn vị. Ví dụ tự đặt: 3 cm trên bản đồ 1:100 000 tương ứng 300 000 cm, tức 3 km.",
-          "summary": "Phải thống nhất đơn vị trước khi tính khoảng cách.",
+          "title": "Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ",
+          "body": "Với tỉ lệ 1 : n, khoảng cách thực tế bằng khoảng cách trên bản đồ nhân n, khi dùng cùng đơn vị. Ví dụ giả định: đoạn 2 cm trên bản đồ 1 : 100 000 ứng với 200 000 cm = 2 km. Khi đo đường cong, có thể chia đường thành các đoạn ngắn rồi cộng; khoảng cách đo thẳng khác chiều dài đường đi.",
+          "summary": "Cùng đơn vị trước khi nhân tỉ lệ; đổi sang m hoặc km sau khi tính.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-topo"
-          ]
-        },
-        {
-          "id": "geo6-b03-t3",
-          "title": "Đo đúng mục đích",
-          "body": "Thước tỉ lệ cho phép đọc khoảng cách bằng đoạn thước đã chia sẵn. Đo đường thẳng cho khoảng cách thẳng; muốn ước tính chiều dài tuyến đường cong phải chia tuyến thành đoạn nhỏ hoặc dùng dụng cụ phù hợp.",
-          "summary": "Khoảng cách đường đi có thể khác khoảng cách thẳng.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-topo"
-          ]
+            "g6-reader-h26",
+            "g6-map"
+          ],
+          "id": "geo6-b03-sgk-2",
+          "headingLabel": "2. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ"
         }
       ],
       "takeaways": [
-        "Mẫu số nhỏ nghĩa là tỉ lệ lớn.",
-        "Đổi cm sang km sau khi nhân.",
-        "Chọn cách đo theo dạng tuyến đường."
+        "Mẫu số càng nhỏ thì tỉ lệ số càng lớn.",
+        "Khoảng cách thực tế = khoảng cách bản đồ × mẫu số.",
+        "1 km = 100 000 cm."
       ],
       "application": {
-        "title": "Tự kiểm tra phép tính",
-        "text": "Đo 4 cm trên bản đồ 1:50 000 rồi tính được 2 km. Nếu ảnh bản đồ bị phóng to, hãy dùng thước tỉ lệ đi kèm thay vì áp dụng máy móc tỉ lệ số cũ.",
+        "title": "Tự tính",
+        "text": "Đoạn đường giả định dài 4 cm trên bản đồ 1 : 50 000. Độ dài thực tế là bao nhiêu ki-lô-mét?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-topo"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 106–107. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b04",
-      "overview": "Kí hiệu và bảng chú giải giúp chuyển các dấu vẽ trên bản đồ thành thông tin để định vị và chọn đường.",
+      "overview": "Kí hiệu và bảng chú giải giúp em đọc đúng bản đồ; từ đó xác định địa điểm và lựa chọn đường đi.",
       "objectives": [
-        "Đọc kí hiệu qua bảng chú giải.",
-        "Phân biệt biểu hiện điểm, đường, diện tích.",
-        "Lập tuyến đi theo điều kiện đã cho."
+        "Mỗi loại kí hiệu thể hiện đối tượng nào?",
+        "Đọc bản đồ theo trình tự nào?",
+        "Tìm đường đi bằng các mốc ra sao?"
       ],
       "topics": [
         {
-          "id": "geo6-b04-t1",
-          "title": "Kí hiệu bản đồ",
-          "body": "Các đối tượng nhỏ như trạm quan trắc thường biểu hiện bằng kí hiệu điểm, đường giao thông bằng kí hiệu đường. Đối tượng có diện tích lớn có thể được tô màu hoặc trải nét; ý nghĩa phải đọc theo chú giải cụ thể.",
-          "summary": "Chú giải giải thích ý nghĩa kí hiệu.",
+          "title": "Kí hiệu và bảng chú giải bản đồ",
+          "body": "Kí hiệu biểu hiện đối tượng địa lí bằng hình dạng, màu sắc hoặc nét vẽ. Kí hiệu điểm thường chỉ một địa điểm; kí hiệu đường thể hiện sông, đường giao thông; kí hiệu diện tích biểu hiện vùng đất hoặc phạm vi. Bảng chú giải giải thích ý nghĩa từng kí hiệu và màu sắc trên chính bản đồ đang đọc.",
+          "summary": "Đọc bảng chú giải để hiểu kí hiệu điểm, đường và diện tích.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-map"
-          ]
+          ],
+          "id": "geo6-b04-sgk-1",
+          "headingLabel": "1. Kí hiệu và bảng chú giải bản đồ"
         },
         {
-          "id": "geo6-b04-t2",
-          "title": "Đọc thông tin có thứ tự",
-          "body": "Hãy đọc tên bản đồ, phạm vi, tỉ lệ và chú giải trước khi tìm địa điểm. Màu sắc giống nhau trên hai bản đồ không bảo đảm cùng ý nghĩa vì mỗi bản đồ có hệ thống chú giải riêng.",
-          "summary": "Cần đọc chú giải của từng bản đồ.",
+          "title": "Đọc một số bản đồ thông dụng",
+          "body": "Trước hết đọc tên để biết bản đồ thể hiện khu vực và nội dung nào. Sau đó xem chú giải, tỉ lệ, phương hướng rồi tìm đối tượng. Bản đồ tự nhiên thường thể hiện địa hình, sông, biển; bản đồ hành chính thể hiện đơn vị và ranh giới hành chính. Dùng màu độ cao phải theo thang màu của bản đồ.",
+          "summary": "Đọc tên → chú giải, tỉ lệ, hướng → tìm và liên hệ các đối tượng.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-map"
-          ]
+          ],
+          "id": "geo6-b04-sgk-2",
+          "headingLabel": "2. Đọc một số bản đồ thông dụng"
         },
         {
-          "id": "geo6-b04-t3",
-          "title": "Tìm đường đi",
-          "body": "Xác định điểm xuất phát và đích, nhận biết đường nối và các chướng ngại rồi so sánh các tuyến. Tuyến ngắn nhất chưa chắc phù hợp nhất nếu có đoạn cấm đi, thiếu cầu hoặc điều kiện giao thông không an toàn.",
-          "summary": "Chọn tuyến đi cần xét cả khoảng cách và điều kiện.",
+          "title": "Tìm đường đi trên bản đồ",
+          "body": "Xác định điểm xuất phát và đích đến, tìm các tuyến có thể nối hai điểm rồi đọc chiều đi, đường nối và các mốc. Có thể so sánh chiều dài từng phương án bằng tỉ lệ. Bản đồ cho biết vị trí và tuyến đường; thời gian di chuyển còn phụ thuộc tình trạng giao thông và phương tiện.",
+          "summary": "Tìm đúng hai điểm, nối các tuyến và kiểm tra các mốc trên đường.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-map"
-          ]
+          ],
+          "id": "geo6-b04-sgk-3",
+          "headingLabel": "3. Tìm đường đi trên bản đồ"
         }
       ],
       "takeaways": [
-        "Không đoán ý nghĩa kí hiệu.",
-        "Xác định đúng điểm đầu và điểm cuối.",
-        "Nêu lí do lựa chọn tuyến đường."
+        "Chú giải là chìa khoá đọc bản đồ.",
+        "Bản đồ tự nhiên và hành chính có trọng tâm khác nhau.",
+        "Đọc tuyến nối, chiều đi và các mốc khi tìm đường."
       ],
       "application": {
-        "title": "Chọn lối tới thư viện",
-        "text": "Trên sơ đồ có hai tuyến, ghi độ dài và điểm qua đường của từng tuyến. Chọn tuyến theo yêu cầu giáo viên, đồng thời kiểm tra chú giải về cầu, lối đi và khu vực hạn chế.",
+        "title": "Chọn đường",
+        "text": "Trên sơ đồ giả định, từ nhà tới thư viện có hai tuyến dài 1,2 km và 1,7 km. Tuyến nào ngắn hơn? Cần biết thêm điều gì để chọn đường đi phù hợp?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-map"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 108–112. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b05",
-      "overview": "Lược đồ trí nhớ thể hiện cách em ghi nhớ một không gian quen thuộc qua đường đi và các mốc dễ nhận biết.",
+      "overview": "Lược đồ trí nhớ là cách em vẽ lại một không gian quen thuộc theo những gì mình đã ghi nhớ.",
       "objectives": [
-        "Nêu đặc điểm lược đồ trí nhớ.",
-        "Chọn mốc và tuyến quan trọng.",
-        "Vẽ, kiểm tra và chỉnh sửa lược đồ."
+        "Lược đồ trí nhớ thể hiện điều gì?",
+        "Vẽ đường đi cần những mốc nào?",
+        "Lược đồ khu vực khác lược đồ tuyến đường ra sao?"
       ],
       "topics": [
         {
-          "id": "geo6-b05-t1",
-          "title": "Không gian trong trí nhớ",
-          "body": "Lược đồ trí nhớ là hình vẽ phác lại không gian theo hiểu biết và sự ghi nhớ của người vẽ. Nó giúp mô tả đường đi, nhưng độ dài và góc có thể chưa chính xác như bản đồ đo đạc.",
-          "summary": "Lược đồ trí nhớ dựa vào sự ghi nhớ không gian.",
+          "title": "Khái niệm lược đồ trí nhớ",
+          "body": "Khi nghĩ về đường đi đến trường, em thường nhớ các ngã rẽ, cửa hàng hoặc cây cầu. Vẽ lại những địa điểm và mối liên hệ đó tạo thành lược đồ trí nhớ. Nó phản ánh sự nhận biết của người vẽ, nên những người khác nhau có thể vẽ cùng một nơi theo cách khác nhau.",
+          "summary": "Lược đồ trí nhớ thể hiện không gian đã được người vẽ ghi nhớ.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv"
-          ]
+            "g6-reader-h26",
+            "g6-map"
+          ],
+          "id": "geo6-b05-sgk-1",
+          "headingLabel": "1. Khái niệm lược đồ trí nhớ"
         },
         {
-          "id": "geo6-b05-t2",
-          "title": "Chọn nội dung",
-          "body": "Bắt đầu bằng điểm xuất phát, điểm đích và những mốc dễ nhận ra như ngã ba hoặc cổng trường. Chỉ giữ thông tin phục vụ mục đích để người đọc không bị rối bởi quá nhiều chi tiết.",
-          "summary": "Mốc dễ nhận biết giúp mô tả đường đi.",
+          "title": "Vẽ lược đồ trí nhớ",
+          "body": "Em có thể vẽ một tuyến đường hoặc một khu vực. Với tuyến đường, đánh dấu điểm đầu, điểm cuối, các đoạn nối và mốc tại chỗ rẽ. Với khu vực, chọn những đối tượng quan trọng rồi sắp xếp vị trí tương đối. Thêm tên, kí hiệu và hướng để người khác đọc được; lược đồ trí nhớ không thay thế bản đồ đo đạc chính xác.",
+          "summary": "Thể hiện mốc, đường nối, tên và hướng; giữ quan hệ vị trí dễ hiểu.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv"
-          ]
-        },
-        {
-          "id": "geo6-b05-t3",
-          "title": "Vẽ và đối chiếu",
-          "body": "Sắp xếp các mốc theo vị trí tương đối, nối tuyến rồi thêm tên và chú giải đơn giản. Sau đó đối chiếu với quan sát an toàn hoặc bản đồ phù hợp để sửa những chỗ thiếu, nhầm hướng hay sai thứ tự.",
-          "summary": "Đối chiếu giúp sửa lược đồ trí nhớ.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-sgv"
-          ]
+            "g6-reader-h26",
+            "g6-map"
+          ],
+          "id": "geo6-b05-sgk-2",
+          "headingLabel": "2. Vẽ lược đồ trí nhớ"
         }
       ],
       "takeaways": [
-        "Xác định mục đích trước khi vẽ.",
-        "Giữ đúng thứ tự các mốc.",
-        "Lược đồ cần được kiểm tra lại."
+        "Chọn các mốc dễ nhận biết.",
+        "Giữ đúng thứ tự và vị trí tương đối.",
+        "Thêm tên, kí hiệu và hướng."
       ],
       "application": {
-        "title": "Phác tuyến quen thuộc",
-        "text": "Vẽ tuyến từ lớp học tới thư viện bằng ba hoặc bốn mốc trong trường. Nhờ bạn đọc thử chỉ dẫn rồi chỉnh lại các chỗ bạn chưa xác định được.",
+        "title": "Vẽ nơi quen thuộc",
+        "text": "Vẽ lược đồ từ cổng trường đến lớp học. Đánh dấu ít nhất ba mốc mà một bạn mới có thể nhận ra.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-sgv"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 113–114. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b06",
-      "overview": "Trái Đất là một hành tinh của hệ Mặt Trời, có điều kiện tự nhiên thuận lợi cho sự sống.",
+      "overview": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời, có dạng gần hình cầu và kích thước rất lớn so với con người.",
       "objectives": [
-        "Xác định vị trí Trái Đất trong hệ.",
-        "Mô tả hình dạng gần hình cầu.",
-        "Nêu một số điều kiện cho sự sống."
+        "Trái Đất ở vị trí thứ mấy trong hệ Mặt Trời?",
+        "Những hành tinh nào ở hai phía quỹ đạo Trái Đất?",
+        "Dấu hiệu nào cho biết Trái Đất có dạng cầu?"
       ],
       "topics": [
         {
-          "id": "geo6-b06-t1",
-          "title": "Vị trí trong hệ Mặt Trời",
-          "body": "Hệ Mặt Trời gồm Mặt Trời và các thiên thể chuyển động dưới tác dụng hấp dẫn của nó. Trái Đất là hành tinh thứ ba tính từ Mặt Trời và nhận năng lượng ánh sáng, nhiệt từ ngôi sao này.",
-          "summary": "Trái Đất là hành tinh thứ ba từ Mặt Trời.",
+          "title": "Vị trí của Trái Đất trong hệ Mặt Trời",
+          "body": "Hệ Mặt Trời gồm Mặt Trời và các thiên thể chuyển động quanh nó. Theo thứ tự xa dần Mặt Trời, tám hành tinh là Thuỷ tinh, Kim tinh, Trái Đất, Hoả tinh, Mộc tinh, Thổ tinh, Thiên Vương tinh, Hải Vương tinh. Trái Đất nằm giữa Kim tinh và Hoả tinh; Mặt Trời cung cấp phần lớn năng lượng cho bề mặt Trái Đất.",
+          "summary": "Trái Đất đứng thứ ba trong tám hành tinh tính từ Mặt Trời.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-earth"
-          ]
+          ],
+          "id": "geo6-b06-sgk-1",
+          "headingLabel": "1. Vị trí của Trái Đất trong hệ Mặt Trời"
         },
         {
-          "id": "geo6-b06-t2",
-          "title": "Hình dạng và mô hình",
-          "body": "Trái Đất có dạng gần hình cầu, hơi dẹt ở hai cực và phình ở Xích đạo. Quả địa cầu mô phỏng hình dạng và vị trí tương đối, nhưng kích thước của nó đã được thu nhỏ rất nhiều.",
-          "summary": "Trái Đất có dạng gần hình cầu.",
+          "title": "Hình dạng, kích thước của Trái Đất",
+          "body": "Trái Đất có dạng gần hình cầu; quả Địa Cầu là mô hình thu nhỏ. Bán kính Xích đạo khoảng 6 378 km, diện tích bề mặt khoảng 510 triệu km². Ảnh vệ tinh và bóng Trái Đất trên Mặt Trăng khi nguyệt thực là những bằng chứng dễ hình dung về dạng cầu; mô hình cần thu nhỏ rất nhiều mới thuận tiện học tập.",
+          "summary": "Trái Đất gần hình cầu, bán kính Xích đạo khoảng 6 378 km.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-earth"
-          ]
-        },
-        {
-          "id": "geo6-b06-t3",
-          "title": "Điều kiện sống",
-          "body": "Nước ở thể lỏng, khí quyển và nguồn năng lượng Mặt Trời góp phần tạo điều kiện cho sự sống. Những yếu tố này tương tác với nhau; không thể giải thích sự sống chỉ bằng khoảng cách của Trái Đất tới Mặt Trời.",
-          "summary": "Nước lỏng và khí quyển góp phần duy trì sự sống.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-earth"
-          ]
+          ],
+          "id": "geo6-b06-sgk-2",
+          "headingLabel": "2. Hình dạng, kích thước của Trái Đất"
         }
       ],
       "takeaways": [
-        "Mặt Trời là ngôi sao của hệ.",
-        "Trái Đất có dạng gần hình cầu.",
-        "Các điều kiện sống có quan hệ với nhau."
+        "Thứ tự từ Mặt Trời: Trái Đất là hành tinh thứ ba.",
+        "Quả Địa Cầu là mô hình thu nhỏ.",
+        "Diện tích bề mặt Trái Đất khoảng 510 triệu km²."
       ],
       "application": {
-        "title": "Đọc mô hình hệ Mặt Trời",
-        "text": "Xác định Mặt Trời, Trái Đất và hai hành tinh kề Trái Đất trên mô hình. Kiểm tra chú thích vì nhiều hình minh họa không thể hiện kích thước và khoảng cách theo cùng tỉ lệ.",
+        "title": "Giới thiệu Trái Đất",
+        "text": "Viết ba câu giới thiệu vị trí, hình dạng và kích thước Trái Đất cho một bạn chưa học bài này.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-earth"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 116–117. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b07",
-      "overview": "Chuyển động tự quay tạo nhịp ngày đêm và sự khác nhau về giờ giữa các khu vực trên Trái Đất.",
+      "overview": "Trái Đất tự quay từ tây sang đông. Chuyển động này tạo ngày đêm luân phiên, sự khác nhau về giờ và sự lệch hướng của vật thể.",
       "objectives": [
-        "Mô tả hướng và thời gian tự quay.",
-        "Giải thích ngày đêm luân phiên.",
-        "Tính giờ theo độ lệch đã cho."
+        "Trái Đất tự quay theo hướng nào?",
+        "Vì sao ngày và đêm luân phiên?",
+        "Giờ và hướng chuyển động chịu tác động ra sao?"
       ],
       "topics": [
         {
-          "id": "geo6-b07-t1",
-          "title": "Hướng tự quay",
-          "body": "Trái Đất tự quay quanh trục theo hướng từ Tây sang Đông. Thời gian một vòng gắn với chu kì ngày đêm gần 24 giờ; nhìn từ phía cực Bắc, chuyển động này ngược chiều kim đồng hồ.",
-          "summary": "Trái Đất tự quay từ Tây sang Đông.",
+          "title": "Chuyển động tự quay quanh trục của Trái Đất",
+          "body": "Trục tưởng tượng nối hai cực nghiêng so với mặt phẳng quỹ đạo. Trái Đất tự quay quanh trục theo hướng tây sang đông; nhìn từ phía cực Bắc là ngược chiều kim đồng hồ. Một vòng quay gắn với chu kì ngày đêm khoảng 24 giờ. Các nơi trên bề mặt lần lượt hướng về phía Mặt Trời rồi khuất khỏi ánh sáng.",
+          "summary": "Trái Đất tự quay tây → đông, chu kì ngày đêm khoảng 24 giờ.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-earth"
-          ]
+          ],
+          "id": "geo6-b07-sgk-1",
+          "headingLabel": "1. Chuyển động tự quay quanh trục của Trái Đất"
         },
         {
-          "id": "geo6-b07-t2",
-          "title": "Ngày và đêm",
-          "body": "Tại một thời điểm, Mặt Trời chiếu sáng khoảng một nửa Trái Đất, nửa còn lại ở trong bóng tối. Sự tự quay làm các địa điểm lần lượt đi vào vùng sáng và vùng tối, tạo ngày đêm luân phiên.",
-          "summary": "Sự tự quay làm ngày đêm luân phiên.",
+          "title": "Hệ quả chuyển động tự quay quanh trục của Trái Đất",
+          "body": "Bề mặt Trái Đất không nhận ánh sáng cùng lúc. Sự tự quay làm vị trí được chiếu sáng thay đổi, đồng thời tạo sự chênh lệch giờ giữa các khu vực.",
+          "summary": "Ngày đêm, giờ và sự lệch hướng đều gắn với chuyển động tự quay.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-earth"
-          ]
-        },
-        {
-          "id": "geo6-b07-t3",
-          "title": "Giờ và sự lệch hướng",
-          "body": "Các nơi khác kinh độ có giờ địa phương khác nhau; giờ pháp lí còn theo quy định từng nơi. Chuyển động tự quay cũng làm vật chuyển động trên quy mô lớn có biểu hiện lệch hướng, sang phải ở bán cầu Bắc và sang trái ở bán cầu Nam.",
-          "summary": "Giờ pháp lí tuân theo quy định của từng nơi.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-earth"
-          ]
+          ],
+          "subtopics": [
+            {
+              "title": "a) Ngày đêm luân phiên",
+              "body": "Phần được Mặt Trời chiếu sáng là ban ngày, phần khuất là ban đêm. Vì Trái Đất liên tục tự quay nên mỗi nơi lần lượt có ngày rồi đêm.",
+              "summary": "Dạng cầu và sự tự quay tạo ngày đêm luân phiên.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "b) Giờ trên Trái Đất",
+              "body": "Thế giới chia thành các múi giờ. Việt Nam dùng giờ múi số 7 (UTC+7). Khi so sánh giờ cần xác định múi giờ của từng nơi và chú ý việc chuyển ngày nếu phép tính vượt qua 24 giờ.",
+              "summary": "Những nơi ở múi giờ khác nhau có giờ khác nhau.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "c) Sự lệch hướng chuyển động của vật thể",
+              "body": "Do Trái Đất tự quay, vật thể chuyển động trên bề mặt bị lệch so với hướng ban đầu: lệch phải ở bán cầu Bắc, lệch trái ở bán cầu Nam khi nhìn theo hướng chuyển động.",
+              "summary": "Bắc lệch phải, Nam lệch trái so với hướng chuyển động.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            }
+          ],
+          "id": "geo6-b07-sgk-2",
+          "headingLabel": "2. Hệ quả chuyển động tự quay quanh trục của Trái Đất"
         }
       ],
       "takeaways": [
-        "Hướng tự quay là Tây sang Đông.",
-        "Luân phiên sáng tối tạo nhịp ngày đêm.",
-        "Dùng độ lệch giờ được đề bài quy định."
+        "Trái Đất tự quay tây sang đông.",
+        "Một nơi lần lượt đi vào phần sáng và phần tối.",
+        "Việt Nam dùng giờ UTC+7."
       ],
       "application": {
-        "title": "Bài toán giờ",
-        "text": "Giả sử địa điểm A dùng UTC+7 và B dùng UTC+2, khi A là 15 giờ thì B là 10 giờ cùng ngày. Ghi rõ độ lệch được cho, không suy giờ pháp lí chỉ từ vị trí trên bản đồ.",
+        "title": "Tính giờ",
+        "text": "Giả định đồng hồ tại kinh tuyến gốc chỉ 8 giờ cùng ngày. Theo giờ múi UTC+7, Việt Nam đang là mấy giờ?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-earth"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 118–121. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b08",
-      "overview": "Trục nghiêng kết hợp chuyển động quanh Mặt Trời làm thay đổi sự nhận nhiệt và độ dài ngày đêm theo mùa.",
+      "overview": "Trái Đất chuyển động quanh Mặt Trời với trục nghiêng giữ hướng gần như không đổi, làm xuất hiện các mùa và ngày đêm dài ngắn khác nhau.",
       "objectives": [
-        "Mô tả chuyển động quanh Mặt Trời.",
-        "Giải thích sự hình thành mùa.",
-        "So sánh mùa giữa hai bán cầu."
+        "Trái Đất chuyển động quanh Mặt Trời như thế nào?",
+        "Vì sao hai bán cầu có mùa trái ngược?",
+        "Ngày đêm thay đổi theo vĩ độ ra sao?"
       ],
       "topics": [
         {
-          "id": "geo6-b08-t1",
-          "title": "Chuyển động quanh Mặt Trời",
-          "body": "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo gần tròn, thực chất là elip, trong khoảng một năm. Trong quá trình đó, hướng nghiêng của trục Trái Đất gần như giữ nguyên so với các sao ở xa.",
-          "summary": "Trái Đất đi quanh Mặt Trời trong khoảng một năm.",
+          "title": "Chuyển động của Trái Đất quanh Mặt Trời",
+          "body": "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo gần elip; chiều chuyển động là từ tây sang đông. Một vòng hết khoảng 365 ngày và 6 giờ. Trong khi chuyển động, trục Trái Đất nghiêng và giữ hướng gần như không đổi, nên hai bán cầu nhận ánh sáng và nhiệt thay đổi trong năm.",
+          "summary": "Một vòng quanh Mặt Trời khoảng 365 ngày 6 giờ; trục nghiêng giữ hướng gần ổn định.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-seasons"
-          ]
+          ],
+          "id": "geo6-b08-sgk-1",
+          "headingLabel": "1. Chuyển động của Trái Đất quanh Mặt Trời"
         },
         {
-          "id": "geo6-b08-t2",
-          "title": "Vì sao có mùa",
-          "body": "Trục Trái Đất nghiêng so với mặt phẳng quỹ đạo nên góc chiếu và thời gian được chiếu sáng thay đổi theo năm. Bán cầu nghiêng về phía Mặt Trời nhận nhiều năng lượng hơn; mùa không do khoảng cách tới Mặt Trời quyết định.",
-          "summary": "Mùa liên quan trục nghiêng và chuyển động quanh Mặt Trời.",
+          "title": "Hệ quả chuyển động của Trái Đất quanh Mặt Trời",
+          "body": "Các mùa và sự thay đổi độ dài ngày đêm cùng liên quan đến trục nghiêng và vị trí Trái Đất trên quỹ đạo. Không giải thích mùa bằng việc Trái Đất đơn giản ở gần hay xa Mặt Trời.",
+          "summary": "Trục nghiêng làm sự chiếu sáng thay đổi theo mùa.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-seasons"
-          ]
-        },
-        {
-          "id": "geo6-b08-t3",
-          "title": "Ngày đêm và hai bán cầu",
-          "body": "Khi bán cầu Bắc có mùa hạ thì bán cầu Nam có mùa đông và ngược lại. Càng xa Xích đạo, sự chênh lệch độ dài ngày đêm theo mùa thường càng rõ; vùng cực có thời kì ngày hoặc đêm kéo dài.",
-          "summary": "Mùa ở hai bán cầu diễn ra trái ngược nhau.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-seasons"
-          ]
+          ],
+          "subtopics": [
+            {
+              "title": "a) Mùa trên Trái Đất",
+              "body": "Bán cầu ngả về Mặt Trời nhận nhiều ánh sáng và nhiệt hơn, có mùa nóng; bán cầu còn lại có mùa lạnh. Hai bán cầu có mùa trái ngược nhau. Ở ôn đới, sự thay đổi theo năm biểu hiện rõ thành xuân, hạ, thu, đông.",
+              "summary": "Bán cầu Bắc và Nam có mùa trái ngược nhau.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-seasons"
+              ]
+            },
+            {
+              "title": "b) Hiện tượng ngày–đêm dài ngắn theo mùa",
+              "body": "Vào mùa hạ, ngày thường dài hơn đêm; mùa đông ngược lại. Càng xa Xích đạo, chênh lệch ngày đêm theo mùa càng rõ. Gần vùng cực có thời kì ngày hoặc đêm kéo dài 24 giờ và nhiều ngày liên tục.",
+              "summary": "Độ dài ngày đêm thay đổi theo mùa và vĩ độ.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-seasons"
+              ]
+            }
+          ],
+          "id": "geo6-b08-sgk-2",
+          "headingLabel": "2. Hệ quả chuyển động của Trái Đất quanh Mặt Trời"
         }
       ],
       "takeaways": [
-        "Hướng nghiêng của trục gần như giữ nguyên.",
-        "Mức nhận năng lượng thay đổi theo mùa.",
-        "Độ dài ngày đêm thay đổi theo vĩ độ."
+        "Trục nghiêng là điều kiện quan trọng tạo mùa.",
+        "Hai bán cầu nhận nhiệt trái ngược theo mùa.",
+        "Càng xa Xích đạo, chênh lệch ngày đêm theo mùa càng lớn."
       ],
       "application": {
-        "title": "Giải thích bằng mô hình",
-        "text": "Dùng nguồn sáng và quả địa cầu có trục nghiêng để so sánh hai vị trí đối diện trên quỹ đạo. Giữ nguyên hướng trục trong thao tác và quan sát bán cầu nào được chiếu sáng lâu hơn.",
+        "title": "Liên hệ mùa",
+        "text": "Khi bán cầu Bắc đang vào mùa hạ, Ô-xtrây-li-a ở bán cầu Nam thường là mùa nào? Giải thích ngắn gọn.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-seasons"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 122–124. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b09",
-      "overview": "Phương hướng ngoài thực tế cần được xác định bằng công cụ và dấu hiệu đã kiểm tra, kết hợp quy tắc an toàn.",
+      "overview": "Em có thể xác định phương hướng bằng la bàn hoặc dựa vào quan sát Mặt Trời, rồi suy ra các hướng còn lại.",
       "objectives": [
-        "Sử dụng la bàn đúng cách.",
-        "Nhận biết giới hạn của dấu hiệu Mặt Trời.",
-        "Đối chiếu hướng với mốc thực địa."
+        "La bàn được dùng theo trình tự nào?",
+        "Dùng Mặt Trời để ước lượng hướng ra sao?",
+        "Vì sao cần kiểm tra lại khi định hướng?"
       ],
       "topics": [
         {
-          "id": "geo6-b09-t1",
-          "title": "Dùng la bàn",
-          "body": "Đặt la bàn tương đối nằm ngang, tránh gần vật sắt lớn hoặc nguồn từ làm lệch kim. Đợi kim ổn định rồi đọc đầu chỉ Bắc theo hướng dẫn của dụng cụ; Bắc từ có thể khác Bắc địa lí.",
-          "summary": "Kim la bàn cần ổn định trước khi đọc.",
+          "title": "Xác định phương hướng bằng la bàn",
+          "body": "La bàn có kim chỉ hướng bắc–nam và mặt chia hướng. Đặt la bàn thăng bằng, tránh xa vật kim loại hoặc thiết bị gây nhiễu, chờ kim ổn định rồi xoay mặt chia để hướng bắc trùng với đầu kim chỉ bắc. Từ đó đọc hướng của một vật cần tìm so với vị trí em đứng.",
+          "summary": "Đặt cân bằng, chờ kim ổn định và đọc theo đầu chỉ bắc.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-map"
-          ]
+          ],
+          "id": "geo6-b09-sgk-1",
+          "headingLabel": "1. Xác định phương hướng bằng la bàn"
         },
         {
-          "id": "geo6-b09-t2",
-          "title": "Dấu hiệu Mặt Trời",
-          "body": "Vị trí mọc và lặn của Mặt Trời thay đổi theo mùa và nơi quan sát. Có thể dùng phía mọc gần Đông, phía lặn gần Tây để ước hướng, nhưng không coi đó là phép xác định chính xác trong mọi ngày.",
-          "summary": "Vị trí Mặt Trời mọc thay đổi theo mùa.",
+          "title": "Xác định phương hướng dựa vào quan sát hiện tượng tự nhiên",
+          "body": "Mặt Trời thường mọc về phía đông và lặn về phía tây; vị trí mọc, lặn thay đổi theo mùa nên đây là cách ước lượng. Buổi sáng quay mặt về phía Mặt Trời mọc: phía trước gần đông, phía sau gần tây, tay trái gần bắc và tay phải gần nam. Kết hợp la bàn để kiểm tra khi cần chính xác.",
+          "summary": "Quan sát Mặt Trời giúp ước lượng hướng, không thay công cụ định hướng chính xác.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-map"
-          ]
-        },
-        {
-          "id": "geo6-b09-t3",
-          "title": "Đối chiếu ngoài thực địa",
-          "body": "Sau khi biết một hướng, xác định các hướng còn lại rồi so với bản đồ và mốc dễ nhận biết. Điện thoại cần được hiệu chỉnh và có thể mất tín hiệu; không nên chỉ dựa vào một dấu hiệu khi tìm đường.",
-          "summary": "Cần đối chiếu phương hướng bằng nhiều thông tin.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-map"
-          ]
+            "g6-reader-h26",
+            "g6-earth"
+          ],
+          "id": "geo6-b09-sgk-2",
+          "headingLabel": "2. Xác định phương hướng dựa vào quan sát hiện tượng tự nhiên"
         }
       ],
       "takeaways": [
-        "Tránh nguồn từ khi dùng la bàn.",
-        "Dấu hiệu Mặt Trời chỉ giúp ước hướng.",
-        "Xác định hướng đi trong khu vực an toàn."
+        "Đầu kim chỉ bắc là căn cứ đọc la bàn.",
+        "Mặt Trời mọc gần đông, lặn gần tây.",
+        "Từ hướng bắc suy ra ba hướng chính còn lại."
       ],
       "application": {
-        "title": "Thực hành trong sân trường",
-        "text": "Đứng tại vị trí giáo viên quy định, xác định Bắc bằng la bàn rồi chỉ các hướng còn lại. Ghi hướng của hai mốc, so sánh giữa các nhóm và tìm nguyên nhân nếu kết quả khác nhau.",
+        "title": "Định hướng tại trường",
+        "text": "Ở sân trường, dùng la bàn xác định hướng cổng trường so với nơi em đứng. Ghi lại kết quả và một mốc dễ nhận biết.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-map"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 125–126. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b10",
-      "overview": "Trái Đất có cấu trúc phân lớp, còn phần rắn ngoài cùng gồm những mảng chuyển động rất chậm.",
+      "overview": "Bên trong Trái Đất có ba lớp chính. Phần rắn bên ngoài không liền một khối mà gồm các mảng kiến tạo chuyển động chậm.",
       "objectives": [
-        "Kể tên ba lớp cấu tạo chính.",
-        "Phân biệt vỏ với thạch quyển.",
-        "Nêu các dạng tiếp xúc giữa mảng."
+        "Ba lớp cấu tạo bên trong có thứ tự nào?",
+        "Các mảng kiến tạo chuyển động ra sao?",
+        "Ranh giới mảng gắn với hiện tượng gì?"
       ],
       "topics": [
         {
-          "id": "geo6-b10-t1",
-          "title": "Ba lớp cấu tạo",
-          "body": "Theo cách chia khái quát, Trái Đất gồm vỏ, man-ti và nhân. Vỏ là lớp ngoài mỏng; man-ti nằm dưới vỏ, còn nhân ở trung tâm và gồm phần ngoài lỏng, phần trong rắn.",
-          "summary": "Trái Đất gồm vỏ, man-ti và nhân.",
+          "title": "Cấu tạo bên trong của Trái Đất",
+          "body": "Từ ngoài vào trong là vỏ Trái Đất, man-ti và nhân. Vỏ mỏng nhất và là nơi có lục địa, đáy đại dương. Man-ti nằm dưới vỏ, vật chất ở trạng thái khác nhau theo độ sâu. Nhân ở trung tâm có nhiệt độ rất cao. Cần phân biệt cấu tạo ba lớp này với các mảng trên phần rắn bên ngoài.",
+          "summary": "Ba lớp: vỏ Trái Đất → man-ti → nhân.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
+            "g6-earth",
             "g6-plates"
-          ]
+          ],
+          "id": "geo6-b10-sgk-1",
+          "headingLabel": "1. Cấu tạo bên trong của Trái Đất"
         },
         {
-          "id": "geo6-b10-t2",
-          "title": "Các mảng kiến tạo",
-          "body": "Thạch quyển gồm vỏ và phần trên cùng cứng của man-ti, bị chia thành các mảng kiến tạo. Mảng có thể mang cả lục địa lẫn đáy đại dương và dịch chuyển chậm trong thời gian địa chất.",
-          "summary": "Mảng kiến tạo có thể mang lục địa và đáy đại dương.",
+          "title": "Các địa mảng (mảng kiến tạo)",
+          "body": "Các mảng kiến tạo gồm phần lục địa và/hoặc đại dương, chuyển động rất chậm. Bảy mảng lớn thường học là Thái Bình Dương, Á–Âu, Ấn Độ–Ô-xtrây-li-a, châu Phi, Bắc Mĩ, Nam Mĩ và Nam Cực. Ở ranh giới, các mảng có thể tách ra, xô vào hoặc trượt cạnh nhau; nhiều động đất và núi lửa tập trung tại đây.",
+          "summary": "Các mảng chuyển động; ranh giới mảng gắn với nhiều hoạt động địa chất.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-plates"
-          ]
-        },
-        {
-          "id": "geo6-b10-t3",
-          "title": "Ranh giới mảng",
-          "body": "Hai mảng có thể tách xa, xô vào hoặc trượt ngang so với nhau. Chuyển động tại ranh giới liên quan sự hình thành núi, động đất và nhiều núi lửa, nhưng không phải mọi hiện tượng đều chỉ xảy ra đúng trên ranh giới.",
-          "summary": "Mảng có thể tách xa, xô vào hoặc trượt ngang.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-plates"
-          ]
+          ],
+          "id": "geo6-b10-sgk-2",
+          "headingLabel": "2. Các địa mảng (mảng kiến tạo)"
         }
       ],
       "takeaways": [
-        "Vỏ và thạch quyển không hoàn toàn giống nhau.",
-        "Mảng kiến tạo chuyển động chậm.",
-        "Ranh giới mảng là nơi hoạt động địa chất mạnh."
+        "Vỏ là lớp ngoài cùng và mỏng nhất.",
+        "Các mảng kiến tạo chuyển động chậm.",
+        "Nhiều động đất, núi lửa tập trung ở ranh giới mảng."
       ],
       "application": {
-        "title": "Đọc sơ đồ mảng",
-        "text": "Quan sát mũi tên trên sơ đồ ranh giới mảng và phân loại ba kiểu chuyển động. Sau đó liên hệ vị trí các đới núi lửa, động đất trên bản đồ, không suy ra dự báo thời điểm xảy ra thiên tai.",
+        "title": "Nhìn lược đồ mảng",
+        "text": "Tìm mảng Thái Bình Dương và mảng Á–Âu trên lược đồ. Cho biết ranh giới của chúng có trùng hoàn toàn đường bờ biển không.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-plates"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 129–130. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b11",
-      "overview": "Địa hình hình thành và biến đổi dưới tác động đồng thời của quá trình bên trong và bên ngoài Trái Đất.",
+      "overview": "Địa hình là kết quả phối hợp giữa quá trình nội sinh ở bên trong và quá trình ngoại sinh diễn ra trên bề mặt Trái Đất.",
       "objectives": [
-        "Phân biệt nội sinh với ngoại sinh.",
-        "Nêu các khâu của quá trình ngoại sinh.",
-        "Giải thích khái quát sự tạo núi."
+        "Nội sinh và ngoại sinh khác nhau ở nguồn tác động nào?",
+        "Núi được hình thành như thế nào?",
+        "Vì sao địa hình núi vẫn tiếp tục thay đổi?"
       ],
       "topics": [
         {
-          "id": "geo6-b11-t1",
-          "title": "Quá trình nội sinh",
-          "body": "Nội sinh có nguồn năng lượng từ bên trong Trái Đất, làm nâng hạ, uốn nếp hoặc đứt gãy các lớp đá. Hoạt động magma và chuyển động kiến tạo cũng góp phần tạo nên các dạng địa hình khác nhau.",
-          "summary": "Nội sinh sử dụng năng lượng từ bên trong Trái Đất.",
+          "title": "Quá trình nội sinh và quá trình ngoại sinh",
+          "body": "Nội sinh là quá trình phát sinh từ bên trong Trái Đất, có thể nâng lên, hạ xuống, uốn nếp hoặc làm đứt gãy các lớp đá. Ngoại sinh diễn ra ở bề mặt dưới tác động của nước, gió, nhiệt độ, sinh vật: phá huỷ đá, vận chuyển vật liệu rồi bồi tụ. Hai nhóm quá trình diễn ra đồng thời và cùng biến đổi địa hình.",
+          "summary": "Nội sinh tác động từ bên trong; ngoại sinh tác động ở bề mặt.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-plates",
             "g6-topo"
-          ]
+          ],
+          "id": "geo6-b11-sgk-1",
+          "headingLabel": "1. Quá trình nội sinh và quá trình ngoại sinh"
         },
         {
-          "id": "geo6-b11-t2",
-          "title": "Quá trình ngoại sinh",
-          "body": "Ngoại sinh tác động trên bề mặt qua phong hóa, bóc mòn, vận chuyển và bồi tụ. Nước, gió, băng và trọng lực làm biến đổi đá, di chuyển vật liệu rồi tích tụ ở nơi có điều kiện thích hợp.",
-          "summary": "Bồi tụ là sự tích tụ vật liệu được vận chuyển đến.",
+          "title": "Hiện tượng tạo núi",
+          "body": "Vận động kiến tạo làm các lớp đá bị uốn nếp, đứt gãy và nâng lên, tạo nên núi. Trong lúc đó, nước và các tác nhân bên ngoài bào mòn sườn, khoét sâu thung lũng và đưa vật liệu xuống thấp. Do vậy núi không phải địa hình bất biến: nó vừa có thể được nâng lên vừa bị phá huỷ theo thời gian.",
+          "summary": "Tạo núi gắn với nâng lên, uốn nếp, đứt gãy; ngoại sinh tiếp tục bào mòn.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-plates",
             "g6-topo"
-          ]
-        },
-        {
-          "id": "geo6-b11-t3",
-          "title": "Sự tạo núi",
-          "body": "Nhiều dãy núi hình thành khi các mảng xô vào nhau, làm đá bị nén ép và nâng lên. Trong khi nội sinh nâng địa hình, ngoại sinh tiếp tục bào mòn; hình dạng núi hiện tại là kết quả của nhiều quá trình lâu dài.",
-          "summary": "Địa hình núi tiếp tục bị ngoại sinh biến đổi.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-plates",
-            "g6-topo"
-          ]
+          ],
+          "id": "geo6-b11-sgk-2",
+          "headingLabel": "2. Hiện tượng tạo núi"
         }
       ],
       "takeaways": [
-        "Nội sinh có thể nâng và hạ địa hình.",
-        "Ngoại sinh vừa phá hủy vừa bồi đắp.",
-        "Địa hình biến đổi liên tục theo thời gian."
+        "Nội sinh thường làm tăng sự gồ ghề.",
+        "Ngoại sinh phá huỷ, vận chuyển và bồi tụ vật liệu.",
+        "Địa hình phản ánh tác động đồng thời của cả hai."
       ],
       "application": {
-        "title": "Nhận diện quá trình",
-        "text": "Với ảnh sườn núi và bãi bồi, hãy chỉ ra dấu hiệu bóc mòn, vận chuyển, bồi tụ. Chỉ mô tả điều thấy trong ảnh; muốn kết luận nguồn gốc nâng núi cần thêm sơ đồ hoặc tài liệu địa chất.",
+        "title": "Phân loại quá trình",
+        "text": "Xếp các hiện tượng sau vào nội sinh hoặc ngoại sinh: lớp đá bị uốn nếp; dòng sông mang phù sa; gió thổi cát tạo cồn.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-plates",
-          "g6-topo"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 131–132. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b12",
-      "overview": "Núi lửa và động đất là hiện tượng địa chất có thể gây thiệt hại, cần hiểu cơ chế và biết cách ứng phó.",
+      "overview": "Núi lửa và động đất là hai hiện tượng địa chất có thể làm biến đổi bề mặt và gây thiệt hại cho con người.",
       "objectives": [
-        "Mô tả núi lửa và động đất.",
-        "Liên hệ phân bố với ranh giới mảng.",
-        "Chọn hành động an toàn phù hợp."
+        "Núi lửa đưa những vật chất nào lên bề mặt?",
+        "Động đất có thể gây tác động gì?",
+        "Em cần làm gì khi có hướng dẫn ứng phó?"
       ],
       "topics": [
         {
-          "id": "geo6-b12-t1",
           "title": "Núi lửa",
-          "body": "Núi lửa là nơi vật chất nóng chảy, khí và tro từ bên trong có thể thoát ra bề mặt. Magma khi ra ngoài gọi là dung nham; nhiều núi lửa tập trung gần ranh giới mảng, một số hình thành ở điểm nóng.",
-          "summary": "Magma ra bề mặt được gọi là dung nham.",
+          "body": "Núi lửa hình thành khi vật chất nóng chảy từ bên trong đi lên và thoát ra bề mặt, mang theo khí, tro và dung nham. Núi lửa có thể tạo địa hình mới và đất phát triển trên đá núi lửa, nhưng phun trào cũng gây nguy hiểm cho khu dân cư. Khi có cảnh báo, cần tuân thủ hướng dẫn của cơ quan chức năng và tránh khu vực bị ảnh hưởng.",
+          "summary": "Núi lửa đưa vật chất nóng chảy, tro và khí lên mặt đất.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-plates"
-          ]
+          ],
+          "id": "geo6-b12-sgk-1",
+          "headingLabel": "1. Núi lửa"
         },
         {
-          "id": "geo6-b12-t2",
           "title": "Động đất",
-          "body": "Động đất là sự rung chuyển của mặt đất do năng lượng được giải phóng đột ngột, thường liên quan trượt trên đứt gãy. Sóng địa chấn truyền đi có thể làm hư hại công trình; không phải mọi động đất dưới biển đều tạo sóng thần.",
-          "summary": "Động đất thường liên quan trượt trên đứt gãy.",
+          "body": "Động đất là sự rung chuyển đột ngột của vỏ Trái Đất, thường do dịch chuyển trên đứt gãy. Tác động có thể gồm đổ công trình, sạt lở; động đất dưới biển trong điều kiện thích hợp có thể gây sóng thần. Khi đang rung lắc trong nhà, tìm chỗ che chắn vững, cúi thấp và bám giữ; sau đó làm theo hướng dẫn ứng phó tại địa phương.",
+          "summary": "Động đất là rung chuyển đột ngột, có thể gây nhiều dạng thiệt hại.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-plates"
-          ]
-        },
-        {
-          "id": "geo6-b12-t3",
-          "title": "Giảm thiệt hại",
-          "body": "Theo dõi hướng dẫn của cơ quan có trách nhiệm và biết nơi trú, lối thoát đã được hướng dẫn trước. Khi đang trong nhà có rung lắc, thực hiện cúi thấp, che chắn và bám giữ theo hướng dẫn an toàn, tránh kính và đồ có thể rơi.",
-          "summary": "Chuẩn bị trước giúp giảm rủi ro động đất.",
-          "sourceIds": [
+            "g6-reader-h26",
+            "g6-plates",
             "g6-quake-safe"
-          ]
+          ],
+          "id": "geo6-b12-sgk-2",
+          "headingLabel": "2. Động đất"
         }
       ],
       "takeaways": [
-        "Không đồng nhất magma với dung nham.",
-        "Nhiều động đất xảy ra gần ranh giới mảng.",
-        "Thực hành ứng phó theo hướng dẫn địa phương."
+        "Núi lửa phun dung nham, tro và khí.",
+        "Động đất thường liên quan đứt gãy.",
+        "Theo cảnh báo và hướng dẫn ứng phó tại địa phương."
       ],
       "application": {
-        "title": "Nhận diện nguy cơ",
-        "text": "Xem sơ đồ lớp học và đánh dấu vị trí có kính, tủ cao hoặc vật treo dễ rơi. Cùng giáo viên lập quy trình trú an toàn và tập luyện có tổ chức; không tự chạy ra ngoài khi đang rung lắc.",
+        "title": "Nhận diện hiện tượng",
+        "text": "Một bản tin mô tả tro, khí và dung nham thoát ra ở sườn núi. Đó là núi lửa hay động đất? Chỉ ra dấu hiệu giúp em xác định.",
         "sourceIds": [
-          "g6-quake-safe"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 133–134. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b13",
-      "overview": "Địa hình và khoáng sản thể hiện sự đa dạng của vỏ Trái Đất, đồng thời tạo điều kiện và giới hạn cho hoạt động con người.",
+      "overview": "Núi, đồi, cao nguyên và đồng bằng là những dạng địa hình chính; khoáng sản là tài nguyên được khai thác từ vỏ Trái Đất.",
       "objectives": [
-        "Phân biệt các dạng địa hình chính.",
-        "Nhận biết đặc điểm cao nguyên và đồng bằng.",
-        "Nêu cách sử dụng hợp lí khoáng sản."
+        "Nhận biết bốn dạng địa hình bằng dấu hiệu nào?",
+        "Độ cao tuyệt đối khác độ cao tương đối ra sao?",
+        "Khoáng sản được chia thành những nhóm nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b13-t1",
-          "title": "Núi và đồi",
-          "body": "Núi thường có độ cao và độ chia cắt lớn, sườn tương đối dốc; đồi thường thấp hơn và có đỉnh tròn, sườn thoải. Khi nhận dạng, cần kết hợp độ cao, hình dạng và mức chia cắt, không chỉ nhìn một con số đơn lẻ.",
-          "summary": "Nhận dạng địa hình cần kết hợp nhiều đặc điểm.",
+          "title": "Các dạng địa hình chính",
+          "body": "Phân biệt địa hình bằng độ cao, đỉnh, sườn và bề mặt; không chỉ nhìn một ảnh mà bỏ qua độ cao và vùng xung quanh.",
+          "summary": "Bốn dạng chính: núi, đồi, cao nguyên, đồng bằng.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-topo",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-topo"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Núi",
+              "body": "Núi nhô cao rõ so với xung quanh, thường có đỉnh, sườn và chân. Núi thường cao trên 500 m so với mực nước biển; sườn có thể dốc và bị chia cắt.",
+              "summary": "Núi cao, có đỉnh, sườn và chân.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "b) Đồi",
+              "body": "Đồi thấp hơn núi, độ cao tương đối thường không quá 200 m; đỉnh thường tròn và sườn thoải.",
+              "summary": "Đồi thường thấp, đỉnh tròn, sườn thoải.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "c) Cao nguyên",
+              "body": "Cao nguyên có bề mặt tương đối bằng phẳng hoặc gợn sóng nhưng ở độ cao lớn, thường trên 500 m, với sườn rìa dốc.",
+              "summary": "Cao nguyên tương đối bằng nhưng ở độ cao lớn.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "d) Đồng bằng",
+              "body": "Đồng bằng có bề mặt tương đối bằng phẳng hoặc hơi gợn sóng, phần lớn thấp dưới 200 m. Nhiều đồng bằng hình thành do phù sa bồi đắp.",
+              "summary": "Đồng bằng thường thấp và tương đối bằng phẳng.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            }
+          ],
+          "id": "geo6-b13-sgk-1",
+          "headingLabel": "1. Các dạng địa hình chính"
         },
         {
-          "id": "geo6-b13-t2",
-          "title": "Đồng bằng và cao nguyên",
-          "body": "Đồng bằng có bề mặt tương đối bằng phẳng hoặc gợn sóng nhẹ, thuận lợi cho nhiều hoạt động sinh sống. Cao nguyên cũng tương đối bằng phẳng nhưng nằm cao và thường có sườn khá dốc ở rìa.",
-          "summary": "Cao nguyên có bề mặt tương đối bằng phẳng ở độ cao lớn.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-topo",
-            "g6-land"
-          ]
-        },
-        {
-          "id": "geo6-b13-t3",
           "title": "Khoáng sản",
-          "body": "Khoáng sản là các khoáng vật, đá có ích được con người khai thác và sử dụng. Có thể phân nhóm năng lượng, kim loại và phi kim; nhiều loại hình thành rất lâu nên cần tiết kiệm, tái chế và hạn chế tác động khai thác.",
-          "summary": "Nhiều khoáng sản cần thời gian địa chất để hình thành.",
+          "body": "Khoáng sản là những tích tụ tự nhiên của khoáng vật, đá có ích được con người khai thác và sử dụng. Có nhóm năng lượng như than, dầu; nhóm kim loại như sắt, đồng; nhóm phi kim như đá vôi, cát. Mỏ là nơi khoáng sản tập trung. Tài nguyên này hình thành lâu dài nên phải khai thác hợp lí và tiết kiệm.",
+          "summary": "Khoáng sản gồm năng lượng, kim loại và phi kim; cần dùng tiết kiệm.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-topo",
+            "g6-reader-h26",
             "g6-land"
-          ]
+          ],
+          "id": "geo6-b13-sgk-2",
+          "headingLabel": "2. Khoáng sản"
         }
       ],
       "takeaways": [
-        "Bằng phẳng không đồng nghĩa với thấp.",
-        "Địa hình ảnh hưởng cách sử dụng đất.",
-        "Khai thác khoáng sản phải gắn bảo vệ môi trường."
+        "Độ cao cần gắn với hình dạng bề mặt.",
+        "Cao nguyên cao hơn nhưng có thể khá bằng phẳng.",
+        "Khoáng sản không phải nguồn vô hạn."
       ],
       "application": {
-        "title": "Đọc ảnh cảnh quan",
-        "text": "So sánh ảnh đồng bằng và cao nguyên bằng ba tiêu chí: bề mặt, độ cao, sườn rìa. Nếu ảnh không có dữ kiện độ cao, ghi rõ chưa đủ thông tin thay vì đoán tên dạng địa hình.",
+        "title": "So sánh địa hình",
+        "text": "Vì sao một vùng bề mặt bằng phẳng ở độ cao 800 m có thể là cao nguyên, không phải đồng bằng thấp?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-topo",
-          "g6-land"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 135–138. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b14",
-      "overview": "Đọc đường đồng mức và lát cắt giúp hình dung độ cao, độ dốc và hình dạng địa hình từ bản đồ.",
+      "overview": "Đường đồng mức và lát cắt giúp em đọc hình dạng, độ cao và độ dốc địa hình từ bản vẽ.",
       "objectives": [
-        "Đọc trị số và khoảng cao đều.",
-        "So sánh độ dốc trên cùng lược đồ.",
-        "Mô tả lát cắt theo đúng trục."
+        "Đường đồng mức nối những điểm nào?",
+        "Nhìn khoảng cách đường để nhận biết dốc ra sao?",
+        "Lát cắt cho em biết điều gì dọc một tuyến?"
       ],
       "topics": [
         {
-          "id": "geo6-b14-t1",
-          "title": "Đường đồng mức",
-          "body": "Đường đồng mức nối các điểm có cùng độ cao theo mốc quy định của bản đồ. Trước khi đọc, xác định đơn vị độ cao và khoảng cao đều giữa hai đường liên tiếp, không nhầm với khoảng cách nằm ngang.",
-          "summary": "Đường đồng mức nối các điểm có cùng độ cao.",
+          "title": "Đọc lược đồ địa hình tỉ lệ lớn",
+          "body": "Đường đồng mức nối các điểm có cùng độ cao. Đọc trị số ghi trên đường và khoảng cao đều để xác định độ cao các điểm. Các đường càng sít thì sườn thường càng dốc; càng thưa thì sườn càng thoải. Muốn nhận biết đỉnh và sườn, cần xét nhiều đường kề nhau thay vì chỉ một đường riêng lẻ.",
+          "summary": "Cùng đường là cùng độ cao; sít là dốc, thưa là thoải.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-topo"
-          ]
+          ],
+          "id": "geo6-b14-sgk-1",
+          "headingLabel": "1. Đọc lược đồ địa hình tỉ lệ lớn"
         },
         {
-          "id": "geo6-b14-t2",
-          "title": "Suy ra độ dốc",
-          "body": "Trên cùng lược đồ và cùng khoảng cao đều, đường đồng mức càng sít thì sườn thường càng dốc. Đường thưa cho thấy độ cao thay đổi chậm hơn theo khoảng cách nằm ngang; cần kiểm tra trị số để biết chiều lên hoặc xuống.",
-          "summary": "Đường đồng mức sít thường biểu hiện sườn dốc.",
+          "title": "Đọc lát cắt địa hình đơn giản",
+          "body": "Lát cắt thể hiện hình dạng địa hình dọc một tuyến. Đọc tên hai đầu, hướng tuyến, thang ngang và thang đứng; theo đường nét để xác định nơi cao, thấp, lên dốc hay xuống dốc. Ví dụ giả định: tuyến đi từ 200 m lên 600 m rồi xuống 300 m đã vượt một vùng cao trước khi hạ thấp.",
+          "summary": "Đọc hai đầu tuyến, hướng, thang độ cao rồi nhận xét dạng bề mặt.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-topo"
-          ]
-        },
-        {
-          "id": "geo6-b14-t3",
-          "title": "Đọc lát cắt",
-          "body": "Lát cắt địa hình mô tả sự thay đổi độ cao dọc một tuyến đã chọn. Đọc vị trí điểm đầu, điểm cuối, chiều dài và trục độ cao rồi nêu đỉnh, thung lũng; tỉ lệ đứng có thể khác tỉ lệ ngang.",
-          "summary": "Lát cắt cho thấy độ cao thay đổi dọc một tuyến.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-topo"
-          ]
+          ],
+          "id": "geo6-b14-sgk-2",
+          "headingLabel": "2. Đọc lát cắt địa hình đơn giản"
         }
       ],
       "takeaways": [
-        "Đọc khoảng cao đều trước khi nhận xét.",
-        "So sánh độ dốc trong cùng điều kiện bản đồ.",
-        "Kiểm tra cả hai trục của lát cắt."
+        "Đường đồng mức biểu hiện độ cao.",
+        "Khoảng cao đều là chênh lệch giữa hai đường kề.",
+        "Lát cắt cho biết hình dạng bề mặt dọc tuyến."
       ],
       "application": {
-        "title": "Thực hành đọc tuyến",
-        "text": "Chọn tuyến A–B trên lược đồ giáo viên cung cấp, ghi độ cao các điểm cắt đường đồng mức. Dựa vào thứ tự điểm để mô tả lên xuống và nêu đoạn dốc; chưa có lược đồ thì không tự tạo kết quả quan sát.",
+        "title": "Đọc độ cao",
+        "text": "Các đường đồng mức giả định cách nhau 100 m. Sau đường 300 m theo hướng lên đỉnh là 400 m hay 200 m? Vì sao?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-topo"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 139–140. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b15",
-      "overview": "Khí quyển bao quanh Trái Đất; sự chênh lệch khí áp cùng chuyển động của Trái Đất góp phần tạo nên các hệ thống gió.",
+      "overview": "Khí quyển gồm nhiều thành phần và nhiều tầng. Sự chênh lệch khí áp làm không khí chuyển động thành gió.",
       "objectives": [
-        "Nêu vai trò và cấu trúc cơ bản khí quyển.",
-        "Giải thích khái niệm khí áp.",
-        "Nhận biết hướng và các loại gió chính."
+        "Không khí gồm những thành phần và tầng nào?",
+        "Khối khí khác nhau về nhiệt và ẩm ra sao?",
+        "Khí áp liên quan đến gió như thế nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b15-t1",
-          "title": "Lớp vỏ khí",
-          "body": "Khí quyển là lớp khí bao quanh Trái Đất, chứa chủ yếu nitơ và ôxy cùng một lượng nhỏ các khí khác. Phần lớn hiện tượng thời tiết diễn ra trong tầng đối lưu, nơi có nhiều hơi nước và không khí chuyển động mạnh.",
-          "summary": "Phần lớn hiện tượng thời tiết diễn ra trong tầng đối lưu.",
+          "title": "Thành phần không khí gần bề mặt đất",
+          "body": "Không khí gần mặt đất chủ yếu gồm ni-tơ khoảng 78% và ô-xy khoảng 21%; phần còn lại gồm các khí khác. Hơi nước tuy chiếm tỉ lệ nhỏ, thay đổi theo nơi và thời gian nhưng rất quan trọng đối với mây, mưa và cân bằng nhiệt. Khí quyển cung cấp điều kiện thiết yếu cho sự sống.",
+          "summary": "Ni-tơ và ô-xy chiếm phần lớn không khí; hơi nước liên quan mây, mưa.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-weather",
-            "g6-wind"
-          ]
+            "g6-reader-h26",
+            "g6-weather"
+          ],
+          "id": "geo6-b15-sgk-1",
+          "headingLabel": "1. Thành phần không khí gần bề mặt đất"
         },
         {
-          "id": "geo6-b15-t2",
-          "title": "Khí áp",
-          "body": "Khí áp là sức ép của không khí lên một đơn vị diện tích bề mặt. Khí áp nhìn chung giảm theo độ cao; sự phân bố nhiệt và chuyển động không khí góp phần tạo các khu vực áp cao, áp thấp.",
-          "summary": "Khí áp nhìn chung giảm theo độ cao.",
+          "title": "Các tầng khí quyển",
+          "body": "Tầng đối lưu nằm sát mặt đất, chứa phần lớn không khí và hơi nước; nhiều hiện tượng thời tiết diễn ra ở đây. Phía trên là tầng bình lưu, có lớp ô-dôn hấp thụ phần lớn tia tử ngoại có hại. Cao hơn nữa là các tầng khí quyển trên cao, không khí ngày càng loãng.",
+          "summary": "Đối lưu gắn với thời tiết; bình lưu có lớp ô-dôn.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-weather",
-            "g6-wind"
-          ]
+            "g6-reader-h26",
+            "g6-weather"
+          ],
+          "id": "geo6-b15-sgk-2",
+          "headingLabel": "2. Các tầng khí quyển"
         },
         {
-          "id": "geo6-b15-t3",
-          "title": "Gió trên Trái Đất",
-          "body": "Chênh lệch khí áp tạo lực làm không khí chuyển động từ nơi áp cao về nơi áp thấp, đồng thời hướng còn chịu tác động khác. Các loại gió thường xuyên gồm Tín phong, Tây ôn đới và Đông cực; hướng gió được gọi theo phía gió thổi tới từ đó.",
-          "summary": "Hướng gió được gọi theo phía gió thổi tới từ đó.",
+          "title": "Các khối khí",
+          "body": "Khối khí là bộ phận không khí rộng lớn có tính chất nhiệt độ và độ ẩm tương đối đồng nhất. Theo nơi hình thành có khối khí nóng, lạnh; theo bề mặt hình thành có khối khí đại dương ẩm và khối khí lục địa khô hơn. Khi di chuyển, khối khí làm thời tiết nơi đi qua thay đổi.",
+          "summary": "Tính chất khối khí phụ thuộc nơi hình thành và thay đổi khi di chuyển.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-weather",
+            "g6-reader-h26",
+            "g6-weather"
+          ],
+          "id": "geo6-b15-sgk-3",
+          "headingLabel": "3. Các khối khí"
+        },
+        {
+          "title": "Khí áp. Các đai khí áp trên Trái Đất",
+          "body": "Khí áp là sức ép của không khí lên bề mặt. Trên Trái Đất có các đai khí áp thấp và cao phân bố xen kẽ khái quát theo vĩ độ: thấp ở Xích đạo, cao ở khoảng chí tuyến, thấp ở khoảng ôn đới và cao ở cực. Sự phân bố thực tế còn thay đổi theo lục địa, đại dương và mùa.",
+          "summary": "Các đai áp cao và thấp phân bố xen kẽ theo vĩ độ.",
+          "sourceIds": [
+            "g6-reader-h26",
             "g6-wind"
-          ]
+          ],
+          "id": "geo6-b15-sgk-4",
+          "headingLabel": "4. Khí áp. Các đai khí áp trên Trái Đất"
+        },
+        {
+          "title": "Gió. Các loại gió thổi thường xuyên trên Trái Đất",
+          "body": "Gió là không khí chuyển động từ nơi khí áp cao về nơi khí áp thấp. Do Trái Đất tự quay, hướng gió bị lệch. Ba loại gió thường xuyên là Tín phong, Tây ôn đới và Đông cực, thổi giữa các đai áp tương ứng. Tên gió thường chỉ hướng từ đó gió thổi tới nơi quan sát.",
+          "summary": "Chênh lệch khí áp tạo gió; ba hệ gió chính là Tín phong, Tây ôn đới, Đông cực.",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-wind"
+          ],
+          "id": "geo6-b15-sgk-5",
+          "headingLabel": "5. Gió. Các loại gió thổi thường xuyên trên Trái Đất"
         }
       ],
       "takeaways": [
-        "Đối lưu là tầng gần mặt đất.",
-        "Gió liên quan chênh lệch khí áp.",
-        "Gió đông thổi từ phía đông tới."
+        "Không khí chủ yếu là ni-tơ và ô-xy.",
+        "Thời tiết chủ yếu diễn ra ở tầng đối lưu.",
+        "Gió thổi từ áp cao về áp thấp và bị lệch hướng."
       ],
       "application": {
-        "title": "Đọc mũi tên gió",
-        "text": "Quan sát mũi tên gió từ Đông Bắc xuống Tây Nam và gọi tên gió theo nơi xuất phát. Dùng bản đồ khí áp để giải thích khái quát chuyển động; không lấy sơ đồ đơn giản làm dự báo thời tiết địa phương.",
+        "title": "Giải thích gió",
+        "text": "Hai nơi giả định có khí áp khác nhau. Nếu không xét các tác động khác, không khí chuyển động từ nơi áp cao hay áp thấp?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-weather",
-          "g6-wind"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 142–145. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b16",
-      "overview": "Nhiệt độ, hơi nước và sự ngưng tụ liên quan chặt chẽ trong quá trình hình thành mây và mưa.",
+      "overview": "Nhiệt độ cho biết mức nóng lạnh của không khí; hơi nước ngưng tụ tạo mây và có thể sinh mưa.",
       "objectives": [
-        "Đọc và tính nhiệt độ trung bình.",
-        "Giải thích ngưng tụ tạo mây.",
-        "Tính lượng mưa theo số liệu."
+        "Đo và tính nhiệt độ trung bình thế nào?",
+        "Mây và mưa hình thành ra sao?",
+        "Vì sao không phải nơi nào cũng mưa như nhau?"
       ],
       "topics": [
         {
-          "id": "geo6-b16-t1",
           "title": "Nhiệt độ không khí",
-          "body": "Nhiệt độ cho biết mức nóng lạnh của không khí và thường đo bằng độ C. Khi so sánh các nơi, cần dùng số đo cùng cách và thời điểm; nhiệt độ trung bình được tính từ các giá trị theo quy trình quan trắc đã chọn.",
-          "summary": "Nhiệt độ không khí thường đo bằng độ C.",
+          "body": "Nhiệt độ được đo bằng nhiệt kế, thường dùng đơn vị °C. Để tính nhiệt độ trung bình, cộng các giá trị đã đo rồi chia số lần đo. Nhiệt độ trên Trái Đất nhìn chung giảm từ Xích đạo về cực do góc chiếu sáng thay đổi, nhưng còn chịu ảnh hưởng của địa hình, lục địa và biển.",
+          "summary": "Đo bằng nhiệt kế; nhiệt độ trung bình là tổng các lần đo chia số lần.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-weather",
-            "g6-water"
-          ]
+            "g6-reader-h26",
+            "g6-weather"
+          ],
+          "id": "geo6-b16-sgk-1",
+          "headingLabel": "1. Nhiệt độ không khí"
         },
         {
-          "id": "geo6-b16-t2",
           "title": "Mây và mưa",
-          "body": "Hơi nước có thể ngưng tụ khi không khí lạnh đi đến điều kiện thích hợp, tạo giọt nước nhỏ hoặc tinh thể băng trong mây. Khi các hạt lớn đủ và rơi tới mặt đất, chúng tạo giáng thủy như mưa hoặc tuyết.",
-          "summary": "Mây gồm những giọt nước nhỏ hoặc tinh thể băng.",
+          "body": "Nước bốc hơi làm không khí có hơi nước. Khi không khí ẩm lạnh đi đủ mức, hơi nước ngưng tụ thành các giọt nhỏ hoặc tinh thể băng tạo mây; các hạt lớn lên có thể rơi thành mưa. Ẩm kế dùng xác định độ ẩm. Lượng mưa phân bố không đều: thường lớn ở vùng Xích đạo, nhỏ ở nhiều khu vực chí tuyến và vùng cực.",
+          "summary": "Không khí ẩm lạnh đi → ngưng tụ → mây; hạt đủ lớn có thể rơi thành mưa.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-weather",
             "g6-water"
-          ]
-        },
-        {
-          "id": "geo6-b16-t3",
-          "title": "Đọc lượng mưa",
-          "body": "Lượng mưa thường biểu thị bằng độ dày lớp nước đo được, đơn vị milimét. Tổng lượng mưa của một thời kì bằng cộng lượng mưa các khoảng thành phần; cần kiểm tra đủ số ngày hoặc số tháng trước khi cộng.",
-          "summary": "Lượng mưa thường tính bằng milimét.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-weather",
-            "g6-water"
-          ]
+          ],
+          "id": "geo6-b16-sgk-2",
+          "headingLabel": "2. Mây và mưa"
         }
       ],
       "takeaways": [
-        "Đo nhiệt độ cần đúng điều kiện.",
-        "Ngưng tụ khác với bốc hơi.",
-        "Tổng mưa là phép cộng theo thời gian."
+        "Nhiệt độ thể hiện mức nóng lạnh.",
+        "Hơi nước ngưng tụ tạo mây.",
+        "Nhiệt độ và lượng mưa thay đổi theo không gian."
       ],
       "application": {
-        "title": "Tính từ dữ liệu",
-        "text": "Với ba số đo nhiệt độ được cho 24°C, 27°C và 30°C, trung bình ba lần đo là 27°C. Chỉ gọi đó là trung bình ngày nếu đề bài xác nhận quy trình và các số đo đại diện cho ngày.",
+        "title": "Tính trung bình",
+        "text": "Dữ kiện giả định có ba lần đo nhiệt độ 20°C, 26°C và 23°C. Tính nhiệt độ trung bình của các lần đo.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-weather",
-          "g6-water"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 146–149. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b17",
-      "overview": "Thời tiết mô tả trạng thái ngắn hạn; khí hậu cho biết đặc trưng lâu dài và biến đổi của hệ thống khí hậu.",
+      "overview": "Thời tiết thay đổi trong thời gian ngắn, khí hậu phản ánh đặc điểm lâu dài. Biến đổi khí hậu làm nhiều đặc điểm đó thay đổi.",
       "objectives": [
-        "Phân biệt thời tiết với khí hậu.",
-        "Nêu biểu hiện của biến đổi khí hậu.",
-        "Phân biệt giảm nhẹ với thích ứng."
+        "Phân biệt thời tiết và khí hậu bằng yếu tố thời gian nào?",
+        "Năm đới khí hậu nằm ở đâu?",
+        "Biến đổi khí hậu có những biểu hiện gì?"
       ],
       "topics": [
         {
-          "id": "geo6-b17-t1",
-          "title": "Thời tiết và khí hậu",
-          "body": "Thời tiết là trạng thái khí quyển tại một nơi trong thời gian ngắn, thể hiện qua nhiệt độ, mưa, gió và các yếu tố khác. Khí hậu tổng hợp đặc trưng và sự biến thiên thời tiết qua thời gian dài, thường xét nhiều thập kỉ.",
-          "summary": "Khí hậu được xác định từ thông tin thời gian dài.",
+          "title": "Khái niệm về thời tiết và khí hậu",
+          "body": "Thời tiết là trạng thái khí quyển ở một nơi trong thời gian ngắn, thể hiện qua nhiệt độ, mưa, gió và các yếu tố khác. Khí hậu là đặc điểm thời tiết lâu dài, có tính quy luật của một nơi. Một ngày rét hoặc nắng nóng là hiện tượng thời tiết, chưa đủ để kết luận khí hậu của nơi đó thay đổi.",
+          "summary": "Thời tiết ngắn hạn; khí hậu là đặc điểm lâu dài.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-climate",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-climate"
+          ],
+          "id": "geo6-b17-sgk-1",
+          "headingLabel": "1. Khái niệm về thời tiết và khí hậu"
         },
         {
-          "id": "geo6-b17-t2",
+          "title": "Các đới khí hậu trên Trái Đất",
+          "body": "Khái quát có năm đới: một đới nóng giữa hai chí tuyến; hai đới ôn hoà giữa chí tuyến và vòng cực ở mỗi bán cầu; hai đới lạnh từ vòng cực đến cực. Đới nóng nhận nhiều nhiệt, đới lạnh nhận ít nhiệt, ôn hoà có sự thay đổi rõ theo mùa. Trong từng đới vẫn có nhiều khác biệt về mưa và nhiệt.",
+          "summary": "Năm đới gồm một nóng, hai ôn hoà và hai lạnh.",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-weather"
+          ],
+          "id": "geo6-b17-sgk-2",
+          "headingLabel": "2. Các đới khí hậu trên Trái Đất"
+        },
+        {
           "title": "Biến đổi khí hậu",
-          "body": "Biến đổi khí hậu là sự thay đổi kéo dài của các đặc trưng khí hậu. Sự gia tăng khí nhà kính do hoạt động con người là nguyên nhân chủ yếu của nóng lên toàn cầu hiện nay; một đợt lạnh riêng lẻ không phủ nhận xu thế này.",
-          "summary": "Một ngày bất thường không đủ chứng minh xu thế khí hậu.",
+          "body": "Biến đổi khí hậu là sự thay đổi kéo dài của khí hậu. Biểu hiện hiện nay gồm nhiệt độ trung bình toàn cầu tăng, băng tan, mực nước biển tăng và thay đổi nhiều hiện tượng cực đoan. Giảm phát thải giúp hạn chế tác động; thích ứng gồm sử dụng nước hợp lí, bảo vệ cây xanh và làm theo cảnh báo thiên tai tại nơi ở.",
+          "summary": "Biến đổi khí hậu có biểu hiện lâu dài; cần vừa giảm tác động vừa thích ứng.",
           "sourceIds": [
+            "g6-reader-h26",
             "g6-climate-evidence"
-          ]
-        },
-        {
-          "id": "geo6-b17-t3",
-          "title": "Hành động phù hợp",
-          "body": "Giảm nhẹ gồm các việc hạn chế phát thải và tăng hấp thụ khí nhà kính như tiết kiệm năng lượng, bảo vệ rừng. Thích ứng là điều chỉnh để giảm tổn thương, chẳng hạn chuẩn bị chống ngập hoặc thay đổi lịch sản xuất phù hợp.",
-          "summary": "Thích ứng nhằm giảm tổn thương trước tác động khí hậu.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-climate",
-            "g6-land"
-          ]
+          ],
+          "id": "geo6-b17-sgk-3",
+          "headingLabel": "3. Biến đổi khí hậu"
         }
       ],
       "takeaways": [
-        "Khí hậu không phải thời tiết một ngày.",
-        "Xu thế cần chuỗi số liệu dài.",
-        "Cần phối hợp giảm nhẹ và thích ứng."
+        "Một đợt thời tiết không đại diện cả khí hậu.",
+        "Ranh giới khái quát các đới là chí tuyến và vòng cực.",
+        "Ứng phó gồm giảm phát thải và thích ứng."
       ],
       "application": {
-        "title": "Phân loại hành động",
-        "text": "Xếp sử dụng điện tiết kiệm vào nhóm giảm nhẹ và chuẩn bị nơi tránh lũ vào nhóm thích ứng. Giải thích bằng tác dụng của mỗi việc, đồng thời nhận ra một hành động có thể đem lại nhiều lợi ích.",
+        "title": "Nhận diện thông tin",
+        "text": "“Chiều nay có mưa rào” và “nơi này có mùa khô kéo dài hằng năm” lần lượt là thông tin về thời tiết hay khí hậu?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-climate",
-          "g6-land"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 150–152. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b18",
-      "overview": "Biểu đồ khí hậu giúp nhận ra nhịp nóng lạnh và mưa khô trong năm khi đọc đúng hai đại lượng.",
+      "overview": "Biểu đồ nhiệt độ, lượng mưa cho thấy nhịp nóng lạnh và mưa khô trong năm của một địa điểm.",
       "objectives": [
-        "Đọc đúng các trục và đơn vị.",
-        "Tính biên độ nhiệt và tổng mưa.",
-        "Rút nhận xét có dẫn chứng."
+        "Đường và cột thể hiện đại lượng nào?",
+        "Biên độ nhiệt và tổng lượng mưa tính ra sao?",
+        "Nêu đặc điểm khí hậu từ biểu đồ như thế nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b18-t1",
-          "title": "Đọc cấu trúc biểu đồ",
-          "body": "Biểu đồ nhiệt độ, lượng mưa thường có trục ngang là tháng, đường biểu diễn nhiệt độ và cột thể hiện lượng mưa. Trước khi đọc số, kiểm tra chú giải vì cách bố trí hai trục tung và thang đo có thể khác nhau.",
-          "summary": "Cần kiểm tra chú giải và thang đo của biểu đồ.",
+          "title": "Hướng dẫn đọc biểu đồ nhiệt độ, lượng mưa",
+          "body": "Đọc tên địa điểm, các tháng và đơn vị của hai trục. Đường thường biểu hiện nhiệt độ, cột biểu hiện lượng mưa nhưng phải kiểm tra chú giải. Tìm tháng cao nhất, thấp nhất; tính biên độ nhiệt năm bằng nhiệt độ tháng cao nhất trừ thấp nhất; cộng 12 tháng để tính tổng lượng mưa năm.",
+          "summary": "Kiểm tra trục, đơn vị, cực trị, biên độ nhiệt và tổng lượng mưa.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-climate",
+            "g6-reader-h26",
             "g6-weather"
-          ]
+          ],
+          "id": "geo6-b18-sgk-1",
+          "headingLabel": "1. Hướng dẫn đọc biểu đồ nhiệt độ, lượng mưa"
         },
         {
-          "id": "geo6-b18-t2",
-          "title": "Tính các đại lượng",
-          "body": "Biên độ nhiệt năm bằng nhiệt độ trung bình tháng cao nhất trừ tháng thấp nhất. Tổng lượng mưa năm bằng tổng của mười hai tháng; không cộng nhiệt độ mười hai tháng rồi gọi kết quả là nhiệt độ trung bình năm.",
-          "summary": "Biên độ nhiệt năm bằng nhiệt độ tháng cao nhất trừ thấp nhất.",
+          "title": "Nội dung thực hành",
+          "body": "Nhận xét lần lượt nhiệt độ rồi lượng mưa, sau đó liên hệ bán cầu và đặc điểm khí hậu. Ví dụ giả định: tháng nóng nhất 30°C, tháng lạnh nhất 18°C thì biên độ là 12°C. Nếu cột mưa tập trung trong vài tháng, cần chỉ rõ thời kì mưa nhiều và khô hơn thay vì chỉ viết “mưa không đều”.",
+          "summary": "Nhận xét có trị số và nêu rõ thời kì nóng, lạnh, mưa, khô.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-climate",
+            "g6-reader-h26",
             "g6-weather"
-          ]
-        },
-        {
-          "id": "geo6-b18-t3",
-          "title": "Nhận xét có căn cứ",
-          "body": "Nêu tháng nóng, lạnh, mưa nhiều, mưa ít cùng các trị số minh họa. Chỉ kết luận mùa mưa, mùa khô theo tiêu chí được yêu cầu; một biểu đồ không có vị trí và thời kì chưa đủ để xác định chắc chắn địa danh.",
-          "summary": "Nhận xét cần đi kèm trị số minh họa.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-climate",
-            "g6-weather"
-          ]
+          ],
+          "id": "geo6-b18-sgk-2",
+          "headingLabel": "2. Nội dung thực hành"
         }
       ],
       "takeaways": [
-        "Đường nhiệt và cột mưa có đơn vị khác nhau.",
-        "Cộng mưa, lấy hiệu để tính biên độ nhiệt.",
-        "Không đoán địa danh chỉ từ dáng biểu đồ."
+        "Hai đại lượng có hai đơn vị khác nhau.",
+        "Biên độ nhiệt = tháng cao nhất − tháng thấp nhất.",
+        "Tổng mưa năm = cộng lượng mưa 12 tháng."
       ],
       "application": {
-        "title": "Thực hành theo bước",
-        "text": "Dùng biểu đồ giáo viên cung cấp, lập bảng tháng cao nhất và thấp nhất cho từng yếu tố rồi tính toán. Viết hai nhận xét có số liệu; ghi rõ những thông tin còn thiếu trước khi suy luận về kiểu khí hậu.",
+        "title": "Nhận xét dữ kiện",
+        "text": "Biểu đồ giả định có nhiệt độ cao nhất 28°C, thấp nhất 16°C. Tính biên độ và viết một câu nhận xét có số liệu.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-climate",
-          "g6-weather"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 153–154. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b19",
-      "overview": "Nước tồn tại ở nhiều kho chứa và luôn trao đổi qua các quá trình của vòng tuần hoàn nước.",
+      "overview": "Thuỷ quyển gồm toàn bộ nước trên Trái Đất; nước liên tục chuyển từ nơi này sang nơi khác trong vòng tuần hoàn.",
       "objectives": [
-        "Kể các thành phần thủy quyển.",
-        "Mô tả các khâu tuần hoàn nước.",
-        "Giải thích liên hệ nước và sinh hoạt."
+        "Nước trong thuỷ quyển có ở những đâu?",
+        "Nước chuyển giữa các thể ra sao?",
+        "Vòng tuần hoàn lớn nối biển với lục địa thế nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b19-t1",
-          "title": "Thủy quyển",
-          "body": "Thủy quyển gồm toàn bộ nước trên Trái Đất ở thể lỏng, rắn và khí. Nước có trong đại dương, sông hồ, băng, lòng đất, không khí và sinh vật; phần lớn tổng lượng nước là nước mặn trong đại dương.",
-          "summary": "Thủy quyển gồm nước ở thể lỏng, rắn và khí.",
+          "title": "Thuỷ quyển",
+          "body": "Thuỷ quyển gồm nước trong biển, đại dương, sông, hồ, băng tuyết, nước dưới đất và hơi nước trong khí quyển. Nước tồn tại ở thể lỏng, rắn và khí, phân bố không đều giữa các kho chứa. Phần lớn nước là nước mặn trong đại dương; nguồn nước ngọt có thể sử dụng trực tiếp chỉ là một phần nhỏ.",
+          "summary": "Thuỷ quyển gồm nước ở cả ba thể, trong nhiều kho chứa.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-water"
-          ]
+          ],
+          "id": "geo6-b19-sgk-1",
+          "headingLabel": "1. Thuỷ quyển"
         },
         {
-          "id": "geo6-b19-t2",
-          "title": "Vòng tuần hoàn lớn",
-          "body": "Năng lượng Mặt Trời thúc đẩy bốc hơi, còn trọng lực góp phần đưa nước trở lại và chảy về nơi thấp. Hơi nước được vận chuyển, ngưng tụ, tạo giáng thủy; nước trên đất chảy tràn hoặc thấm xuống rồi có thể trở về đại dương.",
-          "summary": "Nước trên đất có thể chảy tràn hoặc thấm xuống.",
+          "title": "Vòng tuần hoàn lớn của nước",
+          "body": "Năng lượng Mặt Trời làm nước bốc hơi; hơi nước được vận chuyển và ngưng tụ, tạo mưa hoặc tuyết. Nước trên lục địa có thể chảy trên mặt, thấm xuống đất, được sinh vật sử dụng rồi bốc hơi, hoặc trở về biển qua sông và nước ngầm. Nước luôn trao đổi giữa đại dương, khí quyển và lục địa.",
+          "summary": "Bốc hơi → ngưng tụ → mưa; nước chảy, thấm và trở lại các kho chứa.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-water"
-          ]
-        },
-        {
-          "id": "geo6-b19-t3",
-          "title": "Vai trò đối với đời sống",
-          "body": "Các kho nước liên hệ với nhau nên ô nhiễm hoặc khai thác ở một nơi có thể ảnh hưởng nơi khác. Lượng nước có thể sử dụng phụ thuộc chất lượng, mùa và khả năng tiếp cận, không chỉ tổng nước trong tự nhiên.",
-          "summary": "Khả năng dùng nước còn phụ thuộc chất lượng và mùa.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-water"
-          ]
+          ],
+          "id": "geo6-b19-sgk-2",
+          "headingLabel": "2. Vòng tuần hoàn lớn của nước"
         }
       ],
       "takeaways": [
-        "Nước liên tục trao đổi giữa các kho chứa.",
-        "Bốc hơi và ngưng tụ là hai quá trình khác nhau.",
-        "Bảo vệ nước cần xét cả lưu vực."
+        "Thuỷ quyển gồm cả nước mặt, nước ngầm và hơi nước.",
+        "Nước luân chuyển nhờ năng lượng Mặt Trời và trọng lực.",
+        "Nước mặn chiếm phần lớn tổng lượng nước."
       ],
       "application": {
-        "title": "Theo dấu một giọt nước",
-        "text": "Vẽ đường đi giả định từ biển qua mây, mưa, đất và sông trở về biển. Thêm một nhánh thấm xuống nước ngầm để thấy nước không chỉ di chuyển theo một tuyến duy nhất.",
+        "title": "Theo dấu giọt nước",
+        "text": "Viết một đường đi có thể có của giọt nước: từ biển lên khí quyển, tới lục địa rồi trở về biển. Gọi tên ít nhất ba quá trình.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-water"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 156–157. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b20",
-      "overview": "Sông, hồ, nước ngầm và băng hà là các thành phần nước trên lục địa có vai trò và đặc điểm khác nhau.",
+      "overview": "Nước trên lục địa tồn tại trong sông hồ, dưới mặt đất và trong băng hà; mỗi dạng có vai trò riêng đối với tự nhiên và con người.",
       "objectives": [
-        "Phân biệt sông với hồ.",
-        "Mô tả nước ngầm và băng hà.",
-        "Liên hệ khai thác với bảo vệ nước."
+        "Phụ lưu, chi lưu và lưu vực khác nhau thế nào?",
+        "Nước ngầm được hình thành ra sao?",
+        "Băng hà có vai trò gì?"
       ],
       "topics": [
         {
-          "id": "geo6-b20-t1",
-          "title": "Sông và hồ",
-          "body": "Sông là dòng nước chảy tương đối thường xuyên trong lòng dẫn; hệ thống sông gồm sông chính, phụ lưu và chi lưu. Hồ là vùng nước đọng trong chỗ trũng, có thể tự nhiên hoặc nhân tạo, chứa nước ngọt hoặc nước mặn.",
-          "summary": "Hệ thống sông gồm sông chính, phụ lưu và chi lưu.",
+          "title": "Sông, hồ",
+          "body": "Sông là dòng chảy tự nhiên tương đối thường xuyên trên bề mặt. Hệ thống sông gồm sông chính, phụ lưu và chi lưu; lưu vực là vùng đất cung cấp nước cho hệ thống ấy. Hồ là khoảng nước đọng tương đối rộng và sâu trong đất liền. Nước sông, hồ phục vụ sinh hoạt, sản xuất, giao thông, du lịch và hệ sinh thái; cần phối hợp các mục đích sử dụng.",
+          "summary": "Phụ lưu đưa nước vào, chi lưu đưa nước ra; lưu vực cung cấp nước cho hệ thống.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-water"
-          ]
+          ],
+          "id": "geo6-b20-sgk-1",
+          "headingLabel": "1. Sông, hồ"
         },
         {
-          "id": "geo6-b20-t2",
-          "title": "Nước ngầm",
-          "body": "Một phần nước mưa và nước mặt thấm xuống, tích trữ trong các lỗ rỗng, khe nứt của đất đá. Nước ngầm có thể cấp nước cho sông, hồ và giếng; khai thác quá mức hoặc ô nhiễm từ mặt đất có thể làm suy giảm nguồn này.",
-          "summary": "Nước ngầm nằm trong lỗ rỗng và khe nứt đất đá.",
+          "title": "Nước ngầm (nước dưới đất)",
+          "body": "Một phần nước mưa và nước mặt thấm vào các lớp đất đá rồi tích trữ dưới đất. Nước ngầm có thể chảy và góp nước cho sông, suối; cũng được khai thác bằng giếng. Khai thác quá mức có thể làm hạ mực nước và gây hệ quả môi trường, vì vậy phải sử dụng tiết kiệm và giữ nguồn thấm sạch.",
+          "summary": "Nước thấm và tích trữ trong đất đá tạo nguồn nước dưới đất.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-water"
-          ]
+          ],
+          "id": "geo6-b20-sgk-2",
+          "headingLabel": "2. Nước ngầm (nước dưới đất)"
         },
         {
-          "id": "geo6-b20-t3",
-          "title": "Băng hà và chế độ nước",
-          "body": "Băng hà hình thành từ tuyết tích tụ, nén chặt lâu dài và có thể dịch chuyển dưới trọng lực. Nước sông thay đổi theo nguồn cấp như mưa, băng tuyết tan và nước ngầm; cần hiểu mùa lũ, mùa cạn để sử dụng an toàn.",
-          "summary": "Chế độ nước sông phụ thuộc các nguồn cấp nước.",
+          "title": "Băng hà (sông băng)",
+          "body": "Ở vùng rất lạnh hoặc núi cao, tuyết tích tụ, nén chặt qua thời gian thành băng và có thể chuyển động chậm. Băng hà là kho dự trữ nước ngọt lớn, cung cấp nước tan theo mùa ở một số lưu vực. Sự thay đổi băng hà liên quan đến khí hậu và ảnh hưởng nguồn nước, địa hình, mực nước biển.",
+          "summary": "Băng hà hình thành từ tuyết tích tụ lâu dài và chuyển động chậm.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-water"
-          ]
+            "g6-reader-h26",
+            "g6-water",
+            "g6-climate-evidence"
+          ],
+          "id": "geo6-b20-sgk-3",
+          "headingLabel": "3. Băng hà (sông băng)"
         }
       ],
       "takeaways": [
-        "Phụ lưu đưa nước vào sông chính.",
-        "Nước ngầm cần được bảo vệ khỏi ô nhiễm.",
-        "Băng hà là kho nước ngọt quan trọng."
+        "Sông, hồ có nhiều mục đích sử dụng.",
+        "Nước dưới đất cần được bảo vệ khỏi ô nhiễm và khai thác quá mức.",
+        "Băng hà dự trữ nước ngọt."
       ],
       "application": {
-        "title": "Đọc hệ thống sông",
-        "text": "Trên sơ đồ giáo viên cung cấp, tô riêng sông chính, phụ lưu và chi lưu, đánh dấu hướng chảy. Dùng số liệu theo tháng để nêu mùa nước lớn; không suy chế độ nước chỉ từ chiều dài sông.",
+        "title": "Dùng nước tổng hợp",
+        "text": "Một hồ giả định vừa cấp nước sinh hoạt vừa tưới ruộng và nuôi cá. Nêu một lợi ích và một yêu cầu bảo vệ chất lượng nước.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-water"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 158–162. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b21",
-      "overview": "Biển và đại dương liên thông, có nước mặn và những dạng vận động ảnh hưởng tới khí hậu, sinh vật và đời sống ven bờ.",
+      "overview": "Biển và đại dương liên thông, có nước mặn và những dạng vận động như sóng, thuỷ triều, dòng biển.",
       "objectives": [
-        "Nhận biết các đại dương trên bản đồ.",
-        "Phân biệt sóng, triều, dòng biển.",
-        "Nêu yêu cầu bảo vệ môi trường biển."
+        "Biển và đại dương có liên hệ thế nào?",
+        "Độ muối và nhiệt độ nước biển thay đổi ra sao?",
+        "Phân biệt sóng, thuỷ triều, dòng biển bằng dấu hiệu nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b21-t1",
-          "title": "Không gian nước mặn",
-          "body": "Đại dương là các bộ phận lớn của đại dương thế giới liên thông với nhau, còn biển thường là bộ phận của đại dương. Độ muối và nhiệt độ nước thay đổi theo nơi và thời gian, liên quan bốc hơi, mưa, sông và băng.",
-          "summary": "Các đại dương liên thông với nhau.",
+          "title": "Đại dương thế giới",
+          "body": "Lớp nước mặn liên tục bao quanh các lục địa được gọi là đại dương thế giới, chiếm khoảng 71% bề mặt Trái Đất. Các đại dương liên thông với nhau; biển là bộ phận của đại dương gần hoặc ăn sâu vào lục địa. Đọc bản đồ để phân biệt vùng biển với lục địa và các eo biển nối chúng.",
+          "summary": "Đại dương thế giới là một hệ nước mặn liên thông.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-ocean"
-          ]
+          ],
+          "id": "geo6-b21-sgk-1",
+          "headingLabel": "1. Đại dương thế giới"
         },
         {
-          "id": "geo6-b21-t2",
-          "title": "Sóng và thủy triều",
-          "body": "Sóng biển là sự lan truyền dao động; sóng mặt thường do gió, trong khi sóng thần có cơ chế khác. Thủy triều là sự thay đổi mực nước có tính chu kì, chủ yếu do tác động hấp dẫn của Mặt Trăng và Mặt Trời.",
-          "summary": "Thủy triều liên quan lực hấp dẫn của Mặt Trăng và Mặt Trời.",
+          "title": "Độ muối, nhiệt độ của nước biển",
+          "body": "Độ muối trung bình của nước biển khoảng 35‰, nghĩa là khoảng 35 g muối trong 1 kg nước biển. Độ muối thay đổi theo bốc hơi, mưa và lượng nước sông đổ vào. Nhiệt độ nước biển bề mặt thường giảm từ vùng Xích đạo về cực, còn thay đổi theo mùa, độ sâu và dòng biển.",
+          "summary": "Độ muối và nhiệt độ không đồng đều giữa các vùng biển.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-ocean"
-          ]
+          ],
+          "id": "geo6-b21-sgk-2",
+          "headingLabel": "2. Độ muối, nhiệt độ của nước biển"
         },
         {
-          "id": "geo6-b21-t3",
-          "title": "Dòng biển và sử dụng",
-          "body": "Dòng biển là sự chuyển động có hướng của nước biển, chịu tác động của gió, chênh lệch mật độ và các yếu tố khác. Biển cung cấp tài nguyên, đường giao thông và góp phần điều hòa khí hậu, cần khai thác gắn bảo tồn.",
-          "summary": "Dòng biển là chuyển động có hướng của nước biển.",
+          "title": "Một số dạng vận động của nước biển và đại dương",
+          "body": "Sóng chủ yếu do gió truyền năng lượng làm mặt nước dao động. Thuỷ triều là sự lên xuống có quy luật của mực nước biển, gắn với lực hút của Mặt Trăng, Mặt Trời và chuyển động Trái Đất. Dòng biển là dòng nước di chuyển tương đối ổn định; dòng nóng và lạnh góp phần phân phối nhiệt và ảnh hưởng ven bờ.",
+          "summary": "Ba dạng vận động: sóng, thuỷ triều, dòng biển.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-ocean"
-          ]
+          ],
+          "id": "geo6-b21-sgk-3",
+          "headingLabel": "3. Một số dạng vận động của nước biển và đại dương"
         }
       ],
       "takeaways": [
-        "Không đồng nhất sóng với thủy triều.",
-        "Dòng biển vận chuyển nhiệt và nước.",
-        "Tài nguyên biển cần được bảo vệ."
+        "Nước biển có độ muối trung bình khoảng 35‰.",
+        "Sóng chủ yếu liên quan đến gió.",
+        "Dòng biển vận chuyển nước và nhiệt."
       ],
       "application": {
-        "title": "Đọc bản đồ dòng biển",
-        "text": "Chọn một dòng biển có chú giải nóng hoặc lạnh, mô tả hướng trên bản đồ. Liên hệ khả năng vận chuyển nhiệt và kiểm tra thêm gió, địa hình trước khi giải thích khí hậu của một bờ biển.",
+        "title": "Phân biệt vận động",
+        "text": "Hiện tượng mực nước ở cùng một bến biển lên rồi xuống theo chu kì trong ngày thuộc dạng vận động nào?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-ocean"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 163–166. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b22",
-      "overview": "Đất là một thành phần tự nhiên có độ phì, hình thành lâu dài nhờ tương tác của đá, khí hậu, sinh vật và các nhân tố khác.",
+      "overview": "Đất có các tầng, thành phần và tính chất khác nhau; hình thành do tác động phối hợp của nhiều nhân tố trong thời gian dài.",
       "objectives": [
-        "Nêu thành phần và độ phì đất.",
-        "Giải thích các nhân tố hình thành đất.",
-        "Đề xuất cách hạn chế thoái hóa đất."
+        "Đất có những tầng và thành phần nào?",
+        "Các nhân tố hình thành đất có vai trò gì?",
+        "Ba nhóm đất điển hình khác nhau ra sao?"
       ],
       "topics": [
         {
-          "id": "geo6-b22-t1",
-          "title": "Thành phần đất",
-          "body": "Đất gồm phần khoáng, chất hữu cơ, nước, không khí và sinh vật. Độ phì là khả năng cung cấp các điều kiện như nước, dinh dưỡng và không khí cho cây; không chỉ phụ thuộc màu sắc hoặc lượng phân bón.",
-          "summary": "Đất gồm cả vật chất khoáng và chất hữu cơ.",
+          "title": "Các tầng đất",
+          "body": "Đất là lớp vật chất tơi xốp trên bề mặt lục địa, có độ phì giúp thực vật sinh trưởng. Một phẫu diện thường cho thấy tầng chứa mùn ở trên, tầng tích tụ và lớp vật chất mẹ ở dưới. Độ dày, màu và ranh giới các tầng không giống nhau ở mọi nơi.",
+          "summary": "Đất có các tầng khác nhau; tầng trên thường giàu hữu cơ hơn.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-soil",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-soil"
+          ],
+          "id": "geo6-b22-sgk-1",
+          "headingLabel": "1. Các tầng đất"
         },
         {
-          "id": "geo6-b22-t2",
-          "title": "Hình thành đất",
-          "body": "Đá mẹ cung cấp vật chất khoáng, khí hậu tác động phong hóa và chế độ nước, sinh vật tạo và phân giải chất hữu cơ. Địa hình, thời gian và hoạt động con người cũng ảnh hưởng, vì vậy đất các nơi khác nhau về đặc tính.",
-          "summary": "Nhiều nhân tố cùng tham gia hình thành đất.",
+          "title": "Thành phần của đất",
+          "body": "Đất có chất khoáng, chất hữu cơ, nước và không khí. Chất khoáng có nguồn từ đá; chất hữu cơ từ xác sinh vật và sản phẩm phân huỷ. Nước và không khí trong lỗ hổng giúp rễ và sinh vật đất hoạt động. Độ phì liên quan đến khả năng cung cấp nước, chất dinh dưỡng và điều kiện cho cây.",
+          "summary": "Bốn thành phần chính: khoáng, hữu cơ, nước, không khí.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-soil",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-soil"
+          ],
+          "id": "geo6-b22-sgk-2",
+          "headingLabel": "2. Thành phần của đất"
         },
         {
-          "id": "geo6-b22-t3",
-          "title": "Sử dụng và bảo vệ",
-          "body": "Mất lớp phủ, canh tác không phù hợp hoặc ô nhiễm có thể làm đất bị xói mòn và suy giảm độ phì. Giữ cây che phủ, canh tác theo điều kiện địa hình và sử dụng chất bổ sung hợp lí giúp duy trì chức năng của đất.",
-          "summary": "Giữ lớp phủ thực vật giúp hạn chế xói mòn đất.",
+          "title": "Các nhân tố hình thành đất",
+          "body": "Đá mẹ cung cấp khoáng; khí hậu ảnh hưởng phong hoá và phân huỷ; sinh vật bổ sung hữu cơ; địa hình ảnh hưởng tích tụ và rửa trôi; thời gian giúp quá trình phát triển đất diễn ra. Hoạt động của con người có thể cải tạo đất hoặc làm đất thoái hoá, nên cần giữ lớp phủ và canh tác hợp lí.",
+          "summary": "Đá mẹ, khí hậu, sinh vật, địa hình và thời gian cùng hình thành đất.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-soil",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-soil"
+          ],
+          "id": "geo6-b22-sgk-3",
+          "headingLabel": "3. Các nhân tố hình thành đất"
+        },
+        {
+          "title": "Một số nhóm đất điển hình trên Trái Đất",
+          "body": "Đất đen thảo nguyên ôn đới thường giàu mùn; đất pôt-dôn ở nhiều vùng lạnh ẩm có tính chua, nghèo mùn; đất đỏ vàng nhiệt đới thường có màu do hợp chất sắt, nhôm và dễ bị rửa trôi khi mất lớp phủ. Tên nhóm đất gắn với điều kiện hình thành, không có nghĩa mọi nơi trong nhóm đều có chất lượng giống nhau.",
+          "summary": "Nhận biết đất đen, pôt-dôn và đỏ vàng theo đặc điểm khái quát.",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-soil"
+          ],
+          "id": "geo6-b22-sgk-4",
+          "headingLabel": "4. Một số nhóm đất điển hình trên Trái Đất"
         }
       ],
       "takeaways": [
-        "Đất không chỉ là đá vụn.",
-        "Độ phì là đặc tính quan trọng của đất.",
-        "Hình thành đất thường chậm hơn làm mất đất."
+        "Đất có độ phì, khác đá vụn đơn thuần.",
+        "Đất hình thành từ tương tác nhiều nhân tố.",
+        "Giữ lớp phủ giúp bảo vệ đất khỏi rửa trôi."
       ],
       "application": {
-        "title": "Quan sát có phương pháp",
-        "text": "Theo hướng dẫn giáo viên, quan sát mẫu đất an toàn về màu, độ ẩm và vật hữu cơ nhìn thấy. Ghi mô tả; không kết luận đất ô nhiễm hay đủ dinh dưỡng chỉ bằng mắt thường.",
+        "title": "Bảo vệ đất",
+        "text": "Vì sao sườn đồi bị chặt hết cây dễ mất lớp đất mặt hơn sườn đồi còn rừng?",
         "sourceIds": [
-          "g6-sgk",
-          "g6-soil",
-          "g6-land"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 168–170. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b23",
-      "overview": "Sinh vật đa dạng và phân bố theo điều kiện sống, đồng thời chính sinh vật cũng làm biến đổi môi trường.",
+      "overview": "Sinh vật trên Trái Đất rất đa dạng, sống cả dưới đại dương lẫn trên lục địa và thích nghi với điều kiện từng nơi.",
       "objectives": [
-        "Nêu biểu hiện đa dạng sinh vật.",
-        "Giải thích ảnh hưởng của điều kiện sống.",
-        "Nhận biết vai trò bảo vệ đa dạng sinh học."
+        "Sinh vật biển đa dạng do những điều kiện nào?",
+        "Các thảm thực vật trên lục địa khác nhau ra sao?",
+        "Động vật thích nghi với nơi sống như thế nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b23-t1",
-          "title": "Sự đa dạng sự sống",
-          "body": "Sinh vật sống trong nhiều môi trường từ đất, nước đến không khí gần mặt đất và trong cơ thể khác. Sự đa dạng thể hiện ở loài, đặc điểm và cách thích nghi; không thể đánh giá đầy đủ chỉ bằng những loài dễ nhìn thấy.",
-          "summary": "Sinh vật thích nghi với nhiều môi trường sống.",
+          "title": "Sự đa dạng của sinh vật dưới đại dương",
+          "body": "Đại dương có nhiều loài từ sinh vật rất nhỏ đến cá, rùa biển, thú biển và các quần xã san hô. Sự khác nhau về ánh sáng, nhiệt độ, độ muối, ô-xy và độ sâu tạo nên các môi trường sống khác nhau. Bởi vậy, sinh vật ven bờ, tầng nước mặt và biển sâu không hoàn toàn giống nhau.",
+          "summary": "Điều kiện nước và độ sâu khác nhau tạo nhiều môi trường sống biển.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-biome",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-ocean"
+          ],
+          "id": "geo6-b23-sgk-1",
+          "headingLabel": "1. Sự đa dạng của sinh vật dưới đại dương"
         },
         {
-          "id": "geo6-b23-t2",
-          "title": "Điều kiện phân bố",
-          "body": "Nhiệt, nước, ánh sáng, đất và quan hệ giữa các loài ảnh hưởng đến phân bố sinh vật. Khí hậu có vai trò lớn trên phạm vi rộng, còn địa hình và nguồn nước có thể làm sinh vật khác nhau trong cùng một khu vực.",
-          "summary": "Khí hậu ảnh hưởng lớn đến phân bố sinh vật.",
+          "title": "Sự đa dạng của sinh vật trên lục địa",
+          "body": "Thực vật phân hoá rõ theo nhiệt và ẩm: rừng mưa nhiệt đới, xa van, rừng lá rộng, rừng lá kim, thảo nguyên, đài nguyên. Động vật có những đặc điểm thích nghi với thức ăn, nhiệt độ và nơi ở: loài leo trèo trong rừng, loài chạy nhanh ở đồng cỏ, loài chịu lạnh ở vùng cực. Bảo vệ sinh cảnh giúp duy trì đa dạng sinh vật.",
+          "summary": "Thảm thực vật và động vật thay đổi theo điều kiện sống.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-biome",
-            "g6-land"
-          ]
-        },
-        {
-          "id": "geo6-b23-t3",
-          "title": "Quan hệ và bảo tồn",
-          "body": "Thực vật, động vật và vi sinh vật liên hệ qua thức ăn, nơi ở và các quá trình vật chất. Phá nơi sống hoặc đưa loài ngoại lai không phù hợp có thể làm mất cân bằng, vì vậy bảo vệ sinh vật cần bảo vệ cả môi trường sống.",
-          "summary": "Bảo vệ sinh vật cần bảo vệ môi trường sống.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-biome",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-biome"
+          ],
+          "id": "geo6-b23-sgk-2",
+          "headingLabel": "2. Sự đa dạng của sinh vật trên lục địa"
         }
       ],
       "takeaways": [
-        "Sự sống đa dạng ở nhiều cấp độ.",
-        "Phân bố sinh vật có quy luật và khác biệt địa phương.",
-        "Các loài có quan hệ trong hệ sinh thái."
+        "Sự sống có cả dưới nước và trên cạn.",
+        "Nhiệt, ẩm là những nhân tố quan trọng với thực vật.",
+        "Bảo vệ nơi sống góp phần bảo tồn sinh vật."
       ],
       "application": {
-        "title": "Khảo sát quanh trường",
-        "text": "Lập bảng các sinh vật quan sát được trong khu vực cho phép, ghi nơi gặp và điều kiện bóng râm, ẩm hoặc khô. Chỉ nhận xét trong phạm vi khảo sát; không tự ý bắt hay di chuyển sinh vật.",
+        "title": "Tìm mối liên hệ",
+        "text": "Chọn một loài sống ở rừng hoặc đồng cỏ và nêu một đặc điểm giúp nó thích nghi với nơi sống.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-biome",
-          "g6-land"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 171–172. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b24",
-      "overview": "Rừng nhiệt đới phát triển ở môi trường nóng, có đủ ẩm, với cấu trúc và thành phần sinh vật rất đa dạng.",
+      "overview": "Rừng nhiệt đới phát triển ở vùng nóng và đủ ẩm, có sinh vật phong phú nhưng đang chịu sức ép khai thác.",
       "objectives": [
-        "Mô tả điều kiện phát triển rừng.",
-        "Phân biệt rừng mưa với rừng gió mùa.",
-        "Giải thích ý nghĩa bảo vệ rừng."
+        "Vì sao rừng nhiệt đới phát triển mạnh?",
+        "Rừng mưa và rừng gió mùa khác nhau thế nào?",
+        "Mất rừng gây những hệ quả nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b24-t1",
-          "title": "Điều kiện và phân bố",
-          "body": "Rừng nhiệt đới thường gắn với vùng có nhiệt độ cao và lượng mưa khá lớn. Nơi mưa nhiều quanh năm thuận lợi cho rừng mưa xanh quanh năm; nơi mưa theo mùa có thể xuất hiện rừng nhiệt đới gió mùa với đặc điểm khác.",
-          "summary": "Rừng nhiệt đới gắn với điều kiện nóng và đủ ẩm.",
+          "title": "Đặc điểm rừng nhiệt đới",
+          "body": "Rừng nhiệt đới phân bố chủ yếu ở đới nóng. Nhiệt và ẩm thuận lợi làm cây phát triển, nhiều loài tạo thành cấu trúc nhiều tầng; dây leo và thực vật sống bám thường gặp. Rừng mưa nhiệt đới xanh tốt quanh năm ở nơi mưa nhiều; rừng nhiệt đới gió mùa có thay đổi theo mùa mưa, khô. Động vật rất phong phú.",
+          "summary": "Nóng ẩm tạo rừng nhiều tầng, đa dạng thực vật và động vật.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-biome",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-biome"
+          ],
+          "id": "geo6-b24-sgk-1",
+          "headingLabel": "1. Đặc điểm rừng nhiệt đới"
         },
         {
-          "id": "geo6-b24-t2",
-          "title": "Cấu trúc và sinh vật",
-          "body": "Rừng mưa nhiệt đới thường có nhiều tầng cây, tán dày, dây leo và thực vật sống bám. Nhiều loài động vật sử dụng các tầng rừng khác nhau, tạo nên mạng lưới quan hệ sống phong phú.",
-          "summary": "Rừng mưa nhiệt đới thường có nhiều tầng cây.",
+          "title": "Bảo vệ rừng nhiệt đới",
+          "body": "Rừng giữ đất, điều hoà nước, lưu trữ các-bon và là nơi sống của nhiều loài. Chặt phá, đốt rừng lấy đất, khai thác quá mức làm mất sinh cảnh và tăng nguy cơ xói mòn. Bảo vệ rừng hiện có, sử dụng lâm sản hợp lí, phòng cháy và phục hồi nơi suy thoái giúp gìn giữ các chức năng ấy.",
+          "summary": "Giữ rừng hiện có và phục hồi rừng giúp bảo vệ đất, nước, sinh vật.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-biome",
             "g6-land"
-          ]
-        },
-        {
-          "id": "geo6-b24-t3",
-          "title": "Vai trò và sức ép",
-          "body": "Rừng lưu giữ các-bon, góp phần điều hòa nước, giữ đất và bảo vệ nơi sống của nhiều loài. Chặt phá hoặc làm rừng bị chia cắt có thể suy giảm những chức năng này; bảo vệ rừng cần gắn sinh kế phù hợp của cộng đồng.",
-          "summary": "Rừng góp phần giữ đất và điều hòa nước.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-biome",
-            "g6-land"
-          ]
+          ],
+          "id": "geo6-b24-sgk-2",
+          "headingLabel": "2. Bảo vệ rừng nhiệt đới"
         }
       ],
       "takeaways": [
-        "Không phải mọi rừng nhiệt đới đều giống nhau.",
-        "Cấu trúc nhiều tầng tạo nhiều nơi sống.",
-        "Giữ rừng giúp bảo vệ đất, nước và sinh vật."
+        "Rừng nhiệt đới gắn với điều kiện nóng, ẩm.",
+        "Rừng là hệ sinh thái nhiều loài, nhiều tầng.",
+        "Bảo vệ rừng đồng thời bảo vệ đất và nước."
       ],
       "application": {
-        "title": "Đọc ảnh rừng",
-        "text": "Quan sát ảnh có chú thích nguồn và xác định tầng cây, dây leo hoặc khoảng rừng bị chia cắt. Phân biệt dấu hiệu nhìn thấy với giả thuyết về nguyên nhân; cần thêm thông tin trước khi kết luận tình trạng toàn khu rừng.",
+        "title": "Giải thích vai trò",
+        "text": "Sau khi rừng trên sườn dốc bị mất, dòng nước sau mưa trở nên đục hơn. Hãy giải thích bằng vai trò giữ đất của rừng.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-biome",
-          "g6-land"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 173–174. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b25",
-      "overview": "Các đới thiên nhiên phân bố khái quát theo vĩ độ nhưng còn chịu ảnh hưởng của địa hình và nhiều yếu tố địa phương.",
+      "overview": "Các đới thiên nhiên phân bố khái quát theo vĩ độ, từ nóng quanh Xích đạo đến lạnh gần hai cực.",
       "objectives": [
-        "Xác định đới nóng, ôn hòa, lạnh.",
-        "Liên hệ nhiệt ẩm với cảnh quan.",
-        "Nhận ra giới hạn của sơ đồ đới."
+        "Ba nhóm đới nằm ở đâu?",
+        "Vì sao trong đới nóng có cả rừng và hoang mạc?",
+        "Thiên nhiên đới lạnh có đặc điểm gì?"
       ],
       "topics": [
         {
-          "id": "geo6-b25-t1",
           "title": "Đới nóng",
-          "body": "Đới nóng nằm khái quát giữa hai chí tuyến, nhận nhiều năng lượng Mặt Trời trong năm. Do lượng mưa khác nhau, trong đới có thể gặp rừng mưa, xa van hoặc hoang mạc, nên nóng không đồng nghĩa với nơi nào cũng ẩm.",
-          "summary": "Đới nóng có nhiều cảnh quan khác nhau.",
+          "body": "Đới nóng nằm chủ yếu giữa hai chí tuyến, nhận nhiều nhiệt quanh năm. Lượng mưa khác nhau làm thiên nhiên đa dạng: có rừng mưa, rừng gió mùa, xa van và hoang mạc. Vì vậy không phải toàn bộ đới nóng đều ẩm ướt hoặc có rừng rậm.",
+          "summary": "Đới nóng nhiều nhiệt nhưng khác biệt lớn về ẩm.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-biome"
-          ]
+          ],
+          "id": "geo6-b25-sgk-1",
+          "headingLabel": "1. Đới nóng"
         },
         {
-          "id": "geo6-b25-t2",
-          "title": "Đới ôn hòa và lạnh",
-          "body": "Đới ôn hòa nằm khái quát giữa chí tuyến và vòng cực, có sự thay đổi theo mùa khá rõ. Đới lạnh ở phía cực của vòng cực có nhiệt độ thấp, mùa sinh trưởng ngắn; sinh vật có những cách thích nghi với giá lạnh.",
-          "summary": "Đới ôn hòa có sự thay đổi theo mùa khá rõ.",
+          "title": "Đới ôn hoà",
+          "body": "Hai đới ôn hoà ở giữa chí tuyến và vòng cực. Nhiệt độ thay đổi theo mùa rõ hơn đới nóng, thiên nhiên phân hoá thành rừng lá rộng, hỗn hợp, lá kim, thảo nguyên và cả hoang mạc ở nơi khô. Khoảng cách tới biển, dòng biển và địa hình làm các nơi cùng vĩ độ vẫn khác nhau.",
+          "summary": "Ôn hoà có mùa rõ và nhiều kiểu cảnh quan.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-biome"
-          ]
+          ],
+          "id": "geo6-b25-sgk-2",
+          "headingLabel": "2. Đới ôn hoà"
         },
         {
-          "id": "geo6-b25-t3",
-          "title": "Phân hóa thực tế",
-          "body": "Ranh giới thiên nhiên không luôn trùng chính xác các đường vĩ tuyến trên sơ đồ. Độ cao, khoảng cách tới biển và dòng biển làm nhiệt ẩm khác nhau; trên núi cao có thể xuất hiện những cảnh quan lạnh dù ở vĩ độ thấp.",
-          "summary": "Độ cao có thể làm thay đổi cảnh quan thiên nhiên.",
+          "title": "Đới lạnh",
+          "body": "Hai đới lạnh ở gần các cực, quanh năm nhận ít nhiệt; mùa hạ ngắn, nhiều nơi băng tuyết bao phủ. Ở rìa ấm hơn có đài nguyên với rêu, địa y, cây thấp; sinh vật phải thích nghi với lạnh và nguồn thức ăn theo mùa. Địa hình núi cao ở các đới khác cũng có thể mang cảnh quan lạnh theo độ cao.",
+          "summary": "Đới lạnh ít nhiệt; sinh vật thích nghi với điều kiện khắc nghiệt.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-biome"
-          ]
+          ],
+          "id": "geo6-b25-sgk-3",
+          "headingLabel": "3. Đới lạnh"
         }
       ],
       "takeaways": [
-        "Vĩ độ là cơ sở phân đới khái quát.",
-        "Mưa tạo khác biệt trong cùng đới.",
-        "Cần xét cả địa hình và ảnh hưởng biển."
+        "Nhiệt và ẩm cùng quyết định cảnh quan.",
+        "Ôn hoà không có nghĩa mọi nơi đều giống nhau.",
+        "Các đới là phân chia khái quát theo vĩ độ."
       ],
       "application": {
-        "title": "So sánh hai cảnh quan",
-        "text": "Chọn hai cảnh quan cùng đới nóng nhưng khác lượng mưa từ tư liệu được cung cấp. Mô tả khác biệt thực vật và giải thích bằng nguồn nước, tránh suy rằng mọi nơi gần Xích đạo đều giống hệt nhau.",
+        "title": "So sánh đới",
+        "text": "Nêu hai khác biệt giữa đới nóng và đới lạnh về nhiệt độ và thảm thực vật.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-biome"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 175–176. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b26",
-      "overview": "Tìm hiểu tự nhiên địa phương cần câu hỏi rõ, thông tin có nguồn và cách khảo sát phù hợp với điều kiện an toàn.",
+      "overview": "Thực hành này giúp em quan sát và mô tả một thành phần tự nhiên ngay tại nơi mình sống.",
       "objectives": [
-        "Lập kế hoạch khảo sát nhỏ.",
-        "Ghi thông tin theo tiêu chí thống nhất.",
-        "Trình bày nhận xét có giới hạn."
+        "Em sẽ tìm hiểu thành phần tự nhiên nào?",
+        "Ghi nhận xét bằng những dấu hiệu cụ thể ra sao?",
+        "Trình bày kết quả quan sát như thế nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b26-t1",
-          "title": "Lập kế hoạch",
-          "body": "Chọn phạm vi nhỏ và vấn đề cụ thể như cây xanh hoặc đặc điểm nguồn nước gần trường. Xác định câu hỏi, thời gian, công cụ, phân công và tuyến khảo sát được giáo viên cho phép, đồng thời dự kiến cách ghi kết quả.",
-          "summary": "Khảo sát cần câu hỏi và phạm vi cụ thể.",
+          "title": "Gợi ý một số nội dung",
+          "body": "Em có thể chọn địa hình, khí hậu, sông ngòi, đất hoặc sinh vật của địa phương. Chỉ cần một nội dung vừa sức: ví dụ mô tả địa hình cao thấp quanh trường, đặc điểm một con suối, hoặc các loại cây trong sân. Mỗi nhận xét nên gắn với một vị trí và dấu hiệu cụ thể em quan sát được.",
+          "summary": "Chọn một thành phần tự nhiên quen thuộc và mô tả rõ địa điểm.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-topo",
+            "g6-weather"
+          ],
+          "id": "geo6-b26-sgk-1",
+          "headingLabel": "1. Gợi ý một số nội dung"
         },
         {
-          "id": "geo6-b26-t2",
-          "title": "Thu thập thông tin",
-          "body": "Ghi vị trí, ngày giờ, điều kiện quan sát và nguồn tài liệu cho mỗi thông tin. Dùng ảnh, bản đồ hoặc bảng ghi theo cùng tiêu chí; không lấy một lần nhìn thấy nước đục làm bằng chứng chắc chắn về nguyên nhân ô nhiễm.",
-          "summary": "Mỗi quan sát cần ghi vị trí và thời gian.",
+          "title": "Cách thức tiến hành",
+          "body": "Chọn điểm quan sát an toàn, chuẩn bị sổ, bút và bản đồ nếu có; thực hiện cùng nhóm hoặc người phụ trách theo kế hoạch lớp. Ghi điều nhìn thấy, vẽ sơ đồ hoặc chụp ảnh khi được phép rồi trình bày kết quả ngắn gọn. Ví dụ giả định: “Sân phía bắc thấp hơn sân phía nam; sau mưa có vũng nước ở chỗ thấp”.",
+          "summary": "Quan sát → ghi chép → sắp xếp → trình bày kết quả.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv",
-            "g6-land"
-          ]
-        },
-        {
-          "id": "geo6-b26-t3",
-          "title": "Giải thích và báo cáo",
-          "body": "Sắp xếp dữ liệu theo địa hình, khí hậu, nước, đất hoặc sinh vật tùy câu hỏi. Trình bày điều đã thấy, giải thích có căn cứ và nêu phần chưa xác định; nếu chưa khảo sát thì chỉ lập kế hoạch, không viết kết quả như thật.",
-          "summary": "Báo cáo cần phân biệt quan sát với suy luận.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-sgv",
-            "g6-land"
-          ]
+            "g6-reader-h26",
+            "g6-map"
+          ],
+          "id": "geo6-b26-sgk-2",
+          "headingLabel": "2. Cách thức tiến hành"
         }
       ],
       "takeaways": [
-        "Chọn phạm vi vừa sức.",
-        "Ghi bằng chứng và nguồn.",
-        "Không tạo kết quả khảo sát khi chưa làm."
+        "Chọn phạm vi nhỏ, gần gũi.",
+        "Phân biệt quan sát thực tế với suy đoán.",
+        "Đi thực địa theo kế hoạch an toàn của lớp."
       ],
       "application": {
-        "title": "Phiếu khảo sát",
-        "text": "Thiết kế bảng gồm địa điểm, thời gian, đặc điểm tự nhiên và bằng chứng. Hoàn thiện kế hoạch cùng giáo viên rồi mới thu thập; sau khảo sát chọn hai nhận xét có dữ liệu hỗ trợ.",
+        "title": "Quan sát sân trường",
+        "text": "Chọn một góc sân trường. Vẽ vị trí và ghi ba đặc điểm tự nhiên quan sát được; có thể dùng ảnh được phép chụp để minh hoạ.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-sgv",
-          "g6-land"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 177–178. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b27",
-      "overview": "Dân số và mật độ cho biết những mặt khác nhau của quy mô và phân bố con người trên Trái Đất.",
+      "overview": "Dân số cho biết số người, mật độ giúp so sánh mức tập trung và bản đồ cho thấy dân cư phân bố không đều.",
       "objectives": [
-        "Phân biệt dân số với mật độ.",
-        "Tính mật độ từ dữ liệu đã cho.",
-        "Giải thích phân bố dân cư không đều."
+        "Dân số thế giới biến động như thế nào?",
+        "Tính mật độ và giải thích phân bố dân cư ra sao?",
+        "Xác định các thành phố lớn trên bản đồ thế nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b27-t1",
-          "title": "Quy mô và biến động",
-          "body": "Dân số là số người cư trú trong một lãnh thổ tại thời điểm xác định. Dân số biến đổi do sinh, tử và di cư; khi so sánh số liệu phải kiểm tra cùng thời điểm, phạm vi và cách thống kê.",
-          "summary": "Dân số gắn với lãnh thổ và thời điểm xác định.",
+          "title": "Dân số trên thế giới",
+          "body": "Dân số thế giới là tổng số người sinh sống trên Trái Đất ở một thời điểm. Dân số đã tăng nhiều qua lịch sử, nhưng tốc độ tăng thay đổi theo giai đoạn và quốc gia. Biểu đồ SGK dùng mốc 2018 khoảng 7,6 tỉ người; đó là số liệu lịch sử, không phải số dân của năm em đang học.",
+          "summary": "Đọc số dân luôn kèm thời điểm; xu hướng tăng không có nghĩa tăng đều.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-pop",
-            "g6-density"
-          ]
+            "g6-reader-h26",
+            "g6-pop"
+          ],
+          "id": "geo6-b27-sgk-1",
+          "headingLabel": "1. Dân số trên thế giới"
         },
         {
-          "id": "geo6-b27-t2",
-          "title": "Mật độ dân số",
-          "body": "Mật độ dân số được tính bằng dân số chia diện tích lãnh thổ, thường dùng người trên kilômét vuông. Một nơi đông dân chưa chắc có mật độ cao hơn nơi ít dân nếu diện tích của nó lớn hơn nhiều.",
-          "summary": "Mật độ dân số bằng dân số chia diện tích.",
+          "title": "Phân bố dân cư thế giới",
+          "body": "Mật độ dân số = số dân / diện tích, đơn vị người/km². Dân cư thường đông ở đồng bằng, ven biển và nơi thuận lợi về việc làm, giao thông; thưa ở nhiều vùng lạnh giá, khô hạn hoặc núi cao. Điều kiện tự nhiên và kinh tế–xã hội cùng ảnh hưởng, nên không thể chỉ dùng khí hậu để giải thích mọi nơi.",
+          "summary": "Phân bố dân cư không đều; mật độ dùng để so sánh mức tập trung.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-pop",
+            "g6-reader-h26",
             "g6-density"
-          ]
+          ],
+          "id": "geo6-b27-sgk-2",
+          "headingLabel": "2. Phân bố dân cư thế giới"
         },
         {
-          "id": "geo6-b27-t3",
-          "title": "Phân bố dân cư",
-          "body": "Dân cư phân bố không đều do tác động kết hợp của tự nhiên, lịch sử, kinh tế và hạ tầng. Đồng bằng, ven biển hoặc nơi nhiều việc làm thường thu hút dân cư; công nghệ và giao thông có thể thay đổi sức hấp dẫn của một nơi.",
-          "summary": "Phân bố dân cư chịu nhiều nhóm nhân tố.",
+          "title": "Một số thành phố đông dân nhất trên thế giới",
+          "body": "Các thành phố lớn là nơi tập trung dân cư, việc làm và dịch vụ. Bản đồ trong SGK cho thấy nhiều thành phố đông dân nằm ở châu Á; các ví dụ quen thuộc gồm Tô-ky-ô, Đê-li, Thượng Hải. Khi xếp hạng phải đọc cùng năm và cách xác định phạm vi thành phố, không trộn số dân nội thành với toàn vùng đô thị.",
+          "summary": "Xác định vị trí thành phố và đọc số liệu đúng năm, đúng phạm vi.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-pop",
-            "g6-density"
-          ]
+            "g6-reader-h26",
+            "g6-pop"
+          ],
+          "id": "geo6-b27-sgk-3",
+          "headingLabel": "3. Một số thành phố đông dân nhất trên thế giới"
         }
       ],
       "takeaways": [
-        "Ghi năm của mọi số liệu dân số.",
-        "Quy mô và mật độ là hai chỉ tiêu khác nhau.",
-        "Không giải thích phân bố chỉ bằng tự nhiên."
+        "Dân số cần có mốc thời gian.",
+        "Mật độ = người / km².",
+        "Dân cư và thành phố tập trung không đều."
       ],
       "application": {
-        "title": "Bài toán mật độ",
-        "text": "Với lãnh thổ giả định có 60 000 người và diện tích 200 km², mật độ là 300 người/km². Giải thích vì sao kết quả này không cho biết mọi điểm trong lãnh thổ đều đông như nhau.",
+        "title": "Tính mật độ",
+        "text": "Khu vực giả định có 120 000 người và diện tích 300 km². Tính mật độ dân số; cho biết kết quả nói lên điều gì.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-pop",
-          "g6-density"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 180–183. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b28",
-      "overview": "Thiên nhiên cung cấp điều kiện sống và tài nguyên, còn hoạt động con người có thể làm môi trường thay đổi theo nhiều hướng.",
+      "overview": "Thiên nhiên tác động đến đời sống, sản xuất; ngược lại, con người cũng làm thiên nhiên thay đổi.",
       "objectives": [
-        "Nêu vai trò thiên nhiên với con người.",
-        "Phân tích tác động hai chiều.",
-        "Nhận biết cách ứng xử phù hợp."
+        "Thiên nhiên cung cấp những điều kiện nào?",
+        "Hoạt động con người biến đổi thiên nhiên ra sao?",
+        "Vì sao nói mối quan hệ là hai chiều?"
       ],
       "topics": [
         {
-          "id": "geo6-b28-t1",
-          "title": "Thiên nhiên cung cấp điều kiện",
-          "body": "Không khí, nước, đất, sinh vật và các nguồn năng lượng tạo điều kiện sống, sản xuất của con người. Điều kiện tự nhiên vừa đem lại thuận lợi vừa có giới hạn và rủi ro, nên sử dụng tài nguyên cần hiểu đặc điểm từng nơi.",
-          "summary": "Thiên nhiên cung cấp điều kiện sống và sản xuất.",
+          "title": "Tác động của thiên nhiên đến con người",
+          "body": "Nhiệt, nước, đất, địa hình và sinh vật cung cấp điều kiện sống, nguyên liệu và không gian sản xuất. Khí hậu ảnh hưởng trang phục, nhà ở và mùa vụ; địa hình ảnh hưởng đường sá và canh tác. Thiên nhiên cũng có giới hạn và hiểm hoạ như hạn, bão, lũ, nên con người cần thích nghi và phòng tránh.",
+          "summary": "Thiên nhiên vừa tạo điều kiện, vừa đặt ra khó khăn cho đời sống và sản xuất.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-land",
-            "g6-water"
-          ]
+            "g6-weather"
+          ],
+          "id": "geo6-b28-sgk-1",
+          "headingLabel": "1. Tác động của thiên nhiên đến con người"
         },
         {
-          "id": "geo6-b28-t2",
-          "title": "Con người làm biến đổi",
-          "body": "Xây dựng, canh tác, khai thác và tiêu dùng có thể làm thay đổi địa hình, nước, đất và nơi sống của sinh vật. Con người cũng có thể phục hồi rừng, xử lí nước thải và bảo vệ đất; tác động phụ thuộc cách tổ chức hoạt động.",
-          "summary": "Hoạt động con người có thể cải thiện hoặc làm suy giảm môi trường.",
+          "title": "Tác động của con người tới thiên nhiên",
+          "body": "Canh tác, xây dựng, khai thác tài nguyên làm thay đổi đất, nước, sinh vật và cảnh quan. Tác động có thể tiêu cực như ô nhiễm, mất rừng, xói mòn; cũng có thể tích cực như phục hồi rừng, xử lí nước thải, bảo vệ sinh cảnh. Mối quan hệ là hai chiều: biến đổi thiên nhiên lại ảnh hưởng cuộc sống con người.",
+          "summary": "Con người có thể làm suy thoái hoặc cải thiện thiên nhiên.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-land",
             "g6-water"
-          ]
-        },
-        {
-          "id": "geo6-b28-t3",
-          "title": "Quan hệ nhân quả",
-          "body": "Một thay đổi như giảm cây xanh có thể ảnh hưởng giữ nước, nhiệt độ và nơi sống của sinh vật. Khi giải thích cần nêu quá trình trung gian và dữ liệu, tránh khẳng định hai hiện tượng cùng xuất hiện thì chắc chắn là nguyên nhân của nhau.",
-          "summary": "Giải thích quan hệ cần có quá trình và bằng chứng.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-land",
-            "g6-water"
-          ]
+          ],
+          "id": "geo6-b28-sgk-2",
+          "headingLabel": "2. Tác động của con người tới thiên nhiên"
         }
       ],
       "takeaways": [
-        "Con người phụ thuộc hệ tự nhiên.",
-        "Tác động môi trường có thể lan sang nơi khác.",
-        "Lựa chọn hoạt động quyết định mức ảnh hưởng."
+        "Đời sống và sản xuất phụ thuộc điều kiện tự nhiên.",
+        "Tác động con người có cả mặt tích cực và tiêu cực.",
+        "Bảo vệ thiên nhiên góp phần bảo vệ cuộc sống."
       ],
       "application": {
-        "title": "Chuỗi tác động",
-        "text": "Vẽ chuỗi từ mất cây che phủ tới tăng dòng chảy mặt và nguy cơ xói mòn trong điều kiện mưa phù hợp. Bổ sung biện pháp giữ cây, đồng thời ghi những yếu tố khác như độ dốc và loại đất cần kiểm tra.",
+        "title": "Nối nguyên nhân và hệ quả",
+        "text": "Lập chuỗi ba bước từ “chặt rừng trên sườn dốc” đến một tác động có thể xảy ra với đất hoặc nước và đời sống dưới chân đồi.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-land",
-          "g6-water"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 184–186. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b29",
-      "overview": "Phát triển bền vững cần sử dụng tài nguyên có trách nhiệm, bảo vệ hệ sinh thái và cân nhắc lợi ích lâu dài.",
+      "overview": "Sử dụng tài nguyên hợp lí và bảo vệ tự nhiên giúp đáp ứng nhu cầu hôm nay mà vẫn giữ điều kiện sống cho tương lai.",
       "objectives": [
-        "Phân biệt tài nguyên tái tạo và không tái tạo.",
-        "Giải thích khai thác thông minh.",
-        "Đề xuất hành động có thể theo dõi."
+        "Phát triển bền vững hướng đến ai và thời điểm nào?",
+        "Vì sao lợi ích trước mắt có thể gây thiệt hại lâu dài?",
+        "Khai thác tài nguyên thông minh gồm những cách nào?"
       ],
       "topics": [
         {
-          "id": "geo6-b29-t1",
-          "title": "Giới hạn tài nguyên",
-          "body": "Tài nguyên không tái tạo như nhiều khoáng sản hình thành rất lâu so với đời người. Tài nguyên tái tạo như rừng hoặc nước cũng có thể suy giảm nếu khai thác vượt khả năng phục hồi hoặc làm ô nhiễm nguồn.",
-          "summary": "Tài nguyên tái tạo vẫn có thể bị suy giảm.",
+          "title": "Thế nào là phát triển bền vững?",
+          "body": "Phát triển bền vững đáp ứng nhu cầu hiện tại đồng thời gìn giữ khả năng đáp ứng nhu cầu của các thế hệ sau. Kinh tế, xã hội và môi trường cần được xem xét cùng nhau. Một hoạt động đem lại lợi ích trước mắt nhưng làm cạn nguồn nước, mất đất hoặc hủy sinh cảnh có thể gây thiệt hại lâu dài.",
+          "summary": "Cân nhắc lợi ích hiện tại và điều kiện sống của thế hệ sau.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-land",
-            "g6-water"
-          ]
+            "g6-reader-h26",
+            "g6-land"
+          ],
+          "id": "geo6-b29-sgk-1",
+          "headingLabel": "1. Thế nào là phát triển bền vững?"
         },
         {
-          "id": "geo6-b29-t2",
-          "title": "Khai thác thông minh",
-          "body": "Khai thác thông minh là dùng hiểu biết và công nghệ phù hợp để tiết kiệm tài nguyên, giảm chất thải và hạn chế tổn hại hệ sinh thái. Tái sử dụng, tái chế và phục hồi cần được kết hợp với giảm tiêu dùng lãng phí ngay từ đầu.",
-          "summary": "Giảm lãng phí giúp tiết kiệm tài nguyên.",
+          "title": "Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên",
+          "body": "Bảo vệ đa dạng sinh học, đất, nước và không khí giúp duy trì các hệ sinh thái. Khai thác thông minh là dùng tiết kiệm, tăng hiệu quả, tái sử dụng và phục hồi nơi bị tác động. Ví dụ, tiết kiệm điện, giảm rác, dùng nước hợp lí, khai thác rừng có phục hồi đều giúp giảm sức ép lên tài nguyên.",
+          "summary": "Sử dụng tiết kiệm, hiệu quả và có phục hồi, đi cùng bảo vệ hệ sinh thái.",
           "sourceIds": [
-            "g6-sgk",
+            "g6-reader-h26",
             "g6-land",
             "g6-water"
-          ]
-        },
-        {
-          "id": "geo6-b29-t3",
-          "title": "Phát triển bền vững",
-          "body": "Phát triển bền vững đáp ứng nhu cầu hiện tại và bảo vệ khả năng đáp ứng nhu cầu của các thế hệ sau. Cần cân nhắc đồng thời môi trường, xã hội và kinh tế, không chỉ lợi ích thu được ngay trong một hoạt động.",
-          "summary": "Phát triển bền vững quan tâm cả các thế hệ sau.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-land",
-            "g6-water"
-          ]
+          ],
+          "id": "geo6-b29-sgk-2",
+          "headingLabel": "2. Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên"
         }
       ],
       "takeaways": [
-        "Không coi tài nguyên tái tạo là vô hạn.",
-        "Tiết kiệm đi cùng phục hồi tự nhiên.",
-        "Theo dõi kết quả của hành động bảo vệ."
+        "Tài nguyên và hệ sinh thái có giới hạn.",
+        "Phát triển cần gắn kinh tế, xã hội và môi trường.",
+        "Tiết kiệm và phục hồi giúp sử dụng lâu dài."
       ],
       "application": {
-        "title": "Kế hoạch tiết kiệm nước",
-        "text": "Đề xuất kiểm tra vòi rò rỉ và ghi lượng nước sử dụng theo thời gian nếu có số đo phù hợp. So sánh trước sau trong cùng điều kiện, rồi nêu giới hạn để tránh kết luận hiệu quả chỉ từ cảm giác.",
+        "title": "Lựa chọn của em",
+        "text": "Một lớp giả định dùng nhiều cốc nhựa một lần. Đề xuất một cách giảm rác có thể thực hiện và giải thích lợi ích.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-land",
-          "g6-water"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 187–188. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
     {
       "lessonId": "geo6-b30",
-      "overview": "Điều tra mối quan hệ con người và thiên nhiên ở địa phương cần nối hoạt động, tác động và bằng chứng trong một phạm vi cụ thể.",
+      "overview": "Em vận dụng kiến thức để tìm hiểu một hoạt động của con người và tác động của hoạt động đó đến thiên nhiên địa phương.",
       "objectives": [
-        "Chọn vấn đề điều tra vừa sức.",
-        "Thu thập bằng chứng có nguồn.",
-        "Viết báo cáo và đề xuất phù hợp."
+        "Hoạt động nào ở địa phương ảnh hưởng thiên nhiên?",
+        "Em có thể quan sát những dấu hiệu nào?",
+        "Đề xuất cách cải thiện gắn với kết quả quan sát ra sao?"
       ],
       "topics": [
         {
-          "id": "geo6-b30-t1",
-          "title": "Chọn câu hỏi",
-          "body": "Có thể tìm hiểu quan hệ giữa cây xanh với sân trường hoặc sử dụng nước trong khu vực được cho phép. Câu hỏi cần xác định hoạt động con người, thành phần tự nhiên liên quan và phạm vi để tránh khảo sát quá rộng.",
-          "summary": "Câu hỏi điều tra cần giới hạn phạm vi.",
+          "title": "Gợi ý một số nội dung",
+          "body": "Có thể tìm hiểu nguồn lợi tự nhiên, ô nhiễm, thiên tai và phòng tránh, hoặc bảo vệ thiên nhiên. Ví dụ, quan sát rác ở khu vực cổng trường: rác xuất hiện ở đâu, loại gì, thời điểm nào nhiều hơn và có ảnh hưởng gì? Chọn một câu hỏi nhỏ để có thể hoàn thành bằng những quan sát cụ thể.",
+          "summary": "Chọn một mối liên hệ cụ thể giữa hoạt động con người và thiên nhiên.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv",
+            "g6-reader-h26",
             "g6-land"
-          ]
+          ],
+          "id": "geo6-b30-sgk-1",
+          "headingLabel": "1. Gợi ý một số nội dung"
         },
         {
-          "id": "geo6-b30-t2",
-          "title": "Thiết kế thu thập",
-          "body": "Kết hợp quan sát, bản đồ, số liệu và phỏng vấn có sự đồng ý phù hợp. Ghi ngày, nơi, nguồn, cách đo và tránh thu thập thông tin riêng tư không cần thiết; các điểm so sánh nên được ghi bằng cùng tiêu chí.",
-          "summary": "Thông tin cần ghi rõ nguồn và cách thu thập.",
+          "title": "Cách thức tiến hành",
+          "body": "Thống nhất nội dung và nhiệm vụ với nhóm, quan sát theo kế hoạch an toàn của lớp, ghi chép rồi sắp xếp kết quả. Trình bày hiện trạng, nguyên nhân có căn cứ và đề xuất. Tình huống giả định: sau giờ ra chơi có nhiều vỏ bánh gần cổng; có thể đề xuất thùng rác đúng chỗ và theo dõi xem lượng rác rơi vãi có giảm không.",
+          "summary": "Quan sát hiện trạng, nối nguyên nhân với tác động và đề xuất việc vừa sức.",
           "sourceIds": [
-            "g6-sgk",
-            "g6-sgv",
+            "g6-reader-h26",
+            "g6-map",
             "g6-land"
-          ]
-        },
-        {
-          "id": "geo6-b30-t3",
-          "title": "Báo cáo có trách nhiệm",
-          "body": "Tách kết quả quan sát khỏi nhận định về nguyên nhân và đối chiếu thêm tư liệu trước khi kết luận. Báo cáo nêu mặt thuận lợi, tác động, biện pháp khả thi và điều chưa rõ; tuyệt đối không dựng số liệu hay lời người được hỏi.",
-          "summary": "Không được dựng số liệu hoặc lời phỏng vấn.",
-          "sourceIds": [
-            "g6-sgk",
-            "g6-sgv",
-            "g6-land"
-          ]
+          ],
+          "id": "geo6-b30-sgk-2",
+          "headingLabel": "2. Cách thức tiến hành"
         }
       ],
       "takeaways": [
-        "Câu hỏi rõ giúp chọn đúng dữ liệu.",
-        "Đối chiếu để tránh suy diễn nhân quả.",
-        "Đề xuất phải phù hợp bằng chứng."
+        "Một câu hỏi nhỏ dễ quan sát hơn chủ đề quá rộng.",
+        "Ghi địa điểm, thời gian và dấu hiệu cụ thể.",
+        "Đề xuất cần gắn với vấn đề đã tìm hiểu."
       ],
       "application": {
-        "title": "Khung báo cáo",
-        "text": "Lập dàn ý: câu hỏi, phạm vi, phương pháp, kết quả, giải thích và đề xuất. Nếu mới chuẩn bị, ghi rõ đây là kế hoạch chưa có kết quả; chỉ điền phần kết quả sau khi đã thu thập thông tin.",
+        "title": "Một thay đổi nhỏ",
+        "text": "Chọn một vấn đề môi trường quanh trường. Viết bốn câu: hiện trạng, hoạt động liên quan, tác động và việc em có thể góp phần cải thiện.",
         "sourceIds": [
-          "g6-sgk",
-          "g6-sgv",
-          "g6-land"
+          "g6-reader-h26"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g6-reader-h26"
+        ],
+        "checkedAt": "2026-11-08",
+        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 189–190. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     }
   ],

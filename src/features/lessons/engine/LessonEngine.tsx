@@ -26,6 +26,7 @@ import { LessonSectionView } from './LessonSectionView';
 import { LessonSimulationCard } from './LessonSimulationCard';
 import { LessonActivityBlock } from './LessonActivityBlock';
 import { LessonReferences } from './LessonReferences';
+import { LessonTextbookNote } from './LessonTextbookNote';
 import {
   getGradeCurriculum,
   getGradeNotice,
@@ -50,7 +51,7 @@ function getOverallStatusBadge(status: ContentReviewStatus) {
   switch (status) {
     case 'published':
       return {
-        label: 'Đã phê duyệt SGK',
+        label: 'Nội dung đã duyệt',
         bg: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800'
       };
     case 'in_review':
@@ -116,6 +117,8 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
     setActiveSectionId(elementId);
     const el = document.getElementById(elementId);
     if (el) {
+      if (el instanceof HTMLDetailsElement) el.open=true;
+      if(elementId==='section-references') el.querySelector('details')?.setAttribute('open','');
       el.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'start' });
     }
   };
@@ -158,9 +161,6 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
             <span>Quay lại danh mục Lớp {lesson.grade}</span>
           </Link>
 
-          <span className="text-xs font-mono text-[#607284] dark:text-[#B1C6D6]">
-            Mã bài: {lesson.lessonId}
-          </span>
         </div>
 
         {/* Main Lesson Hero Card */}
@@ -189,9 +189,8 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
             )}
           </div>
 
-          <div className="ge-lesson-review-note"><ShieldAlert size={16} /><p>Nội dung do GEOEASY biên soạn từ các nguồn đối chiếu, đang chờ giáo viên duyệt; không phải bản chép nguyên văn sách giáo khoa.</p></div>
-          {lesson.keyTakeaways && <div className="ge-lesson-takeaways"><h2>Ba ý cần nắm</h2><ul>{lesson.keyTakeaways.map((point, index) => <li key={index}><CheckCircle2 size={15} /><span>{point}</span></li>)}</ul></div>}
-          <div className="ge-lesson-review-actions"><Link className="ge-button ge-button-primary" to={`/on-tap?lop=${lesson.grade}&bai=${lesson.lessonId}`}><FileCheck2 size={16} />Ôn tập bài này</Link><Link className="ge-button ge-button-quiet" to={`/on-tap?lop=${lesson.grade}`}>Ôn giữa kỳ / cuối kỳ<ArrowRight size={15} /></Link>{lesson.contentUpdatedAt && <span>Cập nhật: 07/11/2026</span>}</div>
+          <LessonTextbookNote lesson={lesson}/>
+          <div className="ge-lesson-review-actions"><Link className="ge-button ge-button-primary" to={`/on-tap?lop=${lesson.grade}&bai=${lesson.lessonId}`}><FileCheck2 size={16} />Ôn tập bài này</Link><Link className="ge-button ge-button-quiet" to={`/on-tap?lop=${lesson.grade}`}>Ôn giữa kỳ / cuối kỳ<ArrowRight size={15} /></Link>{lesson.contentUpdatedAt && <span>Cập nhật: {new Date(`${lesson.contentUpdatedAt}T00:00:00`).toLocaleDateString('vi-VN')}</span>}</div>
           {/* Learning Mode Switcher Bar (Canva-inspired aesthetic) */}
           <div className="p-3.5 rounded-2xl bg-[#F0F5F8] dark:bg-[#0C1F31] border border-[#DDE6EA] dark:border-[#315066] flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2 text-xs font-bold text-[#3B5374] dark:text-[#E9F4FC]">
@@ -276,6 +275,8 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
           </div>
         </div>
 
+        <details className="ge-mobile-lesson-toc"><summary>Nội dung bài học <span>{lesson.sections.filter(section=>!section.isApplication).length} mục chính</span></summary><TableOfContents sections={lesson.sections} activities={lesson.activities} completedSectionIds={completedSectionIds} activeSectionId={activeSectionId} hasSimulation={hasSimulation} onNavigateTo={handleNavigateTo}/></details>
+
         {/* 2-Column Responsive Layout: Content + Sticky Sidebar */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
@@ -283,10 +284,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
           <div className="lg:col-span-8 space-y-8">
             
             {/* 1. Objectives */}
-            <LessonObjectives
-              objectives={lesson.objectives}
-              estimatedMinutes={lesson.estimatedMinutes}
-            />
+            <LessonObjectives objectives={lesson.objectives}/>
 
             {/* 2. Knowledge Sections */}
             <div className="space-y-6">
@@ -300,6 +298,8 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
                 />
               ))}
             </div>
+
+            {lesson.keyTakeaways && <section className="ge-lesson-takeaways"><h2>Nhớ nhanh sau bài học</h2><ul>{lesson.keyTakeaways.map((point,index)=><li key={index}><CheckCircle2 size={15}/><span>{point}</span></li>)}</ul></section>}
 
             {/* 3. 3D Simulation Card if applicable */}
             {hasSimulation && (
@@ -359,7 +359,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
           </div>
 
           {/* Sticky Sidebar Column */}
-          <aside className="lg:col-span-4 sticky top-28 space-y-6">
+          <aside className="ge-desktop-lesson-sidebar lg:col-span-4 sticky top-28 space-y-6">
             <TableOfContents
               sections={lesson.sections}
               activities={lesson.activities}

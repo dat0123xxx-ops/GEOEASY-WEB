@@ -76,8 +76,8 @@
       "id": "g8-kntt",
       "title": "Lịch sử và Địa lí 8 – tài liệu tập huấn, sách giáo viên Kết nối tri thức với cuộc sống",
       "publisher": "Nhà xuất bản Giáo dục Việt Nam",
-      "kind": "textbook",
-      "note": "Đã mở tài liệu chính thức; chỉ đối chiếu cấu trúc phần Địa lí và phương pháp chủ đề chung. Không trích trang hoặc dùng số liệu hành chính cũ. Tên bài/ID theo kế hoạch người dùng; cần giáo viên đối chiếu bản SGK chỉnh sửa 2026 trước xuất bản.",
+      "kind": "curriculum_doc",
+      "note": "Sách giáo viên chỉ dùng tham khảo bổ sung, không được dùng thay SGK học sinh để xác nhận đề mục.",
       "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/sgv-lich-su-va-dia-li.4495336266"
     },
     {
@@ -119,736 +119,1083 @@
       "kind": "official_standard",
       "note": "Đối chiếu bảo vệ loài, nguồn gen, sinh cảnh và dịch vụ hệ sinh thái; không diễn giải chỉ tiêu chiến lược thành hiện trạng.",
       "url": "https://nbca.gov.vn/thuc-hien-chien-luoc-quoc-gia-ve-da-dang-sinh-hoc-den-nam-2030-tam-nhin-den-nam-2050-huong-toi-tam-nhin-cua-cong-uoc-ve-da-dang-sinh-hoc-ve-song-hai-hoa-voi-thien-nhien-vao-nam-2050/"
+    },
+    {
+      "id": "g8-sgk-student",
+      "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+      "publisher": "Nhà xuất bản Giáo dục Việt Nam – thư viện điện tử OLM",
+      "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297",
+      "kind": "textbook",
+      "note": "Đã đọc phần Địa lí và kiểm tra ảnh trang sách tại những phần OCR/mục lục còn cũ hoặc thiếu: Bài 5 tr.120, Bài 8 tr.132–135, các chủ đề chung tr.155–172. Phần kiến thức được diễn đạt lại, không chép nguyên văn sách."
     }
   ],
   "lessons": [
     {
       "lessonId": "geo8-b01",
-      "overview": "Vị trí và hình dạng lãnh thổ giúp giải thích tính nhiệt đới ẩm gió mùa và sự phân hoá thiên nhiên Việt Nam.",
+      "overview": "Vị trí ở Đông Nam Á và lãnh thổ kéo dài làm cho thiên nhiên Việt Nam vừa mang tính nhiệt đới ẩm gió mùa, vừa phân hoá đa dạng.",
       "objectives": [
-        "Xác định vị trí trên bản đồ",
-        "Phân biệt các bộ phận lãnh thổ",
-        "Giải thích ảnh hưởng của biển"
+        "Xác định Việt Nam trong khu vực Đông Nam Á.",
+        "Phân biệt vùng đất, vùng biển, vùng trời.",
+        "Giải thích ba đặc điểm chung của thiên nhiên từ vị trí và lãnh thổ."
       ],
       "topics": [
         {
-          "title": "Vị trí trong khu vực",
-          "body": "Việt Nam nằm ở phía đông bán đảo Đông Dương, thuộc Đông Nam Á và bán cầu Bắc. Trên đất liền, nước ta tiếp giáp Trung Quốc, Lào và Cam-pu-chia; phía đông lãnh thổ đất liền hướng ra Biển Đông.",
-          "summary": "Việt Nam thuộc khu vực Đông Nam Á.",
+          "id": "geo8-b01-sgk-1",
+          "title": "Vị trí địa lí",
+          "headingLabel": "1. Vị trí địa lí",
+          "body": "Việt Nam nằm ở phía đông bán đảo Đông Dương, gần trung tâm Đông Nam Á. Phần đất liền tiếp giáp Trung Quốc, Lào và Cam-pu-chia; phía đông và nam hướng ra Biển Đông. Nước ta thuộc vùng nội chí tuyến bán cầu Bắc, chịu ảnh hưởng của gió mùa châu Á và nằm ở nơi gặp gỡ giữa lục địa với đại dương.",
+          "summary": "Việt Nam ở Đông Nam Á, trong vùng nội chí tuyến bán cầu Bắc và khu vực gió mùa.",
           "sourceIds": [
-            "vn-geography"
-          ],
-          "id": "geo8-b01-t1"
-        },
-        {
-          "title": "Lãnh thổ và cách đọc bản đồ",
-          "body": "Lãnh thổ quốc gia gồm vùng đất, vùng nước và vùng trời theo pháp luật; vùng biển có những chế độ pháp lí khác nhau. Khi đọc bản đồ cần kiểm tra chú giải, năm xuất bản và nguồn, vì thay đổi địa giới hành chính không làm thay đổi các quy luật tự nhiên.",
-          "summary": "Bản đồ cần có nguồn và thời điểm.",
-          "sourceIds": [
+            "g8-sgk-student",
+            "vn-geography",
             "sea-law",
             "nxbgd-2026"
-          ],
-          "id": "geo8-b01-t2"
+          ]
         },
         {
-          "title": "Tác động đến thiên nhiên",
-          "body": "Vị trí trong đới nóng và khu vực gió mùa tạo nền nhiệt cao, mưa theo mùa. Biển bổ sung hơi ẩm và điều hoà khí hậu, còn lãnh thổ kéo dài theo bắc–nam kết hợp độ cao làm thiên nhiên phân hoá đa dạng.",
-          "summary": "Biển cung cấp hơi ẩm cho đất liền.",
+          "id": "geo8-b01-sgk-2",
+          "title": "Phạm vi lãnh thổ",
+          "headingLabel": "2. Phạm vi lãnh thổ",
+          "body": "Lãnh thổ Việt Nam là một thể thống nhất gồm vùng đất, vùng biển và vùng trời. Vùng đất gồm đất liền cùng các đảo, quần đảo. Đất liền kéo dài theo chiều bắc–nam và tương đối hẹp theo chiều đông–tây. Vùng biển gắn với Biển Đông; vùng trời là khoảng không gian bao trùm vùng đất và vùng biển thuộc chủ quyền.",
+          "summary": "Lãnh thổ gồm vùng đất, vùng biển và vùng trời; đất liền kéo dài bắc–nam.",
           "sourceIds": [
-            "vn-geography"
-          ],
-          "id": "geo8-b01-t3"
+            "g8-sgk-student",
+            "vn-geography",
+            "sea-law",
+            "nxbgd-2026"
+          ]
+        },
+        {
+          "id": "geo8-b01-sgk-3",
+          "title": "Ảnh hưởng đến thiên nhiên Việt Nam",
+          "headingLabel": "3. Ảnh hưởng của vị trí địa lí và phạm vi lãnh thổ đối với sự hình thành đặc điểm địa lí tự nhiên Việt Nam",
+          "body": "Vị trí nội chí tuyến đem lại nền nhiệt cao. Gió mùa cùng nguồn ẩm từ Biển Đông tạo khí hậu ẩm và phân mùa. Lãnh thổ kéo dài, địa hình đa dạng và tiếp giáp biển làm thiên nhiên thay đổi theo bắc–nam, đông–tây và độ cao. Nơi giao thoa các luồng sinh vật góp phần làm sinh vật phong phú.",
+          "summary": "Vị trí và lãnh thổ tạo thiên nhiên nhiệt đới ẩm gió mùa, chịu ảnh hưởng biển và phân hoá đa dạng.",
+          "sourceIds": [
+            "g8-sgk-student",
+            "vn-geography",
+            "sea-law",
+            "nxbgd-2026"
+          ]
         }
       ],
       "takeaways": [
-        "Việt Nam thuộc khu vực Đông Nam Á.",
-        "Bản đồ cần có nguồn và thời điểm.",
-        "Biển cung cấp hơi ẩm cho đất liền."
+        "Ở Đông Nam Á, trong vùng nội chí tuyến bán cầu Bắc.",
+        "Lãnh thổ gồm đất, biển, trời và kéo dài bắc–nam.",
+        "Thiên nhiên nhiệt đới ẩm gió mùa, chịu ảnh hưởng biển, phân hoá đa dạng."
       ],
       "application": {
-        "title": "Giải thích một khác biệt",
-        "text": "Dựa vào bản đồ tự nhiên có nguồn, nêu hai lí do khiến thời tiết mùa đông ở miền núi phía Bắc khác đồng bằng phía Nam.",
+        "title": "Giải thích từ vị trí",
+        "text": "Vì sao hai nơi cùng vĩ độ có thể có lượng mưa khác nhau? Hãy dùng vai trò của biển và gió mùa để giải thích trường hợp Việt Nam.",
         "sourceIds": [
-          "vn-geography"
+          "g8-sgk-student",
+          "vn-geography",
+          "sea-law",
+          "nxbgd-2026"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 95–98. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b02",
-      "overview": "Địa hình là nền của cảnh quan và ảnh hưởng trực tiếp đến hướng sông, giao thông, sản xuất và nguy cơ thiên tai.",
+      "overview": "Địa hình Việt Nam gồm đồi núi, đồng bằng, bờ biển và thềm lục địa; mỗi khu vực tạo điều kiện khai thác tự nhiên khác nhau.",
       "objectives": [
-        "Nhận biết đặc điểm địa hình",
-        "So sánh núi và đồng bằng",
-        "Liên hệ địa hình với sử dụng đất"
+        "Nhận biết bốn đặc điểm chung của địa hình.",
+        "Phân biệt các khu vực địa hình trên bản đồ.",
+        "Liên hệ địa hình với khí hậu và hoạt động kinh tế."
       ],
       "topics": [
         {
-          "title": "Đặc điểm chung",
-          "body": "Đồi núi chiếm phần lớn diện tích đất liền nhưng núi thấp phổ biến, địa hình có nhiều bậc cao thấp. Hướng tây bắc–đông nam và hướng vòng cung thể hiện ở nhiều dãy núi, chi phối hướng một số thung lũng và sông.",
-          "summary": "Địa hình đồi núi thấp phổ biến.",
+          "id": "geo8-b02-sgk-1",
+          "title": "Đặc điểm chung của địa hình",
+          "headingLabel": "1. Đặc điểm chung của địa hình",
+          "body": "Đồi núi chiếm phần lớn diện tích, nhưng chủ yếu là đồi núi thấp. Hai hướng địa hình nổi bật là tây bắc–đông nam và vòng cung. Địa hình có nhiều bậc cao thấp, nhìn chung thấp dần ra biển. Mưa nhiều, nhiệt độ cao thúc đẩy phong hoá, xói mòn và bồi tụ; đào đắp, xây dựng, khai khoáng cũng làm thay đổi bề mặt đất.",
+          "summary": "Đồi núi thấp chiếm ưu thế; hai hướng chính, phân bậc rõ và chịu tác động tự nhiên lẫn con người.",
           "sourceIds": [
-            "vn-geography"
-          ],
-          "id": "geo8-b02-t1"
+            "g8-sgk-student",
+            "vn-geography",
+            "water-cycle"
+          ]
         },
         {
+          "id": "geo8-b02-sgk-2",
           "title": "Các khu vực địa hình",
-          "body": "Miền núi có dãy núi, cao nguyên và thung lũng xen kẽ; đồng bằng tập trung ở hạ lưu sông và ven biển. Đồng bằng sông Hồng, sông Cửu Long rộng hơn nhiều dải đồng bằng ven biển miền Trung, nơi núi thường tiến sát biển.",
-          "summary": "Đồng bằng thường gắn với hạ lưu sông.",
+          "headingLabel": "2. Các khu vực địa hình",
+          "body": "Có thể nhận biết ba khu vực: đồi núi, đồng bằng, bờ biển và thềm lục địa. Mỗi khu vực có hình thái và nguồn gốc khác nhau.",
+          "summary": "Ba khu vực chính là đồi núi; đồng bằng; bờ biển và thềm lục địa.",
           "sourceIds": [
-            "vn-geography"
+            "g8-sgk-student",
+            "vn-geography",
+            "water-cycle"
           ],
-          "id": "geo8-b02-t2"
+          "subtopics": [
+            {
+              "title": "a) Địa hình đồi núi",
+              "body": "Đông Bắc nổi bật với các cánh cung. Tây Bắc có địa hình cao, hướng tây bắc–đông nam. Trường Sơn Bắc gồm các dãy núi song song, so le. Trường Sơn Nam gồm các khối núi và cao nguyên.",
+              "summary": "Bốn vùng đồi núi: Đông Bắc, Tây Bắc, Trường Sơn Bắc, Trường Sơn Nam.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "vn-geography",
+                "water-cycle"
+              ]
+            },
+            {
+              "title": "b) Địa hình đồng bằng",
+              "body": "Đồng bằng sông Hồng và sông Cửu Long được phù sa sông bồi đắp. Các đồng bằng ven biển miền Trung thường nhỏ, hẹp, bị chia cắt bởi các nhánh núi.",
+              "summary": "Hai đồng bằng châu thổ lớn; đồng bằng ven biển miền Trung nhỏ, hẹp.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "vn-geography",
+                "water-cycle"
+              ]
+            },
+            {
+              "title": "c) Địa hình bờ biển và thềm lục địa",
+              "body": "Bờ biển có nơi bồi tụ, nơi mài mòn; nhiều bãi biển, vũng vịnh và đầm phá. Thềm lục địa rộng hẹp khác nhau, liên hệ với địa hình đất liền.",
+              "summary": "Bờ biển đa dạng, thềm lục địa có độ rộng khác nhau.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "vn-geography",
+                "water-cycle"
+              ]
+            }
+          ]
         },
         {
-          "title": "Địa hình biến đổi và sử dụng",
-          "body": "Phong hoá, xói mòn, vận chuyển và bồi tụ tiếp tục biến đổi bề mặt địa hình trong điều kiện nóng ẩm. Canh tác trên đất dốc cần giữ lớp phủ, còn xây dựng ở chân sườn núi phải xem xét nguy cơ trượt lở và thoát nước.",
-          "summary": "Lớp phủ thực vật giúp hạn chế xói mòn.",
+          "id": "geo8-b02-sgk-3",
+          "title": "Ảnh hưởng của sự phân hoá địa hình",
+          "headingLabel": "3. Ảnh hưởng của sự phân hoá địa hình đối với sự phân hoá tự nhiên và khai thác kinh tế",
+          "body": "Địa hình làm thay đổi khí hậu theo độ cao và hướng sườn, đồng thời chi phối hướng chảy sông ngòi. Đồi núi có thế mạnh lâm nghiệp, cây lâu năm, thuỷ điện, du lịch nhưng dễ xói mòn, sạt lở. Đồng bằng thuận lợi trồng trọt và tập trung dân cư. Bờ biển, thềm lục địa thuận lợi cho kinh tế biển nhưng cần phòng bão, xói lở.",
+          "summary": "Địa hình phân hoá làm thiên nhiên và thế mạnh kinh tế khác nhau giữa các khu vực.",
           "sourceIds": [
-            "water-cycle",
-            "vn-geography"
-          ],
-          "id": "geo8-b02-t3"
+            "g8-sgk-student",
+            "vn-geography",
+            "water-cycle"
+          ]
         }
       ],
       "takeaways": [
-        "Địa hình đồi núi thấp phổ biến.",
-        "Đồng bằng thường gắn với hạ lưu sông.",
-        "Lớp phủ thực vật giúp hạn chế xói mòn."
+        "Đồi núi thấp chiếm ưu thế, địa hình có tính phân bậc.",
+        "Nhận biết bốn vùng đồi núi và các dạng đồng bằng.",
+        "Khai thác kinh tế phải phù hợp địa hình và hạn chế thiên tai."
       ],
       "application": {
-        "title": "Đọc lát cắt",
-        "text": "Vẽ lát cắt khái quát núi–thung lũng–đồng bằng từ bản đồ; chỉ ra nơi cần ưu tiên chống xói mòn và giải thích lí do.",
+        "title": "Chọn cách sử dụng đất",
+        "text": "Vì sao trồng cây che phủ trên sườn đồi có thể giúp giảm xói mòn? Giải thích bằng độ dốc và tác động của nước mưa.",
         "sourceIds": [
+          "g8-sgk-student",
           "vn-geography",
           "water-cycle"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 99–110. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b03",
-      "overview": "Khoáng sản là nguyên liệu quan trọng nhưng có trữ lượng hữu hạn; giá trị sử dụng phụ thuộc cả công nghệ và bảo vệ môi trường.",
+      "overview": "Khoáng sản Việt Nam đa dạng, nhưng phần lớn mỏ có quy mô vừa và nhỏ; khai thác phải gắn với sử dụng tiết kiệm và phục hồi môi trường.",
       "objectives": [
-        "Phân loại một số khoáng sản",
-        "Đọc kí hiệu phân bố khoáng sản",
-        "Đề xuất sử dụng tiết kiệm"
+        "Phân biệt ba nhóm khoáng sản.",
+        "Nhận biết phân bố một số khoáng sản chính.",
+        "Giải thích vì sao phải sử dụng khoáng sản hợp lí."
       ],
       "topics": [
         {
-          "title": "Nhóm khoáng sản",
-          "body": "Có thể phân khoáng sản theo công dụng thành năng lượng, kim loại và phi kim loại. Than, dầu khí cung cấp nhiên liệu; quặng sắt, bô-xít cung cấp nguyên liệu kim loại; đá vôi và a-pa-tit phục vụ vật liệu xây dựng hoặc phân bón.",
-          "summary": "Khoáng sản được phân nhóm theo công dụng.",
+          "id": "geo8-b03-sgk-1",
+          "title": "Đặc điểm chung của khoáng sản Việt Nam",
+          "headingLabel": "1. Đặc điểm chung của khoáng sản Việt Nam",
+          "body": "Lịch sử địa chất lâu dài, phức tạp và vị trí gần các vành đai sinh khoáng tạo nên nguồn khoáng sản đa dạng. Có khoáng sản năng lượng như than, dầu khí; khoáng sản kim loại như sắt, bô-xít; khoáng sản phi kim loại như a-pa-tit, đá vôi. Phần lớn mỏ có quy mô vừa và nhỏ.",
+          "summary": "Khoáng sản đa dạng do điều kiện địa chất, nhưng phần lớn mỏ vừa và nhỏ.",
           "sourceIds": [
+            "g8-sgk-student",
             "minerals"
-          ],
-          "id": "geo8-b03-t1"
+          ]
         },
         {
-          "title": "Phân bố và khả năng khai thác",
-          "body": "Khoáng sản phân bố không đều vì gắn với lịch sử hình thành địa chất của từng nơi. Bản đồ cho biết vị trí tương đối và loại mỏ, nhưng một kí hiệu mỏ không đủ để kết luận trữ lượng, chất lượng hoặc hiệu quả khai thác.",
-          "summary": "Kí hiệu mỏ không cho biết mọi đặc điểm mỏ.",
+          "id": "geo8-b03-sgk-2",
+          "title": "Phân bố các khoáng sản chủ yếu",
+          "headingLabel": "2. Đặc điểm phân bố các loại khoáng sản chủ yếu",
+          "body": "Than đá tập trung nhiều ở Quảng Ninh. Dầu khí chủ yếu ở các bể trầm tích ngoài thềm lục địa phía nam. Bô-xít tập trung trên các cao nguyên ở Tây Nguyên; a-pa-tit gắn với Lào Cai. Sắt, đá vôi và nhiều khoáng sản khác phân bố ở các khu vực địa chất thích hợp. Phân bố mỏ không đều nên cần đọc kí hiệu trên bản đồ khoáng sản.",
+          "summary": "Than: Quảng Ninh; dầu khí: thềm lục địa phía nam; bô-xít: Tây Nguyên; a-pa-tit: Lào Cai.",
           "sourceIds": [
-            "g8-kntt",
+            "g8-sgk-student",
             "minerals"
-          ],
-          "id": "geo8-b03-t2"
+          ]
         },
         {
-          "title": "Khai thác có trách nhiệm",
-          "body": "Khoáng sản hình thành qua thời gian địa chất rất dài nên không thể nhanh chóng tái tạo sau khai thác. Sử dụng tiết kiệm, tái chế kim loại, chế biến phù hợp và phục hồi môi trường mỏ giúp giảm thất thoát tài nguyên và ô nhiễm.",
-          "summary": "Khoáng sản không tái tạo nhanh.",
+          "id": "geo8-b03-sgk-3",
+          "title": "Sử dụng hợp lí tài nguyên khoáng sản",
+          "headingLabel": "3. Vấn đề sử dụng hợp lí tài nguyên khoáng sản",
+          "body": "Khoáng sản hình thành qua thời gian địa chất nên không thể tái tạo nhanh theo nhu cầu khai thác. Khai thác lãng phí làm cạn nguồn dự trữ; đất đá thải và nước thải có thể gây ô nhiễm. Cần điều tra trữ lượng, khai thác theo quy hoạch, nâng hiệu quả chế biến, tái chế vật liệu và hoàn nguyên môi trường sau khai thác.",
+          "summary": "Sử dụng tiết kiệm, chế biến hiệu quả, tái chế và phục hồi môi trường.",
           "sourceIds": [
+            "g8-sgk-student",
             "minerals"
-          ],
-          "id": "geo8-b03-t3"
+          ]
         }
       ],
       "takeaways": [
-        "Khoáng sản được phân nhóm theo công dụng.",
-        "Kí hiệu mỏ không cho biết mọi đặc điểm mỏ.",
-        "Khoáng sản không tái tạo nhanh."
+        "Khoáng sản đa dạng nhưng mỏ vừa, nhỏ chiếm phần lớn.",
+        "Các loại khoáng sản tập trung ở những khu vực khác nhau.",
+        "Khoáng sản hữu hạn, cần tiết kiệm và bảo vệ môi trường."
       ],
       "application": {
-        "title": "Vòng đời kim loại",
-        "text": "Lập sơ đồ từ quặng đến sản phẩm rồi tái chế; nêu một lợi ích của thu hồi kim loại đã qua sử dụng.",
+        "title": "Theo dõi một nguyên liệu",
+        "text": "Chọn than hoặc bô-xít: nêu nơi phân bố chính, một sản phẩm sử dụng nguyên liệu đó và một việc cần làm để giảm tác động môi trường.",
         "sourceIds": [
+          "g8-sgk-student",
           "minerals"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 111–114. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b04",
-      "overview": "Khí hậu Việt Nam có nền nhiệt đới ẩm gió mùa nhưng khác nhau rõ rệt theo vĩ độ, độ cao và hướng sườn núi.",
+      "overview": "Khí hậu Việt Nam có tính nhiệt đới ẩm gió mùa và phân hoá rõ theo bắc–nam, đông–tây, độ cao.",
       "objectives": [
-        "Nêu tính nhiệt đới ẩm gió mùa",
-        "Giải thích sự phân hoá khí hậu",
-        "Nhận diện ảnh hưởng đến đời sống"
+        "Giải thích tính nhiệt đới, ẩm, gió mùa.",
+        "Nhận biết khí hậu thay đổi theo không gian.",
+        "Liên hệ khí hậu với mùa vụ và đời sống."
       ],
       "topics": [
         {
-          "title": "Nền nhiệt và độ ẩm",
-          "body": "Vị trí trong đới nóng làm nước ta nhận được nhiều bức xạ Mặt Trời và có nền nhiệt tương đối cao. Nguồn ẩm từ biển cùng hoạt động gió mùa tạo lượng mưa đáng kể, song mưa phân bố không đều giữa các mùa và địa phương.",
-          "summary": "Mưa phân bố không đều trong năm.",
+          "id": "geo8-b04-sgk-1",
+          "title": "Khí hậu nhiệt đới ẩm gió mùa",
+          "headingLabel": "1. Khí hậu nhiệt đới ẩm gió mùa",
+          "body": "Ba tính chất liên hệ chặt chẽ với vị trí địa lí và hoạt động của gió.",
+          "summary": "Nóng, ẩm và gió đổi theo mùa tạo nét chung của khí hậu Việt Nam.",
           "sourceIds": [
+            "g8-sgk-student",
             "vn-geography"
           ],
-          "id": "geo8-b04-t1"
+          "subtopics": [
+            {
+              "title": "a) Tính chất nhiệt đới",
+              "body": "Vị trí trong vùng nội chí tuyến giúp nước ta nhận nhiều bức xạ Mặt Trời. Nền nhiệt nhìn chung cao; ở núi cao nhiệt độ thấp hơn do ảnh hưởng độ cao.",
+              "summary": "Nền nhiệt cao, có ngoại lệ ở vùng núi cao.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "vn-geography"
+              ]
+            },
+            {
+              "title": "b) Tính chất ẩm",
+              "body": "Biển Đông và các luồng gió đem lại nguồn ẩm dồi dào, làm độ ẩm không khí cao và lượng mưa lớn ở nhiều nơi.",
+              "summary": "Không khí ẩm và mưa khá nhiều.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "vn-geography"
+              ]
+            },
+            {
+              "title": "c) Tính chất gió mùa",
+              "body": "Gió mùa mùa đông làm miền Bắc lạnh hơn; gió mùa mùa hạ đem mưa cho nhiều vùng. Hướng gió và tác động thay đổi theo khu vực, thời điểm.",
+              "summary": "Gió đổi theo mùa, tạo khác biệt mùa đông và mùa hạ.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "vn-geography"
+              ]
+            }
+          ]
         },
         {
-          "title": "Hoạt động gió mùa",
-          "body": "Gió mùa là sự thay đổi hoàn lưu theo mùa, góp phần hình thành các mùa khí hậu khác nhau. Gió mùa mùa đông ảnh hưởng mạnh hơn ở phía Bắc; mùa hạ thường có gió mang ẩm, nhưng một số sườn khuất gió có thể nóng khô.",
-          "summary": "Gió mùa góp phần tạo mùa khí hậu.",
+          "id": "geo8-b04-sgk-2",
+          "title": "Sự phân hoá đa dạng của khí hậu Việt Nam",
+          "headingLabel": "2. Sự phân hoá đa dạng của khí hậu Việt Nam",
+          "body": "Miền Bắc có mùa đông lạnh; miền Nam nóng quanh năm và phân biệt mùa mưa, mùa khô. Sườn đón gió thường mưa nhiều, sườn khuất gió có thể khô nóng. Nhiệt độ giảm theo độ cao, hình thành các đai khí hậu. Vì vậy, không thể dùng đặc điểm khí hậu của một địa điểm để đại diện cho toàn Việt Nam.",
+          "summary": "Khí hậu phân hoá theo bắc–nam, đông–tây và độ cao.",
           "sourceIds": [
+            "g8-sgk-student",
             "vn-geography"
-          ],
-          "id": "geo8-b04-t2"
-        },
-        {
-          "title": "Khí hậu phân hoá",
-          "body": "Càng lên cao nhiệt độ nhìn chung giảm, còn dãy núi có thể chắn gió và làm lượng mưa khác nhau giữa hai sườn. Khác biệt bắc–nam, độ cao và địa hình tạo điều kiện đa dạng cây trồng, đồng thời đòi hỏi lịch mùa vụ phù hợp từng nơi.",
-          "summary": "Độ cao làm nhiệt độ phân hoá.",
-          "sourceIds": [
-            "vn-geography"
-          ],
-          "id": "geo8-b04-t3"
+          ]
         }
       ],
       "takeaways": [
-        "Mưa phân bố không đều trong năm.",
-        "Gió mùa góp phần tạo mùa khí hậu.",
-        "Độ cao làm nhiệt độ phân hoá."
+        "Tính nhiệt đới gắn với vị trí nội chí tuyến.",
+        "Tính ẩm và gió mùa gắn với biển cùng hoàn lưu khí quyển.",
+        "Khí hậu thay đổi theo bắc–nam, đông–tây, độ cao."
       ],
       "application": {
-        "title": "Giải thích mùa vụ",
-        "text": "Chọn hai địa điểm khác độ cao; dùng nhiệt độ và lượng mưa có năm quan trắc để giải thích vì sao lịch trồng cây có thể khác nhau.",
+        "title": "So sánh hai địa điểm",
+        "text": "Một nơi miền Bắc có mùa đông lạnh, một nơi miền Nam nóng quanh năm. Nêu đặc điểm chung và điểm khác nhau trong khí hậu của hai nơi.",
         "sourceIds": [
-          "vn-geography",
-          "climate-method"
+          "g8-sgk-student",
+          "vn-geography"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 115–119. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b05",
-      "overview": "Biểu đồ khí hậu kết hợp nhiệt độ và lượng mưa giúp nhận xét nhịp điệu mùa khi đọc đúng trục, đơn vị và thời gian.",
+      "overview": "Đọc đường nhiệt độ và cột lượng mưa để nhận biết đặc điểm khí hậu của từng trạm, sau đó so sánh các trạm.",
       "objectives": [
-        "Đọc trục và đơn vị biểu đồ",
-        "Tính chỉ tiêu khí hậu cơ bản",
-        "Nhận xét bằng chứng theo mùa"
+        "Đọc đúng trục nhiệt độ và lượng mưa.",
+        "Nhận biết tháng nóng, lạnh, mưa nhiều, mưa ít.",
+        "So sánh các trạm khí tượng theo cùng chỉ tiêu."
       ],
       "topics": [
         {
-          "title": "Kiểm tra dữ liệu đầu vào",
-          "body": "Đọc tên trạm, vị trí, giai đoạn quan trắc và chú giải trước khi nhận xét biểu đồ khí hậu. Đường thường thể hiện nhiệt độ theo độ C, cột thường thể hiện lượng mưa theo mi-li-mét; cần kiểm tra vì cách trình bày có thể khác.",
-          "summary": "Nhiệt độ và lượng mưa có đơn vị khác nhau.",
+          "id": "geo8-b05-sgk-1",
+          "title": "Đọc biểu đồ khí hậu",
+          "headingLabel": "Đọc biểu đồ khí hậu",
+          "body": "Trong biểu đồ khí hậu, đường thường thể hiện nhiệt độ, cột thể hiện lượng mưa; phải đọc chú giải và đúng trục đơn vị. Trục ngang cho biết các tháng. Với nhiệt độ, tìm tháng cao nhất, thấp nhất và nhận xét sự thay đổi trong năm. Với lượng mưa, tìm tháng mưa nhiều, tháng mưa ít và khoảng thời gian mưa tập trung. Khi so sánh các trạm, lần lượt so sánh nền nhiệt, chênh lệch nóng–lạnh và mùa mưa. Bài trong SGK dùng các trạm Láng, Tân Sơn Hoà, Móng Cái và Điện Biên; em đối chiếu lần lượt từng biểu đồ, không chỉ nhìn độ cao hình vẽ vì thang trục có thể khác nhau.",
+          "summary": "Đọc đúng đường/cột, đơn vị, nền nhiệt và mùa mưa; so sánh cùng chỉ tiêu giữa các trạm.",
           "sourceIds": [
-            "g8-plan",
+            "g8-sgk-student",
             "climate-method"
-          ],
-          "id": "geo8-b05-t1"
-        },
-        {
-          "title": "Tính các chỉ tiêu",
-          "body": "Với bảng đủ mười hai tháng, cộng lượng mưa tháng để có lượng mưa năm và lấy tổng nhiệt độ trung bình tháng chia mười hai để ước tính nhiệt độ trung bình năm. Biên độ nhiệt năm bằng nhiệt độ tháng cao nhất trừ tháng thấp nhất.",
-          "summary": "Biên độ nhiệt bằng giá trị lớn nhất trừ nhỏ nhất.",
-          "sourceIds": [
-            "g8-plan",
-            "g8-kntt"
-          ],
-          "id": "geo8-b05-t2"
-        },
-        {
-          "title": "Nhận xét và giải thích",
-          "body": "Nêu tháng nóng, lạnh, mưa nhiều, mưa ít và chỉ rõ dẫn chứng trước khi liên hệ với gió mùa hoặc vị trí địa lí. Một năm bất thường không tự nó chứng minh khí hậu dài hạn thay đổi; so sánh các trạm cần cùng giai đoạn và phương pháp.",
-          "summary": "Kết luận khí hậu cần dữ liệu nhiều năm.",
-          "sourceIds": [
-            "climate-method"
-          ],
-          "id": "geo8-b05-t3"
+          ]
         }
       ],
       "takeaways": [
-        "Nhiệt độ và lượng mưa có đơn vị khác nhau.",
-        "Biên độ nhiệt bằng giá trị lớn nhất trừ nhỏ nhất.",
-        "Kết luận khí hậu cần dữ liệu nhiều năm."
+        "Đường nhiệt độ và cột lượng mưa có trục, đơn vị riêng.",
+        "Mùa mưa là khoảng thời gian mưa tập trung trong năm.",
+        "So sánh các trạm theo cùng chỉ tiêu, không chỉ theo hình dáng biểu đồ."
       ],
       "application": {
-        "title": "Tự lập phiếu đọc",
-        "text": "Từ biểu đồ giáo viên cung cấp, ghi ba phép tính và hai nhận xét có số liệu; phân biệt điều đọc được với điều suy luận.",
+        "title": "Tính chênh lệch nhiệt độ",
+        "text": "Ví dụ tự luyện, số liệu giả định: tháng nóng nhất 30°C, tháng lạnh nhất 18°C. Biên độ nhiệt năm bằng 30 − 18 = 12°C. Hãy tìm hai giá trị tương ứng trên một biểu đồ trong SGK rồi tự tính.",
         "sourceIds": [
-          "g8-plan",
+          "g8-sgk-student",
           "climate-method"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã xem trực tiếp ảnh SGK trang 120: bài có tên “Thực hành: Đọc biểu đồ khí hậu”, không chia các mục đánh số. Mục lục HTML còn ghi tên khác; cần ưu tiên ảnh trang sách. Hướng dẫn dưới đây được viết lại cho học sinh.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b06",
-      "overview": "Mạng lưới sông, hồ và nước dưới đất liên hệ chặt với khí hậu, địa hình và hoạt động sử dụng nước của con người.",
+      "overview": "Thuỷ văn Việt Nam gồm sông ngòi, hồ đầm và nước ngầm; nguồn nước gắn chặt với địa hình và chế độ mưa.",
       "objectives": [
-        "Mô tả chế độ nước sông",
-        "Phân biệt nguồn nước cơ bản",
-        "Giải thích quan hệ mưa và dòng chảy"
+        "Nêu đặc điểm chung của sông ngòi.",
+        "Nhận biết ba hệ thống sông tiêu biểu.",
+        "Phân biệt vai trò hồ, đầm và nước ngầm."
       ],
       "topics": [
         {
-          "title": "Sông ngòi và lưu vực",
-          "body": "Sông nhận nước từ mưa, dòng chảy mặt và nước dưới đất trong phạm vi lưu vực của mình. Địa hình dốc làm nước có thể tập trung nhanh, còn vùng hạ lưu bằng phẳng thuận lợi cho bồi tụ và hình thành mạng lưới dòng chảy phân nhánh.",
-          "summary": "Lưu vực là khu vực cấp nước cho sông.",
+          "id": "geo8-b06-sgk-1",
+          "title": "Sông ngòi",
+          "headingLabel": "1. Sông ngòi",
+          "body": "Mạng lưới sông ngòi nước ta khá dày; phần lớn sông nhỏ, ngắn và dốc. Hai hướng chính là tây bắc–đông nam và vòng cung. Lượng nước và phù sa khá lớn, nhưng nước phân hoá thành mùa lũ và mùa cạn theo chế độ mưa.",
+          "summary": "Sông ngòi dày, nhiều sông nhỏ, ngắn, dốc; nước thay đổi theo mùa.",
           "sourceIds": [
-            "water-cycle"
+            "g8-sgk-student",
+            "water-cycle",
+            "vn-geography"
           ],
-          "id": "geo8-b06-t1"
+          "subtopics": [
+            {
+              "title": "a) Đặc điểm chung",
+              "body": "Sông chịu ảnh hưởng của khí hậu, địa hình và thảm thực vật. Mùa mưa thường làm dòng chảy tăng; rừng và hồ chứa góp phần điều tiết nước.",
+              "summary": "Chế độ nước sông liên hệ với mưa và khả năng giữ nước.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "water-cycle",
+                "vn-geography"
+              ]
+            },
+            {
+              "title": "b) Một số hệ thống sông lớn",
+              "body": "Hệ thống sông Hồng có nhiều phụ lưu ở miền Bắc. Sông Thu Bồn tiêu biểu cho miền Trung, nơi mùa lũ khác với nhiều sông phía Bắc. Sông Cửu Long là phần hạ lưu hệ thống Mê Công, chia thành sông Tiền và sông Hậu, có mạng lưới kênh rạch rộng.",
+              "summary": "Nhận biết sông Hồng, Thu Bồn, Cửu Long và sự khác nhau về chế độ nước.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "water-cycle",
+                "vn-geography"
+              ]
+            }
+          ]
         },
         {
-          "title": "Chế độ nước theo mùa",
-          "body": "Dòng chảy nhiều sông Việt Nam thay đổi theo mùa mưa và mùa ít mưa, nhưng thời điểm lũ không giống nhau ở mọi vùng. Hồ chứa, sử dụng nước và đặc điểm lưu vực cũng làm biến đổi dòng chảy; không nên giải thích chế độ sông chỉ bằng một yếu tố.",
-          "summary": "Mùa lũ không đồng thời trên mọi lưu vực.",
+          "id": "geo8-b06-sgk-2",
+          "title": "Hồ, đầm",
+          "headingLabel": "2. Hồ, đầm",
+          "body": "Hồ, đầm tự nhiên và hồ nhân tạo cung cấp nước, điều hoà dòng chảy, nuôi trồng thuỷ sản và tạo cảnh quan du lịch. Hồ chứa còn có thể phục vụ thuỷ điện, cấp nước, chống lũ; cần vận hành phù hợp nhiều mục tiêu.",
+          "summary": "Hồ, đầm có vai trò cấp nước, điều tiết, sản xuất và du lịch.",
           "sourceIds": [
-            "vn-geography",
-            "water-cycle"
-          ],
-          "id": "geo8-b06-t2"
+            "g8-sgk-student",
+            "water-cycle",
+            "vn-geography"
+          ]
         },
         {
-          "title": "Hồ và nước dưới đất",
-          "body": "Hồ tự nhiên và hồ chứa có thể trữ nước, hỗ trợ cấp nước, sinh thái hoặc điều tiết theo chức năng cụ thể. Nước thấm bổ sung cho nước dưới đất; khai thác quá mức hoặc làm ô nhiễm vùng bổ cập có thể gây thiếu nước và suy giảm chất lượng.",
-          "summary": "Thấm nước góp phần bổ sung nước dưới đất.",
+          "id": "geo8-b06-sgk-3",
+          "title": "Nước ngầm",
+          "headingLabel": "3. Nước ngầm",
+          "body": "Nước ngầm tích trữ trong các lớp đất đá có khả năng chứa nước, là nguồn cấp nước cho sinh hoạt và sản xuất. Khai thác quá mức có thể làm hạ mực nước, tăng nguy cơ sụt lún hoặc nhiễm mặn. Bảo vệ nguồn nước ngầm cần gắn với sử dụng tiết kiệm và ngăn ô nhiễm từ bề mặt.",
+          "summary": "Nước ngầm là nguồn nước quan trọng, cần khai thác hợp lí và bảo vệ khỏi ô nhiễm.",
           "sourceIds": [
-            "water-cycle"
-          ],
-          "id": "geo8-b06-t3"
+            "g8-sgk-student",
+            "water-cycle",
+            "vn-geography"
+          ]
         }
       ],
       "takeaways": [
-        "Lưu vực là khu vực cấp nước cho sông.",
-        "Mùa lũ không đồng thời trên mọi lưu vực.",
-        "Thấm nước góp phần bổ sung nước dưới đất."
+        "Sông ngòi có nước theo mùa và mang phù sa.",
+        "Mùa lũ giữa các hệ thống sông không hoàn toàn giống nhau.",
+        "Hồ, đầm và nước ngầm phục vụ nhiều nhu cầu, cần được bảo vệ."
       ],
       "application": {
-        "title": "Quan sát lưu vực trên bản đồ",
-        "text": "Theo một con sông từ thượng lưu tới cửa sông; đánh dấu phụ lưu và dự đoán hai nơi dễ nhận dòng chảy tập trung, chưa coi đó là kết quả khảo sát.",
+        "title": "Giải thích mùa nước",
+        "text": "Vì sao một con sông thường có mùa lũ và mùa cạn? Dùng sự thay đổi lượng mưa trong năm để giải thích, rồi nêu vai trò điều tiết của hồ chứa.",
         "sourceIds": [
-          "water-cycle"
+          "g8-sgk-student",
+          "water-cycle",
+          "vn-geography"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 121–127. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b07",
-      "overview": "Khí hậu và nước tạo cơ hội phát triển sản xuất, dịch vụ nhưng cần được sử dụng tiết kiệm và thích nghi với biến động theo mùa.",
+      "overview": "Khí hậu tạo điều kiện cho nông nghiệp và du lịch; tài nguyên nước cần được sử dụng tổng hợp trong toàn lưu vực sông.",
       "objectives": [
-        "Liên hệ tài nguyên với ngành kinh tế",
-        "Phân tích tính mùa vụ",
-        "Đề xuất sử dụng nước hợp lí"
+        "Giải thích ảnh hưởng khí hậu tới nông nghiệp.",
+        "Liên hệ khí hậu với du lịch.",
+        "Hiểu vì sao phải dùng nước theo toàn lưu vực."
       ],
       "topics": [
         {
-          "title": "Khí hậu với sản xuất",
-          "body": "Nhiệt và ẩm hỗ trợ cây trồng sinh trưởng; sự phân hoá khí hậu tạo khả năng đa dạng hoá nông sản. Tuy nhiên, lựa chọn giống và thời vụ phải xét nhu cầu cụ thể của cây, vì nắng nóng, rét hoặc mưa trái mùa có thể làm giảm năng suất.",
-          "summary": "Giống và thời vụ phải phù hợp khí hậu.",
+          "id": "geo8-b07-sgk-1",
+          "title": "Ảnh hưởng của khí hậu đối với sản xuất nông nghiệp",
+          "headingLabel": "1. Ảnh hưởng của khí hậu đối với sản xuất nông nghiệp",
+          "body": "Nhiệt và ẩm dồi dào giúp cây trồng, vật nuôi phát triển, tăng vụ và đa dạng hoá sản phẩm. Khí hậu phân hoá tạo điều kiện bố trí cây nhiệt đới, cận nhiệt hoặc ôn đới ở nơi thích hợp. Bão, rét, hạn và mưa lớn gây thiệt hại nên phải bố trí mùa vụ và giống phù hợp.",
+          "summary": "Khí hậu tạo nông nghiệp đa dạng nhưng cũng đem lại rủi ro thiên tai.",
           "sourceIds": [
+            "g8-sgk-student",
             "vn-geography",
-            "climate-risk"
-          ],
-          "id": "geo8-b07-t1"
-        },
-        {
-          "title": "Nước với kinh tế và đời sống",
-          "body": "Nước phục vụ sinh hoạt, tưới tiêu, công nghiệp, nuôi trồng thuỷ sản và nhiều hoạt động dịch vụ. Dòng chảy cùng độ chênh cao tạo tiềm năng thuỷ điện; vận tải đường thuỷ còn phụ thuộc độ sâu, luồng tuyến và sự an toàn trong từng mùa.",
-          "summary": "Nước phục vụ nhiều ngành cùng lúc.",
-          "sourceIds": [
+            "climate-risk",
             "water-cycle"
-          ],
-          "id": "geo8-b07-t2"
+          ]
         },
         {
-          "title": "Điều hoà lợi ích sử dụng",
-          "body": "Các ngành có thể cạnh tranh nước vào mùa khô, trong khi xả thải từ thượng lưu ảnh hưởng người dùng ở hạ lưu. Tưới tiết kiệm, xử lí nước thải, bảo vệ lưu vực và phân bổ nước phù hợp giúp duy trì cả sản xuất lẫn hệ sinh thái.",
-          "summary": "Quản lí nước cần nhìn toàn lưu vực.",
+          "id": "geo8-b07-sgk-2",
+          "title": "Ảnh hưởng của khí hậu đối với hoạt động du lịch",
+          "headingLabel": "2. Ảnh hưởng của khí hậu đối với hoạt động du lịch",
+          "body": "Nhiệt độ, mưa, nắng ảnh hưởng thời gian và loại hình du lịch. Miền biển thuận lợi cho nghỉ dưỡng vào mùa thời tiết phù hợp; núi cao có khí hậu mát tạo sức hút du lịch. Sự khác nhau về mùa giữa các vùng giúp tổ chức sản phẩm đa dạng nhưng cần chú ý mùa bão, mưa lũ.",
+          "summary": "Khí hậu ảnh hưởng mùa du lịch, địa điểm và loại hình du lịch.",
           "sourceIds": [
-            "water-cycle",
-            "climate-risk"
-          ],
-          "id": "geo8-b07-t3"
+            "g8-sgk-student",
+            "vn-geography",
+            "climate-risk",
+            "water-cycle"
+          ]
+        },
+        {
+          "id": "geo8-b07-sgk-3",
+          "title": "Sử dụng tổng hợp tài nguyên nước ở lưu vực sông",
+          "headingLabel": "3. Tầm quan trọng của việc sử dụng tổng hợp tài nguyên nước ở một lưu vực sông",
+          "body": "Một nguồn nước phục vụ sinh hoạt, tưới tiêu, thuỷ điện, giao thông, thuỷ sản và hệ sinh thái. Dùng nước ở thượng lưu có thể ảnh hưởng hạ lưu. Vì vậy cần phân phối nước giữa các mùa, phối hợp các ngành và các địa phương, tiết kiệm nước, kiểm soát nước thải và bảo vệ rừng đầu nguồn.",
+          "summary": "Phối hợp các mục đích và địa phương trong toàn lưu vực để dùng nước hiệu quả.",
+          "sourceIds": [
+            "g8-sgk-student",
+            "vn-geography",
+            "climate-risk",
+            "water-cycle"
+          ]
         }
       ],
       "takeaways": [
-        "Giống và thời vụ phải phù hợp khí hậu.",
-        "Nước phục vụ nhiều ngành cùng lúc.",
-        "Quản lí nước cần nhìn toàn lưu vực."
+        "Nhiệt, ẩm và phân hoá khí hậu tạo cơ cấu nông nghiệp đa dạng.",
+        "Khí hậu ảnh hưởng tính mùa vụ của du lịch.",
+        "Dùng nước cần phối hợp các ngành, các địa phương và các mùa."
       ],
       "application": {
-        "title": "Lập phương án mùa khô",
-        "text": "Vẽ sơ đồ ba nhóm dùng chung nguồn nước; đề xuất thứ tự ưu tiên và cách giảm lãng phí khi lượng nước giảm.",
+        "title": "Một hồ, nhiều nhu cầu",
+        "text": "Một hồ vừa phát điện vừa cấp nước tưới. Vì sao không thể chỉ quan tâm lượng điện tạo ra? Nêu thêm hai nhu cầu cần được cân nhắc.",
         "sourceIds": [
+          "g8-sgk-student",
+          "vn-geography",
+          "climate-risk",
           "water-cycle"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 128–131. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b08",
-      "overview": "Biến đổi khí hậu làm thay đổi nền nhiệt, chu trình nước và rủi ro ven biển; tác động còn phụ thuộc mức độ phơi bày và khả năng thích ứng.",
+      "overview": "Biến đổi khí hậu tác động tới nước, đất và sinh vật; ứng phó gồm giảm nhẹ nguyên nhân và thích ứng với tác động.",
       "objectives": [
-        "Nhận biết tác động khí hậu dài hạn",
-        "Phân biệt thích ứng và giảm nhẹ",
-        "Đề xuất hành động có căn cứ"
+        "Nhận biết biểu hiện biến đổi khí hậu.",
+        "Giải thích tác động đến nước, đất, sinh vật.",
+        "Phân biệt giảm nhẹ và thích ứng."
       ],
       "topics": [
         {
-          "title": "Biểu hiện và bằng chứng",
-          "body": "Biến đổi khí hậu là sự thay đổi dài hạn của trạng thái khí hậu, được đánh giá bằng chuỗi quan trắc và nghiên cứu. Nhiệt độ tăng có thể làm tăng bốc hơi và áp lực thiếu nước; một đợt nóng hoặc một trận mưa riêng lẻ chưa đủ chứng minh xu thế.",
-          "summary": "Một sự kiện riêng lẻ không xác lập xu thế.",
+          "id": "geo8-b08-sgk-1",
+          "title": "Biểu hiện của biến đổi khí hậu",
+          "headingLabel": "1. Biểu hiện của biến đổi khí hậu",
+          "body": "Biến đổi khí hậu là sự thay đổi dài hạn của khí hậu. Ở Việt Nam có thể nhận biết qua xu hướng nóng lên, biến động lượng mưa và các hiện tượng thời tiết cực đoan. Cần xem chuỗi quan trắc nhiều năm; một ngày nóng hoặc một trận mưa riêng lẻ chưa đủ để kết luận xu thế khí hậu.",
+          "summary": "Nhìn biến đổi dài hạn của nhiệt độ, mưa và hiện tượng cực đoan.",
           "sourceIds": [
-            "climate-method"
-          ],
-          "id": "geo8-b08-t1"
+            "g8-sgk-student",
+            "climate-method",
+            "climate-risk"
+          ]
         },
         {
-          "title": "Tác động đến tự nhiên",
-          "body": "Nước biển dâng làm tăng nguy cơ ngập và xâm nhập mặn ở vùng thấp ven biển, khi kết hợp với thuỷ triều và các yếu tố khác. Thay đổi nhiệt, mưa và cực đoan có thể ảnh hưởng dòng chảy, đất và sinh cảnh, nhưng mức độ khác nhau giữa các nơi.",
-          "summary": "Vùng thấp ven biển nhạy cảm với nước biển dâng.",
+          "id": "geo8-b08-sgk-2",
+          "title": "Tác động đối với một số yếu tố tự nhiên",
+          "headingLabel": "2. Tác động của biến đổi khí hậu đối với một số yếu tố của tự nhiên",
+          "body": "Khí hậu thay đổi làm biến đổi điều kiện tồn tại và vận động của nhiều thành phần tự nhiên.",
+          "summary": "Biến đổi khí hậu tác động liên kết đến thuỷ văn, thổ nhưỡng và sinh vật.",
           "sourceIds": [
+            "g8-sgk-student",
+            "climate-method",
             "climate-risk"
           ],
-          "id": "geo8-b08-t2"
+          "subtopics": [
+            {
+              "title": "a) Đối với thuỷ văn",
+              "body": "Mưa và bốc hơi thay đổi làm dòng chảy biến động; mưa lớn tăng nguy cơ lũ, còn thiếu mưa kéo dài làm gia tăng thiếu nước.",
+              "summary": "Dòng chảy biến động, nguy cơ lũ và thiếu nước thay đổi.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "climate-method",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "b) Đối với thổ nhưỡng",
+              "body": "Hạn có thể làm đất khô, giảm độ phì; mưa lớn làm tăng xói mòn. Nước biển dâng kết hợp thiếu nước ngọt làm tăng nguy cơ mặn hoá ở vùng thấp ven biển.",
+              "summary": "Đất có thể bị khô hạn, xói mòn, mặn hoá.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "climate-method",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "c) Đối với sinh vật",
+              "body": "Nhiệt và nước thay đổi ảnh hưởng sinh trưởng, sinh sản và phạm vi phân bố. Rừng ngập mặn, rạn san hô và các sinh cảnh nhạy cảm có thể bị suy giảm.",
+              "summary": "Điều kiện sống và phân bố sinh vật bị biến đổi.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "climate-method",
+                "climate-risk"
+              ]
+            }
+          ]
         },
         {
-          "title": "Thích ứng và giảm nhẹ",
-          "body": "Thích ứng là điều chỉnh để giảm thiệt hại, như trữ nước hoặc thay lịch mùa vụ phù hợp điều kiện địa phương. Giảm nhẹ hướng tới hạn chế phát thải và tăng hấp thụ khí nhà kính; tiết kiệm năng lượng, bảo vệ rừng có thể hỗ trợ mục tiêu này.",
-          "summary": "Thích ứng giúp giảm thiệt hại do khí hậu.",
+          "id": "geo8-b08-sgk-3",
+          "title": "Giải pháp ứng phó với biến đổi khí hậu",
+          "headingLabel": "3. Giải pháp ứng phó với biến đổi khí hậu",
+          "body": "Giảm nhẹ hướng tới giảm phát thải khí nhà kính và tăng hấp thụ, như tiết kiệm năng lượng, bảo vệ rừng. Thích ứng là điều chỉnh hoạt động để giảm thiệt hại, như thay đổi mùa vụ, tiết kiệm và trữ nước, nâng cấp thoát nước, chủ động phòng tránh thiên tai. Hai nhóm giải pháp cần được thực hiện đồng thời.",
+          "summary": "Giảm nhẹ tác động vào nguyên nhân; thích ứng giúp giảm thiệt hại.",
           "sourceIds": [
+            "g8-sgk-student",
+            "climate-method",
             "climate-risk"
-          ],
-          "id": "geo8-b08-t3"
+          ]
         }
       ],
       "takeaways": [
-        "Một sự kiện riêng lẻ không xác lập xu thế.",
-        "Vùng thấp ven biển nhạy cảm với nước biển dâng.",
-        "Thích ứng giúp giảm thiệt hại do khí hậu."
+        "Biến đổi khí hậu phải xét qua thời gian dài.",
+        "Tác động lan truyền giữa nước, đất và sinh vật.",
+        "Cần kết hợp giảm nhẹ với thích ứng."
       ],
       "application": {
-        "title": "Phân loại hành động",
-        "text": "Phân loại tưới tiết kiệm, dùng điện tiết kiệm, cảnh báo lũ và phục hồi rừng; giải thích hành động nào có thể đồng thời đem lại nhiều lợi ích.",
+        "title": "Phân loại giải pháp",
+        "text": "Trồng rừng và điều chỉnh mùa vụ có cùng mục đích trực tiếp không? Hãy phân loại vào giảm nhẹ hoặc thích ứng và giải thích.",
         "sourceIds": [
+          "g8-sgk-student",
+          "climate-method",
           "climate-risk"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã xem trực tiếp ảnh SGK trang 132–135, gồm ba mục và các ý thuỷ văn/thổ nhưỡng/sinh vật. Tên bài trên trang 132 là “Tác động của biến đổi khí hậu đối với tự nhiên Việt Nam”; mục lục HTML còn tên cũ.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b09",
-      "overview": "Đất hình thành từ nhiều yếu tố tự nhiên và hoạt động con người; sử dụng đất cần phù hợp đặc tính và khả năng phục hồi.",
+      "overview": "Đất Việt Nam mang tính nhiệt đới gió mùa, gồm các nhóm đất chính có đặc điểm và giá trị sử dụng khác nhau.",
       "objectives": [
-        "Nhận biết nhóm đất tiêu biểu",
-        "Giải thích phân bố đất khái quát",
-        "Chọn biện pháp chống thoái hoá"
+        "Giải thích tính nhiệt đới gió mùa của đất.",
+        "Phân biệt ba nhóm đất chính.",
+        "Nêu cách chống thoái hoá đất."
       ],
       "topics": [
         {
-          "title": "Đất và các yếu tố hình thành",
-          "body": "Đá mẹ, khí hậu, sinh vật, địa hình và thời gian cùng tham gia hình thành đất. Trong môi trường nóng ẩm, phong hoá và rửa trôi mạnh có thể tạo đất chua, nên độ phì không chỉ phụ thuộc màu sắc hay độ dày quan sát được.",
-          "summary": "Độ phì không thể suy ra chỉ từ màu đất.",
+          "id": "geo8-b09-sgk-1",
+          "title": "Tính chất nhiệt đới gió mùa của lớp phủ thổ nhưỡng",
+          "headingLabel": "1. Tính chất nhiệt đới gió mùa của lớp phủ thổ nhưỡng",
+          "body": "Nhiệt và ẩm cao làm quá trình phong hoá, hình thành đất diễn ra mạnh. Mưa nhiều rửa trôi các chất dễ tan; sắt và nhôm tích tụ tạo màu đỏ vàng ở đất feralit. Mùa mưa cũng làm tăng nguy cơ rửa trôi, xói mòn, nhất là sườn dốc mất lớp phủ thực vật.",
+          "summary": "Nóng ẩm thúc đẩy hình thành đất và quá trình feralit.",
           "sourceIds": [
-            "soil"
-          ],
-          "id": "geo8-b09-t1"
-        },
-        {
-          "title": "Các nhóm đất khái quát",
-          "body": "Đất feralit phổ biến ở vùng đồi núi; đất phù sa gắn với hoạt động bồi tụ của sông ở đồng bằng và thung lũng. Ở núi cao có điều kiện tích luỹ mùn khác vùng thấp; đất mặn, đất phèn cần được nhận diện khi lựa chọn cây và cách quản lí nước.",
-          "summary": "Đất phù sa gắn với quá trình bồi tụ.",
-          "sourceIds": [
+            "g8-sgk-student",
             "soil",
-            "g8-kntt"
-          ],
-          "id": "geo8-b09-t2"
+            "water-cycle"
+          ]
         },
         {
-          "title": "Sử dụng và bảo vệ đất",
-          "body": "Trên đất dốc, mất lớp phủ làm dòng chảy cuốn trôi đất và chất dinh dưỡng dễ hơn. Giữ rừng, trồng theo đường đồng mức, bổ sung chất hữu cơ và dùng phân bón hợp lí giúp hạn chế thoái hoá; không có một biện pháp phù hợp mọi nhóm đất.",
-          "summary": "Mất lớp phủ làm tăng nguy cơ xói mòn.",
+          "id": "geo8-b09-sgk-2",
+          "title": "Các nhóm đất chính",
+          "headingLabel": "2. Các nhóm đất chính",
+          "body": "Đặc điểm đất thay đổi theo đá mẹ, địa hình, khí hậu, sinh vật và sử dụng của con người.",
+          "summary": "Ba nhóm chính: feralit, phù sa, mùn trên núi.",
           "sourceIds": [
+            "g8-sgk-student",
             "soil",
             "water-cycle"
           ],
-          "id": "geo8-b09-t3"
+          "subtopics": [
+            {
+              "title": "a) Nhóm đất feralit",
+              "body": "Phân bố chủ yếu ở đồi núi thấp, có màu đỏ vàng. Thích hợp phát triển lâm nghiệp, cây công nghiệp lâu năm và cây ăn quả khi sử dụng phù hợp, chống xói mòn.",
+              "summary": "Đất feralit chủ yếu ở đồi núi thấp.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "soil",
+                "water-cycle"
+              ]
+            },
+            {
+              "title": "b) Nhóm đất phù sa",
+              "body": "Gắn với đồng bằng, thung lũng sông và vùng bồi tụ. Nhiều nơi đất khá phì nhiêu, thuận lợi trồng lúa, cây thực phẩm, cây ăn quả; từng loại đất mặn, phèn cần cách sử dụng riêng.",
+              "summary": "Đất phù sa thuận lợi cho nhiều cây trồng ở đồng bằng.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "soil",
+                "water-cycle"
+              ]
+            },
+            {
+              "title": "c) Nhóm đất mùn trên núi",
+              "body": "Hình thành ở núi cao, khí hậu mát hoặc lạnh, có lớp mùn do vật chất hữu cơ phân huỷ chậm hơn. Thường gắn với bảo vệ rừng đầu nguồn.",
+              "summary": "Đất mùn trên núi gắn với khí hậu và sinh vật núi cao.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "soil",
+                "water-cycle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo8-b09-sgk-3",
+          "title": "Tính cấp thiết của việc chống thoái hoá đất",
+          "headingLabel": "3. Tính cấp thiết của vấn đề chống thoái hoá đất",
+          "body": "Thoái hoá làm đất giảm độ phì hoặc mất khả năng sản xuất, như xói mòn, bạc màu, ô nhiễm, mặn hoá. Cần giữ rừng và lớp phủ, canh tác theo đường đồng mức ở đất dốc, bón phân hợp lí, hạn chế hoá chất và quản lí nước phù hợp từng loại đất.",
+          "summary": "Giữ độ phì, chống xói mòn và sử dụng đất phù hợp đặc tính.",
+          "sourceIds": [
+            "g8-sgk-student",
+            "soil",
+            "water-cycle"
+          ]
         }
       ],
       "takeaways": [
-        "Độ phì không thể suy ra chỉ từ màu đất.",
-        "Đất phù sa gắn với quá trình bồi tụ.",
-        "Mất lớp phủ làm tăng nguy cơ xói mòn."
+        "Đất chịu tác động mạnh của nóng ẩm và mưa mùa.",
+        "Mỗi nhóm đất có phân bố, đặc tính và giá trị sử dụng riêng.",
+        "Bảo vệ đất là giữ nền tảng cho sản xuất và hệ sinh thái."
       ],
       "application": {
-        "title": "Chọn giải pháp theo nơi",
-        "text": "Đề xuất giải pháp riêng cho ruộng ven sông và nương dốc; chỉ rõ đặc điểm đất, nước làm cơ sở cho mỗi lựa chọn.",
+        "title": "Chọn biện pháp bảo vệ đất",
+        "text": "Một sườn đồi bị mất lớp phủ và có rãnh xói sau mưa. Vì sao trồng cây che phủ và canh tác theo đường đồng mức phù hợp với nơi này?",
         "sourceIds": [
-          "soil"
+          "g8-sgk-student",
+          "soil",
+          "water-cycle"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 136–142. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b10",
-      "overview": "Sự đa dạng sinh vật thể hiện ở loài, nguồn gen và hệ sinh thái; bảo tồn cần gắn sinh cảnh với sinh kế của cộng đồng.",
+      "overview": "Sinh vật Việt Nam đa dạng về loài, nguồn gen và hệ sinh thái; bảo tồn cần đi đôi với bảo vệ nơi sống.",
       "objectives": [
-        "Nhận biết các mức đa dạng sinh học",
-        "Liên hệ sinh vật với môi trường",
-        "Đề xuất bảo tồn sinh cảnh"
+        "Nhận biết ba mặt của đa dạng sinh học.",
+        "Phân biệt một số hệ sinh thái tiêu biểu.",
+        "Giải thích vai trò bảo vệ sinh cảnh."
       ],
       "topics": [
         {
-          "title": "Sự phong phú sinh vật",
-          "body": "Khí hậu nóng ẩm, địa hình nhiều bậc và sự giao thoa các luồng sinh vật góp phần làm thiên nhiên Việt Nam đa dạng. Đa dạng sinh học gồm sự khác nhau về nguồn gen, loài và hệ sinh thái; số lượng cây nhìn thấy ở một nơi chưa phản ánh đầy đủ cả ba mức.",
-          "summary": "Đa dạng sinh học gồm gen, loài và hệ sinh thái.",
+          "id": "geo8-b10-sgk-1",
+          "title": "Sự đa dạng của sinh vật ở Việt Nam",
+          "headingLabel": "1. Sự đa dạng của sinh vật ở Việt Nam",
+          "body": "Điều kiện nhiệt đới ẩm, thiên nhiên phân hoá và sự giao thoa các luồng sinh vật tạo nên thế giới sinh vật phong phú. Sự đa dạng thể hiện ở nhiều loài, nguồn gen trong mỗi loài và các kiểu hệ sinh thái. Có hệ sinh thái rừng tự nhiên, nước ngọt, biển và các hệ sinh thái do con người tạo nên như đồng ruộng, vườn cây. Rừng mưa nhiệt đới, rừng ngập mặn và rạn san hô là những ví dụ tiêu biểu.",
+          "summary": "Đa dạng sinh học gồm đa dạng loài, nguồn gen và hệ sinh thái.",
           "sourceIds": [
+            "g8-sgk-student",
             "biodiversity",
             "vn-geography"
-          ],
-          "id": "geo8-b10-t1"
+          ]
         },
         {
-          "title": "Các hệ sinh thái",
-          "body": "Rừng, đất ngập nước, sông hồ và hệ sinh thái biển cung cấp nơi sống, thức ăn và điều kiện sinh sản cho nhiều loài. Rừng ngập mặn phù hợp môi trường ven biển có thuỷ triều, còn quần xã núi cao khác vùng thấp vì nhiệt và ẩm thay đổi.",
-          "summary": "Sinh cảnh khác nhau có quần xã khác nhau.",
+          "id": "geo8-b10-sgk-2",
+          "title": "Vì sao cần bảo tồn đa dạng sinh học?",
+          "headingLabel": "2. Tính cấp thiết của vấn đề bảo tồn đa dạng sinh học ở Việt Nam",
+          "body": "Mất rừng, thu hẹp sinh cảnh, săn bắt quá mức và ô nhiễm làm suy giảm cá thể, loài và nguồn gen. Khi nơi sống bị chia cắt, nhiều loài khó kiếm ăn, di chuyển và sinh sản. Cần bảo vệ rừng tự nhiên, xây dựng và quản lí khu bảo tồn, phục hồi sinh cảnh, ngăn săn bắt và buôn bán trái phép động vật hoang dã, sử dụng tài nguyên sinh vật bền vững. Mỗi người có thể góp phần bằng việc không tiêu thụ sản phẩm từ động vật hoang dã và không phá hoại nơi sống.",
+          "summary": "Bảo tồn loài phải gắn với bảo vệ và phục hồi sinh cảnh.",
           "sourceIds": [
-            "biodiversity"
-          ],
-          "id": "geo8-b10-t2"
-        },
-        {
-          "title": "Bảo tồn và sử dụng",
-          "body": "Chuyển đổi sinh cảnh, khai thác quá mức, ô nhiễm và sinh vật ngoại lai xâm hại có thể làm suy giảm đa dạng sinh học. Bảo vệ khu tự nhiên, duy trì kết nối sinh cảnh và khai thác có kiểm soát giúp giữ dịch vụ hệ sinh thái cho cộng đồng.",
-          "summary": "Bảo tồn cần bảo vệ cả sinh cảnh.",
-          "sourceIds": [
-            "biodiversity"
-          ],
-          "id": "geo8-b10-t3"
+            "g8-sgk-student",
+            "biodiversity",
+            "vn-geography"
+          ]
         }
       ],
       "takeaways": [
-        "Đa dạng sinh học gồm gen, loài và hệ sinh thái.",
-        "Sinh cảnh khác nhau có quần xã khác nhau.",
-        "Bảo tồn cần bảo vệ cả sinh cảnh."
+        "Đa dạng sinh học gồm loài, gen và hệ sinh thái.",
+        "Mất sinh cảnh là một nguyên nhân suy giảm sinh vật.",
+        "Bảo tồn cần cả khu bảo vệ, phục hồi nơi sống và sử dụng bền vững."
       ],
       "application": {
-        "title": "Lập thông điệp bảo tồn",
-        "text": "Chọn một hệ sinh thái có nguồn thông tin chính thức; ghi một giá trị, một sức ép và một việc học sinh có thể thực hiện an toàn.",
+        "title": "Từ nơi sống đến loài",
+        "text": "Một cánh rừng bị chia nhỏ bởi nhiều công trình. Ngoài giảm diện tích cây xanh, việc này có thể gây khó khăn gì cho động vật sống trong rừng?",
         "sourceIds": [
-          "biodiversity"
+          "g8-sgk-student",
+          "biodiversity",
+          "vn-geography"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 143–146. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b11",
-      "overview": "Tìm hiểu Biển Đông cần kết hợp vị trí tự nhiên với chế độ pháp lí của từng vùng biển, tránh đồng nhất các khái niệm.",
+      "overview": "Phân biệt phạm vi Biển Đông với vùng biển Việt Nam, đồng thời nhận biết đặc điểm địa hình, khí hậu và hải văn.",
       "objectives": [
-        "Xác định Biển Đông trên bản đồ",
-        "Phân biệt lãnh hải và đặc quyền kinh tế",
-        "Liên hệ biển với khí hậu ven bờ"
+        "Phân biệt Biển Đông với vùng biển Việt Nam.",
+        "Nhận biết các bộ phận vùng biển.",
+        "Nêu nét chính về địa hình, khí hậu và hải văn."
       ],
       "topics": [
         {
-          "title": "Biển Đông trong khu vực",
-          "body": "Biển Đông là biển tương đối kín thuộc Thái Bình Dương, kết nối với các vùng biển lân cận qua những eo biển. Vị trí giữa các lục địa và đảo cùng tác động gió mùa làm biển có vai trò lớn đối với khí hậu, sinh thái và giao thông khu vực.",
-          "summary": "Biển Đông thuộc Thái Bình Dương.",
+          "id": "geo8-b11-sgk-1",
+          "title": "Khái quát về phạm vi Biển Đông",
+          "headingLabel": "1. Khái quát về phạm vi Biển Đông",
+          "body": "Biển Đông là biển rộng thuộc Thái Bình Dương, nằm giữa Đông Nam Á lục địa và Đông Nam Á hải đảo. Biển có các vịnh lớn, đảo, quần đảo, nhiều tuyến hàng hải quan trọng và liên hệ với các vùng biển lân cận qua những eo biển. Phạm vi toàn Biển Đông không đồng nhất với vùng biển của riêng Việt Nam.",
+          "summary": "Biển Đông thuộc Thái Bình Dương và liên quan nhiều quốc gia.",
           "sourceIds": [
-            "g8-kntt",
-            "vn-geography"
-          ],
-          "id": "geo8-b11-t1"
-        },
-        {
-          "title": "Các vùng biển Việt Nam",
-          "body": "Nội thuỷ nằm phía trong đường cơ sở; lãnh hải Việt Nam rộng 12 hải lí tính từ đường cơ sở theo luật. Vùng đặc quyền kinh tế nằm ngoài và tiếp liền lãnh hải, có giới hạn ngoài theo quy định 200 hải lí từ đường cơ sở, với quyền chủ quyền và quyền tài phán phù hợp pháp luật.",
-          "summary": "Lãnh hải được tính từ đường cơ sở.",
-          "sourceIds": [
+            "g8-sgk-student",
+            "vn-geography",
             "sea-law",
             "unclos-2",
             "unclos-5"
-          ],
-          "id": "geo8-b11-t2"
+          ]
         },
         {
-          "title": "Đặc điểm tự nhiên và bản đồ",
-          "body": "Gió mùa ảnh hưởng sóng và dòng biển; nhiệt độ, độ muối khác nhau theo mùa và vị trí, nhất là gần cửa sông. Sơ đồ các vùng biển phục vụ học khái niệm không thay thế bản đồ pháp lí hoặc thoả thuận phân định trong khu vực có chồng lấn.",
-          "summary": "Sơ đồ học tập không thay thế đường phân định.",
+          "id": "geo8-b11-sgk-2",
+          "title": "Vùng biển Việt Nam",
+          "headingLabel": "2. Vùng biển Việt Nam",
+          "body": "Các vùng biển được xác định từ đường cơ sở và quy định pháp luật, gồm nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa. Chủ quyền trong nội thuỷ, lãnh hải khác với quyền chủ quyền, quyền tài phán ở các vùng biển khác. Lãnh hải rộng 12 hải lí tính từ đường cơ sở; vùng đặc quyền kinh tế có giới hạn theo quy định của luật biển.",
+          "summary": "Nhận biết năm vùng biển và phân biệt chủ quyền với các quyền ở vùng biển khác.",
           "sourceIds": [
+            "g8-sgk-student",
             "vn-geography",
-            "sea-law"
-          ],
-          "id": "geo8-b11-t3"
+            "sea-law",
+            "unclos-2",
+            "unclos-5"
+          ]
+        },
+        {
+          "id": "geo8-b11-sgk-3",
+          "title": "Đặc điểm tự nhiên của vùng biển đảo Việt Nam",
+          "headingLabel": "3. Đặc điểm tự nhiên của vùng biển đảo Việt Nam",
+          "body": "Địa hình gồm thềm lục địa, sườn lục địa, đáy biển và các đảo; thềm lục địa rộng hẹp khác nhau. Khí hậu mang tính nhiệt đới gió mùa, chịu tác động của bão. Nhiệt độ nước biển nhìn chung cao; dòng biển thay đổi theo mùa gió, thuỷ triều khác nhau giữa các đoạn bờ. Các yếu tố này ảnh hưởng đánh bắt, giao thông, du lịch và đời sống ven biển.",
+          "summary": "Tự nhiên biển đảo có tính nhiệt đới gió mùa, hải văn biến đổi theo mùa.",
+          "sourceIds": [
+            "g8-sgk-student",
+            "vn-geography",
+            "sea-law",
+            "unclos-2",
+            "unclos-5"
+          ]
         }
       ],
       "takeaways": [
-        "Biển Đông thuộc Thái Bình Dương.",
-        "Lãnh hải được tính từ đường cơ sở.",
-        "Sơ đồ học tập không thay thế đường phân định."
+        "Biển Đông là không gian biển rộng liên quan nhiều quốc gia.",
+        "Các vùng biển có phạm vi và chế độ pháp lí khác nhau.",
+        "Khí hậu và hải văn vùng biển đảo chịu ảnh hưởng gió mùa."
       ],
       "application": {
-        "title": "Đọc sơ đồ vùng biển",
-        "text": "Vẽ sơ đồ khái niệm nội thuỷ–lãnh hải–vùng đặc quyền kinh tế; ghi điểm bắt đầu đo và nêu một khác biệt về chế độ pháp lí.",
+        "title": "Phân biệt hai khái niệm",
+        "text": "Vì sao không thể dùng cụm “toàn bộ Biển Đông” để chỉ vùng biển Việt Nam? Trả lời bằng phạm vi và chế độ pháp lí.",
         "sourceIds": [
+          "g8-sgk-student",
+          "vn-geography",
           "sea-law",
           "unclos-2",
           "unclos-5"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 147–151. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-b12",
-      "overview": "Tài nguyên biển có giá trị lớn nhưng các hoạt động trên đất liền và trên biển cùng tác động đến môi trường ven bờ.",
+      "overview": "Môi trường biển gắn với hoạt động trên đất liền và trên biển; tài nguyên biển cần được khai thác cùng với bảo vệ hệ sinh thái.",
       "objectives": [
-        "Phân loại tài nguyên biển",
-        "Phân tích quan hệ khai thác và bảo tồn",
-        "Đề xuất giảm ô nhiễm ven bờ"
+        "Nhận biết liên hệ môi trường đất liền–biển đảo.",
+        "Kể các nhóm tài nguyên biển chính.",
+        "Giải thích vì sao phải khai thác gắn bảo vệ."
       ],
       "topics": [
         {
-          "title": "Tài nguyên đa dạng",
-          "body": "Nguồn lợi sinh vật, khoáng sản, cảnh quan, vị trí giao thông và năng lượng là những dạng tài nguyên biển có thể khai thác phù hợp. Tiềm năng không đồng nghĩa với sản lượng thực tế; hiệu quả còn phụ thuộc công nghệ, thị trường, hạ tầng và giới hạn sinh thái.",
-          "summary": "Tiềm năng khác với kết quả khai thác.",
+          "id": "geo8-b12-sgk-1",
+          "title": "Môi trường biển đảo Việt Nam",
+          "headingLabel": "1. Môi trường biển đảo Việt Nam",
+          "body": "Môi trường biển và môi trường trên đảo liên hệ với nhau qua dòng nước, không khí và các hệ sinh thái. Nước thải, rác từ sông có thể lan ra ven biển; khai thác quá mức hoặc sự cố dầu làm suy giảm nơi sống của sinh vật. Bảo vệ môi trường cần kiểm soát chất thải tại nguồn, phục hồi rừng ngập mặn, rạn san hô và tăng ý thức của cộng đồng.",
+          "summary": "Ô nhiễm từ đất liền có thể lan ra biển; cần ngăn chất thải và bảo vệ hệ sinh thái.",
           "sourceIds": [
-            "marine-policy"
-          ],
-          "id": "geo8-b12-t1"
-        },
-        {
-          "title": "Liên hệ môi trường đất và biển",
-          "body": "Nước thải, rác và bùn cát từ lưu vực sông có thể lan tới vùng ven biển, bên cạnh chất thải tàu thuyền và hoạt động ven bờ. Rừng ngập mặn, thảm cỏ biển và rạn san hô có chức năng sinh thái khác nhau, nên cần bảo vệ phù hợp từng sinh cảnh.",
-          "summary": "Ô nhiễm trên đất liền có thể lan ra biển.",
-          "sourceIds": [
+            "g8-sgk-student",
             "marine-policy",
             "water-cycle"
-          ],
-          "id": "geo8-b12-t2"
+          ]
         },
         {
-          "title": "Khai thác bền vững",
-          "body": "Khai thác đúng quy định, giảm đánh bắt huỷ diệt và kiểm soát chất thải giúp duy trì nguồn lợi lâu dài. Quản lí tổng hợp cần phối hợp du lịch, thuỷ sản, cảng biển và bảo tồn, vì lợi ích của một ngành có thể làm tăng chi phí cho ngành khác.",
-          "summary": "Các ngành biển cần phối hợp quản lí.",
+          "id": "geo8-b12-sgk-2",
+          "title": "Tài nguyên biển và thềm lục địa Việt Nam",
+          "headingLabel": "2. Tài nguyên biển và thềm lục địa Việt Nam",
+          "body": "Biển cung cấp nguồn lợi sinh vật cho khai thác và nuôi trồng thuỷ sản; khoáng sản như dầu khí, cát và muối; cảnh quan cho du lịch; không gian và vị trí thuận lợi cho giao thông biển. Mỗi tài nguyên có khả năng phục hồi và giới hạn khai thác khác nhau. Phát triển ngành này phải xem tác động tới ngành khác: ô nhiễm vùng nuôi có thể làm giảm thuỷ sản và sức hút du lịch.",
+          "summary": "Biển có tài nguyên sinh vật, khoáng sản, du lịch và giao thông; cần khai thác phối hợp.",
           "sourceIds": [
-            "marine-policy"
-          ],
-          "id": "geo8-b12-t3"
+            "g8-sgk-student",
+            "marine-policy",
+            "water-cycle"
+          ]
         }
       ],
       "takeaways": [
-        "Tiềm năng khác với kết quả khai thác.",
-        "Ô nhiễm trên đất liền có thể lan ra biển.",
-        "Các ngành biển cần phối hợp quản lí."
+        "Môi trường biển liên hệ chặt với đất liền.",
+        "Tài nguyên biển có giá trị cho nhiều ngành kinh tế.",
+        "Khai thác cần gắn với bảo vệ và phục hồi hệ sinh thái."
       ],
       "application": {
-        "title": "Đề xuất cho bãi biển",
-        "text": "Lập ba việc giảm rác từ nguồn, thu gom và theo dõi; nêu ai tham gia và một chỉ số có thể kiểm tra kết quả.",
+        "title": "Một nguồn ô nhiễm, nhiều tác động",
+        "text": "Rác từ một con sông đổ ra bãi biển. Hãy nêu tác động tới sinh vật và một hoạt động kinh tế, rồi đề xuất biện pháp từ nơi phát sinh rác.",
         "sourceIds": [
-          "marine-policy"
+          "g8-sgk-student",
+          "marine-policy",
+          "water-cycle"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 152–154. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-chude-64",
-      "overview": "Góc nhìn địa lí làm rõ cách phù sa, chế độ nước và hoạt động con người cùng tạo nên không gian hai châu thổ.",
+      "overview": "Hai châu thổ lớn được bồi đắp bởi phù sa; chế độ nước khác nhau đã tạo những cách khai thác và thích ứng khác nhau của cư dân.",
       "objectives": [
-        "Giải thích quá trình tạo châu thổ",
-        "So sánh thích ứng với nước",
-        "Liên hệ bảo vệ môi trường sông"
+        "Giải thích quá trình bồi đắp châu thổ.",
+        "So sánh chế độ nước hai hệ thống sông.",
+        "Liên hệ cách khai thác với môi trường sông nước."
       ],
       "topics": [
         {
-          "title": "Quá trình hình thành",
-          "body": "Châu thổ hình thành khi sông đưa vật liệu xuống cửa sông và lượng bồi tụ tạo nên vùng đất thấp rộng. Hình dạng châu thổ tiếp tục thay đổi dưới tác động dòng chảy, sóng, thuỷ triều và can thiệp của con người; không phải mọi bờ đều bồi cùng lúc.",
-          "summary": "Châu thổ được xây dựng bởi vật liệu sông.",
+          "id": "geo8-chude-64-sgk-1",
+          "title": "Châu thổ sông Hồng và chế độ nước sông Hồng",
+          "headingLabel": "1. Quá trình hình thành và phát triển châu thổ sông Hồng. Chế độ nước sông Hồng",
+          "body": "Phù sa sông Hồng lắng đọng cùng tác động của sóng, triều tạo nên châu thổ. Sông có mùa lũ và mùa cạn rõ; lũ lên khá nhanh do mưa mùa và đặc điểm lưu vực. Hệ thống đê giúp bảo vệ cư dân, đồng ruộng nhưng cũng làm phần đất trong đê ít được bồi phù sa trực tiếp hơn.",
+          "summary": "Châu thổ do phù sa bồi tụ; chế độ nước phân mùa và gắn với hệ thống đê.",
           "sourceIds": [
+            "g8-sgk-student",
             "water-cycle",
-            "g8-kntt"
-          ],
-          "id": "geo8-chude-64-t1"
-        },
-        {
-          "title": "Chế độ nước và sinh kế",
-          "body": "Sông Hồng và sông Cửu Long đều có nhịp nước theo mùa, nhưng đặc điểm lưu vực và đường truyền lũ khác nhau. Đê, kênh mương và lịch mùa vụ thể hiện cách cộng đồng điều tiết hoặc thích nghi với nước, đồng thời làm thay đổi môi trường tự nhiên.",
-          "summary": "Sinh kế châu thổ gắn với nhịp nước.",
-          "sourceIds": [
-            "g8-kntt",
             "delta-policy"
-          ],
-          "id": "geo8-chude-64-t2"
+          ]
         },
         {
-          "title": "Cùng sống với dòng sông",
-          "body": "Phù sa, nước ngọt và đất ngập nước đem lại lợi ích cho nông nghiệp và sinh thái, còn lũ lớn có thể gây thiệt hại. Bảo vệ hành lang sông, giữ chất lượng nước và phối hợp thượng–hạ lưu giúp cân bằng phát triển với khả năng duy trì châu thổ.",
-          "summary": "Quản lí châu thổ cần gắn thượng và hạ lưu.",
+          "id": "geo8-chude-64-sgk-2",
+          "title": "Châu thổ sông Cửu Long và chế độ nước",
+          "headingLabel": "2. Quá trình hình thành và phát triển châu thổ sông Cửu Long. Chế độ nước sông Cửu Long",
+          "body": "Sông Tiền, sông Hậu cùng mạng kênh rạch mang nước và phù sa của hệ thống Mê Công về đồng bằng. Mùa lũ thường lên, rút chậm hơn sông Hồng do lưu vực lớn, địa hình thấp và tác dụng điều tiết ở thượng lưu. Ven biển còn chịu ảnh hưởng thuỷ triều và xâm nhập mặn trong mùa ít nước.",
+          "summary": "Sông Cửu Long có mạng kênh rạch rộng, lũ điều hoà hơn và chịu ảnh hưởng triều.",
           "sourceIds": [
-            "delta-policy",
-            "water-cycle"
-          ],
-          "id": "geo8-chude-64-t3"
+            "g8-sgk-student",
+            "water-cycle",
+            "delta-policy"
+          ]
+        },
+        {
+          "id": "geo8-chude-64-sgk-3",
+          "title": "Khai khẩn, cải tạo và thích ứng với dòng sông",
+          "headingLabel": "3. Quá trình con người khai khẩn và cải tạo châu thổ, chế ngự và thích ứng với chế độ nước của sông Hồng và sông Cửu Long",
+          "body": "Ở châu thổ sông Hồng, cư dân khai hoang, đắp đê, đào kênh để trị thuỷ và phát triển lúa nước. Ở châu thổ sông Cửu Long, đào kênh, khai khẩn đất, đi lại bằng đường thuỷ và tổ chức mùa vụ theo con nước thể hiện quá trình thích ứng với môi trường. Cả hai nơi đều cần giữ nguồn nước, phù sa, không gian thoát lũ và cân bằng hệ sinh thái.",
+          "summary": "Cư dân kết hợp cải tạo môi trường với thích ứng chế độ nước để phát triển sinh kế.",
+          "sourceIds": [
+            "g8-sgk-student",
+            "water-cycle",
+            "delta-policy"
+          ]
         }
       ],
       "takeaways": [
-        "Châu thổ được xây dựng bởi vật liệu sông.",
-        "Sinh kế châu thổ gắn với nhịp nước.",
-        "Quản lí châu thổ cần gắn thượng và hạ lưu."
+        "Phù sa và quá trình sông–biển cùng tạo châu thổ.",
+        "Chế độ nước sông Hồng và sông Cửu Long có điểm khác nhau.",
+        "Khai khẩn đi cùng trị thuỷ, sử dụng nước và thích ứng tự nhiên."
       ],
       "application": {
-        "title": "So sánh bằng sơ đồ",
-        "text": "Lập bảng gồm nguồn bồi tụ, nhịp nước và một cách thích ứng của mỗi châu thổ; dẫn nguồn bản đồ hoặc tư liệu sử dụng.",
+        "title": "So sánh cách ứng xử với nước",
+        "text": "Vì sao đắp đê nổi bật ở châu thổ sông Hồng, còn mạng kênh và sinh kế theo con nước nổi bật ở châu thổ sông Cửu Long? Nêu một điểm giống nhau về mục đích.",
         "sourceIds": [
-          "g8-kntt",
+          "g8-sgk-student",
+          "water-cycle",
           "delta-policy"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã xem ảnh SGK trang 155–161 và đối chiếu đủ ba mục. Đây là chủ đề chung; bản tóm tắt tập trung mối quan hệ địa lí giữa dòng sông, châu thổ và sinh kế, không thay thế phần Lịch sử.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo8-chude-65",
-      "overview": "Chủ đề tập trung vào địa lí biển và hiểu biết pháp lí nền tảng để bảo vệ quyền, lợi ích hợp pháp bằng hành động có trách nhiệm.",
+      "overview": "Vị trí, nguồn lực và các vùng biển giúp em hiểu vai trò biển đảo và trách nhiệm bảo vệ lợi ích hợp pháp của Việt Nam.",
       "objectives": [
-        "Phân biệt các nhóm quyền trên biển",
-        "Đọc bản đồ có căn cứ",
-        "Liên hệ trách nhiệm bảo vệ biển"
+        "Nhận biết vị trí và phạm vi vùng biển, hải đảo.",
+        "Giải thích thuận lợi, khó khăn phát triển biển đảo.",
+        "Phân biệt các quyền và thể hiện trách nhiệm phù hợp lứa tuổi."
       ],
       "topics": [
         {
-          "title": "Hiểu đúng phạm vi quyền",
-          "body": "Chủ quyền ở lãnh hải khác quyền chủ quyền về tài nguyên trong vùng đặc quyền kinh tế và thềm lục địa. Thềm lục địa là đáy biển và lòng đất dưới đáy biển theo quy định, không phải toàn bộ khối nước; xác định ranh giới cần căn cứ pháp lí thích hợp.",
-          "summary": "Thềm lục địa liên quan đáy và lòng đất dưới biển.",
+          "id": "geo8-chude-65-sgk-1",
+          "title": "Vị trí, phạm vi các vùng biển và hải đảo Việt Nam",
+          "headingLabel": "1. Vị trí, phạm vi các vùng biển và hải đảo Việt Nam",
+          "body": "Vùng biển Việt Nam gắn với Biển Đông, gồm những bộ phận có phạm vi và chế độ pháp lí khác nhau. Đường cơ sở là căn cứ để xác định chiều rộng lãnh hải và các vùng biển liên quan. Bản đồ giúp nhận biết vị trí đảo, quần đảo, đường cơ sở và đường phân định đã được thoả thuận.",
+          "summary": "Phải đọc đúng phạm vi vùng biển, đảo và các đường thể hiện trên bản đồ.",
           "sourceIds": [
+            "g8-sgk-student",
             "sea-law",
-            "unclos-5"
-          ],
-          "id": "geo8-chude-65-t1"
-        },
-        {
-          "title": "Sử dụng thông tin và bản đồ",
-          "body": "Khi học về biển đảo, ưu tiên bản đồ chính thức có nguồn, chú giải và thời điểm, đồng thời phân biệt tên địa lí với đường phân định. Biển Đông là không gian nhiều quốc gia cùng có quyền và nghĩa vụ theo luật quốc tế, nên không thể đồng nhất toàn bộ biển với vùng biển một nước.",
-          "summary": "Biển Đông không đồng nhất với vùng biển một nước.",
-          "sourceIds": [
-            "sea-law",
+            "unclos-5",
             "unclos-2",
-            "unclos-5"
-          ],
-          "id": "geo8-chude-65-t2"
+            "marine-policy"
+          ]
         },
         {
-          "title": "Trách nhiệm phù hợp lứa tuổi",
-          "body": "Tìm hiểu pháp luật, giữ môi trường biển và chia sẻ thông tin đã kiểm chứng là những cách thiết thực bảo vệ lợi ích hợp pháp. Hợp tác, bảo tồn và giải quyết bất đồng bằng biện pháp hoà bình trên cơ sở luật quốc tế giúp duy trì không gian phát triển ổn định.",
-          "summary": "Bảo vệ biển gắn với pháp luật và hoà bình.",
+          "id": "geo8-chude-65-sgk-2",
+          "title": "Thuận lợi và khó khăn đối với phát triển và bảo vệ biển đảo",
+          "headingLabel": "2. Những thuận lợi, khó khăn đối với phát triển kinh tế và bảo vệ chủ quyền biển đảo",
+          "body": "Nguồn lợi sinh vật, khoáng sản, cảnh quan và vị trí hàng hải tạo thế mạnh kinh tế biển. Bão, xói lở, ô nhiễm và hạ tầng chưa đồng bộ gây khó khăn. Bảo vệ chủ quyền và các quyền hợp pháp cần dựa trên bằng chứng lịch sử, pháp luật Việt Nam, luật pháp quốc tế và biện pháp hoà bình; các khái niệm chủ quyền, quyền chủ quyền không đồng nhất.",
+          "summary": "Biển có nhiều nguồn lực nhưng đi kèm thiên tai, môi trường và yêu cầu bảo vệ các quyền hợp pháp.",
           "sourceIds": [
+            "g8-sgk-student",
+            "sea-law",
+            "unclos-5",
+            "unclos-2",
             "marine-policy"
-          ],
-          "id": "geo8-chude-65-t3"
+          ]
+        },
+        {
+          "id": "geo8-chude-65-sgk-3",
+          "title": "Quá trình xác lập chủ quyền biển đảo trong lịch sử Việt Nam",
+          "headingLabel": "3. Quá trình xác lập chủ quyền biển đảo trong lịch sử Việt Nam",
+          "body": "Cộng đồng cư dân và các nhà nước Việt Nam đã khai thác, quản lí và thực thi chủ quyền biển đảo qua nhiều thời kì. Dấu tích cư trú, hoạt động hàng hải, tài liệu quản lí và bản đồ là những nhóm tư liệu giúp tìm hiểu quá trình này. Phần Địa lí tập trung nhận biết không gian, vai trò và mối liên hệ đất liền–biển đảo; diễn biến lịch sử cần học cùng phần Lịch sử của chủ đề.",
+          "summary": "Nhận biết quá trình lâu dài khai thác, quản lí biển đảo và mối liên hệ với đất liền.",
+          "sourceIds": [
+            "g8-sgk-student",
+            "sea-law",
+            "unclos-5",
+            "unclos-2",
+            "marine-policy"
+          ]
         }
       ],
       "takeaways": [
-        "Thềm lục địa liên quan đáy và lòng đất dưới biển.",
-        "Biển Đông không đồng nhất với vùng biển một nước.",
-        "Bảo vệ biển gắn với pháp luật và hoà bình."
+        "Đọc đúng phạm vi và chế độ pháp lí của từng vùng biển.",
+        "Phát triển kinh tế biển phải gắn bảo vệ môi trường và các quyền hợp pháp.",
+        "Hiểu biển đảo qua kiến thức địa lí, lịch sử và pháp lí có căn cứ."
       ],
       "application": {
-        "title": "Kiểm tra một thông tin",
-        "text": "Chọn một sơ đồ vùng biển từ nguồn chính thức; nêu ngày công bố, khái niệm được thể hiện và điều sơ đồ chưa đủ để kết luận.",
+        "title": "Hành động của học sinh",
+        "text": "Nêu hai việc em có thể làm: một việc bảo vệ môi trường biển và một việc sử dụng thông tin, bản đồ biển đảo có trách nhiệm.",
         "sourceIds": [
+          "g8-sgk-student",
           "sea-law",
-          "unclos-5"
+          "unclos-5",
+          "unclos-2",
+          "marine-policy"
         ]
+      },
+      "textbookAlignment": {
+        "status": "partial_outline",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "note": "Đã xem ảnh SGK trang 162–169, xác định đủ ba mục lớn của chủ đề. Bản tóm tắt chỉ khai triển phần Địa lí và kiến thức nền; diễn biến lịch sử trong mục 3 cần học cùng phần Lịch sử, chưa thay thế đầy đủ nội dung liên môn.",
+        "checkedAt": "2026-11-08"
       }
     }
   ],

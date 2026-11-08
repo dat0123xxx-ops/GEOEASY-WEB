@@ -13,8 +13,17 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
     for(const item of catalog){
       const raw=bank.lessons.find(l=>l.lessonId===item.id),lesson=getLessonDetailContent(item.id);
       assert.ok(raw,item.id);assert.ok(lesson,item.id);assert.equal(lesson.grade,grade);assert.equal(lesson.title,item.title);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.publishedAt,undefined);
-      assert.ok(raw.topics.length>=3);assert.ok(lesson.objectives.length>=3);assert.ok(lesson.references.length>0);assert.ok(lesson.keyTakeaways?.length);
-      for(const topic of raw.topics){assert.ok(topic.body.length>=60,`${item.id}: detail`);assert.ok(topic.summary.length>=12,`${item.id}: summary`);assert.ok(topic.sourceIds.length>0);assert.ok(topic.sourceIds.every(id=>sourceIds.has(id)),`${item.id}: source`);}
+      assert.ok(raw.topics.length>0);assert.ok(lesson.objectives.length>0);assert.ok(lesson.references.length>0);assert.ok(lesson.keyTakeaways?.length);
+      assert.ok(raw.textbookAlignment,item.id);assert.ok(['verified_outline','partial_outline','unverified_outline','supplement'].includes(raw.textbookAlignment.status));
+      assert.ok(raw.textbookAlignment.sourceIds.every(id=>sourceIds.has(id)));assert.match(raw.textbookAlignment.checkedAt,/^\d{4}-\d{2}-\d{2}$/);
+      if(['verified_outline','partial_outline'].includes(raw.textbookAlignment.status))assert.ok(bank.sources.some(source=>raw.textbookAlignment!.sourceIds.includes(source.id)&&source.kind==='textbook'&&source.url&&!/\/sgv[-.]/.test(source.url)),`${item.id}: actual student textbook`);
+      for(const [index,topic] of raw.topics.entries()){
+        assert.ok(topic.body.length>=20,`${item.id}: detail`);assert.ok(topic.summary.length>=12,`${item.id}: summary`);assert.ok(topic.sourceIds.length>0);assert.ok(topic.sourceIds.every(id=>sourceIds.has(id)),`${item.id}: source`);
+        assert.equal(lesson.sections[index].title,topic.headingLabel||topic.title,'Preserve source hierarchy without adding invented numbering');
+        assert.deepEqual(lesson.sections[index].subsections?.map(part=>part.title)??[],topic.subtopics?.map(part=>part.title)??[]);
+        for(const part of topic.subtopics??[]){assert.ok(part.body.length>=20);assert.ok(part.summary.length>=8);assert.ok(part.sourceIds.length&&part.sourceIds.every(id=>sourceIds.has(id)));}
+      }
+      assert.equal(lesson.sections.filter(section=>section.isApplication).length,1,'Keep added application distinct from textbook core');
       for(const section of lesson.sections){assert.equal(section.reviewStatus,'in_review');assert.ok(section.detailedContent?.paragraphs?.length);assert.ok(section.summaryContent?.summaryPoints?.length);}
     }
     const questionIds=new Set(bank.mcq.map(q=>q.id));assert.equal(questionIds.size,bank.mcq.length);
@@ -25,6 +34,25 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
     for(const scope of bank.examScopes){assert.ok(scope.lessonIds.length>0);assert.ok(scope.note.length>30);assert.ok(scope.lessonIds.every(id=>catalog.some(l=>l.id===id)));}
   });
 }
-test('all 195 items are authored, with unique cross-grade identifiers',()=>{const catalog=getAllLessons();assert.equal(catalog.length,195);assert.equal(new Set(catalog.map(l=>l.id)).size,195);assert.ok(catalog.every(l=>getLessonDetailContent(l.id)?.reviewStatus==='in_review'));});
+test('all 196 items are authored, with unique cross-grade identifiers',()=>{const catalog=getAllLessons();assert.equal(catalog.length,196);assert.equal(new Set(catalog.map(l=>l.id)).size,196);assert.ok(catalog.every(l=>getLessonDetailContent(l.id)?.reviewStatus==='in_review'));});
 test('unknown lessons do not fabricate content',()=>{assert.equal(getLessonDetailContent('non-existent'),null);assert.equal(getLessonDetailContent(undefined),null);assert.equal(getLessonDetailContent(''),null);});
-test('pilot keeps geographic reference lines and labelled coordinate notation',()=>{const l=getLessonDetailContent('geo6-b01')!;const text=l.sections.map(s=>s.detailedContent?.paragraphs?.join(' ')).join(' ');assert.match(text,/Greenwich/);assert.match(text,/180°/);assert.match(text,/90°/);assert.match(text,/nhãn/);assert.deepEqual(l.relatedSimulationIds,['trai-dat-3d']);});
+test('pilot keeps geographic reference lines and labelled coordinate notation',()=>{const l=getLessonDetailContent('geo6-b01')!;const text=l.sections.map(s=>s.detailedContent?.paragraphs?.join(' ')).join(' ');assert.match(text,/Greenwich|Grin-uých/);assert.match(text,/180°/);assert.match(text,/90°/);assert.match(text,/105°Đ, 20°B/);assert.deepEqual(l.relatedSimulationIds,['trai-dat-3d']);});
+test('student lessons retain missing textbook branches and do not force a three-part template',()=>{
+  const headings=(id:string)=>getLessonDetailContent(id)!.sections.filter(section=>!section.isApplication).map(section=>section.title);
+  assert.equal(headings('geo6-b01').length,2);
+  assert.equal(headings('geo6-b15').length,5);assert.ok(headings('geo6-b15').some(title=>/khối khí/.test(title)));
+  assert.equal(headings('geo10-b02').length,5);assert.ok(headings('geo10-b02').some(title=>/khoanh vùng/.test(title)));
+  assert.equal(headings('geo12-b17').length,7);assert.ok(headings('geo12-b17').some(title=>/đồ uống/.test(title)));assert.ok(headings('geo12-b17').some(title=>/giày, dép/.test(title)));
+  const allTitles=(id:string)=>getLessonDetailContent(id)!.sections.flatMap(section=>[section.title,...(section.subsections??[]).map(part=>part.title)]).join(' ');
+  assert.match(allTitles('geo9-b13'),/Hà Nội/);assert.match(allTitles('geo9-b17'),/Hồ Chí Minh/);
+  assert.ok(getLessonDetailContent('geo7-chude-do-thi')!.textbookAlignment?.sourceIds.length);
+});
+test('teacher books cannot be labelled as student textbook evidence',()=>{
+  for(const bank of Object.values(GRADE_LEARNING_CONTENT))for(const source of bank.sources){if(source.url&&/\/sgv[-.]/.test(source.url))assert.notEqual(source.kind,'textbook',source.id);}
+});
+test('lesson explanations do not contain teacher lesson-plan instructions',()=>{
+  for(const bank of Object.values(GRADE_LEARNING_CONTENT))for(const lesson of bank.lessons){
+    const text=lesson.topics.flatMap(topic=>[topic.body,...(topic.subtopics??[]).map(part=>part.body)]).join(' ');
+    assert.doesNotMatch(text,/\bGV\s+(tổ chức|hướng dẫn|yêu cầu)|giáo viên\s+(tổ chức|chuẩn bị|yêu cầu)|sản phẩm dự kiến|năng lực được hình thành/i,lesson.lessonId);
+  }
+});

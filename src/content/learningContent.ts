@@ -7,7 +7,7 @@ import grade11 from './grades/grade11.json';
 import grade12 from './grades/grade12.json';
 import { GradeNumber } from '../types';
 import { GradeLearningContent } from '../types/learning';
-export const CONTENT_UPDATED_AT = '2026-11-07';
+export { CONTENT_UPDATED_AT } from './contentIndex';
 export const GRADE_LEARNING_CONTENT: Record<GradeNumber, GradeLearningContent> = {
   6: grade6 as GradeLearningContent, 7: grade7 as GradeLearningContent, 8: grade8 as GradeLearningContent,
   9: grade9 as GradeLearningContent, 10: grade10 as GradeLearningContent, 11: grade11 as GradeLearningContent, 12: grade12 as GradeLearningContent,

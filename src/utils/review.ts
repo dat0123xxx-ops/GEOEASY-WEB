@@ -1,5 +1,5 @@
 import { CaseStudy, ChoiceId, ExamPeriod, GradeLearningContent, ReviewAttempt, ReviewHistoryEntry, ReviewMCQ, ReviewScore, ReviewSettings } from '../types/learning';
-export const REVIEW_BANK_VERSION = '2026.11-bigupdate-1';
+export const REVIEW_BANK_VERSION = '2026.11-sgk-student-2';
 export const REVIEW_PERIODS: {id: ExamPeriod; label: string; short: string}[] = [
   {id:'mid1',label:'Giữa học kỳ I',short:'Giữa kỳ I'}, {id:'final1',label:'Cuối học kỳ I',short:'Cuối kỳ I'},
   {id:'mid2',label:'Giữa học kỳ II',short:'Giữa kỳ II'}, {id:'final2',label:'Cuối học kỳ II',short:'Cuối kỳ II'},
@@ -83,7 +83,7 @@ export function restoreReviewAttempt(raw:unknown,banks:Record<number,GradeLearni
   return {...a,answers,checkedIds:[...new Set(a.checkedIds.filter(id=>eligible.has(id)))]};
 }
 export function formatReviewTime(seconds:number){const time=Math.max(0,Math.ceil(seconds));return `${Math.floor(time/60).toString().padStart(2,'0')}:${(time%60).toString().padStart(2,'0')}`;}
-export function toHistoryEntry(a:ReviewAttempt,result:ReviewScore):ReviewHistoryEntry {const submitted=a.submittedAt??a.startedAt;return {...result,id:a.id,grade:a.settings.grade,period:a.settings.period,mode:a.settings.mode,submittedAt:submitted,elapsedSeconds:Math.max(0,Math.floor((submitted-a.startedAt)/1000))};}
+export function toHistoryEntry(a:ReviewAttempt,result:ReviewScore):ReviewHistoryEntry {const submitted=a.submittedAt??a.startedAt;return {...result,id:a.id,grade:a.settings.grade,period:a.settings.period,mode:a.settings.mode,lessonCount:a.settings.lessonIds.length,submittedAt:submitted,elapsedSeconds:Math.max(0,Math.floor((submitted-a.startedAt)/1000))};}
 const SESSION_KEY='geoeasy_review_attempt_v1',HISTORY_KEY='geoeasy_review_history_v1';
 export function readReviewSession(banks:Record<number,GradeLearningContent>):ReviewAttempt|null {try{return restoreReviewAttempt(JSON.parse(localStorage.getItem(SESSION_KEY)||'null'),banks);}catch{return null;}}
 export function writeReviewSession(attempt:ReviewAttempt):boolean {try{localStorage.setItem(SESSION_KEY,JSON.stringify(attempt));return true;}catch{return false;}}

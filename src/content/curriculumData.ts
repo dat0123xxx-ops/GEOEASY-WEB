@@ -96,11 +96,11 @@ export const GRADE_METAS: Record<GradeNumber, {
     level: "thpt",
     levelTitle: "Trung học phổ thông",
     title: "Địa lí Lớp 10",
-    subtitle: "Địa lí đại cương chuyên sâu & Quy luật địa lí",
-    description: "Hệ thống hóa các quy luật địa lí tự nhiên, địa lí dân cư và các quy luật kinh tế học không gian của thế giới đương đại.",
-    subjectDomain: "Địa lí đại cương nâng cao & Tư duy không gian",
+    subtitle: "Địa lí tự nhiên và kinh tế – xã hội đại cương",
+    description: "Tìm hiểu Trái Đất, các quy luật thiên nhiên, dân cư và các ngành kinh tế. Luyện đọc bản đồ, biểu đồ và bảng số liệu.",
+    subjectDomain: "Địa lí đại cương",
     upcomingHighlights: [
-      "Sử dụng bản đồ và hệ thống thông tin địa lí (GIS)",
+      "Sử dụng bản đồ, GPS và bản đồ số",
       "Thạch quyển, Khí quyển, Thủy quyển và Sinh quyển",
       "Các quy luật địa lí tổng quát của vỏ địa lí",
       "Địa lí dân cư và đô thị hóa toàn cầu"
@@ -124,9 +124,9 @@ export const GRADE_METAS: Record<GradeNumber, {
     level: "thpt",
     levelTitle: "Trung học phổ thông",
     title: "Địa lí Lớp 12",
-    subtitle: "Địa lí Việt Nam toàn diện & Định hướng tương lai",
-    description: "Nghiên cứu chuyên sâu toàn diện về tự nhiên, dân cư, kinh tế ngành, các vùng kinh tế và chiến lược phát triển kinh tế biển đảo Việt Nam.",
-    subjectDomain: "Địa lí Việt Nam tổng hợp & Chiến lược phát triển",
+    subtitle: "Tự nhiên, dân cư và kinh tế Việt Nam",
+    description: "Tìm hiểu thiên nhiên, dân cư, các ngành và vùng kinh tế Việt Nam; vận dụng vào sử dụng tài nguyên, bảo vệ môi trường và học địa lí địa phương.",
+    subjectDomain: "Địa lí Việt Nam",
     upcomingHighlights: [
       "Đặc điểm nổi bật của tự nhiên Việt Nam và vấn đề bảo vệ môi trường",
       "Chuyển dịch cơ cấu kinh tế theo ngành và theo lãnh thổ",
@@ -151,12 +151,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Mở đầu",
           "lessonNumber": null,
           "title": "Bài mở đầu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "intro",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 98–100. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     },
@@ -173,13 +174,14 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: BẢN ĐỒ -PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
           "lessonNumber": 1,
           "title": "Hệ thống kinh, vĩ tuyến. Tọa độ địa lí",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
           "simulationId": "trai-dat-3d",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 102–103. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b02",
@@ -187,12 +189,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: BẢN ĐỒ -PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
           "lessonNumber": 2,
           "title": "Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trên bản đồ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 104–105. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b03",
@@ -200,12 +203,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: BẢN ĐỒ -PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
           "lessonNumber": 3,
           "title": "Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 106–107. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b04",
@@ -213,12 +217,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: BẢN ĐỒ -PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
           "lessonNumber": 4,
           "title": "Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 108–112. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b05",
@@ -226,12 +231,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: BẢN ĐỒ -PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
           "lessonNumber": 5,
           "title": "Lược đồ trí nhớ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 113–114. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     },
@@ -248,12 +254,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: TRÁI ĐẤT –HÀNH TINH CỦA HỆ MẶT TRỜI",
           "lessonNumber": 6,
           "title": "Trái Đất trong hệ Mặt Trời",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 116–117. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b07",
@@ -261,12 +268,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: TRÁI ĐẤT –HÀNH TINH CỦA HỆ MẶT TRỜI",
           "lessonNumber": 7,
           "title": "Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 118–121. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b08",
@@ -274,12 +282,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: TRÁI ĐẤT –HÀNH TINH CỦA HỆ MẶT TRỜI",
           "lessonNumber": 8,
           "title": "Chuyển động của Trái Đất quanh Mặt Trời và hệ quả",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 122–124. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b09",
@@ -287,12 +296,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: TRÁI ĐẤT –HÀNH TINH CỦA HỆ MẶT TRỜI",
           "lessonNumber": 9,
           "title": "Xác định phương hướng ngoài thực tế",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 125–126. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     },
@@ -309,12 +319,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 3: CẤU TẠO CỦA TRÁI ĐẤT. VỎ TRÁI ĐẤT",
           "lessonNumber": 10,
           "title": "Cấu tạo của Trái Đất. Các mảng kiến tạo",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 129–130. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b11",
@@ -322,12 +333,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 3: CẤU TẠO CỦA TRÁI ĐẤT. VỎ TRÁI ĐẤT",
           "lessonNumber": 11,
           "title": "Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 131–132. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b12",
@@ -335,12 +347,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 3: CẤU TẠO CỦA TRÁI ĐẤT. VỎ TRÁI ĐẤT",
           "lessonNumber": 12,
           "title": "Núi lửa và động đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 133–134. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b13",
@@ -348,12 +361,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 3: CẤU TẠO CỦA TRÁI ĐẤT. VỎ TRÁI ĐẤT",
           "lessonNumber": 13,
           "title": "Các dạng địa hình chính trên Trái Đất. Khoáng sản",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 135–138. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b14",
@@ -361,12 +375,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 3: CẤU TẠO CỦA TRÁI ĐẤT. VỎ TRÁI ĐẤT",
           "lessonNumber": 14,
           "title": "Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 139–140. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     },
@@ -383,12 +398,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 4: KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
           "lessonNumber": 15,
           "title": "Lớp vỏ khí của Trái Đất. Khí áp và gió",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 142–145. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b16",
@@ -396,12 +412,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 4: KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
           "lessonNumber": 16,
           "title": "Nhiệt độ không khí. Mây và mưa",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 146–149. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b17",
@@ -409,12 +426,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 4: KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
           "lessonNumber": 17,
           "title": "Thời tiết và khí hậu. Biến đổi khí hậu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 150–152. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b18",
@@ -422,12 +440,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 4: KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
           "lessonNumber": 18,
           "title": "Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 153–154. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     },
@@ -444,12 +463,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 5: NƯỚC TRÊN TRÁI ĐẤT",
           "lessonNumber": 19,
           "title": "Thủy quyển và vòng tuần hoàn lớn của nước",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 156–157. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b20",
@@ -457,12 +477,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 5: NƯỚC TRÊN TRÁI ĐẤT",
           "lessonNumber": 20,
           "title": "Sông và hồ. Nước ngầm và băng hà",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 158–162. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b21",
@@ -470,12 +491,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 5: NƯỚC TRÊN TRÁI ĐẤT",
           "lessonNumber": 21,
           "title": "Biển và đại dương",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 163–166. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     },
@@ -492,12 +514,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 6: ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
           "lessonNumber": 22,
           "title": "Lớp đất trên Trái Đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 168–170. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b23",
@@ -505,12 +528,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 6: ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
           "lessonNumber": 23,
           "title": "Sự sống trên Trái Đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 171–172. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b24",
@@ -518,12 +542,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 6: ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
           "lessonNumber": 24,
           "title": "Rừng nhiệt đới",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 173–174. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b25",
@@ -531,12 +556,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 6: ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
           "lessonNumber": 25,
           "title": "Sự phân bố các đới thiên nhiên trên Trái Đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 175–176. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b26",
@@ -544,12 +570,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 6: ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
           "lessonNumber": 26,
           "title": "Thực hành: Tìm hiểu môi trường tự nhiên địa phương",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 177–178. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     },
@@ -566,12 +593,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 7: CON NGƯỜI VÀ THIÊN NHIÊN",
           "lessonNumber": 27,
           "title": "Dân số và sự phân bố dân cư trên thế giới",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 180–183. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b28",
@@ -579,12 +607,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 7: CON NGƯỜI VÀ THIÊN NHIÊN",
           "lessonNumber": 28,
           "title": "Mối quan hệ giữa con người và thiên nhiên",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 184–186. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b29",
@@ -592,12 +621,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 7: CON NGƯỜI VÀ THIÊN NHIÊN",
           "lessonNumber": 29,
           "title": "Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên vì sự phát triển bền vững",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 187–188. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         },
         {
           "id": "geo6-b30",
@@ -605,12 +635,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 7: CON NGƯỜI VÀ THIÊN NHIÊN",
           "lessonNumber": 30,
           "title": "Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên nhiên địa phương",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 189–190. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt.",
+          "sourceUrl": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
         }
       ]
     }
@@ -629,12 +660,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 1: Châu Âu",
           "lessonNumber": 1,
           "title": "Vị trí địa lí, đặc điểm tự nhiên châu Âu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 96–100. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b02",
@@ -642,12 +674,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 1: Châu Âu",
           "lessonNumber": 2,
           "title": "Đặc điểm dân cư xã hội Châu Âu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 101–103. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b03",
@@ -655,12 +688,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 1: Châu Âu",
           "lessonNumber": 3,
           "title": "Khai thác sử dụng và bảo vệ thiên nhiên ở Châu Âu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 104–106. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b04",
@@ -668,12 +702,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 1: Châu Âu",
           "lessonNumber": 4,
           "title": "Liên Minh Châu Âu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 107–108. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         }
       ]
     },
@@ -690,12 +725,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 2: Châu Á",
           "lessonNumber": 5,
           "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Á",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 109–114. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b06",
@@ -703,12 +739,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 2: Châu Á",
           "lessonNumber": 6,
           "title": "Đặc điểm dân cư, xã hội châu Á",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 115–117. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b07",
@@ -716,12 +753,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 2: Châu Á",
           "lessonNumber": 7,
           "title": "Bản đồ chính trị Châu Á, các khu vực của Châu Á",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 118–125. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b08",
@@ -729,12 +767,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 2: Châu Á",
           "lessonNumber": 8,
           "title": "Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 126. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         }
       ]
     },
@@ -751,12 +790,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 3: Châu Phi",
           "lessonNumber": 9,
           "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Phi",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 127–132. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b10",
@@ -764,12 +804,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 3: Châu Phi",
           "lessonNumber": 10,
           "title": "Đặc điểm dân cư xã hội Châu Phi",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 133–134. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b11",
@@ -777,12 +818,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 3: Châu Phi",
           "lessonNumber": 11,
           "title": "Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 135–137. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b12",
@@ -790,12 +832,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 3: Châu Phi",
           "lessonNumber": 12,
           "title": "Thực hành: Tìm hiểu khái quát Cộng hòa Nam Phi",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 138. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         }
       ]
     },
@@ -812,12 +855,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 4: Châu Mỹ",
           "lessonNumber": 13,
           "title": "Vị trí địa lí, phạm vi châu Mĩ. Sự phát kiến ra châu Mĩ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 139–141. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b14",
@@ -825,12 +869,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 4: Châu Mỹ",
           "lessonNumber": 14,
           "title": "Đặc điểm tự nhiên Bắc Mĩ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 142–144. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b15",
@@ -838,12 +883,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 4: Châu Mỹ",
           "lessonNumber": 15,
           "title": "Đặc điểm dân cư, xã hội, phương thức khai thác tự nhiên bền vững ở Bắc Mĩ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 145–148. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b16",
@@ -851,12 +897,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 4: Châu Mỹ",
           "lessonNumber": 16,
           "title": "Đặc điểm tự nhiên Trung và Nam Mĩ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 149–151. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b17",
@@ -864,12 +911,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 4: Châu Mỹ",
           "lessonNumber": 17,
           "title": "Đặc điểm dân cư, xã hội Trung và Nam Mĩ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 152–155. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         }
       ]
     },
@@ -886,12 +934,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 5: Châu Đại Dương Và Châu Nam Cực",
           "lessonNumber": 18,
           "title": "Châu Đại Dương",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 156–161. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         },
         {
           "id": "geo7-b19",
@@ -899,12 +948,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Chương 5: Châu Đại Dương Và Châu Nam Cực",
           "lessonNumber": 19,
           "title": "Châu Nam Cực",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 162–165. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
         }
       ]
     },
@@ -921,12 +971,28 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHỦ ĐỀ CHUNG",
           "lessonNumber": null,
           "title": "Chủ đề chung 1: Các cuộc đại phát kiến địa lý",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "general_topic",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu trực tiếp ảnh SGK điện tử mã h26 trang 166–169: ba mục lớn và hai hành trình trong mục 2. Đây là chủ đề chung; bản viết tập trung không gian, đường biển và tác động giao lưu, không thay thế đầy đủ phần Lịch sử.",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+        },
+        {
+          "id": "geo7-chude-do-thi",
+          "grade": 7,
+          "group": "CHỦ ĐỀ CHUNG",
+          "lessonNumber": null,
+          "title": "Chủ đề 2. Đô thị: Lịch sử và hiện tại",
+          "source": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+          "sourceUrl": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284",
+          "contentType": "general_topic",
+          "catalogRole": "textbook",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
+          "curriculumNote": "Đã xem trực tiếp ảnh SGK điện tử mã h26 trang 170–174: hai mục lớn, mỗi mục có hai nhánh a/b. Mục lục OCR ghi “hiện đại” nhưng ảnh tiêu đề trang 170 ghi “hiện tại”; lấy ảnh sách làm căn cứ. Đây là chủ đề liên môn, bản tóm lược tập trung mối quan hệ địa lí, kinh tế và đô thị."
         }
       ]
     }
@@ -945,12 +1011,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: VỊ TRÍ ĐỊA LÍ VÀ PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
           "lessonNumber": 1,
           "title": "Vị trí địa lí và phạm vi lãnh thổ Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 95–98. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b02",
@@ -958,12 +1025,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: VỊ TRÍ ĐỊA LÍ VÀ PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
           "lessonNumber": 2,
           "title": "Địa hình Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 99–110. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b03",
@@ -971,12 +1039,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1: VỊ TRÍ ĐỊA LÍ VÀ PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
           "lessonNumber": 3,
           "title": "Khoáng sản Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 111–114. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         }
       ]
     },
@@ -993,12 +1062,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: KHÍ HẬU VÀ THỦY VĂN VIỆT NAM",
           "lessonNumber": 4,
           "title": "Khí hậu Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 115–119. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b05",
@@ -1006,12 +1076,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: KHÍ HẬU VÀ THỦY VĂN VIỆT NAM",
           "lessonNumber": 5,
           "title": "Thực hành: Đọc biểu đồ khí hậu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã xem trực tiếp ảnh SGK trang 120: bài có tên “Thực hành: Đọc biểu đồ khí hậu”, không chia các mục đánh số. Mục lục HTML còn ghi tên khác; cần ưu tiên ảnh trang sách. Hướng dẫn dưới đây được viết lại cho học sinh.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b06",
@@ -1019,12 +1090,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: KHÍ HẬU VÀ THỦY VĂN VIỆT NAM",
           "lessonNumber": 6,
           "title": "Thủy văn Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 121–127. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b07",
@@ -1032,12 +1104,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: KHÍ HẬU VÀ THỦY VĂN VIỆT NAM",
           "lessonNumber": 7,
           "title": "Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế-xã hội của nước ta",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 128–131. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b08",
@@ -1045,12 +1118,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2: KHÍ HẬU VÀ THỦY VĂN VIỆT NAM",
           "lessonNumber": 8,
           "title": "Tác động của biến đổi khí hậu đối với tự nhiên Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã xem trực tiếp ảnh SGK trang 132–135, gồm ba mục và các ý thuỷ văn/thổ nhưỡng/sinh vật. Tên bài trên trang 132 là “Tác động của biến đổi khí hậu đối với tự nhiên Việt Nam”; mục lục HTML còn tên cũ.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         }
       ]
     },
@@ -1067,12 +1141,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 3: THỔ NHƯỠNG VÀ SINH VẬT VIỆT NAM",
           "lessonNumber": 9,
           "title": "Thổ nhưỡng Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 136–142. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b10",
@@ -1080,12 +1155,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 3: THỔ NHƯỠNG VÀ SINH VẬT VIỆT NAM",
           "lessonNumber": 10,
           "title": "Sinh vật Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 143–146. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         }
       ]
     },
@@ -1102,12 +1178,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 4: BIỂN ĐẢO VIỆT NAM",
           "lessonNumber": 11,
           "title": "Phạm vi Biển Đông. Vùng biển đảo và đặc điểm tự nhiên vùng biển đảo Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 147–151. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-b12",
@@ -1115,12 +1192,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 4: BIỂN ĐẢO VIỆT NAM",
           "lessonNumber": 12,
           "title": "Môi trường và tài nguyên biển đảo Việt Nam",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 152–154. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         }
       ]
     },
@@ -1137,12 +1215,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHỦ ĐỀ CHUNG",
           "lessonNumber": null,
           "title": "Chủ đề chung 1. Văn minh châu thổ sông Hồng và sông Cửu Long",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "general_topic",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã xem ảnh SGK trang 155–161 và đối chiếu đủ ba mục. Đây là chủ đề chung; bản tóm tắt tập trung mối quan hệ địa lí giữa dòng sông, châu thổ và sinh kế, không thay thế phần Lịch sử.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         },
         {
           "id": "geo8-chude-65",
@@ -1150,12 +1229,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHỦ ĐỀ CHUNG",
           "lessonNumber": null,
           "title": "Chủ đề chung 2: Bảo vệ chủ quyền. Các quyền và lợi ích hợp pháp của Việt Nam ở biển đông",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "general_topic",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã xem ảnh SGK trang 162–169, xác định đủ ba mục lớn của chủ đề. Bản tóm tắt chỉ khai triển phần Địa lí và kiến thức nền; diễn biến lịch sử trong mục 3 cần học cùng phần Lịch sử, chưa thay thế đầy đủ nội dung liên môn.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
         }
       ]
     }
@@ -1174,12 +1254,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1. ĐỊA LÍ DÂN CƯ",
           "lessonNumber": 1,
           "title": "Dân tộc và dân số",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 117–119. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b02",
@@ -1187,12 +1268,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1. ĐỊA LÍ DÂN CƯ",
           "lessonNumber": 2,
           "title": "Phân bố dân cư và các loại hình quần cư",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 120–122. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b03",
@@ -1200,12 +1282,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1. ĐỊA LÍ DÂN CƯ",
           "lessonNumber": 3,
           "title": "Lao động và việc làm",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 123–126. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b04",
@@ -1213,12 +1296,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 1. ĐỊA LÍ DÂN CƯ",
           "lessonNumber": 4,
           "title": "Thực hành: Tìm hiểu vấn đề việc làm ở địa phương và phân hóa thu nhập theo vùng",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 127–128. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         }
       ]
     },
@@ -1235,12 +1319,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 5,
           "title": "Nông nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 129–135. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b06",
@@ -1248,12 +1333,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 6,
           "title": "Lâm nghiệp và thủy sản",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 136–140. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b07",
@@ -1261,12 +1347,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 7,
           "title": "Thực hành: viết báo cáo về một mô hình sản xuất nông nghiệp có hiệu quả",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 141. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b08",
@@ -1274,25 +1361,26 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 8,
           "title": "Công nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 142–150. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b09",
           "grade": 9,
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 9,
-          "title": "Thực hành: Xác định các trung tâm công nghiệp chính ở nước ta",
-          "source": "SGK điện tử Lịch sử và Địa lí 9 – bản cập nhật 2026, NXBGD Việt Nam",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "title": "Thực hành: Xác định một số hình thức tổ chức lãnh thổ công nghiệp ở nước ta",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Tên bài đối chiếu sách điện tử Lịch sử và Địa lí 9 cập nhật 2026 của NXBGD.",
+          "curriculumNote": "Đã xem trực tiếp ảnh SGK tr.151: bài yêu cầu xác định khu công nghiệp, khu công nghệ cao và gồm 2 mục. Mục lục HTML ghi tên “trung tâm công nghiệp” chưa cập nhật; ưu tiên ảnh trang sách.",
           "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
@@ -1301,12 +1389,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 10,
           "title": "Dịch vụ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 152–156. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b11",
@@ -1314,152 +1403,162 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ",
           "lessonNumber": 11,
           "title": "Thực hành: Tìm hiểu xu hướng phát triển ngành thương mại, du lịch",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 157. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         }
       ]
     },
     {
       "id": "g9-grp-3",
       "order": 3,
-      "title": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+      "title": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
       "isNeutralGroup": false,
       "isGeneralTopic": false,
       "lessons": [
         {
           "id": "geo9-b12",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 12,
           "title": "Vùng Trung du và miền núi Phía Bắc",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 158–165. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b13",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 13,
           "title": "Vùng Đồng bằng sông Hồng",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 166–175. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b14",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 14,
           "title": "Vùng Bắc Trung Bộ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 176–184. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b15",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 15,
           "title": "Thực hành: Tìm hiểu vấn đề phòng chống thiên tai và ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 185. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b16",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 16,
           "title": "Vùng Duyên hải Nam Trung Bộ và Tây Nguyên",
-          "source": "SGK điện tử Lịch sử và Địa lí 9 – bản cập nhật 2026, NXBGD Việt Nam",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Tên vùng đối chiếu sách điện tử Lịch sử và Địa lí 9 cập nhật 2026 của NXBGD.",
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 186–194. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
           "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b17",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 17,
           "title": "Vùng Đông Nam Bộ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 195–203. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b18",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 18,
           "title": "Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 204. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b19",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 19,
           "title": "Vùng Đồng bằng sông Cửu Long",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 205–212. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b20",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 20,
           "title": "Thực hành: Tìm hiểu về tác động của biến đổi khí hậu đối với vùng Đồng bằng sông Cửu Long",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 213. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         },
         {
           "id": "geo9-b21",
           "grade": 9,
-          "group": "CHƯƠNG 3. ĐỊA LÍ CÁC VÙNG KINH TẾ - XH",
+          "group": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
           "lessonNumber": 21,
           "title": "Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi trường biển đảo",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 214–220. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         }
       ]
     },
@@ -1476,14 +1575,14 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHỦ ĐỀ CHUNG",
           "lessonNumber": null,
           "title": "Chủ đề 1. Đô thị: Lịch sử và hiện tại (2)",
-          "source": "SGK điện tử Lịch sử và Địa lí 9 – bản cập nhật 2026, NXBGD Việt Nam",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
           "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "general_topic",
           "catalogRole": "textbook",
-          "curriculumNote": "Bổ sung theo mục lục sách điện tử hiện hành; thời điểm dạy cần giáo viên bố trí."
+          "curriculumNote": "Đã đối chiếu 3 mục và hai nhánh của mục 2 trong chủ đề chung SGK tr.221–224. Trình bày mối quan hệ Địa lí giữa đô thị, kinh tế và đời sống; không thay thế nội dung Lịch sử."
         },
         {
           "id": "geo9-chude-87",
@@ -1491,12 +1590,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "CHỦ ĐỀ CHUNG",
           "lessonNumber": null,
           "title": "Chủ đề 2. Văn minh châu thổ sông Hồng và sông Cửu Long(2)",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "general_topic",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đủ 2 mục lớn và các nhánh của chủ đề chung SGK tr.225–228, khôi phục nội dung văn hoá bị thiếu trong bản soạn cũ. Bản tóm tắt tập trung địa lí văn hoá, sinh kế và môi trường.",
+          "sourceUrl": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
         }
       ]
     },
@@ -1513,11 +1613,11 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "lessonNumber": null,
           "title": "Bài bổ trợ: Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
           "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "general_topic",
-          "curriculumNote": "Bài bổ trợ theo kế hoạch giáo viên; không coi là Chủ đề chung 3 trong SGK điện tử 2026 đã đối chiếu.",
+          "curriculumNote": "Học liệu bổ trợ theo kế hoạch giáo viên, không coi là Chủ đề chung 3 của SGK9 đã đối chiếu. Nguồn pháp lí chỉ phục vụ kiến thức nền, không thay thế việc đọc văn bản chính thức trong trường hợp cụ thể.",
           "catalogRole": "supplement"
         }
       ]
@@ -1525,531 +1625,688 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
   ],
   "10": [
     {
-      "id": "g10-grp-1",
+      "id": "g10-sgk-grp-1",
       "order": 1,
-      "title": "Danh sách bài học",
-      "isNeutralGroup": true,
+      "title": "MỘT SỐ VẤN ĐỀ CHUNG",
+      "isNeutralGroup": false,
       "isGeneralTopic": false,
       "lessons": [
         {
           "id": "geo10-b01",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "MỘT SỐ VẤN ĐỀ CHUNG",
           "lessonNumber": 1,
           "title": "Môn Địa lí với định hướng nghề nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-2",
+      "order": 2,
+      "title": "CHƯƠNG 1. SỬ DỤNG BẢN ĐỒ",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b02",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 1. SỬ DỤNG BẢN ĐỒ",
           "lessonNumber": 2,
           "title": "Phương pháp biểu hiện các đối tượng địa lí trên bản đồ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b03",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 1. SỬ DỤNG BẢN ĐỒ",
           "lessonNumber": 3,
           "title": "Sử dụng bản đồ trong học tập và đời sống, một số ứng dụng của GPS và bản đồ số trong đời sống",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-3",
+      "order": 3,
+      "title": "CHƯƠNG 2. TRÁI ĐẤT",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b04",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 2. TRÁI ĐẤT",
           "lessonNumber": 4,
           "title": "Sự hình thành Trái Đất, vỏ Trái Đất và vật liệu cấu tạo vỏ Trái đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b05",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 2. TRÁI ĐẤT",
           "lessonNumber": 5,
           "title": "Hệ quả địa lí các chuyển động của Trái Đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-4",
+      "order": 4,
+      "title": "CHƯƠNG 3. THẠCH QUYỂN",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b06",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 3. THẠCH QUYỂN",
           "lessonNumber": 6,
           "title": "Thạch quyển, thuyết kiến tạo mảng",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b07",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 3. THẠCH QUYỂN",
           "lessonNumber": 7,
           "title": "Nội lực và ngoại lực",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b08",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 3. THẠCH QUYỂN",
           "lessonNumber": 8,
           "title": "Thực hành: Sự phân bố các vành đai động đất, núi lửa",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu đầy đủ yêu cầu thực hành trong SGK điện tử. Các bước dưới đây do GEOEASY sắp xếp để em tự làm, không phải tên các đề mục được in trong sách.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-5",
+      "order": 5,
+      "title": "CHƯƠNG 4. KHÍ QUYỂN",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b09",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 4. KHÍ QUYỂN",
           "lessonNumber": 9,
           "title": "Khí quyển, các yếu tố khí hậu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b10",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 4. KHÍ QUYỂN",
           "lessonNumber": 10,
           "title": "Thực hành: Đọc bản đồ các đới và các kiểu khí hậu trên Trái Đất, phân tích biểu đồ một số kiểu khí hậu",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-6",
+      "order": 6,
+      "title": "CHƯƠNG 5. THUỶ QUYỂN",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b11",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 5. THUỶ QUYỂN",
           "lessonNumber": 11,
           "title": "Thủy quyển, nước trên lục địa",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b12",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 5. THUỶ QUYỂN",
           "lessonNumber": 12,
           "title": "Nước biển và đại dương",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b13",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 5. THUỶ QUYỂN",
           "lessonNumber": 13,
           "title": "Thực hành: Phân tích chế độ nước của sông Hồng",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu đầy đủ yêu cầu thực hành trong SGK điện tử. Các bước dưới đây do GEOEASY sắp xếp để em tự làm, không phải tên các đề mục được in trong sách.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-7",
+      "order": 7,
+      "title": "CHƯƠNG 6. SINH QUYỂN",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b14",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 6. SINH QUYỂN",
           "lessonNumber": 14,
           "title": "Đất trên Trái Đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b15",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 6. SINH QUYỂN",
           "lessonNumber": 15,
           "title": "Sinh quyển",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b16",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 6. SINH QUYỂN",
           "lessonNumber": 16,
           "title": "Thực hành: Tìm hiểu về sự phân bố đất và sinh vật trên Trái Đất",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-8",
+      "order": 8,
+      "title": "CHƯƠNG 7. MỘT SỐ QUY LUẬT CỦA VỎ ĐỊA LÍ",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b17",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 7. MỘT SỐ QUY LUẬT CỦA VỎ ĐỊA LÍ",
           "lessonNumber": 17,
           "title": "Vỏ địa lí, quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b18",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 7. MỘT SỐ QUY LUẬT CỦA VỎ ĐỊA LÍ",
           "lessonNumber": 18,
           "title": "Quy luật địa đới và quy luật phi địa đới",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-9",
+      "order": 9,
+      "title": "CHƯƠNG 8. ĐỊA LÍ DÂN CƯ",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b19",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 8. ĐỊA LÍ DÂN CƯ",
           "lessonNumber": 19,
           "title": "Quy mô dân số, gia tăng dân số và cơ cấu dân số thế giới",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b20",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 8. ĐỊA LÍ DÂN CƯ",
           "lessonNumber": 20,
           "title": "Phân bố dân cư và đô thị hóa trên thế giới",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-10",
+      "order": 10,
+      "title": "CHƯƠNG 9. CÁC NGUỒN LỰC, MỘT SỐ TIÊU CHÍ ĐÁNH GIÁ SỰ PHÁT TRIỂN KINH TẾ",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b21",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 9. CÁC NGUỒN LỰC, MỘT SỐ TIÊU CHÍ ĐÁNH GIÁ SỰ PHÁT TRIỂN KINH TẾ",
           "lessonNumber": 21,
           "title": "Các nguồn lực phát triển kinh tế",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b22",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 9. CÁC NGUỒN LỰC, MỘT SỐ TIÊU CHÍ ĐÁNH GIÁ SỰ PHÁT TRIỂN KINH TẾ",
           "lessonNumber": 22,
           "title": "Cơ cấu kinh tế, tổng sản phẩm trong nước và tổng thu nhập quốc gia",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-11",
+      "order": 11,
+      "title": "CHƯƠNG 10. ĐỊA LÍ NGÀNH NÔNG NGHIỆP, LÂM NGHIỆP, THUỶ SẢN",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b23",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 10. ĐỊA LÍ NGÀNH NÔNG NGHIỆP, LÂM NGHIỆP, THUỶ SẢN",
           "lessonNumber": 23,
           "title": "Vai trò, đặc điểm, các nhân tố ảnh hưởng đến sự phát triển và phân bố nông nghiệp, lâm nghiệp, thủy sản",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b24",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 10. ĐỊA LÍ NGÀNH NÔNG NGHIỆP, LÂM NGHIỆP, THUỶ SẢN",
           "lessonNumber": 24,
           "title": "Địa lí ngành nông nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b25",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 10. ĐỊA LÍ NGÀNH NÔNG NGHIỆP, LÂM NGHIỆP, THUỶ SẢN",
           "lessonNumber": 25,
           "title": "Địa lí ngành lâm nghiệp và ngành thủy sản",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b26",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 10. ĐỊA LÍ NGÀNH NÔNG NGHIỆP, LÂM NGHIỆP, THUỶ SẢN",
           "lessonNumber": 26,
           "title": "Tổ chức lãnh thổ nông nghiệp, một số vấn đề phát triển nông nghiệp hiện đại trên thế giới và định hướng phát triển nông nghiệp trong tương lai",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b27",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 10. ĐỊA LÍ NGÀNH NÔNG NGHIỆP, LÂM NGHIỆP, THUỶ SẢN",
           "lessonNumber": 27,
           "title": "Thực hành: Vẽ và nhận xét biểu đồ về sản lượng lương thực của thế giới",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu đầy đủ yêu cầu thực hành trong SGK điện tử. Các bước dưới đây do GEOEASY sắp xếp để em tự làm, không phải tên các đề mục được in trong sách.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-12",
+      "order": 12,
+      "title": "CHƯƠNG 11. ĐỊA LÍ NGÀNH CÔNG NGHIỆP",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b28",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 11. ĐỊA LÍ NGÀNH CÔNG NGHIỆP",
           "lessonNumber": 28,
           "title": "Vai trò, đặc điểm, cơ cấu ngành công nghiệp và các nhân tố ảnh hưởng đến sự phát triển và phân bố công nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b29",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 11. ĐỊA LÍ NGÀNH CÔNG NGHIỆP",
           "lessonNumber": 29,
           "title": "Địa lí một số ngành công nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b30",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 11. ĐỊA LÍ NGÀNH CÔNG NGHIỆP",
           "lessonNumber": 30,
           "title": "Tổ chức lãnh thổ công nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b31",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 11. ĐỊA LÍ NGÀNH CÔNG NGHIỆP",
           "lessonNumber": 31,
           "title": "Tác động của công nghiệp đối với môi trường, phát triển năng lượng tái tạo, định hướng phát triển công nghiệp trong tương lai",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b32",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 11. ĐỊA LÍ NGÀNH CÔNG NGHIỆP",
           "lessonNumber": 32,
           "title": "Thực hành: Viết báo cáo tìm hiểu một vấn đề về công nghiệp",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-13",
+      "order": 13,
+      "title": "CHƯƠNG 12. ĐỊA LÍ NGÀNH DỊCH VỤ",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b33",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 12. ĐỊA LÍ NGÀNH DỊCH VỤ",
           "lessonNumber": 33,
           "title": "Cơ cấu, vai trò, đặc điểm các nhân tố ảnh hưởng đến sự phát triển và phân bố dịch vụ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b34",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 12. ĐỊA LÍ NGÀNH DỊCH VỤ",
           "lessonNumber": 34,
           "title": "Địa lí ngành giao thông vận tải",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b35",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 12. ĐỊA LÍ NGÀNH DỊCH VỤ",
           "lessonNumber": 35,
           "title": "Địa lí ngành bưu chính viễn thông",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b36",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 12. ĐỊA LÍ NGÀNH DỊCH VỤ",
           "lessonNumber": 36,
           "title": "Địa lí ngành du lịch",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b37",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 12. ĐỊA LÍ NGÀNH DỊCH VỤ",
           "lessonNumber": 37,
           "title": "Địa lí ngành thương mại và ngành tài chính ngân hàng",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b38",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 12. ĐỊA LÍ NGÀNH DỊCH VỤ",
           "lessonNumber": 38,
           "title": "Thực hành: Viết báo cáo tìm hiểu về một ngành dịch vụ",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
-        },
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+        }
+      ]
+    },
+    {
+      "id": "g10-sgk-grp-14",
+      "order": 14,
+      "title": "CHƯƠNG 13. PHÁT TRIỂN BỀN VỮNG VÀ TĂNG TRƯỞNG XANH",
+      "isNeutralGroup": false,
+      "isGeneralTopic": false,
+      "lessons": [
         {
           "id": "geo10-b39",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 13. PHÁT TRIỂN BỀN VỮNG VÀ TĂNG TRƯỞNG XANH",
           "lessonNumber": 39,
           "title": "Môi trường và tài nguyên thiên nhiên",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         },
         {
           "id": "geo10-b40",
           "grade": 10,
-          "group": "Danh sách bài học",
+          "group": "CHƯƠNG 13. PHÁT TRIỂN BỀN VỮNG VÀ TĂNG TRƯỞNG XANH",
           "lessonNumber": 40,
           "title": "Phát triển bền vững và tăng trưởng xanh",
-          "source": "Kế hoạch giáo dục môn Địa lí năm học 2026–2027 (Bản dự thảo giáo viên)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu thứ tự, ý chính của các mục với sách học sinh điện tử. Tên mục được rút gọn khi cần; phần diễn giải do GEOEASY biên soạn.",
+          "sourceUrl": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
         }
       ]
     }
@@ -2068,12 +2325,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Một số vấn đề về kinh tế – xã hội thế giới",
           "lessonNumber": 1,
           "title": "Sự khác biệt về trình độ phát triển kinh tế – xã hội của các nhóm nước",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 5–8, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b02",
@@ -2081,12 +2339,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Một số vấn đề về kinh tế – xã hội thế giới",
           "lessonNumber": 2,
           "title": "Toàn cầu hoá và khu vực hoá kinh tế",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 9–12, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b03",
@@ -2094,12 +2353,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Một số vấn đề về kinh tế – xã hội thế giới",
           "lessonNumber": 3,
           "title": "Thực hành: Tìm hiểu về cơ hội và thách thức của toàn cầu hoá và khu vực hoá kinh tế",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 13, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b04",
@@ -2107,12 +2367,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Một số vấn đề về kinh tế – xã hội thế giới",
           "lessonNumber": 4,
           "title": "Một số tổ chức quốc tế và khu vực, an ninh toàn cầu",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 14–19, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b05",
@@ -2120,12 +2381,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Một số vấn đề về kinh tế – xã hội thế giới",
           "lessonNumber": 5,
           "title": "Thực hành: Viết báo cáo về đặc điểm và biểu hiện của nền kinh tế tri thức",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 20–21, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2142,12 +2404,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Khu vực Mỹ La-tinh",
           "lessonNumber": 6,
           "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Mỹ La-tinh",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 22–29, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b07",
@@ -2155,12 +2418,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Khu vực Mỹ La-tinh",
           "lessonNumber": 7,
           "title": "Kinh tế khu vực Mỹ La-tinh",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 30–34, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b08",
@@ -2168,12 +2432,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Khu vực Mỹ La-tinh",
           "lessonNumber": 8,
           "title": "Thực hành: Viết báo cáo về tình hình phát triển kinh tế – xã hội ở Cộng hoà Liên bang Bra-xin",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 35–36, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2190,12 +2455,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Liên minh châu Âu",
           "lessonNumber": 9,
           "title": "Liên minh châu Âu – Một liên kết kinh tế khu vực lớn",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 37–43, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b10",
@@ -2203,12 +2469,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Liên minh châu Âu",
           "lessonNumber": 10,
           "title": "Thực hành: Viết báo cáo về sự phát triển công nghiệp của Cộng hoà Liên bang Đức",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 44–45, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2225,12 +2492,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Đông Nam Á",
           "lessonNumber": 11,
           "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Đông Nam Á",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 46–52, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b12",
@@ -2238,12 +2506,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Đông Nam Á",
           "lessonNumber": 12,
           "title": "Kinh tế khu vực Đông Nam Á",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 53–60, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b13",
@@ -2251,12 +2520,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Đông Nam Á",
           "lessonNumber": 13,
           "title": "Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 61–65, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b14",
@@ -2264,12 +2534,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Đông Nam Á",
           "lessonNumber": 14,
           "title": "Thực hành: Tìm hiểu hoạt động kinh tế đối ngoại của khu vực Đông Nam Á",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 66, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2286,12 +2557,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Tây Nam Á",
           "lessonNumber": 15,
           "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Tây Nam Á",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 67–73, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b16",
@@ -2299,25 +2571,27 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Tây Nam Á",
           "lessonNumber": 16,
           "title": "Kinh tế khu vực Tây Nam Á",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 74–78, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b17",
           "grade": 11,
           "group": "Phần 2. Địa lí khu vực và quốc gia / Tây Nam Á",
           "lessonNumber": 17,
-          "title": "Thực hành: Viết báo cáo về vấn đề dầu mỏ của khu vực Tây Nam Á",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "title": "Thực hành: Viết báo cáo về vấn đề dầu khí của khu vực Tây Nam Á",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 79–80, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2334,12 +2608,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Hoa Kỳ",
           "lessonNumber": 18,
           "title": "Vị trí địa lí, điều kiện tự nhiên và dân cư Hoa Kỳ",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 81–87, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b19",
@@ -2347,12 +2622,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Hoa Kỳ",
           "lessonNumber": 19,
           "title": "Kinh tế Hoa Kỳ",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 88–96, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2369,12 +2645,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Liên bang Nga",
           "lessonNumber": 20,
           "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Liên bang Nga",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 97–104, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b21",
@@ -2382,12 +2659,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Liên bang Nga",
           "lessonNumber": 21,
           "title": "Kinh tế Liên bang Nga",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 105–112, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b22",
@@ -2395,12 +2673,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Liên bang Nga",
           "lessonNumber": 22,
           "title": "Thực hành: Tìm hiểu về công nghiệp khai thác dầu khí của Liên bang Nga",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 113, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2417,12 +2696,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Nhật Bản",
           "lessonNumber": 23,
           "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Nhật Bản",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 114–120, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b24",
@@ -2430,12 +2710,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Nhật Bản",
           "lessonNumber": 24,
           "title": "Kinh tế Nhật Bản",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 121–128, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b25",
@@ -2443,12 +2724,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Nhật Bản",
           "lessonNumber": 25,
           "title": "Thực hành: Viết báo cáo về hoạt động kinh tế đối ngoại của Nhật Bản",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 129–130, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2465,12 +2747,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Trung Quốc",
           "lessonNumber": 26,
           "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Trung Quốc",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 131–138, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b27",
@@ -2478,12 +2761,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Trung Quốc",
           "lessonNumber": 27,
           "title": "Kinh tế Trung Quốc",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 139–147, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b28",
@@ -2491,12 +2775,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Trung Quốc",
           "lessonNumber": 28,
           "title": "Thực hành: Viết báo cáo về sự thay đổi của kinh tế vùng duyên hải Trung Quốc",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 148–149, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2513,12 +2798,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Ô-xtrây-li-a",
           "lessonNumber": 29,
           "title": "Thực hành: Tìm hiểu về kinh tế của Ô-xtrây-li-a",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 150–151, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     },
@@ -2535,12 +2821,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Cộng hoà Nam Phi",
           "lessonNumber": 30,
           "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Cộng hoà Nam Phi",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 152–158, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         },
         {
           "id": "geo11-b31",
@@ -2548,12 +2835,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí khu vực và quốc gia / Cộng hoà Nam Phi",
           "lessonNumber": 31,
           "title": "Kinh tế Cộng hoà Nam Phi",
-          "source": "Tài liệu tra cứu đối chiếu nguồn công khai SGK Địa lí 11 (Bản rà soát)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu đề mục lớn và các nhánh của bài ở SGK điện tử mã G1HHYD001h26, tr. 159–164, bằng văn bản và ảnh trang cùng trình đọc. Nội dung tóm lược được viết lại cho học sinh, vẫn chờ giáo viên duyệt với bản in của lớp.",
+          "sourceUrl": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
         }
       ]
     }
@@ -2572,12 +2860,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Địa lí tự nhiên",
           "lessonNumber": 1,
           "title": "Vị trí địa lí và phạm vi lãnh thổ",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b02",
@@ -2585,12 +2874,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Địa lí tự nhiên",
           "lessonNumber": 2,
           "title": "Thiên nhiên nhiệt đới ẩm gió mùa",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b03",
@@ -2598,12 +2888,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Địa lí tự nhiên",
           "lessonNumber": 3,
           "title": "Sự phân hoá đa dạng của thiên nhiên",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b04",
@@ -2611,12 +2902,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Địa lí tự nhiên",
           "lessonNumber": 4,
           "title": "Thực hành: Viết báo cáo về sự phân hoá tự nhiên Việt Nam",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b05",
@@ -2624,25 +2916,27 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 1. Địa lí tự nhiên",
           "lessonNumber": 5,
           "title": "Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b06",
           "grade": 12,
           "group": "Phần 1. Địa lí tự nhiên",
           "lessonNumber": 6,
-          "title": "Thực hành: Tuyên truyền, sử dụng hợp lí tài nguyên thiên nhiên hoặc bảo vệ môi trường ở địa phương",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "title": "Thực hành: Tuyên truyền sử dụng hợp lí tài nguyên thiên nhiên hoặc bảo vệ môi trường ở địa phương",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã quan sát ảnh trang 33 của SGK điện tử 2026; ba mục I–III có trên trang dù menu và lớp văn bản chưa lập chỉ mục.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         }
       ]
     },
@@ -2659,12 +2953,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí dân cư",
           "lessonNumber": 7,
           "title": "Dân số Việt Nam",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b08",
@@ -2672,12 +2967,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí dân cư",
           "lessonNumber": 8,
           "title": "Lao động và việc làm",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b09",
@@ -2685,12 +2981,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí dân cư",
           "lessonNumber": 9,
           "title": "Đô thị hoá",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b10",
@@ -2698,12 +2995,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 2. Địa lí dân cư",
           "lessonNumber": 10,
           "title": "Thực hành: Viết báo cáo về một chủ đề dân cư ở Việt Nam",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         }
       ]
     },
@@ -2720,12 +3018,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 11,
           "title": "Chuyển dịch cơ cấu kinh tế",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b12",
@@ -2733,12 +3032,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 12,
           "title": "Vấn đề phát triển ngành nông nghiệp",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b13",
@@ -2746,12 +3046,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 13,
           "title": "Vấn đề phát triển ngành lâm nghiệp và thuỷ sản",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b14",
@@ -2759,12 +3060,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 14,
           "title": "Tổ chức lãnh thổ nông nghiệp",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b15",
@@ -2772,12 +3074,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 15,
           "title": "Thực hành: Tìm hiểu vai trò, tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thủy sản",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b16",
@@ -2785,12 +3088,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 16,
           "title": "Chuyển dịch cơ cấu ngành công nghiệp",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b17",
@@ -2798,25 +3102,27 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 17,
           "title": "Một số ngành công nghiệp",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b18",
           "grade": 12,
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 18,
-          "title": "Tổ chức lãnh thổ công nghiệp",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "title": "Một số hình thức tổ chức lãnh thổ công nghiệp",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu cả hai mục I–II và ảnh trang 83. Tên bài in trên trang là “Một số hình thức tổ chức lãnh thổ công nghiệp”, dài hơn tên rút gọn trong danh mục cũ.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b19",
@@ -2824,12 +3130,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 19,
           "title": "Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b20",
@@ -2837,12 +3144,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 20,
           "title": "Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b21",
@@ -2850,12 +3158,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 21,
           "title": "Giao thông vận tải và bưu chính viễn thông",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b22",
@@ -2863,12 +3172,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 22,
           "title": "Thương mại và du lịch",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b23",
@@ -2876,12 +3186,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 3. Địa lí các ngành kinh tế",
           "lessonNumber": 23,
           "title": "Thực hành: Tìm hiểu sự phát triển một số ngành dịch vụ",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         }
       ]
     },
@@ -2898,12 +3209,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 24,
           "title": "Khai thác thế mạnh ở Trung du và miền núi phía Bắc",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b25",
@@ -2911,12 +3223,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 25,
           "title": "Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b26",
@@ -2924,12 +3237,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 26,
           "title": "Thực hành: Tìm hiểu vấn đề phát triển kinh tế biển ở Đồng bằng sông Hồng",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã quan sát ảnh trang 118 của SGK điện tử 2026. Ba mục I–III và ba ý tiềm năng–thực trạng–định hướng được xác nhận dù menu/lớp văn bản thiếu bài này.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b27",
@@ -2937,12 +3251,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 27,
           "title": "Phát triển kinh tế – xã hội ở Bắc Trung Bộ",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b28",
@@ -2950,12 +3265,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 28,
           "title": "Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b29",
@@ -2963,12 +3279,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 29,
           "title": "Thực hành: Phân tích ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b30",
@@ -2976,12 +3293,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 30,
           "title": "Phát triển kinh tế – xã hội ở Đông Nam Bộ",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b31",
@@ -2989,12 +3307,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 31,
           "title": "Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b32",
@@ -3002,12 +3321,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 32,
           "title": "Thực hành: Viết báo cáo về biến đổi khí hậu ở Đồng bằng sông Cửu Long",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b33",
@@ -3015,12 +3335,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 33,
           "title": "Phát triển kinh tế và đảm bảo quốc phòng an ninh ở Biển Đông và các đảo, quần đảo",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         },
         {
           "id": "geo12-b34",
@@ -3028,12 +3349,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 4. Địa lí các vùng kinh tế",
           "lessonNumber": 34,
           "title": "Thực hành: Viết báo cáo tuyên truyền về bảo vệ chủ quyền biển, đảo của Việt Nam",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         }
       ]
     },
@@ -3050,12 +3372,13 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
           "group": "Phần 5. Địa lí địa phương",
           "lessonNumber": 35,
           "title": "Thực hành: Tìm hiểu địa lí địa phương",
-          "source": "Danh mục tra cứu đối chiếu nguồn công khai SGK Địa lí 12 (Bản rà soát hiện hành)",
-          "reviewStatus": "draft",
-          "publicationStatus": "draft",
-          "contentStatus": "draft",
+          "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+          "reviewStatus": "pending_review",
+          "publicationStatus": "in_review",
+          "contentStatus": "review",
           "contentType": "standard",
-          "curriculumNote": "Nội dung chi tiết đang được biên soạn và kiểm duyệt"
+          "curriculumNote": "Đã đối chiếu các mục chính trong bài của SGK điện tử cập nhật 2026; phần giải thích được viết lại để học sinh tự học.",
+          "sourceUrl": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
         }
       ]
     }

@@ -128,7 +128,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
               id="heading-activities"
               className="text-xl sm:text-2xl font-bold text-[#3B5374] dark:text-[#E9F4FC] tracking-tight"
             >
-              Hoạt động luyện tập & Củng cố kiến thức
+              Em tự kiểm tra
             </h3>
           </div>
           <p className="text-xs text-[#607284] dark:text-[#B1C6D6] pl-4">
@@ -159,13 +159,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
         </div>
       </div>
 
-      {/* Verification Notice */}
-      <div className="p-4 rounded-xl bg-[#F0F7FB] dark:bg-[#0E253A] border border-[#CDE5F6] dark:border-[#1E4566] text-xs text-[#3B5374] dark:text-[#B8D5EB] flex items-start gap-2.5">
-        <Info size={16} className="text-[#367EC7] dark:text-[#79B9F2] shrink-0 mt-0.5" />
-        <p className="leading-relaxed">
-          <strong>Lưu ý kiểm duyệt:</strong> Mọi câu hỏi luyện tập đều được gắn nhãn trạng thái thẩm định rõ ràng kèm nguồn tài liệu đối chiếu. Bộ câu hỏi này là bản tự luyện đang chờ giáo viên duyệt; không phải đề kiểm tra chính thức.
-        </p>
-      </div>
+      <p className="text-xs text-[#607284] dark:text-[#B1C6D6]">Câu hỏi tự luyện do GEOEASY biên soạn, đang chờ giáo viên duyệt.</p>
 
       {/* Activity Cards List */}
       <div className="space-y-6">

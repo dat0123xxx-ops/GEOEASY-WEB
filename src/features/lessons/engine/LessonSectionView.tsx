@@ -24,7 +24,7 @@ function getStatusBadge(status: ContentReviewStatus) {
   switch (status) {
     case 'published':
       return {
-        label: 'Đã phê duyệt SGK',
+        label: 'Nội dung đã duyệt',
         bg: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800'
       };
     case 'in_review':
@@ -87,12 +87,12 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         <div className="space-y-1">
           <div className="flex items-center gap-2">
             <span className={`w-2.5 h-2.5 rounded-full ${learningMode === 'summary' ? 'bg-[#1E7051]' : 'bg-[#367EC7] dark:bg-[#79B9F2]'}`} />
-            <h3
+            <h2
               id={`heading-${section.id}`}
               className="text-xl sm:text-2xl font-bold text-[#3B5374] dark:text-[#E9F4FC] tracking-tight"
             >
               {section.title}
-            </h3>
+            </h2>
           </div>
           {section.curriculumSourceNote && (
             <p className="text-xs text-[#607284] dark:text-[#B1C6D6] pl-4">
@@ -102,15 +102,15 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         </div>
 
         <div className="flex items-center gap-2 self-start sm:self-auto">
-          <span className={`px-2.5 py-1 rounded-full text-xs font-semibold border ${statusBadge.bg}`}>
+          {(section.reviewStatus==='draft'||section.reviewStatus==='needs_source')&&<span className={`px-2.5 py-1 rounded-full text-xs font-semibold border ${statusBadge.bg}`}>
             {statusBadge.label}
-          </span>
+          </span>}
           <span className={`px-2.5 py-1 rounded-full text-xs font-bold ${
             learningMode === 'summary'
               ? 'bg-[#1E7051]/10 text-[#1E7051] dark:text-[#78D3AB]'
               : 'bg-[#367EC7]/10 text-[#367EC7] dark:text-[#79B9F2]'
           }`}>
-            {learningMode === 'summary' ? '⚡ Ghi nhớ nhanh' : '📖 Học chi tiết'}
+            {section.isApplication?'Em thử vận dụng':learningMode === 'summary' ? 'Ghi nhớ nhanh' : 'Kiến thức'}
           </span>
         </div>
       </div>
@@ -128,6 +128,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                 'Nội dung chi tiết đang được rà soát, đối chiếu với sách giáo khoa và tiếp tục hoàn thiện. GEOEASY tuân thủ nguyên tắc không tự sinh kiến thức phỏng đoán.'}
             </p>
           </div>
+
         </div>
       )}
 
@@ -149,6 +150,8 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
               ))}
             </ul>
           </div>
+
+          {section.subsections?.map((part,index)=><section key={index} className="ge-lesson-subsection"><h3>{part.title}</h3><ul className="ge-lesson-subsummary">{part.summaryPoints.map((point,i)=><li key={i}>{point}</li>)}</ul></section>)}
 
           {/* Quick Comparison Table if available */}
           {summary?.quickTable && (
@@ -245,6 +248,8 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
             </div>
           )}
 
+          {section.subsections?.map((part,index)=><section key={index} className="ge-lesson-subsection"><h3>{part.title}</h3><div className="space-y-3 text-sm sm:text-base text-[#476282] dark:text-[#C5DCED] leading-relaxed">{part.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</div></section>)}
+
           {/* Key Takeaways */}
           {activeTakeaways && activeTakeaways.length > 0 && (
             <div className="p-4 rounded-xl bg-[#EAF6F1]/70 dark:bg-[#123023]/40 border border-[#A5DEC4]/60 dark:border-[#1E5039] space-y-2">
@@ -266,10 +271,10 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       )}
 
       {section.sourceReferences && section.sourceReferences.length > 0 && (
-        <div className="ge-section-sources"><span>Nguồn đối chiếu:</span>{section.sourceReferences.map((source, index) => source.url ? <a key={index} href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a> : <span key={index}>{source.title}</span>)}</div>
+        <details className="ge-section-source-details"><summary>Nguồn của mục ({section.sourceReferences.length})</summary><div className="ge-section-sources">{section.sourceReferences.map((source,index)=>source.url?<a key={index} href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>:<span key={index}>{source.title}</span>)}</div></details>
       )}
       {/* Footer completion action */}
-      <div className="pt-4 border-t border-[#DDE6EA]/70 dark:border-[#315066]/70 flex items-center justify-between">
+      <div className="pt-4 border-t border-[#DDE6EA]/70 dark:border-[#315066]/70 flex flex-wrap gap-3 items-center justify-between">
         <span className="text-xs text-[#607284] dark:text-[#B1C6D6]">
           {isCompleted ? 'Bạn đã đánh dấu hoàn thành mục này' : 'Đánh dấu sau khi đã đọc và nắm vững'}
         </span>

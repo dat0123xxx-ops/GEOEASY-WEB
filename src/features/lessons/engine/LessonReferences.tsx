@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, ExternalLink } from 'lucide-react';
+import { BookOpen, ChevronDown, ExternalLink } from 'lucide-react';
 import { LessonReference } from '../../../types/lessonEngine';
 function readableNote(note:string) {
   if (/JavaScript|\bJS\b|\b502\b|\bOCR\b|fetch/i.test(note)) return 'Nguồn dùng để đối chiếu cấu trúc hoặc kiến thức; cần giáo viên rà soát theo ấn bản đang sử dụng.';
@@ -7,9 +7,10 @@ function readableNote(note:string) {
 }
 export const LessonReferences: React.FC<{references:LessonReference[];sources:string[]}> = ({references,sources}) => (
   <footer id="section-references" aria-labelledby="heading-references" className="ge-lesson-references">
-    <h3 id="heading-references"><BookOpen size={19} />Nguồn đối chiếu & tài liệu tham khảo</h3>
-    <p>Nguồn được ghi kèm mục đích sử dụng. Số liệu lịch sử và mục tiêu chính sách cần đọc đúng mốc thời gian.</p>
+    <details className="ge-reference-details"><summary><span id="heading-references"><BookOpen size={19} />Nguồn bài học</span><ChevronDown size={16}/></summary>
+    <p className="ge-reference-intro">Mở sách đối chiếu hoặc đọc thêm từ các nguồn dưới đây. Chú ý năm của số liệu khi sử dụng.</p>
     <div>{references.map((ref,index)=><article key={index}>{ref.url?<a href={ref.url} target="_blank" rel="noreferrer">{ref.title}<ExternalLink size={13} /></a>:<strong>{ref.title}</strong>}<p>{ref.authorOrPublisher}{ref.year?` · ${ref.year}`:''}</p>{ref.note&&<small>{readableNote(ref.note)}</small>}</article>)}</div>
     {sources.length>0&&<details><summary>Nguồn danh mục và kế hoạch dạy học</summary><ul>{sources.map((source,index)=><li key={index}>{source}</li>)}</ul></details>}
+    </details>
   </footer>
 );

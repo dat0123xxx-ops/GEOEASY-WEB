@@ -1,4 +1,32 @@
 @layer components {
+  .ge-lesson-textbook-note,.ge-lesson-goals { border:1px solid var(--color-border); border-radius:15px; background:var(--color-bg); color:var(--color-muted); }
+  .ge-lesson-textbook-note summary,.ge-lesson-goals summary { display:flex; align-items:center; justify-content:space-between; gap:12px; cursor:pointer; list-style:none; padding:14px 17px; font-size:12px; font-weight:600; color:var(--color-heading); }
+  .ge-lesson-textbook-note summary>span,.ge-lesson-goals summary>span { display:flex; align-items:center; gap:9px; }
+  .ge-lesson-textbook-note summary svg,.ge-lesson-goals summary svg { color:var(--ge-teal); flex-shrink:0; }
+  .ge-lesson-textbook-note[open] summary>svg,.ge-lesson-goals[open] summary>svg,.ge-reference-details[open]>summary>svg { transform:rotate(180deg); }
+  .ge-lesson-textbook-note summary::-webkit-details-marker,.ge-lesson-goals summary::-webkit-details-marker,.ge-reference-details>summary::-webkit-details-marker { display:none; }
+  .ge-lesson-textbook-note>div { border-top:1px solid var(--color-border); padding:14px 17px; font-size:12px; line-height:1.9; }
+  .ge-lesson-textbook-note p+p { margin-top:9px; }
+  .ge-lesson-textbook-note a { display:inline-flex; gap:6px; align-items:center; margin:10px 16px 0 0; color:var(--ge-teal); text-decoration:underline; text-underline-offset:3px; }
+  .ge-lesson-textbook-note[data-alignment="partial_outline"] summary,.ge-lesson-textbook-note[data-alignment="unverified_outline"] summary { color:var(--color-muted); }
+  .ge-lesson-goals { background:var(--color-surface); }
+  .ge-lesson-goals ul { border-top:1px solid var(--color-border); padding:16px 20px 18px 38px; list-style:disc; font-size:13px; line-height:1.9; color:var(--color-heading); }
+  .ge-lesson-goals li+li { margin-top:7px; }
+  .ge-lesson-subsection { border-left:2px solid var(--color-border); padding-left:18px; }
+  .ge-lesson-subsection h3 { font-size:17px; font-weight:650; line-height:1.7; color:var(--color-heading); margin-bottom:10px; }
+  .ge-lesson-subsummary { list-style:disc; padding-left:18px; color:var(--color-heading); font-size:14px; line-height:1.9; }
+  .ge-lesson-references>.ge-reference-details { margin:0; }
+  .ge-lesson-references>.ge-reference-details>summary { display:flex; justify-content:space-between; align-items:center; gap:12px; list-style:none; font-size:16px; font-weight:600; color:var(--color-heading); }
+  .ge-reference-details>summary>span { display:flex; align-items:center; gap:9px; }
+  .ge-reference-intro { font-size:12px; line-height:1.9; margin-top:14px; color:var(--color-muted); }
+  .ge-mobile-lesson-toc { display:none; }
+  @media (max-width:1023px) {
+    .ge-mobile-lesson-toc { display:block; }
+    .ge-mobile-lesson-toc>summary { list-style:none; display:flex; justify-content:space-between; align-items:center; padding:15px 18px; font-size:13px; font-weight:600; border:1px solid var(--color-border); border-radius:14px; background:var(--color-surface); color:var(--color-heading); cursor:pointer; }
+    .ge-mobile-lesson-toc nav { margin-top:10px; }
+    .ge-desktop-lesson-sidebar { display:none; }
+    .ge-lesson-subsection { padding-left:13px; }
+  }
   .ge-lesson-review-note { display:flex; gap:10px; color:var(--color-muted); font-size:12px; line-height:1.9; padding:15px 18px; border:1px solid var(--color-border); border-radius:13px; background:var(--color-bg); }
   .ge-lesson-review-note svg { flex-shrink:0; color:var(--ge-teal); margin-top:3px; }
   .ge-lesson-takeaways { padding:21px; border:1px solid var(--color-border); background:var(--ge-tint); border-radius:16px; }
@@ -11,6 +39,9 @@
   .ge-section-sources { display:flex; flex-wrap:wrap; gap:6px 12px; font-size:10px; color:var(--color-muted); line-height:1.9; }
   .ge-section-sources a { color:var(--ge-teal); text-underline-offset:3px; }
   .ge-section-sources a:hover { text-decoration:underline; }
+  .ge-section-source-details { font-size:11px; color:var(--color-muted); }
+  .ge-section-source-details>summary { cursor:pointer; }
+  .ge-section-source-details .ge-section-sources { display:flex; flex-direction:column; margin-top:8px; }
   .ge-lesson-references { padding:25px; background:var(--color-bg); border:1px solid var(--color-border); border-radius:22px; }
   .ge-lesson-references h3 { display:flex; align-items:center; gap:9px; color:var(--color-heading); font-size:17px; font-weight:600; line-height:1.6; }
   .ge-lesson-references > p { font-size:11px; color:var(--color-muted); line-height:1.9; margin:10px 0 20px; }

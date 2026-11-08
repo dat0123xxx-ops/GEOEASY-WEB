@@ -77,7 +77,7 @@
       "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
       "publisher": "Nhà xuất bản Giáo dục Việt Nam",
       "kind": "textbook",
-      "note": "Đã mở toàn văn và mục lục ngày 07/11/2026. Bài 9 về trung tâm công nghiệp, Bài 16 gộp Duyên hải Nam Trung Bộ và Tây Nguyên. Có chủ đề Đô thị và Châu thổ; không có chủ đề chung 3 về biển trong mục lục này. Không trích trang hoặc dùng số liệu thiếu năm.",
+      "note": "Đã đối chiếu phần Địa lí trong bản điện tử, trang 116–228; kiểm tra ảnh trang 151 cho Bài 9 vì mục lục HTML/OCR thiếu nội dung cập nhật. Bản tóm tắt viết lại cho học sinh, chưa thay thế duyệt chuyên môn.",
       "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
     },
     {
@@ -215,1275 +215,2719 @@
       "kind": "official_standard",
       "note": "Đối chiếu tiếp cận nước, vệ sinh, giao thông, chất thải và các thách thức khi dân số đô thị tăng nhanh.",
       "url": "https://unitac.un.org/en/basic-urban-services-0"
+    },
+    {
+      "id": "g9-student-page-151",
+      "title": "Ảnh trang 151 · SGK Địa lí 9",
+      "publisher": "Nhà xuất bản Giáo dục Việt Nam, trình đọc OLM",
+      "url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0512/4495357589-page-151-1778553394456.png",
+      "kind": "textbook",
+      "note": "Ảnh trang sách dùng để đối chiếu khi tên bài trong mục lục/văn bản điện tử khác ảnh. Không thay phê duyệt nội dung biên soạn."
     }
   ],
   "lessons": [
     {
       "lessonId": "geo9-b01",
-      "overview": "Dân cư là nguồn lực phát triển; hiểu quy mô, cơ cấu và phân bố dân tộc giúp giải thích nhu cầu xã hội khác nhau.",
+      "overview": "Dân tộc và dân số tạo nên nguồn lực con người của Việt Nam; cần hiểu cả sự đa dạng văn hoá, phân bố và biến đổi cơ cấu dân số.",
       "objectives": [
-        "Mô tả cộng đồng các dân tộc",
-        "Phân biệt quy mô và tốc độ tăng",
-        "Đọc cơ cấu tuổi và giới tính"
+        "Nhận biết sự đa dạng và phân bố dân tộc.",
+        "Hiểu quy mô, gia tăng và cơ cấu dân số.",
+        "Giải thích cơ hội và sức ép từ dân số."
       ],
       "topics": [
         {
-          "title": "Các dân tộc Việt Nam",
-          "body": "Cộng đồng Việt Nam có 54 dân tộc cùng sinh sống, có giá trị văn hoá đa dạng và liên hệ gắn bó. Phân bố dân tộc ngày càng đan xen; không nên đồng nhất một dân tộc với duy nhất một vùng hoặc suy năng lực cá nhân từ nơi cư trú.",
-          "summary": "Các dân tộc phân bố ngày càng đan xen.",
+          "id": "geo9-b01-sgk-1",
+          "title": "Dân tộc",
+          "headingLabel": "1. Dân tộc",
+          "body": "Việt Nam có 54 dân tộc cùng chung sống, đoàn kết trong xây dựng và bảo vệ đất nước. Mỗi dân tộc có những nét riêng về ngôn ngữ, tập quán và văn hoá; sự đa dạng này làm phong phú bản sắc Việt Nam.",
+          "summary": "54 dân tộc tạo nên cộng đồng Việt Nam thống nhất trong đa dạng.",
           "sourceIds": [
-            "g9-kntt"
-          ],
-          "id": "geo9-b01-t1"
-        },
-        {
-          "title": "Quy mô và gia tăng",
-          "body": "Quy mô dân số là số người tại một thời điểm; tốc độ tăng cho biết mức biến đổi tương đối qua thời gian. Sinh, chết và di cư làm thay đổi dân số; tốc độ tăng giảm không có nghĩa tổng số dân nhất thiết giảm.",
-          "summary": "Tốc độ tăng giảm khác với dân số giảm.",
-          "sourceIds": [
+            "g9-kntt",
             "population-2024"
           ],
-          "id": "geo9-b01-t2"
+          "subtopics": [
+            {
+              "title": "a) Các dân tộc sinh sống rộng khắp trên lãnh thổ",
+              "body": "Người Kinh có số dân đông nhất, phân bố rộng và tập trung nhiều ở đồng bằng, ven biển, đô thị. Nhiều dân tộc thiểu số sinh sống ở trung du, miền núi; các cộng đồng ngày càng cư trú xen kẽ. Không nên đồng nhất một địa phương với chỉ một dân tộc.",
+              "summary": "Phân bố có nét riêng nhưng các dân tộc cư trú ngày càng xen kẽ.",
+              "sourceIds": [
+                "g9-kntt",
+                "population-2024"
+              ]
+            },
+            {
+              "title": "b) Sự thay đổi trong phân bố dân tộc",
+              "body": "Di cư, phát triển kinh tế và mở rộng giao lưu làm phân bố dân tộc thay đổi. Nhiều người chuyển tới nơi có việc làm, đất sản xuất hoặc điều kiện sống thuận lợi hơn.",
+              "summary": "Phân bố biến đổi cùng di cư và phát triển kinh tế.",
+              "sourceIds": [
+                "g9-kntt",
+                "population-2024"
+              ]
+            },
+            {
+              "title": "c) Người Việt Nam ở nước ngoài",
+              "body": "Cộng đồng người Việt ở nước ngoài là một bộ phận của dân tộc Việt Nam. Giao lưu văn hoá, tri thức, đầu tư và quan hệ gia đình góp phần gắn kết cộng đồng với quê hương.",
+              "summary": "Người Việt ở nước ngoài gắn bó với cộng đồng dân tộc Việt Nam.",
+              "sourceIds": [
+                "g9-kntt",
+                "population-2024"
+              ]
+            }
+          ]
         },
         {
-          "title": "Cơ cấu và ý nghĩa",
-          "body": "Cơ cấu tuổi cho biết tỉ trọng các nhóm tuổi, qua đó gợi ý nhu cầu học tập, việc làm và chăm sóc sức khoẻ. Khi so sánh giới tính hoặc tuổi giữa các thời điểm, cần cùng khái niệm, nguồn và phạm vi thống kê; già hoá đòi hỏi điều chỉnh dịch vụ xã hội.",
-          "summary": "Cơ cấu tuổi liên hệ nhu cầu dịch vụ xã hội.",
+          "id": "geo9-b01-sgk-2",
+          "title": "Dân số",
+          "headingLabel": "2. Dân số",
+          "body": "Dân số được tìm hiểu qua quy mô, gia tăng và cơ cấu. Mỗi đặc điểm tạo ra những nhu cầu khác nhau về học tập, việc làm, chăm sóc sức khoẻ và an sinh.",
+          "summary": "Cần xem đồng thời quy mô, gia tăng, độ tuổi và giới tính.",
           "sourceIds": [
+            "g9-kntt",
             "population-2024"
           ],
-          "id": "geo9-b01-t3"
+          "subtopics": [
+            {
+              "title": "a) Quy mô và gia tăng dân số",
+              "body": "Nước ta có quy mô dân số lớn, tạo nguồn lao động và thị trường tiêu dùng rộng. Tỉ lệ gia tăng có xu hướng giảm nhưng dân số vẫn tăng; sự thay đổi giữa các thời kì gắn với mức sinh, mức tử và điều kiện sống.",
+              "summary": "Quy mô lớn là nguồn lực nhưng cũng tăng nhu cầu việc làm và dịch vụ.",
+              "sourceIds": [
+                "g9-kntt",
+                "population-2024"
+              ]
+            },
+            {
+              "title": "b) Cơ cấu theo tuổi và giới tính",
+              "body": "Tỉ trọng người trong độ tuổi lao động lớn tạo cơ hội phát triển; đồng thời, tỉ trọng người cao tuổi tăng đặt ra yêu cầu chăm sóc và an sinh. Cơ cấu giới tính khác nhau theo nhóm tuổi; mất cân bằng giới tính khi sinh có thể để lại hệ quả lâu dài.",
+              "summary": "Cần tận dụng nguồn lao động và chủ động thích ứng với già hoá dân số.",
+              "sourceIds": [
+                "g9-kntt",
+                "population-2024"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Các dân tộc phân bố ngày càng đan xen.",
-        "Tốc độ tăng giảm khác với dân số giảm.",
-        "Cơ cấu tuổi liên hệ nhu cầu dịch vụ xã hội."
+        "Việt Nam có 54 dân tộc, cư trú rộng khắp và xen kẽ.",
+        "Quy mô và cơ cấu dân số cùng ảnh hưởng phát triển.",
+        "Nguồn lao động lớn và già hoá dân số cần các giải pháp phù hợp."
       ],
       "application": {
-        "title": "Đọc tháp dân số",
-        "text": "Chọn tháp dân số có năm rõ ràng; nêu một nhận xét về nhóm tuổi và một nhu cầu xã hội suy ra từ nhận xét đó.",
+        "title": "Từ cơ cấu đến nhu cầu",
+        "text": "Một địa phương có tỉ trọng người cao tuổi tăng. Theo em, cần chú ý hơn tới những dịch vụ nào? Giải thích bằng nhu cầu của nhóm tuổi này.",
         "sourceIds": [
+          "g9-kntt",
           "population-2024"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 117–119. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b02",
-      "overview": "Dân cư phân bố không đều; quần cư nông thôn và thành thị khác nhau về hoạt động, mật độ và tổ chức không gian.",
+      "overview": "Dân cư phân bố không đều và sinh sống trong hai loại hình quần cư chính; điều này gắn với điều kiện tự nhiên, lịch sử và việc làm.",
       "objectives": [
-        "Tính và đọc mật độ dân số",
-        "So sánh loại hình quần cư",
-        "Giải thích nhân tố phân bố dân cư"
+        "Tính và nhận xét mật độ dân số.",
+        "Giải thích sự phân bố dân cư không đều.",
+        "Phân biệt quần cư nông thôn, thành thị."
       ],
       "topics": [
         {
-          "title": "Phân bố và mật độ",
-          "body": "Mật độ dân số được tính bằng số dân chia diện tích, thường dùng đơn vị người trên ki-lô-mét vuông. Đồng bằng, đô thị và các hành lang kinh tế thường tập trung dân cư hơn vùng núi cao, nhưng mật độ trung bình có thể che khuất khác biệt bên trong địa bàn.",
-          "summary": "Mật độ bằng dân số chia diện tích.",
-          "sourceIds": [
-            "population-2024"
-          ],
-          "id": "geo9-b02-t1"
-        },
-        {
-          "title": "Nhân tố phân bố",
-          "body": "Đất đai, nguồn nước, khả năng tiếp cận giao thông và lịch sử khai thác lãnh thổ đều ảnh hưởng nơi cư trú. Việc làm, dịch vụ giáo dục và y tế có thể thu hút người di cư; không nên giải thích phân bố dân cư chỉ bằng điều kiện tự nhiên.",
-          "summary": "Việc làm và dịch vụ ảnh hưởng di cư.",
-          "sourceIds": [
-            "population-2024",
-            "urban"
-          ],
-          "id": "geo9-b02-t2"
-        },
-        {
-          "title": "Nông thôn và thành thị",
-          "body": "Quần cư nông thôn thường gắn với sản xuất nông nghiệp và không gian cư trú phân tán hơn; thành thị tập trung nhiều hoạt động phi nông nghiệp. Hai loại hình liên hệ qua lao động, hàng hoá và dịch vụ, còn quá trình đô thị hoá đòi hỏi hạ tầng phù hợp.",
-          "summary": "Nông thôn và thành thị liên hệ chặt chẽ.",
+          "id": "geo9-b02-sgk-1",
+          "title": "Phân bố dân cư",
+          "headingLabel": "1. Phân bố dân cư",
+          "body": "Mật độ dân số bằng số dân chia diện tích lãnh thổ, đơn vị thường dùng là người/km². Dân cư nước ta tập trung đông ở nhiều đồng bằng, ven biển và đô thị; nhìn chung thưa hơn ở miền núi. Đất đai, nguồn nước, giao thông, lịch sử cư trú và cơ hội việc làm cùng chi phối phân bố. Công nghiệp hoá, đô thị hoá và di cư đang làm phân bố thay đổi.",
+          "summary": "Phân bố không đều; cần kết hợp nhân tố tự nhiên với kinh tế–xã hội để giải thích.",
           "sourceIds": [
             "g9-kntt",
+            "population-2024",
+            "urban",
             "urban-services"
-          ],
-          "id": "geo9-b02-t3"
+          ]
+        },
+        {
+          "id": "geo9-b02-sgk-2",
+          "title": "Các loại hình quần cư",
+          "headingLabel": "2. Các loại hình quần cư",
+          "body": "Quần cư nông thôn thường tổ chức thành làng, thôn, bản; có liên hệ chặt với sản xuất nông nghiệp và sử dụng đất. Quần cư thành thị có dân cư tập trung, mật độ xây dựng cao hơn, nhiều hoạt động công nghiệp và dịch vụ. Hai loại hình khác nhau về phân bố, chức năng và lối sống nhưng liên hệ ngày càng chặt qua lao động, hàng hoá và dịch vụ.",
+          "summary": "Nông thôn và thành thị khác chức năng, mật độ, tổ chức không gian nhưng gắn bó với nhau.",
+          "sourceIds": [
+            "g9-kntt",
+            "population-2024",
+            "urban",
+            "urban-services"
+          ]
         }
       ],
       "takeaways": [
-        "Mật độ bằng dân số chia diện tích.",
-        "Việc làm và dịch vụ ảnh hưởng di cư.",
-        "Nông thôn và thành thị liên hệ chặt chẽ."
+        "Mật độ dân số = số dân : diện tích.",
+        "Tự nhiên, lịch sử và việc làm cùng chi phối phân bố.",
+        "Nông thôn và thành thị có chức năng khác nhau, liên hệ ngày càng chặt."
       ],
       "application": {
-        "title": "So sánh hai nơi cư trú",
-        "text": "Dùng bản đồ hoặc ảnh có nguồn để so sánh đường sá, hoạt động kinh tế và dạng nhà ở; phân biệt quan sát với suy luận.",
+        "title": "Tính mật độ",
+        "text": "Số liệu giả định: khu A có 200 000 người trên 100 km². Mật độ là 200 000 : 100 = 2 000 người/km². Nếu khu B có cùng dân số nhưng diện tích gấp đôi, mật độ thay đổi thế nào?",
+        "sourceIds": [
+          "g9-kntt",
+          "population-2024",
+          "urban",
+          "urban-services"
+        ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
         "sourceIds": [
           "g9-kntt"
-        ]
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 120–122. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b03",
-      "overview": "Nguồn lao động chỉ trở thành lợi thế khi gắn với kĩ năng, sức khoẻ, cơ hội việc làm và năng suất.",
+      "overview": "Nguồn lao động đông tạo thuận lợi phát triển kinh tế; nâng cao trình độ và mở rộng việc làm giúp sử dụng nguồn lực này hiệu quả hơn.",
       "objectives": [
-        "Phân biệt lao động và việc làm",
-        "Nhận diện thất nghiệp, thiếu việc làm",
-        "Liên hệ đào tạo với năng suất"
+        "Nêu đặc điểm và cơ cấu sử dụng lao động.",
+        "Phân biệt thất nghiệp, thiếu việc làm.",
+        "Liên hệ đào tạo với giải quyết việc làm."
       ],
       "topics": [
         {
-          "title": "Nguồn lực lao động",
-          "body": "Nguồn lao động cung cấp sức người và kĩ năng cho các hoạt động kinh tế; không phải mọi người trong độ tuổi đều đang có việc làm. Chất lượng lao động thể hiện ở sức khoẻ, trình độ, kĩ năng và khả năng thích nghi với công nghệ, bên cạnh kinh nghiệm sản xuất.",
-          "summary": "Chất lượng lao động gồm nhiều mặt.",
+          "id": "geo9-b03-sgk-1",
+          "title": "Nguồn lao động",
+          "headingLabel": "1. Nguồn lao động",
+          "body": "Nguồn lao động phản ánh khả năng tham gia sản xuất, dịch vụ của con người; cần tìm hiểu cả số lượng, trình độ và cách sử dụng.",
+          "summary": "Số lượng đi cùng chất lượng và cơ cấu sử dụng lao động.",
           "sourceIds": [
+            "g9-kntt",
             "labour-2024"
           ],
-          "id": "geo9-b03-t1"
+          "subtopics": [
+            {
+              "title": "a) Đặc điểm nguồn lao động",
+              "body": "Nước ta có nguồn lao động dồi dào, người lao động có kinh nghiệm sản xuất và khả năng tiếp thu kĩ thuật. Chất lượng lao động được cải thiện nhờ giáo dục, đào tạo; tuy vậy, lao động có trình độ chuyên môn còn phân bố không đều giữa các vùng và ngành.",
+              "summary": "Lao động dồi dào; chất lượng và phân bố kĩ năng cần tiếp tục được nâng cao.",
+              "sourceIds": [
+                "g9-kntt",
+                "labour-2024"
+              ]
+            },
+            {
+              "title": "b) Sử dụng lao động",
+              "body": "Cơ cấu lao động chuyển dịch theo công nghiệp hoá: giảm tỉ trọng nông nghiệp, tăng vai trò công nghiệp và dịch vụ. Lao động cũng phân bố theo thành phần kinh tế, nông thôn–thành thị và các vùng; nơi nhiều việc làm thường thu hút lao động di cư.",
+              "summary": "Cơ cấu lao động thay đổi cùng cơ cấu kinh tế và phân bố việc làm.",
+              "sourceIds": [
+                "g9-kntt",
+                "labour-2024"
+              ]
+            }
+          ]
         },
         {
-          "title": "Thất nghiệp và thiếu việc làm",
-          "body": "Thất nghiệp được nhận diện theo các điều kiện không có việc, tìm việc và sẵn sàng làm việc trong thời kì tham chiếu. Thiếu việc làm là tình trạng người có việc nhưng chưa được đáp ứng đủ nhu cầu thời gian làm việc theo tiêu chí thống kê, nên hai khái niệm không đồng nhất.",
-          "summary": "Thất nghiệp khác với thiếu việc làm.",
+          "id": "geo9-b03-sgk-2",
+          "title": "Vấn đề việc làm và phương hướng giải quyết",
+          "headingLabel": "2. Vấn đề việc làm và phương hướng giải quyết",
+          "body": "Việc làm là cầu nối giữa nguồn lao động với thu nhập và chất lượng cuộc sống.",
+          "summary": "Cần tạo việc làm và giúp người lao động có kĩ năng phù hợp.",
           "sourceIds": [
+            "g9-kntt",
             "labour-2024"
           ],
-          "id": "geo9-b03-t2"
-        },
-        {
-          "title": "Nâng hiệu quả sử dụng lao động",
-          "body": "Chuyển dịch cơ cấu kinh tế làm thay đổi nhu cầu nghề nghiệp giữa nông nghiệp, công nghiệp và dịch vụ. Đào tạo phù hợp, thông tin thị trường lao động và phát triển doanh nghiệp giúp kết nối người học với việc làm; tăng số việc chưa tự động bảo đảm mọi việc đều có chất lượng tốt.",
-          "summary": "Đào tạo cần gắn nhu cầu việc làm.",
-          "sourceIds": [
-            "labour-2024"
-          ],
-          "id": "geo9-b03-t3"
+          "subtopics": [
+            {
+              "title": "a) Vấn đề việc làm",
+              "body": "Thất nghiệp là tình trạng người trong lực lượng lao động chưa có việc nhưng có nhu cầu, khả năng làm việc và đang tìm việc. Thiếu việc làm là có việc nhưng thời gian làm việc chưa đủ so với nhu cầu. Mức độ và hình thức biểu hiện khác nhau giữa nông thôn và thành thị.",
+              "summary": "Phân biệt chưa có việc với có việc nhưng chưa đủ thời gian làm.",
+              "sourceIds": [
+                "g9-kntt",
+                "labour-2024"
+              ]
+            },
+            {
+              "title": "b) Phương hướng giải quyết",
+              "body": "Phát triển đa dạng ngành nghề, thu hút đầu tư, hỗ trợ sản xuất và dịch vụ giúp tăng chỗ làm. Đào tạo nghề, cung cấp thông tin thị trường lao động và kết nối nơi tuyển dụng giúp giảm chênh lệch giữa kĩ năng có với kĩ năng cần.",
+              "summary": "Tạo chỗ làm đi cùng đào tạo và kết nối thị trường lao động.",
+              "sourceIds": [
+                "g9-kntt",
+                "labour-2024"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Chất lượng lao động gồm nhiều mặt.",
-        "Thất nghiệp khác với thiếu việc làm.",
-        "Đào tạo cần gắn nhu cầu việc làm."
+        "Lao động dồi dào là lợi thế khi được đào tạo và sử dụng hợp lí.",
+        "Cơ cấu lao động chuyển dịch cùng cơ cấu kinh tế.",
+        "Giải quyết việc làm cần cả phát triển ngành nghề và nâng kĩ năng."
       ],
       "application": {
-        "title": "Lập hồ sơ nghề",
-        "text": "Chọn một nghề trong chuỗi nông sản, công nghiệp hoặc du lịch; ghi ba kĩ năng cần có và nơi có thể kiểm tra thông tin tuyển dụng.",
+        "title": "Hiểu hai tình huống",
+        "text": "Một người đang tìm việc chưa được tuyển; một người làm nông chỉ có việc vài tháng trong năm và muốn làm thêm. Hai trường hợp tương ứng với vấn đề việc làm nào?",
         "sourceIds": [
+          "g9-kntt",
           "labour-2024"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 123–126. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b04",
-      "overview": "Thực hành sử dụng nguồn thống kê và thông tin địa phương để nhận xét việc làm, thu nhập mà không suy rộng vượt quá dữ liệu.",
+      "overview": "Em thực hành tìm hiểu việc làm tại địa phương và nhận xét sự khác nhau về thu nhập giữa các vùng bằng thông tin, số liệu có mốc thời gian.",
       "objectives": [
-        "Chọn nguồn và phạm vi thống kê",
-        "So sánh chỉ tiêu cùng đơn vị",
-        "Viết nhận xét có giới hạn"
+        "Thực hiện hai nhiệm vụ thực hành.",
+        "Đọc và so sánh chỉ tiêu thu nhập.",
+        "Viết nhận xét có số liệu minh hoạ."
       ],
       "topics": [
         {
-          "title": "Xác định câu hỏi và nguồn",
-          "body": "Chọn một câu hỏi cụ thể về cơ hội việc làm hoặc thu nhập, rồi tìm báo cáo thống kê, cổng thông tin địa phương hay tư liệu giáo viên cung cấp. Ghi năm, phạm vi và khái niệm chỉ tiêu; không thu thập tên, thu nhập cá nhân hoặc thông tin riêng tư khi không cần thiết.",
-          "summary": "Nhận xét phải nêu nguồn và năm.",
+          "id": "geo9-b04-sgk-1",
+          "title": "Nội dung",
+          "headingLabel": "1. Nội dung",
+          "body": "Bài có hai nhiệm vụ: tìm hiểu vấn đề việc làm ở địa phương và nhận xét sự phân hoá thu nhập theo vùng. Với việc làm, nêu đặc điểm lao động, biểu hiện thất nghiệp hoặc thiếu việc làm, rồi giải thích nguyên nhân và giải pháp. Với thu nhập, so sánh cùng một chỉ tiêu giữa các vùng, không dùng tổng thu nhập thay cho thu nhập bình quân.",
+          "summary": "Hai nhiệm vụ: việc làm ở địa phương và phân hoá thu nhập theo vùng.",
           "sourceIds": [
-            "g9-plan",
-            "labour-2024"
-          ],
-          "id": "geo9-b04-t1"
+            "g9-kntt",
+            "labour-2024",
+            "living-2024"
+          ]
         },
         {
-          "title": "Đọc phân hoá thu nhập",
-          "body": "Thu nhập bình quân đầu người khác thu nhập bình quân một lao động vì khác đối tượng và mẫu số. So sánh vùng cần cùng thời gian, giá và cách chia vùng; nếu địa giới thay đổi, phải kiểm tra dữ liệu đã được quy đổi hay chưa.",
-          "summary": "Thu nhập đầu người khác thu nhập lao động.",
+          "id": "geo9-b04-sgk-2",
+          "title": "Nguồn tư liệu",
+          "headingLabel": "2. Nguồn tư liệu",
+          "body": "Dùng bảng số liệu trong SGK hoặc thông tin thống kê địa phương có ghi năm và đơn vị. Khi thu thập thêm, em chỉ cần những dữ liệu phục vụ câu hỏi: quy mô lao động, ngành nghề, tình hình việc làm hoặc thu nhập bình quân. Ghi lại tên nguồn để người đọc hiểu số liệu đến từ đâu.",
+          "summary": "Đọc đúng tên chỉ tiêu, năm, đơn vị và nguồn của bảng.",
           "sourceIds": [
-            "living-2024",
-            "labour-2024"
-          ],
-          "id": "geo9-b04-t2"
+            "g9-kntt",
+            "labour-2024",
+            "living-2024"
+          ]
         },
         {
-          "title": "Trình bày kết quả",
-          "body": "Báo cáo gồm câu hỏi, dữ liệu, nhận xét có dẫn chứng và giới hạn của kết luận. Có thể tính chênh lệch hoặc tỉ số, nhưng không dùng mức bình quân để khẳng định mọi hộ có cùng thu nhập hoặc kết luận nguyên nhân duy nhất.",
-          "summary": "Mức bình quân không đại diện từng hộ.",
+          "id": "geo9-b04-sgk-3",
+          "title": "Gợi ý thực hiện",
+          "headingLabel": "3. Gợi ý thực hiện",
+          "body": "Trình bày ngắn gọn theo hai phần, kết hợp số liệu với nhận xét.",
+          "summary": "Số liệu cần dẫn tới nhận xét và giải thích cụ thể.",
           "sourceIds": [
+            "g9-kntt",
+            "labour-2024",
             "living-2024"
           ],
-          "id": "geo9-b04-t3"
+          "subtopics": [
+            {
+              "title": "a) Việc làm ở địa phương",
+              "body": "Có thể viết theo ba ý: tình hình việc làm; nguyên nhân nổi bật; hướng giải quyết. Ví dụ giả định: một nơi thiếu việc làm vào mùa nông nhàn có thể phát triển nghề phụ và đào tạo kĩ năng phù hợp, thay vì chỉ tăng diện tích gieo trồng.",
+              "summary": "Đi từ thực trạng đến nguyên nhân và giải pháp phù hợp địa phương.",
+              "sourceIds": [
+                "g9-kntt",
+                "labour-2024",
+                "living-2024"
+              ]
+            },
+            {
+              "title": "b) Phân hoá thu nhập theo vùng",
+              "body": "Xác định vùng cao nhất, thấp nhất; tính chênh lệch hoặc số lần theo yêu cầu. Ví dụ giả định, mức A là 6 triệu và B là 4 triệu đồng/người/tháng: A cao hơn 2 triệu và bằng 1,5 lần B. Sau đó liên hệ cơ cấu kinh tế và năng suất lao động.",
+              "summary": "Phân biệt mức chênh lệch tuyệt đối với số lần chênh lệch.",
+              "sourceIds": [
+                "g9-kntt",
+                "labour-2024",
+                "living-2024"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Nhận xét phải nêu nguồn và năm.",
-        "Thu nhập đầu người khác thu nhập lao động.",
-        "Mức bình quân không đại diện từng hộ."
+        "Tìm hiểu việc làm phải gắn với đặc điểm lao động địa phương.",
+        "So sánh thu nhập bình quân cùng năm, cùng đơn vị.",
+        "Số bình quân không phải thu nhập bằng nhau của từng người."
       ],
       "application": {
-        "title": "Viết một đoạn nhận xét",
-        "text": "Từ bảng giáo viên cung cấp, viết hai so sánh định lượng và một giới hạn; chỉ rõ bảng theo địa giới của năm nào.",
+        "title": "Tự kiểm tra phép so sánh",
+        "text": "Với ví dụ giả định 6 và 4 triệu đồng/người/tháng, vì sao không thể nói vùng A có mọi người đều nhận đúng 6 triệu đồng?",
         "sourceIds": [
-          "living-2024",
-          "g9-plan"
+          "g9-kntt",
+          "labour-2024",
+          "living-2024"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 127–128. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b05",
-      "overview": "Nông nghiệp chuyển từ chú trọng sản lượng sang nâng giá trị và sử dụng tài nguyên hiệu quả, phù hợp thị trường và điều kiện sinh thái.",
+      "overview": "Nông nghiệp gồm trồng trọt và chăn nuôi; sự phát triển và phân bố phụ thuộc đồng thời vào tự nhiên, lao động, kĩ thuật và thị trường.",
       "objectives": [
-        "Phân tích nhân tố nông nghiệp",
-        "Giải thích phân bố sản xuất",
-        "Liên hệ năng suất và giá trị"
+        "Giải thích các nhóm nhân tố phát triển nông nghiệp.",
+        "Nhận biết trồng trọt và chăn nuôi.",
+        "Liên hệ phân bố sản phẩm với điều kiện sản xuất."
       ],
       "topics": [
         {
-          "title": "Các nhân tố phát triển",
-          "body": "Đất, nhiệt, nước và địa hình tạo điều kiện sinh thái cho cây trồng, vật nuôi; thị trường, lao động, giống và hạ tầng quyết định cách khai thác. Công nghệ có thể giảm một số hạn chế nhưng không làm mất yêu cầu về nguồn nước, dịch bệnh hay an toàn thực phẩm.",
-          "summary": "Nông nghiệp chịu tác động tự nhiên và kinh tế.",
+          "id": "geo9-b05-sgk-1",
+          "title": "Các nhân tố chính ảnh hưởng tới sự phát triển và phân bố nông nghiệp",
+          "headingLabel": "1. Các nhân tố chính ảnh hưởng tới sự phát triển và phân bố nông nghiệp",
+          "body": "Không có một nhân tố duy nhất quyết định sản xuất; cần xem điều kiện tự nhiên cùng khả năng tổ chức sản xuất và tiêu thụ.",
+          "summary": "Tự nhiên tạo điều kiện; kinh tế–xã hội giúp khai thác điều kiện đó.",
           "sourceIds": [
+            "g9-kntt",
             "agriculture"
           ],
-          "id": "geo9-b05-t1"
+          "subtopics": [
+            {
+              "title": "a) Nhân tố tự nhiên",
+              "body": "Đất và địa hình ảnh hưởng lựa chọn cây, vật nuôi và cách canh tác. Khí hậu nhiệt đới ẩm, phân hoá tạo cơ cấu sản phẩm đa dạng nhưng có bão, rét, hạn. Nguồn nước phục vụ tưới, chăn nuôi; sinh vật cung cấp giống và nguồn gen.",
+              "summary": "Đất, khí hậu, nước và sinh vật là điều kiện nền tảng.",
+              "sourceIds": [
+                "g9-kntt",
+                "agriculture"
+              ]
+            },
+            {
+              "title": "b) Nhân tố kinh tế–xã hội",
+              "body": "Kinh nghiệm và kĩ năng của lao động, khoa học–công nghệ, cơ sở chế biến, giao thông, chính sách và thị trường ảnh hưởng năng suất, chất lượng, vùng sản xuất. Liên kết sản xuất với chế biến và tiêu thụ giúp giảm rủi ro đầu ra.",
+              "summary": "Lao động, kĩ thuật, hạ tầng và thị trường ảnh hưởng hiệu quả sản xuất.",
+              "sourceIds": [
+                "g9-kntt",
+                "agriculture"
+              ]
+            }
+          ]
         },
         {
-          "title": "Trồng trọt và chăn nuôi",
-          "body": "Lúa, cây công nghiệp, rau quả và chăn nuôi đáp ứng các nhu cầu sản phẩm khác nhau, nên có quy luật phân bố khác nhau. Vùng sản xuất hàng hoá thường gắn với điều kiện sinh thái thuận lợi, nguồn giống và đầu ra; gần cơ sở chế biến giúp giảm tổn thất sau thu hoạch.",
-          "summary": "Phân bố sản xuất gắn với sinh thái và thị trường.",
+          "id": "geo9-b05-sgk-2",
+          "title": "Sự phát triển và phân bố nông nghiệp",
+          "headingLabel": "2. Sự phát triển và phân bố nông nghiệp",
+          "body": "Sản xuất đang tăng vai trò chất lượng, giá trị và liên kết chuỗi, thay cho chỉ tăng sản lượng.",
+          "summary": "Trồng trọt và chăn nuôi có cơ cấu, vùng phân bố riêng.",
           "sourceIds": [
-            "agriculture",
-            "g9-kntt"
-          ],
-          "id": "geo9-b05-t2"
-        },
-        {
-          "title": "Phát triển bền vững",
-          "body": "Hiệu quả cần xét năng suất, giá bán, chi phí, nước sử dụng và tác động môi trường thay vì chỉ nhìn sản lượng. Liên kết hợp tác xã, doanh nghiệp và người sản xuất, kết hợp truy xuất nguồn gốc và quản lí chất thải, giúp tăng giá trị chuỗi nông sản.",
-          "summary": "Sản lượng cao chưa đủ chứng minh hiệu quả.",
-          "sourceIds": [
+            "g9-kntt",
             "agriculture"
           ],
-          "id": "geo9-b05-t3"
+          "subtopics": [
+            {
+              "title": "a) Ngành trồng trọt",
+              "body": "Lúa gắn nhiều với đồng bằng sông Cửu Long và đồng bằng sông Hồng. Cây công nghiệp lâu năm, cây ăn quả phân bố theo đất, khí hậu và nhu cầu chế biến. Rau, hoa và các cây thực phẩm phát triển ở nhiều vùng, đặc biệt gần thị trường lớn hoặc nơi có điều kiện chuyên canh.",
+              "summary": "Lúa nổi bật ở đồng bằng; cây lâu năm và cây thực phẩm phân bố theo thế mạnh từng vùng.",
+              "sourceIds": [
+                "g9-kntt",
+                "agriculture"
+              ]
+            },
+            {
+              "title": "b) Ngành chăn nuôi",
+              "body": "Trâu, bò phát triển ở nơi có thức ăn và điều kiện chăn thả; lợn, gia cầm gắn với nguồn thức ăn, thị trường và cơ sở chế biến. Chăn nuôi trang trại, ứng dụng kĩ thuật và phòng dịch giúp nâng năng suất, chất lượng.",
+              "summary": "Thức ăn, giống, dịch bệnh và thị trường cùng chi phối chăn nuôi.",
+              "sourceIds": [
+                "g9-kntt",
+                "agriculture"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Nông nghiệp chịu tác động tự nhiên và kinh tế.",
-        "Phân bố sản xuất gắn với sinh thái và thị trường.",
-        "Sản lượng cao chưa đủ chứng minh hiệu quả."
+        "Nông nghiệp chịu tác động đồng thời của tự nhiên và kinh tế–xã hội.",
+        "Trồng trọt, chăn nuôi có phân bố theo nguồn lực và thị trường.",
+        "Kĩ thuật và liên kết chuỗi giúp nâng chất lượng, giá trị."
       ],
       "application": {
-        "title": "Theo dấu nông sản",
-        "text": "Vẽ chuỗi một nông sản từ giống đến người mua; chỉ ra một khâu có thể tăng giá trị và một rủi ro cần kiểm soát.",
+        "title": "Giải thích một vùng sản xuất",
+        "text": "Chọn lúa hoặc một cây lâu năm. Nêu một điều kiện tự nhiên và một điều kiện kinh tế–xã hội giúp sản phẩm ấy phát triển ở một vùng em biết.",
         "sourceIds": [
+          "g9-kntt",
           "agriculture"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 129–135. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b06",
-      "overview": "Lâm nghiệp và thuỷ sản vừa tạo sản phẩm, việc làm vừa phụ thuộc khả năng tái tạo của hệ sinh thái.",
+      "overview": "Rừng cung cấp nhiều giá trị kinh tế, sinh thái; thuỷ sản phát triển nhờ vùng biển và mặt nước, nhưng phải bảo vệ nguồn lợi lâu dài.",
       "objectives": [
-        "Phân biệt hoạt động lâm nghiệp",
-        "So sánh khai thác và nuôi trồng",
-        "Giải thích yêu cầu bảo vệ nguồn lợi"
+        "Nêu vai trò và hoạt động lâm nghiệp.",
+        "Phân biệt khai thác, nuôi trồng thuỷ sản.",
+        "Giải thích yêu cầu bảo vệ rừng, nguồn lợi thuỷ sản."
       ],
       "topics": [
         {
-          "title": "Các hoạt động lâm nghiệp",
-          "body": "Lâm nghiệp gồm bảo vệ, phát triển, khai thác và sử dụng rừng theo chức năng, không chỉ là lấy gỗ. Rừng đầu nguồn và ven biển có vai trò môi trường quan trọng; rừng sản xuất cần được quản lí để duy trì nguồn nguyên liệu và chất lượng đất.",
-          "summary": "Lâm nghiệp bao gồm cả bảo vệ rừng.",
+          "id": "geo9-b06-sgk-1",
+          "title": "Lâm nghiệp",
+          "headingLabel": "1. Lâm nghiệp",
+          "body": "Lâm nghiệp gồm bảo vệ, gây trồng rừng, khai thác và chế biến lâm sản. Rừng còn giữ đất, điều hoà nước, bảo tồn sinh vật và tạo cảnh quan.",
+          "summary": "Khai thác giá trị rừng phải gắn với bảo vệ và trồng rừng.",
           "sourceIds": [
-            "forestry"
-          ],
-          "id": "geo9-b06-t1"
-        },
-        {
-          "title": "Khai thác và nuôi trồng thuỷ sản",
-          "body": "Khai thác thuỷ sản thu nhận sinh vật từ nguồn lợi tự nhiên, còn nuôi trồng chủ động quản lí đối tượng và môi trường nuôi. Đánh bắt phụ thuộc ngư trường, thời tiết và khả năng bảo quản; nuôi trồng cần nguồn nước phù hợp, giống tốt và kiểm soát dịch bệnh.",
-          "summary": "Khai thác khác với nuôi trồng thuỷ sản.",
-          "sourceIds": [
-            "fisheries"
-          ],
-          "id": "geo9-b06-t2"
-        },
-        {
-          "title": "Chuỗi giá trị và nguồn lợi",
-          "body": "Chế biến, bảo quản lạnh và truy xuất nguồn gốc giúp giảm tổn thất, nâng giá trị sản phẩm rừng và thuỷ sản. Khai thác quá mức hoặc làm hỏng sinh cảnh có thể giảm khả năng tái tạo, vì vậy tăng sản lượng cần đi cùng bảo tồn và kiểm soát ô nhiễm.",
-          "summary": "Bảo tồn sinh cảnh hỗ trợ nguồn lợi lâu dài.",
-          "sourceIds": [
+            "g9-kntt",
             "forestry",
             "fisheries"
           ],
-          "id": "geo9-b06-t3"
+          "subtopics": [
+            {
+              "title": "a) Các nhân tố chính ảnh hưởng tới phát triển và phân bố",
+              "body": "Địa hình, khí hậu, đất và tài nguyên rừng tạo điều kiện phát triển. Lao động, kĩ thuật, chính sách, giao thông và công nghiệp chế biến ảnh hưởng cách quản lí, khai thác và sử dụng lâm sản.",
+              "summary": "Tài nguyên rừng đi cùng điều kiện quản lí và chế biến.",
+              "sourceIds": [
+                "g9-kntt",
+                "forestry",
+                "fisheries"
+              ]
+            },
+            {
+              "title": "b) Sự phát triển và phân bố",
+              "body": "Rừng tập trung nhiều ở các vùng đồi núi; trồng rừng sản xuất gắn với cung cấp gỗ, nguyên liệu giấy và chế biến. Cần bảo vệ rừng tự nhiên, rừng đầu nguồn, rừng ven biển, đồng thời phục hồi nơi suy thoái và sử dụng gỗ hợp pháp.",
+              "summary": "Bảo vệ rừng tự nhiên và phát triển rừng trồng có vai trò bổ sung nhau.",
+              "sourceIds": [
+                "g9-kntt",
+                "forestry",
+                "fisheries"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b06-sgk-2",
+          "title": "Thuỷ sản",
+          "headingLabel": "2. Thuỷ sản",
+          "body": "Thuỷ sản gồm khai thác và nuôi trồng, tạo thực phẩm, việc làm, hàng xuất khẩu.",
+          "summary": "Phân biệt khai thác nguồn lợi tự nhiên với chủ động nuôi trồng.",
+          "sourceIds": [
+            "g9-kntt",
+            "forestry",
+            "fisheries"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Các nhân tố chính ảnh hưởng tới phát triển và phân bố",
+              "body": "Bờ biển dài, ngư trường, bãi triều, đầm phá và sông hồ là thuận lợi. Kinh nghiệm lao động, giống, thức ăn, tàu thuyền, cảng cá, chế biến và thị trường hỗ trợ sản xuất. Bão, ô nhiễm và suy giảm nguồn lợi gây khó khăn.",
+              "summary": "Tự nhiên thuận lợi cần được hỗ trợ bởi kĩ thuật, hạ tầng và thị trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "forestry",
+                "fisheries"
+              ]
+            },
+            {
+              "title": "b) Sự phát triển và phân bố",
+              "body": "Khai thác diễn ra trên biển và các mặt nước; nuôi trồng phát triển ở vùng nước mặn, lợ, ngọt phù hợp. Đồng bằng sông Cửu Long nổi bật về nuôi trồng. Nâng chất lượng, chế biến và bảo vệ nguồn lợi giúp ngành phát triển bền vững.",
+              "summary": "Phát triển nuôi trồng, khai thác hợp lí và chế biến gắn với bảo vệ môi trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "forestry",
+                "fisheries"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Lâm nghiệp bao gồm cả bảo vệ rừng.",
-        "Khai thác khác với nuôi trồng thuỷ sản.",
-        "Bảo tồn sinh cảnh hỗ trợ nguồn lợi lâu dài."
+        "Rừng có giá trị sản xuất, bảo vệ đất nước và sinh vật.",
+        "Thuỷ sản có hai hoạt động chính: khai thác và nuôi trồng.",
+        "Hiệu quả lâu dài phụ thuộc bảo vệ môi trường và nguồn lợi."
       ],
       "application": {
-        "title": "So sánh hai mô hình",
-        "text": "Lập bảng nuôi cá và đánh bắt cá theo nguồn giống, nước, rủi ro và bảo vệ môi trường; dùng ví dụ có nguồn.",
+        "title": "Một lợi ích trước mắt và lâu dài",
+        "text": "Vì sao phá rừng ngập mặn để mở rộng nuôi tôm có thể làm mất những điều kiện bảo vệ chính vùng nuôi ấy?",
         "sourceIds": [
+          "g9-kntt",
+          "forestry",
           "fisheries"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 136–140. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b07",
-      "overview": "Báo cáo một mô hình nông nghiệp cần chứng minh hiệu quả bằng dữ liệu và làm rõ điều kiện để mô hình có thể áp dụng.",
+      "overview": "Em tìm hiểu một mô hình nông nghiệp cụ thể để thấy cách tổ chức sản xuất, sử dụng kĩ thuật và liên kết tiêu thụ tạo nên hiệu quả.",
       "objectives": [
-        "Chọn mô hình có nguồn rõ ràng",
-        "Đánh giá hiệu quả nhiều mặt",
-        "Viết báo cáo ngắn có dẫn chứng"
+        "Mô tả một mô hình sản xuất nông nghiệp.",
+        "Phân biệt sản lượng, doanh thu và phần chênh lệch thu–chi.",
+        "Giải thích điều kiện duy trì hiệu quả."
       ],
       "topics": [
         {
-          "title": "Lựa chọn và mô tả",
-          "body": "Chọn mô hình cụ thể như tưới tiết kiệm, sản xuất theo quy trình an toàn hoặc liên kết sản xuất–tiêu thụ từ nguồn đáng tin cậy. Ghi địa điểm, thời gian, sản phẩm, quy mô và cách tổ chức; không gọi là khảo sát thực địa nếu chỉ sử dụng tài liệu.",
-          "summary": "Báo cáo cần nêu cách thu thập thông tin.",
+          "id": "geo9-b07-sgk-1",
+          "title": "Nội dung",
+          "headingLabel": "1. Nội dung",
+          "body": "Chọn một mô hình như trồng rau trong nhà màng, nuôi thuỷ sản theo quy trình phù hợp hoặc sản xuất gắn với hợp tác xã. Nêu nơi thực hiện, sản phẩm, cách tổ chức và điểm khác biệt của mô hình. Hiệu quả có thể xem qua thu nhập, chi phí, lao động và tác động môi trường, không chỉ qua sản lượng.",
+          "summary": "Mô tả mô hình cụ thể và giải thích vì sao nó có hiệu quả.",
           "sourceIds": [
-            "g9-plan",
+            "g9-kntt",
             "agriculture"
-          ],
-          "id": "geo9-b07-t1"
+          ]
         },
         {
-          "title": "Đo lường hiệu quả",
-          "body": "Có thể so sánh doanh thu, chi phí và phần chênh lệch thu–chi cùng diện tích, thời gian hoặc đơn vị sản phẩm. Cần xem thêm lượng nước, lao động, rủi ro và môi trường; doanh thu cao hơn chưa đủ kết luận lợi nhuận cao hơn nếu chi phí tăng mạnh.",
-          "summary": "Doanh thu khác với lợi nhuận.",
+          "id": "geo9-b07-sgk-2",
+          "title": "Nguồn tư liệu",
+          "headingLabel": "2. Nguồn tư liệu",
+          "body": "Sử dụng thông tin giới thiệu mô hình tại địa phương, tài liệu thống kê hoặc mô tả đáng tin cậy. Chọn những chi tiết phục vụ bài: điều kiện sản xuất, kĩ thuật, đầu ra, kết quả. Nếu chưa có số liệu đủ để tính, em có thể mô tả lợi ích đã được chứng minh, không tự điền doanh thu.",
+          "summary": "Thông tin cần giúp hiểu mô hình, cách làm và kết quả.",
           "sourceIds": [
+            "g9-kntt",
             "agriculture"
-          ],
-          "id": "geo9-b07-t2"
+          ]
         },
         {
-          "title": "Viết và kiểm tra kết luận",
-          "body": "Bố cục gồm giới thiệu, điều kiện, cách vận hành, kết quả có số liệu và khả năng nhân rộng. Nếu dùng số liệu minh hoạ phải ghi rõ giả định; không áp dụng kết quả một hộ cho mọi địa phương khi khác đất, nước, vốn và thị trường.",
-          "summary": "Nhân rộng mô hình cần điều kiện phù hợp.",
+          "id": "geo9-b07-sgk-3",
+          "title": "Gợi ý cấu trúc báo cáo",
+          "headingLabel": "3. Gợi ý cấu trúc báo cáo",
+          "body": "Viết theo ba phần: giới thiệu mô hình; cách hoạt động và điều kiện phát triển; hiệu quả, khả năng mở rộng. Ví dụ tự luyện giả định, doanh thu 30 triệu đồng và tổng chi phí được nêu là 20 triệu đồng thì phần chênh lệch là 10 triệu đồng. Khi áp dụng vào mô hình thật, cần biết chi phí đã bao gồm những khoản nào.",
+          "summary": "Báo cáo ngắn đi từ mô tả đến hiệu quả và điều kiện áp dụng.",
           "sourceIds": [
-            "g9-plan",
+            "g9-kntt",
             "agriculture"
-          ],
-          "id": "geo9-b07-t3"
+          ]
         }
       ],
       "takeaways": [
-        "Báo cáo cần nêu cách thu thập thông tin.",
-        "Doanh thu khác với lợi nhuận.",
-        "Nhân rộng mô hình cần điều kiện phù hợp."
+        "Hiệu quả của mô hình có cả kinh tế, xã hội và môi trường.",
+        "Phải hiểu cách sản xuất và điều kiện tiêu thụ.",
+        "Khả năng nhân rộng phụ thuộc điều kiện của nơi áp dụng."
       ],
       "application": {
-        "title": "Lập khung báo cáo",
-        "text": "Chọn một mô hình từ nguồn chính thức; viết dàn ý năm mục và liệt kê những số liệu còn thiếu để đánh giá hiệu quả.",
+        "title": "Hiểu điều kiện nhân rộng",
+        "text": "Một mô hình đạt kết quả tốt nhờ có nước sạch và hợp đồng tiêu thụ ổn định. Vì sao không thể chỉ sao chép giống cây rồi khẳng định nơi khác sẽ có cùng hiệu quả?",
         "sourceIds": [
-          "g9-plan",
+          "g9-kntt",
           "agriculture"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 141. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b08",
-      "overview": "Công nghiệp tạo hàng hoá và thúc đẩy chuyển dịch kinh tế; phân bố phụ thuộc cả nguồn lực, thị trường, công nghệ và kết nối.",
+      "overview": "Công nghiệp chuyển nguồn lực thành sản phẩm; phân bố ngành phụ thuộc nguyên liệu, năng lượng, lao động, hạ tầng và thị trường.",
       "objectives": [
-        "Phân tích nhân tố công nghiệp",
-        "Nhận diện nhóm ngành tiêu biểu",
-        "Liên hệ công nghiệp với môi trường"
+        "Giải thích hai nhóm nhân tố công nghiệp.",
+        "Nhận biết đặc điểm phân bố một số ngành.",
+        "Hiểu hướng phát triển công nghiệp xanh."
       ],
       "topics": [
         {
-          "title": "Nhân tố phát triển",
-          "body": "Nguồn nguyên liệu và năng lượng quan trọng với một số ngành, còn lao động, vốn, công nghệ và thị trường ảnh hưởng rộng hơn. Hạ tầng giao thông, điện, nước và dịch vụ hỗ trợ giúp doanh nghiệp kết nối chuỗi cung ứng; không phải mọi nhà máy đều nằm cạnh mỏ.",
-          "summary": "Công nghiệp không chỉ phụ thuộc khoáng sản.",
+          "id": "geo9-b08-sgk-1",
+          "title": "Các nhân tố ảnh hưởng đến phát triển và phân bố công nghiệp",
+          "headingLabel": "1. Các nhân tố ảnh hưởng đến phát triển và phân bố công nghiệp",
+          "body": "Các nhân tố tự nhiên và kinh tế–xã hội tác động khác nhau tuỳ ngành.",
+          "summary": "Xét nhu cầu của từng ngành khi giải thích phân bố công nghiệp.",
           "sourceIds": [
             "g9-kntt",
-            "economy-2024"
-          ],
-          "id": "geo9-b08-t1"
-        },
-        {
-          "title": "Ngành và phân bố",
-          "body": "Khai khoáng, sản xuất điện và công nghiệp chế biến, chế tạo có yêu cầu nguyên liệu, kĩ thuật và địa điểm khác nhau. Chế biến nông sản thường gắn nguồn nguyên liệu và thị trường; các ngành chế tạo còn dựa vào mạng lưới nhà cung ứng, kĩ năng và liên kết giao thông.",
-          "summary": "Mỗi ngành có yêu cầu địa điểm riêng.",
-          "sourceIds": [
             "economy-2024",
-            "g9-kntt"
-          ],
-          "id": "geo9-b08-t2"
-        },
-        {
-          "title": "Chuyển đổi và trách nhiệm",
-          "body": "Đổi mới công nghệ, tăng chế biến và nâng chất lượng sản phẩm có thể làm tăng giá trị tạo ra. Hiệu quả cần tính cả sử dụng năng lượng, nước và xử lí chất thải; tập trung công nghiệp thiếu hạ tầng môi trường có thể làm gia tăng ô nhiễm.",
-          "summary": "Hiệu quả công nghiệp cần xét chi phí môi trường.",
-          "sourceIds": [
             "marine-policy",
             "southeast-region"
           ],
-          "id": "geo9-b08-t3"
+          "subtopics": [
+            {
+              "title": "a) Nhân tố tự nhiên",
+              "body": "Khoáng sản cung cấp nguyên liệu, nhiên liệu; nước phục vụ làm mát, chế biến và thuỷ điện; sinh vật tạo nguyên liệu cho chế biến thực phẩm, gỗ. Địa hình, đất và vị trí ảnh hưởng xây dựng, vận chuyển.",
+              "summary": "Khoáng sản, nước và nguyên liệu sinh vật hỗ trợ các ngành phù hợp.",
+              "sourceIds": [
+                "g9-kntt",
+                "economy-2024",
+                "marine-policy",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "b) Nhân tố kinh tế–xã hội",
+              "body": "Lao động và kĩ năng, vốn, khoa học–công nghệ, thị trường, giao thông và chính sách định hướng đầu tư. Các cơ sở có thể tập trung để dùng chung hạ tầng và liên kết sản xuất.",
+              "summary": "Nguồn lực kinh tế–xã hội quyết định khả năng khai thác lợi thế.",
+              "sourceIds": [
+                "g9-kntt",
+                "economy-2024",
+                "marine-policy",
+                "southeast-region"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b08-sgk-2",
+          "title": "Một số ngành công nghiệp chủ yếu",
+          "headingLabel": "2. Một số ngành công nghiệp chủ yếu",
+          "body": "Mỗi ngành có yêu cầu đầu vào, công nghệ, thị trường và phân bố riêng. Đọc bản đồ cùng chú giải để nhận biết nơi tập trung.",
+          "summary": "Nhiên liệu, điện, chế biến thực phẩm, dệt–may–da giày, điện tử có nhu cầu và phân bố khác nhau.",
+          "sourceIds": [
+            "g9-kntt",
+            "economy-2024",
+            "marine-policy",
+            "southeast-region"
+          ],
+          "subtopics": [
+            {
+              "title": "Công nghiệp khai khoáng",
+              "body": "Than gắn nhiều với Quảng Ninh; dầu khí ở thềm lục địa phía nam; các khoáng sản khác có phân bố theo cấu trúc địa chất. Khai thác cần tiết kiệm tài nguyên và phục hồi môi trường.",
+              "summary": "Phân bố theo mỏ; khai thác phải gắn sử dụng hợp lí.",
+              "sourceIds": [
+                "g9-kntt",
+                "economy-2024",
+                "marine-policy",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "Công nghiệp sản xuất điện",
+              "body": "Thuỷ điện gắn với nguồn nước và địa hình; nhiệt điện với nhiên liệu và hạ tầng; điện gió, Mặt Trời với điều kiện nguồn năng lượng. Mạng điện kết nối nơi sản xuất với nơi tiêu thụ.",
+              "summary": "Nhiều nguồn điện cùng tham gia hệ thống năng lượng.",
+              "sourceIds": [
+                "g9-kntt",
+                "economy-2024",
+                "marine-policy",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "Công nghiệp sản xuất, chế biến thực phẩm",
+              "body": "Phát triển nhờ nguyên liệu nông–lâm–thuỷ sản và thị trường. Công nghệ bảo quản, chế biến giúp tăng chất lượng, giá trị và khả năng tiêu thụ.",
+              "summary": "Gắn vùng nguyên liệu, chế biến và thị trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "economy-2024",
+                "marine-policy",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "Công nghiệp sản xuất sản phẩm điện tử, máy vi tính",
+              "body": "Ngành cần vốn, công nghệ, lao động có kĩ năng và liên kết sản xuất. Sản phẩm phục vụ trong nước, xuất khẩu và nhiều hoạt động kinh tế số.",
+              "summary": "Công nghệ, kĩ năng và liên kết chuỗi có vai trò lớn.",
+              "sourceIds": [
+                "g9-kntt",
+                "economy-2024",
+                "marine-policy",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "Công nghiệp dệt, sản xuất trang phục và giày, dép",
+              "body": "Nguồn lao động, thị trường, cơ sở hạ tầng và kết nối chuỗi hỗ trợ phát triển. Đổi mới thiết bị, thiết kế và nâng kĩ năng giúp tăng chất lượng, giá trị sản phẩm.",
+              "summary": "Lao động, thiết kế, công nghệ và thị trường quyết định sức cạnh tranh.",
+              "sourceIds": [
+                "g9-kntt",
+                "economy-2024",
+                "marine-policy",
+                "southeast-region"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b08-sgk-3",
+          "title": "Vấn đề phát triển công nghiệp xanh",
+          "headingLabel": "3. Vấn đề phát triển công nghiệp xanh",
+          "body": "Công nghiệp xanh hướng đến sử dụng tài nguyên, năng lượng hiệu quả, giảm phát thải và chất thải trong sản xuất. Cải tiến công nghệ, năng lượng sạch hơn, tái chế vật liệu và quản lí chất thải là những hướng thực hiện. Mục tiêu là tăng giá trị sản phẩm đồng thời giảm sức ép môi trường.",
+          "summary": "Nâng hiệu quả tài nguyên, giảm phát thải và tăng tái sử dụng trong sản xuất.",
+          "sourceIds": [
+            "g9-kntt",
+            "economy-2024",
+            "marine-policy",
+            "southeast-region"
+          ]
         }
       ],
       "takeaways": [
-        "Công nghiệp không chỉ phụ thuộc khoáng sản.",
-        "Mỗi ngành có yêu cầu địa điểm riêng.",
-        "Hiệu quả công nghiệp cần xét chi phí môi trường."
+        "Phân bố công nghiệp thay đổi theo nhu cầu của ngành.",
+        "Lao động, công nghệ, hạ tầng và thị trường có vai trò quan trọng.",
+        "Công nghiệp xanh gắn hiệu quả sản xuất với giảm tác động môi trường."
       ],
       "application": {
-        "title": "Giải thích chọn địa điểm",
-        "text": "Chọn nhà máy chế biến nông sản giả định; nêu ba yếu tố cần kiểm tra trước quyết định đặt gần vùng nguyên liệu hay gần thị trường.",
+        "title": "Vì sao đặt nhà máy ở đây?",
+        "text": "Một cơ sở chế biến hoa quả đặt gần vùng trồng và tuyến giao thông. Hai điều kiện ấy hỗ trợ sản xuất theo những cách nào?",
         "sourceIds": [
-          "agriculture",
-          "g9-kntt"
+          "g9-kntt",
+          "economy-2024",
+          "marine-policy",
+          "southeast-region"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 142–150. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b09",
-      "overview": "Thực hành xác định các trung tâm công nghiệp chính bằng cách đọc kí hiệu, quy mô và cơ cấu ngành trên bản đồ.",
+      "overview": "Em xác định khu công nghiệp và khu công nghệ cao trên bản đồ, rồi liên hệ vị trí của chúng với giao thông, lao động và thị trường.",
       "objectives": [
-        "Đọc chú giải trung tâm công nghiệp",
-        "Xác định vị trí tương đối",
-        "Nhận xét cơ cấu bằng chứng bản đồ"
+        "Phân biệt khu công nghiệp với khu công nghệ cao.",
+        "Xác định vị trí theo kí hiệu bản đồ.",
+        "Ghi kết quả và nhận xét sự phân bố."
       ],
       "topics": [
         {
-          "title": "Chuẩn bị bản đồ đúng nguồn",
-          "body": "Dùng bản đồ công nghiệp có chú giải và năm số liệu; xác định kí hiệu trung tâm, quy mô và các ngành được biểu diễn. Phải phân biệt tên đô thị với toàn bộ địa giới tỉnh hoặc thành phố trực thuộc trung ương, nhất là khi phạm vi hành chính đã thay đổi.",
-          "summary": "Cần phân biệt đô thị với địa giới hành chính.",
+          "id": "geo9-b09-sgk-1",
+          "title": "Nội dung",
+          "headingLabel": "1. Nội dung",
+          "body": "Dựa vào bản đồ công nghiệp và bản đồ hành chính cùng thời điểm, xác định một số khu công nghiệp, khu công nghệ cao ở nước ta. Đây là những hình thức tổ chức sản xuất trong không gian, không đồng nhất với toàn bộ một tỉnh hoặc một trung tâm công nghiệp. Khu công nghiệp tập trung các cơ sở sản xuất, dùng chung hạ tầng; khu công nghệ cao gắn với nghiên cứu, ứng dụng và sản xuất công nghệ cao.",
+          "summary": "Nhận biết đúng kí hiệu khu công nghiệp và khu công nghệ cao trên bản đồ.",
           "sourceIds": [
             "g9-kntt",
-            "nxbgd-2026"
-          ],
-          "id": "geo9-b09-t1"
-        },
-        {
-          "title": "Xác định và so sánh",
-          "body": "Tìm các trung tâm theo yêu cầu của giáo viên, mô tả vị trí tương đối với sông, cảng, đường giao thông và vùng nguyên liệu. So sánh quy mô bằng đúng quy ước chú giải; không tự coi đường kính vòng tròn là giá trị nếu bản đồ dùng cách phân cấp.",
-          "summary": "Quy mô kí hiệu phải đọc theo chú giải.",
-          "sourceIds": [
-            "g9-kntt"
-          ],
-          "id": "geo9-b09-t2"
-        },
-        {
-          "title": "Trình bày kết quả",
-          "body": "Lập bảng trung tâm–vị trí–ngành tiêu biểu–bằng chứng bản đồ, rồi nêu nhận xét về sự tập trung không gian. Giải thích nguyên nhân cần thêm thông tin về hạ tầng, lao động và thị trường; bản đồ phân bố riêng lẻ không chứng minh mọi quan hệ nhân quả.",
-          "summary": "Bản đồ phân bố chưa đủ chứng minh nguyên nhân.",
-          "sourceIds": [
-            "g9-kntt",
+            "nxbgd-2026",
             "southeast-region"
-          ],
-          "id": "geo9-b09-t3"
+          ]
+        },
+        {
+          "id": "geo9-b09-sgk-2",
+          "title": "Gợi ý thực hiện nhiệm vụ",
+          "headingLabel": "2. Gợi ý thực hiện nhiệm vụ",
+          "body": "Đọc chú giải để phân biệt hai kí hiệu; tìm vị trí, ghi tên khu và tỉnh hoặc thành phố tương ứng theo bản đồ được dùng. Có thể lập ba cột: hình thức tổ chức lãnh thổ; tên khu; địa phương. Sau đó nhận xét nơi tập trung, liên hệ với các đô thị lớn, tuyến giao thông, nguồn lao động và cơ sở khoa học–công nghệ.",
+          "summary": "Đọc chú giải → tìm vị trí → ghi vào bảng → nhận xét phân bố.",
+          "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
+            "southeast-region"
+          ]
         }
       ],
       "takeaways": [
-        "Cần phân biệt đô thị với địa giới hành chính.",
-        "Quy mô kí hiệu phải đọc theo chú giải.",
-        "Bản đồ phân bố chưa đủ chứng minh nguyên nhân."
+        "Bài tập xác định khu công nghiệp và khu công nghệ cao.",
+        "Chú giải cho biết kí hiệu cần tìm.",
+        "Hạ tầng, lao động, thị trường và khoa học–công nghệ giúp giải thích phân bố."
       ],
       "application": {
-        "title": "Lập bảng trung tâm",
-        "text": "Từ bản đồ SGK cập nhật, chọn hai trung tâm công nghiệp và so sánh ngành, quy mô theo chú giải; ghi năm dữ liệu sử dụng.",
+        "title": "Đọc bản đồ có căn cứ",
+        "text": "Vì sao khi bản đồ hành chính thay đổi, em cần kiểm tra tên địa phương theo mốc của bản đồ thay vì tự chuyển tên mà không đối chiếu?",
         "sourceIds": [
-          "g9-kntt"
+          "g9-kntt",
+          "nxbgd-2026",
+          "southeast-region"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt",
+          "g9-student-page-151"
+        ],
+        "note": "Đã xem trực tiếp ảnh SGK tr.151: bài yêu cầu xác định khu công nghiệp, khu công nghệ cao và gồm 2 mục. Mục lục HTML ghi tên “trung tâm công nghiệp” chưa cập nhật; ưu tiên ảnh trang sách.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b10",
-      "overview": "Dịch vụ kết nối sản xuất với tiêu dùng, hỗ trợ đời sống và góp phần hình thành các đầu mối kinh tế.",
+      "overview": "Dịch vụ kết nối sản xuất với đời sống; sự phát triển của ngành phụ thuộc kinh tế, dân cư, công nghệ và hạ tầng.",
       "objectives": [
-        "Nêu vai trò các nhóm dịch vụ",
-        "Giải thích phân bố dịch vụ",
-        "Liên hệ giao thông với kết nối"
+        "Giải thích các nhóm nhân tố dịch vụ.",
+        "Phân biệt ưu thế một số loại vận tải.",
+        "Nêu vai trò bưu chính viễn thông."
       ],
       "topics": [
         {
-          "title": "Vai trò và nhân tố",
-          "body": "Vận tải, thương mại, du lịch, thông tin và các dịch vụ khác phục vụ sản xuất cũng như nhu cầu người dân. Quy mô dân số, thu nhập, trình độ kinh tế, tài nguyên và hạ tầng số ảnh hưởng sự phát triển; nhu cầu lớn không tự bảo đảm chất lượng dịch vụ cao.",
-          "summary": "Dịch vụ phục vụ sản xuất và đời sống.",
+          "id": "geo9-b10-sgk-1",
+          "title": "Các nhân tố ảnh hưởng đến phát triển và phân bố dịch vụ",
+          "headingLabel": "1. Các nhân tố ảnh hưởng đến phát triển và phân bố dịch vụ",
+          "body": "Các ngành dịch vụ cần những điều kiện khác nhau, nhưng đều liên hệ với nhu cầu của sản xuất và dân cư.",
+          "summary": "Nhu cầu cùng khả năng cung ứng quyết định quy mô và phân bố dịch vụ.",
           "sourceIds": [
+            "g9-kntt",
             "trade",
-            "tourism"
+            "tourism",
+            "southeast-region"
           ],
-          "id": "geo9-b10-t1"
+          "subtopics": [
+            {
+              "title": "a) Sự phát triển kinh tế",
+              "body": "Kinh tế phát triển tạo nhiều hoạt động cần vận tải, tài chính, thương mại, thông tin. Sản xuất hàng hoá càng rộng thì nhu cầu kết nối, lưu thông và hỗ trợ càng lớn.",
+              "summary": "Sản xuất và trao đổi tăng làm nhu cầu dịch vụ tăng.",
+              "sourceIds": [
+                "g9-kntt",
+                "trade",
+                "tourism",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "b) Dân cư và nguồn lao động",
+              "body": "Quy mô, phân bố, cơ cấu dân số và mức sống ảnh hưởng nhu cầu. Lao động có kĩ năng giúp cung cấp dịch vụ chất lượng cao; đô thị đông dân thường tập trung nhiều loại dịch vụ.",
+              "summary": "Dân cư vừa là người dùng vừa cung cấp lao động cho dịch vụ.",
+              "sourceIds": [
+                "g9-kntt",
+                "trade",
+                "tourism",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "c) Vốn và khoa học–công nghệ",
+              "body": "Vốn giúp xây dựng cơ sở vật chất; công nghệ số mở rộng cung ứng và thay đổi cách sử dụng dịch vụ, như đặt hàng hoặc giao dịch từ xa.",
+              "summary": "Vốn và công nghệ giúp tăng năng lực, chất lượng và phạm vi phục vụ.",
+              "sourceIds": [
+                "g9-kntt",
+                "trade",
+                "tourism",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "d) Cơ sở hạ tầng",
+              "body": "Giao thông, điện, viễn thông và các công trình phục vụ tạo nền tảng phát triển. Nơi hạ tầng thuận lợi có khả năng kết nối thị trường tốt hơn.",
+              "summary": "Hạ tầng giúp dịch vụ tiếp cận người dùng và các cơ sở sản xuất.",
+              "sourceIds": [
+                "g9-kntt",
+                "trade",
+                "tourism",
+                "southeast-region"
+              ]
+            }
+          ]
         },
         {
-          "title": "Vận tải và thông tin",
-          "body": "Các phương thức vận tải có ưu thế khác nhau về cự li, khối lượng, tốc độ và điều kiện tuyến, nên cần được kết hợp. Thông tin liên lạc và công nghệ số hỗ trợ giao dịch, quản lí hàng hoá, nhưng vận chuyển vật chất vẫn cần đường, cảng và kho phù hợp.",
-          "summary": "Vận tải đa phương thức kết hợp ưu thế từng loại.",
+          "id": "geo9-b10-sgk-2",
+          "title": "Một số ngành dịch vụ",
+          "headingLabel": "2. Một số ngành dịch vụ",
+          "body": "Bài tìm hiểu giao thông vận tải và bưu chính viễn thông — các ngành kết nối người, hàng hoá và thông tin.",
+          "summary": "Kết nối lãnh thổ bao gồm cả vận chuyển vật chất và truyền thông tin.",
           "sourceIds": [
-            "southeast-region",
-            "trade"
-          ],
-          "id": "geo9-b10-t2"
-        },
-        {
-          "title": "Thương mại và du lịch",
-          "body": "Thương mại kết nối người bán với người mua; du lịch khai thác tài nguyên tự nhiên, văn hoá cùng mạng lưới lưu trú và vận chuyển. Các trung tâm đông dân, kết nối tốt thường thu hút nhiều dịch vụ, đồng thời cần kiểm soát rác, tắc nghẽn và sức ép tài nguyên.",
-          "summary": "Tài nguyên du lịch cần hạ tầng và quản lí.",
-          "sourceIds": [
+            "g9-kntt",
             "trade",
-            "tourism"
+            "tourism",
+            "southeast-region"
           ],
-          "id": "geo9-b10-t3"
+          "subtopics": [
+            {
+              "title": "a) Giao thông vận tải",
+              "body": "Nước ta có đường bộ, đường sắt, đường thuỷ nội địa, đường biển và đường hàng không. Mỗi loại có ưu thế riêng về khối lượng, tốc độ, cự li, chi phí. Các trục bắc–nam, tuyến ngang và đầu mối giao thông liên kết vùng, cửa khẩu, cảng biển, sân bay.",
+              "summary": "Nhiều loại hình phối hợp để liên kết các vùng và với quốc tế.",
+              "sourceIds": [
+                "g9-kntt",
+                "trade",
+                "tourism",
+                "southeast-region"
+              ]
+            },
+            {
+              "title": "b) Bưu chính viễn thông",
+              "body": "Bưu chính chuyển phát thư, hàng hoá và hỗ trợ thương mại; viễn thông truyền thông tin qua mạng cố định, di động, internet. Mạng lưới được mở rộng, công nghệ số làm tăng tốc độ và khả năng cung cấp nhiều dịch vụ.",
+              "summary": "Bưu chính và viễn thông hỗ trợ đời sống, sản xuất và kinh tế số.",
+              "sourceIds": [
+                "g9-kntt",
+                "trade",
+                "tourism",
+                "southeast-region"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Dịch vụ phục vụ sản xuất và đời sống.",
-        "Vận tải đa phương thức kết hợp ưu thế từng loại.",
-        "Tài nguyên du lịch cần hạ tầng và quản lí."
+        "Dịch vụ gắn với trình độ kinh tế, dân cư, vốn, công nghệ và hạ tầng.",
+        "Các loại vận tải có ưu thế khác nhau.",
+        "Bưu chính viễn thông giúp kết nối thông tin, hàng hoá và thị trường."
       ],
       "application": {
-        "title": "Thiết kế chuỗi dịch vụ",
-        "text": "Theo một sản phẩm đến tay khách hàng; chỉ ra vai trò vận tải, kho, thông tin và bán hàng ở từng khâu.",
+        "title": "Lựa chọn theo nhu cầu",
+        "text": "Một lô hàng cồng kềnh đi xa không quá gấp và một mẫu hàng nhỏ cần đến nhanh có nên chọn cùng cách vận chuyển không? Nêu tiêu chí để lựa chọn.",
         "sourceIds": [
-          "trade"
+          "g9-kntt",
+          "trade",
+          "tourism",
+          "southeast-region"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 152–156. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b11",
-      "overview": "Tìm hiểu xu hướng thương mại và du lịch bằng chuỗi dữ liệu và văn bản định hướng, đồng thời phân biệt mục tiêu với kết quả.",
+      "overview": "Em tìm hiểu xu hướng mới của thương mại hoặc du lịch và giải thích tác động của chúng tới người mua, doanh nghiệp, cộng đồng.",
       "objectives": [
-        "Tìm nguồn chính thức có thời gian",
-        "Phân biệt xu hướng và mục tiêu",
-        "Viết nhận xét có căn cứ"
+        "Nhận diện xu hướng thương mại, du lịch.",
+        "Giải thích biểu hiện bằng ví dụ cụ thể.",
+        "Liên hệ đổi mới với phát triển bền vững."
       ],
       "topics": [
         {
-          "title": "Tìm và chọn nguồn",
-          "body": "Chọn báo cáo thống kê, chiến lược ngành hoặc cổng thông tin du lịch có ngày công bố và phạm vi rõ ràng. Tách số thực hiện, số ước tính và mục tiêu kế hoạch; một chỉ tiêu dự kiến cho tương lai chưa phải bằng chứng ngành đã đạt kết quả đó.",
-          "summary": "Mục tiêu kế hoạch khác kết quả thực hiện.",
+          "id": "geo9-b11-sgk-1",
+          "title": "Nội dung",
+          "headingLabel": "1. Nội dung",
+          "body": "Chọn tìm hiểu xu hướng phát triển ngành thương mại hoặc ngành du lịch. Cần nêu được xu hướng là gì, biểu hiện cụ thể và tác động tới hoạt động kinh tế, thay vì chỉ kể tên các địa điểm.",
+          "summary": "Chọn thương mại hoặc du lịch, làm rõ xu hướng và tác động.",
           "sourceIds": [
-            "g9-plan",
-            "tourism"
-          ],
-          "id": "geo9-b11-t1"
+            "g9-kntt",
+            "tourism",
+            "trade"
+          ]
         },
         {
-          "title": "Nhận diện xu hướng",
-          "body": "Thương mại phát triển theo hướng số hoá, đa dạng kênh bán và tăng liên kết cung ứng; du lịch chú trọng chất lượng, trải nghiệm và bền vững. Để nói một chỉ tiêu tăng hay giảm, cần so sánh ít nhất các mốc có thể đối chiếu và lưu ý biến động bất thường.",
-          "summary": "Xu hướng cần dữ liệu có thể so sánh.",
+          "id": "geo9-b11-sgk-2",
+          "title": "Nguồn tư liệu",
+          "headingLabel": "2. Nguồn tư liệu",
+          "body": "Đọc phần gợi ý trong SGK, thông tin thống kê hoặc giới thiệu hoạt động kinh tế tại địa phương. Khi dùng một con số, ghi rõ thời điểm và chỉ tiêu. Một ví dụ gần gũi như đặt hàng trực tuyến hoặc điểm du lịch cộng đồng giúp em giải thích biểu hiện của xu hướng.",
+          "summary": "Dùng ví dụ và số liệu phù hợp để minh hoạ xu hướng.",
           "sourceIds": [
-            "trade",
-            "tourism"
-          ],
-          "id": "geo9-b11-t2"
+            "g9-kntt",
+            "tourism",
+            "trade"
+          ]
         },
         {
-          "title": "Báo cáo và đánh giá",
-          "body": "Báo cáo nên gồm xu hướng, bằng chứng, cơ hội và vấn đề môi trường hoặc tiếp cận dịch vụ. Lượt khách tăng không nhất thiết làm doanh thu trên mỗi khách tăng; bán hàng trực tuyến mở thị trường nhưng còn phụ thuộc giao nhận, chất lượng và bảo vệ người mua.",
-          "summary": "Lượt khách tăng không bảo đảm chi tiêu mỗi khách tăng.",
+          "id": "geo9-b11-sgk-3",
+          "title": "Gợi ý nội dung tìm hiểu",
+          "headingLabel": "3. Gợi ý nội dung tìm hiểu",
+          "body": "Hai ngành có những hướng đổi mới riêng và đều chịu tác động của công nghệ, thị trường, yêu cầu phát triển bền vững.",
+          "summary": "Nhận diện thay đổi trong cách bán hàng, cung ứng và trải nghiệm.",
           "sourceIds": [
-            "trade",
-            "tourism"
+            "g9-kntt",
+            "tourism",
+            "trade"
           ],
-          "id": "geo9-b11-t3"
+          "subtopics": [
+            {
+              "title": "a) Một số xu hướng phát triển mới trong thương mại",
+              "body": "Thương mại điện tử, thanh toán số, mạng phân phối hiện đại và liên kết chuỗi cung ứng làm thay đổi cách hàng hoá đến người mua. Doanh nghiệp có thể tiếp cận thị trường rộng hơn nhưng cần bảo đảm chất lượng, thông tin và giao hàng.",
+              "summary": "Công nghệ số và phân phối hiện đại mở rộng cách mua bán.",
+              "sourceIds": [
+                "g9-kntt",
+                "tourism",
+                "trade"
+              ]
+            },
+            {
+              "title": "b) Một số xu hướng phát triển mới trong du lịch",
+              "body": "Du lịch phát triển đa dạng như du lịch xanh, cộng đồng, trải nghiệm và ứng dụng công nghệ số. Sản phẩm cần gắn với văn hoá, tài nguyên địa phương; bảo vệ cảnh quan và lợi ích cư dân giúp giữ sức hút lâu dài.",
+              "summary": "Đa dạng trải nghiệm và phát triển bền vững là những hướng quan trọng.",
+              "sourceIds": [
+                "g9-kntt",
+                "tourism",
+                "trade"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Mục tiêu kế hoạch khác kết quả thực hiện.",
-        "Xu hướng cần dữ liệu có thể so sánh.",
-        "Lượt khách tăng không bảo đảm chi tiêu mỗi khách tăng."
+        "Cần nêu biểu hiện và tác động của xu hướng.",
+        "Thương mại đổi mới qua nền tảng số và chuỗi phân phối.",
+        "Du lịch đa dạng trải nghiệm, gắn cộng đồng và bảo vệ tài nguyên."
       ],
       "application": {
-        "title": "Kiểm tra một nhận định",
-        "text": "Chọn nhận định về thương mại hoặc du lịch; ghi nguồn, hai mốc so sánh và giới hạn trước khi kết luận xu hướng.",
+        "title": "Từ ví dụ đến nhận xét",
+        "text": "Một làng nghề cho khách cùng làm sản phẩm và bán hàng qua mạng. Nêu một xu hướng du lịch và một xu hướng thương mại thể hiện trong ví dụ.",
         "sourceIds": [
-          "g9-plan",
-          "trade",
-          "tourism"
+          "g9-kntt",
+          "tourism",
+          "trade"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 157. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b12",
-      "overview": "Địa hình miền núi và vị trí tiếp giáp các không gian kinh tế tạo thế mạnh đặc thù, đồng thời đòi hỏi kết nối và bảo vệ lưu vực.",
+      "overview": "Vùng Trung du và miền núi phía Bắc có thế mạnh khoáng sản, thuỷ năng, cây trồng đa dạng và bản sắc văn hoá nhiều dân tộc.",
       "objectives": [
-        "Liên hệ tài nguyên với thế mạnh",
-        "Phân tích khó khăn địa hình",
-        "Đề xuất phát triển gắn bảo tồn"
+        "Giải thích vị trí và phân hoá tự nhiên.",
+        "Nêu đặc điểm dân cư, xã hội.",
+        "Liên hệ thế mạnh với phân bố ngành kinh tế."
       ],
       "topics": [
         {
-          "title": "Không gian và nguồn lực",
-          "body": "Vùng Trung du và miền núi phía Bắc có địa hình phân bậc, nhiều núi và thung lũng, điều kiện nhiệt ẩm thay đổi theo độ cao. Khi xác định phạm vi vùng cần dùng bản đồ SGK cập nhật; không ghép danh sách tỉnh của các năm khác nhau để suy diện tích hoặc dân số.",
-          "summary": "Phạm vi vùng cần đối chiếu bản đồ cập nhật.",
+          "id": "geo9-b12-sgk-1",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ",
+          "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
+          "body": "Vùng nằm ở phía bắc nước ta, tiếp giáp Trung Quốc, Lào và kết nối với Đồng bằng sông Hồng, Bắc Trung Bộ. Vị trí biên giới tạo điều kiện giao lưu nhưng cũng đòi hỏi gắn phát triển kinh tế với bảo vệ quốc phòng, an ninh.",
+          "summary": "Vị trí phía bắc và biên giới có ý nghĩa kinh tế, quốc phòng.",
           "sourceIds": [
             "g9-kntt",
-            "nxbgd-2026"
-          ],
-          "id": "geo9-b12-t1"
+            "nxbgd-2026",
+            "north-region"
+          ]
         },
         {
-          "title": "Các thế mạnh kinh tế",
-          "body": "Tiềm năng thuỷ điện gắn với sông và độ dốc; khoáng sản cung cấp cơ sở cho một số hoạt động khai khoáng, chế biến. Khí hậu và đất tạo khả năng phát triển chè, cây đặc sản, chăn nuôi và lâm nghiệp; cảnh quan, văn hoá là nguồn lực du lịch cần quản lí phù hợp.",
-          "summary": "Thế mạnh kinh tế gắn với nguồn lực đa dạng.",
+          "id": "geo9-b12-sgk-2",
+          "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "headingLabel": "2. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "body": "Thiên nhiên phân hoá rõ tạo thế mạnh khác nhau giữa các khu vực.",
+          "summary": "Phân hoá tự nhiên giúp giải thích sự đa dạng thế mạnh.",
           "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
             "north-region"
           ],
-          "id": "geo9-b12-t2"
+          "subtopics": [
+            {
+              "title": "a) Phân hoá giữa Đông Bắc và Tây Bắc",
+              "body": "Đông Bắc nổi bật với các cánh cung, phần lớn là núi thấp; ảnh hưởng gió mùa đông bắc rõ. Tây Bắc có núi cao, hướng tây bắc–đông nam, thiên nhiên thay đổi theo độ cao.",
+              "summary": "Đông Bắc và Tây Bắc khác địa hình và mức độ ảnh hưởng gió mùa.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            },
+            {
+              "title": "b) Thế mạnh phát triển kinh tế",
+              "body": "Khoáng sản hỗ trợ khai thác và chế biến; sông có tiềm năng thuỷ điện. Đất, khí hậu phân hoá thuận lợi cây cận nhiệt, ôn đới, cây dược liệu, cây ăn quả và chăn nuôi gia súc. Rừng, cảnh quan tạo giá trị sinh thái và du lịch.",
+              "summary": "Khoáng sản, thuỷ năng, cây trồng đa dạng và du lịch là thế mạnh.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            }
+          ]
         },
         {
-          "title": "Kết nối và phát triển bền vững",
-          "body": "Địa hình chia cắt có thể làm chi phí giao thông, tiếp cận thị trường và dịch vụ tăng. Phát triển cần nâng kết nối, kĩ năng lao động và giá trị chế biến, đồng thời bảo vệ rừng, nguồn nước và giảm rủi ro lũ quét, sạt lở.",
-          "summary": "Địa hình chia cắt có thể tăng chi phí kết nối.",
+          "id": "geo9-b12-sgk-3",
+          "title": "Dân cư, xã hội",
+          "headingLabel": "3. Dân cư, xã hội",
+          "body": "Vùng có nhiều dân tộc với kinh nghiệm sản xuất và văn hoá đa dạng; phân bố dân cư và điều kiện sống khác nhau giữa các địa bàn.",
+          "summary": "Đa dạng dân tộc, dân cư phân bố không đều và đời sống đang được cải thiện.",
           "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
             "north-region"
           ],
-          "id": "geo9-b12-t3"
+          "subtopics": [
+            {
+              "title": "a) Thành phần dân tộc",
+              "body": "Nhiều cộng đồng dân tộc sinh sống, tạo nên sự phong phú về kiến trúc, trang phục, lễ hội và tri thức bản địa.",
+              "summary": "Bản sắc các dân tộc là nguồn lực văn hoá của vùng.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            },
+            {
+              "title": "b) Phân bố dân cư",
+              "body": "Dân cư tập trung hơn ở đô thị, thung lũng và nơi giao thông thuận tiện; thưa ở núi cao, vùng xa.",
+              "summary": "Địa hình và kết nối ảnh hưởng nơi cư trú.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            },
+            {
+              "title": "c) Chất lượng cuộc sống",
+              "body": "Giáo dục, y tế và hạ tầng phát triển giúp cải thiện đời sống; chênh lệch giữa các nơi và khó khăn tiếp cận dịch vụ vẫn cần được khắc phục.",
+              "summary": "Nâng hạ tầng và dịch vụ góp phần giảm chênh lệch đời sống.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b12-sgk-4",
+          "title": "Sự phát triển và phân bố kinh tế",
+          "headingLabel": "4. Sự phát triển và phân bố kinh tế",
+          "body": "Khai thác thế mạnh cần đi đôi với liên kết, chế biến và bảo vệ môi trường.",
+          "summary": "Phát triển nông–lâm nghiệp, công nghiệp và dịch vụ theo thế mạnh.",
+          "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
+            "north-region"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Nông nghiệp, lâm nghiệp và thuỷ sản",
+              "body": "Chè, cây ăn quả, dược liệu và chăn nuôi trâu, bò phát triển ở nơi thích hợp. Lâm nghiệp gắn với bảo vệ đầu nguồn, trồng rừng và chế biến; thuỷ sản tận dụng mặt nước sông, hồ.",
+              "summary": "Sản phẩm đa dạng nhờ đất và khí hậu phân hoá.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            },
+            {
+              "title": "b) Công nghiệp",
+              "body": "Thuỷ điện và khai thác, chế biến khoáng sản nổi bật; chế biến nông, lâm sản gắn vùng nguyên liệu.",
+              "summary": "Công nghiệp dựa vào tài nguyên và nguồn nguyên liệu của vùng.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            },
+            {
+              "title": "c) Dịch vụ",
+              "body": "Giao thông và thương mại biên giới tăng kết nối. Du lịch gắn cảnh quan núi, lịch sử và văn hoá các dân tộc.",
+              "summary": "Kết nối và du lịch giúp phát huy thế mạnh của vùng.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "north-region"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Phạm vi vùng cần đối chiếu bản đồ cập nhật.",
-        "Thế mạnh kinh tế gắn với nguồn lực đa dạng.",
-        "Địa hình chia cắt có thể tăng chi phí kết nối."
+        "Đông Bắc, Tây Bắc có thiên nhiên khác nhau.",
+        "Khoáng sản, thuỷ năng, nông–lâm nghiệp và du lịch là những thế mạnh.",
+        "Khai thác nguồn lực cần nâng đời sống và bảo vệ môi trường."
       ],
       "application": {
-        "title": "Giải thích chuỗi chè",
-        "text": "Lập chuỗi từ vùng trồng chè đến thị trường; nêu vai trò đường giao thông, chế biến và bảo vệ đất dốc.",
+        "title": "Từ thế mạnh đến liên kết",
+        "text": "Vì sao trồng cây dược liệu cần gắn với chế biến, giao thông và thị trường, ngoài điều kiện khí hậu thích hợp?",
         "sourceIds": [
+          "g9-kntt",
+          "nxbgd-2026",
           "north-region"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 158–165. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b13",
-      "overview": "Đồng bằng sông Hồng kết hợp nền nông nghiệp lâu đời, đô thị, công nghiệp và dịch vụ; sức ép sử dụng đất đòi hỏi nâng hiệu quả.",
+      "overview": "Đồng bằng sông Hồng có lịch sử khai thác lâu đời, dân cư đông, nhiều ngành kinh tế và vai trò đặc biệt của Thủ đô Hà Nội.",
       "objectives": [
-        "Phân tích thuận lợi của đồng bằng",
-        "Liên hệ dân cư với ngành kinh tế",
-        "Đề xuất sử dụng đất hiệu quả"
+        "Giải thích thế mạnh tự nhiên và dân cư.",
+        "Nêu vị thế Thủ đô Hà Nội.",
+        "Liên hệ nguồn lực với các ngành kinh tế."
       ],
       "topics": [
         {
-          "title": "Điều kiện và nguồn lực",
-          "body": "Địa hình đồng bằng cùng đất phù sa và mạng lưới sông tạo cơ sở nông nghiệp và cư trú lâu đời. Dân cư, lao động, mạng lưới đô thị và hạ tầng tích luỹ là nguồn lực phát triển, song không thể chỉ dựa tài nguyên tự nhiên để giải thích vai trò kinh tế vùng.",
-          "summary": "Nguồn lực kinh tế gồm cả lao động và hạ tầng.",
+          "id": "geo9-b13-sgk-1",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ",
+          "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
+          "body": "Vùng ở hạ lưu hệ thống sông Hồng–Thái Bình, mở ra biển và kết nối với miền núi phía Bắc, Bắc Trung Bộ. Vị trí là đầu mối giao lưu của miền Bắc, thuận lợi vận chuyển, trao đổi hàng hoá và phát triển kinh tế biển.",
+          "summary": "Đồng bằng, ven biển và vị trí đầu mối giúp mở rộng giao lưu.",
           "sourceIds": [
-            "redriver-region"
-          ],
-          "id": "geo9-b13-t1"
+            "g9-kntt",
+            "redriver-region",
+            "urban-services"
+          ]
         },
         {
-          "title": "Hoạt động kinh tế",
-          "body": "Sản xuất lương thực, rau quả, chăn nuôi và chế biến đáp ứng thị trường lớn, với yêu cầu chất lượng ngày càng cao. Công nghiệp chế tạo và dịch vụ dựa vào lao động, kết nối, vốn và công nghệ; Hà Nội có vai trò trung tâm quan trọng trong mạng lưới kinh tế.",
-          "summary": "Thị trường lớn hỗ trợ sản xuất đa dạng.",
+          "id": "geo9-b13-sgk-2",
+          "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "headingLabel": "2. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "body": "Đất, nước, khí hậu và không gian biển tạo điều kiện phát triển nhiều hoạt động.",
+          "summary": "Nguồn lực đất liền và biển hỗ trợ cơ cấu kinh tế đa dạng.",
           "sourceIds": [
-            "redriver-region"
-          ],
-          "id": "geo9-b13-t2"
-        },
-        {
-          "title": "Sức ép và hướng phát triển",
-          "body": "Tập trung dân cư và hoạt động kinh tế tạo sức ép lên đất, nước, nhà ở, giao thông và môi trường. Nâng năng suất, đổi mới công nghệ, phát triển giao thông công cộng và quản lí nước thải giúp tăng giá trị mà giảm áp lực sử dụng tài nguyên.",
-          "summary": "Tập trung kinh tế cần đi cùng hạ tầng môi trường.",
-          "sourceIds": [
+            "g9-kntt",
             "redriver-region",
             "urban-services"
           ],
-          "id": "geo9-b13-t3"
+          "subtopics": [
+            {
+              "title": "a) Thế mạnh đối với nông nghiệp, lâm nghiệp và thuỷ sản",
+              "body": "Địa hình đồng bằng và đất phù sa thuận lợi trồng lúa, rau, cây thực phẩm; mùa đông tạo điều kiện vụ đông. Sông, ao hồ, bãi triều hỗ trợ thuỷ sản. Cần sử dụng đất, nước hiệu quả và giữ rừng ở nơi có chức năng bảo vệ.",
+              "summary": "Đất phù sa, nước và mùa đông hỗ trợ sản xuất đa dạng.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "b) Vấn đề phát triển kinh tế biển",
+              "body": "Bờ biển, vịnh, đảo và các cửa sông tạo điều kiện cho cảng biển, vận tải, du lịch, khai thác và nuôi trồng thuỷ sản. Phát triển phải gắn bảo vệ môi trường ven biển và phòng tránh thiên tai.",
+              "summary": "Kinh tế biển có nhiều ngành cần phối hợp và bảo vệ môi trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b13-sgk-3",
+          "title": "Dân cư, xã hội",
+          "headingLabel": "3. Dân cư, xã hội",
+          "body": "Dân cư đông, nguồn lao động và quá trình đô thị hoá ảnh hưởng mạnh tới phát triển vùng.",
+          "summary": "Dân cư vừa tạo thị trường, lao động vừa gây sức ép lên không gian.",
+          "sourceIds": [
+            "g9-kntt",
+            "redriver-region",
+            "urban-services"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Dân cư",
+              "body": "Dân cư tập trung đông do điều kiện đồng bằng, lịch sử cư trú lâu đời và kinh tế phát triển. Quy mô thị trường lớn đi cùng nhu cầu nhà ở, việc làm, dịch vụ.",
+              "summary": "Dân cư đông tạo nguồn lực và nhu cầu lớn.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "b) Nguồn lao động",
+              "body": "Vùng có lực lượng lao động phong phú, nhiều cơ sở giáo dục, nghiên cứu và lao động có chuyên môn.",
+              "summary": "Đào tạo và khoa học–công nghệ hỗ trợ chất lượng nguồn lao động.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "c) Đô thị hoá",
+              "body": "Mạng đô thị phát triển cùng công nghiệp và dịch vụ; mở rộng đô thị cần hạ tầng, giao thông và quản lí môi trường phù hợp.",
+              "summary": "Đô thị hoá thúc đẩy phát triển và đặt ra yêu cầu quản lí.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b13-sgk-4",
+          "title": "Vị thế của Thủ đô Hà Nội",
+          "headingLabel": "4. Vị thế của Thủ đô Hà Nội",
+          "body": "Hà Nội là trung tâm chính trị–hành chính quốc gia và trung tâm lớn về kinh tế, văn hoá, giáo dục, khoa học–công nghệ. Hà Nội có sức lan toả về thị trường, lao động, dịch vụ và kết nối giao thông, góp phần thúc đẩy phát triển toàn vùng và cả nước.",
+          "summary": "Thủ đô có vai trò chính trị, kinh tế, văn hoá và sức lan toả lớn.",
+          "sourceIds": [
+            "g9-kntt",
+            "redriver-region",
+            "urban-services"
+          ]
+        },
+        {
+          "id": "geo9-b13-sgk-5",
+          "title": "Sự phát triển và phân bố kinh tế",
+          "headingLabel": "5. Sự phát triển và phân bố kinh tế",
+          "body": "Vùng phát triển cơ cấu kinh tế đa dạng, gắn đô thị, công nghiệp, nông thôn và biển.",
+          "summary": "Công nghiệp và dịch vụ phát triển cùng nông nghiệp có giá trị cao.",
+          "sourceIds": [
+            "g9-kntt",
+            "redriver-region",
+            "urban-services"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Nông nghiệp, lâm nghiệp và thuỷ sản",
+              "body": "Trồng lúa, rau vụ đông, cây ăn quả, chăn nuôi và thuỷ sản được phát triển theo hướng nâng giá trị. Đất sản xuất hạn chế đòi hỏi tăng hiệu quả sử dụng.",
+              "summary": "Đa dạng sản phẩm và nâng hiệu quả trên đất sản xuất.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "b) Công nghiệp",
+              "body": "Nhiều ngành chế biến, chế tạo và khu công nghiệp phát triển nhờ lao động, hạ tầng, vốn, công nghệ và thị trường.",
+              "summary": "Điều kiện kinh tế–xã hội hỗ trợ công nghiệp đa dạng.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "c) Dịch vụ",
+              "body": "Thương mại, vận tải, tài chính, giáo dục và du lịch nổi bật; Hà Nội cùng các đô thị lớn là những đầu mối quan trọng.",
+              "summary": "Dịch vụ kết nối sản xuất và phát huy di sản, thị trường của vùng.",
+              "sourceIds": [
+                "g9-kntt",
+                "redriver-region",
+                "urban-services"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Nguồn lực kinh tế gồm cả lao động và hạ tầng.",
-        "Thị trường lớn hỗ trợ sản xuất đa dạng.",
-        "Tập trung kinh tế cần đi cùng hạ tầng môi trường."
+        "Dân cư đông, lịch sử lâu đời và nguồn lao động là nguồn lực quan trọng.",
+        "Hà Nội có vị thế đặc biệt và sức lan toả rộng.",
+        "Phát triển cần nâng giá trị kinh tế, hạ tầng và chất lượng môi trường."
       ],
       "application": {
-        "title": "Giải bài toán đất",
-        "text": "Một địa bàn đồng bằng cần đất cho nông nghiệp, nhà ở và công nghiệp; nêu ba thông tin cần có để cân nhắc phương án sử dụng.",
+        "title": "Giải thích sức lan toả",
+        "text": "Một doanh nghiệp đặt cơ sở sản xuất ngoài Hà Nội nhưng sử dụng dịch vụ nghiên cứu, đào tạo và thị trường từ Thủ đô. Ví dụ thể hiện mối liên kết nào?",
         "sourceIds": [
-          "redriver-region"
+          "g9-kntt",
+          "redriver-region",
+          "urban-services"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 166–175. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b14",
-      "overview": "Bắc Trung Bộ có không gian từ núi qua đồng bằng tới biển; liên kết các dải tự nhiên mở cơ hội phát triển và giảm bất lợi.",
+      "overview": "Bắc Trung Bộ có lãnh thổ hẹp ngang, thiên nhiên phân hoá và nhiều điều kiện phát triển nông–lâm nghiệp, công nghiệp, du lịch, kinh tế biển.",
       "objectives": [
-        "Mô tả mối liên hệ núi–biển",
-        "Phân tích thế mạnh kinh tế",
-        "Liên hệ thiên tai với sinh kế"
+        "Giải thích vai trò cầu nối của vùng.",
+        "Liên hệ thiên nhiên với phân bố dân cư, kinh tế.",
+        "Nêu yêu cầu phát triển kinh tế biển, đảo."
       ],
       "topics": [
         {
-          "title": "Điều kiện phân hoá",
-          "body": "Không gian Bắc Trung Bộ kéo dài với núi ở phía tây, đồng bằng ven biển và biển ở phía đông. Địa hình, gió mùa và sông tạo khác biệt về nguồn nước, đất và thiên tai; xác định phạm vi bài học cần bản đồ cập nhật thay vì danh sách tỉnh cũ.",
-          "summary": "Thiên nhiên phân hoá từ núi xuống biển.",
+          "id": "geo9-b14-sgk-1",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ",
+          "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
+          "body": "Vùng kéo dài ở miền Trung, giữa miền Bắc với phần lãnh thổ phía nam, có biên giới với Lào và mở ra Biển Đông. Các tuyến bắc–nam và đông–tây tạo vai trò cầu nối, giao lưu qua cửa khẩu và cảng biển.",
+          "summary": "Vị trí cầu nối và cửa ngõ đông–tây có ý nghĩa kinh tế, quốc phòng.",
           "sourceIds": [
             "g9-kntt",
-            "central-region"
-          ],
-          "id": "geo9-b14-t1"
+            "central-region",
+            "disaster-method",
+            "climate-risk"
+          ]
         },
         {
-          "title": "Cơ cấu kinh tế và kết nối",
-          "body": "Lâm nghiệp, nông nghiệp và thuỷ sản khai thác lợi thế khác nhau của đồi núi, đồng bằng và biển. Giao thông bắc–nam và các hướng đông–tây hỗ trợ liên kết thị trường, cảng và nội địa; chế biến, du lịch cùng hạ tầng có thể nâng giá trị sản phẩm vùng.",
-          "summary": "Kết nối đông–tây gắn nội địa với biển.",
+          "id": "geo9-b14-sgk-2",
+          "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "headingLabel": "2. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "body": "Từ tây sang đông có miền núi, gò đồi, đồng bằng hẹp rồi biển. Rừng, đất đồi, khoáng sản, nguồn nước và cảnh quan tạo thế mạnh đa dạng. Lãnh thổ hẹp, sông ngắn dốc cùng mưa bão, hạn và gió khô nóng làm tăng rủi ro thiên tai.",
+          "summary": "Nguồn lực đa dạng đi kèm sự phân hoá và khó khăn thiên tai.",
           "sourceIds": [
-            "central-region"
-          ],
-          "id": "geo9-b14-t2"
+            "g9-kntt",
+            "central-region",
+            "disaster-method",
+            "climate-risk"
+          ]
         },
         {
-          "title": "Khó khăn và thích ứng",
-          "body": "Bão, mưa lớn, lũ và các thời kì nóng khô có thể ảnh hưởng sản xuất và đời sống, nhưng không đồng đều mọi nơi. Giữ rừng đầu nguồn, quy hoạch nơi cư trú an toàn, dự trữ nước và theo dõi cảnh báo cần phối hợp với giải pháp hạ tầng.",
-          "summary": "Ứng phó cần kết hợp sinh thái và hạ tầng.",
+          "id": "geo9-b14-sgk-3",
+          "title": "Phân bố dân cư",
+          "headingLabel": "3. Phân bố dân cư",
+          "body": "Dân cư tập trung hơn ở đồng bằng ven biển, đô thị và nơi giao thông thuận lợi; thưa hơn ở miền núi phía tây. Sự khác nhau gắn với điều kiện địa hình, đất, lịch sử cư trú và việc làm.",
+          "summary": "Dân cư phân bố khác nhau giữa phía đông, phía tây và các đô thị.",
           "sourceIds": [
+            "g9-kntt",
+            "central-region",
+            "disaster-method",
+            "climate-risk"
+          ]
+        },
+        {
+          "id": "geo9-b14-sgk-4",
+          "title": "Sự phát triển và phân bố kinh tế",
+          "headingLabel": "4. Sự phát triển và phân bố kinh tế",
+          "body": "Các ngành kinh tế khai thác nguồn lực khác nhau giữa miền núi, đồng bằng và ven biển.",
+          "summary": "Liên kết không gian giúp bổ sung nguồn lực của các khu vực.",
+          "sourceIds": [
+            "g9-kntt",
+            "central-region",
             "disaster-method",
             "climate-risk"
           ],
-          "id": "geo9-b14-t3"
+          "subtopics": [
+            {
+              "title": "a) Nông nghiệp và lâm nghiệp",
+              "body": "Vùng đồi hỗ trợ cây lâu năm, chăn nuôi gia súc; đồng bằng phát triển cây lương thực, cây thực phẩm. Lâm nghiệp gắn với rừng đầu nguồn, rừng sản xuất và bảo vệ môi trường.",
+              "summary": "Bố trí sản xuất phù hợp đồi núi, đồng bằng và chức năng rừng.",
+              "sourceIds": [
+                "g9-kntt",
+                "central-region",
+                "disaster-method",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "b) Công nghiệp",
+              "body": "Công nghiệp phát triển gắn khoáng sản, nguyên liệu nông–lâm nghiệp, năng lượng, cảng biển và các khu kinh tế.",
+              "summary": "Nguyên liệu, năng lượng và hạ tầng hỗ trợ các ngành công nghiệp.",
+              "sourceIds": [
+                "g9-kntt",
+                "central-region",
+                "disaster-method",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "c) Giao thông vận tải và du lịch",
+              "body": "Các tuyến bắc–nam, đông–tây kết nối vùng với cả nước và Lào. Du lịch dựa vào di sản, lịch sử, hang động, rừng và bãi biển.",
+              "summary": "Giao thông mở rộng liên kết; tài nguyên tự nhiên và văn hoá tạo sức hút du lịch.",
+              "sourceIds": [
+                "g9-kntt",
+                "central-region",
+                "disaster-method",
+                "climate-risk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b14-sgk-5",
+          "title": "Vấn đề phát triển kinh tế biển, đảo",
+          "headingLabel": "5. Vấn đề phát triển kinh tế biển, đảo",
+          "body": "Đánh bắt, nuôi trồng thuỷ sản, vận tải qua cảng, du lịch biển và các hoạt động ven biển tạo nguồn thu, việc làm. Cần bảo vệ nguồn lợi, giữ rừng ven biển, phòng bão và giảm ô nhiễm; phát triển kinh tế kết hợp quốc phòng, an ninh.",
+          "summary": "Phát triển đa ngành biển đảo cần bảo vệ môi trường, phòng thiên tai và giữ an ninh.",
+          "sourceIds": [
+            "g9-kntt",
+            "central-region",
+            "disaster-method",
+            "climate-risk"
+          ]
         }
       ],
       "takeaways": [
-        "Thiên nhiên phân hoá từ núi xuống biển.",
-        "Kết nối đông–tây gắn nội địa với biển.",
-        "Ứng phó cần kết hợp sinh thái và hạ tầng."
+        "Lãnh thổ hẹp ngang, thiên nhiên thay đổi từ núi xuống biển.",
+        "Dân cư, ngành nghề phân bố theo nguồn lực và kết nối.",
+        "Phát triển kinh tế cần đi cùng phòng thiên tai, bảo vệ môi trường và an ninh."
       ],
       "application": {
-        "title": "Nối thế mạnh với hạn chế",
-        "text": "Chọn hai ngành trong vùng; nêu một lợi thế, một rủi ro tự nhiên và một cách giảm rủi ro cho từng ngành.",
+        "title": "Nhìn từ tây sang đông",
+        "text": "Vì sao một tuyến đường nối cửa khẩu phía tây với cảng biển có thể hỗ trợ cả sản xuất và dịch vụ ở Bắc Trung Bộ?",
         "sourceIds": [
+          "g9-kntt",
           "central-region",
-          "disaster-method"
+          "disaster-method",
+          "climate-risk"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 176–184. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b15",
-      "overview": "Thực hành lập lập luận về thiên tai bằng cách nối hiểm hoạ, nơi phơi bày và khả năng ứng phó, từ các nguồn có thời điểm rõ ràng.",
+      "overview": "Em tìm hiểu một thiên tai hoặc tác động của biến đổi khí hậu ở Bắc Trung Bộ, rồi giải thích nguyên nhân và hướng giảm thiệt hại.",
       "objectives": [
-        "Chọn tư liệu thiên tai có nguồn",
-        "Phân tích tác động và khả năng ứng phó",
-        "Đề xuất biện pháp phù hợp"
+        "Nêu được vấn đề cụ thể của vùng.",
+        "Giải thích nguyên nhân và tác động.",
+        "Phân biệt giảm nhẹ, thích ứng."
       ],
       "topics": [
         {
-          "title": "Tìm thông tin và phân biệt",
-          "body": "Chọn một dạng thiên tai ở Bắc Trung Bộ từ cơ quan khí tượng, phòng chống thiên tai hoặc báo cáo chính thức. Phân biệt bản tin dự báo với thiệt hại đã xác nhận; bản tin cũ phục vụ nghiên cứu tình huống không thay thế cảnh báo an toàn đang có hiệu lực.",
-          "summary": "Bản tin cũ không phải cảnh báo hiện tại.",
+          "id": "geo9-b15-sgk-1",
+          "title": "Nội dung",
+          "headingLabel": "1. Nội dung",
+          "body": "Bài tìm hiểu vấn đề phòng, chống thiên tai và ứng phó với biến đổi khí hậu trong vùng. Chọn một vấn đề cụ thể như bão, lũ, hạn hoặc tác động tới sản xuất, nguồn nước; xác định nơi xảy ra và đối tượng chịu ảnh hưởng.",
+          "summary": "Chọn vấn đề cụ thể, gắn với địa điểm và hoạt động bị tác động.",
           "sourceIds": [
-            "g9-plan",
-            "disaster-method"
-          ],
-          "id": "geo9-b15-t1"
+            "g9-kntt",
+            "disaster-method",
+            "climate-risk"
+          ]
         },
         {
-          "title": "Phân tích rủi ro",
-          "body": "Thiệt hại phụ thuộc mức nguy hiểm của hiện tượng, nơi dân cư và tài sản hiện diện cùng khả năng phòng ngừa, ứng phó. Có thể lập sơ đồ mưa lớn–dòng chảy nhanh–ngập hoặc sạt lở, nhưng không quy toàn bộ một sự kiện cho biến đổi khí hậu nếu chưa có nghiên cứu.",
-          "summary": "Rủi ro còn phụ thuộc phơi bày và khả năng ứng phó.",
+          "id": "geo9-b15-sgk-2",
+          "title": "Nguồn tư liệu",
+          "headingLabel": "2. Nguồn tư liệu",
+          "body": "Dùng thông tin trong SGK và tài liệu về tự nhiên, dân cư, kinh tế của vùng. Bản đồ, ảnh, bảng số liệu có thể giúp nhận ra nơi dễ bị tác động; thông tin nhiều năm giúp phân biệt xu thế khí hậu với một đợt thời tiết riêng lẻ.",
+          "summary": "Kết hợp bản đồ, dữ kiện và đặc điểm vùng để giải thích.",
           "sourceIds": [
-            "climate-risk",
-            "disaster-method"
-          ],
-          "id": "geo9-b15-t2"
+            "g9-kntt",
+            "disaster-method",
+            "climate-risk"
+          ]
         },
         {
-          "title": "Đề xuất giải pháp",
-          "body": "Báo cáo cần nối từng vấn đề với biện pháp, như cảnh báo sớm, giữ rừng, bảo đảm thoát nước và bố trí nơi tránh trú. Hoạt động học sinh nên là đọc bản đồ và tài liệu; không tự tới vùng ngập, sườn lở hoặc bờ sông nguy hiểm để khảo sát.",
-          "summary": "Biện pháp cần phù hợp từng nguy cơ.",
+          "id": "geo9-b15-sgk-3",
+          "title": "Gợi ý nội dung trình bày",
+          "headingLabel": "3. Gợi ý nội dung trình bày",
+          "body": "Một bài trình bày ngắn cần nêu biểu hiện, nguyên nhân, tác động và biện pháp phù hợp.",
+          "summary": "Giải thích mối liên hệ thay vì chỉ liệt kê thiên tai.",
           "sourceIds": [
-            "disaster-method"
+            "g9-kntt",
+            "disaster-method",
+            "climate-risk"
           ],
-          "id": "geo9-b15-t3"
+          "subtopics": [
+            {
+              "title": "a) Phòng, chống thiên tai",
+              "body": "Ví dụ mưa lớn trên lưu vực sông ngắn dốc có thể làm lũ lên nhanh; nơi cư trú và công trình tại vùng trũng làm tăng số người, tài sản chịu tác động. Bảo vệ rừng, tổ chức không gian sử dụng đất và nâng khả năng dự báo giúp giảm rủi ro.",
+              "summary": "Thiên tai kết hợp với mức độ phơi bày và khả năng chống chịu tạo ra rủi ro.",
+              "sourceIds": [
+                "g9-kntt",
+                "disaster-method",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "b) Ứng phó với biến đổi khí hậu",
+              "body": "Nóng lên, thay đổi mưa và nước biển dâng ảnh hưởng nguồn nước, sản xuất, hạ tầng. Tiết kiệm năng lượng, bảo vệ rừng góp phần giảm nhẹ; điều chỉnh mùa vụ, trữ nước, nâng khả năng chống chịu là các cách thích ứng.",
+              "summary": "Kết hợp giảm nhẹ nguyên nhân với thích ứng theo đặc điểm vùng.",
+              "sourceIds": [
+                "g9-kntt",
+                "disaster-method",
+                "climate-risk"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Bản tin cũ không phải cảnh báo hiện tại.",
-        "Rủi ro còn phụ thuộc phơi bày và khả năng ứng phó.",
-        "Biện pháp cần phù hợp từng nguy cơ."
+        "Chọn vấn đề cụ thể để phân tích.",
+        "Thiên tai và biến đổi khí hậu cần xem theo các thang thời gian khác nhau.",
+        "Biện pháp phải phù hợp nguyên nhân, nơi chịu tác động và khả năng chống chịu."
       ],
       "application": {
-        "title": "Viết khuyến nghị",
-        "text": "Chọn một tình huống từ tư liệu; viết ba khuyến nghị có đối tượng thực hiện và dẫn nguồn, ghi rõ đây là bài học từ sự kiện nào.",
+        "title": "Từ nguyên nhân đến biện pháp",
+        "text": "Trong ví dụ lũ lên nhanh, biện pháp giữ rừng và biện pháp bố trí công trình ở nơi ít ngập tác động vào những yếu tố khác nhau nào của rủi ro?",
         "sourceIds": [
-          "g9-plan",
-          "disaster-method"
+          "g9-kntt",
+          "disaster-method",
+          "climate-risk"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 185. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b16",
-      "overview": "Duyên hải Nam Trung Bộ và Tây Nguyên được nghiên cứu trong một vùng; kết nối cao nguyên–duyên hải giúp phát huy thế mạnh bổ sung.",
+      "overview": "Vùng Duyên hải Nam Trung Bộ và Tây Nguyên kết hợp không gian cao nguyên với duyên hải, tạo nhiều thế mạnh bổ sung cho nhau.",
       "objectives": [
-        "So sánh cao nguyên và duyên hải",
-        "Giải thích thế mạnh nông nghiệp, biển",
-        "Phân tích liên kết và môi trường"
+        "Giải thích thế mạnh bổ sung cao nguyên–duyên hải.",
+        "Liên hệ tự nhiên, dân cư với kinh tế.",
+        "Nêu các vấn đề môi trường cần giải quyết."
       ],
       "topics": [
         {
-          "title": "Không gian và sự bổ sung",
-          "body": "Phần phía tây có núi, cao nguyên với các điều kiện đất và khí hậu khác dải ven biển phía đông. Dùng bản đồ SGK cập nhật để xác định phạm vi vùng kết hợp; tránh cộng số liệu hai vùng theo địa giới cũ rồi gắn thành chỉ tiêu hiện hành.",
-          "summary": "Vùng kết hợp cần dùng cùng phạm vi thống kê.",
+          "id": "geo9-b16-sgk-1",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ",
+          "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
+          "body": "Vùng có cao nguyên, miền núi ở phía tây và dải duyên hải, biển đảo ở phía đông. Kết nối Bắc Trung Bộ, Đông Nam Bộ, các nước láng giềng ở phía tây và Biển Đông tạo ý nghĩa giao lưu, quốc phòng, an ninh.",
+          "summary": "Không gian cao nguyên–duyên hải tạo điều kiện liên kết đông–tây.",
           "sourceIds": [
             "g9-kntt",
-            "nxbgd-2026"
-          ],
-          "id": "geo9-b16-t1"
+            "nxbgd-2026",
+            "highland-region",
+            "central-region",
+            "marine-policy"
+          ]
         },
         {
-          "title": "Thế mạnh cao nguyên",
-          "body": "Đất và khí hậu cao nguyên tạo điều kiện cho cây công nghiệp lâu năm, cây ăn quả và các nông sản phù hợp từng độ cao. Cà phê là ví dụ tiêu biểu; nâng giá trị cần chế biến, thị trường và sử dụng nước hợp lí, đi cùng bảo vệ rừng.",
-          "summary": "Cây trồng cao nguyên cần quản lí đất và nước.",
+          "id": "geo9-b16-sgk-2",
+          "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "headingLabel": "2. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "body": "Nguồn lực và khó khăn phân hoá giữa các khu vực trong vùng.",
+          "summary": "Thế mạnh đa dạng cần được khai thác phù hợp với giới hạn tự nhiên.",
           "sourceIds": [
-            "highland-region"
-          ],
-          "id": "geo9-b16-t2"
-        },
-        {
-          "title": "Thế mạnh duyên hải",
-          "body": "Nguồn lợi biển, cảnh quan và vị trí giao thông hỗ trợ thuỷ sản, du lịch, cảng và dịch vụ liên quan. Công nghiệp và nông nghiệp có cơ cấu đa dạng nhưng chịu hạn chế nước ở một số khu vực; nắng và gió là tiềm năng cần hạ tầng để khai thác.",
-          "summary": "Duyên hải có nhiều thế mạnh kinh tế biển.",
-          "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
+            "highland-region",
             "central-region",
             "marine-policy"
           ],
-          "id": "geo9-b16-t3"
+          "subtopics": [
+            {
+              "title": "a) Thế mạnh",
+              "body": "Đất badan, khí hậu theo độ cao thuận lợi cây lâu năm và rau, hoa ở nơi thích hợp. Rừng, khoáng sản, tiềm năng thuỷ điện và cảnh quan tạo nguồn lực miền núi. Ven biển có cảng, bãi biển, ngư trường, đầm phá và điều kiện phát triển năng lượng tái tạo.",
+              "summary": "Cây lâu năm, rừng, năng lượng và kinh tế biển là những thế mạnh bổ sung.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "highland-region",
+                "central-region",
+                "marine-policy"
+              ]
+            },
+            {
+              "title": "b) Hạn chế",
+              "body": "Mùa khô kéo dài có nơi thiếu nước; duyên hải chịu bão, lũ, xói lở; sườn dốc dễ xói mòn khi mất lớp phủ. Đòi hỏi phối hợp bảo vệ rừng, sử dụng nước và không gian sản xuất.",
+              "summary": "Thiếu nước, thiên tai và suy thoái môi trường là các hạn chế cần xử lí.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "highland-region",
+                "central-region",
+                "marine-policy"
+              ]
+            }
+          ]
         },
         {
-          "title": "Liên kết và bảo vệ môi trường",
-          "body": "Các tuyến kết nối đưa nông sản cao nguyên đến chế biến, cảng và thị trường, đồng thời mở tuyến du lịch đa dạng. Bảo vệ rừng, đất dốc và nguồn nước cần phối hợp giữa thượng lưu với ven biển; phát triển một khâu không nên gây thiệt hại cho khâu khác.",
-          "summary": "Liên kết cao nguyên–biển hỗ trợ chuỗi giá trị.",
+          "id": "geo9-b16-sgk-3",
+          "title": "Đặc điểm dân cư, xã hội",
+          "headingLabel": "3. Đặc điểm dân cư, xã hội",
+          "body": "Vùng có nhiều dân tộc và kho tàng văn hoá đa dạng; phân bố dân cư, điều kiện tiếp cận dịch vụ khác nhau giữa các địa bàn.",
+          "summary": "Văn hoá phong phú và phân bố không đều là đặc điểm cần chú ý.",
           "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
             "highland-region",
-            "central-region"
+            "central-region",
+            "marine-policy"
           ],
-          "id": "geo9-b16-t4"
+          "subtopics": [
+            {
+              "title": "a) Dân cư, dân tộc",
+              "body": "Dân cư thường tập trung hơn ở đô thị, đồng bằng ven biển và nơi sản xuất thuận lợi; thưa hơn tại một số miền núi. Nhiều cộng đồng dân tộc có kinh nghiệm khai thác, thích ứng tự nhiên.",
+              "summary": "Điều kiện sinh sống và việc làm ảnh hưởng phân bố dân cư.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "highland-region",
+                "central-region",
+                "marine-policy"
+              ]
+            },
+            {
+              "title": "b) Đặc điểm văn hoá",
+              "body": "Di sản, lễ hội, kiến trúc, nghệ thuật và sinh hoạt cộng đồng gắn với không gian duyên hải, cao nguyên tạo sức hút du lịch và bản sắc vùng.",
+              "summary": "Văn hoá là nguồn lực cần bảo tồn cùng sự tham gia cộng đồng.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "highland-region",
+                "central-region",
+                "marine-policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b16-sgk-4",
+          "title": "Sự phát triển và phân bố các ngành kinh tế",
+          "headingLabel": "4. Sự phát triển và phân bố các ngành kinh tế",
+          "body": "Liên kết vùng nguyên liệu, chế biến, thị trường và biển giúp tăng giá trị sản phẩm.",
+          "summary": "Các ngành phát triển trên cơ sở bổ sung nguồn lực.",
+          "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
+            "highland-region",
+            "central-region",
+            "marine-policy"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Nông nghiệp và thuỷ sản",
+              "body": "Cà phê, cao su, cây ăn quả và các cây trồng khác phát triển theo điều kiện đất, khí hậu. Thuỷ sản có khai thác, nuôi trồng và chế biến ven biển.",
+              "summary": "Cao nguyên nổi bật cây lâu năm; duyên hải có thế mạnh thuỷ sản.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "highland-region",
+                "central-region",
+                "marine-policy"
+              ]
+            },
+            {
+              "title": "b) Công nghiệp",
+              "body": "Công nghiệp chế biến nông–lâm–thuỷ sản, năng lượng và một số ngành sử dụng khoáng sản phát triển theo nguồn lực, hạ tầng.",
+              "summary": "Chế biến và năng lượng hỗ trợ khai thác thế mạnh của vùng.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "highland-region",
+                "central-region",
+                "marine-policy"
+              ]
+            },
+            {
+              "title": "c) Dịch vụ",
+              "body": "Cảng biển, giao thông đông–tây và du lịch nối cao nguyên với biển. Cảnh quan, di sản và văn hoá đa dạng hỗ trợ nhiều sản phẩm du lịch.",
+              "summary": "Vận tải và du lịch thúc đẩy liên kết cao nguyên–duyên hải.",
+              "sourceIds": [
+                "g9-kntt",
+                "nxbgd-2026",
+                "highland-region",
+                "central-region",
+                "marine-policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b16-sgk-5",
+          "title": "Các vấn đề môi trường trong phát triển",
+          "headingLabel": "5. Các vấn đề môi trường trong phát triển",
+          "body": "Giữ rừng đầu nguồn, chống xói mòn và sử dụng nước tiết kiệm giúp bảo vệ nền tảng sản xuất. Ven biển cần bảo vệ hệ sinh thái, nguồn lợi thuỷ sản, xử lí chất thải; khai khoáng, năng lượng và du lịch phải hạn chế tác động môi trường.",
+          "summary": "Bảo vệ rừng, nước, đất và hệ sinh thái biển là điều kiện phát triển lâu dài.",
+          "sourceIds": [
+            "g9-kntt",
+            "nxbgd-2026",
+            "highland-region",
+            "central-region",
+            "marine-policy"
+          ]
         }
       ],
       "takeaways": [
-        "Vùng kết hợp cần dùng cùng phạm vi thống kê.",
-        "Cây trồng cao nguyên cần quản lí đất và nước.",
-        "Liên kết cao nguyên–biển hỗ trợ chuỗi giá trị."
+        "Cao nguyên và duyên hải tạo những thế mạnh bổ sung.",
+        "Cây lâu năm, năng lượng, thuỷ sản, vận tải và du lịch có vai trò quan trọng.",
+        "Giữ rừng, nước và hệ sinh thái là nền tảng phát triển."
       ],
       "application": {
-        "title": "Vẽ chuỗi liên kết",
-        "text": "Vẽ đường đi của cà phê từ vùng trồng qua chế biến đến cảng; nêu hai lợi ích kết nối và một yêu cầu bảo vệ nước.",
+        "title": "Đường đi của một sản phẩm",
+        "text": "Hãy mô tả cách một nông sản ở cao nguyên có thể kết nối cơ sở chế biến, cảng biển và thị trường. Liên kết ấy đem lại lợi ích gì?",
         "sourceIds": [
+          "g9-kntt",
+          "nxbgd-2026",
           "highland-region",
-          "central-region"
+          "central-region",
+          "marine-policy"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 186–194. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b17",
-      "overview": "Đông Nam Bộ là không gian công nghiệp và dịch vụ tập trung; năng lực kết nối, lao động và đổi mới giúp phát huy vai trò động lực.",
+      "overview": "Đông Nam Bộ phát triển mạnh công nghiệp, dịch vụ, cây lâu năm và kinh tế biển; Thành phố Hồ Chí Minh có vai trò trung tâm, lan toả lớn.",
       "objectives": [
-        "Phân tích nguồn lực kinh tế vùng",
-        "Giải thích vai trò công nghiệp, dịch vụ",
-        "Nhận diện sức ép phát triển"
+        "Giải thích nguồn lực và các ngành kinh tế.",
+        "Nêu đặc điểm dân cư, đô thị hoá.",
+        "Hiểu vị thế Thành phố Hồ Chí Minh."
       ],
       "topics": [
         {
-          "title": "Nguồn lực và vị trí",
-          "body": "Đông Nam Bộ có vị trí kết nối các không gian sản xuất, thị trường và giao thông quốc tế. Nguồn lao động, vốn, hạ tầng và hoạt động doanh nghiệp tích luỹ cùng điều kiện tự nhiên tạo lợi thế; phạm vi địa giới cần đối chiếu bản đồ SGK cập nhật.",
-          "summary": "Lợi thế vùng gồm hạ tầng và nguồn lực xã hội.",
+          "id": "geo9-b17-sgk-1",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ",
+          "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
+          "body": "Vùng nằm ở phía nam, kết nối Nam Trung Bộ, đồng bằng sông Cửu Long, Cam-pu-chia và Biển Đông. Vị trí gần vùng nguyên liệu, thị trường và các tuyến giao lưu quốc tế tạo thuận lợi cho liên kết sản xuất, vận tải, thương mại.",
+          "summary": "Vị trí kết nối vùng và quốc tế hỗ trợ phát triển đa ngành.",
           "sourceIds": [
             "g9-kntt",
-            "southeast-region"
-          ],
-          "id": "geo9-b17-t1"
+            "southeast-region",
+            "urban-services"
+          ]
         },
         {
-          "title": "Công nghiệp và dịch vụ",
-          "body": "Công nghiệp chế biến, chế tạo liên hệ chặt với vận tải, kho bãi, tài chính và thị trường tiêu thụ. Thành phố Hồ Chí Minh có vai trò trung tâm quan trọng, giúp kết nối doanh nghiệp và dịch vụ; hiệu quả vùng còn phụ thuộc mạng lưới nhà cung ứng và kĩ năng lao động.",
-          "summary": "Công nghiệp và dịch vụ hỗ trợ lẫn nhau.",
+          "id": "geo9-b17-sgk-2",
+          "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "headingLabel": "2. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "body": "Tự nhiên tạo thuận lợi cho sản xuất nông nghiệp, công nghiệp và kinh tế biển nhưng có các giới hạn cần khắc phục.",
+          "summary": "Nguồn lực đất, khí hậu, nước và biển đi cùng yêu cầu bảo vệ môi trường.",
           "sourceIds": [
-            "southeast-region"
-          ],
-          "id": "geo9-b17-t2"
-        },
-        {
-          "title": "Liên kết và sức ép",
-          "body": "Tập trung kinh tế thu hút lao động, tạo việc làm nhưng gây áp lực giao thông, nhà ở, nguồn nước và môi trường. Nâng kết nối liên vùng, đào tạo và công nghệ, cùng xử lí nước thải và quy hoạch đô thị, giúp tăng năng suất và chất lượng sống.",
-          "summary": "Tập trung kinh tế cần hạ tầng xã hội phù hợp.",
-          "sourceIds": [
+            "g9-kntt",
             "southeast-region",
             "urban-services"
           ],
-          "id": "geo9-b17-t3"
+          "subtopics": [
+            {
+              "title": "a) Thế mạnh",
+              "body": "Địa hình tương đối thoải, đất badan và đất xám thuận lợi cây công nghiệp lâu năm, cây ăn quả. Khí hậu cận xích đạo giúp sản xuất quanh năm. Nguồn nước, tài nguyên biển, cảnh quan và vị trí ven biển hỗ trợ năng lượng, cảng biển, thuỷ sản, du lịch.",
+              "summary": "Đất, khí hậu và không gian biển hỗ trợ nhiều ngành kinh tế.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "b) Hạn chế",
+              "body": "Mùa khô kéo dài gây thiếu nước ở một số nơi; gia tăng khai thác và tập trung dân cư, sản xuất gây sức ép lên đất, nước, hệ sinh thái.",
+              "summary": "Thiếu nước mùa khô và áp lực môi trường cần được giải quyết.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b17-sgk-3",
+          "title": "Dân cư và đô thị hoá",
+          "headingLabel": "3. Dân cư và đô thị hoá",
+          "body": "Vùng thu hút lao động và có quá trình đô thị hoá mạnh, tạo nguồn lực cùng những nhu cầu hạ tầng lớn.",
+          "summary": "Lao động và đô thị hỗ trợ tăng trưởng, đồng thời đặt ra yêu cầu dịch vụ.",
+          "sourceIds": [
+            "g9-kntt",
+            "southeast-region",
+            "urban-services"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Dân cư",
+              "body": "Nguồn lao động và dân cư di cư góp phần cung ứng nhân lực, mở rộng thị trường. Nhu cầu đào tạo, nhà ở, y tế và giao thông tăng theo quy mô dân cư.",
+              "summary": "Thu hút lao động cần đi cùng đáp ứng dịch vụ và nâng kĩ năng.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "b) Đô thị hoá",
+              "body": "Mạng đô thị phát triển gắn với công nghiệp, dịch vụ và các trục giao thông. Liên kết không gian đô thị cần phối hợp quy hoạch, hạ tầng và quản lí môi trường.",
+              "summary": "Đô thị hoá gắn với chuyển dịch kinh tế và mở rộng liên kết.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b17-sgk-4",
+          "title": "Sự phát triển và phân bố các ngành kinh tế",
+          "headingLabel": "4. Sự phát triển và phân bố các ngành kinh tế",
+          "body": "Công nghiệp, dịch vụ cùng nông nghiệp có giá trị cao và kinh tế biển tạo cơ cấu đa dạng.",
+          "summary": "Các ngành liên kết qua hạ tầng, nguyên liệu, thị trường và lao động.",
+          "sourceIds": [
+            "g9-kntt",
+            "southeast-region",
+            "urban-services"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Công nghiệp",
+              "body": "Nhiều ngành chế biến, chế tạo phát triển nhờ vốn, công nghệ, lao động và thị trường; các khu công nghiệp thúc đẩy liên kết sản xuất.",
+              "summary": "Công nghiệp đa dạng gắn với nguồn lực kinh tế–xã hội.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "b) Dịch vụ",
+              "body": "Thương mại, tài chính, vận tải, logistics và du lịch phát triển nhờ nhu cầu sản xuất, dân cư và giao lưu quốc tế.",
+              "summary": "Dịch vụ kết nối và hỗ trợ hoạt động của toàn nền kinh tế.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "c) Cây công nghiệp lâu năm và cây ăn quả",
+              "body": "Cao su, điều và cây ăn quả phát triển tại nơi đất, nước, khí hậu thích hợp; cần gắn với chế biến và nâng chất lượng.",
+              "summary": "Cây lâu năm và cây ăn quả cần kết hợp chế biến, thị trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "d) Kinh tế biển, đảo",
+              "body": "Khai thác dầu khí, cảng biển, vận tải, du lịch và thuỷ sản có vai trò quan trọng. Phát triển tổng hợp cần hạn chế xung đột sử dụng không gian và ô nhiễm.",
+              "summary": "Kinh tế biển đa ngành cần phối hợp và bảo vệ môi trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "southeast-region",
+                "urban-services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b17-sgk-5",
+          "title": "Vị thế của Thành phố Hồ Chí Minh",
+          "headingLabel": "5. Vị thế của Thành phố Hồ Chí Minh",
+          "body": "Thành phố Hồ Chí Minh là trung tâm lớn về kinh tế, tài chính, văn hoá, giáo dục, khoa học–công nghệ và giao lưu quốc tế. Hệ thống dịch vụ, doanh nghiệp, thị trường và các đầu mối giao thông tạo sức lan toả, hỗ trợ phân công sản xuất và liên kết vùng.",
+          "summary": "Thành phố Hồ Chí Minh có vai trò trung tâm và thúc đẩy liên kết, phát triển vùng.",
+          "sourceIds": [
+            "g9-kntt",
+            "southeast-region",
+            "urban-services"
+          ]
         }
       ],
       "takeaways": [
-        "Lợi thế vùng gồm hạ tầng và nguồn lực xã hội.",
-        "Công nghiệp và dịch vụ hỗ trợ lẫn nhau.",
-        "Tập trung kinh tế cần hạ tầng xã hội phù hợp."
+        "Đông Nam Bộ có vị trí kết nối, nguồn lực kinh tế–xã hội mạnh.",
+        "Công nghiệp, dịch vụ, cây lâu năm và kinh tế biển có vai trò quan trọng.",
+        "Thành phố Hồ Chí Minh tạo sức lan toả; hạ tầng, môi trường cần theo kịp phát triển."
       ],
       "application": {
-        "title": "Phân tích đầu mối",
-        "text": "Chọn một chuỗi sản xuất có khâu đặt ở Đông Nam Bộ; giải thích vì sao doanh nghiệp cần liên kết cả với vùng nguyên liệu và cảng.",
+        "title": "Giải thích tác động liên vùng",
+        "text": "Vì sao dịch vụ logistics và tài chính tại Thành phố Hồ Chí Minh có thể hỗ trợ cả cơ sở sản xuất ở các địa phương khác?",
         "sourceIds": [
-          "southeast-region"
+          "g9-kntt",
+          "southeast-region",
+          "urban-services"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 195–203. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b18",
-      "overview": "Phân tích kết nối liên vùng thông qua dòng nguyên liệu, hàng hoá, lao động và dịch vụ, có tính cả lợi ích lẫn chi phí.",
+      "overview": "Em phân tích cách liên kết với các vùng khác giúp Đông Nam Bộ mở rộng nguồn nguyên liệu, thị trường, dịch vụ và nâng hiệu quả phát triển.",
       "objectives": [
-        "Nhận diện dòng liên kết vùng",
-        "So sánh thời gian, chi phí vận tải",
-        "Giải thích lợi ích có điều kiện"
+        "Nhận biết các dòng liên kết liên vùng.",
+        "Giải thích cơ chế tạo lợi ích.",
+        "Phân tích hiệu quả theo cả chuỗi."
       ],
       "topics": [
         {
-          "title": "Xác định các mối liên hệ",
-          "body": "Dùng bản đồ kinh tế và giao thông để chỉ ra nơi cung cấp nguyên liệu, thị trường, cảng và đầu mối chế biến liên hệ Đông Nam Bộ. Một tuyến trên bản đồ chỉ phản ánh kết nối không gian; cần dữ liệu bổ sung để kết luận lưu lượng, thời gian hay mức sử dụng thực tế.",
-          "summary": "Có tuyến đường chưa chứng minh lưu lượng lớn.",
+          "id": "geo9-b18-sgk-1",
+          "title": "Nội dung",
+          "headingLabel": "1. Nội dung",
+          "body": "Phân tích ý nghĩa của tăng cường kết nối liên vùng đối với Đông Nam Bộ. Kết nối gồm giao thông và các luồng hàng hoá, lao động, vốn, công nghệ, dịch vụ. Phát triển vùng vì thế gắn với các vùng nguyên liệu, thị trường tiêu dùng và đầu mối giao lưu ngoài vùng.",
+          "summary": "Hiểu cả tuyến giao thông lẫn các dòng liên kết kinh tế.",
           "sourceIds": [
-            "g9-plan",
+            "g9-kntt",
             "southeast-region"
-          ],
-          "id": "geo9-b18-t1"
+          ]
         },
         {
-          "title": "Phân tích cơ chế tác động",
-          "body": "Kết nối tốt có thể giảm thời gian, chi phí và hư hỏng hàng hoá, mở rộng thị trường cho vùng sản xuất. Kho, cảng, đường và thủ tục cần phối hợp; một đoạn đường nhanh hơn chưa bảo đảm cả chuỗi nhanh hơn nếu khâu khác còn tắc nghẽn.",
-          "summary": "Lợi ích phụ thuộc toàn chuỗi logistics.",
+          "id": "geo9-b18-sgk-2",
+          "title": "Nguồn tư liệu",
+          "headingLabel": "2. Nguồn tư liệu",
+          "body": "Bản đồ giao thông và các vùng kinh tế giúp em xác định nơi đi–đến. Các thông tin về sản xuất, dịch vụ hoặc thời gian vận chuyển giúp giải thích lợi ích của kết nối. Chú ý cùng một tuyến có thể phục vụ nhiều ngành, nhiều địa phương.",
+          "summary": "Kết hợp vị trí trên bản đồ với hoạt động thực tế được kết nối.",
           "sourceIds": [
+            "g9-kntt",
             "southeast-region"
-          ],
-          "id": "geo9-b18-t2"
+          ]
         },
         {
-          "title": "Đánh giá nhiều chiều",
-          "body": "So sánh trước–sau cần cùng loại hàng, khối lượng, tuyến và cách tính chi phí, đồng thời ghi rõ số liệu giả định nếu dùng. Báo cáo nên xét việc làm, tiếp cận dịch vụ và môi trường; lợi ích chung không có nghĩa mọi nhóm đều hưởng lợi như nhau.",
-          "summary": "So sánh vận tải cần cùng điều kiện.",
+          "id": "geo9-b18-sgk-3",
+          "title": "Gợi ý nội dung phân tích",
+          "headingLabel": "3. Gợi ý nội dung phân tích",
+          "body": "Nêu một mối kết nối, chỉ rõ hoạt động được hỗ trợ và giải thích kết quả. Kết nối vùng nguyên liệu với cơ sở chế biến giúp tăng nguồn cung; kết nối cảng biển với vùng sản xuất hỗ trợ xuất nhập khẩu; giao lưu lao động và công nghệ góp phần nâng năng suất.",
+          "summary": "Mối kết nối → cơ chế hỗ trợ → kết quả phát triển.",
           "sourceIds": [
-            "g9-plan",
+            "g9-kntt",
             "southeast-region"
-          ],
-          "id": "geo9-b18-t3"
+          ]
+        },
+        {
+          "id": "geo9-b18-sgk-4",
+          "title": "Thông tin tham khảo",
+          "headingLabel": "4. Thông tin tham khảo",
+          "body": "Kết nối tốt có thể giảm chi phí, tăng khả năng tiếp cận thị trường và thúc đẩy chuyên môn hoá giữa các nơi. Ví dụ giả định, thời gian vận chuyển giảm từ 6 xuống 4 giờ giúp khâu vận tải nhanh hơn; hiệu quả toàn chuỗi còn phụ thuộc kho bãi, cảng và tổ chức giao nhận.",
+          "summary": "Hiệu quả liên vùng phụ thuộc cả hạ tầng và phối hợp các khâu.",
+          "sourceIds": [
+            "g9-kntt",
+            "southeast-region"
+          ]
         }
       ],
       "takeaways": [
-        "Có tuyến đường chưa chứng minh lưu lượng lớn.",
-        "Lợi ích phụ thuộc toàn chuỗi logistics.",
-        "So sánh vận tải cần cùng điều kiện."
+        "Kết nối liên vùng là cả hạ tầng và luồng kinh tế.",
+        "Liên kết nguyên liệu, chế biến, thị trường làm tăng hiệu quả.",
+        "Phối hợp các ngành, địa phương giúp lợi ích lan toả."
       ],
       "application": {
-        "title": "Tính chi phí một chuyến",
-        "text": "Với bảng giả định giáo viên cung cấp, tính số tiền tiết kiệm cho cùng khối lượng hàng và nêu một điều kiện để kết quả có ý nghĩa.",
+        "title": "Hoàn thành một lập luận",
+        "text": "Hãy hoàn thành: “Kết nối vùng trồng trái cây với cơ sở chế biến và cảng giúp… vì…”. Nêu thêm một điều kiện để lợi ích ấy được duy trì.",
         "sourceIds": [
-          "g9-plan",
+          "g9-kntt",
           "southeast-region"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 204. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b19",
-      "overview": "Đồng bằng sông Cửu Long có thế mạnh nông nghiệp và thuỷ sản; quản lí đất, nước và thị trường quyết định phát triển lâu dài.",
+      "overview": "Đồng bằng sông Cửu Long có thế mạnh lúa, thuỷ sản, cây ăn quả; sử dụng đất và nước hợp lí là điều kiện để duy trì thế mạnh ấy.",
       "objectives": [
-        "Liên hệ đất và nước với sản xuất",
-        "Phân tích chuỗi giá trị nông sản",
-        "Giải thích hướng thích ứng thuận thiên"
+        "Nêu nguồn lực và hạn chế châu thổ.",
+        "Liên hệ điều kiện với sản xuất, đời sống.",
+        "Giải thích yêu cầu dùng đất, nước hợp lí."
       ],
       "topics": [
         {
-          "title": "Điều kiện châu thổ",
-          "body": "Địa hình thấp, mạng lưới sông rạch và các môi trường nước ngọt, lợ, mặn tạo sự đa dạng sinh thái trong châu thổ. Đất phù sa thuận lợi cho sản xuất nhưng còn có nơi đất phèn hoặc mặn; không thể coi toàn vùng có cùng điều kiện nước quanh năm.",
-          "summary": "Điều kiện nước khác nhau trong châu thổ.",
+          "id": "geo9-b19-sgk-1",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ",
+          "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
+          "body": "Vùng ở hạ lưu hệ thống Mê Công, phía nam nước ta, tiếp giáp Đông Nam Bộ, Cam-pu-chia, Biển Đông và vịnh Thái Lan. Vị trí tạo điều kiện giao lưu đất liền, đường thuỷ, kinh tế biển và liên kết với thị trường Đông Nam Bộ.",
+          "summary": "Vị trí hạ lưu và giáp biển tạo nhiều mối liên kết đất–nước–biển.",
           "sourceIds": [
+            "g9-kntt",
             "delta-policy",
-            "g9-kntt"
-          ],
-          "id": "geo9-b19-t1"
-        },
-        {
-          "title": "Các thế mạnh kinh tế",
-          "body": "Lúa, cây ăn quả, nuôi trồng và khai thác thuỷ sản tạo nguồn hàng quan trọng cùng nhu cầu chế biến, bảo quản và vận chuyển. Tăng giá trị cần chất lượng, truy xuất nguồn gốc và giảm tổn thất, thay vì chỉ tăng diện tích hoặc sản lượng trong mọi điều kiện.",
-          "summary": "Chế biến và bảo quản hỗ trợ giá trị nông sản.",
-          "sourceIds": [
             "agriculture",
-            "fisheries"
-          ],
-          "id": "geo9-b19-t2"
+            "fisheries",
+            "climate-risk"
+          ]
         },
         {
-          "title": "Thích ứng và liên kết",
-          "body": "Hạn, mặn, sạt lở và ngập có thể tương tác với biến đổi khí hậu, sử dụng nước và biến đổi dòng chảy. Phát triển thuận thiên cần chọn sinh kế phù hợp từng tiểu vùng, quản lí nước liên kết và giữ chức năng hệ sinh thái; một mô hình không phù hợp toàn châu thổ.",
-          "summary": "Sinh kế cần phù hợp điều kiện từng nơi.",
+          "id": "geo9-b19-sgk-2",
+          "title": "Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "headingLabel": "2. Điều kiện tự nhiên và tài nguyên thiên nhiên",
+          "body": "Đất, nước, khí hậu và sinh vật gắn chặt với môi trường châu thổ.",
+          "summary": "Nguồn lực châu thổ phong phú nhưng nhạy cảm với biến động nước.",
           "sourceIds": [
+            "g9-kntt",
             "delta-policy",
+            "agriculture",
+            "fisheries",
             "climate-risk"
           ],
-          "id": "geo9-b19-t3"
+          "subtopics": [
+            {
+              "title": "a) Thế mạnh",
+              "body": "Địa hình thấp, diện tích đất sản xuất lớn, khí hậu nóng quanh năm, mạng sông và kênh rạch hỗ trợ trồng trọt, nuôi thuỷ sản. Bờ biển, vùng nước lợ, rừng ngập mặn và đất ngập nước tạo thế mạnh thuỷ sản, du lịch sinh thái.",
+              "summary": "Đất, khí hậu và các môi trường nước hỗ trợ nông nghiệp, thuỷ sản.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "agriculture",
+                "fisheries",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "b) Hạn chế",
+              "body": "Đất phèn, đất mặn, ngập và thiếu nước ngọt theo mùa gây khó khăn. Xâm nhập mặn, sạt lở, sụt lún, thay đổi dòng chảy, phù sa và tác động biến đổi khí hậu làm gia tăng sức ép.",
+              "summary": "Quản lí nước và thích ứng môi trường quyết định tính bền vững.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "agriculture",
+                "fisheries",
+                "climate-risk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b19-sgk-3",
+          "title": "Dân cư, xã hội",
+          "headingLabel": "3. Dân cư, xã hội",
+          "body": "Vùng có nhiều cộng đồng cùng chung sống, tích luỹ kinh nghiệm sản xuất, giao thông và sinh hoạt theo môi trường sông nước. Nguồn lao động hỗ trợ nông nghiệp, thuỷ sản; đào tạo, hạ tầng và dịch vụ xã hội cần tiếp tục được nâng cao.",
+          "summary": "Kinh nghiệm sông nước và lao động là nguồn lực; nâng chất lượng đời sống rất cần thiết.",
+          "sourceIds": [
+            "g9-kntt",
+            "delta-policy",
+            "agriculture",
+            "fisheries",
+            "climate-risk"
+          ]
+        },
+        {
+          "id": "geo9-b19-sgk-4",
+          "title": "Sự phát triển và phân bố một số ngành kinh tế",
+          "headingLabel": "4. Sự phát triển và phân bố một số ngành kinh tế",
+          "body": "Các ngành gắn với nguồn lực châu thổ và liên kết chế biến, tiêu thụ.",
+          "summary": "Tăng giá trị sản phẩm và thích ứng tự nhiên là hướng phát triển quan trọng.",
+          "sourceIds": [
+            "g9-kntt",
+            "delta-policy",
+            "agriculture",
+            "fisheries",
+            "climate-risk"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Nông nghiệp và thuỷ sản",
+              "body": "Lúa, cây ăn quả, nuôi thuỷ sản nước ngọt, lợ và khai thác biển là những hoạt động nổi bật. Chuyển đổi sản xuất cần phù hợp nước, đất và mùa vụ, gắn chế biến và thị trường.",
+              "summary": "Lúa, trái cây và thuỷ sản phát triển theo các môi trường đất–nước.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "agriculture",
+                "fisheries",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "b) Công nghiệp",
+              "body": "Chế biến lương thực, thực phẩm và thuỷ sản gắn với nguồn nguyên liệu; các ngành hỗ trợ, năng lượng tạo điều kiện nâng giá trị sản xuất.",
+              "summary": "Chế biến giúp phát huy vùng nguyên liệu nông–thuỷ sản.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "agriculture",
+                "fisheries",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "c) Dịch vụ",
+              "body": "Thương mại, vận tải đường bộ, đường thuỷ, logistics và du lịch sông nước hỗ trợ sản xuất, đời sống, giao lưu.",
+              "summary": "Dịch vụ kết nối sản phẩm châu thổ với thị trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "agriculture",
+                "fisheries",
+                "climate-risk"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Điều kiện nước khác nhau trong châu thổ.",
-        "Chế biến và bảo quản hỗ trợ giá trị nông sản.",
-        "Sinh kế cần phù hợp điều kiện từng nơi."
+        "Đất, nước và khí hậu tạo thế mạnh nông nghiệp, thuỷ sản.",
+        "Chế biến, vận tải và thị trường giúp nâng giá trị sản phẩm.",
+        "Phải thích ứng với mặn, phèn, thiếu nước và biến động châu thổ."
       ],
       "application": {
-        "title": "Chọn sinh kế theo nước",
-        "text": "So sánh hai khu giả định có nước ngọt ổn định và mặn theo mùa; nêu thông tin cần có trước chọn cây, con hoặc thời vụ.",
+        "title": "Chọn theo môi trường nước",
+        "text": "Vì sao một nơi nước ngọt và một nơi thường xuyên có nước lợ không nên áp dụng giống hệt nhau một mô hình sản xuất?",
         "sourceIds": [
-          "delta-policy"
+          "g9-kntt",
+          "delta-policy",
+          "agriculture",
+          "fisheries",
+          "climate-risk"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 205–212. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b20",
-      "overview": "Thực hành phân tích một vấn đề khí hậu ở châu thổ bằng bằng chứng, phân biệt nguyên nhân khí hậu với các tác động khác.",
+      "overview": "Em phân tích biểu hiện và tác động của biến đổi khí hậu ở Đồng bằng sông Cửu Long, rồi đề xuất cách thích ứng phù hợp với đất, nước và sinh kế.",
       "objectives": [
-        "Đọc tư liệu và bản đồ rủi ro",
-        "Phân biệt kịch bản với hiện trạng",
-        "Đề xuất thích ứng theo điều kiện"
+        "Nhận biết biểu hiện biến đổi khí hậu ở châu thổ.",
+        "Giải thích chuỗi tác động.",
+        "Nêu giải pháp thích ứng phù hợp."
       ],
       "topics": [
         {
-          "title": "Chọn vấn đề và tư liệu",
-          "body": "Chọn hạn, xâm nhập mặn, ngập hoặc sạt lở từ báo cáo và bản đồ chính thức, ghi thời gian cùng phạm vi nghiên cứu. Bản đồ kịch bản nước biển dâng thể hiện kết quả theo giả thiết; không phải mọi khu vực trên bản đồ đã ngập hoặc chắc chắn ngập vào một ngày cụ thể.",
-          "summary": "Kịch bản khác với hiện trạng đã quan trắc.",
+          "id": "geo9-b20-sgk-1",
+          "title": "Nội dung",
+          "headingLabel": "1. Nội dung",
+          "body": "Phân tích tác động của biến đổi khí hậu đối với Đồng bằng sông Cửu Long. Chọn một vấn đề như nhiệt độ tăng, biến động mưa, hạn, nước biển dâng hoặc ảnh hưởng tới sản xuất, đời sống; làm rõ nơi và đối tượng bị tác động.",
+          "summary": "Xác định biểu hiện khí hậu và ảnh hưởng cụ thể của nó.",
           "sourceIds": [
-            "g9-plan",
-            "climate-risk"
-          ],
-          "id": "geo9-b20-t1"
-        },
-        {
-          "title": "Phân tích quan hệ nguyên nhân",
-          "body": "Nước biển dâng có thể tăng nguy cơ xâm nhập mặn, nhưng dòng nước ngọt, thuỷ triều và sử dụng nước cũng ảnh hưởng. Sụt lún, thay đổi phù sa và khai thác lòng sông có thể tương tác với rủi ro châu thổ; dữ liệu hạn chế chưa đủ để xếp hạng mọi nguyên nhân.",
-          "summary": "Rủi ro châu thổ thường do nhiều tác động.",
-          "sourceIds": [
+            "g9-kntt",
             "climate-risk",
             "delta-policy"
-          ],
-          "id": "geo9-b20-t2"
+          ]
         },
         {
-          "title": "Viết khuyến nghị có căn cứ",
-          "body": "Liên hệ từng tác động với trữ nước, lịch mùa vụ, theo dõi mặn, sinh kế phù hợp hoặc phục hồi hệ sinh thái. Nêu điều kiện áp dụng và thông tin còn thiếu; báo cáo tài liệu không được trình bày như đã khảo sát thực địa hoặc dự báo riêng cho từng hộ.",
-          "summary": "Giải pháp phải gắn tác động và điều kiện áp dụng.",
+          "id": "geo9-b20-sgk-2",
+          "title": "Nguồn tư liệu",
+          "headingLabel": "2. Nguồn tư liệu",
+          "body": "Dùng bản đồ, hình ảnh, số liệu và thông tin trong SGK hoặc nguồn phù hợp về châu thổ. Dữ liệu nhiều năm giúp nhận xét xu thế; một sự kiện chỉ minh hoạ cho hoàn cảnh cụ thể. Khi dùng số liệu, ghi rõ thời gian, phạm vi và đơn vị.",
+          "summary": "Đọc dữ liệu theo đúng thời gian, phạm vi và mục đích phân tích.",
           "sourceIds": [
-            "delta-policy",
-            "g9-plan"
-          ],
-          "id": "geo9-b20-t3"
+            "g9-kntt",
+            "climate-risk",
+            "delta-policy"
+          ]
+        },
+        {
+          "id": "geo9-b20-sgk-3",
+          "title": "Gợi ý nội dung cần phân tích",
+          "headingLabel": "3. Gợi ý nội dung cần phân tích",
+          "body": "Nóng lên làm thay đổi nhu cầu nước và điều kiện sinh trưởng; thiếu mưa, nước biển dâng có thể tăng khó khăn về nước ngọt, mặn ở vùng thấp. Những tác động này ảnh hưởng mùa vụ, thuỷ sản, hạ tầng và đời sống. Nguồn nước còn chịu sử dụng nước ở thượng lưu, khai thác nước ngầm và quản lí tại chỗ. Giải pháp thích ứng gồm sử dụng nước tiết kiệm, bố trí sản xuất theo điều kiện mặn–ngọt, bảo vệ hệ sinh thái và nâng khả năng chống chịu.",
+          "summary": "Liên hệ khí hậu → đất, nước → sản xuất, đời sống → thích ứng.",
+          "sourceIds": [
+            "g9-kntt",
+            "climate-risk",
+            "delta-policy"
+          ]
         }
       ],
       "takeaways": [
-        "Kịch bản khác với hiện trạng đã quan trắc.",
-        "Rủi ro châu thổ thường do nhiều tác động.",
-        "Giải pháp phải gắn tác động và điều kiện áp dụng."
+        "Tác động lan truyền từ khí hậu qua đất, nước tới sinh kế.",
+        "Không phải mọi biến động nước đều chỉ có một nguyên nhân.",
+        "Thích ứng cần theo điều kiện từng nơi, từng mùa."
       ],
       "application": {
-        "title": "Lập bảng tác động–giải pháp",
-        "text": "Với một tư liệu, ghi hiện tượng, người hoặc ngành chịu tác động, giải pháp và giới hạn; nêu rõ số liệu quan trắc hay kịch bản.",
+        "title": "Vẽ chuỗi tác động",
+        "text": "Vẽ sơ đồ ngắn từ “thiếu mưa kéo dài” tới một ảnh hưởng sản xuất và một cách thích ứng. Nêu thêm một nhân tố ngoài khí hậu có thể ảnh hưởng nguồn nước.",
         "sourceIds": [
-          "g9-plan",
-          "climate-risk"
+          "g9-kntt",
+          "climate-risk",
+          "delta-policy"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 213. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-b21",
-      "overview": "Kinh tế biển gồm nhiều ngành dùng chung không gian và hệ sinh thái; phát triển tổng hợp cần phối hợp khai thác, bảo tồn và an toàn.",
+      "overview": "Các ngành kinh tế biển dùng chung không gian và tài nguyên, nên phát triển tổng hợp phải gắn với bảo vệ hệ sinh thái, môi trường và biển đảo.",
       "objectives": [
-        "Nhận diện các ngành kinh tế biển",
-        "Phân tích quan hệ giữa các ngành",
-        "Đề xuất quản lí tổng hợp"
+        "Nêu các ngành kinh tế biển.",
+        "Giải thích ý nghĩa phát triển tổng hợp.",
+        "Liên hệ khai thác với bảo vệ môi trường."
       ],
       "topics": [
         {
-          "title": "Nguồn lực và các ngành",
-          "body": "Thuỷ sản, du lịch, vận tải, cảng, khai thác tài nguyên và các hoạt động năng lượng có thể sử dụng lợi thế biển theo điều kiện cụ thể. Tiềm năng chỉ thành lợi ích khi có lao động, công nghệ, hạ tầng và thị trường; không xem mọi vị trí ven biển đều phù hợp mọi ngành.",
-          "summary": "Ngành biển cần điều kiện khai thác phù hợp.",
+          "id": "geo9-b21-sgk-1",
+          "title": "Biển và đảo Việt Nam",
+          "headingLabel": "1. Biển và đảo Việt Nam",
+          "body": "Nước ta có bờ biển dài, nhiều đảo, quần đảo, các vùng biển có chế độ pháp lí khác nhau. Biển tạo không gian sinh sống, giao lưu, tài nguyên và ý nghĩa quốc phòng, an ninh. Nhận biết đúng phạm vi, vị trí đảo và các vùng biển là cơ sở học kinh tế biển.",
+          "summary": "Biển, đảo có nguồn lực đa dạng và ý nghĩa chiến lược.",
           "sourceIds": [
-            "marine-policy"
-          ],
-          "id": "geo9-b21-t1"
+            "g9-kntt",
+            "marine-policy",
+            "fisheries",
+            "sea-law"
+          ]
         },
         {
-          "title": "Liên kết và xung đột",
-          "body": "Cảng và dịch vụ vận tải hỗ trợ xuất hàng; chế biến, bảo quản giúp nâng giá trị thuỷ sản, còn môi trường tốt duy trì sức hút du lịch. Ngược lại, ô nhiễm hoặc chiếm dụng không gian thiếu phối hợp có thể gây xung đột, nên cần quy hoạch và đánh giá tác động giữa các ngành.",
-          "summary": "Ô nhiễm một ngành có thể gây thiệt hại ngành khác.",
+          "id": "geo9-b21-sgk-2",
+          "title": "Phát triển tổng hợp kinh tế biển, đảo",
+          "headingLabel": "2. Phát triển tổng hợp kinh tế biển, đảo",
+          "body": "Phát triển tổng hợp là phối hợp các ngành để sử dụng tài nguyên và không gian hiệu quả, hạn chế tác động bất lợi giữa các hoạt động.",
+          "summary": "Các ngành biển cần hỗ trợ nhau và cùng bảo vệ nền tảng tài nguyên.",
           "sourceIds": [
+            "g9-kntt",
             "marine-policy",
-            "fisheries"
-          ],
-          "id": "geo9-b21-t2"
-        },
-        {
-          "title": "Bảo vệ tài nguyên và lợi ích hợp pháp",
-          "body": "Giữ sinh cảnh, khai thác đúng quy định, xử lí chất thải và theo dõi môi trường góp phần duy trì nguồn lợi lâu dài. Phát triển kinh tế cần gắn an toàn, quyền và nghĩa vụ trên từng vùng biển, hợp tác và giải quyết bất đồng bằng biện pháp hoà bình.",
-          "summary": "Phát triển biển cần gắn bảo tồn và pháp luật.",
-          "sourceIds": [
-            "marine-policy",
+            "fisheries",
             "sea-law"
           ],
-          "id": "geo9-b21-t3"
+          "subtopics": [
+            {
+              "title": "Khai thác, nuôi trồng và chế biến thuỷ sản",
+              "body": "Nguồn lợi sinh vật và các vùng nước mặn, lợ tạo điều kiện đánh bắt, nuôi trồng. Chế biến giúp tăng giá trị; cần bảo vệ nguồn lợi và chất lượng nước.",
+              "summary": "Khai thác, nuôi trồng đi cùng chế biến và bảo vệ nguồn lợi.",
+              "sourceIds": [
+                "g9-kntt",
+                "marine-policy",
+                "fisheries",
+                "sea-law"
+              ]
+            },
+            {
+              "title": "Du lịch biển, đảo",
+              "body": "Bãi biển, đảo, vịnh và hệ sinh thái tạo nhiều sản phẩm du lịch. Môi trường sạch và cảnh quan được giữ gìn giúp duy trì sức hút.",
+              "summary": "Du lịch phụ thuộc chất lượng môi trường và cảnh quan.",
+              "sourceIds": [
+                "g9-kntt",
+                "marine-policy",
+                "fisheries",
+                "sea-law"
+              ]
+            },
+            {
+              "title": "Khai thác khoáng sản và tài nguyên năng lượng biển",
+              "body": "Dầu khí, muối và các nguồn năng lượng biển tạo giá trị kinh tế. Hoạt động khai thác cần công nghệ, kiểm soát tác động và phương án bảo vệ môi trường.",
+              "summary": "Khai thác tài nguyên phải kiểm soát tác động môi trường.",
+              "sourceIds": [
+                "g9-kntt",
+                "marine-policy",
+                "fisheries",
+                "sea-law"
+              ]
+            },
+            {
+              "title": "Giao thông vận tải biển",
+              "body": "Cảng và các tuyến hàng hải kết nối trong nước với quốc tế, hỗ trợ thương mại và các ngành sản xuất. Hạ tầng sau cảng và kết nối với đất liền ảnh hưởng hiệu quả.",
+              "summary": "Cảng biển cần liên kết với mạng vận tải, sản xuất trên đất liền.",
+              "sourceIds": [
+                "g9-kntt",
+                "marine-policy",
+                "fisheries",
+                "sea-law"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-b21-sgk-3",
+          "title": "Ý nghĩa của phát triển tổng hợp kinh tế biển, đảo",
+          "headingLabel": "3. Ý nghĩa của phát triển tổng hợp kinh tế biển, đảo",
+          "body": "Phối hợp các ngành giúp phát huy nguồn lực, tạo việc làm, thu nhập và tăng liên kết lãnh thổ. Hoạt động kinh tế, cư trú và hạ tầng trên biển đảo cũng góp phần gắn phát triển với bảo vệ quốc phòng, an ninh.",
+          "summary": "Phát huy nguồn lực, nâng đời sống và gắn với giữ gìn biển đảo.",
+          "sourceIds": [
+            "g9-kntt",
+            "marine-policy",
+            "fisheries",
+            "sea-law"
+          ]
+        },
+        {
+          "id": "geo9-b21-sgk-4",
+          "title": "Bảo vệ môi trường biển, đảo",
+          "headingLabel": "4. Bảo vệ môi trường biển, đảo",
+          "body": "Nguồn lợi suy giảm, ô nhiễm và suy thoái hệ sinh thái làm tổn hại nhiều ngành cùng lúc. Cần kiểm soát nước thải, rác từ đất liền và trên biển, phục hồi rừng ngập mặn, rạn san hô, khai thác hợp lí và phối hợp quản lí các hoạt động.",
+          "summary": "Kiểm soát chất thải, giữ hệ sinh thái và quản lí phối hợp.",
+          "sourceIds": [
+            "g9-kntt",
+            "marine-policy",
+            "fisheries",
+            "sea-law"
+          ]
         }
       ],
       "takeaways": [
-        "Ngành biển cần điều kiện khai thác phù hợp.",
-        "Ô nhiễm một ngành có thể gây thiệt hại ngành khác.",
-        "Phát triển biển cần gắn bảo tồn và pháp luật."
+        "Kinh tế biển có nhiều ngành cùng dùng tài nguyên và không gian.",
+        "Phát triển tổng hợp giúp tăng lợi ích và giảm xung đột.",
+        "Bảo vệ môi trường, nguồn lợi là điều kiện duy trì sinh kế biển."
       ],
       "application": {
-        "title": "Lập phương án không gian",
-        "text": "Trong sơ đồ ven biển giả định, bố trí khu du lịch, nuôi trồng, cảng và bảo tồn; giải thích hai quan hệ cần phối hợp.",
+        "title": "Một tác động, nhiều ngành",
+        "text": "Nếu nước thải làm ô nhiễm một vịnh, thuỷ sản và du lịch bị ảnh hưởng như thế nào? Từ đó giải thích vì sao các ngành cần phối hợp.",
         "sourceIds": [
-          "marine-policy"
+          "g9-kntt",
+          "marine-policy",
+          "fisheries",
+          "sea-law"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu thứ tự các mục trong SGK điện tử, trang 214–220. Nội dung bên dưới là bản tóm tắt tự viết, còn chờ duyệt chuyên môn.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-chude-do-thi",
-      "overview": "Chủ đề địa lí đô thị tìm hiểu vai trò trung tâm, biến đổi cơ cấu kinh tế và yêu cầu hạ tầng trong quá trình đô thị hoá.",
+      "overview": "Đô thị tập trung con người, việc làm và dịch vụ; quá trình đô thị hoá thay đổi cùng công nghiệp, công nghệ và tổ chức nền kinh tế.",
       "objectives": [
-        "Giải thích vai trò trung tâm đô thị",
-        "Mô tả chuyển đổi không gian kinh tế",
-        "Đề xuất đô thị phát triển bền vững"
+        "Giải thích vai trò của đô thị.",
+        "So sánh đô thị công nghiệp và hậu công nghiệp.",
+        "Nêu tác động đô thị hoá ở Việt Nam."
       ],
       "topics": [
         {
-          "title": "Vai trò trung tâm",
-          "body": "Đô thị tập trung dân cư, doanh nghiệp, cơ quan quản lí và nhiều dịch vụ chuyên môn, tạo điều kiện trao đổi thông tin và hợp tác. Liên kết việc làm, thị trường, giáo dục và giao thông giúp đô thị ảnh hưởng vùng xung quanh; quy mô dân số không tự quyết định mọi vai trò.",
-          "summary": "Đô thị là đầu mối việc làm và dịch vụ.",
-          "sourceIds": [
-            "urban"
-          ],
-          "id": "geo9-chude-do-thi-t1"
-        },
-        {
-          "title": "Công nghiệp và hậu công nghiệp",
-          "body": "Trong thời kì công nghiệp, nhiều đô thị mở rộng theo nhà máy, vận tải và nhu cầu lao động tập trung. Khi dịch vụ và kinh tế tri thức phát triển, chức năng đô thị đa dạng hơn, công nghệ thay đổi cách làm việc; các giai đoạn và nhịp chuyển đổi không giống nhau ở mọi quốc gia.",
-          "summary": "Chức năng đô thị biến đổi cùng cơ cấu kinh tế.",
+          "id": "geo9-chude-do-thi-sgk-1",
+          "title": "Vai trò của đô thị",
+          "headingLabel": "1. Vai trò của đô thị",
+          "body": "Đô thị là nơi tập trung dân cư, công nghiệp, dịch vụ và các đầu mối giao lưu. Đô thị thúc đẩy phân công lao động, đổi mới sáng tạo, trao đổi hàng hoá, tri thức và văn hoá; tác động không chỉ trong phạm vi đô thị mà còn tới vùng xung quanh.",
+          "summary": "Đô thị là trung tâm kinh tế, văn hoá, đổi mới và liên kết vùng.",
           "sourceIds": [
             "g9-kntt",
-            "urban"
-          ],
-          "id": "geo9-chude-do-thi-t2"
+            "urban",
+            "urban-services"
+          ]
         },
         {
-          "title": "Tác động và lựa chọn",
-          "body": "Đô thị hoá có thể mở cơ hội việc làm, học tập và dịch vụ, nhưng tăng sức ép nhà ở, giao thông, nước và chất thải. Quy hoạch gắn nơi ở với việc làm, vận tải công cộng, không gian xanh và tiếp cận dịch vụ cơ bản giúp nâng chất lượng sống và giảm bất bình đẳng.",
-          "summary": "Đô thị hoá cần hạ tầng theo kịp nhu cầu.",
+          "id": "geo9-chude-do-thi-sgk-2",
+          "title": "Quá trình đô thị hoá thời kì xã hội công nghiệp và hậu công nghiệp",
+          "headingLabel": "2. Quá trình đô thị hoá thời kì xã hội công nghiệp và hậu công nghiệp",
+          "body": "Sự thay đổi của sản xuất và việc làm làm biến đổi quy mô, chức năng và không gian đô thị.",
+          "summary": "Đô thị phát triển theo các đặc điểm khác nhau của nền kinh tế.",
           "sourceIds": [
+            "g9-kntt",
+            "urban",
             "urban-services"
           ],
-          "id": "geo9-chude-do-thi-t3"
+          "subtopics": [
+            {
+              "title": "a) Thời kì xã hội công nghiệp",
+              "body": "Nhà máy, giao thông và thương mại tập trung thu hút lao động, thúc đẩy tăng dân số, mở rộng đô thị. Nơi ở và sản xuất tập trung tạo thuận lợi việc làm nhưng cũng phát sinh vấn đề vệ sinh, nhà ở, môi trường.",
+              "summary": "Công nghiệp hoá thúc đẩy tăng quy mô, tập trung lao động đô thị.",
+              "sourceIds": [
+                "g9-kntt",
+                "urban",
+                "urban-services"
+              ]
+            },
+            {
+              "title": "b) Thời kì xã hội hậu công nghiệp",
+              "body": "Dịch vụ, tri thức và công nghệ có vai trò lớn hơn; chức năng đô thị đa dạng, hình thành các mạng lưới liên kết và không gian mới. Chất lượng sống, giao thông, môi trường và quản lí bền vững được chú trọng.",
+              "summary": "Dịch vụ, công nghệ và chất lượng sống giữ vai trò lớn hơn.",
+              "sourceIds": [
+                "g9-kntt",
+                "urban",
+                "urban-services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-chude-do-thi-sgk-3",
+          "title": "Tác động của đô thị hoá đối với phát triển kinh tế–xã hội ở Việt Nam",
+          "headingLabel": "3. Tác động của đô thị hoá đối với phát triển kinh tế–xã hội ở Việt Nam",
+          "body": "Đô thị hoá hỗ trợ chuyển dịch cơ cấu kinh tế, mở rộng việc làm, thị trường và dịch vụ. Nếu hạ tầng, việc làm, quản lí không theo kịp, có thể tăng ùn tắc, ô nhiễm, thiếu nhà ở và chênh lệch tiếp cận dịch vụ. Vì vậy cần gắn phát triển đô thị với quy hoạch, vận tải công cộng, không gian xanh và dịch vụ cơ bản.",
+          "summary": "Tác động tích cực cần được phát huy cùng giải quyết sức ép hạ tầng, xã hội.",
+          "sourceIds": [
+            "g9-kntt",
+            "urban",
+            "urban-services"
+          ]
         }
       ],
       "takeaways": [
-        "Đô thị là đầu mối việc làm và dịch vụ.",
-        "Chức năng đô thị biến đổi cùng cơ cấu kinh tế.",
-        "Đô thị hoá cần hạ tầng theo kịp nhu cầu."
+        "Đô thị có vai trò trung tâm và lan toả tới vùng xung quanh.",
+        "Chức năng đô thị thay đổi cùng nền kinh tế.",
+        "Đô thị hoá cần hạ tầng, dịch vụ và quản lí theo kịp."
       ],
       "application": {
-        "title": "Đề xuất cho khu dân cư",
-        "text": "Một khu đô thị có nhiều việc làm nhưng thiếu xe buýt và thoát nước; chọn hai ưu tiên và giải thích lợi ích đối với người dân.",
+        "title": "Chọn ưu tiên phát triển đô thị",
+        "text": "Một đô thị thu hút nhiều việc làm nhưng nhà ở và xe buýt chưa đáp ứng. Nêu hai việc cần cải thiện và giải thích lợi ích đối với người dân.",
         "sourceIds": [
+          "g9-kntt",
+          "urban",
           "urban-services"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu 3 mục và hai nhánh của mục 2 trong chủ đề chung SGK tr.221–224. Trình bày mối quan hệ Địa lí giữa đô thị, kinh tế và đời sống; không thay thế nội dung Lịch sử.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-chude-87",
-      "overview": "Hai châu thổ là không gian sinh kế và văn hoá chịu tác động dòng sông, đô thị hoá, chuyển đổi sản xuất và biến đổi môi trường.",
+      "overview": "Văn hoá châu thổ gắn với môi trường sông nước và hoạt động của cư dân; biến đổi khí hậu đang đặt ra yêu cầu thích ứng tại hai đồng bằng.",
       "objectives": [
-        "So sánh khai thác châu thổ",
-        "Phân tích thách thức phát triển",
-        "Đề xuất quản lí gắn đất và nước"
+        "Nhận biết bản sắc văn hoá hai châu thổ.",
+        "Giải thích tác động biến đổi khí hậu.",
+        "Liên hệ bảo vệ môi trường với giữ gìn văn hoá, sinh kế."
       ],
       "topics": [
         {
-          "title": "Nền tự nhiên và hoạt động kinh tế",
-          "body": "Đất bồi tụ, nước và mạng lưới sông gắn với nông nghiệp, giao thông và tổ chức cư trú ở châu thổ sông Hồng, sông Cửu Long. Hoạt động sản xuất và hạ tầng làm thay đổi cách sử dụng nước, nên cảnh quan hiện nay phản ánh cả quá trình tự nhiên và tác động con người.",
-          "summary": "Cảnh quan châu thổ do tự nhiên và con người.",
+          "id": "geo9-chude-87-sgk-1",
+          "title": "Văn hoá ở châu thổ sông Hồng và sông Cửu Long",
+          "headingLabel": "1. Văn hoá ở châu thổ sông Hồng và sông Cửu Long",
+          "body": "Môi trường, lịch sử cư trú và giao lưu tạo bản sắc vừa có điểm chung, vừa khác nhau giữa hai châu thổ.",
+          "summary": "Văn hoá thể hiện quan hệ giữa cộng đồng với môi trường sống.",
           "sourceIds": [
             "g9-kntt",
-            "delta-policy"
-          ],
-          "id": "geo9-chude-87-t1"
-        },
-        {
-          "title": "Biến đổi trong phát triển",
-          "body": "Công nghiệp, dịch vụ và đô thị hoá mở cơ hội việc làm, thị trường nhưng tạo sức ép lên đất nông nghiệp và môi trường nước. Thách thức không giống nhau giữa hai châu thổ; cần dùng dữ liệu cùng năm, phạm vi và chỉ tiêu trước khi so sánh mức độ phát triển.",
-          "summary": "So sánh châu thổ cần cùng cơ sở dữ liệu.",
-          "sourceIds": [
-            "redriver-region",
-            "delta-policy"
-          ],
-          "id": "geo9-chude-87-t2"
-        },
-        {
-          "title": "Giữ nền tảng sinh thái",
-          "body": "Quản lí lưu vực, hành lang sông, nguồn nước và sinh cảnh cần gắn với sinh kế và phòng chống thiên tai. Chọn mô hình thích ứng theo điều kiện từng nơi, kết hợp bảo tồn di sản và giảm ô nhiễm, giúp duy trì giá trị châu thổ cho những thế hệ sau.",
-          "summary": "Giữ hệ sinh thái hỗ trợ sinh kế lâu dài.",
-          "sourceIds": [
             "delta-policy",
+            "redriver-region",
             "climate-risk"
           ],
-          "id": "geo9-chude-87-t3"
+          "subtopics": [
+            {
+              "title": "a) Một số nét đặc sắc ở châu thổ sông Hồng",
+              "body": "Làng xã, nghề trồng lúa nước, nghề thủ công, đình làng, lễ hội và nhiều loại hình nghệ thuật thể hiện đời sống cộng đồng. Sự gắn bó với đồng ruộng, dòng sông và quá trình trị thuỷ góp phần tạo bản sắc vùng.",
+              "summary": "Làng xã, lúa nước, nghề thủ công và lễ hội là những nét nổi bật.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "redriver-region",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "b) Một số nét đặc sắc ở châu thổ sông Cửu Long",
+              "body": "Sông, kênh rạch gắn với đi lại, chợ nổi, sinh kế và ẩm thực. Giao lưu giữa các cộng đồng tạo sự đa dạng văn hoá; đờn ca tài tử và những sinh hoạt sông nước là ví dụ tiêu biểu.",
+              "summary": "Văn hoá sông nước và giao lưu nhiều cộng đồng tạo bản sắc châu thổ.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "redriver-region",
+                "climate-risk"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "geo9-chude-87-sgk-2",
+          "title": "Biến đổi khí hậu ở châu thổ sông Hồng và châu thổ sông Cửu Long",
+          "headingLabel": "2. Biến đổi khí hậu ở châu thổ sông Hồng và châu thổ sông Cửu Long",
+          "body": "Hai châu thổ thấp, đông dân và có nhiều hoạt động kinh tế nên nhạy cảm với thay đổi khí hậu, nước và môi trường.",
+          "summary": "Biến đổi khí hậu tác động tới sinh kế, không gian sống và di sản.",
+          "sourceIds": [
+            "g9-kntt",
+            "delta-policy",
+            "redriver-region",
+            "climate-risk"
+          ],
+          "subtopics": [
+            {
+              "title": "a) Biểu hiện",
+              "body": "Nhiệt độ tăng, biến động mưa và hiện tượng cực đoan, nước biển dâng làm thay đổi điều kiện tự nhiên. Mức độ biểu hiện khác nhau giữa nơi, mùa và từng châu thổ.",
+              "summary": "Cần nhận biết nóng lên, thay đổi mưa, cực đoan và nước biển dâng.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "redriver-region",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "b) Tác động đối với phát triển kinh tế–xã hội",
+              "body": "Ngập, thiếu nước hoặc mặn ảnh hưởng trồng trọt, thuỷ sản, giao thông, hạ tầng và đời sống. Không gian sinh hoạt, di tích và các thực hành văn hoá gắn môi trường cũng có thể chịu tác động.",
+              "summary": "Tác động lan tới sản xuất, đời sống và không gian văn hoá.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "redriver-region",
+                "climate-risk"
+              ]
+            },
+            {
+              "title": "c) Biện pháp ứng phó",
+              "body": "Điều chỉnh mùa vụ, tiết kiệm và quản lí nước, bảo vệ rừng ven biển, phục hồi hệ sinh thái, nâng hạ tầng chống chịu giúp thích ứng. Giảm phát thải, sử dụng năng lượng hiệu quả góp phần giảm nhẹ; cộng đồng cần tham gia giữ gìn di sản, sinh kế.",
+              "summary": "Kết hợp thích ứng, giảm nhẹ và bảo vệ sinh kế, văn hoá cộng đồng.",
+              "sourceIds": [
+                "g9-kntt",
+                "delta-policy",
+                "redriver-region",
+                "climate-risk"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Cảnh quan châu thổ do tự nhiên và con người.",
-        "So sánh châu thổ cần cùng cơ sở dữ liệu.",
-        "Giữ hệ sinh thái hỗ trợ sinh kế lâu dài."
+        "Môi trường sông nước và cư dân tạo bản sắc văn hoá mỗi châu thổ.",
+        "Biến đổi khí hậu ảnh hưởng sản xuất, đời sống và không gian văn hoá.",
+        "Ứng phó cần kết hợp môi trường, sinh kế và cộng đồng."
       ],
       "application": {
-        "title": "So sánh một thách thức",
-        "text": "Chọn vấn đề nước hoặc đất; nêu một biểu hiện ở mỗi châu thổ từ nguồn có năm và một giải pháp phù hợp, tránh xếp hạng thiếu căn cứ.",
+        "title": "Địa lí gắn với văn hoá",
+        "text": "Vì sao sự thay đổi dòng nước hoặc phương tiện đi lại có thể ảnh hưởng một sinh hoạt văn hoá như chợ nổi? Nêu cách giữ giá trị văn hoá mà vẫn thích ứng điều kiện mới.",
         "sourceIds": [
+          "g9-kntt",
           "delta-policy",
-          "redriver-region"
+          "redriver-region",
+          "climate-risk"
         ]
+      },
+      "textbookAlignment": {
+        "status": "verified_outline",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "note": "Đã đối chiếu đủ 2 mục lớn và các nhánh của chủ đề chung SGK tr.225–228, khôi phục nội dung văn hoá bị thiếu trong bản soạn cũ. Bản tóm tắt tập trung địa lí văn hoá, sinh kế và môi trường.",
+        "checkedAt": "2026-11-08"
       }
     },
     {
       "lessonId": "geo9-chude-88",
-      "overview": "Bài bổ trợ theo kế hoạch giáo viên, tập trung kiến thức địa lí–pháp lí nền tảng; không phải Chủ đề chung 3 của mục lục SGK điện tử đã đối chiếu.",
+      "overview": "Bài bổ trợ giúp em phân biệt các quyền trên biển và hiểu trách nhiệm sử dụng thông tin, bảo vệ môi trường, giữ gìn lợi ích hợp pháp của Việt Nam.",
       "objectives": [
-        "Phân biệt các nhóm quyền trên biển",
-        "Đánh giá thông tin bản đồ",
-        "Liên hệ trách nhiệm công dân"
+        "Phân biệt các vùng biển và quyền cơ bản.",
+        "Đọc bản đồ biển đảo có căn cứ.",
+        "Nêu trách nhiệm phù hợp lứa tuổi."
       ],
       "topics": [
         {
-          "title": "Quyền gắn với vùng biển",
-          "body": "Lãnh hải gắn với chủ quyền quốc gia theo pháp luật quốc tế; vùng đặc quyền kinh tế có chế độ quyền chủ quyền, quyền tài phán và nghĩa vụ riêng. Quyền chủ quyền về tài nguyên không đồng nghĩa loại bỏ mọi quyền hàng hải hợp pháp khác; thềm lục địa liên quan đáy và lòng đất dưới biển.",
-          "summary": "Các vùng biển có chế độ pháp lí khác nhau.",
+          "id": "geo9-chude-88-sgk-1",
+          "title": "Phân biệt các vùng biển và các quyền",
+          "headingLabel": "1. Phân biệt các vùng biển và các quyền",
+          "body": "Nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa có phạm vi, chế độ pháp lí khác nhau. Chủ quyền không đồng nhất với quyền chủ quyền và quyền tài phán. Phân biệt đúng giúp hiểu vì sao hoạt động ở những vùng biển khác nhau chịu các quy định khác nhau.",
+          "summary": "Phạm vi vùng biển và chế độ pháp lí cần được phân biệt.",
           "sourceIds": [
             "sea-law",
             "unclos-2",
-            "unclos-5"
-          ],
-          "id": "geo9-chude-88-t1"
+            "unclos-5",
+            "marine-policy"
+          ]
         },
         {
-          "title": "Thông tin và bản đồ",
-          "body": "Đường cơ sở, giới hạn vùng biển và đường phân định là những nội dung cần đọc theo nguồn chính thức cùng chú giải. Khoảng cách từ đường cơ sở trong bài tập chỉ minh hoạ khái niệm; không tự vẽ ranh giới thực tế hoặc xác định chủ quyền lãnh thổ từ một sơ đồ giản lược.",
-          "summary": "Sơ đồ minh hoạ không xác lập ranh giới thật.",
+          "id": "geo9-chude-88-sgk-2",
+          "title": "Đọc thông tin và bản đồ biển đảo",
+          "headingLabel": "2. Đọc thông tin và bản đồ biển đảo",
+          "body": "Trên bản đồ, nhận biết đường cơ sở, đảo, quần đảo và những đường phân định được thể hiện. Khi học, dùng bản đồ có nguồn, đúng mục đích; tên gọi và đường vẽ phải được hiểu trong bối cảnh pháp lí, địa lí, không suy ra thêm từ một hình minh hoạ.",
+          "summary": "Đọc đúng chú giải, phạm vi và mục đích của bản đồ.",
           "sourceIds": [
             "sea-law",
-            "unclos-5"
-          ],
-          "id": "geo9-chude-88-t2"
+            "unclos-2",
+            "unclos-5",
+            "marine-policy"
+          ]
         },
         {
-          "title": "Bảo vệ lợi ích hợp pháp",
-          "body": "Hiểu pháp luật, kiểm chứng thông tin, bảo vệ môi trường và trân trọng sinh kế cộng đồng biển là hành động phù hợp với học sinh. Phát triển kinh tế, hợp tác và giải quyết bất đồng hoà bình trên cơ sở luật quốc tế giúp duy trì lợi ích bền vững và ổn định.",
-          "summary": "Trách nhiệm bảo vệ biển gắn với hành động có căn cứ.",
+          "id": "geo9-chude-88-sgk-3",
+          "title": "Trách nhiệm phù hợp với học sinh",
+          "headingLabel": "3. Trách nhiệm phù hợp với học sinh",
+          "body": "Tìm hiểu kiến thức có căn cứ, tôn trọng pháp luật, sử dụng bản đồ đúng và không lan truyền thông tin sai lệch là những việc phù hợp. Giảm rác thải, bảo vệ cảnh quan, hệ sinh thái và tìm hiểu đời sống cư dân biển đảo góp phần giữ gìn nguồn lực, sinh kế.",
+          "summary": "Hiểu đúng, chia sẻ có trách nhiệm và bảo vệ môi trường biển.",
           "sourceIds": [
+            "sea-law",
+            "unclos-2",
+            "unclos-5",
             "marine-policy"
-          ],
-          "id": "geo9-chude-88-t3"
+          ]
         }
       ],
       "takeaways": [
-        "Các vùng biển có chế độ pháp lí khác nhau.",
-        "Sơ đồ minh hoạ không xác lập ranh giới thật.",
-        "Trách nhiệm bảo vệ biển gắn với hành động có căn cứ."
+        "Các vùng biển có phạm vi và chế độ pháp lí khác nhau.",
+        "Bản đồ cần được đọc đúng chú giải, nguồn và mục đích.",
+        "Trách nhiệm học sinh gắn với hiểu đúng và bảo vệ môi trường."
       ],
       "application": {
-        "title": "Kiểm chứng thông điệp",
-        "text": "Đọc một thông điệp về biển; chỉ ra khái niệm pháp lí được dùng và nguồn chính thức cần đối chiếu trước khi chia sẻ.",
+        "title": "Hai việc cụ thể",
+        "text": "Nêu một hành động giảm tác động môi trường biển và một cách sử dụng thông tin biển đảo có trách nhiệm.",
         "sourceIds": [
           "sea-law",
+          "unclos-2",
+          "unclos-5",
           "marine-policy"
         ]
+      },
+      "textbookAlignment": {
+        "status": "supplement",
+        "sourceIds": [
+          "sea-law",
+          "unclos-2",
+          "unclos-5",
+          "marine-policy"
+        ],
+        "note": "Học liệu bổ trợ theo kế hoạch giáo viên, không coi là Chủ đề chung 3 của SGK9 đã đối chiếu. Nguồn pháp lí chỉ phục vụ kiến thức nền, không thay thế việc đọc văn bản chính thức trong trường hợp cụ thể.",
+        "checkedAt": "2026-11-08"
       }
     }
   ],
@@ -1914,31 +3358,31 @@
       ]
     },
     {
-      "id": "g9-mcq-015",
+      "id": "g9-mcq-015-sgk2",
       "lessonIds": [
         "geo9-b09"
       ],
-      "question": "Khi so sánh quy mô trung tâm công nghiệp trên bản đồ, bước nào cần làm trước?",
+      "question": "Trong Bài 9, để xác định khu công nghiệp và khu công nghệ cao trên bản đồ, em cần làm gì trước?",
       "options": [
         {
           "id": "A",
-          "text": "Tự quy mọi đường kính vòng tròn thành tỉ lệ sản lượng"
+          "text": "Xem mọi kí hiệu công nghiệp là cùng một hình thức tổ chức"
         },
         {
           "id": "B",
-          "text": "Chỉ đếm số chữ trong tên trung tâm"
+          "text": "Dùng diện tích toàn tỉnh để thay cho vị trí khu công nghiệp"
         },
         {
           "id": "C",
-          "text": "Đọc quy ước quy mô trong bảng chú giải"
+          "text": "Đọc chú giải để phân biệt kí hiệu hai hình thức tổ chức"
         },
         {
           "id": "D",
-          "text": "Dùng diện tích tỉnh thay giá trị sản xuất"
+          "text": "Chỉ dựa vào độ dài tên địa phương để nhận xét"
         }
       ],
       "answer": "C",
-      "explanation": "Kí hiệu có thể phân cấp hoặc theo diện tích, nên phải theo đúng chú giải để so sánh.",
+      "explanation": "Chú giải cho biết kí hiệu khu công nghiệp và khu công nghệ cao; từ đó mới xác định đúng vị trí và ghi tên, địa phương theo bản đồ. Bài không còn yêu cầu so sánh quy mô trung tâm công nghiệp.",
       "sourceIds": [
         "g9-kntt"
       ]

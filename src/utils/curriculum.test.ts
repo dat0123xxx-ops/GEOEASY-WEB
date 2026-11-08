@@ -67,22 +67,23 @@ test('getGradeCurriculum returns verified data with bookSeries and status notice
   assert.equal(formatGradeTitle(6), 'Địa lí Lớp 6');
 });
 
-test('curriculum dataset has exactly 195 lessons with correct distribution across grades', () => {
+test('curriculum dataset has exactly 196 lessons with correct distribution across grades', () => {
   const allLessons = getAllLessons();
-  assert.equal(allLessons.length, 195, 'Total lessons must be exactly 195');
+  assert.equal(allLessons.length, 196, 'Total lessons must be exactly 196');
 
-  const expectedCounts = { 6: 31, 7: 20, 8: 14, 9: 24, 10: 40, 11: 31, 12: 35 };
+  const expectedCounts = { 6: 31, 7: 21, 8: 14, 9: 24, 10: 40, 11: 31, 12: 35 };
   for (const [gradeStr, expected] of Object.entries(expectedCounts)) {
     const g = Number(gradeStr) as GradeNumber;
     const lessons = getLessonsByGrade(g);
     assert.equal(lessons.length, expected, `Grade ${g} must have exactly ${expected} items`);
   }
 
-  // Grade 10 neutral group test
+  // Student textbook chapter groups replace the former neutral list.
   const g10Groups = getChapterGroupsByGrade(10);
-  assert.equal(g10Groups.length, 1);
-  assert.equal(g10Groups[0].title, 'Danh sách bài học');
-  assert.equal(g10Groups[0].isNeutralGroup, true);
+  assert.equal(g10Groups.length, 14);
+  assert.equal(g10Groups[0].title, 'MỘT SỐ VẤN ĐỀ CHUNG');
+  assert.ok(g10Groups.every(group=>!group.isNeutralGroup));
+  assert.equal(g10Groups.flatMap(group=>group.lessons).length,40);
 
   // Grade 11 notice test
   const notice11 = getGradeNotice(11);
@@ -125,13 +126,13 @@ test('curriculum dataset has exactly 195 lessons with correct distribution acros
   assert.equal(simulationLessons[0].id, 'geo6-b01');
   assert.equal(simulationLessons[0].simulationId, 'trai-dat-3d');
 
-  // Verify all 195 IDs are unique
+  // Verify all 196 IDs are unique
   const idSet = new Set(allLessons.map((l) => l.id));
-  assert.equal(idSet.size, 195, 'All 195 IDs must be strictly unique');
+  assert.equal(idSet.size, 196, 'All 196 IDs must be strictly unique');
 
-  // Verify general topics in Grades 7, 8, 9 (1 in Grade 7, 2 in Grade 8, 3 in Grade 9)
+  // Six textbook common topics and one separate teacher-plan supplement.
   const generalTopics = allLessons.filter((l) => l.contentType === 'general_topic');
-  assert.equal(generalTopics.length, 6, 'There are 5 textbook general topics and 1 teacher-plan supplement');
+  assert.equal(generalTopics.length, 7, 'There are 6 textbook general topics and 1 teacher-plan supplement');
   for (const gt of generalTopics) {
     assert.ok([7, 8, 9].includes(gt.grade));
     assert.equal(gt.lessonNumber, null);
@@ -141,11 +142,12 @@ test('curriculum dataset has exactly 195 lessons with correct distribution acros
 
 
 test('grade9 catalog includes current urban topic and distinguishes the teacher supplement', () => {
-  assert.equal(getLessonById('geo9-b09')?.title, 'Thực hành: Xác định các trung tâm công nghiệp chính ở nước ta');
+  assert.equal(getLessonById('geo9-b09')?.title, 'Thực hành: Xác định một số hình thức tổ chức lãnh thổ công nghiệp ở nước ta');
   assert.equal(getLessonById('geo9-b16')?.title, 'Vùng Duyên hải Nam Trung Bộ và Tây Nguyên');
   assert.equal(getLessonById('geo9-chude-do-thi')?.catalogRole, 'textbook');
   assert.equal(getLessonById('geo9-chude-88')?.catalogRole, 'supplement');
   const groups = getChapterGroupsByGrade(9);
   assert.equal(groups.filter(group => group.isGeneralTopic).flatMap(group => group.lessons).length, 2);
   assert.ok(groups.find(group => group.lessons.some(lesson => lesson.id === 'geo9-chude-88'))?.title.includes('BỔ TRỢ'));
+  assert.equal(getLessonById('geo7-chude-do-thi')?.title,'Chủ đề 2. Đô thị: Lịch sử và hiện tại');
 });

@@ -22,7 +22,7 @@ import {
 } from '../../utils/curriculum';
 import { LEVEL_METADATA } from '../../content/curriculumData';
 import { ContentType } from '../../types';
-import { isLessonAuthored, getGradeContentStats } from '../../content/contentIndex';
+import { isLessonAuthored, getGradeContentStats, getLessonOutlineStatus } from '../../content/contentIndex';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
   const isPractice = title?.toLowerCase().includes('thực hành');
@@ -187,7 +187,7 @@ export const GradePage: React.FC = () => {
 
         </div>
 
-        <div className="ge-review-promo ge-grade-review-promo"><div><div className="ge-eyebrow">NỘI DUNG & ÔN TẬP LỚP {curriculum.grade}</div><h2>{contentStats.lessons} bản biên soạn · chờ giáo viên duyệt</h2><p>{contentStats.mcq} câu 4 lựa chọn · {contentStats.cases} cụm dữ kiện đúng–sai. Học chi tiết hoặc ghi nhớ nhanh, rồi chọn phạm vi để tự kiểm tra.</p></div><Link to={`/on-tap?lop=${curriculum.grade}`} className="ge-button ge-button-primary">Ôn giữa kỳ / cuối kỳ<ArrowRight size={16} /></Link></div>
+        <div className="ge-review-promo ge-grade-review-promo"><div><div className="ge-eyebrow">NỘI DUNG & ÔN TẬP LỚP {curriculum.grade}</div><h2>Học từng mục, nắm ý chính, rồi tự kiểm tra.</h2><p>{contentStats.lessons} bài đọc · {contentStats.mcq} câu 4 lựa chọn · {contentStats.cases} cụm dữ kiện đúng–sai. Có chế độ học chi tiết và ghi nhớ nhanh.</p><p>{contentStats.verifiedOutlines??0} dàn ý bài đã đối chiếu SGK điện tử. Nội dung biên soạn vẫn chờ giáo viên duyệt.</p></div><Link to={`/on-tap?lop=${curriculum.grade}`} className="ge-button ge-button-primary">Ôn giữa kỳ / cuối kỳ<ArrowRight size={16} /></Link></div>
         {/* Curriculum Chapters and Lessons Section */}
         <div className="space-y-8">
           
@@ -203,9 +203,7 @@ export const GradePage: React.FC = () => {
                 </span>
               </div>
               <p className="text-sm text-[#607284] dark:text-[#B1C6D6] mt-1">
-                {curriculum.grade === 10
-                  ? 'Danh mục các bài học thuộc chương trình Địa lí 10 (chưa đối chiếu tên chương trong SGK)'
-                  : 'Cấu trúc các chương, bài học và chủ đề theo kế hoạch giáo dục SGK Kết nối tri thức'}
+                Chọn bài để học theo từng mục, ghi nhớ và luyện tập.
               </p>
             </div>
             
@@ -337,7 +335,7 @@ export const GradePage: React.FC = () => {
                               </span>
                             ) : (
                               <span className="text-[11px] font-medium text-[#607284] dark:text-[#B1C6D6]">
-                                {lesson.catalogRole === 'supplement' ? 'Học liệu bổ trợ' : isLessonAuthored(lesson.id) ? 'Đã biên soạn · chờ duyệt' : 'Đang biên soạn'}
+                                {lesson.catalogRole === 'supplement' ? 'Học liệu bổ trợ' : getLessonOutlineStatus(lesson.id)==='verified_outline' ? 'Đề mục đã đối chiếu SGK' : isLessonAuthored(lesson.id) ? 'Đề mục đang đối chiếu' : 'Đang biên soạn'}
                               </span>
                             )}
                           </div>
@@ -349,7 +347,7 @@ export const GradePage: React.FC = () => {
 
                           {/* Lesson Source Footnote */}
                           <div className="text-[11px] text-[#607284]/80 dark:text-[#B1C6D6]/70 truncate">
-                            Nguồn: {lesson.source}
+                            {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · chờ giáo viên duyệt'}
                           </div>
 
                         </div>
