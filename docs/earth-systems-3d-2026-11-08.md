@@ -2,6 +2,8 @@
 
 Ngày cập nhật: 08/11/2026. Mục tiêu: để học sinh quan sát đúng mô hình cần cho bài đang học, có thể mở ngay trong bài hoặc đi vào không gian 3D riêng và quay lại bài.
 
+Tiếp nối: [cải thiện luồng quay lại bài, nhớ lựa chọn và xem rộng](earth-learning-flow-2026-11-08.md). Chế độ xem rộng mới thay cho Fullscreen API được mô tả trong phần kiểm chứng lịch sử bên dưới.
+
 ## Kết quả
 
 - Thư viện: /thu-vien-3d. Phòng 3D: /mo-hinh-3d/trai-dat?modun=structure (hoặc spheres, plates).

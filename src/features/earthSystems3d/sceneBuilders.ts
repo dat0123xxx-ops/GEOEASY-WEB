@@ -3,14 +3,11 @@ import {LineSegments2} from 'three/examples/jsm/lines/LineSegments2.js';
 import {LineSegmentsGeometry} from 'three/examples/jsm/lines/LineSegmentsGeometry.js';
 import {LineMaterial} from 'three/examples/jsm/lines/LineMaterial.js';
 import {EARTH_LAYERS,NATURAL_SPHERES,PLATE_LABELS,BOUNDARY_TYPES} from '../../content/earthSystems';
-import {BoundaryKind,EarthGeoData,EarthModuleId,SphereId} from '../../types/earthSystems';
+import {BoundaryKind,EarthGeoData,EarthSceneState,SphereId} from '../../types/earthSystems';
 import {boundaryPose,globeArc,globePoint} from '../../utils/earthSystems';
 import {createGlobeGeometry,createSectionCap,makeLandTexture} from './geometry';
 
-export interface EarthSceneState {
-  module:EarthModuleId; selected:string; cutaway:boolean; peel:number;
-  spheres:SphereId[]; interaction:string; plateView:'globe'|'contact'; boundary:BoundaryKind|'all'; progress:number;
-}
+export type {EarthSceneState} from '../../types/earthSystems';
 export interface SceneLabel {id:string;name:string;point:THREE.Vector3;number?:number;onGlobe?:boolean;normal?:THREE.Vector3;}
 export interface BuiltScene {root:THREE.Group;labels:SceneLabel[];wideLines:LineMaterial[];}
 const material=(color:string)=>new THREE.MeshStandardMaterial({color,roughness:.72,metalness:.03});

@@ -1,19 +1,15 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import {anchorId,waitForSection} from '../../utils/sectionNavigation';
 
 export const ScrollToTop = () => {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
 
   useEffect(() => {
-    if (hash) {
-      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
-      if (target) {
-        target.scrollIntoView({ behavior: document.documentElement.dataset.geMotion === 'reduced' ? 'instant' : 'smooth', block: 'start' });
-        return;
-      }
-    }
+    const id=anchorId(hash);
+    if(id)return waitForSection(id);
     window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [pathname, hash]);
+  }, [pathname, hash, hash?key:undefined]);
 
   return null;
 };

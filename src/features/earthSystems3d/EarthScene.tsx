@@ -49,7 +49,8 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
       camera.position.copy(direction.normalize().multiplyScalar(Math.min(distance,16)));controls.target.set(0,0,0);controls.update();requestDraw();
     };
     runtime.current={scene,camera,renderer,software,controls,built:null,requestDraw,reset};
-    const resize=()=>{const width=container.clientWidth,height=container.clientHeight;if(!width||!height)return;camera.aspect=width/height;camera.updateProjectionMatrix();renderer.setSize(width,height);runtime.current?.built?.wideLines.forEach(material=>material.resolution.set(width,height));requestDraw();};
+    let previousFit=0;
+    const resize=()=>{const width=container.clientWidth,height=container.clientHeight;if(!width||!height)return;camera.aspect=width/height;const nextFit=Math.min(6.55/Math.min(1,camera.aspect),16);if(previousFit&&camera.position.length())camera.position.setLength(THREE.MathUtils.clamp(camera.position.length()*nextFit/previousFit,controls.minDistance,controls.maxDistance));previousFit=nextFit;camera.updateProjectionMatrix();controls.update();renderer.setSize(width,height);runtime.current?.built?.wideLines.forEach(material=>material.resolution.set(width,height));requestDraw();};
     const observer=new ResizeObserver(resize);observer.observe(container);resize();reset();
     const intersectObserver=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;if(visible)requestDraw();},{rootMargin:'80px'});intersectObserver.observe(container);
     const visibility=()=>requestDraw();document.addEventListener('visibilitychange',visibility);

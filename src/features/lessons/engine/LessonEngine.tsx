@@ -43,6 +43,7 @@ import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
 import { useFeedback } from '../../../components/ui/InteractionFeedback';
 import { LessonLearningPath, LessonVisualLearning } from '../visuals/LessonVisualLearning';
+import {revealAndFocusSection,SECTION_NAVIGATED} from '../../../utils/sectionNavigation';
 import { LessonEarthModules } from '../../earthSystems3d/LessonEarthModules';
 import { getEarthModulesForLesson } from '../../../content/earthSystems';
 
@@ -77,7 +78,7 @@ function getOverallStatusBadge(status: ContentReviewStatus) {
 }
 
 export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
-  const { notify, reducedMotion } = useFeedback();
+  const { notify } = useFeedback();
   const curriculum = getGradeCurriculum(lesson.grade);
   const levelMeta = LEVEL_METADATA[curriculum.level];
   const gradeNotice = getGradeNotice(lesson.grade);
@@ -120,13 +121,17 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
     setActiveSectionId(elementId);
     const el = document.getElementById(elementId);
     if (el) {
-      if (el instanceof HTMLDetailsElement) el.open=true;
-      if(elementId==='section-references') el.querySelector('details')?.setAttribute('open','');
-      el.setAttribute('tabindex','-1');
-      el.focus({preventScroll:true});
-      el.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'start' });
+      revealAndFocusSection(el);
     }
   };
+  useEffect(()=>{
+    const update=(event:Event)=>{
+      const id=(event as CustomEvent<{id:string}>).detail?.id;if(!id)return;
+      if(id==='section-earth-model')setActiveSectionId('section-earth-systems');
+      else if(lesson.sections.some(section=>`section-${section.id}`===id)||['section-objectives','section-earth-systems','section-visual-learning','section-simulation','section-activities','section-references'].includes(id))setActiveSectionId(id);
+    };
+    document.addEventListener(SECTION_NAVIGATED,update);return()=>document.removeEventListener(SECTION_NAVIGATED,update);
+  },[lesson.lessonId]);
 
   // Find previous and next lesson within the same grade
   const gradeLessons = getLessonsByGrade(lesson.grade);
