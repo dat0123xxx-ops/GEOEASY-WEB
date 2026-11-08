@@ -4,6 +4,8 @@ Ngày cập nhật: 08/11/2026. Mục tiêu: để học sinh quan sát đúng m
 
 Tiếp nối: [cải thiện luồng quay lại bài, nhớ lựa chọn và xem rộng](earth-learning-flow-2026-11-08.md). Chế độ xem rộng mới thay cho Fullscreen API được mô tả trong phần kiểm chứng lịch sử bên dưới.
 
+Bổ sung tiếp theo: [tạo núi và hệ quả chuyển động mảng](mountain-building-2026-11-08.md), mở rộng phần thử tiếp xúc thành bốn cơ chế có thanh tua/phát và câu tự luyện riêng.
+
 ## Kết quả
 
 - Thư viện: /thu-vien-3d. Phòng 3D: /mo-hinh-3d/trai-dat?modun=structure (hoặc spheres, plates).

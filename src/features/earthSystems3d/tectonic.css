@@ -1,0 +1,63 @@
+@layer components {
+  .ge-earth-panel.has-tectonic .ge-earth-view-frame .ge-earth-scene { height:min(43dvh,430px); min-height:300px; }
+  .ge-earth-panel.has-tectonic .ge-earth-view-frame { scroll-margin-top:105px; }
+  .ge-earth-view-switch { margin:0 0 18px; }
+  .ge-earth-view-switch button { display:flex; align-items:center; justify-content:center; gap:8px; }
+  .ge-tectonic-choose { margin:2px 0 22px; }
+  .ge-tectonic-choose>div:first-child { display:flex; align-items:center; gap:9px; color:var(--ge-teal); font-size:9px; letter-spacing:.08em; margin-bottom:12px; }
+  .ge-tectonic-scenarios { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; }
+  .ge-tectonic-scenarios button { display:grid; grid-template-columns:auto 1fr; align-content:center; column-gap:9px; row-gap:5px; padding:14px; text-align:left; border:1px solid var(--color-border); border-radius:12px; background:var(--color-bg); transition:background .18s,border-color .18s; }
+  .ge-tectonic-scenarios button>span { grid-row:span 2; font-size:10px; color:var(--ge-teal); padding-top:3px; }
+  .ge-tectonic-scenarios strong { font-size:12px; font-weight:650; line-height:1.7; color:var(--color-heading); }
+  .ge-tectonic-scenarios small { font-size:9px; line-height:1.8; color:var(--color-muted); }
+  .ge-tectonic-scenarios button[aria-pressed="true"] { background:var(--ge-tint); border-color:var(--ge-teal); box-shadow:inset 0 0 0 1px var(--ge-teal); }
+  .ge-tectonic-scenarios button:hover { border-color:var(--ge-teal); }
+  .ge-tectonic-playback { border:1px solid var(--color-border); background:var(--color-bg); border-radius:14px; padding:16px; }
+  .ge-tectonic-playbar { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:12px; margin-bottom:18px; }
+  .ge-tectonic-playbar>.ge-button { font-size:11px; min-height:42px; }
+  .ge-tectonic-playbar>div { display:flex; align-items:center; gap:5px; }
+  .ge-tectonic-playbar>div>button { display:grid; place-items:center; width:37px; height:40px; border:1px solid var(--color-border); background:var(--color-surface); color:var(--ge-teal); border-radius:9px; }
+  .ge-tectonic-playback button:disabled { opacity:.4; cursor:default; }
+  .ge-tectonic-playback label { display:flex; align-items:center; justify-content:space-between; gap:10px; font-size:11px; font-weight:600; }
+  .ge-tectonic-playback input { width:100%; min-width:0; height:36px; accent-color:var(--ge-teal); }
+  .ge-tectonic-steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; margin:7px 0 13px; }
+  .ge-tectonic-steps button { display:flex; flex-direction:column; align-items:flex-start; gap:6px; padding:10px; min-height:65px; text-align:left; font-size:10px; line-height:1.8; color:var(--color-muted); border:1px solid var(--color-border); border-radius:9px; background:var(--color-surface); }
+  .ge-tectonic-steps button>span { display:grid; place-items:center; width:20px; height:20px; border-radius:50%; background:var(--ge-tint); color:var(--ge-teal); font-size:9px; }
+  .ge-tectonic-steps button[aria-current="step"] { color:var(--ge-teal); border-color:var(--ge-teal); background:var(--ge-tint); }
+  .ge-tectonic-steps button[aria-current="step"]>span { background:var(--ge-teal); color:var(--color-surface); }
+  .ge-tectonic-playback>p { color:var(--color-muted); font-size:10px; line-height:1.9; }
+  .ge-earth-inspector.is-tectonic-inspector { display:flex; flex-direction:column; gap:14px; }
+  .ge-tectonic-explanation h3 { color:var(--color-heading); font-size:19px; line-height:1.5; font-weight:650; margin:8px 0; }
+  .ge-tectonic-explanation>.ge-eyebrow { font-size:8px; letter-spacing:.07em; }
+  .ge-tectonic-explanation p,.ge-tectonic-stage-note p { font-size:12px; line-height:1.9; color:var(--color-muted); }
+  .ge-tectonic-explanation ul { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+  .ge-tectonic-explanation li { padding:5px 9px; border:1px solid var(--color-border); background:var(--ge-tint); border-radius:6px; color:var(--ge-teal); font-size:9px; line-height:1.7; }
+  .ge-tectonic-stage-note { padding:16px; border-radius:13px; background:var(--ge-tint); border:1px solid var(--color-border); width:100%; }
+  .ge-tectonic-stage-note>span { font-size:8px; letter-spacing:.08em; color:var(--ge-teal); }
+  .ge-tectonic-stage-note h4 { font-size:15px; line-height:1.6; font-weight:650; color:var(--ge-teal); margin:6px 0; }
+  .ge-tectonic-features { width:100%; }
+  .ge-tectonic-features h4 { font-size:10px; color:var(--color-muted); margin-bottom:9px; line-height:1.8; }
+  .ge-tectonic-features>div { display:flex; flex-direction:column; gap:6px; }
+  .ge-tectonic-features button { display:flex; align-items:center; gap:9px; padding:9px 10px; text-align:left; width:100%; min-height:42px; font-size:11px; line-height:1.8; border:1px solid var(--color-border); border-radius:9px; background:var(--color-bg); }
+  .ge-tectonic-features button>span { display:grid; place-items:center; width:22px; height:22px; flex-shrink:0; border-radius:50%; background:var(--ge-tint); color:var(--ge-teal); font-size:10px; }
+  .ge-tectonic-features button[aria-pressed="true"] { border-color:var(--ge-teal); background:var(--ge-tint); }
+  .ge-tectonic-feature-detail { padding:12px; margin-top:8px; border-left:2px solid var(--ge-teal); color:var(--color-heading); background:var(--ge-tint); font-size:11px; line-height:1.9; }
+  .ge-tectonic-key { display:flex; flex-wrap:wrap; gap:7px 12px; font-size:9px; line-height:1.7; color:var(--color-muted); }
+  .ge-tectonic-key>span { display:flex; align-items:center; gap:6px; }
+  .ge-tectonic-key i { display:block; width:9px; height:9px; border-radius:2px; }
+  .ge-tectonic-remember,.ge-tectonic-example,.ge-tectonic-common-note { font-size:10px; line-height:1.9; color:var(--color-muted); }
+  .ge-tectonic-example { color:var(--ge-teal); }
+  .ge-tectonic-common-note { padding:15px 17px; border:1px solid var(--color-border); border-radius:11px; background:var(--ge-tint); margin-top:22px; }
+  @media(max-width:640px){
+    .ge-tectonic-scenarios { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+    .ge-tectonic-scenarios button { padding:12px 10px; column-gap:6px; min-height:85px; }
+    .ge-tectonic-scenarios strong { font-size:11px; }
+    .ge-tectonic-scenarios small { font-size:9px; }
+    .ge-tectonic-playback { padding:13px; }
+    .ge-tectonic-steps { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .ge-tectonic-steps button { min-height:58px; }
+    .ge-tectonic-stage-note p,.ge-tectonic-explanation p { font-size:13px; }
+    .ge-tectonic-remember,.ge-tectonic-example,.ge-tectonic-feature-detail { font-size:11px; }
+    .ge-earth-model-tag { max-width:calc(100% - 30px); line-height:1.8; }
+  }
+}

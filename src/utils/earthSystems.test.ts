@@ -30,8 +30,8 @@ test('contact mechanisms separate, approach and slide without classifying unknow
   assert.deepEqual(boundaryPose('divergent',2),d1);assert.throws(()=>boundaryPose('other',.5));
 });
 test('all software fallback scenes build real 3D objects without a browser or a GPU',()=>{
-  const base:EarthSceneState={module:'structure',selected:'crust',cutaway:true,peel:0,spheres:['lithosphere','soil','hydrosphere','biosphere','atmosphere'],interaction:'rain',plateView:'globe',boundary:'all',progress:.5};
+  const base:EarthSceneState={module:'structure',selected:'crust',cutaway:true,peel:0,spheres:['lithosphere','soil','hydrosphere','biosphere','atmosphere'],interaction:'rain',plateView:'globe',boundary:'all',progress:.5,tectonicScenario:'collision',tectonicFeature:''};
   for(const module of ['structure','spheres','plates'] as const){const scene=buildEarthScene({...base,module},geography as EarthGeoData,true);assert.ok(scene.root.children.length>0);let vertices=0;scene.root.traverse(object=>{const geometry=(object as THREE.Mesh).geometry;if(geometry){const positions=geometry.getAttribute('position');vertices+=positions.count;assert.ok(Array.from(positions.array).every(Number.isFinite));}});assert.ok(vertices>100);disposeObject(scene.root);}
   const core=buildEarthScene({...base,peel:3},geography as EarthGeoData,true);assert.deepEqual(core.labels.map(label=>label.id),['inner-core']);disposeObject(core.root);
-  for(const boundary of ['convergent','divergent','transform'] as const){const scene=buildEarthScene({...base,module:'plates',plateView:'contact',boundary},geography as EarthGeoData,true);assert.ok(scene.root.children.length>=5);disposeObject(scene.root);}
+  for(const tectonicScenario of ['collision','subduction','divergent','transform'] as const){const scene=buildEarthScene({...base,module:'plates',plateView:'contact',tectonicScenario},geography as EarthGeoData,true);assert.ok(scene.root.children.length>=5);disposeObject(scene.root);}
 });

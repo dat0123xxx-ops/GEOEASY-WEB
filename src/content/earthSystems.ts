@@ -9,11 +9,18 @@ export const EARTH_SYSTEM_SOURCES=[
   {id:'nasa-systems',title:'NASA · Tương tác giữa các quyển',url:'https://mynasadata.larc.nasa.gov/basic-page/earth-system-interactions-background-information'},
   {id:'nasa-life',title:'NASA · Sinh quyển',url:'https://mynasadata.larc.nasa.gov/basic-page/about-biosphere'},
   {id:'natural-earth',title:'Natural Earth · Dữ liệu đất liền 1:110 triệu, public domain',url:'https://www.naturalearthdata.com/about/terms-of-use/'},
+  {id:'nps-collision',title:'NPS · Tạo núi do va chạm lục địa',url:'https://www.nps.gov/subjects/geology/plate-tectonics-collisional-mountain-ranges.htm'},
+  {id:'nps-subduction',title:'NPS · Đới hút chìm và dãy núi lửa',url:'https://www.nps.gov/subjects/geology/plate-tectonics-subduction-zones.htm'},
+  {id:'nps-transform',title:'NPS · Ranh giới trượt ngang',url:'https://www.nps.gov/subjects/geology/plate-tectonics-transform-plate-boundaries.htm'},
+  {id:'nps-rift',title:'NPS · Tách giãn lục địa, núi đứt gãy và thung lũng',url:'https://www.nps.gov/subjects/geology/plate-tectonics-divergent-plate-boundaries.htm'},
+  {id:'usgs-plate-motion',title:'USGS · Chuyển động mảng và các kiểu ranh giới',url:'https://pubs.usgs.gov/gip/dynamic/understanding.html'},
+  {id:'usgs-quake-science',title:'USGS · Cơ chế động đất',url:'https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes'},
+  {id:'usgs-quake-prediction',title:'USGS · Có thể dự báo chính xác động đất không?',url:'https://www.usgs.gov/faqs/can-you-predict-earthquakes'},
 ];
 export const EARTH_MODULES:EarthModuleInfo[]=[
   {id:'structure',name:'Cấu tạo Trái Đất',subtitle:'Mở mặt cắt, khám phá từ vỏ đến nhân.',notice:'Màu sắc quy ước. Bề dày lớp vỏ được phóng đại để dễ nhìn; mô hình không theo tỉ lệ chính xác.',reviewStatus:'in_review',sourceIds:['nasa-layers','usgs-interior','usgs-mantle']},
   {id:'spheres',name:'Các quyển tự nhiên',subtitle:'Quan sát đất, nước, không khí và sinh vật cùng tương tác.',notice:'Cảnh quan giả định, chỉ minh họa vùng gần bề mặt. Các quyển giao nhau, không phải năm lớp vỏ lồng kín quanh Trái Đất.',reviewStatus:'in_review',sourceIds:['nasa-systems','nasa-life','usgs-interior']},
-  {id:'plates',name:'Các mảng kiến tạo',subtitle:'Đọc ranh giới trên địa cầu và thử ba kiểu tiếp xúc.',notice:'Ranh giới từ dịch vụ USGS, dựa trên Bird (2003). Dữ liệu chi tiết hơn sơ đồ các mảng lớn trong SGK; không phải bản đồ dự báo động đất.',reviewStatus:'in_review',sourceIds:['usgs-plate','usgs-mantle','usgs-boundaries','natural-earth']},
+  {id:'plates',name:'Các mảng kiến tạo',subtitle:'Địa cầu, tạo núi và hệ quả chuyển động mảng.',notice:'Địa cầu dùng dữ liệu USGS; các mặt cắt minh họa cơ chế bằng màu và kích thước quy ước, không theo tỉ lệ hay thời gian thực.',reviewStatus:'in_review',sourceIds:['usgs-plate','usgs-mantle','usgs-boundaries','natural-earth','nps-collision','nps-subduction','nps-transform','nps-rift','usgs-plate-motion','usgs-quake-science','usgs-quake-prediction']},
 ];
 export const getEarthModule=(id:string|null|undefined)=>EARTH_MODULES.find(module=>module.id===id);
 
@@ -58,8 +65,8 @@ export const PLATE_LABELS=[
 export const EARTH_LESSON_MODULES:EarthLessonModule[]=[
   {lessonId:'geo6-b10',module:'structure',sectionIds:['geo6-b10-sgk-1'],focus:'crust',task:'Mở mặt cắt và đọc thứ tự ba lớp chính: vỏ, man-ti, nhân.'},
   {lessonId:'geo6-b10',module:'plates',sectionIds:['geo6-b10-sgk-2'],task:'Tìm một ranh giới mảng nằm dưới đại dương.'},
-  {lessonId:'geo6-b11',module:'plates',sectionIds:['geo6-b11-sgk-2'],task:'Quan sát cách hai mảng xô vào nhau và liên hệ với hiện tượng tạo núi.'},
-  {lessonId:'geo6-b12',module:'plates',sectionIds:['geo6-b12-sgk-1','geo6-b12-sgk-2'],task:'Liên hệ ranh giới mảng với hoạt động động đất và núi lửa.'},
+  {lessonId:'geo6-b11',module:'plates',sectionIds:['geo6-b11-sgk-2'],focus:'collision',task:'Tua mô phỏng va chạm lục địa: quan sát đá uốn nếp, vỏ dày lên và dãy núi hình thành.'},
+  {lessonId:'geo6-b12',module:'plates',sectionIds:['geo6-b12-sgk-1','geo6-b12-sgk-2'],focus:'subduction',task:'So sánh hút chìm tạo dãy núi lửa với trượt ngang có thể gây động đất.'},
   {lessonId:'geo6-b15',module:'spheres',sectionIds:['geo6-b15-sgk-2'],focus:'atmosphere',task:'Nhận biết phần không khí gần mặt đất và đọc lại các tầng khí quyển trong bài.'},
   {lessonId:'geo6-b19',module:'spheres',sectionIds:['geo6-b19-sgk-1','geo6-b19-sgk-2'],focus:'hydrosphere',task:'Theo dõi nước đi giữa không khí, mặt nước và đất.'},
   {lessonId:'geo6-b20',module:'spheres',sectionIds:['geo6-b20-sgk-2','geo6-b20-sgk-3'],focus:'hydrosphere',task:'Liên hệ nước mặt và nước trong đất với các dạng nước đã học.'},
@@ -69,7 +76,7 @@ export const EARTH_LESSON_MODULES:EarthLessonModule[]=[
   {lessonId:'geo10-b04',module:'structure',sectionIds:['geo10-b04-sgk-2'],focus:'crust',task:'Phân biệt lớp vỏ mỏng bên ngoài với các phần nằm sâu hơn.'},
   {lessonId:'geo10-b06',module:'structure',sectionIds:['geo10-b06-sgk-1'],focus:'mantle',task:'Giải thích vì sao thạch quyển không đồng nghĩa với vỏ Trái Đất.'},
   {lessonId:'geo10-b06',module:'plates',sectionIds:['geo10-b06-sgk-2'],task:'Đối chiếu ranh giới mảng và ba kiểu tiếp xúc.'},
-  {lessonId:'geo10-b07',module:'plates',sectionIds:['geo10-b07-sgk-1'],task:'Liên hệ chuyển động mảng với tác động của nội lực.'},
+  {lessonId:'geo10-b07',module:'plates',sectionIds:['geo10-b07-sgk-1'],focus:'collision',task:'Quan sát nén ép, uốn nếp và nâng địa hình; phân biệt với hút chìm tạo dãy núi lửa.'},
   {lessonId:'geo10-b08',module:'plates',sectionIds:['geo10-b08-sgk-2'],task:'Quan sát ranh giới rồi đối chiếu bản đồ động đất, núi lửa trong SGK. Các đường trên địa cầu là ranh giới mảng, không phải vị trí mọi trận động đất.'},
   {lessonId:'geo10-b09',module:'spheres',sectionIds:['geo10-b09-sgk-1'],focus:'atmosphere',task:'Phân biệt khí quyển với thủy quyển và sinh quyển.'},
   {lessonId:'geo10-b11',module:'spheres',sectionIds:['geo10-b11-sgk-1'],focus:'hydrosphere',task:'Chỉ ra các dạng nước và mối liên hệ với các quyển khác.'},

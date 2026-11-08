@@ -71,7 +71,7 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
   useEffect(()=>{runtime.current?.requestDraw();},[labels]);
   return <div className="ge-earth-scene" data-render-status={error?'error':ready?'ready':'loading'} data-renderer={backend}>
     <div className="ge-earth-canvas-host" ref={host}/>
-    {!error&&<div className="ge-earth-labels">{labels.map(label=><button type="button" key={label.id} ref={node=>{labelNodes.current[label.id]=node;}} className={`${label.onGlobe?'is-plate-label':''} ${state.selected===label.id?'is-selected':''}`} style={{visibility:'hidden'}} aria-label={`Chọn ${label.name}`} aria-pressed={state.selected===label.id} onClick={()=>onSelect(label.id)}>{label.number??label.name}</button>)}</div>}
+    {!error&&<div className="ge-earth-labels">{labels.map(label=>{const selected=(state.module==='plates'&&state.plateView==='contact'?state.tectonicFeature:state.selected)===label.id;return <button type="button" key={label.id} ref={node=>{labelNodes.current[label.id]=node;}} className={`${label.onGlobe?'is-plate-label':''} ${selected?'is-selected':''}`} style={{visibility:'hidden'}} aria-label={`Chọn ${label.name}`} aria-pressed={selected} onClick={()=>onSelect(label.id)}>{label.number??label.name}</button>;})}</div>}
     {!ready&&!error&&<p className="ge-earth-scene-loading" role="status">Đang dựng mô hình 3D…</p>}
     {error&&<div className="ge-earth-render-error" role="status"><strong>Mô hình 3D chưa sẵn sàng</strong><p>{error}</p><button type="button" onClick={()=>setAttempt(value=>value+1)}>Thử mở lại 3D</button></div>}
     <div className="ge-earth-drag-hint" aria-hidden="true">Kéo để xoay · Chụm để thu phóng</div>

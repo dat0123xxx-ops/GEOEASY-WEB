@@ -4,8 +4,9 @@ import {LineSegmentsGeometry} from 'three/examples/jsm/lines/LineSegmentsGeometr
 import {LineMaterial} from 'three/examples/jsm/lines/LineMaterial.js';
 import {EARTH_LAYERS,NATURAL_SPHERES,PLATE_LABELS,BOUNDARY_TYPES} from '../../content/earthSystems';
 import {BoundaryKind,EarthGeoData,EarthSceneState,SphereId} from '../../types/earthSystems';
-import {boundaryPose,globeArc,globePoint} from '../../utils/earthSystems';
+import {globeArc,globePoint} from '../../utils/earthSystems';
 import {createGlobeGeometry,createSectionCap,makeLandTexture} from './geometry';
+import {buildTectonicScene} from './tectonicScenes';
 
 export type {EarthSceneState} from '../../types/earthSystems';
 export interface SceneLabel {id:string;name:string;point:THREE.Vector3;number?:number;onGlobe?:boolean;normal?:THREE.Vector3;}
@@ -59,22 +60,6 @@ function buildSpheres(state:EarthSceneState,software:boolean):BuiltScene{
   emphasize(root,state.selected);return {root,labels,wideLines:[]};
 }
 
-function buildContacts(state:EarthSceneState):BuiltScene{
-  const root=new THREE.Group(),kind=state.boundary==='all'||state.boundary==='other'?'convergent':state.boundary,p=boundaryPose(kind,state.progress);
-  root.add(box(4,.6,2.1,'#966b57',0,-.7));
-  if(kind==='convergent'){
-    root.add(box(1.6,.28,2,'#4b9cba',p.leftX,.03),box(1.7,.38,2,'#77956e',p.rightX,.1));
-    const shape=new THREE.Shape();shape.moveTo(-.12,.02);shape.lineTo(.08,.02);shape.lineTo(.95,-p.depth);shape.lineTo(.78,-p.depth-.12);shape.closePath();
-    const slab=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:2,bevelEnabled:false}),material('#4b9cba'));slab.position.z=-1;root.add(slab);
-    const hill=new THREE.Mesh(new THREE.ConeGeometry(.32,.4,5),material('#a4af92'));hill.position.set(.65,.49,0);root.add(hill);
-    arrow(root,new THREE.Vector3(-1.55,.65,0),new THREE.Vector3(-.5,.65,0),'#a4e5e1');arrow(root,new THREE.Vector3(1.65,.75,0),new THREE.Vector3(.65,.75,0),'#d5e5bc');
-  }else{
-    root.add(box(1.5,.3,1.8,'#4b9cba',p.leftX,.04,p.leftZ),box(1.5,.3,1.8,'#77956e',p.rightX,.04,p.rightZ));
-    if(kind==='divergent'){arrow(root,new THREE.Vector3(-.45,.58,0),new THREE.Vector3(-1.45,.58,0),'#a4e5e1');arrow(root,new THREE.Vector3(.45,.58,0),new THREE.Vector3(1.45,.58,0),'#d5e5bc');arrow(root,new THREE.Vector3(0,-.48,0),new THREE.Vector3(0,.25,0),'#f2bb79');}
-    else{arrow(root,new THREE.Vector3(-.8,.58,-.5),new THREE.Vector3(-.8,.58,.6),'#a4e5e1');arrow(root,new THREE.Vector3(.8,.58,.5),new THREE.Vector3(.8,.58,-.6),'#d5e5bc');}
-  }
-  return {root,labels:[],wideLines:[]};
-}
 function coastlines(data:EarthGeoData,cutaway=false){
   const positions:number[]=[];
   for(const ring of data.land)for(let i=1;i<ring.length;i++){
@@ -84,7 +69,7 @@ function coastlines(data:EarthGeoData,cutaway=false){
   const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));return new THREE.LineSegments(geometry,new THREE.LineBasicMaterial({color:'#8ab4a5',linewidth:1,transparent:true,opacity:.7}));
 }
 function buildPlates(state:EarthSceneState,data:EarthGeoData,software:boolean):BuiltScene{
-  if(state.plateView==='contact')return buildContacts(state);
+  if(state.plateView==='contact')return buildTectonicScene(state,software);
   const root=new THREE.Group(),wideLines:LineMaterial[]=[],labels:SceneLabel[]=[],texture=software?null:makeLandTexture(data.land),surface=material(software?'#173c56':'#ffffff');surface.map=texture;const globe=new THREE.Mesh(createGlobeGeometry(2,-180,180,software?48:96,software?24:48),surface);globe.userData.occluder=true;root.add(globe);if(software)root.add(coastlines(data));
   const selected=PLATE_LABELS.find(plate=>plate.id===state.selected),grouped=new Map<string,number[]>();
   for(const boundary of data.boundaries){

@@ -1,17 +1,22 @@
 import {BOUNDARY_TYPES,EARTH_LAYERS,NATURAL_SPHERES,PLATE_LABELS,SPHERE_INTERACTIONS} from '../content/earthSystems';
 import {EarthModuleId,EarthSceneState,SphereId} from '../types/earthSystems';
+import {getTectonicScenario} from '../content/tectonicProcesses';
 
 const VERSION=1;
 type SessionStore=Pick<Storage,'getItem'|'setItem'|'removeItem'>;
 const key=(module:EarthModuleId,lessonId?:string)=>`geoeasy_earth_observation_v1:${lessonId??'library'}:${module}`;
 const validSelection=(module:EarthModuleId,id:unknown)=>typeof id==='string'&&(module==='structure'?EARTH_LAYERS:module==='spheres'?NATURAL_SPHERES:PLATE_LABELS).some(part=>part.id===id);
 export function createEarthState(module:EarthModuleId,focus?:string):EarthSceneState{
-  return {module,selected:validSelection(module,focus)?focus!:module==='structure'?'crust':module==='spheres'?'atmosphere':'',cutaway:true,peel:0,spheres:NATURAL_SPHERES.map(item=>item.id),interaction:'',plateView:'globe',boundary:'all',progress:.45};
+  const process=module==='plates'?getTectonicScenario(focus):undefined;
+  return {module,selected:validSelection(module,focus)?focus!:module==='structure'?'crust':module==='spheres'?'atmosphere':'',cutaway:true,peel:0,spheres:NATURAL_SPHERES.map(item=>item.id),interaction:'',plateView:process?'contact':'globe',boundary:process?.boundary??'all',progress:process?0:.45,tectonicScenario:process?.id??'collision',tectonicFeature:''};
 }
 export function sanitizeEarthState(module:EarthModuleId,input:unknown,focus?:string):EarthSceneState{
   const initial=createEarthState(module,focus);
   if(!input||typeof input!=='object'||Array.isArray(input)||(input as EarthSceneState).module!==module)return initial;
   const raw=input as Partial<EarthSceneState>;
+  // Older saved contact views had one subduction scene for convergence.
+  const legacy=raw.plateView==='contact'?(raw.boundary==='divergent'?'divergent':raw.boundary==='transform'?'transform':'subduction'):initial.tectonicScenario;
+  const process=getTectonicScenario(raw.tectonicScenario)??getTectonicScenario(raw.tectonicScenario===undefined?legacy:initial.tectonicScenario)!;
   const state:EarthSceneState={...initial,
     selected:validSelection(module,raw.selected)?raw.selected!:module==='plates'&&raw.selected===''?'':initial.selected,
     cutaway:typeof raw.cutaway==='boolean'?raw.cutaway:initial.cutaway,
@@ -21,6 +26,8 @@ export function sanitizeEarthState(module:EarthModuleId,input:unknown,focus?:str
     plateView:raw.plateView==='contact'?'contact':'globe',
     boundary:raw.boundary==='all'||BOUNDARY_TYPES.some(item=>item.id===raw.boundary)?raw.boundary!:'all',
     progress:typeof raw.progress==='number'&&Number.isFinite(raw.progress)?Math.min(1,Math.max(0,raw.progress)):initial.progress,
+    tectonicScenario:process.id,
+    tectonicFeature:process.features.some(item=>item.id===raw.tectonicFeature)?raw.tectonicFeature!:'',
   };
   if(module==='structure'&&EARTH_LAYERS.findIndex(part=>part.id===state.selected)<state.peel)state.selected=EARTH_LAYERS[state.peel].id;
   if(state.plateView==='contact'&&(state.boundary==='all'||state.boundary==='other'))state.boundary='convergent';
