@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckCircle2, Circle, ListOrdered, Globe, HelpCircle, BookOpen, ChevronRight } from 'lucide-react';
+import { CheckCircle2, Circle, ListOrdered, Globe, HelpCircle, BookOpen, ChevronRight, MousePointer2 } from 'lucide-react';
 import { LessonSection, LearningActivity } from '../../../types/lessonEngine';
 
 interface TableOfContentsProps {
@@ -8,6 +8,7 @@ interface TableOfContentsProps {
   completedSectionIds: string[];
   activeSectionId?: string;
   hasSimulation?: boolean;
+  hasVisual?: boolean;
   onNavigateTo: (elementId: string) => void;
   className?: string;
 }
@@ -18,6 +19,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
   completedSectionIds,
   activeSectionId,
   hasSimulation,
+  hasVisual,
   onNavigateTo,
   className = ''
 }) => {
@@ -62,7 +64,9 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
           const isActive = activeSectionId === `section-${sec.id}`;
 
           return (
-            <li key={sec.id}>
+            <React.Fragment key={sec.id}>
+            {hasVisual&&sec.isApplication&&<li><button type="button" className="ge-toc-visual" aria-current={activeSectionId==='section-visual-learning'?'location':undefined} onClick={()=>onNavigateTo('section-visual-learning')}><MousePointer2 size={14}/><span>Quan sát để hiểu</span><ChevronRight size={13}/></button></li>}
+            <li>
               <button
                 type="button"
                 onClick={() => onNavigateTo(`section-${sec.id}`)}
@@ -83,6 +87,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
                 <ChevronRight size={13} className="shrink-0 opacity-60" />
               </button>
             </li>
+            </React.Fragment>
           );
         })}
 

@@ -2,6 +2,7 @@ import { LessonDetailContent, LessonReference } from '../types/lessonEngine';
 import { getLessonById, getGradeCurriculum } from '../utils/curriculum';
 import { getAuthoredLesson } from './learningContent';
 import { CONTENT_UPDATED_AT } from './contentIndex';
+import { getVisualLesson } from './visualLearning';
 
 const cache = new Map<string, LessonDetailContent>();
 const paragraphs = (text: string) => text.split(/\n\s*\n|\n/).map(part => part.trim()).filter(Boolean);
@@ -31,6 +32,7 @@ export function getLessonDetailContent(lessonId: string | undefined): LessonDeta
     lessonId:id,grade:item.grade,chapterId:group?.id || '',chapterTitle:item.group,title:item.title,subtitle:lesson.overview,
     objectives:lesson.objectives,reviewStatus:'in_review',contentUpdatedAt:CONTENT_UPDATED_AT,keyTakeaways:lesson.takeaways,
     textbookAlignment:lesson.textbookAlignment,
+    visualLearning:getVisualLesson(id),
     textbookLinks:refs.filter(source=>source.kind==='textbook'&&source.url&&lesson.textbookAlignment?.sourceIds.includes(source.id)).map(source=>({title:source.title,url:source.url!})),
     sources:[item.source],references,relatedSimulationIds:item.simulationId?[item.simulationId]:[],
     relatedAtlasIds:['geo7-b01','geo7-b05','geo7-b09'].includes(id)?['G01']:[],

@@ -1,0 +1,303 @@
+{
+  "date": "2026-11-08",
+  "phase": "visual-learning-v1",
+  "baseCommit": "8efc8fb8b699546289600c49df81eb12cc1dff77",
+  "reviewStatus": "in_review",
+  "modules": [
+    {
+      "lessonId": "geo6-b01",
+      "grade": 6,
+      "kind": "coordinates",
+      "title": "Một điểm, hai thành phần tọa độ",
+      "lead": "Thay đổi kinh độ và vĩ độ để quan sát vị trí, hướng và bán cầu.",
+      "sectionIds": [
+        "geo6-b01-sgk-1",
+        "geo6-b01-sgk-2"
+      ],
+      "syntheticLabel": "Lưới tọa độ minh họa · khoảng cách trên hình không biểu thị khoảng cách thực",
+      "prompt": "Điểm A có kinh độ 30°T, vĩ độ 15°N. A nằm ở những bán cầu nào?",
+      "hint": "T là Tây, N là Nam: A thuộc bán cầu Tây và bán cầu Nam. Kinh độ được đọc trước vĩ độ trong ví dụ này.",
+      "reviewStatus": "in_review",
+      "lessonTitle": "Hệ thống kinh, vĩ tuyến. Tọa độ địa lí",
+      "sections": [
+        {
+          "id": "geo6-b01-sgk-1",
+          "title": "1. Hệ thống kinh, vĩ tuyến",
+          "references": [
+            {
+              "title": "What is latitude?",
+              "url": "https://oceanservice.noaa.gov/facts/latitude.html"
+            },
+            {
+              "title": "What is longitude?",
+              "url": "https://oceanservice.noaa.gov/facts/longitude.html"
+            },
+            {
+              "title": "What is the Prime Meridian, and why is it in Greenwich?",
+              "url": "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b01-sgk-2",
+          "title": "2. Kinh độ, vĩ độ và toạ độ địa lí",
+          "references": [
+            {
+              "title": "What is latitude?",
+              "url": "https://oceanservice.noaa.gov/facts/latitude.html"
+            },
+            {
+              "title": "What is longitude?",
+              "url": "https://oceanservice.noaa.gov/facts/longitude.html"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo7-b01",
+      "grade": 7,
+      "kind": "europe",
+      "title": "Kết nối các đặc điểm tự nhiên châu Âu",
+      "lead": "Chọn một nhánh để xem đặc điểm và tìm mối liên hệ với những nhánh còn lại.",
+      "sectionIds": [
+        "geo7-b01-sgk-2"
+      ],
+      "prompt": "Vì sao miền ven Đại Tây Dương thường có mùa đông ôn hòa hơn vùng sâu trong nội địa?",
+      "hint": "Ảnh hưởng của biển góp phần điều hòa nhiệt độ. Khi giải thích một nơi cụ thể, cần kết hợp vị trí, gió, dòng biển và địa hình.",
+      "reviewStatus": "in_review",
+      "lessonTitle": "Vị trí địa lí, đặc điểm tự nhiên châu Âu",
+      "sections": [
+        {
+          "id": "geo7-b01-sgk-2",
+          "title": "2. Đặc điểm tự nhiên",
+          "references": [
+            {
+              "title": "Mission: Biomes",
+              "url": "https://science.nasa.gov/kids/earth/mission-biomes/"
+            },
+            {
+              "title": "What is a current?",
+              "url": "https://oceanservice.noaa.gov/facts/current.html"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+              "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo8-b05",
+      "grade": 8,
+      "kind": "climate",
+      "title": "Đọc nhiệt độ và lượng mưa theo tháng",
+      "lead": "Đối chiếu đường nhiệt độ, cột lượng mưa và hai trục đơn vị. Chọn tháng để đọc giá trị.",
+      "sectionIds": [
+        "geo8-b05-sgk-1"
+      ],
+      "syntheticLabel": "Số liệu giả định để luyện đọc biểu đồ · không đại diện trạm khí hậu thực",
+      "prompt": "Tìm tháng nóng nhất, tháng lạnh nhất và tính biên độ nhiệt năm.",
+      "hint": "Đọc nhiệt độ cao nhất và thấp nhất trên đường nhiệt độ, rồi lấy giá trị cao nhất trừ giá trị thấp nhất.",
+      "reviewStatus": "in_review",
+      "lessonTitle": "Thực hành: Đọc biểu đồ khí hậu",
+      "sections": [
+        {
+          "id": "geo8-b05-sgk-1",
+          "title": "Đọc biểu đồ khí hậu",
+          "references": [
+            {
+              "title": "Climate vs. Weather",
+              "url": "https://www.noaa.gov/jetstream/global/climate-vs-weather"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo9-b02",
+      "grade": 9,
+      "kind": "density",
+      "title": "Cùng số dân, mật độ có thể khác",
+      "lead": "Thay đổi số dân hoặc diện tích để thấy vì sao phải đọc cả hai đại lượng.",
+      "sectionIds": [
+        "geo9-b02-sgk-1"
+      ],
+      "syntheticLabel": "Hai địa bàn A và B giả định · không phải số liệu địa phương thực",
+      "prompt": "Mật độ dân số phụ thuộc vào số dân và diện tích như thế nào?",
+      "hint": "Mật độ = số dân ÷ diện tích. Cùng số dân, diện tích nhỏ hơn thì mật độ cao hơn; mật độ không tự quyết định loại hình quần cư.",
+      "reviewStatus": "in_review",
+      "lessonTitle": "Phân bố dân cư và các loại hình quần cư",
+      "sections": [
+        {
+          "id": "geo9-b02-sgk-1",
+          "title": "1. Phân bố dân cư",
+          "references": [
+            {
+              "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+              "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
+            },
+            {
+              "title": "Kết quả chủ yếu Điều tra dân số và nhà ở giữa kỳ thời điểm 01/4/2024",
+              "url": "https://www.nso.gov.vn/default/2024/12/ket-qua-chu-yeu-dieu-tra-dan-so-va-nha-o-giua-ky-thoi-diem-0-gio-01-4-2024/"
+            },
+            {
+              "title": "World Cities Report 2020",
+              "url": "https://unhabitat.org/sites/default/files/2020/10/wcr_2020_report.pdf"
+            },
+            {
+              "title": "Basic urban services",
+              "url": "https://unitac.un.org/en/basic-urban-services-0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b02",
+      "grade": 10,
+      "kind": "map_methods",
+      "title": "Một lược đồ, năm cách biểu hiện",
+      "lead": "Chuyển phương pháp và đọc chú giải để thấy mỗi cách trả lời một loại câu hỏi.",
+      "sectionIds": [
+        "geo10-b02-sgk-1",
+        "geo10-b02-sgk-2",
+        "geo10-b02-sgk-3",
+        "geo10-b02-sgk-4",
+        "geo10-b02-sgk-5"
+      ],
+      "syntheticLabel": "Lược đồ và số liệu giả định · không gắn với lãnh thổ thực",
+      "prompt": "Muốn thể hiện hướng vận chuyển hàng, em chọn phương pháp nào?",
+      "hint": "Chọn kí hiệu đường chuyển động. Đầu mũi tên chỉ hướng; độ rộng chỉ quy mô khi chú giải có quy định.",
+      "reviewStatus": "in_review",
+      "lessonTitle": "Phương pháp biểu hiện các đối tượng địa lí trên bản đồ",
+      "sections": [
+        {
+          "id": "geo10-b02-sgk-1",
+          "title": "1. Phương pháp kí hiệu",
+          "references": [
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b02-sgk-2",
+          "title": "2. Phương pháp kí hiệu đường chuyển động",
+          "references": [
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b02-sgk-3",
+          "title": "3. Phương pháp bản đồ – biểu đồ",
+          "references": [
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b02-sgk-4",
+          "title": "4. Phương pháp chấm điểm",
+          "references": [
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b02-sgk-5",
+          "title": "5. Phương pháp khoanh vùng",
+          "references": [
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo11-b02",
+      "grade": 11,
+      "kind": "production_chain",
+      "title": "Theo dấu một chuỗi sản xuất",
+      "lead": "Chọn từng công đoạn, rồi thử một tình huống gián đoạn để quan sát mối liên hệ.",
+      "sectionIds": [
+        "geo11-b02-sgk2-t1"
+      ],
+      "syntheticLabel": "Chuỗi sản xuất giả định · bốn công đoạn là một ví dụ minh họa",
+      "prompt": "Nếu khâu làm linh kiện bị gián đoạn, khâu lắp ráp có thể chịu ảnh hưởng gì?",
+      "hint": "Khâu lắp ráp có thể thiếu linh kiện và chậm tiến độ. Liên kết sản xuất tạo ra sự phụ thuộc giữa các công đoạn, đồng thời mở cơ hội hợp tác.",
+      "reviewStatus": "in_review",
+      "lessonTitle": "Toàn cầu hoá và khu vực hoá kinh tế",
+      "sections": [
+        {
+          "id": "geo11-b02-sgk2-t1",
+          "title": "I. Toàn cầu hoá kinh tế",
+          "references": [
+            {
+              "title": "World Development Report 2020: Trading for Development in the Age of Global Value Chains",
+              "url": "https://www.worldbank.org/en/publication/wdr2020"
+            },
+            {
+              "title": "Global Value Chains",
+              "url": "https://www.worldbank.org/ext/en/topic/trade/global-value-chains"
+            },
+            {
+              "title": "Địa lí 11 – Kết nối tri thức với cuộc sống, bản đọc điện tử mã G1HHYD001h26",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo12-b11",
+      "grade": 12,
+      "kind": "sector_shares",
+      "title": "Tỉ trọng đổi bao nhiêu điểm phần trăm?",
+      "lead": "So sánh cơ cấu của ba nhóm ngành tại thời điểm A và B; chọn từng nhóm để đọc mức thay đổi.",
+      "sectionIds": [
+        "geo12-b11-sgk2-t2"
+      ],
+      "syntheticLabel": "Cơ cấu giá trị ba nhóm ngành giả định · không phải thống kê GDP thực",
+      "prompt": "Tỉ trọng giảm có đủ để kết luận giá trị sản xuất giảm không?",
+      "hint": "Chưa đủ. Tỉ trọng là phần của một tổng; giá trị tuyệt đối còn phụ thuộc quy mô tổng tại từng thời điểm.",
+      "reviewStatus": "in_review",
+      "lessonTitle": "Chuyển dịch cơ cấu kinh tế",
+      "sections": [
+        {
+          "id": "geo12-b11-sgk2-t2",
+          "title": "II. Chuyển dịch theo hướng công nghiệp hoá, hiện đại hoá",
+          "references": [
+            {
+              "title": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

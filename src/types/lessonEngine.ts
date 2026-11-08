@@ -1,5 +1,6 @@
 import { GradeNumber } from './index';
 import { TextbookAlignment } from './learning';
+import { VisualLessonSpec } from './visualLearning';
 
 export type ContentReviewStatus = 'draft' | 'needs_source' | 'in_review' | 'published';
 
@@ -105,6 +106,7 @@ export interface LessonDetailContent {
   keyTakeaways?: string[];
   textbookAlignment?: TextbookAlignment;
   textbookLinks?: {title: string; url: string}[];
+  visualLearning?: VisualLessonSpec;
 }
 
 export interface StoredLearningProgress {

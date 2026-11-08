@@ -42,6 +42,7 @@ import {
 import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
 import { useFeedback } from '../../../components/ui/InteractionFeedback';
+import { LessonLearningPath, LessonVisualLearning } from '../visuals/LessonVisualLearning';
 
 interface LessonEngineProps {
   lesson: LessonDetailContent;
@@ -119,6 +120,8 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
     if (el) {
       if (el instanceof HTMLDetailsElement) el.open=true;
       if(elementId==='section-references') el.querySelector('details')?.setAttribute('open','');
+      el.setAttribute('tabindex','-1');
+      el.focus({preventScroll:true});
       el.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'start' });
     }
   };
@@ -275,7 +278,8 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
           </div>
         </div>
 
-        <details className="ge-mobile-lesson-toc"><summary>Nội dung bài học <span>{lesson.sections.filter(section=>!section.isApplication).length} mục chính</span></summary><TableOfContents sections={lesson.sections} activities={lesson.activities} completedSectionIds={completedSectionIds} activeSectionId={activeSectionId} hasSimulation={hasSimulation} onNavigateTo={handleNavigateTo}/></details>
+        <LessonLearningPath lesson={lesson} onNavigateTo={handleNavigateTo}/>
+        <details className="ge-mobile-lesson-toc"><summary>Nội dung bài học <span>{lesson.sections.filter(section=>!section.isApplication).length} mục chính</span></summary><TableOfContents sections={lesson.sections} activities={lesson.activities} completedSectionIds={completedSectionIds} activeSectionId={activeSectionId} hasSimulation={hasSimulation} hasVisual={!!lesson.visualLearning} onNavigateTo={handleNavigateTo}/></details>
 
         {/* 2-Column Responsive Layout: Content + Sticky Sidebar */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -288,7 +292,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
 
             {/* 2. Knowledge Sections */}
             <div className="space-y-6">
-              {lesson.sections.map((section) => (
+              {lesson.sections.filter(section=>!section.isApplication).map((section) => (
                 <LessonSectionView
                   key={section.id}
                   section={section}
@@ -298,6 +302,9 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
                 />
               ))}
             </div>
+
+            {lesson.visualLearning&&<LessonVisualLearning key={lesson.lessonId} lesson={lesson} onNavigateTo={handleNavigateTo}/>}
+            {lesson.sections.filter(section=>section.isApplication).map(section=><LessonSectionView key={section.id} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted} learningMode={learningMode}/>)}
 
             {lesson.keyTakeaways && <section className="ge-lesson-takeaways"><h2>Nhớ nhanh sau bài học</h2><ul>{lesson.keyTakeaways.map((point,index)=><li key={index}><CheckCircle2 size={15}/><span>{point}</span></li>)}</ul></section>}
 
@@ -366,6 +373,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
               completedSectionIds={completedSectionIds}
               activeSectionId={activeSectionId}
               hasSimulation={hasSimulation}
+              hasVisual={!!lesson.visualLearning}
               onNavigateTo={handleNavigateTo}
             />
 
