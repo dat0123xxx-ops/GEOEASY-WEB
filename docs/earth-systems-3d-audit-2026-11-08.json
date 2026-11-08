@@ -1,0 +1,866 @@
+{
+  "date": "2026-11-08",
+  "baseCommit": "c5504d7c7e844a348e6600ead98b1eb71b6c6b64",
+  "modules": [
+    {
+      "id": "structure",
+      "name": "Cấu tạo Trái Đất",
+      "subtitle": "Mở mặt cắt, khám phá từ vỏ đến nhân.",
+      "notice": "Màu sắc quy ước. Bề dày lớp vỏ được phóng đại để dễ nhìn; mô hình không theo tỉ lệ chính xác.",
+      "reviewStatus": "in_review",
+      "sourceIds": [
+        "nasa-layers",
+        "usgs-interior",
+        "usgs-mantle"
+      ]
+    },
+    {
+      "id": "spheres",
+      "name": "Các quyển tự nhiên",
+      "subtitle": "Quan sát đất, nước, không khí và sinh vật cùng tương tác.",
+      "notice": "Cảnh quan giả định, chỉ minh họa vùng gần bề mặt. Các quyển giao nhau, không phải năm lớp vỏ lồng kín quanh Trái Đất.",
+      "reviewStatus": "in_review",
+      "sourceIds": [
+        "nasa-systems",
+        "nasa-life",
+        "usgs-interior"
+      ]
+    },
+    {
+      "id": "plates",
+      "name": "Các mảng kiến tạo",
+      "subtitle": "Đọc ranh giới trên địa cầu và thử ba kiểu tiếp xúc.",
+      "notice": "Ranh giới từ dịch vụ USGS, dựa trên Bird (2003). Dữ liệu chi tiết hơn sơ đồ các mảng lớn trong SGK; không phải bản đồ dự báo động đất.",
+      "reviewStatus": "in_review",
+      "sourceIds": [
+        "usgs-plate",
+        "usgs-mantle",
+        "usgs-boundaries",
+        "natural-earth"
+      ]
+    }
+  ],
+  "knowledgeSources": [
+    {
+      "id": "nasa-layers",
+      "title": "NASA Space Place · Các lớp bên trong Trái Đất",
+      "url": "https://spaceplace.nasa.gov/earth-fan/en/"
+    },
+    {
+      "id": "usgs-interior",
+      "title": "USGS · Inside the Earth",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    },
+    {
+      "id": "usgs-mantle",
+      "title": "USGS · Các mảng có nổi trên magma không?",
+      "url": "https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma"
+    },
+    {
+      "id": "usgs-plate",
+      "title": "USGS · What is a tectonic plate?",
+      "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
+    },
+    {
+      "id": "usgs-boundaries",
+      "title": "USGS · Ranh giới mảng (nguồn Bird 2003, DeMets 2010)",
+      "url": "https://earthquake.usgs.gov/arcgis/rest/services/eq/map_plateboundaries/MapServer"
+    },
+    {
+      "id": "nasa-systems",
+      "title": "NASA · Tương tác giữa các quyển",
+      "url": "https://mynasadata.larc.nasa.gov/basic-page/earth-system-interactions-background-information"
+    },
+    {
+      "id": "nasa-life",
+      "title": "NASA · Sinh quyển",
+      "url": "https://mynasadata.larc.nasa.gov/basic-page/about-biosphere"
+    },
+    {
+      "id": "natural-earth",
+      "title": "Natural Earth · Dữ liệu đất liền 1:110 triệu, public domain",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+    }
+  ],
+  "geography": {
+    "retrievedAt": "2026-11-08",
+    "boundaryCount": 1175,
+    "sources": [
+      {
+        "title": "USGS Tectonic Plate Boundaries · Plates layer 1",
+        "url": "https://earthquake.usgs.gov/arcgis/rest/services/eq/map_plateboundaries/MapServer",
+        "note": "Complete paginated query in EPSG:4326. Source service credits Bird (2003), DOI 10.1029/2001GC000252, and DeMets et al. (2010), DOI 10.1111/j.1365-246X.2009.04491.x. Coordinates rounded to four decimal places for this global educational display. Boundary classification retained from LABEL; no invented direction or speed."
+      },
+      {
+        "title": "Natural Earth · ne_110m_land",
+        "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+        "note": "Public domain; https://www.naturalearthdata.com/about/terms-of-use/ . Outer polygon rings used for generalized land silhouettes; no administrative borders."
+      }
+    ]
+  },
+  "lessonCount": 19,
+  "links": [
+    {
+      "lessonId": "geo6-b10",
+      "module": "structure",
+      "sectionIds": [
+        "geo6-b10-sgk-1"
+      ],
+      "focus": "crust",
+      "task": "Mở mặt cắt và đọc thứ tự ba lớp chính: vỏ, man-ti, nhân.",
+      "grade": 6,
+      "title": "Cấu tạo của Trái Đất. Các mảng kiến tạo",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b10-sgk-1",
+          "title": "1. Cấu tạo bên trong của Trái Đất",
+          "references": [
+            {
+              "title": "Facts About Earth",
+              "url": "https://science.nasa.gov/earth/facts/"
+            },
+            {
+              "title": "Educational Resources: Plate Tectonics",
+              "url": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b10",
+      "module": "plates",
+      "sectionIds": [
+        "geo6-b10-sgk-2"
+      ],
+      "task": "Tìm một ranh giới mảng nằm dưới đại dương.",
+      "grade": 6,
+      "title": "Cấu tạo của Trái Đất. Các mảng kiến tạo",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b10-sgk-2",
+          "title": "2. Các địa mảng (mảng kiến tạo)",
+          "references": [
+            {
+              "title": "Educational Resources: Plate Tectonics",
+              "url": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b11",
+      "module": "plates",
+      "sectionIds": [
+        "geo6-b11-sgk-2"
+      ],
+      "task": "Quan sát cách hai mảng xô vào nhau và liên hệ với hiện tượng tạo núi.",
+      "grade": 6,
+      "title": "Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b11-sgk-2",
+          "title": "2. Hiện tượng tạo núi",
+          "references": [
+            {
+              "title": "Topographic Mapping",
+              "url": "https://www.usgs.gov/educational-resources/topographic-mapping"
+            },
+            {
+              "title": "Educational Resources: Plate Tectonics",
+              "url": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b12",
+      "module": "plates",
+      "sectionIds": [
+        "geo6-b12-sgk-1",
+        "geo6-b12-sgk-2"
+      ],
+      "task": "Liên hệ ranh giới mảng với hoạt động động đất và núi lửa.",
+      "grade": 6,
+      "title": "Núi lửa và động đất",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b12-sgk-1",
+          "title": "1. Núi lửa",
+          "references": [
+            {
+              "title": "Educational Resources: Plate Tectonics",
+              "url": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b12-sgk-2",
+          "title": "2. Động đất",
+          "references": [
+            {
+              "title": "Educational Resources: Plate Tectonics",
+              "url": "https://www.usgs.gov/educational-resources/whats-new-weeks-9-12"
+            },
+            {
+              "title": "What should I do DURING an earthquake?",
+              "url": "https://www.usgs.gov/faqs/what-should-i-do-during-earthquake/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b15",
+      "module": "spheres",
+      "sectionIds": [
+        "geo6-b15-sgk-2"
+      ],
+      "focus": "atmosphere",
+      "task": "Nhận biết phần không khí gần mặt đất và đọc lại các tầng khí quyển trong bài.",
+      "grade": 6,
+      "title": "Lớp vỏ khí của Trái Đất. Khí áp và gió",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b15-sgk-2",
+          "title": "2. Các tầng khí quyển",
+          "references": [
+            {
+              "title": "JetStream – Weather Education",
+              "url": "https://www.noaa.gov/jetstream"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b19",
+      "module": "spheres",
+      "sectionIds": [
+        "geo6-b19-sgk-1",
+        "geo6-b19-sgk-2"
+      ],
+      "focus": "hydrosphere",
+      "task": "Theo dõi nước đi giữa không khí, mặt nước và đất.",
+      "grade": 6,
+      "title": "Thủy quyển và vòng tuần hoàn lớn của nước",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b19-sgk-1",
+          "title": "1. Thuỷ quyển",
+          "references": [
+            {
+              "title": "The Water Cycle",
+              "url": "https://www.usgs.gov/water-science-school/water-cycle"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b19-sgk-2",
+          "title": "2. Vòng tuần hoàn lớn của nước",
+          "references": [
+            {
+              "title": "The Water Cycle",
+              "url": "https://www.usgs.gov/water-science-school/water-cycle"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b20",
+      "module": "spheres",
+      "sectionIds": [
+        "geo6-b20-sgk-2",
+        "geo6-b20-sgk-3"
+      ],
+      "focus": "hydrosphere",
+      "task": "Liên hệ nước mặt và nước trong đất với các dạng nước đã học.",
+      "grade": 6,
+      "title": "Sông và hồ. Nước ngầm và băng hà",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b20-sgk-2",
+          "title": "2. Nước ngầm (nước dưới đất)",
+          "references": [
+            {
+              "title": "The Water Cycle",
+              "url": "https://www.usgs.gov/water-science-school/water-cycle"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b20-sgk-3",
+          "title": "3. Băng hà (sông băng)",
+          "references": [
+            {
+              "title": "The Water Cycle",
+              "url": "https://www.usgs.gov/water-science-school/water-cycle"
+            },
+            {
+              "title": "Evidence for Climate Change",
+              "url": "https://science.nasa.gov/climate-change/evidence/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b21",
+      "module": "spheres",
+      "sectionIds": [
+        "geo6-b21-sgk-1"
+      ],
+      "focus": "hydrosphere",
+      "task": "Nhận biết nước biển là một bộ phận của thủy quyển.",
+      "grade": 6,
+      "title": "Biển và đại dương",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b21-sgk-1",
+          "title": "1. Đại dương thế giới",
+          "references": [
+            {
+              "title": "Currents, Tides and Waves – Ocean Facts",
+              "url": "https://oceanservice.noaa.gov/facts/oceanfacts-tidescurrents.html"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b22",
+      "module": "spheres",
+      "sectionIds": [
+        "geo6-b22-sgk-1",
+        "geo6-b22-sgk-2"
+      ],
+      "focus": "soil",
+      "task": "Quan sát lớp đất trên đá và sự liên hệ giữa đất, nước, cây.",
+      "grade": 6,
+      "title": "Lớp đất trên Trái Đất",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b22-sgk-1",
+          "title": "1. Các tầng đất",
+          "references": [
+            {
+              "title": "How is soil formed?",
+              "url": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/soil-biodiversity/the-nature-of-soil/how-is-soil-formed/en/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b22-sgk-2",
+          "title": "2. Thành phần của đất",
+          "references": [
+            {
+              "title": "How is soil formed?",
+              "url": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/soil-biodiversity/the-nature-of-soil/how-is-soil-formed/en/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo6-b23",
+      "module": "spheres",
+      "sectionIds": [
+        "geo6-b23-sgk-1",
+        "geo6-b23-sgk-2"
+      ],
+      "focus": "biosphere",
+      "task": "Tìm sinh vật sống trên đất và trong nước.",
+      "grade": 6,
+      "title": "Sự sống trên Trái Đất",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo6-b23-sgk-1",
+          "title": "1. Sự đa dạng của sinh vật dưới đại dương",
+          "references": [
+            {
+              "title": "Currents, Tides and Waves – Ocean Facts",
+              "url": "https://oceanservice.noaa.gov/facts/oceanfacts-tidescurrents.html"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b23-sgk-2",
+          "title": "2. Sự đa dạng của sinh vật trên lục địa",
+          "references": [
+            {
+              "title": "Mission: Biomes",
+              "url": "https://science.nasa.gov/kids/earth/mission-biomes/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b04",
+      "module": "structure",
+      "sectionIds": [
+        "geo10-b04-sgk-2"
+      ],
+      "focus": "crust",
+      "task": "Phân biệt lớp vỏ mỏng bên ngoài với các phần nằm sâu hơn.",
+      "grade": 10,
+      "title": "Sự hình thành Trái Đất, vỏ Trái Đất và vật liệu cấu tạo vỏ Trái đất",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b04-sgk-2",
+          "title": "2. Đặc điểm của vỏ Trái Đất",
+          "references": [
+            {
+              "title": "Facts About Earth",
+              "url": "https://science.nasa.gov/earth/facts/"
+            },
+            {
+              "title": "Understanding plate motions – This Dynamic Earth",
+              "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b06",
+      "module": "structure",
+      "sectionIds": [
+        "geo10-b06-sgk-1"
+      ],
+      "focus": "mantle",
+      "task": "Giải thích vì sao thạch quyển không đồng nghĩa với vỏ Trái Đất.",
+      "grade": 10,
+      "title": "Thạch quyển, thuyết kiến tạo mảng",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b06-sgk-1",
+          "title": "1. Thạch quyển",
+          "references": [
+            {
+              "title": "Understanding plate motions – This Dynamic Earth",
+              "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b06",
+      "module": "plates",
+      "sectionIds": [
+        "geo10-b06-sgk-2"
+      ],
+      "task": "Đối chiếu ranh giới mảng và ba kiểu tiếp xúc.",
+      "grade": 10,
+      "title": "Thạch quyển, thuyết kiến tạo mảng",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b06-sgk-2",
+          "title": "2. Thuyết kiến tạo mảng",
+          "references": [
+            {
+              "title": "Understanding plate motions – This Dynamic Earth",
+              "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+            },
+            {
+              "title": "Tectonic plate boundaries",
+              "url": "https://www.usgs.gov/media/images/tectonic-plate-boundaries"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b07",
+      "module": "plates",
+      "sectionIds": [
+        "geo10-b07-sgk-1"
+      ],
+      "task": "Liên hệ chuyển động mảng với tác động của nội lực.",
+      "grade": 10,
+      "title": "Nội lực và ngoại lực",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b07-sgk-1",
+          "title": "1. Nội lực tác động đến địa hình",
+          "references": [
+            {
+              "title": "Understanding plate motions – This Dynamic Earth",
+              "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b08",
+      "module": "plates",
+      "sectionIds": [
+        "geo10-b08-sgk-2"
+      ],
+      "task": "Quan sát ranh giới rồi đối chiếu bản đồ động đất, núi lửa trong SGK. Các đường trên địa cầu là ranh giới mảng, không phải vị trí mọi trận động đất.",
+      "grade": 10,
+      "title": "Thực hành: Sự phân bố các vành đai động đất, núi lửa",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "partial_outline",
+      "sections": [
+        {
+          "id": "geo10-b08-sgk-2",
+          "title": "Bước 2. Liên hệ với sự chuyển dịch mảng",
+          "references": [
+            {
+              "title": "Understanding plate motions – This Dynamic Earth",
+              "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+            },
+            {
+              "title": "Tectonic plate boundaries",
+              "url": "https://www.usgs.gov/media/images/tectonic-plate-boundaries"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b09",
+      "module": "spheres",
+      "sectionIds": [
+        "geo10-b09-sgk-1"
+      ],
+      "focus": "atmosphere",
+      "task": "Phân biệt khí quyển với thủy quyển và sinh quyển.",
+      "grade": 10,
+      "title": "Khí quyển, các yếu tố khí hậu",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b09-sgk-1",
+          "title": "1. Khái niệm khí quyển",
+          "references": [
+            {
+              "title": "Weather observations",
+              "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-observations"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b11",
+      "module": "spheres",
+      "sectionIds": [
+        "geo10-b11-sgk-1"
+      ],
+      "focus": "hydrosphere",
+      "task": "Chỉ ra các dạng nước và mối liên hệ với các quyển khác.",
+      "grade": 10,
+      "title": "Thủy quyển, nước trên lục địa",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b11-sgk-1",
+          "title": "1. Khái niệm thuỷ quyển",
+          "references": [
+            {
+              "title": "Water cycle processes",
+              "url": "https://pubs.usgs.gov/publication/gip235"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b12",
+      "module": "spheres",
+      "sectionIds": [
+        "geo10-b12-sgk-1"
+      ],
+      "focus": "hydrosphere",
+      "task": "Nhận biết nước biển thuộc thủy quyển và tương tác với không khí.",
+      "grade": 10,
+      "title": "Nước biển và đại dương",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b12-sgk-1",
+          "title": "1. Tính chất của nước biển và đại dương",
+          "references": [
+            {
+              "title": "Ocean and Climate Literacy",
+              "url": "https://oceanservice.noaa.gov/education/literacy.html"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b14",
+      "module": "spheres",
+      "sectionIds": [
+        "geo10-b14-sgk-1"
+      ],
+      "focus": "soil",
+      "task": "Phân biệt đất có khả năng nuôi cây với lớp đá bên dưới.",
+      "grade": 10,
+      "title": "Đất trên Trái Đất",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b14-sgk-1",
+          "title": "1. Khái niệm đất và vỏ phong hoá",
+          "references": [
+            {
+              "title": "How is soil formed?",
+              "url": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/soil-biodiversity/the-nature-of-soil/how-is-soil-formed/en/"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b15",
+      "module": "spheres",
+      "sectionIds": [
+        "geo10-b15-sgk-1",
+        "geo10-b15-sgk-2"
+      ],
+      "focus": "biosphere",
+      "task": "Giải thích vì sao không thể tách sinh quyển khỏi đất và nước.",
+      "grade": 10,
+      "title": "Sinh quyển",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b15-sgk-1",
+          "title": "1. Khái niệm",
+          "references": [
+            {
+              "title": "Biome: Rainforest",
+              "url": "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b15-sgk-2",
+          "title": "2. Đặc điểm của sinh quyển",
+          "references": [
+            {
+              "title": "Water cycle processes",
+              "url": "https://pubs.usgs.gov/publication/gip235"
+            },
+            {
+              "title": "Biome: Rainforest",
+              "url": "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lessonId": "geo10-b17",
+      "module": "spheres",
+      "sectionIds": [
+        "geo10-b17-sgk-1",
+        "geo10-b17-sgk-2"
+      ],
+      "task": "Chọn một tương tác để giải thích tính thống nhất của vỏ địa lí.",
+      "grade": 10,
+      "title": "Vỏ địa lí, quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+      "reviewStatus": "in_review",
+      "textbookAlignment": "verified_outline",
+      "sections": [
+        {
+          "id": "geo10-b17-sgk-1",
+          "title": "1. Vỏ địa lí",
+          "references": [
+            {
+              "title": "Facts About Earth",
+              "url": "https://science.nasa.gov/earth/facts/"
+            },
+            {
+              "title": "Water cycle processes",
+              "url": "https://pubs.usgs.gov/publication/gip235"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b17-sgk-2",
+          "title": "2. Quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+          "references": [
+            {
+              "title": "Water cycle processes",
+              "url": "https://pubs.usgs.gov/publication/gip235"
+            },
+            {
+              "title": "Sustainable land management",
+              "url": "https://www.fao.org/land-water/Land/sustainable-land-management/en"
+            },
+            {
+              "title": "Địa lí 10 – Kết nối tri thức với cuộc sống, sách học sinh điện tử",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "browserValidation": {
+    "renderer": "SVGRenderer",
+    "webglAvailable": false,
+    "fullscreenTransitionVerified": false,
+    "widths": [
+      375,
+      753
+    ]
+  },
+  "proofs": {
+    "structure": "geoeasy-earth-structure-1794114901299.jpg",
+    "spheres": "geoeasy-earth-spheres-1794114966574.jpg",
+    "plates": "geoeasy-earth-plates-1794115013022.jpg",
+    "mobile": "geoeasy-earth-mobile-1794115098121.jpg"
+  }
+}

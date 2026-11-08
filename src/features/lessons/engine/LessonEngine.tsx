@@ -43,6 +43,8 @@ import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
 import { useFeedback } from '../../../components/ui/InteractionFeedback';
 import { LessonLearningPath, LessonVisualLearning } from '../visuals/LessonVisualLearning';
+import { LessonEarthModules } from '../../earthSystems3d/LessonEarthModules';
+import { getEarthModulesForLesson } from '../../../content/earthSystems';
 
 interface LessonEngineProps {
   lesson: LessonDetailContent;
@@ -134,6 +136,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
 
   const progressPercent = lesson.sections.length ? Math.round(completedSectionIds.length / lesson.sections.length * 100) : 0;
   const hasSimulation = lesson.relatedSimulationIds?.includes('trai-dat-3d');
+  const hasEarthSystems = getEarthModulesForLesson(lesson.lessonId).length>0;
   const atlasPreset = getPresetByLessonId(lesson.lessonId);
   const lessonLink = getLessonLink(lesson.lessonId);
   const statusBadge = getOverallStatusBadge(lesson.reviewStatus);
@@ -279,7 +282,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
         </div>
 
         <LessonLearningPath lesson={lesson} onNavigateTo={handleNavigateTo}/>
-        <details className="ge-mobile-lesson-toc"><summary>Nội dung bài học <span>{lesson.sections.filter(section=>!section.isApplication).length} mục chính</span></summary><TableOfContents sections={lesson.sections} activities={lesson.activities} completedSectionIds={completedSectionIds} activeSectionId={activeSectionId} hasSimulation={hasSimulation} hasVisual={!!lesson.visualLearning} onNavigateTo={handleNavigateTo}/></details>
+        <details className="ge-mobile-lesson-toc"><summary>Nội dung bài học <span>{lesson.sections.filter(section=>!section.isApplication).length} mục chính</span></summary><TableOfContents sections={lesson.sections} activities={lesson.activities} completedSectionIds={completedSectionIds} activeSectionId={activeSectionId} hasSimulation={hasSimulation} hasVisual={!!lesson.visualLearning} hasEarthSystems={hasEarthSystems} onNavigateTo={handleNavigateTo}/></details>
 
         {/* 2-Column Responsive Layout: Content + Sticky Sidebar */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -304,6 +307,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
             </div>
 
             {lesson.visualLearning&&<LessonVisualLearning key={lesson.lessonId} lesson={lesson} onNavigateTo={handleNavigateTo}/>}
+            {hasEarthSystems&&<LessonEarthModules key={`earth-${lesson.lessonId}`} lesson={lesson} onNavigateTo={handleNavigateTo}/>}
             {lesson.sections.filter(section=>section.isApplication).map(section=><LessonSectionView key={section.id} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted} learningMode={learningMode}/>)}
 
             {lesson.keyTakeaways && <section className="ge-lesson-takeaways"><h2>Nhớ nhanh sau bài học</h2><ul>{lesson.keyTakeaways.map((point,index)=><li key={index}><CheckCircle2 size={15}/><span>{point}</span></li>)}</ul></section>}
@@ -374,6 +378,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
               activeSectionId={activeSectionId}
               hasSimulation={hasSimulation}
               hasVisual={!!lesson.visualLearning}
+              hasEarthSystems={hasEarthSystems}
               onNavigateTo={handleNavigateTo}
             />
 

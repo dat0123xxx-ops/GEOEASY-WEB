@@ -5,7 +5,7 @@ import { Footer } from './Footer';
 
 export const Layout: React.FC = () => {
   const { pathname } = useLocation();
-  const isCanvasPage = pathname.startsWith('/atlat') || pathname === '/trai-dat-3d';
+  const isCanvasPage = pathname.startsWith('/atlat') || pathname === '/trai-dat-3d' || pathname.startsWith('/mo-hinh-3d/');
   return (
     <div className="min-h-screen flex flex-col bg-[#F9FBFA] dark:bg-[#0C1F31] text-[#17202B] dark:text-[#E4EEF6] bg-topo-pattern relative selection:bg-[#B8FF70] selection:text-[#17202B]">
       <Header />

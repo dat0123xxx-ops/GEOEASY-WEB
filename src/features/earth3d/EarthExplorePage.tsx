@@ -90,7 +90,7 @@ export const EarthExplorePage: React.FC = () => {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-[#152E45] text-[#3B5374] dark:text-[#E9F4FC] border border-[#DDE6EA] dark:border-[#315066] hover:bg-slate-50 dark:hover:bg-[#1c3d5a] transition-all min-h-[44px]"
             >
               <Layers size={15} />
-              <span>Lộ trình Thư viện 3D</span>
+              <span>Thư viện mô hình 3D</span>
             </Link>
           </div>
         </div>

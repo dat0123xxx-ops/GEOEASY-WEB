@@ -24,6 +24,7 @@ import { LEVEL_METADATA } from '../../content/curriculumData';
 import { ContentType } from '../../types';
 import { isLessonAuthored, getGradeContentStats, getLessonOutlineStatus } from '../../content/contentIndex';
 import { getVisualLesson } from '../../content/visualLearning';
+import { getEarthModulesForLesson } from '../../content/earthSystems';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
   const isPractice = title?.toLowerCase().includes('thực hành');
@@ -348,6 +349,7 @@ export const GradePage: React.FC = () => {
 
                           {/* Lesson Source Footnote */}
                           {getVisualLesson(lesson.id)&&<span className="inline-flex rounded-lg bg-[#EAF6F1] px-2 py-1 text-[10px] font-semibold text-[#1E7051] dark:bg-[#133527] dark:text-[#78D3AB]">Minh họa tương tác</span>}
+                          {getEarthModulesForLesson(lesson.id).length>0&&<span className="inline-flex rounded-lg bg-[#E0F0F6] px-2 py-1 text-[10px] font-semibold text-[#2968aa] dark:bg-[#1c3d5a] dark:text-[#99ccf6]">Mô hình 3D theo bài</span>}
                           <div className="text-[11px] text-[#607284]/80 dark:text-[#B1C6D6]/70 truncate">
                             {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · chờ giáo viên duyệt'}
                           </div>

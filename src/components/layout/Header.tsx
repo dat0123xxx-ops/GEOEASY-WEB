@@ -17,12 +17,13 @@ export const Header: React.FC = () => {
     { label: 'Khối THCS', to: '/cap-hoc/thcs' },
     { label: 'Khối THPT', to: '/cap-hoc/thpt' },
     { label: 'Ôn tập', to: '/on-tap' },
-    { label: 'Trái Đất 3D', to: '/trai-dat-3d' },
+    { label: 'Thư viện 3D', to: '/thu-vien-3d' },
     { label: 'Atlat Địa lí', to: '/atlat' },
   ];
   const isActive = (to: string) => {
     if (to === '/') return location.pathname === '/';
     if (to === '/atlat') return location.pathname.startsWith('/atlat');
+    if (to === '/thu-vien-3d') return ['/trai-dat-3d','/thu-vien-3d','/mo-hinh-3d/trai-dat'].includes(location.pathname);
     const grade = Number(location.pathname.split('/')[2]);
     if (to === '/cap-hoc/thcs' && location.pathname.startsWith('/lop/')) return grade >= 6 && grade <= 9;
     if (to === '/cap-hoc/thpt' && location.pathname.startsWith('/lop/')) return grade >= 10 && grade <= 12;

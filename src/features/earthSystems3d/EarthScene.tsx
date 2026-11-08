@@ -1,0 +1,79 @@
+import React,{forwardRef,useEffect,useImperativeHandle,useRef,useState} from 'react';
+import * as THREE from 'three';
+import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
+import {SVGRenderer} from 'three/examples/jsm/renderers/SVGRenderer.js';
+import geography from '../../content/data/earth-geography.json';
+import {PLATE_LABELS} from '../../content/earthSystems';
+import {EarthGeoData} from '../../types/earthSystems';
+import {globePoint} from '../../utils/earthSystems';
+import {buildEarthScene,BuiltScene,EarthSceneState,SceneLabel} from './sceneBuilders';
+import {disposeObject} from './geometry';
+
+export interface EarthSceneHandle {zoom:(inward:boolean)=>void;rotate:(horizontal:number,vertical?:number)=>void;reset:()=>void;}
+interface Props {state:EarthSceneState;autoRotate:boolean;reducedMotion:boolean;onSelect:(id:string)=>void;onBoundary:(id:string)=>void;onPause:()=>void;}
+interface Runtime {scene:THREE.Scene;camera:THREE.PerspectiveCamera;renderer:THREE.WebGLRenderer|SVGRenderer;software:boolean;controls:OrbitControls;built:BuiltScene|null;requestDraw:()=>void;reset:()=>void;}
+
+export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause},ref){
+  const host=useRef<HTMLDivElement>(null),runtime=useRef<Runtime|null>(null),current=useRef({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause});
+  current.current={state,autoRotate,reducedMotion,onSelect,onBoundary,onPause};
+  const labelNodes=useRef<Record<string,HTMLButtonElement|null>>({}),[labels,setLabels]=useState<SceneLabel[]>([]),[error,setError]=useState(''),[attempt,setAttempt]=useState(0),[ready,setReady]=useState(false);
+  const [backend,setBackend]=useState<'webgl'|'vector'>('webgl');
+  useImperativeHandle(ref,()=>({
+    zoom(inward){const r=runtime.current;if(!r)return;onPause();r.camera.position.setLength(THREE.MathUtils.clamp(r.camera.position.length()*(inward?.85:1.18),r.controls.minDistance,r.controls.maxDistance));r.controls.update();r.requestDraw();},
+    rotate(horizontal,vertical=0){const r=runtime.current;if(!r)return;onPause();const position=new THREE.Spherical().setFromVector3(r.camera.position);position.theta+=horizontal*Math.PI/12;position.phi=THREE.MathUtils.clamp(position.phi+vertical*Math.PI/12,.12,Math.PI-.12);r.camera.position.setFromSpherical(position);r.controls.update();r.requestDraw();},
+    reset(){onPause();runtime.current?.reset();},
+  }),[onPause]);
+
+  useEffect(()=>{
+    const container=host.current;if(!container)return;
+    let renderer:THREE.WebGLRenderer|SVGRenderer,software=false;
+    setError('');setReady(false);
+    try{const candidate=document.createElement('canvas'),context=candidate.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power'});if(!context)throw new Error('WebGL unavailable');renderer=new THREE.WebGLRenderer({canvas:candidate,context,alpha:true,antialias:true,powerPreference:'low-power'});}catch{try{renderer=new SVGRenderer();renderer.setQuality('high');renderer.setPrecision(2);renderer.setClearColor(new THREE.Color('#102b40'),1);software=true;}catch{setError('Trình duyệt chưa mở được mô hình 3D. Em vẫn có thể đọc chú giải và tự kiểm tra ở phần bên cạnh.');return;}}
+    setBackend(software?'vector':'webgl');renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.7));renderer.outputColorSpace=THREE.SRGBColorSpace;if(renderer instanceof THREE.WebGLRenderer){renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;}
+    const canvas=renderer.domElement;canvas.setAttribute('aria-label','Mô hình 3D tương tác. Kéo để xoay, chụm hoặc dùng các nút để phóng to. Khi vùng này có tiêu điểm, dùng phím mũi tên, dấu cộng, dấu trừ và Home.');canvas.setAttribute('role','img');canvas.tabIndex=0;container.appendChild(canvas);
+    const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,80),controls=new OrbitControls(camera,canvas as unknown as HTMLElement);
+    controls.enablePan=false;controls.enableDamping=!current.current.reducedMotion;controls.dampingFactor=.09;controls.minDistance=3;controls.maxDistance=18;controls.autoRotateSpeed=.65;controls.target.set(0,0,0);
+    scene.add(new THREE.AmbientLight('#d9eaf2',software?.65:1.65));const light=new THREE.DirectionalLight('#fff0dd',software?.8:2.1);light.position.set(4,6,8);scene.add(light);const fill=new THREE.DirectionalLight('#8bb8e0',software?.25:.9);fill.position.set(-5,2,-4);scene.add(fill);
+    let frame:number|null=null,disposed=false,visible=true,lastDraw=0;
+    const positionLabels=()=>{
+      const built=runtime.current?.built;if(!built)return;
+      for(const label of built.labels){const node=labelNodes.current[label.id];if(!node)continue;const world=label.point.clone().applyMatrix4(built.root.matrixWorld),point=world.clone().project(camera),facing=(!label.onGlobe||world.clone().normalize().dot(camera.position.clone().normalize())>.17)&&(!label.normal||label.normal.dot(camera.position.clone().sub(world).normalize())>.04);
+        node.style.visibility=facing&&point.z>-1&&point.z<1&&Math.abs(point.x)<.94&&Math.abs(point.y)<.9?'visible':'hidden';node.style.left=`${(point.x+1)/2*100}%`;node.style.top=`${(1-point.y)/2*100}%`;
+      }
+    };
+    const draw=(now:number)=>{frame=null;if(disposed||!visible||document.hidden)return;if(software&&controls.autoRotate&&now-lastDraw<60){requestDraw();return;}lastDraw=now;controls.update();renderer.render(scene,camera);positionLabels();if(controls.autoRotate)requestDraw();};
+    const requestDraw=()=>{if(frame===null&&!disposed&&visible&&!document.hidden)frame=requestAnimationFrame(draw);};
+    const reset=()=>{
+      const aspect=camera.aspect,distance=6.55/Math.min(1,aspect),s=current.current.state;
+      const direction=s.module==='spheres'||s.module==='plates'&&s.plateView==='contact'?new THREE.Vector3(3.8,2.6,5.4):s.module==='structure'?new THREE.Vector3(3.4,2.1,5.8):new THREE.Vector3(.5,1.1,6);
+      camera.position.copy(direction.normalize().multiplyScalar(Math.min(distance,16)));controls.target.set(0,0,0);controls.update();requestDraw();
+    };
+    runtime.current={scene,camera,renderer,software,controls,built:null,requestDraw,reset};
+    const resize=()=>{const width=container.clientWidth,height=container.clientHeight;if(!width||!height)return;camera.aspect=width/height;camera.updateProjectionMatrix();renderer.setSize(width,height);runtime.current?.built?.wideLines.forEach(material=>material.resolution.set(width,height));requestDraw();};
+    const observer=new ResizeObserver(resize);observer.observe(container);resize();reset();
+    const intersectObserver=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;if(visible)requestDraw();},{rootMargin:'80px'});intersectObserver.observe(container);
+    const visibility=()=>requestDraw();document.addEventListener('visibilitychange',visibility);
+    controls.addEventListener('change',requestDraw);const pause=()=>{controls.autoRotate=false;current.current.onPause();};controls.addEventListener('start',pause);
+    let down={x:0,y:0};const pointerDown=(event:PointerEvent)=>{down={x:event.clientX,y:event.clientY};};
+    const pointerUp=(event:PointerEvent)=>{if(Math.hypot(event.clientX-down.x,event.clientY-down.y)>6||!runtime.current?.built)return;const rect=canvas.getBoundingClientRect(),pointer=new THREE.Vector2((event.clientX-rect.left)/rect.width*2-1,-(event.clientY-rect.top)/rect.height*2+1),raycaster=new THREE.Raycaster();raycaster.params.Line.threshold=.025;raycaster.setFromCamera(pointer,camera);for(const hit of raycaster.intersectObject(runtime.current.built.root,true)){let object:THREE.Object3D|null=hit.object;while(object){if(object.userData.occluder)return;if(object.userData.selection){current.current.onSelect(object.userData.selection);return;}if(object.userData.boundary){current.current.onBoundary(object.userData.boundary);return;}object=object.parent;}}};
+    const keyDown=(event:KeyboardEvent)=>{const delta:Record<string,[number,number]>={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(delta[event.key]){event.preventDefault();pause();const p=new THREE.Spherical().setFromVector3(camera.position);p.theta+=delta[event.key][0]*Math.PI/12;p.phi=THREE.MathUtils.clamp(p.phi+delta[event.key][1]*Math.PI/12,.12,Math.PI-.12);camera.position.setFromSpherical(p);}else if(['+','=','-','_'].includes(event.key)){event.preventDefault();pause();camera.position.setLength(THREE.MathUtils.clamp(camera.position.length()*(['+','='].includes(event.key)?.85:1.18),controls.minDistance,controls.maxDistance));}else if(event.key==='Home'){event.preventDefault();pause();reset();}else return;controls.update();requestDraw();};
+    const contextLost=(event:Event)=>{event.preventDefault();pause();setError('Kết nối đồ họa 3D đã tạm dừng. Nhấn Thử mở lại 3D để khởi động lại mô hình.');};
+    canvas.addEventListener('pointerdown',pointerDown as EventListener);canvas.addEventListener('pointerup',pointerUp as EventListener);canvas.addEventListener('keydown',keyDown as EventListener);canvas.addEventListener('webglcontextlost',contextLost);
+    setReady(true);
+    return ()=>{disposed=true;if(frame!==null)cancelAnimationFrame(frame);observer.disconnect();intersectObserver.disconnect();document.removeEventListener('visibilitychange',visibility);canvas.removeEventListener('pointerdown',pointerDown as EventListener);canvas.removeEventListener('pointerup',pointerUp as EventListener);canvas.removeEventListener('keydown',keyDown as EventListener);canvas.removeEventListener('webglcontextlost',contextLost);controls.removeEventListener('change',requestDraw);controls.removeEventListener('start',pause);controls.dispose();if(runtime.current?.built){disposeObject(runtime.current.built.root);scene.remove(runtime.current.built.root);}if(renderer instanceof THREE.WebGLRenderer)renderer.dispose();canvas.remove();runtime.current=null;};
+  },[attempt]);
+
+  useEffect(()=>{const r=runtime.current;if(!r||!ready)return;try{if(r.built){r.scene.remove(r.built.root);disposeObject(r.built.root);}r.built=buildEarthScene(state,geography as EarthGeoData,r.software);r.scene.add(r.built.root);r.built.wideLines.forEach(material=>material.resolution.set(host.current!.clientWidth,host.current!.clientHeight));setLabels(r.built.labels);r.requestDraw();}catch{setError('Chưa dựng được mô hình. Em có thể thử mở lại và tiếp tục đọc phần chú giải.');}},[state,ready,attempt]);
+  useEffect(()=>{const r=runtime.current;if(!r)return;r.controls.enableDamping=!reducedMotion;r.controls.autoRotate=autoRotate&&!reducedMotion;r.requestDraw();},[autoRotate,reducedMotion,ready,attempt]);
+  useEffect(()=>{runtime.current?.reset();},[state.module,state.plateView,ready]);
+  useEffect(()=>{const r=runtime.current;if(!r||state.module!=='plates'||state.plateView!=='globe')return;const plate=PLATE_LABELS.find(p=>p.id===state.selected);if(plate){r.camera.position.set(...globePoint(plate.longitude,plate.latitude,r.camera.position.length()));r.controls.update();r.requestDraw();}},[state.selected,state.module,state.plateView,ready]);
+  useEffect(()=>{runtime.current?.requestDraw();},[labels]);
+  return <div className="ge-earth-scene" data-render-status={error?'error':ready?'ready':'loading'} data-renderer={backend}>
+    <div className="ge-earth-canvas-host" ref={host}/>
+    {!error&&<div className="ge-earth-labels">{labels.map(label=><button type="button" key={label.id} ref={node=>{labelNodes.current[label.id]=node;}} className={`${label.onGlobe?'is-plate-label':''} ${state.selected===label.id?'is-selected':''}`} style={{visibility:'hidden'}} aria-label={`Chọn ${label.name}`} aria-pressed={state.selected===label.id} onClick={()=>onSelect(label.id)}>{label.number??label.name}</button>)}</div>}
+    {!ready&&!error&&<p className="ge-earth-scene-loading" role="status">Đang dựng mô hình 3D…</p>}
+    {error&&<div className="ge-earth-render-error" role="status"><strong>Mô hình 3D chưa sẵn sàng</strong><p>{error}</p><button type="button" onClick={()=>setAttempt(value=>value+1)}>Thử mở lại 3D</button></div>}
+    <div className="ge-earth-drag-hint" aria-hidden="true">Kéo để xoay · Chụm để thu phóng</div>
+    {backend==='vector'&&!error&&<span className="ge-earth-vector-label">3D vector · chi tiết rút gọn</span>}
+  </div>;
+});

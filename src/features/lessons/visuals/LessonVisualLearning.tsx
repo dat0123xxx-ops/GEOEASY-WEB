@@ -4,6 +4,7 @@ import {LessonDetailContent} from '../../../types/lessonEngine';
 import {CoordinateVisual,ClimateVisual,DensityVisual} from './NumericVisuals';
 import {EuropeVisual,MapMethodsVisual,ProductionChainVisual,SectorSharesVisual} from './ConceptVisuals';
 import {useFeedback} from '../../../components/ui/InteractionFeedback';
+import {getEarthModulesForLesson} from '../../../content/earthSystems';
 import './visualLearning.css';
 
 export function LessonVisualLearning({lesson,onNavigateTo}:{lesson:LessonDetailContent;onNavigateTo:(id:string)=>void}){
@@ -25,6 +26,6 @@ export function LessonVisualLearning({lesson,onNavigateTo}:{lesson:LessonDetailC
 
 export function LessonLearningPath({lesson,onNavigateTo}:{lesson:LessonDetailContent;onNavigateTo:(id:string)=>void}){
   const first=lesson.sections.find(section=>!section.isApplication);
-  const steps=[...(first?[{id:`section-${first.id}`,title:'Đọc bài',note:'Theo đề mục SGK',icon:BookOpen}]:[]),...(lesson.visualLearning?[{id:'section-visual-learning',title:'Thử và quan sát',note:'Minh họa tương tác',icon:MousePointer2}]:[]),...(lesson.activities.length?[{id:'section-activities',title:'Tự kiểm tra',note:`${lesson.activities.length} câu theo bài`,icon:CheckCircle2}]:[])];
+  const steps=[...(first?[{id:`section-${first.id}`,title:'Đọc bài',note:'Theo đề mục SGK',icon:BookOpen}]:[]),...(lesson.visualLearning?[{id:'section-visual-learning',title:'Thử và quan sát',note:'Minh họa tương tác',icon:MousePointer2}]:[]),...(getEarthModulesForLesson(lesson.lessonId).length?[{id:'section-earth-systems',title:'Quan sát 3D',note:'Mô hình theo bài học',icon:MousePointer2}]:[]),...(lesson.activities.length?[{id:'section-activities',title:'Tự kiểm tra',note:`${lesson.activities.length} câu theo bài`,icon:CheckCircle2}]:[])];
   return <nav className="ge-learning-path" aria-label="Các bước học bài">{steps.map((step,i)=>{const Icon=step.icon;return <button type="button" key={step.id} onClick={()=>onNavigateTo(step.id)}><span className="ge-path-step">{i+1}</span><div><strong>{step.title}</strong><span>{step.note}</span></div><Icon size={19}/></button>})}</nav>;
 }

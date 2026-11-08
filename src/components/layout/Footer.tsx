@@ -103,7 +103,7 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/thu-vien-3d" className="hover:text-[#367EC7] dark:hover:text-[#79B9F2] transition-colors flex items-center justify-between">
                   <span>Thư viện 3D tổng hợp</span>
-                  <span className="text-[11px] px-2 py-0.5 rounded-full bg-[#E0F0F6] text-[#367EC7] dark:bg-[#1c3d5a] dark:text-[#79B9F2]">Lộ trình</span>
+                  <span className="text-[11px] px-2 py-0.5 rounded-full bg-[#E0F0F6] text-[#367EC7] dark:bg-[#1c3d5a] dark:text-[#79B9F2]">3 mô-đun mới</span>
                 </Link>
               </li>
               <li>

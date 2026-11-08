@@ -14,7 +14,8 @@ import { HomePage } from './features/home/HomePage';
 const LevelPage = lazy(() => import('./features/curriculum/LevelPage').then(module => ({ default: module.LevelPage })));
 const GradePage = lazy(() => import('./features/lessons/GradePage').then(module => ({ default: module.GradePage })));
 const LessonDetailPage = lazy(() => import('./features/lessons/LessonDetailPage').then(module => ({ default: module.LessonDetailPage })));
-import { ThreeDLibraryPlaceholder } from './features/simulations/ThreeDLibraryPlaceholder';
+const ThreeDLibraryPage = lazy(() => import('./features/simulations/ThreeDLibraryPage').then(module => ({default:module.ThreeDLibraryPage})));
+const EarthSystemsPage = lazy(() => import('./features/earthSystems3d/EarthSystemsPage').then(module => ({default:module.EarthSystemsPage})));
 import { AtlasPlaceholder } from './features/atlas/AtlasPlaceholder';
 const G01MapPage = lazy(() => import('./features/atlas/maps/G01/G01MapPage').then(module => ({ default: module.G01MapPage })));
 const EarthExplorePage = lazy(() => import('./features/earth3d/EarthExplorePage').then(module => ({ default: module.EarthExplorePage })));
@@ -56,7 +57,8 @@ export default function App() {
             <Route path="kham-pha-3d" element={<Navigate to="/trai-dat-3d" replace />} />
 
             {/* Thư viện 3D tổng hợp */}
-            <Route path="thu-vien-3d" element={<ThreeDLibraryPlaceholder />} />
+            <Route path="thu-vien-3d" element={<ThreeDLibraryPage />} />
+            <Route path="mo-hinh-3d/trai-dat" element={<EarthSystemsPage />} />
 
             {/* Atlat Địa lí số: Module G01 Bản đồ Tự nhiên Thế giới */}
             <Route path="atlat" element={<G01MapPage />} />

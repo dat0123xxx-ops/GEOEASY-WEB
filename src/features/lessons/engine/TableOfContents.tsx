@@ -9,6 +9,7 @@ interface TableOfContentsProps {
   activeSectionId?: string;
   hasSimulation?: boolean;
   hasVisual?: boolean;
+  hasEarthSystems?: boolean;
   onNavigateTo: (elementId: string) => void;
   className?: string;
 }
@@ -20,6 +21,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
   activeSectionId,
   hasSimulation,
   hasVisual,
+  hasEarthSystems,
   onNavigateTo,
   className = ''
 }) => {
@@ -66,6 +68,7 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
           return (
             <React.Fragment key={sec.id}>
             {hasVisual&&sec.isApplication&&<li><button type="button" className="ge-toc-visual" aria-current={activeSectionId==='section-visual-learning'?'location':undefined} onClick={()=>onNavigateTo('section-visual-learning')}><MousePointer2 size={14}/><span>Quan sát để hiểu</span><ChevronRight size={13}/></button></li>}
+            {hasEarthSystems&&sec.isApplication&&<li><button type="button" className="ge-toc-visual" aria-current={activeSectionId==='section-earth-systems'?'location':undefined} onClick={()=>onNavigateTo('section-earth-systems')}><Globe size={14}/><span>Mô hình Trái Đất 3D</span><ChevronRight size={13}/></button></li>}
             <li>
               <button
                 type="button"

@@ -1,0 +1,167 @@
+@layer components {
+  .ge-earth-page { display:flex; flex-direction:column; gap:27px; }
+  .ge-earth-page-intro { padding:13px 0 6px; }
+  .ge-earth-page-intro h1 { color:var(--color-heading); font-size:clamp(29px,4vw,46px); font-weight:750; letter-spacing:-.045em; line-height:1.35; margin-top:13px; }
+  .ge-earth-page-intro p { color:var(--color-muted); font-size:14px; line-height:1.9; margin-top:13px; }
+  .ge-earth-return { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:19px 23px; border:1px solid var(--color-border); border-radius:17px; background:var(--ge-tint); }
+  .ge-earth-return>div { display:flex; align-items:flex-start; gap:13px; color:var(--ge-teal); }
+  .ge-earth-return small { display:block; font-size:9px; letter-spacing:.1em; margin-bottom:4px; }
+  .ge-earth-return strong { color:var(--color-heading); font-size:13px; font-weight:650; line-height:1.8; }
+  .ge-earth-return p { font-size:11px; color:var(--color-muted); line-height:1.8; margin-top:5px; }
+  .ge-earth-return .ge-button { flex-shrink:0; font-size:11px; }
+  .ge-earth-module-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px; }
+  .ge-earth-module-tabs button { padding:17px 21px; border:1px solid var(--color-border); border-radius:17px; background:var(--ge-glass-bg); text-align:left; color:var(--color-muted); transition:background .2s,border-color .2s,transform .2s; }
+  .ge-earth-module-tabs button>span { display:block; font-size:10px; letter-spacing:.1em; color:var(--ge-teal); }
+  .ge-earth-module-tabs strong { display:block; font-size:15px; font-weight:650; color:var(--color-heading); margin-top:8px; }
+  .ge-earth-module-tabs small { display:block; font-size:10px; line-height:1.9; margin-top:5px; }
+  .ge-earth-module-tabs button[aria-current] { background:var(--ge-tint); border-color:var(--ge-teal); }
+  .ge-earth-module-tabs button:hover { transform:translateY(-2px); border-color:var(--ge-teal); }
+  .ge-earth-panel { padding:26px; background:var(--color-surface); color:var(--color-heading); border:1px solid var(--color-border); border-radius:25px; box-shadow:var(--ge-glass-shadow); min-width:0; }
+  .ge-earth-panel-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin-bottom:15px; }
+  .ge-earth-panel-heading h2 { font-size:23px; font-weight:700; letter-spacing:-.025em; margin-top:9px; line-height:1.5; }
+  .ge-earth-panel-heading .ge-button { font-size:11px; flex-shrink:0; }
+  .ge-earth-notice { border-left:3px solid var(--ge-teal); background:var(--ge-tint); padding:11px 14px; font-size:11px; line-height:1.9; border-radius:0 10px 10px 0; margin-bottom:21px; }
+  .ge-earth-workspace { display:grid; grid-template-columns:minmax(0,1.9fr) minmax(255px,1fr); gap:23px; align-items:start; }
+  .ge-earth-view-column { min-width:0; }
+  .ge-earth-view-frame { position:relative; border-radius:19px; overflow:hidden; border:1px solid #355567; background:radial-gradient(ellipse at 45% 40%,#204c61 0%,#0b2539 68%,#091c2a 100%); }
+  .ge-earth-model-tag { position:absolute; z-index:2; top:18px; left:19px; color:#b6d3da; font-size:9px; letter-spacing:.12em; pointer-events:none; }
+  .ge-earth-scene { position:relative; height:520px; width:100%; isolation:isolate; }
+  .is-compact .ge-earth-scene { height:410px; }
+  .ge-earth-canvas-host { position:absolute; inset:0; touch-action:none; }
+  .ge-earth-canvas-host canvas,.ge-earth-canvas-host>svg { display:block; width:100%; height:100%; cursor:grab; touch-action:none; }
+  .ge-earth-vector-label { position:absolute; top:37px; left:19px; font-size:8px; letter-spacing:.04em; color:#95b8c6; pointer-events:none; }
+  .ge-earth-canvas-host canvas:active { cursor:grabbing; }
+  .ge-earth-canvas-host canvas:focus-visible,.ge-earth-canvas-host>svg:focus-visible { outline:2px solid #b8ff70; outline-offset:-5px; border-radius:16px; }
+  .ge-earth-labels { position:absolute; inset:0; pointer-events:none; z-index:1; }
+  .ge-earth-labels button { position:absolute; transform:translate(-50%,-50%); pointer-events:auto; min-width:28px; height:28px; padding:0 7px; border-radius:50%; color:#eaf5f4; background:#153543e8; border:1px solid #b5d4c999; font-size:11px; font-weight:700; box-shadow:0 2px 10px #0005; }
+  .ge-earth-labels button.is-selected { color:#17392e; background:#c2e4a8; border-color:#ddffba; box-shadow:0 0 0 4px #d6faae25; }
+  .ge-earth-labels .is-plate-label { border-radius:7px; height:auto; min-height:27px; font-size:9px; font-weight:550; line-height:1.7; padding:4px 8px; white-space:nowrap; max-width:125px; }
+  .ge-earth-drag-hint { position:absolute; bottom:69px; left:0; right:0; text-align:center; font-size:10px; color:#aac5d1; pointer-events:none; }
+  .ge-earth-toolbar { position:absolute; bottom:15px; left:50%; transform:translateX(-50%); z-index:3; display:flex; align-items:center; gap:3px; padding:6px; border:1px solid #6a8b995a; border-radius:13px; background:#102f40ed; box-shadow:0 4px 17px #0002; }
+  .ge-earth-toolbar button { display:grid; place-items:center; width:36px; height:36px; flex-shrink:0; color:#d3e5e9; border-radius:8px; transition:background .15s,color .15s; }
+  .ge-earth-toolbar button:hover,.ge-earth-toolbar button[aria-pressed="true"] { background:#c4e5b6; color:#143c35; }
+  .ge-earth-toolbar button:active { transform:scale(.94); }
+  .ge-earth-toolbar button:disabled { opacity:.35; cursor:default; }
+  .ge-earth-toolbar>span { width:1px; height:19px; background:#5b81915a; margin:0 3px; }
+  .ge-earth-keyboard-note { font-size:10px; line-height:1.9; color:var(--color-muted); padding:10px 2px; }
+  .ge-earth-scene-loading,.ge-earth-render-error { position:absolute; inset:55px 18px 90px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:13px; text-align:center; color:#d4e8ec; background:#102f40e8; border:1px solid #52737c; border-radius:15px; padding:25px; font-size:12px; line-height:1.9; z-index:4; }
+  .ge-earth-render-error button { padding:9px 14px; border:1px solid #a6c4c6; border-radius:9px; color:#d6f3e6; }
+  .ge-earth-inspector { display:flex; flex-direction:column; gap:14px; min-width:0; }
+  .ge-earth-inspector>h3 { font-size:11px; font-weight:650; line-height:1.8; }
+  .ge-earth-part-list { display:flex; flex-direction:column; gap:8px; }
+  .ge-earth-part-list button { display:flex; align-items:center; gap:11px; padding:12px; width:100%; border:1px solid var(--color-border); border-radius:12px; background:var(--color-bg); text-align:left; transition:background .18s,border-color .18s; }
+  .ge-earth-part-list button[aria-pressed="true"] { border-color:var(--ge-teal); background:var(--ge-tint); }
+  .ge-earth-part-number { display:grid; place-items:center; width:27px; height:27px; flex-shrink:0; border-radius:50%; color:#0c2530; font-size:11px; font-weight:700; }
+  .ge-earth-part-list strong { display:block; font-size:12px; font-weight:650; line-height:1.8; }
+  .ge-earth-part-list small { display:block; font-size:9px; color:var(--color-muted); margin-top:3px; line-height:1.8; }
+  .ge-earth-inspector-note { font-size:10px; line-height:1.9; color:var(--color-muted); }
+  .ge-earth-part-detail { background:var(--ge-tint); padding:18px; border-radius:14px; border:1px solid var(--color-border); }
+  .ge-earth-part-detail .ge-eyebrow { font-size:8px; letter-spacing:.07em; }
+  .ge-earth-part-detail h3 { font-size:17px; font-weight:650; margin:10px 0 8px; color:var(--ge-teal); }
+  .ge-earth-part-detail>p { font-size:12px; line-height:1.9; }
+  .ge-earth-part-detail>p+p { margin-top:8px; }
+  .ge-earth-part-detail>div { display:flex; align-items:flex-start; gap:9px; border-top:1px solid var(--color-border); margin-top:15px; padding-top:13px; font-size:10px; line-height:1.9; color:var(--color-muted); }
+  .ge-earth-part-detail>div svg { flex-shrink:0; margin-top:2px; color:var(--ge-teal); }
+  .ge-earth-under-controls { display:flex; align-items:center; justify-content:space-between; gap:13px; padding:14px 16px; border:1px solid var(--color-border); border-radius:12px; background:var(--color-bg); }
+  .ge-earth-under-controls label { display:flex; align-items:center; gap:9px; font-size:10px; line-height:1.8; }
+  .ge-earth-under-controls select,.ge-earth-plate-select select { font-size:11px; padding:9px; color:var(--color-heading); background:var(--color-surface); border:1px solid var(--color-border); border-radius:8px; min-width:0; max-width:100%; }
+  .ge-earth-under-controls input,.ge-earth-sphere-list input { accent-color:var(--ge-teal); height:24px; width:24px; flex-shrink:0; }
+  .ge-earth-sphere-list>div { display:flex; align-items:center; gap:10px; }
+  .ge-earth-sphere-list button { flex:1; }
+  .ge-earth-sphere-list input { margin:0 4px; }
+  .ge-earth-interactions { border:1px solid var(--color-border); padding:15px; border-radius:12px; }
+  .ge-earth-interactions h3 { font-size:11px; font-weight:650; margin-bottom:12px; }
+  .ge-earth-interactions>div { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .ge-earth-interactions button { display:flex; align-items:center; justify-content:space-between; gap:7px; padding:10px 12px; border:1px solid var(--color-border); border-radius:9px; color:var(--color-muted); background:var(--color-bg); font-size:10px; line-height:1.8; }
+  .ge-earth-interactions button[aria-pressed="true"] { background:var(--ge-tint); border-color:var(--ge-teal); color:var(--ge-teal); }
+  .ge-earth-interactions>p { color:var(--color-heading); font-size:11px; line-height:1.9; padding-top:12px; }
+  .ge-earth-boundary-list { display:grid; grid-template-columns:1fr; gap:7px; }
+  .ge-earth-boundary-list button { display:flex; align-items:center; gap:10px; text-align:left; padding:10px 12px; font-size:11px; color:var(--color-heading); border:1px solid var(--color-border); border-radius:9px; }
+  .ge-earth-boundary-list button[aria-pressed="true"] { border-color:var(--ge-teal); background:var(--ge-tint); color:var(--ge-teal); }
+  .ge-earth-boundary-list i,.ge-earth-all-symbol { width:20px; height:4px; border-radius:2px; display:block; box-shadow:0 0 0 1px #152e4520; }
+  .ge-earth-all-symbol { background:linear-gradient(to right,#c36b5b 33%,#4b8c89 33%,#4b8c89 67%,#ab8e33 67%); }
+  .ge-earth-plate-select { display:flex; flex-direction:column; gap:9px; font-size:10px; }
+  .ge-earth-view-switch { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .ge-earth-view-switch button { padding:13px 9px; border:1px solid var(--color-border); border-radius:10px; font-size:11px; }
+  .ge-earth-view-switch button[aria-pressed="true"] { background:var(--ge-tint); color:var(--ge-teal); border-color:var(--ge-teal); font-weight:650; }
+  .ge-earth-progress { padding:15px; margin-top:13px; background:var(--color-bg); border:1px solid var(--color-border); border-radius:12px; }
+  .ge-earth-progress label { display:flex; align-items:center; justify-content:space-between; font-size:11px; font-weight:600; }
+  .ge-earth-progress input { width:100%; accent-color:var(--ge-teal); height:33px; margin-top:8px; }
+  .ge-earth-progress p { font-size:10px; color:var(--color-muted); line-height:1.9; }
+  .ge-earth-check { display:grid; grid-template-columns:minmax(180px,1fr) minmax(0,1.7fr); gap:17px 23px; margin-top:26px; padding:22px; border:1px solid var(--color-border); border-radius:16px; background:var(--color-bg); }
+  .ge-earth-check .ge-eyebrow { font-size:9px; }
+  .ge-earth-check h3 { font-size:14px; font-weight:650; line-height:1.8; margin-top:12px; }
+  .ge-earth-check>div>p { font-size:9px; line-height:1.8; color:var(--color-muted); margin-top:10px; }
+  .ge-earth-answers { display:flex; flex-direction:column; gap:7px; }
+  .ge-earth-answers button { display:flex; align-items:flex-start; gap:10px; padding:11px 13px; font-size:11px; line-height:1.8; text-align:left; border:1px solid var(--color-border); border-radius:10px; background:var(--color-surface); }
+  .ge-earth-answers button>span { display:grid; place-items:center; border:1px solid var(--color-border); width:23px; height:23px; flex-shrink:0; border-radius:6px; color:var(--color-muted); font-size:10px; }
+  .ge-earth-answers button[aria-pressed="true"] { border-color:var(--ge-teal); background:var(--ge-tint); }
+  .ge-earth-answers button.is-correct { border-color:#458269; background:var(--ge-tint); }
+  .ge-earth-answers button.is-incorrect { border-color:#bd6e57; }
+  .ge-earth-check>.ge-button { font-size:11px; justify-self:start; align-self:start; }
+  .ge-earth-check-feedback { font-size:11px; line-height:1.9; color:var(--ge-teal); }
+  .ge-earth-sources { border-top:1px solid var(--color-border); margin-top:22px; padding-top:17px; font-size:10px; line-height:1.9; color:var(--color-muted); }
+  .ge-earth-sources summary { cursor:pointer; color:var(--ge-teal); font-size:11px; font-weight:600; }
+  .ge-earth-sources p { margin-top:12px; }
+  .ge-earth-sources ul { list-style:disc; padding-left:17px; margin-top:12px; }
+  .ge-earth-sources li+li { margin-top:5px; }
+  .ge-earth-sources a { color:var(--ge-teal); text-decoration:underline; text-underline-offset:3px; }
+  .ge-earth-sources a svg { display:inline; margin-left:5px; }
+  .ge-earth-review-status { color:var(--color-muted); font-size:10px; line-height:1.9; margin-top:16px; }
+  .ge-earth-related { margin:6px 0 0; }
+  .ge-earth-related h2 { font-size:22px; color:var(--color-heading); margin-top:9px; font-weight:650; }
+  .ge-earth-related>div:last-child { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:19px; }
+  .ge-earth-related a { display:flex; align-items:center; gap:11px; padding:15px; background:var(--color-surface); border:1px solid var(--color-border); border-radius:12px; font-size:11px; color:var(--color-heading); line-height:1.8; }
+  .ge-earth-related a>span { color:var(--ge-teal); font-size:10px; flex-shrink:0; }
+  .ge-earth-related a>strong { font-weight:600; }
+  .ge-earth-related a>svg { margin-left:auto; flex-shrink:0; }
+  .ge-earth-related a:hover { border-color:var(--ge-teal); }
+  .ge-earth-panel.is-fullscreen { overflow-y:auto; border-radius:0; padding:30px; background:var(--color-bg); }
+  .ge-earth-panel.is-fullscreen .ge-earth-scene { height:65vh; }
+  .ge-earth-library-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+  .ge-earth-library-card { border:1px solid var(--color-border); border-radius:22px; overflow:hidden; background:var(--color-surface); transition:transform .2s,box-shadow .2s; }
+  .ge-earth-library-card:hover { transform:translateY(-4px); box-shadow:var(--ge-glass-shadow-hover); }
+  .ge-earth-library-art { display:grid; place-items:center; height:185px; background:radial-gradient(ellipse at 50% 30%,#224f60,#0c263a); color:#add9cf; }
+  .ge-earth-library-art>svg { width:84px; height:84px; stroke-width:.8; }
+  .ge-earth-library-card>div:last-child { padding:23px; }
+  .ge-earth-library-card h2 { font-size:20px; font-weight:650; color:var(--color-heading); margin-top:12px; }
+  .ge-earth-library-card p { font-size:12px; line-height:1.9; color:var(--color-muted); margin-top:10px; }
+  .ge-earth-library-card .ge-tool-link { display:flex; gap:8px; align-items:center; margin-top:23px; color:var(--ge-teal); font-size:12px; font-weight:600; }
+  .ge-earth-library-old { padding:25px; border:1px solid var(--color-border); border-radius:20px; background:var(--ge-tint); display:flex; align-items:center; justify-content:space-between; gap:22px; }
+  .ge-earth-library-old h2 { color:var(--color-heading); font-size:19px; font-weight:650; }
+  .ge-earth-library-old p { font-size:12px; color:var(--color-muted); line-height:1.9; margin-top:8px; }
+  .ge-lesson-earth-modules { scroll-margin-top:105px; }
+  .ge-lesson-earth-module-intro { padding:24px; border:1px solid var(--color-border); border-radius:22px; background:var(--ge-tint); }
+  .ge-lesson-earth-module-intro h2 { font-size:22px; color:var(--color-heading); font-weight:650; margin:10px 0 8px; }
+  .ge-lesson-earth-module-intro>p { font-size:12px; color:var(--color-muted); line-height:1.9; }
+  .ge-lesson-earth-options { display:flex; flex-direction:column; gap:13px; margin-top:19px; }
+  .ge-lesson-earth-options article { padding:18px; background:var(--color-surface); border:1px solid var(--color-border); border-radius:13px; }
+  .ge-lesson-earth-options h3 { font-size:14px; color:var(--color-heading); font-weight:650; }
+  .ge-lesson-earth-options p { font-size:12px; line-height:1.9; color:var(--color-muted); margin-top:8px; }
+  .ge-lesson-earth-actions { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-top:15px; }
+  .ge-lesson-earth-actions .ge-button { font-size:11px; }
+  .ge-lesson-earth-active { margin-top:16px; }
+  .ge-lesson-earth-active>.ge-button { margin-bottom:12px; font-size:11px; }
+  .ge-earth-empty { position:absolute; inset:90px 25px 110px; display:flex; align-items:center; justify-content:center; text-align:center; color:#e0f1ed; background:#14394beb; padding:20px; border:1px solid #698a93; border-radius:15px; font-size:12px; line-height:1.9; z-index:2; }
+  .ge-earth-empty { flex-direction:column; gap:15px; }
+  .ge-earth-empty button { border:1px solid #b4d4c5; padding:9px 12px; border-radius:9px; color:#d9f2dc; font-size:11px; }
+  @media (max-width:1100px) { .ge-earth-workspace { grid-template-columns:minmax(0,1.6fr) minmax(240px,1fr); gap:18px; }.is-compact .ge-earth-workspace { grid-template-columns:1fr; }.is-compact .ge-earth-part-list { display:grid; grid-template-columns:1fr 1fr; }.is-compact .ge-earth-inspector { margin-top:5px; } }
+  @media (max-width:900px) { .ge-earth-workspace { grid-template-columns:1fr; }.ge-earth-scene { height:470px; }.ge-earth-inspector { display:grid; grid-template-columns:1fr 1fr; align-items:start; }.ge-earth-inspector>h3,.ge-earth-inspector>.ge-earth-inspector-note { grid-column:1/-1; }.ge-earth-part-detail { grid-column:2; grid-row:2 / span 4; }.ge-earth-part-list,.ge-earth-boundary-list,.ge-earth-plate-select { grid-column:1; }.ge-earth-library-grid { grid-template-columns:1fr; }.ge-earth-library-card { display:grid; grid-template-columns:210px 1fr; }.ge-earth-library-art { height:100%; min-height:200px; } }
+  @media (max-width:640px) {
+    .ge-earth-page { gap:20px; }.ge-earth-page-intro h1 { font-size:30px; }.ge-earth-page-intro p { font-size:13px; }
+    .ge-earth-module-tabs { gap:7px; }.ge-earth-module-tabs button { padding:12px 10px; border-radius:12px; }.ge-earth-module-tabs strong { font-size:12px; line-height:1.7; }.ge-earth-module-tabs small { display:none; }
+    .ge-earth-panel { padding:16px; border-radius:19px; }.ge-earth-panel-heading h2 { font-size:20px; }.ge-earth-panel-heading { flex-wrap:wrap; }.ge-earth-panel-heading .ge-eyebrow { font-size:8px; }.ge-earth-panel-heading>.ge-button { padding:8px 10px; }
+    .ge-earth-notice { font-size:10px; padding:10px 12px; }.ge-earth-workspace { gap:17px; }
+    .ge-earth-scene,.is-compact .ge-earth-scene { height:380px; }.ge-earth-toolbar { gap:1px; padding:5px; bottom:12px; }.ge-earth-toolbar button { width:31px; height:36px; }.ge-earth-toolbar>span { margin:0 2px; }.ge-earth-drag-hint { bottom:65px; font-size:9px; }
+    .ge-earth-under-controls { flex-wrap:wrap; gap:15px; }.ge-earth-under-controls label:not(.ge-earth-switch) { flex:1 0 100%; justify-content:space-between; }.ge-earth-under-controls select { width:60%; }
+    .ge-earth-inspector { display:flex; }.ge-earth-part-list { width:100%; }.is-compact .ge-earth-part-list { display:flex; }.ge-earth-part-list button { padding:12px; }.ge-earth-part-detail { width:100%; }.ge-earth-part-list small { font-size:10px; }
+    .ge-earth-inspector>h3 { font-size:12px; }.ge-earth-boundary-list { width:100%; grid-template-columns:1fr 1fr; }.ge-earth-boundary-list button { padding:10px; font-size:10px; min-height:42px; }.ge-earth-plate-select { width:100%; }
+    .ge-earth-part-detail>p { font-size:13px; }.ge-earth-part-detail>div { font-size:11px; }.ge-earth-keyboard-note { font-size:9px; }
+    .ge-earth-check { grid-template-columns:1fr; padding:16px; }.ge-earth-check>.ge-button { width:100%; }.ge-earth-check-feedback { font-size:12px; }.ge-earth-answers button { font-size:12px; }
+    .ge-earth-return { flex-wrap:wrap; padding:16px; }.ge-earth-related>div:last-child { grid-template-columns:1fr; }.ge-earth-related a { padding:14px; }
+    .ge-earth-library-card { grid-template-columns:1fr; }.ge-earth-library-art { min-height:160px; height:160px; }.ge-earth-library-old { flex-wrap:wrap; padding:20px; }
+    .ge-earth-panel.is-fullscreen { padding:14px; }.ge-earth-panel.is-fullscreen .ge-earth-scene { height:52vh; }
+    .ge-lesson-earth-module-intro { padding:19px; }.ge-lesson-earth-module-intro h2 { font-size:20px; }.ge-lesson-earth-options article { padding:15px; }
+  }
+  @media (max-width:359px) { .ge-earth-toolbar button { width:26px; }.ge-earth-toolbar button svg { width:16px; }.ge-earth-model-tag { font-size:8px; left:12px; }.ge-earth-labels .is-plate-label { font-size:8px; }.ge-earth-module-tabs strong { font-size:11px; } }
+}

@@ -62,9 +62,9 @@ export const HomePage: React.FC = () => (
         </Reveal>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-7">
           <Reveal>
-            <Link to="/trai-dat-3d" className="ge-tool-card ge-tool-earth group">
+            <Link to="/thu-vien-3d" className="ge-tool-card ge-tool-earth group">
               <div className="ge-tool-art ge-tool-art-earth" aria-hidden="true"><div className="ge-tool-orbit ge-tool-orbit-one" /><div className="ge-tool-orbit ge-tool-orbit-two" /><div className="ge-tool-globe"><Globe size={100} strokeWidth={.7} /></div><span className="ge-art-label"><MousePointer2 size={12} />Xoay · Zoom · Quan sát</span></div>
-              <div className="ge-tool-content"><span className="ge-eyebrow">MÔ HÌNH TƯƠNG TÁC</span><div className="ge-tool-title-row"><h3>Trái Đất trong tầm tay.</h3><span className="ge-tool-arrow"><ArrowUpRight size={21} /></span></div><p>Thay đổi góc nhìn, quan sát lục địa và đại dương trên mô hình Trái Đất 3D.</p><span className="ge-tool-link">Mở không gian 3D <ArrowRight size={15} /></span></div>
+              <div className="ge-tool-content"><span className="ge-eyebrow">MÔ HÌNH TƯƠNG TÁC</span><div className="ge-tool-title-row"><h3>Trái Đất trong tầm tay.</h3><span className="ge-tool-arrow"><ArrowUpRight size={21} /></span></div><p>Mở mặt cắt cấu tạo, khám phá các quyển và tìm ranh giới mảng kiến tạo trong không gian ba chiều.</p><span className="ge-tool-link">Mở thư viện 3D <ArrowRight size={15} /></span></div>
             </Link>
           </Reveal>
           <Reveal delay={90}>
