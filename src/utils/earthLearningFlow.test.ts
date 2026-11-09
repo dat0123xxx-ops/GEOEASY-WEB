@@ -5,7 +5,7 @@ import {getLessonDetailContent} from '../content/lessonData';
 import {earthLessonHref,getEarthLessonContext,getInlineEarthModule} from './earthLearningFlow';
 import {anchorId} from './sectionNavigation';
 
-test('model, textbook and practice links return to existing sections of all 19 lessons',()=>{
+test('model, textbook and practice links return to existing sections of all linked lessons',()=>{
   for(const link of EARTH_LESSON_MODULES){
     const lesson=getLessonDetailContent(link.lessonId)!;
     for(const [target,anchor] of [['model','section-earth-model'],['practice','section-activities']] as const){

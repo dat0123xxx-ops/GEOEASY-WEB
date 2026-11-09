@@ -5,9 +5,9 @@ import {EARTH_MODULES,EARTH_LESSON_MODULES,EARTH_SYSTEM_SOURCES,getEarthModulesF
 import {getLessonDetailContent} from './lessonData';
 import {LessonSection} from '../types/lessonEngine';
 
-test('all three 3D modules attach to actual lesson sections across 19 relevant lessons',()=>{
-  assert.deepEqual(EARTH_MODULES.map(item=>item.id),['structure','spheres','plates']);
-  assert.equal(new Set(EARTH_LESSON_MODULES.map(item=>item.lessonId)).size,19);
+test('all four 3D modules attach to actual lesson sections across 22 relevant lessons',()=>{
+  assert.deepEqual(EARTH_MODULES.map(item=>item.id),['structure','spheres','plates','atmosphere']);
+  assert.equal(new Set(EARTH_LESSON_MODULES.map(item=>item.lessonId)).size,22);
   assert.equal(new Set(EARTH_LESSON_MODULES.map(item=>`${item.lessonId}:${item.module}`)).size,EARTH_LESSON_MODULES.length);
   for(const module of EARTH_MODULES){assert.equal(module.reviewStatus,'in_review');assert.ok(module.sourceIds.every(id=>EARTH_SYSTEM_SOURCES.some(source=>source.id===id)));}
   for(const link of EARTH_LESSON_MODULES){const lesson=getLessonDetailContent(link.lessonId);assert.ok(lesson,link.lessonId);assert.equal(lesson.reviewStatus,'in_review');assert.ok(EARTH_MODULES.some(module=>module.id===link.module));for(const id of link.sectionIds){const foundSection:LessonSection|undefined=lesson.sections.find(item=>item.id===id);assert.ok(foundSection,id);assert.equal(foundSection.isApplication,undefined);assert.ok(foundSection.sourceReferences?.length,id);}}

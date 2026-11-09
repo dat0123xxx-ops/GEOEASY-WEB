@@ -1,14 +1,16 @@
 import {BOUNDARY_TYPES,EARTH_LAYERS,NATURAL_SPHERES,PLATE_LABELS,SPHERE_INTERACTIONS} from '../content/earthSystems';
 import {EarthModuleId,EarthSceneState,SphereId} from '../types/earthSystems';
 import {getTectonicScenario} from '../content/tectonicProcesses';
+import {defaultWeatherState} from '../content/atmosphere';
+import {sanitizeWeather} from './atmosphere';
 
 const VERSION=1;
 type SessionStore=Pick<Storage,'getItem'|'setItem'|'removeItem'>;
 const key=(module:EarthModuleId,lessonId?:string)=>`geoeasy_earth_observation_v1:${lessonId??'library'}:${module}`;
-const validSelection=(module:EarthModuleId,id:unknown)=>typeof id==='string'&&(module==='structure'?EARTH_LAYERS:module==='spheres'?NATURAL_SPHERES:PLATE_LABELS).some(part=>part.id===id);
+const validSelection=(module:EarthModuleId,id:unknown)=>module!=='atmosphere'&&typeof id==='string'&&(module==='structure'?EARTH_LAYERS:module==='spheres'?NATURAL_SPHERES:PLATE_LABELS).some(part=>part.id===id);
 export function createEarthState(module:EarthModuleId,focus?:string):EarthSceneState{
   const process=module==='plates'?getTectonicScenario(focus):undefined;
-  return {module,selected:validSelection(module,focus)?focus!:module==='structure'?'crust':module==='spheres'?'atmosphere':'',cutaway:true,peel:0,spheres:NATURAL_SPHERES.map(item=>item.id),interaction:'',plateView:process?'contact':'globe',boundary:process?.boundary??'all',progress:process?0:.45,tectonicScenario:process?.id??'collision',tectonicFeature:''};
+  return {module,selected:validSelection(module,focus)?focus!:module==='structure'?'crust':module==='spheres'?'atmosphere':'',cutaway:true,peel:0,spheres:NATURAL_SPHERES.map(item=>item.id),interaction:'',plateView:process?'contact':'globe',boundary:process?.boundary??'all',progress:process||module==='atmosphere'?0:.45,tectonicScenario:process?.id??'collision',tectonicFeature:'',weather:defaultWeatherState(focus)};
 }
 export function sanitizeEarthState(module:EarthModuleId,input:unknown,focus?:string):EarthSceneState{
   const initial=createEarthState(module,focus);
@@ -28,6 +30,7 @@ export function sanitizeEarthState(module:EarthModuleId,input:unknown,focus?:str
     progress:typeof raw.progress==='number'&&Number.isFinite(raw.progress)?Math.min(1,Math.max(0,raw.progress)):initial.progress,
     tectonicScenario:process.id,
     tectonicFeature:process.features.some(item=>item.id===raw.tectonicFeature)?raw.tectonicFeature!:'',
+    weather:sanitizeWeather(raw.weather,focus),
   };
   if(module==='structure'&&EARTH_LAYERS.findIndex(part=>part.id===state.selected)<state.peel)state.selected=EARTH_LAYERS[state.peel].id;
   if(state.plateView==='contact'&&(state.boundary==='all'||state.boundary==='other'))state.boundary='convergent';

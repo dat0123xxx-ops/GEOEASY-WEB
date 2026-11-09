@@ -1,0 +1,74 @@
+@layer components {
+  .ge-earth-panel.has-weather .ge-earth-view-frame .ge-earth-scene { height:min(47dvh,460px); min-height:340px; }
+  .ge-earth-panel.has-weather .ge-earth-view-frame { scroll-margin-top:105px; }
+  .ge-weather-controls { margin-bottom:21px; }
+  .ge-weather-tabs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; }
+  .ge-weather-tabs button { display:grid; align-content:center; gap:5px; padding:13px 14px; text-align:left; border:1px solid var(--color-border); border-radius:13px; background:var(--color-bg); transition:background .2s,border-color .2s; }
+  .ge-weather-tabs button>span { color:var(--ge-teal); font-size:9px; }
+  .ge-weather-tabs strong { color:var(--color-heading); font-size:12px; font-weight:650; line-height:1.8; }
+  .ge-weather-tabs small { color:var(--color-muted); font-size:9px; line-height:1.8; }
+  .ge-weather-tabs button[aria-pressed="true"] { border-color:var(--ge-teal); background:var(--ge-tint); box-shadow:inset 0 0 0 1px var(--ge-teal); }
+  .ge-weather-options { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .ge-weather-options>span { font-size:10px; color:var(--color-muted); margin-right:4px; }
+  .ge-weather-options button { border:1px solid var(--color-border); background:var(--color-bg); border-radius:9px; padding:9px 13px; min-height:40px; font-size:11px; color:var(--color-heading); }
+  .ge-weather-options button[aria-pressed="true"] { background:var(--ge-tint); border-color:var(--ge-teal); color:var(--ge-teal); }
+  .ge-weather-region { display:flex; align-items:center; flex-wrap:wrap; gap:12px; font-size:11px; color:var(--color-muted); margin-top:16px; }
+  .ge-weather-region select { min-width:0; max-width:100%; padding:10px 13px; border:1px solid var(--color-border); border-radius:9px; background:var(--color-surface); color:var(--color-heading); font-size:12px; }
+  .ge-earth-inspector.is-weather-inspector { display:flex; flex-direction:column; gap:14px; }
+  .ge-weather-explanation .ge-eyebrow { font-size:8px; letter-spacing:.06em; }
+  .ge-weather-explanation h3 { font-size:19px; line-height:1.6; font-weight:650; margin:8px 0; color:var(--color-heading); }
+  .ge-weather-explanation>p,.ge-weather-status p { color:var(--color-muted); font-size:12px; line-height:1.9; }
+  .ge-weather-status { padding:16px; border:1px solid var(--color-border); border-radius:13px; background:var(--ge-tint); }
+  .ge-weather-status>span { font-size:8px; line-height:1.9; letter-spacing:.05em; color:var(--ge-teal); }
+  .ge-weather-status h4 { color:var(--ge-teal); font-size:15px; font-weight:650; line-height:1.7; margin:7px 0; }
+  .ge-weather-features { width:100%; }
+  .ge-weather-features h4 { font-size:10px; color:var(--color-muted); line-height:1.8; margin-bottom:9px; }
+  .ge-weather-features>div { display:flex; flex-direction:column; gap:6px; }
+  .ge-weather-features button { display:flex; align-items:center; gap:9px; border:1px solid var(--color-border); border-radius:9px; padding:9px 10px; min-height:42px; font-size:11px; line-height:1.8; text-align:left; background:var(--color-bg); }
+  .ge-weather-features button>span { display:grid; place-items:center; flex-shrink:0; width:22px; height:22px; border-radius:50%; background:var(--ge-tint); color:var(--ge-teal); font-size:10px; }
+  .ge-weather-features button[aria-pressed="true"] { background:var(--ge-tint); border-color:var(--ge-teal); }
+  .ge-weather-feature-detail { padding:12px; border-left:2px solid var(--ge-teal); background:var(--ge-tint); color:var(--color-heading); font-size:11px; line-height:1.9; margin-top:9px; }
+  .ge-weather-note { color:var(--color-muted); font-size:10px; line-height:1.9; }
+  .ge-weather-key { display:flex; flex-wrap:wrap; gap:7px 12px; font-size:9px; line-height:1.8; color:var(--color-muted); }
+  .ge-weather-key>span { display:flex; align-items:center; gap:6px; }
+  .ge-weather-key i { width:9px; height:9px; border-radius:2px; }
+  .ge-weather-monsoon { width:100%; }
+  .ge-weather-monsoon>h4 { font-size:14px; font-weight:650; color:var(--color-heading); margin-bottom:10px; }
+  .ge-weather-season-card { border-left:3px solid #dfbc7370; background:var(--color-bg); padding:13px; border-radius:0 9px 9px 0; opacity:.72; margin-bottom:10px; }
+  .ge-weather-season-card.is-july { border-color:#83d3bc70; }
+  .ge-weather-season-card.is-current { opacity:1; border-color:#dfbc73; background:var(--ge-tint); }
+  .ge-weather-season-card.is-july.is-current { border-color:#83d3bc; }
+  .ge-weather-season-card>span { font-size:8px; line-height:1.8; letter-spacing:.05em; color:var(--color-muted); }
+  .ge-weather-season-card>strong { display:block; color:var(--color-heading); font-size:14px; font-weight:650; margin:5px 0; line-height:1.8; }
+  .ge-weather-season-card>p { font-size:11px; line-height:1.9; color:var(--color-muted); }
+  .ge-earth-labels .is-weather-label { min-width:30px; min-height:30px; width:auto; height:auto; border-radius:7px; padding:3px 7px; font-size:11px; font-weight:650; line-height:1.7; background:#123343ed; }
+  .ge-earth-labels .is-weather-label.is-selected { background:#c2e4a8; }
+  .ge-weather-static-label { position:absolute; transform:translate(-50%,-50%); color:#d5e8ed; font-size:11px; line-height:1.7; pointer-events:none; }
+  .ge-weather-playback { padding:16px; border:1px solid var(--color-border); border-radius:14px; background:var(--color-bg); }
+  .ge-weather-playbar { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:16px; }
+  .ge-weather-playbar>.ge-button { font-size:11px; min-height:42px; }
+  .ge-weather-playbar>button:last-child { display:grid; place-items:center; width:38px; height:40px; border:1px solid var(--color-border); border-radius:9px; color:var(--ge-teal); background:var(--color-surface); }
+  .ge-weather-playback button:disabled { opacity:.4; cursor:default; }
+  .ge-weather-playback label { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:7px; color:var(--color-heading); font-size:11px; line-height:1.8; }
+  .ge-weather-playback output { font-size:10px; color:var(--ge-teal); }
+  .ge-weather-playback input { height:36px; width:100%; min-width:0; accent-color:var(--ge-teal); }
+  .ge-weather-playback>p { font-size:10px; line-height:1.9; color:var(--color-muted); margin-top:12px; }
+  .ge-weather-steps { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; margin-top:6px; }
+  .ge-weather-steps button { display:flex; flex-direction:column; align-items:flex-start; text-align:left; gap:6px; font-size:10px; line-height:1.8; padding:10px; border:1px solid var(--color-border); border-radius:9px; background:var(--color-surface); color:var(--color-muted); }
+  .ge-weather-steps button>span { display:grid; place-items:center; width:21px; height:21px; border-radius:50%; color:var(--ge-teal); background:var(--ge-tint); font-size:9px; }
+  .ge-weather-steps button[aria-current="step"] { background:var(--ge-tint); border-color:var(--ge-teal); color:var(--ge-teal); }
+  .ge-weather-seasons { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:13px; }
+  .ge-weather-seasons button { min-height:40px; padding:9px; font-size:11px; line-height:1.8; border:1px solid var(--color-border); border-radius:9px; color:var(--color-muted); background:var(--color-surface); }
+  .ge-weather-seasons button[aria-pressed="true"] { color:var(--ge-teal); background:var(--ge-tint); border-color:var(--ge-teal); }
+  @media(max-width:640px){
+    .ge-weather-tabs,.ge-weather-steps { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .ge-weather-tabs button { padding:12px 10px; }
+    .ge-weather-tabs strong { font-size:11px; }
+    .ge-weather-options button { padding:8px 10px; font-size:10px; }
+    .ge-weather-playback { padding:13px; }
+    .ge-weather-note,.ge-weather-feature-detail { font-size:11px; }
+    .ge-weather-status p,.ge-weather-explanation>p { font-size:13px; }
+    .ge-weather-season-card>p { font-size:12px; }
+    .ge-earth-panel.has-weather .ge-earth-model-tag { max-width:calc(100% - 30px); font-size:8px; line-height:1.8; }
+  }
+}

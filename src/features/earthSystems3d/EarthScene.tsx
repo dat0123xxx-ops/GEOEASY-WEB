@@ -8,15 +8,16 @@ import {EarthGeoData} from '../../types/earthSystems';
 import {globePoint} from '../../utils/earthSystems';
 import {buildEarthScene,BuiltScene,EarthSceneState,SceneLabel} from './sceneBuilders';
 import {disposeObject} from './geometry';
+import {getMonsoonRegion} from '../../content/atmosphere';
 
 export interface EarthSceneHandle {zoom:(inward:boolean)=>void;rotate:(horizontal:number,vertical?:number)=>void;reset:()=>void;}
 interface Props {state:EarthSceneState;autoRotate:boolean;reducedMotion:boolean;onSelect:(id:string)=>void;onBoundary:(id:string)=>void;onPause:()=>void;}
-interface Runtime {scene:THREE.Scene;camera:THREE.PerspectiveCamera;renderer:THREE.WebGLRenderer|SVGRenderer;software:boolean;controls:OrbitControls;built:BuiltScene|null;requestDraw:()=>void;reset:()=>void;}
+interface Runtime {scene:THREE.Scene;camera:THREE.PerspectiveCamera;renderer:THREE.WebGLRenderer|SVGRenderer;software:boolean;controls:OrbitControls;built:BuiltScene|null;stateKey?:string;requestDraw:()=>void;reset:()=>void;}
 
 export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause},ref){
   const host=useRef<HTMLDivElement>(null),runtime=useRef<Runtime|null>(null),current=useRef({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause});
   current.current={state,autoRotate,reducedMotion,onSelect,onBoundary,onPause};
-  const labelNodes=useRef<Record<string,HTMLButtonElement|null>>({}),[labels,setLabels]=useState<SceneLabel[]>([]),[error,setError]=useState(''),[attempt,setAttempt]=useState(0),[ready,setReady]=useState(false);
+  const labelNodes=useRef<Record<string,HTMLElement|null>>({}),[labels,setLabels]=useState<SceneLabel[]>([]),[error,setError]=useState(''),[attempt,setAttempt]=useState(0),[ready,setReady]=useState(false);
   const [backend,setBackend]=useState<'webgl'|'vector'>('webgl');
   useImperativeHandle(ref,()=>({
     zoom(inward){const r=runtime.current;if(!r)return;onPause();r.camera.position.setLength(THREE.MathUtils.clamp(r.camera.position.length()*(inward?.85:1.18),r.controls.minDistance,r.controls.maxDistance));r.controls.update();r.requestDraw();},
@@ -44,8 +45,25 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
     const draw=(now:number)=>{frame=null;if(disposed||!visible||document.hidden)return;if(software&&controls.autoRotate&&now-lastDraw<60){requestDraw();return;}lastDraw=now;controls.update();renderer.render(scene,camera);positionLabels();if(controls.autoRotate)requestDraw();};
     const requestDraw=()=>{if(frame===null&&!disposed&&visible&&!document.hidden)frame=requestAnimationFrame(draw);};
     const reset=()=>{
-      const aspect=camera.aspect,distance=6.55/Math.min(1,aspect),s=current.current.state;
-      const direction=s.module==='spheres'||s.module==='plates'&&s.plateView==='contact'?new THREE.Vector3(3.8,2.6,5.4):s.module==='structure'?new THREE.Vector3(3.4,2.1,5.8):new THREE.Vector3(.5,1.1,6);
+      const s = current.current.state;
+      let fit = 6.55;
+      let direction = new THREE.Vector3(.5, 1.1, 6);
+      if (s.module === 'atmosphere') {
+        if (s.weather.view === 'formation') {
+          fit = 5.3;
+          direction = new THREE.Vector3(2.8, 2, 6);
+        } else if (s.weather.view === 'circulation') {
+          direction = new THREE.Vector3(0, 6, .001);
+        } else {
+          const [lon, lat] = s.weather.view === 'monsoon' ? getMonsoonRegion(s.weather.region)!.focus : [15, 18];
+          direction.set(...globePoint(lon, lat, 1));
+        }
+      } else if (s.module === 'spheres' || s.module === 'plates' && s.plateView === 'contact') {
+        direction.set(3.8, 2.6, 5.4);
+      } else if (s.module === 'structure') {
+        direction.set(3.4, 2.1, 5.8);
+      }
+      const distance = fit / Math.min(1, camera.aspect);
       camera.position.copy(direction.normalize().multiplyScalar(Math.min(distance,16)));controls.target.set(0,0,0);controls.update();requestDraw();
     };
     runtime.current={scene,camera,renderer,software,controls,built:null,requestDraw,reset};
@@ -64,14 +82,61 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
     return ()=>{disposed=true;if(frame!==null)cancelAnimationFrame(frame);observer.disconnect();intersectObserver.disconnect();document.removeEventListener('visibilitychange',visibility);canvas.removeEventListener('pointerdown',pointerDown as EventListener);canvas.removeEventListener('pointerup',pointerUp as EventListener);canvas.removeEventListener('keydown',keyDown as EventListener);canvas.removeEventListener('webglcontextlost',contextLost);controls.removeEventListener('change',requestDraw);controls.removeEventListener('start',pause);controls.dispose();if(runtime.current?.built){disposeObject(runtime.current.built.root);scene.remove(runtime.current.built.root);}if(renderer instanceof THREE.WebGLRenderer)renderer.dispose();canvas.remove();runtime.current=null;};
   },[attempt]);
 
-  useEffect(()=>{const r=runtime.current;if(!r||!ready)return;try{if(r.built){r.scene.remove(r.built.root);disposeObject(r.built.root);}r.built=buildEarthScene(state,geography as EarthGeoData,r.software);r.scene.add(r.built.root);r.built.wideLines.forEach(material=>material.resolution.set(host.current!.clientWidth,host.current!.clientHeight));setLabels(r.built.labels);r.requestDraw();}catch{setError('Chưa dựng được mô hình. Em có thể thử mở lại và tiếp tục đọc phần chú giải.');}},[state,ready,attempt]);
+  useEffect(() => {
+    const r = runtime.current;
+    if (!r || !ready) return;
+    try {
+      let key: string | undefined;
+      if (state.module === 'atmosphere' && state.weather.view !== 'formation') {
+        const weather = state.weather.view === 'belts' ? { ...state.weather, season: 0 } : state.weather;
+        key = JSON.stringify({ ...state, progress: 0, weather });
+      }
+      if (key && r.built && r.stateKey === key) {
+        r.built.advance?.(state);
+        r.requestDraw();
+        return;
+      }
+      const next = buildEarthScene(state, geography as EarthGeoData, r.software);
+      if (r.built) {
+        r.scene.remove(r.built.root);
+        disposeObject(r.built.root);
+      }
+      r.built = next;
+      r.stateKey = key;
+      next.advance?.(state);
+      r.scene.add(next.root);
+      next.wideLines.forEach(mat => mat.resolution.set(host.current!.clientWidth, host.current!.clientHeight));
+      setLabels(next.labels);
+      r.requestDraw();
+    } catch {
+      setError('Chưa dựng được mô hình. Em có thể thử mở lại và tiếp tục đọc phần chú giải.');
+    }
+  }, [state, ready, attempt]);
   useEffect(()=>{const r=runtime.current;if(!r)return;r.controls.enableDamping=!reducedMotion;r.controls.autoRotate=autoRotate&&!reducedMotion;r.requestDraw();},[autoRotate,reducedMotion,ready,attempt]);
-  useEffect(()=>{runtime.current?.reset();},[state.module,state.plateView,ready]);
+  useEffect(()=>{runtime.current?.reset();},[state.module,state.plateView,state.weather.view,state.weather.region,ready]);
   useEffect(()=>{const r=runtime.current;if(!r||state.module!=='plates'||state.plateView!=='globe')return;const plate=PLATE_LABELS.find(p=>p.id===state.selected);if(plate){r.camera.position.set(...globePoint(plate.longitude,plate.latitude,r.camera.position.length()));r.controls.update();r.requestDraw();}},[state.selected,state.module,state.plateView,ready]);
   useEffect(()=>{runtime.current?.requestDraw();},[labels]);
   return <div className="ge-earth-scene" data-render-status={error?'error':ready?'ready':'loading'} data-renderer={backend}>
     <div className="ge-earth-canvas-host" ref={host}/>
-    {!error&&<div className="ge-earth-labels">{labels.map(label=>{const selected=(state.module==='plates'&&state.plateView==='contact'?state.tectonicFeature:state.selected)===label.id;return <button type="button" key={label.id} ref={node=>{labelNodes.current[label.id]=node;}} className={`${label.onGlobe?'is-plate-label':''} ${selected?'is-selected':''}`} style={{visibility:'hidden'}} aria-label={`Chọn ${label.name}`} aria-pressed={selected} onClick={()=>onSelect(label.id)}>{label.number??label.name}</button>;})}</div>}
+    {!error && <div className="ge-earth-labels">{labels.map(label => {
+      const id = label.selectionId ?? label.id;
+      const bind = (node: HTMLElement | null) => { labelNodes.current[label.id] = node; };
+      const caption = label.caption ?? label.number ?? label.name;
+      if (label.interactive === false) {
+        return <span key={label.id} ref={bind} className="ge-weather-static-label" style={{ visibility: 'hidden' }}>{caption}</span>;
+      }
+      let active = state.selected;
+      if (state.module === 'atmosphere') active = state.weather.feature;
+      if (state.module === 'plates' && state.plateView === 'contact') active = state.tectonicFeature;
+      const selected = active === id;
+      const labelClass = label.caption ? 'is-weather-label' : label.onGlobe ? 'is-plate-label' : '';
+      const style: React.CSSProperties = { visibility: 'hidden' };
+      if (label.color) {
+        style.borderColor = label.color;
+        style.color = selected ? '#17392e' : label.color;
+      }
+      return <button type="button" key={label.id} ref={bind} className={labelClass + (selected ? ' is-selected' : '')} style={style} aria-label={'Chọn ' + label.name} aria-pressed={selected} onClick={() => onSelect(id)}>{caption}</button>;
+    })}</div>}
     {!ready&&!error&&<p className="ge-earth-scene-loading" role="status">Đang dựng mô hình 3D…</p>}
     {error&&<div className="ge-earth-render-error" role="status"><strong>Mô hình 3D chưa sẵn sàng</strong><p>{error}</p><button type="button" onClick={()=>setAttempt(value=>value+1)}>Thử mở lại 3D</button></div>}
     <div className="ge-earth-drag-hint" aria-hidden="true">Kéo để xoay · Chụm để thu phóng</div>

@@ -7,10 +7,27 @@ import {BoundaryKind,EarthGeoData,EarthSceneState,SphereId} from '../../types/ea
 import {globeArc,globePoint} from '../../utils/earthSystems';
 import {createGlobeGeometry,createSectionCap,makeLandTexture} from './geometry';
 import {buildTectonicScene} from './tectonicScenes';
+import {buildWeatherScene} from './weatherScenes';
 
 export type {EarthSceneState} from '../../types/earthSystems';
-export interface SceneLabel {id:string;name:string;point:THREE.Vector3;number?:number;onGlobe?:boolean;normal?:THREE.Vector3;}
-export interface BuiltScene {root:THREE.Group;labels:SceneLabel[];wideLines:LineMaterial[];}
+export interface SceneLabel {
+  id: string;
+  name: string;
+  point: THREE.Vector3;
+  number?: number;
+  onGlobe?: boolean;
+  normal?: THREE.Vector3;
+  caption?: string;
+  color?: string;
+  interactive?: boolean;
+  selectionId?: string;
+}
+export interface BuiltScene {
+  root: THREE.Group;
+  labels: SceneLabel[];
+  wideLines: LineMaterial[];
+  advance?: (state: EarthSceneState) => void;
+}
 const material=(color:string)=>new THREE.MeshStandardMaterial({color,roughness:.72,metalness:.03});
 function box(width:number,height:number,depth:number,color:string,x=0,y=0,z=0){const mesh=new THREE.Mesh(new THREE.BoxGeometry(width,height,depth,6,2,6),material(color));mesh.position.set(x,y,z);return mesh;}
 function mark(group:THREE.Object3D,id:string){group.userData.selection=id;return group;}
@@ -88,6 +105,7 @@ function buildPlates(state:EarthSceneState,data:EarthGeoData,software:boolean):B
   return {root,labels,wideLines};
 }
 export function buildEarthScene(state:EarthSceneState,data:EarthGeoData,software=false):BuiltScene{
+  if(state.module==='atmosphere')return buildWeatherScene(state,data,software);
   if(state.module==='structure')return buildStructure(state,data,software);
   if(state.module==='spheres')return buildSpheres(state,software);
   return buildPlates(state,data,software);

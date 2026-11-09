@@ -1,6 +1,8 @@
 import {EarthLessonModule,EarthModuleId,EarthModuleInfo,EarthPart,SphereId,BoundaryKind} from '../types/earthSystems';
+import {WEATHER_SOURCES} from './atmosphere';
 
 export const EARTH_SYSTEM_SOURCES=[
+  ...WEATHER_SOURCES,
   {id:'nasa-layers',title:'NASA Space Place · Các lớp bên trong Trái Đất',url:'https://spaceplace.nasa.gov/earth-fan/en/'},
   {id:'usgs-interior',title:'USGS · Inside the Earth',url:'https://pubs.usgs.gov/gip/dynamic/inside.html'},
   {id:'usgs-mantle',title:'USGS · Các mảng có nổi trên magma không?',url:'https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma'},
@@ -21,6 +23,7 @@ export const EARTH_MODULES:EarthModuleInfo[]=[
   {id:'structure',name:'Cấu tạo Trái Đất',subtitle:'Mở mặt cắt, khám phá từ vỏ đến nhân.',notice:'Màu sắc quy ước. Bề dày lớp vỏ được phóng đại để dễ nhìn; mô hình không theo tỉ lệ chính xác.',reviewStatus:'in_review',sourceIds:['nasa-layers','usgs-interior','usgs-mantle']},
   {id:'spheres',name:'Các quyển tự nhiên',subtitle:'Quan sát đất, nước, không khí và sinh vật cùng tương tác.',notice:'Cảnh quan giả định, chỉ minh họa vùng gần bề mặt. Các quyển giao nhau, không phải năm lớp vỏ lồng kín quanh Trái Đất.',reviewStatus:'in_review',sourceIds:['nasa-systems','nasa-life','usgs-interior']},
   {id:'plates',name:'Các mảng kiến tạo',subtitle:'Địa cầu, tạo núi và hệ quả chuyển động mảng.',notice:'Địa cầu dùng dữ liệu USGS; các mặt cắt minh họa cơ chế bằng màu và kích thước quy ước, không theo tỉ lệ hay thời gian thực.',reviewStatus:'in_review',sourceIds:['usgs-plate','usgs-mantle','usgs-boundaries','natural-earth','nps-collision','nps-subduction','nps-transform','nps-rift','usgs-plate-motion','usgs-quake-science','usgs-quake-prediction']},
+  {id:'atmosphere',name:'Khí áp & gió mùa',subtitle:'Hình thành áp cao, áp thấp và quan sát hướng gió theo mùa.',notice:'Sơ đồ học tập theo mùa. Vị trí khí áp, đường gió và tốc độ phát đều là quy ước.',reviewStatus:'in_review',sourceIds:[...WEATHER_SOURCES.map(source=>source.id),'natural-earth']},
 ];
 export const getEarthModule=(id:string|null|undefined)=>EARTH_MODULES.find(module=>module.id===id);
 
@@ -84,6 +87,11 @@ export const EARTH_LESSON_MODULES:EarthLessonModule[]=[
   {lessonId:'geo10-b14',module:'spheres',sectionIds:['geo10-b14-sgk-1'],focus:'soil',task:'Phân biệt đất có khả năng nuôi cây với lớp đá bên dưới.'},
   {lessonId:'geo10-b15',module:'spheres',sectionIds:['geo10-b15-sgk-1','geo10-b15-sgk-2'],focus:'biosphere',task:'Giải thích vì sao không thể tách sinh quyển khỏi đất và nước.'},
   {lessonId:'geo10-b17',module:'spheres',sectionIds:['geo10-b17-sgk-1','geo10-b17-sgk-2'],task:'Chọn một tương tác để giải thích tính thống nhất của vỏ địa lí.'},
+  {lessonId:'geo6-b15',module:'atmosphere',sectionIds:['geo6-b15-sgk-4','geo6-b15-sgk-5'],focus:'formation',task:'Quan sát hai cột khí, sau đó xem các đai khí áp và hướng gió quanh tâm áp.'},
+  {lessonId:'geo7-b05',module:'atmosphere',sectionIds:['geo7-b05-sgk-2'],focus:'monsoon',task:'Đối chiếu hướng gió mùa châu Á trong sơ đồ tháng 1 và tháng 7.'},
+  {lessonId:'geo8-b04',module:'atmosphere',sectionIds:['geo8-b04-sgk-1'],focus:'monsoon',task:'Xem gió mùa Đông Nam Á và liên hệ sự khác nhau về mưa giữa các miền Việt Nam.'},
+  {lessonId:'geo10-b09',module:'atmosphere',sectionIds:['geo10-b09-sgk-3'],focus:'circulation',task:'Đổi bán cầu và tâm áp để giải thích hướng gió. Liên hệ với gió mùa.'},
+  {lessonId:'geo12-b02',module:'atmosphere',sectionIds:['geo12-b02-sgk2-t1'],focus:'monsoon',task:'Đối chiếu hoàn lưu theo mùa với biểu hiện thiên nhiên nhiệt đới ẩm gió mùa.'},
 ];
 export const getEarthModulesForLesson=(id:string)=>EARTH_LESSON_MODULES.filter(item=>item.lessonId===id);
 export const earthModuleUrl=(id:EarthModuleId,from?:string)=>`/mo-hinh-3d/trai-dat?modun=${id}${from?`&from=${encodeURIComponent(from)}`:''}`;

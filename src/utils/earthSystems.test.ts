@@ -6,6 +6,7 @@ import {createGlobeGeometry,createSectionCap,disposeObject} from '../features/ea
 import {buildEarthScene,EarthSceneState} from '../features/earthSystems3d/sceneBuilders';
 import geography from '../content/data/earth-geography.json';
 import {EarthGeoData} from '../types/earthSystems';
+import {defaultWeatherState} from '../content/atmosphere';
 
 const almost=(actual:number,expected:number)=>assert.ok(Math.abs(actual-expected)<1e-6,`${actual} != ${expected}`);
 test('geographic vectors and texture coordinates share cardinal axes and radius',()=>{
@@ -30,7 +31,7 @@ test('contact mechanisms separate, approach and slide without classifying unknow
   assert.deepEqual(boundaryPose('divergent',2),d1);assert.throws(()=>boundaryPose('other',.5));
 });
 test('all software fallback scenes build real 3D objects without a browser or a GPU',()=>{
-  const base:EarthSceneState={module:'structure',selected:'crust',cutaway:true,peel:0,spheres:['lithosphere','soil','hydrosphere','biosphere','atmosphere'],interaction:'rain',plateView:'globe',boundary:'all',progress:.5,tectonicScenario:'collision',tectonicFeature:''};
+  const base:EarthSceneState={module:'structure',selected:'crust',cutaway:true,peel:0,spheres:['lithosphere','soil','hydrosphere','biosphere','atmosphere'],interaction:'rain',plateView:'globe',boundary:'all',progress:.5,tectonicScenario:'collision',tectonicFeature:'',weather:defaultWeatherState()};
   for(const module of ['structure','spheres','plates'] as const){const scene=buildEarthScene({...base,module},geography as EarthGeoData,true);assert.ok(scene.root.children.length>0);let vertices=0;scene.root.traverse(object=>{const geometry=(object as THREE.Mesh).geometry;if(geometry){const positions=geometry.getAttribute('position');vertices+=positions.count;assert.ok(Array.from(positions.array).every(Number.isFinite));}});assert.ok(vertices>100);disposeObject(scene.root);}
   const core=buildEarthScene({...base,peel:3},geography as EarthGeoData,true);assert.deepEqual(core.labels.map(label=>label.id),['inner-core']);disposeObject(core.root);
   for(const tectonicScenario of ['collision','subduction','divergent','transform'] as const){const scene=buildEarthScene({...base,module:'plates',plateView:'contact',tectonicScenario},geography as EarthGeoData,true);assert.ok(scene.root.children.length>=5);disposeObject(scene.root);}
