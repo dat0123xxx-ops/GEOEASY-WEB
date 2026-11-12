@@ -4,15 +4,17 @@ import { getLessonDetailContent } from './lessonData';
 import { GRADE_LEARNING_CONTENT } from './learningContent';
 import { getAllLessons, getLessonsByGrade } from '../utils/curriculum';
 import { GradeNumber } from '../types';
+import { getLessonReviewStatus } from './lessonApproval';
 
 for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
-  test(`grade ${grade}: every catalog item has sourced detailed/summary content and remains pending human review`,()=>{
+  test(`grade ${grade}: lesson text follows its revision status and activities stay in review`,()=>{
     const bank=GRADE_LEARNING_CONTENT[grade],catalog=getLessonsByGrade(grade),sourceIds=new Set(bank.sources.map(source=>source.id));
     assert.equal(bank.lessons.length,catalog.length);assert.equal(sourceIds.size,bank.sources.length);
     for(const source of bank.sources)if(source.url)assert.ok(/^https:\/\//.test(source.url));
     for(const item of catalog){
       const raw=bank.lessons.find(l=>l.lessonId===item.id),lesson=getLessonDetailContent(item.id);
-      assert.ok(raw,item.id);assert.ok(lesson,item.id);assert.equal(lesson.grade,grade);assert.equal(lesson.title,item.title);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.publishedAt,undefined);
+      assert.ok(raw,item.id);assert.ok(lesson,item.id);assert.equal(lesson.grade,grade);assert.equal(lesson.title,item.title);assert.equal(lesson.reviewStatus,getLessonReviewStatus(raw));assert.equal(lesson.publishedAt,undefined);
+      assert.ok(lesson.activities.every(activity => activity.reviewStatus === 'in_review'));
       assert.ok(raw.topics.length>0);assert.ok(lesson.objectives.length>0);assert.ok(lesson.references.length>0);assert.ok(lesson.keyTakeaways?.length);
       assert.ok(raw.textbookAlignment,item.id);assert.ok(['verified_outline','partial_outline','unverified_outline','supplement'].includes(raw.textbookAlignment.status));
       assert.ok(raw.textbookAlignment.sourceIds.every(id=>sourceIds.has(id)));assert.match(raw.textbookAlignment.checkedAt,/^\d{4}-\d{2}-\d{2}$/);
@@ -24,7 +26,7 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
         for(const part of topic.subtopics??[]){assert.ok(part.body.length>=20);assert.ok(part.summary.length>=8);assert.ok(part.sourceIds.length&&part.sourceIds.every(id=>sourceIds.has(id)));}
       }
       assert.equal(lesson.sections.filter(section=>section.isApplication).length,1,'Keep added application distinct from textbook core');
-      for(const section of lesson.sections){assert.equal(section.reviewStatus,'in_review');assert.ok(section.detailedContent?.paragraphs?.length);assert.ok(section.summaryContent?.summaryPoints?.length);}
+      for(const section of lesson.sections){assert.equal(section.reviewStatus,lesson.reviewStatus);assert.ok(section.detailedContent?.paragraphs?.length);assert.ok(section.summaryContent?.summaryPoints?.length);}
     }
     const questionIds=new Set(bank.mcq.map(q=>q.id));assert.equal(questionIds.size,bank.mcq.length);
     for(const q of bank.mcq){assert.equal(q.options.length,4);assert.deepEqual(new Set(q.options.map(o=>o.id)),new Set(['A','B','C','D']));assert.equal(new Set(q.options.map(o=>o.text.trim().toLowerCase())).size,4,q.id);assert.equal(q.options.filter(o=>o.id===q.answer).length,1);assert.ok(q.explanation.length>=20,q.id);assert.ok(q.lessonIds.length>0);assert.ok(q.lessonIds.every(id=>catalog.some(l=>l.id===id)));assert.ok(q.sourceIds.length>0&&q.sourceIds.every(id=>sourceIds.has(id)));}
@@ -34,13 +36,42 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
     for(const scope of bank.examScopes){assert.ok(scope.lessonIds.length>0);assert.ok(scope.note.length>30);assert.ok(scope.lessonIds.every(id=>catalog.some(l=>l.id===id)));}
   });
 }
-test('all 196 items are authored, with unique cross-grade identifiers',()=>{const catalog=getAllLessons();assert.equal(catalog.length,196);assert.equal(new Set(catalog.map(l=>l.id)).size,196);assert.ok(catalog.every(l=>getLessonDetailContent(l.id)?.reviewStatus==='in_review'));});
+test('all 196 items remain authored and only revised grade 6 text returns to review', () => {
+  const lessons = getAllLessons().map(item => getLessonDetailContent(item.id)!);
+  assert.equal(lessons.length, 196);
+  assert.equal(new Set(lessons.map(lesson => lesson.lessonId)).size, 196);
+  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 181);
+  assert.ok(lessons.filter(lesson => lesson.reviewStatus !== 'provisional')
+    .every(lesson => lesson.grade === 6 && lesson.reviewStatus === 'in_review'));
+});
+test('temporary approval matches the recorded lesson revision', () => {
+  const original = GRADE_LEARNING_CONTENT[6].lessons[0];
+  assert.equal(getLessonReviewStatus(original), 'provisional');
+  assert.equal(getLessonReviewStatus({ ...original, overview: original.overview + ' Cập nhật.' }), 'in_review');
+  assert.equal(getLessonReviewStatus({ ...original, lessonId: 'new-lesson' }), 'in_review');
+  assert.equal(getLessonDetailContent('geo6-b09')?.reviewStatus, 'in_review');
+});
 test('unknown lessons do not fabricate content',()=>{assert.equal(getLessonDetailContent('non-existent'),null);assert.equal(getLessonDetailContent(undefined),null);assert.equal(getLessonDetailContent(''),null);});
-test('pilot keeps geographic reference lines and labelled coordinate notation',()=>{const l=getLessonDetailContent('geo6-b01')!;const text=l.sections.map(s=>s.detailedContent?.paragraphs?.join(' ')).join(' ');assert.match(text,/Greenwich|Grin-uých/);assert.match(text,/180°/);assert.match(text,/90°/);assert.match(text,/105°Đ, 20°B/);assert.deepEqual(l.relatedSimulationIds,['trai-dat-3d']);});
+test('pilot keeps geographic reference lines and textbook coordinate notation', () => {
+  const lesson = getLessonDetailContent('geo6-b01')!;
+  const text = lesson.sections.map(section => section.detailedContent?.paragraphs?.join(' ')).join(' ');
+  assert.match(text, /Greenwich|Grin-uých/);
+  assert.match(text, /180°/);
+  assert.match(text, /90°/);
+  assert.match(text, /\(20°B, 105°Đ\)/);
+  assert.match(text, /\(15°N, 30°T\)/);
+  assert.deepEqual(lesson.relatedSimulationIds, ['trai-dat-3d']);
+});
 test('student lessons retain missing textbook branches and do not force a three-part template',()=>{
   const headings=(id:string)=>getLessonDetailContent(id)!.sections.filter(section=>!section.isApplication).map(section=>section.title);
   assert.equal(headings('geo6-b01').length,2);
   assert.equal(headings('geo6-b15').length,5);assert.ok(headings('geo6-b15').some(title=>/khối khí/.test(title)));
+  const branches = (id: string, section: number) => getLessonDetailContent(id)!.sections[section - 1].subsections ?? [];
+  assert.deepEqual(branches('geo6-b09', 1).map(part => part.title), ['a) Cấu tạo la bàn', 'b) Cách sử dụng']);
+  assert.equal(branches('geo6-b16', 2).length, 2);
+  assert.equal(branches('geo6-b21', 3).length, 3);
+  assert.equal(branches('geo6-b26', 1).length, 5);
+  assert.equal(branches('geo6-b30', 1).length, 4);
   assert.equal(headings('geo10-b02').length,5);assert.ok(headings('geo10-b02').some(title=>/khoanh vùng/.test(title)));
   assert.equal(headings('geo12-b17').length,7);assert.ok(headings('geo12-b17').some(title=>/đồ uống/.test(title)));assert.ok(headings('geo12-b17').some(title=>/giày, dép/.test(title)));
   const allTitles=(id:string)=>getLessonDetailContent(id)!.sections.flatMap(section=>[section.title,...(section.subsections??[]).map(part=>part.title)]).join(' ');

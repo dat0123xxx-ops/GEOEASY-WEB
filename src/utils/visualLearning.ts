@@ -1,15 +1,45 @@
 export const formatNumber=(value:number,digits=1)=>value.toLocaleString('vi-VN',{maximumFractionDigits:digits});
 export const bounded=(value:number,min:number,max:number)=>Math.min(max,Math.max(min,Number.isFinite(value)?value:0));
 export const COORDINATE_PLOT={left:48,right:512,top:32,bottom:256};
+export const LONGITUDE_TICKS = [-180, -120, -60, 0, 60, 120, 180] as const;
+export const LATITUDE_TICKS = [-90, -60, -30, 0, 30, 60, 90] as const;
+export type GridCoordinate = readonly [longitude: number, latitude: number];
+
+export function latitudeLabel(latitude: number) {
+  return `${Math.abs(latitude)}°${latitude === 0 ? '' : latitude > 0 ? 'B' : 'N'}`;
+}
+
+export function longitudeLabel(longitude: number) {
+  const degrees = Math.abs(longitude);
+  return `${degrees}°${degrees === 0 || degrees === 180 ? '' : longitude > 0 ? 'Đ' : 'T'}`;
+}
+
 export function coordinatePoint(longitude:number,latitude:number){
   const p=COORDINATE_PLOT,lat=bounded(latitude,-90,90),lon=bounded(longitude,-180,180);
   return {x:Math.abs(lat)===90?(p.left+p.right)/2:p.left+(lon+180)/360*(p.right-p.left),y:p.bottom-(lat+90)/180*(p.bottom-p.top)};
 }
 export function pointCoordinate(x:number,y:number){const p=COORDINATE_PLOT;return {longitude:Math.round(bounded((x-p.left)/(p.right-p.left)*360-180,-180,180)),latitude:Math.round(bounded(90-(y-p.top)/(p.bottom-p.top)*180,-90,90))};}
-export function coordinateLabel(longitude:number,latitude:number){
-  const lat=bounded(latitude,-90,90),lon=bounded(longitude,-180,180);
-  if(Math.abs(lat)===90)return `${Math.abs(lat)}°${lat>0?'B':'N'} · cực ${lat>0?'Bắc':'Nam'}`;
-  return `${Math.abs(lon)}°${lon===0?'':lon>0?'Đ':'T'}, ${Math.abs(lat)}°${lat===0?'':lat>0?'B':'N'}`;
+export function coordinateLabel(longitude: number, latitude: number) {
+  const lat = bounded(latitude, -90, 90);
+  const lon = bounded(longitude, -180, 180);
+  if (Math.abs(lat) === 90) return `${latitudeLabel(lat)} · cực ${lat > 0 ? 'Bắc' : 'Nam'}`;
+  return `(${latitudeLabel(lat)}, ${longitudeLabel(lon)})`;
+}
+
+export function snapToCoordinateGrid(longitude: number, latitude: number): GridCoordinate {
+  const snap = (value: number, ticks: readonly number[]) =>
+    ticks.reduce((nearest, tick) => Math.abs(tick - value) < Math.abs(nearest - value) ? tick : nearest);
+  return [snap(longitude, LONGITUDE_TICKS), snap(latitude, LATITUDE_TICKS)];
+}
+
+export function sameGridCoordinate(first: GridCoordinate, second: GridCoordinate) {
+  const [firstLongitude, firstLatitude] = first;
+  const [secondLongitude, secondLatitude] = second;
+  return firstLatitude === secondLatitude && (
+    Math.abs(firstLatitude) === 90
+    || firstLongitude === secondLongitude
+    || Math.abs(firstLongitude) === 180 && Math.abs(secondLongitude) === 180
+  );
 }
 export function hemisphereLabel(longitude:number,latitude:number){
   const lat=bounded(latitude,-90,90),lon=bounded(longitude,-180,180);

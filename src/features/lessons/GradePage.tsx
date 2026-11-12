@@ -189,7 +189,7 @@ export const GradePage: React.FC = () => {
 
         </div>
 
-        <div className="ge-review-promo ge-grade-review-promo"><div><div className="ge-eyebrow">NỘI DUNG & ÔN TẬP LỚP {curriculum.grade}</div><h2>Học từng mục, nắm ý chính, rồi tự kiểm tra.</h2><p>{contentStats.lessons} bài đọc · {contentStats.mcq} câu 4 lựa chọn · {contentStats.cases} cụm dữ kiện đúng–sai. Có chế độ học chi tiết và ghi nhớ nhanh.</p><p>{contentStats.verifiedOutlines??0} dàn ý bài đã đối chiếu SGK điện tử. Nội dung biên soạn vẫn chờ giáo viên duyệt.</p></div><Link to={`/on-tap?lop=${curriculum.grade}`} className="ge-button ge-button-primary">Ôn giữa kỳ / cuối kỳ<ArrowRight size={16} /></Link></div>
+        <div className="ge-review-promo ge-grade-review-promo"><div><div className="ge-eyebrow">NỘI DUNG & ÔN TẬP LỚP {curriculum.grade}</div><h2>Học từng mục, nắm ý chính, rồi tự kiểm tra.</h2><p>{contentStats.lessons} bài đọc · {contentStats.mcq} câu 4 lựa chọn · {contentStats.cases} cụm dữ kiện đúng–sai. Có chế độ học chi tiết và ghi nhớ nhanh.</p><p>{contentStats.verifiedOutlines??0} dàn ý bài đã đối chiếu SGK điện tử. Mở từng bài để xem nguồn và trạng thái nội dung.</p></div><Link to={`/on-tap?lop=${curriculum.grade}`} className="ge-button ge-button-primary">Ôn giữa kỳ / cuối kỳ<ArrowRight size={16} /></Link></div>
         {/* Curriculum Chapters and Lessons Section */}
         <div className="space-y-8">
           
@@ -351,7 +351,7 @@ export const GradePage: React.FC = () => {
                           {getVisualLesson(lesson.id)&&<span className="inline-flex rounded-lg bg-[#EAF6F1] px-2 py-1 text-[10px] font-semibold text-[#1E7051] dark:bg-[#133527] dark:text-[#78D3AB]">Minh họa tương tác</span>}
                           {getEarthModulesForLesson(lesson.id).length>0&&<span className="inline-flex rounded-lg bg-[#E0F0F6] px-2 py-1 text-[10px] font-semibold text-[#2968aa] dark:bg-[#1c3d5a] dark:text-[#99ccf6]">Mô hình 3D theo bài</span>}
                           <div className="text-[11px] text-[#607284]/80 dark:text-[#B1C6D6]/70 truncate">
-                            {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · chờ giáo viên duyệt'}
+                            {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · xem nguồn trong bài'}
                           </div>
 
                         </div>

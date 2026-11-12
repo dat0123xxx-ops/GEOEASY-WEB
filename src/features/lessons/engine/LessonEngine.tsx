@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { Breadcrumb } from '../../../components/ui/Breadcrumb';
 import { GradeNoticeBanner } from '../../../components/ui/GradeNoticeBanner';
-import { LessonDetailContent, ContentReviewStatus } from '../../../types/lessonEngine';
+import { LessonDetailContent, LessonReviewStatus } from '../../../types/lessonEngine';
 import { TableOfContents } from './TableOfContents';
 import { LessonObjectives } from './LessonObjectives';
 import { LessonSectionView } from './LessonSectionView';
@@ -51,8 +51,13 @@ interface LessonEngineProps {
   lesson: LessonDetailContent;
 }
 
-function getOverallStatusBadge(status: ContentReviewStatus) {
+function getOverallStatusBadge(status: LessonReviewStatus) {
   switch (status) {
+    case 'provisional':
+      return {
+        label: 'Nội dung bài · tạm duyệt nội bộ',
+        bg: 'bg-amber-50 text-amber-700 dark:bg-amber-950/40 dark:text-amber-300 border-amber-200 dark:border-amber-800'
+      };
     case 'published':
       return {
         label: 'Nội dung đã duyệt',
@@ -421,7 +426,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
                   className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#367EC7] hover:bg-[#2868ab] text-white font-bold transition-colors shadow-xs"
                 >
                   <Map size={13} />
-                  <span>{lessonLink ? lessonLink.buttonLabelVi : `Mở Atlat (${atlasPreset.id === 'europe-physical' ? 'Châu Âu' : atlasPreset.id === 'asia-physical' ? 'Châu Á' : 'Châu Phi'})`}</span>
+                  <span>{lessonLink?.buttonLabelVi ?? 'Mở bản đồ tự nhiên thế giới'}</span>
                 </Link>
               </div>
             )}

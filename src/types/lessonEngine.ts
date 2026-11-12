@@ -3,6 +3,7 @@ import { TextbookAlignment } from './learning';
 import { VisualLessonSpec } from './visualLearning';
 
 export type ContentReviewStatus = 'draft' | 'needs_source' | 'in_review' | 'published';
+export type LessonReviewStatus = ContentReviewStatus | 'provisional';
 
 export type SectionContentType = 
   | 'text'
@@ -40,7 +41,7 @@ export interface LessonSection {
   order: number;
   title: string;
   contentType: SectionContentType;
-  reviewStatus: ContentReviewStatus;
+  reviewStatus: LessonReviewStatus;
   curriculumSourceNote?: string;
   sourceReferences?: { title: string; url?: string }[];
   unverifiedNotice?: string;
@@ -99,7 +100,7 @@ export interface LessonDetailContent {
   activities: LearningActivity[];
   sources: string[];
   references: LessonReference[];
-  reviewStatus: ContentReviewStatus;
+  reviewStatus: LessonReviewStatus;
   publishedAt?: string;
   estimatedMinutes?: number;
   contentUpdatedAt?: string;

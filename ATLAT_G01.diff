@@ -1,0 +1,780 @@
+diff --git a/src/features/atlas/maps/G01/G01MapPage.tsx b/src/features/atlas/maps/G01/G01MapPage.tsx
+index d7cc8b0..770872e 100644
+--- a/src/features/atlas/maps/G01/G01MapPage.tsx
++++ b/src/features/atlas/maps/G01/G01MapPage.tsx
+@@ -13,10 +13,11 @@ import {
+   ShieldAlert
+ } from 'lucide-react';
+ import { Breadcrumb } from '../../../../components/ui/Breadcrumb';
+-import { MapMode, LayerId, PlaceIndexItem, StoredG01State } from './g01.types';
++import { useFeedback } from '../../../../components/ui/InteractionFeedback';
++import { MapMode, LayerId, MapPreset, PlaceIndexItem, StoredG01State } from './g01.types';
+ import { G01_MAP_CONFIG } from './g01.config';
+ import { G01_TILE_SOURCES } from './g01.sources';
+-import { G01_PRESETS, getPresetById } from './g01.presets';
++import { G01_PRESETS, getPresetById, resolveG01Preset } from './g01.presets';
+ import { getLessonLink } from './g01.lessonLink';
+ import { G01_RIVERS_LAKES_GEOJSON, G01_MOUNTAINS_GEOJSON, G01_BOUNDARIES_GEOJSON } from './g01.data';
+ import { G01MapToolbar } from './G01MapToolbar';
+@@ -25,24 +26,36 @@ import { G01Legend } from './G01Legend';
+ import { G01Search } from './G01Search';
+ import { getLessonDetailContent } from '../../../../content/lessonData';
+ 
++function showMapPreset(map: L.Map, preset: MapPreset, animate: boolean) {
++  map.stop();
++  if (preset.bounds) {
++    map.fitBounds(preset.bounds, {
++      padding: [map.getSize().x < 600 ? 20 : 30, 30],
++      maxZoom: 5.5,
++      animate
++    });
++  } else {
++    map.setView(preset.center, preset.zoom, { animate });
++  }
++}
++
+ export const G01MapPage: React.FC = () => {
+   const [searchParams, setSearchParams] = useSearchParams();
++  const { reducedMotion } = useFeedback();
+   const urlPreset = searchParams.get('preset');
+   const urlLessonId = searchParams.get('lessonId');
+   const fromLessonId = searchParams.get('from');
+ 
+-  const effectiveLessonId = urlLessonId || fromLessonId;
+-  const lessonLink = getLessonLink(effectiveLessonId);
+-  const referringLesson = effectiveLessonId ? getLessonDetailContent(effectiveLessonId) : null;
+-
+-  // Target preset: prioritizes lessonLink, then urlPreset, then fallback
+-  const initialPreset = lessonLink
+-    ? (getPresetById(lessonLink.presetId) || G01_PRESETS['global-overview'])
+-    : (getPresetById(urlPreset) || G01_PRESETS['global-overview']);
++  const lessonLink = getLessonLink(fromLessonId) ?? getLessonLink(urlLessonId);
++  const referringLesson = (fromLessonId && getLessonDetailContent(fromLessonId))
++    || (urlLessonId && getLessonDetailContent(urlLessonId));
++  const activePreset = resolveG01Preset(urlPreset, urlLessonId, fromLessonId);
++  const activePresetId = activePreset.id;
++  const hasMapTarget = Boolean(lessonLink || getPresetById(urlPreset));
+ 
+   // State initialization with LocalStorage persistence
+   const [mode, setMode] = useState<MapMode>(() => {
+-    if (lessonLink?.preferredMode) return lessonLink.preferredMode;
++    if (hasMapTarget) return activePreset.preferredMode;
+     try {
+       const saved = localStorage.getItem(G01_MAP_CONFIG.storageKey);
+       if (saved) {
+@@ -50,11 +63,11 @@ export const G01MapPage: React.FC = () => {
+         if (parsed.mode) return parsed.mode;
+       }
+     } catch {}
+-    return initialPreset.preferredMode || 'atlat';
++    return activePreset.preferredMode;
+   });
+ 
+   const [visibleLayers, setVisibleLayers] = useState<LayerId[]>(() => {
+-    if (lessonLink?.activeLayers) return lessonLink.activeLayers;
++    if (hasMapTarget) return activePreset.activeLayers;
+     try {
+       const saved = localStorage.getItem(G01_MAP_CONFIG.storageKey);
+       if (saved) {
+@@ -62,21 +75,19 @@ export const G01MapPage: React.FC = () => {
+         if (Array.isArray(parsed.visibleLayers)) return parsed.visibleLayers;
+       }
+     } catch {}
+-    return ['relief', 'rivers_lakes', 'mountains', 'boundaries'];
++    return activePreset.activeLayers;
+   });
+ 
+   const [showLayers, setShowLayers] = useState(false);
+   const [showLegend, setShowLegend] = useState(false);
+   const [isFullscreen, setIsFullscreen] = useState(false);
+   const [selectedPlace, setSelectedPlace] = useState<PlaceIndexItem | null>(null);
+-  const [activePresetId, setActivePresetId] = useState<string | null>(
+-    lessonLink?.presetId || urlPreset || 'global-overview'
+-  );
+ 
+   // DOM Refs
+   const mapContainerRef = useRef<HTMLDivElement>(null);
+   const pageContainerRef = useRef<HTMLDivElement>(null);
+   const mapRef = useRef<L.Map | null>(null);
++  const appliedPreset = useRef(activePreset);
+ 
+   // Layer Refs to avoid recreating map instance
+   const atlatTileLayerRef = useRef<L.TileLayer | null>(null);
+@@ -103,29 +114,19 @@ export const G01MapPage: React.FC = () => {
+   useEffect(() => {
+     if (!mapContainerRef.current || mapRef.current) return;
+ 
+-    const initialBounds = lessonLink?.bounds || initialPreset.bounds;
+-    const initialCenter = lessonLink ? lessonLink.center : initialPreset.center;
+-    const initialZoom = lessonLink ? lessonLink.zoom : initialPreset.zoom;
+-
+     const map = L.map(mapContainerRef.current, {
+-      center: initialCenter,
+-      zoom: initialZoom,
++      center: activePreset.center,
++      zoom: activePreset.zoom,
+       minZoom: G01_MAP_CONFIG.minZoom,
+       maxZoom: G01_MAP_CONFIG.maxZoom,
++      zoomSnap: 0.25,
+       zoomControl: false,
+       attributionControl: true
+     });
+ 
+     mapRef.current = map;
+ 
+-    // Apply verified continental bounds if available with comfortable padding
+-    if (initialBounds) {
+-      map.fitBounds(initialBounds, {
+-        padding: [30, 30],
+-        maxZoom: 5.5,
+-        animate: false
+-      });
+-    }
++    showMapPreset(map, activePreset, false);
+ 
+     // 1. Base Tile Layers
+     const atlatTile = L.tileLayer(G01_TILE_SOURCES.atlatPhysical.url, {
+@@ -253,13 +254,15 @@ export const G01MapPage: React.FC = () => {
+     if (visibleLayers.includes('boundaries')) boundariesLayer.addTo(map);
+ 
+     // Invalidate size after render
+-    setTimeout(() => {
++    const resizeTimer = window.setTimeout(() => {
+       map.invalidateSize();
+     }, 200);
+ 
+     return () => {
++      window.clearTimeout(resizeTimer);
+       map.remove();
+       mapRef.current = null;
++      highlightMarkerRef.current = null;
+     };
+   }, []);
+ 
+@@ -325,70 +328,56 @@ export const G01MapPage: React.FC = () => {
+     }
+   }, [visibleLayers, mode]);
+ 
+-  // Preset Selection Action
+-  const handleSelectPreset = useCallback((presetId: string) => {
+-    const preset = getPresetById(presetId);
+-    if (!preset || !mapRef.current) return;
++  const clearSelectedPlace = useCallback(() => {
++    highlightMarkerRef.current?.remove();
++    highlightMarkerRef.current = null;
++    setSelectedPlace(null);
++  }, []);
+ 
+-    setActivePresetId(presetId);
++  const applyPreset = useCallback((preset: MapPreset) => {
++    const map = mapRef.current;
++    if (!map) return;
++    clearSelectedPlace();
++    map.closePopup();
+     setMode(preset.preferredMode);
+     setVisibleLayers(preset.activeLayers);
++    showMapPreset(map, preset, !reducedMotion);
++  }, [clearSelectedPlace, reducedMotion]);
+ 
+-    if (preset.bounds) {
+-      mapRef.current.fitBounds(preset.bounds, {
+-        padding: [30, 30],
+-        maxZoom: 5.5
+-      });
+-    } else {
+-      mapRef.current.flyTo(preset.center, preset.zoom, {
+-        duration: 1.4,
+-        easeLinearity: 0.25
+-      });
+-    }
++  useEffect(() => {
++    if (appliedPreset.current === activePreset) return;
++    appliedPreset.current = activePreset;
++    applyPreset(activePreset);
++  }, [activePreset, applyPreset]);
+ 
+-    // Sync URL without page reload
+-    setSearchParams((prev) => {
+-      const next = new URLSearchParams(prev);
++  const handleSelectPreset = (presetId: string) => {
++    const preset = getPresetById(presetId);
++    if (!preset) return;
++    if (preset.id === activePresetId) {
++      applyPreset(preset);
++      return;
++    }
++    setSearchParams(previous => {
++      const next = new URLSearchParams(previous);
++      const legacyLesson = getLessonLink(next.get('lessonId'));
++      if (!next.get('from') && legacyLesson) next.set('from', legacyLesson.lessonId);
+       next.set('preset', presetId);
+       next.delete('lessonId');
+       return next;
+     });
+-  }, [setSearchParams]);
+-
+-  // Sync when URL preset or lesson changes externally
+-  useEffect(() => {
+-    const map = mapRef.current;
+-    if (!map) return;
+-
+-    const currentLink = getLessonLink(urlLessonId) || getLessonLink(fromLessonId);
+-    if (currentLink) {
+-      setActivePresetId(currentLink.presetId);
+-      setMode(currentLink.preferredMode);
+-      setVisibleLayers(currentLink.activeLayers);
+-      map.fitBounds(currentLink.bounds, {
+-        padding: [30, 30],
+-        maxZoom: 5.5
+-      });
+-    } else if (urlPreset && urlPreset !== activePresetId) {
+-      handleSelectPreset(urlPreset);
+-    }
+-  }, [urlLessonId, fromLessonId, urlPreset, activePresetId, handleSelectPreset]);
++  };
+ 
+   // Search Place Selection Action
+   const handleSelectPlace = (place: PlaceIndexItem) => {
+-    setSelectedPlace(place);
+     const map = mapRef.current;
+     if (!map) return;
+-
+-    map.flyTo([place.lat, place.lon], place.zoomLevel, {
+-      duration: 1.5,
+-      easeLinearity: 0.25
+-    });
+-
+-    // Create or update highlight marker with animated pulse
+-    if (highlightMarkerRef.current) {
+-      highlightMarkerRef.current.remove();
+-    }
++    clearSelectedPlace();
++    map.closePopup();
++    map.stop();
++    setSelectedPlace(place);
++    const position: L.LatLngTuple = [place.lat, place.lon];
++    if (reducedMotion) map.setView(position, place.zoomLevel, { animate: false });
++    else map.flyTo(position, place.zoomLevel, { duration: 0.85 });
+ 
+     const pulseIcon = L.divIcon({
+       className: 'custom-selected-pulse-marker',
+@@ -399,7 +388,7 @@ export const G01MapPage: React.FC = () => {
+             inset: 0; 
+             border-radius: 50%; 
+             background: rgba(54, 126, 199, 0.4); 
+-            animation: ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
++            animation: ${reducedMotion ? 'none' : 'ping 0.7s cubic-bezier(0, 0, 0.2, 1) 2'};
+           "></div>
+           <div style="
+             position: absolute; 
+@@ -424,7 +413,7 @@ export const G01MapPage: React.FC = () => {
+       iconAnchor: [16, 16]
+     });
+ 
+-    const marker = L.marker([place.lat, place.lon], { icon: pulseIcon }).addTo(map);
++    const marker = L.marker(position, { icon: pulseIcon, title: place.nameVi }).addTo(map);
+     marker.bindPopup(`
+       <div style="font-family: inherit; font-size: 12px; line-height: 1.4; min-width: 180px;">
+         <div style="font-weight: bold; color: #1E3E62; font-size: 14px;">${place.nameVi}</div>
+@@ -432,7 +421,7 @@ export const G01MapPage: React.FC = () => {
+         ${place.elevationOrLength ? `<div style="margin-top: 4px; font-weight: 700; color: #367EC7;">${place.elevationOrLength}</div>` : ''}
+         <div style="margin-top: 6px; font-size: 11px; color: #476282;">${place.description}</div>
+       </div>
+-    `).openPopup();
++    `, { autoPan: false, maxWidth: 240 }).openPopup();
+ 
+     highlightMarkerRef.current = marker;
+   };
+@@ -476,7 +465,7 @@ export const G01MapPage: React.FC = () => {
+                   <span>Đang trong hoạt động Atlat của bài học</span>
+                   {lessonLink && (
+                     <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#1E7051]/15 text-[#1E7051] dark:text-[#97E4C2] font-semibold hidden md:inline">
+-                      Vùng {lessonLink.regionNameVi} ({lessonLink.sourceConfig.crs})
++                      Bài về {lessonLink.regionNameVi}
+                     </span>
+                   )}
+                 </div>
+@@ -533,6 +522,7 @@ export const G01MapPage: React.FC = () => {
+               <button
+                 key={p.id}
+                 type="button"
++                aria-pressed={activePresetId === p.id}
+                 onClick={() => handleSelectPreset(p.id)}
+                 className={`px-2.5 py-1 rounded-xl text-xs font-bold transition-all ${
+                   activePresetId === p.id
+@@ -614,7 +604,8 @@ export const G01MapPage: React.FC = () => {
+                 </span>
+                 <button
+                   type="button"
+-                  onClick={() => setSelectedPlace(null)}
++                  onClick={clearSelectedPlace}
++                  aria-label="Bỏ chọn địa danh"
+                   className="text-[#607284] hover:text-[#3B5374] text-xs font-semibold px-1"
+                 >
+                   ✕
+diff --git a/src/features/atlas/maps/G01/G01MapToolbar.tsx b/src/features/atlas/maps/G01/G01MapToolbar.tsx
+index bc6c089..3ce8bb2 100644
+--- a/src/features/atlas/maps/G01/G01MapToolbar.tsx
++++ b/src/features/atlas/maps/G01/G01MapToolbar.tsx
+@@ -54,6 +54,7 @@ export const G01MapToolbar: React.FC<G01MapToolbarProps> = ({
+       <div className="p-1 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-md flex items-center gap-1">
+         <button
+           type="button"
++          aria-pressed={mode === 'atlat'}
+           onClick={() => onChangeMode('atlat')}
+           className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+             mode === 'atlat'
+@@ -68,6 +69,7 @@ export const G01MapToolbar: React.FC<G01MapToolbarProps> = ({
+ 
+         <button
+           type="button"
++          aria-pressed={mode === 'terrain'}
+           onClick={() => onChangeMode('terrain')}
+           className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+             mode === 'terrain'
+@@ -89,6 +91,7 @@ export const G01MapToolbar: React.FC<G01MapToolbarProps> = ({
+             <button
+               key={p.id}
+               type="button"
++              aria-pressed={isSelected}
+               onClick={() => onSelectPreset(p.id)}
+               className={`px-2.5 py-1.5 rounded-xl font-semibold transition-all ${
+                 isSelected
+diff --git a/src/features/atlas/maps/G01/G01Search.tsx b/src/features/atlas/maps/G01/G01Search.tsx
+index 4f56739..24318af 100644
+--- a/src/features/atlas/maps/G01/G01Search.tsx
++++ b/src/features/atlas/maps/G01/G01Search.tsx
+@@ -1,5 +1,5 @@
+-import React, { useState, useRef, useEffect } from 'react';
+-import { Search, X, MapPin, Mountain, Waves, Compass, ArrowRight } from 'lucide-react';
++import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
++import { Search, X, MapPin, Mountain, Waves, ArrowRight } from 'lucide-react';
+ import { PlaceIndexItem } from './g01.types';
+ import { searchG01Places } from './g01.searchIndex';
+ 
+@@ -13,44 +13,46 @@ export const G01Search: React.FC<G01SearchProps> = ({
+   className = ''
+ }) => {
+   const [query, setQuery] = useState('');
+-  const [results, setResults] = useState<PlaceIndexItem[]>([]);
+   const [isOpen, setIsOpen] = useState(false);
+   const [selectedIndex, setSelectedIndex] = useState(0);
++  const results = useMemo(() => searchG01Places(query, 6), [query]);
++  const resultListId = useId();
++  const showResults = isOpen && results.length > 0;
+ 
+   const containerRef = useRef<HTMLDivElement>(null);
+   const inputRef = useRef<HTMLInputElement>(null);
+ 
+-  // Search when query changes
+   useEffect(() => {
+-    if (query.trim().length >= 2) {
+-      const found = searchG01Places(query, 6);
+-      setResults(found);
+-      setIsOpen(true);
+-      setSelectedIndex(0);
+-    } else {
+-      setResults([]);
+-      setIsOpen(false);
+-    }
+-  }, [query]);
+-
+-  // Click outside listener
+-  useEffect(() => {
+-    const handleClickOutside = (e: MouseEvent) => {
++    const handleClickOutside = (e: PointerEvent) => {
+       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
+         setIsOpen(false);
+       }
+     };
+-    document.addEventListener('mousedown', handleClickOutside);
+-    return () => document.removeEventListener('mousedown', handleClickOutside);
++    document.addEventListener('pointerdown', handleClickOutside);
++    return () => document.removeEventListener('pointerdown', handleClickOutside);
+   }, []);
+ 
++  const changeQuery = (value: string) => {
++    setQuery(value);
++    setIsOpen(value.trim().length >= 2);
++    setSelectedIndex(0);
++  };
++
+   const handleSelect = (place: PlaceIndexItem) => {
+     onSelectPlace(place);
+     setQuery(place.nameVi);
++    setSelectedIndex(0);
++    inputRef.current?.focus({ preventScroll: true });
+     setIsOpen(false);
+   };
+ 
+   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
++    if (e.nativeEvent.isComposing) return;
++    if (e.key === 'Escape' && isOpen) {
++      e.preventDefault();
++      setIsOpen(false);
++      return;
++    }
+     if (!isOpen || results.length === 0) return;
+ 
+     if (e.key === 'ArrowDown') {
+@@ -64,8 +66,6 @@ export const G01Search: React.FC<G01SearchProps> = ({
+       if (results[selectedIndex]) {
+         handleSelect(results[selectedIndex]);
+       }
+-    } else if (e.key === 'Escape') {
+-      setIsOpen(false);
+     }
+   };
+ 
+@@ -84,7 +84,9 @@ export const G01Search: React.FC<G01SearchProps> = ({
+   };
+ 
+   return (
+-    <div ref={containerRef} className={`relative select-none ${className}`}>
++    <div ref={containerRef} className={`relative select-none ${className}`} onBlur={event => {
++      if (!event.currentTarget.contains(event.relatedTarget)) setIsOpen(false);
++    }}>
+       {/* Search Input Box */}
+       <div className="relative flex items-center">
+         <div className="absolute left-3.5 text-[#607284] dark:text-[#B1C6D6] pointer-events-none">
+@@ -95,13 +97,18 @@ export const G01Search: React.FC<G01SearchProps> = ({
+           ref={inputRef}
+           type="text"
+           value={query}
+-          onChange={(e) => setQuery(e.target.value)}
++          onChange={(e) => changeQuery(e.target.value)}
+           onFocus={() => {
+             if (query.trim().length >= 2) setIsOpen(true);
+           }}
+           onKeyDown={handleKeyDown}
+           placeholder="Tìm địa danh: Everest, An-pơ, Sông Nin, Trường Giang,..."
+           aria-label="Tìm kiếm địa danh trên bản đồ"
++          role="combobox"
++          aria-autocomplete="list"
++          aria-expanded={showResults}
++          aria-controls={showResults ? resultListId : undefined}
++          aria-activedescendant={showResults ? `${resultListId}-${selectedIndex}` : undefined}
+           className="w-full pl-10 pr-9 py-2.5 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-md text-xs sm:text-sm text-[#3B5374] dark:text-[#E9F4FC] placeholder-[#8C9AA8] focus:outline-hidden focus:ring-2 focus:ring-[#367EC7]/40 focus:border-[#367EC7] transition-all"
+         />
+ 
+@@ -109,9 +116,7 @@ export const G01Search: React.FC<G01SearchProps> = ({
+           <button
+             type="button"
+             onClick={() => {
+-              setQuery('');
+-              setResults([]);
+-              setIsOpen(false);
++              changeQuery('');
+               inputRef.current?.focus();
+             }}
+             aria-label="Xóa từ khóa tìm kiếm"
+@@ -123,19 +128,23 @@ export const G01Search: React.FC<G01SearchProps> = ({
+       </div>
+ 
+       {/* Autocomplete Dropdown */}
+-      {isOpen && results.length > 0 && (
++      {showResults && (
+         <div className="absolute top-full left-0 right-0 mt-2 z-50 rounded-2xl bg-white/98 dark:bg-[#152E45]/98 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-2xl overflow-hidden divide-y divide-[#DDE6EA]/70 dark:divide-[#315066]/70 animate-in fade-in slide-in-from-top-1 duration-150">
+           <div className="p-2 text-[10px] font-bold text-[#607284] dark:text-[#B1C6D6] uppercase tracking-wider bg-[#F9FBFA] dark:bg-[#0C1F31]">
+-            Địa danh đã kiểm chứng ({results.length} kết quả)
++            Địa danh trong Atlat ({results.length} kết quả)
+           </div>
+ 
+-          <div className="max-h-64 overflow-y-auto">
++          <div id={resultListId} role="listbox" aria-label="Địa danh trong Atlat" className="max-h-64 overflow-y-auto">
+             {results.map((item, idx) => {
+               const isSelected = idx === selectedIndex;
+               return (
+                 <button
+                   key={item.id}
++                  id={`${resultListId}-${idx}`}
+                   type="button"
++                  role="option"
++                  tabIndex={-1}
++                  aria-selected={isSelected}
+                   onClick={() => handleSelect(item)}
+                   onMouseEnter={() => setSelectedIndex(idx)}
+                   className={`w-full p-3 text-left flex items-start justify-between gap-3 transition-colors ${
+@@ -172,8 +181,8 @@ export const G01Search: React.FC<G01SearchProps> = ({
+ 
+       {/* No results notice */}
+       {isOpen && query.trim().length >= 2 && results.length === 0 && (
+-        <div className="absolute top-full left-0 right-0 mt-2 z-50 p-4 rounded-2xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] shadow-xl text-center text-xs text-[#607284] dark:text-[#B1C6D6]">
+-          Không tìm thấy địa danh &quot;{query}&quot; trong chỉ mục tự nhiên đã kiểm chứng. Vui lòng thử tìm: <em>Hi-ma-lay-a, An-pơ, Sông Nin, Everest, Trường Giang</em>.
++        <div role="status" className="absolute top-full left-0 right-0 mt-2 z-50 p-4 rounded-2xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] shadow-xl text-center text-xs text-[#607284] dark:text-[#B1C6D6]">
++          Chưa có kết quả cho &quot;{query}&quot;. Em có thể thử <em>Hi-ma-lay-a, An-pơ, Sông Nin, Everest, Trường Giang</em>.
+         </div>
+       )}
+     </div>
+diff --git a/src/features/atlas/maps/G01/g01.config.ts b/src/features/atlas/maps/G01/g01.config.ts
+index 43ddaa4..77f8568 100644
+--- a/src/features/atlas/maps/G01/g01.config.ts
++++ b/src/features/atlas/maps/G01/g01.config.ts
+@@ -8,7 +8,7 @@ export const G01_MAP_CONFIG = {
+   version: '1.0.0',
+   defaultCenter: [20.0, 15.0] as [number, number],
+   defaultZoom: 2.5,
+-  minZoom: 2,
++  minZoom: 1,
+   maxZoom: 10,
+   storageKey: 'geoeasy_g01_map_pref_v1',
+ };
+diff --git a/src/features/atlas/maps/G01/g01.lessonLink.test.ts b/src/features/atlas/maps/G01/g01.lessonLink.test.ts
+index 33ac118..f53dc77 100644
+--- a/src/features/atlas/maps/G01/g01.lessonLink.test.ts
++++ b/src/features/atlas/maps/G01/g01.lessonLink.test.ts
+@@ -49,7 +49,7 @@ test('getLessonLink returns verified metadata for geo7-b05 (Châu Á) with antim
+   assert.equal(south, -11.0);
+   assert.equal(north, 77.5);
+   assert.equal(west, 25.0);
+-  assert.equal(east, 180.0);
++  assert.ok(Math.abs(east - 190.35) < 0.001);
+ });
+ 
+ test('getLessonLink returns verified metadata for geo7-b09 (Châu Phi)', () => {
+@@ -93,9 +93,9 @@ test('normalizeAntimeridianBounds correctly detects and unwraps crossing 180°',
+   // Center longitude should be in the eastern hemisphere
+   assert.ok(result.centerLng > 80 && result.centerLng < 120, 'Center longitude should be in eastern hemisphere');
+ 
+-  // Leaflet bounds should clamp east to 180 to avoid flipping across the Atlantic
++  // The eastern edge stays on the same world copy as the western edge.
+   assert.equal(result.leafletBounds[0][1], 25.0);
+-  assert.equal(result.leafletBounds[1][1], 180.0);
++  assert.equal(result.leafletBounds[1][1], result.unwrappedEast);
+   assert.ok(result.leafletBounds[0][1] < result.leafletBounds[1][1]);
+ });
+ 
+diff --git a/src/features/atlas/maps/G01/g01.lessonLink.ts b/src/features/atlas/maps/G01/g01.lessonLink.ts
+index 8de7590..6f7f917 100644
+--- a/src/features/atlas/maps/G01/g01.lessonLink.ts
++++ b/src/features/atlas/maps/G01/g01.lessonLink.ts
+@@ -43,17 +43,8 @@ export interface NormalizedBoundsResult {
+ }
+ 
+ /**
+- * Normalizes longitude bounds crossing the antimeridian (180°).
+- * 
+- * Geographic background:
+- * Mainland Asia's easternmost point (Cape Dezhnev, Chukchi Peninsula) reaches ~169°40' W (-169.67°).
+- * If simple min(lon)/max(lon) is executed on raw polygon points, west becomes 26° and east becomes -169.67°.
+- * Because east < west, a naïve bounding box [26, -169.67] spans backward across North America,
+- * the Atlantic Ocean, and Europe (spanning ~350° of longitude - 97% of the entire globe!),
+- * causing Leaflet to zoom out to the entire world or invert the view.
+- * 
+- * This function unwraps coordinates crossing 180° by projecting negative longitudes into continuous
+- * positive longitude space (+360°), and provides Leaflet with continuous or properly clamped bounds.
++ * Places both edges of a dateline-crossing viewport on the same world copy.
++ * Leaflet accepts longitudes beyond 180° in bounds.
+  */
+ export function normalizeAntimeridianBounds(
+   south: number,
+@@ -69,10 +60,6 @@ export function normalizeAntimeridianBounds(
+     : (west + east) / 2;
+   const centerLat = (south + north) / 2;
+ 
+-  // In Leaflet, to render mainland Asia without inverting across the Atlantic,
+-  // we clamp the Leaflet bounding box east to 180.0° while keeping continuous center
+-  const leafletEast = isCrossing ? 180.0 : east;
+-
+   return {
+     south,
+     west,
+@@ -82,7 +69,7 @@ export function normalizeAntimeridianBounds(
+     unwrappedEast,
+     centerLng,
+     centerLat,
+-    leafletBounds: [[south, west], [north, leafletEast]]
++    leafletBounds: [[south, west], [north, unwrappedEast]]
+   };
+ }
+ 
+@@ -130,10 +117,8 @@ export const G01_LESSON_LINKS: Record<string, G01LessonLink> = {
+     regionNameVi: 'Châu Á',
+     buttonLabelVi: 'Xem bản đồ tự nhiên châu Á',
+     descriptionVi: 'Vị trí địa lí, đặc điểm tự nhiên châu Á: Dãy Hi-ma-lay-a, đỉnh Ê-vơ-rét (8848m), sơn nguyên Tây Tạng, sông Trường Giang, Hoàng Hà',
+-    // Verified WGS84 bounds with Antimeridian crossing normalized:
+-    // South: Indonesia (-11.0°S) to North: Cape Chelyuskin (77.5°N);
+-    // West: Anatolia / Mediterranean (25.0°E) to East: Bering Strait / Chukotka (normalized to 180.0°E, raw Cape Dezhnev at 169.67°W).
+-    bounds: [[-11.0, 25.0], [77.5, 180.0]],
++    // Viewing extent, including Cape Dezhnev (169.65°W, NGA GNS).
++    bounds: normalizeAntimeridianBounds(-11.0, 25.0, 77.5, -169.65).leafletBounds,
+     center: [34.0, 90.0],
+     zoom: 3.5,
+     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
+@@ -143,7 +128,7 @@ export const G01_LESSON_LINKS: Record<string, G01LessonLink> = {
+       version: 'v5.1.0 (WGS84)',
+       crs: 'EPSG:4326',
+       antimeridianNormalized: true,
+-      note: 'Xử lý vượt kinh tuyến 180°: Mũi Dezhnev (bán đảo Chukotka) ở 169°40\'T (-169.67°) được chuẩn hóa unwrapped thành +190.33°Đ, giúp Leaflet fit đúng châu Á mà không bị bao phủ toàn thế giới.'
++      note: 'Khung quan sát kéo qua kinh tuyến 180° để thấy mũi Dezhnev, bán đảo Chukotka (169,65°T theo NGA GNS).'
+     },
+     keyFeatures: [
+       'Dãy Hi-ma-lay-a & Đỉnh Ê-vơ-rét (8848.86m)',
+@@ -191,7 +176,7 @@ export const G01_LESSON_LINKS: Record<string, G01LessonLink> = {
+ export function getLessonLink(lessonId?: string | null): G01LessonLink | null {
+   if (!lessonId) return null;
+   const normalized = lessonId.trim().toLowerCase();
+-  return G01_LESSON_LINKS[normalized] || null;
++  return Object.hasOwn(G01_LESSON_LINKS, normalized) ? G01_LESSON_LINKS[normalized] : null;
+ }
+ 
+ /**
+diff --git a/src/features/atlas/maps/G01/g01.presets.ts b/src/features/atlas/maps/G01/g01.presets.ts
+index 3ec8a4f..810cd46 100644
+--- a/src/features/atlas/maps/G01/g01.presets.ts
++++ b/src/features/atlas/maps/G01/g01.presets.ts
+@@ -1,4 +1,5 @@
+ import { MapPreset } from './g01.types';
++import { G01_LESSON_LINKS, getLessonLink } from './g01.lessonLink';
+ 
+ export const G01_PRESETS: Record<string, MapPreset> = {
+   'europe-physical': {
+@@ -10,7 +11,7 @@ export const G01_PRESETS: Record<string, MapPreset> = {
+     grade: 7,
+     center: [52.0, 20.0],
+     zoom: 4,
+-    bounds: [[34.5, -11.5], [71.5, 65.0]],
++    bounds: G01_LESSON_LINKS['geo7-b01'].bounds,
+     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
+     preferredMode: 'atlat',
+     keyFeatures: [
+@@ -31,7 +32,7 @@ export const G01_PRESETS: Record<string, MapPreset> = {
+     grade: 7,
+     center: [34.0, 90.0],
+     zoom: 3.5,
+-    bounds: [[-11.0, 25.0], [77.5, 180.0]],
++    bounds: G01_LESSON_LINKS['geo7-b05'].bounds,
+     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
+     preferredMode: 'atlat',
+     keyFeatures: [
+@@ -52,7 +53,7 @@ export const G01_PRESETS: Record<string, MapPreset> = {
+     grade: 7,
+     center: [3.0, 22.0],
+     zoom: 3.5,
+-    bounds: [[-35.0, -18.0], [37.5, 51.5]],
++    bounds: G01_LESSON_LINKS['geo7-b09'].bounds,
+     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
+     preferredMode: 'terrain',
+     keyFeatures: [
+@@ -85,8 +86,14 @@ export const G01_PRESETS: Record<string, MapPreset> = {
+ };
+ 
+ export function getPresetById(presetId?: string | null): MapPreset | null {
+-  if (!presetId) return null;
+-  return G01_PRESETS[presetId] || null;
++  return presetId && Object.hasOwn(G01_PRESETS, presetId) ? G01_PRESETS[presetId] : null;
++}
++
++export function resolveG01Preset(presetId: string | null, lessonId: string | null, fromLessonId: string | null): MapPreset {
++  return getPresetById(getLessonLink(lessonId)?.presetId)
++    ?? getPresetById(presetId)
++    ?? getPresetById(getLessonLink(fromLessonId)?.presetId)
++    ?? G01_PRESETS['global-overview'];
+ }
+ 
+ export function getPresetByLessonId(lessonId?: string | null): MapPreset | null {
+diff --git a/src/features/atlas/maps/G01/g01.searchIndex.ts b/src/features/atlas/maps/G01/g01.searchIndex.ts
+index 5004375..24d0d7a 100644
+--- a/src/features/atlas/maps/G01/g01.searchIndex.ts
++++ b/src/features/atlas/maps/G01/g01.searchIndex.ts
+@@ -8,11 +8,9 @@ export function normalizeSearchQuery(text: string): string {
+   return text
+     .toLowerCase()
+     .normalize('NFD')
+-    .replace(/[\u0300-\u036f]/g, '')
++    .replace(/\p{M}+/gu, '')
+     .replace(/đ/g, 'd')
+-    .replace(/Đ/g, 'd')
+-    .replace(/[-_.,;]/g, ' ')
+-    .replace(/\s+/g, ' ')
++    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+     .trim();
+ }
+ 
+@@ -425,31 +423,22 @@ export const G01_SEARCH_INDEX: PlaceIndexItem[] = [
+  */
+ export function searchG01Places(query: string, maxResults = 8): PlaceIndexItem[] {
+   const normalized = normalizeSearchQuery(query);
+-  if (!normalized || normalized.length < 2) return [];
++  if (normalized.length < 2) return [];
+ 
+   const tokens = normalized.split(' ');
++  const joinedQuery = normalized.replaceAll(' ', '');
+ 
+   return G01_SEARCH_INDEX
+     .map((item) => {
+-      const targetStr = normalizeSearchQuery(
+-        `${item.nameVi} ${item.nameEn} ${item.categoryLabelVi} ${item.continent} ${(item.synonymsVi || []).join(' ')}`
+-      );
+-
+-      // Score matching
+-      let score = 0;
+-      if (normalizeSearchQuery(item.nameVi).startsWith(normalized)) score += 10;
+-      if (normalizeSearchQuery(item.nameEn).startsWith(normalized)) score += 8;
+-
+-      let allTokensMatch = true;
+-      for (const token of tokens) {
+-        if (targetStr.includes(token)) {
+-          score += 2;
+-        } else {
+-          allTokensMatch = false;
+-        }
++      const names = [item.nameVi, item.nameEn, ...(item.synonymsVi ?? [])].map(normalizeSearchQuery);
++      if (names.some(name => name.replaceAll(' ', '') === joinedQuery)) {
++        return { item, score: 30 };
+       }
+-
+-      return { item, score: allTokensMatch ? score : 0 };
++      if (names.some(name => name.startsWith(normalized))) {
++        return { item, score: 10 };
++      }
++      const searchable = normalizeSearchQuery([...names, item.categoryLabelVi, item.continent].join(' '));
++      return { item, score: tokens.every(token => searchable.includes(token)) ? 1 : 0 };
+     })
+     .filter((entry) => entry.score > 0)
+     .sort((a, b) => b.score - a.score)
+diff --git a/src/features/atlas/maps/G01/g01.test.ts b/src/features/atlas/maps/G01/g01.test.ts
+index 42d5ed0..994d86e 100644
+--- a/src/features/atlas/maps/G01/g01.test.ts
++++ b/src/features/atlas/maps/G01/g01.test.ts
+@@ -1,7 +1,7 @@
+ import test from 'node:test';
+ import assert from 'node:assert/strict';
+ import { searchG01Places, normalizeSearchQuery, G01_SEARCH_INDEX } from './g01.searchIndex';
+-import { G01_PRESETS, getPresetById, getPresetByLessonId } from './g01.presets';
++import { G01_PRESETS, getPresetById, getPresetByLessonId, resolveG01Preset } from './g01.presets';
+ import { G01_LAYERS, ELEVATION_COLOR_SCALE } from './g01.config';
+ import { G01_RIVERS_LAKES_GEOJSON, G01_MOUNTAINS_GEOJSON, G01_BOUNDARIES_GEOJSON } from './g01.data';
+ 
+@@ -43,6 +43,14 @@ test('searchG01Places finds places with English names', () => {
+   assert.ok(resultsMatch(baikaResults, 'asia-baikal'));
+ });
+ 
++test('G01 search accepts typographic dashes and ranks exact aliases first', () => {
++  assert.equal(searchG01Places('Hồ Vích–to–ri–a')[0]?.id, 'africa-lake-victoria');
++  assert.equal(searchG01Places('Hi‑ma‑lay‑a')[0]?.id, 'asia-himalayas');
++  assert.equal(searchG01Places('Nile')[0]?.id, 'africa-nile');
++  assert.equal(searchG01Places('Yangtze')[0]?.id, 'asia-yangtze');
++  assert.deepEqual(searchG01Places('… —'), []);
++});
++
+ function resultsMatch(list: any[], id: string) {
+   return list.some((item) => item.id === id);
+ }
+@@ -71,6 +79,16 @@ test('G01 presets are configured with valid coordinates and lesson links', () =>
+   assert.equal(getPresetByLessonId('geo7-b09')?.id, 'africa-physical');
+ });
+ 
++test('G01 URL preset can override the return lesson, including reset and history', () => {
++  assert.equal(resolveG01Preset(null, 'geo7-b01', 'geo7-b01').id, 'europe-physical');
++  assert.equal(resolveG01Preset(null, 'geo7-b05', 'geo7-b05').id, 'asia-physical');
++  assert.equal(resolveG01Preset(null, 'geo7-b09', 'geo7-b09').id, 'africa-physical');
++  assert.equal(resolveG01Preset('africa-physical', null, 'geo7-b05').id, 'africa-physical');
++  assert.equal(resolveG01Preset('global-overview', null, 'geo7-b05').id, 'global-overview');
++  assert.equal(resolveG01Preset('unknown', 'unknown', 'geo7-b05').id, 'asia-physical');
++  assert.equal(resolveG01Preset('__proto__', 'constructor', null).id, 'global-overview');
++});
++
+ test('G01 layers include all 4 required layers with attribution', () => {
+   const layerIds = G01_LAYERS.map((l) => l.id);
+   assert.ok(layerIds.includes('relief'), 'Missing relief layer');

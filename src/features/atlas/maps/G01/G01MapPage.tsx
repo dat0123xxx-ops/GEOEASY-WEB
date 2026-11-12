@@ -13,10 +13,11 @@ import {
   ShieldAlert
 } from 'lucide-react';
 import { Breadcrumb } from '../../../../components/ui/Breadcrumb';
-import { MapMode, LayerId, PlaceIndexItem, StoredG01State } from './g01.types';
+import { useFeedback } from '../../../../components/ui/InteractionFeedback';
+import { MapMode, LayerId, MapPreset, PlaceIndexItem, StoredG01State } from './g01.types';
 import { G01_MAP_CONFIG } from './g01.config';
 import { G01_TILE_SOURCES } from './g01.sources';
-import { G01_PRESETS, getPresetById } from './g01.presets';
+import { G01_PRESETS, getPresetById, resolveG01Preset } from './g01.presets';
 import { getLessonLink } from './g01.lessonLink';
 import { G01_RIVERS_LAKES_GEOJSON, G01_MOUNTAINS_GEOJSON, G01_BOUNDARIES_GEOJSON } from './g01.data';
 import { G01MapToolbar } from './G01MapToolbar';
@@ -25,24 +26,36 @@ import { G01Legend } from './G01Legend';
 import { G01Search } from './G01Search';
 import { getLessonDetailContent } from '../../../../content/lessonData';
 
+function showMapPreset(map: L.Map, preset: MapPreset, animate: boolean) {
+  map.stop();
+  if (preset.bounds) {
+    map.fitBounds(preset.bounds, {
+      padding: [map.getSize().x < 600 ? 20 : 30, 30],
+      maxZoom: 5.5,
+      animate
+    });
+  } else {
+    map.setView(preset.center, preset.zoom, { animate });
+  }
+}
+
 export const G01MapPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
+  const { reducedMotion } = useFeedback();
   const urlPreset = searchParams.get('preset');
   const urlLessonId = searchParams.get('lessonId');
   const fromLessonId = searchParams.get('from');
 
-  const effectiveLessonId = urlLessonId || fromLessonId;
-  const lessonLink = getLessonLink(effectiveLessonId);
-  const referringLesson = effectiveLessonId ? getLessonDetailContent(effectiveLessonId) : null;
-
-  // Target preset: prioritizes lessonLink, then urlPreset, then fallback
-  const initialPreset = lessonLink
-    ? (getPresetById(lessonLink.presetId) || G01_PRESETS['global-overview'])
-    : (getPresetById(urlPreset) || G01_PRESETS['global-overview']);
+  const lessonLink = getLessonLink(fromLessonId) ?? getLessonLink(urlLessonId);
+  const referringLesson = (fromLessonId && getLessonDetailContent(fromLessonId))
+    || (urlLessonId && getLessonDetailContent(urlLessonId));
+  const activePreset = resolveG01Preset(urlPreset, urlLessonId, fromLessonId);
+  const activePresetId = activePreset.id;
+  const hasMapTarget = Boolean(lessonLink || getPresetById(urlPreset));
 
   // State initialization with LocalStorage persistence
   const [mode, setMode] = useState<MapMode>(() => {
-    if (lessonLink?.preferredMode) return lessonLink.preferredMode;
+    if (hasMapTarget) return activePreset.preferredMode;
     try {
       const saved = localStorage.getItem(G01_MAP_CONFIG.storageKey);
       if (saved) {
@@ -50,11 +63,11 @@ export const G01MapPage: React.FC = () => {
         if (parsed.mode) return parsed.mode;
       }
     } catch {}
-    return initialPreset.preferredMode || 'atlat';
+    return activePreset.preferredMode;
   });
 
   const [visibleLayers, setVisibleLayers] = useState<LayerId[]>(() => {
-    if (lessonLink?.activeLayers) return lessonLink.activeLayers;
+    if (hasMapTarget) return activePreset.activeLayers;
     try {
       const saved = localStorage.getItem(G01_MAP_CONFIG.storageKey);
       if (saved) {
@@ -62,21 +75,19 @@ export const G01MapPage: React.FC = () => {
         if (Array.isArray(parsed.visibleLayers)) return parsed.visibleLayers;
       }
     } catch {}
-    return ['relief', 'rivers_lakes', 'mountains', 'boundaries'];
+    return activePreset.activeLayers;
   });
 
   const [showLayers, setShowLayers] = useState(false);
   const [showLegend, setShowLegend] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [selectedPlace, setSelectedPlace] = useState<PlaceIndexItem | null>(null);
-  const [activePresetId, setActivePresetId] = useState<string | null>(
-    lessonLink?.presetId || urlPreset || 'global-overview'
-  );
 
   // DOM Refs
   const mapContainerRef = useRef<HTMLDivElement>(null);
   const pageContainerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
+  const appliedPreset = useRef(activePreset);
 
   // Layer Refs to avoid recreating map instance
   const atlatTileLayerRef = useRef<L.TileLayer | null>(null);
@@ -103,29 +114,19 @@ export const G01MapPage: React.FC = () => {
   useEffect(() => {
     if (!mapContainerRef.current || mapRef.current) return;
 
-    const initialBounds = lessonLink?.bounds || initialPreset.bounds;
-    const initialCenter = lessonLink ? lessonLink.center : initialPreset.center;
-    const initialZoom = lessonLink ? lessonLink.zoom : initialPreset.zoom;
-
     const map = L.map(mapContainerRef.current, {
-      center: initialCenter,
-      zoom: initialZoom,
+      center: activePreset.center,
+      zoom: activePreset.zoom,
       minZoom: G01_MAP_CONFIG.minZoom,
       maxZoom: G01_MAP_CONFIG.maxZoom,
+      zoomSnap: 0.25,
       zoomControl: false,
       attributionControl: true
     });
 
     mapRef.current = map;
 
-    // Apply verified continental bounds if available with comfortable padding
-    if (initialBounds) {
-      map.fitBounds(initialBounds, {
-        padding: [30, 30],
-        maxZoom: 5.5,
-        animate: false
-      });
-    }
+    showMapPreset(map, activePreset, false);
 
     // 1. Base Tile Layers
     const atlatTile = L.tileLayer(G01_TILE_SOURCES.atlatPhysical.url, {
@@ -253,13 +254,15 @@ export const G01MapPage: React.FC = () => {
     if (visibleLayers.includes('boundaries')) boundariesLayer.addTo(map);
 
     // Invalidate size after render
-    setTimeout(() => {
+    const resizeTimer = window.setTimeout(() => {
       map.invalidateSize();
     }, 200);
 
     return () => {
+      window.clearTimeout(resizeTimer);
       map.remove();
       mapRef.current = null;
+      highlightMarkerRef.current = null;
     };
   }, []);
 
@@ -325,70 +328,56 @@ export const G01MapPage: React.FC = () => {
     }
   }, [visibleLayers, mode]);
 
-  // Preset Selection Action
-  const handleSelectPreset = useCallback((presetId: string) => {
-    const preset = getPresetById(presetId);
-    if (!preset || !mapRef.current) return;
+  const clearSelectedPlace = useCallback(() => {
+    highlightMarkerRef.current?.remove();
+    highlightMarkerRef.current = null;
+    setSelectedPlace(null);
+  }, []);
 
-    setActivePresetId(presetId);
+  const applyPreset = useCallback((preset: MapPreset) => {
+    const map = mapRef.current;
+    if (!map) return;
+    clearSelectedPlace();
+    map.closePopup();
     setMode(preset.preferredMode);
     setVisibleLayers(preset.activeLayers);
+    showMapPreset(map, preset, !reducedMotion);
+  }, [clearSelectedPlace, reducedMotion]);
 
-    if (preset.bounds) {
-      mapRef.current.fitBounds(preset.bounds, {
-        padding: [30, 30],
-        maxZoom: 5.5
-      });
-    } else {
-      mapRef.current.flyTo(preset.center, preset.zoom, {
-        duration: 1.4,
-        easeLinearity: 0.25
-      });
+  useEffect(() => {
+    if (appliedPreset.current === activePreset) return;
+    appliedPreset.current = activePreset;
+    applyPreset(activePreset);
+  }, [activePreset, applyPreset]);
+
+  const handleSelectPreset = (presetId: string) => {
+    const preset = getPresetById(presetId);
+    if (!preset) return;
+    if (preset.id === activePresetId) {
+      applyPreset(preset);
+      return;
     }
-
-    // Sync URL without page reload
-    setSearchParams((prev) => {
-      const next = new URLSearchParams(prev);
+    setSearchParams(previous => {
+      const next = new URLSearchParams(previous);
+      const legacyLesson = getLessonLink(next.get('lessonId'));
+      if (!next.get('from') && legacyLesson) next.set('from', legacyLesson.lessonId);
       next.set('preset', presetId);
       next.delete('lessonId');
       return next;
     });
-  }, [setSearchParams]);
-
-  // Sync when URL preset or lesson changes externally
-  useEffect(() => {
-    const map = mapRef.current;
-    if (!map) return;
-
-    const currentLink = getLessonLink(urlLessonId) || getLessonLink(fromLessonId);
-    if (currentLink) {
-      setActivePresetId(currentLink.presetId);
-      setMode(currentLink.preferredMode);
-      setVisibleLayers(currentLink.activeLayers);
-      map.fitBounds(currentLink.bounds, {
-        padding: [30, 30],
-        maxZoom: 5.5
-      });
-    } else if (urlPreset && urlPreset !== activePresetId) {
-      handleSelectPreset(urlPreset);
-    }
-  }, [urlLessonId, fromLessonId, urlPreset, activePresetId, handleSelectPreset]);
+  };
 
   // Search Place Selection Action
   const handleSelectPlace = (place: PlaceIndexItem) => {
-    setSelectedPlace(place);
     const map = mapRef.current;
     if (!map) return;
-
-    map.flyTo([place.lat, place.lon], place.zoomLevel, {
-      duration: 1.5,
-      easeLinearity: 0.25
-    });
-
-    // Create or update highlight marker with animated pulse
-    if (highlightMarkerRef.current) {
-      highlightMarkerRef.current.remove();
-    }
+    clearSelectedPlace();
+    map.closePopup();
+    map.stop();
+    setSelectedPlace(place);
+    const position: L.LatLngTuple = [place.lat, place.lon];
+    if (reducedMotion) map.setView(position, place.zoomLevel, { animate: false });
+    else map.flyTo(position, place.zoomLevel, { duration: 0.85 });
 
     const pulseIcon = L.divIcon({
       className: 'custom-selected-pulse-marker',
@@ -399,7 +388,7 @@ export const G01MapPage: React.FC = () => {
             inset: 0; 
             border-radius: 50%; 
             background: rgba(54, 126, 199, 0.4); 
-            animation: ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+            animation: ${reducedMotion ? 'none' : 'ping 0.7s cubic-bezier(0, 0, 0.2, 1) 2'};
           "></div>
           <div style="
             position: absolute; 
@@ -424,7 +413,7 @@ export const G01MapPage: React.FC = () => {
       iconAnchor: [16, 16]
     });
 
-    const marker = L.marker([place.lat, place.lon], { icon: pulseIcon }).addTo(map);
+    const marker = L.marker(position, { icon: pulseIcon, title: place.nameVi }).addTo(map);
     marker.bindPopup(`
       <div style="font-family: inherit; font-size: 12px; line-height: 1.4; min-width: 180px;">
         <div style="font-weight: bold; color: #1E3E62; font-size: 14px;">${place.nameVi}</div>
@@ -432,7 +421,7 @@ export const G01MapPage: React.FC = () => {
         ${place.elevationOrLength ? `<div style="margin-top: 4px; font-weight: 700; color: #367EC7;">${place.elevationOrLength}</div>` : ''}
         <div style="margin-top: 6px; font-size: 11px; color: #476282;">${place.description}</div>
       </div>
-    `).openPopup();
+    `, { autoPan: false, maxWidth: 240 }).openPopup();
 
     highlightMarkerRef.current = marker;
   };
@@ -476,7 +465,7 @@ export const G01MapPage: React.FC = () => {
                   <span>Đang trong hoạt động Atlat của bài học</span>
                   {lessonLink && (
                     <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#1E7051]/15 text-[#1E7051] dark:text-[#97E4C2] font-semibold hidden md:inline">
-                      Vùng {lessonLink.regionNameVi} ({lessonLink.sourceConfig.crs})
+                      Bài về {lessonLink.regionNameVi}
                     </span>
                   )}
                 </div>
@@ -533,6 +522,7 @@ export const G01MapPage: React.FC = () => {
               <button
                 key={p.id}
                 type="button"
+                aria-pressed={activePresetId === p.id}
                 onClick={() => handleSelectPreset(p.id)}
                 className={`px-2.5 py-1 rounded-xl text-xs font-bold transition-all ${
                   activePresetId === p.id
@@ -614,7 +604,8 @@ export const G01MapPage: React.FC = () => {
                 </span>
                 <button
                   type="button"
-                  onClick={() => setSelectedPlace(null)}
+                  onClick={clearSelectedPlace}
+                  aria-label="Bỏ chọn địa danh"
                   className="text-[#607284] hover:text-[#3B5374] text-xs font-semibold px-1"
                 >
                   ✕

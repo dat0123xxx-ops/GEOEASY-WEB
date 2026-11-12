@@ -1,0 +1,687 @@
+diff --git a/src/content/coordinatePractice.ts b/src/content/coordinatePractice.ts
+new file mode 100644
+index 0000000..475ea1b
+--- /dev/null
++++ b/src/content/coordinatePractice.ts
+@@ -0,0 +1,53 @@
++import type { GridCoordinate } from '../utils/visualLearning';
++
++type CoordinateTask = {
++  id: string;
++  target: GridCoordinate;
++  explanation: string;
++} & (
++  | { kind: 'read'; options: readonly [GridCoordinate, GridCoordinate, GridCoordinate, GridCoordinate] }
++  | { kind: 'place' }
++);
++
++// Các điểm giả định dùng để luyện đọc hai trục của lưới tọa độ.
++export const COORDINATE_PRACTICE: readonly CoordinateTask[] = [
++  {
++    id: 'read-northeast',
++    kind: 'read',
++    target: [60, 30],
++    options: [[60, -30], [-60, 30], [60, 30], [30, 60]],
++    explanation: 'Đọc ngang sang trục dọc được vĩ độ 30°B. Đọc dọc xuống trục ngang được kinh độ 60°Đ.',
++  },
++  {
++    id: 'read-equator',
++    kind: 'read',
++    target: [-120, 0],
++    options: [[-120, 0], [120, 0], [-120, 30], [0, -60]],
++    explanation: 'Điểm A nằm trên Xích đạo nên vĩ độ là 0°. Kinh tuyến qua A mang số 120°T.',
++  },
++  {
++    id: 'read-prime-meridian',
++    kind: 'read',
++    target: [0, -60],
++    options: [[-60, 0], [0, 60], [0, -30], [0, -60]],
++    explanation: 'A ở vĩ tuyến 60° về phía nam Xích đạo. A nằm trên kinh tuyến gốc nên kinh độ là 0°.',
++  },
++  {
++    id: 'place-southwest',
++    kind: 'place',
++    target: [-60, -30],
++    explanation: 'Tìm hàng 30°N phía dưới Xích đạo và cột 60°T bên trái kinh tuyến gốc. Giao điểm là vị trí cần đặt.',
++  },
++  {
++    id: 'place-prime-meridian',
++    kind: 'place',
++    target: [0, 30],
++    explanation: 'Đặt điểm ở giao giữa vĩ tuyến 30°B và kinh tuyến gốc 0°.',
++  },
++  {
++    id: 'place-antimeridian',
++    kind: 'place',
++    target: [180, -30],
++    explanation: 'Hai mép của lưới cùng biểu diễn kinh tuyến 180°. Giao với hàng 30°N ở mép nào cũng đúng.',
++  },
++];
+diff --git a/src/content/grades/grade6.json b/src/content/grades/grade6.json
+index 073b4ca..9e34244 100644
+--- a/src/content/grades/grade6.json
++++ b/src/content/grades/grade6.json
+@@ -282,8 +282,8 @@
+         },
+         {
+           "title": "Kinh độ, vĩ độ và toạ độ địa lí",
+-          "body": "Kinh độ cho biết một điểm nằm cách kinh tuyến gốc bao nhiêu độ về phía đông hoặc tây. Vĩ độ cho biết điểm cách Xích đạo bao nhiêu độ về phía bắc hoặc nam. Kinh độ có trị số từ 0° đến 180°; vĩ độ từ 0° đến 90°. Toạ độ địa lí gồm kinh độ và vĩ độ của điểm. Ví dụ giả định: 105°Đ, 20°B là điểm ở phía đông kinh tuyến gốc và phía bắc Xích đạo. Cần đọc cả số độ lẫn chữ chỉ hướng.",
+-          "summary": "Kinh độ 0°–180° Đ/T; vĩ độ 0°–90° B/N. Toạ độ gồm cả hai thành phần, luôn ghi kí hiệu hướng.",
++          "body": "Vĩ độ cho biết một điểm cách Xích đạo bao nhiêu độ về phía bắc hoặc nam, từ 0° đến 90°. Kinh độ cho biết điểm cách kinh tuyến gốc bao nhiêu độ về phía đông hoặc tây, từ 0° đến 180°. Theo cách ghi trong ví dụ SGK, viết vĩ độ trước, kinh độ sau. Điểm giả định (20°B, 105°Đ) nằm ở phía bắc Xích đạo và phía đông kinh tuyến gốc.",
++          "summary": "Vĩ độ 0°–90° tính từ Xích đạo. Kinh độ 0°–180° tính từ kinh tuyến gốc. Viết vĩ độ trước, kinh độ sau, như (20°B, 105°Đ).",
+           "sourceIds": [
+             "g6-reader-h26",
+             "g6-noaa-lat",
+@@ -300,7 +300,7 @@
+       ],
+       "application": {
+         "title": "Xác định bán cầu",
+-        "text": "Điểm giả định A có toạ độ 30°T, 15°N. A thuộc những bán cầu nào? Giải thích dựa vào hai chữ chỉ hướng.",
++        "text": "Điểm giả định A có toạ độ (15°N, 30°T). A thuộc những bán cầu nào? Giải thích dựa vào hai chữ chỉ hướng.",
+         "sourceIds": [
+           "g6-reader-h26"
+         ]
+diff --git a/src/content/lessonData.test.ts b/src/content/lessonData.test.ts
+index 1cad009..afffe02 100644
+--- a/src/content/lessonData.test.ts
++++ b/src/content/lessonData.test.ts
+@@ -36,7 +36,16 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
+ }
+ test('all 196 items are authored, with unique cross-grade identifiers',()=>{const catalog=getAllLessons();assert.equal(catalog.length,196);assert.equal(new Set(catalog.map(l=>l.id)).size,196);assert.ok(catalog.every(l=>getLessonDetailContent(l.id)?.reviewStatus==='in_review'));});
+ test('unknown lessons do not fabricate content',()=>{assert.equal(getLessonDetailContent('non-existent'),null);assert.equal(getLessonDetailContent(undefined),null);assert.equal(getLessonDetailContent(''),null);});
+-test('pilot keeps geographic reference lines and labelled coordinate notation',()=>{const l=getLessonDetailContent('geo6-b01')!;const text=l.sections.map(s=>s.detailedContent?.paragraphs?.join(' ')).join(' ');assert.match(text,/Greenwich|Grin-uých/);assert.match(text,/180°/);assert.match(text,/90°/);assert.match(text,/105°Đ, 20°B/);assert.deepEqual(l.relatedSimulationIds,['trai-dat-3d']);});
++test('pilot keeps geographic reference lines and textbook coordinate notation', () => {
++  const lesson = getLessonDetailContent('geo6-b01')!;
++  const text = lesson.sections.map(section => section.detailedContent?.paragraphs?.join(' ')).join(' ');
++  assert.match(text, /Greenwich|Grin-uých/);
++  assert.match(text, /180°/);
++  assert.match(text, /90°/);
++  assert.match(text, /\(20°B, 105°Đ\)/);
++  assert.match(text, /\(15°N, 30°T\)/);
++  assert.deepEqual(lesson.relatedSimulationIds, ['trai-dat-3d']);
++});
+ test('student lessons retain missing textbook branches and do not force a three-part template',()=>{
+   const headings=(id:string)=>getLessonDetailContent(id)!.sections.filter(section=>!section.isApplication).map(section=>section.title);
+   assert.equal(headings('geo6-b01').length,2);
+diff --git a/src/content/visualLearning.test.ts b/src/content/visualLearning.test.ts
+index f0b1e88..887af9c 100644
+--- a/src/content/visualLearning.test.ts
++++ b/src/content/visualLearning.test.ts
+@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
+ import {VISUAL_LESSONS,getGradeVisualLesson,getVisualLesson} from './visualLearning';
+ import {getLessonDetailContent} from './lessonData';
+ import {getAllLessons} from '../utils/curriculum';
++import {COORDINATE_PRACTICE} from './coordinatePractice';
++import {LATITUDE_TICKS,LONGITUDE_TICKS,coordinateLabel,sameGridCoordinate} from '../utils/visualLearning';
+ 
+ test('seven visual lessons attach to actual student textbook sections, one per grade',()=>{
+   assert.equal(VISUAL_LESSONS.length,7);assert.equal(new Set(VISUAL_LESSONS.map(s=>s.lessonId)).size,7);
+@@ -19,3 +21,24 @@ test('seven visual lessons attach to actual student textbook sections, one per g
+   assert.equal(getVisualLesson('unknown'),undefined);assert.equal(getGradeVisualLesson(5),undefined);
+   assert.equal(getAllLessons().filter(item=>getLessonDetailContent(item.id)?.visualLearning).length,7);
+ });
++
++test('grade 6 coordinate practice matches the textbook notation and has one answer for each reading task', () => {
++  const lesson = getLessonDetailContent('geo6-b01')!;
++  const section = lesson.sections.find(item => item.id === 'geo6-b01-sgk-2')!;
++  assert.match(section.detailedContent!.paragraphs!.join(' '), /\(20°B, 105°Đ\)/);
++  assert.match(section.summaryContent!.summaryPoints!.join(' '), /vĩ độ trước, kinh độ sau/);
++  assert.equal(lesson.activities.length, 2);
++  assert.equal(COORDINATE_PRACTICE.length, 6);
++  assert.equal(new Set(COORDINATE_PRACTICE.map(task => task.id)).size, 6);
++  assert.deepEqual(COORDINATE_PRACTICE.map(task => task.kind), ['read', 'read', 'read', 'place', 'place', 'place']);
++  for (const task of COORDINATE_PRACTICE) {
++    const [longitude, latitude] = task.target;
++    assert.ok(LONGITUDE_TICKS.some(tick => tick === longitude));
++    assert.ok(LATITUDE_TICKS.some(tick => tick === latitude));
++    assert.ok(task.explanation);
++    if (task.kind === 'read') {
++      assert.equal(new Set(task.options.map(point => coordinateLabel(...point))).size, 4);
++      assert.equal(task.options.filter(point => sameGridCoordinate(point, task.target)).length, 1);
++    }
++  }
++});
+diff --git a/src/content/visualLearning.ts b/src/content/visualLearning.ts
+index 27533ca..189919e 100644
+--- a/src/content/visualLearning.ts
++++ b/src/content/visualLearning.ts
+@@ -1,7 +1,7 @@
+ import {VisualLessonSpec} from '../types/visualLearning';
+ 
+ const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
+-  {lessonId:'geo6-b01',grade:6,kind:'coordinates',title:'Một điểm, hai thành phần tọa độ',lead:'Thay đổi kinh độ và vĩ độ để quan sát vị trí, hướng và bán cầu.',sectionIds:['geo6-b01-sgk-1','geo6-b01-sgk-2'],syntheticLabel:'Lưới tọa độ minh họa · khoảng cách trên hình không biểu thị khoảng cách thực',prompt:'Điểm A có kinh độ 30°T, vĩ độ 15°N. A nằm ở những bán cầu nào?',hint:'T là Tây, N là Nam: A thuộc bán cầu Tây và bán cầu Nam. Kinh độ được đọc trước vĩ độ trong ví dụ này.'},
++  {lessonId:'geo6-b01',grade:6,kind:'coordinates',title:'Một điểm, hai thành phần tọa độ',lead:'Di chuyển điểm A để đọc vĩ độ và kinh độ, rồi thử đọc và đặt điểm trên lưới.',sectionIds:['geo6-b01-sgk-1','geo6-b01-sgk-2'],syntheticLabel:'Lưới minh họa với các điểm giả định',prompt:'Điểm A có tọa độ (15°N, 30°T). A nằm ở những bán cầu nào?',hint:'Vĩ độ 15°N thuộc bán cầu Nam. Kinh độ 30°T thuộc bán cầu Tây.'},
+   {lessonId:'geo7-b01',grade:7,kind:'europe',title:'Kết nối các đặc điểm tự nhiên châu Âu',lead:'Chọn một nhánh để xem đặc điểm và tìm mối liên hệ với những nhánh còn lại.',sectionIds:['geo7-b01-sgk-2'],prompt:'Vì sao miền ven Đại Tây Dương thường có mùa đông ôn hòa hơn vùng sâu trong nội địa?',hint:'Ảnh hưởng của biển góp phần điều hòa nhiệt độ. Khi giải thích một nơi cụ thể, cần kết hợp vị trí, gió, dòng biển và địa hình.'},
+   {lessonId:'geo8-b05',grade:8,kind:'climate',title:'Đọc nhiệt độ và lượng mưa theo tháng',lead:'Đối chiếu đường nhiệt độ, cột lượng mưa và hai trục đơn vị. Chọn tháng để đọc giá trị.',sectionIds:['geo8-b05-sgk-1'],syntheticLabel:'Số liệu giả định để luyện đọc biểu đồ · không đại diện trạm khí hậu thực',prompt:'Tìm tháng nóng nhất, tháng lạnh nhất và tính biên độ nhiệt năm.',hint:'Đọc nhiệt độ cao nhất và thấp nhất trên đường nhiệt độ, rồi lấy giá trị cao nhất trừ giá trị thấp nhất.'},
+   {lessonId:'geo9-b02',grade:9,kind:'density',title:'Cùng số dân, mật độ có thể khác',lead:'Thay đổi số dân hoặc diện tích để thấy vì sao phải đọc cả hai đại lượng.',sectionIds:['geo9-b02-sgk-1'],syntheticLabel:'Hai địa bàn A và B giả định · không phải số liệu địa phương thực',prompt:'Mật độ dân số phụ thuộc vào số dân và diện tích như thế nào?',hint:'Mật độ = số dân ÷ diện tích. Cùng số dân, diện tích nhỏ hơn thì mật độ cao hơn; mật độ không tự quyết định loại hình quần cư.'},
+diff --git a/src/features/lessons/engine/LessonEngine.tsx b/src/features/lessons/engine/LessonEngine.tsx
+index 5894931..928d487 100644
+--- a/src/features/lessons/engine/LessonEngine.tsx
++++ b/src/features/lessons/engine/LessonEngine.tsx
+@@ -421,7 +421,7 @@ export const LessonEngine: React.FC<LessonEngineProps> = ({ lesson }) => {
+                   className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#367EC7] hover:bg-[#2868ab] text-white font-bold transition-colors shadow-xs"
+                 >
+                   <Map size={13} />
+-                  <span>{lessonLink ? lessonLink.buttonLabelVi : `Mở Atlat (${atlasPreset.id === 'europe-physical' ? 'Châu Âu' : atlasPreset.id === 'asia-physical' ? 'Châu Á' : 'Châu Phi'})`}</span>
++                  <span>{lessonLink?.buttonLabelVi ?? 'Mở bản đồ tự nhiên thế giới'}</span>
+                 </Link>
+               </div>
+             )}
+diff --git a/src/features/lessons/visuals/CoordinateVisual.tsx b/src/features/lessons/visuals/CoordinateVisual.tsx
+new file mode 100644
+index 0000000..1f6b758
+--- /dev/null
++++ b/src/features/lessons/visuals/CoordinateVisual.tsx
+@@ -0,0 +1,266 @@
++import { useEffect, useId, useRef, useState } from 'react';
++import { ArrowRight, CheckCircle2, RotateCcw } from 'lucide-react';
++import { COORDINATE_PRACTICE } from '../../../content/coordinatePractice';
++import {
++  COORDINATE_PLOT,
++  LATITUDE_TICKS,
++  LONGITUDE_TICKS,
++  coordinateLabel,
++  coordinatePoint,
++  hemisphereLabel,
++  latitudeLabel,
++  longitudeLabel,
++  pointCoordinate,
++  sameGridCoordinate,
++  snapToCoordinateGrid,
++} from '../../../utils/visualLearning';
++import type { GridCoordinate } from '../../../utils/visualLearning';
++import { RangeControl } from './VisualControls';
++
++const VIEW_WIDTH = 560;
++const VIEW_HEIGHT = 300;
++const ANSWER_LABELS = ['A', 'B', 'C', 'D'];
++
++function CoordinateGrid({
++  point,
++  description,
++  guides = false,
++  onPick,
++}: {
++  point: GridCoordinate | null;
++  description: string;
++  guides?: boolean;
++  onPick?: (point: GridCoordinate) => void;
++}) {
++  const plot = COORDINATE_PLOT;
++  const position = point ? coordinatePoint(...point) : null;
++
++  return <div className="ge-visual-plot">
++    <svg
++      viewBox={`0 0 ${VIEW_WIDTH} ${VIEW_HEIGHT}`}
++      role="img"
++      aria-label={description}
++      className={onPick ? 'ge-coordinate-pick' : undefined}
++      onClick={onPick ? event => {
++        const rect = event.currentTarget.getBoundingClientRect();
++        const x = (event.clientX - rect.left) / rect.width * VIEW_WIDTH;
++        const y = (event.clientY - rect.top) / rect.height * VIEW_HEIGHT;
++        if (x < plot.left - 4 || x > plot.right + 4 || y < plot.top - 4 || y > plot.bottom + 4) return;
++        const { longitude, latitude } = pointCoordinate(x, y);
++        onPick([longitude, latitude]);
++      } : undefined}
++    >
++      <rect x={plot.left} y={plot.top} width={plot.right - plot.left} height={plot.bottom - plot.top} rx="8" className="ge-svg-surface"/>
++      {LONGITUDE_TICKS.map(longitude => {
++        const { x } = coordinatePoint(longitude, 0);
++        return <g key={longitude}>
++          <line x1={x} x2={x} y1={plot.top} y2={plot.bottom} className={longitude === 0 ? 'ge-svg-reference' : 'ge-svg-grid'}/>
++          <text x={x} y="277" textAnchor="middle" className="ge-svg-label">{longitudeLabel(longitude)}</text>
++        </g>;
++      })}
++      {LATITUDE_TICKS.map(latitude => {
++        const { y } = coordinatePoint(0, latitude);
++        return <g key={latitude}>
++          <line x1={plot.left} x2={plot.right} y1={y} y2={y} className={latitude === 0 ? 'ge-svg-equator' : 'ge-svg-grid'}/>
++          <text x="40" y={y + 4} textAnchor="end" className="ge-svg-label">{latitudeLabel(latitude)}</text>
++        </g>;
++      })}
++      <text x="288" y="23" className="ge-svg-caption">Kinh tuyến gốc</text>
++      <text x="400" y="137" className="ge-svg-caption">Xích đạo</text>
++      {position && <>
++        {guides && point && Math.abs(point[1]) !== 90 && <>
++          <line x1={position.x} x2={position.x} y1={position.y} y2={plot.bottom} className="ge-svg-guide"/>
++          <line x1={plot.left} x2={position.x} y1={position.y} y2={position.y} className="ge-svg-guide"/>
++        </>}
++        <circle cx={position.x} cy={position.y} r="11" className="ge-svg-point-halo"/>
++        <circle cx={position.x} cy={position.y} r="5" className="ge-svg-point"/>
++        <text x={Math.min(position.x + 15, 525)} y={Math.max(position.y - 12, 20)} className="ge-svg-point-label">A</text>
++      </>}
++    </svg>
++    <p>Đọc vĩ độ trên trục dọc và kinh độ trên trục ngang.</p>
++  </div>;
++}
++
++function CoordinateObservation() {
++  const [point, setPoint] = useState<GridCoordinate>([105, 20]);
++  const [longitude, latitude] = point;
++  const label = coordinateLabel(...point);
++  const hemisphere = hemisphereLabel(...point);
++  return <div className="ge-coordinate-layout">
++    <CoordinateGrid point={point} description={`Điểm A ${label}. ${hemisphere}`} guides onPick={setPoint}/>
++    <div className="ge-visual-controls">
++      <div className="ge-coordinate-readout" role="status">
++        <span>ĐIỂM A · VĨ ĐỘ, KINH ĐỘ</span>
++        <strong>{label}</strong>
++        <p>{hemisphere}</p>
++      </div>
++      <RangeControl label="Vĩ độ (−: Nam, +: Bắc)" min={-90} max={90} value={latitude}
++        onChange={value => setPoint([longitude, value])} unit="°"/>
++      <RangeControl label="Kinh độ (−: Tây, +: Đông)" min={-180} max={180} value={longitude}
++        onChange={value => setPoint([value, latitude])} unit="°" disabled={Math.abs(latitude) === 90}/>
++      <div className="ge-visual-presets">
++        <button type="button" onClick={() => setPoint([-30, -15])}>(15°N, 30°T)</button>
++        <button type="button" onClick={() => setPoint([0, 0])}>(0°, 0°)</button>
++      </div>
++      <p className="ge-visual-note">Kéo thanh trượt hoặc chạm lưới. B = Bắc, N = Nam, Đ = Đông, T = Tây.</p>
++    </div>
++  </div>;
++}
++
++function describeGridPoint([longitude, latitude]: GridCoordinate) {
++  const column = longitude === 0
++    ? 'trên kinh tuyến gốc'
++    : `cách kinh tuyến gốc ${Math.abs(longitude) / 60} cột về bên ${longitude < 0 ? 'trái' : 'phải'}`;
++  const row = latitude === 0
++    ? 'trên Xích đạo'
++    : `cách Xích đạo ${Math.abs(latitude) / 30} hàng về phía ${latitude > 0 ? 'trên' : 'dưới'}`;
++  return `Điểm A ${column} và ${row}. Mỗi cột cách 60° kinh độ, mỗi hàng cách 30° vĩ độ.`;
++}
++
++type PracticeTask = (typeof COORDINATE_PRACTICE)[number];
++type Placement = readonly [longitude: number | null, latitude: number | null];
++
++function CoordinateRound({
++  task,
++  isLast,
++  onCheck,
++  onNext,
++}: {
++  task: PracticeTask;
++  isLast: boolean;
++  onCheck: (correct: boolean) => void;
++  onNext: () => void;
++}) {
++  const radioName = useId();
++  const [optionIndex, setOptionIndex] = useState<number | null>(null);
++  const [placement, setPlacement] = useState<Placement>([null, null]);
++  const [checked, setChecked] = useState<boolean | null>(null);
++  const [longitude, latitude] = placement;
++  const placed: GridCoordinate | null = longitude !== null && latitude !== null ? [longitude, latitude] : null;
++  const selection = task.kind === 'read' ? (optionIndex === null ? null : task.options[optionIndex]) : placed;
++  const targetLabel = coordinateLabel(...task.target);
++  const locked = checked !== null;
++  const clue = task.kind === 'read' ? describeGridPoint(task.target) : '';
++
++  return <form className="ge-coordinate-round" onSubmit={event => {
++    event.preventDefault();
++    if (!selection || locked) return;
++    const correct = sameGridCoordinate(selection, task.target);
++    setChecked(correct);
++    onCheck(correct);
++  }}>
++    {task.kind === 'read' ? <>
++      <p className="ge-coordinate-prompt">Quan sát điểm A trên lưới rồi chọn cặp tọa độ của điểm đó.</p>
++      <CoordinateGrid point={task.target} description={clue} guides/>
++      <details className="ge-coordinate-clue">
++        <summary>Đọc mô tả lưới</summary>
++        <p>{clue}</p>
++      </details>
++      <fieldset className="ge-coordinate-options" disabled={locked}>
++        <legend>Chọn một cặp theo thứ tự vĩ độ, kinh độ</legend>
++        {task.options.map((point, index) => <label key={index}>
++          <input type="radio" name={radioName} checked={optionIndex === index} onChange={() => setOptionIndex(index)}/>
++          <span aria-hidden="true">{ANSWER_LABELS[index]}</span>
++          <strong>{coordinateLabel(...point)}</strong>
++        </label>)}
++      </fieldset>
++    </> : <>
++      <p className="ge-coordinate-prompt">Đặt điểm A tại <strong>{targetLabel}</strong>.</p>
++      <CoordinateGrid
++        point={placed}
++        description={placed ? `Điểm em đặt ${coordinateLabel(...placed)}.` : 'Lưới tọa độ đang chờ em đặt điểm A.'}
++        guides
++        onPick={locked ? undefined : point => setPlacement(snapToCoordinateGrid(...point))}
++      />
++      <p className="ge-visual-note">Chạm giao điểm trên lưới hoặc chọn vĩ độ và kinh độ bên dưới.</p>
++      <fieldset className="ge-coordinate-selects" disabled={locked}>
++        <label>Vĩ độ
++          <select value={latitude ?? ''} onChange={event => setPlacement([
++            longitude, event.target.value === '' ? null : Number(event.target.value),
++          ])}>
++            <option value="">Chọn vĩ độ</option>
++            {LATITUDE_TICKS.map(tick => <option key={tick} value={tick}>{latitudeLabel(tick)}</option>)}
++          </select>
++        </label>
++        <label>Kinh độ
++          <select value={longitude ?? ''} onChange={event => setPlacement([
++            event.target.value === '' ? null : Number(event.target.value), latitude,
++          ])}>
++            <option value="">Chọn kinh độ</option>
++            {LONGITUDE_TICKS.map(tick => <option key={tick} value={tick}>
++              {longitudeLabel(tick)}{Math.abs(tick) === 180 ? (tick < 0 ? ' (mép trái)' : ' (mép phải)') : ''}
++            </option>)}
++          </select>
++        </label>
++      </fieldset>
++    </>}
++    {locked && <div className={`ge-visual-feedback ${checked ? 'is-correct' : ''}`} role="status">
++      <strong>{checked ? 'Đúng rồi!' : `Chưa khớp. Tọa độ cần tìm là ${targetLabel}.`}</strong>
++      <p>{task.explanation}</p>
++    </div>}
++    <div className="ge-coordinate-actions">
++      {!locked && <button type="submit" className="ge-button ge-button-primary" disabled={!selection}>
++        <CheckCircle2 size={15}/>Kiểm tra
++      </button>}
++      {locked && <>
++        {checked === false && <button type="button" className="ge-button ge-button-quiet" onClick={() => {
++          setOptionIndex(null);
++          setPlacement([null, null]);
++          setChecked(null);
++        }}><RotateCcw size={15}/>Thử lại lượt này</button>}
++        <button type="button" className="ge-button ge-button-primary" onClick={onNext}>
++          {isLast ? 'Xem kết quả' : 'Lượt tiếp'}<ArrowRight size={15}/>
++        </button>
++      </>}
++    </div>
++  </form>;
++}
++
++function CoordinatePractice() {
++  const [step, setStep] = useState(0);
++  const [firstChecks, setFirstChecks] = useState<boolean[]>([]);
++  const title = useRef<HTMLHeadingElement>(null);
++  const count = COORDINATE_PRACTICE.length;
++  const task = COORDINATE_PRACTICE[step];
++  const correctCount = firstChecks.filter(Boolean).length;
++
++  useEffect(() => {
++    if (step > 0) title.current?.focus();
++  }, [step]);
++
++  return <div className="ge-coordinate-practice">
++    <div className="ge-coordinate-practice-heading">
++      <div>
++        <span className="ge-visual-kicker">{task ? `LƯỢT ${step + 1}/${count}` : 'ĐÃ HOÀN THÀNH'}</span>
++        <h3 ref={title} tabIndex={-1}>{task ? (task.kind === 'read' ? 'Đọc tọa độ' : 'Đặt điểm trên lưới') : 'Kết quả thực hành'}</h3>
++      </div>
++      <progress aria-label="Tiến độ thực hành tọa độ" max={count} value={firstChecks.length}/>
++    </div>
++    {task ? <CoordinateRound
++      key={task.id}
++      task={task}
++      isLast={step === count - 1}
++      onCheck={correct => setFirstChecks(previous => previous.length === step ? [...previous, correct] : previous)}
++      onNext={() => setStep(previous => previous === step ? previous + 1 : previous)}
++    /> : <div className="ge-coordinate-summary">
++      <p>Em đã làm đủ {count} lượt và đúng ngay lần đầu {correctCount}/{count} lượt.</p>
++      <button type="button" className="ge-button ge-button-quiet" onClick={() => {
++        setFirstChecks([]);
++        setStep(0);
++        title.current?.focus();
++      }}><RotateCcw size={15}/>Làm lại {count} lượt</button>
++    </div>}
++  </div>;
++}
++
++export function CoordinateVisual() {
++  const [practicing, setPracticing] = useState(false);
++  return <>
++    <div className="ge-visual-choice" role="group" aria-label="Cách học tọa độ">
++      <button type="button" aria-pressed={!practicing} onClick={() => setPracticing(false)}>Quan sát</button>
++      <button type="button" aria-pressed={practicing} onClick={() => setPracticing(true)}>Thực hành {COORDINATE_PRACTICE.length} lượt</button>
++    </div>
++    <div hidden={practicing}><CoordinateObservation/></div>
++    <div hidden={!practicing}><CoordinatePractice/></div>
++  </>;
++}
+diff --git a/src/features/lessons/visuals/LessonVisualLearning.tsx b/src/features/lessons/visuals/LessonVisualLearning.tsx
+index f11f4c3..e59d722 100644
+--- a/src/features/lessons/visuals/LessonVisualLearning.tsx
++++ b/src/features/lessons/visuals/LessonVisualLearning.tsx
+@@ -1,7 +1,8 @@
+ import React,{useState} from 'react';
+ import {ArrowRight,BookOpen,CheckCircle2,MousePointer2,RotateCcw} from 'lucide-react';
+ import {LessonDetailContent} from '../../../types/lessonEngine';
+-import {CoordinateVisual,ClimateVisual,DensityVisual} from './NumericVisuals';
++import {CoordinateVisual} from './CoordinateVisual';
++import {ClimateVisual,DensityVisual} from './NumericVisuals';
+ import {EuropeVisual,MapMethodsVisual,ProductionChainVisual,SectorSharesVisual} from './ConceptVisuals';
+ import {useFeedback} from '../../../components/ui/InteractionFeedback';
+ import {getEarthModulesForLesson} from '../../../content/earthSystems';
+diff --git a/src/features/lessons/visuals/NumericVisuals.tsx b/src/features/lessons/visuals/NumericVisuals.tsx
+index 70da4d8..200b7fa 100644
+--- a/src/features/lessons/visuals/NumericVisuals.tsx
++++ b/src/features/lessons/visuals/NumericVisuals.tsx
+@@ -1,22 +1,7 @@
+ import React,{useState} from 'react';
+-import {CLIMATE_SAMPLES,climateStatistics,coordinateLabel,coordinatePoint,COORDINATE_PLOT,formatNumber,hemisphereLabel,pointCoordinate,populationDensity} from '../../../utils/visualLearning';
++import {CLIMATE_SAMPLES,climateStatistics,formatNumber,populationDensity} from '../../../utils/visualLearning';
+ import {MathCheck,RangeControl,VisualMetrics} from './VisualControls';
+ 
+-export function CoordinateVisual(){
+-  const [longitude,setLongitude]=useState(105),[latitude,setLatitude]=useState(20),point=coordinatePoint(longitude,latitude),p=COORDINATE_PLOT;
+-  return <>
+-    <div className="ge-coordinate-layout"><div className="ge-visual-plot"><svg viewBox="0 0 560 300" role="img" aria-label={`Lưới tọa độ minh họa. Điểm A: ${coordinateLabel(longitude,latitude)}. ${hemisphereLabel(longitude,latitude)}`} onClick={event=>{const rect=event.currentTarget.getBoundingClientRect();const position=pointCoordinate((event.clientX-rect.left)/rect.width*560,(event.clientY-rect.top)/rect.height*300);setLongitude(position.longitude);setLatitude(position.latitude);}}>
+-      <rect x={p.left} y={p.top} width={p.right-p.left} height={p.bottom-p.top} rx="8" className="ge-svg-surface"/>
+-      {[-180,-120,-60,0,60,120,180].map(lon=><g key={lon}><line x1={coordinatePoint(lon,0).x} x2={coordinatePoint(lon,0).x} y1={p.top} y2={p.bottom} className={lon===0?'ge-svg-reference':'ge-svg-grid'}/><text x={coordinatePoint(lon,0).x} y="277" textAnchor="middle" className="ge-svg-label">{Math.abs(lon)}°{lon===0?'':lon>0?'Đ':'T'}</text></g>)}
+-      {[-90,-60,-30,0,30,60,90].map(lat=><g key={lat}><line x1={p.left} x2={p.right} y1={coordinatePoint(0,lat).y} y2={coordinatePoint(0,lat).y} className={lat===0?'ge-svg-equator':'ge-svg-grid'}/><text x="40" y={coordinatePoint(0,lat).y+4} textAnchor="end" className="ge-svg-label">{Math.abs(lat)}°{lat===0?'':lat>0?'B':'N'}</text></g>)}
+-      <text x="288" y="23" className="ge-svg-caption">Kinh tuyến gốc</text><text x="400" y="137" className="ge-svg-caption">Xích đạo</text>
+-      {Math.abs(latitude)!==90&&<><line x1={point.x} x2={point.x} y1={point.y} y2={p.bottom} className="ge-svg-guide"/><line x1={p.left} x2={point.x} y1={point.y} y2={point.y} className="ge-svg-guide"/></>}
+-      <circle cx={point.x} cy={point.y} r="11" className="ge-svg-point-halo"/><circle cx={point.x} cy={point.y} r="5" className="ge-svg-point"/><text x={Math.min(point.x+15,520)} y={Math.max(point.y-12,20)} className="ge-svg-point-label">A</text>
+-    </svg><p>Lưới phẳng giúp đọc tọa độ, không dùng để so sánh độ dài các đường trên mặt cầu.</p></div>
+-    <div className="ge-visual-controls"><div className="ge-coordinate-readout" role="status"><span>ĐIỂM A · KINH ĐỘ, VĨ ĐỘ</span><strong>{coordinateLabel(longitude,latitude)}</strong><p>{hemisphereLabel(longitude,latitude)}</p></div><RangeControl label="Kinh độ (−: Tây, +: Đông)" min={-180} max={180} value={longitude} onChange={setLongitude} unit="°" disabled={Math.abs(latitude)===90}/><RangeControl label="Vĩ độ (−: Nam, +: Bắc)" min={-90} max={90} value={latitude} onChange={setLatitude} unit="°"/><div className="ge-visual-presets"><button type="button" onClick={()=>{setLongitude(-30);setLatitude(-15);}}>30°T, 15°N</button><button type="button" onClick={()=>{setLongitude(0);setLatitude(0);}}>0°, 0°</button></div><p className="ge-visual-note">Kéo thanh trượt hoặc chạm lưới. B = Bắc; N = Nam; Đ = Đông; T = Tây.</p></div></div>
+-  </>;
+-}
+-
+ export function ClimateVisual(){
+   const [sampleIndex,setSampleIndex]=useState(0),[month,setMonth]=useState(0),sample=CLIMATE_SAMPLES[sampleIndex],stats=climateStatistics(sample.temperature,sample.rainfall);
+   const x=(index:number)=>68+index*39,yT=(value:number)=>224-value/40*180,yR=(value:number)=>224-value/400*180;
+diff --git a/src/features/lessons/visuals/visualLearning.css b/src/features/lessons/visuals/visualLearning.css
+index c2cb2b8..da953df 100644
+--- a/src/features/lessons/visuals/visualLearning.css
++++ b/src/features/lessons/visuals/visualLearning.css
+@@ -35,7 +35,102 @@
+   .ge-svg-point-halo { fill:var(--ge-teal); opacity:.15; transition:cx .18s,cy .18s; }
+   .ge-svg-point-label { fill:var(--ge-teal); font-size:17px; font-weight:700; }
+   .ge-coordinate-layout { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(190px,1fr); gap:20px; align-items:start; }
+-  .ge-coordinate-layout svg { cursor:crosshair; }
++  .ge-coordinate-pick { cursor:crosshair; touch-action:manipulation; }
++  .ge-coordinate-practice { display:grid; gap:14px; }
++  .ge-coordinate-practice-heading {
++    display:flex;
++    justify-content:space-between;
++    align-items:center;
++    flex-wrap:wrap;
++    gap:12px;
++  }
++  .ge-coordinate-practice-heading h3 {
++    color:var(--color-heading);
++    font-size:19px;
++    font-weight:700;
++    margin-top:4px;
++    scroll-margin-top:105px;
++  }
++  .ge-coordinate-practice-heading progress {
++    width:min(125px,100%);
++    height:8px;
++    appearance:none;
++    border:0;
++    border-radius:8px;
++    overflow:hidden;
++    background:var(--color-border);
++  }
++  .ge-coordinate-practice-heading progress::-webkit-progress-bar { background:var(--color-border); }
++  .ge-coordinate-practice-heading progress::-webkit-progress-value { background:var(--ge-teal); }
++  .ge-coordinate-practice-heading progress::-moz-progress-bar { background:var(--ge-teal); }
++  .ge-coordinate-round { display:grid; gap:12px; min-width:0; }
++  .ge-coordinate-prompt, .ge-coordinate-summary p {
++    color:var(--color-heading);
++    font-size:13px;
++    line-height:1.7;
++  }
++  .ge-coordinate-clue, .ge-coordinate-options legend {
++    color:var(--color-muted);
++    font-size:12px;
++    line-height:1.7;
++  }
++  .ge-coordinate-clue summary { cursor:pointer; color:var(--ge-teal); }
++  .ge-coordinate-clue p { margin-top:6px; }
++  .ge-coordinate-options, .ge-coordinate-selects {
++    display:grid;
++    grid-template-columns:repeat(2,minmax(0,1fr));
++    gap:8px;
++    min-width:0;
++  }
++  .ge-coordinate-options legend { margin-bottom:7px; }
++  .ge-coordinate-options label {
++    display:flex;
++    align-items:center;
++    gap:8px;
++    min-height:44px;
++    padding:9px 11px;
++    border:1px solid var(--color-border);
++    border-radius:11px;
++    background:var(--color-surface);
++    color:var(--color-heading);
++    cursor:pointer;
++    font-size:13px;
++  }
++  .ge-coordinate-options label:has(input:checked) {
++    border-color:var(--ge-teal);
++    background:var(--ge-tint);
++  }
++  .ge-coordinate-options label:has(input:focus-visible) {
++    outline:2px solid var(--ge-teal);
++    outline-offset:2px;
++  }
++  .ge-coordinate-options label:has(input:disabled) { cursor:default; }
++  .ge-coordinate-options input { accent-color:var(--ge-teal); }
++  .ge-coordinate-options label span { color:var(--color-muted); font-size:11px; }
++  .ge-coordinate-options label strong { font-weight:600; }
++  .ge-coordinate-selects label {
++    display:grid;
++    gap:5px;
++    font-size:12px;
++    color:var(--color-muted);
++    min-width:0;
++  }
++  .ge-coordinate-selects select {
++    min-height:44px;
++    width:100%;
++    padding:8px;
++    border:1px solid var(--color-border);
++    border-radius:10px;
++    background:var(--color-surface);
++    color:var(--color-heading);
++  }
++  .ge-coordinate-actions, .ge-coordinate-summary {
++    display:flex;
++    align-items:center;
++    flex-wrap:wrap;
++    gap:9px;
++  }
++  .ge-coordinate-round>.ge-visual-feedback { margin-top:0; font-size:12px; }
+   .ge-coordinate-readout { padding:14px; border-radius:13px; background:var(--ge-tint); color:var(--color-heading); margin-bottom:15px; }
+   .ge-coordinate-readout>span { display:block; font-size:9px; letter-spacing:.07em; }
+   .ge-coordinate-readout strong { display:block; font-size:23px; font-weight:700; margin-top:6px; }
+@@ -191,6 +286,7 @@
+     .ge-visual-heading { flex-wrap:wrap; gap:8px; }
+     .ge-visual-heading>div { flex:1; min-width:180px; }
+     .ge-visual-heading h2 { font-size:19px; }
++    .ge-coordinate-options { grid-template-columns:1fr; }
+     .ge-visual-reset { margin-left:auto; }
+     .ge-visual-controls,.ge-density-controls { grid-template-columns:1fr; }
+     .ge-visual-check { padding:14px; }
+diff --git a/src/utils/visualLearning.test.ts b/src/utils/visualLearning.test.ts
+index ebead84..b2b0ae7 100644
+--- a/src/utils/visualLearning.test.ts
++++ b/src/utils/visualLearning.test.ts
+@@ -1,10 +1,10 @@
+ import test from 'node:test';
+ import assert from 'node:assert/strict';
+-import {CLIMATE_SAMPLES,climateStatistics,coordinateLabel,coordinatePoint,hemisphereLabel,pointCoordinate,populationDensity,proportionalRadius,SECTOR_A,SECTOR_B,shareChanges} from './visualLearning';
++import {CLIMATE_SAMPLES,climateStatistics,coordinateLabel,coordinatePoint,hemisphereLabel,pointCoordinate,populationDensity,proportionalRadius,sameGridCoordinate,SECTOR_A,SECTOR_B,shareChanges,snapToCoordinateGrid} from './visualLearning';
+ 
+ test('coordinate grid round trips across quadrants and keeps boundary/pole meanings',()=>{
+   for(const [longitude,latitude] of [[105,20],[-30,-15],[0,0],[-180,0],[180,60],[-120,89]])assert.deepEqual(pointCoordinate(...Object.values(coordinatePoint(longitude,latitude)) as [number,number]),{longitude,latitude});
+-  assert.equal(coordinateLabel(-30,-15),'30°T, 15°N');
++  assert.equal(coordinateLabel(-30,-15),'(15°N, 30°T)');
+   assert.equal(hemisphereLabel(-30,-15),'Bán cầu Tây · bán cầu Nam.');
+   assert.match(hemisphereLabel(0,0),/kinh tuyến gốc · trên Xích đạo/);
+   assert.match(hemisphereLabel(180,15),/kinh tuyến 180°/);assert.doesNotMatch(hemisphereLabel(180,15),/bán cầu Đông/i);
+@@ -13,6 +13,16 @@ test('coordinate grid round trips across quadrants and keeps boundary/pole meani
+   assert.match(hemisphereLabel(105,-90),/kinh độ không xác định duy nhất/);
+   assert.deepEqual(pointCoordinate(-999,999),{longitude:-180,latitude:-90});
+ });
++test('practice selects the nearest grid intersection and accepts either edge of the 180° meridian', () => {
++  assert.deepEqual(snapToCoordinateGrid(-74, 22), [-60, 30]);
++  assert.deepEqual(snapToCoordinateGrid(-179, -32), [-180, -30]);
++  assert.deepEqual(snapToCoordinateGrid(2, -1), [0, 0]);
++  assert.equal(coordinateLabel(-180, -30), '(30°N, 180°)');
++  assert.equal(coordinateLabel(180, -30), coordinateLabel(-180, -30));
++  assert.ok(sameGridCoordinate([-180, -30], [180, -30]));
++  assert.ok(!sameGridCoordinate([-180, 30], [180, -30]));
++  assert.ok(!sameGridCoordinate([-60, -30], [60, -30]));
++});
+ test('climate measures use all 12 months and report all tied extremes',()=>{
+   const a=climateStatistics(CLIMATE_SAMPLES[0].temperature,CLIMATE_SAMPLES[0].rainfall);
+   assert.equal(a.amplitude,13);assert.equal(a.totalRain,1350);assert.deepEqual(a.hotMonths,[6]);assert.deepEqual(a.coldMonths,[1]);
+diff --git a/src/utils/visualLearning.ts b/src/utils/visualLearning.ts
+index 60a4db6..b5187b6 100644
+--- a/src/utils/visualLearning.ts
++++ b/src/utils/visualLearning.ts
+@@ -1,15 +1,45 @@
+ export const formatNumber=(value:number,digits=1)=>value.toLocaleString('vi-VN',{maximumFractionDigits:digits});
+ export const bounded=(value:number,min:number,max:number)=>Math.min(max,Math.max(min,Number.isFinite(value)?value:0));
+ export const COORDINATE_PLOT={left:48,right:512,top:32,bottom:256};
++export const LONGITUDE_TICKS = [-180, -120, -60, 0, 60, 120, 180] as const;
++export const LATITUDE_TICKS = [-90, -60, -30, 0, 30, 60, 90] as const;
++export type GridCoordinate = readonly [longitude: number, latitude: number];
++
++export function latitudeLabel(latitude: number) {
++  return `${Math.abs(latitude)}°${latitude === 0 ? '' : latitude > 0 ? 'B' : 'N'}`;
++}
++
++export function longitudeLabel(longitude: number) {
++  const degrees = Math.abs(longitude);
++  return `${degrees}°${degrees === 0 || degrees === 180 ? '' : longitude > 0 ? 'Đ' : 'T'}`;
++}
++
+ export function coordinatePoint(longitude:number,latitude:number){
+   const p=COORDINATE_PLOT,lat=bounded(latitude,-90,90),lon=bounded(longitude,-180,180);
+   return {x:Math.abs(lat)===90?(p.left+p.right)/2:p.left+(lon+180)/360*(p.right-p.left),y:p.bottom-(lat+90)/180*(p.bottom-p.top)};
+ }
+ export function pointCoordinate(x:number,y:number){const p=COORDINATE_PLOT;return {longitude:Math.round(bounded((x-p.left)/(p.right-p.left)*360-180,-180,180)),latitude:Math.round(bounded(90-(y-p.top)/(p.bottom-p.top)*180,-90,90))};}
+-export function coordinateLabel(longitude:number,latitude:number){
+-  const lat=bounded(latitude,-90,90),lon=bounded(longitude,-180,180);
+-  if(Math.abs(lat)===90)return `${Math.abs(lat)}°${lat>0?'B':'N'} · cực ${lat>0?'Bắc':'Nam'}`;
+-  return `${Math.abs(lon)}°${lon===0?'':lon>0?'Đ':'T'}, ${Math.abs(lat)}°${lat===0?'':lat>0?'B':'N'}`;
++export function coordinateLabel(longitude: number, latitude: number) {
++  const lat = bounded(latitude, -90, 90);
++  const lon = bounded(longitude, -180, 180);
++  if (Math.abs(lat) === 90) return `${latitudeLabel(lat)} · cực ${lat > 0 ? 'Bắc' : 'Nam'}`;
++  return `(${latitudeLabel(lat)}, ${longitudeLabel(lon)})`;
++}
++
++export function snapToCoordinateGrid(longitude: number, latitude: number): GridCoordinate {
++  const snap = (value: number, ticks: readonly number[]) =>
++    ticks.reduce((nearest, tick) => Math.abs(tick - value) < Math.abs(nearest - value) ? tick : nearest);
++  return [snap(longitude, LONGITUDE_TICKS), snap(latitude, LATITUDE_TICKS)];
++}
++
++export function sameGridCoordinate(first: GridCoordinate, second: GridCoordinate) {
++  const [firstLongitude, firstLatitude] = first;
++  const [secondLongitude, secondLatitude] = second;
++  return firstLatitude === secondLatitude && (
++    Math.abs(firstLatitude) === 90
++    || firstLongitude === secondLongitude
++    || Math.abs(firstLongitude) === 180 && Math.abs(secondLongitude) === 180
++  );
+ }
+ export function hemisphereLabel(longitude:number,latitude:number){
+   const lat=bounded(latitude,-90,90),lon=bounded(longitude,-180,180);

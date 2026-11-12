@@ -35,7 +35,102 @@
   .ge-svg-point-halo { fill:var(--ge-teal); opacity:.15; transition:cx .18s,cy .18s; }
   .ge-svg-point-label { fill:var(--ge-teal); font-size:17px; font-weight:700; }
   .ge-coordinate-layout { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(190px,1fr); gap:20px; align-items:start; }
-  .ge-coordinate-layout svg { cursor:crosshair; }
+  .ge-coordinate-pick { cursor:crosshair; touch-action:manipulation; }
+  .ge-coordinate-practice { display:grid; gap:14px; }
+  .ge-coordinate-practice-heading {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .ge-coordinate-practice-heading h3 {
+    color:var(--color-heading);
+    font-size:19px;
+    font-weight:700;
+    margin-top:4px;
+    scroll-margin-top:105px;
+  }
+  .ge-coordinate-practice-heading progress {
+    width:min(125px,100%);
+    height:8px;
+    appearance:none;
+    border:0;
+    border-radius:8px;
+    overflow:hidden;
+    background:var(--color-border);
+  }
+  .ge-coordinate-practice-heading progress::-webkit-progress-bar { background:var(--color-border); }
+  .ge-coordinate-practice-heading progress::-webkit-progress-value { background:var(--ge-teal); }
+  .ge-coordinate-practice-heading progress::-moz-progress-bar { background:var(--ge-teal); }
+  .ge-coordinate-round { display:grid; gap:12px; min-width:0; }
+  .ge-coordinate-prompt, .ge-coordinate-summary p {
+    color:var(--color-heading);
+    font-size:13px;
+    line-height:1.7;
+  }
+  .ge-coordinate-clue, .ge-coordinate-options legend {
+    color:var(--color-muted);
+    font-size:12px;
+    line-height:1.7;
+  }
+  .ge-coordinate-clue summary { cursor:pointer; color:var(--ge-teal); }
+  .ge-coordinate-clue p { margin-top:6px; }
+  .ge-coordinate-options, .ge-coordinate-selects {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+    min-width:0;
+  }
+  .ge-coordinate-options legend { margin-bottom:7px; }
+  .ge-coordinate-options label {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    min-height:44px;
+    padding:9px 11px;
+    border:1px solid var(--color-border);
+    border-radius:11px;
+    background:var(--color-surface);
+    color:var(--color-heading);
+    cursor:pointer;
+    font-size:13px;
+  }
+  .ge-coordinate-options label:has(input:checked) {
+    border-color:var(--ge-teal);
+    background:var(--ge-tint);
+  }
+  .ge-coordinate-options label:has(input:focus-visible) {
+    outline:2px solid var(--ge-teal);
+    outline-offset:2px;
+  }
+  .ge-coordinate-options label:has(input:disabled) { cursor:default; }
+  .ge-coordinate-options input { accent-color:var(--ge-teal); }
+  .ge-coordinate-options label span { color:var(--color-muted); font-size:11px; }
+  .ge-coordinate-options label strong { font-weight:600; }
+  .ge-coordinate-selects label {
+    display:grid;
+    gap:5px;
+    font-size:12px;
+    color:var(--color-muted);
+    min-width:0;
+  }
+  .ge-coordinate-selects select {
+    min-height:44px;
+    width:100%;
+    padding:8px;
+    border:1px solid var(--color-border);
+    border-radius:10px;
+    background:var(--color-surface);
+    color:var(--color-heading);
+  }
+  .ge-coordinate-actions, .ge-coordinate-summary {
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:9px;
+  }
+  .ge-coordinate-round>.ge-visual-feedback { margin-top:0; font-size:12px; }
   .ge-coordinate-readout { padding:14px; border-radius:13px; background:var(--ge-tint); color:var(--color-heading); margin-bottom:15px; }
   .ge-coordinate-readout>span { display:block; font-size:9px; letter-spacing:.07em; }
   .ge-coordinate-readout strong { display:block; font-size:23px; font-weight:700; margin-top:6px; }
@@ -191,6 +286,7 @@
     .ge-visual-heading { flex-wrap:wrap; gap:8px; }
     .ge-visual-heading>div { flex:1; min-width:180px; }
     .ge-visual-heading h2 { font-size:19px; }
+    .ge-coordinate-options { grid-template-columns:1fr; }
     .ge-visual-reset { margin-left:auto; }
     .ge-visual-controls,.ge-density-controls { grid-template-columns:1fr; }
     .ge-visual-check { padding:14px; }

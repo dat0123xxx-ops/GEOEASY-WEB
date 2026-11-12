@@ -54,6 +54,7 @@ export const G01MapToolbar: React.FC<G01MapToolbarProps> = ({
       <div className="p-1 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-md flex items-center gap-1">
         <button
           type="button"
+          aria-pressed={mode === 'atlat'}
           onClick={() => onChangeMode('atlat')}
           className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
             mode === 'atlat'
@@ -68,6 +69,7 @@ export const G01MapToolbar: React.FC<G01MapToolbarProps> = ({
 
         <button
           type="button"
+          aria-pressed={mode === 'terrain'}
           onClick={() => onChangeMode('terrain')}
           className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
             mode === 'terrain'
@@ -89,6 +91,7 @@ export const G01MapToolbar: React.FC<G01MapToolbarProps> = ({
             <button
               key={p.id}
               type="button"
+              aria-pressed={isSelected}
               onClick={() => onSelectPreset(p.id)}
               className={`px-2.5 py-1.5 rounded-xl font-semibold transition-all ${
                 isSelected

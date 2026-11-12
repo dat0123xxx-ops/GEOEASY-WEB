@@ -49,7 +49,7 @@ test('getLessonLink returns verified metadata for geo7-b05 (Châu Á) with antim
   assert.equal(south, -11.0);
   assert.equal(north, 77.5);
   assert.equal(west, 25.0);
-  assert.equal(east, 180.0);
+  assert.ok(Math.abs(east - 190.35) < 0.001);
 });
 
 test('getLessonLink returns verified metadata for geo7-b09 (Châu Phi)', () => {
@@ -93,9 +93,9 @@ test('normalizeAntimeridianBounds correctly detects and unwraps crossing 180°',
   // Center longitude should be in the eastern hemisphere
   assert.ok(result.centerLng > 80 && result.centerLng < 120, 'Center longitude should be in eastern hemisphere');
 
-  // Leaflet bounds should clamp east to 180 to avoid flipping across the Atlantic
+  // The eastern edge stays on the same world copy as the western edge.
   assert.equal(result.leafletBounds[0][1], 25.0);
-  assert.equal(result.leafletBounds[1][1], 180.0);
+  assert.equal(result.leafletBounds[1][1], result.unwrappedEast);
   assert.ok(result.leafletBounds[0][1] < result.leafletBounds[1][1]);
 });
 

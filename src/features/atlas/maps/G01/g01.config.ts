@@ -8,7 +8,7 @@ export const G01_MAP_CONFIG = {
   version: '1.0.0',
   defaultCenter: [20.0, 15.0] as [number, number],
   defaultZoom: 2.5,
-  minZoom: 2,
+  minZoom: 1,
   maxZoom: 10,
   storageKey: 'geoeasy_g01_map_pref_v1',
 };

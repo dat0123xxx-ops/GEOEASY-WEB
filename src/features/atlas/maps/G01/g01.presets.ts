@@ -1,4 +1,5 @@
 import { MapPreset } from './g01.types';
+import { G01_LESSON_LINKS, getLessonLink } from './g01.lessonLink';
 
 export const G01_PRESETS: Record<string, MapPreset> = {
   'europe-physical': {
@@ -10,7 +11,7 @@ export const G01_PRESETS: Record<string, MapPreset> = {
     grade: 7,
     center: [52.0, 20.0],
     zoom: 4,
-    bounds: [[34.5, -11.5], [71.5, 65.0]],
+    bounds: G01_LESSON_LINKS['geo7-b01'].bounds,
     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
     preferredMode: 'atlat',
     keyFeatures: [
@@ -31,7 +32,7 @@ export const G01_PRESETS: Record<string, MapPreset> = {
     grade: 7,
     center: [34.0, 90.0],
     zoom: 3.5,
-    bounds: [[-11.0, 25.0], [77.5, 180.0]],
+    bounds: G01_LESSON_LINKS['geo7-b05'].bounds,
     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
     preferredMode: 'atlat',
     keyFeatures: [
@@ -52,7 +53,7 @@ export const G01_PRESETS: Record<string, MapPreset> = {
     grade: 7,
     center: [3.0, 22.0],
     zoom: 3.5,
-    bounds: [[-35.0, -18.0], [37.5, 51.5]],
+    bounds: G01_LESSON_LINKS['geo7-b09'].bounds,
     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
     preferredMode: 'terrain',
     keyFeatures: [
@@ -85,8 +86,14 @@ export const G01_PRESETS: Record<string, MapPreset> = {
 };
 
 export function getPresetById(presetId?: string | null): MapPreset | null {
-  if (!presetId) return null;
-  return G01_PRESETS[presetId] || null;
+  return presetId && Object.hasOwn(G01_PRESETS, presetId) ? G01_PRESETS[presetId] : null;
+}
+
+export function resolveG01Preset(presetId: string | null, lessonId: string | null, fromLessonId: string | null): MapPreset {
+  return getPresetById(getLessonLink(lessonId)?.presetId)
+    ?? getPresetById(presetId)
+    ?? getPresetById(getLessonLink(fromLessonId)?.presetId)
+    ?? G01_PRESETS['global-overview'];
 }
 
 export function getPresetByLessonId(lessonId?: string | null): MapPreset | null {

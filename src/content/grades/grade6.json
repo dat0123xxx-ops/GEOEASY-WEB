@@ -191,6 +191,22 @@
       "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334",
       "kind": "textbook",
       "note": "Đã đọc đề mục phần Địa lí theo trang 98–190; đối chiếu ảnh các trang mở đầu 98–100 và trang xuất bản 200. Trang xuất bản ghi mã G1HH6U001h26 và số ĐKXB 7-2026/CXBIPH/55-09/GD, ngày in để trống. Các đoạn học tập được viết lại ngắn gọn, không chép nguyên văn SGK. Cần đối chiếu với bản in trường đang sử dụng khi phê duyệt."
+    },
+    {
+      "id": "g6-ocean-names",
+      "title": "How many oceans are there?",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/howmanyoceans.html",
+      "kind": "official_standard",
+      "note": "Giải thích cách chia Đại dương thế giới và tên Nam Đại Dương trên nhiều bản đồ."
+    },
+    {
+      "id": "g6-interior",
+      "title": "Inside the Earth",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html",
+      "kind": "official_standard",
+      "note": "Đối chiếu độ dày và trạng thái vật chất của vỏ, man-ti và nhân Trái Đất."
     }
   ],
   "lessons": [
@@ -282,8 +298,8 @@
         },
         {
           "title": "Kinh độ, vĩ độ và toạ độ địa lí",
-          "body": "Kinh độ cho biết một điểm nằm cách kinh tuyến gốc bao nhiêu độ về phía đông hoặc tây. Vĩ độ cho biết điểm cách Xích đạo bao nhiêu độ về phía bắc hoặc nam. Kinh độ có trị số từ 0° đến 180°; vĩ độ từ 0° đến 90°. Toạ độ địa lí gồm kinh độ và vĩ độ của điểm. Ví dụ giả định: 105°Đ, 20°B là điểm ở phía đông kinh tuyến gốc và phía bắc Xích đạo. Cần đọc cả số độ lẫn chữ chỉ hướng.",
-          "summary": "Kinh độ 0°–180° Đ/T; vĩ độ 0°–90° B/N. Toạ độ gồm cả hai thành phần, luôn ghi kí hiệu hướng.",
+          "body": "Vĩ độ cho biết một điểm cách Xích đạo bao nhiêu độ về phía bắc hoặc nam, từ 0° đến 90°. Kinh độ cho biết điểm cách kinh tuyến gốc bao nhiêu độ về phía đông hoặc tây, từ 0° đến 180°. Theo cách ghi trong ví dụ SGK, viết vĩ độ trước, kinh độ sau. Điểm giả định (20°B, 105°Đ) nằm ở phía bắc Xích đạo và phía đông kinh tuyến gốc.",
+          "summary": "Vĩ độ 0°–90° tính từ Xích đạo. Kinh độ 0°–180° tính từ kinh tuyến gốc. Viết vĩ độ trước, kinh độ sau, như (20°B, 105°Đ).",
           "sourceIds": [
             "g6-reader-h26",
             "g6-noaa-lat",
@@ -300,7 +316,7 @@
       ],
       "application": {
         "title": "Xác định bán cầu",
-        "text": "Điểm giả định A có toạ độ 30°T, 15°N. A thuộc những bán cầu nào? Giải thích dựa vào hai chữ chỉ hướng.",
+        "text": "Điểm giả định A có toạ độ (15°N, 30°T). A thuộc những bán cầu nào? Giải thích dựa vào hai chữ chỉ hướng.",
         "sourceIds": [
           "g6-reader-h26"
         ]
@@ -612,7 +628,7 @@
       "topics": [
         {
           "title": "Chuyển động tự quay quanh trục của Trái Đất",
-          "body": "Trục tưởng tượng nối hai cực nghiêng so với mặt phẳng quỹ đạo. Trái Đất tự quay quanh trục theo hướng tây sang đông; nhìn từ phía cực Bắc là ngược chiều kim đồng hồ. Một vòng quay gắn với chu kì ngày đêm khoảng 24 giờ. Các nơi trên bề mặt lần lượt hướng về phía Mặt Trời rồi khuất khỏi ánh sáng.",
+          "body": "Trục tưởng tượng nối hai cực nghiêng khoảng 23,5° so với đường vuông góc với mặt phẳng quỹ đạo. Trái Đất tự quay từ tây sang đông. Nhìn từ phía cực Bắc, chiều quay ngược chiều kim đồng hồ. Một chu kì ngày đêm kéo dài khoảng 24 giờ.",
           "summary": "Trái Đất tự quay tây → đông, chu kì ngày đêm khoảng 24 giờ.",
           "sourceIds": [
             "g6-reader-h26",
@@ -676,7 +692,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 118–121. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -691,7 +707,7 @@
       "topics": [
         {
           "title": "Chuyển động của Trái Đất quanh Mặt Trời",
-          "body": "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo gần elip; chiều chuyển động là từ tây sang đông. Một vòng hết khoảng 365 ngày và 6 giờ. Trong khi chuyển động, trục Trái Đất nghiêng và giữ hướng gần như không đổi, nên hai bán cầu nhận ánh sáng và nhiệt thay đổi trong năm.",
+          "body": "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo elip gần tròn, theo chiều từ tây sang đông. Một vòng hết khoảng 365 ngày và 6 giờ. Trong khi chuyển động, trục Trái Đất giữ hướng nghiêng gần như không đổi. Lượng ánh sáng và nhiệt mỗi bán cầu nhận được thay đổi trong năm.",
           "summary": "Một vòng quanh Mặt Trời khoảng 365 ngày 6 giờ; trục nghiêng giữ hướng gần ổn định.",
           "sourceIds": [
             "g6-reader-h26",
@@ -702,7 +718,7 @@
         },
         {
           "title": "Hệ quả chuyển động của Trái Đất quanh Mặt Trời",
-          "body": "Các mùa và sự thay đổi độ dài ngày đêm cùng liên quan đến trục nghiêng và vị trí Trái Đất trên quỹ đạo. Không giải thích mùa bằng việc Trái Đất đơn giản ở gần hay xa Mặt Trời.",
+          "body": "Khi Trái Đất đi quanh Mặt Trời, hướng nghiêng của trục gần như giữ nguyên. Vì thế, góc chiếu của tia sáng và thời gian được chiếu sáng ở mỗi bán cầu thay đổi trong năm.",
           "summary": "Trục nghiêng làm sự chiếu sáng thay đổi theo mùa.",
           "sourceIds": [
             "g6-reader-h26",
@@ -711,17 +727,17 @@
           "subtopics": [
             {
               "title": "a) Mùa trên Trái Đất",
-              "body": "Bán cầu ngả về Mặt Trời nhận nhiều ánh sáng và nhiệt hơn, có mùa nóng; bán cầu còn lại có mùa lạnh. Hai bán cầu có mùa trái ngược nhau. Ở ôn đới, sự thay đổi theo năm biểu hiện rõ thành xuân, hạ, thu, đông.",
-              "summary": "Bán cầu Bắc và Nam có mùa trái ngược nhau.",
+              "body": "Bán cầu ngả về phía Mặt Trời nhận tia sáng chiếu trực tiếp hơn và được chiếu sáng lâu hơn ở nhiều vĩ độ. Ở đới ôn hoà, bán cầu đó vào mùa hạ, bán cầu kia vào mùa đông. Gần các mốc tháng 3 và tháng 9, sự chiếu sáng cân bằng hơn giữa hai bán cầu.",
+              "summary": "Hai bán cầu có mùa trái ngược nhau. Trục nghiêng làm thay đổi lượng nhiệt nhận được.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-seasons"
               ]
             },
             {
-              "title": "b) Hiện tượng ngày–đêm dài ngắn theo mùa",
-              "body": "Vào mùa hạ, ngày thường dài hơn đêm; mùa đông ngược lại. Càng xa Xích đạo, chênh lệch ngày đêm theo mùa càng rõ. Gần vùng cực có thời kì ngày hoặc đêm kéo dài 24 giờ và nhiều ngày liên tục.",
-              "summary": "Độ dài ngày đêm thay đổi theo mùa và vĩ độ.",
+              "title": "b) Hiện tượng ngày đêm dài ngắn theo mùa",
+              "body": "Ở nhiều vĩ độ, ngày mùa hạ dài hơn đêm và ngày mùa đông ngắn hơn đêm. Gần các mốc xuân phân và thu phân, ngày đêm dài gần bằng nhau. Càng xa Xích đạo, chênh lệch theo mùa càng rõ. Trong các vùng cực có thời kì Mặt Trời ở trên hoặc dưới đường chân trời suốt 24 giờ.",
+              "summary": "Xa Xích đạo, độ dài ngày đêm thay đổi rõ hơn theo mùa.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-seasons"
@@ -749,7 +765,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 122–124. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -764,14 +780,34 @@
       "topics": [
         {
           "title": "Xác định phương hướng bằng la bàn",
-          "body": "La bàn có kim chỉ hướng bắc–nam và mặt chia hướng. Đặt la bàn thăng bằng, tránh xa vật kim loại hoặc thiết bị gây nhiễu, chờ kim ổn định rồi xoay mặt chia để hướng bắc trùng với đầu kim chỉ bắc. Từ đó đọc hướng của một vật cần tìm so với vị trí em đứng.",
+          "body": "La bàn giúp em tìm hướng từ nơi đang đứng đến một mốc như cửa lớp hoặc cổng trường.",
           "summary": "Đặt cân bằng, chờ kim ổn định và đọc theo đầu chỉ bắc.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-map"
           ],
           "id": "geo6-b09-sgk-1",
-          "headingLabel": "1. Xác định phương hướng bằng la bàn"
+          "headingLabel": "1. Xác định phương hướng bằng la bàn",
+          "subtopics": [
+            {
+              "title": "a) Cấu tạo la bàn",
+              "body": "Kim nam châm có một đầu chỉ Bắc. Trên vòng chia độ, Bắc ứng với 0° hoặc 360°, Đông 90°, Nam 180° và Tây 270°.",
+              "summary": "Nhớ bốn vạch chính: Bắc 0°, Đông 90°, Nam 180°, Tây 270°.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-map"
+              ]
+            },
+            {
+              "title": "b) Cách sử dụng",
+              "body": "Đặt la bàn nằm ngang, xa vật kim loại có thể làm lệch kim. Chờ kim đứng yên, xoay mặt chia để vạch Bắc trùng với đầu kim chỉ Bắc. Hướng từ em đến mốc ứng với vạch trên vòng chia.",
+              "summary": "Đặt ngang → chờ kim ổn định → chỉnh vạch Bắc → đọc hướng.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-map"
+              ]
+            }
+          ]
         },
         {
           "title": "Xác định phương hướng dựa vào quan sát hiện tượng tự nhiên",
@@ -802,7 +838,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 125–126. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -817,19 +853,18 @@
       "topics": [
         {
           "title": "Cấu tạo bên trong của Trái Đất",
-          "body": "Từ ngoài vào trong là vỏ Trái Đất, man-ti và nhân. Vỏ mỏng nhất và là nơi có lục địa, đáy đại dương. Man-ti nằm dưới vỏ, vật chất ở trạng thái khác nhau theo độ sâu. Nhân ở trung tâm có nhiệt độ rất cao. Cần phân biệt cấu tạo ba lớp này với các mảng trên phần rắn bên ngoài.",
-          "summary": "Ba lớp: vỏ Trái Đất → man-ti → nhân.",
+          "body": "Từ ngoài vào trong là vỏ Trái Đất, man-ti và nhân. Vỏ là lớp đá ngoài cùng, dày khoảng 5–70 km. Man-ti dày khoảng 2.900 km, chủ yếu là đá rắn có thể biến dạng chậm trong thời gian rất dài. Nhân nằm ở trung tâm, gồm nhân ngoài lỏng và nhân trong rắn.",
+          "summary": "Vỏ mỏng → man-ti dày, chủ yếu rắn → nhân ngoài lỏng và nhân trong rắn.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-earth",
-            "g6-plates"
+            "g6-interior"
           ],
           "id": "geo6-b10-sgk-1",
           "headingLabel": "1. Cấu tạo bên trong của Trái Đất"
         },
         {
           "title": "Các địa mảng (mảng kiến tạo)",
-          "body": "Các mảng kiến tạo gồm phần lục địa và/hoặc đại dương, chuyển động rất chậm. Bảy mảng lớn thường học là Thái Bình Dương, Á–Âu, Ấn Độ–Ô-xtrây-li-a, châu Phi, Bắc Mĩ, Nam Mĩ và Nam Cực. Ở ranh giới, các mảng có thể tách ra, xô vào hoặc trượt cạnh nhau; nhiều động đất và núi lửa tập trung tại đây.",
+          "body": "Mỗi mảng kiến tạo là một phần của lớp rắn ngoài cùng, gồm vỏ và phần trên cùng cứng của man-ti. Mảng có thể mang phần lục địa, đáy đại dương hoặc cả hai. Trên lược đồ SGK có bảy mảng lớn: Thái Bình Dương, Á–Âu, Ấn Độ–Ô-xtrây-li-a, Phi, Bắc Mĩ, Nam Mĩ và Nam Cực. Ở ranh giới, hai mảng có thể xô vào, tách ra hoặc trượt ngang. Nhiều động đất và núi lửa tập trung gần các ranh giới này.",
           "summary": "Các mảng chuyển động; ranh giới mảng gắn với nhiều hoạt động địa chất.",
           "sourceIds": [
             "g6-reader-h26",
@@ -856,7 +891,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 129–130. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -926,8 +961,8 @@
       "topics": [
         {
           "title": "Núi lửa",
-          "body": "Núi lửa hình thành khi vật chất nóng chảy từ bên trong đi lên và thoát ra bề mặt, mang theo khí, tro và dung nham. Núi lửa có thể tạo địa hình mới và đất phát triển trên đá núi lửa, nhưng phun trào cũng gây nguy hiểm cho khu dân cư. Khi có cảnh báo, cần tuân thủ hướng dẫn của cơ quan chức năng và tránh khu vực bị ảnh hưởng.",
-          "summary": "Núi lửa đưa vật chất nóng chảy, tro và khí lên mặt đất.",
+          "body": "Bên dưới núi lửa có thể có nơi chứa mác-ma. Khi phun, mác-ma đi lên theo đường dẫn và thoát ra qua miệng hoặc khe nứt. Vật chất nóng chảy trên bề mặt gọi là dung nham. Tro, khí và dung nham có thể gây nguy hiểm khi phun. Về lâu dài, vật liệu núi lửa có thể tạo địa hình mới và cung cấp vật chất cho quá trình hình thành đất. Ở nơi có nguy cơ phun trào, theo dõi cảnh báo và làm theo hướng dẫn tại địa phương.",
+          "summary": "Mác-ma lên theo đường dẫn. Khi ra mặt đất, vật chất nóng chảy gọi là dung nham.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-plates"
@@ -965,7 +1000,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 133–134. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1206,18 +1241,38 @@
       "topics": [
         {
           "title": "Nhiệt độ không khí",
-          "body": "Nhiệt độ được đo bằng nhiệt kế, thường dùng đơn vị °C. Để tính nhiệt độ trung bình, cộng các giá trị đã đo rồi chia số lần đo. Nhiệt độ trên Trái Đất nhìn chung giảm từ Xích đạo về cực do góc chiếu sáng thay đổi, nhưng còn chịu ảnh hưởng của địa hình, lục địa và biển.",
+          "body": "Mặt đất hấp thụ năng lượng Mặt Trời rồi làm ấm không khí gần bề mặt. Nhiệt độ cho biết mức nóng hoặc lạnh của không khí.",
           "summary": "Đo bằng nhiệt kế; nhiệt độ trung bình là tổng các lần đo chia số lần.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-weather"
           ],
           "id": "geo6-b16-sgk-1",
-          "headingLabel": "1. Nhiệt độ không khí"
+          "headingLabel": "1. Nhiệt độ không khí",
+          "subtopics": [
+            {
+              "title": "a) Nhiệt độ không khí và cách sử dụng nhiệt kế",
+              "body": "Đọc nhiệt độ ở nhiệt kế theo đơn vị °C. Khi quan sát nhiệt độ không khí, chọn vị trí thoáng, tránh ánh nắng chiếu thẳng vào dụng cụ và đợi số đo ổn định. Với bốn lần đo trong bài tập, cộng bốn giá trị rồi chia cho bốn.",
+              "summary": "Nhiệt kế đo °C. Trung bình bằng tổng giá trị chia số lần đo.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-weather"
+              ]
+            },
+            {
+              "title": "b) Sự thay đổi nhiệt độ theo vĩ độ",
+              "body": "Các vĩ độ thấp thường nhận tia sáng chiếu trực tiếp hơn. Càng về phía cực, tia sáng thường chiếu xiên hơn nên năng lượng nhận trên một đơn vị diện tích giảm. Độ cao, biển và lục địa cũng làm nhiệt độ khác nhau.",
+              "summary": "Nhiệt độ nhìn chung giảm từ Xích đạo về hai cực.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-weather"
+              ]
+            }
+          ]
         },
         {
           "title": "Mây và mưa",
-          "body": "Nước bốc hơi làm không khí có hơi nước. Khi không khí ẩm lạnh đi đủ mức, hơi nước ngưng tụ thành các giọt nhỏ hoặc tinh thể băng tạo mây; các hạt lớn lên có thể rơi thành mưa. Ẩm kế dùng xác định độ ẩm. Lượng mưa phân bố không đều: thường lớn ở vùng Xích đạo, nhỏ ở nhiều khu vực chí tuyến và vùng cực.",
+          "body": "Mây và mưa hình thành khi nước chuyển thể và các giọt nước trong mây lớn lên.",
           "summary": "Không khí ẩm lạnh đi → ngưng tụ → mây; hạt đủ lớn có thể rơi thành mưa.",
           "sourceIds": [
             "g6-reader-h26",
@@ -1225,7 +1280,27 @@
             "g6-water"
           ],
           "id": "geo6-b16-sgk-2",
-          "headingLabel": "2. Mây và mưa"
+          "headingLabel": "2. Mây và mưa",
+          "subtopics": [
+            {
+              "title": "a) Hình thành mây, mưa và cách sử dụng ẩm kế",
+              "body": "Nước bốc hơi cung cấp hơi nước cho không khí. Khi không khí ẩm lạnh đi đủ mức, hơi nước ngưng tụ thành giọt nhỏ hoặc tinh thể băng tạo mây. Các hạt lớn lên có thể rơi xuống thành mưa. Ẩm kế cho biết độ ẩm tương đối theo phần trăm.",
+              "summary": "Bốc hơi → ngưng tụ tạo mây → hạt đủ lớn rơi xuống. Ẩm kế đọc theo %.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-weather"
+              ]
+            },
+            {
+              "title": "b) Phân bố lượng mưa trung bình năm",
+              "body": "Nhiều nơi gần Xích đạo mưa nhiều. Nhiều khu vực chí tuyến và vùng cực mưa ít. Ở cùng vĩ độ, địa hình, gió và ảnh hưởng của biển vẫn có thể làm hai nơi khác nhau về lượng mưa.",
+              "summary": "Lượng mưa phân bố không đều giữa các vĩ độ và các khu vực.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-weather"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
@@ -1245,7 +1320,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 146–149. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1282,14 +1357,34 @@
         },
         {
           "title": "Biến đổi khí hậu",
-          "body": "Biến đổi khí hậu là sự thay đổi kéo dài của khí hậu. Biểu hiện hiện nay gồm nhiệt độ trung bình toàn cầu tăng, băng tan, mực nước biển tăng và thay đổi nhiều hiện tượng cực đoan. Giảm phát thải giúp hạn chế tác động; thích ứng gồm sử dụng nước hợp lí, bảo vệ cây xanh và làm theo cảnh báo thiên tai tại nơi ở.",
+          "body": "Biến đổi khí hậu là sự thay đổi kéo dài của các đặc điểm khí hậu. Để nhận ra sự thay đổi đó, người ta đối chiếu số liệu trong nhiều năm.",
           "summary": "Biến đổi khí hậu có biểu hiện lâu dài; cần vừa giảm tác động vừa thích ứng.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-climate-evidence"
           ],
           "id": "geo6-b17-sgk-3",
-          "headingLabel": "3. Biến đổi khí hậu"
+          "headingLabel": "3. Biến đổi khí hậu",
+          "subtopics": [
+            {
+              "title": "a) Biểu hiện của biến đổi khí hậu",
+              "body": "Nhiệt độ trung bình toàn cầu tăng, băng tan, mực nước biển dâng và sự thay đổi của một số hiện tượng cực đoan là các biểu hiện đã được quan sát. Sự nóng lên hiện nay chủ yếu do hoạt động của con người làm tăng lượng khí nhà kính.",
+              "summary": "Dựa vào chuỗi số liệu dài để nhận biết xu hướng khí hậu.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-climate-evidence"
+              ]
+            },
+            {
+              "title": "b) Phòng tránh thiên tai và ứng phó với biến đổi khí hậu",
+              "body": "Theo dõi thông tin cảnh báo và thực hiện hướng dẫn tại địa phương để giảm thiệt hại do thiên tai. Dùng năng lượng tiết kiệm giúp giảm phát thải. Quản lí nước và chuẩn bị theo nguy cơ ở nơi ở là những việc giúp thích ứng.",
+              "summary": "Giảm phát thải đi cùng thích ứng và chuẩn bị theo cảnh báo.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-climate-evidence"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
@@ -1309,7 +1404,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 150–152. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1335,8 +1430,8 @@
         },
         {
           "title": "Nội dung thực hành",
-          "body": "Nhận xét lần lượt nhiệt độ rồi lượng mưa, sau đó liên hệ bán cầu và đặc điểm khí hậu. Ví dụ giả định: tháng nóng nhất 30°C, tháng lạnh nhất 18°C thì biên độ là 12°C. Nếu cột mưa tập trung trong vài tháng, cần chỉ rõ thời kì mưa nhiều và khô hơn thay vì chỉ viết “mưa không đều”.",
-          "summary": "Nhận xét có trị số và nêu rõ thời kì nóng, lạnh, mưa, khô.",
+          "body": "Trước tiên, tìm vị trí địa điểm trên bản đồ và đối chiếu ranh giới các đới khí hậu. Trên biểu đồ, ghi nhiệt độ cao nhất, thấp nhất, biên độ và các tháng tương ứng. Trong bài luyện 12 tháng, lấy trung bình các giá trị nhiệt độ tháng để tính nhiệt độ trung bình năm theo cách đọc của SGK. Đọc cột mưa cao nhất, thấp nhất và cộng 12 tháng để tính lượng mưa năm. Khi so sánh hai biểu đồ, nêu rõ trị số và thời kì được nhắc đến.",
+          "summary": "Tìm đới khí hậu theo vị trí. Đọc cực trị, tính biên độ, tổng mưa và nhận xét bằng số liệu.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-weather"
@@ -1362,7 +1457,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 153–154. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1430,14 +1525,34 @@
       "topics": [
         {
           "title": "Sông, hồ",
-          "body": "Sông là dòng chảy tự nhiên tương đối thường xuyên trên bề mặt. Hệ thống sông gồm sông chính, phụ lưu và chi lưu; lưu vực là vùng đất cung cấp nước cho hệ thống ấy. Hồ là khoảng nước đọng tương đối rộng và sâu trong đất liền. Nước sông, hồ phục vụ sinh hoạt, sản xuất, giao thông, du lịch và hệ sinh thái; cần phối hợp các mục đích sử dụng.",
+          "body": "Sông đưa nước chảy qua lục địa. Hồ là vùng nước đọng trong một chỗ trũng. Cùng một nguồn nước có thể đáp ứng nhiều nhu cầu.",
           "summary": "Phụ lưu đưa nước vào, chi lưu đưa nước ra; lưu vực cung cấp nước cho hệ thống.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-water"
           ],
           "id": "geo6-b20-sgk-1",
-          "headingLabel": "1. Sông, hồ"
+          "headingLabel": "1. Sông, hồ",
+          "subtopics": [
+            {
+              "title": "a) Sông",
+              "body": "Hệ thống sông gồm dòng chính và các nhánh. Phụ lưu nhập nước vào dòng chính. Chi lưu tách nước ra. Lưu vực là vùng đất cung cấp nước cho hệ thống sông.",
+              "summary": "Phụ lưu nhập vào, chi lưu tách ra, lưu vực cấp nước.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-water"
+              ]
+            },
+            {
+              "title": "b) Sử dụng tổng hợp nước sông, hồ",
+              "body": "Sông, hồ có thể cấp nước sinh hoạt, tưới ruộng, nuôi cá, phát điện hoặc phục vụ giao thông và du lịch. Cần phối hợp thời điểm và lượng nước sử dụng, đồng thời giữ chất lượng nước cho người và sinh vật.",
+              "summary": "Phối hợp nhiều nhu cầu sử dụng và bảo vệ chất lượng nước.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-water"
+              ]
+            }
+          ]
         },
         {
           "title": "Nước ngầm (nước dưới đất)",
@@ -1480,7 +1595,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 158–162. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1495,36 +1610,86 @@
       "topics": [
         {
           "title": "Đại dương thế giới",
-          "body": "Lớp nước mặn liên tục bao quanh các lục địa được gọi là đại dương thế giới, chiếm khoảng 71% bề mặt Trái Đất. Các đại dương liên thông với nhau; biển là bộ phận của đại dương gần hoặc ăn sâu vào lục địa. Đọc bản đồ để phân biệt vùng biển với lục địa và các eo biển nối chúng.",
-          "summary": "Đại dương thế giới là một hệ nước mặn liên thông.",
+          "body": "Đại dương thế giới là lớp nước mặn liên thông, bao phủ khoảng 71% bề mặt Trái Đất. Hình chính trong SGK ghi bốn đại dương: Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương và Bắc Băng Dương. Phần đọc thêm giới thiệu Nam Đại Dương bao quanh châu Nam Cực, được ghi là đại dương thứ năm trên nhiều bản đồ.",
+          "summary": "Các đại dương liên thông. Đọc chú giải để nhận biết cách chia và tên từng đại dương.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-ocean"
+            "g6-ocean",
+            "g6-ocean-names"
           ],
           "id": "geo6-b21-sgk-1",
           "headingLabel": "1. Đại dương thế giới"
         },
         {
           "title": "Độ muối, nhiệt độ của nước biển",
-          "body": "Độ muối trung bình của nước biển khoảng 35‰, nghĩa là khoảng 35 g muối trong 1 kg nước biển. Độ muối thay đổi theo bốc hơi, mưa và lượng nước sông đổ vào. Nhiệt độ nước biển bề mặt thường giảm từ vùng Xích đạo về cực, còn thay đổi theo mùa, độ sâu và dòng biển.",
+          "body": "Độ muối và nhiệt độ nước biển thay đổi theo nơi và độ sâu.",
           "summary": "Độ muối và nhiệt độ không đồng đều giữa các vùng biển.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-ocean"
           ],
           "id": "geo6-b21-sgk-2",
-          "headingLabel": "2. Độ muối, nhiệt độ của nước biển"
+          "headingLabel": "2. Độ muối, nhiệt độ của nước biển",
+          "subtopics": [
+            {
+              "title": "a) Độ muối",
+              "body": "Độ muối trung bình khoảng 35‰, tương ứng khoảng 35 g muối trong 1 kg nước biển. Bốc hơi mạnh có thể làm độ muối tăng. Mưa và nước sông đổ vào có thể làm độ muối giảm.",
+              "summary": "Độ muối thay đổi theo bốc hơi, mưa và nước sông.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-ocean"
+              ]
+            },
+            {
+              "title": "b) Nhiệt độ",
+              "body": "Nước biển bề mặt nhìn chung ấm hơn ở vùng nhiệt đới và lạnh hơn khi về hai cực. Mùa, độ sâu và dòng biển cũng làm nhiệt độ khác nhau.",
+              "summary": "Nước biển bề mặt thường lạnh dần về phía hai cực.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-ocean"
+              ]
+            }
+          ]
         },
         {
           "title": "Một số dạng vận động của nước biển và đại dương",
-          "body": "Sóng chủ yếu do gió truyền năng lượng làm mặt nước dao động. Thuỷ triều là sự lên xuống có quy luật của mực nước biển, gắn với lực hút của Mặt Trăng, Mặt Trời và chuyển động Trái Đất. Dòng biển là dòng nước di chuyển tương đối ổn định; dòng nóng và lạnh góp phần phân phối nhiệt và ảnh hưởng ven bờ.",
+          "body": "Quan sát mặt biển, mực nước ở bờ và hướng chuyển động của khối nước để phân biệt ba hiện tượng.",
           "summary": "Ba dạng vận động: sóng, thuỷ triều, dòng biển.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-ocean"
           ],
           "id": "geo6-b21-sgk-3",
-          "headingLabel": "3. Một số dạng vận động của nước biển và đại dương"
+          "headingLabel": "3. Một số dạng vận động của nước biển và đại dương",
+          "subtopics": [
+            {
+              "title": "a) Sóng biển",
+              "body": "Mặt nước dao động thành các đợt sóng. Gió là nguyên nhân chủ yếu của sóng thường gặp trên biển.",
+              "summary": "Sóng thường thấy khi gió làm mặt nước dao động.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-ocean"
+              ]
+            },
+            {
+              "title": "b) Thuỷ triều",
+              "body": "Mực nước biển dâng lên và hạ xuống theo quy luật. Hiện tượng gắn với lực hấp dẫn của Mặt Trăng, Mặt Trời và chuyển động của Trái Đất.",
+              "summary": "Thuỷ triều là mực nước biển lên xuống có quy luật.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-ocean"
+              ]
+            },
+            {
+              "title": "c) Dòng biển",
+              "body": "Dòng biển là dòng nước di chuyển tương đối ổn định theo hướng nhất định. Có dòng biển nóng và dòng biển lạnh, góp phần phân phối nhiệt giữa các vùng.",
+              "summary": "Dòng biển mang nước và nhiệt từ nơi này tới nơi khác.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-ocean"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
@@ -1544,7 +1709,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 163–166. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1645,14 +1810,34 @@
         },
         {
           "title": "Sự đa dạng của sinh vật trên lục địa",
-          "body": "Thực vật phân hoá rõ theo nhiệt và ẩm: rừng mưa nhiệt đới, xa van, rừng lá rộng, rừng lá kim, thảo nguyên, đài nguyên. Động vật có những đặc điểm thích nghi với thức ăn, nhiệt độ và nơi ở: loài leo trèo trong rừng, loài chạy nhanh ở đồng cỏ, loài chịu lạnh ở vùng cực. Bảo vệ sinh cảnh giúp duy trì đa dạng sinh vật.",
+          "body": "Sinh vật trên lục địa phân bố theo điều kiện sống. Nhiệt độ, nước, thức ăn và nơi trú ẩn tạo ra những môi trường khác nhau.",
           "summary": "Thảm thực vật và động vật thay đổi theo điều kiện sống.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-biome"
           ],
           "id": "geo6-b23-sgk-2",
-          "headingLabel": "2. Sự đa dạng của sinh vật trên lục địa"
+          "headingLabel": "2. Sự đa dạng của sinh vật trên lục địa",
+          "subtopics": [
+            {
+              "title": "a) Thực vật",
+              "body": "Ở nơi nóng và mưa nhiều có thể gặp rừng mưa nhiệt đới. Nơi ít mưa hơn có thể có xa van hoặc thảo nguyên. Trong đới ôn hoà có những vùng rừng lá rộng và rừng lá kim. Gần vùng cực, rêu, địa y và cây thấp là những dấu hiệu dễ nhận ra của đài nguyên.",
+              "summary": "Thảm thực vật thay đổi theo nhiệt độ và độ ẩm.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-biome"
+              ]
+            },
+            {
+              "title": "b) Động vật",
+              "body": "Động vật có những đặc điểm thích nghi với thức ăn và nơi ở. Nhiều loài trong rừng có thể leo trèo, một số loài ở đồng cỏ chạy nhanh, nhiều loài ở vùng lạnh có lớp lông hoặc mỡ giúp giữ nhiệt.",
+              "summary": "Động vật thích nghi với điều kiện của nơi sống.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-biome"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
@@ -1672,7 +1857,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 171–172. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1687,8 +1872,8 @@
       "topics": [
         {
           "title": "Đặc điểm rừng nhiệt đới",
-          "body": "Rừng nhiệt đới phân bố chủ yếu ở đới nóng. Nhiệt và ẩm thuận lợi làm cây phát triển, nhiều loài tạo thành cấu trúc nhiều tầng; dây leo và thực vật sống bám thường gặp. Rừng mưa nhiệt đới xanh tốt quanh năm ở nơi mưa nhiều; rừng nhiệt đới gió mùa có thay đổi theo mùa mưa, khô. Động vật rất phong phú.",
-          "summary": "Nóng ẩm tạo rừng nhiều tầng, đa dạng thực vật và động vật.",
+          "body": "Rừng nhiệt đới phát triển ở nơi nóng và đủ ẩm, có nhiều loài cây gỗ, dây leo và động vật. Rừng mưa nhiệt đới có nhiều tầng và xanh quanh năm ở nơi mưa nhiều, như lưu vực A-ma-dôn và Công-gô. Rừng nhiệt đới gió mùa có mùa mưa và mùa khô rõ, nhiều loài cây rụng lá trong mùa khô.",
+          "summary": "Mưa quanh năm: rừng mưa. Mùa mưa, mùa khô rõ: rừng nhiệt đới gió mùa.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-biome"
@@ -1726,7 +1911,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 173–174. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1805,7 +1990,7 @@
       "topics": [
         {
           "title": "Gợi ý một số nội dung",
-          "body": "Em có thể chọn địa hình, khí hậu, sông ngòi, đất hoặc sinh vật của địa phương. Chỉ cần một nội dung vừa sức: ví dụ mô tả địa hình cao thấp quanh trường, đặc điểm một con suối, hoặc các loại cây trong sân. Mỗi nhận xét nên gắn với một vị trí và dấu hiệu cụ thể em quan sát được.",
+          "body": "Chọn một thành phần tự nhiên gần trường hoặc nơi ở để tìm hiểu. Ghi rõ dấu hiệu em có thể quan sát hoặc tra cứu.",
           "summary": "Chọn một thành phần tự nhiên quen thuộc và mô tả rõ địa điểm.",
           "sourceIds": [
             "g6-reader-h26",
@@ -1813,12 +1998,54 @@
             "g6-weather"
           ],
           "id": "geo6-b26-sgk-1",
-          "headingLabel": "1. Gợi ý một số nội dung"
+          "headingLabel": "1. Gợi ý một số nội dung",
+          "subtopics": [
+            {
+              "title": "a) Địa hình",
+              "body": "Mô tả nơi cao, nơi thấp, hướng dốc và dòng nước sau mưa.",
+              "summary": "Đọc độ cao tương đối và hướng dốc.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "b) Khí hậu",
+              "body": "Tìm chuỗi nhiệt độ hoặc lượng mưa địa phương và ghi rõ thời gian của chuỗi.",
+              "summary": "Dùng nhiều thời điểm để nhận xét khí hậu.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "c) Sông ngòi",
+              "body": "Đọc hướng chảy trên bản đồ hoặc qua quan sát ở vị trí an toàn, rồi tìm thời kì nước lên và xuống trong tài liệu.",
+              "summary": "Ghi hướng dòng chảy và sự thay đổi mực nước.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "d) Đất",
+              "body": "Quan sát màu và lớp phủ ở những nơi có thể tiếp cận, hoặc tra bản đồ đất địa phương.",
+              "summary": "Mô tả đất bằng vị trí và dấu hiệu cụ thể.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "đ) Sinh vật",
+              "body": "Ghi nhóm cây hoặc động vật nhìn thấy tại một điểm, kèm nơi chúng sống.",
+              "summary": "Ghi loài hoặc nhóm sinh vật cùng sinh cảnh.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            }
+          ]
         },
         {
           "title": "Cách thức tiến hành",
-          "body": "Chọn điểm quan sát an toàn, chuẩn bị sổ, bút và bản đồ nếu có; thực hiện cùng nhóm hoặc người phụ trách theo kế hoạch lớp. Ghi điều nhìn thấy, vẽ sơ đồ hoặc chụp ảnh khi được phép rồi trình bày kết quả ngắn gọn. Ví dụ giả định: “Sân phía bắc thấp hơn sân phía nam; sau mưa có vũng nước ở chỗ thấp”.",
-          "summary": "Quan sát → ghi chép → sắp xếp → trình bày kết quả.",
+          "body": "Cùng nhóm chọn chủ đề, chia việc và thống nhất thời gian, địa điểm. Thu thập thông tin từ tài liệu và quan sát theo kế hoạch lớp. Tách điều đã thấy hoặc đo được khỏi điều em suy ra. Sau đó viết báo cáo ngắn gồm hiện trạng, giải thích có căn cứ và đề xuất. Có thể dùng sơ đồ, ảnh hoặc bảng số liệu để minh hoạ.",
+          "summary": "Chọn chủ đề → phân công → thu thập, xử lí dữ kiện → viết và trình bày.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-map"
@@ -1844,7 +2071,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 177–178. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -1923,7 +2150,7 @@
       "topics": [
         {
           "title": "Tác động của thiên nhiên đến con người",
-          "body": "Nhiệt, nước, đất, địa hình và sinh vật cung cấp điều kiện sống, nguyên liệu và không gian sản xuất. Khí hậu ảnh hưởng trang phục, nhà ở và mùa vụ; địa hình ảnh hưởng đường sá và canh tác. Thiên nhiên cũng có giới hạn và hiểm hoạ như hạn, bão, lũ, nên con người cần thích nghi và phòng tránh.",
+          "body": "Thiên nhiên cung cấp điều kiện sống và sản xuất, đồng thời đặt ra khó khăn mà con người cần thích nghi.",
           "summary": "Thiên nhiên vừa tạo điều kiện, vừa đặt ra khó khăn cho đời sống và sản xuất.",
           "sourceIds": [
             "g6-reader-h26",
@@ -1931,7 +2158,25 @@
             "g6-weather"
           ],
           "id": "geo6-b28-sgk-1",
-          "headingLabel": "1. Tác động của thiên nhiên đến con người"
+          "headingLabel": "1. Tác động của thiên nhiên đến con người",
+          "subtopics": [
+            {
+              "title": "a) Tác động đến đời sống",
+              "body": "Nhiệt độ và mưa ảnh hưởng đến trang phục, nhà ở và sinh hoạt. Lũ, hạn hoặc bão có thể làm gián đoạn đi lại và sinh hoạt ở một số nơi.",
+              "summary": "Điều kiện tự nhiên ảnh hưởng cách sinh hoạt và thích nghi.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "b) Tác động tới sản xuất",
+              "body": "Đất, nước và khí hậu ảnh hưởng loại cây trồng, mùa vụ và năng suất. Địa hình và nguồn nước cũng ảnh hưởng nơi xây đường, làm hồ chứa hoặc đặt cơ sở sản xuất.",
+              "summary": "Tự nhiên ảnh hưởng nơi sản xuất, mùa vụ và cách sử dụng tài nguyên.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            }
+          ]
         },
         {
           "title": "Tác động của con người tới thiên nhiên",
@@ -1963,7 +2208,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 184–186. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     },
@@ -2032,19 +2277,53 @@
       "topics": [
         {
           "title": "Gợi ý một số nội dung",
-          "body": "Có thể tìm hiểu nguồn lợi tự nhiên, ô nhiễm, thiên tai và phòng tránh, hoặc bảo vệ thiên nhiên. Ví dụ, quan sát rác ở khu vực cổng trường: rác xuất hiện ở đâu, loại gì, thời điểm nào nhiều hơn và có ảnh hưởng gì? Chọn một câu hỏi nhỏ để có thể hoàn thành bằng những quan sát cụ thể.",
+          "body": "Chọn câu hỏi nhỏ về quan hệ giữa con người và thiên nhiên địa phương. Em có thể bắt đầu từ một trong bốn nhóm chủ đề.",
           "summary": "Chọn một mối liên hệ cụ thể giữa hoạt động con người và thiên nhiên.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-land"
           ],
           "id": "geo6-b30-sgk-1",
-          "headingLabel": "1. Gợi ý một số nội dung"
+          "headingLabel": "1. Gợi ý một số nội dung",
+          "subtopics": [
+            {
+              "title": "a) Nguồn lợi tự nhiên",
+              "body": "Tìm hiểu cách người dân dùng đất, nước, sinh vật hoặc khoáng sản trong đời sống và sản xuất.",
+              "summary": "Nêu nguồn lợi và cách sử dụng.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "b) Ô nhiễm môi trường",
+              "body": "Ghi dấu hiệu có thể quan sát hoặc đo được ở đất, nước hay không khí, rồi tìm tác động và cách giảm ô nhiễm.",
+              "summary": "Ghi dấu hiệu, tác động và việc có thể làm.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "c) Thiên tai và phòng chống thiên tai",
+              "body": "Chọn thiên tai từng được ghi nhận ở địa phương. Dùng tài liệu để tìm tác động và cách ứng phó của cộng đồng.",
+              "summary": "Nêu hiện tượng, tác động và biện pháp từ tài liệu.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "d) Bảo vệ thiên nhiên",
+              "body": "Tìm hoạt động như trồng cây, giữ sạch nguồn nước hoặc giảm rác và dấu hiệu để theo dõi kết quả.",
+              "summary": "Nêu việc bảo vệ và cách theo dõi kết quả.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            }
+          ]
         },
         {
           "title": "Cách thức tiến hành",
-          "body": "Thống nhất nội dung và nhiệm vụ với nhóm, quan sát theo kế hoạch an toàn của lớp, ghi chép rồi sắp xếp kết quả. Trình bày hiện trạng, nguyên nhân có căn cứ và đề xuất. Tình huống giả định: sau giờ ra chơi có nhiều vỏ bánh gần cổng; có thể đề xuất thùng rác đúng chỗ và theo dõi xem lượng rác rơi vãi có giảm không.",
-          "summary": "Quan sát hiện trạng, nối nguyên nhân với tác động và đề xuất việc vừa sức.",
+          "body": "Thống nhất câu hỏi và chia việc trong nhóm, rồi chọn nơi và thời điểm thu thập thông tin. Ghi rõ dữ kiện từ quan sát, tài liệu hoặc trao đổi được phép. So sánh ghi chép để mô tả hiện trạng, giải thích trong phạm vi bằng chứng và đề xuất việc vừa sức. Chọn sơ đồ hoặc bảng minh hoạ khi trình bày.",
+          "summary": "Chọn câu hỏi → thu thập dữ kiện → nhận xét tác động → đề xuất và trình bày.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-map",
@@ -2071,7 +2350,7 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-11-13",
         "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 189–190. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
       }
     }

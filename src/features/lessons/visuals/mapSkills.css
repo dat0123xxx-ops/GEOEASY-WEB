@@ -1,0 +1,120 @@
+@layer components {
+  .ge-map-skill, .ge-map-check, .ge-map-recall {
+    display: grid;
+    gap: 12px;
+    min-width: 0;
+  }
+  .ge-map-skill + .ge-map-skill {
+    padding-top: 18px;
+    border-top: 1px solid var(--color-border);
+  }
+  .ge-map-skill h3 {
+    color: var(--color-heading);
+    font-size: 16px;
+    font-weight: 700;
+    scroll-margin-top: 105px;
+  }
+  .ge-map-prompt { color: var(--color-heading); font-size: 13px; line-height: 1.8; }
+  .ge-map-check > button { justify-self: start; }
+  .ge-map-check > .ge-visual-feedback { margin-top: 0; }
+  .ge-map-two-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .ge-map-projection h4 {
+    color: var(--color-heading);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 5px 9px 0;
+  }
+  .ge-map-projection svg g {
+    fill: none;
+    stroke: var(--color-muted);
+    opacity: .55;
+    stroke-width: 1.3;
+    transition: opacity .18s, stroke .18s;
+  }
+  .ge-map-projection svg g.is-highlighted { opacity: 1; stroke: var(--ge-teal); stroke-width: 2.6; }
+  .ge-map-plot svg { width: min(100%, 520px); margin-inline: auto; }
+  .ge-map-svg-label, .ge-map-north text {
+    fill: var(--color-heading);
+    font-size: 15px;
+    font-weight: 650;
+    font-family: inherit;
+  }
+  .ge-map-north { color: var(--ge-teal); }
+  .ge-map-marker { fill: var(--ge-teal); stroke: var(--color-bg); stroke-width: 2; }
+  .ge-map-stop-number { fill: var(--color-bg); font-size: 14px; font-weight: 700; }
+  .ge-map-segment, .ge-map-road, .ge-map-memory-line, .ge-map-river {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .ge-map-segment { stroke: var(--ge-teal); stroke-width: 3; stroke-dasharray: 6 5; }
+  .ge-map-scale-block { fill: var(--color-surface); stroke: var(--ge-teal); stroke-width: 1; }
+  .ge-map-scale-block.is-filled { fill: var(--ge-teal); }
+  .ge-map-data {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: var(--color-heading);
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  .ge-map-data > span {
+    padding: 8px 11px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-bg);
+  }
+  .ge-map-feature { transition: opacity .18s; }
+  .ge-map-feature.is-muted { opacity: .27; }
+  .ge-map-garden { fill: var(--ge-tint); stroke: var(--ge-teal); stroke-width: 2; }
+  .ge-map-library { fill: var(--visual-yellow); stroke: var(--color-bg); stroke-width: 2; }
+  .ge-map-river { stroke: var(--visual-blue); stroke-width: 5; }
+  .ge-map-road { stroke-width: 4; }
+  .ge-map-road.is-route-A { stroke: var(--visual-yellow); stroke-dasharray: 8 6; }
+  .ge-map-road.is-route-B, .ge-map-memory-line { stroke: var(--ge-teal); }
+  .ge-map-road.is-chosen { stroke-width: 8; }
+  .ge-map-legend button { justify-content: flex-start; text-align: left; }
+  .ge-map-legend small { display: block; font-size: 10px; }
+  .ge-map-swatch { display: inline-block; flex: 0 0 13px; height: 13px; background: var(--ge-teal); border-radius: 2px; }
+  .ge-map-swatch.is-library { border-radius: 50%; background: var(--visual-yellow); }
+  .ge-map-swatch.is-road { height: 3px; }
+  .ge-map-swatch.is-river { height: 3px; background: var(--visual-blue); }
+  .ge-map-swatch.is-garden { background: var(--ge-tint); border: 1px solid var(--ge-teal); }
+  .ge-map-memory-line { stroke-width: 5; }
+  .ge-map-route-steps {
+    display: grid;
+    gap: 8px;
+    color: var(--color-heading);
+    font-size: 12px;
+    line-height: 1.7;
+    list-style: none;
+  }
+  .ge-map-route-steps li { display: flex; align-items: start; gap: 8px; }
+  .ge-map-route-steps b {
+    display: grid;
+    place-items: center;
+    flex: 0 0 20px;
+    height: 20px;
+    background: var(--ge-tint);
+    color: var(--ge-teal);
+    border-radius: 50%;
+  }
+  .ge-map-recall fieldset {
+    padding: 11px 13px 13px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-bg);
+  }
+  .ge-map-recall legend { padding-inline: 4px; color: var(--ge-teal); font-size: 11px; font-weight: 700; }
+  .ge-map-fixed-stop { display: grid; align-content: start; gap: 7px; color: var(--color-muted); font-size: 12px; }
+  .ge-map-fixed-stop strong { color: var(--color-heading); font-size: 13px; }
+  .ge-map-skill .ge-visual-feedback ul { margin-top: 6px; }
+  @media (max-width: 550px) {
+    .ge-map-two-columns { grid-template-columns: 1fr; }
+    .ge-map-svg-label, .ge-map-north text { font-size: 18px; }
+  }
+}

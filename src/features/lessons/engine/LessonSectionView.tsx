@@ -11,7 +11,7 @@ import {
   Clock,
   Table as TableIcon
 } from 'lucide-react';
-import { LessonSection, ContentReviewStatus } from '../../../types/lessonEngine';
+import { LessonSection, LessonReviewStatus } from '../../../types/lessonEngine';
 
 interface LessonSectionViewProps {
   section: LessonSection;
@@ -20,7 +20,7 @@ interface LessonSectionViewProps {
   learningMode: 'detailed' | 'summary';
 }
 
-function getStatusBadge(status: ContentReviewStatus) {
+function getStatusBadge(status: LessonReviewStatus) {
   switch (status) {
     case 'published':
       return {

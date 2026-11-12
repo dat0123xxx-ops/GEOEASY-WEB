@@ -43,17 +43,8 @@ export interface NormalizedBoundsResult {
 }
 
 /**
- * Normalizes longitude bounds crossing the antimeridian (180°).
- * 
- * Geographic background:
- * Mainland Asia's easternmost point (Cape Dezhnev, Chukchi Peninsula) reaches ~169°40' W (-169.67°).
- * If simple min(lon)/max(lon) is executed on raw polygon points, west becomes 26° and east becomes -169.67°.
- * Because east < west, a naïve bounding box [26, -169.67] spans backward across North America,
- * the Atlantic Ocean, and Europe (spanning ~350° of longitude - 97% of the entire globe!),
- * causing Leaflet to zoom out to the entire world or invert the view.
- * 
- * This function unwraps coordinates crossing 180° by projecting negative longitudes into continuous
- * positive longitude space (+360°), and provides Leaflet with continuous or properly clamped bounds.
+ * Places both edges of a dateline-crossing viewport on the same world copy.
+ * Leaflet accepts longitudes beyond 180° in bounds.
  */
 export function normalizeAntimeridianBounds(
   south: number,
@@ -69,10 +60,6 @@ export function normalizeAntimeridianBounds(
     : (west + east) / 2;
   const centerLat = (south + north) / 2;
 
-  // In Leaflet, to render mainland Asia without inverting across the Atlantic,
-  // we clamp the Leaflet bounding box east to 180.0° while keeping continuous center
-  const leafletEast = isCrossing ? 180.0 : east;
-
   return {
     south,
     west,
@@ -82,7 +69,7 @@ export function normalizeAntimeridianBounds(
     unwrappedEast,
     centerLng,
     centerLat,
-    leafletBounds: [[south, west], [north, leafletEast]]
+    leafletBounds: [[south, west], [north, unwrappedEast]]
   };
 }
 
@@ -130,10 +117,8 @@ export const G01_LESSON_LINKS: Record<string, G01LessonLink> = {
     regionNameVi: 'Châu Á',
     buttonLabelVi: 'Xem bản đồ tự nhiên châu Á',
     descriptionVi: 'Vị trí địa lí, đặc điểm tự nhiên châu Á: Dãy Hi-ma-lay-a, đỉnh Ê-vơ-rét (8848m), sơn nguyên Tây Tạng, sông Trường Giang, Hoàng Hà',
-    // Verified WGS84 bounds with Antimeridian crossing normalized:
-    // South: Indonesia (-11.0°S) to North: Cape Chelyuskin (77.5°N);
-    // West: Anatolia / Mediterranean (25.0°E) to East: Bering Strait / Chukotka (normalized to 180.0°E, raw Cape Dezhnev at 169.67°W).
-    bounds: [[-11.0, 25.0], [77.5, 180.0]],
+    // Viewing extent, including Cape Dezhnev (169.65°W, NGA GNS).
+    bounds: normalizeAntimeridianBounds(-11.0, 25.0, 77.5, -169.65).leafletBounds,
     center: [34.0, 90.0],
     zoom: 3.5,
     activeLayers: ['relief', 'rivers_lakes', 'mountains', 'boundaries'],
@@ -143,7 +128,7 @@ export const G01_LESSON_LINKS: Record<string, G01LessonLink> = {
       version: 'v5.1.0 (WGS84)',
       crs: 'EPSG:4326',
       antimeridianNormalized: true,
-      note: 'Xử lý vượt kinh tuyến 180°: Mũi Dezhnev (bán đảo Chukotka) ở 169°40\'T (-169.67°) được chuẩn hóa unwrapped thành +190.33°Đ, giúp Leaflet fit đúng châu Á mà không bị bao phủ toàn thế giới.'
+      note: 'Khung quan sát kéo qua kinh tuyến 180° để thấy mũi Dezhnev, bán đảo Chukotka (169,65°T theo NGA GNS).'
     },
     keyFeatures: [
       'Dãy Hi-ma-lay-a & Đỉnh Ê-vơ-rét (8848.86m)',
@@ -191,7 +176,7 @@ export const G01_LESSON_LINKS: Record<string, G01LessonLink> = {
 export function getLessonLink(lessonId?: string | null): G01LessonLink | null {
   if (!lessonId) return null;
   const normalized = lessonId.trim().toLowerCase();
-  return G01_LESSON_LINKS[normalized] || null;
+  return Object.hasOwn(G01_LESSON_LINKS, normalized) ? G01_LESSON_LINKS[normalized] : null;
 }
 
 /**

@@ -1,5 +1,5 @@
-import React, { useState, useRef, useEffect } from 'react';
-import { Search, X, MapPin, Mountain, Waves, Compass, ArrowRight } from 'lucide-react';
+import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
+import { Search, X, MapPin, Mountain, Waves, ArrowRight } from 'lucide-react';
 import { PlaceIndexItem } from './g01.types';
 import { searchG01Places } from './g01.searchIndex';
 
@@ -13,44 +13,46 @@ export const G01Search: React.FC<G01SearchProps> = ({
   className = ''
 }) => {
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<PlaceIndexItem[]>([]);
   const [isOpen, setIsOpen] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState(0);
+  const results = useMemo(() => searchG01Places(query, 6), [query]);
+  const resultListId = useId();
+  const showResults = isOpen && results.length > 0;
 
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  // Search when query changes
   useEffect(() => {
-    if (query.trim().length >= 2) {
-      const found = searchG01Places(query, 6);
-      setResults(found);
-      setIsOpen(true);
-      setSelectedIndex(0);
-    } else {
-      setResults([]);
-      setIsOpen(false);
-    }
-  }, [query]);
-
-  // Click outside listener
-  useEffect(() => {
-    const handleClickOutside = (e: MouseEvent) => {
+    const handleClickOutside = (e: PointerEvent) => {
       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
         setIsOpen(false);
       }
     };
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => document.removeEventListener('mousedown', handleClickOutside);
+    document.addEventListener('pointerdown', handleClickOutside);
+    return () => document.removeEventListener('pointerdown', handleClickOutside);
   }, []);
+
+  const changeQuery = (value: string) => {
+    setQuery(value);
+    setIsOpen(value.trim().length >= 2);
+    setSelectedIndex(0);
+  };
 
   const handleSelect = (place: PlaceIndexItem) => {
     onSelectPlace(place);
     setQuery(place.nameVi);
+    setSelectedIndex(0);
+    inputRef.current?.focus({ preventScroll: true });
     setIsOpen(false);
   };
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.nativeEvent.isComposing) return;
+    if (e.key === 'Escape' && isOpen) {
+      e.preventDefault();
+      setIsOpen(false);
+      return;
+    }
     if (!isOpen || results.length === 0) return;
 
     if (e.key === 'ArrowDown') {
@@ -64,8 +66,6 @@ export const G01Search: React.FC<G01SearchProps> = ({
       if (results[selectedIndex]) {
         handleSelect(results[selectedIndex]);
       }
-    } else if (e.key === 'Escape') {
-      setIsOpen(false);
     }
   };
 
@@ -84,7 +84,9 @@ export const G01Search: React.FC<G01SearchProps> = ({
   };
 
   return (
-    <div ref={containerRef} className={`relative select-none ${className}`}>
+    <div ref={containerRef} className={`relative select-none ${className}`} onBlur={event => {
+      if (!event.currentTarget.contains(event.relatedTarget)) setIsOpen(false);
+    }}>
       {/* Search Input Box */}
       <div className="relative flex items-center">
         <div className="absolute left-3.5 text-[#607284] dark:text-[#B1C6D6] pointer-events-none">
@@ -95,13 +97,18 @@ export const G01Search: React.FC<G01SearchProps> = ({
           ref={inputRef}
           type="text"
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          onChange={(e) => changeQuery(e.target.value)}
           onFocus={() => {
             if (query.trim().length >= 2) setIsOpen(true);
           }}
           onKeyDown={handleKeyDown}
           placeholder="Tìm địa danh: Everest, An-pơ, Sông Nin, Trường Giang,..."
           aria-label="Tìm kiếm địa danh trên bản đồ"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded={showResults}
+          aria-controls={showResults ? resultListId : undefined}
+          aria-activedescendant={showResults ? `${resultListId}-${selectedIndex}` : undefined}
           className="w-full pl-10 pr-9 py-2.5 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-md text-xs sm:text-sm text-[#3B5374] dark:text-[#E9F4FC] placeholder-[#8C9AA8] focus:outline-hidden focus:ring-2 focus:ring-[#367EC7]/40 focus:border-[#367EC7] transition-all"
         />
 
@@ -109,9 +116,7 @@ export const G01Search: React.FC<G01SearchProps> = ({
           <button
             type="button"
             onClick={() => {
-              setQuery('');
-              setResults([]);
-              setIsOpen(false);
+              changeQuery('');
               inputRef.current?.focus();
             }}
             aria-label="Xóa từ khóa tìm kiếm"
@@ -123,19 +128,23 @@ export const G01Search: React.FC<G01SearchProps> = ({
       </div>
 
       {/* Autocomplete Dropdown */}
-      {isOpen && results.length > 0 && (
+      {showResults && (
         <div className="absolute top-full left-0 right-0 mt-2 z-50 rounded-2xl bg-white/98 dark:bg-[#152E45]/98 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-2xl overflow-hidden divide-y divide-[#DDE6EA]/70 dark:divide-[#315066]/70 animate-in fade-in slide-in-from-top-1 duration-150">
           <div className="p-2 text-[10px] font-bold text-[#607284] dark:text-[#B1C6D6] uppercase tracking-wider bg-[#F9FBFA] dark:bg-[#0C1F31]">
-            Địa danh đã kiểm chứng ({results.length} kết quả)
+            Địa danh trong Atlat ({results.length} kết quả)
           </div>
 
-          <div className="max-h-64 overflow-y-auto">
+          <div id={resultListId} role="listbox" aria-label="Địa danh trong Atlat" className="max-h-64 overflow-y-auto">
             {results.map((item, idx) => {
               const isSelected = idx === selectedIndex;
               return (
                 <button
                   key={item.id}
+                  id={`${resultListId}-${idx}`}
                   type="button"
+                  role="option"
+                  tabIndex={-1}
+                  aria-selected={isSelected}
                   onClick={() => handleSelect(item)}
                   onMouseEnter={() => setSelectedIndex(idx)}
                   className={`w-full p-3 text-left flex items-start justify-between gap-3 transition-colors ${
@@ -172,8 +181,8 @@ export const G01Search: React.FC<G01SearchProps> = ({
 
       {/* No results notice */}
       {isOpen && query.trim().length >= 2 && results.length === 0 && (
-        <div className="absolute top-full left-0 right-0 mt-2 z-50 p-4 rounded-2xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] shadow-xl text-center text-xs text-[#607284] dark:text-[#B1C6D6]">
-          Không tìm thấy địa danh &quot;{query}&quot; trong chỉ mục tự nhiên đã kiểm chứng. Vui lòng thử tìm: <em>Hi-ma-lay-a, An-pơ, Sông Nin, Everest, Trường Giang</em>.
+        <div role="status" className="absolute top-full left-0 right-0 mt-2 z-50 p-4 rounded-2xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] shadow-xl text-center text-xs text-[#607284] dark:text-[#B1C6D6]">
+          Chưa có kết quả cho &quot;{query}&quot;. Em có thể thử <em>Hi-ma-lay-a, An-pơ, Sông Nin, Everest, Trường Giang</em>.
         </div>
       )}
     </div>

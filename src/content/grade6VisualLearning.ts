@@ -1,0 +1,322 @@
+import type { VisualExercise, VisualLessonKind, VisualLessonSpec } from '../types/visualLearning';
+
+type Grade6VisualEntry = {
+  lesson: number;
+  sections: number[];
+  title: string;
+  lead: string;
+  kind?: VisualLessonKind;
+  label?: string;
+  exercise: VisualExercise;
+};
+
+const entries: Grade6VisualEntry[] = [
+  {
+    lesson: 0, sections: [1, 2, 3], title: 'Từ điều em thấy đến câu hỏi địa lí',
+    lead: 'Đọc hai ghi chép rồi chọn thông tin giúp em giải thích hiện tượng.',
+    exercise: {
+      evidence: ['Sau mưa, góc sân cạnh cổng đọng nước lâu hơn giữa sân.', 'Trên sơ đồ, góc sân cạnh cổng thấp hơn phần giữa sân.'],
+      question: 'Câu hỏi nào nối trực tiếp hai dữ kiện?',
+      options: ['Cổng trường được sơn màu gì?', 'Vì sao nước đọng lâu ở góc sân thấp?', 'Hôm nay có bao nhiêu bạn đi học?', 'Trường có bao nhiêu phòng học?'],
+      answer: 1, explanation: 'Câu hỏi nối hiện tượng đọng nước với vị trí thấp. Em có thể quan sát đường nước chảy để tìm thêm bằng chứng.',
+    },
+  },
+  {
+    lesson: 6, sections: [1, 2], kind: 'solar_system', title: 'Tìm Trái Đất trong hệ Mặt Trời',
+    lead: 'Chọn từng hành tinh theo thứ tự từ Mặt Trời. Mở Trái Đất để đọc bán kính Xích đạo trên quả Địa Cầu.',
+    label: 'Sơ đồ thứ tự hành tinh · kích thước và khoảng cách đã được giản lược',
+    exercise: {
+      question: 'Theo thứ tự xa dần Mặt Trời, hành tinh ngay sau Trái Đất là gì?',
+      options: ['Kim tinh', 'Thuỷ tinh', 'Mộc tinh', 'Hoả tinh'],
+      answer: 3, explanation: 'Đếm từ Mặt Trời: Thuỷ tinh thứ nhất, Kim tinh thứ hai, Trái Đất thứ ba và Hoả tinh thứ tư.',
+    },
+  },
+  {
+    lesson: 7, sections: [1, 2], kind: 'earth_rotation', title: 'Theo dõi một điểm qua ngày và đêm',
+    lead: 'Đổi giờ mô phỏng để theo dõi điểm A ở Xích đạo. Sau đó dùng bảng giờ giả định để tính giờ Việt Nam.',
+    label: 'Điểm A và tình huống giờ giả định · mô hình nhìn từ phía cực Bắc',
+    exercise: {
+      table: { title: 'Hai đồng hồ ở cùng một thời điểm', columns: ['Nơi quan sát', 'Múi giờ', 'Giờ địa phương'], rows: [
+        ['Nơi A', 'UTC+0', '20:00, thứ Hai'], ['Việt Nam', 'UTC+7', 'Cần tìm'],
+      ] },
+      question: 'Ở Việt Nam khi đó là mấy giờ?',
+      options: ['03:00, thứ Ba', '03:00, thứ Hai', '13:00, thứ Hai', '20:00, thứ Ba'],
+      answer: 0, explanation: 'Cộng 7 giờ vào 20:00 được 27 giờ. Trừ 24 giờ và chuyển sang thứ Ba, còn 03:00.',
+    },
+  },
+  {
+    lesson: 8, sections: [1, 2], kind: 'earth_orbit', title: 'Một năm, hai bán cầu',
+    lead: 'Đổi mốc trên quỹ đạo. Quan sát hướng nghiêng của trục rồi so sánh mùa và độ dài ngày ở hai bán cầu.',
+    label: 'Sơ đồ quỹ đạo giản lược · ngày chuyển mùa có thể xê dịch theo năm',
+    exercise: {
+      question: 'Khi bán cầu Bắc ngả về phía Mặt Trời nhất vào tháng 6, đới ôn hoà bán cầu Nam đang có mùa nào?',
+      options: ['Mùa hạ', 'Mùa thu', 'Mùa đông', 'Mùa xuân'],
+      answer: 2, explanation: 'Tháng 6, tia sáng chiếu xiên hơn và ngày ngắn hơn ở các vĩ độ ôn hoà bán cầu Nam. Đó là mùa đông ở những nơi này.',
+    },
+  },
+  {
+    lesson: 9, sections: [1, 2], kind: 'field_compass', title: 'Chỉnh la bàn và đọc hướng',
+    lead: 'Xoay mặt la bàn cho vạch Bắc trùng đầu kim Bắc, rồi đọc hướng của cổng trên sơ đồ.',
+    label: 'La bàn giản lược và vị trí cổng giả định',
+    exercise: {
+      evidence: ['Một buổi sáng, em quay mặt về phía Mặt Trời mọc. Mặt Trời ở gần hướng Đông.'],
+      question: 'Khi đó tay trái của em chỉ gần hướng nào?',
+      options: ['Tây', 'Đông', 'Nam', 'Bắc'],
+      answer: 3, explanation: 'Khi nhìn về Đông, tay trái hướng Bắc và tay phải hướng Nam. Hướng Mặt Trời mọc giúp ước lượng phương hướng.',
+    },
+  },
+  {
+    lesson: 10, sections: [1, 2], title: 'Đọc mặt cắt và phân biệt mảng kiến tạo',
+    lead: 'Xem mặt cắt trong mục Quan sát 3D, rồi dùng vị trí và độ dày để nhận biết lớp.',
+    label: 'Bảng kí hiệu minh họa · độ dày làm tròn theo bài học',
+    exercise: {
+      table: { title: 'Ba lớp từ ngoài vào trong', columns: ['Lớp', 'Dấu hiệu'], rows: [
+        ['A', 'Ngoài cùng, dày khoảng 5–70 km'], ['B', 'Nằm giữa, dày khoảng 2.900 km'], ['C', 'Ở trung tâm, phần ngoài lỏng và phần trong rắn'],
+      ] },
+      question: 'Lớp B là lớp nào?',
+      options: ['Vỏ Trái Đất', 'Man-ti', 'Nhân ngoài', 'Nhân trong'],
+      answer: 1, explanation: 'Man-ti nằm giữa vỏ và nhân. Mảng kiến tạo thuộc phần rắn ngoài cùng, gồm vỏ và phần trên cùng cứng của man-ti.',
+    },
+  },
+  {
+    lesson: 11, sections: [1, 2], title: 'Một dãy núi chịu hai quá trình',
+    lead: 'Đối chiếu mô phỏng va chạm lục địa với dấu hiệu ở sườn núi.',
+    exercise: {
+      evidence: ['A. Hai mảng lục địa xô vào nhau, làm lớp đá uốn nếp và nâng lên.', 'B. Nước chảy dọc sườn mang đất đá vụn xuống thung lũng.'],
+      question: 'Hai hiện tượng A và B thuộc nhóm quá trình nào?',
+      options: ['A ngoại sinh, B nội sinh', 'Cả hai đều nội sinh', 'A nội sinh, B ngoại sinh', 'Cả hai đều ngoại sinh'],
+      answer: 2, explanation: 'Vận động bên trong làm đá uốn nếp và nâng lên. Dòng nước vận chuyển vật liệu trên bề mặt là quá trình ngoại sinh.',
+    },
+  },
+  {
+    lesson: 12, sections: [1, 2], title: 'Đọc dấu hiệu của núi lửa và động đất',
+    lead: 'So sánh ghi chép tại miệng núi với ghi chép ở trạm quan sát rung động.',
+    exercise: {
+      table: { title: 'Nhật kí quan sát', columns: ['Ghi chép', 'Dấu hiệu chính'], rows: [
+        ['A', 'Tro, khí và dung nham thoát ra ở miệng núi'], ['B', 'Mặt đất rung đột ngột, trạm ghi được dao động'],
+      ] },
+      question: 'Dấu hiệu nào trực tiếp cho biết có phun trào núi lửa?',
+      options: ['Dung nham thoát ra ở A', 'Mặt đất rung ở B', 'Trạm ghi dao động ở B', 'Cả hai chỉ cho thấy động đất'],
+      answer: 0, explanation: 'Dung nham, tro và khí thoát lên là dấu hiệu phun trào. Rung chuyển mặt đất là dấu hiệu được ghi nhận trong động đất.',
+    },
+  },
+  {
+    lesson: 13, sections: [1], title: 'Nhìn bề mặt, đọc cả độ cao',
+    lead: 'Dùng thêm độ cao và dạng sườn rìa để phân biệt hai nơi có mặt khá phẳng.',
+    exercise: {
+      table: { title: 'Hai khu vực cần phân loại', columns: ['Khu vực', 'Độ cao', 'Hình dạng'], rows: [
+        ['A', '80 m', 'Mặt khá phẳng, thấp'], ['B', '720 m', 'Mặt khá phẳng, rìa dốc'],
+      ] },
+      question: 'Cặp nhận xét nào phù hợp nhất với dữ kiện?',
+      options: ['A và B đều là đồng bằng thấp', 'A là cao nguyên, B là đồng bằng', 'A là núi, B là đồi', 'A là đồng bằng, B là cao nguyên'],
+      answer: 3, explanation: 'A thấp và khá phẳng. B có mặt khá phẳng ở độ cao lớn và rìa dốc, phù hợp với cao nguyên.',
+    },
+  },
+  {
+    lesson: 14, sections: [1, 2], kind: 'relief_profile', title: 'Từ đường đồng mức đến lát cắt A–B',
+    lead: 'Chọn một mốc để tìm cùng vị trí trên lược đồ và lát cắt. So sánh khoảng cách các đường đồng mức ở hai sườn.',
+    label: 'Lược đồ, độ cao và lát cắt giả định · khoảng cao đều 100 m',
+    exercise: {
+      question: 'Sườn nào dốc hơn trên lược đồ mô phỏng?',
+      options: ['Hai sườn dốc bằng nhau', 'Sườn phía B', 'Sườn phía A', 'Sườn không thể đọc trên lược đồ'],
+      answer: 1, explanation: 'Phía B có các đường 100 m, 200 m và 300 m sít hơn. Cùng tăng 100 m độ cao nhưng đi qua quãng ngang ngắn hơn.',
+    },
+  },
+  {
+    lesson: 15, sections: [4, 5], title: 'Từ chênh lệch khí áp đến hướng gió',
+    lead: 'Đọc số đo cùng thời điểm, rồi đối chiếu mô-đun khí áp và gió trong mục Quan sát 3D.',
+    exercise: {
+      table: { title: 'Khí áp tại hai điểm cùng độ cao', columns: ['Điểm', 'Khí áp (hPa)'], rows: [['A', '1.020'], ['B', '1.004']] },
+      question: 'Chỉ xét chênh lệch khí áp, không khí có xu hướng chuyển động theo hướng nào?',
+      options: ['Từ B về A', 'Đứng yên vì hai điểm cùng độ cao', 'Từ A về B', 'Đi lên ở cả hai điểm'],
+      answer: 2, explanation: 'A có khí áp cao hơn B. Chênh lệch khí áp làm không khí có xu hướng chuyển động về phía áp thấp.',
+    },
+  },
+  {
+    lesson: 16, sections: [1, 2], title: 'Đọc nhiệt kế và ẩm kế',
+    lead: 'Phân biệt nhiệt độ với độ ẩm, rồi tính trung bình bốn lần đo nhiệt độ.',
+    exercise: {
+      table: { title: 'Bốn lần đo trong một ngày', columns: ['Giờ', 'Nhiệt độ (°C)', 'Độ ẩm tương đối (%)'], rows: [
+        ['01:00', '21', '88'], ['07:00', '23', '83'], ['13:00', '31', '60'], ['19:00', '25', '76'],
+      ] },
+      question: 'Trung bình bốn số đo của nhiệt kế là bao nhiêu?',
+      options: ['25 °C', '31 °C', '23 °C', '100 °C'],
+      answer: 0, explanation: 'Đọc cột °C. Cộng 21 + 23 + 31 + 25 = 100 rồi chia cho 4, được 25 °C.',
+    },
+  },
+  {
+    lesson: 17, sections: [1, 3], title: 'Một ngày và một chuỗi nhiều năm',
+    lead: 'Xem thời gian của mỗi ghi chép trước khi phân biệt thời tiết và khí hậu.',
+    exercise: {
+      evidence: ['A. Chiều nay trời có mưa rào.', 'B. Trong chuỗi số liệu 30 năm ở trạm, tháng 7 thường mưa nhiều hơn tháng 1.'],
+      question: 'Ghi chép nào mô tả đặc điểm khí hậu?',
+      options: ['Chỉ A, vì có mưa', 'Cả hai, vì đều ở một nơi', 'A và B đều là dự báo', 'Chỉ B, vì có quy luật rút ra từ nhiều năm'],
+      answer: 3, explanation: 'A mô tả một buổi chiều. B cho thấy đặc điểm lặp lại trong chuỗi quan sát dài.',
+    },
+  },
+  {
+    lesson: 18, sections: [1, 2], kind: 'climate', title: 'Đọc biểu đồ và tính từ 12 tháng',
+    lead: 'Đọc trục và chú giải, rồi tính biên độ nhiệt và tổng lượng mưa. Dùng vĩ độ để xác định đới khí hậu.',
+    exercise: {
+      table: { title: 'Vĩ độ của ba điểm giả định', columns: ['Điểm', 'Vĩ độ'], rows: [['P', '14°B'], ['Q', '38°B'], ['R', '72°B']] },
+      question: 'Điểm nào nằm giữa chí tuyến Bắc và vòng cực Bắc?',
+      options: ['P', 'Q', 'R', 'Cả ba điểm'],
+      answer: 1, explanation: '38°B lớn hơn khoảng 23,5°B và nhỏ hơn khoảng 66,5°B. Q thuộc đới ôn hoà ở bán cầu Bắc.',
+    },
+  },
+  {
+    lesson: 19, sections: [1, 2], title: 'Theo đường đi của một giọt nước',
+    lead: 'Dùng mô hình thuỷ quyển để nối các bước chuyển từ biển qua khí quyển đến lục địa.',
+    exercise: {
+      evidence: ['Một phần nước biển bốc hơi. Mây di chuyển vào đất liền, mưa rơi xuống lưu vực và nước theo sông ra biển.'],
+      question: 'Chuỗi nào sắp xếp đúng các bước của tình huống?',
+      options: ['Mưa → bốc hơi ở biển → ngưng tụ → nước về biển', 'Nước về biển → mưa → ngưng tụ → bốc hơi ở biển', 'Bốc hơi ở biển → ngưng tụ → mưa trên đất liền → nước về biển', 'Ngưng tụ → nước về biển → mưa → bốc hơi ở biển'],
+      answer: 2, explanation: 'Nước chuyển thành hơi, ngưng tụ tạo mây, rơi xuống đất liền rồi một phần chảy ra biển.',
+    },
+  },
+  {
+    lesson: 20, sections: [1, 2], title: 'Đọc hướng chảy trong hệ thống sông',
+    lead: 'Đọc nơi các nhánh nhập vào hoặc tách khỏi dòng sông chính.',
+    exercise: {
+      evidence: ['Nhánh X chảy từ sườn đồi vào dòng chính.', 'Nhánh Y tách từ dòng chính và dẫn nước ra biển.'],
+      question: 'X và Y lần lượt là gì?',
+      options: ['Phụ lưu và chi lưu', 'Chi lưu và phụ lưu', 'Hai chi lưu', 'Hai lưu vực'],
+      answer: 0, explanation: 'Phụ lưu đưa nước vào dòng chính. Chi lưu dẫn một phần nước tách ra từ dòng chính.',
+    },
+  },
+  {
+    lesson: 21, sections: [2, 3], title: 'Ba cách nước biển chuyển động',
+    lead: 'Tìm dấu hiệu về chu kì hoặc hướng di chuyển trong nhật kí ven biển.',
+    exercise: {
+      table: { title: 'Ba quan sát ven biển', columns: ['Quan sát', 'Dấu hiệu'], rows: [
+        ['A', 'Mặt nước nhấp nhô khi gió thổi'], ['B', 'Mực nước ở bến dâng và hạ theo chu kì'], ['C', 'Dòng nước di chuyển tương đối ổn định theo một hướng'],
+      ] },
+      question: 'Quan sát nào mô tả thuỷ triều?',
+      options: ['A', 'C', 'A và C', 'B'],
+      answer: 3, explanation: 'Thuỷ triều làm mực nước biển dâng, hạ có quy luật. A mô tả sóng và C mô tả dòng biển.',
+    },
+  },
+  {
+    lesson: 22, sections: [1, 2, 3], title: 'Đọc các tầng đất từ mặt xuống sâu',
+    lead: 'So sánh dấu hiệu về mùn và đá mẹ trên mặt cắt. Liên hệ mô hình đất trong mục Quan sát 3D.',
+    exercise: {
+      table: { title: 'Ba tầng trên một mặt cắt minh họa', columns: ['Tầng', 'Dấu hiệu'], rows: [
+        ['A, sát mặt đất', 'Sẫm màu, có mùn và rễ'], ['B, bên dưới', 'Tích tụ vật chất từ tầng trên'], ['C, sâu hơn', 'Vật chất mẹ đang phong hoá'],
+      ] },
+      question: 'Nếu tầng A bị rửa trôi, đất mất trực tiếp thành phần nào ở mặt cắt này?',
+      options: ['Chỉ không khí ngoài trời', 'Lớp đất mặt có mùn', 'Toàn bộ vật chất mẹ', 'Tầng tích tụ B'],
+      answer: 1, explanation: 'A là tầng sát mặt đất giàu mùn trong hình. Lớp phủ thực vật giúp hạn chế dòng chảy cuốn đi lớp đất mặt.',
+    },
+  },
+  {
+    lesson: 23, sections: [1, 2], title: 'Sinh vật sống ở đâu?',
+    lead: 'So sánh hai tầng nước để giải thích một khác biệt về sinh vật.',
+    exercise: {
+      evidence: ['Tầng nước A gần mặt biển, còn nhiều ánh sáng.', 'Tầng nước B rất sâu, ánh sáng Mặt Trời không tới được.'],
+      question: 'Ở tầng nào sinh vật quang hợp có điều kiện ánh sáng thuận lợi hơn?',
+      options: ['Tầng B', 'Hai tầng như nhau', 'Tầng A', 'Không thể dùng dữ kiện ánh sáng'],
+      answer: 2, explanation: 'Sinh vật quang hợp cần ánh sáng. Ở tầng A, ánh sáng chiếu tới nên điều kiện thuận lợi hơn.',
+    },
+  },
+  {
+    lesson: 24, sections: [1, 2], title: 'So sánh hai kiểu rừng nhiệt đới',
+    lead: 'Đọc sự phân bố mưa và thay đổi của cây theo mùa.',
+    exercise: {
+      table: { title: 'Hai khu rừng ở vùng nóng', columns: ['Khu rừng', 'Mưa', 'Cây'], rows: [
+        ['A', 'Mưa nhiều quanh năm', 'Rậm, xanh quanh năm, nhiều tầng'], ['B', 'Mùa mưa và mùa khô rõ', 'Nhiều cây rụng lá vào mùa khô'],
+      ] },
+      question: 'Khu nào phù hợp với rừng nhiệt đới gió mùa?',
+      options: ['B', 'A', 'A và B đều là rừng mưa nhiệt đới', 'Cả hai đều là đài nguyên'],
+      answer: 0, explanation: 'Ở B, mưa tập trung theo mùa và nhiều cây rụng lá vào mùa khô. Đó là dấu hiệu phù hợp với rừng nhiệt đới gió mùa.',
+    },
+  },
+  {
+    lesson: 25, sections: [1, 2, 3], title: 'Nhận biết đới thiên nhiên từ vĩ độ và cảnh quan',
+    lead: 'Ghép vị trí với nhiệt độ và thảm thực vật của ba điểm trên tuyến giả định.',
+    exercise: {
+      table: { title: 'Một tuyến từ gần Xích đạo về cực Bắc', columns: ['Điểm', 'Vĩ độ', 'Dấu hiệu'], rows: [
+        ['A', '10°B', 'Nóng quanh năm, rừng rậm'], ['B', '45°B', 'Mùa rõ, có rừng lá rộng'], ['C', '72°B', 'Mùa hạ ngắn, có rêu và cây thấp'],
+      ] },
+      question: 'Điểm nào có đặc điểm phù hợp với đới lạnh?',
+      options: ['A', 'B', 'A và B', 'C'],
+      answer: 3, explanation: 'C ở vĩ độ cao, có mùa hạ ngắn và thảm cây thấp, phù hợp với cảnh quan đài nguyên ở đới lạnh.',
+    },
+  },
+  {
+    lesson: 26, sections: [1, 2], title: 'Lập phiếu quan sát tự nhiên quanh trường',
+    lead: 'Phân biệt quan sát với suy đoán, rồi ghi ngắn gọn cho một điểm khảo sát.',
+    exercise: {
+      evidence: ['Sau mưa, quan sát hai điểm cùng lúc. Ở A có vũng nước, ở B mặt sân ráo. Chưa đo độ dốc và độ thấm.'],
+      question: 'Câu nào ghi đúng điều đã quan sát?',
+      options: ['A thấp hơn B đúng 10 cm', 'Sau mưa, A có vũng nước còn B ráo', 'Ở A chắc chắn có đất sét', 'Ở A luôn ngập mỗi khi mưa'],
+      answer: 1, explanation: 'Ghi điều nhìn thấy cùng thời điểm. Độ dốc, loại đất và số lần ngập cần thêm phép đo hoặc quan sát.',
+      notebook: { title: 'Phiếu quan sát tự nhiên', fields: [
+        { label: 'Chủ đề và điểm quan sát', hint: 'Chọn một thành phần tự nhiên và ghi tên điểm theo nhóm.' },
+        { label: 'Thời điểm và cách thu thập', hint: 'Ghi thời điểm, nguồn tài liệu hoặc cách em quan sát.' },
+        { label: 'Hai dấu hiệu ghi được', hint: 'Mô tả điều em nhìn thấy hoặc đo được, kèm đơn vị nếu có.' },
+        { label: 'Nhận xét và điều cần kiểm tra', hint: 'Nối nhận xét với dấu hiệu. Nêu câu hỏi cần thêm bằng chứng.' },
+      ] },
+    },
+  },
+  {
+    lesson: 27, sections: [1, 2, 3], kind: 'density', title: 'Số dân lớn và mật độ cao khác nhau thế nào?',
+    lead: 'Thay đổi số dân và diện tích của hai địa bàn. Sau đó so sánh mật độ từ bảng số liệu khác.',
+    exercise: {
+      table: { title: 'Hai khu vực khác trong cùng năm giả định', columns: ['Khu vực', 'Dân số (người)', 'Diện tích (km²)'], rows: [
+        ['C', '60.000', '100'], ['D', '120.000', '400'],
+      ] },
+      question: 'Khu vực nào có mật độ dân số cao hơn?',
+      options: ['D, vì số dân lớn hơn', 'Hai nơi bằng nhau', 'C, vì có 600 người/km² so với 300 người/km² ở D', 'Thiếu số liệu để tính'],
+      answer: 2, explanation: 'Lấy số dân chia cho diện tích ở từng nơi. C ít dân hơn nhưng diện tích nhỏ hơn nhiều nên mật độ cao hơn.',
+    },
+  },
+  {
+    lesson: 28, sections: [1, 2], title: 'Đọc hai chiều tác động',
+    lead: 'Phân biệt chiều tác động giữa tự nhiên và hoạt động của con người.',
+    exercise: {
+      evidence: ['A. Mưa lớn làm nước tràn vào ruộng thấp và ảnh hưởng cây trồng.', 'B. Người dân trồng lại cây trên sườn đồi để giữ đất.'],
+      question: 'Ghi chép nào thể hiện con người tác động tới thiên nhiên?',
+      options: ['B', 'A', 'Cả A và B chỉ nói về thời tiết', 'A và B đều chỉ nói về tác động tự nhiên'],
+      answer: 0, explanation: 'Ở B, con người trồng cây làm thay đổi lớp phủ. Ở A, mưa và ngập tác động tới trồng trọt.',
+    },
+  },
+  {
+    lesson: 29, sections: [1, 2], title: 'Chọn cách sử dụng nước lâu dài',
+    lead: 'Cân nhắc nhu cầu hiện tại cùng khả năng duy trì nguồn nước.',
+    exercise: {
+      evidence: ['Vườn trường cần nước tưới mùa khô. Sau khi tưới còn nhiều nước chảy tràn, trong khi lượng nước dự trữ có hạn.'],
+      question: 'Cách nào đáp ứng nhu cầu tưới và giảm lãng phí?',
+      options: ['Tăng lượng nước tưới ở mọi luống', 'Bỏ qua nước chảy tràn', 'Tưới cả sân lát gạch', 'Tưới theo nhu cầu từng luống và sửa chỗ rò'],
+      answer: 3, explanation: 'Tưới đúng lượng và sửa rò rỉ giúp cây vẫn có nước, đồng thời giảm lượng nước lấy từ nguồn dự trữ.',
+    },
+  },
+  {
+    lesson: 30, sections: [1, 2], title: 'Viết nhận xét có bằng chứng',
+    lead: 'Đọc dữ kiện trước khi kết luận, rồi lập dàn ý báo cáo về con người và thiên nhiên.',
+    exercise: {
+      table: { title: 'Số vỏ bánh sau giờ ra chơi, cùng phạm vi quan sát', columns: ['Ngày', 'Gần cổng', 'Gần vườn'], rows: [
+        ['Thứ Hai', '9', '3'], ['Thứ Ba', '8', '4'], ['Thứ Tư', '10', '3'],
+      ] },
+      question: 'Nhận xét nào có căn cứ trực tiếp từ bảng?',
+      options: ['Mọi học sinh đều vứt rác gần cổng', 'Trong ba lần đếm, gần cổng có nhiều vỏ bánh hơn gần vườn', 'Gần cổng lúc nào cũng có đúng 9 vỏ bánh', 'Mưa là nguyên nhân làm số vỏ bánh tăng'],
+      answer: 1, explanation: 'Cả ba lần, số ở gần cổng lớn hơn số ở gần vườn. Muốn giải thích nguồn rác, nhóm cần thêm ghi chép về hoạt động tại hai nơi.',
+      notebook: { title: 'Dàn ý báo cáo địa phương', fields: [
+        { label: 'Câu hỏi và phạm vi', hint: 'Nêu mối liên hệ muốn tìm hiểu, nơi và thời gian quan sát.' },
+        { label: 'Dữ kiện và nguồn', hint: 'Ghi số đếm, dấu hiệu hoặc tài liệu em dùng.' },
+        { label: 'Nhận xét và tác động', hint: 'Nêu điều dữ kiện cho thấy và tác động tới thiên nhiên hoặc con người.' },
+        { label: 'Việc làm và cách theo dõi', hint: 'Đề xuất việc vừa sức và dấu hiệu để kiểm tra kết quả.' },
+      ] },
+    },
+  },
+];
+
+export const GRADE_6_VISUALS: Omit<VisualLessonSpec, 'reviewStatus'>[] = entries.map(entry => {
+  const lessonId = entry.lesson === 0 ? 'geo6-mo-dau' : `geo6-b${String(entry.lesson).padStart(2, '0')}`;
+  return {
+    lessonId, grade: 6, kind: entry.kind ?? 'evidence', title: entry.title, lead: entry.lead,
+    sectionIds: entry.sections.map(section => `${lessonId}-sgk-${section}`),
+    syntheticLabel: entry.label ?? 'Tình huống và dữ kiện giả định để luyện tập',
+    updatedAt: '2026-11-13',
+    exercise: entry.exercise,
+  };
+});

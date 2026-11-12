@@ -8,11 +8,9 @@ export function normalizeSearchQuery(text: string): string {
   return text
     .toLowerCase()
     .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\p{M}+/gu, '')
     .replace(/đ/g, 'd')
-    .replace(/Đ/g, 'd')
-    .replace(/[-_.,;]/g, ' ')
-    .replace(/\s+/g, ' ')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim();
 }
 
@@ -425,31 +423,22 @@ export const G01_SEARCH_INDEX: PlaceIndexItem[] = [
  */
 export function searchG01Places(query: string, maxResults = 8): PlaceIndexItem[] {
   const normalized = normalizeSearchQuery(query);
-  if (!normalized || normalized.length < 2) return [];
+  if (normalized.length < 2) return [];
 
   const tokens = normalized.split(' ');
+  const joinedQuery = normalized.replaceAll(' ', '');
 
   return G01_SEARCH_INDEX
     .map((item) => {
-      const targetStr = normalizeSearchQuery(
-        `${item.nameVi} ${item.nameEn} ${item.categoryLabelVi} ${item.continent} ${(item.synonymsVi || []).join(' ')}`
-      );
-
-      // Score matching
-      let score = 0;
-      if (normalizeSearchQuery(item.nameVi).startsWith(normalized)) score += 10;
-      if (normalizeSearchQuery(item.nameEn).startsWith(normalized)) score += 8;
-
-      let allTokensMatch = true;
-      for (const token of tokens) {
-        if (targetStr.includes(token)) {
-          score += 2;
-        } else {
-          allTokensMatch = false;
-        }
+      const names = [item.nameVi, item.nameEn, ...(item.synonymsVi ?? [])].map(normalizeSearchQuery);
+      if (names.some(name => name.replaceAll(' ', '') === joinedQuery)) {
+        return { item, score: 30 };
       }
-
-      return { item, score: allTokensMatch ? score : 0 };
+      if (names.some(name => name.startsWith(normalized))) {
+        return { item, score: 10 };
+      }
+      const searchable = normalizeSearchQuery([...names, item.categoryLabelVi, item.continent].join(' '));
+      return { item, score: tokens.every(token => searchable.includes(token)) ? 1 : 0 };
     })
     .filter((entry) => entry.score > 0)
     .sort((a, b) => b.score - a.score)

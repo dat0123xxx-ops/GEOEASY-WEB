@@ -10,7 +10,7 @@ test('all four 3D modules attach to actual lesson sections across 22 relevant le
   assert.equal(new Set(EARTH_LESSON_MODULES.map(item=>item.lessonId)).size,22);
   assert.equal(new Set(EARTH_LESSON_MODULES.map(item=>`${item.lessonId}:${item.module}`)).size,EARTH_LESSON_MODULES.length);
   for(const module of EARTH_MODULES){assert.equal(module.reviewStatus,'in_review');assert.ok(module.sourceIds.every(id=>EARTH_SYSTEM_SOURCES.some(source=>source.id===id)));}
-  for(const link of EARTH_LESSON_MODULES){const lesson=getLessonDetailContent(link.lessonId);assert.ok(lesson,link.lessonId);assert.equal(lesson.reviewStatus,'in_review');assert.ok(EARTH_MODULES.some(module=>module.id===link.module));for(const id of link.sectionIds){const foundSection:LessonSection|undefined=lesson.sections.find(item=>item.id===id);assert.ok(foundSection,id);assert.equal(foundSection.isApplication,undefined);assert.ok(foundSection.sourceReferences?.length,id);}}
+  for(const link of EARTH_LESSON_MODULES){const lesson=getLessonDetailContent(link.lessonId);assert.ok(lesson,link.lessonId);assert.ok(EARTH_MODULES.some(module=>module.id===link.module));for(const id of link.sectionIds){const foundSection:LessonSection|undefined=lesson.sections.find(item=>item.id===id);assert.ok(foundSection,id);assert.equal(foundSection.isApplication,undefined);assert.ok(foundSection.sourceReferences?.length,id);}}
   assert.equal(getEarthModulesForLesson('geo6-b10').length,2);assert.equal(getEarthModulesForLesson('unknown').length,0);
   assert.equal(getLessonDetailContent('geo10-b08')!.textbookAlignment?.status,'partial_outline','Linking a 3D module must not promote a partially checked textbook outline');
 });

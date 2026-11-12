@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { searchG01Places, normalizeSearchQuery, G01_SEARCH_INDEX } from './g01.searchIndex';
-import { G01_PRESETS, getPresetById, getPresetByLessonId } from './g01.presets';
+import { G01_PRESETS, getPresetById, getPresetByLessonId, resolveG01Preset } from './g01.presets';
 import { G01_LAYERS, ELEVATION_COLOR_SCALE } from './g01.config';
 import { G01_RIVERS_LAKES_GEOJSON, G01_MOUNTAINS_GEOJSON, G01_BOUNDARIES_GEOJSON } from './g01.data';
 
@@ -43,6 +43,14 @@ test('searchG01Places finds places with English names', () => {
   assert.ok(resultsMatch(baikaResults, 'asia-baikal'));
 });
 
+test('G01 search accepts typographic dashes and ranks exact aliases first', () => {
+  assert.equal(searchG01Places('Hồ Vích–to–ri–a')[0]?.id, 'africa-lake-victoria');
+  assert.equal(searchG01Places('Hi‑ma‑lay‑a')[0]?.id, 'asia-himalayas');
+  assert.equal(searchG01Places('Nile')[0]?.id, 'africa-nile');
+  assert.equal(searchG01Places('Yangtze')[0]?.id, 'asia-yangtze');
+  assert.deepEqual(searchG01Places('… —'), []);
+});
+
 function resultsMatch(list: any[], id: string) {
   return list.some((item) => item.id === id);
 }
@@ -69,6 +77,16 @@ test('G01 presets are configured with valid coordinates and lesson links', () =>
   assert.equal(getPresetByLessonId('geo7-b01')?.id, 'europe-physical');
   assert.equal(getPresetByLessonId('geo7-b05')?.id, 'asia-physical');
   assert.equal(getPresetByLessonId('geo7-b09')?.id, 'africa-physical');
+});
+
+test('G01 URL preset can override the return lesson, including reset and history', () => {
+  assert.equal(resolveG01Preset(null, 'geo7-b01', 'geo7-b01').id, 'europe-physical');
+  assert.equal(resolveG01Preset(null, 'geo7-b05', 'geo7-b05').id, 'asia-physical');
+  assert.equal(resolveG01Preset(null, 'geo7-b09', 'geo7-b09').id, 'africa-physical');
+  assert.equal(resolveG01Preset('africa-physical', null, 'geo7-b05').id, 'africa-physical');
+  assert.equal(resolveG01Preset('global-overview', null, 'geo7-b05').id, 'global-overview');
+  assert.equal(resolveG01Preset('unknown', 'unknown', 'geo7-b05').id, 'asia-physical');
+  assert.equal(resolveG01Preset('__proto__', 'constructor', null).id, 'global-overview');
 });
 
 test('G01 layers include all 4 required layers with attribution', () => {
