@@ -1,17 +1,18 @@
 {
   "date": "2026-11-13",
   "timezone": "Asia/Bangkok",
-  "update": "U05",
-  "siteVersion": 14,
+  "update": "U06",
+  "siteVersion": 15,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_106cb4d1729c81918717c7576e956bb8",
-  "deploymentId": "appgdep_6af6d7b7a1748191b0f41c06dfb69272",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_1afbfec9d9488191b3488fa6b55bfa5f",
+  "deploymentId": "appgdep_6af70f5bb7b08191be02944c7671dcd8",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "5dac0da73c29294eaa35fc4e511fac5765757a23",
-  "archiveSha256": "5c89cac5e098a3254834a7bc59cdb90f3b346882a33d0ce2e30007646e46db16",
-  "siteArchiveContentHash": "sha256:00b26702811c847f6e65ce8efd44e0ff71d93000f3766fea37431cffff324f41",
+  "sourceCommit": "57cf921fcb7d216ab725018f58c41059f37ef099",
+  "archiveSha256": "a210f55fb2d4839f036e6d6fb5344ca69b538904e630d0bacf758d688db9e936",
+  "siteArchiveContentHash": "sha256:289a3271383e137ca935af67334b4b859aa97025b8b0d149868a2c78aebdb846",
   "includes": [
+    "U06 grade 6 lessons 12, 16, 17, 18 content review",
     "U05 grade 6 lessons 7–10 content review",
     "U04 lesson layout and reading outline",
     "U03 homepage and class navigation",
@@ -22,7 +23,7 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 130,
+      "passed": 134,
       "failed": 0,
       "skipped": 0
     },
@@ -35,14 +36,15 @@
     },
     "reviewedQuestions": 7,
     "reviewedCaseStudies": 1,
-    "newSourceRecords": 4,
+    "newSourceRecords": 5,
     "textbookPageImagesRead": [
-      118,
-      123,
-      125,
-      126,
-      129,
-      130
+      133,
+      134,
+      146,
+      148,
+      151,
+      153,
+      154
     ],
     "questionOptionsAndCorrectAnswers": "unchanged",
     "caseAnswers": "unchanged",
@@ -63,6 +65,6 @@
     "provisionalLessons": 177,
     "inReviewLessons": 19
   },
-  "nextDevelopmentUpdate": "U06",
-  "notes": "Release bookkeeping committed after the source commit is documentation only; do not substitute that bookkeeping commit for this published source SHA. Static React checks use feedback stubs and do not execute browser effects. Source evidence records unavailable USGS full texts and the accessible primary references used instead."
+  "nextDevelopmentUpdate": "U07",
+  "notes": "Release bookkeeping committed after the source commit is documentation only; do not substitute that bookkeeping commit for this published source SHA. Static React checks use feedback stubs and do not execute browser effects. Existing chart samples, algorithms and correct answer IDs are unchanged."
 }

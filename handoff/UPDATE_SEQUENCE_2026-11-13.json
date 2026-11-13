@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U06",
-  "releaseLane": "U01–U05 đã có trong Site v14, nguồn 5dac0da73c29294eaa35fc4e511fac5765757a23; còn nghiệm thu trình duyệt và học thuật.",
+  "nextDevelopmentUpdate": "U07",
+  "releaseLane": "U01–U06 đã có trong Site v15, nguồn 57cf921fcb7d216ab725018f58c41059f37ef099; còn nghiệm thu trình duyệt và học thuật.",
   "updates": [
     {
       "id": "U01",
@@ -80,8 +80,10 @@
         "geo6-b17",
         "geo6-b18"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v15: rà soát lớp 6 Bài 12, 16, 17, 18; 7 câu, 1 cụm đúng–sai, ghi chú 4 minh họa; thêm 5 nguồn. Giữ phương án/đáp án, mã, phạm vi đề, baseline và thuật toán biểu đồ. Typecheck, 134 kiểm thử, build và 8 trạng thái render tĩnh đạt; còn nghiệm thu trình duyệt và giáo viên duyệt.",
+      "status": "published_pending_browser_and_academic_review",
+      "siteVersion": 15,
+      "sourceCommit": "57cf921fcb7d216ab725018f58c41059f37ef099"
     },
     {
       "id": "U07",
