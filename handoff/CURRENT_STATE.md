@@ -2,7 +2,7 @@
 
 ## U07 — Chuyển động nhẹ và phản hồi thao tác
 
-Đã hoàn thiện mã, typecheck, 142 kiểm thử, build và 17 mẫu React/HTML tĩnh đạt. Đang chuẩn bị phát hành lên Site hiện có; chưa xác nhận phiên bản mới. Còn nghiệm thu trình duyệt vì môi trường thiếu công cụ được hỗ trợ. Xem `U07_MOTION_FEEDBACK_2026-11-13.md`. Sau khi phát hành, tiếp tục U08 lớp 6 Bài 20, 21, 23, 24.
+Đã phát hành U07 thành Site phiên bản 16, nguồn `52a5f807574cbee93ceb565a642216758237a25a`, giữ quyền riêng cho chủ sở hữu. Hiệu ứng ngắn, mở/đóng native có nâng cấp theo trình duyệt, giảm chuyển động tương thích lựa chọn cũ/thiết bị và thông báo 6 giây có tạm dừng khi đọc. Typecheck, 142 kiểm thử, build và 17 mẫu React/HTML tĩnh đạt. Sites trả `succeeded`; đã đọc lại số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Nội dung, baseline, tuyến, dữ liệu tiến độ, Atlat và Earth Viewer giữ nguyên. Xem `LATEST_RELEASE.json` và `U07_MOTION_FEEDBACK_2026-11-13.md`. Tiếp theo U08: rà soát lớp 6 Bài 20, 21, 23, 24.
 
 ## U06 — Rà soát lớp 6, Bài 12, 16, 17, 18
 

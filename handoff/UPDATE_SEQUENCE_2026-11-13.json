@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U07",
-  "releaseLane": "U01–U06 đã có trong Site v15, nguồn 57cf921fcb7d216ab725018f58c41059f37ef099; còn nghiệm thu trình duyệt và học thuật.",
+  "nextDevelopmentUpdate": "U08",
+  "releaseLane": "U01–U07 đã có trong Site v16, nguồn 52a5f807574cbee93ceb565a642216758237a25a; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -91,8 +91,10 @@
       "kind": "animation",
       "title": "Phản hồi nút, hover/focus, mở/đóng bảng và chuyển cảnh nhẹ; hỗ trợ giảm chuyển động",
       "lessonIds": [],
-      "note": "Đã hoàn thiện hiệu ứng ngắn, phản hồi con trỏ, thông báo có tạm dừng và ưu tiên giảm chuyển động. Typecheck, 142 kiểm thử, build và 17 mẫu render tĩnh đạt; chuẩn bị phát hành, chưa nghiệm thu trình duyệt.",
-      "status": "implemented_pending_publication"
+      "note": "Đã phát hành Site v16: hiệu ứng ngắn, native disclosures có nâng cấp, thông báo có tạm dừng và ưu tiên giảm chuyển động đã lưu/thiết bị. Typecheck, 142 kiểm thử, build và 17 mẫu React/HTML tĩnh đạt; chưa nghiệm thu trình duyệt. Giữ nội dung, tiến độ, Atlat và Earth Viewer.",
+      "status": "published_pending_browser_review",
+      "siteVersion": 16,
+      "sourceCommit": "52a5f807574cbee93ceb565a642216758237a25a"
     },
     {
       "id": "U08",
@@ -896,9 +898,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 15,
-    "sourceCommit": "57cf921fcb7d216ab725018f58c41059f37ef099",
-    "deploymentId": "appgdep_6af70f5bb7b08191be02944c7671dcd8",
+    "siteVersion": 16,
+    "sourceCommit": "52a5f807574cbee93ceb565a642216758237a25a",
+    "deploymentId": "appgdep_6af71418091c8191a58470ee20f90e83",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }

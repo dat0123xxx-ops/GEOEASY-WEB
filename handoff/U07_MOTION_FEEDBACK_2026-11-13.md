@@ -1,6 +1,12 @@
 # GEOEASY U07 — Chuyển động nhẹ và phản hồi thao tác
 
-Ngày 13/11/2026, Asia/Bangkok. Nhánh `codex/u07-motion-feedback`, tiếp nối U06 ở Site v15, nguồn `57cf921fcb7d216ab725018f58c41059f37ef099` và commit hồ sơ `7717b92`. Đã hoàn thiện mã và kiểm tra; đang chuẩn bị phát hành lên cùng Site riêng của chủ sở hữu. Chưa ghi số phiên bản mới khi Sites chưa xác nhận.
+Ngày 13/11/2026, Asia/Bangkok. Nhánh `codex/u07-motion-feedback`, tiếp nối U06 ở Site v15, nguồn `57cf921fcb7d216ab725018f58c41059f37ef099` và commit hồ sơ `7717b92`. Đã phát hành U07 thành Site phiên bản 16, nguồn `52a5f807574cbee93ceb565a642216758237a25a`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af71418091c8191a58470ee20f90e83`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a0972c95a9e88191bcf37ede4aebf9bd`. Đã đọc lại saved version, đối chiếu số 16 và SHA nguồn chính xác. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Có thể cần Continue with ChatGPT để mở Site riêng.
+
+Mã nguồn đã được đẩy lên main của cùng kho Sites; xác nhận remote HEAD `52a5f807574cbee93ceb565a642216758237a25a` và Git sạch trước phát hành. Bản dựng/archive từ cùng nguồn có raw SHA-256 `1a3dab2a289fc07ae161892d6e75c4729349db36309852fe1e5957f04be8b507`; hash do Sites lưu là `sha256:f3e6a0c63ca499e25ae921a4ab5436c4bd1ce6dcfce7935906c73891ca3d4269`. Thông tin xác thực chỉ truyền qua stdin ẩn/bộ nhớ, không lưu vào mã nguồn. Commit hồ sơ sau phát hành chỉ chứa tài liệu, không dùng thay SHA nguồn ứng dụng. Triển khai thành công không thay nghiệm thu trình duyệt.
 
 ## Thay đổi
 
