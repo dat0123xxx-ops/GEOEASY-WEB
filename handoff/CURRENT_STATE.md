@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## Bản sửa cục bộ tiếp nối: lớp 7, Bài 1–4
+
+Đã khôi phục nguồn và sửa cụm châu Âu trên nhánh `codex/grade7-europe-01`. Typecheck, 117 kiểm thử và build đạt. Bản sửa có 40 bài với minh họa; 177 bài tạm duyệt nội bộ và 19 bài chờ duyệt. Ngân hàng vẫn có 340 câu và 56 cụm đúng–sai. Chưa phát hành lên Sites do kết nối nguồn trả HTTP 400; web trực tuyến vẫn v10. Chưa nghiệm thu tương tác bằng trình duyệt.
+
+Xem `GRADE7_EUROPE_2026-11-13.md` để biết nguồn đã đọc, thay đổi, kiểm tra và bước tiếp. Các bảng, bằng chứng và thông tin phiên bản ở phần còn lại dưới đây giữ nguyên mốc bàn giao v10 để đối chiếu lịch sử.
+
 Mã nguồn bàn giao được lấy từ repository của Site GEOEASY đang chạy. Commit ứng dụng là `ffc0bb0546a0b3d872c18e8bad323f7624788b83`, tương ứng Site phiên bản 10. Tên v9 trong các bản xuất trước là tên mốc dự án.
 
 Site có quyền truy cập riêng cho chủ sở hữu. Trang truy cập hiện yêu cầu Continue with ChatGPT. [Website GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/)

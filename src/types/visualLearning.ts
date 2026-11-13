@@ -1,7 +1,7 @@
 import { GradeNumber } from './index';
 export type VisualLessonKind =
   | 'coordinates' | 'map_orientation' | 'map_scale' | 'map_legend' | 'memory_map'
-  | 'europe' | 'climate' | 'density' | 'map_methods' | 'production_chain' | 'sector_shares'
+  | 'europe' | 'europe_study' | 'climate' | 'density' | 'map_methods' | 'production_chain' | 'sector_shares'
   | 'evidence' | 'solar_system' | 'earth_rotation' | 'earth_orbit' | 'field_compass' | 'relief_profile';
 
 export interface VisualExercise {

@@ -1,0 +1,21 @@
+@layer components {
+  .ge-europe-study { display: grid; gap: 14px; min-width: 0; }
+  .ge-europe-scenarios { flex-wrap: wrap; }
+  .ge-europe-scenarios button { min-height: 44px; text-align: start; }
+  .ge-europe-source { font-size: 12px; line-height: 1.7; color: var(--color-muted); overflow-wrap: anywhere; }
+  .ge-europe-chart { display: grid; gap: 10px; min-width: 0; padding: 16px; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-surface); }
+  .ge-europe-chart figcaption { font-size: 14px; font-weight: 700; color: var(--color-heading); }
+  .ge-europe-chart p { font-size: 12px; color: var(--color-muted); }
+  .ge-europe-chart dl { display: grid; gap: 12px; }
+  .ge-europe-chart dl > div { display: grid; grid-template-columns: minmax(70px, 95px) minmax(0, 1fr); gap: 10px; align-items: center; }
+  .ge-europe-chart dt { font-size: 13px; color: var(--color-heading); }
+  .ge-europe-chart dd { display: grid; grid-template-columns: minmax(20px, 1fr) minmax(96px, auto); gap: 10px; align-items: center; min-width: 0; }
+  .ge-europe-chart strong { font-size: 12px; color: var(--color-heading); font-variant-numeric: tabular-nums; }
+  .ge-europe-bar-track { display: block; height: 16px; border-radius: 4px; background: var(--ge-tint); }
+  .ge-europe-bar-track > span { display: block; height: 100%; border-radius: inherit; background: var(--ge-teal); }
+  @media (max-width: 420px) {
+    .ge-europe-chart { padding: 12px; }
+    .ge-europe-chart dl > div { grid-template-columns: 1fr; gap: 5px; }
+    .ge-europe-scenarios button { flex: 1 1 130px; }
+  }
+}

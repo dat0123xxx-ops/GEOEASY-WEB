@@ -7,6 +7,7 @@ import {MapLegendVisual,MemoryMapVisual} from './MapReadingVisuals';
 import {EarthOrbitVisual,EarthRotationVisual,SolarSystemVisual} from './EarthStudyVisuals';
 import {FieldCompassVisual,ReliefProfileVisual} from './FieldStudyVisuals';
 import {Grade6StudyExercise} from './Grade6StudyExercise';
+import {EuropeStudyVisual} from './EuropeStudyVisual';
 import {ClimateVisual,DensityVisual} from './NumericVisuals';
 import {EuropeVisual,MapMethodsVisual,ProductionChainVisual,SectorSharesVisual} from './ConceptVisuals';
 import {useFeedback} from '../../../components/ui/InteractionFeedback';
@@ -25,7 +26,9 @@ export function LessonVisualLearning({lesson,onNavigateTo}:{lesson:LessonDetailC
     <p className="ge-visual-lead">{spec.lead}</p>
     {spec.syntheticLabel&&<p className="ge-visual-data-label">{spec.syntheticLabel}</p>}
     <div className="ge-visual-content" key={`${lesson.lessonId}-${reset}`}>
-      {spec.kind==='coordinates'&&<CoordinateVisual/>}{spec.kind==='europe'&&<EuropeVisual lesson={lesson}/>}
+      {spec.kind==='coordinates'&&<CoordinateVisual/>}
+      {spec.kind==='europe'&&<><EuropeVisual lesson={lesson}/><EuropeStudyVisual lessonId={lesson.lessonId}/></>}
+      {spec.kind==='europe_study'&&<EuropeStudyVisual lessonId={lesson.lessonId}/>}
       {spec.kind==='climate'&&<ClimateVisual practice={spec.grade===6}/>}
       {spec.kind==='density'&&<DensityVisual showSettlementNote={spec.grade!==6}/>}
       {spec.kind==='map_methods'&&<MapMethodsVisual lesson={lesson}/>}{spec.kind==='production_chain'&&<ProductionChainVisual/>}{spec.kind==='sector_shares'&&<SectorSharesVisual/>}

@@ -10,6 +10,8 @@ Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại l
 
 ## 2. Lớp 7, gồm 21 mục hiện có
 
+Cập nhật tiếp nối ngày 13/11: Bài 1–4 đã có bản sửa cục bộ, 12 tình huống thực hành và build đạt; chưa phát hành, chưa nghiệm thu học thuật hoặc trình duyệt. Hoàn tất kết nối nguồn và nghiệm thu theo `GRADE7_EUROPE_2026-11-13.md` trước khi chuyển sang cụm tiếp theo.
+
 Đợt đầu nên bắt đầu với Bài 1–4 về châu Âu. Đối chiếu SGK học sinh, hoàn thiện lời văn và minh họa có dữ kiện. Bài 1 đã có minh họa mối liên hệ tự nhiên và liên kết Atlat.
 
 Sau đó thực hiện lần lượt Bài 5–8 về châu Á, Bài 9–12 về châu Phi, Bài 13–17 về châu Mĩ, Bài 18–19 và hai chủ đề chung.

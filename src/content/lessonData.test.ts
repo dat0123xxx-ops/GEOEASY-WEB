@@ -36,13 +36,15 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
     for(const scope of bank.examScopes){assert.ok(scope.lessonIds.length>0);assert.ok(scope.note.length>30);assert.ok(scope.lessonIds.every(id=>catalog.some(l=>l.id===id)));}
   });
 }
-test('all 196 items remain authored and only revised grade 6 text returns to review', () => {
+test('all 196 items remain authored and revised grade 6 and Europe text returns to review', () => {
   const lessons = getAllLessons().map(item => getLessonDetailContent(item.id)!);
   assert.equal(lessons.length, 196);
   assert.equal(new Set(lessons.map(lesson => lesson.lessonId)).size, 196);
-  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 181);
+  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 177);
+  const europe = new Set(['geo7-b01', 'geo7-b02', 'geo7-b03', 'geo7-b04']);
+  assert.deepEqual(lessons.filter(lesson => lesson.grade === 7 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...europe]);
   assert.ok(lessons.filter(lesson => lesson.reviewStatus !== 'provisional')
-    .every(lesson => lesson.grade === 6 && lesson.reviewStatus === 'in_review'));
+    .every(lesson => (lesson.grade === 6 || europe.has(lesson.lessonId)) && lesson.reviewStatus === 'in_review'));
 });
 test('temporary approval matches the recorded lesson revision', () => {
   const original = GRADE_LEARNING_CONTENT[6].lessons[0];
