@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất: U04 đã phát hành thành Site v13, có bố cục trang bài học và mục lục mới; tiếp tục giữ U02/U03 và sửa Bài 1–4 lớp 7. Xem `LATEST_RELEASE.json` và lịch cập nhật nhỏ ở `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U05, rà soát nội dung lớp 6 Bài 7–10; còn nghiệm thu trình duyệt và học thuật theo từng đợt. Các ghi chú chưa phát hành của cụm châu Âu ở hồ sơ trước là lịch sử.
+Mốc mới nhất: U05 đã phát hành thành Site v14, có bản rà soát lớp 6 Bài 7–10; tiếp tục giữ U02–U04 và sửa Bài 1–4 lớp 7. Xem `LATEST_RELEASE.json` và lịch cập nhật nhỏ ở `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U06, rà soát lớp 6 Bài 12, 16, 17, 18; còn nghiệm thu trình duyệt và học thuật theo từng đợt. Các ghi chú chưa phát hành của cụm châu Âu ở hồ sơ trước là lịch sử.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

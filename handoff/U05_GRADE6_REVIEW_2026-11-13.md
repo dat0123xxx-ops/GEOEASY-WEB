@@ -1,6 +1,14 @@
 # GEOEASY U05 — Rà soát lớp 6, Bài 7–10
 
-Ngày: 13/11/2026, Asia/Bangkok. Nhánh: `codex/u05-grade6-review-01`, tiếp nối U04 ở Site v13 và commit hồ sơ `17fc19a`. Bản dựng đã kiểm tra; kết quả phát hành sẽ được ghi sau khi Sites xác nhận.
+Ngày: 13/11/2026, Asia/Bangkok. Nhánh: `codex/u05-grade6-review-01`, tiếp nối U04 ở Site v13 và commit hồ sơ `17fc19a`. Đã phát hành U05 thành Site phiên bản 14, nguồn `5dac0da73c29294eaa35fc4e511fac5765757a23`.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af6d7b7a1748191b0f41c06dfb69272`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_106cb4d1729c81918717c7576e956bb8`. Đã đọc lại saved version: số 14 và SHA nguồn khớp chính xác. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu; có thể cần Continue with ChatGPT.
+
+Archive cục bộ từ cùng mã ứng dụng đã build có SHA-256 `5c89cac5e098a3254834a7bc59cdb90f3b346882a33d0ce2e30007646e46db16`. Hash lưu trữ do Sites trả là `sha256:00b26702811c847f6e65ce8efd44e0ff71d93000f3766fea37431cffff324f41`. Đã kiểm tra mốc main v13 là tổ tiên, Git sạch và remote HEAD khớp SHA nguồn sau khi đẩy. Thông tin xác thực mới chỉ truyền stdin ẩn/bộ nhớ tiến trình, không ghi vào mã nguồn hoặc tài liệu.
+
+Commit cập nhật hồ sơ sau phát hành chỉ chứa tài liệu, không dùng thay SHA nguồn ở trên. Thành công triển khai chưa xác nhận nghiệm thu trình duyệt hoặc duyệt học thuật.
 
 ## Phạm vi và thay đổi
 

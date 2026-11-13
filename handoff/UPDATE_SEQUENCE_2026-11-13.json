@@ -1,12 +1,12 @@
 {
   "date": "2026-11-13",
-  "timezone": "Asia/Saigon",
+  "timezone": "Asia/Bangkok",
   "status": "implementation_in_progress",
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U05",
-  "releaseLane": "U01–U04 đã có trong Site v13, nguồn 3bb5eeeb9ea80639a67fd16a30b0f263832b6ca2; còn nghiệm thu trình duyệt và học thuật.",
+  "nextDevelopmentUpdate": "U06",
+  "releaseLane": "U01–U05 đã có trong Site v14, nguồn 5dac0da73c29294eaa35fc4e511fac5765757a23; còn nghiệm thu trình duyệt và học thuật.",
   "updates": [
     {
       "id": "U01",
@@ -64,8 +64,10 @@
         "geo6-b09",
         "geo6-b10"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v14: rà soát lớp 6 Bài 7–10, 7 câu, 1 cụm đúng–sai và các ghi chú mô hình; thêm 4 nguồn đối chiếu. Giữ phương án/đáp án, mã, phạm vi đề và baseline. Typecheck, 130 kiểm thử, build và 8 trạng thái render tĩnh đạt; còn nghiệm thu trình duyệt và giáo viên duyệt.",
+      "status": "published_pending_browser_and_academic_review",
+      "siteVersion": 14,
+      "sourceCommit": "5dac0da73c29294eaa35fc4e511fac5765757a23"
     },
     {
       "id": "U06",
