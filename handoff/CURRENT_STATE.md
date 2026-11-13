@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U02 — Nền giao diện dùng chung
+
+Đã hoàn thành bản ứng viên U02 trên nhánh `codex/u02-ui-foundation`: bảng màu sáng/tối, kiểu chữ, khoảng cách, bo góc, thẻ và nút dùng chung. Typecheck, 117 kiểm thử và build đạt; 52 cặp tương phản đạt và 14 mẫu thành phần render React tĩnh thành công. Nội dung các bài không đổi trong đợt này. Kết nối Git Sites mới đã đọc nguồn thành công; đang chuẩn bị đồng bộ/phát hành. Chưa nghiệm thu bằng trình duyệt. Xem `U02_UI_FOUNDATION_2026-11-13.md`.
+
 ## Bản sửa cục bộ tiếp nối: lớp 7, Bài 1–4
 
 Đã khôi phục nguồn và sửa cụm châu Âu trên nhánh `codex/grade7-europe-01`. Typecheck, 117 kiểm thử và build đạt. Bản sửa có 40 bài với minh họa; 177 bài tạm duyệt nội bộ và 19 bài chờ duyệt. Ngân hàng vẫn có 340 câu và 56 cụm đúng–sai. Chưa phát hành lên Sites do kết nối nguồn trả HTTP 400; web trực tuyến vẫn v10. Chưa nghiệm thu tương tác bằng trình duyệt.

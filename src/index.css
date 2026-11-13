@@ -1,46 +1,18 @@
 @import "tailwindcss";
+@import "./styles/theme.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
-  :root {
-    --color-bg: #F9FBFA;
-    --color-surface: #FFFFFF;
-    --color-heading: #3B5374;
-    --color-text: #17202B;
-    --color-muted: #607284;
-    --color-primary: #367EC7;
-    --color-primary-hover: #2968aa;
-    --color-accent-lime: #B8FF70;
-    --color-accent-lime-muted: #95df4a;
-    --color-mist: #EAF6F1;
-    --color-pale-blue: #E0F0F6;
-    --color-border: #DDE6EA;
-    --color-surface-hover: #F2F7F9;
-  }
-
-  .dark {
-    --color-bg: #0C1F31;
-    --color-surface: #152E45;
-    --color-heading: #E9F4FC;
-    --color-text: #E4EEF6;
-    --color-muted: #B1C6D6;
-    --color-primary: #79B9F2;
-    --color-primary-hover: #99ccf6;
-    --color-accent-lime: #B8FF70;
-    --color-accent-lime-muted: #95df4a;
-    --color-mist: #16364a;
-    --color-pale-blue: #1c3d5a;
-    --color-border: #315066;
-    --color-surface-hover: #1b3954;
-  }
 
   * {
     border-color: var(--color-border);
   }
 
   body {
-    font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-family: var(--ge-font-family);
+    font-size: var(--ge-text-body);
+    line-height: var(--ge-line-body);
     background-color: var(--color-bg);
     color: var(--color-text);
     min-height: 100vh;
@@ -51,8 +23,8 @@
 
   /* Accessible focus indicators */
   :focus-visible {
-    outline: 2px solid var(--color-primary);
-    outline-offset: 2px;
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
   }
 }
 
@@ -106,26 +78,6 @@
    GEOEASY FROSTED GLASS 1.0 PILOT STYLES (Light & Dark, Fallback resilient)
    ========================================================================== */
 
-:root {
-  --ge-glass-bg: rgba(255, 255, 255, 0.86);
-  --ge-glass-bg-hover: rgba(255, 255, 255, 0.94);
-  --ge-glass-border: rgba(255, 255, 255, 0.95);
-  --ge-glass-border-muted: rgba(221, 230, 234, 0.75);
-  --ge-glass-shadow: 0 4px 20px -2px rgba(59, 83, 116, 0.06), 0 2px 6px -1px rgba(59, 83, 116, 0.03);
-  --ge-glass-shadow-hover: 0 12px 30px -4px rgba(59, 83, 116, 0.10), 0 4px 10px -2px rgba(59, 83, 116, 0.05);
-  --ge-glass-fallback-bg: #FFFFFF;
-}
-
-.dark {
-  --ge-glass-bg: rgba(18, 38, 58, 0.84);
-  --ge-glass-bg-hover: rgba(23, 48, 73, 0.92);
-  --ge-glass-border: rgba(255, 255, 255, 0.12);
-  --ge-glass-border-muted: rgba(49, 80, 102, 0.7);
-  --ge-glass-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.35);
-  --ge-glass-shadow-hover: 0 12px 30px -4px rgba(0, 0, 0, 0.45);
-  --ge-glass-fallback-bg: #152E45;
-}
-
 /* Frosted Header */
 .ge-frosted-header {
   background-color: var(--ge-glass-fallback-bg);
@@ -135,8 +87,8 @@
 @supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
   .ge-frosted-header {
     background-color: var(--ge-glass-bg);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(var(--ge-glass-blur));
+    -webkit-backdrop-filter: blur(var(--ge-glass-blur));
     border-bottom: 1px solid var(--ge-glass-border-muted);
   }
 }
@@ -146,13 +98,14 @@
   background-color: var(--ge-glass-fallback-bg);
   border: 1px solid var(--ge-glass-border-muted);
   box-shadow: var(--ge-glass-shadow);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  border-radius: var(--ge-radius-card);
+  transition: background-color .2s, border-color .2s, box-shadow .2s;
 }
 @supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
   .ge-frosted-card {
     background-color: var(--ge-glass-bg);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(var(--ge-glass-blur));
+    -webkit-backdrop-filter: blur(var(--ge-glass-blur));
     border-color: var(--ge-glass-border);
   }
   .ge-frosted-card:hover {
@@ -170,8 +123,8 @@
 @supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
   .ge-frosted-panel {
     background-color: var(--ge-glass-bg);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(var(--ge-glass-blur));
+    -webkit-backdrop-filter: blur(var(--ge-glass-blur));
     border-color: var(--ge-glass-border);
   }
 }
@@ -184,40 +137,32 @@
 @supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
   .ge-frosted-pill {
     background-color: var(--ge-glass-bg);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(var(--ge-glass-blur));
+    -webkit-backdrop-filter: blur(var(--ge-glass-blur));
     border-color: var(--ge-glass-border);
   }
 }
 
-
-
 /* GEOEASY 1.2: motion, interaction feedback and visual learning entry points. */
 @layer components {
-  :root {
-    --ge-ease: cubic-bezier(.2, .75, .25, 1);
-    --ge-ink: #243f50;
-    --ge-teal: #22665f;
-    --ge-tint: #e8f1ee;
-  }
-  .dark { --ge-ink: #e9f4fc; --ge-teal: #91d5be; --ge-tint: #193e40; }
+
   button, a { -webkit-tap-highlight-color: transparent; }
   button:not(:disabled), a[href] { cursor: pointer; touch-action: manipulation; }
   button:disabled { cursor: not-allowed; }
   :where(button, a):not(.leaflet-container *):not(:disabled) { transition: scale 180ms var(--ge-ease), background-color 180ms, color 180ms, border-color 180ms, box-shadow 180ms; }
   :where(button, a):not(.leaflet-container *):not(:disabled):active { scale: .97; }
-  :focus-visible { outline: 3px solid var(--color-primary); outline-offset: 4px; }
+  :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
   [id] { scroll-margin-top: 108px; }
-  .ge-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 11px 18px; border-radius: 999px; font-weight: 600; text-decoration: none; }
-  .ge-button-primary { background: var(--ge-teal); color: #fff; border: 1px solid transparent; box-shadow: 0 5px 14px -7px #22665f90; }
-  .dark .ge-button-primary { color: #102e35; }
-  .ge-button-primary:hover { box-shadow: 0 9px 22px -8px #22665f70; filter: brightness(1.08); }
+  .ge-button { display: inline-flex; align-items: center; justify-content: center; gap: var(--ge-space-2); min-height: var(--ge-touch-target); padding: 11px 20px; border: 1px solid transparent; border-radius: var(--ge-radius-pill); font-size: var(--ge-text-small); line-height: 1.5; font-weight: 600; text-decoration: none; }
+  .ge-button-primary { background: var(--color-action); color: var(--color-on-action); box-shadow: var(--ge-glass-shadow); }
+  .ge-button-primary:not(:disabled):not([aria-disabled="true"]):hover { background: var(--color-action-hover); box-shadow: var(--ge-glass-shadow-hover); }
   .ge-button svg { transition: transform 220ms var(--ge-ease); }
   .ge-button:hover svg:last-child { transform: translate(2px, -2px); }
   .ge-button-quiet { color: var(--ge-ink); border: 1px solid var(--color-border); background: var(--ge-glass-bg); }
-  .ge-button-quiet:hover { background: var(--ge-tint); }
-  .ge-button-large { min-height: 54px; padding: 15px 23px; font-size: 14px; }
-  .ge-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex: 0 0 auto; border: 1px solid transparent; border-radius: 50%; color: var(--color-heading); }
+  .ge-button-quiet:not(:disabled):not([aria-disabled="true"]):hover { background: var(--color-surface-hover); border-color: var(--color-control-border); }
+  .ge-button:disabled, .ge-button[aria-disabled="true"] { opacity: .55; box-shadow: none; }
+  .ge-button-large { min-height: 52px; padding: 14px 24px; font-size: var(--ge-text-body); }
+  .ge-icon-button { display: inline-flex; align-items: center; justify-content: center; width: var(--ge-touch-target); height: var(--ge-touch-target); flex: 0 0 auto; border: 1px solid transparent; border-radius: 50%; color: var(--color-heading); }
   .ge-icon-button:hover, .ge-control-selected { background: var(--ge-tint); border-color: var(--color-border); color: var(--ge-teal); }
   .ge-theme-icon { display: flex; animation: ge-icon-enter 260ms var(--ge-ease) both; }
   .ge-header { transition: background-color 200ms, border-color 200ms; }
@@ -232,7 +177,7 @@
   .ge-mobile-link { display: flex; align-items: center; justify-content: space-between; padding: 14px 17px; border-radius: 14px; color: var(--color-muted); font-size: 14px; }
   .ge-mobile-link:hover, .ge-mobile-link-active { color: var(--ge-teal); background: var(--ge-tint); }
   .ge-mobile-link-active { font-weight: 600; }
-  .ge-skip-link { position: fixed; top: 10px; left: 16px; z-index: 100; padding: 12px 20px; border-radius: 12px; background: var(--ge-teal); color: var(--color-surface); transform: translateY(-150%); }
+  .ge-skip-link { position: fixed; top: 10px; left: 16px; z-index: 100; padding: 12px 20px; border-radius: 12px; background: var(--color-action); color: var(--color-on-action); transform: translateY(-150%); }
   .ge-skip-link:focus { transform: translateY(0); }
   .ge-page-enter { animation: ge-page-enter 320ms var(--ge-ease) both; }
   .ge-reveal-visible { animation: ge-reveal 560ms var(--ge-ease) var(--ge-reveal-delay, 0ms) both; }
@@ -266,10 +211,10 @@
   .ge-home-levels { background: color-mix(in srgb, var(--ge-tint) 25%, transparent); border-color: var(--color-border); }
   .ge-section-heading { color: var(--ge-ink); font-size: clamp(26px, 3vw, 36px); line-height: 1.25; letter-spacing: -.035em; font-weight: 600; }
   .ge-section-number { display: inline-flex; width: 24px; height: 24px; align-items: center; justify-content: center; border: 1px solid var(--color-border); border-radius: 7px; font-size: 9px; letter-spacing: 0; }
-  .ge-section-description { color: var(--color-muted); font-size: 13px; line-height: 1.85; }
-  .ge-curriculum-note { display: flex; align-items: flex-start; justify-content: center; gap: 8px; color: var(--color-muted); font-size: 11px; line-height: 1.7; }
+  .ge-section-description { color: var(--color-muted); font-size: var(--ge-text-small); line-height: 1.85; }
+  .ge-curriculum-note { display: flex; align-items: flex-start; justify-content: center; gap: 8px; color: var(--color-muted); font-size: var(--ge-text-caption); line-height: 1.7; }
   .ge-curriculum-note > svg { flex-shrink: 0; margin-top: 2px; }
-  .ge-level-card { border-radius: 22px; border-color: var(--color-border); position: relative; transition: transform 250ms var(--ge-ease), box-shadow 250ms, border-color 250ms; }
+  .ge-level-card { border-radius: var(--ge-radius-card); border-color: var(--color-border); position: relative; transition: transform 250ms var(--ge-ease), box-shadow 250ms, border-color 250ms; }
   .ge-level-card::before { content: ''; position: absolute; left: 28px; right: 28px; top: 0; height: 2px; background: linear-gradient(90deg, var(--ge-teal), transparent); opacity: .35; }
   .ge-grade-chip { min-height: 44px; }
   .ge-grade-chip:hover { transform: translateY(-3px); }
@@ -419,7 +364,7 @@
 @layer components {
   .ge-stretched-link::after { content: ''; position: absolute; inset: 0; border-radius: 16px; }
   .ge-stretched-link:focus-visible { outline: none; }
-  .ge-stretched-link:focus-visible::after { outline: 3px solid var(--color-primary); outline-offset: 3px; }
+  .ge-stretched-link:focus-visible::after { outline: 3px solid var(--color-focus); outline-offset: 3px; }
   .ge-stretched-link { min-height: 32px; }
 }
 

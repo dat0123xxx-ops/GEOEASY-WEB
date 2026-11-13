@@ -11,23 +11,23 @@ export const GradeNoticeBanner: React.FC<GradeNoticeBannerProps> = ({ notice, cl
   return (
     <div
       role="alert"
-      className={`p-5 sm:p-6 rounded-2xl bg-[#EBF5FB] dark:bg-[#122B42] border border-[#B9DCF4] dark:border-[#225078] shadow-[0_4px_20px_rgba(54,126,199,0.08)] ${className}`}
+      className={`p-5 sm:p-6 rounded-[var(--ge-radius-panel)] bg-[var(--color-primary-subtle)] border border-[var(--color-control-border)] shadow-[var(--ge-glass-shadow)] ${className}`}
     >
       <div className="flex flex-col sm:flex-row items-start gap-3.5 sm:gap-4">
-        <div className="p-2.5 rounded-xl bg-[#367EC7]/10 dark:bg-[#79B9F2]/20 text-[#367EC7] dark:text-[#79B9F2] shrink-0 mt-0.5">
+        <div className="p-2.5 rounded-xl bg-[var(--color-primary)]/10 dark:bg-[var(--color-primary)]/20 text-[var(--color-primary)] shrink-0 mt-0.5">
           <AlertTriangle size={22} className="shrink-0" />
         </div>
         <div className="space-y-1.5 flex-1">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wide bg-[#367EC7] text-white dark:bg-[#79B9F2] dark:text-[#0C1F31]">
+            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wide bg-[var(--color-primary)] text-[var(--color-on-primary)] dark:bg-[var(--color-primary)] dark:text-[var(--color-on-primary)]">
               <Clock size={11} />
               {notice.shortLabel}
             </span>
-            <h3 className="text-base sm:text-lg font-bold text-[#1E3E62] dark:text-[#E4F1FA]">
+            <h3 className="text-base sm:text-lg font-bold text-[var(--color-heading)]">
               {notice.title}
             </h3>
           </div>
-          <p className="text-sm sm:text-base leading-relaxed text-[#3B5374] dark:text-[#B8D5EB] font-normal">
+          <p className="text-sm sm:text-base leading-relaxed text-[var(--color-text)] font-normal">
             {notice.content}
           </p>
         </div>

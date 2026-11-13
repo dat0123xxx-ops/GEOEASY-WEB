@@ -27,14 +27,14 @@ export const CircleArrowButton: React.FC<CircleArrowButtonProps> = ({
   const getCircleColors = () => {
     switch (variant) {
       case 'accent':
-        return 'bg-[#B8FF70] text-[#17202B] group-hover:bg-[#a6f05b]';
+        return 'ge-circle-accent';
       case 'secondary':
-        return 'bg-[#E0F0F6] text-[#367EC7] dark:bg-[#1c3d5a] dark:text-[#79B9F2] group-hover:bg-[#d0e7f1]';
+        return 'ge-circle-secondary';
       case 'subtle':
-        return 'bg-white text-[#3B5374] dark:bg-[#152E45] dark:text-[#E9F4FC] shadow-sm group-hover:shadow';
+        return 'ge-circle-subtle shadow-sm group-hover:shadow';
       case 'primary':
       default:
-        return 'bg-[#367EC7] text-white dark:bg-[#79B9F2] dark:text-[#0C1F31] group-hover:scale-105';
+        return 'ge-circle-primary group-hover:scale-105';
     }
   };
 
@@ -56,8 +56,8 @@ export const CircleArrowButton: React.FC<CircleArrowButtonProps> = ({
     </>
   );
 
-  const baseClasses = `group inline-flex items-center gap-3 transition-colors duration-200 focus-visible:rounded-full min-h-[44px] ${
-    iconOnly ? 'p-1' : 'px-4 py-2 rounded-full'
+  const baseClasses = `ge-circle-action group inline-flex items-center gap-3 transition-colors duration-200 focus-visible:rounded-full ${
+    iconOnly ? 'p-1' : `ge-circle-action-label px-4 py-2 rounded-full ${variant === 'primary' ? 'ge-circle-action-primary' : ''}`
   } ${className}`;
 
   if (to) {
@@ -65,9 +65,7 @@ export const CircleArrowButton: React.FC<CircleArrowButtonProps> = ({
       <Link
         to={to}
         aria-label={ariaLabel || label || 'Chuyển trang'}
-        className={`${baseClasses} ${
-          !iconOnly ? (variant === 'primary' ? 'bg-[#367EC7]/10 dark:bg-[#79B9F2]/10 hover:bg-[#367EC7]/20 text-[#367EC7] dark:text-[#79B9F2]' : 'hover:bg-slate-100 dark:hover:bg-slate-800') : ''
-        }`}
+        className={baseClasses}
       >
         {content}
       </Link>
@@ -79,9 +77,7 @@ export const CircleArrowButton: React.FC<CircleArrowButtonProps> = ({
       type="button"
       onClick={onClick}
       aria-label={ariaLabel || label || 'Thực hiện thao tác'}
-      className={`${baseClasses} ${
-        !iconOnly ? (variant === 'primary' ? 'bg-[#367EC7]/10 dark:bg-[#79B9F2]/10 hover:bg-[#367EC7]/20 text-[#367EC7] dark:text-[#79B9F2]' : 'hover:bg-slate-100 dark:hover:bg-slate-800') : ''
-      }`}
+      className={baseClasses}
     >
       {content}
     </button>
