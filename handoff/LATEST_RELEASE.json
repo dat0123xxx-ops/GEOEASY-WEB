@@ -1,17 +1,18 @@
 {
   "date": "2026-11-13",
-  "timezone": "Asia/Bangkok",
-  "update": "U03",
-  "siteVersion": 12,
+  "timezone": "Asia/Saigon",
+  "update": "U04",
+  "siteVersion": 13,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_954d6718fd508191b12f36ea929640e5",
-  "deploymentId": "appgdep_6af6c417026881919d8c073c96d10d06",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_7800701a357c81918dc414860d526885",
+  "deploymentId": "appgdep_6af6d141692c8191b967ae662d8f9244",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "e057c5b05efbf277d6a2f39449025080e342f7a0",
-  "archiveSha256": "2620c465652556b2a5c0990be342fb985701d3ac231509aa848fa934e5cf0897",
-  "siteArchiveContentHash": "sha256:adb5750fcb82638fe5675ab30127b4907d78d0586aeb02ce75e726295b0e522e",
+  "sourceCommit": "3bb5eeeb9ea80639a67fd16a30b0f263832b6ca2",
+  "archiveSha256": "33e5e49bc60945c57826081f6e9787f698bc2539e17570465a1247a6a7a3958e",
+  "siteArchiveContentHash": "sha256:18e92fe1756723857bcff894e800376b262d5e6dec83dabc540958f4201b8067",
   "includes": [
+    "U04 lesson layout and reading outline",
     "U03 homepage and class navigation",
     "U02 UI foundation",
     "grade 7 lessons 1–4 and twelve learning scenarios"
@@ -20,21 +21,27 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 121,
+      "passed": 126,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newNavigationRegressionTests": 4,
-    "staticHomeRenderStates": 3,
-    "staticCompactGradeLinks": 7,
+    "newOutlineRegressionTests": 5,
+    "staticLessonRenderStates": {
+      "total": 204,
+      "detailedLessons": 196,
+      "summarySamples": 7,
+      "invalidModePreference": 1
+    },
+    "staticComponentFixtures": 2,
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
+    "undefinedLayoutCssVariables": 0,
     "browserQA": "not_run_missing_cua_repl_js",
     "academicApproval": "unchanged; revised lessons remain in_review"
   },
-  "nextDevelopmentUpdate": "U04",
-  "notes": "Release bookkeeping committed after the source commit is documentation only; do not substitute that bookkeeping commit for this published source SHA."
+  "nextDevelopmentUpdate": "U05",
+  "notes": "Release bookkeeping committed after the source commit is documentation only; do not substitute that bookkeeping commit for this published source SHA. Static React checks use feedback stubs and do not execute browser effects."
 }

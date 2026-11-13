@@ -1,12 +1,12 @@
 {
   "date": "2026-11-13",
-  "timezone": "Asia/Bangkok",
+  "timezone": "Asia/Saigon",
   "status": "implementation_in_progress",
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U04",
-  "releaseLane": "U01–U03 đã có trong Site v12, nguồn e057c5b05efbf277d6a2f39449025080e342f7a0; còn nghiệm thu trình duyệt và học thuật.",
+  "nextDevelopmentUpdate": "U05",
+  "releaseLane": "U01–U04 đã có trong Site v13, nguồn 3bb5eeeb9ea80639a67fd16a30b0f263832b6ca2; còn nghiệm thu trình duyệt và học thuật.",
   "updates": [
     {
       "id": "U01",
@@ -19,7 +19,7 @@
         "geo7-b03",
         "geo7-b04"
       ],
-      "note": "Bài 1–4 lớp 7 và 12 tình huống đã phát hành cùng U02 ở v11, tiếp tục có trong v12; còn nghiệm thu học thuật và trình duyệt. Kết nối nguồn Sites đã hoạt động.",
+      "note": "Bài 1–4 lớp 7 và 12 tình huống đã phát hành cùng U02 ở v11, tiếp tục có trong v13; còn nghiệm thu học thuật và trình duyệt. Kết nối nguồn Sites đã hoạt động.",
       "status": "published_pending_browser_and_academic_review"
     },
     {
@@ -48,8 +48,10 @@
       "kind": "layout",
       "title": "Bố cục trang bài học, mục lục, cột đọc và trình bày điện thoại",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v13: cột đọc, mục lục máy tính/điện thoại, thứ tự mục đồng bộ, tên bài trước/sau đầy đủ và bảng ngang lấy tiêu điểm. Typecheck, 126 kiểm thử, build và 204 trạng thái render React/HTML đạt; chưa nghiệm thu trình duyệt.",
+      "status": "published_pending_browser_review",
+      "siteVersion": 13,
+      "sourceCommit": "3bb5eeeb9ea80639a67fd16a30b0f263832b6ca2"
     },
     {
       "id": "U05",
