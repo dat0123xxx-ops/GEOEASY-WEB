@@ -1,0 +1,102 @@
+/* UI motion only: keep transforms that encode map, compass and model geometry. */
+:root {
+  --ge-motion-fast: 140ms;
+  --ge-motion-standard: 200ms;
+  --ge-motion-enter: 300ms;
+  --ge-hover-card: -3px;
+  --ge-hover-small: -2px;
+  --ge-press-scale: .98;
+  --ge-hover-arrow-x: 2px;
+  --ge-hover-arrow-y: -2px;
+  --ge-hover-arrow-turn: 45deg;
+  --ge-hover-link-x: 4px;
+  --ge-hover-globe-turn: 12deg;
+  --ge-hover-orbit-turn: -35deg;
+  --ge-hover-layer-up: -7px;
+  --ge-hover-layer-down: 5px;
+  --ge-choice-offset: -5px;
+}
+
+@layer components {
+  /* Reveals start visible. JS only arms items initially below the viewport. */
+  .ge-reveal[data-ge-reveal='pending'] { opacity: 0; transform: translateY(8px); }
+  .ge-class-disclosure-panel:not([hidden]),
+  .ge-mobile-lesson-toc[open] .ge-mobile-lesson-toc-panel { animation: ge-preview-in var(--ge-motion-standard) var(--ge-ease) both; }
+}
+
+/* Native disclosure semantics remain the fallback; no fixed height clips long text.
+   The mobile outline is positioned absolutely and deliberately excluded. */
+@supports (interpolate-size: allow-keywords) and (transition-behavior: allow-discrete) and selector(details::details-content) {
+  :is(.ge-lesson-textbook-note, .ge-lesson-goals, .ge-section-source-details) { interpolate-size: allow-keywords; }
+  :is(.ge-lesson-textbook-note, .ge-lesson-goals, .ge-section-source-details)::details-content {
+    block-size: 0;
+    opacity: 0;
+    overflow: clip;
+    transition: block-size var(--ge-motion-standard) var(--ge-ease), opacity var(--ge-motion-fast) ease-out, content-visibility var(--ge-motion-standard) allow-discrete;
+  }
+  :is(.ge-lesson-textbook-note, .ge-lesson-goals, .ge-section-source-details)[open]::details-content { block-size: auto; opacity: 1; }
+  .ge-reference-details::details-content {
+    opacity: 0;
+    transition: opacity var(--ge-motion-fast), content-visibility var(--ge-motion-fast) allow-discrete;
+  }
+  .ge-reference-details[open]::details-content { opacity: 1; }
+}
+
+/* Respect both the saved site preference and the device preference, including before React. */
+:root[data-ge-motion='reduced'] {
+  --ge-hover-card: 0px;
+  --ge-hover-small: 0px;
+  --ge-press-scale: 1;
+  --ge-hover-arrow-x: 0px;
+  --ge-hover-arrow-y: 0px;
+  --ge-hover-arrow-turn: 0deg;
+  --ge-hover-link-x: 0px;
+  --ge-hover-globe-turn: 0deg;
+  --ge-hover-orbit-turn: -20deg;
+  --ge-hover-layer-up: 0px;
+  --ge-hover-layer-down: 0px;
+  --ge-choice-offset: 0px;
+}
+:root[data-ge-motion='reduced'] *, :root[data-ge-motion='reduced'] *::before, :root[data-ge-motion='reduced'] *::after {
+  animation-duration: .01ms !important;
+  animation-delay: 0ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: .01ms !important;
+  transition-delay: 0ms !important;
+  scroll-behavior: auto !important;
+}
+:root[data-ge-motion='reduced'] .ge-ripple-layer { display: none; }
+:root[data-ge-motion='reduced'] .ge-reveal { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ge-hover-card: 0px;
+    --ge-hover-small: 0px;
+    --ge-press-scale: 1;
+    --ge-hover-arrow-x: 0px;
+    --ge-hover-arrow-y: 0px;
+    --ge-hover-arrow-turn: 0deg;
+    --ge-hover-link-x: 0px;
+    --ge-hover-globe-turn: 0deg;
+    --ge-hover-orbit-turn: -20deg;
+    --ge-hover-layer-up: 0px;
+    --ge-hover-layer-down: 0px;
+    --ge-choice-offset: 0px;
+  }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  .ge-ripple-layer { display: none; }
+  .ge-reveal { opacity: 1 !important; transform: none !important; }
+}
+
+@supports selector(details::details-content) {
+  :root[data-ge-motion='reduced'] details::details-content { transition-duration: .01ms !important; transition-delay: 0ms !important; }
+  @media (prefers-reduced-motion: reduce) {
+    details::details-content { transition-duration: .01ms !important; transition-delay: 0ms !important; }
+  }
+}

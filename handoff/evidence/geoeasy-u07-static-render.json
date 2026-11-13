@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "homeHeaderStates": 8,
+  "lessonStates": 8,
+  "noticeMarkup": 1,
+  "feedbackProvider": "actual provider, portal omitted without document",
+  "checks": [
+    "manual/system motion state",
+    "OS forced control semantics",
+    "seven grade links",
+    "native hidden/inert menus",
+    "reveals default visible",
+    "lesson anchors and reading modes",
+    "escaped toast text and close label"
+  ],
+  "browserEffectsExecuted": false,
+  "limitations": "Static React/HTML only; no computed CSS, pointer, keyboard, observer, timer integration or real browser behavior verified."
+}

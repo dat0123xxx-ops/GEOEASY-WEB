@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "comparedWithSource": "57cf921fcb7d216ab725018f58c41059f37ef099",
+  "protectedPaths": [
+    "src/content",
+    "src/types.ts",
+    "src/features/earth3d",
+    "src/features/atlas",
+    "src/features/earthSystems3d",
+    "src/utils/learningProgress.ts",
+    "src/utils/review.ts",
+    "src/App.tsx",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "changedProtectedFiles": [],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 40,
+    "provisionalLessons": 177,
+    "inReviewLessons": 19
+  },
+  "cssReview": {
+    "progressiveDetailsFeatureGuard": true,
+    "absoluteMobileOutlineExcludedFromHeightInterpolation": true,
+    "criticalReducedMotionSelectorsExcludeUnsupportedPseudoElements": true,
+    "decorativeHoverVariablesReducedToBaseGeometry": true,
+    "manualAndDeviceMotionPolicies": true,
+    "computedStylesVerified": false
+  },
+  "browserQA": "not_run_missing_cua_repl_js"
+}

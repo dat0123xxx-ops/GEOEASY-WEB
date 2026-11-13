@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U07 — Chuyển động nhẹ và phản hồi thao tác
+
+Đã hoàn thiện mã, typecheck, 142 kiểm thử, build và 17 mẫu React/HTML tĩnh đạt. Đang chuẩn bị phát hành lên Site hiện có; chưa xác nhận phiên bản mới. Còn nghiệm thu trình duyệt vì môi trường thiếu công cụ được hỗ trợ. Xem `U07_MOTION_FEEDBACK_2026-11-13.md`. Sau khi phát hành, tiếp tục U08 lớp 6 Bài 20, 21, 23, 24.
+
 ## U06 — Rà soát lớp 6, Bài 12, 16, 17, 18
 
 Đã phát hành U06 thành Site phiên bản 15, nguồn `57cf921fcb7d216ab725018f58c41059f37ef099`, giữ quyền riêng cho chủ sở hữu. Sửa bốn bài ở hai chế độ đọc, lời giải/dữ kiện của 7 câu và 1 cụm đúng–sai, ghi chú bốn minh họa và thêm 5 nguồn đối chiếu. Giữ mã, phương án/đáp án, phạm vi đề và baseline; cả bốn bài tiếp tục chờ giáo viên duyệt. Typecheck, 134 kiểm thử và build đạt; 8 trạng thái bài kiểm tra bằng render React/HTML tĩnh. Sites trả `succeeded`; đã đối chiếu số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U06_GRADE6_REVIEW_2026-11-13.md`. Tiếp theo là U07, phản hồi thao tác/animation và giảm chuyển động.

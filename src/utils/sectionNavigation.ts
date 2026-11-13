@@ -1,3 +1,4 @@
+import { isMotionReduced } from './motionPreference';
 export const SECTION_NAVIGATED='geoeasy:section-navigated';
 export function anchorId(hash:string):string|null{
   if(!hash.startsWith('#')||hash.length<2)return null;
@@ -9,7 +10,7 @@ export function revealAndFocusSection(target:HTMLElement){
   if(target.id==='section-references')target.querySelector('details')?.setAttribute('open','');
   if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');
   target.focus({preventScroll:true});
-  target.scrollIntoView({behavior:document.documentElement.dataset.geMotion==='reduced'?'instant':'smooth',block:'start'});
+  target.scrollIntoView({behavior:isMotionReduced()?'instant':'smooth',block:'start'});
   document.dispatchEvent(new CustomEvent(SECTION_NAVIGATED,{detail:{id:target.id}}));
 }
 /** Routes are lazy-loaded: keep watching until the requested section has actually mounted. */

@@ -91,8 +91,8 @@
       "kind": "animation",
       "title": "Phản hồi nút, hover/focus, mở/đóng bảng và chuyển cảnh nhẹ; hỗ trợ giảm chuyển động",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã hoàn thiện hiệu ứng ngắn, phản hồi con trỏ, thông báo có tạm dừng và ưu tiên giảm chuyển động. Typecheck, 142 kiểm thử, build và 17 mẫu render tĩnh đạt; chuẩn bị phát hành, chưa nghiệm thu trình duyệt.",
+      "status": "implemented_pending_publication"
     },
     {
       "id": "U08",
@@ -896,9 +896,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 11,
-    "sourceCommit": "1a1096f4fb94dfb9283df85a5413b24e60225199",
-    "deploymentId": "appgdep_6af6b4e947888191ad585d988344a153",
+    "siteVersion": 15,
+    "sourceCommit": "57cf921fcb7d216ab725018f58c41059f37ef099",
+    "deploymentId": "appgdep_6af70f5bb7b08191be02944c7671dcd8",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }

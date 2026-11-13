@@ -1,3 +1,4 @@
+import { isMotionReduced } from '../../utils/motionPreference';
 import React from 'react';
 import { ArrowLeft, Award, CheckCircle2, Clock3, FileCheck2, RotateCcw, Shuffle } from 'lucide-react';
 import { CaseStudy, GradeLearningContent, ReviewAttempt, ReviewMCQ } from '../../types/learning';
@@ -9,7 +10,7 @@ export function ReviewPaper({attempt,bank,secondsLeft,storageFailed,onBack,onAns
   const questions=getAttemptQuestions(bank,attempt),result=scoreReview(questions.mcq,questions.cases,attempt.answers),submitted=attempt.submittedAt!==null,practice=attempt.settings.mode==='practice';
   const period=REVIEW_PERIODS.find(p=>p.id===attempt.settings.period);
   const focusedLesson=attempt.settings.lessonIds.length===1?getLessonById(attempt.settings.lessonIds[0]):undefined;
-  const jump=(id:string)=>document.getElementById(`question-${id}`)?.scrollIntoView({behavior:document.documentElement.dataset.geMotion==='reduced'?'instant':'smooth',block:'start'});
+  const jump=(id:string)=>document.getElementById(`question-${id}`)?.scrollIntoView({behavior:isMotionReduced()?'instant':'smooth',block:'start'});
   const isAnswered=(q:ReviewMCQ|CaseStudy)=>'statements'in q?q.statements.every(s=>typeof attempt.answers[caseAnswerKey(q.id,s.id)]==='boolean'):attempt.answers[q.id]!==undefined;
   return <div className="ge-review-paper">
     <div className="ge-paper-heading-row"><button type="button" className="ge-review-back" onClick={onBack}><ArrowLeft size={15}/>{submitted?'Về khu ôn tập':'Lưu và quay lại'}</button><span>BẢN TỰ LUYỆN · CHỜ GIÁO VIÊN DUYỆT</span></div>
