@@ -1,17 +1,18 @@
 {
   "date": "2026-11-13",
   "timezone": "Asia/Bangkok",
-  "update": "U09",
-  "siteVersion": 18,
+  "update": "U10",
+  "siteVersion": 19,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_e90c666ecd6c8191901b30b223c9e42a",
-  "deploymentId": "appgdep_6af71b97b8e481919492bf396f65fd35",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_adf168dd2f788191be3e31b80a0ca362",
+  "deploymentId": "appgdep_6af7233e6c90819194109af390981090",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "ca164ad3e42dfdcd07819d9c5100a5d81315c46d",
-  "archiveSha256": "b0fc526f50d3f315c38d870eb865c3d2cca51fcaf5eff17c49cb757458fef110",
-  "siteArchiveContentHash": "sha256:350a7cf336ca0e135fd16a1c033efc1e74127bb81993c84451976b61709ec3fe",
+  "sourceCommit": "e27e20058fb870fb8e74dab3bbd691456494b396",
+  "archiveSha256": "25892bac3201bca8ca5ceb436a8229597fc2dfcede8301bbf272fb1118a5b177",
+  "siteArchiveContentHash": "sha256:8c327690986ffa995babe15d2637727b7ac0caa8bc71f7886d6ed3d40eefe028",
   "includes": [
+    "U10 grade7 lessons5/6 Asia nature/population and two new data exercises",
     "U09 grade 6 lessons26,28,30, restored textbook method branches and fieldwork guidance",
     "U08 grade 6 lessons 20,21,23,24 content review",
     "U07 short UI motion, paused reading notices, saved/device reduced motion",
@@ -26,18 +27,18 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 148,
+      "passed": 152,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newContentRegressionTests": 3,
+    "newContentRegressionTests": 4,
     "staticLessonRenderStates": {
-      "total": 6,
-      "lessons": 3,
+      "total": 4,
+      "lessons": 2,
       "modesPerLesson": 2,
       "feedbackProvider": "actual, portal omitted without document",
-      "notebookLabelsAndHintAssociations": "passed for four fields each in lessons26/30"
+      "atlasAndAtmosphereHrefs": "passed for lesson5 in both reading modes"
     },
     "staticQuestionStates": {
       "total": 5,
@@ -46,43 +47,40 @@
     },
     "reviewedQuestions": 4,
     "reviewedCaseStudies": 1,
-    "reviewedVisualExercises": 3,
-    "restoredMethodSubtopics": {
-      "geo6-b26": 5,
-      "geo6-b30": 5
-    },
-    "newSourceRecords": 4,
+    "newVisualExercises": 2,
+    "newSourceRecords": 5,
     "textbookPageImagesRead": [
-      177,
-      178,
-      184,
-      185,
-      186,
-      189,
-      190
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
     ],
-    "textbookPageCorrection": "lesson30 page189; page190 glossary used only to verify boundary",
-    "topLevelOutlineIdsAndExistingBranches": "unchanged",
+    "outlineIdsTitlesOrderBranches": "unchanged",
+    "existing40VisualSpecs": "unchanged",
     "questionOptionsAndCorrectAnswers": "unchanged",
     "caseTablesStatementsAnswersAndAssociations": "unchanged",
-    "visualExerciseQuestionsOptionsAnswersAndNotebookFieldLabels": "unchanged",
     "examScopes": "unchanged",
-    "approvalBaseline": "unchanged",
+    "approvalBaseline": "unchanged; two previously provisional Asia text versions now in_review",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js",
-    "academicApproval": "Three revised lessons, questions and visuals remain pending teacher review; no baseline edit"
+    "academicApproval": "Two revised lessons, questions and visuals remain pending teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 40,
-    "provisionalLessons": 177,
-    "inReviewLessons": 19
+    "visualLessons": 42,
+    "provisionalLessons": 175,
+    "inReviewLessons": 21
   },
-  "nextDevelopmentUpdate": "U10",
-  "notes": "Release bookkeeping committed after this source commit is documentation only; do not substitute that SHA for published source. Static React checks do not execute browser effects, notebook input/reset, storage or computed layout. Case08 is shared with lesson29 whose text is unchanged; case06 shared with lesson26 remains as U08."
+  "nextDevelopmentUpdate": "U11",
+  "notes": "Release bookkeeping committed after this source commit is documentation only; do not substitute that SHA for published source. Static React checks do not execute browser effects, map navigation, 3D, storage or computed layout. Atlas/monsoon mappings, return code and model are unchanged. Historical2020 textbook population figures retain Russian Federation exclusion; no current population/city ranking is implied."
 }

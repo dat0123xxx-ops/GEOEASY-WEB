@@ -2,7 +2,7 @@
 
 ## U10 — Châu Á, lớp 7 Bài 5–6
 
-Đã hoàn thiện hai bài ở hai chế độ, 4 lời giải câu và 1 cụm; thêm 2 bài luyện riêng, 5 nguồn. Giữ các link Atlat/gió mùa, cấu trúc, đáp án, phạm vi đề và baseline. Typecheck, 152 kiểm thử, build, 4 trạng thái bài và 5 mẫu câu hỏi tĩnh đạt; chưa nghiệm thu trình duyệt. Chuẩn bị phát hành, chưa xác nhận phiên bản mới. Kiểm kê nay 42 bài có minh họa, 175 provisional/21 in_review vì hai bài châu Á tự trở lại chờ duyệt. Xem `U10_GRADE7_ASIA_2026-11-13.md`. Sau phát hành tiếp tục U11 lớp 7 Bài 7–8.
+Đã phát hành U10 thành Site phiên bản 19, nguồn `e27e20058fb870fb8e74dab3bbd691456494b396`, giữ quyền riêng cho chủ sở hữu. Cập nhật hai bài ở hai chế độ, 4 lời giải câu và 1 cụm; thêm 2 bài luyện khí hậu/mật độ và 5 nguồn. Giữ chú thích dân số SGK năm 2020 và phạm vi không tính Liên bang Nga; giữ cấu trúc/ID, đáp án, bảng, phạm vi đề, baseline và link Atlat/gió mùa. Typecheck, 152 kiểm thử và build đạt; 4 trạng thái bài, 5 mẫu câu hỏi tĩnh đạt. Sites trả `succeeded`; đã đối chiếu số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Tổng 42 bài có minh họa, 175 provisional/21 in_review vì hai phiên bản châu Á tự về chờ duyệt. Xem `LATEST_RELEASE.json` và `U10_GRADE7_ASIA_2026-11-13.md`. Tiếp theo U11: lớp 7 Bài 7–8, các khu vực châu Á và thực hành kinh tế.
 
 ## U09 — Rà soát lớp 6, Bài 26, 28, 30
 
