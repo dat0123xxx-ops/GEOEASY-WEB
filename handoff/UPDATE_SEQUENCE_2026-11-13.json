@@ -1,12 +1,12 @@
 {
   "date": "2026-11-13",
-  "timezone": "Asia/Saigon",
-  "status": "proposal_not_implementation",
+  "timezone": "Asia/Bangkok",
+  "status": "implementation_in_progress",
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U03",
-  "releaseLane": "U01 và U02 đã có trong Site v11, nguồn 1a1096f4fb94dfb9283df85a5413b24e60225199; còn nghiệm thu trình duyệt và học thuật.",
+  "nextDevelopmentUpdate": "U04",
+  "releaseLane": "U01–U03 đã có trong Site v12, nguồn e057c5b05efbf277d6a2f39449025080e342f7a0; còn nghiệm thu trình duyệt và học thuật.",
   "updates": [
     {
       "id": "U01",
@@ -19,7 +19,7 @@
         "geo7-b03",
         "geo7-b04"
       ],
-      "note": "Đã sửa cục bộ, 117 kiểm thử đạt; chưa kiểm tra trình duyệt hoặc phát hành. Kết nối nguồn Sites đang lỗi.",
+      "note": "Bài 1–4 lớp 7 và 12 tình huống đã phát hành cùng U02 ở v11, tiếp tục có trong v12; còn nghiệm thu học thuật và trình duyệt. Kết nối nguồn Sites đã hoạt động.",
       "status": "published_pending_browser_and_academic_review"
     },
     {
@@ -28,7 +28,7 @@
       "kind": "interface",
       "title": "Chuẩn hoá màu, chữ, khoảng cách, thẻ, nút, sáng/tối; giữ logo và phong cách kính mờ nhẹ",
       "lessonIds": [],
-      "note": "",
+      "note": "Đã phát hành ở v11, giữ trong v12; typecheck, 117 kiểm thử, build, 52 cặp tương phản và 14 mẫu render tĩnh đã đạt trong đợt U02; còn nghiệm thu trình duyệt.",
       "status": "published_pending_browser_review"
     },
     {
@@ -37,8 +37,10 @@
       "kind": "layout",
       "title": "Bố cục trang chủ, header, điều hướng cấp/lớp và thẻ học tiếp",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v12: bộ chọn lớp 6–12, header nhóm lớp, thẻ bài gần nhất và bố cục trang chủ. Typecheck, 121 kiểm thử, build và 3 trạng thái render trang chủ đạt; chưa nghiệm thu trình duyệt.",
+      "status": "published_pending_browser_review",
+      "siteVersion": 12,
+      "sourceCommit": "e057c5b05efbf277d6a2f39449025080e342f7a0"
     },
     {
       "id": "U04",

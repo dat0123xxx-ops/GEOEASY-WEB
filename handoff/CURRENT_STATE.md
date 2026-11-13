@@ -2,11 +2,11 @@
 
 ## U03 — Trang chủ và điều hướng lớp học
 
-Đã dựng U03 trên nhánh `codex/u03-home-navigation`: chọn trực tiếp lớp 6–12 ở đầu trang, điều hướng nhóm lớp trong header, thẻ bài mở gần nhất và bố cục minh họa ở phần cách học. Typecheck, 121 kiểm thử và build đạt; ba trạng thái trang chủ đã kiểm tra bằng render React tĩnh. Chưa nghiệm thu trực tiếp bằng trình duyệt. Kết quả phát hành đang chờ ghi nhận; bản đang phát hành trước đó là v11. Xem `U03_HOME_NAVIGATION_2026-11-13.md`. Sau U03 là U04, bố cục trang bài học.
+Đã phát hành U03 thành Site phiên bản 12, nguồn `e057c5b05efbf277d6a2f39449025080e342f7a0`, giữ quyền riêng cho chủ sở hữu: chọn trực tiếp lớp 6–12 ở đầu trang, điều hướng nhóm lớp trong header, thẻ bài mở gần nhất và bố cục minh họa ở phần cách học. Typecheck, 121 kiểm thử và build đạt; ba trạng thái trang chủ đã kiểm tra bằng render React tĩnh. Sites trả `succeeded`; đã đối chiếu phiên bản và SHA nguồn đã lưu. Chưa nghiệm thu trực tiếp bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U03_HOME_NAVIGATION_2026-11-13.md`. Tiếp theo là U04, bố cục trang bài học.
 
 ## U02 — Nền giao diện dùng chung
 
-Đã phát hành U02 thành Site phiên bản 11, nguồn `1a1096f4fb94dfb9283df85a5413b24e60225199`, giữ quyền riêng cho chủ sở hữu. Bản này gồm bảng màu sáng/tối, kiểu chữ, khoảng cách, bo góc, thẻ và nút dùng chung; đồng thời có nội dung Bài 1–4 lớp 7 đã sửa trước đó. Typecheck, 117 kiểm thử và build đạt; 52 cặp tương phản đạt và 14 mẫu thành phần render React tĩnh thành công. Chưa nghiệm thu bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U02_UI_FOUNDATION_2026-11-13.md`. Phát triển tiếp theo: U03, bố cục trang chủ và điều hướng.
+Đã phát hành U02 thành Site phiên bản 11, nguồn `1a1096f4fb94dfb9283df85a5413b24e60225199`, giữ quyền riêng cho chủ sở hữu. Bản này gồm bảng màu sáng/tối, kiểu chữ, khoảng cách, bo góc, thẻ và nút dùng chung; đồng thời có nội dung Bài 1–4 lớp 7 đã sửa trước đó. Typecheck, 117 kiểm thử và build đạt; 52 cặp tương phản đạt và 14 mẫu thành phần render React tĩnh thành công. Chưa nghiệm thu bằng trình duyệt. Xem `U02_UI_FOUNDATION_2026-11-13.md`. Toàn bộ thay đổi này tiếp tục có trong v12.
 
 ## Nội dung lớp 7, Bài 1–4, đã kèm trong Site v11
 

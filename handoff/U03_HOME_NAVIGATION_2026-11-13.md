@@ -1,6 +1,14 @@
 # GEOEASY U03 — Trang chủ và điều hướng lớp học
 
-Ngày: 13/11/2026, Asia/Bangkok. Nhánh: `codex/u03-home-navigation`, tiếp nối U02 ở Site v11 và commit hồ sơ `f9f10d9`. Phạm vi là bố cục trang chủ, header, chọn cấp/lớp và mở lại bài gần nhất. Bản dựng đã kiểm tra; kết quả phát hành sẽ được ghi sau khi Sites xác nhận.
+Ngày: 13/11/2026, Asia/Bangkok. Nhánh: `codex/u03-home-navigation`, tiếp nối U02 ở Site v11 và commit hồ sơ `f9f10d9`. Phạm vi là bố cục trang chủ, header, chọn cấp/lớp và mở lại bài gần nhất. Đã phát hành thành Site phiên bản 12; nguồn ứng dụng là `e057c5b05efbf277d6a2f39449025080e342f7a0`.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af6c417026881919d8c073c96d10d06`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_954d6718fd508191b12f36ea929640e5`. Đã đọc lại saved version: số 12 và SHA nguồn khớp chính xác. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ nguyên quyền riêng cho chủ sở hữu; có thể cần Continue with ChatGPT.
+
+Archive cục bộ được đóng từ mã ứng dụng đã build ở commit trên, SHA-256 `2620c465652556b2a5c0990be342fb985701d3ac231509aa848fa934e5cf0897`. Sites ghi hash lưu trữ riêng `sha256:adb5750fcb82638fe5675ab30127b4907d78d0586aeb02ce75e726295b0e522e`. Đồng bộ Git dùng mốc main v11 làm tổ tiên và xác nhận remote HEAD sau khi push. Thông tin xác thực được cấp mới khi hết hạn, chỉ truyền qua stdin ẩn/bộ nhớ tiến trình. Không ghi token vào mã nguồn hoặc tài liệu.
+
+Hồ sơ phát hành cập nhật sau commit nguồn chỉ thay tài liệu; không dùng SHA hồ sơ thay cho SHA ứng dụng đã phát hành. Thành công triển khai chưa xác nhận nghiệm thu hình ảnh, thao tác hoặc duyệt học thuật.
 
 ## Thay đổi
 
