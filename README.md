@@ -1,26 +1,23 @@
 # GEOEASY
 
-Nền tảng học Địa lí trực quan dành cho học sinh lớp 6–12, triển khai từ bản GEOEASY FrostedGlass 1.1 được cung cấp.
+Website học Địa lí trực quan bằng tiếng Việt cho lớp 6–12, theo bộ Kết nối tri thức với cuộc sống.
 
-## Chạy cục bộ
+Bộ bàn giao Codex ngày 13/11/2026 lấy ứng dụng từ Site phiên bản 10, commit `ffc0bb0546a0b3d872c18e8bad323f7624788b83`.
 
-Yêu cầu Node.js tương thích với Vite 8 và pnpm 11.25.0.
+Bắt đầu với `START_HERE.md`. Codex đọc `AGENTS.md` và `CODEX_START_PROMPT.md` để tiếp nhận yêu cầu, trạng thái và bước tiếp theo.
 
-```sh
-pnpm install --frozen-lockfile
-pnpm dev
-```
-
-## Kiểm tra và tạo bản phát hành
+Hiện có 196 mục bài học, 340 câu bốn lựa chọn, 56 cụm dữ kiện đúng–sai và 37 bài có minh họa tương tác. Lớp 6 có hoạt động cho đủ 31 mục. Nội dung có trạng thái duyệt theo phiên bản.
 
 ```sh
-pnpm typecheck
-pnpm test
-pnpm build
+npx --yes pnpm@11.25.0 install --frozen-lockfile
+npm run typecheck
+npm test
+npm run build
+npm run dev
 ```
 
-Ứng dụng React/Vite tĩnh, không cần API key. Kết quả build nằm trong `dist`. Sites dùng cấu hình trong `.openai/hosting.json`.
+Vite dev dùng cổng 3000, kết quả build ở `dist`. Cấu hình Sites ở `.openai/hosting.json`.
 
-Logo và mô hình GLB được lưu trong `public/assets/geoeasy`. Bản đồ nền Atlat tiếp tục dùng nguồn Esri theo cấu hình và ghi nguồn có sẵn. Tiến độ học tập, tùy chọn bản đồ và giao diện sáng/tối được lưu trên thiết bị.
+Logo và mô hình GLB nằm trong `public/assets/geoeasy`. Atlat G01 dùng Leaflet và tải tile Esri qua Internet. Tiến độ học, kết quả ôn và thiết lập giao diện được lưu trên trình duyệt.
 
-Danh mục bài học, trạng thái nội dung và các ghi chú kiểm chứng được giữ theo bản nguồn; nhiều bài đang có khung nội dung chờ biên soạn.
+Đọc `handoff/CURRENT_STATE.md`, `handoff/ROADMAP.md`, `handoff/TECHNICAL.md` và `handoff/VERIFICATION.md` để tiếp tục đúng mốc. Kiểm kê chi tiết ở `handoff/INVENTORY.json`.

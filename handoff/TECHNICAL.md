@@ -1,0 +1,106 @@
+# Hướng dẫn kỹ thuật GEOEASY
+
+Đây là ứng dụng React/Vite chạy ở trình duyệt, dùng TypeScript, Tailwind, Three.js, Leaflet và React Router. File `package.json` khai báo `pnpm@11.25.0`; dùng lockfile để lặp lại bộ phụ thuộc.
+
+## Lệnh làm việc
+
+```sh
+npx --yes pnpm@11.25.0 install --frozen-lockfile
+npm run typecheck
+npm test
+npm run build
+npm run dev
+```
+
+Vite dev mặc định cổng 3000. Có thể xem thư mục build sau khi cài phụ thuộc và build.
+
+```sh
+npm run preview -- --host 127.0.0.1 --port 4173
+```
+
+`npm run lint` hiện cũng gọi TypeScript. Các phép kiểm tra bàn giao dùng `typecheck`, `test`, `build`.
+
+## Bản đồ mã nguồn
+
+| Phần | File hoặc thư mục |
+| --- | --- |
+| Route | `src/App.tsx` |
+| Trang chủ | `src/features/home/HomePage.tsx`, `ExplorePreview.tsx` |
+| Giao diện | `src/index.css`, `src/components/layout`, `src/components/ui` |
+| Danh mục | `src/content/curriculumData.ts`, `src/utils/curriculum.ts` |
+| Nội dung và ngân hàng | `src/content/grades/grade6.json` đến `grade12.json` |
+| Chỉ mục số lượng | `src/content/contentIndex.json`, `contentIndex.ts` |
+| Kết nối nội dung với trang | `src/content/lessonData.ts`, `learningContent.ts` |
+| Duyệt phiên bản | `src/content/lessonApproval.ts`, `lessonApprovalBaseline.json` |
+| Lesson Engine | `src/features/lessons/engine` |
+| Minh họa | `src/content/visualLearning.ts`, `grade6VisualLearning.ts`, `grade6MapSkills.ts`, `src/features/lessons/visuals` |
+| Atlat G01 | `src/features/atlas/maps/G01` |
+| Earth Viewer | `src/features/earth3d` |
+| Bốn mô-đun 3D | `src/features/earthSystems3d`, `src/content/earthSystems.ts` |
+| Khí áp, gió mùa | `src/content/atmosphere.ts`, `src/utils/atmosphere.ts`, `weatherScenes.ts`, `WeatherLearning.tsx` |
+| Kiến tạo | `src/content/tectonicProcesses.ts`, `src/utils/tectonicProcesses.ts`, `tectonicScenes.ts` |
+| Ôn tập | `src/features/review`, `src/utils/review.ts` |
+| Tiến độ | `src/utils/learningProgress.ts`, `sectionNavigation.ts` |
+| Phiên 3D | `src/utils/earthLearningSession.ts`, `useEarthSession.ts` |
+| Tài nguyên | `public/assets/geoeasy`, `public/data` nếu có theo kiểm kê |
+
+## Các tuyến chính
+
+| Tuyến | Chức năng |
+| --- | --- |
+| `/` | Trang chủ |
+| `/cap-hoc/thcs`, `/cap-hoc/thpt` | Cấp học |
+| `/lop/6` đến `/lop/12` | Danh mục |
+| `/lop/:grade/:lessonId` | Bài học |
+| `/bai-hoc/:lessonId` | Đường tắt vào bài |
+| `/on-tap` | Ôn tập, tự kiểm tra |
+| `/atlat`, `/atlat/g01` | Bản đồ G01 |
+| `/atlat/lo-trinh` | Trang lộ trình Atlat |
+| `/trai-dat-3d` | Earth Viewer |
+| `/thu-vien-3d` | Thư viện 3D |
+| `/mo-hinh-3d/trai-dat` | Mô-đun cấu tạo, các quyển, kiến tạo, khí quyển |
+
+Một ví dụ mở bài là `/lop/6/geo6-b14`. Đọc query string trong từng tính năng để giữ preset hoặc đường quay lại.
+
+## Dữ liệu và duyệt
+
+Danh mục có mã ổn định. Bank của mỗi lớp gồm `sources`, `lessons`, `mcq`, `caseStudies` và `examScopes`. `lessonData.ts` xây dữ liệu cho Lesson Engine.
+
+`lessonApproval.ts` so sánh phiên bản bài với dấu trong baseline. Dấu này phục vụ quản lí phiên bản tạm duyệt. Khi chỉnh bài, phép so sánh tự đưa văn bản mới sang chờ duyệt. Cập nhật baseline theo quyết định duyệt có ghi lại.
+
+Khi thêm hoặc thay bài, kiểm tra cả `curriculumData.ts`, bank, chỉ mục số lượng, phạm vi đề, các liên kết đề mục, bài trước/sau và tiến độ. Hãy tái sử dụng hàm đọc dữ liệu của dự án.
+
+## Bộ nhớ trình duyệt
+
+- Tiến độ dùng localStorage, khóa chính `geoeasy_learning_progress_v1`.
+- Lượt ôn và lịch sử ôn dùng localStorage trong `review.ts`.
+- Chế độ đọc dùng `geoeasy_learning_mode_pref`.
+- Giao diện, giảm chuyển động và cấu hình G01 có khóa riêng.
+- Phiên tương tác 3D dùng sessionStorage qua `earthLearningSession.ts`.
+- Phiếu ghi nháp trong `Grade6StudyExercise.tsx` dùng state của trang.
+
+Các định dạng lưu có kiểm thử về khôi phục và tương thích. Khi thay đổi schema, xử lí dữ liệu cũ và trường hợp dữ liệu hỏng hoặc bộ nhớ bị hạn chế.
+
+## Tài nguyên và kết nối
+
+Mô hình hiện dùng đường dẫn `/assets/geoeasy/earth.glb`. Logo cũng nằm trong thư mục này. Nguồn GLB Supabase từng được dùng trong lịch sử; cấu hình hiện tại trỏ vào tài nguyên đóng gói.
+
+Tile G01 dùng các URL Esri trong `g01.sources.ts`. Dữ liệu địa lí và ranh giới mảng cùng metadata nguồn nằm trong mã và các tài nguyên đi kèm. Giữ ghi công nguồn và đối chiếu điều kiện sử dụng khi thay hoặc phân phối học liệu.
+
+Mẫu môi trường AI Studio còn có tên GEMINI_API_KEY và APP_URL. Luồng GEOEASY đã kiểm tra chạy bằng dữ liệu tĩnh và tài nguyên hiện có. Nếu sau này bổ sung tính năng API, thiết kế việc cấp khóa ở môi trường chạy phù hợp.
+
+## Cập nhật website đang dùng
+
+`.openai/hosting.json` giữ Site `appgprj_6aeec6a1ed588191b4da481f7385b56e` và thư mục tĩnh `dist`.
+
+Trong môi trường có công cụ Sites, đọc hướng dẫn hiện hành của Sites, xác nhận Site và quyền truy cập, lấy thông tin kết nối mới, đồng bộ đúng source commit và build, rồi lưu hoặc triển khai theo yêu cầu người dùng. Mã nguồn và bản dựng cần cùng một commit khi phát hành.
+
+Lịch sử Git đi kèm hỗ trợ làm việc cục bộ. Khả năng cập nhật Site phụ thuộc các kết nối đã được cấp trong môi trường Codex mới. Định danh Site được ghi lại; quyền kết nối được lấy khi cần sử dụng.
+
+## Những điều cần lưu ý khi tái lập
+
+- Giữ `pnpm-lock.yaml` trong các lần cài. Chọn nâng phiên bản phụ thuộc trong một đợt có kiểm thử.
+- Mốc này được kiểm tra trên Linux với Node v24.22.1. Windows cần được thử tại máy đích khi tiếp nhận.
+- Vite báo một số chunk trên 500 kB và cảnh báo `__dirname` liên quan config loader. Các cảnh báo này được ghi trong log build.
+- Script `clean` dùng lệnh shell `rm`; hướng dẫn bắt đầu dùng các lệnh cài, test, build và dev.
+- Với môi trường kiểm tra web có công cụ trình duyệt được hỗ trợ, dùng công cụ đó và lưu bằng chứng của phạm vi đã thử.

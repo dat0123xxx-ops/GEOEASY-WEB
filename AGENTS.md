@@ -1,0 +1,53 @@
+# WEBSITE GEOEASY
+
+Làm việc bằng tiếng Việt. GEOEASY là website học Địa lí trực quan cho học sinh lớp 6–12, theo bộ Kết nối tri thức với cuộc sống. Lớp 6–9 dùng phần Địa lí của môn Lịch sử và Địa lí.
+
+Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `ffc0bb0546a0b3d872c18e8bad323f7624788b83`. Đối chiếu `handoff/SOURCE_SNAPSHOT.json`, `handoff/CURRENT_STATE.md` và mã nguồn trước khi cập nhật.
+
+## Bắt đầu phiên
+
+1. Đọc `START_HERE.md`, `handoff/CURRENT_STATE.md` và `handoff/ROADMAP.md`.
+2. Khi sửa nội dung, đọc `handoff/CONTENT_RULES.md`. Khi sửa kỹ thuật hoặc triển khai, đọc `handoff/TECHNICAL.md`.
+3. Chạy các kiểm tra phù hợp và xem `git status`. Giữ các thay đổi của người dùng, làm trên nhánh riêng khi dùng Git.
+4. Tiếp tục trong phạm vi đã được giao. Tự giải quyết lựa chọn kỹ thuật có thể đảo ngược, hỏi khi thiếu dữ kiện thiết yếu.
+5. Ghi kết quả thực tế sau mỗi đợt để phiên sau tiếp nối được.
+
+## Nội dung cho học sinh
+
+- Dùng đúng lớp, tên sách, bài, thứ tự đề mục và các nhánh của SGK đã đối chiếu. Mã danh mục hiện có 196 mục. Các tài liệu lịch sử ghi 194 mục thuộc mốc cũ.
+- Viết kiến thức ngắn, rõ, giữ ý trọng tâm. Lời văn hướng đến học sinh tự học.
+- Hai chế độ Học chi tiết và Ghi nhớ nhanh dùng chung kiến thức. Bản nhanh cần giữ quan hệ nguyên nhân, điều kiện và đơn vị.
+- Gắn nguồn, thời điểm và phạm vi vào số liệu. Ghi rõ dữ kiện giả định và sơ đồ giản lược.
+- Nguồn lập mục lục và nguồn kiểm chứng nội dung có vai trò riêng. Đối chiếu SGK học sinh để xác nhận cấu trúc.
+- Nội dung văn bản, câu hỏi, minh họa và trạng thái xuất bản được kiểm tra riêng. `provisional` là tạm duyệt nội bộ.
+- `src/content/lessonApprovalBaseline.json` lưu dấu phiên bản được tạm duyệt. Khi sửa bài, giữ cơ chế đưa bản mới về `in_review`. Cập nhật mốc duyệt khi có căn cứ duyệt cụ thể.
+- Câu bốn lựa chọn có một đáp án đúng và lời giải. Cụm đúng–sai có dữ kiện, từng nhận định và giải thích.
+- Khi có yêu cầu xuất Word có gạch chân đáp án, gạch chân riêng chữ A/B/C/D của đáp án đúng theo yêu cầu người dùng.
+
+## Trải nghiệm và học liệu
+
+- Giữ logo tại `public/assets/geoeasy/geoeasy-logo.png`, phong cách kính mờ nhẹ, giao diện sáng/tối và cấu trúc điều hướng.
+- Tương tác cần phản hồi khi chọn, kiểm tra, đổi mẫu và làm lại. Hỗ trợ bàn phím, tiêu điểm, nhãn đọc được và giảm chuyển động.
+- Kiểm tra màn hình hẹp khoảng 375 px và cả máy tính khi có trình duyệt thử nghiệm.
+- Atlat G01 dùng Leaflet. Các luồng lớp 7 Bài 1, 5, 9 mở châu Âu, châu Á, châu Phi và giữ đường quay lại bài.
+- Dùng lại bốn mô-đun cấu tạo, các quyển, kiến tạo, khí áp và gió mùa qua liên kết đề mục đã có.
+- Mô hình và sơ đồ cần ghi rõ quy ước kích thước, màu, thời gian và giới hạn khoa học.
+- Earth Viewer có phần camera, trục và zoom được người dùng đưa vào đợt tinh chỉnh cuối. Giữ phạm vi này cho đợt đó hoặc khi có yêu cầu mới cụ thể. Mô hình gốc ở `public/assets/geoeasy/earth.glb`; trạng thái hiệu chuẩn vẫn `unverified`.
+
+## Mã nguồn và kiểm tra
+
+- Stack hiện tại là React, TypeScript, Vite, Tailwind, Three.js và Leaflet. Tái sử dụng cấu trúc và hàm đã có.
+- Giữ mã bài, đường dẫn và định dạng dữ liệu tiến độ tương thích với dữ liệu trình duyệt đã lưu.
+- Dùng `pnpm-lock.yaml` và pnpm 11.25.0 để cài đúng phụ thuộc.
+- Lệnh kiểm tra là `npm run typecheck`, `npm test`, `npm run build`. Mốc bàn giao đạt 114 kiểm thử.
+- Thêm kiểm thử khi cần bắt hồi quy cụ thể. Báo rõ phép kiểm tra đã chạy và phạm vi còn cần nghiệm thu.
+- Kiểm tra nguồn, giấy phép và ghi công khi thay học liệu hoặc nhà cung cấp dữ liệu.
+- Mỗi đợt ghi mục tiêu, file thay đổi, kết quả, hạn chế và bước tiếp theo. Cập nhật hồ sơ thay vì dựa vào trí nhớ của cuộc trò chuyện.
+
+## Phát hành
+
+- Người dùng ưu tiên duyệt qua bản dựng web. Tạo ZIP khi người dùng yêu cầu xuất hoặc bàn giao.
+- Site hiện có quyền truy cập riêng cho chủ sở hữu. Giữ cùng `project_id` trong `.openai/hosting.json` khi cập nhật Site đó.
+- Thực hiện thay đổi quyền truy cập hoặc chuyển nơi lưu trữ theo yêu cầu cụ thể của người dùng.
+- Lấy quyền kết nối và thông tin xác thực mới qua công cụ của môi trường đang dùng khi cần. Quản lí chúng ngoài mã nguồn và tài liệu.
+- Mốc 13/11 là bàn giao để tiếp tục phát triển. Đọc yêu cầu mới để xác định phạm vi của phiên Codex.

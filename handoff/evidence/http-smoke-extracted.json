@@ -1,0 +1,102 @@
+{
+  "runtime": "Node v24.22.1 on Linux",
+  "http_smoke": [
+    {
+      "mode": "dev",
+      "result": "pass",
+      "checks": [
+        {
+          "route": "/",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/on-tap",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/atlat/g01",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/trai-dat-3d",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/@vite/client",
+          "status": 200,
+          "kind": "Vite client runtime"
+        },
+        {
+          "route": "/assets/geoeasy/earth.glb",
+          "status": 200,
+          "bytes": 22669004
+        },
+        {
+          "route": "/assets/geoeasy/geoeasy-logo.png",
+          "status": 200,
+          "bytes": 286550
+        },
+        {
+          "route": "/src/main.tsx",
+          "status": 200,
+          "kind": "application entry script"
+        }
+      ]
+    },
+    {
+      "mode": "preview",
+      "result": "pass",
+      "checks": [
+        {
+          "route": "/",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/on-tap",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/atlat/g01",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/trai-dat-3d",
+          "status": 200,
+          "kind": "SPA HTML shell"
+        },
+        {
+          "route": "/assets/index-hwjxwwkQ.js",
+          "status": 200,
+          "kind": "entry script"
+        },
+        {
+          "route": "/assets/geoeasy/earth.glb",
+          "status": 200,
+          "bytes": 22669004
+        },
+        {
+          "route": "/assets/geoeasy/geoeasy-logo.png",
+          "status": 200,
+          "bytes": 286550
+        },
+        {
+          "asset_sha256": "earth.glb",
+          "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+          "matched": true
+        }
+      ]
+    }
+  ],
+  "build_comparison": {
+    "result": "byte_identical",
+    "files": 44
+  },
+  "limitations": "HTTP checks do not inspect rendered UI or validate academic content."
+}

@@ -1,0 +1,47 @@
+# Kiểm tra bộ bàn giao GEOEASY
+
+Báo cáo kiểm tra ngày 13/11/2026. Mã ứng dụng gốc là `ffc0bb0546a0b3d872c18e8bad323f7624788b83`, ứng với Site phiên bản 10.
+
+## Môi trường
+
+Linux, Node.js v24.22.1, npm 11.9.0 và pnpm 11.25.0. Máy Windows đích cần kiểm tra khi tiếp nhận. Phụ thuộc được giữ bằng `pnpm-lock.yaml`.
+
+## Kết quả nguồn gốc
+
+- Mã nguồn được lấy trực tiếp từ repository của Site đã xác nhận.
+- Typecheck đạt, 114 kiểm thử đạt và build đạt trên bản nguồn chuẩn.
+- Các log của bản nguồn nằm trong `evidence/*-canonical.log`.
+- Quét mẫu khóa mạnh trong 288 đối tượng văn bản của lịch sử Git gốc không có kết quả khớp. Đây là phép quét mẫu giới hạn.
+
+## Kiểm tra gói giải nén
+
+Đã tạo ZIP ứng viên, giải nén vào thư mục mới và dùng đúng lệnh cài trong `START_HERE.md`. pnpm cài 195 gói từ lockfile, sử dụng lại bộ nhớ đệm phụ thuộc sẵn có của môi trường kiểm tra.
+
+| Kiểm tra | Kết quả |
+| --- | --- |
+| `npx --yes pnpm@11.25.0 install --frozen-lockfile` | Đạt |
+| `npm run typecheck` | Đạt |
+| `npm test` | 114 đạt, 0 lỗi, 0 bỏ qua |
+| `npm run build` | Đạt |
+| Đối chiếu output build với bản nguồn chuẩn | 44 file giống từng byte |
+| `npm run dev` | Khởi chạy được; HTML, entry script, logo và GLB trả HTTP 200 |
+| `npm run preview` sau build | Khởi chạy được; HTML, entry script, logo và GLB trả HTTP 200 |
+| GLB tải qua HTTP ở bản preview | SHA-256 khớp file nguồn, chữ ký đầu file GLB hợp lệ |
+| Phục hồi Git từ bundle tự chứa | Clone được nhánh `main`, commit ứng dụng gốc là tổ tiên của mốc bàn giao |
+| `node handoff/verify-package.mjs` | Các file của gói giải nén khớp SHA-256 đi kèm |
+
+Các route HTTP được thử là `/`, `/on-tap`, `/atlat/g01` và `/trai-dat-3d`. Đây là kiểm tra HTML shell của ứng dụng một trang và khả năng phục vụ tài nguyên. Lần chuẩn bị bàn giao này không thử lại tương tác giao diện bằng trình duyệt.
+
+Log đầy đủ nằm trong `evidence/*-extracted.log`. Báo cáo HTTP và đối chiếu build nằm trong `evidence/http-smoke-extracted.json`.
+
+Sau lượt thử, gói cuối bổ sung báo cáo, log và chỉ dẫn phục hồi. Mã ứng dụng, lockfile và tài nguyên giữ nguyên bản đã thử. ZIP cuối được kiểm tra CRC, giải nén lại, đối chiếu danh sách SHA-256 và thử phục hồi lịch sử Git.
+
+## Phạm vi gói
+
+Gói có mã nguồn, cấu hình, lockfile, tài nguyên, lịch sử nhánh Git chính và hồ sơ bàn giao. `node_modules` được cài lại, `dist` được tạo bằng lệnh build. Bundle Git chứa đối tượng và refs của repository; cấu hình kết nối cục bộ được thiết lập ở môi trường tiếp nhận khi cần.
+
+`CHECKSUMS.json` giúp phát hiện thiếu file hoặc khác phiên bản so với bộ giải nén. Danh sách này không phải chữ ký xác thực nhà phát hành. Những file được sửa khi tiếp tục phát triển sẽ có checksum khác.
+
+## Giới hạn
+
+Cảnh báo chunk trên 500 kB, `__dirname` trong cấu hình Vite và cấu hình môi trường `http-proxy` của npm được giữ trong log. Windows, thiết bị học sinh và kết nối ngoài như tile Esri cần thử ở môi trường đích. Kết quả máy không thay thế nghiệm thu học thuật. Lần bàn giao này không phát hành thay đổi lên website.

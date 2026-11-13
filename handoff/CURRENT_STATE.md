@@ -1,0 +1,79 @@
+# Trạng thái GEOEASY ngày 13/11/2026
+
+Mã nguồn bàn giao được lấy từ repository của Site GEOEASY đang chạy. Commit ứng dụng là `ffc0bb0546a0b3d872c18e8bad323f7624788b83`, tương ứng Site phiên bản 10. Tên v9 trong các bản xuất trước là tên mốc dự án.
+
+Site có quyền truy cập riêng cho chủ sở hữu. Trang truy cập hiện yêu cầu Continue with ChatGPT. [Website GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/)
+
+## Kiểm kê lấy từ mã nguồn
+
+| Lớp | Mục bài học | Câu 4 lựa chọn | Cụm đúng–sai | Ý đúng–sai | Bài có minh họa | Tạm duyệt / chờ duyệt |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| 6 | 31 | 55 | 8 | 32 | 31 | 16 / 15 |
+| 7 | 21 | 39 | 8 | 32 | 1 | 21 / 0 |
+| 8 | 14 | 25 | 8 | 32 | 1 | 14 / 0 |
+| 9 | 24 | 38 | 8 | 32 | 1 | 24 / 0 |
+| 10 | 40 | 72 | 8 | 32 | 1 | 40 / 0 |
+| 11 | 31 | 52 | 8 | 32 | 1 | 31 / 0 |
+| 12 | 35 | 59 | 8 | 32 | 1 | 35 / 0 |
+| Tổng | 196 | 340 | 56 | 224 | 37 | 181 / 15 |
+
+26 bài luyện mới của đợt lớp 6 thuộc phần minh họa theo bài. Các câu này được quản lí ở `grade6VisualLearning.ts`; bảng ngân hàng 340 câu và 56 cụm ghi số trong các bank ôn tập.
+
+Kiểm kê từng mã, tên bài, chương, đề mục, trạng thái, nguồn và mô-đun nằm trong `INVENTORY.json`. Danh mục 194 mục trong hồ sơ 07/11 được cập nhật thành 196 mục ở bản hiện tại.
+
+## Những phần đã triển khai
+
+- Trang chủ, cấp THCS/THPT, danh mục lớp, trang bài học và các đường dẫn quay lại.
+- Hai chế độ Học chi tiết và Ghi nhớ nhanh, mục lục điều hướng và đánh dấu tiến độ học.
+- Khu ôn giữa kỳ I, cuối kỳ I, giữa kỳ II, cuối kỳ II. Có chọn bài, câu bốn lựa chọn, cụm đúng–sai, luyện từng câu và làm đề có thời gian.
+- Lưu lượt ôn, lịch sử kết quả, tiến độ và thiết lập trên trình duyệt.
+- Light/Dark, nút giảm chuyển động, phản hồi thao tác và bố cục responsive.
+- Atlat G01 dùng Leaflet với hai chế độ, các lớp, tìm kiếm, preset vùng và liên kết bài.
+- Earth Viewer với mô hình GLB gốc, lưới, pin và điều khiển. Hiệu chuẩn/camera còn thuộc đợt tinh chỉnh cuối.
+- Bốn mô-đun cấu tạo Trái Đất, các quyển, các mảng kiến tạo, khí áp và gió mùa. Bài phù hợp có liên kết vào đề mục.
+- Mô phỏng kiến tạo có va chạm lục địa, hút chìm, tách giãn và trượt ngang; phần khí quyển có áp cao, áp thấp, hoàn lưu và gió mùa.
+
+## Đợt lớp 6 đã bàn giao
+
+Bài 1 có hoạt động kinh, vĩ tuyến và sáu lượt thực hành. Bài 2–5 có đọc lưới và hướng, đổi tỉ lệ, đọc chú giải và chọn tuyến, lược đồ trí nhớ.
+
+Bài mở đầu cùng Bài 6–30 có 26 bài luyện mới. Các phần trực quan gồm thứ tự hành tinh, ngày đêm, mốc mùa hai bán cầu, chỉnh la bàn và liên hệ đường đồng mức với lát cắt. Bài 18 dùng lại biểu đồ khí hậu với tính biên độ và tổng mưa. Bài 27 dùng lại công cụ mật độ dân số.
+
+Bài 26 và 30 có phiếu ghi nháp trong lần học. Nội dung nhập tồn tại trong trạng thái trang và được đặt lại khi dùng nút Làm lại hoặc mở một lượt mới.
+
+15 bài có văn bản được bổ sung là Bài 7, 8, 9, 10, 12, 16, 17, 18, 20, 21, 23, 24, 26, 28, 30. Cơ chế dấu phiên bản đưa chúng về `in_review`.
+
+## Trạng thái kiểm duyệt
+
+Mốc 09/11 ghi 196 phiên bản tạm duyệt nội bộ. Sau khi sửa lớp 6, còn 181 phiên bản khớp mốc và 15 phiên bản chờ duyệt. Câu hỏi và minh họa có trạng thái rà soát riêng.
+
+Theo metadata hiện tại có 191 mục `verified_outline`, 4 mục `partial_outline` và 1 mục `supplement`.
+
+| Mã | Trạng thái | Phần cần tiếp tục đối chiếu |
+| --- | --- | --- |
+| `geo8-chude-65` | `partial_outline` | Chủ đề bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông |
+| `geo10-b08` | `partial_outline` | Thực hành vành đai động đất, núi lửa |
+| `geo10-b13` | `partial_outline` | Thực hành chế độ nước sông Hồng |
+| `geo10-b27` | `partial_outline` | Thực hành biểu đồ sản lượng lương thực |
+| `geo9-chude-88` | `supplement` | Bài bổ trợ về chủ quyền và quyền, lợi ích hợp pháp ở Biển Đông |
+
+Lớp 11–12 tiếp tục mang ghi chú danh mục đang tinh chỉnh trong giao diện. Việc duyệt theo phiên bản đang được quản lí trong mã và dữ liệu. Chức năng quản trị nội dung có phân quyền và lưu vết phê duyệt là hạng mục cần xác định khi mở rộng.
+
+## Tình trạng xác minh
+
+Đợt chuẩn bị này đã chạy lại typecheck, 114 kiểm thử và build trên mã nguồn lấy từ Site. Kết quả chi tiết và phép thử bộ giải nén nằm trong `VERIFICATION.md`.
+
+Các báo cáo trước ghi đã làm thử 26 bài luyện lớp 6 trên trình duyệt, tám trang đại diện ở khung 375 px, các luồng Atlat G01 và Bài 1. Đây là bằng chứng thử nghiệm của các đợt trước. Người dùng tiếp tục nghiệm thu học thuật và trải nghiệm theo từng đợt.
+
+## Các điểm cần giữ trong lộ trình
+
+| Điểm | Hiện trạng | Bước phù hợp |
+| --- | --- | --- |
+| Camera Earth Viewer | Có lịch sử sai vùng, lật/nghiêng hoặc zoom quá gần; cấu hình hiệu chuẩn đang `unverified` | Tái hiện và sửa ở đợt tinh chỉnh cuối hoặc khi người dùng giao riêng |
+| Atlat G01 | Đã có sửa tìm kiếm và liên kết châu lục, có kiểm thử và báo cáo thử trình duyệt | Nghiệm thu trên các bài 1, 5, 9 lớp 7 khi tiếp tục nội dung |
+| Học liệu quy hoạch | 23 nhóm bản đồ, 12 loại 3D là quy hoạch cũ | Dùng theo nhu cầu bài học, kiểm kê sản phẩm thực tế |
+| Bundle tải | Build có cảnh báo một số chunk trên 500 kB, GLB khoảng 22 MB | Đo hiệu năng trước khi tối ưu |
+| Vite config | Có cảnh báo `__dirname` với hướng chuyển config loader của Vite | Xem ở đợt bảo trì có kiểm thử |
+| Lệnh clean | Script hiện dùng `rm` | Các lệnh cài, typecheck, test, build, dev trong hướng dẫn là luồng chính |
+
+Các tài liệu trong `history/`, ghi chú Atlat và Bài 1 ở root giữ nguồn gốc từng mốc. Dùng hồ sơ hiện hành cùng mã nguồn để xác định bước tiếp theo.

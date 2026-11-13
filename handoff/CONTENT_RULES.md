@@ -1,0 +1,50 @@
+# Chuẩn nội dung GEOEASY
+
+Chuẩn này tổng hợp yêu cầu phục vụ giáo dục đã được người dùng nhắc lại trong quá trình xây dựng dự án.
+
+## Bài học
+
+- Phạm vi dự án là Địa lí lớp 6–12, bộ Kết nối tri thức với cuộc sống. Kiểm tra nguồn ở từng bài trước khi dùng tài liệu của sách khác.
+- Lớp 6–9 lấy phần Địa lí trong môn Lịch sử và Địa lí. Hai chủ đề chung lớp 7 đã có trong danh mục và cần được đối chiếu theo phạm vi hiện có.
+- Giữ kiến thức cốt lõi, trình tự và các nhánh đề mục SGK. Dùng đoạn ngắn, câu rõ và ví dụ vừa sức.
+- Mỗi nội dung cần giải thích được khái niệm, đặc điểm, mối liên hệ hoặc cách đọc dữ kiện mà bài yêu cầu.
+- Dữ liệu về diện tích, dân số, kinh tế, địa giới cần thời điểm và phạm vi. Ví dụ lịch sử trong SGK được ghi theo năm của ví dụ.
+- Nội dung khoa học dùng kiến thức đã được công bố và nguồn tin cậy. Giới hạn của mô hình giản lược được trình bày trong hoạt động.
+
+## Học chi tiết và Ghi nhớ nhanh
+
+Mỗi topic và subtopic có phần nội dung cùng tóm tắt trong `src/content/grades/grade*.json`. Hai chế độ lấy dữ liệu từ cùng bài. Khi thêm nhánh, bổ sung cả hai phần và kiểm tra giao diện của cả hai.
+
+Nội dung chi tiết dùng ngôn ngữ cho học sinh tự đọc. Phần nhanh giữ được điều kiện, xu hướng, nguyên nhân và đơn vị cần thiết. Vận dụng được ghi riêng với kiến thức chính.
+
+## Bốn lựa chọn và đúng–sai
+
+Mỗi câu bốn lựa chọn có bốn phương án phân biệt, một đáp án đúng và lời giải theo đúng dữ kiện. Phương án nhiễu cần có ý nghĩa học tập.
+
+Cụm đúng–sai có đoạn dẫn hoặc bảng, bốn nhận định và đáp án, giải thích cho từng nhận định. Khi dùng dữ kiện tự đặt, ghi rõ là giả định. Kiểm tra tính đủ dữ kiện và sự thống nhất giữa bảng với lời giải.
+
+Phạm vi giữa kỳ, cuối kỳ được lưu trong `examScopes` của từng khối. Đối chiếu phạm vi được chọn khi tạo đề.
+
+Trong file Word được yêu cầu gạch chân đáp án, gạch chân riêng chữ A, B, C hoặc D của phương án đúng. Chọn định dạng thật của Word khi xuất.
+
+## Minh họa và mô phỏng
+
+Chọn học liệu trả lời trực tiếp một yêu cầu của bài. Dùng lại nguồn bản đồ và mô-đun đã có khi phù hợp.
+
+Đường dẫn `sectionIds` nối minh họa với đề mục SGK. Khi thêm hoạt động, kiểm tra nút quay lại kiến thức và nút luyện tập.
+
+Ghi rõ dữ kiện giả định, thang đo, đơn vị và quy ước của sơ đồ. Với bản đồ, đọc chú giải, hướng và tỉ lệ. Với biểu đồ, đọc cả hai trục, các tháng và cách tính. Với 3D, ghi quy ước hình học và thời gian.
+
+Kiểm tra phản hồi khi chọn sai, khi đúng, khi đổi dữ kiện và khi làm lại. Hỗ trợ bàn phím và đọc màn hình.
+
+## Nguồn và duyệt
+
+Nguồn trong mỗi bank có định danh, tên, đơn vị, đường dẫn nếu có, loại và ghi chú. Gắn sourceIds thực sự hỗ trợ phần đang viết.
+
+Trạng thái `verified_outline` cho biết đề mục đã được đối chiếu theo nguồn ghi trong bài. `partial_outline` và `supplement` cần được đọc cùng ghi chú. Việc nghiệm thu toàn bộ nội dung được đánh giá riêng.
+
+`provisional` là tạm duyệt nội bộ theo dấu phiên bản. `in_review` là chờ duyệt. Minh họa và câu hỏi có trạng thái riêng. Hãy kiểm tra những lớp trạng thái này khi sửa bài.
+
+Mốc ngày 09/11 trong `lessonApprovalBaseline.json` bao phủ 196 phiên bản cũ. Sau đợt lớp 6, 15 bài đã thay đổi và tự trở về `in_review`. Đó là hành vi của cơ chế duyệt.
+
+Ghi một đợt rà soát bằng danh sách bài, nguồn đã đọc, nội dung thay đổi, phép thử và vấn đề còn cần người dùng xem.
