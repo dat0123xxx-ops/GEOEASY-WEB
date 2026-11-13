@@ -7,7 +7,7 @@ import {COORDINATE_PRACTICE} from './coordinatePractice';
 import {LATITUDE_TICKS,LONGITUDE_TICKS,coordinateLabel,sameGridCoordinate} from '../utils/visualLearning';
 
 test('visual lessons attach to student textbook sections and cover all 31 grade 6 lessons',()=>{
-  assert.equal(VISUAL_LESSONS.length,42);assert.equal(new Set(VISUAL_LESSONS.map(s=>s.lessonId)).size,42);
+  assert.equal(VISUAL_LESSONS.length,44);assert.equal(new Set(VISUAL_LESSONS.map(s=>s.lessonId)).size,44);
   assert.deepEqual(VISUAL_LESSONS.filter(spec => spec.grade === 6).map(spec => spec.lessonId).sort(),
     getLessonsByGrade(6).map(lesson => lesson.id).sort());
   assert.deepEqual([...new Set(VISUAL_LESSONS.map(s=>s.grade))],[6,7,8,9,10,11,12]);
@@ -22,7 +22,7 @@ test('visual lessons attach to student textbook sections and cover all 31 grade 
     if(spec.grade === 6 || ['climate','density','map_methods','production_chain','sector_shares'].includes(spec.kind))assert.ok(spec.syntheticLabel);
   }
   assert.equal(getVisualLesson('unknown'),undefined);assert.equal(getGradeVisualLesson(5),undefined);
-  assert.equal(getAllLessons().filter(item=>getLessonDetailContent(item.id)?.visualLearning).length,42);
+  assert.equal(getAllLessons().filter(item=>getLessonDetailContent(item.id)?.visualLearning).length,44);
 });
 
 test('grade 6 practice has distinct choices, valid evidence and notebook tasks for the two local studies', () => {
