@@ -90,14 +90,15 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 12, sections: [1, 2], title: 'Đọc dấu hiệu của núi lửa và động đất',
-    lead: 'So sánh ghi chép tại miệng núi với ghi chép ở trạm quan sát rung động.',
+    lead: 'So sánh vật chất thoát ra ở núi với ghi chép rung động. Dữ kiện giúp phân biệt hiện tượng, không dùng để tự dự đoán thời điểm thiên tai.',
+    label: 'Nhật kí A/B giả định để nhận biết hiện tượng; không phải thông tin cảnh báo. Khi có tình huống thật, theo hướng dẫn của cơ quan có trách nhiệm và nhà trường.',
     exercise: {
       table: { title: 'Nhật kí quan sát', columns: ['Ghi chép', 'Dấu hiệu chính'], rows: [
         ['A', 'Tro, khí và dung nham thoát ra ở miệng núi'], ['B', 'Mặt đất rung đột ngột, trạm ghi được dao động'],
       ] },
       question: 'Dấu hiệu nào trực tiếp cho biết có phun trào núi lửa?',
       options: ['Dung nham thoát ra ở A', 'Mặt đất rung ở B', 'Trạm ghi dao động ở B', 'Cả hai chỉ cho thấy động đất'],
-      answer: 0, explanation: 'Dung nham, tro và khí thoát lên là dấu hiệu phun trào. Rung chuyển mặt đất là dấu hiệu được ghi nhận trong động đất.',
+      answer: 0, explanation: 'Dung nham thoát ra là bằng chứng trực tiếp của phun trào trong dữ kiện A. Rung mặt đất được ghi ở B; chỉ ghi nhận rung không đủ để kết luận đang có dung nham phun ra.',
     },
   },
   {
@@ -134,29 +135,32 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 16, sections: [1, 2], title: 'Đọc nhiệt kế và ẩm kế',
-    lead: 'Phân biệt nhiệt độ với độ ẩm, rồi tính trung bình bốn lần đo nhiệt độ.',
+    lead: 'Đọc riêng cột °C của nhiệt kế và cột % của ẩm kế. Tính trung bình bốn số nhiệt độ; không cộng hai đại lượng khác đơn vị.',
+    label: 'Bốn lần đo giả định cùng ngày, cùng cách đo. Đây là độ ẩm tương đối, không phải lượng mưa hoặc xác suất mưa; 100% không bảo đảm có mưa.',
     exercise: {
       table: { title: 'Bốn lần đo trong một ngày', columns: ['Giờ', 'Nhiệt độ (°C)', 'Độ ẩm tương đối (%)'], rows: [
         ['01:00', '21', '88'], ['07:00', '23', '83'], ['13:00', '31', '60'], ['19:00', '25', '76'],
       ] },
       question: 'Trung bình bốn số đo của nhiệt kế là bao nhiêu?',
       options: ['25 °C', '31 °C', '23 °C', '100 °C'],
-      answer: 0, explanation: 'Đọc cột °C. Cộng 21 + 23 + 31 + 25 = 100 rồi chia cho 4, được 25 °C.',
+      answer: 0, explanation: 'Chỉ dùng cột °C: (21 + 23 + 31 + 25) ÷ 4 = 25 °C. Kết quả là trung bình của bốn lần đo đã cho; các số % thuộc độ ẩm, không tham gia phép tính này.',
     },
   },
   {
     lesson: 17, sections: [1, 3], title: 'Một ngày và một chuỗi nhiều năm',
     lead: 'Xem thời gian của mỗi ghi chép trước khi phân biệt thời tiết và khí hậu.',
+    label: 'Ghi chép và chuỗi 30 năm giả định. Quy luật nhiều năm khác một lần quan sát; dữ kiện này không phải dự báo thời tiết cho một ngày cụ thể.',
     exercise: {
       evidence: ['A. Chiều nay trời có mưa rào.', 'B. Trong chuỗi số liệu 30 năm ở trạm, tháng 7 thường mưa nhiều hơn tháng 1.'],
       question: 'Ghi chép nào mô tả đặc điểm khí hậu?',
       options: ['Chỉ A, vì có mưa', 'Cả hai, vì đều ở một nơi', 'A và B đều là dự báo', 'Chỉ B, vì có quy luật rút ra từ nhiều năm'],
-      answer: 3, explanation: 'A mô tả một buổi chiều. B cho thấy đặc điểm lặp lại trong chuỗi quan sát dài.',
+      answer: 3, explanation: 'A mô tả thời tiết một buổi chiều. B là quy luật rút ra từ chuỗi 30 năm, phù hợp mô tả khí hậu. Không dùng một ngày hoặc một năm để tự kết luận xu hướng dài hạn.',
     },
   },
   {
     lesson: 18, sections: [1, 2], kind: 'climate', title: 'Đọc biểu đồ và tính từ 12 tháng',
-    lead: 'Đọc trục và chú giải, rồi tính biên độ nhiệt và tổng lượng mưa. Dùng vĩ độ để xác định đới khí hậu.',
+    lead: 'Đọc hai trục và chú giải, rồi tính từ đủ 12 tháng. Bảng vĩ độ P/Q/R là bài tập riêng, không gán vị trí cho các Mẫu A/B.',
+    label: 'Mẫu A/B là hai dãy 12 tháng giả định trong một năm, không phải số liệu quan trắc của trạm hay bản sao biểu đồ SGK. Không thay tháng thiếu bằng 0 và không suy xu hướng khí hậu từ một năm.',
     exercise: {
       table: { title: 'Vĩ độ của ba điểm giả định', columns: ['Điểm', 'Vĩ độ'], rows: [['P', '14°B'], ['Q', '38°B'], ['R', '72°B']] },
       question: 'Điểm nào nằm giữa chí tuyến Bắc và vòng cực Bắc?',
