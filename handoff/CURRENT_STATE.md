@@ -2,7 +2,7 @@
 
 ## U08 — Rà soát lớp 6, Bài 20, 21, 23, 24
 
-Đã hoàn thiện bốn bài ở hai chế độ, lời giải 8 câu/2 cụm và ghi chú 4 bài luyện; thêm 11 nguồn đối chiếu. Typecheck, 145 kiểm thử, build, 8 mẫu bài và 10 mẫu câu hỏi render tĩnh đạt. Chuẩn bị phát hành; chưa xác nhận phiên bản mới. Giữ cấu trúc, đáp án, baseline và các bài tiếp tục in_review. Xem `U08_GRADE6_REVIEW_2026-11-13.md`. Sau phát hành tiếp tục U09 lớp 6 Bài 26, 28, 30.
+Đã phát hành U08 thành Site phiên bản 17, nguồn `d7ca1b57788e3f5312b0b008f628d70e0b393924`, giữ quyền riêng cho chủ sở hữu. Sửa bốn bài ở hai chế độ, lời giải 8 câu và dữ kiện/lời giải 2 cụm, nhãn/giới hạn của 4 bài luyện; thêm 11 nguồn đối chiếu. Làm rõ văn bản bốn đại dương với nhãn Nam Đại Dương trên bản đồ SGK. Giữ cấu trúc, ID, phương án/đáp án, bảng, phạm vi đề và baseline; các bài vẫn chờ giáo viên duyệt. Typecheck, 145 kiểm thử và build đạt; 8 trạng thái bài và 10 mẫu câu hỏi kiểm tra bằng render React/HTML tĩnh. Sites trả `succeeded`; đã đối chiếu số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U08_GRADE6_REVIEW_2026-11-13.md`. Tiếp theo U09: rà soát lớp 6 Bài 26, 28, 30.
 
 ## U07 — Chuyển động nhẹ và phản hồi thao tác
 

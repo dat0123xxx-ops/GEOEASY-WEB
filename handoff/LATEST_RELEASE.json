@@ -1,17 +1,18 @@
 {
   "date": "2026-11-13",
   "timezone": "Asia/Bangkok",
-  "update": "U07",
-  "siteVersion": 16,
+  "update": "U08",
+  "siteVersion": 17,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a0972c95a9e88191bcf37ede4aebf9bd",
-  "deploymentId": "appgdep_6af71418091c8191a58470ee20f90e83",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_ee30ae275a908191bfd7aa080701c267",
+  "deploymentId": "appgdep_6af717fae2788191ae8324d3a748210f",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "52a5f807574cbee93ceb565a642216758237a25a",
-  "archiveSha256": "1a3dab2a289fc07ae161892d6e75c4729349db36309852fe1e5957f04be8b507",
-  "siteArchiveContentHash": "sha256:f3e6a0c63ca499e25ae921a4ab5436c4bd1ce6dcfce7935906c73891ca3d4269",
+  "sourceCommit": "d7ca1b57788e3f5312b0b008f628d70e0b393924",
+  "archiveSha256": "c8f635dc40af3d7df4182c05fa89aeee100425a06021b42abf6297e47201e56d",
+  "siteArchiveContentHash": "sha256:86faa87026142f957e4a6baf79b0784f8f2f64f42fe7cc678f751695d5420011",
   "includes": [
+    "U08 grade 6 lessons 20,21,23,24 content review",
     "U07 short UI motion, paused reading notices, saved/device reduced motion",
     "U06 grade 6 lessons 12, 16, 17, 18 content review",
     "U05 grade 6 lessons 7–10 content review",
@@ -24,27 +25,51 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 142,
+      "passed": 145,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 8,
-    "staticRenderStates": {
-      "homeHeader": 8,
-      "lessons": 8,
-      "notice": 1,
-      "total": 17,
-      "feedbackProvider": "actual, portal omitted in SSR without document"
+    "newContentRegressionTests": 3,
+    "staticLessonRenderStates": {
+      "total": 8,
+      "lessons": 4,
+      "modesPerLesson": 2,
+      "feedbackProvider": "actual, portal omitted without document"
     },
+    "staticQuestionStates": {
+      "total": 10,
+      "mcq": 8,
+      "caseStudies": 2
+    },
+    "reviewedQuestions": 8,
+    "reviewedCaseStudies": 2,
+    "reviewedVisualExercises": 4,
+    "newSourceRecords": 11,
+    "textbookPageImagesRead": [
+      158,
+      159,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      171,
+      172,
+      173,
+      174
+    ],
+    "questionOptionsAndCorrectAnswers": "unchanged",
+    "caseTablesStatementsAnswersAndAssociations": "unchanged",
+    "examScopes": "unchanged",
+    "approvalBaseline": "unchanged",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js",
-    "contentAndAcademicApproval": "unchanged from U06",
-    "routesAndSavedProgressSchema": "unchanged",
-    "earthViewerAndAtlas": "unchanged"
+    "academicApproval": "Four revised lessons, questions and visuals remain pending teacher review; no baseline edit"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -54,6 +79,6 @@
     "provisionalLessons": 177,
     "inReviewLessons": 19
   },
-  "nextDevelopmentUpdate": "U08",
-  "notes": "Release bookkeeping committed after this source commit is documentation only; do not substitute that bookkeeping SHA for the published source. Static React checks do not execute browser effects or computed CSS. Motion and focus integration require direct browser review."
+  "nextDevelopmentUpdate": "U09",
+  "notes": "Release bookkeeping committed after this source commit is documentation only; do not substitute that SHA for the published source. Static React checks use the actual provider with no document and do not execute browser effects. Shared case06 affects explanation rendering for lessons22,25,26; their lesson text is unchanged."
 }
