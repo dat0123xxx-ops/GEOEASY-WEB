@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "sourceCompared": "52a5f807574cbee93ceb565a642216758237a25a",
+  "changedLessons": [
+    "geo6-b20",
+    "geo6-b21",
+    "geo6-b23",
+    "geo6-b24"
+  ],
+  "changedQuestions": [
+    "g6-mcq-036",
+    "g6-mcq-037",
+    "g6-mcq-038",
+    "g6-mcq-039",
+    "g6-mcq-042",
+    "g6-mcq-043",
+    "g6-mcq-044",
+    "g6-mcq-045"
+  ],
+  "changedCases": [
+    "g6-case-05",
+    "g6-case-06"
+  ],
+  "newSourceIds": [
+    "g6-fao-forest-water",
+    "g6-nasa-rainforest",
+    "g6-noaa-currents",
+    "g6-noaa-ocean-light",
+    "g6-noaa-salinity",
+    "g6-noaa-tides",
+    "g6-noaa-waves",
+    "g6-usgs-glaciers",
+    "g6-usgs-groundwater",
+    "g6-usgs-streamflow",
+    "g6-usgs-subsidence"
+  ],
+  "changedVisuals": [
+    20,
+    21,
+    23,
+    24
+  ],
+  "questionOptionsAndAnswers": "unchanged",
+  "caseTablesStatementsAnswersAndAssociations": "unchanged",
+  "sharedCases": "g6-case-06 also used by lessons 22,25,26; their lesson text unchanged; g6-case-04 shared with lesson20 remains unchanged",
+  "outlineIdsTitlesOrderBranches": "unchanged",
+  "examScopes": "unchanged",
+  "approvalBaseline": "unchanged",
+  "protectedPaths": [
+    "src/content/lessonApprovalBaseline.json",
+    "src/content/curriculumData.ts",
+    "src/content/contentIndex.json",
+    "src/App.tsx",
+    "src/types",
+    "src/utils",
+    "src/components",
+    "src/styles",
+    "src/index.css",
+    "src/main.tsx",
+    "src/features",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 40,
+    "provisionalLessons": 177,
+    "inReviewLessons": 19
+  },
+  "browserQA": "not_run_missing_cua_repl_js"
+}

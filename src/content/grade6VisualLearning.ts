@@ -180,24 +180,26 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 20, sections: [1, 2], title: 'Đọc hướng chảy trong hệ thống sông',
-    lead: 'Đọc nơi các nhánh nhập vào hoặc tách khỏi dòng sông chính.',
+    lead: 'Đọc hướng chảy của hai nhánh giả định: nơi nhập vào và nơi tách khỏi dòng sông chính.',
+    label: 'Hai nhánh X/Y giả định để đọc phụ lưu, chi lưu; không phải bản đồ một con sông thực. Hướng chảy được nêu trong dữ kiện, không suy chỉ từ vị trí trên trang.',
     exercise: {
       evidence: ['Nhánh X chảy từ sườn đồi vào dòng chính.', 'Nhánh Y tách từ dòng chính và dẫn nước ra biển.'],
       question: 'X và Y lần lượt là gì?',
       options: ['Phụ lưu và chi lưu', 'Chi lưu và phụ lưu', 'Hai chi lưu', 'Hai lưu vực'],
-      answer: 0, explanation: 'Phụ lưu đưa nước vào dòng chính. Chi lưu dẫn một phần nước tách ra từ dòng chính.',
+      answer: 0, explanation: 'Dữ kiện cho X chảy vào nên X là phụ lưu; Y tách ra nên Y là chi lưu. Lưu vực là vùng đất cấp nước cho hệ thống, không phải một nhánh. Ví dụ không cho dữ kiện để xác định mùa lũ.',
     },
   },
   {
     lesson: 21, sections: [2, 3], title: 'Ba cách nước biển chuyển động',
-    lead: 'Tìm dấu hiệu về chu kì hoặc hướng di chuyển trong nhật kí ven biển.',
+    lead: 'Đọc ba tình huống giả định đã tách dấu hiệu để phân biệt sóng, thuỷ triều và dòng biển.',
+    label: 'Nhật kí giả định; B được cho là quy luật lên xuống do lực hấp dẫn Mặt Trăng và Mặt Trời. Ba dạng có thể cùng xuất hiện ngoài thực tế; không dùng bảng để dự báo mực biển.',
     exercise: {
       table: { title: 'Ba quan sát ven biển', columns: ['Quan sát', 'Dấu hiệu'], rows: [
         ['A', 'Mặt nước nhấp nhô khi gió thổi'], ['B', 'Mực nước ở bến dâng và hạ theo chu kì'], ['C', 'Dòng nước di chuyển tương đối ổn định theo một hướng'],
       ] },
       question: 'Quan sát nào mô tả thuỷ triều?',
       options: ['A', 'C', 'A và C', 'B'],
-      answer: 3, explanation: 'Thuỷ triều làm mực nước biển dâng, hạ có quy luật. A mô tả sóng và C mô tả dòng biển.',
+      answer: 3, explanation: 'B được cho là mực nước lên xuống có quy luật do lực hấp dẫn Mặt Trăng và Mặt Trời nên mô tả thuỷ triều. A mô tả sóng mặt do gió, C mô tả khối nước chuyển động có hướng. Một lần nước dâng riêng lẻ chưa đủ nhận diện triều.',
     },
   },
   {
@@ -214,24 +216,26 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 23, sections: [1, 2], title: 'Sinh vật sống ở đâu?',
-    lead: 'So sánh hai tầng nước để giải thích một khác biệt về sinh vật.',
+    lead: 'So sánh điều kiện ánh sáng của hai tầng nước giả định; chỉ kết luận điều dữ kiện cho phép.',
+    label: 'Hai tầng A/B giả định, không phải lát cắt một vùng biển thực. So sánh ánh sáng cho quang hợp, không suy ra toàn bộ số loài hay coi biển sâu không có sự sống.',
     exercise: {
-      evidence: ['Tầng nước A gần mặt biển, còn nhiều ánh sáng.', 'Tầng nước B rất sâu, ánh sáng Mặt Trời không tới được.'],
+      evidence: ['Tầng nước A gần mặt biển, còn đủ ánh sáng cho quang hợp.', 'Tầng nước B rất sâu, ánh sáng Mặt Trời không tới được.'],
       question: 'Ở tầng nào sinh vật quang hợp có điều kiện ánh sáng thuận lợi hơn?',
       options: ['Tầng B', 'Hai tầng như nhau', 'Tầng A', 'Không thể dùng dữ kiện ánh sáng'],
-      answer: 2, explanation: 'Sinh vật quang hợp cần ánh sáng. Ở tầng A, ánh sáng chiếu tới nên điều kiện thuận lợi hơn.',
+      answer: 2, explanation: 'A được cho còn đủ ánh sáng cho quang hợp, B không nhận ánh sáng Mặt Trời nên A thuận lợi hơn về yếu tố này. Không thể từ đó kết luận B không có sinh vật, hoặc A chắc chắn có tổng số loài nhiều hơn.',
     },
   },
   {
     lesson: 24, sections: [1, 2], title: 'So sánh hai kiểu rừng nhiệt đới',
-    lead: 'Đọc sự phân bố mưa và thay đổi của cây theo mùa.',
+    lead: 'So sánh phân bố mưa trong năm và biến đổi lá của hai mẫu rừng ở vùng nóng.',
+    label: 'Hai mẫu A/B giả định, khái quát dấu hiệu để nhận biết kiểu rừng. Không phải số liệu điều tra, không suy mọi cây rừng gió mùa đều rụng lá đồng loạt.',
     exercise: {
       table: { title: 'Hai khu rừng ở vùng nóng', columns: ['Khu rừng', 'Mưa', 'Cây'], rows: [
         ['A', 'Mưa nhiều quanh năm', 'Rậm, xanh quanh năm, nhiều tầng'], ['B', 'Mùa mưa và mùa khô rõ', 'Nhiều cây rụng lá vào mùa khô'],
       ] },
       question: 'Khu nào phù hợp với rừng nhiệt đới gió mùa?',
       options: ['B', 'A', 'A và B đều là rừng mưa nhiệt đới', 'Cả hai đều là đài nguyên'],
-      answer: 0, explanation: 'Ở B, mưa tập trung theo mùa và nhiều cây rụng lá vào mùa khô. Đó là dấu hiệu phù hợp với rừng nhiệt đới gió mùa.',
+      answer: 0, explanation: 'B có mùa mưa, mùa khô rõ và nhiều cây rụng lá vào mùa khô để giảm mất nước, phù hợp rừng nhiệt đới gió mùa. A mưa nhiều quanh năm phù hợp rừng mưa. Không khái quát mọi loài trong B rụng lá cùng lúc.',
     },
   },
   {

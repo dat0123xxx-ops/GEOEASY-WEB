@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U08 — Rà soát lớp 6, Bài 20, 21, 23, 24
+
+Đã hoàn thiện bốn bài ở hai chế độ, lời giải 8 câu/2 cụm và ghi chú 4 bài luyện; thêm 11 nguồn đối chiếu. Typecheck, 145 kiểm thử, build, 8 mẫu bài và 10 mẫu câu hỏi render tĩnh đạt. Chuẩn bị phát hành; chưa xác nhận phiên bản mới. Giữ cấu trúc, đáp án, baseline và các bài tiếp tục in_review. Xem `U08_GRADE6_REVIEW_2026-11-13.md`. Sau phát hành tiếp tục U09 lớp 6 Bài 26, 28, 30.
+
 ## U07 — Chuyển động nhẹ và phản hồi thao tác
 
 Đã phát hành U07 thành Site phiên bản 16, nguồn `52a5f807574cbee93ceb565a642216758237a25a`, giữ quyền riêng cho chủ sở hữu. Hiệu ứng ngắn, mở/đóng native có nâng cấp theo trình duyệt, giảm chuyển động tương thích lựa chọn cũ/thiết bị và thông báo 6 giây có tạm dừng khi đọc. Typecheck, 142 kiểm thử, build và 17 mẫu React/HTML tĩnh đạt. Sites trả `succeeded`; đã đọc lại số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Nội dung, baseline, tuyến, dữ liệu tiến độ, Atlat và Earth Viewer giữ nguyên. Xem `LATEST_RELEASE.json` và `U07_MOTION_FEEDBACK_2026-11-13.md`. Tiếp theo U08: rà soát lớp 6 Bài 20, 21, 23, 24.
