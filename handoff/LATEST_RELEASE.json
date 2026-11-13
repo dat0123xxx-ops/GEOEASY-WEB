@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-13",
+  "timezone": "Asia/Saigon",
+  "update": "U02",
+  "siteVersion": 11,
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_3652a722f96081919d82dcdf0b1a4fc9",
+  "deploymentId": "appgdep_6af6b4e947888191ad585d988344a153",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "sourceCommit": "1a1096f4fb94dfb9283df85a5413b24e60225199",
+  "archiveSha256": "91749750c814bbe0d29aefbdf7a9f4ccbc470aed384b7b69619f07ab73d48776",
+  "includes": [
+    "U02 UI foundation",
+    "grade 7 lessons 1–4 and twelve learning scenarios"
+  ],
+  "access": "owner_only_unchanged",
+  "verification": {
+    "typecheck": "passed",
+    "tests": {
+      "passed": 117,
+      "failed": 0,
+      "skipped": 0
+    },
+    "build": "passed",
+    "paletteContrastChecks": {
+      "passed": 52,
+      "total": 52,
+      "minimumTextRatio": 4.727
+    },
+    "staticReactRenderExamples": 14,
+    "browserQA": "not_run_missing_cua_repl_js",
+    "academicApproval": "unchanged; revised lessons remain in_review"
+  },
+  "nextDevelopmentUpdate": "U03",
+  "notes": "Release bookkeeping committed after the source commit is documentation only; do not substitute that bookkeeping commit for this published source SHA."
+}

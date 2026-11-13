@@ -2,11 +2,11 @@
 
 ## U02 — Nền giao diện dùng chung
 
-Đã hoàn thành bản ứng viên U02 trên nhánh `codex/u02-ui-foundation`: bảng màu sáng/tối, kiểu chữ, khoảng cách, bo góc, thẻ và nút dùng chung. Typecheck, 117 kiểm thử và build đạt; 52 cặp tương phản đạt và 14 mẫu thành phần render React tĩnh thành công. Nội dung các bài không đổi trong đợt này. Kết nối Git Sites mới đã đọc nguồn thành công; đang chuẩn bị đồng bộ/phát hành. Chưa nghiệm thu bằng trình duyệt. Xem `U02_UI_FOUNDATION_2026-11-13.md`.
+Đã phát hành U02 thành Site phiên bản 11, nguồn `1a1096f4fb94dfb9283df85a5413b24e60225199`, giữ quyền riêng cho chủ sở hữu. Bản này gồm bảng màu sáng/tối, kiểu chữ, khoảng cách, bo góc, thẻ và nút dùng chung; đồng thời có nội dung Bài 1–4 lớp 7 đã sửa trước đó. Typecheck, 117 kiểm thử và build đạt; 52 cặp tương phản đạt và 14 mẫu thành phần render React tĩnh thành công. Chưa nghiệm thu bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U02_UI_FOUNDATION_2026-11-13.md`. Phát triển tiếp theo: U03, bố cục trang chủ và điều hướng.
 
-## Bản sửa cục bộ tiếp nối: lớp 7, Bài 1–4
+## Nội dung lớp 7, Bài 1–4, đã kèm trong Site v11
 
-Đã khôi phục nguồn và sửa cụm châu Âu trên nhánh `codex/grade7-europe-01`. Typecheck, 117 kiểm thử và build đạt. Bản sửa có 40 bài với minh họa; 177 bài tạm duyệt nội bộ và 19 bài chờ duyệt. Ngân hàng vẫn có 340 câu và 56 cụm đúng–sai. Chưa phát hành lên Sites do kết nối nguồn trả HTTP 400; web trực tuyến vẫn v10. Chưa nghiệm thu tương tác bằng trình duyệt.
+Đã khôi phục nguồn và sửa cụm châu Âu trên nhánh `codex/grade7-europe-01`; cụm này nay đã phát hành cùng U02 ở Site v11. Có 40 bài với minh họa; 177 bài tạm duyệt nội bộ và 19 bài chờ duyệt. Ngân hàng vẫn có 340 câu và 56 cụm đúng–sai. Lỗi kết nối nguồn HTTP 400 của các lượt trước đã được giải quyết bằng thông tin kết nối Git mới. Chưa nghiệm thu tương tác bằng trình duyệt hoặc nâng trạng thái duyệt học thuật.
 
 Xem `GRADE7_EUROPE_2026-11-13.md` để biết nguồn đã đọc, thay đổi, kiểm tra và bước tiếp. Các bảng, bằng chứng và thông tin phiên bản ở phần còn lại dưới đây giữ nguyên mốc bàn giao v10 để đối chiếu lịch sử.
 

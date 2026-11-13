@@ -1,5 +1,7 @@
 # Lộ trình tiếp tục GEOEASY
 
+Mốc mới nhất: U02 đã phát hành thành Site v11, có cả sửa Bài 1–4 lớp 7. Xem `LATEST_RELEASE.json` và lịch cập nhật nhỏ ở `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U03 về bố cục trang chủ/điều hướng; các ghi chú chưa phát hành của cụm châu Âu ở hồ sơ trước là lịch sử.
+
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 
 ## 1. Tiếp nhận và giữ mốc
@@ -10,7 +12,7 @@ Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại l
 
 ## 2. Lớp 7, gồm 21 mục hiện có
 
-Cập nhật tiếp nối ngày 13/11: Bài 1–4 đã có bản sửa cục bộ, 12 tình huống thực hành và build đạt; chưa phát hành, chưa nghiệm thu học thuật hoặc trình duyệt. Hoàn tất kết nối nguồn và nghiệm thu theo `GRADE7_EUROPE_2026-11-13.md` trước khi chuyển sang cụm tiếp theo.
+Cập nhật tiếp nối ngày 13/11: Bài 1–4 với 12 tình huống thực hành đã phát hành cùng U02 ở Site v11. Còn nghiệm thu học thuật và trình duyệt theo `GRADE7_EUROPE_2026-11-13.md`; tiếp tục các bản cập nhật nhỏ theo lịch mới.
 
 Đợt đầu nên bắt đầu với Bài 1–4 về châu Âu. Đối chiếu SGK học sinh, hoàn thiện lời văn và minh họa có dữ kiện. Bài 1 đã có minh họa mối liên hệ tự nhiên và liên kết Atlat.
 

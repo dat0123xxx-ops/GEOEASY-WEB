@@ -1,5 +1,7 @@
 # GEOEASY — Đợt lớp 7, Bài 1–4 châu Âu
 
+> Cập nhật sau U02: cụm bài này đã được phát hành trong Site phiên bản 11, deployment `appgdep_6af6b4e947888191ad585d988344a153`, nguồn `1a1096f4fb94dfb9283df85a5413b24e60225199`. Xem `LATEST_RELEASE.json`. Các ghi chú chưa phát hành/lỗi kết nối phía dưới ghi lại trạng thái lúc hoàn thành riêng đợt nội dung; lỗi kết nối nguồn đã được khắc phục. Vẫn còn nghiệm thu trình duyệt và duyệt học thuật.
+
 Ngày: 13/11/2026, Asia/Bangkok. Trạng thái: mã nguồn đã sửa và build tại môi trường này; chưa đồng bộ/phát hành lên Sites, chưa nghiệm thu tương tác bằng trình duyệt và chưa duyệt học thuật.
 
 ## Nguồn và phạm vi

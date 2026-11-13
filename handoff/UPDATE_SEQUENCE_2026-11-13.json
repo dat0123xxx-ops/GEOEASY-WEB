@@ -1,0 +1,897 @@
+{
+  "date": "2026-11-13",
+  "timezone": "Asia/Saigon",
+  "status": "proposal_not_implementation",
+  "totalUpdates": 69,
+  "stages": 10,
+  "contentItems": 196,
+  "nextDevelopmentUpdate": "U03",
+  "releaseLane": "U01 và U02 đã có trong Site v11, nguồn 1a1096f4fb94dfb9283df85a5413b24e60225199; còn nghiệm thu trình duyệt và học thuật.",
+  "updates": [
+    {
+      "id": "U01",
+      "stage": 1,
+      "kind": "release",
+      "title": "Nghiệm thu và phát hành bản sửa châu Âu lớp 7",
+      "lessonIds": [
+        "geo7-b01",
+        "geo7-b02",
+        "geo7-b03",
+        "geo7-b04"
+      ],
+      "note": "Đã sửa cục bộ, 117 kiểm thử đạt; chưa kiểm tra trình duyệt hoặc phát hành. Kết nối nguồn Sites đang lỗi.",
+      "status": "published_pending_browser_and_academic_review"
+    },
+    {
+      "id": "U02",
+      "stage": 1,
+      "kind": "interface",
+      "title": "Chuẩn hoá màu, chữ, khoảng cách, thẻ, nút, sáng/tối; giữ logo và phong cách kính mờ nhẹ",
+      "lessonIds": [],
+      "note": "",
+      "status": "published_pending_browser_review"
+    },
+    {
+      "id": "U03",
+      "stage": 1,
+      "kind": "layout",
+      "title": "Bố cục trang chủ, header, điều hướng cấp/lớp và thẻ học tiếp",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U04",
+      "stage": 1,
+      "kind": "layout",
+      "title": "Bố cục trang bài học, mục lục, cột đọc và trình bày điện thoại",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U05",
+      "stage": 2,
+      "kind": "content_review",
+      "title": "Rà soát lớp 6 nhóm 1",
+      "lessonIds": [
+        "geo6-b07",
+        "geo6-b08",
+        "geo6-b09",
+        "geo6-b10"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U06",
+      "stage": 2,
+      "kind": "content_review",
+      "title": "Rà soát lớp 6 nhóm 2",
+      "lessonIds": [
+        "geo6-b12",
+        "geo6-b16",
+        "geo6-b17",
+        "geo6-b18"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U07",
+      "stage": 2,
+      "kind": "animation",
+      "title": "Phản hồi nút, hover/focus, mở/đóng bảng và chuyển cảnh nhẹ; hỗ trợ giảm chuyển động",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U08",
+      "stage": 2,
+      "kind": "content_review",
+      "title": "Rà soát lớp 6 nhóm 3",
+      "lessonIds": [
+        "geo6-b20",
+        "geo6-b21",
+        "geo6-b23",
+        "geo6-b24"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U09",
+      "stage": 2,
+      "kind": "content_review",
+      "title": "Rà soát lớp 6 nhóm 4",
+      "lessonIds": [
+        "geo6-b26",
+        "geo6-b28",
+        "geo6-b30"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U10",
+      "stage": 3,
+      "kind": "content",
+      "title": "Châu Á: tự nhiên và dân cư",
+      "lessonIds": [
+        "geo7-b05",
+        "geo7-b06"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U11",
+      "stage": 3,
+      "kind": "content",
+      "title": "Châu Á: khu vực và thực hành",
+      "lessonIds": [
+        "geo7-b07",
+        "geo7-b08"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U12",
+      "stage": 3,
+      "kind": "interface",
+      "title": "Giao diện hoạt động học: dữ kiện, câu hỏi, kiểm tra, lời giải, đổi tình huống và làm lại",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U13",
+      "stage": 3,
+      "kind": "content",
+      "title": "Châu Phi: tự nhiên và dân cư",
+      "lessonIds": [
+        "geo7-b09",
+        "geo7-b10"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U14",
+      "stage": 3,
+      "kind": "content",
+      "title": "Châu Phi: khai thác tự nhiên và thực hành",
+      "lessonIds": [
+        "geo7-b11",
+        "geo7-b12"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U15",
+      "stage": 3,
+      "kind": "content",
+      "title": "Châu Mĩ và Bắc Mĩ",
+      "lessonIds": [
+        "geo7-b13",
+        "geo7-b14",
+        "geo7-b15"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U16",
+      "stage": 3,
+      "kind": "content",
+      "title": "Trung và Nam Mĩ",
+      "lessonIds": [
+        "geo7-b16",
+        "geo7-b17"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U17",
+      "stage": 3,
+      "kind": "layout",
+      "title": "Giao diện Atlat: thanh công cụ, chú giải, tìm kiếm và panel trên điện thoại",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U18",
+      "stage": 3,
+      "kind": "content",
+      "title": "Châu Đại Dương và châu Nam Cực",
+      "lessonIds": [
+        "geo7-b18",
+        "geo7-b19"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U19",
+      "stage": 3,
+      "kind": "content",
+      "title": "Hai chủ đề chung lớp 7",
+      "lessonIds": [
+        "geo7-chude-51",
+        "geo7-chude-do-thi"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U20",
+      "stage": 3,
+      "kind": "animation",
+      "title": "Animation học liệu: làm nổi bật dữ kiện, cập nhật biểu đồ, ghim và lớp bản đồ; giữ đúng ý nghĩa khoa học",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U21",
+      "stage": 4,
+      "kind": "content_review",
+      "title": "Nghiệm thu các mục còn lại lớp 6",
+      "lessonIds": [
+        "geo6-mo-dau",
+        "geo6-b01",
+        "geo6-b02",
+        "geo6-b03"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U22",
+      "stage": 4,
+      "kind": "content_review",
+      "title": "Nghiệm thu các mục còn lại lớp 6",
+      "lessonIds": [
+        "geo6-b04",
+        "geo6-b05",
+        "geo6-b06",
+        "geo6-b11"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U23",
+      "stage": 4,
+      "kind": "content_review",
+      "title": "Nghiệm thu các mục còn lại lớp 6",
+      "lessonIds": [
+        "geo6-b13",
+        "geo6-b14",
+        "geo6-b15",
+        "geo6-b19"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U24",
+      "stage": 4,
+      "kind": "content_review",
+      "title": "Nghiệm thu các mục còn lại lớp 6",
+      "lessonIds": [
+        "geo6-b22",
+        "geo6-b25",
+        "geo6-b27",
+        "geo6-b29"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U25",
+      "stage": 4,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 8",
+      "lessonIds": [
+        "geo8-b01",
+        "geo8-b02",
+        "geo8-b03",
+        "geo8-b04"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U26",
+      "stage": 4,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 8",
+      "lessonIds": [
+        "geo8-b05",
+        "geo8-b06",
+        "geo8-b07",
+        "geo8-b08"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U27",
+      "stage": 4,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 8",
+      "lessonIds": [
+        "geo8-b09",
+        "geo8-b10",
+        "geo8-b11",
+        "geo8-b12"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U28",
+      "stage": 4,
+      "kind": "content",
+      "title": "Hai chủ đề chung lớp 8",
+      "lessonIds": [
+        "geo8-chude-64",
+        "geo8-chude-65"
+      ],
+      "note": "Đối chiếu chủ đề geo8-chude-65 đang partial_outline.",
+      "status": "planned"
+    },
+    {
+      "id": "U29",
+      "stage": 4,
+      "kind": "interface",
+      "title": "Bố cục trang ôn tập: thiết lập đề, làm bài, kết quả và lịch sử",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U30",
+      "stage": 5,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 9",
+      "lessonIds": [
+        "geo9-b01",
+        "geo9-b02",
+        "geo9-b03",
+        "geo9-b04"
+      ],
+      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
+      "status": "planned"
+    },
+    {
+      "id": "U31",
+      "stage": 5,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 9",
+      "lessonIds": [
+        "geo9-b05",
+        "geo9-b06",
+        "geo9-b07",
+        "geo9-b08"
+      ],
+      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
+      "status": "planned"
+    },
+    {
+      "id": "U32",
+      "stage": 5,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 9",
+      "lessonIds": [
+        "geo9-b09",
+        "geo9-b10",
+        "geo9-b11",
+        "geo9-b12"
+      ],
+      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
+      "status": "planned"
+    },
+    {
+      "id": "U33",
+      "stage": 5,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 9",
+      "lessonIds": [
+        "geo9-b13",
+        "geo9-b14",
+        "geo9-b15",
+        "geo9-b16"
+      ],
+      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
+      "status": "planned"
+    },
+    {
+      "id": "U34",
+      "stage": 5,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 9",
+      "lessonIds": [
+        "geo9-b17",
+        "geo9-b18",
+        "geo9-b19",
+        "geo9-b20",
+        "geo9-b21"
+      ],
+      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
+      "status": "planned"
+    },
+    {
+      "id": "U35",
+      "stage": 5,
+      "kind": "content",
+      "title": "Ba chủ đề lớp 9",
+      "lessonIds": [
+        "geo9-chude-do-thi",
+        "geo9-chude-87",
+        "geo9-chude-88"
+      ],
+      "note": "Giữ vai trò bổ trợ của geo9-chude-88 khi chưa có căn cứ thay đổi.",
+      "status": "planned"
+    },
+    {
+      "id": "U36",
+      "stage": 5,
+      "kind": "interface",
+      "title": "Bố cục thư viện 3D: phân nhóm, thẻ xem trước, liên kết bài và trạng thái tải",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U37",
+      "stage": 6,
+      "kind": "content",
+      "title": "Ưu tiên ba bài thực hành lớp 10",
+      "lessonIds": [
+        "geo10-b08",
+        "geo10-b13",
+        "geo10-b27"
+      ],
+      "note": "Đang partial_outline; đối chiếu trước khi biên soạn.",
+      "status": "planned"
+    },
+    {
+      "id": "U38",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b01",
+        "geo10-b02",
+        "geo10-b03",
+        "geo10-b04"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U39",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b05",
+        "geo10-b06",
+        "geo10-b07"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U40",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b09",
+        "geo10-b10",
+        "geo10-b11",
+        "geo10-b12"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U41",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b14",
+        "geo10-b15",
+        "geo10-b16",
+        "geo10-b17",
+        "geo10-b18"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U42",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b19",
+        "geo10-b20",
+        "geo10-b21",
+        "geo10-b22",
+        "geo10-b23"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U43",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b24",
+        "geo10-b25",
+        "geo10-b26"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U44",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b28",
+        "geo10-b29",
+        "geo10-b30",
+        "geo10-b31",
+        "geo10-b32"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U45",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b33",
+        "geo10-b34",
+        "geo10-b35",
+        "geo10-b36"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U46",
+      "stage": 6,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 10",
+      "lessonIds": [
+        "geo10-b37",
+        "geo10-b38",
+        "geo10-b39",
+        "geo10-b40"
+      ],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U47",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b01",
+        "geo11-b02",
+        "geo11-b03",
+        "geo11-b04",
+        "geo11-b05"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U48",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b06",
+        "geo11-b07",
+        "geo11-b08",
+        "geo11-b09",
+        "geo11-b10"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U49",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b11",
+        "geo11-b12",
+        "geo11-b13",
+        "geo11-b14"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U50",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b15",
+        "geo11-b16",
+        "geo11-b17",
+        "geo11-b18",
+        "geo11-b19"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U51",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b20",
+        "geo11-b21",
+        "geo11-b22"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U52",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b23",
+        "geo11-b24",
+        "geo11-b25"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U53",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b26",
+        "geo11-b27",
+        "geo11-b28",
+        "geo11-b29"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U54",
+      "stage": 7,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 11",
+      "lessonIds": [
+        "geo11-b30",
+        "geo11-b31"
+      ],
+      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
+      "status": "planned"
+    },
+    {
+      "id": "U55",
+      "stage": 7,
+      "kind": "interface",
+      "title": "Rà soát giao diện bài dài, bảng lớn, nguồn tham khảo và khả năng dùng bàn phím",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U56",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b01",
+        "geo12-b02",
+        "geo12-b03",
+        "geo12-b04",
+        "geo12-b05"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U57",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b06",
+        "geo12-b07",
+        "geo12-b08",
+        "geo12-b09",
+        "geo12-b10"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U58",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b11",
+        "geo12-b12",
+        "geo12-b13",
+        "geo12-b14",
+        "geo12-b15"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U59",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b16",
+        "geo12-b17",
+        "geo12-b18",
+        "geo12-b19"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U60",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b20",
+        "geo12-b21",
+        "geo12-b22",
+        "geo12-b23"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U61",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b24",
+        "geo12-b25",
+        "geo12-b26",
+        "geo12-b27",
+        "geo12-b28"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U62",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b29",
+        "geo12-b30",
+        "geo12-b31",
+        "geo12-b32"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U63",
+      "stage": 8,
+      "kind": "content",
+      "title": "Hoàn thiện lớp 12",
+      "lessonIds": [
+        "geo12-b33",
+        "geo12-b34",
+        "geo12-b35"
+      ],
+      "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
+      "status": "planned"
+    },
+    {
+      "id": "U64",
+      "stage": 9,
+      "kind": "assessment",
+      "title": "Kiểm toán độ bao phủ, câu hỏi, đáp án và lời giải trong ngân hàng ôn tập",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U65",
+      "stage": 9,
+      "kind": "assessment",
+      "title": "Nghiệm thu làm đề có giờ, khôi phục lượt làm, tự nộp, kết quả và lịch sử",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U66",
+      "stage": 9,
+      "kind": "integration",
+      "title": "Nghiệm thu liên kết bài học – Atlat – biểu đồ – mô hình",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U67",
+      "stage": 10,
+      "kind": "earth_viewer",
+      "title": "Tinh chỉnh cuối camera, trục, zoom, ghim và hiệu chuẩn Earth Viewer",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U68",
+      "stage": 10,
+      "kind": "performance",
+      "title": "Đo và tối ưu tải trang, mô hình, JavaScript và chuyển động trên thiết bị yếu",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "U69",
+      "stage": 10,
+      "kind": "acceptance",
+      "title": "Nghiệm thu toàn hệ thống trên desktop/375 px, sáng/tối và bàn phím; phát hành mốc tổng hợp",
+      "lessonIds": [],
+      "note": "",
+      "status": "planned"
+    }
+  ],
+  "rules": [
+    "Mỗi bản nội dung khoảng 2–5 mục; phân biệt rà soát bài đã có với biên soạn mới.",
+    "Mỗi bản UI/animation tập trung một nhóm trải nghiệm, kèm kiểm tra hồi quy.",
+    "Giữ logo, phong cách kính mờ nhẹ và sáng/tối; chuyển động ngắn, có giảm chuyển động.",
+    "Bài sửa về in_review; theo dõi riêng build, kiểm tra trình duyệt, phát hành và duyệt học thuật.",
+    "Kế hoạch không phải xác nhận 69 phiên bản Sites đã được tạo; không chốt ngày giao khi kết nối phát hành chưa ổn định.",
+    "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
+  ],
+  "publication": {
+    "siteVersion": 11,
+    "sourceCommit": "1a1096f4fb94dfb9283df85a5413b24e60225199",
+    "deploymentId": "appgdep_6af6b4e947888191ad585d988344a153",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
+  }
+}

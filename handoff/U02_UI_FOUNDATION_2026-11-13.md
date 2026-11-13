@@ -1,6 +1,12 @@
 # GEOEASY U02 — Chuẩn hóa nền giao diện
 
-Ngày: 13/11/2026, Asia/Saigon. Nhánh: `codex/u02-ui-foundation`, tiếp nối commit nội dung lớp 7 `c6da97bb033c00fe251429991a17a41c92fd3c53`. Báo cáo này được lập trước khi lưu/phát hành bản ứng viên U02; kết quả công cụ Sites được ghi bổ sung sau khi hoàn tất.
+Ngày: 13/11/2026, Asia/Saigon. Nhánh: `codex/u02-ui-foundation`, tiếp nối commit nội dung lớp 7 `c6da97bb033c00fe251429991a17a41c92fd3c53`. U02 đã phát hành thành Site phiên bản 11; commit nguồn phát hành là `1a1096f4fb94dfb9283df85a5413b24e60225199`. Thông tin cập nhật hồ sơ sau phát hành không thay đổi mã ứng dụng đã build.
+
+## Kết quả phát hành
+
+Sites trả trạng thái `succeeded`, deployment `appgdep_6af6b4e947888191ad585d988344a153`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_3652a722f96081919d82dcdf0b1a4fc9`. Đã đọc lại phiên bản đã lưu: số 11 và SHA nguồn khớp chính xác. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Quyền riêng cho chủ sở hữu được giữ nguyên; có thể cần Continue with ChatGPT.
+
+Archive triển khai có SHA-256 `91749750c814bbe0d29aefbdf7a9f4ccbc470aed384b7b69619f07ab73d48776`, được đóng từ cùng mã ứng dụng đã kiểm tra. Bản phát hành có cả cụm Bài 1–4 lớp 7 từ commit trước. Không tạo Site mới, không tải bản vá lên GitHub. Kết quả phát hành không xác nhận đã nghiệm thu hình ảnh/thao tác hoặc duyệt học thuật.
 
 ## Phạm vi và kết quả
 
@@ -41,4 +47,4 @@ Không tải bản vá lên GitHub: yêu cầu cho phép chuyển giao trước 
 
 ## Bước tiếp theo
 
-Phát hành nguồn và build cùng commit vào Site hiện có, ghi số phiên bản/đường dẫn thực tế khi công cụ xác nhận. Sau đó thực hiện U03: bố cục trang chủ, header và điều hướng cấp/lớp. Khi có công cụ trình duyệt, nghiệm thu thẻ dài ở màn hình 375 px, tiêu điểm, các biến thể nút, giới hạn chữ và nền kính của cả hai theme; sửa theo vấn đề tái hiện được.
+Tiếp tục U03: bố cục trang chủ, header và điều hướng cấp/lớp. Khi có công cụ trình duyệt, nghiệm thu thẻ dài ở màn hình 375 px, tiêu điểm, các biến thể nút, giới hạn chữ và nền kính của cả hai theme; sửa theo vấn đề tái hiện được.
