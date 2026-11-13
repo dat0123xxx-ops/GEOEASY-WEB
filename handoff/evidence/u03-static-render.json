@@ -1,0 +1,37 @@
+{
+  "scope": "Static React/HTML verification only; browser appearance and menu clicks are not tested.",
+  "snapshots": [
+    {
+      "name": "empty",
+      "gradeLinksPresent": true,
+      "singleClassAnchor": true,
+      "uniqueIds": true,
+      "classPickerBeforePreview": true,
+      "recentRoute": false,
+      "hasInvalidRoute": false,
+      "emptyInstruction": true
+    },
+    {
+      "name": "recent",
+      "gradeLinksPresent": true,
+      "singleClassAnchor": true,
+      "uniqueIds": true,
+      "classPickerBeforePreview": true,
+      "recentRoute": true,
+      "hasInvalidRoute": false,
+      "emptyInstruction": false
+    },
+    {
+      "name": "invalid",
+      "gradeLinksPresent": true,
+      "singleClassAnchor": true,
+      "uniqueIds": true,
+      "classPickerBeforePreview": true,
+      "recentRoute": false,
+      "hasInvalidRoute": false,
+      "emptyInstruction": true
+    }
+  ],
+  "compactGradeLinks": 7,
+  "compactSelectedGrade": 1
+}

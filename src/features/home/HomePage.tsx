@@ -1,9 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, BookOpen, Compass, Globe, Layers, MousePointer2, ScanLine, ClipboardCheck } from 'lucide-react';
-import { LevelCard } from '../../components/ui/LevelCard';
+import { ClassQuickLinks } from '../../components/ui/ClassQuickLinks';
 import { Reveal } from '../../components/ui/Reveal';
 import { ExplorePreview } from './ExplorePreview';
+import { ContinueLearning } from './ContinueLearning';
+import { LEVEL_METADATA } from '../../content/curriculumData';
 import { getAllContentStats } from '../../content/contentIndex';
 const contentStats = getAllContentStats();
 
@@ -11,40 +13,48 @@ export const HomePage: React.FC = () => (
   <div className="w-full ge-home">
     <section className="ge-home-hero relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div className="lg:col-span-7 ge-hero-copy">
+        <div className="ge-home-hero-layout">
+          <div className="ge-hero-copy">
             <div className="ge-eyebrow ge-hero-reveal" style={{ '--ge-enter-delay': '0ms' } as React.CSSProperties}>
               <span className="ge-eyebrow-line" />MỘT THẾ GIỚI, NHIỀU ĐIỀU ĐỂ HIỂU
             </div>
             <h1 className="ge-home-hero-title ge-hero-reveal" style={{ '--ge-enter-delay': '70ms' } as React.CSSProperties}>
-              Hiểu Trái Đất.<br /><span>Khám phá<br className="hidden xl:block" /> thế giới.</span>
+              Hiểu Trái Đất.<br /><span>Khám phá thế giới.</span>
             </h1>
             <p className="ge-hero-description ge-hero-reveal" style={{ '--ge-enter-delay': '130ms' } as React.CSSProperties}>
-              Địa lí bắt đầu từ sự tò mò. Đọc bản đồ, quan sát mô hình và kết nối kiến thức theo cách của bạn.
+              Chọn lớp, đọc bài và thực hành với bản đồ, biểu đồ, mô hình. Mỗi bài học là một cách hiểu thêm về thế giới.
             </p>
             <div className="ge-hero-actions ge-hero-reveal" style={{ '--ge-enter-delay': '190ms' } as React.CSSProperties}>
-              <Link to="/#chon-lop" className="ge-button ge-button-primary ge-button-large"><span>Bắt đầu khám phá</span><ArrowUpRight size={20} /></Link>
-              <Link to="/atlat" className="ge-button ge-button-quiet ge-button-large"><Compass size={19} /><span>Mở Atlat số</span></Link>
+              <Link to="/#chon-lop" className="ge-button ge-button-primary ge-button-large"><span>Chọn lớp học</span><ArrowUpRight size={18} /></Link>
+              <Link to="/on-tap" className="ge-button ge-button-quiet ge-button-large"><ClipboardCheck size={18} /><span>Ôn tập</span></Link>
             </div>
             <div className="ge-hero-meta ge-hero-reveal" style={{ '--ge-enter-delay': '250ms' } as React.CSSProperties}>
-              <span><strong>6–12</strong> Dành cho mọi khối lớp</span><span className="ge-meta-divider" /><span>SGK Kết nối tri thức<br /><small>Chương trình GDPT 2018</small></span>
+              <span><strong>{contentStats.lessons}</strong> mục theo lớp</span><span className="ge-meta-divider" /><span>Địa lí lớp 6–12<br /><small>Chương trình GDPT 2018</small></span>
             </div>
           </div>
-          <div className="lg:col-span-5 ge-hero-reveal" style={{ '--ge-enter-delay': '160ms' } as React.CSSProperties}><ExplorePreview /></div>
+          <section id="chon-lop" className="ge-home-study-entry ge-frosted-card" aria-labelledby="home-grade-title">
+            <div className="ge-eyebrow"><BookOpen size={15} aria-hidden="true"/>BẮT ĐẦU TỪ LỚP CỦA BẠN</div>
+            <h2 id="home-grade-title">Bạn đang học lớp mấy?</h2>
+            <p className="ge-home-study-note">Theo SGK Kết nối tri thức với cuộc sống.</p>
+            <ClassQuickLinks/>
+            <ContinueLearning/>
+          </section>
         </div>
-        <Link className="ge-scroll-cue" to="/#chon-lop"><span className="ge-scroll-line" />Tìm hành trình của bạn<ArrowRight size={14} /></Link>
       </div>
     </section>
 
-    <section id="chon-lop" className="ge-home-levels py-12 sm:py-20 border-y">
+    <section className="ge-home-levels ge-home-level-overview border-y" aria-labelledby="home-level-title">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8 sm:mb-10">
-          <div><div className="ge-eyebrow mb-3"><span className="ge-section-number">01</span>LỘ TRÌNH HỌC TẬP</div><h2 className="ge-section-heading">Bạn đang học lớp mấy?</h2></div>
-          <p className="ge-section-description max-w-sm">Bắt đầu từ khối lớp của bạn, rồi khám phá từng chủ đề. Mỗi hành trình đều có một điểm khởi đầu.</p>
-        </Reveal>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-7">
-          <Reveal><LevelCard level="thcs" className="h-full" /></Reveal>
-          <Reveal delay={90}><LevelCard level="thpt" className="h-full" /></Reveal>
+        <h2 id="home-level-title">Muốn xem toàn bộ chương trình?</h2>
+        <div className="ge-level-overview-grid">
+          {(['thcs', 'thpt'] as const).map(level => {
+            const meta = LEVEL_METADATA[level];
+            return <Link to={`/cap-hoc/${level}`} key={level} className="ge-level-overview-link ge-frosted-card">
+              <span className="ge-level-overview-icon"><BookOpen size={22} aria-hidden="true"/></span>
+              <span><strong>{meta.title}</strong><span>{meta.gradeRange} · Xem chương trình và danh mục bài học</span></span>
+              <ArrowUpRight size={20} aria-hidden="true"/>
+            </Link>;
+          })}
         </div>
         <Reveal className="ge-curriculum-note mt-6" delay={120}><BookOpen size={15} aria-hidden="true" /><span>Các bài học có nhãn trạng thái biên soạn. Danh mục lớp 11–12 đang được tinh chỉnh.</span></Reveal>
       </div>
@@ -79,15 +89,20 @@ export const HomePage: React.FC = () => (
 
     <section className="ge-home-method py-12 sm:py-16 border-t">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Reveal><div className="ge-eyebrow mb-3"><span className="ge-section-number">03</span>MỘT CÁCH HỌC GẦN GŨI HƠN</div><h2 className="ge-section-heading mb-8 sm:mb-10">Từ quan sát đến thấu hiểu.</h2></Reveal>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-7">
+        <div className="ge-home-method-layout">
+          <div>
+            <Reveal><div className="ge-eyebrow mb-3"><span className="ge-section-number">03</span>MỘT CÁCH HỌC GẦN GŨI HƠN</div><h2 className="ge-section-heading mb-6">Từ quan sát đến thấu hiểu.</h2></Reveal>
+            <div className="ge-home-steps">
           {[
             { number: '01', icon: Compass, title: 'Chọn điểm bắt đầu', text: 'Tìm khối lớp và chủ đề bạn muốn khám phá trong danh mục học tập.' },
             { number: '02', icon: Globe, title: 'Quan sát & tương tác', text: 'Kết hợp bài học với bản đồ và mô hình để hình dung không gian địa lí.' },
             { number: '03', icon: BookOpen, title: 'Học theo nhịp riêng', text: 'Xem nội dung chi tiết hoặc ghi nhớ nhanh trong các bài đã có hai chế độ.' },
           ].map((item, index) => (
-            <Reveal key={item.number} delay={index * 80}><div className="ge-method-card"><div className="ge-method-card-top"><item.icon size={24} strokeWidth={1.5} /><span>{item.number}</span></div><h3>{item.title}</h3><p>{item.text}</p></div></Reveal>
+            <Reveal key={item.number} delay={index * 80}><div className="ge-method-card ge-home-step"><span className="ge-home-step-number">{item.number}</span><div><h3><item.icon size={19} strokeWidth={1.5} aria-hidden="true"/>{item.title}</h3><p>{item.text}</p></div></div></Reveal>
           ))}
+            </div>
+          </div>
+          <Reveal className="ge-home-explorer"><ExplorePreview/></Reveal>
         </div>
       </div>
     </section>

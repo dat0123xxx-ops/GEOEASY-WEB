@@ -1,51 +1,58 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Sun, Moon, Menu, X, Compass, ArrowUpRight, Waves } from 'lucide-react';
+import { Sun, Moon, Menu, X, Compass, ArrowUpRight, Waves, ChevronDown } from 'lucide-react';
 import { Logo } from '../ui/Logo';
+import { ClassQuickLinks } from '../ui/ClassQuickLinks';
 import { useTheme } from './ThemeProvider';
 import { useFeedback } from '../ui/InteractionFeedback';
+import { getGradeFromStudyPath, getStudyNavigationGroup } from '../../utils/studyNavigation';
 
 export const Header: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
   const { notify, reducedMotion, toggleMotion } = useFeedback();
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<'grades' | 'mobile' | null>(null);
   const menuButton = useRef<HTMLButtonElement>(null);
+  const gradesButton = useRef<HTMLButtonElement>(null);
+  const gradeDisclosure = useRef<HTMLDivElement>(null);
   const header = useRef<HTMLElement>(null);
   const location = useLocation();
   const navLinks = [
-    { label: 'Trang chủ', to: '/' },
-    { label: 'Khối THCS', to: '/cap-hoc/thcs' },
-    { label: 'Khối THPT', to: '/cap-hoc/thpt' },
-    { label: 'Ôn tập', to: '/on-tap' },
-    { label: 'Thư viện 3D', to: '/thu-vien-3d' },
-    { label: 'Atlat Địa lí', to: '/atlat' },
-  ];
-  const isActive = (to: string) => {
-    if (to === '/') return location.pathname === '/';
-    if (to === '/atlat') return location.pathname.startsWith('/atlat');
-    if (to === '/thu-vien-3d') return ['/trai-dat-3d','/thu-vien-3d','/mo-hinh-3d/trai-dat'].includes(location.pathname);
-    const grade = Number(location.pathname.split('/')[2]);
-    if (to === '/cap-hoc/thcs' && location.pathname.startsWith('/lop/')) return grade >= 6 && grade <= 9;
-    if (to === '/cap-hoc/thpt' && location.pathname.startsWith('/lop/')) return grade >= 10 && grade <= 12;
-    return location.pathname === to;
-  };
+    { label: 'Trang chủ', to: '/', group: 'home' },
+    { label: 'Ôn tập', to: '/on-tap', group: 'review' },
+    { label: 'Atlat', to: '/atlat', group: 'atlas' },
+    { label: 'Thư viện 3D', to: '/thu-vien-3d', group: 'models' },
+  ] as const;
+  const activeGroup = getStudyNavigationGroup(location.pathname);
+  const activeGrade = getGradeFromStudyPath(location.pathname);
+  const mobileMenuOpen = openMenu === 'mobile';
+  const closeMenus = () => setOpenMenu(null);
 
-  useEffect(() => setMobileMenuOpen(false), [location.pathname, location.hash]);
+  useEffect(() => setOpenMenu(null), [location.pathname, location.hash]);
   useEffect(() => {
-    if (!mobileMenuOpen) return;
+    if (!openMenu) return;
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') { setMobileMenuOpen(false); menuButton.current?.focus(); }
+      if (event.key !== 'Escape') return;
+      setOpenMenu(null);
+      (openMenu === 'grades' ? gradesButton : menuButton).current?.focus();
     };
     const closeOutside = (event: PointerEvent) => {
-      if (event.target instanceof Node && !header.current?.contains(event.target)) setMobileMenuOpen(false);
+      const container = openMenu === 'grades' ? gradeDisclosure.current : header.current;
+      if (event.target instanceof Node && !container?.contains(event.target)) setOpenMenu(null);
+    };
+    const desktop = window.matchMedia('(min-width: 1280px)');
+    const closeOnResize = () => {
+      setOpenMenu(null);
+      (desktop.matches ? gradesButton : menuButton).current?.focus();
     };
     document.addEventListener('keydown', closeOnEscape);
     document.addEventListener('pointerdown', closeOutside);
+    desktop.addEventListener('change', closeOnResize);
     return () => {
       document.removeEventListener('keydown', closeOnEscape);
       document.removeEventListener('pointerdown', closeOutside);
+      desktop.removeEventListener('change', closeOnResize);
     };
-  }, [mobileMenuOpen]);
+  }, [openMenu]);
 
   const changeTheme = () => {
     toggleTheme();
@@ -54,14 +61,25 @@ export const Header: React.FC = () => {
 
   return (
     <header ref={header} className="sticky top-0 z-40 w-full ge-frosted-header ge-header">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-3">
-        <Logo size="md" />
-        <nav className="hidden lg:flex items-center gap-1 text-sm font-medium" aria-label="Điều hướng chính">
-          {navLinks.map(link => (
-            <Link key={link.to} to={link.to} aria-current={isActive(link.to) ? 'page' : undefined} className={`ge-nav-link ${isActive(link.to) ? 'ge-nav-active' : ''}`}>
-              {link.label}<span className="ge-nav-dot" aria-hidden="true" />
-            </Link>
-          ))}
+      <div className="ge-header-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-3">
+        <Logo size="md" className="ge-header-logo"/>
+        <nav className="hidden xl:flex items-center gap-1 text-sm font-medium" aria-label="Điều hướng chính">
+          <Link to="/" onClick={closeMenus} aria-current={activeGroup === 'home' ? 'page' : undefined} className={`ge-nav-link ${activeGroup === 'home' ? 'ge-nav-active' : ''}`}>Trang chủ<span className="ge-nav-dot" aria-hidden="true"/></Link>
+          <div ref={gradeDisclosure} className="ge-class-disclosure">
+            <button ref={gradesButton} type="button" aria-expanded={openMenu === 'grades'} aria-controls="ge-desktop-classes"
+              className={`ge-nav-link ge-class-disclosure-button ${activeGroup === 'grades' ? 'ge-nav-active' : ''}`}
+              onClick={() => setOpenMenu(current => current === 'grades' ? null : 'grades')}>
+              Lớp học<ChevronDown size={15} aria-hidden="true"/>
+            </button>
+            <div id="ge-desktop-classes" className="ge-class-disclosure-panel" hidden={openMenu !== 'grades'}>
+              <p className="ge-class-disclosure-title">Chọn lớp để vào bài học</p>
+              <ClassQuickLinks compact activeGrade={activeGrade} onNavigate={closeMenus}/>
+            </div>
+          </div>
+          {navLinks.slice(1).map(link => <Link key={link.to} to={link.to} onClick={closeMenus}
+            aria-current={activeGroup === link.group ? (location.pathname === link.to ? 'page' : 'true') : undefined} className={`ge-nav-link ${activeGroup === link.group ? 'ge-nav-active' : ''}`}>
+            {link.label}<span className="ge-nav-dot" aria-hidden="true"/>
+          </Link>)}
         </nav>
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
           <button type="button" onClick={toggleMotion} aria-label="Giảm chuyển động" aria-pressed={reducedMotion} className={`ge-icon-button ge-motion-toggle ${reducedMotion ? 'ge-control-selected' : ''}`} title={reducedMotion ? 'Đang giảm chuyển động' : 'Giảm chuyển động'}>
@@ -70,19 +88,20 @@ export const Header: React.FC = () => {
           <button type="button" onClick={changeTheme} aria-label={theme === 'light' ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng'} aria-pressed={theme === 'dark'} className="ge-icon-button" title={theme === 'light' ? 'Giao diện tối' : 'Giao diện sáng'}>
             <span key={theme} className="ge-theme-icon">{theme === 'light' ? <Moon size={19} /> : <Sun size={19} />}</span>
           </button>
-          <Link to="/#chon-lop" className="ge-button ge-button-primary hidden sm:inline-flex text-xs lg:text-sm">
-            <Compass size={16} aria-hidden="true" /><span>Chọn lớp học</span>
+          <Link to="/#chon-lop" onClick={closeMenus} className="ge-button ge-button-primary hidden sm:inline-flex text-xs xl:text-sm">
+            <Compass size={16} aria-hidden="true" /><span>Chọn lớp</span>
           </Link>
-          <button ref={menuButton} type="button" onClick={() => setMobileMenuOpen(open => !open)} aria-label={mobileMenuOpen ? 'Đóng menu' : 'Mở menu điều hướng'} aria-expanded={mobileMenuOpen} aria-controls="ge-mobile-navigation" className="ge-icon-button lg:hidden">
+          <button ref={menuButton} type="button" onClick={() => setOpenMenu(current => current === 'mobile' ? null : 'mobile')} aria-label={mobileMenuOpen ? 'Đóng menu' : 'Mở menu điều hướng'} aria-expanded={mobileMenuOpen} aria-controls="ge-mobile-navigation" className="ge-icon-button xl:hidden">
             <span key={String(mobileMenuOpen)} className="ge-theme-icon">{mobileMenuOpen ? <X size={23} /> : <Menu size={23} />}</span>
           </button>
         </div>
       </div>
-      <div id="ge-mobile-navigation" className={`ge-mobile-menu lg:hidden ${mobileMenuOpen ? 'ge-mobile-menu-open' : ''}`} inert={!mobileMenuOpen} aria-hidden={!mobileMenuOpen}>
+      <div id="ge-mobile-navigation" className={`ge-mobile-menu xl:hidden ${mobileMenuOpen ? 'ge-mobile-menu-open' : ''}`} inert={!mobileMenuOpen} aria-hidden={!mobileMenuOpen}>
         <div className="ge-mobile-menu-inner">
+          <div className="ge-mobile-class-picker"><p className="ge-class-disclosure-title">Chọn lớp học</p><ClassQuickLinks compact activeGrade={activeGrade} onNavigate={closeMenus}/></div>
           <nav className="flex flex-col gap-1 px-4 pt-3 pb-5" aria-label="Điều hướng di động">
             {navLinks.map(link => (
-              <Link key={link.to} to={link.to} onClick={() => setMobileMenuOpen(false)} aria-current={isActive(link.to) ? 'page' : undefined} className={`ge-mobile-link ${isActive(link.to) ? 'ge-mobile-link-active' : ''}`}>
+              <Link key={link.to} to={link.to} onClick={closeMenus} aria-current={activeGroup === link.group ? (location.pathname === link.to ? 'page' : 'true') : undefined} className={`ge-mobile-link ${activeGroup === link.group ? 'ge-mobile-link-active' : ''}`}>
                 <span>{link.label}</span><ArrowUpRight size={17} aria-hidden="true" />
               </Link>
             ))}

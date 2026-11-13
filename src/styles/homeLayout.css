@@ -1,0 +1,94 @@
+@layer components {
+  /* U03: grade selection and a recent lesson take precedence in the first section. */
+  .ge-home .ge-home-hero { padding-block: 44px 40px; }
+  .ge-home-hero-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+  .ge-home .ge-home-hero-title { max-width: 560px; font-size: clamp(38px, 4.5vw, 60px); line-height: 1.16; letter-spacing: -.04em; }
+  .ge-home .ge-hero-description { max-width: 475px; font-size: var(--ge-text-body); margin-top: 20px; }
+  .ge-home .ge-hero-meta { font-size: var(--ge-text-caption); margin-top: 25px; }
+  .ge-home .ge-hero-meta small { font-size: var(--ge-text-caption); }
+  .ge-home-study-entry { min-width: 0; padding: clamp(20px, 3vw, 30px); }
+  .ge-home-study-entry > .ge-eyebrow { font-size: 11px; letter-spacing: .08em; }
+  .ge-home-study-entry > h2 { margin-top: 12px; font-size: clamp(22px, 2.3vw, 28px); font-weight: 700; line-height: 1.4; color: var(--color-heading); letter-spacing: -.025em; }
+  .ge-home-study-note { margin-top: 7px; margin-bottom: 20px; font-size: var(--ge-text-small); line-height: 1.75; color: var(--color-muted); }
+
+  .ge-class-quick-links { display: grid; gap: 20px; min-width: 0; }
+  .ge-class-group-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 9px; }
+  .ge-class-group-heading h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; color: var(--color-heading); font-size: 14px; line-height: 1.6; font-weight: 700; }
+  .ge-class-group-heading h3 > span { font-size: var(--ge-text-caption); color: var(--color-muted); font-weight: 400; }
+  .ge-class-group-heading > a { display: inline-flex; align-items: center; gap: 4px; min-height: var(--ge-touch-target); font-size: var(--ge-text-caption); color: var(--color-primary); text-underline-offset: 3px; }
+  .ge-class-group-heading > a:hover { text-decoration: underline; }
+  .ge-class-link-grid { display: grid; gap: 8px; }
+  .ge-class-link-grid-thcs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ge-class-link-grid-thpt { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ge-class-link-grid > a { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 3px; min-width: 0; min-height: 64px; padding: 10px 6px; border: 1px solid var(--color-border); border-radius: var(--ge-radius-control); background: var(--color-surface); color: var(--color-heading); }
+  .ge-class-link-grid strong { font-size: 16px; font-weight: 700; white-space: nowrap; }
+  .ge-class-link-grid a > span { color: var(--color-muted); font-size: var(--ge-text-caption); }
+  .ge-class-link-grid > a:hover, .ge-class-link-grid > a[aria-current] { border-color: var(--color-primary); background: var(--color-primary-subtle); color: var(--color-primary); }
+  .ge-class-link-grid > a:focus-visible { outline-offset: 2px; }
+  .ge-class-quick-links.is-compact { gap: 16px; }
+  .ge-class-quick-links.is-compact .ge-class-link-grid > a { min-height: 58px; }
+  .ge-class-quick-links.is-compact .ge-class-link-grid strong { font-size: var(--ge-text-small); }
+
+  .ge-continue-link, .ge-continue-empty { display: flex; align-items: center; gap: 12px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--color-border); }
+  .ge-continue-link { color: var(--color-heading); border-radius: 0 0 var(--ge-radius-control) var(--ge-radius-control); }
+  .ge-continue-icon { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; flex-shrink: 0; background: var(--ge-tint); color: var(--ge-teal); }
+  .ge-continue-copy { display: grid; gap: 4px; min-width: 0; flex: 1; }
+  .ge-continue-label { color: var(--ge-teal); font-size: 11px; letter-spacing: .04em; font-weight: 600; }
+  .ge-continue-copy strong { font-size: var(--ge-text-small); line-height: 1.6; overflow-wrap: anywhere; }
+  .ge-continue-copy > span:last-child, .ge-continue-empty p { color: var(--color-muted); font-size: var(--ge-text-caption); line-height: 1.7; }
+  .ge-continue-link > svg, .ge-continue-empty > svg { flex-shrink: 0; color: var(--ge-teal); }
+  .ge-continue-link:hover strong { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
+
+  .ge-home .ge-home-level-overview { padding-block: 28px; }
+  .ge-home-level-overview h2 { color: var(--color-heading); font-size: 18px; font-weight: 600; margin-bottom: 16px; }
+  .ge-level-overview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .ge-level-overview-link { display: flex; align-items: center; gap: 14px; min-width: 0; padding: 20px; color: var(--color-heading); }
+  .ge-level-overview-icon { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border-radius: 14px; color: var(--color-primary); background: var(--color-pale-blue); }
+  .ge-level-overview-link > span:nth-child(2) { display: grid; gap: 5px; flex: 1; min-width: 0; }
+  .ge-level-overview-link strong { font-size: 17px; line-height: 1.4; }
+  .ge-level-overview-link > span > span { color: var(--color-muted); font-size: var(--ge-text-caption); line-height: 1.7; }
+  .ge-level-overview-link > svg { flex-shrink: 0; color: var(--ge-teal); }
+  .ge-home .ge-curriculum-note { justify-content: flex-start; }
+  .ge-home-method-layout { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 48px; align-items: center; }
+  .ge-home-steps { display: grid; gap: 12px; }
+  .ge-home .ge-home-step { display: flex; align-items: flex-start; gap: 18px; padding: 20px; }
+  .ge-home-step-number { color: var(--ge-teal); font-size: 22px; line-height: 1.4; font-weight: 600; flex-shrink: 0; }
+  .ge-home .ge-home-step h3 { display: flex; align-items: center; gap: 8px; font-size: 16px; }
+  .ge-home .ge-home-step h3 > svg { flex-shrink: 0; color: var(--ge-teal); }
+  .ge-home .ge-home-step p { font-size: var(--ge-text-small); margin-top: 7px; }
+  .ge-home-explorer { min-width: 0; }
+
+  /* Header disclosure uses ordinary links and Tab order, not an application menu. */
+  .ge-header-logo { flex-shrink: 0; }
+  .ge-class-disclosure { position: relative; }
+  .ge-class-disclosure-button { display: flex; align-items: center; gap: 6px; min-height: var(--ge-touch-target); }
+  .ge-class-disclosure-panel { position: absolute; top: calc(100% + 12px); left: 0; width: 380px; max-width: calc(100vw - 32px); padding: 22px; border: 1px solid var(--color-border); border-radius: var(--ge-radius-card); background: var(--color-surface); box-shadow: var(--ge-glass-shadow-hover); }
+  .ge-class-disclosure-title { color: var(--color-heading); font-size: var(--ge-text-small); font-weight: 600; margin-bottom: 16px; }
+  .ge-mobile-class-picker { padding: 20px 16px; border-bottom: 1px solid var(--color-border); }
+  .ge-header .ge-mobile-menu-inner { max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); overflow-y: auto; overscroll-behavior: contain; }
+
+  @media (max-width: 1023px) {
+    .ge-home-hero-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .ge-home .ge-home-hero-title { font-size: clamp(36px, 6vw, 54px); }
+    .ge-home .ge-hero-description { max-width: 640px; }
+    .ge-home .ge-hero-meta { display: none; }
+    .ge-home-method-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  }
+  @media (max-width: 639px) {
+    .ge-home .ge-home-hero { padding-block: 24px 28px; }
+    .ge-home .ge-home-hero-title { font-size: clamp(32px, 8.7vw, 42px); margin-top: 14px; }
+    .ge-home .ge-hero-description { font-size: var(--ge-text-small); margin-top: 14px; }
+    .ge-home .ge-hero-actions { margin-top: 18px; gap: 8px; }
+    .ge-home .ge-hero-actions .ge-button { min-height: var(--ge-touch-target); padding: 11px 15px; font-size: var(--ge-text-small); }
+    .ge-home .ge-hero-copy > .ge-eyebrow { font-size: 10px; letter-spacing: .06em; }
+    .ge-home-study-entry { padding: 20px 16px; }
+    .ge-class-group-heading h3 > span { display: none; }
+    .ge-class-link-grid { gap: 6px; }
+    .ge-class-link-grid strong { font-size: var(--ge-text-small); }
+    .ge-class-link-grid > a { min-height: 58px; }
+    .ge-level-overview-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .ge-level-overview-link { padding: 16px; gap: 12px; }
+    .ge-level-overview-link strong { font-size: 16px; }
+    .ge-home .ge-home-step { padding: 17px; gap: 12px; }
+  }
+}
