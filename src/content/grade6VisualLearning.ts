@@ -33,21 +33,21 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 7, sections: [1, 2], kind: 'earth_rotation', title: 'Theo dõi một điểm qua ngày và đêm',
-    lead: 'Đổi giờ mô phỏng để theo dõi điểm A ở Xích đạo. Sau đó dùng bảng giờ giả định để tính giờ Việt Nam.',
-    label: 'Điểm A và tình huống giờ giả định · mô hình nhìn từ phía cực Bắc',
+    lead: 'Đổi giờ Mặt Trời để theo dõi điểm A ở Xích đạo. Bảng đồng hồ P bên dưới là tình huống riêng để tính giờ khu vực, không thay đổi theo thanh mô phỏng.',
+    label: 'Mô hình nhìn từ cực Bắc, bỏ qua ảnh hưởng khí quyển. Mốc 6 giờ/18 giờ là giờ Mặt Trời lí tưởng hoá, không phải giờ mọc/lặn trên đồng hồ ở mọi nơi. Bảng tính UTC dùng độ lệch cố định, không đổi giờ mùa hạ.',
     exercise: {
-      table: { title: 'Hai đồng hồ ở cùng một thời điểm', columns: ['Nơi quan sát', 'Múi giờ', 'Giờ địa phương'], rows: [
-        ['Nơi A', 'UTC+0', '20:00, thứ Hai'], ['Việt Nam', 'UTC+7', 'Cần tìm'],
+      table: { title: 'Hai đồng hồ ở cùng một thời điểm · tình huống độc lập', columns: ['Nơi quan sát', 'Múi giờ', 'Giờ khu vực'], rows: [
+        ['Địa điểm P', 'UTC+0', '20:00, thứ Hai'], ['Việt Nam', 'UTC+7', 'Cần tìm'],
       ] },
       question: 'Ở Việt Nam khi đó là mấy giờ?',
       options: ['03:00, thứ Ba', '03:00, thứ Hai', '13:00, thứ Hai', '20:00, thứ Ba'],
-      answer: 0, explanation: 'Cộng 7 giờ vào 20:00 được 27 giờ. Trừ 24 giờ và chuyển sang thứ Ba, còn 03:00.',
+      answer: 0, explanation: 'Giờ Việt Nam = 20 + (7 − 0) = 27 giờ. Trừ 24 giờ và sang ngày sau, được 03:00 thứ Ba. Chỉ ghi 03:00 mà giữ thứ Hai là thiếu bước đổi ngày.',
     },
   },
   {
     lesson: 8, sections: [1, 2], kind: 'earth_orbit', title: 'Một năm, hai bán cầu',
     lead: 'Đổi mốc trên quỹ đạo. Quan sát hướng nghiêng của trục rồi so sánh mùa và độ dài ngày ở hai bán cầu.',
-    label: 'Sơ đồ quỹ đạo giản lược · ngày chuyển mùa có thể xê dịch theo năm',
+    label: 'Quỹ đạo thực gần tròn; sơ đồ đã vẽ giãn, kích thước và khoảng cách không theo tỉ lệ. Mốc ngày chí/ngày phân có thể xê dịch theo năm. Tên mùa trong bảng áp dụng cho đới ôn hoà.',
     exercise: {
       question: 'Khi bán cầu Bắc ngả về phía Mặt Trời nhất vào tháng 6, đới ôn hoà bán cầu Nam đang có mùa nào?',
       options: ['Mùa hạ', 'Mùa thu', 'Mùa đông', 'Mùa xuân'],
@@ -56,8 +56,8 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 9, sections: [1, 2], kind: 'field_compass', title: 'Chỉnh la bàn và đọc hướng',
-    lead: 'Xoay mặt la bàn cho vạch Bắc trùng đầu kim Bắc, rồi đọc hướng của cổng trên sơ đồ.',
-    label: 'La bàn giản lược và vị trí cổng giả định',
+    lead: 'Trong mô hình la bàn có mặt chia xoay được, chỉnh vạch Bắc trùng đầu kim Bắc rồi đọc hướng của cổng. Xoay mặt chia không làm đổi hướng Bắc thực tế.',
+    label: 'La bàn và cổng giả định; đầu đỏ là đầu chỉ Bắc trong mô hình này. Kim thực chỉ Bắc từ, có thể lệch Bắc địa lí; sơ đồ bỏ qua độ từ thiên để luyện cách đọc cơ bản.',
     exercise: {
       evidence: ['Một buổi sáng, em quay mặt về phía Mặt Trời mọc. Mặt Trời ở gần hướng Đông.'],
       question: 'Khi đó tay trái của em chỉ gần hướng nào?',
@@ -68,14 +68,14 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 10, sections: [1, 2], title: 'Đọc mặt cắt và phân biệt mảng kiến tạo',
     lead: 'Xem mặt cắt trong mục Quan sát 3D, rồi dùng vị trí và độ dày để nhận biết lớp.',
-    label: 'Bảng kí hiệu minh họa · độ dày làm tròn theo bài học',
+    label: 'Kí hiệu A–B–C giả định; số liệu độ dày gần đúng theo sơ đồ SGK. Mặt cắt 3D không biểu diễn đúng tỉ lệ độ dày giữa các lớp.',
     exercise: {
       table: { title: 'Ba lớp từ ngoài vào trong', columns: ['Lớp', 'Dấu hiệu'], rows: [
-        ['A', 'Ngoài cùng, dày khoảng 5–70 km'], ['B', 'Nằm giữa, dày khoảng 2.900 km'], ['C', 'Ở trung tâm, phần ngoài lỏng và phần trong rắn'],
+        ['A', 'Ngoài cùng, rắn, dày khoảng 5–70 km'], ['B', 'Nằm giữa, chủ yếu rắn, dày khoảng 2.900 km'], ['C', 'Ở trung tâm, dày khoảng 3.400 km, ngoài lỏng và trong rắn'],
       ] },
       question: 'Lớp B là lớp nào?',
       options: ['Vỏ Trái Đất', 'Man-ti', 'Nhân ngoài', 'Nhân trong'],
-      answer: 1, explanation: 'Man-ti nằm giữa vỏ và nhân. Mảng kiến tạo thuộc phần rắn ngoài cùng, gồm vỏ và phần trên cùng cứng của man-ti.',
+      answer: 1, explanation: 'Man-ti nằm giữa vỏ và nhân, chủ yếu rắn và có thể biến dạng chậm; không phải một biển mac-ma lỏng. Mảng kiến tạo gồm vỏ và phần man-ti trên cùng cứng, không gồm toàn bộ man-ti.',
     },
   },
   {

@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U05 — Rà soát lớp 6, Bài 7–10
+
+Đã sửa bốn bài ở hai chế độ đọc, lời giải/dữ kiện của 7 câu và 1 cụm đúng–sai, ghi chú minh họa và thêm 4 nguồn đối chiếu. Giữ ID, phương án, đáp án, phạm vi đề và baseline; cả bốn bài tiếp tục chờ giáo viên duyệt. Typecheck, 130 kiểm thử và build đạt; 8 trạng thái bài đã kiểm tra bằng render React/HTML tĩnh. Chưa nghiệm thu trực tiếp bằng trình duyệt. Đang chờ ghi kết quả phát hành; bản trước là v13. Xem `U05_GRADE6_REVIEW_2026-11-13.md`. Sau U05 là U06, rà soát lớp 6 Bài 12, 16, 17, 18.
+
 ## U04 — Bố cục trang bài học
 
 Đã phát hành U04 thành Site phiên bản 13, nguồn `3bb5eeeb9ea80639a67fd16a30b0f263832b6ca2`, giữ quyền riêng cho chủ sở hữu: phần đầu bài gọn hơn, cột đọc, mục lục máy tính bám cạnh bài và disclosure mục lục trên điện thoại, thứ tự mục đồng bộ với nội dung, tên bài trước/sau đầy đủ và bảng ngang lấy được tiêu điểm. Typecheck, 126 kiểm thử và build đạt; 204 trạng thái bài học kiểm tra bằng render React/HTML tĩnh. Sites trả `succeeded`; đã đối chiếu phiên bản và SHA nguồn đã lưu. Chưa nghiệm thu trực tiếp bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U04_LESSON_LAYOUT_2026-11-13.md`. Tiếp theo là U05, rà soát lớp 6 Bài 7–10.

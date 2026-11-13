@@ -89,9 +89,9 @@ export function EarthRotationVisual() {
 }
 
 const seasonMoments = [
-  { label: 'Tháng 3', event: 'Xuân phân ở Bắc', x: 260, y: 45, north: 'Bắt đầu xuân', south: 'Bắt đầu thu', day: 'Ngày và đêm dài gần bằng nhau.' },
+  { label: 'Tháng 3', event: 'Xuân phân ở Bắc', x: 260, y: 45, north: 'Mùa xuân', south: 'Mùa thu', day: 'Ngày và đêm dài gần bằng nhau.' },
   { label: 'Tháng 6', event: 'Hạ chí ở Bắc', x: 94, y: 145, north: 'Mùa hạ', south: 'Mùa đông', day: 'Ở vĩ độ ôn hoà, ngày dài hơn đêm tại Bắc và ngắn hơn đêm tại Nam.' },
-  { label: 'Tháng 9', event: 'Thu phân ở Bắc', x: 260, y: 245, north: 'Bắt đầu thu', south: 'Bắt đầu xuân', day: 'Ngày và đêm dài gần bằng nhau.' },
+  { label: 'Tháng 9', event: 'Thu phân ở Bắc', x: 260, y: 245, north: 'Mùa thu', south: 'Mùa xuân', day: 'Ngày và đêm dài gần bằng nhau.' },
   { label: 'Tháng 12', event: 'Đông chí ở Bắc', x: 426, y: 145, north: 'Mùa đông', south: 'Mùa hạ', day: 'Ở vĩ độ ôn hoà, ngày ngắn hơn đêm tại Bắc và dài hơn đêm tại Nam.' },
 ];
 
