@@ -1,6 +1,12 @@
 # GEOEASY U09 — Rà soát lớp 6, Bài 26, 28, 30
 
-Ngày 13/11/2026, Asia/Bangkok. Nhánh `codex/u09-grade6-review-04`, tiếp nối U08 ở Site v17, nguồn `d7ca1b57788e3f5312b0b008f628d70e0b393924` và commit hồ sơ `56d4a53`. Đã hoàn thiện mã và kiểm tra, chuẩn bị phát hành lên cùng Site riêng của chủ sở hữu; chưa ghi số phiên bản mới khi chưa có xác nhận của Sites.
+Ngày 13/11/2026, Asia/Bangkok. Nhánh `codex/u09-grade6-review-04`, tiếp nối U08 ở Site v17, nguồn `d7ca1b57788e3f5312b0b008f628d70e0b393924` và commit hồ sơ `56d4a53`. Đã phát hành U09 thành Site phiên bản 18, nguồn `ca164ad3e42dfdcd07819d9c5100a5d81315c46d`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af71b97b8e481919492bf396f65fd35`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_e90c666ecd6c8191901b30b223c9e42a`. Đã đọc lại saved version: số 18 và SHA nguồn khớp chính xác. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu; có thể cần Continue with ChatGPT.
+
+Đã xác nhận main v17 là tổ tiên, Git sạch trước phát hành và remote HEAD đúng `ca164ad3e42dfdcd07819d9c5100a5d81315c46d` sau khi đẩy lên cùng kho Sites. Archive cục bộ từ cùng nguồn có raw SHA-256 `b0fc526f50d3f315c38d870eb865c3d2cca51fcaf5eff17c49cb757458fef110`; hash do Sites lưu là `sha256:350a7cf336ca0e135fd16a1c033efc1e74127bb81993c84451976b61709ec3fe`. Thông tin xác thực chỉ truyền stdin ẩn/bộ nhớ, không lưu trong mã nguồn. Commit hồ sơ sau phát hành chỉ chứa tài liệu, không dùng thay SHA nguồn ứng dụng. Thành công triển khai không thay nghiệm thu trình duyệt và giáo viên duyệt.
 
 ## Nội dung đã sửa
 

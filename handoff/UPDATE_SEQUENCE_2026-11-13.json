@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U09",
-  "releaseLane": "U01–U08 đã có trong Site v17, nguồn d7ca1b57788e3f5312b0b008f628d70e0b393924; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U10",
+  "releaseLane": "U01–U09 đã có trong Site v18, nguồn ca164ad3e42dfdcd07819d9c5100a5d81315c46d; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -122,8 +122,10 @@
         "geo6-b28",
         "geo6-b30"
       ],
-      "note": "Đã hoàn thiện lớp 6 Bài 26,28,30; khôi phục 10 nhánh thực hành, 4 câu, 1 cụm, 3 bài luyện; thêm 4 nguồn. Typecheck, 148 kiểm thử, build và 11 mẫu render tĩnh đạt. Chuẩn bị phát hành, còn nghiệm thu trình duyệt và giáo viên duyệt.",
-      "status": "implemented_pending_publication"
+      "note": "Đã phát hành Site v18: lớp 6 Bài 26,28,30; khôi phục 10 nhánh thực hành; 4 câu, 1 cụm, 3 bài luyện; thêm 4 nguồn. Giữ topic/ID và nhánh cũ, phương án/đáp án, bảng, phạm vi đề, nhãn trường phiếu và baseline. Typecheck, 148 kiểm thử, build, 6 trạng thái bài và 5 mẫu câu hỏi tĩnh đạt; còn nghiệm thu trình duyệt và giáo viên duyệt.",
+      "status": "published_pending_browser_and_academic_review",
+      "siteVersion": 18,
+      "sourceCommit": "ca164ad3e42dfdcd07819d9c5100a5d81315c46d"
     },
     {
       "id": "U10",
@@ -900,9 +902,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 17,
-    "sourceCommit": "d7ca1b57788e3f5312b0b008f628d70e0b393924",
-    "deploymentId": "appgdep_6af717fae2788191ae8324d3a748210f",
+    "siteVersion": 18,
+    "sourceCommit": "ca164ad3e42dfdcd07819d9c5100a5d81315c46d",
+    "deploymentId": "appgdep_6af71b97b8e481919492bf396f65fd35",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }
