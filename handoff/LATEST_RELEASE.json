@@ -1,17 +1,18 @@
 {
   "date": "2026-11-13",
   "timezone": "Asia/Bangkok",
-  "update": "U10",
-  "siteVersion": 19,
+  "update": "U11",
+  "siteVersion": 20,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_adf168dd2f788191be3e31b80a0ca362",
-  "deploymentId": "appgdep_6af7233e6c90819194109af390981090",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_0db10549664481919be2958606300fd0",
+  "deploymentId": "appgdep_6af7266c91388191b687429ff64890f4",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "e27e20058fb870fb8e74dab3bbd691456494b396",
-  "archiveSha256": "25892bac3201bca8ca5ceb436a8229597fc2dfcede8301bbf272fb1118a5b177",
-  "siteArchiveContentHash": "sha256:8c327690986ffa995babe15d2637727b7ac0caa8bc71f7886d6ed3d40eefe028",
+  "sourceCommit": "9834f78320d2461ff17d555e796d9cda0b12ed05",
+  "archiveSha256": "54ccbc8f68ddb6b629332b1cbc599490307557e4acb2349d70e3877381eb04b4",
+  "siteArchiveContentHash": "sha256:719420db79d968be642b16bdd1edd845c2d900cff5f64eb83f6b9f5750432670",
   "includes": [
+    "U11 grade7 lessons7/8 Asia regions and economics practice, two exercises and report notebook",
     "U10 grade7 lessons5/6 Asia nature/population and two new data exercises",
     "U09 grade 6 lessons26,28,30, restored textbook method branches and fieldwork guidance",
     "U08 grade 6 lessons 20,21,23,24 content review",
@@ -27,7 +28,7 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 152,
+      "passed": 156,
       "failed": 0,
       "skipped": 0
     },
@@ -38,49 +39,49 @@
       "lessons": 2,
       "modesPerLesson": 2,
       "feedbackProvider": "actual, portal omitted without document",
-      "atlasAndAtmosphereHrefs": "passed for lesson5 in both reading modes"
+      "notebookLabelsAndHints": 4
     },
     "staticQuestionStates": {
-      "total": 5,
-      "mcq": 4,
+      "total": 4,
+      "mcq": 3,
       "caseStudies": 1
     },
-    "reviewedQuestions": 4,
+    "reviewedQuestions": 3,
     "reviewedCaseStudies": 1,
     "newVisualExercises": 2,
-    "newSourceRecords": 5,
+    "newSourceRecords": 4,
     "textbookPageImagesRead": [
-      109,
-      110,
-      111,
-      112,
-      113,
-      114,
-      115,
-      116,
-      117
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
     ],
-    "outlineIdsTitlesOrderBranches": "unchanged",
-    "existing40VisualSpecs": "unchanged",
+    "outline": "top-level IDs/titles/order and branch counts preserved; preparation b title in lesson8 expanded to full textbook wording",
+    "existing42VisualSpecs": "unchanged",
     "questionOptionsAndCorrectAnswers": "unchanged",
     "caseTablesStatementsAnswersAndAssociations": "unchanged",
     "examScopes": "unchanged",
-    "approvalBaseline": "unchanged; two previously provisional Asia text versions now in_review",
+    "approvalBaseline": "unchanged; two revised lessons now in_review",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js",
-    "academicApproval": "Two revised lessons, questions and visuals remain pending teacher review"
+    "academicApproval": "Revised lessons, questions and exercises pending teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 42,
-    "provisionalLessons": 175,
-    "inReviewLessons": 21
+    "visualLessons": 44,
+    "provisionalLessons": 173,
+    "inReviewLessons": 23
   },
-  "nextDevelopmentUpdate": "U11",
-  "notes": "Release bookkeeping committed after this source commit is documentation only; do not substitute that SHA for published source. Static React checks do not execute browser effects, map navigation, 3D, storage or computed layout. Atlas/monsoon mappings, return code and model are unchanged. Historical2020 textbook population figures retain Russian Federation exclusion; no current population/city ranking is implied."
+  "nextDevelopmentUpdate": "U12",
+  "notes": "Publication bookkeeping after this source commit is documentation only. Static React checks do not execute browser effects, click/check/reset, notebook input, storage, maps, 3D or computed layout. Six regions follow textbook h26; no current economic ranking or statistics claimed. Exercise P is hypothetical with constant prices; full-period20% growth is not annual growth. Existing case M/N uses hypothetical current-price GDP with matching population year/scope."
 }

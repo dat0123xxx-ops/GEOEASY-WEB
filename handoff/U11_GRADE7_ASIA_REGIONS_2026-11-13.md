@@ -1,6 +1,12 @@
 # GEOEASY U11 — Châu Á: khu vực và thực hành, lớp 7 Bài 7–8
 
-Ngày 13/11/2026, Asia/Bangkok. Nhánh `codex/u11-grade7-asia-02`, tiếp nối U10 ở Site v19, nguồn `e27e20058fb870fb8e74dab3bbd691456494b396` và commit hồ sơ `b371492`. Đã hoàn thiện mã và kiểm tra; chờ Sites xác nhận phát hành trước khi ghi số phiên bản mới.
+Ngày 13/11/2026, Asia/Bangkok. Nhánh `codex/u11-grade7-asia-02`, tiếp nối U10 ở Site v19, nguồn `e27e20058fb870fb8e74dab3bbd691456494b396` và commit hồ sơ `b371492`. Đã phát hành U11 thành Site phiên bản 20, nguồn `9834f78320d2461ff17d555e796d9cda0b12ed05`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af7266c91388191b687429ff64890f4`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_0db10549664481919be2958606300fd0`. Đã đọc lại saved version: số 20 và SHA nguồn `9834f78320d2461ff17d555e796d9cda0b12ed05` khớp chính xác. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu.
+
+Đã xác nhận remote main v19 là tổ tiên và remote HEAD đúng SHA nguồn sau khi đồng bộ. Archive dựng từ cùng nguồn có raw SHA-256 `54ccbc8f68ddb6b629332b1cbc599490307557e4acb2349d70e3877381eb04b4`, hash lưu tại Sites `sha256:719420db79d968be642b16bdd1edd845c2d900cff5f64eb83f6b9f5750432670`. Chỉ truyền credential qua stdin ẩn/bộ nhớ, không lưu trong source hoặc hồ sơ. Helper plugin không có trên máy; dùng Git với cùng credential Sites, kiểm tra remote trước/sau và đóng gói đúng định dạng static. Commit hồ sơ sau phát hành chỉ chứa tài liệu, không dùng thay SHA nguồn ứng dụng. Phát hành thành công không thay nghiệm thu trình duyệt hoặc giáo viên duyệt.
 
 ## Phạm vi nội dung
 

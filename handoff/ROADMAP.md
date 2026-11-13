@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất: U10 đã phát hành thành Site v19, có bản hoàn thiện lớp 7 Bài 5–6 về châu Á và hai bài luyện khí hậu/mật độ; tiếp tục giữ U01–U09. Xem `LATEST_RELEASE.json` và lịch cập nhật nhỏ ở `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U11, lớp 7 Bài 7–8 về khu vực châu Á và thực hành; sau đó U12 cải thiện giao diện hoạt động học. Còn nghiệm thu trình duyệt và học thuật theo từng đợt; các ghi chú chưa phát hành ở hồ sơ cũ là lịch sử.
+Mốc mới nhất: U11 đã phát hành thành Site v20, hoàn thiện lớp 7 Bài 7–8 về khu vực châu Á và thực hành kinh tế, thêm hai bài luyện và phiếu nháp báo cáo; tiếp tục giữ U01–U10. Xem `LATEST_RELEASE.json` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U12, giao diện hoạt động học: dữ kiện, câu hỏi, kiểm tra, lời giải, đổi tình huống và làm lại. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

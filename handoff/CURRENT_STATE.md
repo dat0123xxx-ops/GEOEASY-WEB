@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U11 — Châu Á, khu vực và thực hành, lớp 7 Bài 7–8
+
+Đã phát hành U11 thành Site phiên bản 20, nguồn `9834f78320d2461ff17d555e796d9cda0b12ed05`, giữ quyền riêng cho chủ sở hữu. Cập nhật hai bài ở hai chế độ, 3 lời giải câu và 1 cụm; thêm 2 bài luyện, phiếu nháp báo cáo và 4 nguồn. Giữ cách nhóm sáu khu vực SGK h26, làm rõ đặc điểm tự nhiên và giới hạn khái quát. Bài 8 phân biệt GDP/GDP-người, giá hiện hành/giá so sánh, mức tăng cả khoảng và mỗi năm; không thêm số kinh tế hiện tại. Giữ mục chính/ID/thứ tự/số nhánh, mở đầy đủ tên nhánh chuẩn bị b theo trang 126; giữ đáp án, bảng, phạm vi đề, baseline, UI, Atlat và mô hình. Typecheck, 156 kiểm thử và build đạt; 4 trạng thái bài và 4 thẻ ôn tập tĩnh đạt. Sites trả `succeeded`; đã xác minh phiên bản và SHA nguồn. Chưa thử tương tác trực tiếp bằng trình duyệt, nội dung chờ giáo viên duyệt. Tổng 44 bài có minh họa, 173 provisional/23 in_review. Xem `LATEST_RELEASE.json` và `U11_GRADE7_ASIA_REGIONS_2026-11-13.md`. Tiếp theo U12, giao diện hoạt động học.
+
 ## U10 — Châu Á, lớp 7 Bài 5–6
 
 Đã phát hành U10 thành Site phiên bản 19, nguồn `e27e20058fb870fb8e74dab3bbd691456494b396`, giữ quyền riêng cho chủ sở hữu. Cập nhật hai bài ở hai chế độ, 4 lời giải câu và 1 cụm; thêm 2 bài luyện khí hậu/mật độ và 5 nguồn. Giữ chú thích dân số SGK năm 2020 và phạm vi không tính Liên bang Nga; giữ cấu trúc/ID, đáp án, bảng, phạm vi đề, baseline và link Atlat/gió mùa. Typecheck, 152 kiểm thử và build đạt; 4 trạng thái bài, 5 mẫu câu hỏi tĩnh đạt. Sites trả `succeeded`; đã đối chiếu số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Tổng 42 bài có minh họa, 175 provisional/21 in_review vì hai phiên bản châu Á tự về chờ duyệt. Xem `LATEST_RELEASE.json` và `U10_GRADE7_ASIA_2026-11-13.md`. Tiếp theo U11: lớp 7 Bài 7–8, các khu vực châu Á và thực hành kinh tế.

@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U11",
-  "releaseLane": "U01–U10 đã có trong Site v19, nguồn e27e20058fb870fb8e74dab3bbd691456494b396; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U12",
+  "releaseLane": "U01–U11 đã có trong Site v20, nguồn 9834f78320d2461ff17d555e796d9cda0b12ed05; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -150,8 +150,10 @@
         "geo7-b07",
         "geo7-b08"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v20: lớp 7 Bài 7–8, 3 câu, 1 cụm; thêm 2 bài luyện, phiếu nháp báo cáo và 4 nguồn. Đọc ảnh SGK118–126. Typecheck, 156 kiểm thử, build, 4 trạng thái bài và 4 thẻ ôn tập tĩnh đạt. Giữ ID/mục chính/thứ tự/nhánh, mở đầy đủ tên nhánh chuẩn bị b; giữ bảng/đáp án/baseline và 42 minh họa cũ. Tổng 44 bài có minh họa, 173 provisional/23 in_review; còn nghiệm thu trình duyệt và giáo viên duyệt.",
+      "status": "published_pending_browser_and_academic_review",
+      "siteVersion": 20,
+      "sourceCommit": "9834f78320d2461ff17d555e796d9cda0b12ed05"
     },
     {
       "id": "U12",
@@ -904,9 +906,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 19,
-    "sourceCommit": "e27e20058fb870fb8e74dab3bbd691456494b396",
-    "deploymentId": "appgdep_6af7233e6c90819194109af390981090",
+    "siteVersion": 20,
+    "sourceCommit": "9834f78320d2461ff17d555e796d9cda0b12ed05",
+    "deploymentId": "appgdep_6af7266c91388191b687429ff64890f4",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }
