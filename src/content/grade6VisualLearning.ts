@@ -252,17 +252,18 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 26, sections: [1, 2], title: 'Lập phiếu quan sát tự nhiên quanh trường',
-    lead: 'Phân biệt quan sát với suy đoán, rồi ghi ngắn gọn cho một điểm khảo sát.',
+    lead: 'Tách điều đã quan sát khỏi điều cần kiểm tra, rồi dùng phiếu để lập kế hoạch hoặc ghi dữ kiện thật.',
+    label: 'A/B trong câu luyện là giả định. Phiếu EM TỰ GHI là nháp trong lần học; ghi rõ kế hoạch nếu chưa khảo sát, không nhận dữ kiện mẫu là kết quả thực địa của mình.',
     exercise: {
       evidence: ['Sau mưa, quan sát hai điểm cùng lúc. Ở A có vũng nước, ở B mặt sân ráo. Chưa đo độ dốc và độ thấm.'],
       question: 'Câu nào ghi đúng điều đã quan sát?',
       options: ['A thấp hơn B đúng 10 cm', 'Sau mưa, A có vũng nước còn B ráo', 'Ở A chắc chắn có đất sét', 'Ở A luôn ngập mỗi khi mưa'],
-      answer: 1, explanation: 'Ghi điều nhìn thấy cùng thời điểm. Độ dốc, loại đất và số lần ngập cần thêm phép đo hoặc quan sát.',
+      answer: 1, explanation: 'Dữ kiện chỉ xác nhận A có vũng nước, B ráo vào cùng thời điểm sau mưa. Chưa đo chênh cao, độ thấm hoặc khảo sát nhiều lần nên không kết luận độ cao chính xác, đất sét hay A luôn ngập. Ghi khả năng nguyên nhân ở phần cần kiểm tra.',
       notebook: { title: 'Phiếu quan sát tự nhiên', fields: [
-        { label: 'Chủ đề và điểm quan sát', hint: 'Chọn một thành phần tự nhiên và ghi tên điểm theo nhóm.' },
-        { label: 'Thời điểm và cách thu thập', hint: 'Ghi thời điểm, nguồn tài liệu hoặc cách em quan sát.' },
-        { label: 'Hai dấu hiệu ghi được', hint: 'Mô tả điều em nhìn thấy hoặc đo được, kèm đơn vị nếu có.' },
-        { label: 'Nhận xét và điều cần kiểm tra', hint: 'Nối nhận xét với dấu hiệu. Nêu câu hỏi cần thêm bằng chứng.' },
+        { label: 'Chủ đề và điểm quan sát', hint: 'Chọn một thành phần, câu hỏi nhỏ và phạm vi điểm; ghi rõ kế hoạch nếu chưa khảo sát.' },
+        { label: 'Thời điểm và cách thu thập', hint: 'Ghi ngày giờ, điều kiện, cách quan sát/đo hoặc tên nguồn và thời kì dữ liệu tra cứu.' },
+        { label: 'Hai dấu hiệu ghi được', hint: 'Ghi điều thật sự thấy/đo, kèm đơn vị và nơi đo; chưa có dữ liệu thì ghi chưa có, không điền 0.' },
+        { label: 'Nhận xét và điều cần kiểm tra', hint: 'Tách nhận xét có căn cứ khỏi giả thuyết; nêu phép kiểm tra thêm và giới hạn của một lần quan sát.' },
       ] },
     },
   },
@@ -280,12 +281,13 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 28, sections: [1, 2], title: 'Đọc hai chiều tác động',
-    lead: 'Phân biệt chiều tác động giữa tự nhiên và hoạt động của con người.',
+    lead: 'Đọc hai ghi chép giả định, xác định bên tác động và thành phần chịu tác động.',
+    label: 'Hai tình huống giả định tách chiều tác động. Việc trồng lại cây là hoạt động đã nêu; mục đích giữ đất chưa phải số đo chứng minh hiệu quả đã đạt.',
     exercise: {
       evidence: ['A. Mưa lớn làm nước tràn vào ruộng thấp và ảnh hưởng cây trồng.', 'B. Người dân trồng lại cây trên sườn đồi để giữ đất.'],
       question: 'Ghi chép nào thể hiện con người tác động tới thiên nhiên?',
       options: ['B', 'A', 'Cả A và B chỉ nói về thời tiết', 'A và B đều chỉ nói về tác động tự nhiên'],
-      answer: 0, explanation: 'Ở B, con người trồng cây làm thay đổi lớp phủ. Ở A, mưa và ngập tác động tới trồng trọt.',
+      answer: 0, explanation: 'B nêu con người trồng cây làm thay đổi lớp phủ, nên là chiều con người → thiên nhiên. A là mưa/ngập → cây trồng, thuộc chiều thiên nhiên → hoạt động con người. Muốn đánh giá hiệu quả giữ đất của B cần theo dõi thêm, không chỉ dựa vào mục đích trồng.',
     },
   },
   {
@@ -300,19 +302,20 @@ const entries: Grade6VisualEntry[] = [
   },
   {
     lesson: 30, sections: [1, 2], title: 'Viết nhận xét có bằng chứng',
-    lead: 'Đọc dữ kiện trước khi kết luận, rồi lập dàn ý báo cáo về con người và thiên nhiên.',
+    lead: 'So sánh ba lần đếm trong bảng giả định, rồi lập dàn ý báo cáo có nguồn và giới hạn kết luận.',
+    label: 'Số vỏ bánh là giả định, không phải số liệu trường thực. Ba lần đếm chưa xác định người bỏ rác, nguyên nhân hay mức đại diện cho cả trường; phiếu chỉ là ghi nháp trong lần học.',
     exercise: {
       table: { title: 'Số vỏ bánh sau giờ ra chơi, cùng phạm vi quan sát', columns: ['Ngày', 'Gần cổng', 'Gần vườn'], rows: [
         ['Thứ Hai', '9', '3'], ['Thứ Ba', '8', '4'], ['Thứ Tư', '10', '3'],
       ] },
       question: 'Nhận xét nào có căn cứ trực tiếp từ bảng?',
       options: ['Mọi học sinh đều vứt rác gần cổng', 'Trong ba lần đếm, gần cổng có nhiều vỏ bánh hơn gần vườn', 'Gần cổng lúc nào cũng có đúng 9 vỏ bánh', 'Mưa là nguyên nhân làm số vỏ bánh tăng'],
-      answer: 1, explanation: 'Cả ba lần, số ở gần cổng lớn hơn số ở gần vườn. Muốn giải thích nguồn rác, nhóm cần thêm ghi chép về hoạt động tại hai nơi.',
+      answer: 1, explanation: 'Theo từng hàng: 9 > 3, 8 > 4, 10 > 3; cả ba lần gần cổng có số vỏ bánh lớn hơn gần vườn trong các phạm vi đã đếm. Chưa biết ai bỏ rác, thời tiết, cách vệ sinh hay lượng người qua lại, nên không gán nguyên nhân hoặc kết luận cho mọi ngày, cả trường.',
       notebook: { title: 'Dàn ý báo cáo địa phương', fields: [
-        { label: 'Câu hỏi và phạm vi', hint: 'Nêu mối liên hệ muốn tìm hiểu, nơi và thời gian quan sát.' },
-        { label: 'Dữ kiện và nguồn', hint: 'Ghi số đếm, dấu hiệu hoặc tài liệu em dùng.' },
-        { label: 'Nhận xét và tác động', hint: 'Nêu điều dữ kiện cho thấy và tác động tới thiên nhiên hoặc con người.' },
-        { label: 'Việc làm và cách theo dõi', hint: 'Đề xuất việc vừa sức và dấu hiệu để kiểm tra kết quả.' },
+        { label: 'Câu hỏi và phạm vi', hint: 'Nêu câu hỏi về hoạt động con người và thành phần tự nhiên, địa điểm, phạm vi, khung thời gian.' },
+        { label: 'Dữ kiện và nguồn', hint: 'Ghi số đếm/số đo thật, đơn vị, cách làm, ngày giờ và nguồn; số mẫu giả định không là kết quả của em.' },
+        { label: 'Nhận xét và tác động', hint: 'Nêu điều bảng cho thấy; tách khả năng nguyên nhân và dữ kiện cần kiểm tra, tránh suy cả trường từ vài lần đếm.' },
+        { label: 'Việc làm và cách theo dõi', hint: 'Đề xuất việc gắn với vấn đề, cách ghi trước/sau cùng phạm vi và điều kiện cần theo dõi thêm.' },
       ] },
     },
   },

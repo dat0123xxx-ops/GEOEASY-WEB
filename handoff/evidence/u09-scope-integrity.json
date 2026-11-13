@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "sourceCompared": "d7ca1b57788e3f5312b0b008f628d70e0b393924",
+  "changedLessons": [
+    "geo6-b26",
+    "geo6-b28",
+    "geo6-b30"
+  ],
+  "restoredMethodSubtopics": {
+    "geo6-b26": 5,
+    "geo6-b30": 5
+  },
+  "topLevelIdsTitlesOrderAndExistingBranches": "unchanged",
+  "textbookPageCorrection": "geo6-b30 page189; page190 starts historical glossary",
+  "changedQuestions": [
+    "g6-mcq-048",
+    "g6-mcq-051",
+    "g6-mcq-052",
+    "g6-mcq-055"
+  ],
+  "changedCases": [
+    "g6-case-08"
+  ],
+  "sharedCases": "case08 also used by lesson29, whose lesson text is unchanged; case06 shared with lesson26 stays unchanged from U08",
+  "newSourceIds": [
+    "g6-epa-field-documentation",
+    "g6-epa-water-metering",
+    "g6-undrr-risk",
+    "g6-usgs-turbidity"
+  ],
+  "changedVisuals": [
+    26,
+    28,
+    30
+  ],
+  "visualEvidenceTablesQuestionsOptionsAnswersAndNotebookFieldLabels": "unchanged",
+  "questionOptionsAndAnswers": "unchanged",
+  "caseTablesStatementsAnswersAndAssociations": "unchanged",
+  "examScopes": "unchanged",
+  "approvalBaseline": "unchanged",
+  "protectedPaths": [
+    "src/content/lessonApprovalBaseline.json",
+    "src/content/curriculumData.ts",
+    "src/content/contentIndex.json",
+    "src/App.tsx",
+    "src/types",
+    "src/utils",
+    "src/components",
+    "src/styles",
+    "src/index.css",
+    "src/main.tsx",
+    "src/features",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 40,
+    "provisionalLessons": 177,
+    "inReviewLessons": 19
+  },
+  "browserQA": "not_run_missing_cua_repl_js"
+}

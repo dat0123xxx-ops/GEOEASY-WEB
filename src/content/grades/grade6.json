@@ -367,6 +367,38 @@
       "kind": "official_standard",
       "url": "https://www.fao.org/4/a1598e/a1598e02.htm",
       "note": "Đọc ngày 13/11/2026: Lớp phủ, thảm mục và rễ hạn chế xói mòn, giảm bùn cát. Tác động đến dòng chảy phụ thuộc quy mô lưu vực và mưa; không khẳng định có rừng là hết lũ hoặc trồng cây luôn tăng lượng nước."
+    },
+    {
+      "id": "g6-epa-field-documentation",
+      "title": "Handbook for Citizen Science Quality Assurance and Documentation (2019)",
+      "publisher": "U.S. Environmental Protection Agency",
+      "kind": "official_standard",
+      "url": "https://www.epa.gov/sites/default/files/2019-03/documents/508_csqapphandbook_3_5_19_mmedits.pdf",
+      "note": "Đọc ngày 13/11/2026: Đọc phần mục tiêu dữ liệu, tính đại diện/so sánh, hồ sơ, nguồn cũ và thiết kế thu thập ở các trang in 15–18 và phần phương pháp 19–20. Chỉ vận dụng nguyên tắc ghi chép, phạm vi và kiểm chứng ở mức lớp 6; không yêu cầu học sinh làm quy trình xét nghiệm hay hồ sơ kĩ thuật của EPA."
+    },
+    {
+      "id": "g6-usgs-turbidity",
+      "title": "Turbidity and Water",
+      "publisher": "USGS Water Science School",
+      "kind": "official_standard",
+      "url": "https://www.usgs.gov/water-science-school/science/turbidity-and-water",
+      "note": "Đọc ngày 13/11/2026: Độ đục có thể do hạt đất, vật chất hữu cơ, tảo và các thành phần khác; mưa/dòng chảy cũng làm đổi độ đục. Một quan sát màu đục không đủ xác định chất gây ô nhiễm hoặc người gây ra; không lấy màu trong làm bằng chứng nước uống an toàn."
+    },
+    {
+      "id": "g6-undrr-risk",
+      "title": "Definition: Disaster risk — Sendai Framework Terminology (2017)",
+      "publisher": "United Nations Office for Disaster Risk Reduction",
+      "kind": "official_standard",
+      "url": "https://www.undrr.org/terminology/disaster-risk",
+      "note": "Đọc ngày 13/11/2026: Thiệt hại tiềm tàng phụ thuộc hiểm hoạ, người/tài sản ở vùng chịu tác động, tính dễ bị tổn thương và khả năng ứng phó; diễn đạt lại đơn giản, không áp dụng công thức định lượng rủi ro cho bài tập."
+    },
+    {
+      "id": "g6-epa-water-metering",
+      "title": "WaterSense at Work, 2.1 Metering and Submetering (November 2023)",
+      "publisher": "U.S. Environmental Protection Agency",
+      "kind": "official_standard",
+      "url": "https://www.epa.gov/system/files/documents/2023-11/ws-commercial-bmp-watersenseatwork_section2.1_meteringandsubmetering.pdf",
+      "note": "Đọc ngày 13/11/2026: Đọc phần tổng quan/đo tổng nước ở trang in 1–2 và theo dõi từng mục đích ở 5–6. Đồng hồ tổng không tự tách riêng nguyên nhân hay từng hoạt động dùng nước. Ví dụ trường học và các phép tính trong GEOEASY là giả định, không lấy định mức Hoa Kỳ làm định mức Việt Nam."
     }
   ],
   "lessons": [
@@ -2167,89 +2199,145 @@
     },
     {
       "lessonId": "geo6-b26",
-      "overview": "Thực hành này giúp em quan sát và mô tả một thành phần tự nhiên ngay tại nơi mình sống.",
+      "overview": "Thực hành tìm hiểu một thành phần tự nhiên địa phương bằng tài liệu và quan sát có kế hoạch. Mỗi nhận xét cần gắn với địa điểm, thời gian, cách thu thập và bằng chứng; chưa có dữ liệu thì trình bày kế hoạch, không tạo kết quả thay thế.",
       "objectives": [
-        "Em sẽ tìm hiểu thành phần tự nhiên nào?",
-        "Ghi nhận xét bằng những dấu hiệu cụ thể ra sao?",
-        "Trình bày kết quả quan sát như thế nào?"
+        "Chọn một nội dung tự nhiên và câu hỏi vừa sức từ năm nhóm gợi ý như thế nào?",
+        "Ghi dấu hiệu, số đo, đơn vị và nguồn ra sao để phân biệt quan sát với suy luận?",
+        "Thực hiện năm bước và báo cáo đúng phạm vi dữ kiện như thế nào?"
       ],
       "topics": [
         {
           "title": "Gợi ý một số nội dung",
-          "body": "Chọn một thành phần tự nhiên gần trường hoặc nơi ở để tìm hiểu. Ghi rõ dấu hiệu em có thể quan sát hoặc tra cứu.",
-          "summary": "Chọn một thành phần tự nhiên quen thuộc và mô tả rõ địa điểm.",
+          "body": "Chọn một nội dung trong năm nhóm: địa hình, khí hậu, sông ngòi, đất hoặc sinh vật. Đặt câu hỏi nhỏ ở một phạm vi xác định, đồng thời tìm mối liên hệ với thành phần tự nhiên khác. Không bắt buộc khảo sát đủ cả năm nhóm trong một bài thực hành.",
+          "summary": "Chọn một trong năm nhóm, nêu địa điểm và câu hỏi cụ thể; xem mối liên hệ giữa các thành phần tự nhiên, không phải làm đủ năm nhóm.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-topo",
-            "g6-weather"
+            "g6-epa-field-documentation"
           ],
           "id": "geo6-b26-sgk-1",
           "headingLabel": "1. Gợi ý một số nội dung",
           "subtopics": [
             {
               "title": "a) Địa hình",
-              "body": "Mô tả nơi cao, nơi thấp, hướng dốc và dòng nước sau mưa.",
-              "summary": "Đọc độ cao tương đối và hướng dốc.",
+              "body": "Mô tả dạng địa hình, nơi tương đối cao/thấp và hướng dốc từ bản đồ, tài liệu hoặc quan sát. Nêu ảnh hưởng có thể có tới dòng chảy, đất hay cây. Muốn ghi chênh cao bằng mét hoặc xentimét cần có phép đo hay nguồn; chỉ thấy vũng nước chưa chứng minh được độ cao, độ dốc.",
+              "summary": "Mô tả dạng địa hình, cao/thấp và hướng dốc; nối với nước, đất hoặc cây bằng căn cứ. Chênh cao có số phải có phép đo/nguồn, không suy chỉ từ vũng nước.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-topo",
+                "g6-epa-field-documentation"
               ]
             },
             {
               "title": "b) Khí hậu",
-              "body": "Tìm chuỗi nhiệt độ hoặc lượng mưa địa phương và ghi rõ thời gian của chuỗi.",
-              "summary": "Dùng nhiều thời điểm để nhận xét khí hậu.",
+              "body": "Tìm tài liệu hoặc chuỗi số liệu nhiều năm về nhiệt độ, mưa, độ ẩm, gió tại khu vực phù hợp. Ghi trạm hoặc phạm vi địa lí, thời kì, đơn vị và nguồn; liên hệ với sông, đất hay sinh vật. Ghi chép của một buổi hay vài ngày là thông tin thời tiết, chưa đủ mô tả khí hậu địa phương.",
+              "summary": "Khí hậu cần tài liệu/chuỗi nhiều năm có nơi, thời kì, đơn vị và nguồn. Một buổi hoặc vài ngày chỉ ghi được thời tiết; không tự coi là khí hậu.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-climate"
               ]
             },
             {
               "title": "c) Sông ngòi",
-              "body": "Đọc hướng chảy trên bản đồ hoặc qua quan sát ở vị trí an toàn, rồi tìm thời kì nước lên và xuống trong tài liệu.",
-              "summary": "Ghi hướng dòng chảy và sự thay đổi mực nước.",
+              "body": "Xác định tên sông, mạng lưới và hướng chảy theo bản đồ hoặc tài liệu. Tìm mùa nhiều nước, ít nước và nguồn cấp; liên hệ với mưa, địa hình hoặc băng tuyết nếu phù hợp. Quan sát một lần ở bờ cho biết hiện trạng lúc đó, không xác định được mùa lũ của cả năm.",
+              "summary": "Tìm mạng lưới, hướng chảy, mùa nước và nguồn cấp từ tài liệu. Một lần quan sát chưa xác định mùa lũ/cạn của năm.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-usgs-streamflow"
               ]
             },
             {
               "title": "d) Đất",
-              "body": "Quan sát màu và lớp phủ ở những nơi có thể tiếp cận, hoặc tra bản đồ đất địa phương.",
-              "summary": "Mô tả đất bằng vị trí và dấu hiệu cụ thể.",
+              "body": "Ghi vị trí, màu đất, lớp phủ và cách sử dụng ở điểm được phép quan sát. Đối chiếu tài liệu hoặc bản đồ để tìm loại đất và sự phân bố, rồi liên hệ với địa hình, nước và cây. Không chỉ nhìn màu mà kết luận chắc chắn thành phần hay độ phì của đất.",
+              "summary": "Ghi vị trí, màu, lớp phủ, sử dụng đất; đối chiếu tài liệu về loại đất và phân bố. Màu đất riêng lẻ chưa xác định thành phần hoặc độ phì.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-soil",
+                "g6-epa-field-documentation"
               ]
             },
             {
               "title": "đ) Sinh vật",
-              "body": "Ghi nhóm cây hoặc động vật nhìn thấy tại một điểm, kèm nơi chúng sống.",
-              "summary": "Ghi loài hoặc nhóm sinh vật cùng sinh cảnh.",
+              "body": "Ghi thảm cây, độ che phủ ở phạm vi đã chọn và những nhóm động vật quan sát được, kèm nơi sống. Có thể liên hệ cây với bóng râm, nước hoặc đất. Chưa xác định đúng tên thì ghi nhóm hoặc “chưa xác định”; một lần không thấy một loài không chứng minh loài đó vắng mặt ở cả khu vực.",
+              "summary": "Ghi thực vật, động vật và sinh cảnh; tên chưa rõ thì ghi nhóm/chưa xác định. Không thấy trong một lần không có nghĩa cả khu vực không có loài ấy.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-biome",
+                "g6-epa-field-documentation"
               ]
             }
           ]
         },
         {
           "title": "Cách thức tiến hành",
-          "body": "Cùng nhóm chọn chủ đề, chia việc và thống nhất thời gian, địa điểm. Thu thập thông tin từ tài liệu và quan sát theo kế hoạch lớp. Tách điều đã thấy hoặc đo được khỏi điều em suy ra. Sau đó viết báo cáo ngắn gồm hiện trạng, giải thích có căn cứ và đề xuất. Có thể dùng sơ đồ, ảnh hoặc bảng số liệu để minh hoạ.",
-          "summary": "Chọn chủ đề → phân công → thu thập, xử lí dữ kiện → viết và trình bày.",
+          "body": "Đi từ câu hỏi đến bằng chứng rồi mới viết nhận xét. Phân biệt dữ kiện tự quan sát, tài liệu đã tra và điều dự định làm. Khi dùng ảnh, sơ đồ hay bảng, ghi nguồn và thời điểm; không nhận tài liệu của người khác là kết quả tự khảo sát.",
+          "summary": "Thực hiện năm bước: chọn nội dung → phân công → chọn thời gian/địa điểm → thu thập, xử lí → viết và trình bày. Phân biệt dữ liệu thật với kế hoạch và ghi nguồn.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-epa-field-documentation"
           ],
           "id": "geo6-b26-sgk-2",
-          "headingLabel": "2. Cách thức tiến hành"
+          "headingLabel": "2. Cách thức tiến hành",
+          "subtopics": [
+            {
+              "title": "a) Thành lập nhóm và lựa chọn nội dung",
+              "body": "Thống nhất một nội dung và câu hỏi có thể tìm hiểu trong thời gian của lớp. Chẳng hạn so sánh lớp phủ thực vật ở hai điểm sân trường đã xác định; nêu rõ em muốn mô tả điều gì, chưa khẳng định trước nguyên nhân.",
+              "summary": "Lập nhóm, chọn nội dung và câu hỏi có phạm vi nhỏ; chưa coi giả thuyết là kết quả.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            },
+            {
+              "title": "b) Phân công nhiệm vụ cho các thành viên trong nhóm",
+              "body": "Chia việc tìm tài liệu, quan sát/đo, ghi phiếu, kiểm tra và trình bày. Thống nhất cách ghi để các thành viên dùng cùng tên điểm, đơn vị và tiêu chí; cùng kiểm tra chỗ ghi khác nhau trước khi tổng hợp.",
+              "summary": "Chia việc rõ; dùng chung tên điểm, đơn vị và cách ghi, rồi đối chiếu trong nhóm.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            },
+            {
+              "title": "c) Xác định thời gian và địa điểm tham quan ở địa phương",
+              "body": "Chọn điểm, ngày giờ và phạm vi theo kế hoạch được lớp thống nhất. Nếu so sánh hai điểm, ghi điều kiện như trước/sau mưa, nắng/bóng râm để biết những khác biệt cần xét. Quan sát tại nơi được phép và theo hướng dẫn thực địa của lớp.",
+              "summary": "Chọn nơi và thời gian theo kế hoạch lớp; ghi điều kiện quan sát để so sánh phù hợp.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            },
+            {
+              "title": "d) Thu thập tài liệu và xử lí tài liệu",
+              "body": "Kết hợp sách, bản đồ, dữ liệu cơ quan chuyên môn, quan sát và trao đổi được phép. Mỗi ghi chép có điểm, ngày giờ, dấu hiệu hoặc số đo, đơn vị/cách đo và nguồn. Phân biệt “đã thấy/đã đo” với “có thể do”; ghi dữ liệu thiếu là chưa có, không đổi thành 0. Khi so sánh cần xét cùng phạm vi, đơn vị, thời điểm và điều kiện.",
+              "summary": "Ghi điểm–thời gian–dữ kiện–đơn vị/cách đo–nguồn. Tách quan sát với suy luận; dữ liệu thiếu khác 0. Chỉ so sánh khi biết phạm vi và điều kiện.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            },
+            {
+              "title": "đ) Viết báo cáo",
+              "body": "Báo cáo ngắn gồm ý nghĩa/câu hỏi, địa điểm và cách tìm hiểu, hiện trạng có bằng chứng, nguyên nhân trong phạm vi được hỗ trợ và đề xuất phù hợp. Chọn bảng, ảnh hay sơ đồ có chú thích và nguồn để trình bày; nói rõ điều chưa biết. Nếu chưa khảo sát, chỉ nộp kế hoạch và phiếu dự kiến, không điền kết quả tự nghĩ ra.",
+              "summary": "Nêu ý nghĩa, cách làm, hiện trạng và bằng chứng, giải thích có căn cứ, đề xuất và nguồn; chỉ rõ giới hạn. Chưa khảo sát thì báo cáo kế hoạch, không tạo kết quả.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Chọn phạm vi nhỏ, gần gũi.",
-        "Phân biệt quan sát thực tế với suy đoán.",
-        "Đi thực địa theo kế hoạch an toàn của lớp."
+        "Chọn một nội dung và phạm vi nhỏ, tìm mối liên hệ với thành phần tự nhiên khác.",
+        "Ghi điểm, thời gian, đơn vị/cách thu thập và nguồn; tách quan sát khỏi suy luận.",
+        "Một lần khảo sát không đại diện cho mọi mùa, mọi nơi.",
+        "Chưa có dữ liệu thì trình bày kế hoạch; nêu giới hạn khi báo cáo."
       ],
       "application": {
-        "title": "Quan sát sân trường",
-        "text": "Chọn một góc sân trường. Vẽ vị trí và ghi ba đặc điểm tự nhiên quan sát được; có thể dùng ảnh được phép chụp để minh hoạ.",
+        "title": "Từ phiếu quan sát đến nhận xét",
+        "text": "Tình huống giả định: cùng một thời điểm sau mưa, điểm A có vũng nước còn B ráo; chưa đo chênh cao hoặc độ thấm. Viết một nhận xét chắc chắn từ dữ kiện và hai khả năng cần kiểm tra thêm. Sau đó lập phiếu dự kiến cho một điểm theo kế hoạch lớp, có địa điểm, ngày giờ, dấu hiệu/số đo, đơn vị/cách đo và nguồn; không ghi dữ liệu giả định thành kết quả thực địa của mình.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-epa-field-documentation"
         ]
       },
       "textbookAlignment": {
@@ -2258,7 +2346,7 @@
           "g6-reader-h26"
         ],
         "checkedAt": "2026-11-13",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 177–178. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "note": "U09: đọc trực tiếp ảnh SGK điện tử h26, tr. 177–178; giữ năm nhóm nội dung và bổ sung năm nhánh Cách thức tiến hành còn thiếu theo SGK. Nội dung GEOEASY viết lại, đối chiếu nguồn riêng; chờ giáo viên đối chiếu bản in và duyệt."
       }
     },
     {
@@ -2327,66 +2415,73 @@
     },
     {
       "lessonId": "geo6-b28",
-      "overview": "Thiên nhiên tác động đến đời sống, sản xuất; ngược lại, con người cũng làm thiên nhiên thay đổi.",
+      "overview": "Thiên nhiên cung cấp môi trường sống, tài nguyên và điều kiện sản xuất; hoạt động con người lại biến đổi đất, nước, không khí và sinh vật. Giải thích quan hệ hai chiều cần nối hoạt động, quá trình và hệ quả bằng bằng chứng.",
       "objectives": [
-        "Thiên nhiên cung cấp những điều kiện nào?",
-        "Hoạt động con người biến đổi thiên nhiên ra sao?",
-        "Vì sao nói mối quan hệ là hai chiều?"
+        "Lấy ví dụ thiên nhiên ảnh hưởng đời sống, nông nghiệp, công nghiệp, giao thông và du lịch như thế nào?",
+        "Phân biệt tác động làm suy thoái với bảo vệ, phục hồi thiên nhiên ra sao?",
+        "Vì sao hai hiện tượng cùng xuất hiện chưa đủ chứng minh quan hệ nguyên nhân?"
       ],
       "topics": [
         {
           "title": "Tác động của thiên nhiên đến con người",
-          "body": "Thiên nhiên cung cấp điều kiện sống và sản xuất, đồng thời đặt ra khó khăn mà con người cần thích nghi.",
-          "summary": "Thiên nhiên vừa tạo điều kiện, vừa đặt ra khó khăn cho đời sống và sản xuất.",
+          "body": "Không khí, nước, ánh sáng, nhiệt và các nguồn tài nguyên là điều kiện cho đời sống và sản xuất. Địa hình, khí hậu, đất và nguồn nước tạo thuận lợi hoặc khó khăn tuỳ hoạt động. Cách con người tổ chức sinh hoạt, cơ sở hạ tầng và kĩ thuật cũng ảnh hưởng kết quả; không phải tự nhiên quyết định tất cả.",
+          "summary": "Thiên nhiên cung cấp điều kiện sống và sản xuất, có thuận lợi và khó khăn theo hoạt động. Tổ chức xã hội, hạ tầng và kĩ thuật cũng tác động kết quả.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-land",
-            "g6-weather"
+            "g6-undrr-risk"
           ],
           "id": "geo6-b28-sgk-1",
           "headingLabel": "1. Tác động của thiên nhiên đến con người",
           "subtopics": [
             {
               "title": "a) Tác động đến đời sống",
-              "body": "Nhiệt độ và mưa ảnh hưởng đến trang phục, nhà ở và sinh hoạt. Lũ, hạn hoặc bão có thể làm gián đoạn đi lại và sinh hoạt ở một số nơi.",
-              "summary": "Điều kiện tự nhiên ảnh hưởng cách sinh hoạt và thích nghi.",
+              "body": "Nước và không khí cần cho sự sống; địa hình, nhiệt độ và mưa ảnh hưởng nơi ở, trang phục, cách đi lại và sinh hoạt. Cùng hiện tượng mưa có thể bổ sung nước nhưng cũng gây khó khăn ở nơi dễ ngập.\nBão, lũ hoặc hạn có thể gây thiệt hại; mức thiệt hại còn phụ thuộc người và tài sản ở vùng chịu tác động, độ bền nhà cửa, hạ tầng và khả năng ứng phó. Vì vậy, không suy hai nơi có cùng lượng mưa sẽ có thiệt hại giống nhau.",
+              "summary": "Thiên nhiên ảnh hưởng nơi ở và sinh hoạt. Thiệt hại do bão/lũ/hạn còn phụ thuộc người, tài sản, hạ tầng và khả năng ứng phó; cùng mưa không có nghĩa cùng thiệt hại.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-undrr-risk"
               ]
             },
             {
               "title": "b) Tác động tới sản xuất",
-              "body": "Đất, nước và khí hậu ảnh hưởng loại cây trồng, mùa vụ và năng suất. Địa hình và nguồn nước cũng ảnh hưởng nơi xây đường, làm hồ chứa hoặc đặt cơ sở sản xuất.",
-              "summary": "Tự nhiên ảnh hưởng nơi sản xuất, mùa vụ và cách sử dụng tài nguyên.",
+              "body": "Nông nghiệp: cây trồng, vật nuôi cần nhiệt, nước, ánh sáng và các điều kiện phù hợp; đất, khí hậu ảnh hưởng loại cây, mùa vụ và năng suất. Tưới tiêu, giống và cách chăm sóc giúp thích nghi nhưng không xoá mọi giới hạn tự nhiên.\nCông nghiệp: khoáng sản có thể cung cấp nguyên liệu, nhiên liệu; nước và nguồn năng lượng cũng phục vụ nhiều ngành. Không phải mọi ngành công nghiệp đều cần cùng loại tài nguyên hay phải đặt ngay cạnh mỏ.\nGiao thông và du lịch: địa hình, sông ngòi và cảnh quan ảnh hưởng tuyến đường, cách đi lại và điểm tham quan. Khả năng khai thác còn gắn với hạ tầng, thời tiết, cách quản lí và việc bảo vệ cảnh quan.",
+              "summary": "Nông nghiệp gắn với nhiệt–nước–đất và mùa vụ; công nghiệp dùng nguyên liệu, năng lượng, nước; giao thông/du lịch chịu ảnh hưởng địa hình, sông và cảnh quan. Kĩ thuật, hạ tầng và quản lí cùng có vai trò.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-land"
               ]
             }
           ]
         },
         {
           "title": "Tác động của con người tới thiên nhiên",
-          "body": "Canh tác, xây dựng, khai thác tài nguyên làm thay đổi đất, nước, sinh vật và cảnh quan. Tác động có thể tiêu cực như ô nhiễm, mất rừng, xói mòn; cũng có thể tích cực như phục hồi rừng, xử lí nước thải, bảo vệ sinh cảnh. Mối quan hệ là hai chiều: biến đổi thiên nhiên lại ảnh hưởng cuộc sống con người.",
-          "summary": "Con người có thể làm suy thoái hoặc cải thiện thiên nhiên.",
+          "body": "Khai thác khoáng sản, mở rộng canh tác và xây dựng có thể làm đổi địa hình, lớp phủ, đất và dòng chảy. Rác, khí thải hoặc nước thải chưa xử lí có thể làm suy giảm chất lượng môi trường; nguồn tài nguyên bị khai thác quá mức có thể suy thoái hoặc cạn kiệt.\nCon người cũng có thể giữ rừng, phục hồi nơi sống của sinh vật, xử lí chất thải và sử dụng nước tiết kiệm. Hiệu quả cần được theo dõi; trồng cây không có nghĩa mọi nơi lập tức hết xói mòn hoặc ngập.\nVí dụ giả định: mất lớp phủ trên sườn dốc có thể làm đất dễ bị mưa cuốn hơn, tăng bùn cát xuống mương và ảnh hưởng sử dụng nước. Để xác định nguyên nhân tại một nơi cần xét mưa, độ dốc, đất và hoạt động khác; sự xuất hiện đồng thời của hai hiện tượng chưa đủ chứng minh hiện tượng này gây hiện tượng kia.",
+          "summary": "Con người có thể làm suy thoái hoặc bảo vệ, phục hồi thiên nhiên; biến đổi ấy lại ảnh hưởng đời sống. Nối hoạt động–quá trình–hệ quả bằng chứng; cùng xuất hiện chưa chứng minh nhân quả. Xét mưa, đất, độ dốc và tác động khác.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-land",
-            "g6-water"
+            "g6-fao-forest-water",
+            "g6-usgs-streamflow",
+            "g6-epa-field-documentation"
           ],
           "id": "geo6-b28-sgk-2",
           "headingLabel": "2. Tác động của con người tới thiên nhiên"
         }
       ],
       "takeaways": [
-        "Đời sống và sản xuất phụ thuộc điều kiện tự nhiên.",
-        "Tác động con người có cả mặt tích cực và tiêu cực.",
-        "Bảo vệ thiên nhiên góp phần bảo vệ cuộc sống."
+        "Thiên nhiên cung cấp điều kiện sống, nguyên liệu, năng lượng và cảnh quan.",
+        "Các hoạt động khác nhau chịu tác động khác nhau, có thêm vai trò của hạ tầng và kĩ thuật.",
+        "Con người làm thiên nhiên biến đổi, rồi những biến đổi đó tác động trở lại con người.",
+        "Giải thích nguyên nhân cần bằng chứng về quá trình và các nhân tố khác."
       ],
       "application": {
-        "title": "Nối nguyên nhân và hệ quả",
-        "text": "Lập chuỗi ba bước từ “chặt rừng trên sườn dốc” đến một tác động có thể xảy ra với đất hoặc nước và đời sống dưới chân đồi.",
+        "title": "Hai chiều trong một chuỗi tác động",
+        "text": "Tình huống giả định: một sườn dốc bị mất lớp phủ; sau trận mưa, mương dưới chân dốc có nhiều bùn cát hơn. Lập chuỗi hoạt động con người → thay đổi đất/nước có thể xảy ra → ảnh hưởng đời sống. Nêu ít nhất hai dữ kiện cần kiểm tra trước khi khẳng định nguyên nhân và một biện pháp bảo vệ có cách theo dõi kết quả.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-fao-forest-water",
+          "g6-usgs-turbidity"
         ]
       },
       "textbookAlignment": {
@@ -2395,7 +2490,7 @@
           "g6-reader-h26"
         ],
         "checkedAt": "2026-11-13",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 184–186. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "note": "U09: đọc trực tiếp ảnh SGK điện tử h26, tr. 184–186; giữ đề mục và hai nhánh đời sống/sản xuất, bổ sung đủ các nhóm sản xuất bằng đoạn giải thích. Nội dung GEOEASY viết lại, đối chiếu nguồn riêng; chờ giáo viên đối chiếu bản in và duyệt."
       }
     },
     {
@@ -2454,81 +2549,138 @@
     },
     {
       "lessonId": "geo6-b30",
-      "overview": "Em vận dụng kiến thức để tìm hiểu một hoạt động của con người và tác động của hoạt động đó đến thiên nhiên địa phương.",
+      "overview": "Tìm hiểu một mối quan hệ cụ thể giữa con người và thiên nhiên địa phương bằng tài liệu và quan sát. Báo cáo cần tách điều ghi nhận được khỏi giả thuyết về nguyên nhân, rồi đề xuất việc làm có cách theo dõi.",
       "objectives": [
-        "Hoạt động nào ở địa phương ảnh hưởng thiên nhiên?",
-        "Em có thể quan sát những dấu hiệu nào?",
-        "Đề xuất cách cải thiện gắn với kết quả quan sát ra sao?"
+        "Chọn câu hỏi từ bốn nhóm nội dung và xác định phạm vi tìm hiểu như thế nào?",
+        "Thu thập, so sánh dữ kiện ra sao để không kết luận nguyên nhân khi chưa đủ bằng chứng?",
+        "Lập báo cáo có hiện trạng, tác động, giới hạn và đề xuất kiểm tra được như thế nào?"
       ],
       "topics": [
         {
           "title": "Gợi ý một số nội dung",
-          "body": "Chọn câu hỏi nhỏ về quan hệ giữa con người và thiên nhiên địa phương. Em có thể bắt đầu từ một trong bốn nhóm chủ đề.",
-          "summary": "Chọn một mối liên hệ cụ thể giữa hoạt động con người và thiên nhiên.",
+          "body": "Chọn một trong bốn nhóm dưới đây và đặt câu hỏi nhỏ. Nêu hoạt động của con người, thành phần tự nhiên có liên quan và nơi/thời gian sẽ tìm hiểu. Có thể kết hợp tài liệu với quan sát; không phải khảo sát đủ bốn nhóm.",
+          "summary": "Chọn một nhóm: nguồn lợi, ô nhiễm, thiên tai hoặc bảo vệ thiên nhiên. Xác định hoạt động–thành phần tự nhiên–địa điểm/thời gian; không bắt buộc làm đủ bốn nhóm.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-land"
+            "g6-epa-field-documentation"
           ],
           "id": "geo6-b30-sgk-1",
           "headingLabel": "1. Gợi ý một số nội dung",
           "subtopics": [
             {
               "title": "a) Nguồn lợi tự nhiên",
-              "body": "Tìm hiểu cách người dân dùng đất, nước, sinh vật hoặc khoáng sản trong đời sống và sản xuất.",
-              "summary": "Nêu nguồn lợi và cách sử dụng.",
+              "body": "Tìm một nguồn lợi như đất canh tác, nước, sinh vật hoặc khoáng sản. Nêu nó phục vụ sinh hoạt/sản xuất ra sao và việc sử dụng có thể làm nguồn lợi thay đổi thế nào. Ví dụ tìm tài liệu về nước tưới trong mùa khô; số lượng khai thác phải có đơn vị, thời kì và nguồn, không tự ước thành thống kê địa phương.",
+              "summary": "Nêu nguồn lợi, vai trò và tác động của việc sử dụng; số lượng cần đơn vị, thời kì, nguồn. Không tự tạo thống kê địa phương.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-land",
+                "g6-epa-field-documentation"
               ]
             },
             {
               "title": "b) Ô nhiễm môi trường",
-              "body": "Ghi dấu hiệu có thể quan sát hoặc đo được ở đất, nước hay không khí, rồi tìm tác động và cách giảm ô nhiễm.",
-              "summary": "Ghi dấu hiệu, tác động và việc có thể làm.",
+              "body": "Ghi dấu hiệu ở đất, nước hoặc không khí và điều kiện khi quan sát. Chẳng hạn “nước mương đục sau mưa” là mô tả lúc đó, chưa xác định loại chất hoặc ai gây ra; hạt đất tự nhiên và hoạt động con người đều có thể góp phần gây đục. Nước trông trong cũng chưa chứng minh an toàn để uống. Muốn kết luận chất lượng hay nguồn gây ô nhiễm cần thêm dữ liệu phù hợp.",
+              "summary": "Ghi dấu hiệu và điều kiện; màu nước chưa xác định chất ô nhiễm hoặc người gây ra. Đục có thể do nhiều nguyên nhân, trong chưa chứng minh uống được. Cần thêm dữ liệu để kết luận.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-usgs-turbidity"
               ]
             },
             {
               "title": "c) Thiên tai và phòng chống thiên tai",
-              "body": "Chọn thiên tai từng được ghi nhận ở địa phương. Dùng tài liệu để tìm tác động và cách ứng phó của cộng đồng.",
-              "summary": "Nêu hiện tượng, tác động và biện pháp từ tài liệu.",
+              "body": "Chọn một hiện tượng đã được ghi nhận tại địa phương, như bão, lũ, hạn, trượt lở hoặc xâm nhập mặn. Tra tài liệu có nơi, thời điểm, tác động và biện pháp của cộng đồng. Phân biệt nguy cơ với thiệt hại đã ghi nhận; cách ứng phó theo hướng dẫn của cơ quan có trách nhiệm và kế hoạch nhà trường, không đi tìm hiểu tại nơi đang có thiên tai.",
+              "summary": "Dùng tài liệu về thiên tai có nơi, thời điểm, tác động và cách ứng phó. Nguy cơ khác thiệt hại đã xảy ra; tìm hiểu theo kế hoạch lớp và hướng dẫn địa phương.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-undrr-risk"
               ]
             },
             {
               "title": "d) Bảo vệ thiên nhiên",
-              "body": "Tìm hoạt động như trồng cây, giữ sạch nguồn nước hoặc giảm rác và dấu hiệu để theo dõi kết quả.",
-              "summary": "Nêu việc bảo vệ và cách theo dõi kết quả.",
+              "body": "Chọn hoạt động sử dụng tài nguyên hợp lí, giữ sạch nguồn nước, giảm rác hoặc phục hồi cây. Nêu vấn đề cần cải thiện và cách ghi nhận trước/sau, như số rác đếm trong cùng khu vực hoặc tổng nước qua cùng đồng hồ trong các khoảng tương đương. Ít rác hơn hay ít nước hơn là kết quả ghi nhận, chưa tự tách riêng hiệu quả từng biện pháp nếu nhiều việc cùng thay đổi.",
+              "summary": "Chọn việc bảo vệ, chỉ số và cách theo dõi trước/sau ở phạm vi tương đương. Kết quả đổi chưa tự xác định tác dụng riêng từng biện pháp.",
               "sourceIds": [
-                "g6-reader-h26"
+                "g6-reader-h26",
+                "g6-epa-field-documentation",
+                "g6-epa-water-metering"
               ]
             }
           ]
         },
         {
           "title": "Cách thức tiến hành",
-          "body": "Thống nhất câu hỏi và chia việc trong nhóm, rồi chọn nơi và thời điểm thu thập thông tin. Ghi rõ dữ kiện từ quan sát, tài liệu hoặc trao đổi được phép. So sánh ghi chép để mô tả hiện trạng, giải thích trong phạm vi bằng chứng và đề xuất việc vừa sức. Chọn sơ đồ hoặc bảng minh hoạ khi trình bày.",
-          "summary": "Chọn câu hỏi → thu thập dữ kiện → nhận xét tác động → đề xuất và trình bày.",
+          "body": "Thực hiện năm bước của SGK để trả lời câu hỏi bằng tài liệu và quan sát. Với dữ liệu tự thu thập, dùng chung cách ghi và lưu bản gốc; với tài liệu, ghi đơn vị cung cấp, nơi, thời kì và đường dẫn hoặc tên nguồn.",
+          "summary": "Chọn nội dung → phân công → chọn nơi/thời gian → thu thập và xử lí → báo cáo/trình bày. Dữ kiện có nguồn, phạm vi và cách ghi; nêu giới hạn trước khi giải thích nguyên nhân.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map",
-            "g6-land"
+            "g6-epa-field-documentation"
           ],
           "id": "geo6-b30-sgk-2",
-          "headingLabel": "2. Cách thức tiến hành"
+          "headingLabel": "2. Cách thức tiến hành",
+          "subtopics": [
+            {
+              "title": "a) Thành lập nhóm và lựa chọn nội dung",
+              "body": "Chọn một nội dung và câu hỏi cụ thể về hai chiều tác động. Ví dụ: việc dùng nước ở trường liên hệ với nhu cầu sinh hoạt và khả năng giảm lãng phí như thế nào? Viết trước điều cần biết, không viết trước kết quả mong muốn.",
+              "summary": "Chọn câu hỏi cụ thể về quan hệ con người–thiên nhiên; nêu điều cần biết, chưa coi mong muốn là kết quả.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            },
+            {
+              "title": "b) Phân công nhiệm vụ cho các thành viên trong nhóm",
+              "body": "Phân người tra cứu, quan sát/ghi chép, kiểm tra số liệu và trình bày. Thống nhất bảng ghi, tên điểm, đơn vị và cách đếm/đo để kết quả của các thành viên có thể đối chiếu.",
+              "summary": "Phân việc và thống nhất phiếu, tên điểm, đơn vị, cách ghi để đối chiếu được.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            },
+            {
+              "title": "c) Xác định thời gian và địa điểm tham quan ở địa phương",
+              "body": "Nêu điểm và khung thời gian theo kế hoạch lớp. Khi so sánh trước/sau, giữ phạm vi, thời lượng và cách ghi tương đương; ghi lại những điều thay đổi như mưa, số người hay hoạt động vệ sinh. Nếu các điều kiện khác nhau, cần nói rõ giới hạn so sánh.",
+              "summary": "Chọn nơi/thời gian; so sánh cùng phạm vi, thời lượng và cách ghi, đồng thời ghi điều kiện thay đổi.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            },
+            {
+              "title": "d) Thu thập tài liệu và xử lí tài liệu",
+              "body": "Kết hợp tài liệu, quan sát và trao đổi được phép. Ghi dữ kiện gốc, nguồn và cách thu thập; không điền chỗ thiếu bằng 0 hay tự tạo lời phỏng vấn. Lập bảng, tính toán đúng đơn vị và so sánh; tách “bảng cho thấy” khỏi “có thể do”. Một lần thấy nước đục chưa xác định người gây ra, hai đợt dùng nước giảm chưa tách riêng hiệu quả sửa vòi và tuyên truyền.",
+              "summary": "Ghi dữ liệu gốc/nguồn/cách làm; thiếu khác 0. Tính đúng đơn vị, tách kết quả mô tả khỏi giả thuyết; chưa đủ dữ kiện thì chưa gán nguyên nhân.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation",
+                "g6-usgs-turbidity",
+                "g6-epa-water-metering"
+              ]
+            },
+            {
+              "title": "đ) Viết báo cáo và trình bày",
+              "body": "Nêu ý nghĩa/câu hỏi, phạm vi và cách làm; trình bày hiện trạng, tác động và nguyên nhân trong giới hạn bằng chứng. Đính kèm bảng/ảnh/sơ đồ có chú thích, thời gian và nguồn. Đề xuất việc vừa sức, cách theo dõi kết quả và điều còn cần kiểm tra. Nếu mới chuẩn bị, chỉ báo cáo kế hoạch và phiếu dự kiến, không gọi đó là kết quả khảo sát.",
+              "summary": "Báo cáo câu hỏi, cách làm, hiện trạng/bằng chứng, giải thích có giới hạn, đề xuất và cách theo dõi; ghi nguồn. Chưa khảo sát thì chỉ báo cáo kế hoạch.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-epa-field-documentation"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Một câu hỏi nhỏ dễ quan sát hơn chủ đề quá rộng.",
-        "Ghi địa điểm, thời gian và dấu hiệu cụ thể.",
-        "Đề xuất cần gắn với vấn đề đã tìm hiểu."
+        "Một câu hỏi nhỏ, một phạm vi rõ giúp thu thập dữ kiện phù hợp.",
+        "Ghi dữ liệu gốc, địa điểm, thời gian, đơn vị/cách làm và nguồn.",
+        "Tương quan hoặc trước/sau chưa đủ tách nguyên nhân; không tự tạo dữ kiện.",
+        "Đề xuất cần gắn với vấn đề và có cách theo dõi; phiếu trên web là ghi nháp trong lần học."
       ],
       "application": {
-        "title": "Một thay đổi nhỏ",
-        "text": "Chọn một vấn đề môi trường quanh trường. Viết bốn câu: hiện trạng, hoạt động liên quan, tác động và việc em có thể góp phần cải thiện.",
+        "title": "Viết nhận xét trước khi giải thích",
+        "text": "Dữ liệu giả định: cùng một đồng hồ tổng đo được 100 m³ nước trong đợt trước và 80 m³ trong đợt sau; mỗi đợt 5 ngày học với 400 học sinh mỗi ngày. Giữa hai đợt vừa sửa vòi vừa nhắc tiết kiệm. Tính lượng và tỉ lệ giảm so với đợt trước. Nêu vì sao chưa biết riêng phần giảm do tuyên truyền; đề xuất một thông tin cần ghi thêm và cách theo dõi ở đợt sau.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-epa-water-metering",
+          "g6-epa-field-documentation"
         ]
       },
       "textbookAlignment": {
@@ -2537,7 +2689,7 @@
           "g6-reader-h26"
         ],
         "checkedAt": "2026-11-13",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 189–190. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "note": "U09: đọc trực tiếp ảnh SGK điện tử h26, tr. 189; giữ bốn nhóm nội dung và bổ sung năm nhánh Cách thức tiến hành còn thiếu. Trang 190 đã là bảng thuật ngữ, không thuộc bài này. Nội dung GEOEASY viết lại và đối chiếu nguồn riêng; chờ giáo viên đối chiếu bản in và duyệt."
       }
     }
   ],
@@ -4032,11 +4184,10 @@
         }
       ],
       "answer": "D",
-      "explanation": "Có thể chuẩn bị phương pháp; kết quả chỉ được ghi khi đã có dữ liệu thật.",
+      "explanation": "Chưa khảo sát vẫn có thể chuẩn bị câu hỏi, địa điểm, phân công, cách thu thập và phiếu dự kiến. Chỉ ghi kết quả thực địa khi đã có dữ kiện thật; tài liệu đã tra cần ghi đúng nguồn, không nhận là ảnh hay phép đo của mình.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-sgv",
-        "g6-land"
+        "g6-reader-h26",
+        "g6-epa-field-documentation"
       ]
     },
     {
@@ -4128,11 +4279,11 @@
         }
       ],
       "answer": "C",
-      "explanation": "Thiên nhiên cung cấp điều kiện, hoạt động con người lại tác động các thành phần tự nhiên.",
+      "explanation": "Thiên nhiên cung cấp nước, đất và tài nguyên cho đời sống/sản xuất; việc dùng tài nguyên của con người có thể làm đất, nước, sinh vật biến đổi. Đó là hai chiều tác động; mức độ còn phụ thuộc cách khai thác, bảo vệ và điều kiện từng nơi.",
       "sourceIds": [
-        "g6-sgk",
+        "g6-reader-h26",
         "g6-land",
-        "g6-water"
+        "g6-fao-forest-water"
       ]
     },
     {
@@ -4160,11 +4311,11 @@
         }
       ],
       "answer": "D",
-      "explanation": "Sự đồng thời chưa đủ chứng minh nhân quả; cần xét quá trình và nhân tố khác.",
+      "explanation": "Hai hiện tượng cùng xuất hiện chưa đủ chứng minh nhân quả. Cần xét thứ tự thời gian, quá trình có thể nối chúng và các yếu tố khác, đồng thời kiểm tra thêm bằng chứng. Ví dụ mương đục sau mưa có thể liên quan hạt đất bị cuốn hoặc nguồn khác, chưa chỉ ra một người gây ra.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-land",
-        "g6-water"
+        "g6-reader-h26",
+        "g6-usgs-turbidity",
+        "g6-epa-field-documentation"
       ]
     },
     {
@@ -4256,11 +4407,11 @@
         }
       ],
       "answer": "C",
-      "explanation": "Một quan sát chưa xác định được nguồn gây đục hay tính chất ô nhiễm.",
+      "explanation": "Một lần thấy mương đục cho biết trạng thái tại nơi và lúc quan sát. Hạt đất, chất hữu cơ, tảo hoặc nhiều nguồn khác có thể làm đổi độ đục; chưa xác định chất ô nhiễm hay người gây ra. Cần ghi nguồn, điều kiện như trước/sau mưa và tìm thêm dữ liệu phù hợp, không tự tạo kết quả xét nghiệm.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-sgv",
-        "g6-land"
+        "g6-reader-h26",
+        "g6-usgs-turbidity",
+        "g6-epa-field-documentation"
       ]
     }
   ],
@@ -4710,7 +4861,7 @@
         "geo6-b30"
       ],
       "title": "Theo dõi sử dụng nước ở trường mô hình",
-      "passage": "Dữ liệu giả định phục vụ luyện tập. Trường thực hành sửa vòi rò rỉ và nhắc tiết kiệm nước giữa hai đợt ghi. Mỗi đợt gồm năm ngày học với cùng 400 học sinh; bảng ghi tổng lượng nước đo được. Chưa có thông tin thời tiết và các hoạt động sử dụng nước khác nên chưa tách riêng tác dụng từng biện pháp.",
+      "passage": "Dữ liệu giả định phục vụ luyện tập. Trường sửa vòi rò rỉ và nhắc tiết kiệm nước giữa hai đợt ghi. Mỗi đợt gồm 5 ngày học với cùng 400 học sinh mỗi ngày; cùng đồng hồ tổng và cách đọc được dùng để xác định tổng nước qua đồng hồ trong từng đợt, không phải số chỉ đồng hồ ở một thời điểm. Chưa biết thời tiết và các hoạt động dùng nước khác nên chưa tách riêng tác dụng từng biện pháp. Đây không phải định mức nước dùng hoặc số liệu của một trường thực.",
       "simulated": true,
       "table": {
         "columns": [
@@ -4739,30 +4890,31 @@
           "id": "a",
           "text": "Lượng nước đo được giảm 20 m³ giữa hai đợt.",
           "answer": true,
-          "explanation": "100 − 80 = 20 m³."
+          "explanation": "Lấy tổng đợt trước trừ tổng đợt sau: 100 − 80 = 20 m³. Tỉ lệ giảm so với đợt trước là 20/100 × 100 = 20%; đây là chênh lệch ghi nhận, chưa tự xác định nguyên nhân."
         },
         {
           "id": "b",
           "text": "Lượng nước đợt sau bằng 80% đợt trước.",
           "answer": true,
-          "explanation": "80 : 100 × 100 = 80%."
+          "explanation": "Tổng đợt sau/tổng đợt trước × 100 = 80/100 × 100 = 80%. Lượng còn lại bằng 80%, khác với mức giảm 20%; không nói giảm 80%."
         },
         {
           "id": "c",
           "text": "Chỉ bảng này đã xác định chính xác phần nước tiết kiệm do riêng hoạt động tuyên truyền.",
           "answer": false,
-          "explanation": "Hai biện pháp cùng triển khai và chưa kiểm tra mọi yếu tố khác."
+          "explanation": "Sửa vòi và nhắc tiết kiệm được triển khai cùng lúc, còn thiếu thông tin thời tiết và hoạt động khác. Đồng hồ tổng không tách riêng lượng nước do từng biện pháp; không thể từ bảng gán chính xác phần giảm cho tuyên truyền."
         },
         {
           "id": "d",
           "text": "Ghi cách đo và điều kiện sử dụng giúp đánh giá kết quả đáng tin cậy hơn.",
           "answer": true,
-          "explanation": "Thông tin phương pháp và điều kiện cho phép đối chiếu hai đợt."
+          "explanation": "Ghi cách đọc cùng đồng hồ, số đo đầu/cuối, đơn vị m³, ngày giờ, số người và hoạt động giúp đối chiếu các đợt. Cùng số ngày/học sinh chưa bảo đảm mọi điều kiện giống nhau; cần theo dõi thêm trước khi giải thích nguyên nhân."
         }
       ],
       "sourceIds": [
-        "g6-land",
-        "g6-water"
+        "g6-reader-h26",
+        "g6-epa-water-metering",
+        "g6-epa-field-documentation"
       ]
     }
   ],

@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U09 — Rà soát lớp 6, Bài 26, 28, 30
+
+Đã hoàn thiện ba bài ở hai chế độ, khôi phục 10 nhánh thực hành của Bài 26/30, rà soát 4 câu, 1 cụm và 3 bài luyện; thêm 4 nguồn. Typecheck, 148 kiểm thử, build, 6 trạng thái bài và 5 mẫu câu hỏi tĩnh đạt. Chuẩn bị phát hành, chưa xác nhận phiên bản mới; giữ đáp án, baseline và trạng thái in_review. Xem `U09_GRADE6_REVIEW_2026-11-13.md`. Sau phát hành tiếp tục U10: lớp 7 Bài 5 và 6 về châu Á.
+
 ## U08 — Rà soát lớp 6, Bài 20, 21, 23, 24
 
 Đã phát hành U08 thành Site phiên bản 17, nguồn `d7ca1b57788e3f5312b0b008f628d70e0b393924`, giữ quyền riêng cho chủ sở hữu. Sửa bốn bài ở hai chế độ, lời giải 8 câu và dữ kiện/lời giải 2 cụm, nhãn/giới hạn của 4 bài luyện; thêm 11 nguồn đối chiếu. Làm rõ văn bản bốn đại dương với nhãn Nam Đại Dương trên bản đồ SGK. Giữ cấu trúc, ID, phương án/đáp án, bảng, phạm vi đề và baseline; các bài vẫn chờ giáo viên duyệt. Typecheck, 145 kiểm thử và build đạt; 8 trạng thái bài và 10 mẫu câu hỏi kiểm tra bằng render React/HTML tĩnh. Sites trả `succeeded`; đã đối chiếu số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U08_GRADE6_REVIEW_2026-11-13.md`. Tiếp theo U09: rà soát lớp 6 Bài 26, 28, 30.
