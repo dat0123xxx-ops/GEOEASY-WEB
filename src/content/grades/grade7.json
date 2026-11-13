@@ -263,6 +263,46 @@
       "url": "https://www.eea.europa.eu/en/topics/in-depth/climate-change-impacts-risks-and-adaptation",
       "kind": "official_standard",
       "note": "Nguồn bổ sung chuyên đề tác động và thích ứng khí hậu châu Âu; phần bài mới đối chiếu trực tiếp SGK tr. 106. Không dùng chương IPCC về châu Á làm nguồn riêng cho châu Âu."
+    },
+    {
+      "id": "g7-noaa-monsoon",
+      "title": "What Is a Monsoon?",
+      "publisher": "NOAA NESDIS",
+      "kind": "official_standard",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+      "note": "Đọc ngày 13/11/2026: Đổi hướng gió theo mùa gắn với khác biệt nhiệt đất–biển; có mùa ẩm/mùa khô, không đồng nhất gió mùa với mọi trận mưa hoặc coi mọi miền châu Á giống nhau. Không dùng câu giản lược gió luôn thổi từ lạnh sang nóng làm quy tắc cho mọi hoàn lưu."
+    },
+    {
+      "id": "g7-wmo-orography",
+      "title": "Orographic influence on the windward side — International Cloud Atlas, Section 2.4.2",
+      "publisher": "World Meteorological Organization",
+      "kind": "official_standard",
+      "url": "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html",
+      "note": "Đọc ngày 13/11/2026: Luồng khí ẩm bị nâng lên sườn đón gió có thể tạo mây/mưa; phía khuất gió thường ít mưa hơn khi có điều kiện phù hợp. Địa hình không phải nguyên nhân duy nhất của mọi khác biệt khí hậu."
+    },
+    {
+      "id": "g7-pop-methods",
+      "title": "World Population Prospects 2024: Summary of Results — publication overview",
+      "publisher": "UN DESA Population Division",
+      "kind": "official_standard",
+      "url": "https://desapublications.un.org/publications/world-population-prospects-2024-summary-results",
+      "note": "Đọc ngày 13/11/2026: Đọc phần giới thiệu ấn phẩm tháng 7/2024 về chuyển đổi dân số, khác biệt xu hướng và dự báo gồm các khả năng. Chỉ dùng cho cách hiểu quy mô/cơ cấu, không nhận là đã kiểm tra toàn bộ PDF hay lấy số hiện hành. Số năm 2020 trong bài theo đúng bảng SGK và chú thích riêng."
+    },
+    {
+      "id": "g7-urban-definitions",
+      "title": "World Urbanization Prospects 2025 — Frequently Asked Questions (November 2025)",
+      "publisher": "UN DESA Population Division",
+      "kind": "official_standard",
+      "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_faq_wup25.pdf",
+      "note": "Đọc ngày 13/11/2026: Đọc phần phạm vi và phương pháp DEGURBA, sự khác nhau với định nghĩa quốc gia ở trang 1–2. Dân số đô thị phải gắn với năm/ranh giới/cách xác định; không trộn dữ liệu SGK 2020 với xếp hạng 2025 hoặc coi đô thị hành chính và vùng đô thị là một."
+    },
+    {
+      "id": "g7-unesco-culture",
+      "title": "UNESCO Universal Declaration on Cultural Diversity (2001)",
+      "publisher": "UNESCO",
+      "kind": "official_standard",
+      "url": "https://www.unesco.org/en/legal-affairs/unesco-universal-declaration-cultural-diversity",
+      "note": "Đọc ngày 13/11/2026: Đọc phần mở đầu và Điều 1–5 về đa dạng văn hoá, tôn trọng con người, tương tác giữa các cộng đồng. Không suy tôn giáo, ngôn ngữ hoặc tập quán của từng người chỉ từ quốc gia hay khu vực."
     }
   ],
   "lessons": [
@@ -562,17 +602,17 @@
     },
     {
       "lessonId": "geo7-b05",
-      "overview": "Châu Á rộng nhất trong các châu lục và trải dài qua nhiều vĩ độ; địa hình, khí hậu, nước và sinh vật vì thế phân hoá mạnh.",
+      "overview": "Châu Á có lãnh thổ rất rộng, trải qua nhiều vĩ độ và có núi cao, đồng bằng, đảo. Kết hợp vị trí, khoảng cách tới biển và địa hình để giải thích sự phân hoá thiên nhiên, rồi chọn cách sử dụng và bảo vệ phù hợp.",
       "objectives": [
-        "Kích thước và vị trí châu Á có gì nổi bật?",
-        "Địa hình, khoáng sản và khí hậu phân bố ra sao?",
-        "Vì sao sông ngòi và đới thiên nhiên rất đa dạng?"
+        "Xác định vị trí, các đại dương tiếp giáp và hình khối rộng lớn của châu Á như thế nào?",
+        "Dùng bản đồ để nhận biết địa hình, khoáng sản, khí hậu và sông hồ ra sao?",
+        "Liên hệ đặc điểm tự nhiên với sử dụng tài nguyên, phòng tránh tác động bất lợi và bảo vệ thiên nhiên như thế nào?"
       ],
       "topics": [
         {
           "title": "Vị trí địa lí, hình dạng và kích thước",
-          "body": "Châu Á thuộc lục địa Á – Âu, diện tích kể cả đảo khoảng 44,4 triệu km². Lãnh thổ trải từ vùng cực Bắc tới gần và qua Xích đạo, tiếp giáp Bắc Băng Dương, Thái Bình Dương và Ấn Độ Dương. Dạng hình khối rộng lớn làm nhiều vùng nội địa ở xa biển.",
-          "summary": "Rộng nhất thế giới, nhiều vĩ độ và có phần nội địa sâu.",
+          "body": "Châu Á là một phần của lục địa Á–Âu, tiếp giáp châu Âu, châu Phi và ba đại dương: Bắc Băng Dương, Thái Bình Dương, Ấn Độ Dương. Phần lớn lãnh thổ nằm ở bán cầu Bắc; các đảo phía nam vượt qua Xích đạo. Không đồng nhất châu Á với riêng phần đất liền.\nTheo cách xác định của SGK đang đối chiếu, diện tích kể cả đảo khoảng 44,4 triệu km², lớn nhất trong các châu lục. Lãnh thổ có dạng hình khối, kéo dài từ phía bắc vòng cực Bắc xuống phía nam Xích đạo và rất rộng theo chiều đông–tây. Vì vậy, nhiều vùng nội địa nằm xa biển, nhận ảnh hưởng biển khác vùng ven bờ. Khi đọc Atlat cần xem lưới toạ độ và chú giải; khung hiển thị không phải ranh giới diện tích để tính số liệu.",
+          "summary": "Châu Á thuộc lục địa Á–Âu, phần lớn ở bán cầu Bắc, có đảo phía nam Xích đạo; giáp Bắc Băng Dương, Thái Bình Dương, Ấn Độ Dương. Diện tích kể cả đảo khoảng 44,4 triệu km² theo SGK; hình khối rộng làm nhiều nơi sâu trong nội địa.",
           "sourceIds": [
             "g7-reader-h26"
           ],
@@ -581,51 +621,53 @@
         },
         {
           "title": "Đặc điểm tự nhiên",
-          "body": "Lãnh thổ rộng và địa hình đa dạng tạo ra nhiều điều kiện sống, sản xuất khác nhau.",
-          "summary": "Năm thành phần cần đọc: địa hình, khoáng sản, khí hậu, sông hồ và đới thiên nhiên.",
+          "body": "Đọc năm thành phần theo thứ tự SGK và tìm mối liên hệ giữa chúng: địa hình tác động tới gió, mưa và dòng chảy; nhiệt và nước liên hệ với sinh vật. Sự phân hoá không chỉ do một nhân tố. Mỗi đặc điểm cần gắn với lợi ích sử dụng và yêu cầu bảo vệ.",
+          "summary": "Năm thành phần: địa hình, khoáng sản, khí hậu, sông hồ, đới thiên nhiên. Kết hợp vị trí–biển–địa hình, liên hệ sử dụng và bảo vệ; không giải thích bằng một nhân tố duy nhất.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-biome",
-            "g7-asia-climate"
+            "g7-noaa-monsoon",
+            "g7-wmo-orography"
           ],
           "subtopics": [
             {
               "title": "a) Địa hình",
-              "body": "Trung tâm có nhiều dãy núi và sơn nguyên cao, như Hi-ma-lay-a, Tây Tạng. Phía bắc có đồng bằng và cao nguyên thấp; ven biển phía đông, phía nam có nhiều đồng bằng lớn. Bề mặt bị chia cắt mạnh.",
-              "summary": "Núi cao ở trung tâm, nhiều đồng bằng ở rìa lục địa.",
+              "body": "Ở trung tâm có nhiều dãy núi và sơn nguyên cao như Hi-ma-lay-a, Côn Luân, Thiên Sơn và Tây Tạng. Phía bắc có đồng bằng và cao nguyên thấp; phía đông thấp dần về biển, gồm núi, cao nguyên và đồng bằng. Phía nam, tây nam có núi, sơn nguyên và đồng bằng xen kẽ, không phải toàn bộ rìa châu lục đều thấp và bằng phẳng.\nĐồng bằng rộng thuận lợi cho canh tác, cư trú; núi cao và địa hình chia cắt có thể gây khó khăn giao thông. Khi khai thác đất dốc cần hạn chế mất lớp phủ, xói mòn và sạt lở. Địa hình còn làm khác biệt khí hậu theo độ cao và sườn đón/khuất gió.",
+              "summary": "Trung tâm nhiều núi, sơn nguyên cao; bắc có đồng bằng/cao nguyên thấp, đông thấp dần ra biển; nam và tây nam xen kẽ núi–sơn nguyên–đồng bằng. Khai thác đất dốc cần giữ lớp phủ, hạn chế xói mòn và sạt lở.",
               "sourceIds": [
-                "g7-reader-h26"
+                "g7-reader-h26",
+                "g7-wmo-orography"
               ]
             },
             {
               "title": "b) Khoáng sản",
-              "body": "Châu Á có dầu mỏ, khí tự nhiên, than, sắt và nhiều kim loại khác. Khoáng sản phân bố không đều, tạo nguồn lực cho công nghiệp nhưng phải khai thác tiết kiệm và hạn chế ô nhiễm.",
-              "summary": "Khoáng sản phong phú, phân bố không đều.",
+              "body": "Nguồn khoáng sản đa dạng gồm dầu mỏ, khí tự nhiên, than, sắt, crôm, đồng, thiếc và nhiều loại khác. Đọc kí hiệu từng loại và nơi phân bố trên bản đồ; không suy một kí hiệu thể hiện toàn bộ trữ lượng hoặc mọi nơi trong khu vực đều có mỏ.\nKhoáng sản cung cấp nguyên liệu, nhiên liệu và cơ sở phát triển một số ngành công nghiệp. Phân bố không đều và tài nguyên có giới hạn nên cần khai thác tiết kiệm, dùng hiệu quả và giảm tác động tới đất, nước, sinh vật.",
+              "summary": "Khoáng sản đa dạng, phân bố không đều; đọc đúng kí hiệu và vị trí, không suy trữ lượng chỉ từ kí hiệu. Sử dụng tiết kiệm, hiệu quả và hạn chế tác động môi trường.",
               "sourceIds": [
                 "g7-reader-h26"
               ]
             },
             {
               "title": "c) Khí hậu",
-              "body": "Có nhiều đới và kiểu khí hậu. Nội địa thường khô hạn, biên độ nhiệt lớn; phía đông, nam và đông nam có ảnh hưởng gió mùa. Núi cao còn tạo phân hoá theo độ cao và khác biệt giữa các sườn.",
-              "summary": "Khí hậu đa dạng do vĩ độ, vị trí và địa hình.",
+              "body": "Phạm vi nhiều vĩ độ tạo nhiều đới khí hậu; lãnh thổ rộng, khoảng cách tới biển và núi cao còn tạo khác biệt trong từng đới. Các kiểu khí hậu lục địa phổ biến ở nhiều miền nội địa và Tây Á, thường ít mưa, chênh lệch nhiệt giữa các mùa lớn; không phải mọi nơi nội địa có cùng nhiệt độ hoặc lượng mưa.\nGió mùa nổi bật ở Đông Á, Nam Á và Đông Nam Á. Gió đổi hướng theo mùa, liên quan khác biệt nóng/lạnh giữa đất liền và đại dương. Ở nhiều nơi, mùa hạ có gió từ biển mang ẩm; mùa đông gió từ lục địa thường khô hơn. Mưa còn phụ thuộc đường đi của gió và địa hình, nên không khẳng định toàn bộ khu vực khô hoặc mưa giống nhau trong cùng mùa.\nLuồng khí đủ ẩm bị nâng lên sườn đón gió có thể tạo mưa; phía khuất gió thường ít mưa hơn trong điều kiện phù hợp. Khi dùng mô-đun gió mùa tháng 1/tháng 7, coi đó là sơ đồ hướng gió khái quát, không phải dự báo tại một điểm. Sản xuất và đời sống cần thích nghi mùa mưa, mùa khô và các hiện tượng bất lợi.",
+              "summary": "Nhiều vĩ độ, biển và địa hình tạo khí hậu đa dạng. Nội địa thường ít mưa, chênh nhiệt mùa lớn. Đông/Nam/Đông Nam Á có gió mùa đổi hướng; mưa còn tuỳ đường gió và địa hình, không giống nhau mọi nơi. Mô hình tháng 1/7 là khái quát, không phải dự báo.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-asia-climate"
+                "g7-noaa-monsoon",
+                "g7-wmo-orography"
               ]
             },
             {
               "title": "d) Sông, hồ",
-              "body": "Các sông lớn như Ô-bi, Lê-na, Hoàng Hà, Trường Giang, Mê Công, Hằng có chế độ nước khác nhau theo khí hậu và nguồn cấp nước. Nhiều vùng khô hạn có mạng sông thưa; hồ Bai-can là hồ nước ngọt nổi tiếng.",
-              "summary": "Sông ngòi phân bố và có chế độ nước không đều.",
+              "body": "Sông ngòi phân bố không đều và có chế độ nước khác nhau. Nhiều sông Bắc Á như Ô-bi, Lê-na đóng băng mùa đông, tăng nước khi băng tuyết tan vào mùa ấm. Ở Đông Á, Nam Á, Đông Nam Á có nhiều sông lớn như Hoàng Hà, Trường Giang, Hằng, Mê Công; mùa nhiều nước thường gắn với mùa mưa. Các vùng khô ở Trung Á, Tây Á có mạng sông thưa hơn.\nNước sông phục vụ sinh hoạt, tưới tiêu, giao thông và nhiều nhu cầu khác; đồng thời phải xét lũ, ô nhiễm và điều tiết. Châu Á còn có các hồ lớn như Ca-xpi, Bai-can; không phải hồ nào cũng là nước ngọt. Khi giải thích chế độ nước một sông cụ thể, kết hợp nguồn cấp, khí hậu và tác động khai thác, không chỉ nhìn hướng chảy.",
+              "summary": "Sông không đều: Bắc Á có nhiều sông đóng băng mùa đông, tăng nước mùa tan; Đông/Nam/Đông Nam Á thường tăng nước mùa mưa; vùng khô Trung/Tây Á sông thưa hơn. Sử dụng nước đi cùng bảo vệ chất lượng, xét lũ và điều tiết.",
               "sourceIds": [
                 "g7-reader-h26"
               ]
             },
             {
               "title": "e) Đới thiên nhiên",
-              "body": "Từ bắc xuống nam có đài nguyên, rừng lá kim, các kiểu rừng ôn đới và rừng nhiệt đới. Sâu trong lục địa phổ biến thảo nguyên, hoang mạc. Bảo vệ rừng, đất và nguồn nước cần phù hợp từng môi trường.",
-              "summary": "Nhiệt và ẩm chi phối thảm thực vật.",
+              "body": "SGK khái quát ba đới thiên nhiên. Đới lạnh ở dải phía bắc có đài nguyên với cây thấp, rêu và địa y. Đới ôn hoà rộng lớn gồm rừng lá kim ở nhiều miền phía bắc, rừng lá rộng ở các miền ẩm hơn; vào sâu nội địa có thảo nguyên, hoang mạc, bán hoang mạc. Đới nóng ở nhiều nơi phía nam có rừng mưa nhiệt đới và rừng nhiệt đới gió mùa theo điều kiện ẩm.\nĐây là khái quát theo nhiệt và nước; độ cao, đất và hoạt động con người làm cảnh quan cụ thể khác nhau. Bảo vệ và phục hồi rừng, sinh cảnh, đất và nguồn nước cần phù hợp từng môi trường, không coi mọi nơi trong một đới có cùng loài hoặc cùng cách sử dụng.",
+              "summary": "Ba đới khái quát: lạnh–đài nguyên; ôn hoà–rừng, thảo nguyên hoặc hoang mạc theo ẩm; nóng–các kiểu rừng nhiệt đới ở nơi phù hợp. Đất, độ cao và con người tạo khác biệt; bảo vệ/phục hồi theo từng môi trường.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-biome"
@@ -637,15 +679,18 @@
         }
       ],
       "takeaways": [
-        "Châu Á rộng lớn, nhiều nơi ở sâu trong nội địa.",
-        "Địa hình cao ở trung tâm và bị chia cắt mạnh.",
-        "Thiên nhiên phân hoá theo vĩ độ, vị trí và độ cao."
+        "Châu Á rộng, nhiều vĩ độ, nhiều miền nội địa xa biển; có cả đảo phía nam Xích đạo.",
+        "Địa hình, khoáng sản, khí hậu, sông hồ và sinh vật phân hoá mạnh, cần đọc bản đồ và chú giải.",
+        "Gió mùa đổi hướng theo mùa nhưng mưa không giống nhau ở mọi nơi.",
+        "Sử dụng tài nguyên cần đi cùng bảo vệ lớp phủ, đất, nước và sinh cảnh."
       ],
       "application": {
-        "title": "Giải thích thiên nhiên khô hạn",
-        "text": "Vì sao một vùng ở sâu trong lục địa châu Á thường khô hạn hơn vùng ven biển có gió mùa ẩm?",
+        "title": "Đọc bản đồ, giải thích và kiểm tra giới hạn",
+        "text": "Mở bản đồ tự nhiên châu Á, tìm Hi-ma-lay-a, sơn nguyên Tây Tạng, một đồng bằng và một sông lớn. Giải thích vì sao vùng nội địa khuất gió có thể khô hơn vùng ven biển đón gió ẩm. Sau đó xem mô-đun gió mùa tháng 1/tháng 7 và nêu một tác động có thể có tới sản xuất; chỉ rõ vì sao sơ đồ không dự báo lượng mưa của một địa phương.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-noaa-monsoon",
+          "g7-wmo-orography"
         ]
       },
       "textbookAlignment": {
@@ -653,43 +698,45 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 109–114. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-13",
+        "note": "U10: đọc trực tiếp ảnh SGK điện tử h26, tr. 109–114; giữ hai đề mục và năm nhánh Đặc điểm tự nhiên, ID và các liên kết Atlat/gió mùa. Nội dung GEOEASY viết lại và kiểm chứng riêng; sơ đồ gió mùa là khái quát, không phải dự báo. Chờ giáo viên đối chiếu bản in và duyệt."
       }
     },
     {
       "lessonId": "geo7-b06",
-      "overview": "Châu Á đông dân, có nhiều tôn giáo lớn và các khu vực cư trú rất khác nhau; điều kiện tự nhiên và kinh tế cùng chi phối phân bố dân cư.",
+      "overview": "Châu Á đông dân và đa dạng văn hoá, nhưng dân cư phân bố rất không đều. Phân biệt số dân, mật độ và dân đô thị; mỗi con số cần có năm, phạm vi và cách xác định để so sánh đúng.",
       "objectives": [
-        "Quy mô dân số châu Á tạo thuận lợi và khó khăn gì?",
-        "Những tôn giáo lớn nào ra đời ở châu Á?",
-        "Dân cư và đô thị tập trung ở những khu vực nào?"
+        "Quy mô và cơ cấu dân số châu Á đem lại nguồn lực và nhu cầu dịch vụ gì?",
+        "Nhận biết nguồn gốc của các tôn giáo lớn và tôn trọng sự đa dạng trong từng cộng đồng như thế nào?",
+        "Dùng bản đồ, số dân và diện tích để giải thích phân bố dân cư, đô thị mà không suy máy móc ra sao?"
       ],
       "topics": [
         {
           "title": "Dân cư, tôn giáo",
-          "body": "Dân cư châu Á có lịch sử lâu đời và đời sống văn hoá phong phú.",
-          "summary": "Đọc đặc điểm dân cư cùng sự đa dạng tôn giáo.",
+          "body": "Châu Á có lịch sử cư trú lâu đời và nhiều cộng đồng, ngôn ngữ, tín ngưỡng. Khi đọc đặc điểm dân cư, phân biệt quy mô với cơ cấu tuổi, mức tăng và sự phân bố; các nước không có cùng một tình hình dân số.",
+          "summary": "Dân cư đa dạng; quy mô, cơ cấu tuổi, mức tăng và phân bố là các đặc điểm khác nhau, không giống nhau ở mọi nước.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-pop"
+            "g7-pop-methods",
+            "g7-unesco-culture"
           ],
           "subtopics": [
             {
               "title": "a) Dân cư",
-              "body": "Châu Á có số dân lớn nhất trong các châu lục. Quy mô dân số tạo thị trường và nguồn lao động lớn, đồng thời đòi hỏi nhiều việc làm, trường học, nhà ở và dịch vụ. Mức gia tăng và cơ cấu tuổi khác nhau giữa các quốc gia.",
-              "summary": "Đông dân tạo cả nguồn lực lẫn sức ép xã hội.",
+              "body": "Châu Á có số dân lớn nhất trong các châu lục. Bảng SGK năm 2020 ghi 4 641,1 triệu người cho châu Á và 7 794,8 triệu người cho thế giới; số của châu Á có chú thích không tính dân số Liên bang Nga. Đây là dữ liệu năm 2020 theo phạm vi của bảng, không phải số dân hiện tại.\nQuy mô lớn tạo nguồn lao động và thị trường, đồng thời tăng nhu cầu việc làm, trường học, nhà ở và y tế. Chất lượng lao động, hạ tầng và cách tổ chức kinh tế cùng ảnh hưởng việc biến nguồn lực thành lợi ích.\nDân số tăng nhanh trong nhiều giai đoạn trước, sau đó mức tăng giảm ở nhiều nước; cơ cấu tuổi cũng chuyển biến, một số nước già hoá nhanh hơn những nước khác. Không gán cùng một mức gia tăng hay cơ cấu tuổi cho toàn châu lục, và không coi dự báo dân số là kết quả chắc chắn.",
+              "summary": "Đông dân tạo lao động/thị trường và nhu cầu dịch vụ, cần xét cả hạ tầng và chất lượng lao động. Số SGK là năm 2020, châu Á không tính dân số Liên bang Nga, không phải hiện tại. Mức tăng và cơ cấu tuổi khác nhau giữa các nước; dự báo không chắc chắn.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-pop"
+                "g7-pop-methods"
               ]
             },
             {
               "title": "b) Tôn giáo",
-              "body": "Châu Á là nơi ra đời của nhiều tôn giáo lớn, trong đó có Ấn Độ giáo, Phật giáo, Ki-tô giáo và Hồi giáo. Tín ngưỡng gắn với nhiều công trình, lễ hội và lối sống; cần tôn trọng sự khác biệt văn hoá.",
-              "summary": "Nhiều tôn giáo lớn có nguồn gốc ở châu Á.",
+              "body": "Châu Á là nơi khởi nguồn của Ấn Độ giáo, Phật giáo, Ki-tô giáo và Hồi giáo. Theo cách khái quát của bài học, Ấn Độ giáo và Phật giáo hình thành ở khu vực Ấn Độ cổ đại; Ki-tô giáo và Hồi giáo có nguồn gốc ở Tây Nam Á. Từ đó các tôn giáo lan truyền tới nhiều khu vực trên thế giới.\nTín ngưỡng, công trình, lễ hội và lối sống đa dạng cả giữa lẫn trong mỗi quốc gia. Không suy mọi người trong một nước có cùng tôn giáo hoặc tập quán; tìm hiểu bằng tư liệu có nguồn và tôn trọng sự khác biệt của từng cộng đồng, từng người.",
+              "summary": "Bốn tôn giáo lớn khởi nguồn ở châu Á: Ấn Độ giáo, Phật giáo, Ki-tô giáo, Hồi giáo. Nguồn gốc khác nơi có tín đồ ngày nay; không gán một tín ngưỡng/tập quán cho mọi người trong một nước.",
               "sourceIds": [
-                "g7-reader-h26"
+                "g7-reader-h26",
+                "g7-unesco-culture"
               ]
             }
           ],
@@ -698,27 +745,30 @@
         },
         {
           "title": "Sự phân bố dân cư. Các đô thị lớn",
-          "body": "Dân cư đông ở nhiều đồng bằng, ven biển, lưu vực sông tại Đông Á, Nam Á và Đông Nam Á. Vùng núi cao, hoang mạc, nơi lạnh giá thường thưa dân. Các đô thị lớn như Tô-ky-ô, Đê-li, Thượng Hải tập trung dân cư và hoạt động kinh tế; quá trình đô thị hoá làm tăng nhu cầu hạ tầng và dịch vụ.",
-          "summary": "Phân bố không đều; nhiều đô thị lớn nằm trong các vùng đông dân.",
+          "body": "Nhiều vùng đông dân nằm ở các đồng bằng, ven biển và lưu vực sông thuộc Nam Á, Đông Nam Á, phía đông Đông Á. Núi cao, vùng khô hạn hoặc lạnh giá thường thưa hơn. Điều kiện nước, đất và khí hậu kết hợp với lịch sử cư trú, việc làm và hạ tầng; không phải thiên nhiên quyết định một mình số dân.\nSố dân là số người, còn mật độ bằng số dân chia diện tích, đơn vị người/km². Vùng đông người hơn chưa chắc có mật độ cao hơn nếu diện tích cũng lớn. SGK ghi mật độ châu Á năm 2020 là 150 người/km², với chú thích không tính cả dân số và diện tích Liên bang Nga. Vì phạm vi khác nhau, không lấy diện tích tự nhiên 44,4 triệu km² ở Bài 5 ghép máy móc với dân số của bảng này.\nChâu Á có nhiều đô thị lớn như Tô-ky-ô, Đê-li, Thượng Hải. Bản đồ và bảng đô thị của SGK dùng năm 2020; khi đọc cần phân biệt thành phố theo ranh giới hành chính với phạm vi đô thị được nguồn thống kê xác định. Không trộn năm hoặc cách xác định để xếp hạng. Đô thị tập trung việc làm/dịch vụ, đồng thời đòi hỏi hạ tầng, nhà ở và quản lí môi trường.",
+          "summary": "Đồng bằng/ven biển ở Nam, Đông Nam và phía đông Đông Á thường đông dân; phân bố còn do lịch sử, việc làm, hạ tầng. Mật độ = dân số ÷ diện tích (người/km²), khác số dân. Mức 150 người/km² của SGK là năm 2020 và không tính cả dân/diện tích Liên bang Nga; không ghép với 44,4 triệu km². So sánh đô thị cùng năm, phạm vi và định nghĩa.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-urban",
-            "g7-density"
+            "g7-density",
+            "g7-urban-definitions"
           ],
           "id": "geo7-b06-sgk-2",
           "headingLabel": "2. Sự phân bố dân cư. Các đô thị lớn"
         }
       ],
       "takeaways": [
-        "Châu Á đông dân nhất, có sự khác biệt giữa các nước.",
-        "Đây là nơi ra đời của nhiều tôn giáo lớn.",
-        "Đồng bằng, ven biển thường đông dân hơn núi cao, hoang mạc và vùng lạnh."
+        "Phân biệt số dân, mật độ, cơ cấu tuổi và mức tăng; các nước có tình hình khác nhau.",
+        "Đọc số liệu cùng năm và phạm vi; không ghép hai bảng khác cách xác định.",
+        "Cư trú và đô thị do nhiều nhân tố tự nhiên, lịch sử, kinh tế và hạ tầng.",
+        "Tôn trọng đa dạng tôn giáo, văn hoá; không gán đặc điểm chung cho mọi cá nhân."
       ],
       "application": {
-        "title": "Giải thích phân bố dân cư",
-        "text": "Chọn một đồng bằng đông dân và một khu vực thưa dân trên bản đồ châu Á. Giải thích bằng điều kiện tự nhiên và cơ hội sinh kế.",
+        "title": "Tính theo đúng phạm vi số liệu",
+        "text": "Theo bảng SGK trang 115 năm 2020, châu Á có 4 641,1 triệu người (không tính dân số Liên bang Nga), thế giới 7 794,8 triệu người. Tính tỉ lệ của số châu Á trong bảng so với tổng thế giới, làm tròn một chữ số thập phân; nêu rõ năm và chú thích khi nhận xét. Vì sao không dùng riêng tỉ lệ này để xác định mật độ của một địa phương hoặc số dân hiện nay?",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-density",
+          "g7-pop-methods"
         ]
       },
       "textbookAlignment": {
@@ -726,8 +776,8 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 115–117. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-13",
+        "note": "U10: đọc trực tiếp ảnh SGK điện tử h26, tr. 115–117; giữ đề mục, nhánh và ID. Nội dung GEOEASY viết lại, bổ sung kiểm chứng khoa học; dữ liệu dân số/đô thị năm 2020 phải đọc cùng phạm vi và chú thích của SGK. Chờ giáo viên đối chiếu bản in và duyệt, không tự nâng baseline."
       }
     },
     {
@@ -2429,11 +2479,11 @@
         }
       ],
       "answer": "B",
-      "explanation": "Phạm vi rộng và địa hình làm khác biệt nhiệt, ẩm và ảnh hưởng gió.",
+      "explanation": "Lãnh thổ qua nhiều vĩ độ làm khác biệt nhiệt; kích thước rộng và khoảng cách tới biển làm khác biệt ảnh hưởng biển; địa hình cao, chia cắt còn làm phân hoá theo độ cao và sườn. Phải kết hợp các nhân tố, không coi mọi nơi cùng đới có khí hậu như nhau.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-asia-climate",
-        "g7-biome"
+        "g7-reader-h26",
+        "g7-noaa-monsoon",
+        "g7-wmo-orography"
       ]
     },
     {
@@ -2461,11 +2511,11 @@
         }
       ],
       "answer": "C",
-      "explanation": "Châu Á có nhiều đới và kiểu, gió mùa không bao phủ toàn châu lục.",
+      "explanation": "Gió mùa nổi bật ở Đông Á, Nam Á và Đông Nam Á, với hướng gió thay đổi theo mùa. Châu Á còn có các kiểu lục địa, khí hậu lạnh và núi cao; mưa trong miền gió mùa cũng khác nhau theo nơi và đường đi của gió. Không suy toàn châu lục có cùng một mùa mưa.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-asia-climate",
-        "g7-biome"
+        "g7-reader-h26",
+        "g7-noaa-monsoon",
+        "g7-wmo-orography"
       ]
     },
     {
@@ -2493,11 +2543,11 @@
         }
       ],
       "answer": "D",
-      "explanation": "Điều kiện tự nhiên thuận lợi kết hợp việc làm và hạ tầng thu hút dân cư.",
+      "explanation": "Đồng bằng có nước thuận lợi cho sinh hoạt/canh tác, kết hợp việc làm và hạ tầng thu hút dân cư. Đây là sự kết hợp nhiều nhân tố; không có nghĩa mọi đồng bằng đều đông như nhau hoặc chỉ khí hậu quyết định số dân. Số dân lớn cũng chưa xác định mật độ nếu chưa biết diện tích.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-pop",
-        "g7-urban"
+        "g7-reader-h26",
+        "g7-density",
+        "g7-urban-definitions"
       ]
     },
     {
@@ -2525,11 +2575,10 @@
         }
       ],
       "answer": "A",
-      "explanation": "Châu Á đa dạng cả giữa các quốc gia lẫn trong từng quốc gia.",
+      "explanation": "Các cộng đồng có thể khác nhau về ngôn ngữ, tín ngưỡng và tập quán ngay trong cùng một nước. Trình bày theo tư liệu có nguồn, phạm vi và thời điểm phù hợp, không gán đặc điểm của một cộng đồng cho tất cả mọi người hoặc suy tín ngưỡng cá nhân từ quốc tịch.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-pop",
-        "g7-urban"
+        "g7-reader-h26",
+        "g7-unesco-culture"
       ]
     },
     {
@@ -3473,7 +3522,7 @@
         "geo7-b06"
       ],
       "title": "Ven biển và nội địa trong mô hình châu Á",
-      "passage": "Dữ liệu giả định phục vụ luyện tập. Hai địa điểm giả định A, B được chọn ở gần cùng vĩ độ để luyện so sánh. A nằm ven biển thuộc miền có gió mùa, B sâu trong nội địa; bảng là số liệu năm mô hình. Chưa có dữ kiện độ cao, hướng núi hoặc hoạt động kinh tế.",
+      "passage": "Dữ liệu giả định phục vụ luyện tập, không phải số liệu trạm thực. A và B ở gần cùng vĩ độ: A ven biển trong miền có gió mùa, B sâu trong nội địa. Bảng là một năm mô hình; các cột nhiệt độ là trung bình tháng thấp nhất/cao nhất đã xác định từ đủ 12 tháng. Chưa có độ cao, hướng núi, dân số, diện tích hoặc hoạt động kinh tế; không dùng bảng để chứng minh nguyên nhân duy nhất hay kết luận cho mọi nơi ở châu Á.",
       "simulated": true,
       "table": {
         "columns": [
@@ -3502,30 +3551,32 @@
           "id": "a",
           "text": "Mưa năm ở A lớn hơn B 1 350 mm.",
           "answer": true,
-          "explanation": "1 600 − 250 = 1 350 mm."
+          "explanation": "Mưa năm A trừ B: 1 600 − 250 = 1 350 mm. Đây là chênh lệch của hai điểm giả định trong năm mô hình, không phải mức chênh cho mọi nơi ven biển và nội địa."
         },
         {
           "id": "b",
           "text": "Biên độ nhiệt năm của B nhỏ hơn A.",
           "answer": false,
-          "explanation": "B là 27 − (−5) = 32°C, A là 11°C."
+          "explanation": "Biên độ từ nhiệt độ trung bình tháng cao nhất trừ thấp nhất: B = 27 − (−5) = 32 °C; A = 29 − 18 = 11 °C. B lớn hơn A 21 °C, nên nhận định B nhỏ hơn A là sai. Không dùng cực trị tức thời của một ngày để thay các giá trị trung bình tháng."
         },
         {
           "id": "c",
           "text": "Bảng phù hợp nhận xét hai miền có điều kiện nhiệt ẩm khác nhau.",
           "answer": true,
-          "explanation": "A mưa nhiều hơn và có biên độ nhiệt nhỏ hơn B."
+          "explanation": "A có mưa năm nhiều hơn và biên độ nhiệt năm nhỏ hơn B theo dữ kiện đã cho, nên phù hợp nhận xét hai điểm khác điều kiện nhiệt ẩm. Chỉ một năm và thiếu độ cao/hướng núi chưa chứng minh khác biệt chỉ do biển hoặc đại diện khí hậu mọi nơi."
         },
         {
           "id": "d",
           "text": "Bảng đủ xác định chính xác số dân của A cao hơn B.",
           "answer": false,
-          "explanation": "Không có dữ liệu dân số hoặc diện tích; điều kiện tự nhiên chưa quyết định quy mô dân số."
+          "explanation": "Bảng không có dân số; vì vậy chưa so sánh được số người. Muốn tính mật độ còn cần diện tích cùng phạm vi và năm. Khí hậu thuận lợi không tự quyết định quy mô hay mật độ dân cư."
         }
       ],
       "sourceIds": [
-        "g7-asia-climate",
-        "g7-pop"
+        "g7-reader-h26",
+        "g7-noaa-monsoon",
+        "g7-wmo-orography",
+        "g7-density"
       ]
     },
     {

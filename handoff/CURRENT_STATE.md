@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U10 — Châu Á, lớp 7 Bài 5–6
+
+Đã hoàn thiện hai bài ở hai chế độ, 4 lời giải câu và 1 cụm; thêm 2 bài luyện riêng, 5 nguồn. Giữ các link Atlat/gió mùa, cấu trúc, đáp án, phạm vi đề và baseline. Typecheck, 152 kiểm thử, build, 4 trạng thái bài và 5 mẫu câu hỏi tĩnh đạt; chưa nghiệm thu trình duyệt. Chuẩn bị phát hành, chưa xác nhận phiên bản mới. Kiểm kê nay 42 bài có minh họa, 175 provisional/21 in_review vì hai bài châu Á tự trở lại chờ duyệt. Xem `U10_GRADE7_ASIA_2026-11-13.md`. Sau phát hành tiếp tục U11 lớp 7 Bài 7–8.
+
 ## U09 — Rà soát lớp 6, Bài 26, 28, 30
 
 Đã phát hành U09 thành Site phiên bản 18, nguồn `ca164ad3e42dfdcd07819d9c5100a5d81315c46d`, giữ quyền riêng cho chủ sở hữu. Sửa ba bài ở hai chế độ, khôi phục 10 nhánh Cách thức tiến hành của Bài 26/30, làm rõ phiếu ghi nháp và báo cáo bằng chứng; rà soát 4 câu, 1 cụm và 3 bài luyện; thêm 4 nguồn. Sửa dẫn trang Bài 30 về trang 189. Giữ topic cấp chính/ID, các nhánh cũ, phương án/đáp án, bảng, phạm vi đề và baseline; các bài vẫn chờ giáo viên duyệt. Typecheck, 148 kiểm thử và build đạt; 6 trạng thái bài và 5 mẫu câu hỏi render tĩnh đạt. Sites trả `succeeded`; đã đối chiếu số phiên bản và SHA nguồn. Chưa nghiệm thu trực tiếp bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U09_GRADE6_REVIEW_2026-11-13.md`. Tiếp theo U10: lớp 7 Bài 5–6 về châu Á, tự nhiên và dân cư.

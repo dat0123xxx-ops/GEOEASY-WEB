@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "sourceCompared": "ca164ad3e42dfdcd07819d9c5100a5d81315c46d",
+  "changedLessons": [
+    "geo7-b05",
+    "geo7-b06"
+  ],
+  "outlineIdsTitlesOrderBranches": "unchanged",
+  "changedQuestions": [
+    "g7-mcq-009",
+    "g7-mcq-010",
+    "g7-mcq-011",
+    "g7-mcq-012"
+  ],
+  "changedCases": [
+    "g7-case-02"
+  ],
+  "newSourceIds": [
+    "g7-noaa-monsoon",
+    "g7-pop-methods",
+    "g7-unesco-culture",
+    "g7-urban-definitions",
+    "g7-wmo-orography"
+  ],
+  "newVisualExercises": [
+    "geo7-b05",
+    "geo7-b06"
+  ],
+  "existing40VisualSpecs": "unchanged",
+  "questionOptionsAndAnswers": "unchanged",
+  "caseTablesStatementsAnswersAndAssociations": "unchanged",
+  "examScopes": "unchanged",
+  "approvalBaseline": "unchanged; two previously provisional Asia text revisions now in_review",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 42,
+    "provisionalLessons": 175,
+    "inReviewLessons": 21
+  },
+  "atlasAndMonsoon": "G01 mapping/presets/return implementation and atmosphere mapping/model unchanged; link hrefs verified in SSR and pure resolver tests passed; browser navigation not executed",
+  "protectedPaths": [
+    "src/content/grades/grade6.json",
+    "src/content/grades/grade8.json",
+    "src/content/grades/grade9.json",
+    "src/content/grades/grade10.json",
+    "src/content/grades/grade11.json",
+    "src/content/grades/grade12.json",
+    "src/content/grade6VisualLearning.ts",
+    "src/content/grade7EuropeLearning.ts",
+    "src/content/lessonApprovalBaseline.json",
+    "src/content/curriculumData.ts",
+    "src/content/contentIndex.json",
+    "src/content/earthSystems.ts",
+    "src/content/atmosphere.ts",
+    "src/App.tsx",
+    "src/types",
+    "src/utils",
+    "src/components",
+    "src/styles",
+    "src/index.css",
+    "src/main.tsx",
+    "src/features",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js"
+}
