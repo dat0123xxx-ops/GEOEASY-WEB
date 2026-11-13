@@ -4,6 +4,7 @@ import { getLessonDetailContent } from '../../content/lessonData';
 import { LessonEngine } from './engine/LessonEngine';
 import { parseGradeParam } from '../../utils/curriculum';
 import './lesson.css';
+import './lessonLayout.css';
 
 export const LessonDetailPage: React.FC = () => {
   const { grade: gradeParam, lessonId: paramLessonId } = useParams<{

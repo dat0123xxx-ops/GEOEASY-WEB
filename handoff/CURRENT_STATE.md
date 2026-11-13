@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 13/11/2026
 
+## U04 — Bố cục trang bài học
+
+Đã dựng U04 trên nhánh `codex/u04-lesson-layout`: phần đầu bài gọn hơn, cột đọc, mục lục máy tính bám cạnh bài và disclosure mục lục trên điện thoại, thứ tự mục đồng bộ với nội dung, tên bài trước/sau đầy đủ và bảng ngang lấy được tiêu điểm. Typecheck, 126 kiểm thử và build đạt; 204 trạng thái bài học kiểm tra bằng render React/HTML tĩnh. Chưa nghiệm thu trực tiếp bằng trình duyệt. Phát hành đang chờ ghi nhận; bản trước là v12. Xem `U04_LESSON_LAYOUT_2026-11-13.md`. Sau U04 là U05, rà soát lớp 6 Bài 7–10.
+
 ## U03 — Trang chủ và điều hướng lớp học
 
 Đã phát hành U03 thành Site phiên bản 12, nguồn `e057c5b05efbf277d6a2f39449025080e342f7a0`, giữ quyền riêng cho chủ sở hữu: chọn trực tiếp lớp 6–12 ở đầu trang, điều hướng nhóm lớp trong header, thẻ bài mở gần nhất và bố cục minh họa ở phần cách học. Typecheck, 121 kiểm thử và build đạt; ba trạng thái trang chủ đã kiểm tra bằng render React tĩnh. Sites trả `succeeded`; đã đối chiếu phiên bản và SHA nguồn đã lưu. Chưa nghiệm thu trực tiếp bằng trình duyệt. Xem `LATEST_RELEASE.json` và `U03_HOME_NAVIGATION_2026-11-13.md`. Tiếp theo là U04, bố cục trang bài học.

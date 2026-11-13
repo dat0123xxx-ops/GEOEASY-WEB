@@ -76,20 +76,17 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
     <article
       id={`section-${section.id}`}
       aria-labelledby={`heading-${section.id}`}
-      className={`p-6 sm:p-8 rounded-[24px] bg-white dark:bg-[#152E45] border transition-all duration-200 shadow-[0_4px_24px_rgba(59,83,116,0.04)] space-y-6 ${
-        isCompleted
-          ? 'border-emerald-300 dark:border-emerald-700/60'
-          : 'border-[#DDE6EA] dark:border-[#315066]'
-      }`}
+      className="ge-lesson-section"
+      data-completed={isCompleted}
     >
       {/* Header Row */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#DDE6EA]/70 dark:border-[#315066]/70">
-        <div className="space-y-1">
+      <div className="ge-lesson-section-heading">
+        <div className="ge-lesson-heading-copy space-y-1">
           <div className="flex items-center gap-2">
-            <span className={`w-2.5 h-2.5 rounded-full ${learningMode === 'summary' ? 'bg-[#1E7051]' : 'bg-[#367EC7] dark:bg-[#79B9F2]'}`} />
+            <span aria-hidden="true" className={`w-2.5 h-2.5 rounded-full shrink-0 ${learningMode === 'summary' ? 'bg-[#1E7051]' : 'bg-[#367EC7] dark:bg-[#79B9F2]'}`} />
             <h2
               id={`heading-${section.id}`}
-              className="text-xl sm:text-2xl font-bold text-[#3B5374] dark:text-[#E9F4FC] tracking-tight"
+              className="ge-lesson-section-title"
             >
               {section.title}
             </h2>
@@ -136,12 +133,12 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       {learningMode === 'summary' && (
         <div key="summary" className="ge-content-switch space-y-6">
           {/* Summary Box */}
-          <div className="p-5 rounded-2xl bg-[#EAF6F1]/80 dark:bg-[#123023]/60 border border-[#A5DEC4] dark:border-[#1E5039] space-y-3">
+          <div className="ge-lesson-summary-box space-y-3">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1E7051] dark:text-[#78D3AB]">
               <Sparkles size={15} />
               <span>Tóm tắt ý chính cốt lõi</span>
             </div>
-            <ul className="space-y-2 text-sm text-[#1E7051] dark:text-[#97E4C2]">
+            <ul className="ge-lesson-summary-points space-y-2">
               {summaryPoints.map((point, idx) => (
                 <li key={idx} className="flex items-start gap-2.5">
                   <span className="font-bold text-[#1E7051] dark:text-[#78D3AB] mt-0.5">▪</span>
@@ -160,12 +157,13 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                 <TableIcon size={14} />
                 <span>Bảng so sánh nhanh</span>
               </div>
-              <div className="overflow-x-auto rounded-xl border border-[#DDE6EA] dark:border-[#315066] bg-white dark:bg-[#0C1F31]">
+              <p className="ge-lesson-table-hint">Cuộn ngang để xem đủ bảng trên màn hình hẹp.</p>
+              <div className="ge-lesson-table-scroll rounded-xl border border-[var(--color-border)]" role="region" aria-label="Bảng so sánh nhanh" tabIndex={0}>
                 <table className="w-full text-left border-collapse text-xs sm:text-sm">
                   <thead>
                     <tr className="bg-[#F0F5F8] dark:bg-[#152E45] border-b border-[#DDE6EA] dark:border-[#315066] text-[#3B5374] dark:text-[#E9F4FC] font-bold">
                       {summary.quickTable.headers.map((th, idx) => (
-                        <th key={idx} className="p-3.5">{th}</th>
+                        <th key={idx} scope="col" className="p-3.5">{th}</th>
                       ))}
                     </tr>
                   </thead>
@@ -230,7 +228,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                         </span>
                       )}
                     </div>
-                    <p className="text-xs sm:text-sm text-[#476282] dark:text-[#C5DCED] leading-relaxed">
+                    <p className="ge-lesson-prose">
                       {concept.definition}
                     </p>
                   </div>
@@ -241,14 +239,14 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
           {/* Paragraphs if present */}
           {activeParagraphs && activeParagraphs.length > 0 && (
-            <div className="space-y-3 text-sm sm:text-base text-[#476282] dark:text-[#C5DCED] leading-relaxed">
+            <div className="ge-lesson-prose space-y-4">
               {activeParagraphs.map((para, idx) => (
                 <p key={idx}>{para}</p>
               ))}
             </div>
           )}
 
-          {section.subsections?.map((part,index)=><section key={index} className="ge-lesson-subsection"><h3>{part.title}</h3><div className="space-y-3 text-sm sm:text-base text-[#476282] dark:text-[#C5DCED] leading-relaxed">{part.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</div></section>)}
+          {section.subsections?.map((part,index)=><section key={index} className="ge-lesson-subsection"><h3>{part.title}</h3><div className="ge-lesson-prose space-y-4">{part.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</div></section>)}
 
           {/* Key Takeaways */}
           {activeTakeaways && activeTakeaways.length > 0 && (
@@ -257,7 +255,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                 <Sparkles size={14} />
                 <span>Kết luận trọng tâm</span>
               </div>
-              <ul className="space-y-1 text-xs sm:text-sm text-[#1E7051] dark:text-[#97E4C2]">
+              <ul className="ge-lesson-summary-points space-y-2">
                 {activeTakeaways.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2">
                     <span className="font-bold">·</span>
@@ -274,7 +272,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         <details className="ge-section-source-details"><summary>Nguồn của mục ({section.sourceReferences.length})</summary><div className="ge-section-sources">{section.sourceReferences.map((source,index)=>source.url?<a key={index} href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>:<span key={index}>{source.title}</span>)}</div></details>
       )}
       {/* Footer completion action */}
-      <div className="pt-4 border-t border-[#DDE6EA]/70 dark:border-[#315066]/70 flex flex-wrap gap-3 items-center justify-between">
+      <div className="ge-lesson-completion">
         <span className="text-xs text-[#607284] dark:text-[#B1C6D6]">
           {isCompleted ? 'Bạn đã đánh dấu hoàn thành mục này' : 'Đánh dấu sau khi đã đọc và nắm vững'}
         </span>
@@ -282,11 +280,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
           type="button"
           onClick={() => onToggleCompleted(section.id)}
           aria-pressed={isCompleted}
-          className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all ${
-            isCompleted
-              ? 'bg-emerald-600 text-white hover:bg-emerald-700 shadow-xs'
-              : 'bg-white dark:bg-[#152E45] text-[#3B5374] dark:text-[#E9F4FC] border border-[#DDE6EA] dark:border-[#315066] hover:border-[#367EC7] dark:hover:border-[#79B9F2]'
-          }`}
+          className={`ge-button ${isCompleted ? 'ge-button-primary' : 'ge-button-quiet'}`}
         >
           {isCompleted ? (
             <>
