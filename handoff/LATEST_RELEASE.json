@@ -1,17 +1,18 @@
 {
   "date": "2026-11-14",
   "timezone": "Asia/Saigon",
-  "update": "U15",
-  "siteVersion": 24,
+  "update": "U16",
+  "siteVersion": 25,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_34538aba84e88191af4cab2e8621ef56",
-  "deploymentId": "appgdep_6af82d2e4784819183bd8d0ef6af59a9",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d54902ea551c81918a4df63bcd3195ef",
+  "deploymentId": "appgdep_6af8469814608191957ab025bf49ef6d",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "0782af5ed179b286ba11ab72c8a612393a6a3623",
-  "archiveSha256": "7c202c87ffb5c475b55de196680218bb43dd0693e7a45ea3cb7204bbe0c72896",
-  "siteArchiveContentHash": "sha256:f11067b8f750483a28f4e453545dcec6739e487f6f246ce0b96a6f290369d409",
+  "sourceCommit": "73e63626b72a323960008867d6abcf052568141d",
+  "archiveSha256": "0a08b9519e80e2506277c675fcd6b166fa4a1b4351cfd98e3e63f7834ae0adbc",
+  "siteArchiveContentHash": "sha256:69840607d31221679b6e39f8240514e29cdd65126d04d4bb8c99841f1783143c",
   "includes": [
+    "U16 grade7 lessons16/17 Central and South America, two evidence exercises; four MCQ and case06 explanation review",
     "U15 grade7 lessons13–15 Americas and North America, three new evidence exercises; six MCQ and one case explanation review",
     "U14 grade7 lessons11/12 Africa use/protection and South Africa history practice, two exercises and report notebook",
     "U13 grade7 lessons9/10 Africa nature/population/society and two evidence exercises",
@@ -32,61 +33,58 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 177,
+      "passed": 182,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newContentRegressionTests": 6,
+    "newContentRegressionTests": 5,
     "staticLessonRenderStates": {
-      "total": 6,
-      "lessons": 3,
+      "total": 4,
+      "lessons": 2,
       "modesPerLesson": 2,
       "feedbackProvider": "actual, portal omitted without document"
     },
     "staticQuestionStates": {
-      "total": 7,
-      "mcq": 6,
+      "total": 5,
+      "mcq": 4,
       "caseStudies": 1
     },
-    "reviewedQuestions": 6,
+    "reviewedQuestions": 4,
     "modifiedCaseExplanations": 1,
     "casePassagesTablesStatementsAnswersAssociations": "unchanged; other 55 cases identical",
-    "newVisualExercises": 3,
-    "newSourceRecords": 7,
+    "newVisualExercises": 2,
+    "newSourceRecords": 5,
     "textbookPageImagesRead": [
-      139,
-      140,
-      141,
-      142,
-      143,
-      144,
-      145,
-      146,
-      147,
-      148
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155
     ],
-    "outline": "top-level IDs/titles/order and branch counts unchanged; four lesson15 resource headings restored to full textbook names",
-    "existing48VisualSpecs": "unchanged",
+    "outline": "top-level IDs/titles/order and branch counts unchanged; five lesson16 climate headings restored to full textbook names",
+    "existing51VisualSpecs": "unchanged",
     "questionOptionsAndCorrectAnswers": "unchanged",
     "examScopes": "unchanged",
-    "approvalBaseline": "unchanged; three revised lessons now in_review",
+    "approvalBaseline": "unchanged; two revised lessons now in_review",
     "U12InterfaceAndStorageSchemas": "unchanged",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Revised lessons, three exercises, six MCQ and case05 explanations pending teacher review"
+    "academicApproval": "Revised lessons, two exercises, four MCQ and case06 explanations pending teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 51,
-    "provisionalLessons": 166,
-    "inReviewLessons": 30
+    "visualLessons": 53,
+    "provisionalLessons": 164,
+    "inReviewLessons": 32
   },
-  "nextDevelopmentUpdate": "U16",
-  "notes": "Release bookkeeping after the source commit is documentation only. Latitude endpoints are approximate real geography; rainfall and urban tables are hypothetical. Indigenous presence and pre1492 Norse contact distinguished from sustained transatlantic contacts. Tropical climate included; tundra separated from coniferous forest. Textbook urban share and economic map retain year2020 and scope, not current statistics. Urban share differs from absolute population and time change; farm reductions use B as denominator and do not prove profit. Static React does not execute browser effects, layout, clicks, focus or storage. U12 UI, routes, schemas, G01, Earth Viewer, assets, dependencies and approval baseline unchanged."
+  "nextDevelopmentUpdate": "U17",
+  "notes": "Release bookkeeping after the source commit is documentation only. The Peru east-slope textbook vegetation profile is location-specific; synthetic temperatures do not establish universal thresholds or lapse rates. Textbook urban data retain year2020 and scope. Two Brazil forest endpoints1970/2019 differ by610000km2 across the whole period, not current annual deforestation or all Amazon. A paired-parcel hypothetical1000ha table distinguishes100ha forest-out/50ha forest-in from50ha net loss; the separate case06 retains its10000km2 table and6percentage-point versus7.5% relative-loss distinction. Causes and ecological restoration quality are not inferred from net area. Static React does not execute browser effects, clicks, focus, layout or storage. U12 UI, routes, schemas, G01, Earth Viewer, assets, dependencies and approval baseline unchanged."
 }

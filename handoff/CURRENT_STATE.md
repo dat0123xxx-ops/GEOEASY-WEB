@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 14/11/2026
 
+## U16 — Trung và Nam Mỹ, lớp 7 Bài 16–17
+
+Đã phát hành U16 thành Site v25 ngày 14/11/2026, nguồn `73e63626b72a323960008867d6abcf052568141d`, giữ quyền riêng cho chủ sở hữu. Cập nhật hai bài ở hai chế độ, 4 lời giải trắc nghiệm và case06; thêm 2 bài luyện, 5 nguồn, đối chiếu 7 ảnh SGK trang 149–155. Bài 16 đủ ba chiều phân hoá, bổ sung so sánh đông–tây Trung Mỹ, giữ giới hạn hình đai sườn đông Pê-ru. Bài 17 giữ phạm vi đô thị SGK năm 2020, văn hoá đa dạng với ví dụ Samba de Roda có nguồn; rừng gắn nước/các-bon/đa dạng sinh học và sinh kế. Hai mốc Bra-xin 1970–2019 giảm 610 000 km² cả giai đoạn, không phải toàn A-ma-dôn hoặc mức mất hằng năm hiện tại. Bài luyện lớp phủ phân biệt chuyển đổi hai chiều với mức giảm chung, chưa kết luận tác nhân hoặc chất lượng phục hồi.
+
+Giữ ID, mục chính, thứ tự, số nhánh; phục hồi tên đầy đủ năm nhánh đới khí hậu Bài 16. Đề/đáp án, điều kiện/bảng/nhận định case06, 55 cụm khác, 51 minh hoạ cũ, baseline, UI U12, route/schema, G01 và 3D không đổi. Typecheck, 182 kiểm thử, build, 4 trạng thái bài và 5 thẻ ôn tập tĩnh đạt. Sites trả succeeded và đã đối chiếu phiên bản/SHA. Chưa thử trực tiếp trình duyệt; nội dung chờ giáo viên duyệt. Tổng 196 mục, 340 câu trắc nghiệm, 56 cụm đúng–sai, 53 minh hoạ; 164 provisional và 32 in_review. Xem `LATEST_RELEASE.json`, `U16_GRADE7_SOUTH_AMERICA_2026-11-14.md`. Tiếp theo U17: giao diện Atlat, thanh công cụ, chú giải, tìm kiếm và panel trên điện thoại.
+
 ## U15 — Châu Mỹ và Bắc Mỹ, lớp 7 Bài 13–15
 
 Đã phát hành U15 thành Site v24 ngày 14/11/2026, nguồn `0782af5ed179b286ba11ab72c8a612393a6a3623`, giữ quyền riêng cho chủ sở hữu. Cập nhật ba bài ở hai chế độ, 6 lời giải trắc nghiệm và lời giải cụm case05; thêm 3 bài luyện và 7 nguồn. Đã xem đủ ảnh SGK trang 139–148. Bài 13 có phép tính vĩ độ khác bán cầu, bối cảnh cư dân bản địa và tiếp xúc trước 1492. Bài 14 thêm phần nhiệt đới, tách đài nguyên/rừng lá kim, giữ điều kiện hướng gió/độ ẩm. Bài 15 giữ số liệu và bản đồ SGK năm 2020, phân biệt tỉ lệ/số tuyệt đối/tốc độ; đủ bốn tài nguyên cùng điều kiện và giới hạn.

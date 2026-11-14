@@ -1,6 +1,12 @@
 # GEOEASY U16 — Trung và Nam Mỹ, lớp 7 Bài 16–17
 
-Ngày 14/11/2026, Asia/Saigon. Nhánh `codex/u16-grade7-south-america`, tiếp nối U15 ở Site v24, nguồn `0782af5ed179b286ba11ab72c8a612393a6a3623` và commit hồ sơ `4df9109`. Mã và kiểm tra đã hoàn thành; chờ Sites xác nhận trước khi ghi số phiên bản phát hành.
+Ngày 14/11/2026, Asia/Saigon. Nhánh `codex/u16-grade7-south-america`, tiếp nối U15 ở Site v24, nguồn `0782af5ed179b286ba11ab72c8a612393a6a3623` và commit hồ sơ `4df9109`. Đã phát hành U16 thành Site phiên bản 25, nguồn `73e63626b72a323960008867d6abcf052568141d`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af8469814608191957ab025bf49ef6d`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d54902ea551c81918a4df63bcd3195ef`. Đã đọc lại saved version: số 25 và SHA nguồn `73e63626b72a323960008867d6abcf052568141d` khớp. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu.
+
+Remote main trước đồng bộ khớp nguồn v24 và là tổ tiên của bản mới; sau đồng bộ HEAD khớp SHA nguồn, checkout sạch. Archive từ cùng bản dựng chỉ chứa manifest/static, raw SHA-256 `0a08b9519e80e2506277c675fcd6b166fa4a1b4351cfd98e3e63f7834ae0adbc`, hash Sites `sha256:69840607d31221679b6e39f8240514e29cdd65126d04d4bb8c99841f1783143c`. Helper Sites không có trong môi trường; dùng Git với credential mới của cùng Site qua stdin ẩn/bộ nhớ và kiểm tra SHA trước/sau. Không lưu credential vào mã hay hồ sơ. Commit hồ sơ sau phát hành chỉ có tài liệu, không thay SHA ứng dụng. Phát hành kỹ thuật chưa thay nghiệm thu trình duyệt hoặc giáo viên duyệt.
 
 ## Nội dung và phạm vi
 
@@ -43,4 +49,4 @@ Tổng sau U16: 196 mục, 340 câu trắc nghiệm, 56 cụm đúng–sai, 53 b
 
 Ứng dụng: `src/content/grades/grade7.json`, `grade7SouthAmericaLearning.ts`, `visualLearning.ts`. Kiểm thử: `grade7SouthAmericaLearning.test.ts`, `lessonData.test.ts`, `visualLearning.test.ts`. Log/bằng chứng: `handoff/evidence/geoeasy-u16-*` và `handoff/evidence/u16-*`.
 
-Khi Sites xác nhận thành công, ghi số phiên bản/SHA/URL thực vào hồ sơ phát hành và lịch 69 đợt. Tiếp theo **U17: giao diện Atlat — thanh công cụ, chú giải, tìm kiếm và panel trên điện thoại**. Giữ camera/trục/zoom Earth Viewer ở giai đoạn tinh chỉnh cuối.
+Đã ghi Site v25, SHA và URL thực vào hồ sơ phát hành và lịch 69 đợt, giữ nguyên phân bổ bài của các đợt. Tiếp theo **U17: giao diện Atlat — thanh công cụ, chú giải, tìm kiếm và panel trên điện thoại**. Giữ camera/trục/zoom Earth Viewer ở giai đoạn tinh chỉnh cuối.
