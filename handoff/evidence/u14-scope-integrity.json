@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "sourceCompared": "854fb7fd270d74f435f905649b79552d13d37b54",
+  "changedLessons": [
+    "geo7-b11",
+    "geo7-b12"
+  ],
+  "outline": "top-level IDs/titles/order and branch counts unchanged; lesson12 preparation a/b headings restored to full textbook names",
+  "changedQuestions": [
+    "g7-mcq-020",
+    "g7-mcq-021",
+    "g7-mcq-022-sgk2"
+  ],
+  "caseStudies": "all56 unchanged, including shared savanna case03 reviewed inU13",
+  "examScopes": "unchanged",
+  "newSourceIds": [
+    "g7-fao-dryland-systems",
+    "g7-fao-dryland-water",
+    "g7-sa-inauguration",
+    "g7-sa-mandela-life",
+    "g7-sa-republic"
+  ],
+  "newVisualExercises": [
+    "geo7-b11",
+    "geo7-b12"
+  ],
+  "existing46VisualSpecs": "unchanged",
+  "questionOptionsAndCorrectAnswers": "unchanged",
+  "approvalBaseline": "unchanged; two revised lessons now in_review",
+  "U12InterfaceAndStorageSchemas": "unchanged",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 48,
+    "provisionalLessons": 169,
+    "inReviewLessons": 27
+  },
+  "protectedPaths": [
+    "src/content/grades/grade6.json",
+    "src/content/grades/grade8.json",
+    "src/content/grades/grade9.json",
+    "src/content/grades/grade10.json",
+    "src/content/grades/grade11.json",
+    "src/content/grades/grade12.json",
+    "src/content/grade6VisualLearning.ts",
+    "src/content/grade7EuropeLearning.ts",
+    "src/content/grade7AsiaLearning.ts",
+    "src/content/grade7AsiaRegionsLearning.ts",
+    "src/content/grade7AfricaLearning.ts",
+    "src/content/lessonApprovalBaseline.json",
+    "src/content/curriculumData.ts",
+    "src/content/contentIndex.json",
+    "src/content/earthSystems.ts",
+    "src/content/atmosphere.ts",
+    "src/features",
+    "src/components",
+    "src/types",
+    "src/utils",
+    "src/styles",
+    "src/index.css",
+    "src/App.tsx",
+    "src/main.tsx",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}
