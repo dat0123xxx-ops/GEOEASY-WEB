@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 14/11/2026
 
+## U14 — Châu Phi: khai thác thiên nhiên và thực hành, lớp 7 Bài 11–12
+
+Đã phát hành U14 thành Site v23 ngày 14/11/2026, nguồn `f395c9d2ca95a63c6c7a239231e66d854628751b`, giữ quyền riêng cho chủ sở hữu. Cập nhật hai bài ở hai chế độ, 3 lời giải trắc nghiệm; thêm 2 bài luyện, phiếu nháp báo cáo và 5 nguồn. Bài 11 đủ bốn môi trường với sản xuất, sức ép và bảo vệ đất/nước/rừng/đồng cỏ. Bài 12 giữ phạm vi sự kiện lịch sử, phục hồi đầy đủ tiêu đề nhánh a/b, phân biệt cộng hoà 31/5/1961, bầu cử tháng 4/1994 và nhậm chức 10/5/1994; tách ngày sự kiện với ngày tư liệu, lời phát biểu với mức đạt mục tiêu.
+
+Giữ mục chính, ID, thứ tự, số nhánh, đáp án, phạm vi đề và baseline; cả 56 cụm đúng–sai, 46 minh hoạ cũ, UI U12 và schema không đổi. Typecheck, 171 kiểm thử, build, 4 trạng thái bài và 4 thẻ ôn tập tĩnh đạt; 4 ô nháp có label/hint/ARIA. Sites trả succeeded và đã xác minh phiên bản/SHA. Chưa thử trực tiếp trình duyệt; nội dung chờ giáo viên duyệt. Tổng 196 mục, 340 câu trắc nghiệm, 56 cụm đúng–sai, 48 minh hoạ; 169 provisional và 27 in_review. Xem `LATEST_RELEASE.json`, `U14_GRADE7_AFRICA_PRACTICE_2026-11-14.md`. Tiếp theo U15, lớp 7 Bài 13–15 châu Mĩ/Bắc Mĩ.
+
 ## U13 — Châu Phi: tự nhiên và dân cư, lớp 7 Bài 9–10
 
 Đã phát hành U13 thành Site v22 ngày 14/11/2026, nguồn `854fb7fd270d74f435f905649b79552d13d37b54`, giữ quyền riêng cho chủ sở hữu. Cập nhật hai bài ở hai chế độ, 4 lời giải câu và 1 cụm; thêm 2 bài luyện mưa/sinh–tử và 8 nguồn. Giữ mục chính/nhánh/ID, bảng/đáp án/phạm vi đề/baseline, giao diện U12 và link Atlat châu Phi. Phân biệt khí hậu–môi trường, khô hạn–hạn hán–hoang mạc hoá; giữ năm2020/giai đoạn2015–2020 cho dữ liệu SGK, đổi ‰ sang% đúng và chưa tính di cư. Thiếu lương thực/xung đột xét theo nơi và thời điểm; di sản Mê-rô-ê là ví dụ mở rộng có nguồn UNESCO. Cụm xa van dùng chung Bài9/11 có lời giải mới, bảng/nhận định/đáp án/liên kết giữ nguyên; văn bản Bài11 không đổi. Typecheck, 167 kiểm thử, build, 4 trạng thái bài và 5 thẻ ôn tập tĩnh đạt; Sites succeeded và đã xác minh phiên bản/SHA. Chưa thử trực tiếp trình duyệt; nội dung chờ giáo viên duyệt. Tổng 196/340/56/46 minh họa, 171 provisional/25 in_review. Xem `LATEST_RELEASE.json`, `U13_GRADE7_AFRICA_2026-11-14.md`. Tiếp theo U14, lớp 7 Bài 11–12 khai thác thiên nhiên và thực hành Nam Phi.

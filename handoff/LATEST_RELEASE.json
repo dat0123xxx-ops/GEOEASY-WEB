@@ -1,17 +1,18 @@
 {
   "date": "2026-11-14",
   "timezone": "Asia/Saigon",
-  "update": "U13",
-  "siteVersion": 22,
+  "update": "U14",
+  "siteVersion": 23,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_597b1d3fbf308191a328016012173744",
-  "deploymentId": "appgdep_6af7d08239708191ad2b1f74fffbee43",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_c38221811fbc8191bc8c3b57f83ce2a6",
+  "deploymentId": "appgdep_6af82577f1dc819197cb5504d1395c5f",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "854fb7fd270d74f435f905649b79552d13d37b54",
-  "archiveSha256": "873035aae2cd10494fb2ac6034fd70956e7647b40751c8e96e679501b7a1db22",
-  "siteArchiveContentHash": "sha256:bcbe003b0a6df3e510ca9f87bce3c552d5959753bd8f51017fae210639a47b3d",
+  "sourceCommit": "f395c9d2ca95a63c6c7a239231e66d854628751b",
+  "archiveSha256": "ae31ca1e8c33b4aa90921a5dca0bc1a62bfef06af8e8311b0300ae16b516fdef",
+  "siteArchiveContentHash": "sha256:b22eaf0cd36f07640458955e86eef46f354e2f99a2d10a1e79c8be9098af178c",
   "includes": [
+    "U14 grade7 lessons11/12 Africa use/protection and South Africa history practice, two exercises and report notebook",
     "U13 grade7 lessons9/10 Africa nature/population/society and two evidence exercises",
     "U12 shared learning activity interface: evidence, choices, check/result/explanation, scenario status and reset scope",
     "U11 grade7 lessons7/8 Asia regions and economics practice, two exercises and report notebook",
@@ -30,7 +31,7 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 167,
+      "passed": 171,
       "failed": 0,
       "skipped": 0
     },
@@ -41,53 +42,46 @@
       "lessons": 2,
       "modesPerLesson": 2,
       "feedbackProvider": "actual, portal omitted without document",
-      "africaAtlasHref": "passed in both modes"
+      "notebookLabelsAndHints": 4
     },
     "staticQuestionStates": {
-      "total": 5,
-      "mcq": 4,
-      "caseStudies": 1
+      "total": 4,
+      "mcq": 3,
+      "caseStudies": 1,
+      "case03": "unchanged from U13, rendered for lesson11 association"
     },
-    "reviewedQuestions": 4,
-    "reviewedCaseStudies": 1,
-    "sharedCaseLessonIds": [
-      "geo7-b09",
-      "geo7-b11"
-    ],
+    "reviewedQuestions": 3,
+    "modifiedCaseStudies": 0,
+    "all56CaseStudies": "unchanged",
     "newVisualExercises": 2,
-    "newSourceRecords": 8,
+    "newSourceRecords": 5,
     "textbookPageImagesRead": [
-      127,
-      128,
-      129,
-      130,
-      131,
-      132,
-      133,
-      134
+      135,
+      136,
+      137,
+      138
     ],
-    "outlineIdsTitlesOrderBranches": "unchanged",
-    "existing44VisualSpecs": "unchanged",
+    "outline": "top-level IDs/titles/order and branch counts unchanged; lesson12 preparation a/b headings restored to full textbook names",
+    "existing46VisualSpecs": "unchanged",
     "questionOptionsAndCorrectAnswers": "unchanged",
-    "caseTablesStatementsAnswersAndAssociations": "unchanged",
     "examScopes": "unchanged",
     "approvalBaseline": "unchanged; two revised lessons now in_review",
-    "U12Interface": "unchanged",
+    "U12InterfaceAndStorageSchemas": "unchanged",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Revised lessons, exercises and questions pending teacher review"
+    "academicApproval": "Revised lessons, exercises and three question explanations pending teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 46,
-    "provisionalLessons": 171,
-    "inReviewLessons": 25
+    "visualLessons": 48,
+    "provisionalLessons": 169,
+    "inReviewLessons": 27
   },
-  "nextDevelopmentUpdate": "U14",
-  "notes": "Release bookkeeping after this source commit is documentation only. Climate categories and natural environments distinguished; desertification limited to dryland degradation. Textbook2020/2015–2020 figures are historical, not current/cumulative or every-country rates. Synthetic natural increase uses per-mille difference divided by10 to percent, excluding migration. One-year rainfall does not prove climate/forest/desertification. Shared case03 also appears under lesson11; its table/statements/answers/associations unchanged. Static React does not execute browser effects, check/reset/focus, map navigation or3D. U12 UI, baseline, route/storage schemas, G01, Earth Viewer, assets and dependencies unchanged."
+  "nextDevelopmentUpdate": "U15",
+  "notes": "Release bookkeeping after the source commit is documentation only. Four environment-use contexts retain water, land and grazing conditions. Hypothetical land scenarios are distinct from the historical timeline: 31 May 1961 republic under apartheid; April 1994 first nonracial democratic election; 10 May 1994 inauguration. A speech records aspirations, not proof all goals were achieved. All 56 cases and previous 46 visuals unchanged. Static React does not execute browser effects, check/reset/focus/notebook input or storage. U12 UI, routes, schemas, G01, Earth Viewer, assets and dependencies unchanged."
 }
