@@ -439,6 +439,62 @@
       "kind": "official_standard",
       "url": "https://www.gov.za/mandela100/biography",
       "note": "U14 đọc phần 1948 và cuối tiểu sử về 27/4/1994, lễ nhậm chức 10/5/1994. Dùng để đối chiếu mốc/nhân vật, không nhập các danh xưng tuyệt đối hoặc lời ca ngợi thành kiến thức đánh giá. Trang tiểu sử hồi cứu khác với diễn văn tại sự kiện."
+    },
+    {
+      "id": "g7-norse-site",
+      "title": "L’Anse aux Meadows National Historic Site",
+      "publisher": "Parks Canada",
+      "url": "https://parks.canada.ca/lhn-nhs/nl/meadows",
+      "kind": "official_standard",
+      "note": "U15 đọc đoạn giới thiệu về dấu tích trại Bắc Âu ở Newfoundland hơn 1 000 năm trước. Chỉ dùng để đối chiếu với cách gọi người châu Âu đầu tiên; là phần mở rộng, không nhận SGK đã nêu. Không lấy ảnh, lịch mở cửa hoặc thông tin lãnh đạo."
+    },
+    {
+      "id": "g7-soil-health",
+      "title": "Soil Health",
+      "publisher": "USDA Natural Resources Conservation Service",
+      "url": "https://www.nrcs.usda.gov/conservation-basics/soil/soil-health",
+      "kind": "official_standard",
+      "note": "U15 đọc định nghĩa, nguyên tắc che phủ, giảm xáo trộn, đa dạng và giữ nước/giảm xói mòn. Không dùng kết quả một nơi làm bảo đảm lợi nhuận mọi nông trại. Các số liệu lô A/B là giả định sẵn có của GEOEASY, không lấy từ nguồn."
+    },
+    {
+      "id": "g7-great-lakes-water",
+      "title": "Water Quality in the Great Lakes",
+      "publisher": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/greatlakes/water-quality-great-lakes",
+      "kind": "official_standard",
+      "note": "U15 đọc phần chỉ báo chất lượng, ôxy hoà tan, phốt-pho và nguồn từ nước thải/dòng chảy nông nghiệp. Chỉ dùng cơ chế và nhu cầu theo dõi, không nhận là đã kiểm tra chất lượng hiện tại hoặc mọi hồ đã sạch; không lấy ảnh."
+    },
+    {
+      "id": "g7-forest-management",
+      "title": "Forest Management",
+      "publisher": "USDA Forest Service",
+      "url": "https://www.fs.usda.gov/managing-land/forest-management",
+      "kind": "official_standard",
+      "note": "U15 đọc Managing the Forest và Vegetation Management về sức khoẻ, đa dạng, phục hồi hệ sinh thái và bảo vệ nước. Chỉ dùng nguyên tắc; không lấy thống kê diện tích, mục tiêu trồng cây cũ hoặc diễn giải quy định khai thác hiện hành."
+    },
+    {
+      "id": "g7-materials-lifecycle",
+      "title": "Sustainable Materials Management Basics",
+      "publisher": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/smm/sustainable-materials-management-basics",
+      "kind": "official_standard",
+      "note": "U15 đọc định nghĩa và cách xét vòng đời từ nguyên liệu đến dùng lại/xử lí cuối vòng đời. Không dùng thống kê tiêu thụ hoặc chất thải; giảm tác động khác với không có tác động."
+    },
+    {
+      "id": "g7-nasa-coniferous",
+      "title": "Biome: Coniferous Forest — Mission: Biomes",
+      "publisher": "NASA Earth Observatory / NASA Science",
+      "url": "https://science.nasa.gov/kids/earth/mission-biomes/bioconiferous/",
+      "kind": "official_standard",
+      "note": "U15 đọc Vegetation, Location và Description: rừng lá kim phía nam đài nguyên, phân bố Canada/Hoa Kỳ và có kiểu núi cao. Không lấy số liệu nhiệt/mưa hoặc biểu đồ Lahti làm dữ liệu Bắc Mỹ; không nhập ảnh."
+    },
+    {
+      "id": "g7-nasa-tundra",
+      "title": "Biome: Tundra — Mission: Biomes",
+      "publisher": "NASA Earth Observatory / NASA Science",
+      "url": "https://science.nasa.gov/kids/earth/mission-biomes/biotundra/",
+      "kind": "official_standard",
+      "note": "U15 đọc Vegetation, Location và Description về mùa sinh trưởng ngắn, cây thấp và vùng phía nam băng cực. Không lấy các ước lượng diện tích, biểu đồ Aklavik hoặc câu chữ sai khác về lượng mưa làm dữ kiện bài học; không nhập ảnh."
     }
   ],
   "lessons": [
@@ -1486,17 +1542,17 @@
     },
     {
       "lessonId": "geo7-b13",
-      "overview": "Vị trí cách biệt qua đại dương của châu Mỹ gắn với các hành trình hàng hải; từ cuối thế kỉ XV, liên hệ giữa châu Mỹ với thế giới thay đổi mạnh.",
+      "overview": "Đọc vị trí châu Mỹ trên bản đồ, rồi đặt chuyến đi năm 1492 trong lịch sử lâu dài của cư dân bản địa và giao lưu xuyên Đại Tây Dương.",
       "objectives": [
-        "Châu Mỹ có vị trí và phạm vi thế nào?",
-        "Hành trình năm 1492 vượt đại dương nào?",
-        "Những chuyến đi đã tạo ra những hệ quả gì?"
+        "Xác định đại dương tiếp giáp, hai lục địa và eo đất nối của châu Mỹ.",
+        "Đọc khoảng vĩ độ hai phía Xích đạo và phân biệt với khoảng cách theo km.",
+        "Giải thích hệ quả của các hành trình cuối thế kỉ XV đối với giao lưu và cư dân bản địa."
       ],
       "topics": [
         {
           "title": "Vị trí địa lí và phạm vi",
-          "body": "Châu Mỹ rộng khoảng 42 triệu km², trải dài qua nhiều vĩ độ và nằm chủ yếu ở bán cầu Tây. Bắc Mỹ và Nam Mỹ nối với nhau qua eo đất Trung Mỹ; kênh đào Pa-na-ma hiện nối hai đại dương qua eo đất này. Các đại dương lớn bao quanh góp phần tạo vị trí tương đối cách biệt với Á – Âu và châu Phi.",
-          "summary": "Gồm Bắc Mỹ, Nam Mỹ và phần nối Trung Mỹ; trải dài bắc – nam.",
+          "body": "Châu Mỹ nằm chủ yếu ở bán cầu Tây. Khi đọc bản đồ, tìm Bắc Băng Dương ở phía bắc, Thái Bình Dương phía tây và Đại Tây Dương phía đông. Hai lục địa Bắc Mỹ và Nam Mỹ nối qua eo đất Trung Mỹ; kênh đào Pa-na-ma là đường thuỷ qua eo đất, nối Đại Tây Dương với Thái Bình Dương. Đừng nhầm eo đất nối hai khối đất với kênh đào nối hai vùng nước.\n\nMốc gần đúng của phần đất liền trong SGK là 72°B đến 54°N; ở cách ghi tiếng Việt này, B là Bắc và N là Nam. Vì hai mốc khác phía Xích đạo, độ trải theo vĩ độ là 72° + 54° = 126°. Đây là một khoảng góc bắc–nam, không phải độ dài bờ biển hay khoảng cách theo km. Lãnh thổ trải qua cả hai bán cầu tạo điều kiện có nhiều đới khí hậu; muốn giải thích từng nơi còn phải xét biển, núi và hoàn lưu.",
+          "summary": "Bắc: Bắc Băng Dương; tây: Thái Bình Dương; đông: Đại Tây Dương. Bắc Mỹ – eo đất Trung Mỹ – Nam Mỹ; Pa-na-ma nối hai đại dương. Đất liền khoảng 72°B–54°N, qua Xích đạo nên trải 126° vĩ độ, không phải 126 km.",
           "sourceIds": [
             "g7-reader-h26"
           ],
@@ -1505,27 +1561,30 @@
         },
         {
           "title": "Hệ quả địa lí – lịch sử của việc phát kiến ra châu Mỹ",
-          "body": "Năm 1492, Cô-lôm-bô vượt Đại Tây Dương về phía tây và đến vùng Ca-ri-bê. Những chuyến đi tiếp theo mở rộng hiểu biết của người châu Âu về châu lục và thúc đẩy các tuyến giao lưu xuyên đại dương. Châu Mỹ đã có cư dân và các nền văn hoá bản địa từ trước; các hành trình này cũng mở đầu quá trình xâm chiếm, di cư, trao đổi hàng hoá và gây nhiều tổn thất cho cộng đồng bản địa.",
-          "summary": "Giao lưu mở rộng đi cùng xâm chiếm và những biến đổi sâu sắc.",
+          "body": "Năm 1492, đoàn thuyền do Cô-lôm-bô chỉ huy đi từ Tây Ban Nha về phía tây qua Đại Tây Dương, tìm đường tới châu Á nhưng đến các đảo vùng Ca-ri-bê. Tại đó đã có người Taíno với tổ chức xã hội và hoạt động sản xuất của mình. Vì vậy, “phát kiến” trong tên bài cần được hiểu trong bối cảnh nhận thức hàng hải của châu Âu, không có nghĩa châu Mỹ chưa từng có người sinh sống. Mở rộng để đối chiếu: dấu tích người Bắc Âu ở L’Anse aux Meadows, Ca-na-đa có trước năm 1492 nhiều thế kỉ; không gọi Cô-lôm-bô là người châu Âu đầu tiên từng tới châu Mỹ.\n\nSau các chuyến đi cuối thế kỉ XV, tiếp xúc xuyên Đại Tây Dương trở nên thường xuyên hơn, làm biến đổi đường giao thương, sự di chuyển dân cư và trao đổi cây trồng, hàng hoá, văn hoá. Quá trình ấy cũng gắn với xâm chiếm thuộc địa, cưỡng bức lao động, buôn bán người bị bắt làm nô lệ và dịch bệnh, gây tổn thất lớn cho cộng đồng bản địa. Một sự kiện có thể mở rộng kết nối nhưng đem lại hệ quả rất khác nhau cho các nhóm người; khi viết, nêu cả quá trình lẫn cộng đồng chịu tác động.",
+          "summary": "1492: từ Tây Ban Nha qua Đại Tây Dương tới Ca-ri-bê, nơi đã có cư dân bản địa. Không phải lần đầu con người hay người châu Âu hiện diện ở châu Mỹ. Giao lưu thường xuyên tăng đi cùng thuộc địa hoá, cưỡng bức di chuyển, dịch bệnh và tổn thất của cư dân bản địa.",
           "sourceIds": [
             "g7-reader-h26",
             "g7-columbus",
-            "g7-voyages"
+            "g7-voyages",
+            "g7-norse-site"
           ],
           "id": "geo7-b13-sgk-2",
           "headingLabel": "2. Hệ quả địa lí – lịch sử của việc phát kiến ra châu Mỹ"
         }
       ],
       "takeaways": [
-        "Châu Mỹ trải dài bắc – nam và được đại dương bao quanh.",
-        "Bắc Mỹ và Nam Mỹ nối nhau qua Trung Mỹ.",
-        "Giao lưu xuyên đại dương tăng nhưng cộng đồng bản địa chịu nhiều tổn thất."
+        "Đọc đại dương, eo đất và hai lục địa cùng nhau để xác định vị trí châu Mỹ.",
+        "72°B và 54°N khác phía Xích đạo nên cộng để được khoảng trải 126° vĩ độ.",
+        "Năm 1492 mở đầu giai đoạn tiếp xúc thường xuyên mới; không xoá bỏ lịch sử cư dân bản địa trước đó."
       ],
       "application": {
         "title": "Đọc hành trình",
-        "text": "Trên bản đồ, nối châu Âu với Ca-ri-bê theo hướng đi của chuyến năm 1492; ghi đại dương đã vượt qua và một hệ quả của hành trình.",
+        "text": "Trên bản đồ SGK, lần theo hướng khái quát từ Tây Ban Nha qua Đại Tây Dương đến Ca-ri-bê; đây không phải đường thẳng đo cự li hải trình. Viết 3–4 câu: mục đích chuyến đi, nơi đến, một thay đổi giao lưu và một tác động đối với cư dân bản địa. Ghi nguồn; không mô tả châu Mỹ trước 1492 là vùng đất trống.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-columbus",
+          "g7-voyages"
         ]
       },
       "textbookAlignment": {
@@ -1533,23 +1592,23 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 139–141. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-14",
+        "note": "U15 đã đọc trực tiếp ảnh trang 139–141 SGK học sinh điện tử h26. Giữ ID, mục chính, thứ tự và số nhánh; Bài 15 phục hồi tên đầy đủ bốn nhánh tài nguyên. Lời giải thích do GEOEASY biên soạn, nguồn bổ sung kiểm chứng nội dung tách với nguồn đề mục; chưa thay giáo viên duyệt bản in của lớp."
       }
     },
     {
       "lessonId": "geo7-b14",
-      "overview": "Thiên nhiên Bắc Mỹ phân hoá theo địa hình, vĩ độ và khoảng cách tới biển; sông, hồ lớn là nguồn nước quan trọng.",
+      "overview": "Ba miền địa hình, sự phân hoá khí hậu và nguồn nước giúp giải thích vì sao cảnh quan Bắc Mỹ thay đổi theo nhiều hướng.",
       "objectives": [
-        "Ba miền địa hình Bắc Mỹ nằm theo trật tự nào?",
-        "Khí hậu phân hoá theo những chiều nào?",
-        "Sông hồ và đới thiên nhiên có đặc điểm gì?"
+        "Đọc ba miền địa hình từ tây sang đông trên bản đồ.",
+        "Giải thích phân hoá khí hậu theo vĩ độ, ảnh hưởng biển, sườn núi và độ cao.",
+        "Xác định sông, hồ tiêu biểu; phân biệt đài nguyên, rừng lá kim, thảo nguyên và vùng khô hạn."
       ],
       "topics": [
         {
           "title": "Địa hình",
-          "body": "Từ tây sang đông có hệ thống Coóc-đi-e cao, đồ sộ; miền đồng bằng rộng ở giữa; miền núi già và sơn nguyên phía đông, tiêu biểu là A-pa-lat. Hướng bắc – nam của các miền địa hình ảnh hưởng tới đường đi của không khí và sự phân hoá khí hậu.",
-          "summary": "Ba miền chính: núi cao tây, đồng bằng giữa, núi già và sơn nguyên đông.",
+          "body": "Từ tây sang đông, nhận ra miền Coóc-đi-e gồm nhiều dãy núi, cao nguyên và bồn địa; miền đồng bằng rộng ở giữa; rồi miền sơn nguyên trên bán đảo La-bra-đô và núi già A-pa-lát phía đông. Đồng bằng Lớn nằm về phía đông dãy Rốc-ki, còn đồng bằng Trung Tâm tiếp nối về phía đông. Đây là cách chia khái quát; một miền đồng bằng vẫn có nơi cao, đồi hoặc thung lũng, không phải mặt phẳng có cùng độ cao.\n\nNhìn hướng kéo dài của núi và vị trí đồng bằng để giải thích đường đi của không khí: dãy núi có thể cản luồng gió ẩm từ biển, trong khi miền giữa mở theo hướng bắc–nam thuận cho các khối khí di chuyển. Không suy rằng mọi dãy núi đều cùng độ cao hoặc mọi điểm phía đông đều khô.",
+          "summary": "Tây: Coóc-đi-e; giữa: các đồng bằng, gồm đồng bằng Lớn ở phía đông Rốc-ki; đông: sơn nguyên La-bra-đô và A-pa-lát. Núi cản gió, miền giữa mở bắc–nam; mỗi miền vẫn có khác biệt địa hình.",
           "sourceIds": [
             "g7-reader-h26",
             "g7-northamerica",
@@ -1560,32 +1619,35 @@
         },
         {
           "title": "Khí hậu",
-          "body": "Khí hậu thay đổi từ cực, cận cực ở phía bắc tới ôn đới, cận nhiệt ở phía nam. Cùng vĩ độ, nơi ven biển và nội địa khác nhau về nhiệt, mưa; địa hình còn tạo khác biệt giữa sườn đón gió và khuất gió, giữa chân và đỉnh núi.",
-          "summary": "Khí hậu phân hoá theo bắc – nam, đông – tây và độ cao.",
+          "body": "Theo bản đồ SGK, từ bắc xuống nam có khí hậu cực và cận cực, ôn đới, cận nhiệt và cả phần nhiệt đới ở phía nam; ôn đới có phạm vi rộng nhất trong cách khái quát của bài. Khí hậu còn thay đổi từ ven biển vào nội địa và theo độ cao. Biển thường góp phần điều hoà nhiệt độ, nhưng không thể kết luận cứ ven biển là nhiều mưa: cần xét hướng gió, dòng biển và địa hình.\n\nKhi luồng khí đủ ẩm bị buộc nâng lên sườn đón gió, không khí lạnh đi, hơi nước có thể ngưng tụ thành mây và mưa. Phía khuất gió thường ít mưa hơn trong tình huống ấy. Ở Bắc Mỹ, hệ Coóc-đi-e góp phần tạo khác biệt này; tên sườn đông hay tây chỉ có ý nghĩa sau khi biết gió tới từ đâu. Một cặp số đo mưa dùng để luyện so sánh chưa đủ xác định khí hậu dài hạn của một địa điểm.",
+          "summary": "Bắc–nam: cực/cận cực → ôn đới → cận nhiệt, có phần nhiệt đới phía nam; ôn đới rộng nhất theo SGK. Đông–tây và độ cao cũng phân hoá. Khí đủ ẩm gặp núi có thể mưa ở sườn đón gió; cần biết hướng gió, không quy mọi sườn tây đều ẩm.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-biome"
+            "g7-wmo-orography"
           ],
           "id": "geo7-b14-sgk-2",
           "headingLabel": "2. Khí hậu"
         },
         {
           "title": "Sông, hồ",
-          "body": "Mạng sông khá phát triển, nhiều sông nhận nước từ mưa, tuyết và băng tan. Các hệ thống lớn gồm Mi-xu-ri – Mi-xi-xi-pi, Mác-ken-di và Cô-lô-ra-đô. Bắc Mỹ có nhiều hồ nước ngọt, nổi bật là Ngũ Hồ; sông hồ cung cấp nước, giao thông và thuỷ năng.",
-          "summary": "Nguồn nước phong phú với các sông lớn và nhiều hồ.",
+          "body": "Lần theo đường sông trên bản đồ để tìm hệ thống Mi-xu-ri – Mi-xi-xi-pi, Mác-ken-di và Cô-lô-ra-đô. Nguồn cấp nước gồm mưa, tuyết và băng tan với vai trò khác nhau theo lưu vực, mùa và độ cao; không phải mọi sông đều nhận lượng nước như nhau. Hồ Thượng, Mi-si-gân, Hu-rôn, Ê-ri-ê và Ôn-ta-ri-ô hợp thành hệ thống Ngũ Hồ.\n\nSông hồ phục vụ cấp nước, giao thông, sản xuất và sinh cảnh, nhưng nhiều nước không có nghĩa mọi nơi luôn đủ nước sạch. Tại Ngũ Hồ, nước thải và dòng chảy từ đất nông nghiệp có thể đưa chất dinh dưỡng dư thừa vào hồ; tảo phát triển quá mức rồi phân huỷ làm giảm ôxy hoà tan. Vì thế, khi nói giá trị nguồn nước, cần xét cả số lượng, chất lượng và việc bảo vệ lưu vực.",
+          "summary": "Sông tiêu biểu: Mi-xu-ri – Mi-xi-xi-pi, Mác-ken-di, Cô-lô-ra-đô; nguồn mưa/tuyết/băng tan thay đổi theo mùa và lưu vực. Ngũ Hồ gồm 5 hồ liên hệ với nhau. Nhiều nước chưa đồng nghĩa luôn đủ nước sạch; cần bảo vệ chất lượng và lưu vực.",
           "sourceIds": [
-            "g7-reader-h26"
+            "g7-reader-h26",
+            "g7-great-lakes-water"
           ],
           "id": "geo7-b14-sgk-3",
           "headingLabel": "3. Sông, hồ"
         },
         {
           "title": "Đới thiên nhiên",
-          "body": "Đới lạnh có đài nguyên với rêu, địa y, cây bụi; ở phía nam ấm hơn xuất hiện rừng lá kim. Đới ôn hoà có rừng hỗn hợp, lá rộng ở nơi ẩm, thảo nguyên trong nội địa và hoang mạc ở những vùng ít mưa.",
-          "summary": "Thảm thực vật thay đổi theo nhiệt và ẩm.",
+          "body": "Theo cách khái quát của SGK, hai đới thiên nhiên chính là đới lạnh và đới ôn hoà. Ở miền rất lạnh, băng tuyết hạn chế sinh vật; ở phần đài nguyên có mùa sinh trưởng ngắn, thực vật thấp như rêu, địa y, cỏ và cây bụi thích nghi tốt hơn cây gỗ cao. Không đặt đài nguyên và rừng lá kim vào cùng một kiểu thảm thực vật.\n\nSang phần phía bắc của đới ôn hoà là các dải rừng lá kim; nơi ấm và đủ ẩm hơn có rừng hỗn hợp, rừng lá rộng. Trong nội địa, đồng cỏ thảo nguyên gắn với điều kiện ít ẩm hơn vùng rừng; một số bồn địa, cao nguyên khô ở miền núi phía tây có hoang mạc và bán hoang mạc. Đây là quan hệ nhiệt–ẩm–sinh vật ở mức khái quát: đất, địa hình, lịch sử sử dụng đất cũng ảnh hưởng cảnh quan thực tế, nên không xác định loài cây chỉ từ một con số lượng mưa.",
+          "summary": "Đới lạnh: băng tuyết và đài nguyên có cây thấp, mùa sinh trưởng ngắn. Phía bắc đới ôn hoà có rừng lá kim; nơi ấm ẩm hơn có rừng hỗn hợp/lá rộng; nội địa có thảo nguyên, vùng khô phía tây có hoang mạc/bán hoang mạc. Xét nhiệt, ẩm, đất và sử dụng đất cùng nhau.",
           "sourceIds": [
             "g7-reader-h26",
             "g7-biome",
+            "g7-nasa-coniferous",
+            "g7-nasa-tundra",
             "g7-america-grass"
           ],
           "id": "geo7-b14-sgk-4",
@@ -1593,15 +1655,17 @@
         }
       ],
       "takeaways": [
-        "Địa hình có ba miền kéo dài chủ yếu theo bắc – nam.",
-        "Khí hậu phân hoá theo vĩ độ, biển và núi.",
-        "Nhiều sông, hồ lớn; sinh vật thay đổi theo nhiệt và ẩm."
+        "Đọc địa hình từ tây sang đông, nhưng không coi mọi nơi trong một miền giống nhau.",
+        "Khí hậu phân hoá theo vĩ độ, biển, núi và độ cao; phía nam có cả phần nhiệt đới.",
+        "Đài nguyên khác rừng lá kim; sông hồ phải được đánh giá cả lượng nước và chất lượng nước."
       ],
       "application": {
         "title": "Giải thích khác biệt hai sườn",
-        "text": "Một sườn núi Coóc-đi-e đón gió ẩm còn sườn kia khuất gió. Em dự đoán lượng mưa và thảm thực vật có thể khác nhau thế nào?",
+        "text": "Giả sử hai điểm cùng vĩ độ, cùng độ cao, ở hai sườn một dãy núi; gió đủ ẩm thổi từ tây sang đông. Dự đoán bên nào thuận cho mây mưa hình thành và giải thích bằng sự nâng lên của không khí. Nêu thêm loại dữ liệu cần có trước khi kết luận kiểu rừng thật tại mỗi điểm.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-wmo-orography",
+          "g7-biome"
         ]
       },
       "textbookAlignment": {
@@ -1609,46 +1673,47 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 142–144. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-14",
+        "note": "U15 đã đọc trực tiếp ảnh trang 142–144 SGK học sinh điện tử h26. Giữ ID, mục chính, thứ tự và số nhánh; Bài 15 phục hồi tên đầy đủ bốn nhánh tài nguyên. Lời giải thích do GEOEASY biên soạn, nguồn bổ sung kiểm chứng nội dung tách với nguồn đề mục; chưa thay giáo viên duyệt bản in của lớp."
       }
     },
     {
       "lessonId": "geo7-b15",
-      "overview": "Dân cư Bắc Mỹ đa dạng về nguồn gốc, đô thị hoá cao; sử dụng hợp lí tài nguyên góp phần duy trì sản xuất và chất lượng môi trường.",
+      "overview": "Tìm hiểu lịch sử dân cư, đô thị và trung tâm kinh tế Bắc Mỹ; đánh giá việc sử dụng đất, nước, rừng, khoáng sản bằng bằng chứng và điều kiện cụ thể.",
       "objectives": [
-        "Di cư và đô thị hoá tạo đặc điểm xã hội nào?",
-        "Bản đồ kinh tế cho biết gì về một trung tâm?",
-        "Các tài nguyên được khai thác bền vững bằng cách nào?"
+        "Phân biệt cư dân bản địa, nhập cư và cưỡng bức di chuyển trong lịch sử.",
+        "Đọc tỉ lệ dân đô thị theo năm, phạm vi; xác định trung tâm kinh tế bằng chú giải bản đồ.",
+        "Giải thích biện pháp sử dụng bền vững bốn nhóm tài nguyên và giới hạn của một bảng số liệu."
       ],
       "topics": [
         {
           "title": "Đặc điểm dân cư, xã hội",
-          "body": "Lịch sử di cư và sự phát triển kinh tế góp phần tạo nên xã hội Bắc Mỹ đa dạng.",
-          "summary": "Đọc đặc điểm dân cư gắn với di cư và đô thị hoá.",
+          "body": "Dân cư Bắc Mỹ có lịch sử lâu dài và nhiều nguồn gốc. Khi đọc lược đồ di cư, xem mũi tên chỉ từ đâu đến đâu, giai đoạn nào và hoàn cảnh di chuyển; không coi các mũi tên là mọi người đều tự nguyện đi theo một hành trình giống nhau.",
+          "summary": "Đọc dân cư qua lịch sử bản địa, các dòng di chuyển và quá trình đô thị hoá; phân biệt thời kì và hoàn cảnh.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-pop",
-            "g7-urban"
+            "g7-voyages",
+            "g7-unesco-culture"
           ],
           "subtopics": [
             {
               "title": "a) Vấn đề nhập cư và chủng tộc",
-              "body": "Bên cạnh cộng đồng bản địa, Bắc Mỹ có cư dân với nhiều nguồn gốc như châu Âu, châu Phi, châu Á. Các dòng nhập cư qua nhiều thời kì làm tăng dân số, bổ sung lao động và hình thành đời sống văn hoá đa dạng.",
-              "summary": "Di cư tạo nên sự đa dạng về nguồn gốc và văn hoá.",
+              "body": "Các cộng đồng bản địa đã sinh sống ở Bắc Mỹ từ rất lâu trước năm 1492 và có lịch sử, ngôn ngữ, văn hoá riêng. Từ cuối thế kỉ XV, người châu Âu di cư sang ngày càng nhiều; nhiều người châu Phi bị bắt và đưa sang làm nô lệ. Đây là cưỡng bức di chuyển, không thể gộp thành nhập cư tự nguyện. Sau Chiến tranh thế giới thứ hai có thêm nhiều dòng nhập cư, trong đó có từ châu Á.\n\nTiếp xúc và chung sống làm đời sống văn hoá đa dạng hơn nhưng cũng gắn với mất đất, bóc lột và phân biệt đối xử trong lịch sử. Tên đề mục dùng từ “chủng tộc” theo SGK; khi học, không dùng nguồn gốc hay màu da để suy ra năng lực, tính cách hoặc xếp hạng con người. Cần tôn trọng cách các cộng đồng tự gọi mình và sự đa dạng trong từng cộng đồng.",
+              "summary": "Bản địa có trước 1492; về sau có người gốc Âu, Phi, Á và nhiều nguồn khác. Người Phi bị bắt làm nô lệ là cưỡng bức di chuyển, khác nhập cư tự nguyện. Đa dạng văn hoá đi cùng lịch sử bất bình đẳng; không suy năng lực hay tính cách từ nguồn gốc/màu da.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-voyages",
-                "g7-pop"
+                "g7-columbus",
+                "g7-unesco-culture"
               ]
             },
             {
               "title": "b) Vấn đề đô thị hoá",
-              "body": "Phần lớn dân cư sống trong các đô thị. Nhiều thành phố lớn và dải đô thị tập trung gần các trung tâm công nghiệp, dịch vụ, giao thông; sự mở rộng đô thị đòi hỏi quản lí nhà ở, hạ tầng và môi trường.",
-              "summary": "Đô thị hoá cao, hình thành nhiều đô thị và dải đô thị lớn.",
+              "body": "Công nghiệp, dịch vụ và mạng giao thông thúc đẩy tập trung dân cư và mở rộng đô thị. Bảng SGK ghi tỉ lệ dân đô thị Bắc Mỹ là 82,6% năm 2020: đó là số liệu của năm và phạm vi trong sách, không phải tỉ lệ hiện tại hoặc tỉ lệ của từng nước. Các đô thị lớn tập trung rõ quanh phía nam Ngũ Hồ và ven Đại Tây Dương, ngoài ra có các trung tâm lớn ven Thái Bình Dương.\n\nTỉ lệ dân đô thị = số dân đô thị ÷ tổng dân số × 100%. Hai địa bàn có thể cùng tỉ lệ nhưng khác số dân đô thị vì tổng dân số khác nhau. Một tỉ lệ ở một năm cũng không cho biết tốc độ đô thị hoá: cần các mốc thời gian có cùng phạm vi và cách xác định đô thị. Khi tìm số dân thành phố, phân biệt ranh giới hành chính với vùng đô thị; không trộn số liệu hai cách tính. Nhà ở, giao thông, nước thải và không gian xanh cần được quản lí cùng sự mở rộng đô thị.",
+              "summary": "SGK: Bắc Mỹ có 82,6% dân đô thị năm 2020, theo phạm vi của sách; không phải số hiện tại hay của từng nước. Tỉ lệ = dân đô thị/tổng dân × 100%; cùng tỉ lệ chưa chắc cùng số dân đô thị. Muốn tính tốc độ cần nhiều mốc cùng định nghĩa, ranh giới; chú ý nhà ở, giao thông, môi trường.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-urban"
+                "g7-urban-definitions"
               ]
             }
           ],
@@ -1657,8 +1722,8 @@
         },
         {
           "title": "Các trung tâm kinh tế quan trọng",
-          "body": "Nhiều trung tâm như Niu Oóc, Lốt An-giơ-lét và Tô-rôn-tô kết hợp công nghiệp với dịch vụ, giao thông và thị trường. Đọc bản đồ kinh tế giúp em nhận biết vị trí trung tâm và các ngành nổi bật qua kí hiệu, thay vì chỉ học thuộc tên thành phố.",
-          "summary": "Các trung tâm có cơ cấu ngành đa dạng và liên kết với nhau.",
+          "body": "Dùng bản đồ các trung tâm kinh tế trong SGK với mốc năm 2020. Trước hết tìm vị trí một trung tâm, sau đó đối chiếu từng kí hiệu ngành trong vòng tròn với chú giải. Có thể bắt đầu bằng Niu Oóc ở phía Đại Tây Dương, Lốt An-giơ-lét ở phía Thái Bình Dương hoặc Tô-rôn-tô gần Ngũ Hồ, rồi nhận xét cơ cấu ngành được thể hiện.\n\nMột vòng tròn có nhiều kí hiệu cho biết bản đồ thể hiện nhiều ngành tại trung tâm đó; không tự suy ra GDP, số lao động hay thứ hạng từ số kí hiệu. Các trung tâm liên hệ với vùng nguyên liệu, thị trường, giao thông và các trung tâm khác. Bản đồ năm 2020 là tư liệu của thời điểm ấy, không phải danh sách ngành đang đứng đầu hiện nay.",
+          "summary": "Đọc bản đồ SGK năm 2020: vị trí trung tâm → chú giải → kí hiệu ngành. Niu Oóc phía Đại Tây Dương, Lốt An-giơ-lét phía Thái Bình Dương, Tô-rôn-tô gần Ngũ Hồ. Nhiều kí hiệu không tự cho biết GDP, lao động hoặc thứ hạng hiện tại.",
           "sourceIds": [
             "g7-reader-h26"
           ],
@@ -1667,44 +1732,50 @@
         },
         {
           "title": "Phương thức con người khai thác tự nhiên bền vững ở Bắc Mỹ",
-          "body": "Khai thác bền vững là sử dụng hiệu quả tài nguyên đồng thời giữ khả năng phục hồi và chất lượng môi trường.",
-          "summary": "Đất, nước, rừng và khoáng sản cần những cách quản lí phù hợp.",
+          "body": "Sử dụng tự nhiên bền vững cần xét sản xuất, sinh kế, chất lượng môi trường và khả năng duy trì tài nguyên lâu dài. Biện pháp phù hợp với đất chưa đủ thay cho quản lí nước, rừng và khoáng sản. Khi đánh giá một hoạt động, nêu sức ép, biện pháp, kết quả đo được và điều còn thiếu; không chỉ dựa vào sản lượng một vụ hoặc nhãn “công nghệ cao”.",
+          "summary": "Xét hiệu quả kinh tế, sinh kế, môi trường và duy trì tài nguyên; mỗi nhóm đất/nước/rừng/khoáng sản cần biện pháp riêng và theo dõi kết quả.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-america-grass"
+            "g7-soil-health",
+            "g7-great-lakes-water",
+            "g7-forest-management",
+            "g7-materials-lifecycle"
           ],
           "subtopics": [
             {
-              "title": "Tài nguyên đất",
-              "body": "Áp dụng khoa học – công nghệ, luân canh và biện pháp chống xói mòn giúp duy trì độ phì. Giảm sử dụng hoá chất thiếu kiểm soát góp phần hạn chế ô nhiễm đất.",
-              "summary": "Giữ độ phì, giảm xói mòn và ô nhiễm đất.",
+              "title": "Phương thức khai thác bền vững tài nguyên đất",
+              "body": "Canh tác lâu dài với đất trống, xáo trộn nhiều hoặc sử dụng hoá chất thiếu kiểm soát có thể làm đất xói mòn, suy giảm chất lượng. Giữ cây hoặc tàn dư che phủ, luân canh và giảm xáo trộn khi phù hợp giúp bảo vệ cấu trúc đất, giữ nước và duy trì sinh vật đất. Theo dõi độ phì, lượng đất mất và nhu cầu nước qua thời gian để điều chỉnh. Kết quả còn phụ thuộc đất, cây trồng, thời tiết và cách thực hiện; không bảo đảm mọi nông trại tăng lợi nhuận chỉ vì dùng một biện pháp.",
+              "summary": "Che phủ, luân canh, giảm xáo trộn phù hợp; dùng phân/thuốc đúng nhu cầu và kiểm soát tác động. Theo dõi đất, nước qua thời gian; lợi ích và chi phí phụ thuộc điều kiện, chưa thể bảo đảm lợi nhuận.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-america-grass"
+                "g7-soil-health"
               ]
             },
             {
-              "title": "Tài nguyên nước",
-              "body": "Xử lí nước thải, bảo vệ lưu vực và kết hợp các mục đích cấp nước, giao thông, thuỷ điện giúp nâng hiệu quả sử dụng sông hồ.",
-              "summary": "Khai thác tổng hợp và bảo vệ chất lượng nước.",
+              "title": "Phương thức khai thác bền vững tài nguyên nước",
+              "body": "Xử lí nước thải, hạn chế chất ô nhiễm từ dòng chảy nông nghiệp, bảo vệ lưu vực và dùng nước tiết kiệm giúp duy trì nguồn nước. Ngũ Hồ cho thấy quản lí chất lượng nước vẫn cần theo dõi dù quy mô nguồn nước lớn. Khai thác tổng hợp phải cân đối cấp nước, giao thông, thuỷ điện và hệ sinh thái; không đồng nghĩa càng xây nhiều công trình càng bền vững hoặc mọi sông hồ đã sạch.",
+              "summary": "Xử lí nước thải, kiểm soát dòng chảy mang chất ô nhiễm, bảo vệ lưu vực và tiết kiệm nước. Cân đối các mục đích cùng hệ sinh thái; không mặc định nhiều nước là sạch hoặc mọi công trình đều bền vững.",
               "sourceIds": [
-                "g7-reader-h26"
+                "g7-reader-h26",
+                "g7-great-lakes-water"
               ]
             },
             {
-              "title": "Tài nguyên rừng",
-              "body": "Khai thác có chọn lọc, trồng và tái sinh rừng, phòng cháy và bảo tồn sinh cảnh giúp duy trì nguồn lợi rừng.",
-              "summary": "Khai thác đi cùng phục hồi và bảo tồn rừng.",
+              "title": "Phương thức khai thác bền vững tài nguyên rừng",
+              "body": "Khai thác gỗ cần gắn với khả năng phục hồi, giữ sinh cảnh và bảo vệ đất, nước. Các cách quản lí được học gồm khai thác có chọn lọc nơi phù hợp, tái sinh tự nhiên hoặc trồng lại, bảo tồn ở vườn quốc gia và quản lí nguy cơ cháy rừng. Cây trồng lại phải phù hợp điều kiện sinh thái; trồng cây chưa tự khôi phục ngay rừng già và toàn bộ đa dạng sinh học. Theo dõi sức khoẻ rừng và khả năng tái sinh để điều chỉnh phương thức khai thác.",
+              "summary": "Khai thác phù hợp với phục hồi; tái sinh/trồng lại, bảo tồn sinh cảnh, quản lí cháy và bảo vệ đất–nước. Trồng lại chưa đồng nghĩa đã phục hồi ngay rừng già và đa dạng sinh học.",
               "sourceIds": [
-                "g7-reader-h26"
+                "g7-reader-h26",
+                "g7-forest-management"
               ]
             },
             {
-              "title": "Tài nguyên khoáng sản",
-              "body": "Tiết kiệm nguyên liệu, tái chế, sử dụng vật liệu thay thế và phát triển năng lượng tái tạo giúp giảm sức ép khai thác tài nguyên hữu hạn.",
-              "summary": "Sử dụng tiết kiệm, hiệu quả và giảm phụ thuộc tài nguyên hữu hạn.",
+              "title": "Phương thức khai thác bền vững tài nguyên khoáng sản",
+              "body": "Khoáng sản là tài nguyên hữu hạn; khai thác và chế biến có thể tạo chất thải, tác động đất, nước và sinh cảnh. Sử dụng vật liệu hiệu quả, kéo dài thời gian dùng sản phẩm, tái sử dụng và tái chế giúp giảm nhu cầu nguyên liệu mới. Vật liệu thay thế và năng lượng tái tạo cần được đánh giá cả vòng đời: bản thân thiết bị vẫn cần nguyên liệu, năng lượng và xử lí sau sử dụng. Vì thế, giảm sức ép khai thác không có nghĩa mọi tác động môi trường bằng không.",
+              "summary": "Tiết kiệm, dùng lâu, tái sử dụng/tái chế, cân nhắc vật liệu thay thế và năng lượng tái tạo. Xét tác động cả vòng đời; tài nguyên hữu hạn và giải pháp mới vẫn cần nguyên liệu, không phải tác động bằng không.",
               "sourceIds": [
-                "g7-reader-h26"
+                "g7-reader-h26",
+                "g7-materials-lifecycle"
               ]
             }
           ],
@@ -1713,15 +1784,17 @@
         }
       ],
       "takeaways": [
-        "Bắc Mỹ có dân cư đa dạng nguồn gốc và mức đô thị hoá cao.",
-        "Trung tâm kinh tế kết hợp nhiều ngành và chức năng.",
-        "Sử dụng tài nguyên phải đi cùng bảo vệ và phục hồi."
+        "Lịch sử dân cư gồm bản địa, nhập cư và cưỡng bức di chuyển; không đánh đồng trải nghiệm của các cộng đồng.",
+        "Số liệu đô thị và bản đồ kinh tế SGK dùng mốc 2020; đọc đúng phạm vi, định nghĩa và chú giải.",
+        "Bền vững cần bằng chứng về đất, nước, rừng, khoáng sản, cùng chi phí và sinh kế qua thời gian."
       ],
       "application": {
         "title": "Đánh giá một nông trại",
-        "text": "Một nông trại tăng sản lượng nhưng đất bị xói mòn và nguồn nước ô nhiễm. Vì sao chưa thể coi cách sản xuất đó là bền vững?",
+        "text": "Dùng cụm đúng–sai về hai lô đất trong phần ôn tập: so sánh lượng đất bị cuốn trôi và nước tưới, nêu điều kiện đã giữ giống nhau. Sau đó ghi thêm dữ liệu cần có về năng suất, chi phí, doanh thu và chất lượng nước trước khi kết luận hiệu quả kinh tế và tính bền vững lâu dài.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-soil-health",
+          "g7-great-lakes-water"
         ]
       },
       "textbookAlignment": {
@@ -1729,8 +1802,8 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 145–148. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-14",
+        "note": "U15 đã đọc trực tiếp ảnh trang 145–148 SGK học sinh điện tử h26. Giữ ID, mục chính, thứ tự và số nhánh; Bài 15 phục hồi tên đầy đủ bốn nhánh tài nguyên. Lời giải thích do GEOEASY biên soạn, nguồn bổ sung kiểm chứng nội dung tách với nguồn đề mục; chưa thay giáo viên duyệt bản in của lớp."
       }
     },
     {
@@ -3072,9 +3145,9 @@
         }
       ],
       "answer": "D",
-      "explanation": "Chuyến đi này vượt Đại Tây Dương, không phải Thái Bình Dương.",
+      "explanation": "Đáp án D. Từ Tây Ban Nha, đoàn thuyền năm 1492 đi về phía tây qua Đại Tây Dương tới các đảo vùng Ca-ri-bê, dù mục đích ban đầu là tìm đường sang châu Á. Chuyến đi ấy không vượt Thái Bình Dương và không có nghĩa châu Mỹ trước đó chưa có cư dân.",
       "sourceIds": [
-        "g7-sgk",
+        "g7-reader-h26",
         "g7-columbus",
         "g7-voyages"
       ]
@@ -3104,11 +3177,11 @@
         }
       ],
       "answer": "A",
-      "explanation": "Cư dân bản địa đã có lịch sử lâu dài trước khi người châu Âu đến.",
+      "explanation": "Đáp án A. Người Taíno ở Ca-ri-bê là một ví dụ về cộng đồng bản địa có xã hội và hoạt động sản xuất trước khi Cô-lôm-bô đến. Mốc 1492 thuộc lịch sử tiếp xúc xuyên Đại Tây Dương, không phải mốc châu lục hay văn hoá bản địa mới hình thành. Dấu tích Bắc Âu ở L’Anse aux Meadows còn có trước mốc này.",
       "sourceIds": [
-        "g7-sgk",
+        "g7-reader-h26",
         "g7-columbus",
-        "g7-voyages"
+        "g7-norse-site"
       ]
     },
     {
@@ -3136,12 +3209,11 @@
         }
       ],
       "answer": "B",
-      "explanation": "Bắc Mĩ có miền núi cao phía tây, đồng bằng trung tâm và các miền địa hình phía đông.",
+      "explanation": "Đáp án B. Đọc từ tây sang đông: miền Coóc-đi-e, miền đồng bằng ở giữa, rồi sơn nguyên La-bra-đô và A-pa-lát phía đông. Đồng bằng Lớn ở phía đông Rốc-ki là một phần của miền giữa. An-đét thuộc Nam Mỹ; Xa-ha-ra ở châu Phi và Hi-ma-lay-a ở châu Á nên không ghép vào trật tự Bắc Mỹ.",
       "sourceIds": [
-        "g7-sgk",
+        "g7-reader-h26",
         "g7-northamerica",
-        "g7-plains",
-        "g7-biome"
+        "g7-plains"
       ]
     },
     {
@@ -3169,12 +3241,10 @@
         }
       ],
       "answer": "C",
-      "explanation": "Không khí mang ẩm và địa hình tạo khác biệt lượng mưa giữa các sườn.",
+      "explanation": "Đáp án C. Nếu luồng khí đủ ẩm gặp núi và bị nâng lên, nó lạnh đi, có thể tạo mây mưa ở sườn đón gió; phía khuất gió thường ít mưa hơn trong điều kiện ấy. Muốn chỉ rõ sườn nào phải biết hướng gió; không mặc định mọi sườn tây đều ẩm hay chỉ địa hình quyết định toàn bộ khí hậu.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-northamerica",
-        "g7-plains",
-        "g7-biome"
+        "g7-reader-h26",
+        "g7-wmo-orography"
       ]
     },
     {
@@ -3202,12 +3272,11 @@
         }
       ],
       "answer": "D",
-      "explanation": "Dân cư Bắc Mĩ hình thành từ nhiều cộng đồng và quá trình lịch sử.",
+      "explanation": "Đáp án D. Bắc Mỹ đã có nhiều cộng đồng bản địa trước 1492; các thời kì sau có thêm người di cư từ châu Âu, châu Á và nhiều nơi khác. Trong lịch sử, nhiều người châu Phi bị bắt đưa sang làm nô lệ, là cưỡng bức di chuyển, khác nhập cư tự nguyện. Nguồn gốc đa dạng không có nghĩa mọi người có cùng trải nghiệm hoặc đặc điểm.",
       "sourceIds": [
-        "g7-sgk",
+        "g7-reader-h26",
         "g7-voyages",
-        "g7-urban",
-        "g7-america-grass"
+        "g7-unesco-culture"
       ]
     },
     {
@@ -3235,12 +3304,11 @@
         }
       ],
       "answer": "A",
-      "explanation": "Bền vững cần xét tác động tài nguyên và hệ sinh thái cùng kết quả kinh tế.",
+      "explanation": "Đáp án A. Sản lượng một vụ chưa cho biết đất có duy trì độ phì, xói mòn có giảm, nước có được dùng phù hợp hoặc có ô nhiễm hay không. Cần theo dõi đất và nước cùng năng suất, chi phí, doanh thu và điều kiện sinh kế qua thời gian; một chỉ tiêu thuận lợi chưa chứng minh toàn bộ tính bền vững.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-voyages",
-        "g7-urban",
-        "g7-america-grass"
+        "g7-reader-h26",
+        "g7-soil-health",
+        "g7-great-lakes-water"
       ]
     },
     {
@@ -3891,29 +3959,31 @@
           "id": "a",
           "text": "Lô A bị cuốn trôi đất ít hơn B trong mô hình.",
           "answer": true,
-          "explanation": "2 tấn nhỏ hơn 8 tấn."
+          "explanation": "Đúng. A mất 2 tấn và B mất 8 tấn trong cùng thời gian, với diện tích, loại đất, độ dốc và mưa đã giữ giống nhau. A ít hơn 6 tấn, tức 75% so với mức mất đất ở B; đây là kết quả mô hình, không phải mức giảm bảo đảm ở mọi nông trại."
         },
         {
           "id": "b",
           "text": "Nước tưới ở A nhiều hơn B 200 m³.",
           "answer": false,
-          "explanation": "A ít hơn B 1 000 − 800 = 200 m³."
+          "explanation": "Sai. A dùng 800 m³, B dùng 1 000 m³ nên A ít hơn B 200 m³, tương đương 20% so với B. Không đảo chiều so sánh; đây là nước tưới đã ghi, chưa phải toàn bộ nước của hệ sinh thái."
         },
         {
           "id": "c",
           "text": "Theo hai chỉ tiêu đã cho, A giữ đất và sử dụng nước thuận lợi hơn B.",
           "answer": true,
-          "explanation": "A mất đất ít hơn và dùng ít nước tưới hơn trong các điều kiện đã nêu."
+          "explanation": "Đúng theo hai chỉ tiêu đã cho: A mất ít đất hơn và dùng ít nước tưới hơn trong cùng điều kiện mô hình. Chưa có chất lượng nước, năng suất hoặc dữ liệu nhiều vụ để đánh giá mọi mặt bền vững."
         },
         {
           "id": "d",
           "text": "Chỉ bảng này đã chứng minh A có lợi nhuận cao hơn B.",
           "answer": false,
-          "explanation": "Thiếu chi phí và doanh thu nên không kết luận lợi nhuận."
+          "explanation": "Sai. Lợi nhuận cần doanh thu và chi phí; bảng chỉ có đất mất và nước tưới. Cũng cần theo dõi thêm thời gian và điều kiện thực tế trước khi khái quát hiệu quả lâu dài."
         }
       ],
       "sourceIds": [
-        "g7-america-grass"
+        "g7-reader-h26",
+        "g7-soil-health",
+        "g7-great-lakes-water"
       ]
     },
     {

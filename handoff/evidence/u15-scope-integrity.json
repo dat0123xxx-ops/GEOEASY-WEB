@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "sourceCompared": "f395c9d2ca95a63c6c7a239231e66d854628751b",
+  "changedLessons": [
+    "geo7-b13",
+    "geo7-b14",
+    "geo7-b15"
+  ],
+  "outline": "top-level IDs/titles/order and branch counts unchanged; four lesson15 resource headings restored to full textbook names",
+  "changedQuestions": [
+    "g7-mcq-023",
+    "g7-mcq-024",
+    "g7-mcq-025",
+    "g7-mcq-026",
+    "g7-mcq-027",
+    "g7-mcq-028"
+  ],
+  "changedCaseExplanations": [
+    "g7-case-05"
+  ],
+  "casePassagesTablesStatementsAnswersAssociations": "unchanged; other55 cases identical",
+  "examScopes": "unchanged",
+  "newSourceIds": [
+    "g7-forest-management",
+    "g7-great-lakes-water",
+    "g7-materials-lifecycle",
+    "g7-nasa-coniferous",
+    "g7-nasa-tundra",
+    "g7-norse-site",
+    "g7-soil-health"
+  ],
+  "newVisualExercises": [
+    "geo7-b13",
+    "geo7-b14",
+    "geo7-b15"
+  ],
+  "existing48VisualSpecs": "unchanged",
+  "questionOptionsAndCorrectAnswers": "unchanged",
+  "approvalBaseline": "unchanged; three revised lessons now in_review",
+  "U12InterfaceAndStorageSchemas": "unchanged",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 51,
+    "provisionalLessons": 166,
+    "inReviewLessons": 30
+  },
+  "protectedPaths": [
+    "src/content/grades/grade6.json",
+    "src/content/grades/grade8.json",
+    "src/content/grades/grade9.json",
+    "src/content/grades/grade10.json",
+    "src/content/grades/grade11.json",
+    "src/content/grades/grade12.json",
+    "src/content/grade6VisualLearning.ts",
+    "src/content/grade7EuropeLearning.ts",
+    "src/content/grade7AsiaLearning.ts",
+    "src/content/grade7AsiaRegionsLearning.ts",
+    "src/content/grade7AfricaLearning.ts",
+    "src/content/grade7AfricaPracticeLearning.ts",
+    "src/content/lessonApprovalBaseline.json",
+    "src/content/curriculumData.ts",
+    "src/content/contentIndex.json",
+    "src/content/earthSystems.ts",
+    "src/content/atmosphere.ts",
+    "src/features",
+    "src/components",
+    "src/types",
+    "src/utils",
+    "src/styles",
+    "src/index.css",
+    "src/App.tsx",
+    "src/main.tsx",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}
