@@ -1,6 +1,12 @@
 # GEOEASY U13 — Châu Phi: tự nhiên và dân cư, lớp 7 Bài 9–10
 
-Ngày 14/11/2026, Asia/Saigon. Nhánh `codex/u13-grade7-africa-01`, tiếp nối U12 ở Site v21, nguồn `9fef17828297d6784800d483a489d43c811e6476` và commit hồ sơ `e3db2c3`. Đã hoàn thiện mã và kiểm tra; chờ Sites xác nhận trước khi ghi số phiên bản phát hành.
+Ngày 14/11/2026, Asia/Saigon. Nhánh `codex/u13-grade7-africa-01`, tiếp nối U12 ở Site v21, nguồn `9fef17828297d6784800d483a489d43c811e6476` và commit hồ sơ `e3db2c3`. Đã phát hành U13 thành Site phiên bản 22, nguồn `854fb7fd270d74f435f905649b79552d13d37b54`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af7d08239708191ad2b1f74fffbee43`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_597b1d3fbf308191a328016012173744`. Đã đọc lại saved version: số 22 và SHA nguồn `854fb7fd270d74f435f905649b79552d13d37b54` khớp. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu.
+
+Đã xác nhận main v21 là tổ tiên và remote HEAD sau đồng bộ khớp SHA nguồn; checkout sạch trước phát hành. Archive từ cùng bản dựng có raw SHA-256 `873035aae2cd10494fb2ac6034fd70956e7647b40751c8e96e679501b7a1db22`, hash Sites `sha256:bcbe003b0a6df3e510ca9f87bce3c552d5959753bd8f51017fae210639a47b3d`. Helper plugin không có trên máy; Git dùng cùng credential Sites qua stdin ẩn/bộ nhớ, kiểm tra SHA trước/sau và đóng gói đúng manifest/static. Không lưu credential vào source hoặc hồ sơ. Commit hồ sơ sau phát hành chỉ có tài liệu, không thay SHA nguồn ứng dụng. Triển khai thành công không thay nghiệm thu trình duyệt hoặc giáo viên duyệt.
 
 ## Nội dung
 

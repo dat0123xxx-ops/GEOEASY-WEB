@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U13",
-  "releaseLane": "U01–U12 đã có trong Site v21, nguồn 9fef17828297d6784800d483a489d43c811e6476; U12 hoàn tất ngày14/11/2026, còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U14",
+  "releaseLane": "U01–U13 đã có trong Site v22, nguồn 854fb7fd270d74f435f905649b79552d13d37b54; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -176,8 +176,11 @@
         "geo7-b09",
         "geo7-b10"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v22: lớp 7 Bài 9–10, 4 câu, 1 cụm dùng chung Bài9/11; thêm 2 bài luyện và 8 nguồn, đọc ảnh SGK127–134. Typecheck, 167 kiểm thử, build, 4 trạng thái bài và 5 thẻ ôn tập tĩnh đạt. Giữ cấu trúc/ID, bảng/đáp án/liên kết, baseline,U12 và Atlat châu Phi. Tổng 46 bài có minh họa, 171 provisional/25 in_review; còn nghiệm thu trình duyệt và giáo viên duyệt.",
+      "status": "published_pending_browser_and_academic_review",
+      "siteVersion": 22,
+      "sourceCommit": "854fb7fd270d74f435f905649b79552d13d37b54",
+      "publishedDate": "2026-11-14"
     },
     {
       "id": "U14",
@@ -909,9 +912,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 21,
-    "sourceCommit": "9fef17828297d6784800d483a489d43c811e6476",
-    "deploymentId": "appgdep_6af7c0cd9a7c8191b3da3767fa58ec12",
+    "siteVersion": 22,
+    "sourceCommit": "854fb7fd270d74f435f905649b79552d13d37b54",
+    "deploymentId": "appgdep_6af7d08239708191ad2b1f74fffbee43",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }

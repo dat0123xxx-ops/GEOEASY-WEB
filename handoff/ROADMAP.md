@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày 14/11/2026: U12 đã phát hành thành Site v21, cải thiện giao diện dữ kiện, lựa chọn, kiểm tra, lời giải, tình huống và làm lại; giữ toàn bộ U01–U11 và nội dung hiện có. Xem `LATEST_RELEASE.json`, `U12_ACTIVITY_INTERFACE_2026-11-14.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U13, lớp 7 Bài 9–10 về tự nhiên và dân cư châu Phi. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
+Mốc mới nhất ngày 14/11/2026: U13 đã phát hành thành Site v22, hoàn thiện lớp 7 Bài 9–10 về châu Phi và hai bài luyện dữ kiện; giữ U01–U12. Xem `LATEST_RELEASE.json`, `U13_GRADE7_AFRICA_2026-11-14.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U14, lớp 7 Bài 11–12: khai thác thiên nhiên châu Phi và thực hành Nam Phi. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

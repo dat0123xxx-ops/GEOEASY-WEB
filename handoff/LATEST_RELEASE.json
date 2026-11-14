@@ -1,17 +1,18 @@
 {
   "date": "2026-11-14",
   "timezone": "Asia/Saigon",
-  "update": "U12",
-  "siteVersion": 21,
+  "update": "U13",
+  "siteVersion": 22,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5a23c375ef4881918aac43a0bbd30617",
-  "deploymentId": "appgdep_6af7c0cd9a7c8191b3da3767fa58ec12",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_597b1d3fbf308191a328016012173744",
+  "deploymentId": "appgdep_6af7d08239708191ad2b1f74fffbee43",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "9fef17828297d6784800d483a489d43c811e6476",
-  "archiveSha256": "363a989f78a82bb56dd877fe1cd5384052c2615574dca8e6b24b2eb59dfa3714",
-  "siteArchiveContentHash": "sha256:203e344f4b45be738fa85c28d1d7e4af13d534ded4c892e91961042a5a8698bd",
+  "sourceCommit": "854fb7fd270d74f435f905649b79552d13d37b54",
+  "archiveSha256": "873035aae2cd10494fb2ac6034fd70956e7647b40751c8e96e679501b7a1db22",
+  "siteArchiveContentHash": "sha256:bcbe003b0a6df3e510ca9f87bce3c552d5959753bd8f51017fae210639a47b3d",
   "includes": [
+    "U13 grade7 lessons9/10 Africa nature/population/society and two evidence exercises",
     "U12 shared learning activity interface: evidence, choices, check/result/explanation, scenario status and reset scope",
     "U11 grade7 lessons7/8 Asia regions and economics practice, two exercises and report notebook",
     "U10 grade7 lessons5/6 Asia nature/population and two new data exercises",
@@ -29,53 +30,64 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 163,
+      "passed": 167,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 7,
+    "newContentRegressionTests": 4,
     "staticLessonRenderStates": {
-      "total": 240,
-      "detailed": 196,
-      "summaryWithVisuals": 44,
-      "feedbackProvider": "actual, portal omitted without document"
+      "total": 4,
+      "lessons": 2,
+      "modesPerLesson": 2,
+      "feedbackProvider": "actual, portal omitted without document",
+      "africaAtlasHref": "passed in both modes"
     },
-    "staticReviewCardStates": {
-      "total": 1980,
-      "mcq": 340,
-      "caseStudies": 56,
-      "statesPerCard": 5
+    "staticQuestionStates": {
+      "total": 5,
+      "mcq": 4,
+      "caseStudies": 1
     },
-    "staticLessonActivityStates": {
-      "total": 1360,
-      "activities": 340,
-      "statesPerActivity": 4
-    },
-    "paletteChecks": {
-      "passed": 68,
-      "minimumTextContrast": 4.727,
-      "scope": "named semantic color pairs and glass on plain background; no browser audit"
-    },
-    "contentAndBaseline": "unchanged",
-    "visualSpecsAndScenarioData": "unchanged",
-    "progressAndReviewSchemas": "unchanged",
-    "lessonPersistenceHandlers": "unchanged except reset-all requests heading focus",
+    "reviewedQuestions": 4,
+    "reviewedCaseStudies": 1,
+    "sharedCaseLessonIds": [
+      "geo7-b09",
+      "geo7-b11"
+    ],
+    "newVisualExercises": 2,
+    "newSourceRecords": 8,
+    "textbookPageImagesRead": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "outlineIdsTitlesOrderBranches": "unchanged",
+    "existing44VisualSpecs": "unchanged",
+    "questionOptionsAndCorrectAnswers": "unchanged",
+    "caseTablesStatementsAnswersAndAssociations": "unchanged",
+    "examScopes": "unchanged",
+    "approvalBaseline": "unchanged; two revised lessons now in_review",
+    "U12Interface": "unchanged",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "U12 changes presentation only; existing content review status unchanged"
+    "academicApproval": "Revised lessons, exercises and questions pending teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 44,
-    "provisionalLessons": 173,
-    "inReviewLessons": 23
+    "visualLessons": 46,
+    "provisionalLessons": 171,
+    "inReviewLessons": 25
   },
-  "nextDevelopmentUpdate": "U13",
-  "notes": "Release bookkeeping after the source commit is documentation only. Native radios, keyboard focus restoration and check/reset behavior implemented but not browser-tested. Static React checks do not execute events, focus, notebook input/preservation, scenario switching, storage, reduced-motion rendering, computed layout375px/desktop or screen readers. All lesson/answer/source data, approval baseline, G01, Earth Viewer/3D, dependencies, assets and hosting identity preserved."
+  "nextDevelopmentUpdate": "U14",
+  "notes": "Release bookkeeping after this source commit is documentation only. Climate categories and natural environments distinguished; desertification limited to dryland degradation. Textbook2020/2015–2020 figures are historical, not current/cumulative or every-country rates. Synthetic natural increase uses per-mille difference divided by10 to percent, excluding migration. One-year rainfall does not prove climate/forest/desertification. Shared case03 also appears under lesson11; its table/statements/answers/associations unchanged. Static React does not execute browser effects, check/reset/focus, map navigation or3D. U12 UI, baseline, route/storage schemas, G01, Earth Viewer, assets and dependencies unchanged."
 }
