@@ -2,6 +2,7 @@
 @import "./styles/theme.css";
 @import "./styles/homeLayout.css";
 @import "./styles/motion.css";
+@import "./components/learning/activityUI.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 

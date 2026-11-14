@@ -1,5 +1,6 @@
-import { useId, useState } from 'react';
-import { CheckCircle2 } from 'lucide-react';
+import { useRef, useState } from 'react';
+import { CheckCircle2, RotateCcw } from 'lucide-react';
+import { ActivityChoices, ActivityFeedback, ActivityStatus } from '../../../components/learning/ActivityUI';
 
 export function NorthArrow({ x, y, angle = 0 }: { x: number; y: number; angle?: number }) {
   return <g className="ge-map-north" aria-hidden="true">
@@ -21,28 +22,30 @@ export function MapChoiceCheck({
   explanation: string;
   buttonLabel: string;
 }) {
-  const name = useId();
+  const choices = useRef<HTMLFieldSetElement>(null);
   const [checked, setChecked] = useState(false);
   const isCorrect = value === correct;
   const answer = options.find(option => option.id === correct)?.label;
-  return <form className="ge-map-check" onSubmit={event => {
+  return <form className="ge-map-check ge-practice-question" onSubmit={event => {
     event.preventDefault();
-    if (value) setChecked(true);
+    if (options.some(option => option.id === value) && correct !== null) setChecked(true);
   }}>
-    <fieldset className="ge-coordinate-options">
-      <legend>{question}</legend>
-      {options.map(option => <label key={option.id}>
-        <input type="radio" name={name} checked={value === option.id} onChange={() => {
-          onChange(option.id);
-          setChecked(false);
-        }}/>
-        <strong>{option.label}</strong>
-      </label>)}
-    </fieldset>
-    <button className="ge-button ge-button-primary" type="submit" disabled={!value}><CheckCircle2 size={15}/>{buttonLabel}</button>
-    {checked && <div role="status" className={`ge-visual-feedback ${isCorrect ? 'is-correct' : ''}`}>
-      <strong>{isCorrect ? 'Đúng rồi!' : `Chưa khớp. Đáp án là ${answer}.`}</strong>
-      <p>{explanation}</p>
-    </div>}
+    <ActivityChoices inputRef={choices} question={question} options={options.map(option => ({ id: option.id, text: option.label }))}
+      value={value} correct={checked ? correct : undefined} onChange={next => { onChange(next); setChecked(false); }}/>
+    <div className="ge-activity-actions">
+      <ActivityStatus answered={options.some(option => option.id === value) ? 1 : 0} checked={checked}/>
+      <button className={`ge-button ${checked ? 'ge-button-quiet' : 'ge-button-primary'}`}
+        type={checked ? 'button' : 'submit'} disabled={!options.some(option => option.id === value) || correct === null}
+        onClick={checked ? event => {
+          event.preventDefault();
+          onChange(''); setChecked(false);
+          choices.current?.querySelector<HTMLInputElement>('input[type="radio"]')?.focus({ preventScroll: true });
+        } : undefined}>
+        {checked ? <RotateCcw size={15} aria-hidden="true"/> : <CheckCircle2 size={15} aria-hidden="true"/>}
+        {checked ? 'Làm lại câu này' : buttonLabel}
+      </button>
+    </div>
+    {checked && <ActivityFeedback outcome={isCorrect ? 'correct' : 'incorrect'}
+      title={isCorrect ? 'Đúng rồi!' : 'Chưa chính xác.'} answer={`Đáp án: ${answer}.`} explanation={explanation}/>}
   </form>;
 }

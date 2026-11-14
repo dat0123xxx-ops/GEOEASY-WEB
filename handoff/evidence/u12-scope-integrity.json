@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "sourceCompared": "9834f78320d2461ff17d555e796d9cda0b12ed05",
+  "changedApplicationPaths": [
+    "src/components/learning/ActivityUI.tsx",
+    "src/components/learning/activityUI.css",
+    "src/features/lessons/engine/LessonActivityBlock.tsx",
+    "src/features/lessons/visuals/EuropeStudyVisual.tsx",
+    "src/features/lessons/visuals/Grade6StudyExercise.tsx",
+    "src/features/lessons/visuals/LessonVisualLearning.tsx",
+    "src/features/lessons/visuals/MapSkillControls.tsx",
+    "src/features/lessons/visuals/VisualControls.tsx",
+    "src/features/review/QuestionCards.tsx",
+    "src/index.css",
+    "src/utils/activityPresentation.test.ts"
+  ],
+  "preserved": [
+    "all196 lesson texts/IDs/outlines/approval states",
+    "all340MCQ and56cases, answers, sources, exam scopes",
+    "all44visual specs and12Europe scenario data",
+    "approval baseline",
+    "progress and review schemas, scoring and deadlines",
+    "existing notebook state and numeric parser/tolerance",
+    "routes, logo, Light/Dark tokens, U07 motion preferences, G01, Earth Viewer and3D",
+    "dependencies, assets and hosting identity"
+  ],
+  "lessonPersistenceHandlers": "identical except reset-all requests heading focus; native radio selection uses the existing option IDs",
+  "newRegressionTests": 7,
+  "testResults": {
+    "passed": 163,
+    "failed": 0,
+    "skipped": 0
+  },
+  "staticRender": {
+    "lessonRenderStates": 240,
+    "reviewCardStates": 1980,
+    "lessonActivityStates": 1360
+  },
+  "paletteChecks": 68,
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 44,
+    "provisionalLessons": 173,
+    "inReviewLessons": 23
+  },
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
+  "limits": "Static assertions and palette math do not verify actual focus, check/reset clicks, notebook input/preservation, scenario switching, computed layout375px/desktop, reduced motion rendering, screen reader announcements, storage or map/3D operation."
+}

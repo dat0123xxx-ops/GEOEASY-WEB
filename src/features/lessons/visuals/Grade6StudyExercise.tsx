@@ -34,9 +34,11 @@ export function Grade6StudyExercise({ exercise }: { exercise: VisualExercise }) 
   const { table, evidence } = exercise;
   return <>
     <section className="ge-study-evidence" aria-labelledby={id}>
-      <h3 id={id}>Em đọc dữ kiện</h3>
+      <h3 id={id} className="ge-practice-evidence-heading"><span aria-hidden="true">01</span>Em đọc dữ kiện</h3>
       {evidence && <ul>{evidence.map(line => <li key={line}>{line}</li>)}</ul>}
-      {table && <div className="ge-visual-table ge-study-table">
+      {table && <><p id={`${id}-scroll`} className="ge-activity-table-hint">Nếu bảng rộng, cuộn ngang để đọc đủ các cột.</p>
+      <div className="ge-visual-table ge-study-table ge-activity-table-scroll" role="region" aria-label={table.title}
+        aria-describedby={`${id}-scroll`} tabIndex={0}>
         <table>
           <caption>{table.title}</caption>
           <thead><tr>{table.columns.map(column => <th scope="col" key={column}>{column}</th>)}</tr></thead>
@@ -45,10 +47,10 @@ export function Grade6StudyExercise({ exercise }: { exercise: VisualExercise }) 
             {cells.map((cell, index) => <td key={table.columns[index + 1]}>{cell}</td>)}
           </tr>)}</tbody>
         </table>
-      </div>}
-      <MapChoiceCheck question={exercise.question} options={choices} value={value} onChange={setValue}
-        correct={String(exercise.answer)} explanation={exercise.explanation} buttonLabel="Kiểm tra câu trả lời"/>
+      </div></>}
     </section>
+    <MapChoiceCheck question={exercise.question} options={choices} value={value} onChange={setValue}
+      correct={String(exercise.answer)} explanation={exercise.explanation} buttonLabel="Kiểm tra câu trả lời"/>
     {exercise.notebook && <StudyNotebook notebook={exercise.notebook}/>}
   </>;
 }

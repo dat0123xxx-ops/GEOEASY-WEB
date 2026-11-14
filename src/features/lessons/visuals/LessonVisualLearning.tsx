@@ -22,7 +22,8 @@ export function LessonVisualLearning({lesson,onNavigateTo}:{lesson:LessonDetailC
   const sources=spec.sectionIds.map(id=>lesson.sections.find(section=>section.id===id)).filter(section=>!!section);
   const hasRelatedEarthModel=!!spec.exercise&&getEarthModulesForLesson(lesson.lessonId).length>0;
   return <section id="section-visual-learning" className="ge-lesson-visual ge-frosted-card" aria-labelledby="visual-learning-title">
-    <div className="ge-visual-heading"><div><span className="ge-visual-kicker"><MousePointer2 size={14}/>QUAN SÁT ĐỂ HIỂU</span><h2 id="visual-learning-title">{spec.title}</h2></div><button type="button" className="ge-visual-reset" onClick={()=>{setReset(value=>value+1);notify('Đã đưa minh họa về trạng thái ban đầu.');}}><RotateCcw size={15}/>Làm lại</button></div>
+    <div className="ge-visual-heading"><div><span className="ge-visual-kicker"><MousePointer2 size={14}/>QUAN SÁT ĐỂ HIỂU</span><h2 id="visual-learning-title">{spec.title}</h2></div><button type="button" className="ge-visual-reset" aria-describedby={spec.exercise?.notebook?'visual-reset-scope':undefined} onClick={()=>{setReset(value=>value+1);notify('Đã đặt lại toàn bộ minh họa.');}}><RotateCcw size={15}/>Đặt lại minh họa</button></div>
+    {spec.exercise?.notebook&&<p id="visual-reset-scope" className="ge-visual-note">Đặt lại minh họa sẽ xóa lựa chọn và phiếu ghi nháp trong minh họa này.</p>}
     <p className="ge-visual-lead">{spec.lead}</p>
     {spec.syntheticLabel&&<p className="ge-visual-data-label">{spec.syntheticLabel}</p>}
     <div className="ge-visual-content" key={`${lesson.lessonId}-${reset}`}>

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "lessonRenderStates": 240,
+  "detailedLessons": 196,
+  "summaryLessonsWithVisuals": 44,
+  "reviewCardStates": 1980,
+  "mcqCards": 340,
+  "caseCards": 56,
+  "statesPerReviewCard": [
+    "empty",
+    "selected",
+    "correct",
+    "wrong",
+    "exam"
+  ],
+  "lessonActivityStates": 1360,
+  "statesPerLessonActivity": [
+    "empty",
+    "selected",
+    "correct",
+    "wrong"
+  ],
+  "checks": [
+    "authored content present",
+    "native radio grouping",
+    "grade/explanation hidden before reveal including exam",
+    "check button gated by selection",
+    "checked groups locked",
+    "source links",
+    "single short outcome live region",
+    "unique IDs and ARIA/label references",
+    "lesson outline targets",
+    "keyboard-focusable table regions",
+    "notebook labels and reset scope",
+    "scenario initial status"
+  ],
+  "scope": "Static React/HTML only. Actual feedback provider; portal omitted without document. No browser events, computed layout, focus movement, screen reader, storage restoration, map/3D navigation or scenario switching executed."
+}
