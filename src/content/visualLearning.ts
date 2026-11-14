@@ -6,6 +6,7 @@ import {GRADE_7_ASIA_REGIONS_VISUALS} from './grade7AsiaRegionsLearning';
 import {GRADE_7_AFRICA_VISUALS} from './grade7AfricaLearning';
 import {GRADE_7_AFRICA_PRACTICE_VISUALS} from './grade7AfricaPracticeLearning';
 import {GRADE_7_NORTH_AMERICA_VISUALS} from './grade7NorthAmericaLearning';
+import {GRADE_7_SOUTH_AMERICA_VISUALS} from './grade7SouthAmericaLearning';
 
 const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
   {lessonId:'geo6-b01',grade:6,kind:'coordinates',updatedAt:'2026-11-09',title:'Một điểm, hai thành phần tọa độ',lead:'Di chuyển điểm A để đọc vĩ độ và kinh độ, rồi thử đọc và đặt điểm trên lưới.',sectionIds:['geo6-b01-sgk-1','geo6-b01-sgk-2'],syntheticLabel:'Lưới minh họa với các điểm giả định',prompt:'Điểm A có tọa độ (15°N, 30°T). A nằm ở những bán cầu nào?',hint:'Vĩ độ 15°N thuộc bán cầu Nam. Kinh độ 30°T thuộc bán cầu Tây.'},
@@ -57,6 +58,7 @@ const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
   ...GRADE_7_AFRICA_VISUALS,
   ...GRADE_7_AFRICA_PRACTICE_VISUALS,
   ...GRADE_7_NORTH_AMERICA_VISUALS,
+  ...GRADE_7_SOUTH_AMERICA_VISUALS,
   {lessonId:'geo8-b05',grade:8,kind:'climate',title:'Đọc nhiệt độ và lượng mưa theo tháng',lead:'Đối chiếu đường nhiệt độ, cột lượng mưa và hai trục đơn vị. Chọn tháng để đọc giá trị.',sectionIds:['geo8-b05-sgk-1'],syntheticLabel:'Số liệu giả định để luyện đọc biểu đồ · không đại diện trạm khí hậu thực',prompt:'Tìm tháng nóng nhất, tháng lạnh nhất và tính biên độ nhiệt năm.',hint:'Đọc nhiệt độ cao nhất và thấp nhất trên đường nhiệt độ, rồi lấy giá trị cao nhất trừ giá trị thấp nhất.'},
   {lessonId:'geo9-b02',grade:9,kind:'density',title:'Cùng số dân, mật độ có thể khác',lead:'Thay đổi số dân hoặc diện tích để thấy vì sao phải đọc cả hai đại lượng.',sectionIds:['geo9-b02-sgk-1'],syntheticLabel:'Hai địa bàn A và B giả định · không phải số liệu địa phương thực',prompt:'Mật độ dân số phụ thuộc vào số dân và diện tích như thế nào?',hint:'Mật độ = số dân ÷ diện tích. Cùng số dân, diện tích nhỏ hơn thì mật độ cao hơn; mật độ không tự quyết định loại hình quần cư.'},
   {lessonId:'geo10-b02',grade:10,kind:'map_methods',title:'Một lược đồ, năm cách biểu hiện',lead:'Chuyển phương pháp và đọc chú giải để thấy mỗi cách trả lời một loại câu hỏi.',sectionIds:['geo10-b02-sgk-1','geo10-b02-sgk-2','geo10-b02-sgk-3','geo10-b02-sgk-4','geo10-b02-sgk-5'],syntheticLabel:'Lược đồ và số liệu giả định · không gắn với lãnh thổ thực',prompt:'Muốn thể hiện hướng vận chuyển hàng, em chọn phương pháp nào?',hint:'Chọn kí hiệu đường chuyển động. Đầu mũi tên chỉ hướng; độ rộng chỉ quy mô khi chú giải có quy định.'},

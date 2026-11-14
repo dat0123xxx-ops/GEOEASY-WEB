@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "sourceCompared": "0782af5ed179b286ba11ab72c8a612393a6a3623",
+  "changedLessons": [
+    "geo7-b16",
+    "geo7-b17"
+  ],
+  "outline": "top-level IDs/titles/order and branch counts unchanged; five lesson16 climate headings restored to full textbook names",
+  "changedQuestions": [
+    "g7-mcq-029",
+    "g7-mcq-030",
+    "g7-mcq-031",
+    "g7-mcq-032"
+  ],
+  "changedCaseExplanations": [
+    "g7-case-06"
+  ],
+  "casePassagesTablesStatementsAnswersAssociations": "unchanged; other55 cases identical",
+  "examScopes": "unchanged",
+  "newSourceIds": [
+    "g7-atacama-rain-shadow",
+    "g7-central-amazon",
+    "g7-forest-landscape-restoration",
+    "g7-samba-roda",
+    "g7-urban-services"
+  ],
+  "newVisualExercises": [
+    "geo7-b16",
+    "geo7-b17"
+  ],
+  "existing51VisualSpecs": "unchanged",
+  "questionOptionsAndCorrectAnswers": "unchanged",
+  "approvalBaseline": "unchanged; two revised lessons now in_review",
+  "U12InterfaceAndStorageSchemas": "unchanged",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 53,
+    "provisionalLessons": 164,
+    "inReviewLessons": 32
+  },
+  "protectedPaths": [
+    "src/content/grades/grade6.json",
+    "src/content/grades/grade8.json",
+    "src/content/grades/grade9.json",
+    "src/content/grades/grade10.json",
+    "src/content/grades/grade11.json",
+    "src/content/grades/grade12.json",
+    "src/content/grade6VisualLearning.ts",
+    "src/content/grade7EuropeLearning.ts",
+    "src/content/grade7AsiaLearning.ts",
+    "src/content/grade7AsiaRegionsLearning.ts",
+    "src/content/grade7AfricaLearning.ts",
+    "src/content/grade7AfricaPracticeLearning.ts",
+    "src/content/grade7NorthAmericaLearning.ts",
+    "src/content/lessonApprovalBaseline.json",
+    "src/content/curriculumData.ts",
+    "src/content/contentIndex.json",
+    "src/content/earthSystems.ts",
+    "src/content/atmosphere.ts",
+    "src/features",
+    "src/components",
+    "src/types",
+    "src/utils",
+    "src/styles",
+    "src/index.css",
+    "src/App.tsx",
+    "src/main.tsx",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}

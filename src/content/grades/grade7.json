@@ -495,6 +495,46 @@
       "url": "https://science.nasa.gov/kids/earth/mission-biomes/biotundra/",
       "kind": "official_standard",
       "note": "U15 đọc Vegetation, Location và Description về mùa sinh trưởng ngắn, cây thấp và vùng phía nam băng cực. Không lấy các ước lượng diện tích, biểu đồ Aklavik hoặc câu chữ sai khác về lượng mưa làm dữ kiện bài học; không nhập ảnh."
+    },
+    {
+      "id": "g7-atacama-rain-shadow",
+      "title": "Rare Snowfall in the Atacama Desert",
+      "publisher": "NASA Earth Observatory — Adam Voiland",
+      "url": "https://science.nasa.gov/earth/earth-observatory/rare-snowfall-in-the-atacama-desert-154562/",
+      "kind": "official_standard",
+      "note": "U16 đọc đoạn về An-đét tạo bóng mưa, dòng Pê-ru/Chi-lê lạnh và ngoại lệ có mưa/tuyết. Bài 19/7/2025; chỉ dùng cơ chế và giới hạn khái quát, không nhập số khí hậu, kỉ lục, hình hoặc nhận đó là thời tiết hiện tại."
+    },
+    {
+      "id": "g7-urban-services",
+      "title": "Urban Development — context",
+      "publisher": "World Bank Group",
+      "url": "https://www.worldbank.org/ext/en/topic/urban-development",
+      "kind": "official_standard",
+      "note": "U16 đọc phần Context về nhu cầu việc làm, hạ tầng và nhà ở khi dân đô thị tăng. Chỉ dùng quan hệ và giải pháp khái quát, không lấy thống kê, dự báo hay danh sách dự án hiện tại. Số khoảng80% năm2020 trong bài lấy từ SGK, không từ trang này."
+    },
+    {
+      "id": "g7-samba-roda",
+      "title": "The Samba de Roda of the Recôncavo of Bahia — collection description",
+      "publisher": "UNESCO Multimedia Archives / IPHAN, Ministério da Cultura Brazil",
+      "url": "https://www.unesco.org/archives/multimedia/document-615",
+      "kind": "official_standard",
+      "note": "U16 đọc mô tả bằng văn bản về âm nhạc/múa/thơ, truyền thống gốc Phi và ảnh hưởng Bồ Đào Nha ở Bahia. Là ví dụ mở rộng một vùng, không thay tên văn hoá SGK hoặc đại diện toàn khu vực. Không xem/nhúng/tải video, âm thanh hay hình; chỉ liên kết hồ sơ và viết lời giải thích riêng."
+    },
+    {
+      "id": "g7-central-amazon",
+      "title": "Central Amazon Conservation Complex",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/998/",
+      "kind": "official_standard",
+      "note": "U16 đọc mô tả và Brief description/criteria về sinh cảnh rừng đất cao, rừng ngập, sông hồ và đa dạng sinh học. Chỉ dùng làm ví dụ một khu bảo tồn, không gộp diện tích khu với toàn A-ma-dôn. Không nhập ảnh hoặc dịch nguyên mô tả; phần mô tả nguồn ghi CC-BY-SA IGO3.0."
+    },
+    {
+      "id": "g7-forest-landscape-restoration",
+      "title": "Forest and Landscape Restoration — Basic knowledge",
+      "publisher": "FAO Sustainable Forest Management Toolbox",
+      "url": "https://www.fao.org/sustainable-forest-management/toolbox/modules/forest-and-landscape-restoration/basic-knowledge/en/",
+      "kind": "official_standard",
+      "note": "U16 đọc mục tiêu/chức năng sinh thái, sự tham gia cộng đồng, điều kiện chọn loại/vị trí phục hồi và phân biệt phục hồi cảnh quan với chỉ tăng lớp phủ cây. Không sao chép sơ đồ, đặt ngưỡng phân loại rừng chính thức hay dùng các bảng tự đặt làm số liệu FAO."
     }
   ],
   "lessons": [
@@ -1808,62 +1848,65 @@
     },
     {
       "lessonId": "geo7-b16",
-      "overview": "Thiên nhiên Trung và Nam Mỹ phân hoá theo ba chiều: bắc – nam, đông – tây và độ cao.",
+      "overview": "Trung và Nam Mỹ có thiên nhiên khác nhau theo vĩ độ, phía đông–tây và độ cao. Đọc từng chiều cùng bản đồ để giải thích sự khác biệt giữa các nơi.",
       "objectives": [
-        "Thiên nhiên thay đổi theo vĩ độ như thế nào?",
-        "Các miền đông – giữa – tây ở Nam Mỹ khác nhau ra sao?",
-        "Vì sao trên núi cao có các đai thực vật?"
+        "Nhận biết năm đới khí hậu và cảnh quan khái quát từ gần Xích đạo ra vĩ độ cao.",
+        "So sánh phía đông–tây ở Trung Mỹ và ba miền địa hình Nam Mỹ.",
+        "Đọc các đai thực vật ở sườn đông An-đét qua Pê-ru; nêu điều kiện khi khái quát sang nơi khác."
       ],
       "topics": [
         {
           "title": "Sự phân hoá tự nhiên theo chiều bắc – nam",
-          "body": "Khu vực trải qua nhiều vĩ độ nên nhiệt độ và độ ẩm thay đổi rõ.",
-          "summary": "Nhận biết các đới thiên nhiên nối tiếp theo vĩ độ.",
+          "body": "Phạm vi của bài theo SGK gồm Trung Mỹ, các đảo và quần đảo vùng Ca-ri-bê cùng lục địa Nam Mỹ. Lãnh thổ trải qua nhiều vĩ độ nên nhận nhiệt khác nhau; từ vùng gần Xích đạo ra xa, tính chất khí hậu và cảnh quan thay đổi. Năm nhóm dưới đây là cách khái quát theo bản đồ SGK, không phải mọi nơi cùng vĩ độ đều có cùng mưa hoặc cùng loại rừng.\n\nKhi đọc bản đồ, tìm Xích đạo, chí tuyến, màu đới khí hậu rồi đối chiếu miền núi và dòng biển. Vĩ độ giúp giải thích nhiệt; độ ẩm, gió, núi, biển và đất còn làm các nơi trong cùng đới khác nhau.",
+          "summary": "Theo SGK: Trung Mỹ, Ca-ri-bê và Nam Mỹ. Từ gần Xích đạo ra xa có xích đạo, cận xích đạo, nhiệt đới, cận nhiệt, ôn đới. Đọc thêm độ ẩm, núi và biển; cùng vĩ độ chưa chắc cùng cảnh quan.",
           "sourceIds": [
             "g7-reader-h26",
             "g7-biome"
           ],
           "subtopics": [
             {
-              "title": "Đới xích đạo",
-              "body": "Nóng ẩm quanh năm, rừng mưa phát triển rộng ở vùng đồng bằng A-ma-dôn.",
-              "summary": "Nóng ẩm và rừng mưa quanh năm.",
+              "title": "Đới khí hậu xích đạo",
+              "body": "Gần Xích đạo, nhiệt cao và ẩm thuận lợi cho rừng mưa nhiệt đới phát triển. Đồng bằng A-ma-dôn là ví dụ nổi bật về cảnh quan này. Tán rừng nhiều tầng, sông và vùng ngập nước tạo nhiều sinh cảnh; hình ảnh “rừng xanh” không có nghĩa mọi chỗ đều cùng loài cây hoặc cùng mức ngập.",
+              "summary": "Nóng, ẩm; rừng mưa nhiệt đới, tiêu biểu ở A-ma-dôn. Trong rừng vẫn có nhiều sinh cảnh khác nhau.",
+              "sourceIds": [
+                "g7-reader-h26",
+                "g7-biome",
+                "g7-central-amazon"
+              ]
+            },
+            {
+              "title": "Đới khí hậu cận xích đạo",
+              "body": "Nhiệt vẫn cao nhưng sự phân mùa mưa–khô rõ hơn vùng xích đạo. Thời gian và mức độ khô ảnh hưởng khả năng giữ lá, mật độ cây; rừng thưa và xa van xuất hiện nơi phù hợp. “Có mùa khô” không có nghĩa cả năm hoàn toàn không mưa hoặc mọi nơi đã thành hoang mạc.",
+              "summary": "Nóng, mưa phân mùa; thời gian khô ảnh hưởng rừng thưa và xa van. Mùa khô khác với cả năm không mưa.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-biome"
               ]
             },
             {
-              "title": "Đới cận xích đạo",
-              "body": "Nhiệt độ cao, mưa phân mùa; rừng thưa và xa van phát triển theo điều kiện ẩm.",
-              "summary": "Mùa mưa, mùa khô tạo rừng thưa và xa van.",
+              "title": "Đới khí hậu nhiệt đới",
+              "body": "Trong đới nhiệt đới, có nơi rừng ẩm, có nơi xa van, cây bụi hoặc hoang mạc do độ ẩm khác nhau. Ven tây Nam Mỹ, A-ta-ca-ma rất khô: dãy An-đét cản ẩm và dòng biển lạnh Pê-ru/Chi-lê góp phần hạn chế mưa. Không dùng dòng biển làm nguyên nhân duy nhất, cũng không suy rằng cứ ở ven biển là mưa nhiều. Thời tiết hiếm gặp vẫn có thể đem mưa hoặc tuyết tới một phần hoang mạc.",
+              "summary": "Nóng nhưng độ ẩm phân hoá: rừng ẩm → xa van/cây bụi → vùng khô. A-ta-ca-ma gắn với cả núi và dòng biển lạnh; rất khô không có nghĩa mọi nơi không bao giờ có mưa.",
+              "sourceIds": [
+                "g7-reader-h26",
+                "g7-current",
+                "g7-andes",
+                "g7-atacama-rain-shadow"
+              ]
+            },
+            {
+              "title": "Đới khí hậu cận nhiệt",
+              "body": "Ở vĩ độ cao hơn, mùa hạ nóng và mùa đông dịu hơn các miền ôn đới xa về phía nam. Nơi đủ ẩm có rừng cận nhiệt hoặc thảo nguyên; nơi khô có bán hoang mạc, hoang mạc. Cần đọc vị trí và lượng mưa, không gắn một kiểu cảnh quan duy nhất cho toàn bộ đới cận nhiệt.",
+              "summary": "Mùa hạ nóng, mùa đông tương đối ấm; nơi ẩm có rừng/thảo nguyên, nơi khô có bán hoang mạc và hoang mạc.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-biome"
               ]
             },
             {
-              "title": "Đới nhiệt đới",
-              "body": "Thiên nhiên khác nhau theo độ ẩm: phía đông ẩm hơn, còn một số vùng ven biển phía tây rất khô hạn.",
-              "summary": "Độ ẩm tạo khác biệt lớn trong cùng đới nóng.",
-              "sourceIds": [
-                "g7-reader-h26",
-                "g7-current"
-              ]
-            },
-            {
-              "title": "Đới cận nhiệt",
-              "body": "Nhiệt độ thấp hơn đới nóng; có môi trường ẩm, thảo nguyên hoặc kiểu địa trung hải tuỳ vị trí.",
-              "summary": "Tính chất cận nhiệt thay đổi theo vị trí và lượng mưa.",
-              "sourceIds": [
-                "g7-reader-h26",
-                "g7-biome"
-              ]
-            },
-            {
-              "title": "Đới ôn đới",
-              "body": "Ở phần phía nam, khí hậu mát hoặc lạnh hơn; ảnh hưởng gió, biển và địa hình tạo rừng ẩm hay thảo nguyên, bán hoang mạc.",
-              "summary": "Vĩ độ cao hơn kết hợp biển và núi tạo thiên nhiên ôn đới.",
+              "title": "Đới khí hậu ôn đới",
+              "body": "Về phần nam có khí hậu ôn đới mát hơn. Rừng hỗn hợp, thảo nguyên hoặc vùng bán hoang mạc phân bố theo điều kiện ẩm và tác động của biển, gió, địa hình. Phía tây và phía đông ở cùng vĩ độ vẫn có thể rất khác nhau; vì thế, phân hoá bắc–nam luôn cần đọc cùng chiều đông–tây.",
+              "summary": "Phần nam mát hơn; rừng, thảo nguyên hoặc bán hoang mạc còn phụ thuộc ẩm, gió, biển và núi, không chỉ vĩ độ.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-biome"
@@ -1875,20 +1918,21 @@
         },
         {
           "title": "Sự phân hoá tự nhiên theo chiều đông – tây",
-          "body": "Ở Nam Mỹ, phía đông là các sơn nguyên, giữa có những đồng bằng rộng như A-ma-dôn, còn phía tây là hệ thống An-đét cao, kéo dài. Địa hình cùng ảnh hưởng dòng biển và gió làm phía đông, phía tây có lượng mưa và thảm thực vật khác nhau.",
-          "summary": "Địa hình đông – giữa – tây và lượng mưa tạo sự khác biệt.",
+          "body": "Theo cách khái quát SGK, ở Trung Mỹ phía đông đón ẩm và nhiều nơi có rừng mưa, còn phía tây khô hơn, có rừng thưa và xa van. Các đảo Ca-ri-bê cũng cần đọc theo hướng gió và địa hình từng đảo; không coi mọi bờ biển hay mọi tháng đều mưa như nhau.\n\nỞ Nam Mỹ, từ đông sang tây lần lượt là các sơn nguyên Guy-a-na, Bra-xin; miền đồng bằng ở giữa như La-nốt, A-ma-dôn, La Pla-ta, Pam-pa; rồi hệ thống An-đét phía tây với nhiều dãy, thung lũng, cao nguyên. Guy-a-na ẩm với rừng phát triển, nhiều phần Bra-xin có mùa khô rõ hơn với rừng thưa và xa van. Các đồng bằng ở giữa trải nhiều vĩ độ nên không cùng khí hậu hay cùng thảm thực vật; A-ma-dôn ẩm khác những miền đồng cỏ.\n\nMiền An-đét là rào cản địa hình quan trọng. Ví dụ đối chiếu ở vùng nhiệt đới: hơi ẩm từ nội địa có thể tới sườn đông, trong khi phía A-ta-ca-ma ven tây rất khô. Đây là một vùng và điều kiện cụ thể, không phải quy luật mọi sườn đông đều ẩm, mọi sườn tây đều khô trên toàn dãy.",
+          "summary": "Trung Mỹ: đông thường ẩm hơn tây theo khái quát SGK. Nam Mỹ từ đông → giữa → tây: sơn nguyên Guy-a-na/Bra-xin → các đồng bằng → An-đét. Khí hậu các đồng bằng khác nhau; hướng gió, vĩ độ, núi và biển cùng chi phối hai sườn.",
           "sourceIds": [
             "g7-reader-h26",
             "g7-andes",
-            "g7-current"
+            "g7-current",
+            "g7-atacama-rain-shadow"
           ],
           "id": "geo7-b16-sgk-2",
           "headingLabel": "2. Sự phân hoá tự nhiên theo chiều đông – tây"
         },
         {
           "title": "Sự phân hoá tự nhiên theo chiều cao",
-          "body": "Trên dãy An-đét, nhiệt độ giảm khi lên cao; rừng, đồng cỏ núi cao, cây bụi rồi băng tuyết thay đổi theo độ cao và điều kiện từng sườn. Vì vậy, cùng vĩ độ vẫn có thể gặp những môi trường rất khác nhau từ chân lên đỉnh.",
-          "summary": "Lên cao, nhiệt độ và thảm thực vật thay đổi thành các đai.",
+          "body": "Lên cao, nhiệt độ nhìn chung giảm; độ ẩm và hướng sườn cũng thay đổi, góp phần tạo các đai thực vật. Chân núi ở Bắc/Trung An-đét gần vùng nóng khác chân núi ở Nam An-đét ôn hoà hơn, nên không dùng một lát cắt làm mẫu cho mọi vĩ độ.\n\nHình sườn đông An-đét qua Pê-ru trong SGK cho thứ tự khái quát từ thấp lên cao: rừng nhiệt đới, rừng lá rộng, rừng lá kim, đồng cỏ, đồng cỏ núi cao rồi băng tuyết. Khi đọc, nối từng đai với trục độ cao của chính hình ấy. Ranh giới thực vật còn phụ thuộc nhiệt–ẩm, đất và hoạt động con người; độ cao không tự xác định chắc chắn một loài cây. Bảng nhiệt độ giả định ở bài luyện chỉ giúp đọc xu hướng, không cung cấp ngưỡng đai thật hoặc một tốc độ giảm nhiệt áp dụng mọi nơi.",
+          "summary": "Lên cao thường lạnh hơn; ẩm, hướng sườn và vĩ độ cùng tác động. Riêng hình sườn đông Pê-ru: rừng nhiệt đới → lá rộng → lá kim → đồng cỏ → đồng cỏ núi cao → băng tuyết. Không áp một lát cắt hay mức giảm nhiệt cố định cho toàn An-đét.",
           "sourceIds": [
             "g7-reader-h26",
             "g7-andes",
@@ -1899,15 +1943,16 @@
         }
       ],
       "takeaways": [
-        "Ba chiều phân hoá là bắc – nam, đông – tây và độ cao.",
-        "Đồng bằng A-ma-dôn, các sơn nguyên và An-đét tạo những miền khác nhau.",
-        "Nhiệt độ giảm theo độ cao góp phần tạo các đai thiên nhiên."
+        "Ba chiều phân hoá phải được đọc cùng nhau: vĩ độ, đông–tây và độ cao.",
+        "Nam Mỹ: sơn nguyên phía đông, đồng bằng ở giữa, An-đét phía tây; các miền đều có khác biệt bên trong.",
+        "Lát cắt Pê-ru là ví dụ cụ thể; nhiệt độ, ẩm và hướng sườn cùng ảnh hưởng thực vật."
       ],
       "application": {
         "title": "Nhận diện ba chiều phân hoá",
-        "text": "Ghép mỗi trường hợp với một chiều phân hoá: rừng ở chân núi chuyển thành băng tuyết trên cao; khí hậu lạnh dần về phía nam; rừng ẩm và hoang mạc ở hai phía lục địa.",
+        "text": "Dùng bản đồ khí hậu SGK và hình sườn đông An-đét qua Pê-ru. Chọn một cặp nơi khác vĩ độ, một cặp theo đông–tây và một cặp theo độ cao. Với mỗi cặp, ghi dữ kiện quan sát, nhân tố có thể giải thích và điều chưa đủ căn cứ để kết luận; không chỉ suy từ tên đới hoặc một con số độ cao.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-andes"
         ]
       },
       "textbookAlignment": {
@@ -1915,54 +1960,58 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 149–151. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-14",
+        "note": "U16 đã đọc trực tiếp ảnh trang 149–151 SGK học sinh điện tử h26. Giữ ID, mục chính, thứ tự và số nhánh; Bài 16 phục hồi tên đầy đủ năm nhánh đới khí hậu. Kiến thức do GEOEASY viết lại, kiểm chứng bổ sung tách với nguồn đề mục; số SGK giữ đúng năm/phạm vi. Chưa thay giáo viên duyệt bản in của lớp."
       }
     },
     {
       "lessonId": "geo7-b17",
-      "overview": "Dân cư và văn hoá Trung, Nam Mỹ hình thành qua nhiều nguồn gốc; rừng A-ma-dôn có vai trò lớn và cần được sử dụng, bảo vệ lâu dài.",
+      "overview": "Tìm hiểu dân cư, đô thị và văn hoá Trung, Nam Mỹ; đọc vai trò rừng A-ma-dôn và phân biệt biến động diện tích với nguyên nhân, chất lượng phục hồi.",
       "objectives": [
-        "Nguồn gốc dân cư góp phần tạo văn hoá khu vực ra sao?",
-        "Đô thị hoá nhanh gây những sức ép gì?",
-        "Rừng A-ma-dôn có vai trò nào và cần bảo vệ thế nào?"
+        "Giải thích sự đa dạng dân cư và văn hoá qua lịch sử bản địa, di cư và giao lưu.",
+        "Đọc số liệu đô thị theo năm, phạm vi và chú giải; nêu sức ép khi dịch vụ chưa theo kịp.",
+        "Phân tích vai trò rừng A-ma-dôn, đọc đúng biến động diện tích và đề xuất bảo vệ gắn với cộng đồng."
       ],
       "topics": [
         {
           "title": "Đặc điểm dân cư, xã hội",
-          "body": "Dân cư, đô thị và văn hoá có mối liên hệ với lịch sử cư trú, di cư và giao lưu.",
-          "summary": "Đọc nguồn gốc dân cư, đô thị hoá và văn hoá Mỹ La-tinh.",
+          "body": "Lịch sử cư trú lâu dài, các cuộc di chuyển dân cư và sự phát triển đô thị góp phần tạo đời sống đa dạng. Khi tìm hiểu, nêu rõ cộng đồng, địa điểm và giai đoạn; không coi một lễ hội hay một vấn đề của một thành phố là đặc điểm của tất cả mọi người trong khu vực.",
+          "summary": "Đọc dân cư, đô thị và văn hoá trong bối cảnh lịch sử; mỗi cộng đồng và thành phố có đặc điểm riêng.",
           "sourceIds": [
             "g7-reader-h26",
             "g7-voyages",
-            "g7-urban"
+            "g7-unesco-culture"
           ],
           "subtopics": [
             {
               "title": "a) Nguồn gốc dân cư Trung và Nam Mỹ",
-              "body": "Dân cư gồm cộng đồng bản địa và những người có nguồn gốc châu Âu, châu Phi, châu Á; quá trình cộng cư tạo nhiều cộng đồng pha trộn nguồn gốc. Mỗi cộng đồng góp phần vào sự đa dạng văn hoá khu vực.",
-              "summary": "Dân cư có nhiều nguồn gốc và sự giao lưu lâu dài.",
+              "body": "Trước các cuộc chinh phục từ châu Âu, khu vực đã có nhiều cộng đồng và nền văn hoá bản địa. Các giai đoạn sau có người gốc châu Âu, đặc biệt từ Tây Ban Nha và Bồ Đào Nha, người gốc Phi và những nguồn gốc khác. Nhiều người châu Phi bị bắt đưa sang làm nô lệ; đó là cưỡng bức di chuyển, khác nhập cư tự nguyện.\n\nQuá trình chung sống và giao lưu tạo nhiều cộng đồng có nguồn gốc pha trộn nhưng không xoá đi bản sắc bản địa, gốc Phi hoặc các bản sắc khác. Không suy ra ngôn ngữ, năng lực hay tập quán của một người chỉ từ màu da hoặc quốc gia. Khi trình bày lược đồ di cư, phân biệt hướng mũi tên với thời kì và hoàn cảnh lịch sử.",
+              "summary": "Có cộng đồng bản địa từ trước, cùng người gốc Âu, Phi và nguồn khác. Nô lệ bị cưỡng bức di chuyển, khác nhập cư tự nguyện. Giao lưu/pha trộn không xoá bản sắc; không suy đặc điểm từng người từ màu da hoặc quốc gia.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-voyages"
+                "g7-voyages",
+                "g7-unesco-culture"
               ]
             },
             {
               "title": "b) Vấn đề đô thị hoá",
-              "body": "Tỉ lệ dân đô thị cao, có nhiều thành phố lớn. Khi số dân tăng nhanh hơn việc làm và hạ tầng, đô thị có thể thiếu nhà ở, dịch vụ cơ bản và chịu sức ép môi trường.",
-              "summary": "Đô thị phát triển cần hạ tầng và việc làm tương ứng.",
+              "body": "SGK ghi khoảng 80% dân cư Trung và Nam Mỹ sống ở đô thị năm 2020. Đây là mức của khu vực và năm trong sách, không phải số hiện tại hoặc mức của từng nước. Trên bản đồ SGK năm 2020, màu nền biểu thị tỉ lệ dân đô thị của quốc gia, còn kí hiệu điểm biểu thị quy mô dân số đô thị. Hai loại kí hiệu trả lời hai câu hỏi khác nhau; không dùng màu nền để kết luận một thành phố có bao nhiêu người.\n\nĐô thị là nơi tập trung hoạt động và cơ hội việc làm, nhưng khi nhà ở, cấp nước, giao thông và xử lí chất thải chậm hơn nhu cầu, cư dân có thể gặp thiếu dịch vụ hoặc ô nhiễm. Điều kiện khác nhau giữa các khu dân cư, không phải mọi thành phố đều cùng tình trạng. Một tỉ lệ cao ở một năm chưa cho biết tốc độ đô thị hoá; cần các mốc cùng cách xác định đô thị và ranh giới để so sánh.",
+              "summary": "SGK năm 2020: khoảng 80% dân đô thị theo phạm vi Trung và Nam Mỹ, không phải số hiện tại/từng nước. Màu nền = tỉ lệ quốc gia; điểm = quy mô đô thị. Tỉ lệ một năm chưa cho tốc độ. Dịch vụ chậm theo nhu cầu có thể gây sức ép nhà ở, nước, giao thông, môi trường.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-urban"
+                "g7-urban-definitions",
+                "g7-urban-services"
               ]
             },
             {
               "title": "c) Văn hoá Mỹ La-tinh",
-              "body": "Các truyền thống bản địa kết hợp ảnh hưởng châu Âu và châu Phi tạo nét văn hoá riêng. Tiếng Tây Ban Nha, tiếng Bồ Đào Nha phổ biến bên cạnh các ngôn ngữ bản địa; âm nhạc, lễ hội và ẩm thực đa dạng.",
-              "summary": "Văn hoá hình thành từ giao lưu của nhiều cộng đồng.",
+              "body": "SGK nhắc Maya, In-ca và A-dơ-tếch để thấy văn hoá bản địa có lịch sử trước khi người châu Âu xâm chiếm. Các nền văn hoá bản địa, ảnh hưởng châu Âu và di sản của cộng đồng gốc Phi cùng góp phần tạo đời sống Mỹ La-tinh đa dạng. Tiếng Tây Ban Nha và Bồ Đào Nha phổ biến nhưng không phải ngôn ngữ duy nhất; nhiều cộng đồng vẫn sử dụng ngôn ngữ bản địa hoặc ngôn ngữ khác. Không đồng nhất “La-tinh” với việc mọi người đều có cùng nguồn gốc hay tiếng nói.\n\nVí dụ mở rộng có nguồn UNESCO: Samba de Roda ở vùng Bahia, Bra-xin kết hợp âm nhạc, múa và thơ, gắn mạnh với truyền thống người gốc Phi và có ảnh hưởng ngôn ngữ, nhạc cụ Bồ Đào Nha. Đây là một thực hành của một vùng và cộng đồng cụ thể; nó giúp thấy văn hoá được lưu truyền và biến đổi qua giao lưu, không đại diện cho toàn bộ lễ hội của Trung và Nam Mỹ.",
+              "summary": "Bản địa, Âu, Phi cùng góp phần; tiếng Tây Ban Nha/Bồ Đào Nha phổ biến bên cạnh ngôn ngữ bản địa và ngôn ngữ khác. Samba de Roda ở Bahia là ví dụ mở rộng về giao lưu Phi–Bồ Đào Nha, không đại diện mọi cộng đồng Mỹ La-tinh.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-voyages"
+                "g7-voyages",
+                "g7-samba-roda",
+                "g7-unesco-culture"
               ]
             }
           ],
@@ -1971,30 +2020,34 @@
         },
         {
           "title": "Khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
-          "body": "Rừng A-ma-dôn là một hệ sinh thái nhiệt đới quan trọng của Nam Mỹ.",
-          "summary": "Tìm hiểu đặc điểm rừng rồi giải thích nhu cầu bảo vệ.",
+          "body": "A-ma-dôn là hệ thống rừng nhiệt đới gắn với mạng sông và các cộng đồng sinh sống trong vùng. Khi nói diện tích, xác định đang xét toàn vùng rừng, một quốc gia, một khu bảo tồn hay lưu vực; những phạm vi đó không thay thế cho nhau. Đánh giá bảo vệ rừng cần cả diện tích, chất lượng sinh cảnh và đời sống cộng đồng.",
+          "summary": "Xác định phạm vi rừng/lưu vực/quốc gia trước khi đọc số; đánh giá cả diện tích, chức năng sinh thái và cộng đồng.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-amazon"
+            "g7-amazon",
+            "g7-central-amazon",
+            "g7-forest-landscape-restoration"
           ],
           "subtopics": [
             {
               "title": "a) Đặc điểm rừng A-ma-dôn",
-              "body": "Rừng mưa nhiệt đới rộng lớn, nhiều tầng tán và rất phong phú loài. Rừng giữ nước, bảo vệ đất, lưu trữ các-bon và góp phần duy trì vòng tuần hoàn nước của khu vực.",
-              "summary": "Đa dạng sinh học, nước và khí hậu gắn chặt với rừng.",
+              "body": "Rừng có nhiều tầng từ cây gỗ cao, tán chính tới cây thấp, dây leo và sinh vật dưới tán. Nơi đất cao, nơi ngập theo mùa, sông và hồ có điều kiện sống khác nhau, tạo đa dạng sinh học cả trên cạn lẫn dưới nước. Khu bảo tồn A-ma-dôn trung tâm được UNESCO mô tả là một ví dụ về sự đa dạng rừng–sông–vùng ngập, không phải toàn bộ A-ma-dôn đều cùng một sinh cảnh.\n\nCây hấp thụ các-bon khi sinh trưởng và lưu giữ trong sinh khối; rễ, lớp phủ và hệ sinh vật góp phần bảo vệ đất. Cây lấy nước qua rễ rồi thoát hơi nước qua lá, đưa hơi ẩm trở lại không khí, tham gia vòng tuần hoàn nước của khu vực. Cháy hoặc mất rừng có thể làm giảm sinh cảnh, giải phóng các-bon và thay đổi trao đổi nước–nhiệt. Vai trò điều hoà không có nghĩa rừng ngăn mọi hạn hán, tạo toàn bộ mưa hoặc cung cấp một tỉ lệ ôxy cố định cho con người.",
+              "summary": "Rừng nhiều tầng, đa dạng sinh cảnh cạn/nước; lưu giữ các-bon, bảo vệ đất, thoát hơi nước và tham gia tuần hoàn ẩm. Mất/cháy rừng ảnh hưởng các chức năng đó; rừng không ngăn mọi hạn hán hay tạo toàn bộ mưa.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-amazon",
-                "g7-biome"
+                "g7-central-amazon"
               ]
             },
             {
               "title": "b) Vấn đề khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
-              "body": "Chuyển rừng thành đất chăn nuôi, canh tác, khai thác gỗ và mở hạ tầng làm suy giảm rừng. Quản lí khai thác, bảo tồn, phục hồi và bảo đảm sinh kế cộng đồng giúp giảm sức ép và giữ chức năng hệ sinh thái.",
-              "summary": "Khai thác cần đi cùng bảo tồn, phục hồi và sinh kế phù hợp.",
+              "body": "Chuyển rừng thành đất trồng trọt/chăn nuôi, khai thác gỗ hoặc khoáng sản, mở đường và cháy rừng có thể làm giảm diện tích, chia cắt sinh cảnh hoặc suy giảm chất lượng rừng. Mỗi nơi cần bằng chứng về tác nhân; chỉ thấy diện tích giảm không xác định được nguyên nhân từng khoảnh rừng.\n\nTheo hai mốc của bảng SGK về rừng A-ma-dôn ở Bra-xin, năm 1970 là 4,0 triệu km² và năm 2019 là 3,39 triệu km²: chênh lệch giảm 0,61 triệu km², tức 610 000 km² trong cả giai đoạn. Đây là dữ liệu lịch sử theo phạm vi và cách tính của sách, không phải toàn bộ rừng A-ma-dôn hoặc mức mất rừng hiện tại. Chênh lệch hai mốc là biến động diện tích chung, chưa cho biết mọi diện tích chuyển ra/vào rừng hoặc mức mất từng năm.\n\nBảo vệ cần giảm chuyển đổi rừng tự nhiên, kiểm soát khai thác và cháy, giữ vùng bảo tồn cùng kết nối sinh cảnh. Phục hồi có thể hỗ trợ tái sinh tự nhiên hoặc trồng loài phù hợp điều kiện địa phương; theo dõi cả đất, nước, đa dạng sinh học và khả năng sống của cây. Diện tích được phân loại lại là rừng chưa chứng minh đã phục hồi ngay chất lượng rừng cũ. Để duy trì lâu dài, cần vai trò, tri thức và sinh kế của người bản địa cùng cộng đồng địa phương trong quyết định quản lí.",
+              "summary": "SGK: phần rừng ở Bra-xin, 1970→2019: 4,0→3,39 triệu km², giảm 0,61 triệu = 610 000 km² cả giai đoạn, không phải số hiện tại/toàn A-ma-dôn. Chênh lệch chưa cho nguyên nhân hay mọi chuyển đổi. Giảm chuyển rừng, quản lí cháy/khai thác, phục hồi phù hợp và có cộng đồng; diện tích tăng chưa chứng minh chất lượng đã trở lại.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-amazon"
+                "g7-amazon",
+                "g7-central-amazon",
+                "g7-forest-landscape-restoration"
               ]
             }
           ],
@@ -2003,15 +2056,17 @@
         }
       ],
       "takeaways": [
-        "Dân cư và văn hoá có nhiều nguồn gốc.",
-        "Đô thị cần hạ tầng, việc làm và dịch vụ theo kịp dân số.",
-        "Giữ rừng A-ma-dôn là giữ đa dạng sinh học, nước, đất và khí hậu."
+        "Văn hoá đa dạng gắn với lịch sử bản địa, di cư và giao lưu; tránh quy một đặc điểm cho mọi người.",
+        "Tỉ lệ đô thị và diện tích rừng trong SGK cần giữ năm, phạm vi, đơn vị và cách đọc kí hiệu.",
+        "Bảo vệ rừng cần giữ sinh cảnh, nước, các-bon và sinh kế; biến động diện tích chưa đủ để kết luận nguyên nhân hoặc chất lượng phục hồi."
       ],
       "application": {
         "title": "Giải thích chuỗi tác động",
-        "text": "Vì sao mất rừng có thể đồng thời làm giảm nơi sống của sinh vật, tăng xói mòn và làm thay đổi vòng tuần hoàn nước?",
+        "text": "Lập chuỗi mất rừng → thay đổi sinh cảnh, đất, thoát hơi nước và các-bon. Chọn một biện pháp bảo vệ/phục hồi, nêu cộng đồng cần tham gia và chỉ báo cần theo dõi. Khi dùng bảng lớp phủ giả định của bài luyện hoặc cụm đúng–sai, tách kết quả diện tích khỏi nguyên nhân và chất lượng sinh thái; ghi rõ đây không phải số liệu A-ma-dôn thật.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-amazon",
+          "g7-forest-landscape-restoration"
         ]
       },
       "textbookAlignment": {
@@ -2019,8 +2074,8 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 152–155. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-14",
+        "note": "U16 đã đọc trực tiếp ảnh trang 152–155 SGK học sinh điện tử h26. Giữ ID, mục chính, thứ tự và số nhánh; Bài 16 phục hồi tên đầy đủ năm nhánh đới khí hậu. Kiến thức do GEOEASY viết lại, kiểm chứng bổ sung tách với nguồn đề mục; số SGK giữ đúng năm/phạm vi. Chưa thay giáo viên duyệt bản in của lớp."
       }
     },
     {
@@ -3336,12 +3391,10 @@
         }
       ],
       "answer": "B",
-      "explanation": "An-đét chạy dọc phía tây Nam Mĩ.",
+      "explanation": "Đáp án B. Trên bản đồ Nam Mỹ, An-đét chạy dọc phía tây; phía đông có các sơn nguyên Guy-a-na/Bra-xin, ở giữa có các đồng bằng lớn. Các lựa chọn nói châu Phi, châu Âu hoặc châu Á không thuộc vị trí của dãy núi này. Hướng và miền địa hình cần đọc cùng chú giải bản đồ.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-andes",
-        "g7-biome",
-        "g7-current"
+        "g7-reader-h26",
+        "g7-andes"
       ]
     },
     {
@@ -3369,12 +3422,11 @@
         }
       ],
       "answer": "C",
-      "explanation": "Nhiệt độ thường giảm theo độ cao, độ ẩm và sườn cũng góp phần phân hóa.",
+      "explanation": "Đáp án C. Khi lên cao, nhiệt độ nhìn chung giảm; độ ẩm, hướng sườn và vĩ độ cũng ảnh hưởng thực vật. Hình sườn đông An-đét qua Pê-ru là ví dụ cụ thể, không phải ngưỡng đai giống nhau ở toàn dãy. Chỉ một độ cao hoặc số đo nhiệt độ chưa xác định chắc chắn loài cây và cảnh quan thật.",
       "sourceIds": [
-        "g7-sgk",
+        "g7-reader-h26",
         "g7-andes",
-        "g7-biome",
-        "g7-current"
+        "g7-biome"
       ]
     },
     {
@@ -3402,12 +3454,11 @@
         }
       ],
       "answer": "D",
-      "explanation": "Rừng có các chức năng quan trọng nhưng không kiểm soát toàn bộ mọi hiện tượng tự nhiên.",
+      "explanation": "Đáp án D. Sinh khối rừng lưu giữ các-bon, quá trình thoát hơi nước góp phần tái cung cấp hơi ẩm, còn các sinh cảnh giúp duy trì đa dạng sinh học. Đó là những chức năng có điều kiện và liên hệ nhiều thành phần tự nhiên; không có nghĩa rừng tạo mọi khoáng sản, làm mọi nơi cùng khí hậu hoặc ngăn được mọi thời tiết cực đoan.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-voyages",
-        "g7-urban",
-        "g7-amazon"
+        "g7-reader-h26",
+        "g7-amazon",
+        "g7-central-amazon"
       ]
     },
     {
@@ -3435,12 +3486,11 @@
         }
       ],
       "answer": "A",
-      "explanation": "Tăng dân số và hoạt động cần dịch vụ tương ứng; nếu chậm sẽ tạo sức ép.",
+      "explanation": "Đáp án A. Khi nhu cầu của dân cư và hoạt động kinh tế tăng nhanh hơn nhà ở, mạng cấp nước, giao thông và xử lí chất thải, có thể xuất hiện thiếu dịch vụ, quá tải hoặc ô nhiễm. Tình trạng còn khác nhau giữa thành phố và khu dân cư; tỉ lệ dân đô thị cao riêng nó không chứng minh mọi nơi có cùng vấn đề.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-voyages",
-        "g7-urban",
-        "g7-amazon"
+        "g7-reader-h26",
+        "g7-urban-services",
+        "g7-urban-definitions"
       ]
     },
     {
@@ -4023,29 +4073,31 @@
           "id": "a",
           "text": "Diện tích rừng giảm 600 km².",
           "answer": true,
-          "explanation": "8 000 − 7 400 = 600 km²."
+          "explanation": "Đúng. 8 000 − 7 400 = 600 km² trong phạm vi giả định 10 000 km². Đây là mức giảm diện tích giữa hai thời điểm, chưa phải tổng diện tích từng chuyển ra khỏi rừng vì vẫn có thể có chuyển đổi theo cả hai chiều."
         },
         {
           "id": "b",
           "text": "Tỉ lệ rừng ở thời điểm 2 là 74% diện tích vùng.",
           "answer": true,
-          "explanation": "7 400 : 10 000 × 100 = 74%."
+          "explanation": "Đúng. 7 400 ÷ 10 000 × 100 = 74%. Mẫu số là toàn vùng và phạm vi đã giữ như nhau; không lấy diện tích rừng ban đầu làm mẫu số cho tỉ lệ che phủ thời điểm 2."
         },
         {
           "id": "c",
           "text": "Tỉ lệ rừng giảm đúng 6% so với diện tích rừng ban đầu.",
           "answer": false,
-          "explanation": "Giảm 6 điểm phần trăm diện tích vùng; so với rừng ban đầu là 600 : 8 000 = 7,5%."
+          "explanation": "Sai. Tỉ lệ che phủ từ 80% xuống 74% giảm 6 điểm phần trăm; mức giảm so với rừng ban đầu là 600 ÷ 8 000 × 100 = 7,5%. Hai phép tính khác mẫu số, không thay thế bằng nhau; bảng không cho số năm để tính tốc độ năm."
         },
         {
           "id": "d",
           "text": "Bảng đủ kết luận mọi diện tích rừng mất đều do cùng một hoạt động.",
           "answer": false,
-          "explanation": "Dữ liệu lớp phủ chưa xác định nguyên nhân chuyển đổi cụ thể."
+          "explanation": "Sai. Nông nghiệp/đồng cỏ tăng 500 km² và nhóm khác tăng 100 km² chưa xác định đường chuyển đổi từng khoảnh hay tác nhân. Cần bản đồ theo dõi vị trí cùng bằng chứng về hoạt động; bảng không chứng minh mọi rừng mất vì một nguyên nhân hoặc phần tăng rừng đã phục hồi đủ chất lượng."
         }
       ],
       "sourceIds": [
-        "g7-amazon"
+        "g7-reader-h26",
+        "g7-amazon",
+        "g7-forest-landscape-restoration"
       ]
     },
     {
