@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-13",
-  "timezone": "Asia/Bangkok",
-  "update": "U11",
-  "siteVersion": 20,
+  "date": "2026-11-14",
+  "timezone": "Asia/Saigon",
+  "update": "U12",
+  "siteVersion": 21,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_0db10549664481919be2958606300fd0",
-  "deploymentId": "appgdep_6af7266c91388191b687429ff64890f4",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5a23c375ef4881918aac43a0bbd30617",
+  "deploymentId": "appgdep_6af7c0cd9a7c8191b3da3767fa58ec12",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "9834f78320d2461ff17d555e796d9cda0b12ed05",
-  "archiveSha256": "54ccbc8f68ddb6b629332b1cbc599490307557e4acb2349d70e3877381eb04b4",
-  "siteArchiveContentHash": "sha256:719420db79d968be642b16bdd1edd845c2d900cff5f64eb83f6b9f5750432670",
+  "sourceCommit": "9fef17828297d6784800d483a489d43c811e6476",
+  "archiveSha256": "363a989f78a82bb56dd877fe1cd5384052c2615574dca8e6b24b2eb59dfa3714",
+  "siteArchiveContentHash": "sha256:203e344f4b45be738fa85c28d1d7e4af13d534ded4c892e91961042a5a8698bd",
   "includes": [
+    "U12 shared learning activity interface: evidence, choices, check/result/explanation, scenario status and reset scope",
     "U11 grade7 lessons7/8 Asia regions and economics practice, two exercises and report notebook",
     "U10 grade7 lessons5/6 Asia nature/population and two new data exercises",
     "U09 grade 6 lessons26,28,30, restored textbook method branches and fieldwork guidance",
@@ -28,51 +29,44 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 156,
+      "passed": 163,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newContentRegressionTests": 4,
+    "newRegressionTests": 7,
     "staticLessonRenderStates": {
-      "total": 4,
-      "lessons": 2,
-      "modesPerLesson": 2,
-      "feedbackProvider": "actual, portal omitted without document",
-      "notebookLabelsAndHints": 4
+      "total": 240,
+      "detailed": 196,
+      "summaryWithVisuals": 44,
+      "feedbackProvider": "actual, portal omitted without document"
     },
-    "staticQuestionStates": {
-      "total": 4,
-      "mcq": 3,
-      "caseStudies": 1
+    "staticReviewCardStates": {
+      "total": 1980,
+      "mcq": 340,
+      "caseStudies": 56,
+      "statesPerCard": 5
     },
-    "reviewedQuestions": 3,
-    "reviewedCaseStudies": 1,
-    "newVisualExercises": 2,
-    "newSourceRecords": 4,
-    "textbookPageImagesRead": [
-      118,
-      119,
-      120,
-      121,
-      122,
-      123,
-      124,
-      125,
-      126
-    ],
-    "outline": "top-level IDs/titles/order and branch counts preserved; preparation b title in lesson8 expanded to full textbook wording",
-    "existing42VisualSpecs": "unchanged",
-    "questionOptionsAndCorrectAnswers": "unchanged",
-    "caseTablesStatementsAnswersAndAssociations": "unchanged",
-    "examScopes": "unchanged",
-    "approvalBaseline": "unchanged; two revised lessons now in_review",
+    "staticLessonActivityStates": {
+      "total": 1360,
+      "activities": 340,
+      "statesPerActivity": 4
+    },
+    "paletteChecks": {
+      "passed": 68,
+      "minimumTextContrast": 4.727,
+      "scope": "named semantic color pairs and glass on plain background; no browser audit"
+    },
+    "contentAndBaseline": "unchanged",
+    "visualSpecsAndScenarioData": "unchanged",
+    "progressAndReviewSchemas": "unchanged",
+    "lessonPersistenceHandlers": "unchanged except reset-all requests heading focus",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
-    "browserQA": "not_run_missing_cua_repl_js",
-    "academicApproval": "Revised lessons, questions and exercises pending teacher review"
+    "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
+    "academicApproval": "U12 changes presentation only; existing content review status unchanged"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -82,6 +76,6 @@
     "provisionalLessons": 173,
     "inReviewLessons": 23
   },
-  "nextDevelopmentUpdate": "U12",
-  "notes": "Publication bookkeeping after this source commit is documentation only. Static React checks do not execute browser effects, click/check/reset, notebook input, storage, maps, 3D or computed layout. Six regions follow textbook h26; no current economic ranking or statistics claimed. Exercise P is hypothetical with constant prices; full-period20% growth is not annual growth. Existing case M/N uses hypothetical current-price GDP with matching population year/scope."
+  "nextDevelopmentUpdate": "U13",
+  "notes": "Release bookkeeping after the source commit is documentation only. Native radios, keyboard focus restoration and check/reset behavior implemented but not browser-tested. Static React checks do not execute events, focus, notebook input/preservation, scenario switching, storage, reduced-motion rendering, computed layout375px/desktop or screen readers. All lesson/answer/source data, approval baseline, G01, Earth Viewer/3D, dependencies, assets and hosting identity preserved."
 }

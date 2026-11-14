@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U12",
-  "releaseLane": "U01–U11 đã có trong Site v20, nguồn 9834f78320d2461ff17d555e796d9cda0b12ed05; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U13",
+  "releaseLane": "U01–U12 đã có trong Site v21, nguồn 9fef17828297d6784800d483a489d43c811e6476; U12 hoàn tất ngày14/11/2026, còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -161,8 +161,11 @@
       "kind": "interface",
       "title": "Giao diện hoạt động học: dữ kiện, câu hỏi, kiểm tra, lời giải, đổi tình huống và làm lại",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v21: giao diện dữ kiện/câu hỏi/lời giải, radio, trạng thái tình huống, làm lại câu/đặt lại minh họa và yêu cầu tiêu điểm. Typecheck, 163 kiểm thử, build, 68 cặp tương phản đạt; 240 trạng thái bài, 1 980 thẻ ôn tập, 1 360 trạng thái câu trong bài tĩnh đạt. Không sửa nội dung/baseline/schema/điểm/thời hạn; tổng 196/340/56/44 visual, 173 provisional/23 in_review. Còn nghiệm thu trực tiếp thao tác/focus/375px/đổi tình huống/phiếu nháp/đọc màn hình.",
+      "status": "published_pending_browser_review",
+      "siteVersion": 21,
+      "sourceCommit": "9fef17828297d6784800d483a489d43c811e6476",
+      "publishedDate": "2026-11-14"
     },
     {
       "id": "U13",
@@ -906,9 +909,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 20,
-    "sourceCommit": "9834f78320d2461ff17d555e796d9cda0b12ed05",
-    "deploymentId": "appgdep_6af7266c91388191b687429ff64890f4",
+    "siteVersion": 21,
+    "sourceCommit": "9fef17828297d6784800d483a489d43c811e6476",
+    "deploymentId": "appgdep_6af7c0cd9a7c8191b3da3767fa58ec12",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }

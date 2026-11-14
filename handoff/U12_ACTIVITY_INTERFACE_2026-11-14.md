@@ -1,6 +1,12 @@
 # GEOEASY U12 — Giao diện hoạt động học
 
-Hoàn tất đợt ngày 14/11/2026, Asia/Saigon; tiếp nối U11 ở Site v20, nguồn `9834f78320d2461ff17d555e796d9cda0b12ed05` và commit hồ sơ `0fe7fc9`. Nhánh `codex/u12-activity-interface`. Mã và kiểm tra đã hoàn thành; chờ Sites xác nhận trước khi ghi số phiên bản phát hành.
+Hoàn tất đợt ngày 14/11/2026, Asia/Saigon; tiếp nối U11 ở Site v20, nguồn `9834f78320d2461ff17d555e796d9cda0b12ed05` và commit hồ sơ `0fe7fc9`. Nhánh `codex/u12-activity-interface`. Đã phát hành U12 thành Site phiên bản 21, nguồn `9fef17828297d6784800d483a489d43c811e6476`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af7c0cd9a7c8191b3da3767fa58ec12`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5a23c375ef4881918aac43a0bbd30617`. Đã đọc lại saved version: số 21, SHA nguồn `9fef17828297d6784800d483a489d43c811e6476` khớp. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu.
+
+Git main v20 được xác nhận là tổ tiên của bản mới; remote HEAD sau khi đẩy khớp SHA nguồn, checkout sạch trước phát hành. Archive từ cùng bản dựng có raw SHA-256 `363a989f78a82bb56dd877fe1cd5384052c2615574dca8e6b24b2eb59dfa3714`, hash Sites `sha256:203e344f4b45be738fa85c28d1d7e4af13d534ded4c892e91961042a5a8698bd`. Helper plugin không có trên máy; dùng cùng credential Sites qua stdin ẩn/bộ nhớ, kiểm tra remote trước/sau và đóng gói đúng manifest/static. Không lưu credential vào file hoặc hồ sơ. Commit hồ sơ sau phát hành chỉ có tài liệu; không thay SHA nguồn đã phát hành. Triển khai thành công không thay nghiệm thu trình duyệt.
 
 ## Thay đổi
 

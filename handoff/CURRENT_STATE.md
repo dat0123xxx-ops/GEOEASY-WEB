@@ -1,4 +1,8 @@
-# Trạng thái GEOEASY ngày 13/11/2026
+# Trạng thái GEOEASY ngày 14/11/2026
+
+## U12 — Giao diện hoạt động học, hoàn tất ngày 14/11/2026
+
+Đã phát hành U12 thành Site v21, nguồn `9fef17828297d6784800d483a489d43c811e6476`, giữ quyền riêng cho chủ sở hữu. Thống nhất lựa chọn radio, trạng thái và lời giải giữa câu hỏi trong bài, bài luyện minh họa và ôn tập. Tách dữ kiện khỏi câu hỏi; bảng có vùng cuộn lấy tiêu điểm, nhãn và chú thích; bố cục hẹp một cột, vùng bấm 44 px theo CSS. Bài tính có hướng dẫn dấu thập phân/đơn vị; tình huống có trạng thái đang học; phân biệt làm lại câu với đặt lại toàn bộ minh họa, ghi rõ phạm vi xóa phiếu nháp. Cài đặt phục hồi tiêu điểm khi làm lại, giữ schema/lưu/điểm/thời hạn và giới hạn mở đáp án ở chế độ thi. Typecheck, 163 kiểm thử, build và 68 cặp tương phản đạt; 240 trạng thái bài, 1 980 thẻ ôn tập và 1 360 trạng thái câu trong bài render tĩnh đạt. Sites succeeded và đã xác minh phiên bản/SHA. Chưa nghiệm thu trực tiếp 375 px/máy tính, thao tác, focus, giữ phiếu, đổi tình huống hoặc đọc màn hình. Nội dung/baseline/dữ liệu minh họa không đổi: 196 mục/340 câu/56 cụm/44 minh họa, 173 provisional/23 in_review. Xem `LATEST_RELEASE.json`, `U12_ACTIVITY_INTERFACE_2026-11-14.md`. Tiếp theo U13, lớp 7 Bài 9–10 châu Phi: tự nhiên và dân cư.
 
 ## U11 — Châu Á, khu vực và thực hành, lớp 7 Bài 7–8
 
