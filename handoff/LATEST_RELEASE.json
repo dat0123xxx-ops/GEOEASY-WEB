@@ -1,17 +1,18 @@
 {
   "date": "2026-11-14",
   "timezone": "Asia/Saigon",
-  "update": "U14",
-  "siteVersion": 23,
+  "update": "U15",
+  "siteVersion": 24,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_c38221811fbc8191bc8c3b57f83ce2a6",
-  "deploymentId": "appgdep_6af82577f1dc819197cb5504d1395c5f",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_34538aba84e88191af4cab2e8621ef56",
+  "deploymentId": "appgdep_6af82d2e4784819183bd8d0ef6af59a9",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "f395c9d2ca95a63c6c7a239231e66d854628751b",
-  "archiveSha256": "ae31ca1e8c33b4aa90921a5dca0bc1a62bfef06af8e8311b0300ae16b516fdef",
-  "siteArchiveContentHash": "sha256:b22eaf0cd36f07640458955e86eef46f354e2f99a2d10a1e79c8be9098af178c",
+  "sourceCommit": "0782af5ed179b286ba11ab72c8a612393a6a3623",
+  "archiveSha256": "7c202c87ffb5c475b55de196680218bb43dd0693e7a45ea3cb7204bbe0c72896",
+  "siteArchiveContentHash": "sha256:f11067b8f750483a28f4e453545dcec6739e487f6f246ce0b96a6f290369d409",
   "includes": [
+    "U15 grade7 lessons13–15 Americas and North America, three new evidence exercises; six MCQ and one case explanation review",
     "U14 grade7 lessons11/12 Africa use/protection and South Africa history practice, two exercises and report notebook",
     "U13 grade7 lessons9/10 Africa nature/population/society and two evidence exercises",
     "U12 shared learning activity interface: evidence, choices, check/result/explanation, scenario status and reset scope",
@@ -31,57 +32,61 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 171,
+      "passed": 177,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newContentRegressionTests": 4,
+    "newContentRegressionTests": 6,
     "staticLessonRenderStates": {
-      "total": 4,
-      "lessons": 2,
+      "total": 6,
+      "lessons": 3,
       "modesPerLesson": 2,
-      "feedbackProvider": "actual, portal omitted without document",
-      "notebookLabelsAndHints": 4
+      "feedbackProvider": "actual, portal omitted without document"
     },
     "staticQuestionStates": {
-      "total": 4,
-      "mcq": 3,
-      "caseStudies": 1,
-      "case03": "unchanged from U13, rendered for lesson11 association"
+      "total": 7,
+      "mcq": 6,
+      "caseStudies": 1
     },
-    "reviewedQuestions": 3,
-    "modifiedCaseStudies": 0,
-    "all56CaseStudies": "unchanged",
-    "newVisualExercises": 2,
-    "newSourceRecords": 5,
+    "reviewedQuestions": 6,
+    "modifiedCaseExplanations": 1,
+    "casePassagesTablesStatementsAnswersAssociations": "unchanged; other 55 cases identical",
+    "newVisualExercises": 3,
+    "newSourceRecords": 7,
     "textbookPageImagesRead": [
-      135,
-      136,
-      137,
-      138
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148
     ],
-    "outline": "top-level IDs/titles/order and branch counts unchanged; lesson12 preparation a/b headings restored to full textbook names",
-    "existing46VisualSpecs": "unchanged",
+    "outline": "top-level IDs/titles/order and branch counts unchanged; four lesson15 resource headings restored to full textbook names",
+    "existing48VisualSpecs": "unchanged",
     "questionOptionsAndCorrectAnswers": "unchanged",
     "examScopes": "unchanged",
-    "approvalBaseline": "unchanged; two revised lessons now in_review",
+    "approvalBaseline": "unchanged; three revised lessons now in_review",
     "U12InterfaceAndStorageSchemas": "unchanged",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Revised lessons, exercises and three question explanations pending teacher review"
+    "academicApproval": "Revised lessons, three exercises, six MCQ and case05 explanations pending teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 48,
-    "provisionalLessons": 169,
-    "inReviewLessons": 27
+    "visualLessons": 51,
+    "provisionalLessons": 166,
+    "inReviewLessons": 30
   },
-  "nextDevelopmentUpdate": "U15",
-  "notes": "Release bookkeeping after the source commit is documentation only. Four environment-use contexts retain water, land and grazing conditions. Hypothetical land scenarios are distinct from the historical timeline: 31 May 1961 republic under apartheid; April 1994 first nonracial democratic election; 10 May 1994 inauguration. A speech records aspirations, not proof all goals were achieved. All 56 cases and previous 46 visuals unchanged. Static React does not execute browser effects, check/reset/focus/notebook input or storage. U12 UI, routes, schemas, G01, Earth Viewer, assets and dependencies unchanged."
+  "nextDevelopmentUpdate": "U16",
+  "notes": "Release bookkeeping after the source commit is documentation only. Latitude endpoints are approximate real geography; rainfall and urban tables are hypothetical. Indigenous presence and pre1492 Norse contact distinguished from sustained transatlantic contacts. Tropical climate included; tundra separated from coniferous forest. Textbook urban share and economic map retain year2020 and scope, not current statistics. Urban share differs from absolute population and time change; farm reductions use B as denominator and do not prove profit. Static React does not execute browser effects, layout, clicks, focus or storage. U12 UI, routes, schemas, G01, Earth Viewer, assets, dependencies and approval baseline unchanged."
 }

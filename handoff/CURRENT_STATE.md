@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 14/11/2026
 
+## U15 — Châu Mỹ và Bắc Mỹ, lớp 7 Bài 13–15
+
+Đã phát hành U15 thành Site v24 ngày 14/11/2026, nguồn `0782af5ed179b286ba11ab72c8a612393a6a3623`, giữ quyền riêng cho chủ sở hữu. Cập nhật ba bài ở hai chế độ, 6 lời giải trắc nghiệm và lời giải cụm case05; thêm 3 bài luyện và 7 nguồn. Đã xem đủ ảnh SGK trang 139–148. Bài 13 có phép tính vĩ độ khác bán cầu, bối cảnh cư dân bản địa và tiếp xúc trước 1492. Bài 14 thêm phần nhiệt đới, tách đài nguyên/rừng lá kim, giữ điều kiện hướng gió/độ ẩm. Bài 15 giữ số liệu và bản đồ SGK năm 2020, phân biệt tỉ lệ/số tuyệt đối/tốc độ; đủ bốn tài nguyên cùng điều kiện và giới hạn.
+
+Giữ ID, mục chính, thứ tự, số nhánh; khôi phục tên đầy đủ bốn nhánh tài nguyên Bài 15. Đề, đáp án, phạm vi đề, bảng/nhận định/điều kiện của case05, 55 cụm còn lại, 48 minh hoạ cũ, baseline, UI U12, route và schema không đổi. Typecheck, 177 kiểm thử, build, 6 trạng thái bài và 7 thẻ ôn tập tĩnh đạt. Sites trả succeeded và đã đối chiếu phiên bản/SHA. Chưa thử trực tiếp trình duyệt; nội dung chờ giáo viên duyệt. Tổng 196 mục, 340 câu trắc nghiệm, 56 cụm đúng–sai, 51 minh hoạ; 166 provisional và 30 in_review. Xem `LATEST_RELEASE.json`, `U15_GRADE7_NORTH_AMERICA_2026-11-14.md`. Tiếp theo U16, lớp 7 Bài 16–17, Trung và Nam Mỹ.
+
 ## U14 — Châu Phi: khai thác thiên nhiên và thực hành, lớp 7 Bài 11–12
 
 Đã phát hành U14 thành Site v23 ngày 14/11/2026, nguồn `f395c9d2ca95a63c6c7a239231e66d854628751b`, giữ quyền riêng cho chủ sở hữu. Cập nhật hai bài ở hai chế độ, 3 lời giải trắc nghiệm; thêm 2 bài luyện, phiếu nháp báo cáo và 5 nguồn. Bài 11 đủ bốn môi trường với sản xuất, sức ép và bảo vệ đất/nước/rừng/đồng cỏ. Bài 12 giữ phạm vi sự kiện lịch sử, phục hồi đầy đủ tiêu đề nhánh a/b, phân biệt cộng hoà 31/5/1961, bầu cử tháng 4/1994 và nhậm chức 10/5/1994; tách ngày sự kiện với ngày tư liệu, lời phát biểu với mức đạt mục tiêu.

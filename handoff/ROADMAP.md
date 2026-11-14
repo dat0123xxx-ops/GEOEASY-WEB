@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày 14/11/2026: U14 đã phát hành thành Site v23, hoàn thiện lớp 7 Bài 11–12, thêm hai bài luyện và phiếu nháp báo cáo lịch sử; giữ U01–U13. Xem `LATEST_RELEASE.json`, `U14_GRADE7_AFRICA_PRACTICE_2026-11-14.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U15, lớp 7 Bài 13–15 về châu Mĩ và Bắc Mĩ. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
+Mốc mới nhất ngày 14/11/2026: U15 đã phát hành thành Site v24, hoàn thiện lớp 7 Bài 13–15 về châu Mỹ/Bắc Mỹ, thêm ba bài luyện; giữ U01–U14. Xem `LATEST_RELEASE.json`, `U15_GRADE7_NORTH_AMERICA_2026-11-14.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U16, lớp 7 Bài 16–17 về Trung và Nam Mỹ. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

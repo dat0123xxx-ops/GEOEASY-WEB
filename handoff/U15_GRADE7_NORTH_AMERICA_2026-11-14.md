@@ -1,6 +1,12 @@
 # GEOEASY U15 — Châu Mỹ và Bắc Mỹ, lớp 7 Bài 13–15
 
-Ngày 14/11/2026, Asia/Saigon. Nhánh `codex/u15-grade7-north-america`, tiếp nối U14 ở Site v23, nguồn `f395c9d2ca95a63c6c7a239231e66d854628751b` và commit hồ sơ `959d80a`. Mã và kiểm tra đã hoàn thành; chờ Sites xác nhận trước khi ghi số phiên bản phát hành.
+Ngày 14/11/2026, Asia/Saigon. Nhánh `codex/u15-grade7-north-america`, tiếp nối U14 ở Site v23, nguồn `f395c9d2ca95a63c6c7a239231e66d854628751b` và commit hồ sơ `959d80a`. Đã phát hành U15 thành Site phiên bản 24, nguồn `0782af5ed179b286ba11ab72c8a612393a6a3623`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af82d2e4784819183bd8d0ef6af59a9`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_34538aba84e88191af4cab2e8621ef56`. Đã đọc lại saved version: số 24 và SHA nguồn `0782af5ed179b286ba11ab72c8a612393a6a3623` khớp. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu.
+
+Remote main trước đồng bộ khớp nguồn v23 và là tổ tiên của bản mới; sau đồng bộ HEAD khớp SHA nguồn, checkout sạch. Archive từ cùng bản dựng chỉ chứa manifest/static, raw SHA-256 `7c202c87ffb5c475b55de196680218bb43dd0693e7a45ea3cb7204bbe0c72896`, hash Sites `sha256:f11067b8f750483a28f4e453545dcec6739e487f6f246ce0b96a6f290369d409`. Helper Sites không có trong môi trường; dùng Git với credential mới của cùng Site qua stdin ẩn/bộ nhớ, kiểm tra SHA trước/sau. Không lưu credential vào mã hay hồ sơ. Commit hồ sơ sau phát hành chỉ có tài liệu, không thay SHA nguồn ứng dụng. Phát hành kỹ thuật chưa thay cho nghiệm thu trình duyệt hoặc giáo viên duyệt.
 
 ## Nội dung đã sửa
 
@@ -43,4 +49,4 @@ Tổng sau U15: 196 mục, 340 câu trắc nghiệm, 56 cụm đúng–sai, 51 b
 
 Mã ứng dụng: `src/content/grades/grade7.json`, `grade7NorthAmericaLearning.ts`, `visualLearning.ts`. Kiểm thử: `grade7NorthAmericaLearning.test.ts`, `lessonData.test.ts`, `visualLearning.test.ts`. Log và bằng chứng JSON ở `handoff/evidence/geoeasy-u15-*` và `handoff/evidence/u15-*`.
 
-Khi Sites xác nhận thành công, ghi số phiên bản/SHA/URL thực vào `LATEST_RELEASE.json`, `CURRENT_STATE.md` và lịch 69 đợt. Tiếp theo **U16: lớp 7 Bài 16–17, Trung và Nam Mỹ**. Giữ phạm vi camera, trục và zoom Earth Viewer cho giai đoạn cuối.
+Đã ghi Site v24, SHA và URL thực vào `LATEST_RELEASE.json`, `CURRENT_STATE.md` và lịch 69 đợt, giữ nguyên phân bổ bài của các đợt. Tiếp theo **U16: lớp 7 Bài 16–17, Trung và Nam Mỹ**. Giữ phạm vi camera, trục và zoom Earth Viewer cho giai đoạn cuối.

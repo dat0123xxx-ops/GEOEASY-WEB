@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U15",
-  "releaseLane": "U01–U14 đã có trong Site v23, nguồn f395c9d2ca95a63c6c7a239231e66d854628751b; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U16",
+  "releaseLane": "U01–U15 đã có trong Site v24, nguồn 0782af5ed179b286ba11ab72c8a612393a6a3623; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -207,8 +207,11 @@
         "geo7-b14",
         "geo7-b15"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v24: lớp 7 Bài 13–15, 6 lời giải trắc nghiệm và case05; thêm 3 bài luyện và 7 nguồn, đọc ảnh SGK trang 139–148. Typecheck, 177 kiểm thử, build, 6 trạng thái bài và 7 thẻ ôn tập tĩnh đạt. Giữ ID, mục chính, thứ tự, số nhánh; phục hồi tên đầy đủ bốn nhánh tài nguyên Bài 15. Giữ đề/đáp án, bảng/nhận định case05, 55 cụm còn lại, baseline, UI U12, schema và 48 minh hoạ cũ. Tổng 51 minh hoạ, 166 provisional và 30 in_review; còn nghiệm thu trình duyệt và giáo viên duyệt.",
+      "status": "published_pending_browser_and_academic_review",
+      "siteVersion": 24,
+      "sourceCommit": "0782af5ed179b286ba11ab72c8a612393a6a3623",
+      "publishedDate": "2026-11-14"
     },
     {
       "id": "U16",
@@ -915,9 +918,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 23,
-    "sourceCommit": "f395c9d2ca95a63c6c7a239231e66d854628751b",
-    "deploymentId": "appgdep_6af82577f1dc819197cb5504d1395c5f",
+    "siteVersion": 24,
+    "sourceCommit": "0782af5ed179b286ba11ab72c8a612393a6a3623",
+    "deploymentId": "appgdep_6af82d2e4784819183bd8d0ef6af59a9",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }
