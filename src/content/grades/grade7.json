@@ -335,6 +335,70 @@
       "kind": "official_standard",
       "url": "https://science.nasa.gov/earth/earth-observatory/the-aral-sea-before-the-streams-ran-dry-77193/",
       "note": "U11 dùng quan hệ lưu vực A-mu Đa-ri-a / Xưa Đa-ri-a và việc chuyển nước tưới; không hiểu sông thuộc lưu vực là luôn còn đủ nước tới hồ, không dẫn số diện tích hồ hiện tại."
+    },
+    {
+      "id": "g7-global-air",
+      "title": "Global Atmospheric Circulations",
+      "publisher": "NOAA JetStream",
+      "kind": "official_standard",
+      "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+      "note": "U13 đọc các ô hoàn lưu, đai áp cao gần30°B/N và sự liên hệ khô hạn, khác biệt do đất/biển. Dùng giải thích khái quát, không dùng như bản đồ phân bố mưa chi tiết hoặc dự báo địa phương."
+    },
+    {
+      "id": "g7-unccd-drylands",
+      "title": "Article 1. Use of terms — desertification, drought and land degradation",
+      "publisher": "UNCCD",
+      "kind": "official_standard",
+      "url": "https://www.unccd.int/article-1-use-terms",
+      "note": "U13 đọc Điều 1(a–f): dùng nghĩa khoa học của hoang mạc hoá và hạn hán, không diễn giải quy định pháp lí, không coi một năm ít mưa hay mọi nơi mất rừng là đã hoang mạc hoá. Đọc thêm overview về quản lí đất–nước, không lấy thống kê hiện tại."
+    },
+    {
+      "id": "g7-namib-current",
+      "title": "Namibia — Benguela Current and the coastal desert",
+      "publisher": "NASA Earth Observatory",
+      "kind": "official_standard",
+      "url": "https://science.nasa.gov/earth/earth-observatory/namibia-3464/",
+      "note": "U13 đọc đoạn về dòng biển lạnh Ben-ghê-la, ít mưa và sương ven bờ. Bài ảnh gốc 17/05/2003, chỉ dùng cơ chế và bối cảnh địa lí; không nhập ảnh, kỉ lục tuổi/cồn cát hoặc thống kê."
+    },
+    {
+      "id": "g7-birth-rate",
+      "title": "Birth rate, crude (per 1,000 people) — SP.DYN.CBRT.IN",
+      "publisher": "World Bank, WDI metadata",
+      "kind": "official_standard",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.DYN.CBRT.IN",
+      "note": "U13 đọc định nghĩa/phương pháp: số sinh trong năm trên dân số giữa năm, đơn vị ‰; sinh trừ tử là tăng tự nhiên, bằng thay đổi tổng số khi không có di cư. Chỉ dùng khái niệm và ví dụ tự đặt, không lấy số quốc gia mới."
+    },
+    {
+      "id": "g7-death-rate",
+      "title": "Death rate, crude (per 1,000 people) — SP.DYN.CDRT.IN",
+      "publisher": "World Bank, WDI metadata",
+      "kind": "official_standard",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.DYN.CDRT.IN",
+      "note": "U13 đọc định nghĩa/phương pháp số tử và hiệu sinh–tử, giữ cùng dân số tham chiếu, năm, phạm vi và đơn vị. Không dùng tử suất thô riêng để kết luận mọi mặt chất lượng sống hoặc so sánh thiếu bối cảnh tuổi."
+    },
+    {
+      "id": "g7-conflict-food",
+      "title": "Conflict and hunger — causes and responses",
+      "publisher": "World Food Programme",
+      "kind": "official_standard",
+      "url": "https://www.wfp.org/conflict-and-hunger",
+      "note": "U13 đọc phần How does conflict cause hunger? và giải pháp: di dời, mất sinh kế và gián đoạn tiếp cận hỗ trợ. Chỉ dùng mối liên hệ, không nhập phần số liệu, danh sách điểm nóng hoặc kết luận tình hình hiện tại ở quốc gia cụ thể."
+    },
+    {
+      "id": "g7-memphis",
+      "title": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur",
+      "publisher": "UNESCO World Heritage Centre",
+      "kind": "official_standard",
+      "url": "https://whc.unesco.org/en/list/86",
+      "note": "U13 đọc mô tả và Brief Synthesis về vùng di tích Memphis, kim tự tháp Gi-da và Great Sphinx. Viết giải thích riêng, không lấy ảnh hay sao chép mô tả; mô tả nguồn ghi CC-BY-SA IGO3.0."
+    },
+    {
+      "id": "g7-meroe",
+      "title": "Archaeological Sites of the Island of Meroe",
+      "publisher": "UNESCO World Heritage Centre",
+      "kind": "official_standard",
+      "url": "https://whc.unesco.org/en/list/1336",
+      "note": "U13 đọc mô tả/Brief Synthesis về trung tâm Kush cổ ở Xu-đăng, dấu tích đô thị, đền và kim tự tháp. Là ví dụ mở rộng, không nhận là ảnh hoặc nội dung nguyên văn SGK; không nhập hình hay sao chép mô tả, nguồn ghi CC-BY-SA IGO3.0."
     }
   ],
   "lessons": [
@@ -1014,17 +1078,17 @@
     },
     {
       "lessonId": "geo7-b09",
-      "overview": "Châu Phi có dạng hình khối, phần lớn nằm giữa hai chí tuyến; tự nhiên phân hoá và nhiều nơi chịu sức ép khô hạn, suy giảm sinh vật.",
+      "overview": "Xác định vị trí châu Phi, kết nối địa hình với khí hậu, sông hồ và các môi trường tự nhiên; tìm cách sử dụng tài nguyên gắn với bảo vệ sinh cảnh.",
       "objectives": [
-        "Vị trí và hình dạng ảnh hưởng gì tới châu Phi?",
-        "Các môi trường tự nhiên phân bố ra sao?",
-        "Những hoạt động nào làm suy giảm tài nguyên và sinh vật?"
+        "Vị trí, hình dạng và kích thước châu Phi có đặc điểm nào?",
+        "Bốn nhóm khí hậu khác với bốn môi trường tự nhiên trong bài như thế nào?",
+        "Vì sao cần phân biệt khô hạn tự nhiên, hạn hán và hoang mạc hoá khi đề xuất bảo vệ thiên nhiên?"
       ],
       "topics": [
         {
           "title": "Vị trí địa lí, hình dạng và kích thước",
-          "body": "Châu Phi có diện tích khoảng 30,3 triệu km², lớn thứ ba trong các châu lục. Xích đạo đi qua gần giữa; phần lớn lãnh thổ nằm trong đới nóng. Bờ biển ít bị chia cắt, nhiều vùng nằm sâu trong nội địa.",
-          "summary": "Xích đạo đi qua gần giữa, lãnh thổ phần lớn ở đới nóng.",
+          "body": "Theo SGK h26, châu Phi rộng khoảng 30,3 triệu km², đứng thứ ba sau châu Á và châu Mĩ theo cách chia châu lục của sách. Phần đất liền kéo dài khoảng 37°B–35°N; Xích đạo đi gần giữa, phần lớn lãnh thổ nằm giữa hai chí tuyến. Phía tây giáp Đại Tây Dương, phía đông giáp Ấn Độ Dương; phía bắc là Địa Trung Hải, đông bắc là Biển Đỏ và khu vực eo đất Xuy-ê gần châu Á. Kênh đào Xuy-ê nối Biển Đỏ với Địa Trung Hải. Bờ biển ít chia cắt, ít vịnh, bán đảo và đảo nên châu lục có dạng hình khối; nhiều miền ở xa biển. Những đặc điểm này góp phần tạo khí hậu nóng và tính lục địa, còn lượng mưa từng nơi cần xét thêm gió, dòng biển và địa hình. Khi mở Atlat, đọc chú giải, hướng và lớp dữ liệu; khung nhìn bản đồ không phải ranh giới để tính diện tích châu lục.",
+          "summary": "Khoảng 30,3 triệu km² theo SGK; phần đất liền khoảng 37°B–35°N, Xích đạo gần giữa, phần lớn giữa hai chí tuyến. Tây giáp Đại Tây Dương, đông giáp Ấn Độ Dương, bắc Địa Trung Hải, đông bắc Biển Đỏ/Xuy-ê. Bờ ít chia cắt, dạng hình khối; khung Atlat không phải ranh giới tính diện tích.",
           "sourceIds": [
             "g7-reader-h26"
           ],
@@ -1033,46 +1097,44 @@
         },
         {
           "title": "Đặc điểm tự nhiên",
-          "body": "Vị trí, địa hình và ảnh hưởng biển tạo sự khác nhau giữa các môi trường.",
-          "summary": "Địa hình, khí hậu, nước và môi trường có quan hệ chặt chẽ.",
+          "body": "Dùng bản đồ tự nhiên để đọc độ cao, bồn địa, sông hồ và kí hiệu khoáng sản; sau đó đối chiếu bản đồ khí hậu và môi trường. Vị trí gần Xích đạo hay chí tuyến là điểm khởi đầu để giải thích, không thay cho việc đọc nơi cụ thể.",
+          "summary": "Đọc vị trí → địa hình → khí hậu → sông hồ và cảnh quan. Phân biệt bản đồ đới khí hậu với bản đồ môi trường; không suy mọi nơi cùng vĩ độ giống nhau.",
           "sourceIds": [
-            "g7-reader-h26",
-            "g7-biome",
-            "g7-africa-land"
+            "g7-reader-h26"
           ],
           "subtopics": [
             {
               "title": "a) Địa hình và khoáng sản",
-              "body": "Địa hình chủ yếu là sơn nguyên và bồn địa, cao hơn ở phía đông nam, thấp dần về phía tây bắc. Châu Phi có nhiều khoáng sản như vàng, kim cương, đồng, dầu mỏ và khí tự nhiên.",
-              "summary": "Sơn nguyên, bồn địa chiếm ưu thế; khoáng sản phong phú.",
+              "body": "Phần lớn châu Phi là một khối cao nguyên, trên đó có các sơn nguyên xen bồn địa; ít đồng bằng thấp và núi cao. Địa hình nhìn chung cao ở đông nam, thấp dần về tây bắc. Phía đông được nâng lên và đứt gãy, tạo nhiều thung lũng sâu, hồ dài và hẹp. Khi đọc bản đồ, tìm sơn nguyên Ê-ti-ô-pi-a, Đông Phi, các bồn địa Công-gô và Ca-la-ha-ri; không coi bồn địa là nơi lúc nào cũng có nước. Khoáng sản có đồng, vàng, kim cương, u-ra-ni-um, dầu mỏ, phốt-pho-rít và nhiều loại khác, phân bố không đều. Tài nguyên tạo điều kiện phát triển nhưng giá trị khai thác còn phụ thuộc công nghệ, hạ tầng và bảo vệ môi trường.",
+              "summary": "Sơn nguyên xen bồn địa, ít đồng bằng thấp/núi cao; đông nam cao hơn tây bắc, miền đông có đứt gãy và hồ dài hẹp. Có đồng, vàng, kim cương, dầu mỏ, u-ra-ni-um, phốt-pho-rít; phân bố không đều.",
               "sourceIds": [
                 "g7-reader-h26"
               ]
             },
             {
               "title": "b) Khí hậu",
-              "body": "Nhiệt độ nhìn chung cao; lượng mưa giảm từ vùng xích đạo về phía hai chí tuyến. Các vùng hoang mạc khô hạn, trong khi gần Xích đạo nóng ẩm. Dòng biển và địa hình cũng làm khác biệt khí hậu ven bờ.",
-              "summary": "Nóng, mưa phân bố không đều; nhiều nơi khô hạn.",
+              "body": "Châu Phi nhìn chung nóng, song độ cao, khoảng cách tới biển và hoàn lưu khí quyển làm nhiệt, mưa khác nhau. Theo bài học có bốn nhóm khí hậu: xích đạo nóng ẩm, mưa nhiều quanh năm; cận xích đạo có mùa mưa và mùa khô rõ; nhiệt đới nhiều nơi khô nóng, đặc biệt ở Bắc Phi; miền nhiệt đới Nam Phi nhìn chung ẩm và đỡ nóng hơn Bắc Phi nhưng vẫn có hoang mạc ở tây nam; cận nhiệt ở rìa bắc và một phần phía nam, có kiểu mùa hạ khô, mùa đông ẩm. Đi từ vùng xích đạo về gần hai chí tuyến, nhìn chung mưa giảm, nhưng không giảm đều ở mọi địa điểm hoặc tiếp tục giảm tới mọi rìa lục địa. Không khí đi xuống trong đai áp cao cận chí tuyến góp phần hạn chế mưa; dòng biển lạnh và địa hình cũng quan trọng. Ví dụ, dòng biển lạnh Ben-ghê-la góp phần làm ven bờ tây nam khô hạn; sát biển vẫn có thể là hoang mạc. Mùa mưa ở hai bán cầu không nhất thiết trùng các tháng, còn vùng núi cao có thể lạnh hơn vùng thấp.",
+              "summary": "Bốn nhóm khí hậu: xích đạo, cận xích đạo, nhiệt đới, cận nhiệt. Nóng nhìn chung; mưa khác theo vĩ độ, mùa, biển, gió và địa hình; núi cao có thể lạnh. Gần chí tuyến thường khô hơn vùng xích đạo, không phải quy luật giảm đều tới mọi nơi. Miền nhiệt đới Nam Phi nhìn chung ẩm, đỡ nóng hơn Bắc Phi, vẫn có vùng khô; dòng lạnh Ben-ghê-la góp phần gây khô ven tây nam.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-africa-land"
+                "g7-namib-current",
+                "g7-global-air"
               ]
             },
             {
               "title": "c) Sông, hồ",
-              "body": "Sông ngòi phân bố không đều, mạng sông thưa ở vùng khô hạn. Các sông lớn gồm Nin, Công-gô, Ni-giê và Dăm-be-di; miền đông có nhiều hồ lớn như Vích-to-ri-a. Nước sông, hồ rất quan trọng đối với sản xuất và cư trú.",
-              "summary": "Sông, hồ lớn có giá trị nhưng phân bố không đều.",
+              "body": "Mạng sông phân bố không đều theo lượng mưa và địa hình lưu vực: dày hơn ở miền mưa nhiều, thưa ở hoang mạc. Các sông lớn có Nin, Công-gô, Ni-giê và Dăm-be-di. Sông Nin có thể chảy qua vùng khô nhờ nhận nước từ phần thượng nguồn ở nơi khác; không dùng lượng mưa tại một điểm hạ lưu để kết luận toàn bộ nguồn nước sông. Nhiều đoạn sông có thác ghềnh nên giao thông gặp trở ngại nhưng có tiềm năng thuỷ điện; không phải đoạn nào cũng có cùng điều kiện sử dụng. Miền đông có nhiều hồ lớn, trong đó Tan-ga-ni-ca và Tuốc-ca-na gắn với đứt gãy; hồ Vích-to-ri-a cũng là hồ lớn cần xác định trên bản đồ. Nước sông, hồ phục vụ sinh hoạt, sản xuất và hệ sinh thái; chế độ nước còn chịu ảnh hưởng điều tiết, khai thác trong lưu vực.",
+              "summary": "Sông, hồ phân bố không đều; có Nin, Công-gô, Ni-giê, Dăm-be-di. Nhiều thác ghềnh: hạn chế giao thông ở một số đoạn, có tiềm năng thuỷ điện. Miền đông nhiều hồ, một số do đứt gãy; nước hạ lưu còn từ thượng nguồn và chịu khai thác/điều tiết.",
               "sourceIds": [
                 "g7-reader-h26"
               ]
             },
             {
               "title": "d) Các môi trường tự nhiên",
-              "body": "Môi trường xích đạo ở gần Xích đạo; hai bên là môi trường nhiệt đới, hoang mạc, còn môi trường cận nhiệt nằm ở rìa bắc và nam. Sự phân bố có nét gần đối xứng qua Xích đạo.",
-              "summary": "Các môi trường gần đối xứng hai bên Xích đạo.",
+              "body": "Bốn môi trường được học là xích đạo, nhiệt đới, hoang mạc và cận nhiệt. Môi trường xích đạo tiêu biểu ở bồn địa Công-gô và một phần ven vịnh Ghi-nê, nóng ẩm với rừng rậm xanh quanh năm. Hai bên là môi trường nhiệt đới, gắn với nhịp mưa–khô của khí hậu cận xích đạo; rừng thưa, xa van cỏ và cây bụi là cảnh quan nổi bật. Xa hơn về các vùng khô có môi trường hoang mạc, như Xa-ha-ra ở bắc và Namib ở tây nam, thảm thực vật thưa, sinh vật có cách thích nghi thiếu nước. Môi trường cận nhiệt có ở rìa bắc và một phần phía nam, tiêu biểu rừng, cây bụi lá cứng tại ven Địa Trung Hải và tây nam Nam Phi. Các môi trường phân bố gần đối xứng qua Xích đạo, không là các dải giống hệt nhau vì còn chịu biển và địa hình. Tên môi trường nhiệt đới không đồng nghĩa chỉ một đới khí hậu; cần đọc riêng hai chú giải của SGK.",
+              "summary": "Môi trường: xích đạo (rừng rậm), nhiệt đới (rừng thưa, xa van; mùa mưa–khô), hoang mạc (rất ít mưa, sinh vật thích nghi), cận nhiệt (tiêu biểu cây lá cứng). Gần đối xứng, không giống hệt; môi trường nhiệt đới trong bài gắn với khí hậu cận xích đạo, đọc riêng hai chú giải.",
               "sourceIds": [
-                "g7-reader-h26",
-                "g7-biome"
+                "g7-reader-h26"
               ]
             }
           ],
@@ -1081,27 +1143,27 @@
         },
         {
           "title": "Vấn đề môi trường trong sử dụng thiên nhiên",
-          "body": "Săn bắt, buôn bán động vật hoang dã làm suy giảm nhiều loài. Khai thác rừng quá mức và sử dụng đất không phù hợp gây thoái hoá đất, tăng nguy cơ hoang mạc hoá. Bảo tồn sinh cảnh, quản lí khai thác và hỗ trợ sinh kế bền vững cần được kết hợp.",
-          "summary": "Bảo vệ động vật, rừng và đất gắn với sử dụng tài nguyên hợp lí.",
+          "body": "Khai thác rừng nhanh hơn phục hồi làm giảm sinh cảnh, ảnh hưởng đất, nước và đa dạng sinh học. Săn bắt, buôn bán động vật hoang dã trái phép, như lấy ngà voi hoặc sừng tê giác, gây sức ép lên quần thể và hệ sinh thái. Ở vùng đất khô, sử dụng đất không phù hợp kết hợp biến động khí hậu có thể làm thoái hoá đất; quá trình này được gọi là hoang mạc hoá. Phân biệt hoang mạc tự nhiên với hoang mạc hoá, và hạn hán là thời kì mưa thấp hơn mức thường thấy ở nơi đó; một năm ít mưa chưa tự chứng minh đất đã hoang mạc hoá. Không phải mọi nơi mất rừng đều biến thành hoang mạc. Giải pháp cần phù hợp từng nơi: bảo vệ sinh cảnh và động vật, kiểm soát khai thác, phục hồi lớp phủ, quản lí đất–nước và tạo sinh kế bền vững. Khu bảo tồn cần đi cùng quản lí và sự tham gia của cộng đồng, không chỉ khoanh ranh giới trên bản đồ.",
+          "summary": "Bảo vệ rừng, sinh cảnh và động vật; quản lí khai thác, phục hồi lớp phủ, đất–nước và sinh kế. Hoang mạc hoá là thoái hoá đất ở vùng đất khô do khí hậu và hoạt động người; khác hoang mạc tự nhiên và hạn hán. Một năm ít mưa hoặc mất rừng chưa đủ chứng minh hoang mạc hoá.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-africa-land",
-            "g7-africa-forest"
+            "g7-unccd-drylands"
           ],
           "id": "geo7-b09-sgk-3",
           "headingLabel": "3. Vấn đề môi trường trong sử dụng thiên nhiên"
         }
       ],
       "takeaways": [
-        "Phần lớn châu Phi nằm trong đới nóng.",
-        "Địa hình chủ yếu là sơn nguyên, bồn địa; khí hậu nhiều nơi khô.",
-        "Sử dụng thiên nhiên cần bảo vệ sinh cảnh, động vật và đất."
+        "Phần lớn châu Phi nằm giữa hai chí tuyến; Xích đạo đi gần giữa, nhưng thiên nhiên không đồng nhất.",
+        "Sơn nguyên, bồn địa chiếm ưu thế; mưa, địa hình và vị trí so với biển làm sông, cảnh quan phân hoá.",
+        "Sử dụng đất, nước, rừng và động vật cần bảo vệ sinh cảnh, phục hồi tài nguyên và sinh kế phù hợp từng nơi."
       ],
       "application": {
-        "title": "Giải thích sự phân bố",
-        "text": "Quan sát bản đồ môi trường châu Phi: từ gần Xích đạo đi về chí tuyến, lượng mưa và thảm thực vật thay đổi thế nào?",
+        "title": "So sánh môi trường và đọc bản đồ",
+        "text": "Lập bảng bốn môi trường theo cùng tiêu chí khí hậu, thảm thực vật và nhu cầu bảo vệ. Trên bản đồ SGK hoặc Atlat, xác định Xích đạo, Xa-ha-ra, bồn địa Công-gô và miền đông có hồ; đọc chú giải trước khi nhận xét. Giải thích vì sao nét gần đối xứng không có nghĩa mọi nơi ở hai bán cầu giống nhau. Nếu chỉ có bảng mưa một năm giả định, nêu rõ điều em tính được và điều còn thiếu để kết luận về khí hậu dài hạn hoặc rừng thực tế.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-unccd-drylands"
         ]
       },
       "textbookAlignment": {
@@ -1109,53 +1171,54 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 127–132. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-14",
+        "note": "U13 đã xem đủ ảnh trang 127–132 SGK điện tử mã h26; giữ ba mục chính, bốn nhánh a/b/c/d, ID và thứ tự. Tách tên các nhóm khí hậu với môi trường; nhấn mạnh gần đối xứng và giới hạn mô hình. Không dùng các kỉ lục, chú thích bên lề chưa kiểm chứng làm kiến thức cốt lõi. Nội dung viết lại, giáo viên đối chiếu bản in khi duyệt."
       }
     },
     {
       "lessonId": "geo7-b10",
-      "overview": "Dân số tăng nhanh, nạn đói và xung đột tại một số nơi tạo khó khăn phát triển; châu Phi đồng thời có nhiều di sản lịch sử giá trị.",
+      "overview": "Tìm hiểu gia tăng tự nhiên, thiếu lương thực và tác động xung đột trong những bối cảnh cụ thể, đồng thời nhận biết giá trị di sản lịch sử đa dạng của châu Phi.",
       "objectives": [
-        "Dân số tăng nhanh làm phát sinh những nhu cầu nào?",
-        "Nạn đói và xung đột ảnh hưởng đời sống ra sao?",
-        "Có thể nêu những di sản lịch sử tiêu biểu nào của châu Phi?"
+        "Gia tăng tự nhiên khác số dân và gia tăng có di cư như thế nào?",
+        "Vì sao thiếu lương thực và xung đột cần được giải thích bằng nhiều yếu tố, đúng nơi và thời điểm?",
+        "Một di sản lịch sử cho biết điều gì và cần được bảo vệ ra sao?"
       ],
       "topics": [
         {
           "title": "Một số vấn đề dân cư, xã hội",
-          "body": "Các vấn đề dân cư, xã hội khác nhau giữa quốc gia và khu vực; không nên gán một hoàn cảnh cho toàn châu Phi.",
-          "summary": "Tìm hiểu ba vấn đề lớn trong những bối cảnh cụ thể.",
+          "body": "Các quốc gia và cộng đồng châu Phi khác nhau về lịch sử, dân số, kinh tế, tự nhiên và dịch vụ. Bài học xem xét ba vấn đề có ở một số nơi; cần dùng dữ liệu theo đúng quốc gia, địa bàn và thời điểm, không lấy ảnh hoặc một con số để mô tả toàn châu lục.",
+          "summary": "Xem từng vấn đề trong bối cảnh địa bàn và thời điểm cụ thể; không đồng nhất mọi quốc gia hoặc cộng đồng châu Phi.",
           "sourceIds": [
             "g7-reader-h26",
-            "g7-pop",
-            "g7-africa-land"
+            "g7-conflict-food"
           ],
           "subtopics": [
             {
               "title": "a) Tỉ lệ tăng tự nhiên dân số cao",
-              "body": "Ở nhiều nước, tử suất đã giảm trong khi mức sinh còn cao nên dân số tăng nhanh. Nguồn lao động tương lai lớn lên, nhưng nhu cầu lương thực, trường học, y tế và việc làm cũng tăng mạnh.",
-              "summary": "Dân số tăng nhanh tạo sức ép lên việc đáp ứng nhu cầu cơ bản.",
+              "body": "Theo SGK, năm 2020 châu Phi có khoảng 1 340 triệu người, khoảng 17% dân số thế giới; đây là số liệu lịch sử, không phải dân số hiện tại. Bảng SGK ghi tỉ lệ tăng tự nhiên của châu Phi 2,54% so với 1,09% của thế giới trong giai đoạn 2015–2020; không hiểu là tổng mức tăng cộng dồn của cả giai đoạn hoặc mức áp dụng cho mọi nước. Gia tăng tự nhiên do số sinh trừ số chết. Khi tỉ suất sinh và tử cùng tính bằng ‰ trong một năm, lấy hiệu được ‰, rồi chia 10 để đổi sang %; chưa tính di cư. Trong quá trình chuyển đổi dân số ở nhiều nơi, tử suất giảm nhanh hơn mức sinh làm tỉ lệ tăng tự nhiên còn cao, nhưng xu hướng khác nhau giữa các nước và giai đoạn. Thế hệ trẻ là nguồn lực tương lai khi được chăm sóc, học tập, đào tạo và có việc làm; nhu cầu trường học, y tế, lương thực, nhà ở cũng tăng. Sức ép phụ thuộc cả khả năng đáp ứng và cách phân phối nguồn lực, không chỉ do số dân.",
+              "summary": "SGK: khoảng 1 340 triệu người, 17% thế giới năm 2020; tăng tự nhiên 2,54% của châu Phi và 1,09% thế giới cho giai đoạn 2015–2020, không phải số hiện tại, không cộng dồn cả giai đoạn hay áp mọi nước. Sinh ‰ − tử ‰ = tăng tự nhiên ‰; chia 10 → %, chưa tính di cư. Dân số trẻ cần giáo dục, y tế, kĩ năng và việc làm; nguồn lực phát huy khi đủ điều kiện.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-pop"
+                "g7-birth-rate",
+                "g7-death-rate"
               ]
             },
             {
               "title": "b) Nạn đói",
-              "body": "Hạn hán, sản xuất nông nghiệp khó khăn, nghèo đói và bất ổn có thể làm nhiều cộng đồng thiếu lương thực. Cải thiện sản xuất, nguồn nước, giao thông và điều kiện tiếp cận lương thực giúp giảm rủi ro này.",
-              "summary": "Thiếu lương thực có nhiều nguyên nhân liên quan nhau.",
+              "body": "Thiếu lương thực ở một cộng đồng có thể do hạn hán hoặc mùa vụ thất bát, nhưng còn do nghèo đói, khó mua thực phẩm, gián đoạn vận chuyển, giá cả và xung đột. Có lương thực trên thị trường chưa có nghĩa mọi gia đình tiếp cận được. Khi xung đột làm người dân rời ruộng đất, việc sản xuất và thu nhập có thể giảm, đồng thời đường tiếp tế bị gián đoạn; khó khăn vì vậy có thể tăng ngay cả khi mưa không giảm. Giảm rủi ro cần hỗ trợ người thiếu ăn cùng với bảo đảm an toàn, nguồn nước, sinh kế, hạ tầng và sản xuất thích ứng. SGK nêu một số vùng phía nam Xa-ha-ra chịu sức ép lớn; không từ đó kết luận mọi nước hoặc mọi năm có cùng tình trạng. Muốn mô tả nơi đang thiếu ăn, cần nguồn có địa bàn, thời điểm và mức độ cụ thể.",
+              "summary": "Thiếu lương thực liên quan thiên tai, sản xuất, thu nhập, giá, vận chuyển và xung đột; có nguồn cung chưa chắc mọi hộ tiếp cận được. Cứu trợ cần kết hợp an toàn, sinh kế, nước và hạ tầng; xét đúng nơi, thời điểm, không gán cho toàn châu Phi.",
               "sourceIds": [
                 "g7-reader-h26",
-                "g7-africa-land"
+                "g7-conflict-food"
               ]
             },
             {
               "title": "c) Xung đột quân sự",
-              "body": "Xung đột ở một số khu vực gây mất an toàn, phá huỷ cơ sở sản xuất, làm người dân phải rời nơi ở. Hậu quả còn kéo dài qua thiếu việc làm, trường học, y tế và lương thực.",
-              "summary": "Xung đột gây thiệt hại con người và cản trở phát triển.",
+              "body": "Xung đột vũ trang xảy ra ở một số nơi trong những bối cảnh lịch sử, chính trị và kinh tế cụ thể. Cạnh tranh tài nguyên, nhất là đất và nước, cùng mâu thuẫn quyền lợi và bất ổn có thể làm tình hình căng thẳng; không có một nguyên nhân duy nhất áp dụng mọi cuộc xung đột. Chiến sự gây thương vong, buộc người dân rời nhà, phá cơ sở sản xuất và gián đoạn trường học, y tế, giao thương. Những tác động này làm thiếu việc làm, dịch bệnh và mất an ninh lương thực có thể trầm trọng hơn. Hoà bình, hợp tác quản lí nguồn lực, bảo vệ người dân và khôi phục dịch vụ tạo điều kiện cho phát triển. Không quy hành vi xung đột cho đặc tính của mọi người trong một dân tộc hoặc của toàn châu lục.",
+              "summary": "Xung đột ở một số nơi có nhiều nguyên nhân theo lịch sử/chính trị/quyền lợi, có thể liên quan cạnh tranh đất–nước. Gây thương vong, di dời, đứt sản xuất và dịch vụ, tăng nguy cơ thiếu ăn; cần hoà bình, bảo vệ người dân và phục hồi. Không quy cho bản chất dân tộc hay toàn châu lục.",
               "sourceIds": [
-                "g7-reader-h26"
+                "g7-reader-h26",
+                "g7-conflict-food"
               ]
             }
           ],
@@ -1164,25 +1227,30 @@
         },
         {
           "title": "Di sản lịch sử châu Phi",
-          "body": "Châu Phi có những nền văn minh lâu đời, nổi bật là văn minh sông Nin. Kim tự tháp và tượng Nhân sư ở Ai Cập là các công trình tiêu biểu. Di sản còn gồm thành tựu chữ viết, tính toán và kĩ thuật; gìn giữ di sản giúp bảo vệ giá trị văn hoá và phát triển du lịch phù hợp.",
-          "summary": "Di sản phong phú phản ánh lịch sử văn minh lâu đời.",
+          "body": "Châu Phi có lịch sử lâu đời và nhiều nền văn minh. Trong SGK, văn minh Ai Cập cổ đại ở lưu vực sông Nin là ví dụ tiêu biểu, để lại chữ tượng hình, thành tựu tính toán, giấy pa-pi-rút và kĩ thuật kiến trúc. Quần thể kim tự tháp ở Gi-da và tượng Nhân sư thuộc vùng di tích Memphis cùng nghĩa địa cổ của Ai Cập. Châu Phi không chỉ có di sản Ai Cập: có thể tìm hiểu thêm khu di tích Mê-rô-ê của vương quốc Kush cổ ở Xu-đăng qua hồ sơ UNESCO, với dấu tích đô thị, đền và kim tự tháp. Khi giới thiệu một di sản, nêu nơi có di sản, dấu tích tiêu biểu, giá trị lịch sử và nguồn tư liệu; phân biệt thông tin đã kiểm chứng với truyền thuyết. Bảo tồn hiện vật, di tích và bối cảnh văn hoá đi cùng tham quan có trách nhiệm và sự tham gia của cộng đồng.",
+          "summary": "Di sản đa dạng: văn minh sông Nin, chữ tượng hình, tính toán, pa-pi-rút, kim tự tháp và Nhân sư ở Ai Cập; mở rộng có Mê-rô-ê/Kush ở Xu-đăng. Giới thiệu cần địa điểm, giá trị và nguồn; bảo vệ di tích, hiện vật, văn hoá và cộng đồng.",
           "sourceIds": [
-            "g7-reader-h26"
+            "g7-reader-h26",
+            "g7-memphis",
+            "g7-meroe"
           ],
           "id": "geo7-b10-sgk-2",
           "headingLabel": "2. Di sản lịch sử châu Phi"
         }
       ],
       "takeaways": [
-        "Tăng dân số nhanh làm nhu cầu xã hội tăng mạnh.",
-        "Hạn hán, nghèo đói và xung đột có thể làm khó khăn chồng chất.",
-        "Di sản châu Phi có giá trị lớn cần được gìn giữ."
+        "Số dân và tỉ lệ tăng là hai chỉ tiêu khác; đọc đúng năm, giai đoạn và đơn vị.",
+        "Thiếu lương thực và xung đột có nhiều nguyên nhân, hậu quả nối tiếp nhau; không gán một hoàn cảnh cho mọi nước hay cộng đồng.",
+        "Châu Phi có nhiều nền văn minh và di sản; tìm hiểu giá trị cùng trách nhiệm bảo tồn."
       ],
       "application": {
-        "title": "Nhìn mối liên hệ",
-        "text": "Giải thích vì sao xung đột có thể làm thiếu lương thực trầm trọng hơn, dù nó không trực tiếp làm giảm lượng mưa.",
+        "title": "Giải thích bằng chứng và tìm hiểu di sản",
+        "text": "Vẽ chuỗi xung đột → người dân rời nơi ở/gián đoạn sản xuất và vận chuyển → khó tiếp cận lương thực, rồi nêu một biện pháp hỗ trợ phù hợp. Viết thêm một câu giải thích vì sao chỉ nhìn lượng mưa hoặc tỉ lệ tăng dân số chưa đủ kết luận mức thiếu ăn. Chọn một di sản, ghi nơi có di sản, hai nét giá trị, nguồn và cách bảo vệ; không dùng một ví dụ để mô tả mọi cộng đồng.",
         "sourceIds": [
-          "g7-reader-h26"
+          "g7-reader-h26",
+          "g7-conflict-food",
+          "g7-memphis",
+          "g7-meroe"
         ]
       },
       "textbookAlignment": {
@@ -1190,8 +1258,8 @@
         "sourceIds": [
           "g7-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục chính và mục nhỏ trong SGK điện tử mã h26, tr. 133–134. Nội dung được viết lại để học sinh tự học; đối chiếu bản in của lớp khi phê duyệt."
+        "checkedAt": "2026-11-14",
+        "note": "U13 đã xem ảnh SGK h26 trang 133–134; giữ hai mục chính, ba nhánh a/b/c, ID và thứ tự. Giữ năm 2020 và giai đoạn 2015–2020 cho số liệu lịch sử; không nhập thống kê thời sự. Mê-rô-ê là ví dụ tìm hiểu mở rộng có hồ sơ UNESCO, tách với ví dụ Ai Cập của SGK. Nội dung viết lại, cần giáo viên đối chiếu bản in và duyệt."
       }
     },
     {
@@ -2733,11 +2801,9 @@
         }
       ],
       "answer": "A",
-      "explanation": "Châu Phi nằm cả hai phía của Xích đạo.",
+      "explanation": "Xích đạo đi gần giữa châu Phi, nên châu lục có lãnh thổ ở cả bán cầu Bắc và Nam. Hai chí tuyến cũng đi qua châu Phi; vị trí này không có nghĩa mọi nơi cùng nhiệt độ hay lượng mưa.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-biome",
-        "g7-africa-land"
+        "g7-reader-h26"
       ]
     },
     {
@@ -2765,11 +2831,9 @@
         }
       ],
       "answer": "B",
-      "explanation": "Nhiệt và nhất là lượng mưa khác nhau tạo nhiều môi trường tự nhiên.",
+      "explanation": "Châu Phi có nhiều môi trường: rừng xích đạo, rừng thưa–xa van nhiệt đới, hoang mạc và các miền cận nhiệt. Mưa, mùa khô, độ cao, biển và địa hình làm phân hoá. Các dải gần đối xứng qua Xích đạo chứ không giống hệt nhau; cần phân biệt chú giải khí hậu với chú giải môi trường.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-biome",
-        "g7-africa-land"
+        "g7-reader-h26"
       ]
     },
     {
@@ -2797,11 +2861,9 @@
         }
       ],
       "answer": "C",
-      "explanation": "Các thế hệ trẻ cần được học, chăm sóc và có việc làm khi bước vào tuổi lao động.",
+      "explanation": "Thế hệ trẻ cần trường học, chăm sóc sức khoẻ và đào tạo kĩ năng; khi bước vào tuổi lao động còn cần việc làm. Nguồn lao động trở thành lợi thế khi có những điều kiện này, không tự động chỉ do số dân trẻ đông. Nhu cầu và khả năng đáp ứng khác nhau giữa các nước.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-pop",
-        "g7-africa-land"
+        "g7-reader-h26"
       ]
     },
     {
@@ -2829,11 +2891,10 @@
         }
       ],
       "answer": "D",
-      "explanation": "Các điều kiện lịch sử, kinh tế, môi trường và dịch vụ khác nhau giữa các nơi.",
+      "explanation": "Cần biết địa bàn, thời điểm và bằng chứng về lịch sử, tự nhiên, kinh tế, dịch vụ và điều kiện an toàn. Ví dụ, xung đột có thể làm người dân mất sinh kế và đường tiếp tế dù lượng mưa không giảm. Không dùng một ảnh hoặc một nơi để suy đặc tính mọi người hay mọi quốc gia châu Phi.",
       "sourceIds": [
-        "g7-sgk",
-        "g7-pop",
-        "g7-africa-land"
+        "g7-reader-h26",
+        "g7-conflict-food"
       ]
     },
     {
@@ -3615,7 +3676,7 @@
         "geo7-b11"
       ],
       "title": "Mùa mưa và chăn thả ở xa van mô hình",
-      "passage": "Dữ liệu giả định phục vụ luyện tập. Bảng cho lượng mưa đủ mười hai tháng của một điểm giả định. Quy ước luyện tập: tháng có từ 100 mm trở lên thuộc mùa mưa; hộ chăn nuôi cần điều chỉnh đàn theo nước và khả năng phục hồi đồng cỏ. Bảng không cho số vật nuôi phù hợp hay kết quả đo đồng cỏ.",
+      "passage": "Dữ liệu giả định phục vụ luyện tập: bảng có đủ 12 tháng của một điểm trong một năm mô hình, không phải trạm khí hậu thật. Quy ước riêng của bài: tháng từ 100 mm trở lên được xếp vào nhóm mùa mưa để so sánh; đây không phải ngưỡng phân loại khí hậu hay mùa mưa áp dụng mọi nơi. Hộ chăn nuôi cần xét nước, khả năng phục hồi đồng cỏ và nhu cầu vật nuôi. Bảng chưa có đo đạc đất, đồng cỏ, nước dự trữ hoặc quy mô đàn nên chưa xác định sức chăn thả bền vững; một năm mô hình chưa chứng minh khí hậu dài hạn.",
       "simulated": true,
       "table": {
         "columns": [
@@ -3656,30 +3717,30 @@
           "id": "a",
           "text": "Theo quy ước, mùa mưa gồm tháng 5 đến tháng 9.",
           "answer": true,
-          "explanation": "Năm tháng này có lượng mưa từ 100 mm trở lên."
+          "explanation": "Theo đúng quy ước từ 100 mm trở lên, các tháng 5, 6, 7, 8, 9 đạt ngưỡng; tháng 5 bằng đúng 100 mm vẫn được tính. Quy ước này chỉ dùng cho bảng mô hình."
         },
         {
           "id": "b",
           "text": "Tháng 7 có lượng mưa cao nhất trong bảng.",
           "answer": true,
-          "explanation": "220 mm là giá trị lớn nhất."
+          "explanation": "Tháng 7 có 220 mm, cao hơn các tháng còn lại của đủ 12 tháng trong bảng. Không suy đây là tháng mưa lớn nhất ở mọi vùng xa van hoặc ở cả hai bán cầu."
         },
         {
           "id": "c",
           "text": "Tổng mưa năm bằng riêng lượng mưa tháng 7.",
           "answer": false,
-          "explanation": "Tổng mưa phải cộng đủ 12 tháng, được 1 010 mm."
+          "explanation": "Phải cộng cả 12 tháng: 10 + 10 + 20 + 50 + 100 + 160 + 220 + 200 + 140 + 70 + 20 + 10 = 1 010 mm. Riêng tháng 7 chỉ là 220 mm."
         },
         {
           "id": "d",
           "text": "Chỉ từ bảng mưa có thể xác định chính xác số gia súc tối đa bền vững.",
           "answer": false,
-          "explanation": "Còn cần dữ liệu đồng cỏ, nguồn nước, đất và nhu cầu vật nuôi."
+          "explanation": "Chưa đủ dữ kiện: cần diện tích và sức phục hồi đồng cỏ, nước có thể sử dụng, tình trạng đất, loại và nhu cầu vật nuôi, cách quản lí. Mưa một năm không tự cho biết số gia súc tối đa hoặc chứng minh hoang mạc hoá."
         }
       ],
       "sourceIds": [
-        "g7-africa-land",
-        "g7-biome"
+        "g7-reader-h26",
+        "g7-unccd-drylands"
       ]
     },
     {

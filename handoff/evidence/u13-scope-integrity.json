@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "sourceCompared": "9fef17828297d6784800d483a489d43c811e6476",
+  "changedLessons": [
+    "geo7-b09",
+    "geo7-b10"
+  ],
+  "outlineIdsTitlesOrderBranches": "unchanged",
+  "changedQuestions": [
+    "g7-mcq-016",
+    "g7-mcq-017",
+    "g7-mcq-018",
+    "g7-mcq-019"
+  ],
+  "changedCases": [
+    "g7-case-03"
+  ],
+  "sharedCaseLessonIds": [
+    "geo7-b09",
+    "geo7-b11"
+  ],
+  "newSourceIds": [
+    "g7-birth-rate",
+    "g7-conflict-food",
+    "g7-death-rate",
+    "g7-global-air",
+    "g7-memphis",
+    "g7-meroe",
+    "g7-namib-current",
+    "g7-unccd-drylands"
+  ],
+  "newVisualExercises": [
+    "geo7-b09",
+    "geo7-b10"
+  ],
+  "existing44VisualSpecs": "unchanged",
+  "questionOptionsAndCorrectAnswers": "unchanged",
+  "caseTablesStatementsAnswersAndAssociations": "unchanged",
+  "examScopes": "unchanged",
+  "approvalBaseline": "unchanged; two revised lessons now in_review",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 46,
+    "provisionalLessons": 171,
+    "inReviewLessons": 25
+  },
+  "protectedPaths": [
+    "src/content/grades/grade6.json",
+    "src/content/grades/grade8.json",
+    "src/content/grades/grade9.json",
+    "src/content/grades/grade10.json",
+    "src/content/grades/grade11.json",
+    "src/content/grades/grade12.json",
+    "src/content/grade6VisualLearning.ts",
+    "src/content/grade7EuropeLearning.ts",
+    "src/content/grade7AsiaLearning.ts",
+    "src/content/grade7AsiaRegionsLearning.ts",
+    "src/content/lessonApprovalBaseline.json",
+    "src/content/curriculumData.ts",
+    "src/content/contentIndex.json",
+    "src/content/earthSystems.ts",
+    "src/content/atmosphere.ts",
+    "src/features",
+    "src/components",
+    "src/types",
+    "src/utils",
+    "src/styles",
+    "src/index.css",
+    "src/App.tsx",
+    "src/main.tsx",
+    "public",
+    "package.json",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    ".openai/hosting.json"
+  ],
+  "africaAtlas": "mapping/preset/return code unchanged; href in both modes and pure resolver tested; browser navigation not executed",
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}
