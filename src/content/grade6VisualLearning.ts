@@ -234,13 +234,14 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 22, sections: [1, 2, 3], title: 'Đọc các tầng đất từ mặt xuống sâu',
     lead: 'So sánh dấu hiệu về mùn và đá mẹ trên mặt cắt. Liên hệ mô hình đất trong mục Quan sát 3D.',
+    label: 'Mặt cắt đất giản lược giả định: A chứa mùn, B tích tụ, C vật chất mẹ. Các loại đất có số tầng, độ dày và màu khác nhau; không suy độ phì chỉ từ màu hoặc coi đây là mọi phẫu diện.',
     exercise: {
       table: { title: 'Ba tầng trên một mặt cắt minh họa', columns: ['Tầng', 'Dấu hiệu'], rows: [
         ['A, sát mặt đất', 'Sẫm màu, có mùn và rễ'], ['B, bên dưới', 'Tích tụ vật chất từ tầng trên'], ['C, sâu hơn', 'Vật chất mẹ đang phong hoá'],
       ] },
       question: 'Nếu tầng A bị rửa trôi, đất mất trực tiếp thành phần nào ở mặt cắt này?',
       options: ['Chỉ không khí ngoài trời', 'Lớp đất mặt có mùn', 'Toàn bộ vật chất mẹ', 'Tầng tích tụ B'],
-      answer: 1, explanation: 'A là tầng sát mặt đất giàu mùn trong hình. Lớp phủ thực vật giúp hạn chế dòng chảy cuốn đi lớp đất mặt.',
+      answer: 1, explanation: 'Trong mặt cắt giả định, A là lớp đất mặt có mùn nên mất A là mất trực tiếp lớp ấy. Không mất toàn bộ B hoặc C chỉ từ dữ kiện này. Lớp phủ thường giúp hạn chế xói mòn, không bảo đảm mọi trận mưa đều không mất đất.',
     },
   },
   {
@@ -270,13 +271,14 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 25, sections: [1, 2, 3], title: 'Nhận biết đới thiên nhiên từ vĩ độ và cảnh quan',
     lead: 'Ghép vị trí với nhiệt độ và thảm thực vật của ba điểm trên tuyến giả định.',
+    label: 'Ba điểm trên tuyến giả định minh hoạ kết hợp vĩ độ với khí hậu và cây. Chưa cho ranh giới đới toàn cầu; biển, gió, độ cao và độ ẩm làm các nơi cùng vĩ độ khác nhau.',
     exercise: {
       table: { title: 'Một tuyến từ gần Xích đạo về cực Bắc', columns: ['Điểm', 'Vĩ độ', 'Dấu hiệu'], rows: [
         ['A', '10°B', 'Nóng quanh năm, rừng rậm'], ['B', '45°B', 'Mùa rõ, có rừng lá rộng'], ['C', '72°B', 'Mùa hạ ngắn, có rêu và cây thấp'],
       ] },
       question: 'Điểm nào có đặc điểm phù hợp với đới lạnh?',
       options: ['A', 'B', 'A và B', 'C'],
-      answer: 3, explanation: 'C ở vĩ độ cao, có mùa hạ ngắn và thảm cây thấp, phù hợp với cảnh quan đài nguyên ở đới lạnh.',
+      answer: 3, explanation: 'C kết hợp vĩ độ cao, hạ ngắn và cây thấp nên phù hợp đài nguyên thuộc đới lạnh trong ví dụ. Vĩ độ riêng lẻ chưa đủ xác lập mọi ranh giới đới; không nhầm lạnh do độ cao ở vĩ độ thấp với đới lạnh theo vĩ độ.',
     },
   },
   {
@@ -299,13 +301,14 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 27, sections: [1, 2, 3], kind: 'density', title: 'Số dân lớn và mật độ cao khác nhau thế nào?',
     lead: 'Thay đổi số dân và diện tích của hai địa bàn. Sau đó so sánh mật độ từ bảng số liệu khác.',
+    label: 'A/B trong bộ điều chỉnh và C/D trong bảng là các địa bàn giả định riêng. C/D cùng năm và cùng cách tính diện tích, không đổi theo A/B. Mật độ là trung bình, không chứng minh phân bố đều trong mỗi khu vực.',
     exercise: {
       table: { title: 'Hai khu vực khác trong cùng năm giả định', columns: ['Khu vực', 'Dân số (người)', 'Diện tích (km²)'], rows: [
         ['C', '60.000', '100'], ['D', '120.000', '400'],
       ] },
       question: 'Khu vực nào có mật độ dân số cao hơn?',
       options: ['D, vì số dân lớn hơn', 'Hai nơi bằng nhau', 'C, vì có 600 người/km² so với 300 người/km² ở D', 'Thiếu số liệu để tính'],
-      answer: 2, explanation: 'Lấy số dân chia cho diện tích ở từng nơi. C ít dân hơn nhưng diện tích nhỏ hơn nhiều nên mật độ cao hơn.',
+      answer: 2, explanation: 'C: 60 000 ÷ 100 = 600 người/km²; D: 120 000 ÷ 400 = 300 người/km². C ít dân hơn nhưng diện tích nhỏ hơn nhiều nên mật độ cao hơn. Đây là trung bình của C/D cùng năm, không cho phân bố từng ô hoặc giá trị đang chỉnh ở A/B.',
     },
   },
   {
@@ -322,11 +325,12 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 29, sections: [1, 2], title: 'Chọn cách sử dụng nước lâu dài',
     lead: 'Cân nhắc nhu cầu hiện tại cùng khả năng duy trì nguồn nước.',
+    label: 'Vườn trường và tình huống tưới là giả định. So trên cùng diện tích, nhu cầu và điều kiện; giảm nước mỗi luống chưa chắc giảm tổng khai thác nếu mở rộng diện tích. Cần theo dõi tổng nước và nhu cầu hệ sinh thái.',
     exercise: {
       evidence: ['Vườn trường cần nước tưới mùa khô. Sau khi tưới còn nhiều nước chảy tràn, trong khi lượng nước dự trữ có hạn.'],
       question: 'Cách nào đáp ứng nhu cầu tưới và giảm lãng phí?',
       options: ['Tăng lượng nước tưới ở mọi luống', 'Bỏ qua nước chảy tràn', 'Tưới cả sân lát gạch', 'Tưới theo nhu cầu từng luống và sửa chỗ rò'],
-      answer: 3, explanation: 'Tưới đúng lượng và sửa rò rỉ giúp cây vẫn có nước, đồng thời giảm lượng nước lấy từ nguồn dự trữ.',
+      answer: 3, explanation: 'Với cùng diện tích, nhu cầu và điều kiện, tưới phù hợp từng luống và sửa rò giúp hạn chế thất thoát mà vẫn cấp nước cho cây. Cần đo tổng nước trước–sau; nếu tăng diện tích thì tiết kiệm mỗi luống chưa bảo đảm giảm tổng khai thác hoặc đáp ứng nhu cầu hệ sinh thái.',
     },
   },
   {
@@ -356,7 +360,7 @@ export const GRADE_6_VISUALS: Omit<VisualLessonSpec, 'reviewStatus'>[] = entries
     lessonId, grade: 6, kind: entry.kind ?? 'evidence', title: entry.title, lead: entry.lead,
     sectionIds: entry.sections.map(section => `${lessonId}-sgk-${section}`),
     syntheticLabel: entry.label ?? 'Tình huống và dữ kiện giả định để luyện tập',
-    updatedAt: [0, 6, 11, 13, 14, 15, 19].includes(entry.lesson) ? '2026-11-15' : '2026-11-13',
+    updatedAt: [0, 6, 11, 13, 14, 15, 19, 22, 25, 27, 29].includes(entry.lesson) ? '2026-11-15' : '2026-11-13',
     exercise: entry.exercise,
   };
 });

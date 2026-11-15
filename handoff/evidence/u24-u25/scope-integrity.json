@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "sourceCompared": "2de08ae",
+  "changedLessons": [
+    "geo6-b22",
+    "geo6-b25",
+    "geo6-b27",
+    "geo6-b29",
+    "geo8-b01",
+    "geo8-b02",
+    "geo8-b03",
+    "geo8-b04"
+  ],
+  "mainOutline": "All existing topic IDs/titles/labels/order retained; grade8 B2 restored 4 general and 2 influence branches; B4 restored 3 differentiation branches; existing 6 grade8 branches retained",
+  "changedQuestions": [
+    "g6-mcq-040",
+    "g6-mcq-041",
+    "g6-mcq-046",
+    "g6-mcq-047",
+    "g6-mcq-049",
+    "g6-mcq-050",
+    "g6-mcq-053",
+    "g6-mcq-054",
+    "g8-mcq-001",
+    "g8-mcq-002",
+    "g8-mcq-003",
+    "g8-mcq-004",
+    "g8-mcq-005",
+    "g8-mcq-006",
+    "g8-mcq-007",
+    "g8-mcq-008"
+  ],
+  "questionStemsOptionsAnswersAssociationsExamScopes": "unchanged",
+  "changedCases": [
+    "g8-case-mid1-1",
+    "g8-case-mid1-2"
+  ],
+  "caseScope": "two grade8 cases explanations/source links only; data/statements/keys retained;54 other cases identical including grade6 case06/07",
+  "newSourceIds": [
+    "g6-fao-soil-definitions-u24",
+    "g6-un-agenda-u24"
+  ],
+  "previousSources": {
+    "count": 76,
+    "status": "identical"
+  },
+  "changedVisualSpecs": [
+    "geo6-b22",
+    "geo6-b25",
+    "geo6-b27",
+    "geo6-b29"
+  ],
+  "newVisualSpecs": [
+    "geo8-b01",
+    "geo8-b02",
+    "geo8-b03",
+    "geo8-b04"
+  ],
+  "visualScope": "four grade6 dates/limits/explanations only, all tasks/options/keys/data unchanged;53 previous specs identical;4 grade8 evidence specs use existing UI",
+  "approvalBaseline": "unchanged; eight revised versions now in_review",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 61,
+    "provisionalLessons": 140,
+    "inReviewLessons": 56
+  },
+  "gradeReviewCounts": [
+    {
+      "grade": 6,
+      "total": 31,
+      "reviewed": 31
+    },
+    {
+      "grade": 7,
+      "total": 21,
+      "reviewed": 21
+    },
+    {
+      "grade": 8,
+      "total": 14,
+      "reviewed": 4
+    },
+    {
+      "grade": 9,
+      "total": 24,
+      "reviewed": 0
+    },
+    {
+      "grade": 10,
+      "total": 40,
+      "reviewed": 0
+    },
+    {
+      "grade": 11,
+      "total": 31,
+      "reviewed": 0
+    },
+    {
+      "grade": 12,
+      "total": 35,
+      "reviewed": 0
+    }
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "preserved": "U12 UI/U17 Atlas/U20 motion/EarthViewer/routes/storage/assets/dependencies",
+  "browserQA": "not_run_missing_supported_browser_tools"
+}

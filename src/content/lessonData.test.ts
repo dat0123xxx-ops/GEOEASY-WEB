@@ -36,15 +36,15 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
     for(const scope of bank.examScopes){assert.ok(scope.lessonIds.length>0);assert.ok(scope.note.length>30);assert.ok(scope.lessonIds.every(id=>catalog.some(l=>l.id===id)));}
   });
 }
-test('all 196 items remain authored and revised grade 6, Europe and Asia text returns to review', () => {
+test('all 196 items remain authored and revised grade 6–8 text returns to review', () => {
   const lessons = getAllLessons().map(item => getLessonDetailContent(item.id)!);
   assert.equal(lessons.length, 196);
   assert.equal(new Set(lessons.map(lesson => lesson.lessonId)).size, 196);
-  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 148);
+  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 140);
   const reviewedGrade7 = new Set(['geo7-b01', 'geo7-b02', 'geo7-b03', 'geo7-b04', 'geo7-b05', 'geo7-b06', 'geo7-b07', 'geo7-b08', 'geo7-b09', 'geo7-b10', 'geo7-b11', 'geo7-b12', 'geo7-b13', 'geo7-b14', 'geo7-b15', 'geo7-b16', 'geo7-b17', 'geo7-b18', 'geo7-b19', 'geo7-chude-51', 'geo7-chude-do-thi']);
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 7 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade7]);
   assert.ok(lessons.filter(lesson => lesson.reviewStatus !== 'provisional')
-    .every(lesson => (lesson.grade === 6 || reviewedGrade7.has(lesson.lessonId)) && lesson.reviewStatus === 'in_review'));
+    .every(lesson => (lesson.grade === 6 || reviewedGrade7.has(lesson.lessonId) || ['geo8-b01', 'geo8-b02', 'geo8-b03', 'geo8-b04'].includes(lesson.lessonId)) && lesson.reviewStatus === 'in_review'));
 });
 test('temporary approval matches the recorded lesson revision', () => {
   const original = Object.values(GRADE_LEARNING_CONTENT).flatMap(bank => bank.lessons)

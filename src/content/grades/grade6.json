@@ -479,6 +479,22 @@
       "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
       "kind": "official_standard",
       "note": "U23 đọc15/11/2026: mô hình hoàn lưu/đai áp, khác biệt đất–biển, các vùng áp gần0/30/60/90°. Hướng gió đối chiếu hìnhSGK144 và Origin of Wind; không sao lại cách diễn đạt easterly-movement tổng quát sai cho mọi bán cầu hoặc coi mô hình là dự báo."
+    },
+    {
+      "id": "g6-fao-soil-definitions-u24",
+      "title": "All definitions — Soils Portal",
+      "publisher": "FAO",
+      "kind": "official_standard",
+      "url": "https://www.fao.org/soils-portal/about/all-definitions/en/",
+      "note": "Đọc ngày 15/11/2026: đất gồm vật chất khoáng, hữu cơ, nước và khí; hình thành do đá mẹ, khí hậu, địa hình, sinh vật (gồm con người) và thời gian. Thành phần và tính chất thay đổi, không coi tỉ lệ sơ đồ là số đo mọi loại đất. Không sao chép hình."
+    },
+    {
+      "id": "g6-un-agenda-u24",
+      "title": "Transforming our world: the 2030 Agenda for Sustainable Development",
+      "publisher": "United Nations — Department of Economic and Social Affairs",
+      "kind": "official_standard",
+      "url": "https://sdgs.un.org/2030agenda",
+      "note": "Đọc phần mở đầu ngày 15/11/2026: ba mặt kinh tế, xã hội, môi trường gắn với nhu cầu hiện tại và tương lai. Mục tiêu của Chương trình không phải kết quả đã đạt; vận dụng ở mức lớp 6, không sao chép hình."
     }
   ],
   "lessons": [
@@ -2072,68 +2088,68 @@
     },
     {
       "lessonId": "geo6-b22",
-      "overview": "Đất có các tầng, thành phần và tính chất khác nhau; hình thành do tác động phối hợp của nhiều nhân tố trong thời gian dài.",
+      "overview": "Đọc mặt cắt đất, phân biệt các thành phần với các nhân tố hình thành; giải thích vì sao cần giữ lớp đất mặt.",
       "objectives": [
-        "Đất có những tầng và thành phần nào?",
-        "Các nhân tố hình thành đất có vai trò gì?",
-        "Ba nhóm đất điển hình khác nhau ra sao?"
+        "Nhận biết ba tầng đất trong sơ đồ giản lược, không coi mọi phẫu diện đều giống nhau.",
+        "Nêu bốn thành phần và năm nhân tố hình thành đất, giải thích quan hệ giữa chúng.",
+        "Nêu đặc điểm khái quát của ba nhóm đất và cách hạn chế xói mòn."
       ],
       "topics": [
         {
           "title": "Các tầng đất",
-          "body": "Đất là lớp vật chất tơi xốp trên bề mặt lục địa, có độ phì giúp thực vật sinh trưởng. Một phẫu diện thường cho thấy tầng chứa mùn ở trên, tầng tích tụ và lớp vật chất mẹ ở dưới. Độ dày, màu và ranh giới các tầng không giống nhau ở mọi nơi.",
-          "summary": "Đất có các tầng khác nhau; tầng trên thường giàu hữu cơ hơn.",
+          "body": "Đất là lớp vật chất tơi xốp ở bề mặt lục địa, có khả năng cung cấp nước, chất dinh dưỡng và các điều kiện giúp thực vật phát triển. Độ phì biểu hiện khả năng ấy; đất không chỉ là đá bị vỡ vụn.\n\nMặt cắt giản lược trong SGK có tầng chứa mùn ở trên, tầng tích tụ bên dưới và tầng đá mẹ ở sâu. Tàn tích sinh vật phân giải bổ sung hữu cơ cho tầng trên; nước thấm có thể đưa vật chất xuống tầng tích tụ. Tên, độ dày và sự phân biệt tầng thay đổi theo loại đất, nơi hình thành; sơ đồ ba tầng không phải mẫu đầy đủ của mọi đất. Màu sẫm là một dấu hiệu trong ví dụ, chưa đủ tự xác định độ phì.",
+          "summary": "Đất tơi xốp, có độ phì. Sơ đồ từ trên xuống: chứa mùn → tích tụ → đá mẹ; số tầng, độ dày và màu thay đổi giữa các loại đất, không suy độ phì chỉ từ màu.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-soil"
+            "g6-fao-soil-definitions-u24"
           ],
           "id": "geo6-b22-sgk-1",
           "headingLabel": "1. Các tầng đất"
         },
         {
           "title": "Thành phần của đất",
-          "body": "Đất có chất khoáng, chất hữu cơ, nước và không khí. Chất khoáng có nguồn từ đá; chất hữu cơ từ xác sinh vật và sản phẩm phân huỷ. Nước và không khí trong lỗ hổng giúp rễ và sinh vật đất hoạt động. Độ phì liên quan đến khả năng cung cấp nước, chất dinh dưỡng và điều kiện cho cây.",
-          "summary": "Bốn thành phần chính: khoáng, hữu cơ, nước, không khí.",
+          "body": "Đất có chất khoáng từ đá, chất hữu cơ từ sinh vật, nước và không khí trong các khe rỗng. Các thành phần cùng ảnh hưởng tới môi trường sống của rễ và sinh vật đất. Chất hữu cơ phân giải góp phần tạo mùn; chất khoáng không đồng nghĩa chỉ với cát.\n\nHình SGK dùng tỉ lệ trung bình minh hoạ theo thể tích: khoáng 45%, hữu cơ 5%, nước 25%, không khí 25%. Nước và không khí chia sẻ khoảng rỗng, thay đổi khi đất ướt hoặc khô; không dùng bốn tỉ lệ này như số đo cố định cho mọi loại đất.",
+          "summary": "Bốn thành phần: khoáng, hữu cơ, nước, không khí. Hình minh hoạ theo thể tích 45/5/25/25%, không cố định; nước tăng trong khe rỗng thường làm phần khí giảm.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-soil"
+            "g6-fao-soil-definitions-u24"
           ],
           "id": "geo6-b22-sgk-2",
           "headingLabel": "2. Thành phần của đất"
         },
         {
           "title": "Các nhân tố hình thành đất",
-          "body": "Đá mẹ cung cấp khoáng; khí hậu ảnh hưởng phong hoá và phân huỷ; sinh vật bổ sung hữu cơ; địa hình ảnh hưởng tích tụ và rửa trôi; thời gian giúp quá trình phát triển đất diễn ra. Hoạt động của con người có thể cải tạo đất hoặc làm đất thoái hoá, nên cần giữ lớp phủ và canh tác hợp lí.",
-          "summary": "Đá mẹ, khí hậu, sinh vật, địa hình và thời gian cùng hình thành đất.",
+          "body": "Năm nhân tố cùng tham gia hình thành đất: đá mẹ cung cấp vật chất khoáng; khí hậu chi phối phong hoá, độ ẩm và rửa trôi; sinh vật tạo hữu cơ và làm biến đổi đất; địa hình ảnh hưởng tích tụ hoặc xói mòn; thời gian cho các quá trình diễn ra. Trong điều kiện tương tự, thời gian hình thành dài hơn có thể tạo tầng đất dày hơn, nhưng đất vẫn có thể bị xói mòn.\n\nCon người tác động qua canh tác, bón phân, giữ lớp phủ hoặc làm đất trống, gây ô nhiễm. Có thể cải thiện hay làm suy thoái đất; không coi một nhân tố quyết định riêng toàn bộ tính chất của đất.",
+          "summary": "Đá mẹ–khí hậu–sinh vật–địa hình–thời gian cùng tác động. Đất không luôn dày hơn theo tuổi nếu bị xói mòn; con người có thể cải tạo hoặc làm suy thoái.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-soil"
+            "g6-fao-soil-definitions-u24"
           ],
           "id": "geo6-b22-sgk-3",
           "headingLabel": "3. Các nhân tố hình thành đất"
         },
         {
           "title": "Một số nhóm đất điển hình trên Trái Đất",
-          "body": "Đất đen thảo nguyên ôn đới thường giàu mùn; đất pôt-dôn ở nhiều vùng lạnh ẩm có tính chua, nghèo mùn; đất đỏ vàng nhiệt đới thường có màu do hợp chất sắt, nhôm và dễ bị rửa trôi khi mất lớp phủ. Tên nhóm đất gắn với điều kiện hình thành, không có nghĩa mọi nơi trong nhóm đều có chất lượng giống nhau.",
-          "summary": "Nhận biết đất đen, pôt-dôn và đỏ vàng theo đặc điểm khái quát.",
+          "body": "SGK giới thiệu đất đen thảo nguyên có nhiều mùn, đất pốt-dôn thường chua và nghèo dinh dưỡng, đất đỏ vàng vùng nhiệt đới gắn với phong hoá mạnh và rửa trôi. Màu đỏ vàng liên quan các hợp chất sắt, nhôm; màu sắc không tự cho biết đất tốt hay xấu cho mọi cây trồng.\n\nPhân bố đất liên quan khí hậu, thảm thực vật và các nhân tố hình thành khác. Bản đồ nhóm đất khái quát cả vùng; tại một địa điểm vẫn cần quan sát và số liệu phù hợp để chọn cách sử dụng, không chỉ dựa vào màu trên bản đồ.",
+          "summary": "Ba ví dụ: đất đen thảo nguyên nhiều mùn; pốt-dôn thường chua/nghèo; đỏ vàng nhiệt đới gắn phong hoá và rửa trôi. Đọc bản đồ khái quát, không suy độ phì chỉ từ màu.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-soil"
+            "g6-reader-h26"
           ],
           "id": "geo6-b22-sgk-4",
           "headingLabel": "4. Một số nhóm đất điển hình trên Trái Đất"
         }
       ],
       "takeaways": [
-        "Đất có độ phì, khác đá vụn đơn thuần.",
-        "Đất hình thành từ tương tác nhiều nhân tố.",
-        "Giữ lớp phủ giúp bảo vệ đất khỏi rửa trôi."
+        "Thành phần là đất gồm những gì; nhân tố giải thích đất hình thành như thế nào.",
+        "Mặt cắt và các tỉ lệ là mô hình khái quát, không giống ở mọi nơi.",
+        "Giữ lớp phủ giúp bảo vệ đất mặt, nhưng không bảo đảm hết xói mòn trong mọi trận mưa."
       ],
       "application": {
         "title": "Bảo vệ đất",
-        "text": "Vì sao sườn đồi bị chặt hết cây dễ mất lớp đất mặt hơn sườn đồi còn rừng?",
+        "text": "Hai sườn giả định có cùng độ dốc, đất và trận mưa; một sườn giữ lớp phủ, sườn kia để trống. Giải thích vì sao rễ, thảm mục và tán cây thường giúp giữ lớp đất mặt. Đây là so sánh có điều kiện; chưa tính được lượng đất mất và không kết luận có cây là hết xói mòn.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-fao-soil-definitions-u24"
         ]
       },
       "textbookAlignment": {
@@ -2141,8 +2157,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 168–170. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "Đã đọc ảnh SGK học sinh, tr. 168–170, đối chiếu thứ tự các mục và nhánh ngày 15/11/2026. Nội dung diễn đạt lại; chờ giáo viên đối chiếu bản in và duyệt chuyên môn."
       }
     },
     {
@@ -2280,55 +2296,52 @@
     },
     {
       "lessonId": "geo6-b25",
-      "overview": "Các đới thiên nhiên phân bố khái quát theo vĩ độ, từ nóng quanh Xích đạo đến lạnh gần hai cực.",
+      "overview": "Nhận biết ba nhóm đới thiên nhiên qua nhiệt, ẩm và sinh vật; hiểu vì sao cùng đới vẫn có nhiều cảnh quan.",
       "objectives": [
-        "Ba nhóm đới nằm ở đâu?",
-        "Vì sao trong đới nóng có cả rừng và hoang mạc?",
-        "Thiên nhiên đới lạnh có đặc điểm gì?"
+        "Nêu đặc điểm nhiệt độ và sinh vật điển hình của đới nóng, ôn hoà, lạnh.",
+        "Giải thích vai trò lượng mưa đối với cảnh quan trong cùng đới.",
+        "Đọc đới trên bản đồ cùng chú giải; phân biệt lạnh theo vĩ độ với lạnh do độ cao."
       ],
       "topics": [
         {
           "title": "Đới nóng",
-          "body": "Đới nóng nằm chủ yếu giữa hai chí tuyến, nhận nhiều nhiệt quanh năm. Lượng mưa khác nhau làm thiên nhiên đa dạng: có rừng mưa, rừng gió mùa, xa van và hoang mạc. Vì vậy không phải toàn bộ đới nóng đều ẩm ướt hoặc có rừng rậm.",
-          "summary": "Đới nóng nhiều nhiệt nhưng khác biệt lớn về ẩm.",
+          "body": "Đới nóng tập trung ở vùng vĩ độ thấp, nhận nhiều nhiệt nên nhìn chung nóng quanh năm. Lượng mưa và mùa mưa khác nhau tạo các cảnh quan như rừng nhiệt đới, xa van và hoang mạc; không phải mọi nơi nóng đều có rừng rậm hoặc đều khô hạn.\n\nĐới thiên nhiên là tổng hợp khí hậu, đất và sinh vật. Khi nhận biết trên bản đồ cần đọc chú giải và ranh giới thực tế được thể hiện, không tự thay bằng các đường vĩ tuyến thẳng.",
+          "summary": "Vĩ độ thấp, nhiều nhiệt; ẩm khác nhau tạo rừng, xa van, hoang mạc. Đọc cả nhiệt–ẩm–sinh vật và chú giải, không đồng nhất nóng với khô.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-biome"
+            "g6-reader-h26"
           ],
           "id": "geo6-b25-sgk-1",
           "headingLabel": "1. Đới nóng"
         },
         {
           "title": "Đới ôn hoà",
-          "body": "Hai đới ôn hoà ở giữa chí tuyến và vòng cực. Nhiệt độ thay đổi theo mùa rõ hơn đới nóng, thiên nhiên phân hoá thành rừng lá rộng, hỗn hợp, lá kim, thảo nguyên và cả hoang mạc ở nơi khô. Khoảng cách tới biển, dòng biển và địa hình làm các nơi cùng vĩ độ vẫn khác nhau.",
-          "summary": "Ôn hoà có mùa rõ và nhiều kiểu cảnh quan.",
+          "body": "Đới ôn hoà nằm giữa vùng nóng và lạnh ở hai bán cầu, có sự thay đổi mùa rõ ở nhiều nơi. Sinh vật và cảnh quan đa dạng: rừng lá rộng, rừng hỗn hợp, rừng lá kim, thảo nguyên hoặc hoang mạc tuỳ nhiệt độ và độ ẩm.\n\nBiển, gió và địa hình làm các nơi cùng vĩ độ có thể khác nhau. Ranh giới các đới thiên nhiên có sự uốn lượn, chuyển tiếp; không phải ở mọi nơi đều trùng chính xác với chí tuyến và vòng cực.",
+          "summary": "Hai đới ôn hoà ở hai bán cầu, nhiều nơi mùa rõ; nhiệt–ẩm khác nhau tạo nhiều cảnh quan. Biển, gió, địa hình làm ranh giới chuyển tiếp, không trùng mọi vĩ tuyến quy ước.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-biome"
+            "g6-reader-h26"
           ],
           "id": "geo6-b25-sgk-2",
           "headingLabel": "2. Đới ôn hoà"
         },
         {
           "title": "Đới lạnh",
-          "body": "Hai đới lạnh ở gần các cực, quanh năm nhận ít nhiệt; mùa hạ ngắn, nhiều nơi băng tuyết bao phủ. Ở rìa ấm hơn có đài nguyên với rêu, địa y, cây thấp; sinh vật phải thích nghi với lạnh và nguồn thức ăn theo mùa. Địa hình núi cao ở các đới khác cũng có thể mang cảnh quan lạnh theo độ cao.",
-          "summary": "Đới lạnh ít nhiệt; sinh vật thích nghi với điều kiện khắc nghiệt.",
+          "body": "Đới lạnh ở vĩ độ cao, nhận ít nhiệt, mùa đông dài và mùa hạ ngắn. Nơi ít khắc nghiệt hơn có đài nguyên với rêu, địa y và cây thấp; vùng băng tuyết quanh năm có sinh vật thưa và thích nghi đặc biệt. Không coi toàn bộ đới lạnh đều chỉ có băng hoặc hoàn toàn không có sự sống.\n\nNúi cao trong đới nóng vẫn có thể lạnh do nhiệt độ nhìn chung giảm theo độ cao. Điều đó thể hiện sự phân hoá theo đai cao, không tự biến ngọn núi ấy thành đới lạnh theo vĩ độ.",
+          "summary": "Vĩ độ cao, đông dài/hạ ngắn; có đài nguyên và băng tuyết. Núi cao ở vĩ độ thấp có thể lạnh do độ cao, khác đới lạnh theo vĩ độ.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-biome"
+            "g6-reader-h26"
           ],
           "id": "geo6-b25-sgk-3",
           "headingLabel": "3. Đới lạnh"
         }
       ],
       "takeaways": [
-        "Nhiệt và ẩm cùng quyết định cảnh quan.",
-        "Ôn hoà không có nghĩa mọi nơi đều giống nhau.",
-        "Các đới là phân chia khái quát theo vĩ độ."
+        "Ba nhóm nóng–ôn hoà–lạnh; ôn hoà và lạnh có ở cả hai bán cầu.",
+        "Vĩ độ ảnh hưởng nhận nhiệt; mưa, biển và địa hình cùng làm cảnh quan phân hoá.",
+        "Các điểm trong bảng luyện tập chỉ minh hoạ, không xác lập ranh giới đới toàn cầu."
       ],
       "application": {
         "title": "So sánh đới",
-        "text": "Nêu hai khác biệt giữa đới nóng và đới lạnh về nhiệt độ và thảm thực vật.",
+        "text": "So sánh đới nóng với đới lạnh về nhiệt và thực vật, rồi giải thích vì sao đới nóng có cả rừng mưa lẫn hoang mạc. Với một đỉnh núi lạnh ở vĩ độ thấp, nêu vai trò độ cao thay vì tự xếp toàn vùng vào đới lạnh theo vĩ độ.",
         "sourceIds": [
           "g6-reader-h26"
         ]
@@ -2338,8 +2351,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 175–176. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "Đã đọc ảnh SGK học sinh, tr. 175–176, đối chiếu thứ tự các mục và nhánh ngày 15/11/2026. Nội dung diễn đạt lại; chờ giáo viên đối chiếu bản in và duyệt chuyên môn."
       }
     },
     {
@@ -2496,55 +2509,52 @@
     },
     {
       "lessonId": "geo6-b27",
-      "overview": "Dân số cho biết số người, mật độ giúp so sánh mức tập trung và bản đồ cho thấy dân cư phân bố không đều.",
+      "overview": "Phân biệt quy mô dân số, mật độ và phân bố; đọc bảng, bản đồ dân số theo đúng năm và phạm vi thống kê.",
       "objectives": [
-        "Dân số thế giới biến động như thế nào?",
-        "Tính mật độ và giải thích phân bố dân cư ra sao?",
-        "Xác định các thành phố lớn trên bản đồ thế nào?"
+        "Đọc sự thay đổi dân số theo các mốc thời gian, phân biệt ví dụ SGK năm 2018 với hiện tại.",
+        "Tính mật độ bằng người/km² và giải thích vì sao số dân lớn chưa chắc mật độ cao.",
+        "Nhận xét phân bố dân cư, siêu đô thị theo dữ kiện; không suy mọi nơi bên trong đều có cùng mật độ."
       ],
       "topics": [
         {
           "title": "Dân số trên thế giới",
-          "body": "Dân số thế giới là tổng số người sinh sống trên Trái Đất ở một thời điểm. Dân số đã tăng nhiều qua lịch sử, nhưng tốc độ tăng thay đổi theo giai đoạn và quốc gia. Biểu đồ SGK dùng mốc 2018 khoảng 7,6 tỉ người; đó là số liệu lịch sử, không phải số dân của năm em đang học.",
-          "summary": "Đọc số dân luôn kèm thời điểm; xu hướng tăng không có nghĩa tăng đều.",
+          "body": "Dân số là số người sống trong một lãnh thổ tại thời điểm xác định. Quy mô thay đổi do sinh, tử và di cư; với toàn thế giới, di cư giữa các nước chỉ đổi nơi cư trú, không tự làm tăng tổng số người. Đọc biểu đồ theo từng mốc năm và đơn vị, không mặc định các khoảng thời gian giữa hai mốc bằng nhau.\n\nSGK dùng ví dụ thế giới năm 2018 khoảng 7,6 tỉ người để học quá trình gia tăng. Đây là số liệu lịch sử trong sách, không phải dân số hiện tại. Khi so tốc độ hoặc mức tăng phải xét cùng khoảng thời gian và cách tính.",
+          "summary": "Dân số gắn lãnh thổ, thời điểm; sinh/tử/di cư làm đổi quy mô địa phương. Thế giới 2018≈7,6 tỉ là ví dụ lịch sử SGK, không phải hiện tại; so mức tăng cần đọc khoảng năm.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-pop"
+            "g6-reader-h26"
           ],
           "id": "geo6-b27-sgk-1",
           "headingLabel": "1. Dân số trên thế giới"
         },
         {
           "title": "Phân bố dân cư thế giới",
-          "body": "Mật độ dân số = số dân / diện tích, đơn vị người/km². Dân cư thường đông ở đồng bằng, ven biển và nơi thuận lợi về việc làm, giao thông; thưa ở nhiều vùng lạnh giá, khô hạn hoặc núi cao. Điều kiện tự nhiên và kinh tế–xã hội cùng ảnh hưởng, nên không thể chỉ dùng khí hậu để giải thích mọi nơi.",
-          "summary": "Phân bố dân cư không đều; mật độ dùng để so sánh mức tập trung.",
+          "body": "Dân cư thế giới phân bố không đều. Nguồn nước, địa hình, khí hậu cùng với việc làm, giao thông, lịch sử cư trú và tổ chức xã hội ảnh hưởng nơi tập trung dân. Nhiều đồng bằng, đô thị thuận lợi có dân đông; hoang mạc khô, vùng băng giá hoặc đi lại khó thường thưa hơn, nhưng có ngoại lệ theo điều kiện cụ thể.\n\nMật độ dân số = số dân ÷ diện tích, thường tính người/km². Phải dùng đúng năm, cùng phạm vi dân số–diện tích và ghi cách thống kê diện tích. Ví dụ giả định 120 000 người trên 400 km² cho 300 người/km²: đây là trung bình, không có nghĩa mỗi ô 1 km² đều có 300 người. Bản đồ SGK trang 181 mang năm 2018; màu biểu thị khoảng mật độ, không tự cho số người chính xác.",
+          "summary": "Phân bố chịu cả tự nhiên và kinh tế–xã hội. Mật độ = số dân/diện tích (người/km²), cùng năm/phạm vi; trung bình không mô tả từng ô. Bản đồ SGK là năm 2018, đọc khoảng trong chú giải.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-density"
+            "g6-reader-h26"
           ],
           "id": "geo6-b27-sgk-2",
           "headingLabel": "2. Phân bố dân cư thế giới"
         },
         {
           "title": "Một số thành phố đông dân nhất trên thế giới",
-          "body": "Các thành phố lớn là nơi tập trung dân cư, việc làm và dịch vụ. Bản đồ trong SGK cho thấy nhiều thành phố đông dân nằm ở châu Á; các ví dụ quen thuộc gồm Tô-ky-ô, Đê-li, Thượng Hải. Khi xếp hạng phải đọc cùng năm và cách xác định phạm vi thành phố, không trộn số dân nội thành với toàn vùng đô thị.",
-          "summary": "Xác định vị trí thành phố và đọc số liệu đúng năm, đúng phạm vi.",
+          "body": "Siêu đô thị có từ 10 triệu dân trở lên theo cách gọi trong bài. Bảng và bản đồ SGK trang 182–183 giới thiệu các thành phố đông dân năm 2018, như Tô-ky-ô, Niu Đê-li và Thượng Hải; không dùng thứ hạng đó làm bảng xếp hạng hiện nay.\n\nKhi so thành phố phải xem dân số thuộc đô thị theo ranh giới nào, vùng đô thị hay đơn vị hành chính, năm nào và nguồn nào. Dân tập trung tạo điều kiện việc làm, dịch vụ và trao đổi, đồng thời đặt sức ép lên nhà ở, giao thông, nước và môi trường. Chỉ quy mô dân số chưa cho biết nơi ấy sống tốt hay có mật độ cao nhất.",
+          "summary": "Siêu đô thị: từ 10 triệu dân theo bài; ví dụ/xếp hạng SGK thuộc 2018. So cùng phạm vi và cách thống kê; đông dân tạo cơ hội và sức ép, chưa tự cho mật độ hay chất lượng sống.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-pop"
+            "g6-reader-h26"
           ],
           "id": "geo6-b27-sgk-3",
           "headingLabel": "3. Một số thành phố đông dân nhất trên thế giới"
         }
       ],
       "takeaways": [
-        "Dân số cần có mốc thời gian.",
-        "Mật độ = người / km².",
-        "Dân cư và thành phố tập trung không đều."
+        "Luôn đọc năm, phạm vi, đơn vị và nguồn của dữ liệu dân số.",
+        "Quy mô là số người; mật độ là số người chia diện tích, một giá trị trung bình.",
+        "Phân bố và đô thị chịu nhiều nhân tố; dữ liệu 2018 trong SGK không là hiện tại."
       ],
       "application": {
         "title": "Tính mật độ",
-        "text": "Khu vực giả định có 120 000 người và diện tích 300 km². Tính mật độ dân số; cho biết kết quả nói lên điều gì.",
+        "text": "Địa bàn giả định có 120 000 người trên 300 km² cùng thời điểm/phạm vi: 120 000 ÷ 300 = 400 người/km². Đây là mật độ trung bình, chưa cho biết từng khu phố. Không nhầm diện tích 300 km² này với MCQ 400 km² hoặc bảng minh hoạ C/D là các tình huống riêng.",
         "sourceIds": [
           "g6-reader-h26"
         ]
@@ -2554,8 +2564,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 180–183. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "Đã đọc ảnh SGK học sinh, tr. 180–183, đối chiếu thứ tự các mục và nhánh ngày 15/11/2026. Nội dung diễn đạt lại; chờ giáo viên đối chiếu bản in và duyệt chuyên môn."
       }
     },
     {
@@ -2640,47 +2650,47 @@
     },
     {
       "lessonId": "geo6-b29",
-      "overview": "Sử dụng tài nguyên hợp lí và bảo vệ tự nhiên giúp đáp ứng nhu cầu hôm nay mà vẫn giữ điều kiện sống cho tương lai.",
+      "overview": "Cân nhắc nhu cầu hiện tại và tương lai khi sử dụng tài nguyên; chọn hành động có căn cứ về kinh tế, xã hội và môi trường.",
       "objectives": [
-        "Phát triển bền vững hướng đến ai và thời điểm nào?",
-        "Vì sao lợi ích trước mắt có thể gây thiệt hại lâu dài?",
-        "Khai thác tài nguyên thông minh gồm những cách nào?"
+        "Giải thích phát triển bền vững gắn nhu cầu hiện tại với khả năng đáp ứng của thế hệ sau.",
+        "Nêu cách bảo vệ thiên nhiên và sử dụng hợp lí các loại tài nguyên.",
+        "Đề xuất việc làm có chỉ số theo dõi, không coi tên công nghệ mới là bằng chứng đủ về tính bền vững."
       ],
       "topics": [
         {
           "title": "Thế nào là phát triển bền vững?",
-          "body": "Phát triển bền vững đáp ứng nhu cầu hiện tại đồng thời gìn giữ khả năng đáp ứng nhu cầu của các thế hệ sau. Kinh tế, xã hội và môi trường cần được xem xét cùng nhau. Một hoạt động đem lại lợi ích trước mắt nhưng làm cạn nguồn nước, mất đất hoặc hủy sinh cảnh có thể gây thiệt hại lâu dài.",
-          "summary": "Cân nhắc lợi ích hiện tại và điều kiện sống của thế hệ sau.",
+          "body": "Phát triển bền vững đáp ứng nhu cầu hiện tại và giữ khả năng đáp ứng nhu cầu của các thế hệ tương lai. Cần xem đồng thời kinh tế, xã hội và môi trường: tạo sinh kế, sử dụng công bằng và bảo vệ nền tảng tự nhiên lâu dài.\n\nMột hoạt động cho lợi ích trước mắt nhưng làm cạn nước hoặc gây ô nhiễm kéo dài có thể làm giảm cơ hội của người khác và thế hệ sau. Cần xét điều kiện địa phương và hệ quả, không chỉ sản lượng, lợi nhuận một ngày hoặc tên gọi “xanh”.",
+          "summary": "Đáp ứng hiện tại, giữ khả năng cho tương lai; cân nhắc kinh tế–xã hội–môi trường và hệ quả lâu dài, không chỉ lợi ích trước mắt.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-land"
+            "g6-un-agenda-u24"
           ],
           "id": "geo6-b29-sgk-1",
           "headingLabel": "1. Thế nào là phát triển bền vững?"
         },
         {
           "title": "Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên",
-          "body": "Bảo vệ đa dạng sinh học, đất, nước và không khí giúp duy trì các hệ sinh thái. Khai thác thông minh là dùng tiết kiệm, tăng hiệu quả, tái sử dụng và phục hồi nơi bị tác động. Ví dụ, tiết kiệm điện, giảm rác, dùng nước hợp lí, khai thác rừng có phục hồi đều giúp giảm sức ép lên tài nguyên.",
-          "summary": "Sử dụng tiết kiệm, hiệu quả và có phục hồi, đi cùng bảo vệ hệ sinh thái.",
+          "body": "Bảo vệ tự nhiên gồm giữ đa dạng sinh học, sinh cảnh, hạn chế ô nhiễm và suy thoái. Khai thác thông minh là sử dụng hợp lí, tiết kiệm, giảm thất thoát và phục hồi nguồn lực phù hợp.\n\nVới khoáng sản: tiết kiệm, tái dùng, tái chế và vật liệu thay thế khi phù hợp vì hình thành rất chậm. Với đất và sinh vật: vừa sử dụng vừa bảo vệ, tái tạo; rừng có thể phục hồi nhưng khai thác nhanh hơn phục hồi vẫn làm suy giảm. Với nước và không khí: giữ chất lượng, giảm ô nhiễm và lãng phí.\n\nCông nghệ tưới hoặc năng lượng mới cần được đánh giá cùng chi phí, khả năng tiếp cận, nhu cầu và tác động môi trường. Giảm nước tưới mỗi luống chưa chắc giảm tổng nước lấy nếu mở rộng diện tích; cần theo dõi tổng lượng và duy trì nhu cầu của hệ sinh thái.",
+          "summary": "Giữ đa dạng/sinh cảnh, hạn chế ô nhiễm; khoáng sản tiết kiệm/tái chế, đất–sinh vật bảo vệ/phục hồi, nước–khí giữ chất lượng. Hiệu quả mỗi đơn vị chưa chắc giảm tổng khai thác; cần kiểm chứng tác động.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-land",
-            "g6-water"
+            "g6-un-agenda-u24"
           ],
           "id": "geo6-b29-sgk-2",
           "headingLabel": "2. Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên"
         }
       ],
       "takeaways": [
-        "Tài nguyên và hệ sinh thái có giới hạn.",
-        "Phát triển cần gắn kinh tế, xã hội và môi trường.",
-        "Tiết kiệm và phục hồi giúp sử dụng lâu dài."
+        "Bền vững cần cả ba mặt và nhu cầu của thế hệ sau.",
+        "Tái tạo cần thời gian và điều kiện; tài nguyên không tự vô hạn.",
+        "Đặt mục tiêu, đo kết quả và xem chi phí/tác động trước khi khẳng định một biện pháp bền vững."
       ],
       "application": {
         "title": "Lựa chọn của em",
-        "text": "Một lớp giả định dùng nhiều cốc nhựa một lần. Đề xuất một cách giảm rác có thể thực hiện và giải thích lợi ích.",
+        "text": "Lớp giả định muốn giảm cốc nhựa một lần: đề xuất bình/cốc dùng lại phù hợp vệ sinh và khả năng của các bạn. Đếm số cốc bỏ đi trước–sau trong cùng số buổi, ghi cả nước rửa và chi phí. Giảm số cốc là kết quả cụ thể; chưa tự chứng minh mọi tác động môi trường đều giảm.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-un-agenda-u24"
         ]
       },
       "textbookAlignment": {
@@ -2688,8 +2698,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 187–188. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "Đã đọc ảnh SGK học sinh, tr. 187–188, đối chiếu thứ tự các mục và nhánh ngày 15/11/2026. Nội dung diễn đạt lại; chờ giáo viên đối chiếu bản in và duyệt chuyên môn."
       }
     },
     {
@@ -4068,11 +4078,10 @@
         }
       ],
       "answer": "D",
-      "explanation": "Chất hữu cơ liên quan xác và sản phẩm của sinh vật bị phân giải.",
+      "explanation": "Chọn D. Vật chất sinh vật được phân giải bổ sung chất hữu cơ, một phần tạo mùn. Hạt khoáng chủ yếu từ đá; khe rỗng chứa nước/khí, không đồng nhất với hữu cơ.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-soil",
-        "g6-land"
+        "g6-reader-h26",
+        "g6-fao-soil-definitions-u24"
       ]
     },
     {
@@ -4100,11 +4109,10 @@
         }
       ],
       "answer": "A",
-      "explanation": "Lớp phủ giúp giảm tác động hạt mưa và dòng chảy mặt lên đất.",
+      "explanation": "Chọn A. Tán, thảm mục và rễ thường giúp giảm tác động hạt mưa, giữ đất và hạn chế cuốn trôi trên dốc. Hiệu quả còn phụ thuộc mưa, đất, độ dốc; không bảo đảm hết xói mòn.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-soil",
-        "g6-land"
+        "g6-reader-h26",
+        "g6-fao-soil-definitions-u24"
       ]
     },
     {
@@ -4258,10 +4266,9 @@
         }
       ],
       "answer": "B",
-      "explanation": "Nóng là đặc trưng khái quát; độ ẩm tạo nhiều cảnh quan trong cùng đới.",
+      "explanation": "Chọn B. Cùng nhiều nhiệt nhưng lượng mưa, mùa mưa và điều kiện địa phương khác nhau nên có cả rừng lẫn hoang mạc; không suy mọi nơi cùng vĩ độ có cùng cảnh quan.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-biome"
+        "g6-reader-h26"
       ]
     },
     {
@@ -4289,10 +4296,9 @@
         }
       ],
       "answer": "C",
-      "explanation": "Nhiệt độ thường giảm theo độ cao nên núi cao có thể có điều kiện lạnh.",
+      "explanation": "Chọn C. Nhiệt độ nhìn chung giảm theo độ cao nên núi cao ở vĩ độ thấp có thể có cảnh quan lạnh. Đây là phân hoá theo đai cao, khác đới lạnh theo vĩ độ.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-biome"
+        "g6-reader-h26"
       ]
     },
     {
@@ -4351,11 +4357,9 @@
         }
       ],
       "answer": "A",
-      "explanation": "120 000 : 400 = 300 người/km².",
+      "explanation": "Chọn A. 120 000 người ÷ 400 km² = 300 người/km². Đây là mật độ trung bình theo phạm vi giả định; chưa nói mỗi ô 1 km² đều có đúng 300 người.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-pop",
-        "g6-density"
+        "g6-reader-h26"
       ]
     },
     {
@@ -4383,11 +4387,9 @@
         }
       ],
       "answer": "B",
-      "explanation": "Khác thời điểm hoặc phạm vi có thể làm so sánh thiếu chính xác.",
+      "explanation": "Chọn B. Cần cùng thời điểm, phạm vi và cách thống kê; dân số thành phố theo đơn vị hành chính có thể khác dân số vùng đô thị. Dữ liệu SGK năm 2018 không tự là số hiện tại.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-pop",
-        "g6-density"
+        "g6-reader-h26"
       ]
     },
     {
@@ -4479,11 +4481,10 @@
         }
       ],
       "answer": "A",
-      "explanation": "Tái tạo phụ thuộc thời gian và điều kiện, không có nghĩa là vô hạn.",
+      "explanation": "Chọn A. Rừng có khả năng phục hồi khi đủ thời gian và điều kiện, nhưng mất rừng có thể nhanh hơn tái sinh. Cần giữ đất, sinh cảnh và khai thác phù hợp khả năng phục hồi.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-land",
-        "g6-water"
+        "g6-reader-h26",
+        "g6-un-agenda-u24"
       ]
     },
     {
@@ -4511,11 +4512,10 @@
         }
       ],
       "answer": "B",
-      "explanation": "Bền vững cần xem đồng thời nhiều mặt và khả năng đáp ứng nhu cầu tương lai.",
+      "explanation": "Chọn B. Bền vững cân nhắc kinh tế, xã hội và môi trường lâu dài để đáp ứng hiện tại, giữ khả năng đáp ứng cho thế hệ sau; tăng sản lượng riêng chưa đủ.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-land",
-        "g6-water"
+        "g6-reader-h26",
+        "g6-un-agenda-u24"
       ]
     },
     {

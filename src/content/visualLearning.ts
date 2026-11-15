@@ -1,4 +1,5 @@
 import {VisualLessonSpec} from '../types/visualLearning';
+import {GRADE_8_OPENING_VISUALS} from './grade8OpeningLearning';
 import {GRADE_6_VISUALS} from './grade6VisualLearning';
 import {GRADE_7_EUROPE_VISUALS} from './grade7EuropeLearning';
 import {GRADE_7_ASIA_VISUALS} from './grade7AsiaLearning';
@@ -64,6 +65,7 @@ const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
   ...GRADE_7_OCEANIA_ANTARCTICA_VISUALS,
   ...GRADE_7_COMMON_TOPICS_VISUALS,
   {lessonId:'geo8-b05',grade:8,kind:'climate',title:'Đọc nhiệt độ và lượng mưa theo tháng',lead:'Đối chiếu đường nhiệt độ, cột lượng mưa và hai trục đơn vị. Chọn tháng để đọc giá trị.',sectionIds:['geo8-b05-sgk-1'],syntheticLabel:'Số liệu giả định để luyện đọc biểu đồ · không đại diện trạm khí hậu thực',prompt:'Tìm tháng nóng nhất, tháng lạnh nhất và tính biên độ nhiệt năm.',hint:'Đọc nhiệt độ cao nhất và thấp nhất trên đường nhiệt độ, rồi lấy giá trị cao nhất trừ giá trị thấp nhất.'},
+  ...GRADE_8_OPENING_VISUALS,
   {lessonId:'geo9-b02',grade:9,kind:'density',title:'Cùng số dân, mật độ có thể khác',lead:'Thay đổi số dân hoặc diện tích để thấy vì sao phải đọc cả hai đại lượng.',sectionIds:['geo9-b02-sgk-1'],syntheticLabel:'Hai địa bàn A và B giả định · không phải số liệu địa phương thực',prompt:'Mật độ dân số phụ thuộc vào số dân và diện tích như thế nào?',hint:'Mật độ = số dân ÷ diện tích. Cùng số dân, diện tích nhỏ hơn thì mật độ cao hơn; mật độ không tự quyết định loại hình quần cư.'},
   {lessonId:'geo10-b02',grade:10,kind:'map_methods',title:'Một lược đồ, năm cách biểu hiện',lead:'Chuyển phương pháp và đọc chú giải để thấy mỗi cách trả lời một loại câu hỏi.',sectionIds:['geo10-b02-sgk-1','geo10-b02-sgk-2','geo10-b02-sgk-3','geo10-b02-sgk-4','geo10-b02-sgk-5'],syntheticLabel:'Lược đồ và số liệu giả định · không gắn với lãnh thổ thực',prompt:'Muốn thể hiện hướng vận chuyển hàng, em chọn phương pháp nào?',hint:'Chọn kí hiệu đường chuyển động. Đầu mũi tên chỉ hướng; độ rộng chỉ quy mô khi chú giải có quy định.'},
   {lessonId:'geo11-b02',grade:11,kind:'production_chain',title:'Theo dấu một chuỗi sản xuất',lead:'Chọn từng công đoạn, rồi thử một tình huống gián đoạn để quan sát mối liên hệ.',sectionIds:['geo11-b02-sgk2-t1'],syntheticLabel:'Chuỗi sản xuất giả định · bốn công đoạn là một ví dụ minh họa',prompt:'Nếu khâu làm linh kiện bị gián đoạn, khâu lắp ráp có thể chịu ảnh hưởng gì?',hint:'Khâu lắp ráp có thể thiếu linh kiện và chậm tiến độ. Liên kết sản xuất tạo ra sự phụ thuộc giữa các công đoạn, đồng thời mở cơ hội hợp tác.'},
