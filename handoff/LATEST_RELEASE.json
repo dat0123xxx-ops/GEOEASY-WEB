@@ -1,17 +1,18 @@
 {
   "date": "2026-11-15",
-  "timezone": "Asia/Saigon",
-  "update": "U17",
-  "siteVersion": 26,
+  "timezone": "Asia/Bangkok",
+  "update": "U18",
+  "siteVersion": 27,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8c207f71d2f88191859354e4a45309e3",
-  "deploymentId": "appgdep_6af9642ad57081919531a76a051a84f0",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_efde917843c88191a509807f760fa2ae",
+  "deploymentId": "appgdep_6af9a741d66c8191ba24b5e0aba0f7b3",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "3b1329a2708f97fdae7a176fa5b2dd7a3541a644",
-  "archiveSha256": "2f8f328bfba917c9a73caa0378bef6a89ca565f4c7c44e3548245ab8c65f6cbc",
-  "siteArchiveContentHash": "sha256:b42a1fe78015f7528242f209575eec04dec1464c9ad6d2542a323920c5c8f687",
+  "sourceCommit": "e8b9228d91002bb2d4f7589a7db63d37067c5949",
+  "archiveSha256": "f62b3bd5e771f80d8c4481641079f5a31d45e5a32454e97eebb161b46d73f299",
+  "siteArchiveContentHash": "sha256:e8c6f7abe9490ae30131872ce545ec0e6ac3593220be3318f9be49d52369d7a6",
   "includes": [
+    "U18 grade7 lessons18/19 Oceania and Antarctica in both modes, two new evidence exercises; four MCQ and case07/08 explanation review, eight primary sources",
     "U17 G01 Atlas interface: normal-flow controls, responsive exclusive panels, labelled region/search controls, keyboard results, full legend text, resize/fullscreen handling",
     "U16 grade7 lessons16/17 Central and South America, two evidence exercises; four MCQ and case06 explanation review",
     "U15 grade7 lessons13–15 Americas and North America, three new evidence exercises; six MCQ and one case explanation review",
@@ -34,45 +35,35 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 186,
+      "passed": 191,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 4,
-    "unitTestScope": "keyboard decisions with actual search results and stubbed observer/event/frame lifecycle; no browser or Leaflet runtime",
-    "staticWorkspaceStates": 96,
-    "staticSearchResultStates": 6,
-    "staticPageRoutes": 8,
-    "staticScope": "React/HTML only; Leaflet import inert, CSS omitted and effects/events/storage not executed",
-    "contrastPairs": {
-      "passed": 28,
-      "textPairs": 24,
-      "lowestTextContrast": 4.73,
-      "boundaryFocusPairs": 4,
-      "scope": "canonical opaque token pairs for new controls; excludes basemap, swatches, legacy header/cards and browser-computed alpha"
-    },
-    "responsiveCSS": "normal-flow panels,1-column narrow and2-column desktop>=1024px,44px control token,wrapping,motion preferences; not a computed-layout test",
-    "mapDataSourcesPresetsSearchIndexAndPalette": "unchanged",
-    "lessonAndQuestionContent": "unchanged",
-    "approvalBaselineAndReviewStates": "unchanged",
-    "URLAndStorageSchemas": "unchanged",
-    "mapInstanceCreationSites": 1,
+    "newRegressionTests": 5,
+    "staticLessonStates": 4,
+    "staticQuestionStates": 6,
+    "staticScope": "Actual React lesson engine/feedback provider and revealed question cards; content, tables, options, sources, modes, review labels and outline targets; no DOM/effects/events/computed layout",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
+    "existing53VisualSpecs": "unchanged",
+    "textbookOutline": "all topic IDs, titles, branch names, order and branch counts unchanged",
+    "questionStemsOptionsCorrectAnswersCaseTablesStatementsAssociations": "unchanged",
+    "U12InterfaceU17AtlasEarthViewerRoutesAndStorageSchemas": "unchanged",
+    "approvalBaseline": "unchanged; two edited lessons now in_review",
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "No content/approval changes; existing pending teacher reviews retained"
+    "academicApproval": "Two revised lessons, two new visuals, four MCQ and case07/08 explanations awaiting teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 53,
-    "provisionalLessons": 164,
-    "inReviewLessons": 32
+    "visualLessons": 55,
+    "provisionalLessons": 162,
+    "inReviewLessons": 34
   },
-  "nextDevelopmentUpdate": "U18",
-  "notes": "Release bookkeeping after the source commit is documentation only. New workspace separates controls, map canvas, one active information panel and selected-place card. Narrow panels follow map; desktop panels use a side column. Implemented focus return/Escape and search navigation need real browser verification. Resize/fullscreen lifecycle uses requestAnimationFrame and cleanup without recreating map or applying presets. Real tiles, attribution visibility, touch/pan/zoom, 375px and desktop layout, focus/scroll/IME/fullscreen/storage/screen reader remain untested. Data, curriculum, questions, learning visuals, U12 UI, approval baseline, routes, storage schemas, sources, assets, dependencies and Earth Viewer unchanged."
+  "nextDevelopmentUpdate": "U19",
+  "notes": "Documentation bookkeeping after the source commit is documentation only. Ten SGK pages156–165 viewed, exact existing headings retained. Australia textbook2020 population scope retained, Canberra inland, First Peoples precede colonisation and platypus is egg-laying. Antarctic treaty signature/effect dates, mineral prohibition/scientific exception, ice origins, regional/conditional scenarios clarified. New synthetic water budget100-40-20=40 thousandm3; plan50 exceeds10. New synthetic ice table compares matched months A/B without inferring trend, volume, cause or sea level. Eight primary-source records added; no source media redistributed or old AR5 statistics presented as current. Existing53 visuals, other lessons, stems/answers/case data, examScopes, U12 UI, U17 G01, baseline, routes/storage, assets/dependencies and Earth Viewer retained. Sites native deployment/version SHA verified; real browser interactions/layout/storage/maps/3D not tested."
 }

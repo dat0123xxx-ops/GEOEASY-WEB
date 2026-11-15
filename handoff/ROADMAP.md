@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày 15/11/2026: U17 đã phát hành thành Site v26, cải tiến giao diện Atlat G01 với bộ điều khiển phía trên, bảng trong luồng, tìm kiếm/chú giải và xử lí kích thước/fullscreen; giữ U01–U16. Xem `LATEST_RELEASE.json`, `U17_ATLAS_INTERFACE_2026-11-15.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U18, lớp 7 Bài 18–19 về châu Đại Dương và châu Nam Cực. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
+Mốc mới nhất ngày 15/11/2026: U18 đã phát hành thành Site v27, cập nhật lớp7 Bài18–19 châu Đại Dương và châu Nam Cực, hai bài luyện và lời giải4 câu/2 cụm; giữ U01–U17. Xem `LATEST_RELEASE.json`, `U18_GRADE7_OCEANIA_ANTARCTICA_2026-11-15.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U19: hai chủ đề chung lớp7. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

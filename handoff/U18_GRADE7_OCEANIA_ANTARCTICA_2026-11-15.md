@@ -4,7 +4,9 @@ Ngày 15/11/2026, Asia/Bangkok. Nhánh `codex/u18-grade7-oceania-antarctica`, ti
 
 ## Phát hành
 
-Đã hoàn tất sửa và kiểm tra cục bộ. Chưa ghi số phiên bản hoặc kết quả phát hành khi chưa có phản hồi thực tế từ Sites. Manifest giữ cùng project; quyền trước phát hành được xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài. Thông tin phát hành thực sẽ ghi sau khi đối chiếu saved version và SHA nguồn.
+Đã phát hành U18 thành Site **v27**, nguồn `e8b9228d91002bb2d4f7589a7db63d37067c5949`. Sites trả `succeeded`, deployment `appgdep_6af9a741d66c8191ba24b5e0aba0f7b3`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_efde917843c88191a509807f760fa2ae`. Đã đọc lại saved version: số 27 và SHA nguồn khớp. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu (owner/custom, một người dùng, không nhóm/editor/khách ngoài trước phát hành); backend private xác nhận triển khai.
+
+Remote main trước đồng bộ khớp nguồn U17 v26 và là tổ tiên của bản mới; sau push xác nhận HEAD bằng SHA nguồn. Checkout sạch trước push/đóng gói. Archive 23707801 byte, 45 file, chỉ manifest/static từ cùng bản dựng; raw SHA-256 `f62b3bd5e771f80d8c4481641079f5a31d45e5a32454e97eebb161b46d73f299`, hash Sites `sha256:e8c6f7abe9490ae30131872ce545ec0e6ac3593220be3318f9be49d52369d7a6`. Helper Sites không có trong môi trường, dùng Git với credential mới cùng Site qua stdin ẩn/bộ nhớ và kiểm tra SHA trước/sau; không lưu credential trong mã/hồ sơ. Log bằng chứng chỉ chuẩn hoá khoảng trắng cuối dòng, log gốc giữ ở scratch. Commit hồ sơ sau phát hành chỉ thay tài liệu, không thay SHA ứng dụng. Phát hành kỹ thuật chưa thay nghiệm thu trình duyệt hoặc giáo viên duyệt.
 
 ## Nội dung và phạm vi
 

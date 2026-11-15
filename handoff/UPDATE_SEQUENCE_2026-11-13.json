@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U18",
-  "releaseLane": "U01–U17 đã có trong Site v26, nguồn 3b1329a2708f97fdae7a176fa5b2dd7a3541a644; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U19",
+  "releaseLane": "U01–U18 đã có trong Site v27, nguồn e8b9228d91002bb2d4f7589a7db63d37067c5949; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -249,8 +249,11 @@
         "geo7-b18",
         "geo7-b19"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v27: lớp7 Bài18–19 ở hai chế độ,4 lời giải trắc nghiệm và case07/08; thêm2 bài luyện,8 nguồn, đọc10 ảnh SGK156–165. Typecheck,191 kiểm thử,build,4 trạng thái bài/6 thẻ ôn tập tĩnh đạt. Giữ nguyên ID/tên mục/nhánh/thứ tự,đề/đáp án/dữ kiện;53 minh hoạ cũ,54 cụm khác,baseline,UI U12,G01 U17 và schema không đổi. Tổng196/340/56/55,162 provisional và34 in_review. Còn trình duyệt/giáo viên duyệt.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 27,
+      "sourceCommit": "e8b9228d91002bb2d4f7589a7db63d37067c5949",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U19",
