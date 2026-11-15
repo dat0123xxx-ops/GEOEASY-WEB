@@ -4,7 +4,9 @@ Ngày 15/11/2026, Asia/Bangkok. Nhánh `codex/u21-grade6-opening-map-skills`; ti
 
 ## Phát hành
 
-Đã sửa và kiểm tra cục bộ; đang chuẩn bị phát hành cùng Site, chưa ghi số phiên bản hoặc kết quả triển khai khi chưa có phản hồi thật. Site trước đợt xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài; giữ audience và manifest.
+Đã phát hành U21 thành Site **v30**, nguồn `2ad861042ad49f10b6da8d4029aa9277093b764d`. Sites trả `succeeded`, deployment `appgdep_6af9cb5988dc8191af9ce4e295391f37`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_4c1b34e2ad4081918f8bf61e249bfe42`. Đọc lại saved version xác nhận số30, SHA nguồn và hash archive khớp hồ sơ. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu; trước đợt xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài; backend private xác nhận triển khai.
+
+Remote main trước push khớp U20 v29 và là tổ tiên của bản mới, sau push xác nhận HEAD bằng SHA nguồn; checkout sạch trước push và đóng gói. Archive 23720542 byte, 46 file, chỉ manifest/dist từ cùng bản dựng; raw SHA-256 `0b1c9acdb2869424081443966d46b7a2d7525e7dfbe25fa4e29b6a1f86c104b4`, hash Sites `sha256:5f1b2628136b1fb915645862ed9356f7b79ea17890f11d898ad519a9c3095359`. Helper Sites không có; dùng Git với credential mới cùng Site qua stdin ẩn/bộ nhớ, không lưu token vào mã/hồ sơ/argv. Commit hồ sơ sau phát hành chỉ sửa tài liệu, không thay SHA ứng dụng trên Site. Phát hành kỹ thuật chưa thay nghiệm thu trình duyệt và học thuật.
 
 ## Nội dung đã làm
 

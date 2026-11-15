@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 15/11/2026
 
+## U21 — Mở đầu và Bài 1–3 lớp 6
+
+Đã phát hành U21 thành Site v30 ngày15/11/2026, nguồn `2ad861042ad49f10b6da8d4029aa9277093b764d`, giữ quyền riêng cho chủ sở hữu. Sửa bốn bài ở hai chế độ,7 lời giải MCQ và case01; nâng cấp hoạt động Mở đầu bằng bảng2 ghi chép giả định/phiếu4 trường, làm rõ giới hạn ba minh hoạ bản đồ, thêm2 nguồn. Đọc9 ảnh SGK98–100/102–107, giữ mã/tên/thứ tự/số mục3/2/3/2. Phân biệt quan sát/giả thuyết, vĩ độ trước/kinh độ sau theo SGK103 và UI, N tiếng Việt,0°/180°/cực; phép chiếu và hướng theo lưới/mũi tên kể cả xoay; cùng đơn vị, tỉ lệ lớn–nhỏ theo mẫu số, khổ in/ảnh đổi kích thước đồng đều, cm→km và chiều dài tuyến/đường thẳng/thời gian. Hoạt động web dùng số đo đã cho, không đo cm theo màn hình.
+
+Typecheck,206 kiểm thử,build,8 trạng thái bài/8 thẻ ôn tập tĩnh,4 trường phiếu có label/hint/giới hạn/reset và4 tài nguyên entry đạt; Sites succeeded, số phiên bản/SHA đã xác nhận. Chưa kiểm tra trình duyệt/bố cục/click/focus/giữ phiếu/storage/bản đồ/3D/animation; nội dung chờ giáo viên duyệt. Tổng196 mục/340 câu/56 cụm/57 minh hoạ,156 provisional/40 in_review; baseline không đổi. Nâng cấp hoạt động Mở đầu sẵn có, không tăng số minh hoạ;53 minh hoạ khác và toàn bộ nhiệm vụ/hàm toạ độ/hướng/tỉ lệ giữ nguyên. Case01 vẫn gắn Bài4 nhưng chỉ đổi lời giải/nguồn;55 cụm khác,đề/phương án/đáp án/phạm vi,50 nguồn cũ,UI U12,G01 U17,animation U20,route/schema,tài nguyên/phụ thuộc và Earth Viewer giữ nguyên. Xem `LATEST_RELEASE.json`, `U21_GRADE6_OPENING_MAP_SKILLS_2026-11-15.md`. Tiếp theo U22: lớp6 Bài4,5,6,11; giữ lịch69 đợt và Earth Viewer cuối lộ trình.
+
 ## U20 — Animation học liệu
 
 Đã phát hành U20 thành Site v29 ngày 15/11/2026, nguồn `9fd8f3bcaa5644dfadaf3f970737aba5179fb438`, giữ quyền riêng cho chủ sở hữu. Thêm cue khung200ms khi đổi dữ kiện khí hậu/mật độ, phương pháp bản đồ, công đoạn, cơ cấu và chú giải/tuyến. Dữ liệu/hình học cập nhật ngay; không tween số/độ dài/radius, không phát lúc mở; giá trị không đổi không lặp. Dải tháng và hàng tháng/nhóm ngành giữ dấu chọn; màu cột B giữ xanh. Ghim Atlat có vòng con mờ200ms thay ping2 lần, anchor16/size32 không đổi; check lớp140ms, có tên lớp đang bật. Lớp/chú giải cập nhật tức thời; controller map chỉ đổi phần marker trình bày, không đổi navigation/zoom/flyTo/fullscreen.

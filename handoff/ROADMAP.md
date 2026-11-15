@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày 15/11/2026: U20 đã phát hành thành Site v29, thêm cue ngắn cho dữ kiện/biểu đồ/ghim/lớp bản đồ, giữ hình học và giá trị cuối cập nhật ngay, hỗ trợ giảm chuyển động; giữ U01–U19. Xem `LATEST_RELEASE.json`, `U20_LEARNING_MOTION_2026-11-15.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U21: nghiệm thu nhóm còn lại lớp6, mở đầu và Bài1–3. Còn nghiệm thu animation/bố cục/tương tác trình duyệt và học thuật theo từng đợt.
+Mốc mới nhất ngày15/11/2026: U21 đã phát hành thành Site v30, hoàn thiện Mở đầu và Bài1–3 lớp6 ở hai chế độ,7 lời giải MCQ/case01, nâng cấp hoạt động Mở đầu/phiếu quan sát và giới hạn minh hoạ bản đồ; giữ U01–U20. Xem `LATEST_RELEASE.json`, `U21_GRADE6_OPENING_MAP_SKILLS_2026-11-15.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U22: nghiệm thu lớp6 Bài4,5,6,11. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 
