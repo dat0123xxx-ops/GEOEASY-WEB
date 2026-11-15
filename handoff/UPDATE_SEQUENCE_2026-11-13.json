@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U17",
-  "releaseLane": "U01–U16 đã có trong Site v25, nguồn 73e63626b72a323960008867d6abcf052568141d; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U18",
+  "releaseLane": "U01–U17 đã có trong Site v26, nguồn 3b1329a2708f97fdae7a176fa5b2dd7a3541a644; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -234,8 +234,11 @@
       "kind": "layout",
       "title": "Giao diện Atlat: thanh công cụ, chú giải, tìm kiếm và panel trên điện thoại",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v26: workspace Atlat, bộ điều khiển/chọn vùng/tìm kiếm phía trên, một bảng thông tin trong luồng; narrow dưới map, desktop có cột bên. Nút 44 px theo token, label/ARIA/focus/Escape, tìm kiếm mở lại/Home/End, chú giải đầy đủ, ResizeObserver/fallback và fullscreen đồng bộ. Typecheck, 186 kiểm thử, build, 96 workspace/6 bộ kết quả/8 route tĩnh, 28 cặp màu token đạt; chưa browser/layout/Leaflet thật. Dữ liệu/nguồn/preset/chỉ mục/palette, nội dung/baseline/schema, UI U12 và 3D không đổi. Tổng 196/340/56/53, 164 provisional và 32 in_review.",
+      "status": "published_pending_browser_review",
+      "siteVersion": 26,
+      "sourceCommit": "3b1329a2708f97fdae7a176fa5b2dd7a3541a644",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U18",
@@ -921,9 +924,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 25,
-    "sourceCommit": "73e63626b72a323960008867d6abcf052568141d",
-    "deploymentId": "appgdep_6af8469814608191957ab025bf49ef6d",
+    "siteVersion": 26,
+    "sourceCommit": "3b1329a2708f97fdae7a176fa5b2dd7a3541a644",
+    "deploymentId": "appgdep_6af9642ad57081919531a76a051a84f0",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }

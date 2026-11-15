@@ -1,6 +1,12 @@
 # GEOEASY U17 — Giao diện Atlat G01
 
-Ngày 15/11/2026, Asia/Saigon. Nhánh `codex/u17-atlas-interface`, tiếp nối U16 ở Site v25, nguồn `73e63626b72a323960008867d6abcf052568141d` và commit hồ sơ `d830fba`. Mã và kiểm tra đã hoàn thành; chờ Sites xác nhận trước khi ghi số phiên bản phát hành.
+Ngày 15/11/2026, Asia/Saigon. Nhánh `codex/u17-atlas-interface`, tiếp nối U16 ở Site v25, nguồn `73e63626b72a323960008867d6abcf052568141d` và commit hồ sơ `d830fba`. Đã phát hành U17 thành Site phiên bản 26, nguồn `3b1329a2708f97fdae7a176fa5b2dd7a3541a644`, giữ quyền riêng cho chủ sở hữu.
+
+## Kết quả phát hành
+
+Sites trả `succeeded`, deployment `appgdep_6af9642ad57081919531a76a051a84f0`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8c207f71d2f88191859354e4a45309e3`. Đã đọc lại saved version: số 26 và SHA nguồn `3b1329a2708f97fdae7a176fa5b2dd7a3541a644` khớp. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) · [Xem Atlat](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/atlat/g01). Giữ quyền riêng cho chủ sở hữu.
+
+Remote main trước đồng bộ khớp nguồn v25 và là tổ tiên bản mới; sau đồng bộ HEAD khớp SHA nguồn, checkout sạch. Archive từ cùng bản dựng chỉ chứa manifest/static, raw SHA-256 `2f8f328bfba917c9a73caa0378bef6a89ca565f4c7c44e3548245ab8c65f6cbc`, hash Sites `sha256:b42a1fe78015f7528242f209575eec04dec1464c9ad6d2542a323920c5c8f687`. Helper Sites không có trong môi trường; dùng Git với credential mới của cùng Site qua stdin ẩn/bộ nhớ, kiểm tra SHA trước/sau. Không lưu credential vào mã hoặc hồ sơ. Commit hồ sơ sau phát hành chỉ có tài liệu, không thay SHA ứng dụng. Phát hành kỹ thuật chưa thay nghiệm thu trình duyệt.
 
 ## Thay đổi giao diện
 
@@ -39,4 +45,4 @@ Managed Linux không có `cua_repl.js` hoặc công cụ browser/open_in_codex �
 
 Sửa `G01MapPage.tsx`, `G01MapToolbar.tsx`, `G01Search.tsx`, `G01LayerControl.tsx`, `G01Legend.tsx`; thêm `G01MapWorkspace.tsx`, `g01.workspace.css`, `g01.searchNavigation.ts`, `g01.observeMapSize.ts`, `g01.workspace.test.ts`. Log/bằng chứng ở `handoff/evidence/geoeasy-u17-*` và `handoff/evidence/u17-*`.
 
-Khi Sites xác nhận thành công, ghi số phiên bản/SHA/URL thực vào hồ sơ phát hành và lịch 69 đợt. Tiếp theo **U18: lớp 7 Bài 18–19, châu Đại Dương và châu Nam Cực**.
+Đã ghi Site v26, SHA và URL thực vào hồ sơ phát hành và lịch 69 đợt, giữ nguyên tên và phân bổ của các đợt. Tiếp theo **U18: lớp 7 Bài 18–19, châu Đại Dương và châu Nam Cực**.

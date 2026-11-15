@@ -1,4 +1,10 @@
-# Trạng thái GEOEASY ngày 14/11/2026
+# Trạng thái GEOEASY ngày 15/11/2026
+
+## U17 — Giao diện Atlat G01
+
+Đã phát hành U17 thành Site v26 ngày 15/11/2026, nguồn `3b1329a2708f97fdae7a176fa5b2dd7a3541a644`, giữ quyền riêng cho chủ sở hữu. Tách workspace: tìm kiếm/chọn vùng/thanh công cụ phía trên, bản đồ và một bảng thông tin trong luồng, thẻ địa danh phía dưới. Màn hình hẹp xếp bảng dưới bản đồ; từ 1024 px có cột bên. Nút có nhãn và token 44 px, lớp dùng aria-pressed, bảng dùng expanded/controls và cài đặt focus/Escape/trả focus. Select đủ bốn vùng ở mọi breakpoint; ba thẻ khám phá thành button. Tìm kiếm giữ chỉ mục/xếp hạng, bổ sung mở lại bằng phím, Home/End, tên xuống dòng; chú giải giữ đủ thang/nhãn/nguồn. ResizeObserver và fallback cập nhật kích thước, không tạo lại map hoặc áp lại preset; fullscreen chỉ vùng làm việc, đồng bộ sự kiện thoát và có thông báo khi không mở được.
+
+Typecheck, 186 kiểm thử, build, 96 trạng thái workspace/6 bộ kết quả/8 route render tĩnh và 28 cặp màu token đạt. SSR dùng Leaflet trơ, bỏ CSS, không chạy DOM/tile/sự kiện hoặc đo layout. Chưa nghiệm thu trình duyệt, 375 px/máy tính, thao tác bản đồ, focus/IME/cuộn, fullscreen/lưu/khôi phục. Sites trả succeeded và đã đối chiếu phiên bản/SHA. Dữ liệu bản đồ/tile/ghi công/preset/search index/palette, nội dung, baseline, URL/schema, logo, phụ thuộc, UI U12 và Earth Viewer giữ nguyên. Tổng vẫn 196 mục/340 câu/56 cụm/53 minh hoạ, 164 provisional và 32 in_review. Xem `LATEST_RELEASE.json`, `U17_ATLAS_INTERFACE_2026-11-15.md`. Tiếp theo U18, lớp 7 Bài 18–19: châu Đại Dương và châu Nam Cực.
 
 ## U16 — Trung và Nam Mỹ, lớp 7 Bài 16–17
 

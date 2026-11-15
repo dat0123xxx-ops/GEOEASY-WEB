@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-14",
+  "date": "2026-11-15",
   "timezone": "Asia/Saigon",
-  "update": "U16",
-  "siteVersion": 25,
+  "update": "U17",
+  "siteVersion": 26,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d54902ea551c81918a4df63bcd3195ef",
-  "deploymentId": "appgdep_6af8469814608191957ab025bf49ef6d",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8c207f71d2f88191859354e4a45309e3",
+  "deploymentId": "appgdep_6af9642ad57081919531a76a051a84f0",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "73e63626b72a323960008867d6abcf052568141d",
-  "archiveSha256": "0a08b9519e80e2506277c675fcd6b166fa4a1b4351cfd98e3e63f7834ae0adbc",
-  "siteArchiveContentHash": "sha256:69840607d31221679b6e39f8240514e29cdd65126d04d4bb8c99841f1783143c",
+  "sourceCommit": "3b1329a2708f97fdae7a176fa5b2dd7a3541a644",
+  "archiveSha256": "2f8f328bfba917c9a73caa0378bef6a89ca565f4c7c44e3548245ab8c65f6cbc",
+  "siteArchiveContentHash": "sha256:b42a1fe78015f7528242f209575eec04dec1464c9ad6d2542a323920c5c8f687",
   "includes": [
+    "U17 G01 Atlas interface: normal-flow controls, responsive exclusive panels, labelled region/search controls, keyboard results, full legend text, resize/fullscreen handling",
     "U16 grade7 lessons16/17 Central and South America, two evidence exercises; four MCQ and case06 explanation review",
     "U15 grade7 lessons13–15 Americas and North America, three new evidence exercises; six MCQ and one case explanation review",
     "U14 grade7 lessons11/12 Africa use/protection and South Africa history practice, two exercises and report notebook",
@@ -33,49 +34,36 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 182,
+      "passed": 186,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newContentRegressionTests": 5,
-    "staticLessonRenderStates": {
-      "total": 4,
-      "lessons": 2,
-      "modesPerLesson": 2,
-      "feedbackProvider": "actual, portal omitted without document"
+    "newRegressionTests": 4,
+    "unitTestScope": "keyboard decisions with actual search results and stubbed observer/event/frame lifecycle; no browser or Leaflet runtime",
+    "staticWorkspaceStates": 96,
+    "staticSearchResultStates": 6,
+    "staticPageRoutes": 8,
+    "staticScope": "React/HTML only; Leaflet import inert, CSS omitted and effects/events/storage not executed",
+    "contrastPairs": {
+      "passed": 28,
+      "textPairs": 24,
+      "lowestTextContrast": 4.73,
+      "boundaryFocusPairs": 4,
+      "scope": "canonical opaque token pairs for new controls; excludes basemap, swatches, legacy header/cards and browser-computed alpha"
     },
-    "staticQuestionStates": {
-      "total": 5,
-      "mcq": 4,
-      "caseStudies": 1
-    },
-    "reviewedQuestions": 4,
-    "modifiedCaseExplanations": 1,
-    "casePassagesTablesStatementsAnswersAssociations": "unchanged; other 55 cases identical",
-    "newVisualExercises": 2,
-    "newSourceRecords": 5,
-    "textbookPageImagesRead": [
-      149,
-      150,
-      151,
-      152,
-      153,
-      154,
-      155
-    ],
-    "outline": "top-level IDs/titles/order and branch counts unchanged; five lesson16 climate headings restored to full textbook names",
-    "existing51VisualSpecs": "unchanged",
-    "questionOptionsAndCorrectAnswers": "unchanged",
-    "examScopes": "unchanged",
-    "approvalBaseline": "unchanged; two revised lessons now in_review",
-    "U12InterfaceAndStorageSchemas": "unchanged",
+    "responsiveCSS": "normal-flow panels,1-column narrow and2-column desktop>=1024px,44px control token,wrapping,motion preferences; not a computed-layout test",
+    "mapDataSourcesPresetsSearchIndexAndPalette": "unchanged",
+    "lessonAndQuestionContent": "unchanged",
+    "approvalBaselineAndReviewStates": "unchanged",
+    "URLAndStorageSchemas": "unchanged",
+    "mapInstanceCreationSites": 1,
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Revised lessons, two exercises, four MCQ and case06 explanations pending teacher review"
+    "academicApproval": "No content/approval changes; existing pending teacher reviews retained"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -85,6 +73,6 @@
     "provisionalLessons": 164,
     "inReviewLessons": 32
   },
-  "nextDevelopmentUpdate": "U17",
-  "notes": "Release bookkeeping after the source commit is documentation only. The Peru east-slope textbook vegetation profile is location-specific; synthetic temperatures do not establish universal thresholds or lapse rates. Textbook urban data retain year2020 and scope. Two Brazil forest endpoints1970/2019 differ by610000km2 across the whole period, not current annual deforestation or all Amazon. A paired-parcel hypothetical1000ha table distinguishes100ha forest-out/50ha forest-in from50ha net loss; the separate case06 retains its10000km2 table and6percentage-point versus7.5% relative-loss distinction. Causes and ecological restoration quality are not inferred from net area. Static React does not execute browser effects, clicks, focus, layout or storage. U12 UI, routes, schemas, G01, Earth Viewer, assets, dependencies and approval baseline unchanged."
+  "nextDevelopmentUpdate": "U18",
+  "notes": "Release bookkeeping after the source commit is documentation only. New workspace separates controls, map canvas, one active information panel and selected-place card. Narrow panels follow map; desktop panels use a side column. Implemented focus return/Escape and search navigation need real browser verification. Resize/fullscreen lifecycle uses requestAnimationFrame and cleanup without recreating map or applying presets. Real tiles, attribution visibility, touch/pan/zoom, 375px and desktop layout, focus/scroll/IME/fullscreen/storage/screen reader remain untested. Data, curriculum, questions, learning visuals, U12 UI, approval baseline, routes, storage schemas, sources, assets, dependencies and Earth Viewer unchanged."
 }
