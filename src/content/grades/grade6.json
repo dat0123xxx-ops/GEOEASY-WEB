@@ -415,6 +415,30 @@
       "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
       "kind": "official_standard",
       "note": "U21 đọc ngày 15/11/2026: chuyển bề mặt cầu lên mặt phẳng có biến dạng; không đồng thời giữ mọi diện tích, hình dạng, khoảng cách, hướng. Hai mẫu lưới của bài được đối chiếu riêng theo SGK tr. 105; không gán các thuộc tính này cho mọi phép chiếu hình nón/hình trụ."
+    },
+    {
+      "id": "g6-nasa-planets-u22",
+      "title": "About the Planets",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/planets/",
+      "kind": "official_standard",
+      "note": "U22 đọc15/11/2026: tám hành tinh, thứ tự từ Mặt Trời; không thêm hành tinh lùn vào tám hành tinh và không dùng bố cục hình minh hoạ làm khoảng cách thật. Không nhập số lượng ngoại hành tinh thay đổi theo thời gian."
+    },
+    {
+      "id": "g6-noaa-shape-u22",
+      "title": "Is the Earth round?",
+      "publisher": "NOAA — National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/earth-round.html",
+      "kind": "official_standard",
+      "note": "U22 đọc15/11/2026: Trái Đất gần ellipsoid, phình Xích đạo, có biến thiên và địa hình. Số bán kính Xích đạo6 378 km/diện tích510 triệu km² lấy theo SGK tr.117; NASA Earth Facts cho đường kính Xích đạo12 756 km, không nhầm bán kính với đường kính hoặc bán kính trung bình."
+    },
+    {
+      "id": "g6-nps-surface-u22",
+      "title": "About — Erosion: Water, Wind & Weather",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/subjects/erosion/about.htm",
+      "kind": "official_standard",
+      "note": "U22 đọc15/11/2026: phân biệt weathering tại chỗ, erosion có dịch chuyển và deposition tích tụ; tác nhân nước, gió, băng, trọng lực. Thuật ngữ và mức chi tiết viết lại theo bài lớp6, không coi mọi nơi chỉ có san bằng hoặc mỗi hạt bắt buộc đi qua một chuỗi. Trang Weathering cùng mục cũng đã đọc, không phân phối ảnh."
     }
   ],
   "lessons": [
@@ -657,57 +681,96 @@
     },
     {
       "lessonId": "geo6-b04",
-      "overview": "Kí hiệu và bảng chú giải giúp em đọc đúng bản đồ; từ đó xác định địa điểm và lựa chọn đường đi.",
+      "overview": "Đọc kí hiệu theo chú giải của từng bản đồ, nhận biết nội dung và chọn tuyến theo mục đích cùng điều kiện đi lại.",
       "objectives": [
-        "Mỗi loại kí hiệu thể hiện đối tượng nào?",
-        "Đọc bản đồ theo trình tự nào?",
-        "Tìm đường đi bằng các mốc ra sao?"
+        "Phân biệt kí hiệu điểm, đường, diện tích và dùng đúng bảng chú giải.",
+        "Đọc bản đồ tự nhiên, hành chính theo tên, phạm vi, tỉ lệ và đối tượng.",
+        "So sánh các tuyến có thể đi theo mục đích, độ dài và hạn chế đã cho."
       ],
       "topics": [
         {
           "title": "Kí hiệu và bảng chú giải bản đồ",
-          "body": "Kí hiệu biểu hiện đối tượng địa lí bằng hình dạng, màu sắc hoặc nét vẽ. Kí hiệu điểm thường chỉ một địa điểm; kí hiệu đường thể hiện sông, đường giao thông; kí hiệu diện tích biểu hiện vùng đất hoặc phạm vi. Bảng chú giải giải thích ý nghĩa từng kí hiệu và màu sắc trên chính bản đồ đang đọc.",
-          "summary": "Đọc bảng chú giải để hiểu kí hiệu điểm, đường và diện tích.",
+          "body": "Kí hiệu là dấu hiệu quy ước để thể hiện đối tượng địa lí. Muốn hiểu một kí hiệu, cần đọc bảng chú giải của chính bản đồ đang dùng; hình dạng hay màu quen thuộc chưa đủ để kết luận.",
+          "summary": "Phân biệt ba loại kí hiệu; ý nghĩa cụ thể phải theo chú giải của từng bản đồ.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-usgs-map-reading-u21"
           ],
           "id": "geo6-b04-sgk-1",
-          "headingLabel": "1. Kí hiệu và bảng chú giải bản đồ"
+          "headingLabel": "1. Kí hiệu và bảng chú giải bản đồ",
+          "subtopics": [
+            {
+              "title": "a) Kí hiệu bản đồ",
+              "body": "Kí hiệu điểm thường đánh dấu địa điểm như sân bay hoặc mỏ khoáng sản; kí hiệu đường thể hiện các đối tượng kéo dài như sông, đường bộ, ranh giới; kí hiệu diện tích biểu hiện phạm vi như vùng trồng rừng. Cách biểu hiện phụ thuộc nội dung và tỉ lệ: một đô thị có thể là điểm trên bản đồ vùng rộng, nhưng trên bản đồ chi tiết lại thể hiện thành một khu vực. Không lấy kích thước hình kí hiệu điểm làm diện tích thật của đối tượng.",
+              "summary": "Điểm: địa điểm; đường: đối tượng kéo dài; diện tích: phạm vi. Loại kí hiệu phụ thuộc cách biểu hiện và tỉ lệ, không cho trực tiếp kích thước thật của đối tượng.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-usgs-map-reading-u21"
+              ]
+            },
+            {
+              "title": "b) Bảng chú giải",
+              "body": "Bảng chú giải ghép kí hiệu, nét và màu với ý nghĩa cụ thể. Khi tìm một tam giác hay mảng màu, đối chiếu đúng hình dạng, màu và con số đi kèm. Với bản đồ địa hình, đọc thang phân tầng độ cao/độ sâu và đơn vị; màu chỉ có ý nghĩa theo thang đã cho. Với bản đồ hành chính, đọc kí hiệu thủ đô, trung tâm hành chính và ranh giới, không lấy màu phân chia đơn vị làm thang độ cao.",
+              "summary": "Chú giải giải nghĩa kí hiệu trên chính bản đồ. Đọc cả số và đơn vị của thang cao/sâu; màu hành chính không phải màu độ cao.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-usgs-map-reading-u21"
+              ]
+            }
+          ]
         },
         {
           "title": "Đọc một số bản đồ thông dụng",
-          "body": "Trước hết đọc tên để biết bản đồ thể hiện khu vực và nội dung nào. Sau đó xem chú giải, tỉ lệ, phương hướng rồi tìm đối tượng. Bản đồ tự nhiên thường thể hiện địa hình, sông, biển; bản đồ hành chính thể hiện đơn vị và ranh giới hành chính. Dùng màu độ cao phải theo thang màu của bản đồ.",
-          "summary": "Đọc tên → chú giải, tỉ lệ, hướng → tìm và liên hệ các đối tượng.",
+          "body": "Bản đồ được chọn theo câu hỏi: cần tìm dạng địa hình, sông hay cần biết đơn vị hành chính? Trước khi đọc một địa điểm, xác định nội dung, lãnh thổ và mốc thời gian của bản đồ nếu có.",
+          "summary": "Chọn bản đồ theo câu hỏi; đọc nội dung, lãnh thổ và mốc thời gian trước khi tìm đối tượng.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-map"
+            "g6-reader-h26"
           ],
           "id": "geo6-b04-sgk-2",
-          "headingLabel": "2. Đọc một số bản đồ thông dụng"
+          "headingLabel": "2. Đọc một số bản đồ thông dụng",
+          "subtopics": [
+            {
+              "title": "a) Cách đọc bản đồ",
+              "body": "Đọc tên để biết nội dung và khu vực; xem tỉ lệ để tính khoảng cách khi cần; đọc chú giải để hiểu kí hiệu. Dùng lưới hoặc mũi tên để xác định hướng, rồi tìm đối tượng cần quan tâm và mô tả vị trí, phân bố, mối liên hệ. Khi tính độ dài, giữ đúng đơn vị và đo theo đoạn hoặc tuyến được hỏi. Với ảnh đã đổi kích thước, dùng số đo được cho hoặc thước tỉ lệ đổi đồng đều cùng bản đồ.",
+              "summary": "Tên/phạm vi → tỉ lệ, chú giải, hướng → đối tượng → vị trí, phân bố và liên hệ. Khoảng cách cần đúng đơn vị, đúng tuyến và đúng kích thước bản đồ.",
+              "sourceIds": [
+                "g6-reader-h26",
+                "g6-usgs-map-reading-u21"
+              ]
+            },
+            {
+              "title": "b) Đọc bản đồ tự nhiên và bản đồ hành chính",
+              "body": "Bản đồ tự nhiên thường thể hiện địa hình, sông, biển; đọc thang cao/sâu, tìm núi, đồng bằng và dòng sông rồi mô tả quan hệ vị trí. Bản đồ hành chính tập trung các đơn vị, ranh giới và trung tâm; đọc chú giải để phân biệt các loại trung tâm. Ví dụ SGK trang 110 có tên “Bản đồ hành chính Việt Nam năm 2025”: năm 2025 là mốc của bản đồ trong sách, không tự coi mọi tên và ranh giới ở một bản đồ cũ là thông tin hiện tại.",
+              "summary": "Tự nhiên: địa hình, sông, biển và thang cao/sâu. Hành chính: đơn vị, ranh giới, trung tâm; luôn đọc mốc của bản đồ, ví dụ SGK tr.110 là năm 2025.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            }
+          ]
         },
         {
           "title": "Tìm đường đi trên bản đồ",
-          "body": "Xác định điểm xuất phát và đích đến, tìm các tuyến có thể nối hai điểm rồi đọc chiều đi, đường nối và các mốc. Có thể so sánh chiều dài từng phương án bằng tỉ lệ. Bản đồ cho biết vị trí và tuyến đường; thời gian di chuyển còn phụ thuộc tình trạng giao thông và phương tiện.",
-          "summary": "Tìm đúng hai điểm, nối các tuyến và kiểm tra các mốc trên đường.",
+          "body": "Bước đầu, xác định nơi đi, nơi đến và hướng. Tìm các tuyến nối được hai nơi, đọc các mốc và chỗ rẽ; kiểm tra chiều đi, đoạn đóng hoặc hạn chế nếu bản đồ có ghi. Chọn tuyến theo mục đích như ngắn nhất trong các tuyến đi được, thuận tiện hoặc phải qua một địa điểm; tuân theo quy định và điều kiện thực tế.\n\nDựa vào tỉ lệ hoặc dữ kiện chiều dài để so sánh toàn tuyến. Ví dụ giả định trong hoạt động: A dài 1,2 km có đoạn đường đất, B dài 1,7 km được lát suốt tuyến. Khi cả hai mở thì A ngắn hơn 0,5 km; nếu đoạn đường đất tạm đóng thì chọn B trong hai phương án đã cho. Ngắn hơn chưa chắc nhanh hơn vì còn tốc độ, thời gian chờ và phương tiện. Dữ kiện mô hình không phải thông tin giao thông đang diễn ra.",
+          "summary": "Nơi đi/đến/hướng → các tuyến nối và điều kiện → chọn theo mục đích → tính độ dài. A1,2 km ngắn hơn B1,7 km khi đều mở; A đóng thì xét B. Chưa suy nhanh nhất chỉ từ chiều dài.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-usgs-map-reading-u21"
           ],
           "id": "geo6-b04-sgk-3",
           "headingLabel": "3. Tìm đường đi trên bản đồ"
         }
       ],
       "takeaways": [
-        "Chú giải là chìa khoá đọc bản đồ.",
-        "Bản đồ tự nhiên và hành chính có trọng tâm khác nhau.",
-        "Đọc tuyến nối, chiều đi và các mốc khi tìm đường."
+        "Ý nghĩa kí hiệu phải đọc theo chú giải, tỉ lệ và mục đích bản đồ.",
+        "Phân biệt tự nhiên/hành chính; đọc thang cao/sâu hoặc ranh giới, trung tâm và mốc thời gian.",
+        "Chỉ so sánh độ dài sau khi xác định tuyến đi được và điều kiện của yêu cầu."
       ],
       "application": {
         "title": "Chọn đường",
-        "text": "Trên sơ đồ giả định, từ nhà tới thư viện có hai tuyến dài 1,2 km và 1,7 km. Tuyến nào ngắn hơn? Cần biết thêm điều gì để chọn đường đi phù hợp?",
+        "text": "Dùng hai tuyến giả định A1,2 km/B1,7 km trong hoạt động: chọn tuyến khi cả hai mở, rồi chọn lại khi đoạn đường đất của A đóng. Ghi căn cứ cho từng lựa chọn và nêu thông tin còn thiếu để so sánh thời gian đi.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-usgs-map-reading-u21"
         ]
       },
       "textbookAlignment": {
@@ -715,50 +778,66 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 108–112. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U22: xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26 tr.108–112; giữ ID/tên/thứ tự mục chính, khôi phục a/b trong mục1 và mục2 theo đúng tên trong sách. Nội dung diễn đạt lại; verified_outline chỉ xác nhận cấu trúc. Đối chiếu bản in của lớp và chờ giáo viên duyệt."
       }
     },
     {
       "lessonId": "geo6-b05",
-      "overview": "Lược đồ trí nhớ là cách em vẽ lại một không gian quen thuộc theo những gì mình đã ghi nhớ.",
+      "overview": "Từ thông tin không gian trong trí nhớ, vẽ tuyến hoặc khu vực với các mốc, hướng và quan hệ vị trí dễ đọc.",
       "objectives": [
-        "Lược đồ trí nhớ thể hiện điều gì?",
-        "Vẽ đường đi cần những mốc nào?",
-        "Lược đồ khu vực khác lược đồ tuyến đường ra sao?"
+        "Nêu khái niệm lược đồ trí nhớ và tính cá nhân của thông tin không gian.",
+        "Vẽ lược đồ đường đi theo điểm đầu, đích, mốc, hướng và chỗ rẽ.",
+        "Vẽ lược đồ khu vực, ghi rõ phần ước lượng và kiểm tra lại khi cần độ chính xác."
       ],
       "topics": [
         {
           "title": "Khái niệm lược đồ trí nhớ",
-          "body": "Khi nghĩ về đường đi đến trường, em thường nhớ các ngã rẽ, cửa hàng hoặc cây cầu. Vẽ lại những địa điểm và mối liên hệ đó tạo thành lược đồ trí nhớ. Nó phản ánh sự nhận biết của người vẽ, nên những người khác nhau có thể vẽ cùng một nơi theo cách khác nhau.",
-          "summary": "Lược đồ trí nhớ thể hiện không gian đã được người vẽ ghi nhớ.",
+          "body": "Lược đồ trí nhớ là thông tin về không gian được giữ lại trong trí óc, gắn với những nơi từng biết, từng đến hoặc từng quan sát. Khi vẽ lại, em thể hiện các địa điểm và quan hệ mình nhớ được thành lược đồ. Trí nhớ và cách chú ý của mỗi người khác nhau nên cùng một nơi có thể được thể hiện khác nhau.\n\nLược đồ giúp định hướng và trao đổi về không gian quen thuộc, nhưng không phải bản đồ đo đạc. Một đoạn được vẽ dài hơn trên giấy chưa chứng minh ngoài thực tế dài hơn nếu không có tỉ lệ hay số đo đáng tin cậy. Phân biệt điều nhớ rõ, điều ước lượng và điều cần đối chiếu.",
+          "summary": "Lược đồ trí nhớ là thông tin không gian trong trí óc; bản vẽ thể hiện các mốc và quan hệ đã nhớ. Có tính cá nhân, không mặc nhiên đúng tỉ lệ hoặc đủ độ chính xác đo đạc.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-map"
+            "g6-reader-h26"
           ],
           "id": "geo6-b05-sgk-1",
           "headingLabel": "1. Khái niệm lược đồ trí nhớ"
         },
         {
           "title": "Vẽ lược đồ trí nhớ",
-          "body": "Em có thể vẽ một tuyến đường hoặc một khu vực. Với tuyến đường, đánh dấu điểm đầu, điểm cuối, các đoạn nối và mốc tại chỗ rẽ. Với khu vực, chọn những đối tượng quan trọng rồi sắp xếp vị trí tương đối. Thêm tên, kí hiệu và hướng để người khác đọc được; lược đồ trí nhớ không thay thế bản đồ đo đạc chính xác.",
-          "summary": "Thể hiện mốc, đường nối, tên và hướng; giữ quan hệ vị trí dễ hiểu.",
+          "body": "Hồi tưởng không gian trước khi vẽ; chọn những đối tượng phục vụ mục đích, sắp xếp vị trí và thêm tên, kí hiệu, hướng. Hai dạng thường dùng là lược đồ đường đi và lược đồ một khu vực.",
+          "summary": "Hồi tưởng → chọn mốc → sắp xếp vị trí → thêm tên, kí hiệu, hướng; phân biệt tuyến đường với toàn khu vực.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-map"
+            "g6-reader-h26"
           ],
           "id": "geo6-b05-sgk-2",
-          "headingLabel": "2. Vẽ lược đồ trí nhớ"
+          "headingLabel": "2. Vẽ lược đồ trí nhớ",
+          "subtopics": [
+            {
+              "title": "a) Vẽ lược đồ trí nhớ đường đi",
+              "body": "Nhớ điểm xuất phát, đích đến, hướng chính và khoảng cách ước lượng nếu biết. Đặt các mốc theo thứ tự đi qua, nối từng chặng, đánh dấu ngã rẽ và hướng từ mốc này tới mốc sau. Phải nói rõ trái/phải khi đang đi theo chiều nào; hướng Đông/Tây/Bắc/Nam cần có chuẩn hướng trên hình. Sau khi vẽ, thử đọc lại từ đầu tới đích để phát hiện chặng thiếu hoặc hướng mâu thuẫn.",
+              "summary": "Đầu–đích → mốc theo thứ tự → từng chặng, hướng và chỗ rẽ. Trái/phải phụ thuộc chiều đi; độ dài nhớ lại cần ghi là ước lượng.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            },
+            {
+              "title": "b) Vẽ lược đồ một khu vực",
+              "body": "Nhớ phạm vi chung, các đối tượng chính, hướng và quan hệ giữa chúng; chọn một mốc như cổng trường làm điểm tham chiếu. Sắp xếp nhà học, sân, vườn và đường nối theo vị trí tương đối, thêm tên hoặc chú giải. Kiểm tra đối tượng nào ở phía trước/sau hoặc Đông/Tây của mốc nào. Nếu cần xác nhận khoảng cách hay đường đang đi được, đối chiếu bản đồ hoặc quan sát cập nhật; không coi trí nhớ là số đo.",
+              "summary": "Xác định phạm vi, mốc tham chiếu và các đối tượng chính; giữ quan hệ vị trí, đường nối, tên/chú giải và hướng. Kiểm chứng khi cần khoảng cách hoặc điều kiện hiện tại.",
+              "sourceIds": [
+                "g6-reader-h26"
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
-        "Chọn các mốc dễ nhận biết.",
-        "Giữ đúng thứ tự và vị trí tương đối.",
-        "Thêm tên, kí hiệu và hướng."
+        "Hồi tưởng trước khi vẽ, chọn thông tin theo người đọc và mục đích.",
+        "Lược đồ tuyến giữ thứ tự mốc và hướng từng chặng; lược đồ khu vực giữ quan hệ vị trí.",
+        "Ghi điều ước lượng và đối chiếu khi cần độ chính xác."
       ],
       "application": {
         "title": "Vẽ nơi quen thuộc",
-        "text": "Vẽ lược đồ từ cổng trường đến lớp học. Đánh dấu ít nhất ba mốc mà một bạn mới có thể nhận ra.",
+        "text": "Trong tuyến giả định của hoạt động, đi từ Cổng trường → Cây đa → Nhà văn hoá → Thư viện, Bắc ở phía trên. Ghi hướng từng chặng rồi dựng lại từ trí nhớ; kết quả là Đông → Bắc → Đông. Tiếp đó vẽ một khu vực quen thuộc với ít nhất ba mốc, thêm hướng và nêu phần nào chỉ là ước lượng.",
         "sourceIds": [
           "g6-reader-h26"
         ]
@@ -768,52 +847,55 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 113–114. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U22: xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26 tr.113–114; giữ ID/tên/thứ tự mục chính, khôi phục a/b trong mục2 theo đúng tên trong sách. Nội dung diễn đạt lại; verified_outline chỉ xác nhận cấu trúc. Đối chiếu bản in của lớp và chờ giáo viên duyệt."
       }
     },
     {
       "lessonId": "geo6-b06",
-      "overview": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời, có dạng gần hình cầu và kích thước rất lớn so với con người.",
+      "overview": "Xác định vị trí Trái Đất trong tám hành tinh, đọc bằng chứng về dạng gần cầu và phân biệt các số đo kích thước.",
       "objectives": [
-        "Trái Đất ở vị trí thứ mấy trong hệ Mặt Trời?",
-        "Những hành tinh nào ở hai phía quỹ đạo Trái Đất?",
-        "Dấu hiệu nào cho biết Trái Đất có dạng cầu?"
+        "Kể thứ tự tám hành tinh xa dần Mặt Trời và xác định vị trí Trái Đất.",
+        "Phân biệt Mặt Trời, hành tinh và vệ tinh qua ví dụ trong hệ Mặt Trời.",
+        "Mô tả dạng gần cầu, đọc bán kính Xích đạo và diện tích với đúng đơn vị, giới hạn mô hình."
       ],
       "topics": [
         {
           "title": "Vị trí của Trái Đất trong hệ Mặt Trời",
-          "body": "Hệ Mặt Trời gồm Mặt Trời và các thiên thể chuyển động quanh nó. Theo thứ tự xa dần Mặt Trời, tám hành tinh là Thuỷ tinh, Kim tinh, Trái Đất, Hoả tinh, Mộc tinh, Thổ tinh, Thiên Vương tinh, Hải Vương tinh. Trái Đất nằm giữa Kim tinh và Hoả tinh; Mặt Trời cung cấp phần lớn năng lượng cho bề mặt Trái Đất.",
-          "summary": "Trái Đất đứng thứ ba trong tám hành tinh tính từ Mặt Trời.",
+          "body": "Hệ Mặt Trời nằm trong dải Ngân Hà. Mặt Trời là một ngôi sao tự phát ánh sáng; các hành tinh chuyển động quanh Mặt Trời và tự quay quanh mình. Theo thứ tự xa dần Mặt Trời: Thuỷ tinh, Kim tinh, Trái Đất, Hoả tinh, Mộc tinh, Thổ tinh, Thiên Vương tinh, Hải Vương tinh. Trái Đất đứng thứ ba, giữa quỹ đạo Kim tinh và Hoả tinh; không hiểu các hành tinh luôn xếp thẳng hàng hoặc luôn ở cạnh nhau.\n\nHệ còn có vệ tinh, tiểu hành tinh và các thiên thể khác. Mặt Trăng là vệ tinh tự nhiên của Trái Đất; Mặt Trời không phải một hành tinh. Ánh sáng nhìn thấy từ hành tinh chủ yếu là ánh sáng Mặt Trời được phản chiếu. Khoảng cách tới Mặt Trời góp phần tạo điều kiện nhiệt cho nước lỏng, nhưng sự sống còn phụ thuộc các điều kiện khác như khí quyển, nước và thành phần hoá học; không chỉ dựa vào thứ tự thứ ba để kết luận nơi nào cũng có sự sống.",
+          "summary": "Tám hành tinh theo thứ tự Thuỷ–Kim–Trái Đất–Hoả–Mộc–Thổ–Thiên Vương–Hải Vương. Trái Đất thứ ba; Mặt Trời là sao, Mặt Trăng là vệ tinh. Khoảng cách góp phần tạo điều kiện sống cùng khí quyển và nước; sơ đồ thứ tự không là khoảng cách thật.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-earth"
+            "g6-earth",
+            "g6-nasa-planets-u22"
           ],
           "id": "geo6-b06-sgk-1",
           "headingLabel": "1. Vị trí của Trái Đất trong hệ Mặt Trời"
         },
         {
           "title": "Hình dạng, kích thước của Trái Đất",
-          "body": "Trái Đất có dạng gần hình cầu; quả Địa Cầu là mô hình thu nhỏ. Bán kính Xích đạo khoảng 6 378 km, diện tích bề mặt khoảng 510 triệu km². Ảnh vệ tinh và bóng Trái Đất trên Mặt Trăng khi nguyệt thực là những bằng chứng dễ hình dung về dạng cầu; mô hình cần thu nhỏ rất nhiều mới thuận tiện học tập.",
-          "summary": "Trái Đất gần hình cầu, bán kính Xích đạo khoảng 6 378 km.",
+          "body": "Trái Đất có dạng gần hình cầu, hơi dẹt ở hai cực và phình ở Xích đạo. Quả Địa Cầu là mô hình thu nhỏ để học vị trí và quan hệ không gian, không mô tả đầy đủ mọi chi tiết bề mặt. Ảnh chụp từ không gian và bóng cong của Trái Đất trên Mặt Trăng trong nguyệt thực là bằng chứng về dạng khối cầu.\n\nTheo số gần đúng trong SGK trang 117, bán kính Xích đạo khoảng 6 378 km, diện tích toàn bề mặt khoảng 510 triệu km². Bán kính nối tâm với một điểm trên Xích đạo; đường kính đi qua tâm có độ dài gấp đôi bán kính. km là đơn vị độ dài, km² là đơn vị diện tích; diện tích bề mặt gồm cả lục địa và đại dương. Không gọi 6 378 km là đường kính hoặc bán kính trung bình. Chấm hành tinh và khoảng cách giữa các chấm trong hoạt động chỉ để nhớ thứ tự, không dùng đo kích thước hay khoảng cách thực.",
+          "summary": "Gần hình cầu, hơi dẹt ở cực; ảnh không gian và bóng Trái Đất khi nguyệt thực là bằng chứng. SGK tr.117: bán kính Xích đạo ≈6 378 km, toàn bề mặt ≈510 triệu km², gồm đất và biển. Bán kính khác đường kính và đơn vị km khác km²; mô hình không đúng mọi tỉ lệ.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-earth"
+            "g6-earth",
+            "g6-noaa-shape-u22"
           ],
           "id": "geo6-b06-sgk-2",
           "headingLabel": "2. Hình dạng, kích thước của Trái Đất"
         }
       ],
       "takeaways": [
-        "Thứ tự từ Mặt Trời: Trái Đất là hành tinh thứ ba.",
-        "Quả Địa Cầu là mô hình thu nhỏ.",
-        "Diện tích bề mặt Trái Đất khoảng 510 triệu km²."
+        "Trái Đất đứng thứ ba trong tám hành tinh tính từ Mặt Trời.",
+        "Dạng gần cầu không có nghĩa là một quả cầu hoàn hảo; mô hình có giới hạn.",
+        "Đọc đúng tên đại lượng: bán kính Xích đạo6 378 km và toàn bề mặt510 triệu km² theo số gần đúng SGK."
       ],
       "application": {
         "title": "Giới thiệu Trái Đất",
-        "text": "Viết ba câu giới thiệu vị trí, hình dạng và kích thước Trái Đất cho một bạn chưa học bài này.",
+        "text": "Viết ba câu giới thiệu: vị trí thứ ba, dạng gần cầu và một số đo kích thước có đúng tên đại lượng/đơn vị. Nêu vì sao không thể dùng khoảng cách giữa các chấm hành tinh trong hoạt động để tính khoảng cách thật; khi đổi từ bán kính sang đường kính, cần nhân hai.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-earth"
         ]
       },
       "textbookAlignment": {
@@ -821,8 +903,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 116–117. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U22: xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26 tr.116–117; giữ ID/tên/thứ tự mục chính, hai mục chính, không có nhánh a/b theo đúng tên trong sách. Nội dung diễn đạt lại; verified_outline chỉ xác nhận cấu trúc. Đối chiếu bản in của lớp và chờ giáo viên duyệt."
       }
     },
     {
@@ -1115,48 +1197,49 @@
     },
     {
       "lessonId": "geo6-b11",
-      "overview": "Địa hình là kết quả phối hợp giữa quá trình nội sinh ở bên trong và quá trình ngoại sinh diễn ra trên bề mặt Trái Đất.",
+      "overview": "Phân biệt tác động từ bên trong và trên bề mặt Trái Đất; giải thích núi vừa được tạo, nâng lên vừa bị biến đổi bởi ngoại sinh.",
       "objectives": [
-        "Nội sinh và ngoại sinh khác nhau ở nguồn tác động nào?",
-        "Núi được hình thành như thế nào?",
-        "Vì sao địa hình núi vẫn tiếp tục thay đổi?"
+        "Phân biệt nội sinh với ngoại sinh bằng nguồn tác động và dấu hiệu.",
+        "Nhận biết phá huỷ tại chỗ, bóc mòn, vận chuyển và bồi tụ trong một chuỗi ví dụ.",
+        "Giải thích tác động đồng thời khi tạo núi; nhận ra giới hạn của hình và mô phỏng."
       ],
       "topics": [
         {
           "title": "Quá trình nội sinh và quá trình ngoại sinh",
-          "body": "Nội sinh là quá trình phát sinh từ bên trong Trái Đất, có thể nâng lên, hạ xuống, uốn nếp hoặc làm đứt gãy các lớp đá. Ngoại sinh diễn ra ở bề mặt dưới tác động của nước, gió, nhiệt độ, sinh vật: phá huỷ đá, vận chuyển vật liệu rồi bồi tụ. Hai nhóm quá trình diễn ra đồng thời và cùng biến đổi địa hình.",
-          "summary": "Nội sinh tác động từ bên trong; ngoại sinh tác động ở bề mặt.",
+          "body": "Nội sinh phát sinh từ bên trong Trái Đất, liên quan năng lượng bên trong và vận động kiến tạo. Nó có thể nâng lên, hạ xuống, nén ép làm đá uốn nếp, đứt gãy; hoạt động núi lửa, động đất cũng gắn với các quá trình bên trong. Tác động có thể biểu hiện ra mặt đất, nên không phân loại chỉ theo nơi mắt nhìn thấy hiện tượng.\n\nNgoại sinh diễn ra ở bề mặt do nước, gió, băng, biến đổi nhiệt độ, sinh vật và trọng lực. Có thể phân biệt đá bị phá huỷ, biến đổi tại chỗ (phong hoá); vật liệu bị bóc/mài mòn; được vận chuyển; rồi tích lại ở nơi khác (bồi tụ). Ví dụ: đá nứt trên sườn → mảnh vụn bị nước cuốn đi → tích thành bãi. Các quá trình có thể cùng diễn ra ở những chỗ khác nhau, không phải mọi hạt đều phải trải qua đúng một chuỗi. Ngoại sinh vừa hạ thấp, khoét xẻ vừa tạo dạng địa hình mới như bãi bồi, cồn cát; không chỉ “san phẳng”.",
+          "summary": "Nội sinh: năng lượng/vận động từ bên trong, nâng–hạ/uốn nếp/đứt gãy, núi lửa, động đất. Ngoại sinh: phong hoá tại chỗ, bóc mòn, vận chuyển, bồi tụ do tác nhân bề mặt. Ngoại sinh vừa phá huỷ vừa bồi đắp; hai nhóm có thể đồng thời tác động.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-plates",
-            "g6-topo"
+            "g6-nps-surface-u22"
           ],
           "id": "geo6-b11-sgk-1",
           "headingLabel": "1. Quá trình nội sinh và quá trình ngoại sinh"
         },
         {
           "title": "Hiện tượng tạo núi",
-          "body": "Vận động kiến tạo làm các lớp đá bị uốn nếp, đứt gãy và nâng lên, tạo nên núi. Trong lúc đó, nước và các tác nhân bên ngoài bào mòn sườn, khoét sâu thung lũng và đưa vật liệu xuống thấp. Do vậy núi không phải địa hình bất biến: nó vừa có thể được nâng lên vừa bị phá huỷ theo thời gian.",
-          "summary": "Tạo núi gắn với nâng lên, uốn nếp, đứt gãy; ngoại sinh tiếp tục bào mòn.",
+          "body": "Vận động các mảng có thể nén ép, làm các lớp đá uốn nếp, đứt gãy và nâng lên thành núi. Mô hình hai mảng lục địa xô vào nhau minh hoạ một cơ chế tạo núi; không phải mọi núi đều hình thành theo cùng cách. Có núi gắn với phun trào núi lửa, nhưng không suy hai mảng lục địa va chạm thì tất yếu có núi lửa.\n\nTrong khi nội sinh nâng cao, nước và các tác nhân ngoại sinh vẫn làm đá phong hoá, bào mòn sườn, khoét thung lũng, mang vật liệu xuống thấp và bồi tụ. Nếu mức nâng lớn hơn mức hạ thấp do bào mòn, bề mặt có thể tiếp tục cao lên; khi bào mòn trội hơn, địa hình có thể thấp dần. SGK dùng đối chiếu nhiều vùng núi trẻ còn nâng với núi già bị bào mòn mạnh để giải thích xu hướng, không phải quy tắc xác định tuổi mọi núi chỉ từ độ cao hoặc dáng đỉnh. Mô phỏng nén các giai đoạn địa chất dài, không cho biết tốc độ hoặc thời gian thật từ một lần chạy.",
+          "summary": "Tạo núi có thể do nén ép, uốn nếp, đứt gãy và nâng; có cơ chế núi lửa khác, không coi mọi va chạm lục địa đều phun trào. Nội sinh nâng cùng lúc ngoại sinh phá huỷ/vận chuyển/bồi tụ; độ cao phụ thuộc tương quan tác động, không tự cho tuổi núi. Mô phỏng không là đồng hồ địa chất.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-plates",
-            "g6-topo"
+            "g6-nps-surface-u22"
           ],
           "id": "geo6-b11-sgk-2",
           "headingLabel": "2. Hiện tượng tạo núi"
         }
       ],
       "takeaways": [
-        "Nội sinh thường làm tăng sự gồ ghề.",
-        "Ngoại sinh phá huỷ, vận chuyển và bồi tụ vật liệu.",
-        "Địa hình phản ánh tác động đồng thời của cả hai."
+        "Phân loại theo nguồn và quá trình tác động, không chỉ vị trí quan sát.",
+        "Ngoại sinh vừa phá huỷ, di chuyển vật liệu vừa tạo bãi bồi hoặc cồn cát.",
+        "Núi tiếp tục thay đổi bởi nội sinh và ngoại sinh; chiều cao hay mô hình đơn lẻ chưa đủ xác định tuổi, tốc độ."
       ],
       "application": {
         "title": "Phân loại quá trình",
-        "text": "Xếp các hiện tượng sau vào nội sinh hoặc ngoại sinh: lớp đá bị uốn nếp; dòng sông mang phù sa; gió thổi cát tạo cồn.",
+        "text": "Phân loại: lớp đá uốn nếp do nén ép kiến tạo là nội sinh; đá nứt do biến đổi nhiệt độ là phong hoá ngoại sinh; sông mang phù sa là vận chuyển, phù sa tích thành bãi là bồi tụ. Nêu một nơi có thể đồng thời chịu nâng kiến tạo và bào mòn; cần dữ kiện theo thời gian để biết bề mặt đang cao hay thấp đi.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-nps-surface-u22"
         ]
       },
       "textbookAlignment": {
@@ -1164,8 +1247,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 131–132. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U22: xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26 tr.131–132; giữ ID/tên/thứ tự mục chính, hai mục chính, không có nhánh a/b theo đúng tên trong sách. Nội dung diễn đạt lại; verified_outline chỉ xác nhận cấu trúc. Đối chiếu bản in của lớp và chờ giáo viên duyệt."
       }
     },
     {
@@ -2951,10 +3034,10 @@
         }
       ],
       "answer": "D",
-      "explanation": "Ý nghĩa cụ thể của kí hiệu do bảng chú giải giải thích.",
+      "explanation": "Chọn D: bảng chú giải của chính bản đồ giải thích ý nghĩa hình tam giác. Cùng một hình có thể được dùng theo quy ước khác ở bản đồ khác, nên không chỉ nhìn hình dạng hoặc đoán theo màu; độ sáng màn hình và tên người dùng không giải nghĩa kí hiệu.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-map"
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21"
       ]
     },
     {
@@ -2982,10 +3065,10 @@
         }
       ],
       "answer": "A",
-      "explanation": "Tuyến ngắn có thể không đi được hoặc không an toàn.",
+      "explanation": "Chọn A: trước khi so độ dài phải xét tuyến có nối được nơi đi–đến, đang mở và phù hợp hạn chế đã cho hay không. Trong mô hình A1,2 km/B1,7 km, A ngắn hơn khi đều mở; đoạn đường đất A đóng thì B là phương án đi được. Độ dài chưa đủ kết luận thời gian nhanh nhất.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-map"
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21"
       ]
     },
     {
@@ -3013,10 +3096,9 @@
         }
       ],
       "answer": "B",
-      "explanation": "Các mốc đúng thứ tự giúp người đọc định hướng trong không gian quen thuộc.",
+      "explanation": "Chọn B: thứ tự mốc và tuyến nối đúng giúp người đọc lần theo từ xuất phát tới đích. Thêm tên và hướng ở các chỗ rẽ; không cần vẽ mọi chi tiết và không tự coi độ dài trong trí nhớ là đo đạc chính xác.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-sgv"
+        "g6-reader-h26"
       ]
     },
     {
@@ -3044,10 +3126,10 @@
         }
       ],
       "answer": "C",
-      "explanation": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời.",
+      "explanation": "Chọn C: tính xa dần Mặt Trời, Thuỷ tinh thứ nhất, Kim tinh thứ hai, Trái Đất thứ ba, rồi Hoả tinh thứ tư. Mặt Trời là ngôi sao ở trung tâm hệ, không tính là hành tinh số một. Thứ tự này không cho biết các hành tinh luôn xếp thẳng hàng.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-earth"
+        "g6-reader-h26",
+        "g6-nasa-planets-u22"
       ]
     },
     {
@@ -3075,10 +3157,10 @@
         }
       ],
       "answer": "D",
-      "explanation": "Trái Đất không phải một quả cầu hoàn hảo nhưng có dạng gần hình cầu.",
+      "explanation": "Chọn D: Trái Đất gần hình cầu, hơi dẹt ở hai cực và phình ở Xích đạo. Hình cầu của quả Địa Cầu là mô hình giản lược, không có nghĩa Trái Đất là quả cầu hoàn hảo hoặc là đĩa phẳng, hình trụ hay hình lập phương.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-earth"
+        "g6-reader-h26",
+        "g6-noaa-shape-u22"
       ]
     },
     {
@@ -3322,11 +3404,10 @@
         }
       ],
       "answer": "D",
-      "explanation": "Bồi tụ là tích tụ vật liệu sau khi được vận chuyển.",
+      "explanation": "Chọn D: vật liệu sông đã mang đến tích lại thành bãi là bồi tụ. Đá nứt do nhiệt độ là phong hoá tại chỗ, chưa phải tích tụ vật liệu sau vận chuyển. Mảng xô vào nhau và mac-ma đi lên là tác động nội sinh.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-plates",
-        "g6-topo"
+        "g6-reader-h26",
+        "g6-nps-surface-u22"
       ]
     },
     {
@@ -3354,11 +3435,11 @@
         }
       ],
       "answer": "A",
-      "explanation": "Nâng kiến tạo và bào mòn, bồi tụ có thể đồng thời tác động.",
+      "explanation": "Chọn A: nội sinh có thể nâng và làm biến dạng đá trong khi ngoại sinh phong hoá, bào mòn, vận chuyển, bồi tụ trên bề mặt. Cả hai cùng làm địa hình thay đổi ở một nơi; không cần đợi nội sinh kết thúc mới có ngoại sinh. Ngoại sinh cũng tạo bãi bồi/cồn cát, không phải quá trình nén ép tạo núi.",
       "sourceIds": [
-        "g6-sgk",
+        "g6-reader-h26",
         "g6-plates",
-        "g6-topo"
+        "g6-nps-surface-u22"
       ]
     },
     {

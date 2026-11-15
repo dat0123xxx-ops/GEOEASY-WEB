@@ -49,7 +49,7 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 6, sections: [1, 2], kind: 'solar_system', title: 'Tìm Trái Đất trong hệ Mặt Trời',
     lead: 'Chọn từng hành tinh theo thứ tự từ Mặt Trời. Mở Trái Đất để đọc bán kính Xích đạo trên quả Địa Cầu.',
-    label: 'Sơ đồ thứ tự hành tinh · kích thước và khoảng cách đã được giản lược',
+    label: 'Sơ đồ giúp nhớ thứ tự tám hành tinh từ Mặt Trời, không phải vị trí của chúng tại một thời điểm. Kích thước chấm, màu và khoảng cách đã giản lược; không dùng đo khoảng cách thật. Hình Trái Đất chỉ bán kính Xích đạo từ tâm tới mặt ngoài, không phải đường kính.',
     exercise: {
       question: 'Theo thứ tự xa dần Mặt Trời, hành tinh ngay sau Trái Đất là gì?',
       options: ['Kim tinh', 'Thuỷ tinh', 'Mộc tinh', 'Hoả tinh'],
@@ -106,11 +106,12 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 11, sections: [1, 2], title: 'Một dãy núi chịu hai quá trình',
     lead: 'Đối chiếu mô phỏng va chạm lục địa với dấu hiệu ở sườn núi.',
+    label: 'Hai tình huống giả định để phân loại tác động. Mô phỏng va chạm lục địa minh hoạ một cơ chế tạo núi; màu, kích thước và thời gian được giản lược, không cho tuổi hoặc tốc độ nâng thật và không có nghĩa mọi va chạm đều gây núi lửa.',
     exercise: {
       evidence: ['A. Hai mảng lục địa xô vào nhau, làm lớp đá uốn nếp và nâng lên.', 'B. Nước chảy dọc sườn mang đất đá vụn xuống thung lũng.'],
       question: 'Hai hiện tượng A và B thuộc nhóm quá trình nào?',
       options: ['A ngoại sinh, B nội sinh', 'Cả hai đều nội sinh', 'A nội sinh, B ngoại sinh', 'Cả hai đều ngoại sinh'],
-      answer: 2, explanation: 'Vận động bên trong làm đá uốn nếp và nâng lên. Dòng nước vận chuyển vật liệu trên bề mặt là quá trình ngoại sinh.',
+      answer: 2, explanation: 'A là nội sinh: nén ép do chuyển động mảng làm đá uốn nếp và nâng lên. B là ngoại sinh: nước đưa vật liệu vụn từ sườn xuống thấp; khi vật liệu tích lại sẽ là bồi tụ. Núi có thể đồng thời chịu nâng và bào mòn; một mô phỏng hoặc ảnh chưa cho biết tốc độ, tuổi hay kết quả nâng/hạ tổng cộng.',
     },
   },
   {
@@ -352,7 +353,7 @@ export const GRADE_6_VISUALS: Omit<VisualLessonSpec, 'reviewStatus'>[] = entries
     lessonId, grade: 6, kind: entry.kind ?? 'evidence', title: entry.title, lead: entry.lead,
     sectionIds: entry.sections.map(section => `${lessonId}-sgk-${section}`),
     syntheticLabel: entry.label ?? 'Tình huống và dữ kiện giả định để luyện tập',
-    updatedAt: entry.lesson === 0 ? '2026-11-15' : '2026-11-13',
+    updatedAt: [0, 6, 11].includes(entry.lesson) ? '2026-11-15' : '2026-11-13',
     exercise: entry.exercise,
   };
 });
