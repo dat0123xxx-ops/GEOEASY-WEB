@@ -3,27 +3,21 @@ import { Link, useSearchParams } from 'react-router-dom';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import {
-  Compass,
   ArrowLeft,
   BookOpen,
-  Sparkles,
-  Layers,
-  MapPin,
-  ExternalLink,
-  ShieldAlert
+  Sparkles
 } from 'lucide-react';
 import { Breadcrumb } from '../../../../components/ui/Breadcrumb';
 import { useFeedback } from '../../../../components/ui/InteractionFeedback';
 import { MapMode, LayerId, MapPreset, PlaceIndexItem, StoredG01State } from './g01.types';
 import { G01_MAP_CONFIG } from './g01.config';
 import { G01_TILE_SOURCES } from './g01.sources';
-import { G01_PRESETS, getPresetById, resolveG01Preset } from './g01.presets';
+import { getPresetById, resolveG01Preset } from './g01.presets';
 import { getLessonLink } from './g01.lessonLink';
 import { G01_RIVERS_LAKES_GEOJSON, G01_MOUNTAINS_GEOJSON, G01_BOUNDARIES_GEOJSON } from './g01.data';
-import { G01MapToolbar } from './G01MapToolbar';
-import { G01LayerControl } from './G01LayerControl';
-import { G01Legend } from './G01Legend';
-import { G01Search } from './G01Search';
+import type { G01Panel } from './G01MapToolbar';
+import { G01MapWorkspace } from './G01MapWorkspace';
+import { observeG01MapSize } from './g01.observeMapSize';
 import { getLessonDetailContent } from '../../../../content/lessonData';
 
 function showMapPreset(map: L.Map, preset: MapPreset, animate: boolean) {
@@ -41,7 +35,7 @@ function showMapPreset(map: L.Map, preset: MapPreset, animate: boolean) {
 
 export const G01MapPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const { reducedMotion } = useFeedback();
+  const { reducedMotion, notify } = useFeedback();
   const urlPreset = searchParams.get('preset');
   const urlLessonId = searchParams.get('lessonId');
   const fromLessonId = searchParams.get('from');
@@ -78,8 +72,7 @@ export const G01MapPage: React.FC = () => {
     return activePreset.activeLayers;
   });
 
-  const [showLayers, setShowLayers] = useState(false);
-  const [showLegend, setShowLegend] = useState(false);
+  const [panel, setPanel] = useState<G01Panel>(null);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [selectedPlace, setSelectedPlace] = useState<PlaceIndexItem | null>(null);
 
@@ -187,16 +180,16 @@ export const G01MapPage: React.FC = () => {
       className: 'custom-mountain-peak-marker',
       html: `
         <div style="
-          width: 22px; 
-          height: 22px; 
-          background: #A83800; 
-          border: 2px solid #FFFFFF; 
-          border-radius: 50%; 
-          display: flex; 
-          align-items: center; 
-          justify-content: center; 
-          color: white; 
-          font-size: 10px; 
+          width: 22px;
+          height: 22px;
+          background: #A83800;
+          border: 2px solid #FFFFFF;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          font-size: 10px;
           font-weight: bold;
           box-shadow: 0 2px 6px rgba(0,0,0,0.3);
         ">▲</div>
@@ -253,13 +246,10 @@ export const G01MapPage: React.FC = () => {
     if (visibleLayers.includes('mountains')) mountainsLayer.addTo(map);
     if (visibleLayers.includes('boundaries')) boundariesLayer.addTo(map);
 
-    // Invalidate size after render
-    const resizeTimer = window.setTimeout(() => {
-      map.invalidateSize();
-    }, 200);
+    const stopObservingSize = observeG01MapSize(mapContainerRef.current, () => map.invalidateSize({ animate: false, pan: true }));
 
     return () => {
-      window.clearTimeout(resizeTimer);
+      stopObservingSize();
       map.remove();
       mapRef.current = null;
       highlightMarkerRef.current = null;
@@ -384,21 +374,21 @@ export const G01MapPage: React.FC = () => {
       html: `
         <div style="position: relative; width: 32px; height: 32px;">
           <div style="
-            position: absolute; 
-            inset: 0; 
-            border-radius: 50%; 
-            background: rgba(54, 126, 199, 0.4); 
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            background: rgba(54, 126, 199, 0.4);
             animation: ${reducedMotion ? 'none' : 'ping 0.7s cubic-bezier(0, 0, 0.2, 1) 2'};
           "></div>
           <div style="
-            position: absolute; 
-            top: 4px; 
-            left: 4px; 
-            width: 24px; 
-            height: 24px; 
-            border-radius: 50%; 
-            background: #367EC7; 
-            border: 3px solid white; 
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #367EC7;
+            border: 3px solid white;
             box-shadow: 0 4px 10px rgba(0,0,0,0.3);
             display: flex;
             align-items: center;
@@ -434,25 +424,34 @@ export const G01MapPage: React.FC = () => {
   };
 
   // Zoom and view helpers
-  const handleZoomIn = () => mapRef.current?.zoomIn();
-  const handleZoomOut = () => mapRef.current?.zoomOut();
+  const handleZoomIn = () => mapRef.current?.zoomIn(1, { animate: !reducedMotion });
+  const handleZoomOut = () => mapRef.current?.zoomOut(1, { animate: !reducedMotion });
   const handleResetView = () => {
     handleSelectPreset('global-overview');
   };
 
-  const handleToggleFullscreen = () => {
-    if (!pageContainerRef.current) return;
-    if (!document.fullscreenElement) {
-      pageContainerRef.current.requestFullscreen().then(() => setIsFullscreen(true)).catch(() => {});
-    } else {
-      document.exitFullscreen().then(() => setIsFullscreen(false)).catch(() => {});
+  useEffect(() => {
+    const syncFullscreen = () => setIsFullscreen(document.fullscreenElement === pageContainerRef.current);
+    document.addEventListener('fullscreenchange', syncFullscreen);
+    return () => document.removeEventListener('fullscreenchange', syncFullscreen);
+  }, []);
+
+  const handleToggleFullscreen = async () => {
+    const target = pageContainerRef.current;
+    if (!target) return;
+    try {
+      if (document.fullscreenElement === target) await document.exitFullscreen();
+      else if (target.requestFullscreen) await target.requestFullscreen();
+      else notify('Thiết bị này chưa mở được toàn màn hình. Em vẫn có thể dùng nút phóng to bản đồ.');
+    } catch {
+      notify('Chưa mở được toàn màn hình. Em vẫn có thể dùng nút phóng to bản đồ.');
     }
   };
 
   return (
-    <div ref={pageContainerRef} className="w-full py-6 sm:py-10 space-y-6">
+    <div className="w-full py-6 sm:py-10 space-y-6">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-        
+
         {/* Returning to Lesson Banner (if navigated from a lesson) */}
         {(referringLesson || lessonLink) && (
           <div className="p-4 sm:p-5 rounded-2xl bg-[#EAF6F1] dark:bg-[#123023] border border-[#A5DEC4] dark:border-[#1E5039] flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs animate-in fade-in duration-200">
@@ -469,7 +468,7 @@ export const G01MapPage: React.FC = () => {
                     </span>
                   )}
                 </div>
-                <h2 className="text-sm sm:text-base font-bold text-[#173859] dark:text-[#E9F4FC] truncate">
+                <h2 className="text-sm sm:text-base font-bold text-[#173859] dark:text-[#E9F4FC] break-words">
                   {referringLesson
                     ? `Địa lí Lớp ${referringLesson.grade} – ${referringLesson.title}`
                     : `Địa lí Lớp 7 – ${lessonLink?.descriptionVi}`}
@@ -502,9 +501,9 @@ export const G01MapPage: React.FC = () => {
           <div className="space-y-1.5">
             <div className="flex items-center gap-2 text-xs font-semibold text-[#367EC7] dark:text-[#79B9F2]">
               <span className="w-2 h-2 rounded-full bg-[#10B981]" />
-              <span>Module G01 · Bản đồ Dùng chung</span>
+              <span>Atlat Địa lí số · G01</span>
               <span aria-hidden="true" className="text-[#607284]">·</span>
-              <span className="text-[#607284] dark:text-[#B1C6D6]">Hệ quy chiếu WGS84 & Shaded Relief</span>
+              <span className="text-[#607284] dark:text-[#B1C6D6]">Học Địa lí lớp 6–12</span>
             </div>
 
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#3B5374] dark:text-[#E9F4FC] tracking-tight">
@@ -516,119 +515,33 @@ export const G01MapPage: React.FC = () => {
             </p>
           </div>
 
-          {/* Quick preset chips for mobile */}
-          <div className="flex sm:hidden flex-wrap gap-1.5">
-            {Object.values(G01_PRESETS).map((p) => (
-              <button
-                key={p.id}
-                type="button"
-                aria-pressed={activePresetId === p.id}
-                onClick={() => handleSelectPreset(p.id)}
-                className={`px-2.5 py-1 rounded-xl text-xs font-bold transition-all ${
-                  activePresetId === p.id
-                    ? 'bg-[#367EC7] text-white'
-                    : 'bg-white dark:bg-[#152E45] text-[#607284] border border-[#DDE6EA] dark:border-[#315066]'
-                }`}
-              >
-                {p.id === 'europe-physical' ? 'Châu Âu' :
-                 p.id === 'asia-physical' ? 'Châu Á' :
-                 p.id === 'africa-physical' ? 'Châu Phi' : 'Toàn cầu'}
-              </button>
-            ))}
-          </div>
         </div>
 
-        {/* Interactive Map Shell */}
-        <div className="relative w-full rounded-[28px] overflow-hidden border border-[#DDE6EA] dark:border-[#315066] shadow-[0_12px_40px_rgba(59,83,116,0.08)] bg-[#EBF2F7] dark:bg-[#081524]">
-          
-          {/* Leaflet Map Canvas Container */}
-          <div
-            ref={mapContainerRef}
-            className="w-full z-0"
-            style={{ minHeight: '520px', height: 'clamp(520px, 72vh, 760px)' }}
-          />
-
-          {/* Top Floating Controls Bar */}
-          <div className="absolute top-4 left-4 right-4 z-20 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 pointer-events-none">
-            <div className="w-full md:w-80 lg:w-96 pointer-events-auto">
-              <G01Search onSelectPlace={handleSelectPlace} />
-            </div>
-
-            <div className="pointer-events-auto flex items-center justify-end">
-              <G01MapToolbar
-                mode={mode}
-                onChangeMode={setMode}
-                onZoomIn={handleZoomIn}
-                onZoomOut={handleZoomOut}
-                onResetView={handleResetView}
-                showLayers={showLayers}
-                onToggleLayers={() => setShowLayers(!showLayers)}
-                showLegend={showLegend}
-                onToggleLegend={() => setShowLegend(!showLegend)}
-                isFullscreen={isFullscreen}
-                onToggleFullscreen={handleToggleFullscreen}
-                activePresetId={activePresetId}
-                onSelectPreset={handleSelectPreset}
-              />
-            </div>
-          </div>
-
-          {/* Floating Layer Control Drawer (Top Right below toolbar) */}
-          {showLayers && (
-            <div className="absolute top-20 right-4 z-30 pointer-events-auto animate-in fade-in slide-in-from-top-2 duration-150">
-              <G01LayerControl
-                visibleLayers={visibleLayers}
-                onToggleLayer={handleToggleLayer}
-                onClose={() => setShowLayers(false)}
-              />
-            </div>
-          )}
-
-          {/* Floating Legend Box (Bottom Left) */}
-          {showLegend && (
-            <div className="absolute bottom-6 left-4 z-30 pointer-events-auto animate-in fade-in slide-in-from-bottom-2 duration-150">
-              <G01Legend
-                mode={mode}
-                visibleLayers={visibleLayers}
-                onClose={() => setShowLegend(false)}
-              />
-            </div>
-          )}
-
-          {/* Bottom Right Selected Place Card (if selected) */}
-          {selectedPlace && (
-            <div className="absolute bottom-6 right-4 z-20 max-w-xs sm:max-w-sm p-4 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#367EC7]/40 dark:border-[#79B9F2]/40 shadow-xl pointer-events-auto text-xs space-y-1.5 animate-in fade-in duration-200">
-              <div className="flex items-center justify-between">
-                <span className="font-bold text-sm text-[#3B5374] dark:text-[#E9F4FC]">
-                  {selectedPlace.nameVi}
-                </span>
-                <button
-                  type="button"
-                  onClick={clearSelectedPlace}
-                  aria-label="Bỏ chọn địa danh"
-                  className="text-[#607284] hover:text-[#3B5374] text-xs font-semibold px-1"
-                >
-                  ✕
-                </button>
-              </div>
-              <div className="text-[#607284] dark:text-[#B1C6D6]">
-                {selectedPlace.nameEn} · {selectedPlace.categoryLabelVi}
-              </div>
-              {selectedPlace.elevationOrLength && (
-                <div className="font-bold text-[#367EC7] dark:text-[#79B9F2]">
-                  {selectedPlace.elevationOrLength}
-                </div>
-              )}
-              <p className="text-[#476282] dark:text-[#C5DCED] leading-relaxed pt-1 border-t border-[#DDE6EA]/60 dark:border-[#315066]/60">
-                {selectedPlace.description}
-              </p>
-            </div>
-          )}
-        </div>
+        <G01MapWorkspace
+          hostRef={pageContainerRef}
+          mode={mode}
+          onChangeMode={setMode}
+          visibleLayers={visibleLayers}
+          onToggleLayer={handleToggleLayer}
+          activePresetId={activePresetId}
+          onSelectPreset={handleSelectPreset}
+          onSelectPlace={handleSelectPlace}
+          selectedPlace={selectedPlace}
+          onClearSelectedPlace={clearSelectedPlace}
+          onZoomIn={handleZoomIn}
+          onZoomOut={handleZoomOut}
+          onResetView={handleResetView}
+          panel={panel}
+          onPanelChange={setPanel}
+          isFullscreen={isFullscreen}
+          onToggleFullscreen={handleToggleFullscreen}
+        >
+          <div ref={mapContainerRef} className="g01-map-canvas" />
+        </G01MapWorkspace>
 
         {/* 3 Presets Exploration Cards from Curriculum (Lớp 7 Bài 1, Bài 5, Bài 9) */}
         <div className="space-y-4 pt-4">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <h2 className="text-lg font-bold text-[#3B5374] dark:text-[#E9F4FC] flex items-center gap-2">
               <Sparkles size={18} className="text-[#367EC7] dark:text-[#79B9F2]" />
               <span>Khu vực tự nhiên trọng điểm liên kết bài học Lớp 7</span>
@@ -640,91 +553,97 @@ export const G01MapPage: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {/* Preset 1: Châu Âu */}
-            <div
+            <button
+              type="button"
+              aria-pressed={activePresetId === 'europe-physical'}
               onClick={() => handleSelectPreset('europe-physical')}
-              className={`p-5 rounded-2xl border transition-all cursor-pointer space-y-3 ${
+              className={`p-5 rounded-2xl border transition-all cursor-pointer text-left w-full space-y-3 ${
                 activePresetId === 'europe-physical'
                   ? 'bg-white dark:bg-[#152E45] border-[#367EC7] shadow-md ring-2 ring-[#367EC7]/20'
                   : 'bg-white dark:bg-[#152E45] border-[#DDE6EA] dark:border-[#315066] hover:border-[#367EC7]/50'
               }`}
             >
-              <div className="flex items-center justify-between">
+              <span className="flex items-center justify-between">
                 <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#367EC7]/10 text-[#367EC7] dark:text-[#79B9F2]">
                   Lớp 7 · Bài 1
                 </span>
-                <span className="text-xs font-mono text-[#607284]">europe-physical</span>
-              </div>
-              <div>
-                <h3 className="font-bold text-base text-[#3B5374] dark:text-[#E9F4FC]">
+
+              </span>
+              <span>
+                <span className="block font-bold text-base text-[#3B5374] dark:text-[#E9F4FC]">
                   Vị trí địa lí & Tự nhiên Châu Âu
-                </h3>
-                <p className="text-xs text-[#607284] dark:text-[#B1C6D6] mt-1 leading-relaxed">
+                </span>
+                <span className="block text-xs text-[#607284] dark:text-[#B1C6D6] mt-1 leading-relaxed">
                   Đồng bằng Đông Âu, dãy An-pơ, Cac-pat, Uran, sông Von-ga và sông Đa-nuýp.
-                </p>
-              </div>
-              <div className="pt-2 border-t border-[#DDE6EA]/60 dark:border-[#315066]/60 flex items-center justify-between text-xs font-bold text-[#367EC7] dark:text-[#79B9F2]">
+                </span>
+              </span>
+              <span className="pt-2 border-t border-[#DDE6EA]/60 dark:border-[#315066]/60 flex items-center justify-between text-xs font-bold text-[#367EC7] dark:text-[#79B9F2]">
                 <span>Khám phá bản đồ</span>
                 <span>→</span>
-              </div>
-            </div>
+              </span>
+            </button>
 
             {/* Preset 2: Châu Á */}
-            <div
+            <button
+              type="button"
+              aria-pressed={activePresetId === 'asia-physical'}
               onClick={() => handleSelectPreset('asia-physical')}
-              className={`p-5 rounded-2xl border transition-all cursor-pointer space-y-3 ${
+              className={`p-5 rounded-2xl border transition-all cursor-pointer text-left w-full space-y-3 ${
                 activePresetId === 'asia-physical'
                   ? 'bg-white dark:bg-[#152E45] border-[#367EC7] shadow-md ring-2 ring-[#367EC7]/20'
                   : 'bg-white dark:bg-[#152E45] border-[#DDE6EA] dark:border-[#315066] hover:border-[#367EC7]/50'
               }`}
             >
-              <div className="flex items-center justify-between">
+              <span className="flex items-center justify-between">
                 <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#367EC7]/10 text-[#367EC7] dark:text-[#79B9F2]">
                   Lớp 7 · Bài 5
                 </span>
-                <span className="text-xs font-mono text-[#607284]">asia-physical</span>
-              </div>
-              <div>
-                <h3 className="font-bold text-base text-[#3B5374] dark:text-[#E9F4FC]">
+
+              </span>
+              <span>
+                <span className="block font-bold text-base text-[#3B5374] dark:text-[#E9F4FC]">
                   Vị trí địa lí & Tự nhiên Châu Á
-                </h3>
-                <p className="text-xs text-[#607284] dark:text-[#B1C6D6] mt-1 leading-relaxed">
+                </span>
+                <span className="block text-xs text-[#607284] dark:text-[#B1C6D6] mt-1 leading-relaxed">
                   Dãy Hi-ma-lay-a, đỉnh Ê-vơ-rét (8848m), sơn nguyên Tây Tạng, sông Trường Giang, Hoàng Hà.
-                </p>
-              </div>
-              <div className="pt-2 border-t border-[#DDE6EA]/60 dark:border-[#315066]/60 flex items-center justify-between text-xs font-bold text-[#367EC7] dark:text-[#79B9F2]">
+                </span>
+              </span>
+              <span className="pt-2 border-t border-[#DDE6EA]/60 dark:border-[#315066]/60 flex items-center justify-between text-xs font-bold text-[#367EC7] dark:text-[#79B9F2]">
                 <span>Khám phá bản đồ</span>
                 <span>→</span>
-              </div>
-            </div>
+              </span>
+            </button>
 
             {/* Preset 3: Châu Phi */}
-            <div
+            <button
+              type="button"
+              aria-pressed={activePresetId === 'africa-physical'}
               onClick={() => handleSelectPreset('africa-physical')}
-              className={`p-5 rounded-2xl border transition-all cursor-pointer space-y-3 ${
+              className={`p-5 rounded-2xl border transition-all cursor-pointer text-left w-full space-y-3 ${
                 activePresetId === 'africa-physical'
                   ? 'bg-white dark:bg-[#152E45] border-[#367EC7] shadow-md ring-2 ring-[#367EC7]/20'
                   : 'bg-white dark:bg-[#152E45] border-[#DDE6EA] dark:border-[#315066] hover:border-[#367EC7]/50'
               }`}
             >
-              <div className="flex items-center justify-between">
+              <span className="flex items-center justify-between">
                 <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#367EC7]/10 text-[#367EC7] dark:text-[#79B9F2]">
                   Lớp 7 · Bài 9
                 </span>
-                <span className="text-xs font-mono text-[#607284]">africa-physical</span>
-              </div>
-              <div>
-                <h3 className="font-bold text-base text-[#3B5374] dark:text-[#E9F4FC]">
+
+              </span>
+              <span>
+                <span className="block font-bold text-base text-[#3B5374] dark:text-[#E9F4FC]">
                   Vị trí địa lí & Tự nhiên Châu Phi
-                </h3>
-                <p className="text-xs text-[#607284] dark:text-[#B1C6D6] mt-1 leading-relaxed">
+                </span>
+                <span className="block text-xs text-[#607284] dark:text-[#B1C6D6] mt-1 leading-relaxed">
                   Hoang mạc Xa-ha-ra, sông Nin dài nhất thế giới, hồ Vích-to-ri-a và đỉnh Ki-li-man-gia-rô.
-                </p>
-              </div>
-              <div className="pt-2 border-t border-[#DDE6EA]/60 dark:border-[#315066]/60 flex items-center justify-between text-xs font-bold text-[#367EC7] dark:text-[#79B9F2]">
+                </span>
+              </span>
+              <span className="pt-2 border-t border-[#DDE6EA]/60 dark:border-[#315066]/60 flex items-center justify-between text-xs font-bold text-[#367EC7] dark:text-[#79B9F2]">
                 <span>Khám phá bản đồ</span>
                 <span>→</span>
-              </div>
-            </div>
+              </span>
+            </button>
           </div>
         </div>
 

@@ -1,0 +1,203 @@
+{
+  "passed": true,
+  "pairs": 28,
+  "scope": "Canonical opaque token pairs used by new G01 controls; excludes basemap, source palette swatches, legacy header/cards and browser-computed alpha/hover rendering.",
+  "checks": [
+    {
+      "theme": "light",
+      "foreground": "text",
+      "background": "surface",
+      "contrast": 14.55,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "heading",
+      "background": "surface",
+      "contrast": 10.24,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "surface",
+      "contrast": 5.87,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "text",
+      "background": "bg",
+      "contrast": 13.74,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "bg",
+      "contrast": 5.55,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "primary",
+      "background": "surface",
+      "contrast": 5.39,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "primary",
+      "background": "primary-subtle",
+      "contrast": 4.73,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "on-primary",
+      "background": "primary",
+      "contrast": 5.39,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "heading",
+      "background": "primary-subtle",
+      "contrast": 8.97,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "primary-subtle",
+      "contrast": 5.15,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "heading",
+      "background": "surface-hover",
+      "contrast": 9.13,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "surface-hover",
+      "contrast": 5.24,
+      "minimum": 4.5
+    },
+    {
+      "theme": "light",
+      "foreground": "control-border",
+      "background": "surface",
+      "contrast": 3.86,
+      "minimum": 3
+    },
+    {
+      "theme": "light",
+      "foreground": "focus",
+      "background": "surface",
+      "contrast": 5.39,
+      "minimum": 3
+    },
+    {
+      "theme": "dark",
+      "foreground": "text",
+      "background": "surface",
+      "contrast": 11.84,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "heading",
+      "background": "surface",
+      "contrast": 12.88,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "surface",
+      "contrast": 7.9,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "text",
+      "background": "bg",
+      "contrast": 14.22,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "bg",
+      "contrast": 9.49,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "primary",
+      "background": "surface",
+      "contrast": 7.5,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "primary",
+      "background": "primary-subtle",
+      "contrast": 6.07,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "on-primary",
+      "background": "primary",
+      "contrast": 9.01,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "heading",
+      "background": "primary-subtle",
+      "contrast": 10.42,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "primary-subtle",
+      "contrast": 6.39,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "heading",
+      "background": "surface-hover",
+      "contrast": 10.76,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "surface-hover",
+      "contrast": 6.6,
+      "minimum": 4.5
+    },
+    {
+      "theme": "dark",
+      "foreground": "control-border",
+      "background": "surface",
+      "contrast": 4.46,
+      "minimum": 3
+    },
+    {
+      "theme": "dark",
+      "foreground": "focus",
+      "background": "surface",
+      "contrast": 9.33,
+      "minimum": 3
+    }
+  ]
+}

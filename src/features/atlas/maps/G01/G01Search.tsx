@@ -1,190 +1,107 @@
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Search, X, MapPin, Mountain, Waves, ArrowRight } from 'lucide-react';
-import { PlaceIndexItem } from './g01.types';
+import type { PlaceIndexItem } from './g01.types';
 import { searchG01Places } from './g01.searchIndex';
+import { getG01SearchKeyAction } from './g01.searchNavigation';
 
 interface G01SearchProps {
   onSelectPlace: (place: PlaceIndexItem) => void;
-  className?: string;
+  inputElementRef?: React.RefObject<HTMLInputElement | null>;
 }
 
-export const G01Search: React.FC<G01SearchProps> = ({
-  onSelectPlace,
-  className = ''
-}) => {
+interface G01SearchResultsProps {
+  results: PlaceIndexItem[];
+  selectedIndex: number;
+  listId: string;
+  onSelectPlace: (place: PlaceIndexItem) => void;
+  onHighlight: (index: number) => void;
+}
+
+export function G01SearchResults({ results, selectedIndex, listId, onSelectPlace, onHighlight }: G01SearchResultsProps) {
+  return (
+    <div className="g01-search-results">
+      <p role="status" className="g01-results-count">{results.length} kết quả trong Atlat · ↑/↓ chọn, Enter mở, Esc đóng</p>
+      <div id={listId} role="listbox" aria-label="Địa danh trong Atlat" className="g01-result-list">
+        {results.map((item, index) => {
+          const Icon = ['mountain_range', 'peak'].includes(item.category) ? Mountain : ['river', 'lake', 'sea_ocean'].includes(item.category) ? Waves : MapPin;
+          return (
+            <button type="button" key={item.id} id={listId + '-' + index} role="option" tabIndex={-1} aria-selected={index === selectedIndex} className="g01-result" onClick={() => onSelectPlace(item)} onMouseEnter={() => onHighlight(index)}>
+              <Icon size={19} aria-hidden="true" />
+              <span className="g01-result-copy"><strong>{item.nameVi}</strong><span>{item.categoryLabelVi} · {item.continent}</span><span>{item.nameEn}{item.elevationOrLength ? ' · ' + item.elevationOrLength : ''}</span></span>
+              <ArrowRight size={16} aria-hidden="true" />
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+export function G01Search({ onSelectPlace, inputElementRef }: G01SearchProps) {
   const [query, setQuery] = useState('');
   const [isOpen, setIsOpen] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState(0);
   const results = useMemo(() => searchG01Places(query, 6), [query]);
-  const resultListId = useId();
+  const id = useId();
+  const listId = id + '-results';
+  const hintId = id + '-hint';
   const showResults = isOpen && results.length > 0;
-
+  const activeIndex = Math.max(0, Math.min(selectedIndex, results.length - 1));
   const containerRef = useRef<HTMLDivElement>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
+  const ownInputRef = useRef<HTMLInputElement>(null);
+  const inputRef = inputElementRef ?? ownInputRef;
 
   useEffect(() => {
-    const handleClickOutside = (e: PointerEvent) => {
-      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
-        setIsOpen(false);
-      }
+    const outside = (event: PointerEvent) => {
+      if (!containerRef.current?.contains(event.target as Node)) setIsOpen(false);
     };
-    document.addEventListener('pointerdown', handleClickOutside);
-    return () => document.removeEventListener('pointerdown', handleClickOutside);
+    document.addEventListener('pointerdown', outside);
+    return () => document.removeEventListener('pointerdown', outside);
   }, []);
+
+  useEffect(() => {
+    if (showResults) document.getElementById(listId + '-' + activeIndex)?.scrollIntoView({ block: 'nearest' });
+  }, [showResults, activeIndex, listId]);
 
   const changeQuery = (value: string) => {
     setQuery(value);
     setIsOpen(value.trim().length >= 2);
     setSelectedIndex(0);
   };
-
-  const handleSelect = (place: PlaceIndexItem) => {
+  const select = (place: PlaceIndexItem) => {
     onSelectPlace(place);
     setQuery(place.nameVi);
     setSelectedIndex(0);
-    inputRef.current?.focus({ preventScroll: true });
     setIsOpen(false);
+    inputRef.current?.focus({ preventScroll: true });
   };
-
-  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (e.nativeEvent.isComposing) return;
-    if (e.key === 'Escape' && isOpen) {
-      e.preventDefault();
-      setIsOpen(false);
-      return;
-    }
-    if (!isOpen || results.length === 0) return;
-
-    if (e.key === 'ArrowDown') {
-      e.preventDefault();
-      setSelectedIndex((prev) => (prev + 1) % results.length);
-    } else if (e.key === 'ArrowUp') {
-      e.preventDefault();
-      setSelectedIndex((prev) => (prev - 1 + results.length) % results.length);
-    } else if (e.key === 'Enter') {
-      e.preventDefault();
-      if (results[selectedIndex]) {
-        handleSelect(results[selectedIndex]);
-      }
-    }
-  };
-
-  const getCategoryIcon = (category: string) => {
-    switch (category) {
-      case 'mountain_range':
-      case 'peak':
-        return <Mountain size={13} className="text-amber-600 dark:text-amber-400" />;
-      case 'river':
-      case 'lake':
-      case 'sea_ocean':
-        return <Waves size={13} className="text-sky-600 dark:text-sky-400" />;
-      default:
-        return <MapPin size={13} className="text-[#367EC7] dark:text-[#79B9F2]" />;
+  const keyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
+    if (event.nativeEvent.isComposing) return;
+    const action = getG01SearchKeyAction(event.key, results.length, activeIndex, isOpen);
+    if (!action) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (action.type === 'close') setIsOpen(false);
+    else if (action.type === 'select') select(results[action.index]);
+    else {
+      setSelectedIndex(action.index);
+      setIsOpen(true);
     }
   };
 
   return (
-    <div ref={containerRef} className={`relative select-none ${className}`} onBlur={event => {
+    <div ref={containerRef} className="g01-search" onBlur={event => {
       if (!event.currentTarget.contains(event.relatedTarget)) setIsOpen(false);
     }}>
-      {/* Search Input Box */}
-      <div className="relative flex items-center">
-        <div className="absolute left-3.5 text-[#607284] dark:text-[#B1C6D6] pointer-events-none">
-          <Search size={16} />
-        </div>
-
-        <input
-          ref={inputRef}
-          type="text"
-          value={query}
-          onChange={(e) => changeQuery(e.target.value)}
-          onFocus={() => {
-            if (query.trim().length >= 2) setIsOpen(true);
-          }}
-          onKeyDown={handleKeyDown}
-          placeholder="Tìm địa danh: Everest, An-pơ, Sông Nin, Trường Giang,..."
-          aria-label="Tìm kiếm địa danh trên bản đồ"
-          role="combobox"
-          aria-autocomplete="list"
-          aria-expanded={showResults}
-          aria-controls={showResults ? resultListId : undefined}
-          aria-activedescendant={showResults ? `${resultListId}-${selectedIndex}` : undefined}
-          className="w-full pl-10 pr-9 py-2.5 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-md text-xs sm:text-sm text-[#3B5374] dark:text-[#E9F4FC] placeholder-[#8C9AA8] focus:outline-hidden focus:ring-2 focus:ring-[#367EC7]/40 focus:border-[#367EC7] transition-all"
-        />
-
-        {query && (
-          <button
-            type="button"
-            onClick={() => {
-              changeQuery('');
-              inputRef.current?.focus();
-            }}
-            aria-label="Xóa từ khóa tìm kiếm"
-            className="absolute right-2.5 w-6 h-6 rounded-full flex items-center justify-center text-[#607284] hover:bg-slate-100 dark:hover:bg-[#1c3d5a]"
-          >
-            <X size={14} />
-          </button>
-        )}
+      <label htmlFor={id + '-input'} className="g01-field-label">Tìm địa danh</label>
+      <div className="g01-search-field">
+        <Search size={19} aria-hidden="true" />
+        <input ref={inputRef} id={id + '-input'} type="text" autoComplete="off" spellCheck={false} value={query} onChange={event => changeQuery(event.target.value)} onFocus={() => { if (query.trim().length >= 2) setIsOpen(true); }} onKeyDown={keyDown} placeholder="Sông Nin, Everest, An-pơ…" role="combobox" aria-autocomplete="list" aria-expanded={showResults} aria-controls={showResults ? listId : undefined} aria-activedescendant={showResults ? listId + '-' + activeIndex : undefined} aria-describedby={hintId} />
+        {query && <button type="button" className="g01-control g01-icon-control" aria-label="Xóa từ khóa tìm kiếm" onClick={() => { changeQuery(''); inputRef.current?.focus({ preventScroll: true }); }}><X size={18} aria-hidden="true" /></button>}
       </div>
-
-      {/* Autocomplete Dropdown */}
-      {showResults && (
-        <div className="absolute top-full left-0 right-0 mt-2 z-50 rounded-2xl bg-white/98 dark:bg-[#152E45]/98 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-2xl overflow-hidden divide-y divide-[#DDE6EA]/70 dark:divide-[#315066]/70 animate-in fade-in slide-in-from-top-1 duration-150">
-          <div className="p-2 text-[10px] font-bold text-[#607284] dark:text-[#B1C6D6] uppercase tracking-wider bg-[#F9FBFA] dark:bg-[#0C1F31]">
-            Địa danh trong Atlat ({results.length} kết quả)
-          </div>
-
-          <div id={resultListId} role="listbox" aria-label="Địa danh trong Atlat" className="max-h-64 overflow-y-auto">
-            {results.map((item, idx) => {
-              const isSelected = idx === selectedIndex;
-              return (
-                <button
-                  key={item.id}
-                  id={`${resultListId}-${idx}`}
-                  type="button"
-                  role="option"
-                  tabIndex={-1}
-                  aria-selected={isSelected}
-                  onClick={() => handleSelect(item)}
-                  onMouseEnter={() => setSelectedIndex(idx)}
-                  className={`w-full p-3 text-left flex items-start justify-between gap-3 transition-colors ${
-                    isSelected
-                      ? 'bg-[#E0F0F6]/80 dark:bg-[#1c3d5a]/80 text-[#17202B] dark:text-white'
-                      : 'hover:bg-slate-50 dark:hover:bg-[#1c3d5a]/40 text-[#3B5374] dark:text-[#E9F4FC]'
-                  }`}
-                >
-                  <div className="space-y-1 min-w-0">
-                    <div className="flex items-center gap-2">
-                      <span className="p-1 rounded-md bg-white/80 dark:bg-[#0C1F31]/80 shadow-2xs">
-                        {getCategoryIcon(item.category)}
-                      </span>
-                      <span className="font-bold text-xs sm:text-sm truncate">
-                        {item.nameVi}
-                      </span>
-                      <span className="text-[10px] px-1.5 py-0.5 rounded-sm font-medium bg-[#367EC7]/10 text-[#367EC7] dark:text-[#79B9F2]">
-                        {item.categoryLabelVi}
-                      </span>
-                    </div>
-
-                    <div className="text-[11px] text-[#607284] dark:text-[#B1C6D6] line-clamp-1">
-                      {item.nameEn} · {item.continent} {item.elevationOrLength ? `· ${item.elevationOrLength}` : ''}
-                    </div>
-                  </div>
-
-                  <ArrowRight size={14} className="text-[#367EC7] dark:text-[#79B9F2] shrink-0 mt-2" />
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
-
-      {/* No results notice */}
-      {isOpen && query.trim().length >= 2 && results.length === 0 && (
-        <div role="status" className="absolute top-full left-0 right-0 mt-2 z-50 p-4 rounded-2xl bg-white dark:bg-[#152E45] border border-[#DDE6EA] dark:border-[#315066] shadow-xl text-center text-xs text-[#607284] dark:text-[#B1C6D6]">
-          Chưa có kết quả cho &quot;{query}&quot;. Em có thể thử <em>Hi-ma-lay-a, An-pơ, Sông Nin, Everest, Trường Giang</em>.
-        </div>
-      )}
+      <p id={hintId} className="g01-field-hint">Gõ từ 2 kí tự · có dấu, không dấu hoặc tên tiếng Anh.</p>
+      {showResults && <G01SearchResults results={results} selectedIndex={activeIndex} listId={listId} onSelectPlace={select} onHighlight={setSelectedIndex} />}
+      {isOpen && query.trim().length >= 2 && results.length === 0 && <div role="status" className="g01-search-results g01-no-results">Chưa có kết quả cho “{query}”. Thử Sông Nin, An-pơ, Everest hoặc Trường Giang.</div>}
     </div>
   );
-};
+}
