@@ -439,6 +439,46 @@
       "url": "https://www.nps.gov/subjects/erosion/about.htm",
       "kind": "official_standard",
       "note": "U22 đọc15/11/2026: phân biệt weathering tại chỗ, erosion có dịch chuyển và deposition tích tụ; tác nhân nước, gió, băng, trọng lực. Thuật ngữ và mức chi tiết viết lại theo bài lớp6, không coi mọi nơi chỉ có san bằng hoặc mỗi hạt bắt buộc đi qua một chuỗi. Trang Weathering cùng mục cũng đã đọc, không phân phối ảnh."
+    },
+    {
+      "id": "g6-usgs-contours-u23",
+      "title": "What is a topographic map?",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/faqs/what-a-topographic-map",
+      "kind": "official_standard",
+      "note": "U23 đọc15/11/2026: đường đồng mức nối điểm cùng độ cao theo một mặt chuẩn, thường mực biển trung bình; hình dạng và dốc. Không nhập số lượng bản đồ/chuẩn sản xuất hoặc thủ tục bán bản đồ vào bài. Số đo lược đồ và case là giả định."
+    },
+    {
+      "id": "g6-noaa-composition-u23",
+      "title": "The Atmosphere — dry and moist composition",
+      "publisher": "NOAA JetStream",
+      "url": "https://www.noaa.gov/jetstream/atmosphere",
+      "kind": "official_standard",
+      "note": "U23 đọc15/11/2026: thành phần theo thể tích của không khí khô, hơi nước biến đổi.78/21/1 là số làm tròn, không gán hơi nước cố định1%. Không nhập tỉ lệ CO₂ của bảng nguồn thành quan trắc hiện tại."
+    },
+    {
+      "id": "g6-noaa-layers-u23",
+      "title": "Layers of the Atmosphere",
+      "publisher": "NOAA JetStream",
+      "url": "https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere",
+      "kind": "official_standard",
+      "note": "U23 đọc15/11/2026: độ cao tầng đối lưu thay đổi, đối lưu gắn thời tiết, bình lưu có xu hướng nhiệt tăng/ô-dôn. Mốc8–16km và0,6°C/100m ghi là khái quát theo SGK142–143, không phải số cố định của mọi nơi hoặc chuẩn khí quyển dùng cho hàng không."
+    },
+    {
+      "id": "g6-noaa-pressure-u23",
+      "title": "Air Pressure",
+      "publisher": "NOAA JetStream",
+      "url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+      "kind": "official_standard",
+      "note": "U23 đọc15/11/2026: khí áp thay đổi theo độ cao, quy đổi cùng mốc;1hPa=1mb. SGK làm tròn1013mb, không coi áp kế luôn chỉ một giá trị. Không dùng các quy tắc thời tiết lịch sử ở phần sau nguồn để dự báo địa phương."
+    },
+    {
+      "id": "g6-noaa-circulation-u23",
+      "title": "Global Atmospheric Circulations",
+      "publisher": "NOAA JetStream",
+      "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+      "kind": "official_standard",
+      "note": "U23 đọc15/11/2026: mô hình hoàn lưu/đai áp, khác biệt đất–biển, các vùng áp gần0/30/60/90°. Hướng gió đối chiếu hìnhSGK144 và Origin of Wind; không sao lại cách diễn đạt easterly-movement tổng quát sai cho mọi bán cầu hoặc coi mô hình là dự báo."
     }
   ],
   "lessons": [
@@ -1308,50 +1348,50 @@
     },
     {
       "lessonId": "geo6-b13",
-      "overview": "Núi, đồi, cao nguyên và đồng bằng là những dạng địa hình chính; khoáng sản là tài nguyên được khai thác từ vỏ Trái Đất.",
+      "overview": "Kết hợp độ cao với hình dạng bề mặt để phân biệt địa hình; đọc đúng mốc đo và phân nhóm khoáng sản theo công dụng.",
       "objectives": [
-        "Nhận biết bốn dạng địa hình bằng dấu hiệu nào?",
-        "Độ cao tuyệt đối khác độ cao tương đối ra sao?",
-        "Khoáng sản được chia thành những nhóm nào?"
+        "Phân biệt núi, đồi, cao nguyên và đồng bằng bằng độ cao, đỉnh, sườn, bề mặt.",
+        "Phân biệt độ cao tuyệt đối với tương đối, ghi rõ điểm hoặc mặt chuẩn.",
+        "Nêu ví dụ ba nhóm khoáng sản và cách sử dụng hợp lí, phân biệt nguyên liệu tự nhiên với sản phẩm chế biến."
       ],
       "topics": [
         {
           "title": "Các dạng địa hình chính",
-          "body": "Phân biệt địa hình bằng độ cao, đỉnh, sườn và bề mặt; không chỉ nhìn một ảnh mà bỏ qua độ cao và vùng xung quanh.",
-          "summary": "Bốn dạng chính: núi, đồi, cao nguyên, đồng bằng.",
+          "body": "Bốn dạng địa hình trong bài là núi, đồi, cao nguyên và đồng bằng. Nhận biết bằng cả độ cao, đỉnh, sườn, bề mặt và vùng xung quanh; một ảnh hoặc một số đo riêng lẻ chưa đủ.\n\nĐộ cao tuyệt đối được đo theo chiều thẳng đứng so với mực nước biển trung bình; độ cao tương đối là chênh cao thẳng đứng giữa một điểm cao với điểm thấp được chọn. Ví dụ giả định: đỉnh ở 800 m, chân ở 650 m so với cùng mực chuẩn thì chênh cao đỉnh–chân là 150 m. Không lấy ngưỡng độ cao tương đối của đồi so trực tiếp với độ cao tuyệt đối của núi.",
+          "summary": "Đọc cả độ cao và dạng bề mặt. Tuyệt đối: so mực nước biển trung bình; tương đối: chênh cao giữa hai điểm, cần nêu điểm chuẩn. Hai mốc đo khác nhau không đem so trực tiếp.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-topo"
+            "g6-usgs-contours-u23"
           ],
           "subtopics": [
             {
               "title": "a) Núi",
-              "body": "Núi nhô cao rõ so với xung quanh, thường có đỉnh, sườn và chân. Núi thường cao trên 500 m so với mực nước biển; sườn có thể dốc và bị chia cắt.",
-              "summary": "Núi cao, có đỉnh, sườn và chân.",
+              "body": "Núi nhô cao rõ so với mặt bằng xung quanh, có đỉnh, sườn và chân. Theo cách nhận biết ở SGK, độ cao so với mực nước biển từ khoảng 500 m trở lên; thường có đỉnh nhọn, sườn dốc. Cần kết hợp hình dạng và mức nhô cao, không coi mọi nơi trên 500 m đều là núi vì cao nguyên cũng có thể cao.",
+              "summary": "Núi nhô cao rõ, có đỉnh–sườn–chân; SGK dùng mốc khoảng 500 m trở lên so với mực biển, kết hợp dạng đỉnh/sườn.",
               "sourceIds": [
                 "g6-reader-h26"
               ]
             },
             {
               "title": "b) Đồi",
-              "body": "Đồi thấp hơn núi, độ cao tương đối thường không quá 200 m; đỉnh thường tròn và sườn thoải.",
-              "summary": "Đồi thường thấp, đỉnh tròn, sườn thoải.",
+              "body": "Đồi cũng nhô cao nhưng thường có đỉnh tròn, sườn thoải. SGK nêu độ cao so với vùng đất xung quanh thường không quá 200 m: đây là độ cao tương đối, không phải khẳng định đồi luôn dưới 200 m so với mực nước biển. Chỉ có chênh cao chưa đủ, còn phải xét hình dạng địa hình.",
+              "summary": "Đồi thường đỉnh tròn, sườn thoải; chênh cao với xung quanh thường không quá 200 m, là độ cao tương đối.",
               "sourceIds": [
                 "g6-reader-h26"
               ]
             },
             {
               "title": "c) Cao nguyên",
-              "body": "Cao nguyên có bề mặt tương đối bằng phẳng hoặc gợn sóng nhưng ở độ cao lớn, thường trên 500 m, với sườn rìa dốc.",
-              "summary": "Cao nguyên tương đối bằng nhưng ở độ cao lớn.",
+              "body": "Cao nguyên có bề mặt tương đối bằng phẳng hoặc gợn sóng ở độ cao lớn, thường trên 500 m so với mực nước biển; sườn rìa dốc, có nơi thành vách. Khác đồng bằng thấp ở vị trí cao và dạng rìa, không phải mọi phần mặt cao nguyên đều phẳng tuyệt đối.",
+              "summary": "Cao nguyên: mặt khá bằng/gợn sóng ở cao, thường trên 500 m so mực biển, rìa dốc; xét độ cao cùng dạng bề mặt.",
               "sourceIds": [
                 "g6-reader-h26"
               ]
             },
             {
               "title": "d) Đồng bằng",
-              "body": "Đồng bằng có bề mặt tương đối bằng phẳng hoặc hơi gợn sóng, phần lớn thấp dưới 200 m. Nhiều đồng bằng hình thành do phù sa bồi đắp.",
-              "summary": "Đồng bằng thường thấp và tương đối bằng phẳng.",
+              "body": "Đồng bằng có bề mặt khá bằng phẳng hoặc hơi gợn sóng, có thể rất rộng; phần lớn có độ cao dưới 200 m so với mực nước biển. Nhiều đồng bằng được bồi đắp bởi phù sa. “Phần lớn” là đặc điểm điển hình, không phải quy tắc mọi bề mặt phẳng đều là đồng bằng thấp.",
+              "summary": "Đồng bằng: khá bằng/gợn sóng, phần lớn dưới 200 m so mực biển; nhiều nơi do phù sa bồi đắp. Không phân loại chỉ từ độ phẳng.",
               "sourceIds": [
                 "g6-reader-h26"
               ]
@@ -1362,26 +1402,26 @@
         },
         {
           "title": "Khoáng sản",
-          "body": "Khoáng sản là những tích tụ tự nhiên của khoáng vật, đá có ích được con người khai thác và sử dụng. Có nhóm năng lượng như than, dầu; nhóm kim loại như sắt, đồng; nhóm phi kim như đá vôi, cát. Mỏ là nơi khoáng sản tập trung. Tài nguyên này hình thành lâu dài nên phải khai thác hợp lí và tiết kiệm.",
-          "summary": "Khoáng sản gồm năng lượng, kim loại và phi kim; cần dùng tiết kiệm.",
+          "body": "Khoáng sản là vật chất tự nhiên có ích trong vỏ Trái Đất có thể khai thác phục vụ sản xuất và đời sống. Có thể ở thể rắn như than, quặng, đá vôi; thể lỏng như dầu mỏ; thể khí như khí thiên nhiên. Mỏ là nơi khoáng sản tập trung với trữ lượng, chất lượng có thể khai thác cho mục đích kinh tế.\n\nTheo công dụng, SGK chia ba nhóm: năng lượng (than, dầu mỏ, khí thiên nhiên) dùng làm nhiên liệu và nguyên liệu; kim loại (như quặng sắt, đồng) cung cấp nguyên liệu luyện kim; phi kim loại (như muối mỏ, thạch anh, đá vôi) dùng trong hoá chất, gốm sứ, vật liệu xây dựng. Cát, đá vôi là nguyên liệu tự nhiên; xi măng và thép là sản phẩm đã chế biến, không gọi mọi đồ vật có nguồn gốc khoáng sản là khoáng sản tự nhiên. Nhiều loại hình thành qua thời gian địa chất rất dài so với khai thác nên cần tiết kiệm, tái sử dụng, tái chế khi phù hợp và hạn chế tác động môi trường.",
+          "summary": "Ba nhóm theo công dụng: năng lượng, kim loại, phi kim loại; có cả thể rắn/lỏng/khí. Mỏ cần trữ lượng/chất lượng có thể khai thác. Phân biệt khoáng sản tự nhiên với xi măng/thép đã chế biến; sử dụng tiết kiệm, hợp lí.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-land"
+            "g6-reader-h26"
           ],
           "id": "geo6-b13-sgk-2",
           "headingLabel": "2. Khoáng sản"
         }
       ],
       "takeaways": [
-        "Độ cao cần gắn với hình dạng bề mặt.",
-        "Cao nguyên cao hơn nhưng có thể khá bằng phẳng.",
-        "Khoáng sản không phải nguồn vô hạn."
+        "Nêu mặt chuẩn khi đọc độ cao: tuyệt đối so mực biển, tương đối giữa hai điểm.",
+        "Nhận biết địa hình bằng nhiều dấu hiệu, không chỉ độ cao hoặc độ phẳng.",
+        "Phân nhóm khoáng sản theo công dụng, phân biệt nguyên liệu với sản phẩm và dùng hợp lí."
       ],
       "application": {
         "title": "So sánh địa hình",
-        "text": "Vì sao một vùng bề mặt bằng phẳng ở độ cao 800 m có thể là cao nguyên, không phải đồng bằng thấp?",
+        "text": "Vùng giả định có mặt khá bằng ở độ cao 800 m so với mực nước biển và rìa dốc: giải thích vì sao phù hợp cao nguyên. Nếu điểm chân rìa ở 650 m cùng mốc, chênh cao là bao nhiêu? Kết quả 800 − 650 = 150 m là độ cao tương đối giữa hai điểm, chưa tự xác định cả vùng là đồi.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-usgs-contours-u23"
         ]
       },
       "textbookAlignment": {
@@ -1389,52 +1429,53 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 135–138. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U23: xem trực tiếp ảnh SGK học sinh mãG1HH6U001h26 tr.135–138; giữ ID/tên/thứ tự/số mục và nhánh đã có. Văn bản, ví dụ và giới hạn do GEOEASY biên soạn. verified_outline chỉ xác nhận cấu trúc; đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung."
       }
     },
     {
       "lessonId": "geo6-b14",
-      "overview": "Đường đồng mức và lát cắt giúp em đọc hình dạng, độ cao và độ dốc địa hình từ bản vẽ.",
+      "overview": "Đọc đường đồng mức và lát cắt theo đúng trị số, khoảng cao đều, hướng tuyến và thang đo; nhận ra điều bản vẽ chưa cho phép kết luận.",
       "objectives": [
-        "Đường đồng mức nối những điểm nào?",
-        "Nhìn khoảng cách đường để nhận biết dốc ra sao?",
-        "Lát cắt cho em biết điều gì dọc một tuyến?"
+        "Xác định đường đồng mức, khoảng cao đều và độ cao theo mốc bản đồ.",
+        "So sánh độ dốc khi có cùng tỉ lệ và khoảng cao đều; không biến độ cao ước lượng thành số đo chính xác.",
+        "Đọc lát cắt theo hai đầu tuyến, thang ngang/đứng, mô tả lên–xuống và giới hạn của hình."
       ],
       "topics": [
         {
           "title": "Đọc lược đồ địa hình tỉ lệ lớn",
-          "body": "Đường đồng mức nối các điểm có cùng độ cao. Đọc trị số ghi trên đường và khoảng cao đều để xác định độ cao các điểm. Các đường càng sít thì sườn thường càng dốc; càng thưa thì sườn càng thoải. Muốn nhận biết đỉnh và sườn, cần xét nhiều đường kề nhau thay vì chỉ một đường riêng lẻ.",
-          "summary": "Cùng đường là cùng độ cao; sít là dốc, thưa là thoải.",
+          "body": "Đường đồng mức nối các điểm có cùng độ cao theo một mặt chuẩn, thường là mực nước biển trung bình. Khoảng cao đều là chênh lệch độ cao giữa hai đường đồng mức liên tiếp, không phải khoảng cách đo ngang trên trang. Đọc chú giải, tỉ lệ, hướng và trị số trước khi tìm độ cao.\n\nĐiểm trên đường mang số 300 m có độ cao 300 m theo mốc bản đồ. Điểm ở giữa đường 300 và 400 m trên sườn tăng dần chỉ xác định được trong khoảng đó nếu không có số đo thêm; không mặc định chính xác 350 m. Theo cùng hướng lên cao, các đường cách nhau 100 m sau đường 300 m là 400 m. Muốn nhận biết đỉnh hoặc chỗ trũng, đọc chiều tăng/giảm trị số và kí hiệu, không chỉ thấy đường khép kín.\n\nTrên cùng bản đồ, với cùng khoảng cao đều, các đường sít hơn cho biết cùng chênh cao xảy ra trên khoảng ngang ngắn hơn, nên sườn dốc hơn; đường thưa hơn là thoải hơn. Khi so hai bản đồ phải xét cả tỉ lệ và khoảng cao đều. Độ dốc chưa đủ kết luận tuyến đi được, an toàn hoặc mất ít thời gian nhất.",
+          "summary": "Đường đồng mức: cùng độ cao theo một mốc; khoảng cao đều là chênh cao hai đường kề. Đọc trị số/hướng; điểm giữa hai đường chưa có độ cao chính xác. Cùng tỉ lệ và khoảng cao đều: sít dốc, thưa thoải; chưa suy điều kiện đi lại.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-topo"
+            "g6-usgs-contours-u23"
           ],
           "id": "geo6-b14-sgk-1",
           "headingLabel": "1. Đọc lược đồ địa hình tỉ lệ lớn"
         },
         {
           "title": "Đọc lát cắt địa hình đơn giản",
-          "body": "Lát cắt thể hiện hình dạng địa hình dọc một tuyến. Đọc tên hai đầu, hướng tuyến, thang ngang và thang đứng; theo đường nét để xác định nơi cao, thấp, lên dốc hay xuống dốc. Ví dụ giả định: tuyến đi từ 200 m lên 600 m rồi xuống 300 m đã vượt một vùng cao trước khi hạ thấp.",
-          "summary": "Đọc hai đầu tuyến, hướng, thang độ cao rồi nhận xét dạng bề mặt.",
+          "body": "Lát cắt thể hiện hình dạng và độ cao địa hình dọc một tuyến. Đọc hai điểm đầu–cuối, hướng tuyến, đơn vị và thang ngang/đứng; theo từng đoạn để mô tả các dạng địa hình, nơi lên cao, hạ thấp và vị trí điểm đặc biệt. Theo tỉ lệ ngang có thể tính khoảng cách; không coi hai trục luôn cùng tỉ lệ.\n\nNếu thang đứng được phóng đại hơn thang ngang, sườn trông dốc hơn hình dạng thật; không đo góc trên màn hình để kết luận góc dốc ngoài thực tế. Một lát cắt chỉ mô tả dọc tuyến ấy, chưa đại diện toàn khu vực. Trong mô hình giả định của bài, đỉnh 360 m là dữ kiện được cho riêng; ba đường 100, 200, 300 m không tự xác định chính xác độ cao đỉnh. Hình chưa có thang khoảng cách ngang theo m/km nên chỉ so sánh dạng và khoảng cách tương đối, chưa tính độ dốc phần trăm.",
+          "summary": "Đọc đầu–cuối, hướng tuyến, thang ngang/đứng và đơn vị rồi mô tả lên–xuống. Hai thang có thể khác nhau, lát cắt chỉ đại diện tuyến. Mô hình cho riêng đỉnh 360 m, thiếu thang ngang m/km nên chưa tính độ dốc %.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-topo"
+            "g6-usgs-contours-u23"
           ],
           "id": "geo6-b14-sgk-2",
           "headingLabel": "2. Đọc lát cắt địa hình đơn giản"
         }
       ],
       "takeaways": [
-        "Đường đồng mức biểu hiện độ cao.",
-        "Khoảng cao đều là chênh lệch giữa hai đường kề.",
-        "Lát cắt cho biết hình dạng bề mặt dọc tuyến."
+        "Đọc cùng mặt chuẩn, khoảng cao đều, tỉ lệ và hướng trước khi so địa hình.",
+        "Độ cao giữa hai đường cần được ước lượng có giới hạn, không tự nhận là chính xác.",
+        "Lát cắt và độ dốc cần đúng thang; không thay dữ kiện đường đi hoặc toàn bộ khu vực."
       ],
       "application": {
         "title": "Đọc độ cao",
-        "text": "Các đường đồng mức giả định cách nhau 100 m. Sau đường 300 m theo hướng lên đỉnh là 400 m hay 200 m? Vì sao?",
+        "text": "Các đường giả định có khoảng cao đều 100 m và trị số tăng về đỉnh: sau đường 300 m là 400 m. Với case hai tuyến cùng tăng từ 100 lên 160 m, chênh cao đều 60 m; tuyến ngang 300 m có độ dốc trung bình 20%, tuyến ngang 600 m là 10%. Đây là chênh cao chia chiều dài ngang nhân 100%, không phải góc dốc hoặc độ dài đường đi trên sườn.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-usgs-contours-u23"
         ]
       },
       "textbookAlignment": {
@@ -1442,85 +1483,88 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 139–140. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U23: xem trực tiếp ảnh SGK học sinh mãG1HH6U001h26 tr.139–140; giữ ID/tên/thứ tự/số mục và nhánh đã có. Văn bản, ví dụ và giới hạn do GEOEASY biên soạn. verified_outline chỉ xác nhận cấu trúc; đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung."
       }
     },
     {
       "lessonId": "geo6-b15",
-      "overview": "Khí quyển gồm nhiều thành phần và nhiều tầng. Sự chênh lệch khí áp làm không khí chuyển động thành gió.",
+      "overview": "Đọc thành phần và tầng khí quyển, tính chất khối khí, khí áp và các hướng gió thường xuyên theo mô hình khái quát.",
       "objectives": [
-        "Không khí gồm những thành phần và tầng nào?",
-        "Khối khí khác nhau về nhiệt và ẩm ra sao?",
-        "Khí áp liên quan đến gió như thế nào?"
+        "Nêu thành phần không khí, vai trò ô-xy/hơi nước/khí các-bô-níc và giới hạn của tỉ lệ làm tròn.",
+        "Phân biệt đối lưu/bình lưu, tính chất nhiệt–ẩm của khối khí và sự biến đổi khi di chuyển.",
+        "Đọc khí áp, các đai áp và ba hệ gió; phân biệt hướng từ đâu với hướng tới đâu."
       ],
       "topics": [
         {
           "title": "Thành phần không khí gần bề mặt đất",
-          "body": "Không khí gần mặt đất chủ yếu gồm ni-tơ khoảng 78% và ô-xy khoảng 21%; phần còn lại gồm các khí khác. Hơi nước tuy chiếm tỉ lệ nhỏ, thay đổi theo nơi và thời gian nhưng rất quan trọng đối với mây, mưa và cân bằng nhiệt. Khí quyển cung cấp điều kiện thiết yếu cho sự sống.",
-          "summary": "Ni-tơ và ô-xy chiếm phần lớn không khí; hơi nước liên quan mây, mưa.",
+          "body": "Không khí gần mặt đất có thành phần chủ yếu là ni-tơ và ô-xy. Khi diễn đạt chính xác hơn theo không khí khô, ni-tơ khoảng 78%, ô-xy khoảng 21%, các khí còn lại khoảng 1% theo thể tích. Đây là số làm tròn, không phải hơi nước luôn đúng 1%; khi có hơi nước, tỉ lệ các thành phần thay đổi.\n\nÔ-xy cần cho hô hấp của con người và nhiều sinh vật. Hơi nước liên quan tới mây, mưa; khí các-bô-níc (CO₂) cần cho quang hợp và cùng hơi nước, các khí khác góp phần giữ nhiệt. Hàm lượng hơi nước thay đổi theo nơi và thời gian. Không đồng nhất khí ít về tỉ lệ với ít vai trò; thành phần khí khác với bụi hoặc giọt nước lơ lửng.",
+          "summary": "Không khí khô, số làm tròn theo thể tích: ni-tơ78%, ô-xy21%, khí khác1%; hơi nước biến đổi, không luôn1%. Ô-xy: hô hấp; hơi nước: mây/mưa; CO₂: quang hợp, góp phần giữ nhiệt.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-weather"
+            "g6-noaa-composition-u23"
           ],
           "id": "geo6-b15-sgk-1",
           "headingLabel": "1. Thành phần không khí gần bề mặt đất"
         },
         {
           "title": "Các tầng khí quyển",
-          "body": "Tầng đối lưu nằm sát mặt đất, chứa phần lớn không khí và hơi nước; nhiều hiện tượng thời tiết diễn ra ở đây. Phía trên là tầng bình lưu, có lớp ô-dôn hấp thụ phần lớn tia tử ngoại có hại. Cao hơn nữa là các tầng khí quyển trên cao, không khí ngày càng loãng.",
-          "summary": "Đối lưu gắn với thời tiết; bình lưu có lớp ô-dôn.",
+          "body": "Từ mặt đất lên có tầng đối lưu, bình lưu và các tầng cao hơn. Sơ đồ SGK ghi đỉnh đối lưu khoảng 8–16 km và bình lưu lên khoảng 50 km: đó là mốc khái quát, ranh giới đối lưu thay đổi theo vĩ độ, mùa và trạng thái khí quyển, không phải một độ cao cố định cho mọi nơi.\n\nĐối lưu chứa phần lớn hơi nước, có chuyển động thẳng đứng và hầu hết hiện tượng thời tiết. Nhiệt độ nhìn chung giảm theo độ cao; SGK dùng trung bình khoảng 0,6°C mỗi 100 m, không phải quy luật đúng từng lớp hay ngày nào cũng thế. Bình lưu có nhiệt độ nhìn chung tăng theo độ cao, lớp ô-dôn hấp thụ phần lớn bức xạ cực tím có hại. Cao hơn là các tầng giữa, nhiệt, khuếch tán theo cách chia trong sách; không khí ngày càng loãng.",
+          "summary": "Đối lưu sát mặt đất, phần lớn hơi nước/thời tiết, nhiệt nhìn chung giảm; SGK≈0,6°C/100m là trung bình. Đỉnh đối lưu8–16km là khoảng khái quát, có biến đổi. Bình lưu tới khoảng50km, nhiệt tăng theo độ cao, có ô-dôn hấp thụ tia cực tím; trên nữa không khí loãng.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-weather"
+            "g6-noaa-layers-u23"
           ],
           "id": "geo6-b15-sgk-2",
           "headingLabel": "2. Các tầng khí quyển"
         },
         {
           "title": "Các khối khí",
-          "body": "Khối khí là bộ phận không khí rộng lớn có tính chất nhiệt độ và độ ẩm tương đối đồng nhất. Theo nơi hình thành có khối khí nóng, lạnh; theo bề mặt hình thành có khối khí đại dương ẩm và khối khí lục địa khô hơn. Khi di chuyển, khối khí làm thời tiết nơi đi qua thay đổi.",
-          "summary": "Tính chất khối khí phụ thuộc nơi hình thành và thay đổi khi di chuyển.",
+          "body": "Khối khí là bộ phận không khí rộng có nhiệt độ và độ ẩm tương đối đồng nhất do ảnh hưởng vùng hình thành. Theo nhiệt có khối khí nóng ở vĩ độ thấp và lạnh ở vĩ độ cao; theo bề mặt hình thành có khối khí đại dương ẩm hơn và lục địa tương đối khô. Hai cách phân loại nói về hai tính chất khác nhau, không phải bốn ô loại trừ nhau.\n\nMột khối khí có thể vừa lạnh vừa ẩm, hoặc nóng và tương đối khô. Khi đi qua bề mặt khác, nó trao đổi nhiệt, ẩm, thay đổi tính chất và làm thời tiết nơi đi qua biến đổi. Chưa thể kết luận nơi ấy chắc chắn mưa chỉ từ nhãn “khối khí ẩm”; còn cần điều kiện làm lạnh, nâng không khí và hình thành giáng thuỷ.",
+          "summary": "Phân loại nhiệt: nóng/lạnh; phân loại ẩm theo nguồn: đại dương ẩm, lục địa tương đối khô. Hai tiêu chí kết hợp được; khối khí đổi tính khi di chuyển, nhãn ẩm chưa đủ bảo đảm có mưa.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-weather"
+            "g6-reader-h26"
           ],
           "id": "geo6-b15-sgk-3",
           "headingLabel": "3. Các khối khí"
         },
         {
           "title": "Khí áp. Các đai khí áp trên Trái Đất",
-          "body": "Khí áp là sức ép của không khí lên bề mặt. Trên Trái Đất có các đai khí áp thấp và cao phân bố xen kẽ khái quát theo vĩ độ: thấp ở Xích đạo, cao ở khoảng chí tuyến, thấp ở khoảng ôn đới và cao ở cực. Sự phân bố thực tế còn thay đổi theo lục địa, đại dương và mùa.",
-          "summary": "Các đai áp cao và thấp phân bố xen kẽ theo vĩ độ.",
+          "body": "Khí áp bề mặt là sức ép của cột không khí phía trên lên một đơn vị diện tích. Dùng khí áp kế và đọc đúng thang, đơn vị; 1 mb = 1 hPa. SGK lấy khoảng 1 013 mb ở mực biển làm giá trị trung bình khái quát, không phải mọi nơi/mọi lúc đều có áp suất ấy. Khí áp thay đổi theo độ cao và điều kiện khí quyển; khi so hai nơi cần cùng độ cao hoặc cùng cách quy đổi.\n\nTheo mô hình từ Xích đạo về mỗi cực: áp thấp Xích đạo gần 0° → áp cao cận chí tuyến khoảng 30° → áp thấp ôn đới khoảng 60° → áp cao cực gần 90°. Đây là các đai áp khái quát, thực tế bị chia cắt và dịch chuyển theo mùa, lục địa, đại dương; không phải các vòng đều liên tục, bất biến trên bản đồ thời tiết.",
+          "summary": "Khí áp: sức ép cột khí/đơn vị diện tích, đo bằng khí áp kế;1mb=1hPa. So cùng độ cao/cách quy đổi. Mô hình0° thấp–30° cao–60° thấp–90° cao; đai áp thực thay đổi, chia cắt, không là bản đồ thời tiết hiện tại.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-wind"
+            "g6-noaa-pressure-u23",
+            "g6-noaa-circulation-u23"
           ],
           "id": "geo6-b15-sgk-4",
           "headingLabel": "4. Khí áp. Các đai khí áp trên Trái Đất"
         },
         {
           "title": "Gió. Các loại gió thổi thường xuyên trên Trái Đất",
-          "body": "Gió là không khí chuyển động từ nơi khí áp cao về nơi khí áp thấp. Do Trái Đất tự quay, hướng gió bị lệch. Ba loại gió thường xuyên là Tín phong, Tây ôn đới và Đông cực, thổi giữa các đai áp tương ứng. Tên gió thường chỉ hướng từ đó gió thổi tới nơi quan sát.",
-          "summary": "Chênh lệch khí áp tạo gió; ba hệ gió chính là Tín phong, Tây ôn đới, Đông cực.",
+          "body": "Gió là chuyển động của không khí; trong bài chủ yếu xét thành phần ngang. Chênh lệch khí áp tạo xu hướng chuyển động từ áp cao về áp thấp. Nếu chỉ xét tác động này, hai điểm giả định cùng độ cao A1 020 hPa và B1 004 hPa cho xu hướng A → B; chưa có vị trí và khoảng cách nên chưa xác định hướng la bàn hoặc tốc độ. Thực tế còn chịu tác động Trái Đất tự quay và ma sát nên không phải mọi gió đều chạy thẳng từ tâm cao tới tâm thấp. So với chiều chuyển động, gió lệch phải ở bán cầu Bắc, trái ở bán cầu Nam.\n\nHướng gió được gọi theo nơi gió xuất phát: gió Đông từ Đông tới, thường đi về Tây trong mô tả ngang đơn giản. Ba hệ thường xuyên theo mô hình: Mậu dịch (Tín phong) từ áp cao khoảng 30° về áp thấp Xích đạo, Đông Bắc ở bán cầu Bắc/Đông Nam ở bán cầu Nam; Tây ôn đới từ cao khoảng 30° về thấp khoảng 60°, Tây Nam ở Bắc/Tây Bắc ở Nam; Đông cực từ cao cực về thấp khoảng 60°, Đông Bắc ở Bắc/Đông Nam ở Nam. Các hướng là khái quát theo bán cầu, không là dự báo gió cụ thể tại nhà em. Tốc độ gió dùng m/s hoặc km/h, khác khí áp hPa.",
+          "summary": "Chênh áp tạo xu hướng cao → thấp; quay Trái Đất/ma sát làm đổi đường đi. Hướng gió chỉ nơi xuất phát. Tín phong30°→0°: Đông Bắc/Đông Nam; Tây ôn đới30°→60°: Tây Nam/Tây Bắc; Đông cực90°→60°: Đông Bắc/Đông Nam (lần lượt Bắc/Nam). Đây là mô hình, chưa cho gió từng nơi.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-wind"
+            "g6-wind",
+            "g6-noaa-circulation-u23"
           ],
           "id": "geo6-b15-sgk-5",
           "headingLabel": "5. Gió. Các loại gió thổi thường xuyên trên Trái Đất"
         }
       ],
       "takeaways": [
-        "Không khí chủ yếu là ni-tơ và ô-xy.",
-        "Thời tiết chủ yếu diễn ra ở tầng đối lưu.",
-        "Gió thổi từ áp cao về áp thấp và bị lệch hướng."
+        "Đọc tỉ lệ không khí cùng điều kiện khô/ẩm; phân biệt tầng khí quyển và hai tiêu chí của khối khí.",
+        "Khí áp có đơn vị và thay đổi; đai áp, hướng gió là mô hình khái quát theo bán cầu.",
+        "Tên hướng gió chỉ nơi thổi từ đó; chênh áp đơn lẻ chưa cho tốc độ, hướng la bàn hay dự báo."
       ],
       "application": {
         "title": "Giải thích gió",
-        "text": "Hai nơi giả định có khí áp khác nhau. Nếu không xét các tác động khác, không khí chuyển động từ nơi áp cao hay áp thấp?",
+        "text": "Hai điểm giả định A1 020 hPa/B1 004 hPa cùng độ cao, cùng lúc: chỉ xét chênh áp thì A → B, chênh 16 hPa. Chưa có vị trí hai điểm nên chưa gọi đó là gió Đông hay Tây. Nếu thông tin riêng cho biết gió từ Đông tới thì tên là gió Đông; tên không chỉ hướng nơi gió tới.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-wind",
+          "g6-noaa-pressure-u23"
         ]
       },
       "textbookAlignment": {
@@ -1528,8 +1572,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 142–145. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U23: xem trực tiếp ảnh SGK học sinh mãG1HH6U001h26 tr.142–145; giữ ID/tên/thứ tự/số mục và nhánh đã có. Văn bản, ví dụ và giới hạn do GEOEASY biên soạn. verified_outline chỉ xác nhận cấu trúc; đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung."
       }
     },
     {
@@ -1768,17 +1812,17 @@
     },
     {
       "lessonId": "geo6-b19",
-      "overview": "Thuỷ quyển gồm toàn bộ nước trên Trái Đất; nước liên tục chuyển từ nơi này sang nơi khác trong vòng tuần hoàn.",
+      "overview": "Phân biệt nơi chứa với quá trình luân chuyển nước, đọc tỉ lệ theo đúng tổng và theo dõi nhiều đường đi giữa biển, khí quyển, lục địa.",
       "objectives": [
-        "Nước trong thuỷ quyển có ở những đâu?",
-        "Nước chuyển giữa các thể ra sao?",
-        "Vòng tuần hoàn lớn nối biển với lục địa thế nào?"
+        "Kể các thành phần thuỷ quyển ở ba thể, phân biệt nước ngọt với nước có thể dùng trực tiếp.",
+        "Đọc tỉ lệ nước với đúng mẫu số tổng nước hoặc tổng nước ngọt.",
+        "Mô tả vòng tuần hoàn lớn, vai trò Mặt Trời/trọng lực và các nhánh chảy, thấm, thoát hơi."
       ],
       "topics": [
         {
           "title": "Thuỷ quyển",
-          "body": "Thuỷ quyển gồm nước trong biển, đại dương, sông, hồ, băng tuyết, nước dưới đất và hơi nước trong khí quyển. Nước tồn tại ở thể lỏng, rắn và khí, phân bố không đều giữa các kho chứa. Phần lớn nước là nước mặn trong đại dương; nguồn nước ngọt có thể sử dụng trực tiếp chỉ là một phần nhỏ.",
-          "summary": "Thuỷ quyển gồm nước ở cả ba thể, trong nhiều kho chứa.",
+          "body": "Thuỷ quyển gồm toàn bộ nước ở biển, đại dương, sông, hồ, đầm lầy, băng tuyết, nước trong đất, nước dưới đất và hơi nước khí quyển. Nước có thể ở thể lỏng, rắn hoặc khí; nước trong sinh vật cũng tham gia trao đổi. Kho chứa là nơi nước tồn tại, khác quá trình đưa nước từ nơi này sang nơi khác.\n\nĐọc hình1 SGK trang156: khoảng 97,5% là nước mặn và 2,5% là nước ngọt trong tổng lượng nước. Riêng phần nước ngọt được chia khoảng 68,7% băng, 30,1% nước dưới đất, 1,2% nước mặt và nước khác. Ba tỉ lệ sau có mẫu số là tổng nước ngọt, không phải toàn bộ nước Trái Đất; đây là ước lượng trong hình SGK, không phải phép đo mới của bài.\n\nKhông đồng nhất nước ngọt với nước uống được ngay hoặc nguồn có thể khai thác vô hạn. Khả năng sử dụng còn phụ thuộc nơi, thời điểm, khả năng tiếp cận và chất lượng; một phần lớn nằm trong băng hoặc dưới đất. Cần bảo vệ nguồn, dùng tiết kiệm, xử lí phù hợp; không cho rằng tuần hoàn tự làm mọi nước ô nhiễm thành nước sạch.",
+          "summary": "Thuỷ quyển có nước ở ba thể và nhiều kho chứa. Hình SGK156: mặn97,5%/ngọt2,5% của tổng nước; trong tổng nước ngọt: băng68,7%/dưới đất30,1%/mặt và khác1,2%. Khác mẫu số; nước ngọt chưa đồng nghĩa dùng/uống được ngay.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-water"
@@ -1788,26 +1832,28 @@
         },
         {
           "title": "Vòng tuần hoàn lớn của nước",
-          "body": "Năng lượng Mặt Trời làm nước bốc hơi; hơi nước được vận chuyển và ngưng tụ, tạo mưa hoặc tuyết. Nước trên lục địa có thể chảy trên mặt, thấm xuống đất, được sinh vật sử dụng rồi bốc hơi, hoặc trở về biển qua sông và nước ngầm. Nước luôn trao đổi giữa đại dương, khí quyển và lục địa.",
-          "summary": "Bốc hơi → ngưng tụ → mưa; nước chảy, thấm và trở lại các kho chứa.",
+          "body": "Nước không ngừng trao đổi giữa đại dương, khí quyển và lục địa. Năng lượng Mặt Trời thúc đẩy bốc hơi từ mặt nước, đất và thoát hơi ở thực vật. Hơi nước là khí không nhìn thấy; khi ngưng tụ tạo giọt nước nhỏ, có thể cùng tinh thể băng hình thành mây. Gió vận chuyển hơi ẩm và mây; giáng thuỷ đưa nước trở lại mặt đất dưới dạng mưa, tuyết và các dạng khác.\n\nMột đường đi của vòng tuần hoàn lớn là biển → bốc hơi → khí quyển, ngưng tụ → vận chuyển vào lục địa → mưa/tuyết → dòng chảy mặt hoặc nước ngầm → biển. Nước mưa có thể tạm giữ trong hồ/băng/đất, thấm qua lỗ rỗng và khe nứt, được cây sử dụng rồi thoát hơi, hoặc bốc hơi trở lại. Trọng lực giúp nước rơi và chảy xuống thấp. Các quá trình không phải một hàng bước cố định mọi giọt đều đi qua; thời gian lưu ở các kho khác nhau.\n\nSông, hồ cũng tham gia tuần hoàn qua bốc hơi, dòng vào/ra và trao đổi với nước dưới đất. Thấm là đi từ bề mặt vào đất đá; không phải mọi nước đã thấm đều đi ngay xuống tầng chứa nước hoặc ra biển. Vòng tuần hoàn lớn nối biển–khí quyển–lục địa, nhưng nước còn có thể bốc hơi rồi mưa lại ngay trên biển. Chuỗi trong hoạt động là một nhánh giản lược, không cho thể tích, thời gian hoặc chất lượng nước.",
+          "summary": "Mặt Trời: bốc/thoát hơi; hơi ngưng tụ thành giọt, mây có giọt/tinh thể băng; giáng thuỷ và trọng lực đưa nước xuống. Vòng lớn nối biển–khí quyển–lục địa, về biển qua dòng mặt/ngầm. Có nhiều nhánh và thời gian lưu; thấm chưa đồng nghĩa nạp ngay nước ngầm, không tự làm sạch mọi ô nhiễm.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-water"
+            "g6-water",
+            "g6-usgs-groundwater"
           ],
           "id": "geo6-b19-sgk-2",
           "headingLabel": "2. Vòng tuần hoàn lớn của nước"
         }
       ],
       "takeaways": [
-        "Thuỷ quyển gồm cả nước mặt, nước ngầm và hơi nước.",
-        "Nước luân chuyển nhờ năng lượng Mặt Trời và trọng lực.",
-        "Nước mặn chiếm phần lớn tổng lượng nước."
+        "Nơi chứa, thể nước và quá trình luân chuyển là những cách mô tả khác nhau.",
+        "Đọc đúng tổng khi dùng phần trăm; nước ngọt khác nước dùng được ngay.",
+        "Nhiều nhánh trao đổi do Mặt Trời và trọng lực, có lưu trữ và tác động của con người."
       ],
       "application": {
         "title": "Theo dấu giọt nước",
-        "text": "Viết một đường đi có thể có của giọt nước: từ biển lên khí quyển, tới lục địa rồi trở về biển. Gọi tên ít nhất ba quá trình.",
+        "text": "Viết hai đường đi có thể có: nước biển bốc hơi → ngưng tụ → mưa trên lục địa → sông → biển; hoặc mưa → thấm vào đất → cây sử dụng → thoát hơi. Gọi tên kho chứa và quá trình, nêu điều chuỗi chưa cho biết như thời gian, lượng nước hoặc chất lượng. Khi đọc hình156, giải thích vì sao 30,1% nước dưới đất là phần của nước ngọt, không phải30,1% của mọi nước.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-water"
         ]
       },
       "textbookAlignment": {
@@ -1815,8 +1861,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 156–157. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U23: xem trực tiếp ảnh SGK học sinh mãG1HH6U001h26 tr.156–157; giữ ID/tên/thứ tự/số mục và nhánh đã có. Văn bản, ví dụ và giới hạn do GEOEASY biên soạn. verified_outline chỉ xác nhận cấu trúc; đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung."
       }
     },
     {
@@ -3529,11 +3575,9 @@
         }
       ],
       "answer": "D",
-      "explanation": "Cao nguyên có vị trí cao và đặc điểm sườn rìa, còn đồng bằng thường thấp hơn.",
+      "explanation": "Chọn D: phải kết hợp mặt tương đối bằng với vị trí cao và sườn rìa dốc để nhận biết cao nguyên. Đồng bằng điển hình thấp hơn, nhưng độ phẳng riêng lẻ không phân biệt được hai dạng. Ngưỡng độ cao trong SGK là dấu hiệu học tập, không thay việc đọc hình dạng và bối cảnh.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-topo",
-        "g6-land"
+        "g6-reader-h26"
       ]
     },
     {
@@ -3561,11 +3605,9 @@
         }
       ],
       "answer": "A",
-      "explanation": "Nhiều khoáng sản là tài nguyên không tái tạo trên thang thời gian của con người.",
+      "explanation": "Chọn A: nhiều loại khoáng sản hình thành qua thời gian địa chất rất dài, không bổ sung kịp nhịp khai thác của con người. Khai thác một mỏ không làm khoáng sản tự sinh lại ngay. Tiết kiệm, dùng hiệu quả và tái chế khi phù hợp giúp giảm nhu cầu lấy thêm tài nguyên.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-topo",
-        "g6-land"
+        "g6-reader-h26"
       ]
     },
     {
@@ -3593,10 +3635,10 @@
         }
       ],
       "answer": "B",
-      "explanation": "Cùng chênh cao xảy ra trên khoảng cách ngang ngắn hơn nên độ dốc lớn hơn.",
+      "explanation": "Chọn B: trên cùng bản đồ, cùng khoảng cao đều, đường sít hơn nghĩa là cùng chênh cao xảy ra trên quãng ngang ngắn hơn, nên sườn dốc hơn. Nếu khác tỉ lệ hoặc khoảng cao đều phải quy đổi trước; đường sít không tự chứng minh độ cao thấp hơn mực biển hay có lòng hồ.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-topo"
+        "g6-reader-h26",
+        "g6-usgs-contours-u23"
       ]
     },
     {
@@ -3624,11 +3666,10 @@
         }
       ],
       "answer": "C",
-      "explanation": "Tầng đối lưu gần mặt đất có phần lớn hơi nước và các hoạt động thời tiết.",
+      "explanation": "Chọn C: tầng đối lưu sát bề mặt chứa phần lớn hơi nước, có đối lưu và hầu hết hiện tượng thời tiết như mây, mưa. Tầng bình lưu nằm phía trên, có lớp ô-dôn; nhân và vỏ đại dương không phải các tầng khí quyển. Độ cao đỉnh đối lưu thay đổi theo nơi và thời gian.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-weather",
-        "g6-wind"
+        "g6-reader-h26",
+        "g6-noaa-layers-u23"
       ]
     },
     {
@@ -3656,10 +3697,9 @@
         }
       ],
       "answer": "D",
-      "explanation": "Tên hướng gió chỉ phía xuất phát, không phải phía nó thổi tới.",
+      "explanation": "Chọn D: hướng gió là hướng từ đó gió thổi tới nơi quan sát, nên gió Đông đến từ phía Đông. Trong mô tả ngang đơn giản nó đi về Tây, không phải cứ tên Đông thì đi về Đông. Tốc độ cần dữ kiện riêng, không suy từ tên hướng.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-weather",
+        "g6-reader-h26",
         "g6-wind"
       ]
     },
@@ -3842,9 +3882,9 @@
         }
       ],
       "answer": "B",
-      "explanation": "Nước thấm vào lỗ rỗng, khe nứt đất đá và có thể bổ sung nước ngầm.",
+      "explanation": "Chọn B: thấm là nước từ bề mặt đi vào lỗ rỗng hoặc khe nứt của đất đá. Một phần có thể góp thêm nước ngầm, một phần giữ trong đất hay được cây sử dụng; không coi toàn bộ nước thấm đều đi ngay xuống tầng chứa nước. Ngưng tụ là hơi thành giọt, bốc hơi là lỏng thành hơi.",
       "sourceIds": [
-        "g6-sgk",
+        "g6-reader-h26",
         "g6-water"
       ]
     },
@@ -3873,9 +3913,9 @@
         }
       ],
       "answer": "C",
-      "explanation": "Bức xạ Mặt Trời cung cấp năng lượng cho bốc hơi trên phạm vi toàn cầu.",
+      "explanation": "Chọn C: bức xạ Mặt Trời là nguồn năng lượng chủ yếu cho bốc hơi trên quy mô toàn cầu; thoát hơi ở thực vật cũng góp nước vào khí quyển. Trọng lực có vai trò khác là làm nước rơi và chảy xuống thấp. Hai vai trò phối hợp trong vòng tuần hoàn.",
       "sourceIds": [
-        "g6-sgk",
+        "g6-reader-h26",
         "g6-water"
       ]
     },
@@ -4670,29 +4710,30 @@
           "id": "a",
           "text": "Cả hai tuyến đều chênh cao 60 m.",
           "answer": true,
-          "explanation": "160 − 100 = 60 m."
+          "explanation": "Đúng. Hai tuyến đều từ100 m lên160 m theo cùng mặt chuẩn nên chênh cao160 − 100 = 60 m.60 m là chênh cao, không phải độ cao tuyệt đối của điểm cuối."
         },
         {
           "id": "b",
           "text": "Tuyến A–B có độ dốc trung bình lớn hơn C–D.",
           "answer": true,
-          "explanation": "Cùng chênh cao nhưng chiều dài ngang chỉ bằng một nửa."
+          "explanation": "Đúng. Độ dốc trung bình lấy chênh cao chia chiều dài ngang: A–B =60/300 =0,20 =20%; C–D =60/600 =0,10 =10%. A–B dốc gấp đôi theo chỉ số này. Không dùng chiều dài ngang làm độ dài đường đi trên sườn hoặc gọi20% là20°."
         },
         {
           "id": "c",
           "text": "Đường đồng mức 120 m nối các điểm có độ cao khác nhau.",
           "answer": false,
-          "explanation": "Mọi điểm trên đường này có cùng độ cao 120 m theo mốc bản đồ."
+          "explanation": "Sai. Đường đồng mức120 m nối các điểm cùng cao120 m theo mặt chuẩn của lược đồ. Khoảng cao đều20 m là chênh cao giữa hai đường kề, không phải chênh cao giữa các điểm trên cùng một đường."
         },
         {
           "id": "d",
           "text": "Bảng chứng minh toàn bộ khu vực là đồng bằng thấp.",
           "answer": false,
-          "explanation": "Bảng chỉ cung cấp hai tuyến, chưa đủ để phân loại toàn bộ khu vực."
+          "explanation": "Sai. Bảng chỉ cho độ cao và chiều dài ngang của hai tuyến; thiếu phạm vi toàn vùng, hình dạng bề mặt, đỉnh và sườn để phân loại toàn bộ khu vực. Không thể kết luận đồng bằng chỉ vì các độ cao đã cho dưới200 m."
         }
       ],
       "sourceIds": [
-        "g6-topo"
+        "g6-reader-h26",
+        "g6-usgs-contours-u23"
       ]
     },
     {

@@ -130,33 +130,35 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 13, sections: [1], title: 'Nhìn bề mặt, đọc cả độ cao',
     lead: 'Dùng thêm độ cao và dạng sườn rìa để phân biệt hai nơi có mặt khá phẳng.',
+    label: 'Hai khu vực A/B là giả định; độ cao tính so với mực nước biển, không phải chênh cao với xung quanh. Kết hợp độ cao và dạng bề mặt, không phân loại chỉ từ một con số hoặc màu trên mô hình.',
     exercise: {
-      table: { title: 'Hai khu vực cần phân loại', columns: ['Khu vực', 'Độ cao', 'Hình dạng'], rows: [
+      table: { title: 'Hai khu vực cần phân loại', columns: ['Khu vực', 'Độ cao so với mực nước biển', 'Hình dạng'], rows: [
         ['A', '80 m', 'Mặt khá phẳng, thấp'], ['B', '720 m', 'Mặt khá phẳng, rìa dốc'],
       ] },
       question: 'Cặp nhận xét nào phù hợp nhất với dữ kiện?',
       options: ['A và B đều là đồng bằng thấp', 'A là cao nguyên, B là đồng bằng', 'A là núi, B là đồi', 'A là đồng bằng, B là cao nguyên'],
-      answer: 3, explanation: 'A thấp và khá phẳng. B có mặt khá phẳng ở độ cao lớn và rìa dốc, phù hợp với cao nguyên.',
+      answer: 3, explanation: 'A cao 80 m so mực biển và khá phẳng, phù hợp đồng bằng thấp. B cao 720 m, mặt khá phẳng và rìa dốc, phù hợp cao nguyên. Phải kết hợp các dấu hiệu; 720 m riêng lẻ chưa đủ để gọi là núi. Các độ cao này không phải chênh cao so với chân sườn.',
     },
   },
   {
     lesson: 14, sections: [1, 2], kind: 'relief_profile', title: 'Từ đường đồng mức đến lát cắt A–B',
     lead: 'Chọn một mốc để tìm cùng vị trí trên lược đồ và lát cắt. So sánh khoảng cách các đường đồng mức ở hai sườn.',
-    label: 'Lược đồ, độ cao và lát cắt giả định · khoảng cao đều 100 m',
+    label: 'Lược đồ và lát cắt giả định, khoảng cao đều 100 m; đỉnh 360 m là dữ kiện cho thêm, không suy chính xác từ ba đường đồng mức. Không có thang ngang theo m/km; dùng khoảng cách tương đối để so hai sườn, chưa tính độ dốc % hoặc góc dốc thật từ hình.',
     exercise: {
       question: 'Sườn nào dốc hơn trên lược đồ mô phỏng?',
       options: ['Hai sườn dốc bằng nhau', 'Sườn phía B', 'Sườn phía A', 'Sườn không thể đọc trên lược đồ'],
-      answer: 1, explanation: 'Phía B có các đường 100 m, 200 m và 300 m sít hơn. Cùng tăng 100 m độ cao nhưng đi qua quãng ngang ngắn hơn.',
+      answer: 1, explanation: 'Phía B có các đường 100, 200 và 300 m sít hơn. Với cùng khoảng cao đều và cùng tỉ lệ ngang của mô hình, cùng chênh cao xảy ra trên quãng ngang ngắn hơn nên B dốc hơn. Hình không có thang ngang m/km để tính độ dốc phần trăm; chưa suy tuyến an toàn hay thời gian đi.',
     },
   },
   {
     lesson: 15, sections: [4, 5], title: 'Từ chênh lệch khí áp đến hướng gió',
     lead: 'Đọc số đo cùng thời điểm, rồi đối chiếu mô-đun khí áp và gió trong mục Quan sát 3D.',
+    label: 'Số đo giả định, cùng độ cao và thời điểm; dấu chấm phân nhóm hàng nghìn: 1.020 là 1020 hPa, 1.004 là 1004 hPa. Chỉ xét chênh áp; chưa có vị trí/khoảng cách để suy hướng la bàn hay tốc độ gió. Mô-đun 3D là sơ đồ khái quát, không phải dự báo.',
     exercise: {
       table: { title: 'Khí áp tại hai điểm cùng độ cao', columns: ['Điểm', 'Khí áp (hPa)'], rows: [['A', '1.020'], ['B', '1.004']] },
       question: 'Chỉ xét chênh lệch khí áp, không khí có xu hướng chuyển động theo hướng nào?',
       options: ['Từ B về A', 'Đứng yên vì hai điểm cùng độ cao', 'Từ A về B', 'Đi lên ở cả hai điểm'],
-      answer: 2, explanation: 'A có khí áp cao hơn B. Chênh lệch khí áp làm không khí có xu hướng chuyển động về phía áp thấp.',
+      answer: 2, explanation: 'A có 1020 hPa, B có 1004 hPa, chênh 16 hPa. Nếu chỉ xét tác động chênh áp, không khí có xu hướng A → B. Thực tế còn có ảnh hưởng quay Trái Đất và ma sát. Hai số chưa cho hướng Đông/Tây hoặc tốc độ; 1 hPa = 1 mb.',
     },
   },
   {
@@ -197,11 +199,12 @@ const entries: Grade6VisualEntry[] = [
   {
     lesson: 19, sections: [1, 2], title: 'Theo đường đi của một giọt nước',
     lead: 'Dùng mô hình thuỷ quyển để nối các bước chuyển từ biển qua khí quyển đến lục địa.',
+    label: 'Tình huống giả định chọn một nhánh tuần hoàn, không phải mọi giọt nước đều theo cùng đường hoặc cùng thời gian. Mây có giọt nước nhỏ/tinh thể băng, khác hơi nước vô hình. Mũi tên mô hình không cho lượng, thời gian hoặc chất lượng nước.',
     exercise: {
       evidence: ['Một phần nước biển bốc hơi. Mây di chuyển vào đất liền, mưa rơi xuống lưu vực và nước theo sông ra biển.'],
       question: 'Chuỗi nào sắp xếp đúng các bước của tình huống?',
       options: ['Mưa → bốc hơi ở biển → ngưng tụ → nước về biển', 'Nước về biển → mưa → ngưng tụ → bốc hơi ở biển', 'Bốc hơi ở biển → ngưng tụ → mưa trên đất liền → nước về biển', 'Ngưng tụ → nước về biển → mưa → bốc hơi ở biển'],
-      answer: 2, explanation: 'Nước chuyển thành hơi, ngưng tụ tạo mây, rơi xuống đất liền rồi một phần chảy ra biển.',
+      answer: 2, explanation: 'Nhánh được cho: nước biển bốc hơi, hơi ngưng tụ thành giọt trong mây, giáng thuỷ xuống đất liền rồi một phần nước theo sông về biển. Mặt Trời cấp năng lượng bốc hơi, trọng lực giúp nước rơi và chảy xuống. Ngoài nhánh này còn có lưu trữ, thấm, dòng ngầm và thoát hơi; không suy mọi giọt đều trở về biển ngay hoặc tự sạch sau một vòng.',
     },
   },
   {
@@ -353,7 +356,7 @@ export const GRADE_6_VISUALS: Omit<VisualLessonSpec, 'reviewStatus'>[] = entries
     lessonId, grade: 6, kind: entry.kind ?? 'evidence', title: entry.title, lead: entry.lead,
     sectionIds: entry.sections.map(section => `${lessonId}-sgk-${section}`),
     syntheticLabel: entry.label ?? 'Tình huống và dữ kiện giả định để luyện tập',
-    updatedAt: [0, 6, 11].includes(entry.lesson) ? '2026-11-15' : '2026-11-13',
+    updatedAt: [0, 6, 11, 13, 14, 15, 19].includes(entry.lesson) ? '2026-11-15' : '2026-11-13',
     exercise: entry.exercise,
   };
 });

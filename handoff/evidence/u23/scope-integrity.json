@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "sourceCompared": "26ec9a74b19cf8eb182d32de378d42554af3d03c",
+  "changedLessons": [
+    "geo6-b13",
+    "geo6-b14",
+    "geo6-b15",
+    "geo6-b19"
+  ],
+  "outline": "all main/branch IDs/titles/labels/order/counts retained; main counts2/2/5/2, four landform branches in b13",
+  "changedQuestions": [
+    "g6-mcq-024",
+    "g6-mcq-025",
+    "g6-mcq-026",
+    "g6-mcq-027",
+    "g6-mcq-028",
+    "g6-mcq-034",
+    "g6-mcq-035"
+  ],
+  "questionOptionsAnswersAssociationsExamScopes": "unchanged",
+  "changedCases": [
+    "g6-case-03"
+  ],
+  "caseScope": "case03 explanations/sources only; all stems/data/tables/statement text/keys/associations retained;55 others identical, including case04",
+  "newSourceIds": [
+    "g6-noaa-circulation-u23",
+    "g6-noaa-composition-u23",
+    "g6-noaa-layers-u23",
+    "g6-noaa-pressure-u23",
+    "g6-usgs-contours-u23"
+  ],
+  "previous55Sources": "identical",
+  "changedVisualSpecs": [
+    "geo6-b13",
+    "geo6-b14",
+    "geo6-b15",
+    "geo6-b19"
+  ],
+  "visualChangeScope": "four dates/limit labels/explanations; b13 height-column label clarified, rows unchanged; all tasks/options/keys and53 other specs identical",
+  "approvalBaseline": "unchanged; four revised versions now in_review",
+  "U12InterfaceU17AtlasU20MotionEarthViewerRoutesStorageAssetsDependencies": "unchanged",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 57,
+    "provisionalLessons": 148,
+    "inReviewLessons": 48
+  },
+  "gradeReviewCounts": [
+    {
+      "grade": 6,
+      "total": 31,
+      "reviewed": 27
+    },
+    {
+      "grade": 7,
+      "total": 21,
+      "reviewed": 21
+    },
+    {
+      "grade": 8,
+      "total": 14,
+      "reviewed": 0
+    },
+    {
+      "grade": 9,
+      "total": 24,
+      "reviewed": 0
+    },
+    {
+      "grade": 10,
+      "total": 40,
+      "reviewed": 0
+    },
+    {
+      "grade": 11,
+      "total": 31,
+      "reviewed": 0
+    },
+    {
+      "grade": 12,
+      "total": 35,
+      "reviewed": 0
+    }
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}
