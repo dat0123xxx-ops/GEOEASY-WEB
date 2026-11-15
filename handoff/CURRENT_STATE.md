@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 15/11/2026
 
+## U22 — Lớp 6 Bài 4,5,6,11 và báo cáo tiến độ
+
+Đã phát hành U22 thành Site v31 ngày15/11/2026, nguồn `9a4daa80887539369c98da340593f4fa3b6ec98b`, giữ quyền riêng cho chủ sở hữu. Sửa bốn bài ở hai chế độ, khôi phục6 nhánh SGK a/b trong Bài4 mục1/2 và Bài5 mục2;7 lời giải MCQ008–012/020–021,4 nhãn giới hạn minh hoạ cùng lời giải Bài11,3 nguồn mới, đọc11 ảnh SGK108–114/116–117/131–132. Giữ mã/tên/thứ tự/số mục chính3/2/2/2. Làm rõ chú giải theo chính bản đồ, bản đồ hành chính SGK110 có mốc2025; chọn tuyến đi được trước so độ dài; lược đồ trí nhớ là thông tin không gian, bản vẽ tuyến/khu vực và ước lượng; Trái Đất thứ ba, bán kính Xích đạo6378km khác đường kính/mean radius, toàn bề mặt510triệu km²; nội sinh/ngoại sinh cùng tác động, phong hoá–vận chuyển–bồi tụ, không chỉ san bằng hoặc mọi va chạm đều tạo núi lửa. Các mô hình/hàm/tác vụ và đáp án giữ nguyên.
+
+Typecheck,210 kiểm thử,build,8 trạng thái bài/10 thẻ ôn tập tĩnh và4 tài nguyên entry đạt;57 đặc tả xuất thật trước/sau xác nhận chỉ4 thay đổi giới hạn/ngày/lời giải,53 khác giữ nguyên. Sites succeeded, saved version/SHA khớp; chưa browser/bố cục/click/focus/lưu/bản đồ/3D/animation thực, chưa giáo viên duyệt. Toàn bộ56 case,52 nguồn cũ,đề/phương án/đáp án/phạm vi,UI U12,G01 U17,U20 animation,route/schema,tài nguyên/phụ thuộc/Earth Viewer không đổi. Tổng196 mục/340 MCQ/56 case/57 minh hoạ,152 provisional/44 in_review;baseline giữ nguyên.
+
+Tiến độ theo đợt đã phát hành:22/69=31,9%, giai đoạn4/10, xong U22. Nội dung qua chuỗi rà soát cập nhật44/196=22,4%, lớp6 là23/31=74,2%, lớp7 là21/21=100%; các chỉ số này chưa là nghiệm thu giáo viên/trình duyệt hay phần trăm thời gian. Xem `PROGRESS_2026-11-15.md`, `LATEST_RELEASE.json`, `U22_GRADE6_MAPS_EARTH_RELIEF_2026-11-15.md`. Tiếp theo U23: lớp6 Bài13,14,15,19; U24 nhóm cuối lớp6, U25–U28 lớp8, U29 bố cục ôn tập. Lịch69 đợt giữ nguyên; Earth Viewer cuối lộ trình.
+
 ## U21 — Mở đầu và Bài 1–3 lớp 6
 
 Đã phát hành U21 thành Site v30 ngày15/11/2026, nguồn `2ad861042ad49f10b6da8d4029aa9277093b764d`, giữ quyền riêng cho chủ sở hữu. Sửa bốn bài ở hai chế độ,7 lời giải MCQ và case01; nâng cấp hoạt động Mở đầu bằng bảng2 ghi chép giả định/phiếu4 trường, làm rõ giới hạn ba minh hoạ bản đồ, thêm2 nguồn. Đọc9 ảnh SGK98–100/102–107, giữ mã/tên/thứ tự/số mục3/2/3/2. Phân biệt quan sát/giả thuyết, vĩ độ trước/kinh độ sau theo SGK103 và UI, N tiếng Việt,0°/180°/cực; phép chiếu và hướng theo lưới/mũi tên kể cả xoay; cùng đơn vị, tỉ lệ lớn–nhỏ theo mẫu số, khổ in/ảnh đổi kích thước đồng đều, cm→km và chiều dài tuyến/đường thẳng/thời gian. Hoạt động web dùng số đo đã cho, không đo cm theo màn hình.

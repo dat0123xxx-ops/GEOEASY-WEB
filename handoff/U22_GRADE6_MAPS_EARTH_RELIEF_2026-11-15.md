@@ -4,7 +4,9 @@ Ngày15/11/2026, Asia/Bangkok. Nhánh `codex/u22-grade6-maps-earth-relief`; ti�
 
 ## Phát hành
 
-Đã sửa và kiểm tra cục bộ; đang chuẩn bị phát hành cùng Site, chưa ghi số phiên bản hoặc kết quả triển khai khi chưa có phản hồi thật. Site trước đợt xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài; giữ audience và manifest.
+Đã phát hành U22 thành Site **v31**, nguồn `9a4daa80887539369c98da340593f4fa3b6ec98b`. Sites trả `succeeded`, deployment `appgdep_6af9ce5ce26881919317825ed429bf6a`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_9ab5c60825fc8191b455e301127fbd77`. Đọc lại saved version xác nhận số31, SHA nguồn và hash archive khớp hồ sơ. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu; trước đợt xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài; backend private xác nhận triển khai.
+
+Remote main trước push khớp U21 v30 và là tổ tiên của bản mới, sau push xác nhận HEAD bằng SHA nguồn; checkout sạch trước push/đóng gói. Archive 23724566 byte, 46 file, chỉ manifest/dist từ cùng bản dựng; raw SHA-256 `a8a50a490e6ce2540de709382f11cbe81747ac062853bc339d1308cb8e1bf7af`, hash Sites `sha256:ad58dcc7ab090e2e6dff2e0571563dadaf34dc6ea08a38867cd27d189dc90e2d`. Helper Sites không có; dùng Git với credential mới cùng Site qua stdin ẩn/bộ nhớ, không lưu token trong mã/hồ sơ/argv. Commit hồ sơ sau phát hành chỉ sửa tài liệu; SHA ứng dụng trên Site vẫn là bản đã kiểm tra. Phát hành kỹ thuật chưa thay nghiệm thu trình duyệt và học thuật.
 
 ## Nội dung
 
@@ -42,6 +44,6 @@ Baseline giữ nguyên;4 phiên bản mới tự chuyển sang in_review. Toàn 
 
 ## Tiến độ và bước tiếp
 
-Sẽ ghi phần trăm sau khi Sites xác nhận phát hành. Phần trăm kế hoạch tính theo số đợt đã phát hành/69, không là tỷ lệ thời gian hoặc tổng khối lượng đã nghiệm thu. Chỉ số nội dung tính các mã bài duy nhất qua đợt rà soát, không tính là giáo viên đã duyệt. Lịch69 đợt giữ nguyên.
+Sites đã xác nhận phát hành:22/69 đợt =31,9%; giai đoạn4/10, hoàn tất U22 và tiếp theo U23. Nội dung qua chuỗi rà soát:44/196=22,4%, gồm lớp6 là23/31=74,2%, lớp7 là21/21=100%; chưa có xác nhận giáo viên duyệt. Xem `PROGRESS_2026-11-15.md`. Phần trăm kế hoạch tính theo số đợt đã phát hành/69, không là tỷ lệ thời gian hoặc tổng khối lượng đã nghiệm thu. Chỉ số nội dung tính các mã bài duy nhất qua đợt rà soát, không tính là giáo viên đã duyệt. Lịch69 đợt giữ nguyên.
 
 Tiếp theo U23, lớp6 Bài13,14,15,19 (`geo6-b13`, `geo6-b14`, `geo6-b15`, `geo6-b19`); U24 là nhóm cuối lớp6, rồi U25–U28 lớp8, U29 bố cục ôn tập. Chưa bắt đầu U23 trong đợt này.

@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U22",
-  "releaseLane": "U01–U21 đã có trong Site v30, nguồn 2ad861042ad49f10b6da8d4029aa9277093b764d; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U23",
+  "releaseLane": "U01–U22 đã có trong Site v31, nguồn 9a4daa80887539369c98da340593f4fa3b6ec98b;22/69 đợt=31,9%, còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -310,8 +310,11 @@
         "geo6-b06",
         "geo6-b11"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v31: lớp6 Bài4/5/6/11 ở hai chế độ, khôi phục6 nhánh a/b,7 lời giải MCQ;4 nhãn giới hạn/lời giải Bài11,3 nguồn,11 ảnh SGK108–114/116–117/131–132. Typecheck,210 kiểm thử,build,8 trạng thái bài/10 thẻ ôn tập tĩnh đạt. Giữ mã/tên/thứ tự/số mục3/2/2/2,đề/đáp án/phạm vi,56 case,52 nguồn cũ,53 minh hoạ khác,baseline,UI U12/G01 U17/animation U20/route/schema/EarthViewer. Tổng196/340/56/57,152 provisional/44 in_review. Còn giáo viên/trình duyệt duyệt.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 31,
+      "sourceCommit": "9a4daa80887539369c98da340593f4fa3b6ec98b",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U23",
