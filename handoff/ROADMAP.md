@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày 15/11/2026: U18 đã phát hành thành Site v27, cập nhật lớp7 Bài18–19 châu Đại Dương và châu Nam Cực, hai bài luyện và lời giải4 câu/2 cụm; giữ U01–U17. Xem `LATEST_RELEASE.json`, `U18_GRADE7_OCEANIA_ANTARCTICA_2026-11-15.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U19: hai chủ đề chung lớp7. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
+Mốc mới nhất ngày 15/11/2026: U19 đã phát hành thành Site v28, hoàn thiện hai chủ đề chung lớp7 ở hai chế độ, hai bài luyện, phiếu so sánh đô thị và3 lời giải; giữ U01–U18. Xem `LATEST_RELEASE.json`, `U19_GRADE7_COMMON_TOPICS_2026-11-15.md` và lịch nhỏ `UPDATE_SEQUENCE_2026-11-13.json`. Tiếp tục U20: animation học liệu — dữ kiện, biểu đồ, ghim và lớp bản đồ, giữ đúng ý nghĩa khoa học. Còn nghiệm thu trình duyệt và học thuật theo từng đợt.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

@@ -1,17 +1,18 @@
 {
   "date": "2026-11-15",
   "timezone": "Asia/Bangkok",
-  "update": "U18",
-  "siteVersion": 27,
+  "update": "U19",
+  "siteVersion": 28,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_efde917843c88191a509807f760fa2ae",
-  "deploymentId": "appgdep_6af9a741d66c8191ba24b5e0aba0f7b3",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_534adb18e9bc81918b01e8bc808508e6",
+  "deploymentId": "appgdep_6af9b05dced08191b78babaade71c2ad",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "e8b9228d91002bb2d4f7589a7db63d37067c5949",
-  "archiveSha256": "f62b3bd5e771f80d8c4481641079f5a31d45e5a32454e97eebb161b46d73f299",
-  "siteArchiveContentHash": "sha256:e8c6f7abe9490ae30131872ce545ec0e6ac3593220be3318f9be49d52369d7a6",
+  "sourceCommit": "2f232604fad80d396a2e934fe38ecf1e18a8fd11",
+  "archiveSha256": "ac978400f26bf473e251dea0a022dc35945d0f15b0a2a2bb5e30f6d34c558fc1",
+  "siteArchiveContentHash": "sha256:e1ee9005377a116501781a4307730795f93d28a9af8f8e150da53927e8d9eeab",
   "includes": [
+    "U19 two grade7 common topics in both modes: voyages and urban history; two evidence exercises, one four-field notebook, three MCQ explanations and five source records",
     "U18 grade7 lessons18/19 Oceania and Antarctica in both modes, two new evidence exercises; four MCQ and case07/08 explanation review, eight primary sources",
     "U17 G01 Atlas interface: normal-flow controls, responsive exclusive panels, labelled region/search controls, keyboard results, full legend text, resize/fullscreen handling",
     "U16 grade7 lessons16/17 Central and South America, two evidence exercises; four MCQ and case06 explanation review",
@@ -35,35 +36,42 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 191,
+      "passed": 196,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
     "newRegressionTests": 5,
     "staticLessonStates": 4,
-    "staticQuestionStates": 6,
-    "staticScope": "Actual React lesson engine/feedback provider and revealed question cards; content, tables, options, sources, modes, review labels and outline targets; no DOM/effects/events/computed layout",
+    "staticQuestionStates": 3,
+    "staticScope": "Actual React lesson engine/feedback provider and revealed question cards: authored text, tables, choices, sources, modes, review labels, unique IDs and outline targets; no DOM/effects/events/computed layout",
+    "notebookInputs": {
+      "count": 4,
+      "labelsHintsAndResetScope": "present in both urban lesson modes",
+      "browserEditingOrRetention": "not tested"
+    },
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
-    "existing53VisualSpecs": "unchanged",
-    "textbookOutline": "all topic IDs, titles, branch names, order and branch counts unchanged",
-    "questionStemsOptionsCorrectAnswersCaseTablesStatementsAssociations": "unchanged",
+    "existing55VisualSpecs": "unchanged",
+    "textbookOutline": "all topic IDs, main/branch titles, order and branch counts unchanged",
+    "questionStemsOptionsCorrectAnswersAssociations": "unchanged",
+    "all56Cases": "identical including explanations and sources",
     "U12InterfaceU17AtlasEarthViewerRoutesAndStorageSchemas": "unchanged",
-    "approvalBaseline": "unchanged; two edited lessons now in_review",
+    "approvalBaseline": "unchanged; two revised lessons now in_review",
+    "grade7ReviewStates": "all21 in_review, pending academic approval",
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Two revised lessons, two new visuals, four MCQ and case07/08 explanations awaiting teacher review"
+    "academicApproval": "Two revised lessons, two visuals/one notebook and three MCQ explanations awaiting teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 55,
-    "provisionalLessons": 162,
-    "inReviewLessons": 34
+    "visualLessons": 57,
+    "provisionalLessons": 160,
+    "inReviewLessons": 36
   },
-  "nextDevelopmentUpdate": "U19",
-  "notes": "Documentation bookkeeping after the source commit is documentation only. Ten SGK pages156–165 viewed, exact existing headings retained. Australia textbook2020 population scope retained, Canberra inland, First Peoples precede colonisation and platypus is egg-laying. Antarctic treaty signature/effect dates, mineral prohibition/scientific exception, ice origins, regional/conditional scenarios clarified. New synthetic water budget100-40-20=40 thousandm3; plan50 exceeds10. New synthetic ice table compares matched months A/B without inferring trend, volume, cause or sea level. Eight primary-source records added; no source media redistributed or old AR5 statistics presented as current. Existing53 visuals, other lessons, stems/answers/case data, examScopes, U12 UI, U17 G01, baseline, routes/storage, assets/dependencies and Earth Viewer retained. Sites native deployment/version SHA verified; real browser interactions/layout/storage/maps/3D not tested."
+  "nextDevelopmentUpdate": "U20",
+  "notes": "Release bookkeeping after source commit is documentation only. Nine SGK pages166–174 viewed; existing headings retained, including Đô thị: Lịch sử và hiện tại. Voyages distinguish motives/conditions, indigenous presence before1492, Magellan death1521 and Elcano/Victoria completion1522, ocean sequence and unequal consequences. Urban topics cover conditions and civilization roles, medieval formation paths and merchants with evidence limits. Historical timeline years are real selected facts, not hypothetical; city A/B/C model is fictional and not same-year data. One temporary four-field notebook reuses existing UI. Five sources added, no media redistributed, original manuscripts not claimed read. All56 cases,55 prior visuals, other lessons, question keys/examScopes, baseline, U12 UI, U17 G01, routes/storage, assets/dependencies and Earth Viewer retained. Native version/source SHA verified; real browser layout/interactions/notebook retention/storage/maps/3D not tested."
 }

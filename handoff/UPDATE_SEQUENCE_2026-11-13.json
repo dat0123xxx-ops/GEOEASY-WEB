@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U19",
-  "releaseLane": "U01–U18 đã có trong Site v27, nguồn e8b9228d91002bb2d4f7589a7db63d37067c5949; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U20",
+  "releaseLane": "U01–U19 đã có trong Site v28, nguồn 2f232604fad80d396a2e934fe38ecf1e18a8fd11; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -264,8 +264,11 @@
         "geo7-chude-51",
         "geo7-chude-do-thi"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v28: hai chủ đề chung lớp7 ở hai chế độ,3 lời giải; thêm2 bài luyện,phiếu4 trường,5 nguồn,đọc9 ảnh SGK166–174. Typecheck,196 kiểm thử,build,4 trạng thái bài/3 thẻ ôn tập tĩnh,nhãn/hint/giới hạn và phạm vi xoá phiếu đạt. Giữ ID/tên mục/nhánh/thứ tự/số nhánh,đề/đáp án/phạm vi;56 cụm,55 minh hoạ cũ,baseline,UI U12,G01 U17/schema không đổi. Tổng196/340/56/57,160 provisional và36 in_review;21 mục lớp7 đã qua rà soát,đều chờ duyệt. Còn trình duyệt/giáo viên duyệt.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 28,
+      "sourceCommit": "2f232604fad80d396a2e934fe38ecf1e18a8fd11",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U20",
