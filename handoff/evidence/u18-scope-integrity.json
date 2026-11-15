@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "sourceCompared": "e5bfc8bd311159a79ac0be4cd6299d5e3e3d75a0",
+  "changedLessons": [
+    "geo7-b18",
+    "geo7-b19"
+  ],
+  "outline": "all topic IDs, main/branch titles, order and branch counts unchanged",
+  "changedQuestions": [
+    "g7-mcq-033",
+    "g7-mcq-034",
+    "g7-mcq-035",
+    "g7-mcq-036"
+  ],
+  "changedCaseExplanations": [
+    "g7-case-07",
+    "g7-case-08"
+  ],
+  "casePassagesTablesStatementsAnswersAssociations": "unchanged; other54 cases identical",
+  "examScopes": "unchanged",
+  "newSourceIds": [
+    "g7-antarctic-ice-response",
+    "g7-antarctic-protocol",
+    "g7-antarctic-treaty",
+    "g7-antarctic-weather",
+    "g7-australia-first-peoples",
+    "g7-australia-mammals",
+    "g7-ice-sea-level",
+    "g7-sea-ice-facts"
+  ],
+  "newVisualExercises": [
+    "geo7-b18",
+    "geo7-b19"
+  ],
+  "existing53VisualSpecs": "unchanged",
+  "questionOptionsAndCorrectAnswers": "unchanged",
+  "approvalBaseline": "unchanged; two revised lessons now in_review",
+  "U12InterfaceU17AtlasAndStorageSchemas": "unchanged",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 55,
+    "provisionalLessons": 162,
+    "inReviewLessons": 34
+  },
+  "trackedChangedFiles": [
+    "src/content/grades/grade7.json",
+    "src/content/lessonData.test.ts",
+    "src/content/visualLearning.test.ts",
+    "src/content/visualLearning.ts"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}

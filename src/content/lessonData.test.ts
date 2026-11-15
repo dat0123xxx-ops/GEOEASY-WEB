@@ -40,8 +40,8 @@ test('all 196 items remain authored and revised grade 6, Europe and Asia text re
   const lessons = getAllLessons().map(item => getLessonDetailContent(item.id)!);
   assert.equal(lessons.length, 196);
   assert.equal(new Set(lessons.map(lesson => lesson.lessonId)).size, 196);
-  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 164);
-  const reviewedGrade7 = new Set(['geo7-b01', 'geo7-b02', 'geo7-b03', 'geo7-b04', 'geo7-b05', 'geo7-b06', 'geo7-b07', 'geo7-b08', 'geo7-b09', 'geo7-b10', 'geo7-b11', 'geo7-b12', 'geo7-b13', 'geo7-b14', 'geo7-b15', 'geo7-b16', 'geo7-b17']);
+  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 162);
+  const reviewedGrade7 = new Set(['geo7-b01', 'geo7-b02', 'geo7-b03', 'geo7-b04', 'geo7-b05', 'geo7-b06', 'geo7-b07', 'geo7-b08', 'geo7-b09', 'geo7-b10', 'geo7-b11', 'geo7-b12', 'geo7-b13', 'geo7-b14', 'geo7-b15', 'geo7-b16', 'geo7-b17', 'geo7-b18', 'geo7-b19']);
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 7 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade7]);
   assert.ok(lessons.filter(lesson => lesson.reviewStatus !== 'provisional')
     .every(lesson => (lesson.grade === 6 || reviewedGrade7.has(lesson.lessonId)) && lesson.reviewStatus === 'in_review'));
