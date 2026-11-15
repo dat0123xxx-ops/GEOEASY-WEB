@@ -1,17 +1,18 @@
 {
   "date": "2026-11-15",
   "timezone": "Asia/Bangkok",
-  "update": "U19",
-  "siteVersion": 28,
+  "update": "U20",
+  "siteVersion": 29,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_534adb18e9bc81918b01e8bc808508e6",
-  "deploymentId": "appgdep_6af9b05dced08191b78babaade71c2ad",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_4e23c5ef98e48191ac398d6c15e51274",
+  "deploymentId": "appgdep_6af9c6d4205881919143ac5152f19a7f",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "2f232604fad80d396a2e934fe38ecf1e18a8fd11",
-  "archiveSha256": "ac978400f26bf473e251dea0a022dc35945d0f15b0a2a2bb5e30f6d34c558fc1",
-  "siteArchiveContentHash": "sha256:e1ee9005377a116501781a4307730795f93d28a9af8f8e150da53927e8d9eeab",
+  "sourceCommit": "9fd8f3bcaa5644dfadaf3f970737aba5179fb438",
+  "archiveSha256": "64c8b56a82669d9ac3727d9cb81ecbceb05d0cbb29af5895965e081117763265",
+  "siteArchiveContentHash": "sha256:d19473cb474364b84515df2d9b3f1c06949905ada4bb6f448c42c2f2604e4704",
   "includes": [
+    "U20 short learning update cues: final values/geometry immediate, decorative200ms frame, climate/sector row selection, density no width tween, stationary200ms Atlas pin ring and140ms layer check; reduced-motion and cancellation support",
     "U19 two grade7 common topics in both modes: voyages and urban history; two evidence exercises, one four-field notebook, three MCQ explanations and five source records",
     "U18 grade7 lessons18/19 Oceania and Antarctica in both modes, two new evidence exercises; four MCQ and case07/08 explanation review, eight primary sources",
     "U17 G01 Atlas interface: normal-flow controls, responsive exclusive panels, labelled region/search controls, keyboard results, full legend text, resize/fullscreen handling",
@@ -36,33 +37,32 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 196,
+      "passed": 202,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 5,
-    "staticLessonStates": 4,
-    "staticQuestionStates": 3,
-    "staticScope": "Actual React lesson engine/feedback provider and revealed question cards: authored text, tables, choices, sources, modes, review labels, unique IDs and outline targets; no DOM/effects/events/computed layout",
-    "notebookInputs": {
-      "count": 4,
-      "labelsHintsAndResetScope": "present in both urban lesson modes",
-      "browserEditingOrRetention": "not tested"
-    },
+    "newRegressionTests": 6,
+    "unitTestScope": "Controller and stubbed animation driver: no first/unchanged replay, rapid replacement, reduction/restore, teardown, latest preferences, hidden/detached/unsupported fallback; no browser Web Animations API",
+    "geometryStatesPerVersion": 156,
+    "geometryScope": "Before/after SSR with controlled initial useState only in three target modules; SVG geometry/labels (excluding new decorative month band), density final widths, text and form values/ranges/options equivalent",
+    "staticLessonStates": 253,
+    "staticAtlasWorkspaces": 96,
+    "staticAtlasRoutes": 8,
+    "staticSearchStates": 6,
+    "staticScope": "React/HTML only, real feedback provider, Leaflet inert, CSS omitted and no DOM/effects/events/computed layout",
+    "cssScope": "Source declarations checked for opacity-only finite cues, current rows, densityB palette and both reduction paths; no computed style or contrast measurement",
+    "newCueDurationMs": 200,
+    "newLayerCheckDurationMs": 140,
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
-    "existing55VisualSpecs": "unchanged",
-    "textbookOutline": "all topic IDs, main/branch titles, order and branch counts unchanged",
-    "questionStemsOptionsCorrectAnswersAssociations": "unchanged",
-    "all56Cases": "identical including explanations and sources",
-    "U12InterfaceU17AtlasEarthViewerRoutesAndStorageSchemas": "unchanged",
-    "approvalBaseline": "unchanged; two revised lessons now in_review",
-    "grade7ReviewStates": "all21 in_review, pending academic approval",
+    "contentBanksSources57VisualSpecsBaselineAndReviewStates": "unchanged",
+    "G01MapDataSourcesPresetsIndexAndNavigationLogic": "unchanged; marker presentation only in controller, one map creation",
+    "questionNotebookReviewBehaviourRoutesStorageAssetsDependenciesEarthViewer": "unchanged",
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Two revised lessons, two visuals/one notebook and three MCQ explanations awaiting teacher review"
+    "academicApproval": "No content or approval changes; existing teacher reviews retained"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -72,6 +72,6 @@
     "provisionalLessons": 160,
     "inReviewLessons": 36
   },
-  "nextDevelopmentUpdate": "U20",
-  "notes": "Release bookkeeping after source commit is documentation only. Nine SGK pages166–174 viewed; existing headings retained, including Đô thị: Lịch sử và hiện tại. Voyages distinguish motives/conditions, indigenous presence before1492, Magellan death1521 and Elcano/Victoria completion1522, ocean sequence and unequal consequences. Urban topics cover conditions and civilization roles, medieval formation paths and merchants with evidence limits. Historical timeline years are real selected facts, not hypothetical; city A/B/C model is fictional and not same-year data. One temporary four-field notebook reuses existing UI. Five sources added, no media redistributed, original manuscripts not claimed read. All56 cases,55 prior visuals, other lessons, question keys/examScopes, baseline, U12 UI, U17 G01, routes/storage, assets/dependencies and Earth Viewer retained. Native version/source SHA verified; real browser layout/interactions/notebook retention/storage/maps/3D not tested."
+  "nextDevelopmentUpdate": "U21",
+  "notes": "Post-publication bookkeeping is documentation only. New learning update component preserves children/controls and cues only aria-hidden pointer-free overlay opacity200ms after user state changes; no initial cue, number counting or geometry morph. Rapid updates/reduction/unmount cancel, reduced-mode values tracked without restoration replay; missing/blocked API leaves content visible. Climate band/current row and sector current row remain without motion; density width/radius transitions removed, final dimensions and B blue preserved. Atlas marker retains32px/16px anchor with stationary child ring200ms, layer check140ms and names of active layers; map layers/legend update immediately. Original navigation/flyTo/zoom/fullscreen, data, curriculum, questions, visuals, approval, routes/storage, dependencies/assets and Earth Viewer untouched. Browser animation,375px/desktop layout,focus/inputs,live preference switching,Leaflet tiles/map and storage not verified."
 }

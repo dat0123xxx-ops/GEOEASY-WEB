@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U20",
-  "releaseLane": "U01–U19 đã có trong Site v28, nguồn 2f232604fad80d396a2e934fe38ecf1e18a8fd11; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U21",
+  "releaseLane": "U01–U20 đã có trong Site v29, nguồn 9fd8f3bcaa5644dfadaf3f970737aba5179fb438; còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -276,8 +276,11 @@
       "kind": "animation",
       "title": "Animation học liệu: làm nổi bật dữ kiện, cập nhật biểu đồ, ghim và lớp bản đồ; giữ đúng ý nghĩa khoa học",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v29: khung nhấn200ms, tháng/hàng chọn, giữ giá trị/hình học cập nhật ngay, ghim vòng con200ms/check lớp140ms và tên lớp; giảm chuyển động/fallback/huỷ hiệu ứng khi đổi nhanh. Typecheck,202 kiểm thử,build đạt; so156 trạng thái mỗi bản về geometry/text/form;253 trạng thái bài,96 workspace/8 route/6 bộ kết quả tĩnh đạt. Chưa browser/animation/CSS layout/Leaflet thật. Bank/57 visual/baseline/trạng thái duyệt,G01 data/nguồn/preset/search/navigation,UI U12/schema/tài nguyên/phụ thuộc/3D không đổi. Tổng196/340/56/57,160 provisional và36 in_review.",
+      "status": "published_pending_browser_review",
+      "siteVersion": 29,
+      "sourceCommit": "9fd8f3bcaa5644dfadaf3f970737aba5179fb438",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U21",

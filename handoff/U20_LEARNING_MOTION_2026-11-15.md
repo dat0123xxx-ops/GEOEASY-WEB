@@ -4,7 +4,9 @@ Ngày 15/11/2026, Asia/Bangkok. Nhánh `codex/u20-learning-motion`, tiếp nối
 
 ## Phát hành
 
-Đã hoàn tất sửa và kiểm tra cục bộ. Chưa ghi số phiên bản hay kết quả phát hành trước khi nhận phản hồi thực từ Sites. Site xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài; remote main trước sửa khớp nguồn U19 v28. Giữ cùng manifest và audience.
+Đã phát hành U20 thành Site **v29**, nguồn `9fd8f3bcaa5644dfadaf3f970737aba5179fb438`. Sites trả `succeeded`, deployment `appgdep_6af9c6d4205881919143ac5152f19a7f`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_4e23c5ef98e48191ac398d6c15e51274`. Đã đọc lại saved version: số 29 và SHA nguồn khớp. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu; trước phát hành xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài và backend private xác nhận triển khai.
+
+Remote main trước push khớp nguồn U19 v28 và là tổ tiên của bản mới; sau push xác nhận HEAD bằng SHA nguồn, checkout sạch trước đồng bộ/đóng gói. Archive 23715799 byte, 46 file, chỉ manifest/static từ cùng bản dựng; raw SHA-256 `64c8b56a82669d9ac3727d9cb81ecbceb05d0cbb29af5895965e081117763265`, hash Sites `sha256:d19473cb474364b84515df2d9b3f1c06949905ada4bb6f448c42c2f2604e4704`. Helper Sites không có trong môi trường; dùng Git với credential mới cùng Site qua stdin ẩn/bộ nhớ và kiểm tra SHA trước/sau. Không lưu credential trong mã/hồ sơ. Commit hồ sơ sau phát hành chỉ có tài liệu, không thay SHA ứng dụng. Phát hành kỹ thuật chưa thay nghiệm thu bằng trình duyệt.
 
 ## Trải nghiệm
 
