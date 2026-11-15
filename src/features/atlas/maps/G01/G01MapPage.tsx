@@ -18,6 +18,7 @@ import { G01_RIVERS_LAKES_GEOJSON, G01_MOUNTAINS_GEOJSON, G01_BOUNDARIES_GEOJSON
 import type { G01Panel } from './G01MapToolbar';
 import { G01MapWorkspace } from './G01MapWorkspace';
 import { observeG01MapSize } from './g01.observeMapSize';
+import { G01_SELECTION_MARKER } from './g01.selectionMarker';
 import { getLessonDetailContent } from '../../../../content/lessonData';
 
 function showMapPreset(map: L.Map, preset: MapPreset, animate: boolean) {
@@ -369,39 +370,7 @@ export const G01MapPage: React.FC = () => {
     if (reducedMotion) map.setView(position, place.zoomLevel, { animate: false });
     else map.flyTo(position, place.zoomLevel, { duration: 0.85 });
 
-    const pulseIcon = L.divIcon({
-      className: 'custom-selected-pulse-marker',
-      html: `
-        <div style="position: relative; width: 32px; height: 32px;">
-          <div style="
-            position: absolute;
-            inset: 0;
-            border-radius: 50%;
-            background: rgba(54, 126, 199, 0.4);
-            animation: ${reducedMotion ? 'none' : 'ping 0.7s cubic-bezier(0, 0, 0.2, 1) 2'};
-          "></div>
-          <div style="
-            position: absolute;
-            top: 4px;
-            left: 4px;
-            width: 24px;
-            height: 24px;
-            border-radius: 50%;
-            background: #367EC7;
-            border: 3px solid white;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 11px;
-            font-weight: bold;
-          ">📍</div>
-        </div>
-      `,
-      iconSize: [32, 32],
-      iconAnchor: [16, 16]
-    });
+    const pulseIcon = L.divIcon(G01_SELECTION_MARKER);
 
     const marker = L.marker(position, { icon: pulseIcon, title: place.nameVi }).addTo(map);
     marker.bindPopup(`

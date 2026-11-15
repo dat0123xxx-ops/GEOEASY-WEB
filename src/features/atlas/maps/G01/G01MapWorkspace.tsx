@@ -6,6 +6,8 @@ import { G01MapToolbar, type G01Panel } from './G01MapToolbar';
 import { G01Search } from './G01Search';
 import { G01LayerControl } from './G01LayerControl';
 import { G01Legend } from './G01Legend';
+import { G01_LAYERS } from './g01.config';
+import { LearningUpdate } from '../../../../components/learning/LearningUpdate';
 import './g01.workspace.css';
 
 const regionLabels: Record<string, string> = { 'global-overview': 'Toàn cầu', 'europe-physical': 'Châu Âu', 'asia-physical': 'Châu Á', 'africa-physical': 'Châu Phi' };
@@ -73,7 +75,10 @@ export function G01MapWorkspace(props: G01MapWorkspaceProps) {
           </div>
         </div>
         <G01MapToolbar mode={props.mode} onChangeMode={props.onChangeMode} onZoomIn={props.onZoomIn} onZoomOut={props.onZoomOut} onResetView={props.onResetView} panel={props.panel} onTogglePanel={next => props.onPanelChange(props.panel === next ? null : next)} layersPanelId={layersId} legendPanelId={legendId} layersButtonRef={layersButtonRef} legendButtonRef={legendButtonRef} isFullscreen={props.isFullscreen} onToggleFullscreen={props.onToggleFullscreen} />
-        <p className="g01-map-context" role="status" aria-live="polite"><span>{regionLabels[props.activePresetId] ?? 'Bản đồ'}</span><span>{props.mode === 'atlat' ? 'Atlat' : 'Địa hình'} · {props.visibleLayers.length}/4 lớp bật</span>{props.selectedPlace && <span>Đang chọn: {props.selectedPlace.nameVi}</span>}</p>
+        <LearningUpdate updateKey={`${props.activePresetId}:${props.mode}:${[...props.visibleLayers].sort().join(',')}:${props.selectedPlace?.id ?? ''}`}>
+          <p className="g01-map-context" role="status" aria-live="polite" aria-atomic="true"><span>{regionLabels[props.activePresetId] ?? 'Bản đồ'}</span><span>{props.mode === 'atlat' ? 'Atlat' : 'Địa hình'} · {props.visibleLayers.length}/4 lớp bật</span>{props.selectedPlace && <span>Đang chọn: {props.selectedPlace.nameVi}</span>}</p>
+          <p className="g01-layer-summary">Lớp đang bật: {G01_LAYERS.filter(layer => props.visibleLayers.includes(layer.id)).map(layer => layer.name).join(', ') || 'Không có lớp dữ liệu bật'}</p>
+        </LearningUpdate>
       </div>
       <div className="g01-map-layout">
         <div className="g01-map-column">

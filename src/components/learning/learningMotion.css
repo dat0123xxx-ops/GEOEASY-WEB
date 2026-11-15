@@ -1,0 +1,16 @@
+@layer components {
+  .ge-learning-update { position: relative; min-width: 0; }
+  .ge-learning-update-cue {
+    position: absolute; inset: 2px; border: 2px solid var(--color-primary);
+    border-radius: 10px; opacity: 0; pointer-events: none;
+  }
+  /* Selection remains visible after the cue, including with motion disabled. */
+  .ge-reading-table tr[aria-current="true"] > :is(th, td) {
+    background: var(--ge-tint); font-weight: 700;
+    box-shadow: inset 0 -2px var(--color-primary);
+  }
+}
+:root[data-ge-motion="reduced"] .ge-learning-update-cue { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .ge-learning-update-cue { display: none; }
+}

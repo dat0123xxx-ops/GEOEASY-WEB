@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "sourceCompared": "1723421",
+  "appChangedFiles": [
+    "src/components/learning/LearningUpdate.tsx",
+    "src/components/learning/learningMotion.css",
+    "src/features/atlas/maps/G01/G01MapPage.tsx",
+    "src/features/atlas/maps/G01/G01MapWorkspace.tsx",
+    "src/features/atlas/maps/G01/g01.selectionMarker.ts",
+    "src/features/atlas/maps/G01/g01.workspace.css",
+    "src/features/lessons/visuals/ConceptVisuals.tsx",
+    "src/features/lessons/visuals/MapReadingVisuals.tsx",
+    "src/features/lessons/visuals/NumericVisuals.tsx",
+    "src/features/lessons/visuals/visualLearning.css",
+    "src/utils/learningMotion.test.ts",
+    "src/utils/learningMotion.ts"
+  ],
+  "contentBanksSourcesBaselineAndReviewStates": "unchanged",
+  "dataAndGeometryMeaning": "unchanged; instant final values, cue only opacity",
+  "G01MapInstanceAndNavigationLogic": "unchanged; one creation site, marker presentation only",
+  "mapDataSourcesPresetsSearchIndexAndPalette": "unchanged",
+  "U12QuestionNotebookAndReviewBehaviour": "unchanged",
+  "routesStorageSchemasAssetsDependenciesEarthViewer": "unchanged",
+  "newCueDurationMs": 200,
+  "newLayerCheckDurationMs": 140,
+  "motionPreferences": "manual/site and device; latest check before cue, cancellation on reduction, no replay on restore; CSS live overrides for pin/check",
+  "lifecycleUnitTests": "six tests with stubbed animation API; initial skip, unchanged skip, rapid replacement, reduction/restore, teardown, blocked/hidden/detached fallbacks",
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 57,
+    "provisionalLessons": 160,
+    "inReviewLessons": 36
+  }
+}

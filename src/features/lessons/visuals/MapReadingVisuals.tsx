@@ -6,10 +6,11 @@ import {
 import type { MapSymbolId } from '../../../content/grade6MapSkills';
 import { formatNumber } from '../../../utils/visualLearning';
 import { MapChoiceCheck, NorthArrow } from './MapSkillControls';
+import { LearningUpdate } from '../../../components/learning/LearningUpdate';
 
 function LegendMap({ symbol, route = '' }: { symbol?: MapSymbolId; route?: string }) {
   const featureClass = (id: MapSymbolId) => symbol && symbol !== id ? 'ge-map-feature is-muted' : 'ge-map-feature';
-  return <div className="ge-visual-plot ge-map-plot">
+  return <LearningUpdate updateKey={`${symbol ?? ''}:${route}`} className="ge-visual-plot ge-map-plot">
     <svg viewBox="0 0 520 251" role="img" aria-label={symbol
       ? `Lược đồ giả định. Kí hiệu ${MAP_SYMBOLS.find(item => item.id === symbol)?.title} được làm nổi bật.`
       : `Hai tuyến nối trường học và thư viện.${route ? ` Tuyến ${route} đang được chọn.` : ''}`}>
@@ -38,7 +39,7 @@ function LegendMap({ symbol, route = '' }: { symbol?: MapSymbolId; route?: strin
       </g>
     </svg>
     <p>Lược đồ giả định. Dùng khoảng cách ghi trong dữ kiện để so sánh hai tuyến.</p>
-  </div>;
+  </LearningUpdate>;
 }
 
 function RoutePractice() {

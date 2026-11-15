@@ -86,3 +86,16 @@
 @media (max-width: 479px) { .g01-mode-group, .g01-panel-actions, .g01-view-actions { width: 100%; } .g01-mode-group > *, .g01-panel-actions > * { flex: 1; } .g01-view-actions { justify-content: space-between; } }
 @media (prefers-reduced-motion: reduce) { .g01-control { transition: none; } }
 [data-ge-motion="reduced"] .g01-control { transition: none; }
+
+/* Selection cues do not move the geographic anchor or blend thematic layers. */
+.g01-layer-summary { color: var(--color-muted); font-size: .75rem; line-height: 1.7; margin-top: .35rem; overflow-wrap: anywhere; }
+.g01-selected-pin { display: block; position: relative; width: 32px; height: 32px; }
+.g01-selection-ring { position: absolute; inset: 0; border: 2px solid #367EC7; border-radius: 50%; opacity: 0; pointer-events: none; animation: g01-selection-cue 200ms ease-out 1; }
+.g01-selection-symbol { position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%; background: #367EC7; border: 3px solid white; box-shadow: 0 4px 10px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; color: white; font-size: 11px; font-weight: bold; }
+.g01-check > svg { animation: g01-layer-check 140ms ease-out 1; }
+@keyframes g01-selection-cue { from { opacity: .8; } to { opacity: 0; } }
+@keyframes g01-layer-check { from { opacity: .5; } to { opacity: 1; } }
+:root[data-ge-motion="reduced"] :is(.g01-selection-ring, .g01-check > svg) { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .g01-selection-ring, .g01-check > svg { animation: none !important; }
+}

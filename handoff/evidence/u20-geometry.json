@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "comparedTo": "1723421",
+  "statesPerVersion": 156,
+  "statesByKind": {
+    "climate": 48,
+    "density": 81,
+    "methods": 5,
+    "sector": 3,
+    "chain": 8,
+    "legend": 5,
+    "route": 6
+  },
+  "equivalent": [
+    "all SVG geometry/labels except new decorative month band",
+    "density widths and numeric text",
+    "form values/ranges/options",
+    "all textual data and explanations"
+  ],
+  "selectedRowsAndCues": "correct; aria-hidden, no focusable content",
+  "scope": "SSR with controlled initial state only in three target modules; no event/effect/browser execution"
+}
