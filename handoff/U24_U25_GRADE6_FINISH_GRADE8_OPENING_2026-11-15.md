@@ -24,8 +24,10 @@ Baseline không đổi: tám phiên bản sửa tự về in_review. Tổng 196 
 
 ## Phát hành
 
-Đang chờ đồng bộ source và phát hành cùng Site riêng cho chủ sở hữu. Chỉ ghi thành công sau phản hồi Sites và kiểm tra saved version/source.
+Đã phát hành chung U24 + U25 thành Site **v33**, nguồn `5212055bd9ce576b2cadde549b63b2d4a973bd85`. Sites trả `succeeded`; deployment `appgdep_6af9d9f830808191a7e3c67124e47b2c`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_dbf1bd195aa8819188b62ba47e876f3c`. Đọc lại saved version xác nhận số phiên bản, SHA nguồn, deployment và archive46file. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Quyền riêng cho chủ sở hữu giữ nguyên, đã xác nhận owner/custom trước đợt và dùng thao tác private.
+
+Remote main trước push khớp U23 v32 và là tổ tiên bản mới; sau push xác nhận đúng HEAD. Checkout sạch trước push/đóng gói. Archive nén 23740531 byte,46file, chỉ manifest/dist từ cùng source; raw SHA-256 `0af89c3d53b4e6f41a1a7c447317ec2cf2aed8058ea31acaef709a08294e30b5`, hash nội dung Sites `sha256:5a7561bd6dc3373877273e7603d7c3e221af490efbf69f22600428564ca6f470`. Helper Sites không có; Git dùng credential mới qua stdin ẩn/bộ nhớ, không lưu token vào mã/hồ sơ/argv. Commit hồ sơ sau phát hành chỉ sửa tài liệu, SHA ứng dụng vẫn là bản đã kiểm tra.
 
 ## Tiến độ và bước tiếp
 
-Sau khi phát hành U24 + U25, dự kiến 25/69 đợt = 36,2%, giai đoạn 4/10 với 5/9 đợt. 56/196 mục = 28,6% qua chuỗi rà soát; lớp 6 là 31/31 = 100%, lớp 7 là 21/21 = 100%, lớp 8 là 4/14 = 28,6%. Đếm số đợt và mã bài duy nhất, không là tỉ lệ thời gian/khối lượng hoặc nghiệm thu giáo viên/trình duyệt. Tiếp theo U26 Bài 5–8 lớp 8; U27 Bài 9–12, U28 hai chủ đề chung, U29 bố cục ôn tập. Giữ lịch 69 đợt.
+Đã phát hành U24 + U25: 25/69 đợt = 36,2%, giai đoạn 4/10 với 5/9 đợt. 56/196 mục = 28,6% qua chuỗi rà soát; lớp 6 là 31/31 = 100%, lớp 7 là 21/21 = 100%, lớp 8 là 4/14 = 28,6%. Đếm số đợt và mã bài duy nhất, không là tỉ lệ thời gian/khối lượng hoặc nghiệm thu giáo viên/trình duyệt. Tiếp theo U26 Bài 5–8 lớp 8; U27 Bài 9–12, U28 hai chủ đề chung, U29 bố cục ôn tập. Giữ lịch 69 đợt.

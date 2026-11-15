@@ -1,5 +1,15 @@
 # Trạng thái GEOEASY ngày 15/11/2026
 
+## U24 + U25 — hoàn tất rà soát lớp 6, mở đầu lớp 8
+
+Đã phát hành chung hai đợt theo yêu cầu đã sửa của người dùng thành Site v33 ngày15/11/2026, source `5212055bd9ce576b2cadde549b63b2d4a973bd85`, quyền riêng cho chủ sở hữu. U23 v32 giữ nguyên trong lịch sử. U24 sửa Bài22/25/27/29 lớp6 ở cả hai chế độ,8 lời giải MCQ và giới hạn/lời giải4 minh hoạ; lớp6 có31/31 mục qua chuỗi rà soát nội bộ. U25 sửa Bài1–4 lớp8 ở hai chế độ, khôi phục9 nhánh SGK (B2:4 đặc điểm chung+2 ảnh hưởng; B4:3 chiều phân hoá),8 lời giải MCQ/hai case,thêm4 hoạt động bằng chứng bằng UI U12. Chưa giáo viên duyệt.
+
+Đã đọc36 ảnh SGK,thêm2 nguồn,giữ76 nguồn cũ; mô hình đất/đới thiên nhiên/mật độ/bền vững có giới hạn rõ, số dân SGK2018 và bảng hành chính2025 có thời điểm. Phân biệt chủ quyền/quyền chủ quyền,tài phán; địa hình/độ dốc/trữ lượng/thềm pháp lí; kim loại thành phẩm/quặng; gió mùa/Tín phong,phơn theo sườn–mùa và giả định một năm/khí hậu lâu dài. Hai case lớp8 chỉ lời giải/nguồn,54 case khác không đổi. Giữ toàn bộ đề/đáp án/dữ kiện/phạm vi,53 minh hoạ cũ khác,baseline,UI U12/G01 U17/U20 motion/routes/storage/assets/deps/EarthViewer.
+
+Typecheck,220 kiểm thử,build,16 trạng thái bài và20 thẻ ôn tập tĩnh đạt; native succeeded, saved version/SHA/deployment khớp. Chưa browser375px/máy tính/click/focus/lưu/tile/3D/animation do thiếu công cụ; chưa giáo viên duyệt. Tổng196/340/56/61,140 provisional/56 in_review.25/69 đợt=36,2%,giai đoạn4/10(5/9);56/196 mục=28,6%,lớp6 31/31=100%,lớp7 21/21=100%,lớp8 4/14=28,6%. Phần trăm theo số đợt/mã bài, chưa là nghiệm thu học thuật/trình duyệt hoặc thời gian.
+
+Tiếp theo U26 Bài5–8 lớp8, rồi U27 Bài9–12/U28 hai chủ đề chung/U29 bố cục ôn tập. Lịch69 đợt và tinh chỉnh camera/trục/zoom EarthViewer cuối lộ trình giữ nguyên. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-15.md`, `U24_U25_GRADE6_FINISH_GRADE8_OPENING_2026-11-15.md` và `evidence/u24-u25`.
+
 ## U23 — Lớp 6 Bài 13,14,15,19
 
 Đã phát hành U23 thành Site v32 ngày15/11/2026, nguồn `c154011e19424cbd6368599d59483e88c275a07c`, giữ quyền riêng cho chủ sở hữu. Sửa bốn bài ở hai chế độ,7 lời giải MCQ024–028/034–035 và case03;4 nhãn giới hạn/lời giải minh hoạ, tên cột độ cao,5 nguồn, đọc12 ảnh SGK135–140/142–145/156–157. Giữ ID/tên/thứ tự/số mục2/2/5/2 và4 nhánh địa hình. Làm rõ tuyệt đối/tương đối và ngưỡng địa hình; khoáng sản tự nhiên/sản phẩm; đồng mức/tỉ lệ/khoảng cao đều, độ cao chưa chính xác giữa hai đường, lát cắt/thang đứng-ngang. Đỉnh360m mô hình là dữ kiện riêng, thiếu thang ngang nên không tính dốc% từ SVG; case03 có ngang300/600m và chênh60m nên20/10%, khác độ góc/đường đi. Không khí khô78/21/1 làm tròn, hơi nước biến đổi; tầng/gradient SGK là khái quát, hai tiêu chí khối khí kết hợp;1hPa=1mb, đai áp/hướng gió theo bán cầu là mô hình, FROM convention, chênh1020/1004 chỉ cho xu hướng A→B. Nước97,5/2,5 của tổng khác68,7/30,1/1,2 của nước ngọt; kho/quá trình, hơi vô hình/mây giọt-băng, nhiều nhánh/thời gian lưu và thấm chưa nạp ngay tầng chứa, không tự làm sạch mọi ô nhiễm.

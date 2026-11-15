@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U24",
-  "releaseLane": "U01–U23 đã có trong Site v32, nguồn c154011e19424cbd6368599d59483e88c275a07c;23/69 đợt=33,3%, còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U26",
+  "releaseLane": "U01–U25 đã có trong Site v33, U24+U25 phát hành chung, nguồn 5212055bd9ce576b2cadde549b63b2d4a973bd85;25/69 đợt=36,2%, còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -344,8 +344,11 @@
         "geo6-b27",
         "geo6-b29"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v33: Bài22/25/27/29 lớp6 ở hai chế độ,8 lời giải MCQ,4 nhãn giới hạn/lời giải minh hoạ; hoàn tất31/31 mục qua chuỗi rà soát nội bộ, chưa giáo viên duyệt. Typecheck,220 kiểm thử,build,16 trạng thái bài/20 thẻ ôn tập tĩnh đạt. Baseline giữ nguyên;UI U12,G01 U17,U20 motion/EarthViewer không đổi. Chờ nghiệm thu học thuật/trình duyệt.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 33,
+      "sourceCommit": "5212055bd9ce576b2cadde549b63b2d4a973bd85",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U25",
@@ -358,8 +361,11 @@
         "geo8-b03",
         "geo8-b04"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v33: Bài1–4 lớp8 ở hai chế độ,khôi phục9 nhánh SGK,8 lời giải MCQ/hai case,4 hoạt động bằng chứng dùng UI hiện có;4/14 mục lớp8 qua chuỗi rà soát, chưa giáo viên duyệt. Typecheck,220 kiểm thử,build,16 trạng thái bài/20 thẻ ôn tập tĩnh đạt. Baseline giữ nguyên;UI U12,G01 U17,U20 motion/EarthViewer không đổi. Chờ nghiệm thu học thuật/trình duyệt.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 33,
+      "sourceCommit": "5212055bd9ce576b2cadde549b63b2d4a973bd85",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U26",
@@ -942,9 +948,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 26,
-    "sourceCommit": "3b1329a2708f97fdae7a176fa5b2dd7a3541a644",
-    "deploymentId": "appgdep_6af9642ad57081919531a76a051a84f0",
+    "siteVersion": 33,
+    "sourceCommit": "5212055bd9ce576b2cadde549b63b2d4a973bd85",
+    "deploymentId": "appgdep_6af9d9f830808191a7e3c67124e47b2c",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }

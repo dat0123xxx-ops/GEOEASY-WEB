@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày15/11/2026: U23 đã phát hành thành Site v32, hoàn thiện Bài13/14/15/19 lớp6 ở hai chế độ,7 lời giải MCQ/case03 và giới hạn bốn minh hoạ; giữ U01–U22. Đã phát hành23/69 đợt=33,3%, giai đoạn4/10 (3/9 đợt), tiếp theo U24 Bài22/25/27/29 — nhóm cuối lớp6, rồi U25–U28 lớp8. Xem `PROGRESS_2026-11-15.md`, `LATEST_RELEASE.json`, `U23_GRADE6_RELIEF_ATMOSPHERE_WATER_2026-11-15.md` và lịch `UPDATE_SEQUENCE_2026-11-13.json`. Tỉ lệ theo đợt chưa là thời gian/khối lượng hoặc nghiệm thu giáo viên/trình duyệt.
+Mốc mới nhất ngày15/11/2026: U24 và U25 đã phát hành chung thành Site v33, hoàn tất nhóm cuối lớp6 Bài22/25/27/29 và mở đầu lớp8 Bài1–4,giữ U01–U23.25/69 đợt=36,2%,giai đoạn4/10(5/9),tiếp theo U26 Bài5–8 lớp8. Lớp6 31/31,lớp7 21/21,lớp8 4/14,tổng56/196 mục=28,6% qua chuỗi rà soát nội bộ;chưa là giáo viên/trình duyệt nghiệm thu. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-15.md`, `U24_U25_GRADE6_FINISH_GRADE8_OPENING_2026-11-15.md` và lịch `UPDATE_SEQUENCE_2026-11-13.json`. Tỉ lệ theo đợt/mã bài,không là thời gian hoặc khối lượng.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 
