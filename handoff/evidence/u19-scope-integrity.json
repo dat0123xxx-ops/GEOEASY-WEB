@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "sourceCompared": "7f09995ef030cf3699b9a6ccd8fa35175a91ee44",
+  "changedLessons": [
+    "geo7-chude-51",
+    "geo7-chude-do-thi"
+  ],
+  "outline": "all topic IDs, main/branch titles, order and branch counts unchanged",
+  "changedQuestions": [
+    "g7-mcq-037",
+    "g7-mcq-urban-01",
+    "g7-mcq-urban-02"
+  ],
+  "changedCaseExplanations": [],
+  "casePassagesTablesStatementsAnswersAssociations": "all56 cases identical",
+  "examScopes": "unchanged",
+  "newSourceIds": [
+    "g7-circumnavigation-records",
+    "g7-hanseatic-lubeck",
+    "g7-magellan-chronology",
+    "g7-mesopotamian-cities",
+    "g7-navigation-nautics"
+  ],
+  "newVisualExercises": [
+    "geo7-chude-51",
+    "geo7-chude-do-thi"
+  ],
+  "existing55VisualSpecs": "unchanged",
+  "questionOptionsAndCorrectAnswers": "unchanged",
+  "approvalBaseline": "unchanged; two revised lessons now in_review",
+  "U12InterfaceU17AtlasAndStorageSchemas": "unchanged",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 57,
+    "provisionalLessons": 160,
+    "inReviewLessons": 36
+  },
+  "trackedChangedFiles": [
+    "src/content/grades/grade7.json",
+    "src/content/lessonData.test.ts",
+    "src/content/visualLearning.test.ts",
+    "src/content/visualLearning.ts"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
+  "notebookInputs": {
+    "count": 4,
+    "labelsAndHints": "checked in both modes of the urban lesson; four lesson states total",
+    "resetScopeText": "present",
+    "browserStateAndEvents": "not executed"
+  }
+}
