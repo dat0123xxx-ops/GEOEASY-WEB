@@ -1,17 +1,18 @@
 {
   "date": "2026-11-15",
   "timezone": "Asia/Bangkok",
-  "update": "U22",
-  "siteVersion": 31,
+  "update": "U23",
+  "siteVersion": 32,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_9ab5c60825fc8191b455e301127fbd77",
-  "deploymentId": "appgdep_6af9ce5ce26881919317825ed429bf6a",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_e2df759af18c81919be5dda65fde49f0",
+  "deploymentId": "appgdep_6af9d36d821c819189738fada0ac98ff",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "9a4daa80887539369c98da340593f4fa3b6ec98b",
-  "archiveSha256": "a8a50a490e6ce2540de709382f11cbe81747ac062853bc339d1308cb8e1bf7af",
-  "siteArchiveContentHash": "sha256:ad58dcc7ab090e2e6dff2e0571563dadaf34dc6ea08a38867cd27d189dc90e2d",
+  "sourceCommit": "c154011e19424cbd6368599d59483e88c275a07c",
+  "archiveSha256": "cf802a53d62860ba731cb49fcf068fb7c5c95295d7d815b8fb2472bbc0dc3783",
+  "siteArchiveContentHash": "sha256:6861398b6454e7f157caeb5700d4c35d1d0a338388202ec6aa18e1299cc524a3",
   "includes": [
+    "U23 grade6 lessons13/14/15/19 in both modes, seven MCQ and case03 explanations, four clearer model limits/explanations and height-column label, five sources",
     "U22 grade6 lessons4/5/6/11 in both modes, six restored textbook branches, seven MCQ explanations, four model-limit labels/b11 explanation and three sources",
     "U21 grade6 opening and lessons1–3 in both modes, seven MCQ and shared case01 explanations; upgraded opening evidence activity/four-field notebook, three clearer model labels and two sources",
     "U20 short learning update cues: final values/geometry immediate, decorative200ms frame, climate/sector row selection, density no width tween, stationary200ms Atlas pin ring and140ms layer check; reduced-motion and cancellation support",
@@ -39,61 +40,61 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 210,
+      "passed": 214,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
     "newRegressionTests": 4,
     "staticLessonStates": 8,
-    "staticQuestionStates": 10,
+    "staticQuestionStates": 9,
     "staticQuestionTypes": {
       "mcq": 7,
-      "caseStudies": 3
+      "caseStudies": 2
     },
-    "staticScope": "Actual LessonEngine/InteractionFeedback and revealed QuestionCards: full/quick paragraphs and restored branches, prompts/options/tables/explanations/source links/model limits/review gates; unique IDs/two outlines; no DOM/effects/events/computed layout",
+    "staticScope": "Actual LessonEngine/InteractionFeedback and revealed QuestionCards: detailed/quick paragraphs and branches, options/tables/explanations/source links/model limits/review gates; unique IDs/two outlines; no DOM/effects/events/computed layout",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
-    "existing57VisualSpecs": "four dates/model limits and b11 explanation changed;53 specs identical; actual exports before/after compared",
-    "textbookOutline": "main IDs/titles/labels/order/counts3/2/2/2 retained; six a/b branches restored directly from SGK108/109/113/114",
+    "existing57VisualSpecs": "four dates/limits/explanations and b13 height-column label clarified; data/task/options/keys unchanged,53 specs identical; actual before/after exports compared",
+    "textbookOutline": "all main/branch IDs/titles/labels/order/counts retained; main2/2/5/2 and four landform branches",
     "questionStemsOptionsAnswersAssociationsExamScopes": "unchanged",
-    "all56Cases": "identical including explanations and sources; shared01/02/03 reviewed without edits",
-    "previous52Sources": "unchanged; three records added",
+    "caseStudies": "case03 explanations/sources only; all data/table/statements/keys/associations retained,55 others identical including case04",
+    "previous55Sources": "identical; five records added",
     "approvalBaseline": "unchanged; four revised versions now in_review",
     "U12InterfaceU17AtlasU20MotionEarthViewerRoutesStorageAssetsDependencies": "unchanged",
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Four revised lessons/six restored branches, four model labels/b11 explanation and seven MCQ explanations awaiting teacher review"
+    "academicApproval": "Four revised lessons, four model limits/explanations/height label, seven MCQ and case03 explanation review awaiting teacher review"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
     "visualLessons": 57,
-    "provisionalLessons": 152,
-    "inReviewLessons": 44
+    "provisionalLessons": 148,
+    "inReviewLessons": 48
   },
-  "nextDevelopmentUpdate": "U23",
-  "notes": "Documentation-only bookkeeping after publication. Eleven SGK images108–114/116–117/131–132 viewed; B4 and B5 restore six exact a/b headings, main anchors retained. Map symbols follow own legend/scale, admin2025 textbook map is dated rather than asserted current2026. Route conditions before distance, existing1.2/1.7km data, memory route E/N/E and mental-map vs drawing distinction. Earth third of eight planets, Sun star/Moon satellite, near-sphere, equatorial radius6378km distinct from diameter/mean radius, surface510millionkm² includes land+ocean. Internal/external processes simultaneous, weathering/transport/deposition and new landforms, continental collision one mechanism not universal volcano; no age/rate inferred from height/model.52 sources unchanged+3 added, no media redistributed. All56 cases and other lessons/keys/scopes,53 other visuals,UI U12,G01 U17,U20 motion,routes/storage,assets/deps/EarthViewer preserved.196/340/56/57,152 provisional/44 in_review. Native version/source verified. Browser layout/interactions/focus/storage/maps/3D/animation and teacher approval remain pending.",
+  "nextDevelopmentUpdate": "U24",
+  "notes": "Documentation-only bookkeeping after publication. Twelve SGK images135–140/142–145/156–157 viewed, existing main/branch outline retained. Relief absolute/relative reference and landform context, mineral purpose/state/raw-vs-processed distinctions. Contour interval/scale conditioning and unknown between-contour height, profile axis scale, given360m peak; no slope percent from metric-free SVG. Case03 given60m rise and300/600m horizontal lengths yields20/10percent, not degrees or path lengths. Dry-air rounded78/21/1 with variable moisture, layer boundaries/lapse are textbook approximations; air-mass temperature/moisture criteria combine, pressure hPa=mb with same-height comparison, global belts and hemisphere-specific FROM wind directions are models.1020/1004hPa gives pressure tendency only, no compass direction/speed. SGK97.5/2.5percent total-water vs68.7/30.1/1.2percent freshwater denominators, water availability/quality, pools/fluxes, vapor/cloud distinction, multiple paths/residence times and infiltration vs immediate recharge.55 sources unchanged+5 added, no media redistributed.55 other cases/53 other visuals and all other lessons/keys/data/scopes,UI U12,G01 U17,U20 motion,routes/storage,assets/deps/EarthViewer retained.196/340/56/57,148 provisional/48 in_review.23/69published=33.3percent,stage4;reviewed48/196=24.5percent,grade6 27/31=87.1percent,grade7 21/21=100percent; not teacher/browser acceptance. Native version/source verified; browser layout/events/focus/storage/maps/3D/animation still untested.",
   "developmentProgress": {
     "basis": "count of published updates; not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 22,
+    "publishedUpdates": 23,
     "totalUpdates": 69,
-    "percent": 31.9,
+    "percent": 33.3,
     "currentStage": 4,
     "totalStages": 10,
-    "stagePublishedUpdates": 2,
+    "stagePublishedUpdates": 3,
     "stageTotalUpdates": 9,
-    "lastPublishedUpdate": "U22",
-    "nextUpdate": "U23",
-    "uniqueLessonIdsThroughReviewUpdates": 44,
+    "lastPublishedUpdate": "U23",
+    "nextUpdate": "U24",
+    "uniqueLessonIdsThroughReviewUpdates": 48,
     "totalCatalogItems": 196,
-    "reviewedLessonPercent": 22.4,
+    "reviewedLessonPercent": 24.5,
     "grade6": {
-      "reviewed": 23,
+      "reviewed": 27,
       "total": 31,
-      "percent": 74.2
+      "percent": 87.1
     },
     "grade7": {
       "reviewed": 21,

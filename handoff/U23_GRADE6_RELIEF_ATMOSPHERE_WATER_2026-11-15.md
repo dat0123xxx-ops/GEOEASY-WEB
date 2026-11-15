@@ -4,7 +4,9 @@ Ngày15/11/2026, Asia/Bangkok. Nhánh `codex/u23-grade6-relief-atmosphere-water`
 
 ## Phát hành
 
-Đã sửa và kiểm tra cục bộ; đang chuẩn bị phát hành cùng Site, chưa ghi số phiên bản hoặc kết quả triển khai khi chưa có phản hồi thật. Site trước đợt xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài; giữ audience và manifest.
+Đã phát hành U23 thành Site **v32**, nguồn `c154011e19424cbd6368599d59483e88c275a07c`. Sites trả `succeeded`, deployment `appgdep_6af9d36d821c819189738fada0ac98ff`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_e2df759af18c81919be5dda65fde49f0`. Đọc lại saved version xác nhận số32, SHA nguồn và hash archive khớp hồ sơ. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu; trước đợt xác nhận owner/custom, một người dùng, không nhóm/editor/khách ngoài; backend private xác nhận triển khai.
+
+Remote main trước push khớp U22 v31 và là tổ tiên của bản mới; sau push xác nhận HEAD bằng SHA nguồn, checkout sạch trước push/đóng gói. Archive 23731037 byte, 46 file, chỉ manifest/dist từ cùng bản dựng; raw SHA-256 `cf802a53d62860ba731cb49fcf068fb7c5c95295d7d815b8fb2472bbc0dc3783`, hash Sites `sha256:6861398b6454e7f157caeb5700d4c35d1d0a338388202ec6aa18e1299cc524a3`. Helper Sites không có; dùng Git với credential mới cùng Site qua stdin ẩn/bộ nhớ, không lưu token trong mã/hồ sơ/argv. Commit hồ sơ sau phát hành chỉ sửa tài liệu; SHA ứng dụng trên Site vẫn là bản đã kiểm tra. Phát hành kỹ thuật chưa thay nghiệm thu trình duyệt và học thuật.
 
 ## Nội dung
 
@@ -36,6 +38,6 @@ Baseline giữ nguyên;4 phiên bản tự chuyển sang in_review. Tổng196 m�
 
 ## Tiến độ và bước tiếp
 
-Sẽ ghi phần trăm sau khi Sites xác nhận phát hành. Phần trăm theo số đợt đã phát hành/69 và số mã bài duy nhất qua chuỗi rà soát; không là tỉ lệ thời gian, khối lượng hoặc nghiệm thu học thuật/trình duyệt.
+Sites xác nhận phát hành:23/69 đợt=33,3%, giai đoạn4/10 với3/9 đợt đã phát hành; xong U23, tiếp theo U24. Nội dung qua chuỗi rà soát48/196=24,5%, lớp6 là27/31=87,1%, lớp7 là21/21=100%; chưa là giáo viên/trình duyệt nghiệm thu. Xem `PROGRESS_2026-11-15.md`. Phần trăm theo số đợt đã phát hành/69 và số mã bài duy nhất qua chuỗi rà soát; không là tỉ lệ thời gian, khối lượng hoặc nghiệm thu học thuật/trình duyệt.
 
 Tiếp theo U24: Bài22,25,27,29 lớp6 — nhóm rà soát cuối lớp6. Sau đó U25–U28 lớp8 và U29 bố cục ôn tập; chưa bắt đầu U24 trong đợt này. Giữ toàn bộ lịch69 đợt.

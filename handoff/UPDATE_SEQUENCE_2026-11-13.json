@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U23",
-  "releaseLane": "U01–U22 đã có trong Site v31, nguồn 9a4daa80887539369c98da340593f4fa3b6ec98b;22/69 đợt=31,9%, còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
+  "nextDevelopmentUpdate": "U24",
+  "releaseLane": "U01–U23 đã có trong Site v32, nguồn c154011e19424cbd6368599d59483e88c275a07c;23/69 đợt=33,3%, còn nghiệm thu trình duyệt và học thuật theo từng đợt.",
   "updates": [
     {
       "id": "U01",
@@ -327,8 +327,11 @@
         "geo6-b15",
         "geo6-b19"
       ],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành Site v32: Bài13/14/15/19 lớp6 ở hai chế độ,7 lời giải MCQ/case03;4 nhãn giới hạn/lời giải minh hoạ và tên cột độ cao,5 nguồn,12 ảnh SGK135–140/142–145/156–157. Giữ ID/tên/thứ tự/số mục2/2/5/2 và4 nhánh địa hình,đề/đáp án/dữ kiện/phạm vi,55 case khác,55 nguồn cũ,53 minh hoạ khác,baseline,UI U12/G01 U17/U20 animation/route/schema/EarthViewer. Typecheck,214 kiểm thử,build,8 trạng thái bài/9 thẻ ôn tập tĩnh đạt. Tổng196/340/56/57,148 provisional/48 in_review;chờ giáo viên/trình duyệt duyệt.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 32,
+      "sourceCommit": "c154011e19424cbd6368599d59483e88c275a07c",
+      "publishedDate": "2026-11-15"
     },
     {
       "id": "U24",
