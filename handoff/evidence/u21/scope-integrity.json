@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "sourceCompared": "b17fbbc42ad941e8b2e0d1767a8e309c47a7eab8",
+  "changedLessons": [
+    "geo6-mo-dau",
+    "geo6-b01",
+    "geo6-b02",
+    "geo6-b03"
+  ],
+  "outline": "all topic IDs, main/branch titles, order and branch counts unchanged",
+  "changedQuestions": [
+    "g6-mcq-001",
+    "g6-mcq-002",
+    "g6-mcq-003",
+    "g6-mcq-004",
+    "g6-mcq-005",
+    "g6-mcq-006",
+    "g6-mcq-007"
+  ],
+  "changedCaseExplanations": [
+    "g6-case-01"
+  ],
+  "casePassagesTablesStatementsAnswersAssociations": "all56 stems/tables/statements/keys/associations unchanged; only case01 explanations and sources revised",
+  "examScopes": "unchanged",
+  "newSourceIds": [
+    "g6-usgs-map-reading-u21",
+    "g6-usgs-projections-u21"
+  ],
+  "revisedVisualExercises": [
+    "geo6-mo-dau"
+  ],
+  "existing57VisualSpecs": "opening exercise upgraded, b01/b02/b03 dates and model-limit labels only; other53 identical",
+  "questionOptionsAndCorrectAnswers": "unchanged",
+  "approvalBaseline": "unchanged; four revised lessons now in_review",
+  "U12InterfaceU17AtlasAndStorageSchemas": "unchanged",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 57,
+    "provisionalLessons": 156,
+    "inReviewLessons": 40
+  },
+  "trackedChangedFiles": [
+    "src/content/grade6VisualLearning.ts",
+    "src/content/grades/grade6.json",
+    "src/content/lessonData.test.ts",
+    "src/content/visualLearning.test.ts",
+    "src/content/visualLearning.ts"
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
+  "notebookInputs": {
+    "count": 4,
+    "labelsAndHints": "checked in both opening modes",
+    "resetScopeText": "present",
+    "browserStateAndEvents": "not executed"
+  }
+}

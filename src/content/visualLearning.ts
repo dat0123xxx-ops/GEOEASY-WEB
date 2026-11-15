@@ -11,14 +11,14 @@ import {GRADE_7_OCEANIA_ANTARCTICA_VISUALS} from './grade7OceaniaAntarcticaLearn
 import {GRADE_7_COMMON_TOPICS_VISUALS} from './grade7CommonTopicsLearning';
 
 const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
-  {lessonId:'geo6-b01',grade:6,kind:'coordinates',updatedAt:'2026-11-09',title:'Một điểm, hai thành phần tọa độ',lead:'Di chuyển điểm A để đọc vĩ độ và kinh độ, rồi thử đọc và đặt điểm trên lưới.',sectionIds:['geo6-b01-sgk-1','geo6-b01-sgk-2'],syntheticLabel:'Lưới minh họa với các điểm giả định',prompt:'Điểm A có tọa độ (15°N, 30°T). A nằm ở những bán cầu nào?',hint:'Vĩ độ 15°N thuộc bán cầu Nam. Kinh độ 30°T thuộc bán cầu Tây.'},
+  {lessonId:'geo6-b01',grade:6,kind:'coordinates',updatedAt:'2026-11-15',title:'Một điểm, hai thành phần tọa độ',lead:'Di chuyển điểm A để đọc vĩ độ và kinh độ, rồi thử đọc và đặt điểm trên lưới.',sectionIds:['geo6-b01-sgk-1','geo6-b01-sgk-2'],syntheticLabel:'Lưới phẳng giản lược và điểm giả định; số đo góc không biểu diễn khoảng cách km. Bài luyện ghi (vĩ độ, kinh độ); B/N/Đ/T là Bắc/Nam/Đông/Tây trong tiếng Việt. Hai mép 180°Đ/T là cùng kinh tuyến; tại cực, các kinh tuyến gặp nhau.',prompt:'Điểm A có tọa độ (15°N, 30°T). A nằm ở những bán cầu nào?',hint:'Vĩ độ 15°N thuộc bán cầu Nam. Kinh độ 30°T thuộc bán cầu Tây.'},
   {
     lessonId: 'geo6-b02', grade: 6, kind: 'map_orientation',
     title: 'Đọc lưới và tìm phương hướng',
     lead: 'Làm nổi bật từng hệ đường để so sánh hai mẫu lưới. Sau đó đọc mũi tên Bắc và xác định hướng từ A đến B.',
     sectionIds: ['geo6-b02-sgk-2', 'geo6-b02-sgk-3'],
-    syntheticLabel: 'Mẫu lưới minh họa và các điểm giả định',
-    updatedAt: '2026-11-09',
+    syntheticLabel: 'Hai mẫu lưới giản lược và điểm giả định, không phải bản đồ dùng đo diện tích hay khoảng cách. Xác định hướng theo mũi tên Bắc của từng tình huống, kể cả khi hướng đó không ở phía trên trang.',
+    updatedAt: '2026-11-15',
     prompt: 'Nếu mũi tên Bắc chỉ sang phải trang giấy, hướng Tây ở phía nào?',
     hint: 'Tây cách Bắc một góc vuông ngược chiều kim đồng hồ. Trên sơ đồ này, Tây chỉ lên phía trên trang.',
   },
@@ -27,8 +27,8 @@ const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
     title: 'Từ số đo trên bản đồ đến khoảng cách thực tế',
     lead: 'Chọn một mẫu, đọc tỉ lệ số và thước tỉ lệ, rồi tính khoảng cách theo số đo đã cho.',
     sectionIds: ['geo6-b03-sgk-1', 'geo6-b03-sgk-2'],
-    syntheticLabel: 'Số đo và khoảng cách giả định',
-    updatedAt: '2026-11-09',
+    syntheticLabel: 'Số đo và khoảng cách giả định. Dùng độ dài cm đã cho; kích thước hiển thị thay đổi theo màn hình, không đo cm trực tiếp trên hình. Thanh thước minh hoạ cùng quan hệ đổi độ dài.',
+    updatedAt: '2026-11-15',
     prompt: 'Sau khi nhân số đo theo cm với mẫu số tỉ lệ, em có kết quả theo đơn vị nào?',
     hint: 'Kết quả vẫn tính bằng cm. Chia cho 100.000 để đổi sang km.',
   },

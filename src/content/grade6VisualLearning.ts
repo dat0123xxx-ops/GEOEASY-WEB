@@ -12,13 +12,38 @@ type Grade6VisualEntry = {
 
 const entries: Grade6VisualEntry[] = [
   {
-    lesson: 0, sections: [1, 2, 3], title: 'Từ điều em thấy đến câu hỏi địa lí',
-    lead: 'Đọc hai ghi chép rồi chọn thông tin giúp em giải thích hiện tượng.',
+    lesson: 0, sections: [1, 2, 3],
+    title: 'Từ quan sát đến câu hỏi địa lí',
+    lead: 'Đọc hai ghi chép, phân biệt điều đã thấy với nguyên nhân cần tìm hiểu rồi lập phiếu quan sát của em.',
+    label: 'Địa điểm A và ghi chép là giả định để luyện đọc bằng chứng; không phải báo cáo ngập, dự báo thời tiết hoặc chỉ dẫn đi đường hiện tại. Hai thời điểm chưa đủ để kết luận quy luật hay nguyên nhân.',
     exercise: {
-      evidence: ['Sau mưa, góc sân cạnh cổng đọng nước lâu hơn giữa sân.', 'Trên sơ đồ, góc sân cạnh cổng thấp hơn phần giữa sân.'],
-      question: 'Câu hỏi nào nối trực tiếp hai dữ kiện?',
-      options: ['Cổng trường được sơn màu gì?', 'Vì sao nước đọng lâu ở góc sân thấp?', 'Hôm nay có bao nhiêu bạn đi học?', 'Trường có bao nhiêu phòng học?'],
-      answer: 1, explanation: 'Câu hỏi nối hiện tượng đọng nước với vị trí thấp. Em có thể quan sát đường nước chảy để tìm thêm bằng chứng.',
+      table: {
+        title: 'Hai ghi chép tại cùng một đoạn đường A · dữ kiện giả định',
+        columns: ['Lần quan sát', 'Thời điểm', 'Điều ghi nhận'],
+        rows: [
+          ['1', '07:00, ngày thứ nhất', 'Mặt đường khô tại lúc quan sát'],
+          ['2', '07:00, ngày thứ hai', 'Có nước đọng tại một chỗ trũng'],
+        ],
+      },
+      evidence: ['Chưa có số đo lượng mưa, thông tin thoát nước hoặc ghi chép ở những giờ khác.'],
+      question: 'Nhận xét nào có căn cứ và nêu đúng điều cần tìm hiểu thêm?',
+      options: [
+        'Đường A chắc chắn bị ngập quanh năm vì lần thứ hai có nước đọng.',
+        'Chỗ trũng có nước lúc 07:00 ngày thứ hai; cần thêm dữ kiện để giải thích nguyên nhân.',
+        'Nguyên nhân duy nhất là mưa lớn, dù chưa có thông tin về mưa.',
+        'Mọi đường trong khu vực đều có nước vì đã quan sát được đường A.',
+      ],
+      answer: 1,
+      explanation: 'Ghi chép chỉ cho thấy nước đọng tại một chỗ và một thời điểm của ngày thứ hai. Chưa biết tình trạng ở giờ, ngày hoặc đường khác, cũng chưa biết nguyên nhân. Có thể tìm thêm thông tin mưa và thoát nước đúng nơi, đúng lúc để kiểm chứng; không coi giả thuyết là kết luận. Bảng giả định này không cho biết đường ngoài đời hiện có đi được hay không.',
+      notebook: {
+        title: 'Phiếu quan sát và câu hỏi của em',
+        fields: [
+          {label: 'Nơi, thời điểm và nguồn', hint: 'Ghi địa điểm, ngày giờ; quan sát từ nơi an toàn hoặc ghi nguồn, ngày chụp của ảnh.'},
+          {label: 'Dấu hiệu đã quan sát', hint: 'Ghi điều nhìn thấy, tách khỏi suy đoán. Nếu có số đo, ghi đơn vị.'},
+          {label: 'Câu hỏi muốn giải thích', hint: 'Đặt một câu hỏi ở đâu, như thế nào hoặc vì sao từ dấu hiệu đã ghi.'},
+          {label: 'Bằng chứng cần tìm thêm', hint: 'Chọn bản đồ, ảnh, bảng số liệu hoặc ghi chép phù hợp; nêu điều chưa đủ căn cứ.'},
+        ],
+      },
     },
   },
   {
@@ -327,7 +352,7 @@ export const GRADE_6_VISUALS: Omit<VisualLessonSpec, 'reviewStatus'>[] = entries
     lessonId, grade: 6, kind: entry.kind ?? 'evidence', title: entry.title, lead: entry.lead,
     sectionIds: entry.sections.map(section => `${lessonId}-sgk-${section}`),
     syntheticLabel: entry.label ?? 'Tình huống và dữ kiện giả định để luyện tập',
-    updatedAt: '2026-11-13',
+    updatedAt: entry.lesson === 0 ? '2026-11-15' : '2026-11-13',
     exercise: entry.exercise,
   };
 });

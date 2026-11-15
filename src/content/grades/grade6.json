@@ -399,60 +399,73 @@
       "kind": "official_standard",
       "url": "https://www.epa.gov/system/files/documents/2023-11/ws-commercial-bmp-watersenseatwork_section2.1_meteringandsubmetering.pdf",
       "note": "Đọc ngày 13/11/2026: Đọc phần tổng quan/đo tổng nước ở trang in 1–2 và theo dõi từng mục đích ở 5–6. Đồng hồ tổng không tự tách riêng nguyên nhân hay từng hoạt động dùng nước. Ví dụ trường học và các phép tính trong GEOEASY là giả định, không lấy định mức Hoa Kỳ làm định mức Việt Nam."
+    },
+    {
+      "id": "g6-usgs-map-reading-u21",
+      "title": "Finding Your Way With Map and Compass — Educational Resources",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/educational-resources/finding-your-way-map-and-compass",
+      "kind": "official_standard",
+      "note": "U21 đọc trang giáo dục ngày 15/11/2026: tỉ lệ là quan hệ độ dài cùng đơn vị, khoảng cách và phương hướng. Các số đo luyện tập do GEOEASY tự đặt. Trang giáo dục đã đọc; không tuyên bố đọc được PDF fs03501 đang trả 403."
+    },
+    {
+      "id": "g6-usgs-projections-u21",
+      "title": "How are different map projections used?",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+      "kind": "official_standard",
+      "note": "U21 đọc ngày 15/11/2026: chuyển bề mặt cầu lên mặt phẳng có biến dạng; không đồng thời giữ mọi diện tích, hình dạng, khoảng cách, hướng. Hai mẫu lưới của bài được đối chiếu riêng theo SGK tr. 105; không gán các thuộc tính này cho mọi phép chiếu hình nón/hình trụ."
     }
   ],
   "lessons": [
     {
       "lessonId": "geo6-mo-dau",
-      "overview": "Địa lí giúp em tìm hiểu Trái Đất và nhận ra thiên nhiên gắn với cuộc sống hằng ngày như thế nào.",
+      "overview": "Khám phá thiên nhiên và con người bằng câu hỏi, quan sát và tư liệu; dùng hiểu biết địa lí để giải thích và lựa chọn trong đời sống.",
       "objectives": [
-        "Địa lí tìm hiểu những gì?",
-        "Em sử dụng bản đồ, hình ảnh và số liệu như thế nào?",
-        "Kiến thức địa lí giúp ích gì cho cuộc sống?"
+        "Nêu một số khái niệm, công cụ và kĩ năng chủ yếu khi học Địa lí.",
+        "Đặt câu hỏi về sự vật, hiện tượng và tìm tư liệu phù hợp để tìm hiểu.",
+        "Liên hệ kiến thức với sinh hoạt, phân biệt điều quan sát được với điều cần kiểm chứng."
       ],
       "topics": [
         {
           "title": "Những khái niệm cơ bản và kĩ năng chủ yếu của môn Địa lí",
-          "body": "Ở lớp 6, em tìm hiểu Trái Đất, địa hình, khí hậu, nước, đất, sinh vật và con người. Mỗi khái niệm giúp gọi tên, phân biệt một sự vật hoặc hiện tượng. Đọc bản đồ, sơ đồ, ảnh và bảng số liệu giúp em biết vị trí, so sánh đặc điểm và tìm mối liên hệ giữa chúng.",
-          "summary": "Nắm khái niệm và dùng bản đồ, hình ảnh, số liệu để hiểu sự vật địa lí.",
+          "body": "Ở lớp 6, em tìm hiểu Trái Đất, các thành phần tự nhiên như địa hình, khí hậu, nước, đất, sinh vật và mối quan hệ giữa con người với thiên nhiên. Khái niệm giúp gọi tên, phân biệt và giải thích; kĩ năng giúp em khai thác bằng chứng thay vì chỉ học thuộc.\n\nCông cụ học tập gồm bản đồ, sơ đồ, ảnh, bảng số liệu và biểu đồ. Với bản đồ, đọc tên, chú giải, hướng và tỉ lệ khi có; với bảng hoặc biểu đồ, đọc đối tượng, thời gian và đơn vị trước khi so sánh. Quan sát thực tế và tư liệu trên Internet bổ sung cho nhau. Ghi nguồn, nơi và thời điểm; một ảnh hay một lần quan sát chưa đủ đại diện cho mọi nơi, mọi lúc.",
+          "summary": "Học khái niệm cùng kĩ năng đọc bản đồ, ảnh, bảng và biểu đồ; quan sát thực tế, đối chiếu nguồn, thời gian, phạm vi và đơn vị trước khi kết luận.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-map"
+            "g6-reader-h26"
           ],
           "id": "geo6-mo-dau-sgk-1",
           "headingLabel": "1. Những khái niệm cơ bản và kĩ năng chủ yếu của môn Địa lí"
         },
         {
           "title": "Môn Địa lí và những điều lí thú",
-          "body": "Vì sao nơi có rừng rậm, nơi lại có hoang mạc? Vì sao có ngày đêm và các mùa? Những câu hỏi về thế giới quanh em là điểm bắt đầu của việc học Địa lí. Khi quan sát, em chú ý sự khác nhau giữa các nơi và tìm nguyên nhân, thay vì chỉ ghi nhớ tên gọi.",
-          "summary": "Đặt câu hỏi “ở đâu, như thế nào, vì sao” để khám phá thế giới.",
+          "body": "Vì sao có ngày và đêm? Vì sao nơi có rừng rậm, nơi lại có hoang mạc? Thiên nhiên và cách con người sinh sống ở những môi trường khác nhau gợi nhiều điều muốn khám phá. Sự tò mò giúp em chủ động tìm hiểu, còn câu trả lời cần có căn cứ.\n\nCó thể bắt đầu bằng ba câu hỏi: hiện tượng ở đâu, có đặc điểm gì, vì sao lại như vậy? Chọn bản đồ để tìm vị trí, ảnh để quan sát dấu hiệu, bảng hoặc biểu đồ để so sánh số liệu. Tách điều nhìn thấy với cách giải thích: ảnh một đoạn đường có nước cho thấy dấu hiệu tại lúc chụp, chưa tự chứng minh nguyên nhân ngập hay mức ngập cả khu vực.",
+          "summary": "Đặt câu hỏi ở đâu, như thế nào, vì sao; chọn tư liệu theo câu hỏi. Phân biệt dấu hiệu quan sát với nguyên nhân cần thêm bằng chứng.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-earth"
+            "g6-reader-h26"
           ],
           "id": "geo6-mo-dau-sgk-2",
           "headingLabel": "2. Môn Địa lí và những điều lí thú"
         },
         {
           "title": "Địa lí và cuộc sống",
-          "body": "Kiến thức địa lí giúp em đọc dự báo thời tiết, chọn quần áo theo mùa, tìm đường và sử dụng tài nguyên tiết kiệm. Ví dụ, biết mưa lớn có thể làm ngập chỗ trũng giúp em chọn đường đi phù hợp. Học Địa lí vì thế gắn với những lựa chọn cụ thể trong sinh hoạt.",
-          "summary": "Vận dụng hiểu biết địa lí để sống phù hợp với thiên nhiên.",
+          "body": "Kiến thức địa lí giúp em hiểu quan hệ giữa tự nhiên với sinh hoạt và sản xuất. Ví dụ, tìm hiểu mùa ở địa phương giúp lí giải việc chọn trang phục, bố trí hoạt động và thời vụ. Đọc bản đồ giúp tìm vị trí, còn hiểu tài nguyên giúp sử dụng tiết kiệm.\n\nKhi vận dụng, đối chiếu điều kiện cụ thể thay vì áp dụng một nhận xét cho mọi nơi. Dự báo thời tiết cần đúng địa điểm và thời gian; một ảnh đường chụp từ trước chưa cho biết đường đang đi được hay không. Kết hợp hiểu biết trong bài với thông tin hiện thời và hướng dẫn tại địa phương để lựa chọn phù hợp.",
+          "summary": "Gắn kiến thức với mùa, đường đi và sử dụng tài nguyên; khi ra quyết định, cần thông tin đúng nơi, đúng lúc và điều kiện cụ thể.",
           "sourceIds": [
-            "g6-reader-h26",
-            "g6-weather"
+            "g6-reader-h26"
           ],
           "id": "geo6-mo-dau-sgk-3",
           "headingLabel": "3. Địa lí và cuộc sống"
         }
       ],
       "takeaways": [
-        "Địa lí tìm hiểu thiên nhiên, con người và mối liên hệ giữa chúng.",
-        "Bản đồ, sơ đồ, ảnh và số liệu là công cụ học tập.",
-        "Quan sát thực tế giúp kiến thức dễ hiểu và dễ nhớ."
+        "Khái niệm và kĩ năng giúp hiểu thiên nhiên, con người và mối quan hệ giữa chúng.",
+        "Chọn bản đồ, ảnh, bảng hoặc biểu đồ theo câu hỏi; đọc nguồn, thời điểm và đơn vị.",
+        "Tách quan sát, giải thích và điều còn chưa biết trước khi vận dụng."
       ],
       "application": {
         "title": "Địa lí quanh em",
-        "text": "Chọn một hiện tượng gần nhà như mưa, ngập, nắng nóng hoặc đường đi đến trường. Viết hai điều em quan sát được và một câu hỏi em muốn giải thích.",
+        "text": "Quan sát một hiện tượng gần nhà từ nơi an toàn, hoặc dùng ảnh có nguồn. Ghi nơi và thời điểm, hai dấu hiệu nhìn thấy, một câu hỏi vì sao và tư liệu cần tìm thêm. Không coi suy đoán nguyên nhân là điều đã quan sát.",
         "sourceIds": [
           "g6-reader-h26"
         ]
@@ -462,36 +475,35 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 98–100. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U21: đã xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26, tr. 98–100; giữ nguyên tên, thứ tự và mã đề mục. Lời học và ví dụ do GEOEASY biên soạn. Đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung; verified_outline chỉ xác nhận cấu trúc."
       }
     },
     {
       "lessonId": "geo6-b01",
-      "overview": "Kinh tuyến và vĩ tuyến tạo thành lưới để xác định vị trí một điểm trên Trái Đất.",
+      "overview": "Dùng kinh tuyến, vĩ tuyến và hai thành phần toạ độ để xác định vị trí; đọc đúng mốc 0°, bán cầu và quy ước ghi.",
       "objectives": [
-        "Kinh tuyến và vĩ tuyến khác nhau thế nào?",
-        "Hai đường gốc chia các bán cầu ra sao?",
-        "Cặp toạ độ cho em biết vị trí một điểm như thế nào?"
+        "Phân biệt kinh tuyến, vĩ tuyến và các đường gốc trên quả Địa Cầu.",
+        "Xác định bán cầu từ kinh độ và vĩ độ, chú ý các đường ranh giới.",
+        "Đọc và ghi toạ độ theo thứ tự đã nêu, không nhầm độ với khoảng cách km."
       ],
       "topics": [
         {
           "title": "Hệ thống kinh, vĩ tuyến",
-          "body": "Kinh tuyến là nửa đường tròn nối cực Bắc với cực Nam. Các kinh tuyến có độ dài bằng nhau. Kinh tuyến gốc 0° đi qua Grin-uých; đường 0° cùng đường 180° chia bán cầu Đông và Tây. Vĩ tuyến là các vòng tròn vuông góc với kinh tuyến. Xích đạo 0° là vĩ tuyến lớn nhất, chia bán cầu Bắc và Nam; càng gần cực, vĩ tuyến càng nhỏ.",
-          "summary": "Kinh tuyến nối hai cực; vĩ tuyến là các vòng tròn. Kinh tuyến 0° và 180° chia bán cầu Đông–Tây; Xích đạo 0° chia Bắc–Nam.",
+          "body": "Quả Địa Cầu là mô hình thu nhỏ của Trái Đất. Trên mô hình cầu, kinh tuyến là nửa đường tròn nối hai cực; các kinh tuyến có độ dài bằng nhau và gặp nhau ở các cực. Vĩ tuyến là vòng tròn song song với Xích đạo, vuông góc với các kinh tuyến. Xích đạo lớn nhất; các vĩ tuyến nhỏ dần về hai cực.\n\nKinh tuyến gốc 0° được quy ước đi qua Greenwich (Grin-uých). Nó cùng kinh tuyến 180° tạo ranh giới giữa bán cầu Đông và Tây. Xích đạo là vĩ tuyến gốc 0°, chia bán cầu Bắc và Nam. Từ Xích đạo về cực Bắc là các vĩ tuyến Bắc, về cực Nam là các vĩ tuyến Nam. Các đường này là hệ quy chiếu tưởng tượng, không phải đường kẻ có sẵn trên mặt đất.",
+          "summary": "Kinh tuyến nối hai cực, bằng nhau trên mô hình cầu; vĩ tuyến song song Xích đạo, nhỏ dần về cực. Xích đạo 0° chia Bắc–Nam; kinh tuyến 0° qua Greenwich cùng 180° chia Đông–Tây.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-noaa-lat",
-            "g6-noaa-lon",
-            "g6-greenwich"
+            "g6-noaa-lon"
           ],
           "id": "geo6-b01-sgk-1",
           "headingLabel": "1. Hệ thống kinh, vĩ tuyến"
         },
         {
           "title": "Kinh độ, vĩ độ và toạ độ địa lí",
-          "body": "Vĩ độ cho biết một điểm cách Xích đạo bao nhiêu độ về phía bắc hoặc nam, từ 0° đến 90°. Kinh độ cho biết điểm cách kinh tuyến gốc bao nhiêu độ về phía đông hoặc tây, từ 0° đến 180°. Theo cách ghi trong ví dụ SGK, viết vĩ độ trước, kinh độ sau. Điểm giả định (20°B, 105°Đ) nằm ở phía bắc Xích đạo và phía đông kinh tuyến gốc.",
-          "summary": "Vĩ độ 0°–90° tính từ Xích đạo. Kinh độ 0°–180° tính từ kinh tuyến gốc. Viết vĩ độ trước, kinh độ sau, như (20°B, 105°Đ).",
+          "body": "Kinh độ cho biết vị trí về phía đông hoặc tây so với kinh tuyến gốc, từ 0° đến 180°. Vĩ độ cho biết vị trí về phía bắc hoặc nam so với Xích đạo, từ 0° đến 90°. Đây là số đo bằng độ, không phải khoảng cách tính bằng km. Hai thành phần đi cùng nhau giúp xác định một điểm.\n\nTheo ví dụ ở trang 103 SGK và quy ước của bài luyện này, viết vĩ độ trước, kinh độ sau. Điểm giả định (20°B, 105°Đ) có vĩ độ 20° Bắc và kinh độ 105° Đông, thuộc bán cầu Bắc và Đông. Kí hiệu tiếng Việt: B = Bắc, N = Nam, Đ = Đông, T = Tây; chữ N trong tiếng Anh lại là North (Bắc), nên luôn đọc chú giải của nguồn. Một số công cụ dùng thứ tự khác, cần xem nhãn trước khi nhập.\n\nĐiểm có vĩ độ 0° nằm trên Xích đạo, không xếp riêng vào Bắc hoặc Nam; kinh độ 0° hoặc 180° nằm trên ranh giới Đông–Tây. 180°Đ và 180°T chỉ cùng một kinh tuyến. Ở mỗi cực (vĩ độ 90°), các kinh tuyến gặp nhau nên kinh độ không xác định duy nhất. Lưới phẳng của hoạt động chỉ giúp luyện đọc toạ độ, không mô tả đúng hình cầu hay khoảng cách thực.",
+          "summary": "Vĩ độ: 0–90° Bắc/Nam; kinh độ: 0–180° Đông/Tây. Bài này ghi vĩ độ trước, kinh độ sau, ví dụ (20°B, 105°Đ); N là Nam trong kí hiệu tiếng Việt. 0° là đường ranh giới; 180°Đ/T cùng kinh tuyến, ở cực kinh độ không duy nhất. Độ không phải km.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-noaa-lat",
@@ -502,15 +514,17 @@
         }
       ],
       "takeaways": [
-        "Kinh tuyến gốc 0° và kinh tuyến 180° chia bán cầu Đông–Tây.",
-        "Xích đạo 0° chia bán cầu Bắc–Nam.",
-        "Đọc toạ độ phải có trị số và hướng."
+        "Xác định đường gốc rồi đọc trị số và phía Bắc/Nam, Đông/Tây.",
+        "Toạ độ trong bài ghi vĩ độ trước, kinh độ sau; xem quy ước của từng nguồn.",
+        "Chú ý Xích đạo, kinh tuyến 0°/180° và các cực; không suy khoảng cách km từ lưới luyện đọc."
       ],
       "application": {
         "title": "Xác định bán cầu",
-        "text": "Điểm giả định A có toạ độ (15°N, 30°T). A thuộc những bán cầu nào? Giải thích dựa vào hai chữ chỉ hướng.",
+        "text": "Điểm A giả định có toạ độ (15°N, 30°T), theo thứ tự vĩ độ rồi kinh độ và kí hiệu tiếng Việt. A thuộc bán cầu Nam và Tây. Nếu đổi vĩ độ thành 0°, A nằm trên Xích đạo và vẫn ở phía tây kinh tuyến gốc.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-noaa-lat",
+          "g6-noaa-lon"
         ]
       },
       "textbookAlignment": {
@@ -518,61 +532,61 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 102–103. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U21: đã xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26, tr. 102–103; giữ nguyên tên, thứ tự và mã đề mục. Lời học và ví dụ do GEOEASY biên soạn. Đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung; verified_outline chỉ xác nhận cấu trúc."
       }
     },
     {
       "lessonId": "geo6-b02",
-      "overview": "Bản đồ thể hiện bề mặt Trái Đất trên mặt phẳng. Đọc đúng lưới kinh, vĩ tuyến giúp em xác định phương hướng.",
+      "overview": "Phân biệt bản đồ với quả Địa Cầu, nhận biết lưới kinh–vĩ tuyến và dựa vào hướng đã cho để đọc vị trí tương đối.",
       "objectives": [
-        "Bản đồ khác quả Địa Cầu ở điểm nào?",
-        "Vì sao lưới kinh, vĩ tuyến trên các bản đồ khác nhau?",
-        "Làm thế nào để xác định hướng trên bản đồ?"
+        "Nêu khái niệm bản đồ và điểm khác với quả Địa Cầu.",
+        "Mô tả hai mẫu lưới trong bài và nhận ra giới hạn khi chuyển mặt cầu lên mặt phẳng.",
+        "Xác định hướng từ một điểm đến điểm khác theo lưới hoặc mũi tên Bắc, kể cả khi xoay bản đồ."
       ],
       "topics": [
         {
           "title": "Khái niệm bản đồ",
-          "body": "Bản đồ là hình biểu hiện thu nhỏ một phần hoặc toàn bộ bề mặt Trái Đất lên mặt phẳng theo những quy tắc nhất định. Bản đồ sử dụng tỉ lệ và hệ thống kí hiệu để thể hiện các đối tượng. Quả Địa Cầu là mô hình dạng cầu, còn bản đồ là hình biểu hiện trên mặt phẳng.",
-          "summary": "Bản đồ là hình biểu hiện thu nhỏ trên mặt phẳng, có tỉ lệ và kí hiệu.",
+          "body": "Bản đồ thể hiện thu nhỏ một phần hoặc toàn bộ bề mặt Trái Đất trên mặt phẳng theo cơ sở toán học; các đối tượng được biểu hiện bằng kí hiệu. Đọc tên để biết nội dung, chú giải để hiểu kí hiệu, hướng và tỉ lệ để xác định vị trí tương đối và khoảng cách khi phù hợp.\n\nQuả Địa Cầu là mô hình dạng cầu, còn bản đồ là hình thể hiện trên mặt phẳng. Cả hai giúp tìm vị trí và phân bố đối tượng, nhưng bản đồ thuận tiện để thể hiện từng khu vực hoặc chủ đề ở mức chi tiết khác nhau. Không đồng nhất quả Địa Cầu với bản đồ phẳng.",
+          "summary": "Bản đồ là hình thể hiện thu nhỏ bề mặt Trái Đất trên mặt phẳng bằng cơ sở toán học và kí hiệu; quả Địa Cầu là mô hình dạng cầu. Đọc tên, chú giải, hướng và tỉ lệ.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-usgs-map-reading-u21"
           ],
           "id": "geo6-b02-sgk-1",
           "headingLabel": "1. Khái niệm bản đồ"
         },
         {
           "title": "Một số lưới kinh, vĩ tuyến của bản đồ thế giới",
-          "body": "Khi chuyển mặt cầu sang mặt phẳng, hình dạng lưới kinh, vĩ tuyến có thể khác nhau theo phép chiếu. Có bản đồ kinh tuyến, vĩ tuyến là các đường thẳng; có bản đồ chúng là các đường cong hoặc cung tròn. Vì vậy hình dạng và diện tích thể hiện trên bản đồ có thể bị biến dạng.",
-          "summary": "Lưới kinh, vĩ tuyến thay đổi theo phép chiếu; bản đồ có thể bị biến dạng.",
+          "body": "Muốn thể hiện mặt cong Trái Đất trên mặt phẳng cần dùng phép chiếu; cách chiếu khác nhau tạo hình dạng lưới kinh, vĩ tuyến khác nhau. Trong hai mẫu của SGK: mẫu hình nón có kinh tuyến là những đường thẳng hội tụ, vĩ tuyến là các cung tròn; mẫu hình trụ có kinh tuyến và vĩ tuyến là các đường thẳng vuông góc nhau. Đây là mô tả hai mẫu đang quan sát, không phải hình dạng của mọi phép chiếu.\n\nMỗi phép chiếu có ưu điểm và hạn chế; không có bản đồ phẳng toàn thế giới giữ đúng đồng thời mọi hình dạng, diện tích, hướng và khoảng cách. Một vùng trông lớn hơn trên hai bản đồ khác phép chiếu chưa chứng minh diện tích thật thay đổi. Chọn bản đồ theo việc cần làm và đọc lưới, chú giải, tỉ lệ trước khi so sánh.",
+          "summary": "Hai mẫu SGK: hình nón có kinh tuyến hội tụ, vĩ tuyến là cung tròn; hình trụ có lưới thẳng vuông góc. Phép chiếu gây biến dạng theo cách khác nhau; chọn theo mục đích, không so diện tích chỉ bằng hình nhìn thấy.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-usgs-projections-u21"
           ],
           "id": "geo6-b02-sgk-2",
           "headingLabel": "2. Một số lưới kinh, vĩ tuyến của bản đồ thế giới"
         },
         {
           "title": "Phương hướng trên bản đồ",
-          "body": "Trên lưới thông thường, chiều về cực Bắc là bắc, về cực Nam là nam; chiều đông và tây được xác định theo vĩ tuyến. Nếu bản đồ có mũi tên chỉ bắc, hãy lấy mũi tên làm căn cứ rồi xác định các hướng còn lại. Không mặc định mép trên mọi bản đồ luôn là phía bắc.",
-          "summary": "Xác định hướng theo lưới kinh, vĩ tuyến hoặc mũi tên chỉ bắc.",
+          "body": "Xác định hướng từ điểm xuất phát đến điểm đích. Khi có lưới kinh, vĩ tuyến, dựa vào kinh tuyến để nhận hướng về cực Bắc/cực Nam và theo vĩ tuyến để nhận Đông/Tây; đọc cả nhãn và chiều tăng của toạ độ. Lưới có thể cong, nên không thay hướng địa lí bằng mép trang. Nếu không có lưới mà có mũi tên Bắc, dùng mũi tên làm chuẩn.\n\nTừ Bắc, quay lần lượt theo chiều kim đồng hồ một góc vuông được Đông, Nam, Tây. Giữa các hướng chính là Đông Bắc, Đông Nam, Tây Nam, Tây Bắc. Ví dụ giả định: mũi tên Bắc chỉ sang phải trang thì Đông ở dưới, Nam ở trái, Tây ở trên. Đổi điểm xuất phát và điểm đích làm hướng đảo ngược. Thiếu cả lưới, mũi tên và quy ước hướng thì không đủ căn cứ để mặc định phía trên là Bắc.",
+          "summary": "Chọn điểm xuất phát → đọc lưới hoặc mũi tên Bắc → xác định hướng tới đích. Bắc–Đông–Nam–Tây theo chiều kim đồng hồ; khi xoay trang vẫn theo hướng đã cho. Không đủ chỉ dẫn thì chưa kết luận hướng.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-usgs-map-reading-u21"
           ],
           "id": "geo6-b02-sgk-3",
           "headingLabel": "3. Phương hướng trên bản đồ"
         }
       ],
       "takeaways": [
-        "Bản đồ thể hiện bề mặt trên mặt phẳng.",
-        "Các phép chiếu làm hình dạng lưới khác nhau.",
-        "Đọc mũi tên hoặc lưới trước khi xác định hướng."
+        "Bản đồ phẳng và quả Địa Cầu có cách thể hiện khác nhau.",
+        "Hình dạng lưới phụ thuộc phép chiếu; đọc bản đồ theo mục đích và giới hạn.",
+        "Hướng luôn tính từ nơi xuất phát; ưu tiên lưới hoặc mũi tên Bắc, không mặc định mép trên."
       ],
       "application": {
         "title": "Tìm hướng",
-        "text": "Trên sơ đồ giả định có mũi tên bắc quay sang phải trang giấy, hướng tây nằm về phía nào của trang?",
+        "text": "Sơ đồ giả định có mũi tên Bắc chỉ sang phải trang. Từ A tới B là đi lên trên trang: B ở phía Tây của A. Đổi chiều đi từ B về A là hướng Đông; khi giải, giữ mũi tên Bắc làm chuẩn.",
         "sourceIds": [
           "g6-reader-h26"
         ]
@@ -582,52 +596,54 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 104–105. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U21: đã xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26, tr. 104–105; giữ nguyên tên, thứ tự và mã đề mục. Lời học và ví dụ do GEOEASY biên soạn. Đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung; verified_outline chỉ xác nhận cấu trúc."
       }
     },
     {
       "lessonId": "geo6-b03",
-      "overview": "Tỉ lệ bản đồ giúp chuyển khoảng cách đo trên bản đồ thành khoảng cách ngoài thực tế.",
+      "overview": "Đọc tỉ lệ số và tỉ lệ thước, giữ cùng đơn vị khi tính và phân biệt chiều dài tuyến đường với khoảng cách đường thẳng.",
       "objectives": [
-        "Tỉ lệ 1 : n có nghĩa gì?",
-        "Tính khoảng cách thực tế ra sao?",
-        "Vì sao phải đổi về cùng đơn vị?"
+        "Giải thích tỉ lệ số 1:n và so sánh tỉ lệ lớn–nhỏ bằng mẫu số.",
+        "Dùng tỉ lệ số hoặc tỉ lệ thước để tính khoảng cách theo số đo đã cho.",
+        "Đổi đúng cm, m, km và nhận ra giới hạn khi đo tuyến hoặc ảnh bản đồ đã đổi kích thước."
       ],
       "topics": [
         {
           "title": "Tỉ lệ bản đồ",
-          "body": "Tỉ lệ cho biết mức độ thu nhỏ khoảng cách so với thực tế. Tỉ lệ số 1 : 100 000 nghĩa là 1 đơn vị trên bản đồ ứng với 100 000 đơn vị ngoài thực tế. Tỉ lệ thước biểu hiện khoảng cách bằng một thước chia sẵn. Với cùng một khu vực và kích thước bản đồ, tỉ lệ lớn thường thể hiện chi tiết hơn.",
-          "summary": "Tỉ lệ số và tỉ lệ thước cùng cho biết mức độ thu nhỏ.",
+          "body": "Tỉ lệ bản đồ thể hiện quan hệ giữa độ dài trên bản đồ và độ dài tương ứng ngoài thực tế. Tỉ lệ số 1:n nghĩa là 1 đơn vị trên bản đồ ứng với n đơn vị cùng loại ngoài thực tế. Ví dụ 1:100 000: 1 cm ứng với 100 000 cm = 1 km. Tỉ lệ thước là đoạn chia có ghi sẵn độ dài thực tế để đối chiếu.\n\nVì 1/10 000 lớn hơn 1/100 000 nên 1:10 000 là tỉ lệ lớn hơn. Với cùng kích thước bản in, bản đồ tỉ lệ lớn bao quát khu vực nhỏ hơn và thường cho phép thể hiện chi tiết hơn. Với cùng khu vực, bản đồ tỉ lệ lớn cần kích thước bản in lớn hơn. Đừng đọc “mẫu số lớn” thành “tỉ lệ lớn”.\n\nTỉ lệ số gắn với kích thước bản đồ khi lập hoặc in. Nếu phóng to hay thu nhỏ ảnh, không dùng nguyên tỉ lệ số cũ để đo trực tiếp bằng thước cm. Tỉ lệ thước còn dùng được khi toàn bản đồ và thanh thước cùng đổi kích thước đồng đều. Trong hoạt động trên web, dùng số đo cm đã cho; độ rộng màn hình không phải độ dài cm của bản in.",
+          "summary": "1:n dùng cùng đơn vị; mẫu số nhỏ hơn → tỉ lệ lớn hơn. Cùng khổ in, tỉ lệ lớn thường cho nhiều chi tiết trên vùng nhỏ hơn. Ảnh đổi kích thước làm tỉ lệ số cũ không còn đúng; thanh tỉ lệ phải đổi đồng đều cùng bản đồ. Web dùng số đo đã cho.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-usgs-map-reading-u21",
+            "g6-topo"
           ],
           "id": "geo6-b03-sgk-1",
           "headingLabel": "1. Tỉ lệ bản đồ"
         },
         {
           "title": "Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ",
-          "body": "Với tỉ lệ 1 : n, khoảng cách thực tế bằng khoảng cách trên bản đồ nhân n, khi dùng cùng đơn vị. Ví dụ giả định: đoạn 2 cm trên bản đồ 1 : 100 000 ứng với 200 000 cm = 2 km. Khi đo đường cong, có thể chia đường thành các đoạn ngắn rồi cộng; khoảng cách đo thẳng khác chiều dài đường đi.",
-          "summary": "Cùng đơn vị trước khi nhân tỉ lệ; đổi sang m hoặc km sau khi tính.",
+          "body": "Với tỉ lệ số 1:n, độ dài thực tế = độ dài đo trên bản đồ × n, sau khi giữ cùng đơn vị. Nếu đo bằng cm thì kết quả phép nhân vẫn là cm. Dùng 100 cm = 1 m và 100 000 cm = 1 km để đổi. Ví dụ giả định: AB = 2 cm trên bản đồ 1:100 000 thì AB thực tế = 2 × 100 000 = 200 000 cm = 2 km. Nếu biết khoảng cách thật và cần số đo trên bản đồ, đổi về cùng đơn vị rồi chia cho n.\n\nVới tỉ lệ thước, so đoạn đo với các vạch và đọc giá trị, đơn vị ghi trên thước. Muốn đo tuyến gấp khúc, đo từng đoạn rồi cộng; với tuyến cong có thể dùng sợi chỉ hoặc nhiều đoạn ngắn bám theo tuyến. Số đo đường thẳng giữa hai điểm là khoảng cách đường chim bay theo bản đồ, không tự bằng chiều dài đường đi. Khoảng cách tính theo bản đồ chưa đủ cho biết thời gian di chuyển vì còn phụ thuộc tốc độ và điều kiện đi lại.",
+          "summary": "Độ dài thực tế = số đo trên bản đồ × mẫu số, cùng đơn vị; cm → km chia 100 000. Tìm số đo bản đồ thì làm ngược. Đọc vạch/đơn vị của tỉ lệ thước; đo tuyến theo đúng đường đi, không lấy đường thẳng thay tuyến hoặc suy thời gian chỉ từ độ dài.",
           "sourceIds": [
             "g6-reader-h26",
-            "g6-map"
+            "g6-usgs-map-reading-u21"
           ],
           "id": "geo6-b03-sgk-2",
           "headingLabel": "2. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ"
         }
       ],
       "takeaways": [
-        "Mẫu số càng nhỏ thì tỉ lệ số càng lớn.",
-        "Khoảng cách thực tế = khoảng cách bản đồ × mẫu số.",
-        "1 km = 100 000 cm."
+        "Tỉ lệ số là tỉ số độ dài cùng đơn vị; mẫu số nhỏ hơn thì tỉ lệ lớn hơn.",
+        "Ghi phép nhân và đơn vị trung gian trước khi đổi sang m hoặc km.",
+        "Đo đúng đoạn hoặc tuyến cần hỏi; dùng số đo đã cho khi học trên màn hình."
       ],
       "application": {
         "title": "Tự tính",
-        "text": "Đoạn đường giả định dài 4 cm trên bản đồ 1 : 50 000. Độ dài thực tế là bao nhiêu ki-lô-mét?",
+        "text": "AB giả định dài 4 cm trên bản đồ 1:50 000. Khoảng cách thật = 4 × 50 000 = 200 000 cm = 2 km. Kiểm tra ngược: 200 000 ÷ 50 000 = 4 cm. Nếu đây là số đo đường thẳng, chưa biết chiều dài tuyến đường đi.",
         "sourceIds": [
-          "g6-reader-h26"
+          "g6-reader-h26",
+          "g6-usgs-map-reading-u21"
         ]
       },
       "textbookAlignment": {
@@ -635,8 +651,8 @@
         "sourceIds": [
           "g6-reader-h26"
         ],
-        "checkedAt": "2026-11-08",
-        "note": "Đã đối chiếu các mục của bài trong bản SGK điện tử mã h26, tr. 106–107. Bản tóm lược do GEOEASY biên soạn; đối chiếu bản in của lớp khi duyệt."
+        "checkedAt": "2026-11-15",
+        "note": "U21: đã xem trực tiếp ảnh SGK học sinh mã G1HH6U001h26, tr. 106–107; giữ nguyên tên, thứ tự và mã đề mục. Lời học và ví dụ do GEOEASY biên soạn. Đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung; verified_outline chỉ xác nhận cấu trúc."
       }
     },
     {
@@ -2719,10 +2735,9 @@
         }
       ],
       "answer": "A",
-      "explanation": "Kết hợp tư liệu và kiểm tra nguồn giúp giảm nhận định thiếu căn cứ.",
+      "explanation": "Đối chiếu quan sát với bản đồ và nguồn rõ ràng giúp kiểm tra vị trí, đặc điểm và phạm vi của nhận xét. Cần đọc thời điểm, đơn vị khi có số liệu; một ảnh không đại diện cho mọi nơi, còn ý kiến mình thích chưa phải bằng chứng. Vì vậy chọn A.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-sgv"
+        "g6-reader-h26"
       ]
     },
     {
@@ -2750,10 +2765,10 @@
         }
       ],
       "answer": "B",
-      "explanation": "Xích đạo là vĩ tuyến gốc, có vĩ độ 0°.",
+      "explanation": "Vĩ độ đo về Bắc hoặc Nam từ Xích đạo nên Xích đạo có vĩ độ 0°. Kinh tuyến gốc cũng mang số 0° nhưng là mốc của kinh độ; hai cực có vĩ độ 90°B và 90°N. Vì vậy chọn B.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-map"
+        "g6-reader-h26",
+        "g6-noaa-lat"
       ]
     },
     {
@@ -2781,10 +2796,11 @@
         }
       ],
       "answer": "C",
-      "explanation": "Chữ T chỉ phía Tây kinh tuyến gốc, B chỉ phía Bắc Xích đạo.",
+      "explanation": "Kinh độ 40°T cho biết điểm ở phía Tây kinh tuyến gốc; vĩ độ 15°B cho biết ở phía Bắc Xích đạo. Ghép hai dữ kiện được bán cầu Tây và Bắc, chọn C. Đọc tên từng thành phần, không đổi Bắc thành Đông vì vị trí của số trong câu.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-map"
+        "g6-reader-h26",
+        "g6-noaa-lat",
+        "g6-noaa-lon"
       ]
     },
     {
@@ -2812,10 +2828,9 @@
         }
       ],
       "answer": "D",
-      "explanation": "Bản đồ có thể xoay; chỉ hướng và lưới mới cung cấp căn cứ phù hợp.",
+      "explanation": "Khi bản đồ xoay, vị trí mép trên thay đổi nhưng hướng địa lí vẫn phải theo lưới kinh–vĩ tuyến hoặc mũi tên Bắc, chọn D. Sau khi nhận Bắc mới suy Đông, Nam, Tây; không mặc định phía trên trang luôn là Bắc.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-map"
+        "g6-reader-h26"
       ]
     },
     {
@@ -2843,10 +2858,10 @@
         }
       ],
       "answer": "A",
-      "explanation": "Phép chiếu mặt cong lên mặt phẳng luôn làm biến dạng một số đặc tính.",
+      "explanation": "Phép chiếu chuyển bề mặt cong của Trái Đất lên mặt phẳng, nên các bản đồ thế giới có biến dạng theo cách khác nhau, chọn A. Không phép chiếu nào giữ đúng đồng thời mọi diện tích, hình dạng, hướng và khoảng cách trên toàn thế giới.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-map"
+        "g6-reader-h26",
+        "g6-usgs-projections-u21"
       ]
     },
     {
@@ -2874,10 +2889,10 @@
         }
       ],
       "answer": "B",
-      "explanation": "5 × 100 000 = 500 000 cm = 5 km.",
+      "explanation": "Tỉ lệ 1:100 000 nghĩa là 1 cm ứng với 100 000 cm. Với 5 cm: 5 × 100 000 = 500 000 cm; chia 100 000 cm/km được 5 km, chọn B. Kết quả ngay sau phép nhân vẫn là cm, chưa phải km.",
       "sourceIds": [
-        "g6-sgk",
-        "g6-topo"
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21"
       ]
     },
     {
@@ -2905,9 +2920,9 @@
         }
       ],
       "answer": "C",
-      "explanation": "Với tử số 1, mẫu số càng nhỏ thì tỉ lệ càng lớn.",
+      "explanation": "Tỉ lệ là phân số có tử 1. Trong các mẫu số 10 000, 50 000, 100 000 và 1 000 000, mẫu nhỏ nhất là 10 000 nên 1:10 000 lớn nhất, chọn C. Với cùng khổ bản đồ, tỉ lệ lớn bao quát vùng nhỏ hơn và thường thể hiện chi tiết hơn.",
       "sourceIds": [
-        "g6-sgk",
+        "g6-reader-h26",
         "g6-topo"
       ]
     },
@@ -4451,30 +4466,30 @@
           "id": "a",
           "text": "Thư viện ở phía đông trường T.",
           "answer": true,
-          "explanation": "Đoạn dẫn cho biết trực tiếp vị trí này."
+          "explanation": "Đúng. Đoạn dẫn xác định thư viện ở phía đông trường T và sơ đồ đặt Bắc phía trên. Từ trường tới thư viện là hướng Đông; đi ngược lại từ thư viện về trường là hướng Tây."
         },
         {
           "id": "b",
           "text": "Tuyến qua A dài 3 km ngoài thực tế.",
           "answer": true,
-          "explanation": "6 × 50 000 cm = 3 km."
+          "explanation": "Đúng. Tuyến qua A đo 6 cm: 6 × 50 000 = 300 000 cm = 3 km. Đổi cm sang km bằng cách chia 100 000; số đo đã bao gồm toàn tuyến nên không cộng thêm một lần đoạn qua cầu."
         },
         {
           "id": "c",
           "text": "Tuyến qua B dài hơn tuyến qua A 2 km.",
           "answer": false,
-          "explanation": "Chênh 2 cm ứng với 1 km, không phải 2 km."
+          "explanation": "Sai. Tuyến B: 8 × 50 000 = 400 000 cm = 4 km. Tuyến A dài 3 km nên chênh 4 − 3 = 1 km; cũng có thể lấy (8 − 6) × 50 000 = 100 000 cm = 1 km."
         },
         {
           "id": "d",
           "text": "Bảng đủ chứng minh tuyến qua A luôn mất ít thời gian nhất.",
           "answer": false,
-          "explanation": "Không có dữ kiện tốc độ, thời gian chờ hoặc điều kiện đi lại."
+          "explanation": "Sai. Bảng cho biết tuyến A ngắn hơn và hai tuyến đều đi được, nhưng không cho tốc độ, thời gian chờ hay điều kiện di chuyển. Không đủ căn cứ kết luận A luôn nhanh nhất; chiều dài và thời gian là hai đại lượng khác nhau."
         }
       ],
       "sourceIds": [
-        "g6-map",
-        "g6-topo"
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21"
       ]
     },
     {

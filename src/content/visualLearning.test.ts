@@ -25,11 +25,11 @@ test('visual lessons attach to student textbook sections and cover all 31 grade 
   assert.equal(getAllLessons().filter(item=>getLessonDetailContent(item.id)?.visualLearning).length,57);
 });
 
-test('grade 6 practice has distinct choices, valid evidence and notebook tasks for the two local studies', () => {
+test('grade 6 practice has distinct choices, valid evidence and notebook tasks for opening and two local studies', () => {
   const practices = VISUAL_LESSONS.filter(spec => spec.grade === 6 && spec.exercise);
   assert.equal(practices.length, 26);
   assert.ok(practices.every(spec => spec.grade === 6));
-  assert.deepEqual(practices.filter(spec => spec.exercise?.notebook).map(spec => spec.lessonId), ['geo6-b26', 'geo6-b30']);
+  assert.deepEqual(practices.filter(spec => spec.exercise?.notebook).map(spec => spec.lessonId), ['geo6-mo-dau', 'geo6-b26', 'geo6-b30']);
   for (const spec of practices) {
     const exercise = spec.exercise!;
     assert.equal(new Set(exercise.options.map(label => label.trim())).size, 4, spec.lessonId);
