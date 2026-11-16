@@ -40,8 +40,10 @@ Môi trường thiếu cua_repl.js và công cụ browser được hỗ trợ; t
 
 ## Phát hành
 
-Đang chờ đồng bộ source và phát hành. Chỉ ghi thành công sau phản hồi Sites và đối chiếu saved version/source.
+Đã phát hành chung **U35 + U36 — Site v37**,source `5e2b4ae775fd32767038b540604aacbb52b935cb`. Sites trả `succeeded`;deployment `appgdep_6afb1ffc79c481919200bf1d34b077ac`,saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d0e30d6d36808191b233c5a1d256b0fb`. Đọc lại saved version xác nhận số phiên bản,sourceSHA,deployment và archive 45file. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) · [Thư viện3D](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/thu-vien-3d). Quyền riêng cho chủ sở hữu giữ nguyên.
+
+Remote main trước push khớp sourcev36 và là tổ tiên bản mới;push xong xác nhận HEAD. Checkout sạch khi push/đóng gói. Archive chỉ manifest/dist từ cùng source,23822343byte,SHA-256 `7399e0974ae2b7534d20e9144c52de72ba4ad52ba9c778cf28d74a2611ee46dd`;hash nội dung Sites `sha256:d934514313c0afd03e6c14bc88b45a578c7843e0178bcfc5f14cab30efcda00c`. Credential qua stdin ẩn/bộ nhớ,không lưu token vào mã/hồ sơ/argv. Commit hồ sơ sau phát hành không thay ứng dụng đã triển khai.
 
 ## Tiến độ và bước tiếp
 
-Sau khi phát hành U35/U36: 36/69 đợt = 52,2%; giai đoạn 5/10 hoàn tất 7/7, tiếp theo U37 ở giai đoạn 6. Tổng 90/196 mục = 45,9% qua chuỗi rà soát nội bộ; lớp 6:31/31, lớp 7:21/21, lớp 8:14/14, lớp 9:24/24. Lớp 9 có học liệu bổ trợ 88, không gọi 24 mục là 24 bài SGK đã được duyệt. Tỉ lệ đếm đợt/mã bài, không là phần trăm thời gian, khối lượng hoặc giáo viên/trình duyệt nghiệm thu. U37 ưu tiên ba bài thực hành lớp 10: Bài 8/13/27 đang partial_outline, cần đối chiếu trước biên soạn.
+Đã phát hành U35/U36: 36/69 đợt = 52,2%; giai đoạn 5/10 hoàn tất 7/7, tiếp theo U37 ở giai đoạn 6. Tổng 90/196 mục = 45,9% qua chuỗi rà soát nội bộ; lớp 6:31/31, lớp 7:21/21, lớp 8:14/14, lớp 9:24/24. Lớp 9 có học liệu bổ trợ 88, không gọi 24 mục là 24 bài SGK đã được duyệt. Tỉ lệ đếm đợt/mã bài, không là phần trăm thời gian, khối lượng hoặc giáo viên/trình duyệt nghiệm thu. U37 ưu tiên ba bài thực hành lớp 10: Bài 8/13/27 đang partial_outline, cần đối chiếu trước biên soạn.

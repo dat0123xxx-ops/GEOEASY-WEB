@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U35",
-  "releaseLane": "U01–U34 đã có trong Site v36; U32–U34 phát hành chung, nguồn 8ceb39a244d8c02812ca103eb95e59fe3496e96a. 34/69 đợt = 49,3%, giai đoạn 5 có 5/7 đợt. Còn nghiệm thu học thuật và trình duyệt.",
+  "nextDevelopmentUpdate": "U37",
+  "releaseLane": "U01–U36 đã có trong Site v37;U35/U36 phát hành chung,source 5e2b4ae775fd32767038b540604aacbb52b935cb.36/69đợt=52,2%;giai đoạn5 hoàn tất7/7,tiếp theoU37 ởgiai đoạn6. Còn nghiệm thu học thuật/trình duyệt.",
   "updates": [
     {
       "id": "U01",
@@ -524,8 +524,11 @@
         "geo9-chude-87",
         "geo9-chude-88"
       ],
-      "note": "Giữ vai trò bổ trợ của geo9-chude-88 khi chưa có căn cứ thay đổi.",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v37: Ba mục cuối lớp9 ở hai chế độ,đủ lịch sử đô thị/văn hoá châu thổ/thích ứng tiếp tr229;88 giữ supplement. Ba MCQ chỉ giải thích/nguồn,ba hoạt động mới/một phiếu;không sửa case. Typecheck,247kiểm thử,build,6trạng thái bài/3MCQ và14trạng thái giao diện tĩnh đạt. Chờ giáo viên/trình duyệt nghiệm thu.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 37,
+      "sourceCommit": "5e2b4ae775fd32767038b540604aacbb52b935cb",
+      "publishedDate": "2026-11-16"
     },
     {
       "id": "U36",
@@ -533,8 +536,11 @@
       "kind": "interface",
       "title": "Bố cục thư viện 3D: phân nhóm, thẻ xem trước, liên kết bài và trạng thái tải",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v37: Thư viện5 mô hình/3 nhóm/23 bài liên kết,5sơ đồ SVG tự vẽ,đường vào bài đúng mô-đun,lọc bằng URL;loading/error boundary riêng cho3trang3D. Giữ nguyên engine,camera,trục,zoom và dữ liệu phiên. Typecheck,247kiểm thử,build,6trạng thái bài/3MCQ và14trạng thái giao diện tĩnh đạt. Chờ giáo viên/trình duyệt nghiệm thu.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 37,
+      "sourceCommit": "5e2b4ae775fd32767038b540604aacbb52b935cb",
+      "publishedDate": "2026-11-16"
     },
     {
       "id": "U37",
@@ -975,9 +981,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 36,
-    "sourceCommit": "8ceb39a244d8c02812ca103eb95e59fe3496e96a",
-    "deploymentId": "appgdep_6afb1a25f97c8191bb602e89f4e4f15b",
+    "siteVersion": 37,
+    "sourceCommit": "5e2b4ae775fd32767038b540604aacbb52b935cb",
+    "deploymentId": "appgdep_6afb1ffc79c481919200bf1d34b077ac",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }

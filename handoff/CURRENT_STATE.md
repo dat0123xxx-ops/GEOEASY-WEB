@@ -1,5 +1,15 @@
 # Trạng thái GEOEASY ngày 16/11/2026
 
+## U35 + U36 — chủ đề cuối lớp9 và thư viện3D
+
+Đã phát hành chung Site v37 ngày16/11/2026,source `5e2b4ae775fd32767038b540604aacbb52b935cb`,cùng Site riêng cho chủ sở hữu. U35 hoàn thiện3mục ở hai chế độ:đô thị đủ lịch sử/địa lí,văn hoá–khí hậu châu thổ đủ phần nối229,học liệu88 giữ supplement.8nhãn hoàn chỉnh,giữ mã/thứ tự/số mục/nhánh;3MCQ giải thích/nguồn,không sửa case. Thêm3hoạt động/1phiếu,total93;90visual/30nguồn cũ giống hệt. Đọc9trang221–229 và LuậtBiển,không phân phối ảnh.
+
+U36 có5thẻ/3nhóm+Tất cả,5sơ đồ SVG tự vẽ,câu hỏi quan sát,23bài liên kết/27quan hệ,lọc URL có fallback,details bài học mở đúng mô-đun. Ba trang thư viện/mô hình/địa cầu có loading/error boundary riêng và nút về/tải lại. Engine/camera/trục/zoom/GLB/cấu hình hiệu chuẩn/phiên lưu giữ nguyên;địa cầu vẫn cảnh báo chưa hiệu chuẩn.
+
+Typecheck,247kiểm thử,build,6trạng thái bài/3MCQ và14trạng thái giao diện tĩnh đạt;native succeeded,version/source/deployment khớp. Chưa giáo viên/trình duyệt nghiệm thu;SSR không chạy375px/CSS/click/focus/lazyfailure/reload/WebGL. Baseline giữ nguyên,3phiên bản tự về in_review. Tổng196/340/56/93,106provisional/90in_review. U12/G01U17/U20/U29/routes/storage/assets/deps giữ nguyên.
+
+36/69đợt=52,2%;giai đoạn5/10 hoàn tất7/7,tiếp theoU37ởgiai đoạn6.90/196mục=45,9% qua chuỗi rà soát nội bộ,lớp6–9 phủ đủ danh mục;lớp9 24/24 cóhọcliệubổtrợ88,chưa là24bài SGK được giáo viên duyệt. Phần trăm đếm đợt/mã bài,không là thời gian/khối lượng hoặc nghiệm thu. U37ưu tiên3bài thực hành lớp10;camera/trục/zoomEarthViewer ở cuối lộ trình. Xem `LATEST_RELEASE.json`,`PROGRESS_2026-11-16.md`,`U35_U36_COMMON_TOPICS_3D_LIBRARY_2026-11-16.md`,`evidence/u35-u36`.
+
 ## U32–U34 — lớp 9 Bài 9–21
 
 Đã phát hành chung Site v36 ngày 16/11/2026, nguồn `8ceb39a244d8c02812ca103eb95e59fe3496e96a`, cùng Site riêng cho chủ sở hữu. Ba đơn vị kế hoạch gồm 13 bài ở hai chế độ: dịch vụ/thực hành, sáu vùng trong phạm vi SGK và phát triển tổng hợp/bảo vệ biển đảo. Khôi phục 22 nhánh và 10 nhãn; sửa thứ tự bốn ngành biển B21 theo ảnh, giữ ID/thứ tự/số mục chính. 21 MCQ/sáu case chỉ giải thích và nguồn; toàn bộ đề/đáp án/dữ kiện/phạm vi giữ nguyên. Thêm13 hoạt động bằng chứng và4 phiếu bốn trường;77 đặc tả cũ/29 nguồn cũ lớp9/50 case khác giống hệt. Xem71 ảnhSGK (70 trang151–220 và144 xem lại), không phân phối ảnh; thêm NOAA và đọc lại Luật Biển.
