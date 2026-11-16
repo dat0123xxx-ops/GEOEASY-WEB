@@ -1,6 +1,15 @@
 # Trạng thái GEOEASY ngày 16/11/2026
 
-Bản hiện hành là **Site v38**, source `3d8eed87a915df6c5b01e268e824b385f9aba722`: sửa thứ tự CSS bootstrap sau U36, có guard build production. Bản sửa không tăng số đợt: **36/69 = 52,2%**, U37 tiếp theo. Chưa nghiệm thu trình duyệt/giáo viên. Đã đối chiếu native saved version khi khôi phục môi trường cho U37.
+## U37 — ba bài thực hành lớp 10, Site v39
+
+Đã phát hành U37, source `5688ad3fd6eee5d7302aa85fbd22e02334c34611`, deployment `appgdep_6afb284a452c8191b304b88a1dfc3e29`; native saved version/source/deployment/archive 45 file khớp. Giữ cùng Site riêng cho chủ sở hữu và bản sửa CSS v38. Hoàn thiện Bài 8/13/27 ở hai chế độ, ba hoạt động và ba phiếu bằng UI hiện có. Đã xem sáu ảnh SGK, đọc hai nguồn VAST. Ba tập yêu cầu thực hành chuyển verified_outline; cả ba phiên bản văn bản vẫn in_review, baseline không đổi. Bài 8 đủ cả động đất và núi lửa Việt Nam; Bài 13 giữ trạm Hà Nội và việc không ghi kỳ thống kê; Bài 27 đủ bốn nhóm cây 2000/2019, bán kính theo căn bậc hai.
+
+Sửa số học có căn cứ: nhận định a của case sông A chuyển 86,7 thành 78,3 m³/s vì tổng bảng là 940; giữ dữ kiện/đáp án true. Ba MCQ/ba case còn lại chỉ lời giải/nguồn. 93 đặc tả cũ giống hệt, tổng 96; 196 mục/340 MCQ/56 case, 103 provisional/93 in_review. Typecheck,252 kiểm thử,build,6 trạng thái bài/6 thẻ câu hỏi tĩnh đạt. Chưa nghiệm thu giáo viên/browser; SSR không kiểm CSS/layout/click/focus/WebGL. U12/U17/U20/U29/U36/routes/storage/assets/deps/engine và CSS hotfix giữ nguyên.
+
+**37/69 đợt = 53,6%; giai đoạn 6/10 có 1/10 đợt.** Chuỗi rà soát nội bộ 93/196 mục = 47,4%, lớp10 3/40 = 7,5%; không là phần trăm thời gian hoặc nghiệm thu. Tiếp **U38: Bài 1–4 lớp10**; camera/trục/zoom Earth Viewer vẫn ở cuối. Xem `U37_GRADE10_PRACTICE_2026-11-16.md`, `LATEST_RELEASE.json`, `PROGRESS_2026-11-16.md` và `evidence/u37`.
+
+
+Bản trước U37 là **Site v38**, source `3d8eed87a915df6c5b01e268e824b385f9aba722`: sửa thứ tự CSS bootstrap sau U36, có guard build production. Bản sửa không tăng số đợt: **36/69 = 52,2%**, U37 được tiếp tục ở mục hiện hành phía trên. Chưa nghiệm thu trình duyệt/giáo viên. Đã đối chiếu native saved version khi khôi phục môi trường cho U37.
 
 
 ## U35 + U36 — chủ đề cuối lớp9 và thư viện3D

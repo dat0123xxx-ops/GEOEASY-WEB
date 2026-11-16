@@ -28,6 +28,6 @@ Môi trường thiếu `cua_repl.js` và công cụ browser hỗ trợ; theo Sit
 
 ## Phát hành và tiến độ
 
-Đã hoàn thiện mã và kiểm tra; đang chờ đồng bộ source và phát hành cùng Site riêng cho chủ sở hữu. Chỉ ghi phiên bản/SHA/deployment sau phản hồi Sites.
+Đã phát hành **Site v39**, source `5688ad3fd6eee5d7302aa85fbd22e02334c34611`, deployment `appgdep_6afb284a452c8191b304b88a1dfc3e29`. Sites trả succeeded; đọc lại saved version xác nhận số39/source/deployment và archive45file. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Quyền riêng cho chủ sở hữu giữ nguyên. Archive gzip 23830366 byte, SHA-256 `ef291edf230af95e35ecb6e4d81aeb2194909243a83ca679a23795e6a375ed95`; hash nội dung canonical Sites `sha256:2e5882cd5307d3ddff7918135281a5acdb42e9fbaa4e3ccc059ef5cde0f5afc4`. Source push fast-forward từ v38, checkout sạch khi đồng bộ/đóng gói; archive chỉ manifest/dist cùng nguồn. Credential qua stdin ẩn, không lưu vào mã/tài liệu. Commit sau phát hành chỉ cập nhật hồ sơ.
 
-Khi phát hành U37: 37/69 đợt = 53,6%, giai đoạn 6/10 có 1/10 đợt; 93/196 mục = 47,4% qua chuỗi rà soát nội bộ, lớp 10 có 3/40 = 7,5%. Tỉ lệ đếm đợt/mã bài, không đo thời gian/khối lượng hoặc nghiệm thu. Tiếp theo U38: lớp 10 Bài 1–4; giữ lịch và tinh chỉnh Earth Viewer cuối lộ trình.
+Đã phát hành U37: 37/69 đợt = 53,6%, giai đoạn 6/10 có 1/10 đợt; 93/196 mục = 47,4% qua chuỗi rà soát nội bộ, lớp 10 có 3/40 = 7,5%. Tỉ lệ đếm đợt/mã bài, không đo thời gian/khối lượng hoặc nghiệm thu. Tiếp theo U38: lớp 10 Bài 1–4; giữ lịch và tinh chỉnh Earth Viewer cuối lộ trình.

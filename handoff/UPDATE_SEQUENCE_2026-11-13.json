@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U37",
-  "releaseLane": "U01–U36 phát hành; hiện Site v38 sửa thứ tự CSS sau U36, source 3d8eed87a915df6c5b01e268e824b385f9aba722. 36/69=52,2%; U37 tiếp theo. Hotfix không tăng số đợt; chờ nghiệm thu học thuật/trình duyệt.",
+  "nextDevelopmentUpdate": "U38",
+  "releaseLane": "U01–U37 đã phát hành; hiện Site v39,source 5688ad3fd6eee5d7302aa85fbd22e02334c34611,giữ CSS hotfix v38.37/69=53,6%;giai đoạn6 có1/10 đợt,tiếpU38.Chờgiáoviên/trìnhduyệtnghiệmthu.",
   "updates": [
     {
       "id": "U01",
@@ -552,8 +552,11 @@
         "geo10-b13",
         "geo10-b27"
       ],
-      "note": "Đã đối chiếu6ảnh SGK, hoàn thiện3bài cả hai chế độ,3hoạt động/3phiếu. Typecheck,252kiểm thử,build và6trạng thái bài/6thẻ câu hỏi tĩnh đạt. Sửa số học case sông A:940/12≈78,3,giữđápán/dữliệu. Chờ phát hành;giáo viên/trình duyệt chưa nghiệm thu.",
-      "status": "validated_pending_publication"
+      "note": "ĐãpháthànhSitev39:3bài haichếđộ,6ảnhSGK/2VAST,3hoạtđộng/3phiếu,verifiedtasksets vàin_review. Typecheck,252kiểmthử,build,6trạngtháibài/6thẻcâuhỏitĩnhđạt. Sửa sốhọc nhậnđịnha sôngA86,7→78,3 vì940/12;giữdữliệu/đápán. 93visualcũgiốnghệt,total96. GiữCSSv38;chờgiáoviên/trìnhduyệt.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 39,
+      "sourceCommit": "5688ad3fd6eee5d7302aa85fbd22e02334c34611",
+      "publishedDate": "2026-11-16"
     },
     {
       "id": "U38",

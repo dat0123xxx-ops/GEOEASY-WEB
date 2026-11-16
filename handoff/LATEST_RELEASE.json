@@ -1,17 +1,18 @@
 {
   "date": "2026-11-16",
   "timezone": "Asia/Bangkok",
-  "update": "U36 CSS hotfix",
-  "siteVersion": 38,
+  "update": "U37",
+  "siteVersion": 39,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_35df275b3fac81919aea70dea669e3b8",
-  "deploymentId": "appgdep_6afb231082a08191a7b416f63c591f4a",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_448814ebff1c8191846b82256308fd1e",
+  "deploymentId": "appgdep_6afb284a452c8191b304b88a1dfc3e29",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "3d8eed87a915df6c5b01e268e824b385f9aba722",
-  "archiveSha256": "34a887a0db09fd34bfd5d10f383c56365d2250bbc98092cb77d6a01805ce5dc0",
-  "siteArchiveContentHash": "sha256:5789698f47bc45a499f9e3ad40d1e5b00ebf642bd54972ecc9821d9fbbbc0254",
+  "sourceCommit": "5688ad3fd6eee5d7302aa85fbd22e02334c34611",
+  "archiveSha256": "ef291edf230af95e35ecb6e4d81aeb2194909243a83ca679a23795e6a375ed95",
+  "siteArchiveContentHash": "sha256:2e5882cd5307d3ddff7918135281a5acdb42e9fbaa4e3ccc059ef5cde0f5afc4",
   "includes": [
+    "U37 Bài8/13/27 lớp10 ởhai chếđộ,đủ yêu cầu SGK cảđộngđất vànúilửaViệtNam; bảngHàNội12tháng/bảnglươngthực4nhóm2000/2019,3hoạtđộng/3phiếu; sửa trungbình sôngA940/12≈78,3 giữđápán/dữliệu. Giữ bản sửa CSSv38.",
     "v38 CSS hotfix: index.css imports before App, restoring theme/base/components/utilities order; fresh production-build regression guard. No planned-update increment.",
     "U35 Ba mục cuối lớp9 ở hai chế độ,đủ lịch sử đô thị/văn hoá châu thổ/thích ứng tiếp tr229;88 giữ supplement. Ba MCQ chỉ giải thích/nguồn,ba hoạt động mới/một phiếu;không sửa case.",
     "U36 Thư viện5 mô hình/3 nhóm/23 bài liên kết,5sơ đồ SVG tự vẽ,đường vào bài đúng mô-đun,lọc bằng URL;loading/error boundary riêng cho3trang3D. Giữ nguyên engine,camera,trục,zoom và dữ liệu phiên.",
@@ -54,67 +55,59 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 248,
+      "passed": 252,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 1,
+    "newRegressionTests": 4,
     "staticLessonStates": 6,
-    "staticQuestionStates": 3,
-    "staticQuestionTypes": {
-      "mcq": 3,
-      "caseStudies": 0
-    },
-    "staticLibraryStates": 14,
-    "staticLibraryScope": {
-      "catalogQueries": 5,
-      "statusViews": 6,
-      "boundaryChildFixtures": 3
-    },
-    "staticScope": "Actual LessonEngine/InteractionFeedback and MCQCards,actual library/catalog,explicit loading/error view props and boundary child fixtures rendered as static React/HTML. Text/source/IDs/links/tables/limits/notebook and ARIA markup checked. No browser DOM/effects/events/CSS/layout/lazy-import failure or error recovery.",
+    "staticQuestionStates": 6,
+    "existingVisualSpecs": "93 old specifications deep-identical;3 added activities/3 four-field notebooks;96 total",
+    "textbookImagesViewed": [
+      3,
+      22,
+      27,
+      44,
+      78,
+      116
+    ],
+    "textbookAlignment": "three verified task sets; editorial Bước labels explicitly distinguished from printed requirements; teacher acceptance pending",
+    "academicApproval": "pending",
+    "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
+    "CSS": "v38 startup order and fresh production-build layer regression guard preserved",
+    "caseException": "geo10-final1-case1 statement a:86,7→78,3,actual sum940/12;true key and all data preserved",
+    "nativePublication": "succeeded;native version39/source/deployment/45-file archive provenance verified",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
-    },
-    "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "existingVisualSpecs": "90 old specs identical;3 new evidence activities/1 notebook,total93",
-    "textbookOutline": "8 labels completed;main IDs/order/counts and all branch counts retained.88 retains supplement/alignment sourceIds",
-    "questionStemsOptionsAnswersAssociationsExamScopes": "unchanged",
-    "caseStudies": "all56 case objects unchanged,including final2-1/final2-2 reviewed in U34",
-    "previousSources": "30 source records identical;9SGK images221–229 read,sea-law actual text reread;no source media redistributed",
-    "approvalBaseline": "unchanged;three revised lessons now in_review",
-    "U36": "Five catalog items,23unique lesson links/27associations,3groups plusall,5self-authored decorative previews;initial-query/status/child fixture SSR only. Scoped page Suspense/error boundary forlibrary/model/globe. No renderer imported by catalog or preview",
-    "preserved": "U12/U17Atlas/U20motion/U29review and shuffle fix;3D engines/cameras/axes/zoom/GLB/modelconfiguration/routes/storage/assets/dependencies unchanged",
-    "academicApproval": "Three revised lessons,three MCQ explanations/three new activities await teacher acceptance;no advancement of supplement88",
-    "nativePublication": "v38/source/deployment/45-file archive provenance verified again during U37 checkout recovery"
+    }
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 93,
-    "provisionalLessons": 106,
-    "inReviewLessons": 90
+    "visualLessons": 96,
+    "provisionalLessons": 103,
+    "inReviewLessons": 93
   },
-  "nextDevelopmentUpdate": "U37",
-  "notes": "v38 hotfix published successfully; CSS startup order corrected and build regression guard added. U01–U36 remain 36/69=52.2%; U37 next. Content totals/approval baseline unchanged; browser and teacher acceptance pending. Latest remote source recovered and checked against native saved version; prior local docs-only commit was absent in the new workspace.",
+  "nextDevelopmentUpdate": "U38",
+  "notes": "U37 published to same owner-private Site v39, preserving CSS hotfix v38. Three grade10 practice lessons both modes, three evidence activities/three notebooks; six actual SGK images and two VAST sources read. Three textbook task sets now verified_outline but all revised text remains in_review, baseline unchanged. Three MCQ and three shared cases reviewed; one justified statement-text exception in synthetic river case a:86.7→78.3 (actual940/12), preserving data/keys. 93 prior visual specs identical,96 total. Typecheck/252tests/build,6staticlessonstates/6questioncards passed;browser and teacher acceptance pending.37/69=53.6%,stage6 1/10,review93/196=47.4%,grade10 3/40=7.5%.NextU38 grade10B1–4;EarthViewer camera/axes/zoom stays finalstage.",
   "developmentProgress": {
-    "basis": "count of published updates;not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 36,
+    "basis": "count of published updates, not weighted effort/time or teacher/browser acceptance",
+    "publishedUpdates": 37,
     "totalUpdates": 69,
-    "percent": 52.2,
-    "currentStage": 5,
+    "percent": 53.6,
+    "currentStage": 6,
     "totalStages": 10,
-    "stagePublishedUpdates": 7,
-    "stageTotalUpdates": 7,
-    "stageStatus": "completed",
-    "nextStage": 6,
-    "lastPublishedUpdate": "U36",
-    "nextUpdate": "U37",
-    "uniqueLessonIdsThroughReviewUpdates": 90,
+    "stagePublishedUpdates": 1,
+    "stageTotalUpdates": 10,
+    "stageStatus": "in_progress",
+    "lastPublishedUpdate": "U37",
+    "nextUpdate": "U38",
+    "uniqueLessonIdsThroughReviewUpdates": 93,
     "totalCatalogItems": 196,
-    "reviewedLessonPercent": 45.9,
+    "reviewedLessonPercent": 47.4,
     "teacherAcceptance": "pending",
     "browserAcceptance": "pending",
     "grade6": {
@@ -136,10 +129,14 @@
       "reviewed": 24,
       "total": 24,
       "percent": 100.0
+    },
+    "grade10": {
+      "reviewed": 3,
+      "total": 40,
+      "percent": 7.5
     }
   },
   "completedUpdates": [
-    "U35",
-    "U36"
+    "U37"
   ]
 }
