@@ -28,7 +28,7 @@ Môi trường vẫn thiếu cua_repl.js và công cụ trình duyệt được 
 
 ## Phát hành
 
-Đang chờ đồng bộ source và phát hành. Chỉ ghi thành công sau phản hồi Sites và đối chiếu saved version/source.
+Đã phát hành Site v38, source `3d8eed87a915df6c5b01e268e824b385f9aba722`, deployment `appgdep_6afb231082a08191a7b416f63c591f4a`. Khi khôi phục checkout cho U37, công cụ Sites xác nhận lại version 38/source/deployment và archive 45 file, content hash `sha256:5789698f47bc45a499f9e3ad40d1e5b00ebf642bd54972ecc9821d9fbbbc0254`. Quyền riêng cho chủ sở hữu giữ nguyên.
 
 ## Kế hoạch giữ nguyên
 

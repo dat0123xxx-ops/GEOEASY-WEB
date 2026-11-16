@@ -1,5 +1,8 @@
 # Trạng thái GEOEASY ngày 16/11/2026
 
+Bản hiện hành là **Site v38**, source `3d8eed87a915df6c5b01e268e824b385f9aba722`: sửa thứ tự CSS bootstrap sau U36, có guard build production. Bản sửa không tăng số đợt: **36/69 = 52,2%**, U37 tiếp theo. Chưa nghiệm thu trình duyệt/giáo viên. Đã đối chiếu native saved version khi khôi phục môi trường cho U37.
+
+
 ## U35 + U36 — chủ đề cuối lớp9 và thư viện3D
 
 Đã phát hành chung Site v37 ngày16/11/2026,source `5e2b4ae775fd32767038b540604aacbb52b935cb`,cùng Site riêng cho chủ sở hữu. U35 hoàn thiện3mục ở hai chế độ:đô thị đủ lịch sử/địa lí,văn hoá–khí hậu châu thổ đủ phần nối229,học liệu88 giữ supplement.8nhãn hoàn chỉnh,giữ mã/thứ tự/số mục/nhánh;3MCQ giải thích/nguồn,không sửa case. Thêm3hoạt động/1phiếu,total93;90visual/30nguồn cũ giống hệt. Đọc9trang221–229 và LuậtBiển,không phân phối ảnh.

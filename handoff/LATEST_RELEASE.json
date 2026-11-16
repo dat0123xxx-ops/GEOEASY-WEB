@@ -1,17 +1,18 @@
 {
   "date": "2026-11-16",
   "timezone": "Asia/Bangkok",
-  "update": "U35+U36",
-  "siteVersion": 37,
+  "update": "U36 CSS hotfix",
+  "siteVersion": 38,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d0e30d6d36808191b233c5a1d256b0fb",
-  "deploymentId": "appgdep_6afb1ffc79c481919200bf1d34b077ac",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_35df275b3fac81919aea70dea669e3b8",
+  "deploymentId": "appgdep_6afb231082a08191a7b416f63c591f4a",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "5e2b4ae775fd32767038b540604aacbb52b935cb",
-  "archiveSha256": "7399e0974ae2b7534d20e9144c52de72ba4ad52ba9c778cf28d74a2611ee46dd",
-  "siteArchiveContentHash": "sha256:d934514313c0afd03e6c14bc88b45a578c7843e0178bcfc5f14cab30efcda00c",
+  "sourceCommit": "3d8eed87a915df6c5b01e268e824b385f9aba722",
+  "archiveSha256": "34a887a0db09fd34bfd5d10f383c56365d2250bbc98092cb77d6a01805ce5dc0",
+  "siteArchiveContentHash": "sha256:5789698f47bc45a499f9e3ad40d1e5b00ebf642bd54972ecc9821d9fbbbc0254",
   "includes": [
+    "v38 CSS hotfix: index.css imports before App, restoring theme/base/components/utilities order; fresh production-build regression guard. No planned-update increment.",
     "U35 Ba mục cuối lớp9 ở hai chế độ,đủ lịch sử đô thị/văn hoá châu thổ/thích ứng tiếp tr229;88 giữ supplement. Ba MCQ chỉ giải thích/nguồn,ba hoạt động mới/một phiếu;không sửa case.",
     "U36 Thư viện5 mô hình/3 nhóm/23 bài liên kết,5sơ đồ SVG tự vẽ,đường vào bài đúng mô-đun,lọc bằng URL;loading/error boundary riêng cho3trang3D. Giữ nguyên engine,camera,trục,zoom và dữ liệu phiên.",
     "U32 Bài 9–12: khu công nghiệp/khu công nghệ cao, dịch vụ, xu hướng thương mại/du lịch, Trung du và miền núi phía Bắc.",
@@ -53,12 +54,12 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 247,
+      "passed": 248,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 4,
+    "newRegressionTests": 1,
     "staticLessonStates": 6,
     "staticQuestionStates": 3,
     "staticQuestionTypes": {
@@ -86,7 +87,7 @@
     "U36": "Five catalog items,23unique lesson links/27associations,3groups plusall,5self-authored decorative previews;initial-query/status/child fixture SSR only. Scoped page Suspense/error boundary forlibrary/model/globe. No renderer imported by catalog or preview",
     "preserved": "U12/U17Atlas/U20motion/U29review and shuffle fix;3D engines/cameras/axes/zoom/GLB/modelconfiguration/routes/storage/assets/dependencies unchanged",
     "academicApproval": "Three revised lessons,three MCQ explanations/three new activities await teacher acceptance;no advancement of supplement88",
-    "nativePublication": "succeeded;saved version37/source/deployment/45-file archive provenance verified"
+    "nativePublication": "v38/source/deployment/45-file archive provenance verified again during U37 checkout recovery"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -97,7 +98,7 @@
     "inReviewLessons": 90
   },
   "nextDevelopmentUpdate": "U37",
-  "notes": "U35 andU36 completed together;U37 not started. Three grade9 topics both modes,8labels completed,no main/branch count changes;urban history XVIII/XIX/XX and geographic processes both covered;culture and climate station decadal means/scenarios/multi-factor impacts,continuation229 forMekong adaptation.88 remains supplemental content,not a thirdSGK common topic;sea-law reread,30oldsource records unchanged.3MCQ explanations/sources only,allcase objects identical.3new evidence activities/1notebook;93visualtotal,90old specs identical. U36new grouped catalog5items,23unique lesson links/27associations,5decorative SVGpreviews;URL groupfilter with unknownfallback,details lesson links open correct inline module. Three3Dpages scoped Suspense/error boundary withreturn/reload action;existing rendererloading/error handling intact. No engine/camera/axes/zoom/session/model configuration changes. Typecheck/tests/build and static checks passed;no browser verification of375px/focus/filter/details/importfailure/reload/WebGL.196/340/56/93;106provisional/90in_review.36/69=52.2%,stage5/10complete7/7,nextstage6U37;review90/196=45.9%,grade6–9internal sequence complete,grade9 24/24 includes supplement88. Notteacher/browseracceptance. Sameowner-privateSite/exactsourcebuild;finalbookkeepingdocsonly.",
+  "notes": "v38 hotfix published successfully; CSS startup order corrected and build regression guard added. U01–U36 remain 36/69=52.2%; U37 next. Content totals/approval baseline unchanged; browser and teacher acceptance pending. Latest remote source recovered and checked against native saved version; prior local docs-only commit was absent in the new workspace.",
   "developmentProgress": {
     "basis": "count of published updates;not weighted effort/time or teacher/browser acceptance",
     "publishedUpdates": 36,
