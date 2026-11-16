@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "sourceCompared": "6b34d75",
+  "changedLessons": [
+    "geo9-b05",
+    "geo9-b06",
+    "geo9-b07",
+    "geo9-b08"
+  ],
+  "existingMainIdsOrderCounts": "unchanged; main2/2/3/3",
+  "newBranches": 6,
+  "headingCorrections": [
+    {
+      "lessonId": "geo9-b05",
+      "topicId": "geo9-b05-sgk-1",
+      "kind": "branch",
+      "old": "b) Nhân tố kinh tế–xã hội",
+      "new": "b) Nhân tố kinh tế – xã hội"
+    },
+    {
+      "lessonId": "geo9-b06",
+      "topicId": "geo9-b06-sgk-1",
+      "kind": "branch",
+      "old": "a) Các nhân tố chính ảnh hưởng tới phát triển và phân bố",
+      "new": "a) Các nhân tố chính ảnh hưởng tới sự phát triển và phân bố lâm nghiệp"
+    },
+    {
+      "lessonId": "geo9-b06",
+      "topicId": "geo9-b06-sgk-1",
+      "kind": "branch",
+      "old": "b) Sự phát triển và phân bố",
+      "new": "b) Sự phát triển và phân bố lâm nghiệp"
+    },
+    {
+      "lessonId": "geo9-b06",
+      "topicId": "geo9-b06-sgk-2",
+      "kind": "branch",
+      "old": "a) Các nhân tố chính ảnh hưởng tới phát triển và phân bố",
+      "new": "a) Các nhân tố chính ảnh hưởng tới sự phát triển và phân bố thuỷ sản"
+    },
+    {
+      "lessonId": "geo9-b06",
+      "topicId": "geo9-b06-sgk-2",
+      "kind": "branch",
+      "old": "b) Sự phát triển và phân bố",
+      "new": "b) Sự phát triển và phân bố thuỷ sản"
+    },
+    {
+      "lessonId": "geo9-b08",
+      "topicId": "geo9-b08-sgk-1",
+      "kind": "main",
+      "old": "1. Các nhân tố ảnh hưởng đến phát triển và phân bố công nghiệp",
+      "new": "1. Các nhân tố ảnh hưởng đến sự phát triển và phân bố công nghiệp"
+    },
+    {
+      "lessonId": "geo9-b08",
+      "topicId": "geo9-b08-sgk-1",
+      "kind": "branch",
+      "old": "b) Nhân tố kinh tế–xã hội",
+      "new": "b) Nhân tố kinh tế – xã hội"
+    },
+    {
+      "lessonId": "geo9-b08",
+      "topicId": "geo9-b08-sgk-2",
+      "kind": "branch",
+      "old": "Công nghiệp dệt, sản xuất trang phục và giày, dép",
+      "new": "Công nghiệp dệt và sản xuất trang phục; sản xuất giày, dép"
+    }
+  ],
+  "changedQuestions": [
+    "g9-mcq-008",
+    "g9-mcq-009",
+    "g9-mcq-010",
+    "g9-mcq-011",
+    "g9-mcq-012",
+    "g9-mcq-013",
+    "g9-mcq-014"
+  ],
+  "questionStemsOptionsAnswersAssociationsExamScopes": "unchanged",
+  "changedCases": [
+    "g9-case-mid1-2"
+  ],
+  "caseScope": "mid1-2 explanations/source links only;55 other cases identical,including U30 mid1-1",
+  "newSourceIds": [
+    "g9-unido-cleaner-u31"
+  ],
+  "previousSources": {
+    "count": 28,
+    "status": "identical"
+  },
+  "newVisualSpecs": [
+    "geo9-b05",
+    "geo9-b06",
+    "geo9-b07",
+    "geo9-b08"
+  ],
+  "visualScope": "four new evidence exercises;73 old specs identical,total77",
+  "approvalBaseline": "unchanged;four revised lesson versions now in_review",
+  "contentTotals": {
+    "catalogItems": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visualLessons": 77,
+    "provisionalLessons": 122,
+    "inReviewLessons": 74
+  },
+  "gradeReviewCounts": [
+    {
+      "grade": 6,
+      "total": 31,
+      "reviewed": 31
+    },
+    {
+      "grade": 7,
+      "total": 21,
+      "reviewed": 21
+    },
+    {
+      "grade": 8,
+      "total": 14,
+      "reviewed": 14
+    },
+    {
+      "grade": 9,
+      "total": 24,
+      "reviewed": 8
+    },
+    {
+      "grade": 10,
+      "total": 40,
+      "reviewed": 0
+    },
+    {
+      "grade": 11,
+      "total": 31,
+      "reviewed": 0
+    },
+    {
+      "grade": 12,
+      "total": 35,
+      "reviewed": 0
+    }
+  ],
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "preserved": "U12 activities/U17 Atlas/U20 motion/U29 review interface and shuffle fix/EarthViewer/routes/storage/assets/dependencies",
+  "browserQA": "not_run_missing_supported_browser_tools"
+}

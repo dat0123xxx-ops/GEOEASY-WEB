@@ -1,0 +1,22 @@
+{
+  "typecheck": "passed",
+  "tests": {
+    "passed": 235,
+    "failed": 0,
+    "skipped": 0
+  },
+  "build": "passed",
+  "newRegressionTests": 4,
+  "staticLessonStates": 8,
+  "staticQuestionStates": 8,
+  "staticQuestionTypes": {
+    "mcq": 7,
+    "caseStudies": 1
+  },
+  "staticScope": "Actual LessonEngine/InteractionFeedback and revealed QuestionCards rendered as static React/HTML. Both initial reading modes; authored text,subsections,sources,synthetic limits,table data,notebook labels and outline IDs. No browser DOM/effects/events/CSS/layout.",
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}
