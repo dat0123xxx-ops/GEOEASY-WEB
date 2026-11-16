@@ -70,6 +70,12 @@ Danh mục có mã ổn định. Bank của mỗi lớp gồm `sources`, `lesson
 
 Khi thêm hoặc thay bài, kiểm tra cả `curriculumData.ts`, bank, chỉ mục số lượng, phạm vi đề, các liên kết đề mục, bài trước/sau và tiến độ. Hãy tái sử dụng hàm đọc dữ liệu của dự án.
 
+## Thứ tự CSS khi khởi động
+
+`src/main.tsx` phải import `src/index.css` trước `App` và mọi module có stylesheet. Tailwind cần đăng ký `theme → base → components → utilities` trước khi CSS tính năng mở layer `components`; nếu thứ tự đảo, reset `base` có thể xoá cỡ heading và padding của toàn giao diện. Giữ CSS của loading/error boundary; sửa thứ tự bootstrap thay vì dùng `!important` để bù từng chỗ.
+
+`npm test` có guard build production trong bộ nhớ, đọc stylesheet từ entry HTML và kiểm thứ tự đăng ký layer lần đầu. Khi đổi cách nhập CSS, kiểm build mới; SSR markup hoặc việc class tồn tại trong CSS không chứng minh cascade đúng. Xem `HOTFIX_CSS_LAYER_ORDER_2026-11-16.md` và `evidence/css-layer-fix`.
+
 ## Bộ nhớ trình duyệt
 
 - Tiến độ dùng localStorage, khóa chính `geoeasy_learning_progress_v1`.

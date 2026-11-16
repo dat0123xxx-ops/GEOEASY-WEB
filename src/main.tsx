@@ -1,6 +1,7 @@
+// Register the global cascade layers before App imports any feature styles.
+import './index.css';
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
-import './index.css';
 import { initializeMotionPreference } from './utils/motionPreference';
 
 initializeMotionPreference();

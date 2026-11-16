@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "date": "2026-11-16",
+  "timezone": "Asia/Bangkok",
+  "baseCommit": "6b3dca25d6db02da3e13fa5558923df1efc1cefe",
+  "trigger": "User screenshot:small headings,no nav/button/card padding on homepage after v37",
+  "diagnosis": "App static dependency imported components layer before Tailwind base;normal reset rules overrode component styles regardless of selector specificity",
+  "previousReleases": [
+    {
+      "siteVersion": 36,
+      "cssPaths": [
+        "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+        "/assets/index-rDgqsiWv.css"
+      ],
+      "layerOrder": [
+        "properties",
+        "theme",
+        "base",
+        "components",
+        "utilities"
+      ],
+      "cssSha256": "848a22181f1f8232df282773b554abdd6e11f0c302b1b15a276a33d545878f9e",
+      "baseOutranksComponents": false
+    },
+    {
+      "siteVersion": 37,
+      "cssPaths": [
+        "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+        "/assets/index-iULePMRb.css"
+      ],
+      "layerOrder": [
+        "components",
+        "properties",
+        "theme",
+        "base",
+        "utilities"
+      ],
+      "cssSha256": "92949678fdf617fda41002ea4c1c6375702e85b747636a1ff59ea93a284a6b5b",
+      "baseOutranksComponents": true
+    }
+  ],
+  "fixedEntryStylesheets": [
+    "/assets/index-BJhHRIPl.css"
+  ],
+  "fixedLayerOrder": [
+    "properties",
+    "theme",
+    "base",
+    "components",
+    "utilities"
+  ],
+  "fixedCssSha256": "1a80d9038ec974d1518501961aeb64c66cd9d4d2df53101954e15430e933a1cb",
+  "targetRules": [
+    {
+      "selector": ".ge-home .ge-home-hero-title",
+      "declarations": [
+        {
+          "font-size": "clamp(38px,4.5vw,60px)"
+        },
+        {
+          "font-size": "clamp(36px,6vw,54px)"
+        },
+        {
+          "margin-top": "14px",
+          "font-size": "clamp(32px,8.7vw,42px)"
+        }
+      ]
+    },
+    {
+      "selector": ".ge-home .ge-home-hero",
+      "declarations": [
+        {
+          "padding-block": "44px 40px"
+        },
+        {
+          "padding-block": "24px 28px"
+        }
+      ]
+    },
+    {
+      "selector": ".ge-nav-link",
+      "declarations": [
+        {
+          "padding": "11px 13px"
+        }
+      ]
+    },
+    {
+      "selector": ".ge-button",
+      "declarations": [
+        {
+          "gap": "var(--ge-space-2)",
+          "font-size": "var(--ge-text-small)",
+          "padding": "11px 20px",
+          "font-weight": "600"
+        }
+      ]
+    },
+    {
+      "selector": ".ge-button-large",
+      "declarations": [
+        {
+          "font-size": "var(--ge-text-body)",
+          "padding": "14px 24px"
+        },
+        {
+          "padding": "13px 17px",
+          "font-size": "12px"
+        }
+      ]
+    },
+    {
+      "selector": ".ge-home-study-entry",
+      "declarations": [
+        {
+          "padding": "clamp(20px,3vw,30px)"
+        },
+        {
+          "padding": "20px 16px"
+        }
+      ]
+    },
+    {
+      "selector": ".ge-level-overview-link",
+      "declarations": [
+        {
+          "gap": "14px",
+          "padding": "20px"
+        },
+        {
+          "gap": "12px",
+          "padding": "16px"
+        }
+      ]
+    }
+  ],
+  "regression": {
+    "before": "actual in-memory production build failed on v37 order",
+    "after": "actual in-memory production build passes within npm test",
+    "guard": "read index.html assets from new production build output;first layer registration handles statements and blocks",
+    "tests": 248
+  },
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "scope": {
+    "applicationChange": "global index.css imported first in main.tsx",
+    "newTest": "src/utils/styleLayers.test.ts",
+    "stylesContent": "all CSS source files unchanged;target declarations unchanged in compiled CSS",
+    "preserved": "all curriculum/content/questions/approval baseline/routes/storage/components/U35/U36/3D/assets/dependencies unchanged"
+  },
+  "browserQA": "not_run_missing_supported_browser_tools;static cascade audit is not screenshot/layout or Cốc Cốc runtime verification"
+}

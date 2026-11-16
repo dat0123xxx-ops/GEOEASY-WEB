@@ -1,0 +1,28 @@
+{
+  "typecheck": "passed",
+  "tests": {
+    "passed": 248,
+    "failed": 0,
+    "skipped": 0
+  },
+  "build": "passed",
+  "newRegressionTests": 1,
+  "productionCssLayerOrder": [
+    "properties",
+    "theme",
+    "base",
+    "components",
+    "utilities"
+  ],
+  "productionCssPaths": [
+    "/assets/index-BJhHRIPl.css"
+  ],
+  "productionCssSha256": "1a80d9038ec974d1518501961aeb64c66cd9d4d2df53101954e15430e933a1cb",
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "beforeAfter": "Guard fails against fresh v37 production output,passes after global CSS bootstrap reorder;all7 audited component declaration sets unchanged",
+  "scope": "CSS cascade layer order from actual production build,not DOM/computed layout",
+  "browserQA": "not_run_missing_supported_browser_tools;user screenshot is trigger evidence,not a screenshot of the fix"
+}

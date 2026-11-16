@@ -1,0 +1,35 @@
+✖ production entry registers reset, component and utility CSS layers in the intended order (1799.672052ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3018.728295
+
+✖ failing tests:
+
+test at src/utils/styleLayers.test.ts:1:242
+✖ production entry registers reset, component and utility CSS layers in the intended order (1799.672052ms)
+  AssertionError [ERR_ASSERTION]: Entry CSS must register base before components so reset rules cannot erase spacing and heading sizes. Actual layers: components → properties → theme → base → utilities
+  + actual - expected
+
+    [
+  +   'components',
+      'theme',
+      'base',
+  -   'components',
+      'utilities'
+    ]
+
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/styleLayers.test.ts:36:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'components', 'theme', 'base', 'utilities' ],
+    expected: [ 'theme', 'base', 'components', 'utilities' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
