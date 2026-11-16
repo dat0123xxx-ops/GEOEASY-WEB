@@ -1,0 +1,26 @@
+{
+  "base": "3d8eed87a915df6c5b01e268e824b385f9aba722",
+  "unchangedGrade10Lessons": 37,
+  "unchangedExistingSources": 37,
+  "addedSources": 3,
+  "mcqOnlyExplanationAndSources": [
+    "geo10-b08-q1",
+    "geo10-b13-q1",
+    "geo10-b27-q1"
+  ],
+  "casesChanged": [
+    "geo10-mid1-case2",
+    "geo10-final1-case1",
+    "geo10-mid2-case2"
+  ],
+  "caseException": {
+    "id": "geo10-final1-case1",
+    "statement": "a",
+    "oldValue": "86,7 m³/s",
+    "newValue": "78,3 m³/s",
+    "reason": "Existing table sums to 940, not1040; arithmetic mean940/12. Keep true answer and dataset."
+  },
+  "allQuestionKeysAndDataAndAssociationsAndScopesUnchanged": true,
+  "allOtherStemsAndStatementsUnchanged": true,
+  "approvalBaselineAndUIAndDependenciesAndAssetsUnchanged": true
+}
