@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày15/11/2026: U24 và U25 đã phát hành chung thành Site v33, hoàn tất nhóm cuối lớp6 Bài22/25/27/29 và mở đầu lớp8 Bài1–4,giữ U01–U23.25/69 đợt=36,2%,giai đoạn4/10(5/9),tiếp theo U26 Bài5–8 lớp8. Lớp6 31/31,lớp7 21/21,lớp8 4/14,tổng56/196 mục=28,6% qua chuỗi rà soát nội bộ;chưa là giáo viên/trình duyệt nghiệm thu. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-15.md`, `U24_U25_GRADE6_FINISH_GRADE8_OPENING_2026-11-15.md` và lịch `UPDATE_SEQUENCE_2026-11-13.json`. Tỉ lệ theo đợt/mã bài,không là thời gian hoặc khối lượng.
+Mốc mới nhất ngày16/11/2026: U26–U30 đã phát hành chung thành Site v34;10mục còn lại lớp8, bố cục ôn tập và Bài1–4 lớp9,giữ U01–U25.30/69đợt=43,5%;giai đoạn4 hoàn tất9/9,bắt đầu giai đoạn5/10(1/7),tiếp theo U31 Bài5–8 lớp9. Lớp6 31/31,lớp7 21/21,lớp8 14/14,lớp9 4/24,tổng70/196mục=35,7% qua chuỗi rà soát nội bộ;chưa là giáo viên/trình duyệt nghiệm thu. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-16.md`, `U26_U30_GRADE8_REVIEW_GRADE9_2026-11-16.md` và lịch `UPDATE_SEQUENCE_2026-11-13.json`. Tỉ lệ theo đợt/mã bài,không là thời gian hoặc khối lượng.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

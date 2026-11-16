@@ -46,8 +46,10 @@ Môi trường thiếu cua_repl.js và công cụ browser được hỗ trợ. K
 
 ## Phát hành
 
-Đang chờ đồng bộ source và phát hành trên cùng Site riêng cho chủ sở hữu. Chỉ ghi thành công sau phản hồi Sites và đối chiếu saved version/source.
+Đã phát hành chung **U26–U30 — Site v34**, nguồn `3c992d16e9ec48667f6f304ad77dfcab60808a8f`. Sites trả `succeeded`, deployment `appgdep_6afa8a9139888191bc06a41937984311`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_e028564374688191902d13c8fe0d322d`. Đọc lại saved version xác nhận số phiên bản, sourceSHA, deployment và archive46file. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu; trước đợt xác nhận owner/custom,một người,không nhóm/editor/khách ngoài; thao tác private kiểm tra lại điều kiện này.
+
+Remote main trước push khớp U24+U25 v33 và là tổ tiên bản mới; sau push xác nhận đúng HEAD. Checkout sạch trước push/đóng gói. Archive nén 23766201 byte,46file,chỉ manifest/dist từ cùng source; raw SHA-256 `4526faccc4a1430397696af40a7f534985e8e07d85f7f617651caa5a7ff5b908`, hash nội dung Sites `sha256:bc0848302c077430f2dcf3bda360d5b76db657d120391b5a76ee52fbbd6e599d`. Helper Sites không có, Git dùng credential mới qua stdin ẩn/bộ nhớ,không lưu token trong mã/hồ sơ/argv. Commit hồ sơ sau phát hành chỉ sửa tài liệu,không thay source ứng dụng.
 
 ## Tiến độ và bước tiếp
 
-Sau khi phát hành U26–U30, dự kiến30/69đợt=43,5%; hoàn thành giai đoạn4 (U21–U29:9/9), bắt đầu giai đoạn5/10 (U30–U36:1/7). Nội dung qua chuỗi rà soát70/196=35,7%; lớp6 31/31,lớp7 21/21,lớp8 14/14,lớp9 4/24=16,7%. Các chỉ số đếm số đợt và mã bài duy nhất, không là phần trăm thời gian/khối lượng hoặc giáo viên/trình duyệt nghiệm thu. Tiếp theo U31: lớp9 Bài5–8, rồi theo lịch69đợt; không tự mở rộng sang U31 trong đợt này.
+Đã phát hành U26–U30:30/69đợt=43,5%; hoàn thành giai đoạn4 (U21–U29:9/9), bắt đầu giai đoạn5/10 (U30–U36:1/7). Nội dung qua chuỗi rà soát70/196=35,7%; lớp6 31/31,lớp7 21/21,lớp8 14/14,lớp9 4/24=16,7%. Các chỉ số đếm số đợt và mã bài duy nhất, không là phần trăm thời gian/khối lượng hoặc giáo viên/trình duyệt nghiệm thu. Tiếp theo U31: lớp9 Bài5–8, rồi theo lịch69đợt; không tự mở rộng sang U31 trong đợt này.

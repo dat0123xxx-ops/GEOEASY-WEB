@@ -1,4 +1,14 @@
-# Trạng thái GEOEASY ngày 15/11/2026
+# Trạng thái GEOEASY ngày 16/11/2026
+
+## U26–U30 — lớp 8, khu ôn tập và mở đầu lớp 9
+
+Đã phát hành chung năm đợt thành Site v34 ngày16/11/2026,source `3c992d16e9ec48667f6f304ad77dfcab60808a8f`,quyền riêng cho chủ sở hữu;U01–U25 giữ nguyên trong lịch sử. U26 Bài5–8 lớp8,U27 Bài9–12,U28 hai chủ đề chung:10mục ở hai chế độ,17nhánh SGK khôi phục,common65 phủ đủ lịch sử và verified_outline riêng với giáo viên duyệt. U30 Bài1–4 lớp9 ở hai chế độ,sửa đầy đủ1 tên mục chính/7 tên nhánh.24lời giải MCQ/7case chỉ giải thích/nguồn,đề/đáp án/dữ kiện/phạm vi giữ nguyên. Thêm12hoạt động bằng chứng,nâng cấp khí hậu/density bằng bảng độc lập,2phiếu4trường;73minh hoạ,59đặc tả cũ khác giống hệt. Đã đọc65ảnh SGK,thêm4nguồn,44nguồn cũ trong hai bank không đổi.
+
+U29 có thanh điều hướng thiết lập/làm bài/kết quả/lịch sử, lịch sử riêng lọc khối/cách ôn,12tóm tắt/empty/legacyfallback, trạng thái chưa/thiếu ý/đủ và đúng/cần xem lại sau nộp;false tính đã trả lời,không lộ đáp án trước nộp đề. Điều hướng câu đặt focus tiêu đề và giảm chuyển động. Sửa nhãn chữ đáp án đầu lời giải khi đảo,giữ thứ tự/chữ đã lưu/schema/bankVersion/chấm/reset/timer. Các field điều khiển U12,G01 U17,U20 motion,route/storage/assets/deps/EarthViewer giữ nguyên.
+
+Typecheck,231kiểm thử,build,28trạng thái bài/32thẻ ôn tập/15trạng thái ReviewPage tĩnh đạt;native succeeded,version/source/deployment khớp. Chưa browser375px/máy tính/CSS/click/focus/timer/lưu/tile/3D/animation do thiếu công cụ;chưa giáo viên duyệt. Baseline giữ nguyên,14phiên bản tự về in_review. Tổng196/340/56/73,126provisional/70in_review.30/69đợt=43,5%,giai đoạn5/10(1/7),giai đoạn4 hoàn tất9/9;70/196mục=35,7%,lớp6 31/31,lớp7 21/21,lớp8 14/14,lớp9 4/24=16,7%. Đây là rà soát nội bộ,không là giáo viên/trình duyệt nghiệm thu hoặc phần trăm thời gian.
+
+Tiếp theo U31 Bài5–8 lớp9;giữ lịch69đợt và camera/trục/zoom EarthViewer cuối lộ trình. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-16.md`, `U26_U30_GRADE8_REVIEW_GRADE9_2026-11-16.md` và `evidence/u26-u30`.
 
 ## U24 + U25 — hoàn tất rà soát lớp 6, mở đầu lớp 8
 
