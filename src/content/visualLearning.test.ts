@@ -7,7 +7,7 @@ import {COORDINATE_PRACTICE} from './coordinatePractice';
 import {LATITUDE_TICKS,LONGITUDE_TICKS,coordinateLabel,sameGridCoordinate} from '../utils/visualLearning';
 
 test('visual lessons attach to student textbook sections and cover all 31 grade 6 lessons',()=>{
-  assert.equal(VISUAL_LESSONS.length,90);assert.equal(new Set(VISUAL_LESSONS.map(s=>s.lessonId)).size,90);
+  assert.equal(VISUAL_LESSONS.length,93);assert.equal(new Set(VISUAL_LESSONS.map(s=>s.lessonId)).size,93);
   assert.deepEqual(VISUAL_LESSONS.filter(spec => spec.grade === 6).map(spec => spec.lessonId).sort(),
     getLessonsByGrade(6).map(lesson => lesson.id).sort());
   assert.deepEqual([...new Set(VISUAL_LESSONS.map(s=>s.grade))],[6,7,8,9,10,11,12]);
@@ -15,14 +15,14 @@ test('visual lessons attach to student textbook sections and cover all 31 grade 
   for(const spec of VISUAL_LESSONS){
     const lesson=getLessonDetailContent(spec.lessonId)!;assert.ok(lesson);assert.equal(lesson.grade,spec.grade);
     assert.equal(getVisualLesson(spec.lessonId),spec);assert.equal(lesson.visualLearning,spec);
-    assert.equal(lesson.textbookAlignment?.status,'verified_outline');
+    assert.equal(lesson.textbookAlignment?.status,spec.lessonId === 'geo9-chude-88' ? 'supplement' : 'verified_outline');
     assert.equal(spec.reviewStatus,'in_review');
     assert.ok(spec.sectionIds.length);for(const id of spec.sectionIds){const section=lesson.sections.find(s=>s.id===id);assert.ok(section,id);assert.ok(!section.isApplication);assert.ok(section.sourceReferences?.some(source=>source.url));}
     assert.ok(lesson.activities.length>0,'The visual must lead to real existing lesson questions');
     if(spec.grade === 6 || ['climate','density','map_methods','production_chain','sector_shares'].includes(spec.kind))assert.ok(spec.syntheticLabel);
   }
   assert.equal(getVisualLesson('unknown'),undefined);assert.equal(getGradeVisualLesson(5),undefined);
-  assert.equal(getAllLessons().filter(item=>getLessonDetailContent(item.id)?.visualLearning).length,90);
+  assert.equal(getAllLessons().filter(item=>getLessonDetailContent(item.id)?.visualLearning).length,93);
 });
 
 test('grade 6 practice has distinct choices, valid evidence and notebook tasks for opening and two local studies', () => {

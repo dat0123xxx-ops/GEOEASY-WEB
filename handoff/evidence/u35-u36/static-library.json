@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "libraryStates": 5,
+  "statusViews": 6,
+  "boundaryChildFixtures": 3,
+  "totalStaticStates": 14,
+  "models": 5,
+  "uniqueLinkedLessons": 23,
+  "lessonAssociations": 27,
+  "validated": "Actual catalog/lesson hrefs,filter initial query states,card diagrams/notices,details/summary semantics,unique IDs,loading/error view controls and return routes;CSS compiled. No canvas or renderer instantiated.",
+  "states": [
+    {
+      "kind": "library",
+      "query": ""
+    },
+    {
+      "kind": "library",
+      "query": "?nhom=foundations"
+    },
+    {
+      "kind": "library",
+      "query": "?nhom=processes"
+    },
+    {
+      "kind": "library",
+      "query": "?nhom=coordinates"
+    },
+    {
+      "kind": "library",
+      "query": "?nhom=unknown"
+    },
+    {
+      "kind": "status",
+      "page": "library",
+      "failed": false
+    },
+    {
+      "kind": "status",
+      "page": "library",
+      "failed": true
+    },
+    {
+      "kind": "status",
+      "page": "model",
+      "failed": false
+    },
+    {
+      "kind": "status",
+      "page": "model",
+      "failed": true
+    },
+    {
+      "kind": "status",
+      "page": "globe",
+      "failed": false
+    },
+    {
+      "kind": "status",
+      "page": "globe",
+      "failed": true
+    },
+    {
+      "kind": "boundary-child",
+      "page": "library"
+    },
+    {
+      "kind": "boundary-child",
+      "page": "model"
+    },
+    {
+      "kind": "boundary-child",
+      "page": "globe"
+    }
+  ],
+  "browserQA": "Not run;SSR does not exercise filter clicks,details toggles,reloads,lazy import rejection,error-boundary recovery,WebGL,layout375px/CSS/focus or motion"
+}

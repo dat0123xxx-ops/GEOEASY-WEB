@@ -1,0 +1,28 @@
+{
+  "typecheck": "passed",
+  "tests": {
+    "passed": 247,
+    "failed": 0,
+    "skipped": 0
+  },
+  "build": "passed",
+  "newRegressionTests": 4,
+  "staticLessonStates": 6,
+  "staticQuestionStates": 3,
+  "staticQuestionTypes": {
+    "mcq": 3,
+    "caseStudies": 0
+  },
+  "staticLibraryStates": 14,
+  "staticLibraryScope": {
+    "catalogQueries": 5,
+    "statusViews": 6,
+    "boundaryChildFixtures": 3
+  },
+  "staticScope": "Actual LessonEngine/InteractionFeedback and MCQCards,actual library/catalog,explicit loading/error view props and boundary child fixtures rendered as static React/HTML. Text/source/IDs/links/tables/limits/notebook and ARIA markup checked. No browser DOM/effects/events/CSS/layout/lazy-import failure or error recovery.",
+  "localBuildEntryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools"
+}

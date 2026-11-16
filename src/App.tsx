@@ -9,6 +9,7 @@ import { ThemeProvider } from './components/layout/ThemeProvider';
 import { Layout } from './components/layout/Layout';
 import { ScrollToTop } from './components/layout/ScrollToTop';
 import { InteractionFeedback } from './components/ui/InteractionFeedback';
+import { ThreeDRouteBoundary } from './features/simulations/ThreeDRouteBoundary';
 
 import { HomePage } from './features/home/HomePage';
 const LevelPage = lazy(() => import('./features/curriculum/LevelPage').then(module => ({ default: module.LevelPage })));
@@ -53,12 +54,12 @@ export default function App() {
             <Route path="bai-hoc/:lessonId" element={<LessonDetailPage />} />
 
             {/* Khám phá Trái Đất 3D chính thức (Giai đoạn 2) */}
-            <Route path="trai-dat-3d" element={<EarthExplorePage />} />
+            <Route path="trai-dat-3d" element={<ThreeDRouteBoundary kind="globe"><EarthExplorePage /></ThreeDRouteBoundary>} />
             <Route path="kham-pha-3d" element={<Navigate to="/trai-dat-3d" replace />} />
 
             {/* Thư viện 3D tổng hợp */}
-            <Route path="thu-vien-3d" element={<ThreeDLibraryPage />} />
-            <Route path="mo-hinh-3d/trai-dat" element={<EarthSystemsPage />} />
+            <Route path="thu-vien-3d" element={<ThreeDRouteBoundary kind="library"><ThreeDLibraryPage /></ThreeDRouteBoundary>} />
+            <Route path="mo-hinh-3d/trai-dat" element={<ThreeDRouteBoundary kind="model"><EarthSystemsPage /></ThreeDRouteBoundary>} />
 
             {/* Atlat Địa lí số: Module G01 Bản đồ Tự nhiên Thế giới */}
             <Route path="atlat" element={<G01MapPage />} />

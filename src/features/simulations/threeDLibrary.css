@@ -1,0 +1,81 @@
+@layer components {
+  .ge-3d-library { color:var(--color-text); }
+  .ge-3d-library-intro { display:flex; align-items:flex-end; justify-content:space-between; gap:32px; padding:34px 0 40px; }
+  .ge-3d-library-intro>div:first-child { max-width:710px; }
+  .ge-3d-library-intro h1 { margin:17px 0; font-size:clamp(2rem,4.3vw,3.8rem); line-height:1.15; font-weight:750; letter-spacing:-.045em; color:var(--color-heading); }
+  .ge-3d-library-intro p { max-width:650px; font-size:15px; line-height:1.85; color:var(--color-muted); }
+  .ge-3d-library .ge-eyebrow { display:flex; align-items:center; gap:8px; font-size:10px; letter-spacing:.12em; font-weight:650; color:var(--color-action); }
+  .ge-3d-library-stats { display:flex; gap:22px; flex-shrink:0; padding:20px 0; }
+  .ge-3d-library-stats>div { display:grid; gap:5px; padding-left:20px; border-left:1px solid var(--color-border); }
+  .ge-3d-library-stats strong { font-size:32px; line-height:1; font-weight:650; color:var(--color-heading); }
+  .ge-3d-library-stats span { font-size:11px; color:var(--color-muted); }
+  .ge-3d-chooser { border-top:1px solid var(--color-border); padding-top:28px; }
+  .ge-3d-section-heading { display:flex; justify-content:space-between; align-items:center; gap:18px; }
+  .ge-3d-section-heading>svg { color:var(--color-action); flex-shrink:0; }
+  .ge-3d-section-heading h2 { margin-top:8px; font-size:clamp(1.25rem,2.2vw,1.75rem); font-weight:650; letter-spacing:-.025em; color:var(--color-heading); }
+  .ge-3d-groups { display:flex; flex-wrap:wrap; gap:8px; margin-top:23px; }
+  .ge-3d-groups button { display:flex; align-items:center; justify-content:center; gap:9px; min-height:44px; padding:10px 15px; border:1px solid var(--color-border); border-radius:12px; background:var(--color-surface); font-size:12px; line-height:1.6; font-weight:600; color:var(--color-muted); cursor:pointer; transition:background .15s,border-color .15s,color .15s; }
+  .ge-3d-groups button:hover { border-color:var(--color-action); color:var(--color-action); }
+  .ge-3d-groups button[aria-pressed=true] { background:var(--color-action); color:var(--color-on-action); border-color:var(--color-action); }
+  .ge-3d-groups button>span { display:grid; place-items:center; min-width:22px; min-height:22px; padding:0 4px; border-radius:7px; background:var(--color-action-subtle); color:var(--color-action); font-size:10px; }
+  .ge-3d-groups button[aria-pressed=true]>span { background:color-mix(in srgb,currentColor 15%,transparent); color:inherit; }
+  .ge-3d-filter-status { min-height:24px; margin:13px 0 20px; color:var(--color-muted); font-size:12px; line-height:1.8; }
+  .ge-3d-model-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; align-items:start; }
+  .ge-3d-card { overflow:hidden; min-width:0; border:1px solid var(--color-border); border-radius:23px; background:var(--color-surface); box-shadow:0 8px 24px #18334806; }
+  .ge-3d-card-art { display:flex; align-items:center; justify-content:center; position:relative; height:215px; overflow:hidden; color:#d8ede5; background:radial-gradient(ellipse at 45% 30%,#345c66,#102d3e 80%); }
+  .ge-3d-card-art:after { content:''; position:absolute; inset:0; border-bottom:1px solid #ffffff0b; pointer-events:none; }
+  .ge-3d-preview { height:100%; width:min(100%,355px); }
+  .ge-3d-card-art>span { position:absolute; left:17px; bottom:12px; font-size:9px; letter-spacing:.04em; color:#c8dbde; }
+  .ge-3d-card-body { padding:23px; }
+  .ge-3d-card h3 { margin-top:8px; font-size:24px; line-height:1.35; font-weight:650; color:var(--color-heading); letter-spacing:-.025em; }
+  .ge-3d-question { margin:12px 0 7px; font-size:14px; line-height:1.75; color:var(--color-text); }
+  .ge-3d-description { font-size:12px; line-height:1.8; color:var(--color-muted); }
+  .ge-3d-card .ge-button { margin-top:20px; min-height:44px; justify-content:center; }
+  .ge-3d-lessons { margin-top:18px; border-top:1px solid var(--color-border); }
+  .ge-3d-lessons summary { min-height:48px; display:flex; align-items:center; gap:8px; font-size:12px; font-weight:600; color:var(--color-heading); cursor:pointer; list-style:none; }
+  .ge-3d-lessons summary::-webkit-details-marker { display:none; }
+  .ge-3d-lessons summary:after { content:'+'; margin-left:auto; font-size:19px; font-weight:400; color:var(--color-action); }
+  .ge-3d-lessons[open] summary:after { content:'−'; }
+  .ge-3d-lessons summary>span { font-size:10px; border-radius:5px; background:var(--color-action-subtle); color:var(--color-action); padding:1px 6px; }
+  .ge-3d-lessons ul { display:grid; gap:7px; margin-bottom:12px; }
+  .ge-3d-lessons li { min-width:0; }
+  .ge-3d-lessons a { display:grid; grid-template-columns:1fr auto; gap:3px 8px; padding:12px; min-height:44px; border:1px solid var(--color-border); border-radius:11px; background:var(--color-bg); text-decoration:none; overflow-wrap:anywhere; }
+  .ge-3d-lessons a:hover { border-color:var(--color-action); }
+  .ge-3d-lessons small { font-size:10px; color:var(--color-action); grid-column:1; }
+  .ge-3d-lessons strong { font-size:12px; line-height:1.6; font-weight:600; color:var(--color-heading); grid-column:1; }
+  .ge-3d-lessons a>span { font-size:11px; line-height:1.65; color:var(--color-muted); grid-column:1; }
+  .ge-3d-lessons a>svg { grid-column:2; grid-row:1 / span 3; align-self:center; color:var(--color-action); }
+  .ge-3d-card-notice { border-top:1px solid var(--color-border); padding-top:12px; font-size:11px; line-height:1.8; color:var(--color-muted); }
+  .ge-3d-learning-guide { display:grid; grid-template-columns:1fr 1.2fr; gap:24px 34px; padding:28px; margin-top:34px; border:1px solid var(--color-border); border-radius:22px; background:var(--color-action-subtle); }
+  .ge-3d-learning-guide h2 { margin-top:10px; max-width:350px; font-size:24px; line-height:1.45; font-weight:650; color:var(--color-heading); letter-spacing:-.025em; }
+  .ge-3d-learning-guide ol { display:grid; gap:12px; }
+  .ge-3d-learning-guide li { display:flex; align-items:baseline; gap:13px; font-size:12px; line-height:1.8; color:var(--color-text); }
+  .ge-3d-learning-guide li>span { font-size:11px; font-weight:650; color:var(--color-action); }
+  .ge-3d-learning-guide>p { grid-column:1/-1; padding-top:15px; border-top:1px solid var(--color-border); font-size:11px; line-height:1.8; color:var(--color-muted); }
+  .ge-3d-page-status { max-width:760px; margin:40px auto; padding:32px; border:1px solid var(--color-border); border-radius:22px; background:var(--color-surface); color:var(--color-text); }
+  .ge-3d-page-status>svg { color:var(--color-action); }
+  .ge-3d-page-status h1 { margin-top:15px; font-size:25px; font-weight:650; line-height:1.5; color:var(--color-heading); }
+  .ge-3d-page-status p { margin-top:12px; font-size:14px; line-height:1.8; color:var(--color-muted); }
+  .ge-3d-page-status>div { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .ge-3d-page-status .ge-button { min-height:44px; }
+  @media (max-width:900px) {
+    .ge-3d-library-intro { flex-direction:column; align-items:flex-start; gap:8px; }
+    .ge-3d-library-stats { padding:12px 0 0; }
+  }
+  @media (max-width:620px) {
+    .ge-3d-library-intro { padding:28px 0; }
+    .ge-3d-library-intro p { font-size:13px; }
+    .ge-3d-model-grid { grid-template-columns:minmax(0,1fr); gap:17px; }
+    .ge-3d-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .ge-3d-groups button { min-width:0; padding:10px; font-size:11px; justify-content:space-between; text-align:left; }
+    .ge-3d-card-art { height:185px; }
+    .ge-3d-card-body { padding:19px; }
+    .ge-3d-card h3 { font-size:22px; }
+    .ge-3d-card .ge-button { display:flex; width:100%; }
+    .ge-3d-learning-guide { grid-template-columns:1fr; padding:21px; gap:19px; }
+    .ge-3d-learning-guide h2 { font-size:22px; }
+    .ge-3d-page-status { margin:24px 16px; padding:23px; }
+  }
+  @media (prefers-reduced-motion:reduce) { .ge-3d-groups button { transition:none; } }
+  :root[data-ge-motion='reduced'] .ge-3d-groups button { transition:none; }
+}
