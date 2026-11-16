@@ -1,5 +1,14 @@
 # Trạng thái GEOEASY ngày 16/11/2026
 
+## U38–U42 — 21 bài lớp 10, Site v40
+
+Đã phát hành chung năm đợt theo yêu cầu: Bài1–7,9–12,14–23 lớp10 ở hai chế độ. Source `fc9d942f51be68d3afc3a9e60c82d94f00e53e9d`,deployment `appgdep_6afb30b2a4088191853117f2daf22fba`; native version40/source/deployment/archive45file khớp. Cùng Site riêng cho chủ sở hữu; giữ bản sửa CSSv38 và U37.
+
+Đã xem64ảnh SGK,giữ40nguồn cũ/thêm16nguồn. Hoàn chỉnh30nhãn(10chính/20nhánh),giữ54topic/56nhánh/ID/thứtự. Thêm20đặc tả vàexerciseđộclậpB2,giữmap_methodsscene;95đặc tả cũ khác giốnghệt.21hoạtđộng/5phiếu4trường;39MCQ/6case chỉ lờigiải/nguồn,giữ mọi đề/nhậnđịnh/đápán/dữliệu/phạmvi và sửa số học U37. Baseline không đổi,21bài tự vềin_review. Typecheck,259kiểmthử,build,42trạngtháibài/45thẻcâuhỏitĩnhđạt;chưa giáo viên/browser nghiệmthu. GiữU12/U17/U20/U29/U36/routes/storage/assets/deps/engine/camera/trục/zoom. Tổng196/340/56/116;82provisional/114in_review.
+
+**42/69 đợt =60,9%;giai đoạn6/10 có6/10đợt.** Chuỗi rà soát nội bộ114/196=58,2%;lớp10 24/40=60%. Các tỉ lệ đếm đợt/mã bài,không là thời gian/khối lượng/giáo viên–trìnhduyệt nghiệmthu. Tiếp **U43 — lớp10 Bài24–26**;EarthViewer hiệu chuẩn vẫn cuối lộ trình. Xem `U38_U42_GRADE10_2026-11-16.md`,`LATEST_RELEASE.json`,`PROGRESS_2026-11-16.md` và `evidence/u38-u42`.
+
+
 ## U37 — ba bài thực hành lớp 10, Site v39
 
 Đã phát hành U37, source `5688ad3fd6eee5d7302aa85fbd22e02334c34611`, deployment `appgdep_6afb284a452c8191b304b88a1dfc3e29`; native saved version/source/deployment/archive 45 file khớp. Giữ cùng Site riêng cho chủ sở hữu và bản sửa CSS v38. Hoàn thiện Bài 8/13/27 ở hai chế độ, ba hoạt động và ba phiếu bằng UI hiện có. Đã xem sáu ảnh SGK, đọc hai nguồn VAST. Ba tập yêu cầu thực hành chuyển verified_outline; cả ba phiên bản văn bản vẫn in_review, baseline không đổi. Bài 8 đủ cả động đất và núi lửa Việt Nam; Bài 13 giữ trạm Hà Nội và việc không ghi kỳ thống kê; Bài 27 đủ bốn nhóm cây 2000/2019, bán kính theo căn bậc hai.
