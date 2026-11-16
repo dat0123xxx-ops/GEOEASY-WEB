@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "reviewPageStates": 15,
+  "checks": [
+    {
+      "name": "setup-new",
+      "area": "setup",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 0
+    },
+    {
+      "name": "setup-resume",
+      "area": "setup",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 0
+    },
+    {
+      "name": "setup-completed",
+      "area": "setup",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 0
+    },
+    {
+      "name": "setup-single-lesson",
+      "area": "setup",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 0
+    },
+    {
+      "name": "setup-invalid-query",
+      "area": "setup",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 0
+    },
+    {
+      "name": "practice-untouched",
+      "area": "paper",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 4,
+      "historyRecords": 0
+    },
+    {
+      "name": "practice-checked",
+      "area": "paper",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 4,
+      "historyRecords": 0
+    },
+    {
+      "name": "exam-partial",
+      "area": "paper",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 4,
+      "historyRecords": 0
+    },
+    {
+      "name": "results-partial",
+      "area": "results",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 4,
+      "historyRecords": 0
+    },
+    {
+      "name": "results-perfect",
+      "area": "results",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 4,
+      "historyRecords": 0
+    },
+    {
+      "name": "history-empty",
+      "area": "history",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 0
+    },
+    {
+      "name": "history-all",
+      "area": "history",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 12
+    },
+    {
+      "name": "history-filtered",
+      "area": "history",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 4
+    },
+    {
+      "name": "history-filter-empty",
+      "area": "history",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 0
+    },
+    {
+      "name": "history-old-summary",
+      "area": "history",
+      "uniqueIds": true,
+      "singleHeading": true,
+      "journeyState": true,
+      "questionStates": 0,
+      "historyRecords": 1
+    }
+  ],
+  "scope": "Actual ReviewPage, Journey, Setup, Paper, QuestionCards, History with controlled initial view/filter and storage fixtures. Checks parsed rendered HTML, options/explanation gates, shuffled explanation labels, partial/correct/incorrect/unanswered palette, labels/IDs/URL-initial selection/history filters and old-summary fallback. No browser DOM/effects/events/focus movement/timer playback/storage persistence/layout/responsive screenshots.",
+  "browserQA": "not_run_missing_supported_tools"
+}

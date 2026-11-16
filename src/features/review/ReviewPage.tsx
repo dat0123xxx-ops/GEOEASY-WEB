@@ -7,6 +7,8 @@ import { useFeedback } from '../../components/ui/InteractionFeedback';
 import { clearQuestionAnswers, createReviewAttempt, getAttemptQuestions, finishAttempt, isExamPeriod, readReviewHistory, readReviewSession, recordReviewResult, scoreReview, toHistoryEntry, writeReviewSession } from '../../utils/review';
 import { ReviewSetup, defaultScope } from './ReviewSetup';
 import { ReviewPaper } from './ReviewPaper';
+import { ReviewJourney } from './ReviewJourney';
+import { ReviewHistory } from './ReviewHistory';
 import './review.css';
 function settingsFromParams(params:URLSearchParams):ReviewSettings{
   const n=Number(params.get('lop')),grade=(n>=6&&n<=12&&Number.isInteger(n)?n:6) as GradeNumber,dot=params.get('dot'),period=isExamPeriod(dot)?dot:'mid1',bank=GRADE_LEARNING_CONTENT[grade],id=params.get('bai');
@@ -15,7 +17,7 @@ function settingsFromParams(params:URLSearchParams):ReviewSettings{
 export function ReviewPage(){
   const [params,setParams]=useSearchParams(),location=useLocation(),{notify}=useFeedback();
   const [settings,setSettings]=useState(()=>settingsFromParams(params));
-  const [attempt,setAttempt]=useState<ReviewAttempt|null>(()=>readReviewSession(GRADE_LEARNING_CONTENT)),[history,setHistory]=useState(readReviewHistory),[view,setView]=useState<'setup'|'paper'>('setup'),[now,setNow]=useState(Date.now),[storageFailed,setStorageFailed]=useState(false);
+  const [attempt,setAttempt]=useState<ReviewAttempt|null>(()=>readReviewSession(GRADE_LEARNING_CONTENT)),[history,setHistory]=useState(readReviewHistory),[view,setView]=useState<'setup'|'paper'|'history'>('setup'),[now,setNow]=useState(Date.now),[storageFailed,setStorageFailed]=useState(false);
   const currentRef=useRef(attempt),recorded=useRef(''),navigationSequence=useRef(0),ownNavigations=useRef(new Set<number>());currentRef.current=attempt;
   const query=params.toString();
   useEffect(()=>{
@@ -32,11 +34,19 @@ export function ReviewPage(){
   useEffect(()=>{if(!attempt?.deadline||attempt.submittedAt!==null)return;setNow(Date.now());const timer=setInterval(()=>setNow(Date.now()),1000);return()=>clearInterval(timer);},[attempt?.id,attempt?.deadline,attempt?.submittedAt]);
   useEffect(()=>{if(attempt?.deadline&&attempt.submittedAt===null&&now>=attempt.deadline)submit('timeout');},[attempt?.deadline,attempt?.submittedAt,now,submit]);
   useEffect(()=>{if(!attempt?.submittedAt||recorded.current===attempt.id)return;recorded.current=attempt.id;const q=getAttemptQuestions(GRADE_LEARNING_CONTENT[attempt.settings.grade],attempt);setHistory(recordReviewResult(toHistoryEntry(attempt,scoreReview(q.mcq,q.cases,attempt.answers))));},[attempt]);
-  useEffect(()=>{if(view==='paper'){window.scrollTo({top:0,behavior:'instant'});document.getElementById('review-paper-heading')?.focus({preventScroll:true});}},[view,attempt?.id,attempt?.submittedAt]);
+  const focusKey=view==='paper'?`paper:${attempt?.id}:${attempt?.submittedAt}`:view;
+  useEffect(()=>{window.scrollTo({top:0,behavior:'instant'});document.getElementById(view==='paper'?'review-paper-heading':view==='history'?'review-history-heading':'review-setup-heading')?.focus({preventScroll:true});},[focusKey]);
   const start=(nextSettings:ReviewSettings,seed=Math.floor(Math.random()*0xffffffff))=>{try{const next=createReviewAttempt(GRADE_LEARNING_CONTENT[nextSettings.grade],nextSettings,seed);currentRef.current=next;setAttempt(next);setSettings(nextSettings);setView('paper');setNow(Date.now());}catch(e){notify(e instanceof Error?e.message:'Chưa thể tạo lượt làm. Hãy kiểm tra phạm vi bài.');}};
   const updateSettings=(next:ReviewSettings)=>{setSettings(next);if(next.grade!==settings.grade||next.period!==settings.period){const token=++navigationSequence.current;ownNavigations.current.add(token);const target=new URLSearchParams({lop:String(next.grade),dot:next.period});setParams(target,{replace:true,state:{geoeasyReviewNavigation:token}});}};
   const onAnswer=(key:string,value:ReviewAttempt['answers'][string])=>{const current=currentRef.current;if(!current||current.submittedAt!==null)return;if(current.deadline&&Date.now()>=current.deadline){submit('timeout');return;}const next={...current,answers:{...current.answers,[key]:value}};currentRef.current=next;setAttempt(next);};
   const onCheck=(id:string)=>{const current=currentRef.current;if(!current||current.submittedAt!==null||current.checkedIds.includes(id))return;const next={...current,checkedIds:[...current.checkedIds,id]};currentRef.current=next;setAttempt(next);};
   const onReset=(question:ReviewMCQ|CaseStudy)=>{const current=currentRef.current;if(!current||current.submittedAt!==null)return;const next=clearQuestionAnswers(current,question);currentRef.current=next;setAttempt(next);};
-  return <div className="ge-review-page"><div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">{view==='paper'&&attempt?<ReviewPaper attempt={attempt} bank={GRADE_LEARNING_CONTENT[attempt.settings.grade]} secondsLeft={attempt.deadline!==null&&attempt.submittedAt===null?Math.max(0,(attempt.deadline-now)/1000):null} storageFailed={storageFailed} onBack={()=>setView('setup')} onAnswer={onAnswer} onCheck={onCheck} onReset={onReset} onSubmit={()=>submit()} onRestart={same=>start(attempt.settings,same?attempt.seed:undefined)}/>:<ReviewSetup settings={settings} onChange={updateSettings} onStart={start} current={attempt} onResume={()=>{setNow(Date.now());setView('paper');}} history={history}/>}</div></div>;
+  const resume=()=>{setNow(Date.now());setView('paper');};
+  return <div className="ge-review-page"><div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <ReviewJourney area={view==='paper'?(attempt?.submittedAt!==null?'results':'paper'):view}
+      hasAttempt={!!attempt} submitted={!!attempt&&attempt.submittedAt!==null} onSetup={()=>setView('setup')} onResume={resume} onHistory={()=>setView('history')}/>
+    {view==='history'?<ReviewHistory history={history} current={attempt} onSetup={()=>setView('setup')} onResume={resume}/>
+      :view==='paper'&&attempt?<ReviewPaper attempt={attempt} bank={GRADE_LEARNING_CONTENT[attempt.settings.grade]} secondsLeft={attempt.deadline!==null&&attempt.submittedAt===null?Math.max(0,(attempt.deadline-now)/1000):null} storageFailed={storageFailed} onBack={()=>setView('setup')} onAnswer={onAnswer} onCheck={onCheck} onReset={onReset} onSubmit={()=>submit()} onRestart={same=>start(attempt.settings,same?attempt.seed:undefined)}/>
+      :<ReviewSetup settings={settings} onChange={updateSettings} onStart={start} current={attempt} onResume={resume} history={history} onHistory={()=>setView('history')}/>}
+  </div></div>;
 }

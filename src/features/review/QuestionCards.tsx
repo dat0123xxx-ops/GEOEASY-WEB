@@ -15,7 +15,7 @@ export function MCQCard({question,index,answers,reveal,canCheck,sources,onAnswer
   const focus=useActivityResetFocus(reveal);
   return <article id={`question-${question.id}`} aria-labelledby={`title-${question.id}`} className={`ge-question-card ge-practice-review ${reveal?correct?'ge-question-correct':'ge-question-incorrect':''}`}>
     <div className="ge-question-meta"><span>CÂU {index+1}</span><span>Chọn 1 trong 4 đáp án</span></div>
-    <h3 id={`title-${question.id}`}>{question.question}</h3>
+    <h3 id={`title-${question.id}`} tabIndex={-1}>{question.question}</h3>
     <ActivityChoices inputRef={focus.ref} question={question.question} legendHidden
       options={question.options.map(option=>({id:option.id,letter:option.id,text:option.text}))}
       value={typeof value==='string'?value:undefined} onChange={next=>onAnswer(question.id,next as ReviewMCQ['answer'])}
@@ -41,7 +41,7 @@ export function CaseStudyCard({question,index,answers,reveal,canCheck,sources,on
   const focus=useActivityResetFocus(reveal),scrollHint=useId();
   return <article id={`question-${question.id}`} aria-labelledby={`title-${question.id}`} className="ge-question-card ge-case-card ge-practice-review">
     <div className="ge-question-meta"><span>DỮ KIỆN {index+1}</span><span>{question.statements.length} ý đúng – sai</span></div>
-    <h3 id={`title-${question.id}`}>{question.title}</h3>
+    <h3 id={`title-${question.id}`} tabIndex={-1}>{question.title}</h3>
     <div className="ge-case-passage"><div className="ge-case-passage-label"><FileText size={15} aria-hidden="true"/>Đọc dữ kiện trước khi trả lời</div>
       <p>{question.passage}</p>{question.simulated&&<span className="ge-simulated-data">Dữ liệu giả định phục vụ luyện tập</span>}
       {question.table&&<><p id={scrollHint} className="ge-activity-table-hint">Nếu bảng rộng, cuộn ngang để đọc đủ các cột.</p>

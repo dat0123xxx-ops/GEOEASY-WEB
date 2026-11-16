@@ -35,7 +35,10 @@ export function getAttemptQuestions(bank: GradeLearningContent, attempt: ReviewA
   const mcq=attempt.mcqIds.map(id=>byId.get(id)).filter((q):q is ReviewMCQ=>!!q).map(q=>{
     const choices=seededShuffle(q.options,attempt.seed^hashId(q.id));
     const answer='ABCD'[choices.findIndex(option=>option.id===q.answer)] as ChoiceId;
-    return {...q,answer,options:choices.map((option,index)=>({...option,id:'ABCD'[index] as ChoiceId}))};
+    // Some authored explanations name the original correct letter. Keep that
+    // leading label consistent with this paper without changing stored IDs/order.
+    const explanation=q.explanation.replace(/^(Chọn )([ABCD])(\.\s)/,`$1${answer}$3`);
+    return {...q,answer,explanation,options:choices.map((option,index)=>({...option,id:'ABCD'[index] as ChoiceId}))};
   });
   const cases=attempt.caseIds.map(id=>casesById.get(id)).filter((q):q is CaseStudy=>!!q).map(q=>({...q,statements:seededShuffle(q.statements,attempt.seed^hashId(q.id)).map((statement,index)=>({...statement,id:'abcd'[index]}))}));
   return {mcq,cases};
