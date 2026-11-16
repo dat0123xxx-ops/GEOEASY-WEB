@@ -6,6 +6,8 @@ import {GRADE_9_AGRICULTURE_INDUSTRY_VISUALS} from './grade9AgricultureIndustryL
 import {GRADE_9_SERVICES_REGIONS_VISUALS} from './grade9ServicesRegionsLearning';
 import {GRADE_9_COMMON_TOPICS_VISUALS} from './grade9CommonTopicsLearning';
 import {GRADE_10_PRACTICE_VISUALS} from './grade10PracticeLearning';
+import {GRADE_10_ADVANCED_VISUALS} from './grade10AdvancedLearning';
+import {GRADE_11_CHAIN_EXERCISE,GRADE_11_CHAIN_LIMIT,GRADE_11_OPENING_VISUALS} from './grade11OpeningLearning';
 import {GRADE_10_MAP_METHODS_EXERCISE,GRADE_10_MAP_METHODS_LIMIT,GRADE_10_REVIEWED_VISUALS} from './grade10ReviewedLearning';
 import {GRADE_6_VISUALS} from './grade6VisualLearning';
 import {GRADE_7_EUROPE_VISUALS} from './grade7EuropeLearning';
@@ -80,7 +82,9 @@ const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
   ...GRADE_10_PRACTICE_VISUALS,
   {lessonId:'geo10-b02',grade:10,kind:'map_methods',title:'Một lược đồ, năm cách biểu hiện',lead:'Chuyển phương pháp và đọc chú giải để thấy mỗi cách trả lời một loại câu hỏi.',sectionIds:['geo10-b02-sgk-1','geo10-b02-sgk-2','geo10-b02-sgk-3','geo10-b02-sgk-4','geo10-b02-sgk-5'],syntheticLabel:GRADE_10_MAP_METHODS_LIMIT,updatedAt:'2026-11-16',exercise:GRADE_10_MAP_METHODS_EXERCISE,prompt:'Muốn thể hiện hướng vận chuyển hàng, em chọn phương pháp nào?',hint:'Chọn kí hiệu đường chuyển động. Đầu mũi tên chỉ hướng; độ rộng chỉ quy mô khi chú giải có quy định.'},
   ...GRADE_10_REVIEWED_VISUALS,
-  {lessonId:'geo11-b02',grade:11,kind:'production_chain',title:'Theo dấu một chuỗi sản xuất',lead:'Chọn từng công đoạn, rồi thử một tình huống gián đoạn để quan sát mối liên hệ.',sectionIds:['geo11-b02-sgk2-t1'],syntheticLabel:'Chuỗi sản xuất giả định · bốn công đoạn là một ví dụ minh họa',prompt:'Nếu khâu làm linh kiện bị gián đoạn, khâu lắp ráp có thể chịu ảnh hưởng gì?',hint:'Khâu lắp ráp có thể thiếu linh kiện và chậm tiến độ. Liên kết sản xuất tạo ra sự phụ thuộc giữa các công đoạn, đồng thời mở cơ hội hợp tác.'},
+  {lessonId:'geo11-b02',grade:11,kind:'production_chain',title:'Theo dấu một chuỗi sản xuất',lead:'Chọn từng công đoạn, rồi thử một tình huống gián đoạn để quan sát mối liên hệ.',sectionIds:['geo11-b02-sgk2-t1'],syntheticLabel:GRADE_11_CHAIN_LIMIT,updatedAt:'2026-11-17',exercise:GRADE_11_CHAIN_EXERCISE,prompt:'Nếu khâu làm linh kiện bị gián đoạn, khâu lắp ráp có thể chịu ảnh hưởng gì?',hint:'Khâu lắp ráp có thể thiếu linh kiện và chậm tiến độ. Liên kết sản xuất tạo ra sự phụ thuộc giữa các công đoạn, đồng thời mở cơ hội hợp tác.'},
+  ...GRADE_10_ADVANCED_VISUALS,
+  ...GRADE_11_OPENING_VISUALS,
   {lessonId:'geo12-b11',grade:12,kind:'sector_shares',title:'Tỉ trọng đổi bao nhiêu điểm phần trăm?',lead:'So sánh cơ cấu của ba nhóm ngành tại thời điểm A và B; chọn từng nhóm để đọc mức thay đổi.',sectionIds:['geo12-b11-sgk2-t2'],syntheticLabel:'Cơ cấu giá trị ba nhóm ngành giả định · không phải thống kê GDP thực',prompt:'Tỉ trọng giảm có đủ để kết luận giá trị sản xuất giảm không?',hint:'Chưa đủ. Tỉ trọng là phần của một tổng; giá trị tuyệt đối còn phụ thuộc quy mô tổng tại từng thời điểm.'},
 ];
 export const VISUAL_LESSONS:VisualLessonSpec[]=visualLessons.map(spec=>({...spec,reviewStatus:'in_review'}));
