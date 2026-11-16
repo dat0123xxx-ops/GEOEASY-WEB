@@ -1,0 +1,98 @@
+{
+  "pagesViewed": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "urls": {
+    "28": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-28-1777349040145.png",
+    "29": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-29-1777349040444.png",
+    "30": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-30-1777349040777.png",
+    "31": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-31-1777349041080.png",
+    "32": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-32-1777349041525.png",
+    "33": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-33-1777349041827.png",
+    "34": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-34-1777349042151.png",
+    "35": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-35-1777349042565.png",
+    "36": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-36-1777349042829.png",
+    "37": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-37-1777349043188.png",
+    "38": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-38-1777349044415.png",
+    "39": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-39-1777349044740.png",
+    "40": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-40-1777349045008.png",
+    "41": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-41-1777349045283.png",
+    "42": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-42-1777349045578.png",
+    "43": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-43-1777349045906.png",
+    "44": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4496050802-page-44-1777349046326.png"
+  },
+  "outlineChanges": [
+    "B9 giữ4 mục,nhánh3/2/2;hoàn chỉnh4nhãn (ba nhánh nhiệt độ và nhánh nhân tốmưa),đủ nội dung khí áp/gió trong cácnhánh hiệncó;B10thêm2nhãn chính,tổng6nhãn hoàn chỉnh.",
+    "B 10 khôi phục 2 nhãn đầy đủ, giữ ID/thứtự; không tạo tênđềmụckhôngin.",
+    "B 11 giữ 2 mục/5 nhánh; đủ nguồn cấp+bềmặt lưu vực,5 loại hồ, băngtuyết, nướcngầm,3 hướng bảo vệ.",
+    "B 12 giữ 3 mục/nhánh 2+3; phầnvai tròtiếpởđầu 44 đãđọc."
+  ],
+  "limits": [
+    "Hình 10.2 không in kỳ thống kê; nhiệt độ đọc xấp xỉ, các tổng mưa là số in; không nhận là quantrắchiện tại.",
+    "Không lặp các câu khoa học giảnlược/khókiểmchứng trong hộpthôngtin SGK như màu xanh của bănghoàn toàn do nén hết bọt khí hoặc khẳngđịnh nhiệtđộtrungbìnhnăm Sahara>40°C.",
+    "NOAA currents/tidalvariations đã mởđọc.USGS groundwater webtool timeout lầnđầu;sau đó tải HTML vàđọc được trực tiếp,nên bổsung nguồn g10-usgs-groundwater-u40.",
+    "Bài 10 dùng hoạtđộng trạm Kgiảđịnh, không sốhoá xấpxỉ hìnhthànhbảngquantrắcgiả."
+  ],
+  "numericChecks": {
+    "B9": {
+      "heightDifferenceM": 1000,
+      "temperatureDropC": 6,
+      "resultC": 22
+    },
+    "B10": {
+      "temperatureRangeC": 13,
+      "rainTotalMm": 1420,
+      "rainMonthsAtLeast100Mm": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "B11": {
+      "quickRunoffDepthMm": [
+        18,
+        36
+      ],
+      "ratio": 2,
+      "notDischargeM3PerSecond": true
+    },
+    "B12": {
+      "saltGPer1000G": 35,
+      "salinityPermille": 35,
+      "percent": 3.5,
+      "tidalRangesM": [
+        2,
+        1
+      ]
+    },
+    "existingCaseU37": {
+      "id": "geo10-final1-case1",
+      "sum": 940,
+      "mean": 78.33333333333333,
+      "aboveMeanMonths": [
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  }
+}

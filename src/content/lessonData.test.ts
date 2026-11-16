@@ -40,8 +40,8 @@ test('all 196 items remain authored and revised grade 6–10 text returns to rev
   const lessons = getAllLessons().map(item => getLessonDetailContent(item.id)!);
   assert.equal(lessons.length, 196);
   assert.equal(new Set(lessons.map(lesson => lesson.lessonId)).size, 196);
-  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 103);
-  const reviewedGrade10 = new Set(['geo10-b08', 'geo10-b13', 'geo10-b27']);
+  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 82);
+  const reviewedGrade10 = new Set([...Array.from({ length: 23 }, (_, i) => `geo10-b${String(i + 1).padStart(2, '0')}`), 'geo10-b27']);
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 10 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade10]);
   const reviewedGrade7 = new Set(['geo7-b01', 'geo7-b02', 'geo7-b03', 'geo7-b04', 'geo7-b05', 'geo7-b06', 'geo7-b07', 'geo7-b08', 'geo7-b09', 'geo7-b10', 'geo7-b11', 'geo7-b12', 'geo7-b13', 'geo7-b14', 'geo7-b15', 'geo7-b16', 'geo7-b17', 'geo7-b18', 'geo7-b19', 'geo7-chude-51', 'geo7-chude-do-thi']);
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 7 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade7]);
