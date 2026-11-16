@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 16/11/2026
 
+## U32–U34 — lớp 9 Bài 9–21
+
+Đã phát hành chung Site v36 ngày 16/11/2026, nguồn `8ceb39a244d8c02812ca103eb95e59fe3496e96a`, cùng Site riêng cho chủ sở hữu. Ba đơn vị kế hoạch gồm 13 bài ở hai chế độ: dịch vụ/thực hành, sáu vùng trong phạm vi SGK và phát triển tổng hợp/bảo vệ biển đảo. Khôi phục 22 nhánh và 10 nhãn; sửa thứ tự bốn ngành biển B21 theo ảnh, giữ ID/thứ tự/số mục chính. 21 MCQ/sáu case chỉ giải thích và nguồn; toàn bộ đề/đáp án/dữ kiện/phạm vi giữ nguyên. Thêm13 hoạt động bằng chứng và4 phiếu bốn trường;77 đặc tả cũ/29 nguồn cũ lớp9/50 case khác giống hệt. Xem71 ảnhSGK (70 trang151–220 và144 xem lại), không phân phối ảnh; thêm NOAA và đọc lại Luật Biển.
+
+Typecheck,243 kiểm thử,build,26 trạng thái bài/27 thẻ ôn tập tĩnh đạt;native succeeded,version/source/deployment khớp. Chưa giáo viên hoặc trình duyệt nghiệm thu;baseline giữ nguyên,13 phiên bản tự về in_review. Tổng196/340/56/90,109provisional/87in_review. Giữ U12/G01U17/U20/U29/EarthViewer/routes/storage/assets/deps.
+
+34/69 đợt =49,3%,giai đoạn5/10 có5/7 đợt;87/196 mục=44,4% qua chuỗi rà soát nội bộ,lớp9 có21/24=87,5%. Các tỉ lệ đếm đợt/mã bài,không là thời gian/khối lượng hoặc nghiệm thu. Tiếp theoU35 ba chủ đề cuối lớp9;camera/trục/zoom EarthViewer ở cuối lộ trình. Xem `LATEST_RELEASE.json`,`PROGRESS_2026-11-16.md`,`U32_U34_GRADE9_SERVICES_REGIONS_2026-11-16.md` và `evidence/u32-u34`.
+
 ## U31 — lớp 9 Bài 5–8
 
 Đã phát hành Site v35 ngày 16/11/2026, nguồn `a1d7ce600b0c7596d87454918c2e67a0b1061dbc`, cùng Site riêng cho chủ sở hữu. Hoàn thiện Nông nghiệp; Lâm nghiệp và thuỷ sản; thực hành báo cáo mô hình nông nghiệp; Công nghiệp ở cả hai chế độ. 8 nhãn đề mục hoàn chỉnh theo SGK, bốn mô hình gợi ý B7 được giữ đủ. Bảy lời giải MCQ và case mid1-2 chỉ sửa giải thích/nguồn; đề, đáp án, dữ kiện và phạm vi giữ nguyên. Thêm bốn hoạt động bằng chứng và một phiếu báo cáo bốn trường, dùng UI hiện có. 73 đặc tả minh hoạ cũ và 28 nguồn cũ lớp 9 giống hệt; thêm một nguồn UNIDO. Đã xem 22 trang SGK 129–150; không phân phối ảnh nguồn.

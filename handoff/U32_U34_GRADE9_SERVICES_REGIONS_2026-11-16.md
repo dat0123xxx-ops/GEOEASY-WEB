@@ -40,8 +40,10 @@ Môi trường thiếu cua_repl.js và công cụ browser được hỗ trợ; t
 
 ## Phát hành
 
-Đang chờ đồng bộ source và phát hành. Chỉ ghi thành công sau phản hồi Sites và đối chiếu saved version/source.
+Đã phát hành chung **U32–U34 — Site v36**, nguồn `8ceb39a244d8c02812ca103eb95e59fe3496e96a`. Sites trả `succeeded`; deployment `appgdep_6afb1a25f97c8191bb602e89f4e4f15b`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_dd90104010708191bafe511481909661`. Đọc lại saved version xác nhận số phiên bản, sourceSHA, deployment và archive 46 file. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ Site riêng cho chủ sở hữu.
+
+Remote main trước push khớp source v35 và là tổ tiên bản mới; sau push xác nhận đúng HEAD. Checkout sạch khi push/đóng gói. Archive chỉ manifest/dist từ cùng source, 23812165 byte, SHA-256 `1a29db3982d42c76721c154bb8314de2ce806e1c488b48a74c61e4eefa5c00a6`; hash nội dung Sites `sha256:576e0ae4e94e708b168031f643f1c3c01a74ae3e68595aee80b0d8d0918c1b56`. Credential qua stdin ẩn/bộ nhớ, không lưu token vào mã/hồ sơ/argv. Commit hồ sơ sau phát hành không thay ứng dụng đã triển khai.
 
 ## Tiến độ và bước tiếp
 
-Sau khi phát hành U32–U34:34/69đợt=49,3%,giai đoạn5/10 có5/7đợt.87/196mục=44,4% qua chuỗi rà soát nội bộ;lớp6:31/31,lớp7:21/21,lớp8:14/14,lớp9:21/24=87,5%. Chỉ số đếm đợt/mã bài duy nhất,không là thời gian/khối lượng hoặc giáo viên/trình duyệt nghiệm thu. Tiếp theoU35 ba chủ đề cuối lớp9;U36 bố cục thư viện3D,giữ lịch69đợt và camera/trục/zoom EarthViewer cuối lộ trình.
+Đã phát hành U32–U34:34/69đợt=49,3%,giai đoạn5/10 có5/7đợt.87/196mục=44,4% qua chuỗi rà soát nội bộ;lớp6:31/31,lớp7:21/21,lớp8:14/14,lớp9:21/24=87,5%. Chỉ số đếm đợt/mã bài duy nhất,không là thời gian/khối lượng hoặc giáo viên/trình duyệt nghiệm thu. Tiếp theoU35 ba chủ đề cuối lớp9;U36 bố cục thư viện3D,giữ lịch69đợt và camera/trục/zoom EarthViewer cuối lộ trình.

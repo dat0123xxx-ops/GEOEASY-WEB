@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U32",
-  "releaseLane": "U01–U31 đã có trong Site v35; U31 nguồn a1d7ce600b0c7596d87454918c2e67a0b1061dbc. 31/69 đợt = 44,9%, giai đoạn 5 có 2/7 đợt. Còn nghiệm thu học thuật và trình duyệt.",
+  "nextDevelopmentUpdate": "U35",
+  "releaseLane": "U01–U34 đã có trong Site v36; U32–U34 phát hành chung, nguồn 8ceb39a244d8c02812ca103eb95e59fe3496e96a. 34/69 đợt = 49,3%, giai đoạn 5 có 5/7 đợt. Còn nghiệm thu học thuật và trình duyệt.",
   "updates": [
     {
       "id": "U01",
@@ -473,8 +473,11 @@
         "geo9-b11",
         "geo9-b12"
       ],
-      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v36: Bài 9–12: khu công nghiệp/khu công nghệ cao, dịch vụ, xu hướng thương mại/du lịch, Trung du và miền núi phía Bắc. Hai chế độ và hoạt động bằng chứng; giữ đề/đáp án/dữ kiện/phạm vi. Typecheck, 243 kiểm thử, build, 26 trạng thái bài/27 thẻ ôn tập tĩnh đạt cho toàn đợt. Chờ giáo viên và trình duyệt nghiệm thu.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 36,
+      "sourceCommit": "8ceb39a244d8c02812ca103eb95e59fe3496e96a",
+      "publishedDate": "2026-11-16"
     },
     {
       "id": "U33",
@@ -487,8 +490,11 @@
         "geo9-b15",
         "geo9-b16"
       ],
-      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v36: Bài 13–16: Đồng bằng sông Hồng, Bắc Trung Bộ, thực hành thiên tai/khí hậu, Duyên hải Nam Trung Bộ và Tây Nguyên. Hai chế độ và hoạt động bằng chứng; giữ đề/đáp án/dữ kiện/phạm vi. Typecheck, 243 kiểm thử, build, 26 trạng thái bài/27 thẻ ôn tập tĩnh đạt cho toàn đợt. Chờ giáo viên và trình duyệt nghiệm thu.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 36,
+      "sourceCommit": "8ceb39a244d8c02812ca103eb95e59fe3496e96a",
+      "publishedDate": "2026-11-16"
     },
     {
       "id": "U34",
@@ -502,8 +508,11 @@
         "geo9-b20",
         "geo9-b21"
       ],
-      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v36: Bài 17–21: Đông Nam Bộ, thực hành liên kết vùng, Đồng bằng sông Cửu Long, thực hành khí hậu và kinh tế/môi trường biển đảo. Hai chế độ và hoạt động bằng chứng; giữ đề/đáp án/dữ kiện/phạm vi. Typecheck, 243 kiểm thử, build, 26 trạng thái bài/27 thẻ ôn tập tĩnh đạt cho toàn đợt. Chờ giáo viên và trình duyệt nghiệm thu.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 36,
+      "sourceCommit": "8ceb39a244d8c02812ca103eb95e59fe3496e96a",
+      "publishedDate": "2026-11-16"
     },
     {
       "id": "U35",
@@ -966,9 +975,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 35,
-    "sourceCommit": "a1d7ce600b0c7596d87454918c2e67a0b1061dbc",
-    "deploymentId": "appgdep_6afac9b7c2cc8191bcd9fe88a3d26312",
+    "siteVersion": 36,
+    "sourceCommit": "8ceb39a244d8c02812ca103eb95e59fe3496e96a",
+    "deploymentId": "appgdep_6afb1a25f97c8191bb602e89f4e4f15b",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }
