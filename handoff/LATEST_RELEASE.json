@@ -1,17 +1,18 @@
 {
   "date": "2026-11-16",
-  "timezone": "Asia/Saigon",
-  "update": "U26–U30",
-  "siteVersion": 34,
+  "timezone": "Asia/Bangkok",
+  "update": "U31",
+  "siteVersion": 35,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_e028564374688191902d13c8fe0d322d",
-  "deploymentId": "appgdep_6afa8a9139888191bc06a41937984311",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_6984a357802c8191babe8e9eb3c05143",
+  "deploymentId": "appgdep_6afac9b7c2cc8191bcd9fe88a3d26312",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "3c992d16e9ec48667f6f304ad77dfcab60808a8f",
-  "archiveSha256": "4526faccc4a1430397696af40a7f534985e8e07d85f7f617651caa5a7ff5b908",
-  "siteArchiveContentHash": "sha256:bc0848302c077430f2dcf3bda360d5b76db657d120391b5a76ee52fbbd6e599d",
+  "sourceCommit": "a1d7ce600b0c7596d87454918c2e67a0b1061dbc",
+  "archiveSha256": "3a17c3e4151d3324a917d63dfe081b30293fc0f2d217002606bbe41413231da0",
+  "siteArchiveContentHash": "sha256:7a2d922058ab35e1e7b2d12375387dcfe43dcd94f632b426a1a02c575c6ee011",
   "includes": [
+    "U31 grade9 B5–8 both modes; 8 heading labels completed against actual SGK, seven MCQ/one case explanations and source links; four evidence activities, one report notebook; area/yield/output, natural/planted forests, revenue/cost/surplus, industry intensity/total distinctions",
     "U26 grade8 B5–8 both modes: climate chart/river-basin-water/climate impacts; three evidence activities and independent A/B/K climate exercise",
     "U27 grade8 B9–12 both modes, five restored branches, four evidence activities; soil/biodiversity/marine concepts/environment",
     "U28 grade8 common64/65 both modes, twelve restored branches, complete textbook history and verified outline65, two evidence activities/one notebook; teacher acceptance pending",
@@ -47,88 +48,82 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 231,
+      "passed": 235,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 11,
-    "staticLessonStates": 28,
-    "staticQuestionStates": 32,
+    "newRegressionTests": 4,
+    "staticLessonStates": 8,
+    "staticQuestionStates": 8,
     "staticQuestionTypes": {
-      "mcq": 24,
-      "caseStudies": 8
+      "mcq": 7,
+      "caseStudies": 1
     },
-    "staticReviewPageStates": 15,
-    "staticScope": "Actual LessonEngine/InteractionFeedback, revealed QuestionCards and ReviewPage children; controlled initial mode/view/filter/storage fixtures, authored text/sources/tables/limits/outline IDs and answer-reveal gates. No DOM/effects/events/CSS/computed layout.",
+    "staticScope": "Actual LessonEngine/InteractionFeedback and revealed QuestionCards rendered as static React/HTML. Both initial reading modes; authored text,subsections,sources,synthetic limits,table data,notebook labels and outline IDs. No browser DOM/effects/events/CSS/layout.",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
     },
-    "existing61VisualSpecs": "two existing climate/density upgraded with independent evidence/limits;59 old specs identical;12 new evidence specs,total73",
-    "textbookOutline": "17 restored grade8 branches; grade9 one main/seven branch labels completed; all existing main IDs/order/counts preserved; common65 full outline verified separately from acceptance",
-    "questionStemsOptionsAnswersAssociationsExamScopes": "unchanged",
-    "caseStudies": "seven explanations/source link reviews;49 other cases identical,including two U25 mid1 grade8 cases",
-    "previousSources": "44 records identical across grade8/9 banks;4 grade8 records added;65 SGK images read,no media redistributed",
-    "approvalBaseline": "unchanged;fourteen revised lesson versions now in_review",
-    "U12ActivityControlsU17AtlasU20MotionEarthViewerRoutesStorageAssetsDependencies": "unchanged; QuestionCards headings made focus targets for U29 navigation",
-    "reviewCoreCompatibility": "same storage keys/schema/bankVersion/shuffle/order/score/reset/timeout rules; only original leading answer letter remapped in displayed explanations",
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
-    "academicApproval": "Fourteen revised lessons,24MCQ/seven case explanation reviews and14visual upgrades/additions await teacher review",
-    "nativePublication": "succeeded;saved version34/source commit/deployment/46-file archive provenance verified"
+    "existingVisualSpecs": "73 old specs identical; four new evidence specs,total77",
+    "textbookOutline": "8 labels completed against actual textbook pages; main IDs/order/counts retained; six practice branches restored",
+    "questionStemsOptionsAnswersAssociationsExamScopes": "unchanged",
+    "caseStudies": "mid1-2 explanations/source links only;55 other cases identical,including U30 mid1-1",
+    "previousSources": "28 previous grade9 source records identical; one UNIDO record added;22 textbook images visually read,no media redistributed",
+    "approvalBaseline": "unchanged;four revised lessons now in_review",
+    "preserved": "U12 activities/U17 Atlas/U20 motion/U29 review/shuffle fix/EarthViewer/routes/storage/assets/dependencies unchanged",
+    "academicApproval": "Four revised lessons,seven MCQ/one case explanation reviews and four visual activities await teacher acceptance",
+    "nativePublication": "succeeded;saved version35/source commit/deployment/46-file archive provenance verified"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 73,
-    "provisionalLessons": 126,
-    "inReviewLessons": 70
+    "visualLessons": 77,
+    "provisionalLessons": 122,
+    "inReviewLessons": 74
   },
-  "nextDevelopmentUpdate": "U31",
-  "notes": "U26–U30 completed together, preserving U01–U25.65actual textbook page images read:grade8 120–172,grade9 117–128; no source media redistributed. Full14lesson revisions in two modes,17restoredgrade8 branches,1main/7branch labels completedgrade9. Climate A/B/K independent, complete12-month calculations; river systems/basins/seasons/inflow-stock and no double-counted water. Soil/biodiversity counts/gen/cause distinctions. Marine sovereignty/specific rights, baseline vs delimitation, per-mille units and collected vs generated litter; common topics include historical reclamation/sea stages through later1884–1945/from1945 continuation, common65 outline now verified but teacher pending. Demographic size/rate/age/sex ratio and ethnicity distribution, labour-force denominator, income per-person vs worker/nominal vs real/region scope explicit; no present2026 population/output claims. U29 separate four-area navigation/history filters/empty+legacy states, partial and post-submission result palette/focus targets, corrected original answer-letter prefix after shuffle.24MCQ and7cases explanations/sources only,49othercases and59otheroldvisualspecs unchanged,4new sources/44oldsource records retained.196/340/56/73,126provisional/70in_review;baseline/routes/storage/assets/deps/U12activitycontrols/U17Atlas/U20motion/EarthViewer retained.30/69updates=43.5%,stage5/10(1/7),stage4complete9/9;70/196reviewed=35.7%,grade6/7/8 all review-sequence covered,grade9 4/24=16.7%. NextU31 grade9B5–8. Not teacher/browser acceptance. Native succeeded/version-source verified; documentation-only bookkeeping commit does not change published application SHA.",
+  "nextDevelopmentUpdate": "U32",
+  "notes": "U31 only; U32 not started. Original Vietnamese explanations based on actual SGK129–150, one verified UNIDO body; original source images not shipped. Four lessons in both modes; forestry/fisheries branch headings and industry headings completed. B7 retains all four suggested models. Agriculture separates yield/output and economic/environmental conditions; forestry separates total/natural/planted forest and functions; fisheries captures/farming; report separates revenue/cost/surplus and evidence/limits; industry keeps five textbook groups, distinguishes resource intensity from total use and avoids unsupported emissions claims. Seven MCQ and mid1-2 case explanation/source edits only,all stems/options/keys/data/scopes unchanged;55 other cases and73 old visual specs identical.196/340/56/77;122provisional/74in_review,approval baseline unchanged.31/69=44.9%,stage5/10(2/7),review74/196=37.8%,grade9 8/24=33.3%. Not teacher/browser acceptance. Same owner-private Site; exact pushed source/build saved and deployed. Final bookkeeping commit changes documentation only.",
   "developmentProgress": {
     "basis": "count of published updates; not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 30,
+    "publishedUpdates": 31,
     "totalUpdates": 69,
-    "percent": 43.5,
+    "percent": 44.9,
     "currentStage": 5,
     "totalStages": 10,
-    "stagePublishedUpdates": 1,
+    "stagePublishedUpdates": 2,
     "stageTotalUpdates": 7,
-    "lastPublishedUpdate": "U30",
-    "nextUpdate": "U31",
-    "uniqueLessonIdsThroughReviewUpdates": 70,
+    "lastPublishedUpdate": "U31",
+    "nextUpdate": "U32",
+    "uniqueLessonIdsThroughReviewUpdates": 74,
     "totalCatalogItems": 196,
-    "reviewedLessonPercent": 35.7,
+    "reviewedLessonPercent": 37.8,
+    "teacherAcceptance": "pending",
+    "browserAcceptance": "pending",
     "grade6": {
       "reviewed": 31,
       "total": 31,
-      "percent": 100
+      "percent": 100.0
     },
     "grade7": {
       "reviewed": 21,
       "total": 21,
-      "percent": 100
+      "percent": 100.0
     },
     "grade8": {
       "reviewed": 14,
       "total": 14,
-      "percent": 100
+      "percent": 100.0
     },
     "grade9": {
-      "reviewed": 4,
+      "reviewed": 8,
       "total": 24,
-      "percent": 16.7
-    },
-    "teacherAcceptance": "pending",
-    "browserAcceptance": "pending"
+      "percent": 33.3
+    }
   },
   "completedUpdates": [
-    "U26",
-    "U27",
-    "U28",
-    "U29",
-    "U30"
+    "U31"
   ]
 }

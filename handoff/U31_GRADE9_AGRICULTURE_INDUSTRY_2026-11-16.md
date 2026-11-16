@@ -35,8 +35,10 @@ Môi trường thiếu cua_repl.js và công cụ browser được hỗ trợ; t
 
 ## Phát hành
 
-Đang chờ đồng bộ source và phát hành. Chỉ ghi thành công sau phản hồi Sites và đối chiếu saved version/source.
+Đã phát hành **U31 — Site v35**, nguồn `a1d7ce600b0c7596d87454918c2e67a0b1061dbc`. Sites trả `succeeded`; deployment `appgdep_6afac9b7c2cc8191bcd9fe88a3d26312`, saved version `appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_6984a357802c8191babe8e9eb3c05143`. Đọc lại saved version xác nhận phiên bản, sourceSHA, deployment và archive 46 file. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ quyền riêng cho chủ sở hữu.
+
+Remote main trước push khớp source v34 và là tổ tiên bản mới; sau push xác nhận đúng HEAD. Checkout sạch khi push/đóng gói. Archive chỉ manifest/dist từ cùng source, 23778451 byte, SHA-256 `3a17c3e4151d3324a917d63dfe081b30293fc0f2d217002606bbe41413231da0`; hash nội dung Sites `sha256:7a2d922058ab35e1e7b2d12375387dcfe43dcd94f632b426a1a02c575c6ee011`. Credential đi qua stdin ẩn và bộ nhớ, không ghi token vào mã nguồn/hồ sơ/argv. Commit hồ sơ sau phát hành không thay ứng dụng đã triển khai.
 
 ## Tiến độ và bước tiếp
 
-Sau khi phát hành U31: 31/69 đợt = 44,9%, giai đoạn 5/10 có 2/7 đợt. Nội dung qua chuỗi rà soát nội bộ 74/196 mục = 37,8%; lớp 6: 31/31, lớp 7: 21/21, lớp 8: 14/14, lớp 9: 8/24 = 33,3%. Đây là số đợt/mã bài duy nhất, không là phần trăm thời gian, khối lượng hoặc nghiệm thu giáo viên/trình duyệt. Tiếp theo U32 Bài 9–12 lớp 9; giữ lịch 69 đợt và các đợt giao diện/animation xen kẽ.
+Đã phát hành U31: 31/69 đợt = 44,9%, giai đoạn 5/10 có 2/7 đợt. Nội dung qua chuỗi rà soát nội bộ 74/196 mục = 37,8%; lớp 6: 31/31, lớp 7: 21/21, lớp 8: 14/14, lớp 9: 8/24 = 33,3%. Đây là số đợt/mã bài duy nhất, không là phần trăm thời gian, khối lượng hoặc nghiệm thu giáo viên/trình duyệt. Tiếp theo U32 Bài 9–12 lớp 9; giữ lịch 69 đợt và các đợt giao diện/animation xen kẽ.

@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 16/11/2026
 
+## U31 — lớp 9 Bài 5–8
+
+Đã phát hành Site v35 ngày 16/11/2026, nguồn `a1d7ce600b0c7596d87454918c2e67a0b1061dbc`, cùng Site riêng cho chủ sở hữu. Hoàn thiện Nông nghiệp; Lâm nghiệp và thuỷ sản; thực hành báo cáo mô hình nông nghiệp; Công nghiệp ở cả hai chế độ. 8 nhãn đề mục hoàn chỉnh theo SGK, bốn mô hình gợi ý B7 được giữ đủ. Bảy lời giải MCQ và case mid1-2 chỉ sửa giải thích/nguồn; đề, đáp án, dữ kiện và phạm vi giữ nguyên. Thêm bốn hoạt động bằng chứng và một phiếu báo cáo bốn trường, dùng UI hiện có. 73 đặc tả minh hoạ cũ và 28 nguồn cũ lớp 9 giống hệt; thêm một nguồn UNIDO. Đã xem 22 trang SGK 129–150; không phân phối ảnh nguồn.
+
+Typecheck, 235 kiểm thử, build, 8 trạng thái bài và 8 thẻ ôn tập tĩnh đạt. Native succeeded, saved version/source/deployment khớp. Chưa nghiệm thu trình duyệt hoặc giáo viên; baseline giữ nguyên, bốn phiên bản tự về in_review. Tổng 196 mục/340 MCQ/56 case/77 minh hoạ, 122 provisional/74 in_review. U12, G01 U17, U20, khu ôn tập U29, routes/storage/assets/dependencies/EarthViewer giữ nguyên.
+
+31/69 đợt = 44,9%; giai đoạn 5/10 có 2/7 đợt. Chuỗi rà soát nội bộ 74/196 mục = 37,8%, lớp 9 có 8/24 = 33,3%. Các phần trăm đếm đợt/mã bài, không là thời gian/khối lượng hoặc nghiệm thu. Tiếp theo U32 Bài 9–12 lớp 9; camera/trục/zoom EarthViewer vẫn ở cuối lộ trình. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-16.md`, `U31_GRADE9_AGRICULTURE_INDUSTRY_2026-11-16.md` và `evidence/u31`.
+
 ## U26–U30 — lớp 8, khu ôn tập và mở đầu lớp 9
 
 Đã phát hành chung năm đợt thành Site v34 ngày16/11/2026,source `3c992d16e9ec48667f6f304ad77dfcab60808a8f`,quyền riêng cho chủ sở hữu;U01–U25 giữ nguyên trong lịch sử. U26 Bài5–8 lớp8,U27 Bài9–12,U28 hai chủ đề chung:10mục ở hai chế độ,17nhánh SGK khôi phục,common65 phủ đủ lịch sử và verified_outline riêng với giáo viên duyệt. U30 Bài1–4 lớp9 ở hai chế độ,sửa đầy đủ1 tên mục chính/7 tên nhánh.24lời giải MCQ/7case chỉ giải thích/nguồn,đề/đáp án/dữ kiện/phạm vi giữ nguyên. Thêm12hoạt động bằng chứng,nâng cấp khí hậu/density bằng bảng độc lập,2phiếu4trường;73minh hoạ,59đặc tả cũ khác giống hệt. Đã đọc65ảnh SGK,thêm4nguồn,44nguồn cũ trong hai bank không đổi.

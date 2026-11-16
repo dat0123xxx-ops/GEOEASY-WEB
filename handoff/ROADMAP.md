@@ -1,6 +1,6 @@
 # Lộ trình tiếp tục GEOEASY
 
-Mốc mới nhất ngày16/11/2026: U26–U30 đã phát hành chung thành Site v34;10mục còn lại lớp8, bố cục ôn tập và Bài1–4 lớp9,giữ U01–U25.30/69đợt=43,5%;giai đoạn4 hoàn tất9/9,bắt đầu giai đoạn5/10(1/7),tiếp theo U31 Bài5–8 lớp9. Lớp6 31/31,lớp7 21/21,lớp8 14/14,lớp9 4/24,tổng70/196mục=35,7% qua chuỗi rà soát nội bộ;chưa là giáo viên/trình duyệt nghiệm thu. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-16.md`, `U26_U30_GRADE8_REVIEW_GRADE9_2026-11-16.md` và lịch `UPDATE_SEQUENCE_2026-11-13.json`. Tỉ lệ theo đợt/mã bài,không là thời gian hoặc khối lượng.
+Mốc mới nhất ngày 16/11/2026: U31 đã phát hành thành Site v35, Bài 5–8 lớp 9, giữ U01–U30. 31/69 đợt = 44,9%; giai đoạn 5/10 có 2/7 đợt, tiếp theo U32 Bài 9–12 lớp 9. Tổng 74/196 mục = 37,8% qua chuỗi rà soát nội bộ, lớp 9 có 8/24 = 33,3%; lớp 6–8 đã phủ đủ chuỗi nội bộ. Chưa là giáo viên/trình duyệt nghiệm thu hoặc phần trăm thời gian. Xem `LATEST_RELEASE.json`, `PROGRESS_2026-11-16.md`, `U31_GRADE9_AGRICULTURE_INDUSTRY_2026-11-16.md` và lịch `UPDATE_SEQUENCE_2026-11-13.json`.
 
 Lộ trình đã đi từ Bài 1 lớp 6, Bài 2–5, đến phần còn lại lớp 6. Đợt phát triển tiếp nối tập trung vào lớp 7, sau đó lớp 8–9, lớp 10–12, rồi hoàn thiện ngân hàng ôn tập và tinh chỉnh toàn hệ thống.
 

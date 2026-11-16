@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U31",
-  "releaseLane": "U01–U30 đã có trong Site v34;U26–U30 phát hành chung, nguồn 3c992d16e9ec48667f6f304ad77dfcab60808a8f;30/69 đợt=43,5%, giai đoạn4 hoàn tất và giai đoạn5 bắt đầu. Còn nghiệm thu học thuật/trình duyệt theo từng đợt.",
+  "nextDevelopmentUpdate": "U32",
+  "releaseLane": "U01–U31 đã có trong Site v35; U31 nguồn a1d7ce600b0c7596d87454918c2e67a0b1061dbc. 31/69 đợt = 44,9%, giai đoạn 5 có 2/7 đợt. Còn nghiệm thu học thuật và trình duyệt.",
   "updates": [
     {
       "id": "U01",
@@ -456,8 +456,11 @@
         "geo9-b07",
         "geo9-b08"
       ],
-      "note": "Dữ kiện, địa giới và phạm vi so sánh phải có mốc nguồn rõ ràng.",
-      "status": "planned"
+      "note": "Đã phát hành Site v35: Bài 5–8 lớp 9 ở hai chế độ, 8 nhãn đề mục hoàn chỉnh theo SGK, 7 lời giải MCQ và một case, 4 hoạt động bằng chứng và phiếu báo cáo. Typecheck, 235 kiểm thử, build, 8 trạng thái bài và 8 thẻ ôn tập tĩnh đạt. Chờ nghiệm thu học thuật và trình duyệt; baseline giữ nguyên.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 35,
+      "sourceCommit": "a1d7ce600b0c7596d87454918c2e67a0b1061dbc",
+      "publishedDate": "2026-11-16"
     },
     {
       "id": "U32",
@@ -963,9 +966,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 34,
-    "sourceCommit": "3c992d16e9ec48667f6f304ad77dfcab60808a8f",
-    "deploymentId": "appgdep_6afa8a9139888191bc06a41937984311",
+    "siteVersion": 35,
+    "sourceCommit": "a1d7ce600b0c7596d87454918c2e67a0b1061dbc",
+    "deploymentId": "appgdep_6afac9b7c2cc8191bcd9fe88a3d26312",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   }
