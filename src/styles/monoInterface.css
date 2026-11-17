@@ -1,0 +1,163 @@
+/* Mono Portfolio's paper, type and poster grammar, adapted to GEOEASY. */
+@layer components {
+  .ge-mono-wrap { width: min(100%, 1416px); margin-inline: auto; padding-inline: clamp(20px, 4vw, 48px); }
+  .ge-mono-site { font-feature-settings: "ss01", "cv11"; }
+  .ge-mono-site h1, .ge-mono-site h2, .ge-mono-site h3 { text-wrap: balance; }
+  .ge-mono-site p { text-wrap: pretty; }
+  .ge-header-inner { height: 72px; }
+  .ge-mono-nav { font-size: 12px; font-weight: 600; letter-spacing: .025em; }
+  .ge-logo { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; flex-shrink: 0; }
+  .ge-logo-mark { display: block; position: relative; width: 44px; height: 44px; overflow: hidden; }
+  .ge-logo-mark img { position: absolute; width: 120px; height: 70px; max-width: none; left: 50%; top: 50%; transform: translate(-50%, -50%); object-fit: contain; }
+  .ge-logo-word { font-family: var(--ge-font-display); font-size: 22px; font-weight: 800; letter-spacing: -.055em; color: var(--color-heading); }
+  .ge-chip-label { display: inline-block; max-width: 100%; width: fit-content; padding: .36em .62em .42em; background: var(--color-heading); color: var(--color-bg); border-radius: 2px; font-size: clamp(19px, 2.15vw, 29px); font-weight: 800; line-height: 1.25; letter-spacing: -.035em; box-decoration-break: clone; }
+  .ge-chip-label.ge-chip-small { font-size: 18px; line-height: 1.5; color: var(--color-bg); }
+  .ge-inner-intro { position: relative; overflow: hidden; margin-bottom: 48px; padding-block: 16px 30px; border-bottom: 1px solid var(--color-border); }
+  .ge-inner-title { max-width: 18ch; color: var(--color-heading); font-size: clamp(34px, 4.7vw, 64px); line-height: 1.25; font-weight: 800; letter-spacing: -.05em; }
+  .ge-mono-grade-description { margin-top: 14px; color: var(--color-muted); font-size: 13px; line-height: 1.8; }
+  .ge-grade-chapter { display: grid; gap: 24px; padding-block: 18px; }
+  .ge-grade-lesson-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; padding: 22px; border: 1px solid var(--color-border); background: var(--color-surface); transition: border-color 180ms, box-shadow 180ms; }
+  .ge-grade-lesson-card:hover, .ge-grade-lesson-card:focus-within { border-color: var(--color-heading); box-shadow: 0 10px 20px -18px #00000055; }
+  .ge-grade-badge { display: inline-flex; width: fit-content; padding: 4px 8px; border: 1px solid var(--color-border); border-radius: 3px; color: var(--color-heading); background: var(--color-primary-subtle); font-size: 11px; line-height: 1.7; }
+  .ge-grade-clear { display: grid; place-items: center; width: 44px; height: 44px; }
+  .ge-grade-page .ge-grade-review-promo { border-radius: 0; background: var(--color-surface); }
+  .ge-level-grade-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ge-level-grade-grid[data-columns="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ge-mono-kicker { display: block; color: var(--color-muted); font-family: var(--ge-font-mono); font-size: 11px; line-height: 1.8; letter-spacing: .055em; }
+  .ge-mono-hero { display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: end; gap: 54px; padding: 40px 0 56px; }
+  .ge-mono-hero-art { min-width: 0; position: relative; aspect-ratio: 2 / 3; }
+  .ge-mono-hero-art > svg { width: 100%; height: 100%; mix-blend-mode: multiply; mask-image: linear-gradient(#000 62%, transparent 100%); }
+  .dark .ge-mono-hero-art > svg { mix-blend-mode: screen; opacity: .8; }
+  .ge-mono-hero-art > span { display: block; position: absolute; bottom: 15px; inset-inline: 0; text-align: center; font: 10px var(--ge-font-mono); letter-spacing: .1em; color: var(--color-muted); }
+  .ge-mono-hero-copy { min-width: 0; padding-bottom: 34px; }
+  .ge-mono-hero-copy > .ge-mono-kicker { margin-bottom: 21px; }
+  .ge-mono-display { font-family: var(--ge-font-display); font-size: clamp(68px, 10vw, 142px); font-weight: 800; letter-spacing: -.05em; line-height: .9; white-space: nowrap; color: var(--color-heading); }
+  .ge-mono-display > span { display: inline-block; overflow: hidden; padding-bottom: .05em; }
+  .ge-mono-display > span > span { display: inline-block; animation: ge-mono-letter 560ms cubic-bezier(.22,1,.36,1) calc(var(--mono-letter) * 28ms) backwards; }
+  .ge-mono-hero-name { margin-top: 14px; color: var(--color-heading); font-size: clamp(26px, 3.3vw, 46px); font-weight: 600; line-height: 1.2; letter-spacing: -.035em; }
+  .ge-mono-hero-role { margin-top: 7px; color: var(--color-muted); font-size: clamp(18px, 1.9vw, 26px); line-height: 1.5; }
+  .ge-mono-meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .ge-mono-meta-chips > span { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--color-control-border); border-radius: 3px; font: 11px/1.5 var(--ge-font-mono); color: var(--color-heading); }
+  .ge-mono-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .ge-mono-home .ge-button { min-height: 50px; border-radius: 3px; border-width: 1.5px; }
+  .ge-mono-section { padding-block: clamp(72px, 9vw, 128px); }
+  .ge-mono-section + .ge-mono-section { padding-top: 0; }
+  .ge-mono-about { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 7vw, 100px); padding-top: 0; }
+  .ge-mono-about-copy { margin-top: 29px; font-size: clamp(23px, 2.4vw, 33px); line-height: 1.5; letter-spacing: -.035em; color: var(--color-heading); }
+  .ge-mono-about-copy > strong { font-weight: 800; }
+  .ge-mono-about-copy + p { max-width: 52ch; margin-top: 20px; color: var(--color-muted); font-size: 16px; line-height: 1.8; }
+  .ge-mono-stats { display: flex; gap: 25px; margin-top: 26px; color: var(--color-muted); font: 12px var(--ge-font-mono); }
+  .ge-mono-stats strong { font-size: 19px; font-weight: 500; color: var(--color-heading); }
+  .ge-mono-toolkit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; margin-top: 32px; }
+  .ge-mono-toolkit a { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; min-width: 0; color: var(--color-heading); font-size: 12px; font-weight: 600; }
+  .ge-mono-toolkit a > span { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 14px; background: var(--color-heading); color: var(--color-bg); transition: transform 180ms var(--ge-ease); }
+  .ge-mono-section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; margin-bottom: 40px; }
+  .ge-mono-section-head .ge-chip-label { margin-top: 12px; }
+  .ge-mono-section-head > p { font-size: 13px; color: var(--color-muted); line-height: 1.8; }
+  .ge-mono-poster-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(40px, 4vw, 56px) clamp(18px, 2.4vw, 34px); }
+  .ge-mono-poster { display: block; min-width: 0; color: var(--color-heading); }
+  .ge-mono-poster-frame { position: relative; isolation: isolate; aspect-ratio: 2 / 3; container-type: inline-size; border-radius: 0; box-shadow: 0 1px 2px #00000018, 0 8px 15px #0000000d, 0 24px 36px -17px #00000030; transition: transform 280ms var(--ge-ease), box-shadow 280ms; }
+  .ge-mono-poster-frame > svg { display: block; width: 100%; height: 100%; }
+  .ge-mono-poster-type { display: grid; gap: 5cqw; position: absolute; inset: 8cqw 8cqw auto; color: #1c1c1b; }
+  .ge-mono-poster-type > span { font: clamp(8px, 3.3cqw, 12px)/1.6 var(--ge-font-mono); letter-spacing: .035em; }
+  .ge-mono-poster-type > strong { font-size: 14cqw; font-weight: 800; line-height: 1.2; letter-spacing: -.055em; }
+  .ge-mono-poster-type > span:last-child { padding-top: 3cqw; border-top: 1px solid #1c1c1b66; font-size: clamp(9px, 3.6cqw, 13px); }
+  .ge-mono-poster-corner { position: absolute; display: grid; place-items: center; width: 32px; height: 32px; bottom: 12px; right: 12px; color: #1c1c1b; background: #f4f4f1db; border-radius: 0; }
+  .ge-mono-poster-caption { display: flex; gap: 10px; align-items: flex-start; margin-top: 18px; }
+  .ge-mono-poster-caption > span { padding-top: 2px; color: var(--color-muted); font: 11px/1.6 var(--ge-font-mono); }
+  .ge-mono-poster-caption > div { min-width: 0; flex: 1; }
+  .ge-mono-poster-caption h3 { color: var(--color-heading); font-size: 14px; line-height: 1.6; font-weight: 600; }
+  .ge-mono-poster-caption p { margin-top: 5px; color: var(--color-muted); font: 10px/1.8 var(--ge-font-mono); letter-spacing: .015em; }
+  .ge-mono-poster-caption > svg { margin-top: 4px; flex-shrink: 0; }
+  .ge-mono-catalog-note { display: flex; align-items: flex-start; gap: 8px; margin-top: 36px; color: var(--color-muted); font-size: 12px; line-height: 1.8; }
+  .ge-mono-catalog-note svg { flex-shrink: 0; margin-top: 3px; }
+  .ge-mono-feature { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
+  .ge-mono-feature-art { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--color-surface); padding: 24px; box-shadow: 0 16px 35px -25px #00000055; transform: rotate(-1.4deg); }
+  .ge-mono-feature-art > svg { width: 100%; height: 100%; object-fit: cover; }
+  .ge-mono-feature-art > span { position: absolute; inset: auto 24px 10px; color: var(--color-muted); font: 9px var(--ge-font-mono); letter-spacing: .05em; }
+  .ge-mono-feature-copy h3 { margin-block: 28px 20px; color: var(--color-heading); font-size: clamp(27px, 3.3vw, 46px); line-height: 1.3; font-weight: 800; letter-spacing: -.045em; }
+  .ge-mono-feature-copy p { color: var(--color-muted); font-size: 15px; line-height: 1.85; max-width: 46ch; }
+  .ge-mono-text-link { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 50px; margin-top: 14px; padding-block: 10px; border-bottom: 1px solid var(--color-control-border); color: var(--color-heading); font-size: 14px; font-weight: 600; }
+  .ge-mono-method-rows { margin-top: 36px; border-top: 1px solid var(--color-border); }
+  .ge-mono-method-row { display: grid; grid-template-columns: 35px minmax(0, 1fr) minmax(0, 1fr) 24px; align-items: baseline; gap: 24px; padding-block: 29px; border-bottom: 1px solid var(--color-border); }
+  .ge-mono-method-row > span { font: 12px var(--ge-font-mono); color: var(--color-muted); }
+  .ge-mono-method-row > h3 { color: var(--color-heading); font-size: clamp(19px, 2vw, 26px); line-height: 1.4; font-weight: 600; letter-spacing: -.025em; }
+  .ge-mono-method-row > p { color: var(--color-muted); font-size: 13px; line-height: 1.8; }
+  .ge-mono-level-links { display: flex; flex-wrap: wrap; gap: 18px 36px; margin-top: 26px; }
+  .ge-mono-level-links > a { display: inline-flex; align-items: center; gap: 18px; min-height: 44px; color: var(--color-heading); font-size: 13px; text-decoration: underline; text-underline-offset: 6px; }
+  .ge-mono-cta { background: #2a2a28 url('/assets/geoeasy/mono/grid-paper-dark.svg') repeat; background-size: 700px; color: #f4f4f1; padding-block: clamp(50px, 7vw, 96px); }
+  .ge-mono-cta > div { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+  .ge-mono-cta .ge-mono-kicker { color: #b4b4ae; }
+  .ge-mono-cta h2 { margin-block: 24px 20px; font-size: clamp(33px, 4vw, 56px); line-height: 1.15; letter-spacing: -.045em; font-weight: 800; }
+  .ge-mono-cta p { color: #d3d3cd; font-size: 14px; line-height: 1.9; }
+  .ge-mono-cta .ge-button { background: #f4f4f1; color: #1c1c1b; flex-shrink: 0; }
+  .ge-mono-footer { padding-block: 54px 25px; border-top: 1px solid var(--color-border); }
+  .ge-mono-footer-grid { display: grid; grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr)); gap: 35px; }
+  .ge-mono-footer-grid h2 { margin-bottom: 18px; color: var(--color-heading); font: 12px var(--ge-font-mono); }
+  .ge-mono-footer-grid p { margin-top: 18px; max-width: 30ch; color: var(--color-muted); font-size: 13px; line-height: 1.8; }
+  .ge-mono-footer-grid ul { display: grid; gap: 3px; }
+  .ge-mono-footer-grid li > a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-muted); font-size: 13px; text-underline-offset: 4px; }
+  .ge-mono-footer-grid li > a:hover { color: var(--color-heading); text-decoration: underline; }
+  .ge-mono-footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 25px; padding-top: 24px; margin-top: 45px; border-top: 1px solid var(--color-border); color: var(--color-muted); font: 10px/1.9 var(--ge-font-mono); }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ge-mono-poster:hover .ge-mono-poster-frame { transform: translateY(calc(var(--ge-hover-card) * 2)); box-shadow: 0 2px 3px #00000018, 0 12px 24px #00000012, 0 30px 45px -18px #00000035; }
+    .ge-mono-toolkit a:hover > span { transform: rotate(-5deg); }
+  }
+  @media (max-width: 1023px) {
+    .ge-header-inner { height: 64px; }
+    .ge-mono-hero { grid-template-columns: 240px minmax(0, 1fr); gap: 36px; }
+    .ge-mono-display { font-size: clamp(64px, 9vw, 100px); }
+    .ge-mono-poster-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ge-level-grade-grid[data-columns="3"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ge-mono-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 759px) {
+    .ge-mono-hero { grid-template-columns: clamp(120px, 26vw, 190px) minmax(0, 1fr); align-items: center; gap: 18px; padding: 40px 0 42px; }
+    .ge-mono-hero-copy { padding-bottom: 0; }
+    .ge-mono-hero-copy > .ge-mono-kicker { display: none; }
+    .ge-mono-display { font-size: clamp(32px, 10vw, 64px); }
+    .ge-mono-hero-name { margin-top: 14px; font-size: clamp(19px, 5.5vw, 30px); line-height: 1.35; }
+    .ge-mono-hero-role { margin-top: 3px; font-size: 13px; }
+    .ge-mono-meta-chips { margin-top: 14px; }
+    .ge-mono-meta-chips > span { font-size: 9px; padding: 4px 7px; min-height: 30px; }
+    .ge-mono-meta-chips > span:last-child, .ge-mono-hero-actions > a:last-child { display: none; }
+    .ge-mono-hero-actions { margin-top: 13px; }
+    .ge-mono-hero-actions > .ge-button { min-height: 44px; padding: 10px 11px; font-size: 11px; gap: 8px; }
+    .ge-mono-hero-art > span { font-size: 7px; bottom: 0; }
+    .ge-mono-about { grid-template-columns: minmax(0, 1fr); gap: 38px; }
+    .ge-mono-about-copy { font-size: 23px; }
+    .ge-mono-section { padding-bottom: 72px; }
+    .ge-mono-section-head { flex-direction: column; align-items: flex-start; gap: 15px; margin-bottom: 28px; }
+    .ge-mono-poster-caption { gap: 7px; margin-top: 13px; }
+    .ge-mono-poster-caption h3 { font-size: 12px; }
+    .ge-mono-poster-caption p { font-size: 10px; }
+    .ge-mono-poster-caption > svg { display: none; }
+    .ge-mono-poster-type > span { font-size: max(8px, 4.2cqw); }
+    .ge-mono-poster-type > span:last-child { font-size: max(9px, 4.8cqw); }
+    .ge-mono-poster-corner { width: 26px; height: 26px; bottom: 8px; right: 8px; }
+    .ge-mono-feature { grid-template-columns: minmax(0, 1fr); gap: 35px; }
+    .ge-mono-feature-art { max-height: 360px; }
+    .ge-mono-method-row { grid-template-columns: 25px minmax(0, 1fr) 20px; gap: 14px; padding-block: 24px; }
+    .ge-mono-method-row p { grid-column: 2; grid-row: 2; }
+    .ge-mono-method-row > svg { grid-column: 3; grid-row: 1; }
+    .ge-mono-cta > div { flex-direction: column; align-items: flex-start; }
+    .ge-mono-cta .ge-button { margin-top: 8px; }
+    .ge-mono-footer-grid { gap: 35px 22px; }
+    .ge-mono-footer-grid > div:first-child { grid-column: 1 / -1; }
+  }
+  @media (max-width: 380px) {
+    .ge-logo-word { font-size: 19px; }
+    .ge-logo-mark { width: 36px; }
+    .ge-mono-toolkit { gap: 10px; }
+    .ge-mono-toolkit a > span { width: 56px; height: 56px; }
+    .ge-mono-poster-caption > span { display: none; }
+  }
+}
+@keyframes ge-mono-letter { from { transform: translateY(105%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .ge-mono-display > span > span { animation: none; }
+  .ge-mono-toolkit a > span, .ge-mono-poster-frame { transform: none !important; }
+}
+:root[data-ge-motion='reduced'] .ge-mono-display > span > span { animation: none; }
+:root[data-ge-motion='reduced'] .ge-mono-toolkit a > span, :root[data-ge-motion='reduced'] .ge-mono-poster-frame { transform: none; }

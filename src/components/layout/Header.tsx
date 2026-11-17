@@ -39,7 +39,7 @@ export const Header: React.FC = () => {
       const container = openMenu === 'grades' ? gradeDisclosure.current : header.current;
       if (event.target instanceof Node && !container?.contains(event.target)) setOpenMenu(null);
     };
-    const desktop = window.matchMedia('(min-width: 1280px)');
+    const desktop = window.matchMedia('(min-width: 1024px)');
     const closeOnResize = () => {
       setOpenMenu(null);
       (desktop.matches ? gradesButton : menuButton).current?.focus();
@@ -61,9 +61,9 @@ export const Header: React.FC = () => {
 
   return (
     <header ref={header} className="sticky top-0 z-40 w-full ge-frosted-header ge-header">
-      <div className="ge-header-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-3">
+      <div className="ge-header-inner ge-mono-wrap flex items-center justify-between gap-3">
         <Logo size="md" className="ge-header-logo"/>
-        <nav className="hidden xl:flex items-center gap-1 text-sm font-medium" aria-label="Điều hướng chính">
+        <nav className="ge-mono-nav hidden lg:flex items-center gap-1" aria-label="Điều hướng chính">
           <Link to="/" onClick={closeMenus} aria-current={activeGroup === 'home' ? 'page' : undefined} className={`ge-nav-link ${activeGroup === 'home' ? 'ge-nav-active' : ''}`}>Trang chủ<span className="ge-nav-dot" aria-hidden="true"/></Link>
           <div ref={gradeDisclosure} className="ge-class-disclosure">
             <button ref={gradesButton} type="button" aria-expanded={openMenu === 'grades'} aria-controls="ge-desktop-classes"
@@ -91,12 +91,12 @@ export const Header: React.FC = () => {
           <Link to="/#chon-lop" onClick={closeMenus} className="ge-button ge-button-primary hidden sm:inline-flex text-xs xl:text-sm">
             <Compass size={16} aria-hidden="true" /><span>Chọn lớp</span>
           </Link>
-          <button ref={menuButton} type="button" onClick={() => setOpenMenu(current => current === 'mobile' ? null : 'mobile')} aria-label={mobileMenuOpen ? 'Đóng menu' : 'Mở menu điều hướng'} aria-expanded={mobileMenuOpen} aria-controls="ge-mobile-navigation" className="ge-icon-button xl:hidden">
+          <button ref={menuButton} type="button" onClick={() => setOpenMenu(current => current === 'mobile' ? null : 'mobile')} aria-label={mobileMenuOpen ? 'Đóng menu' : 'Mở menu điều hướng'} aria-expanded={mobileMenuOpen} aria-controls="ge-mobile-navigation" className="ge-icon-button lg:hidden">
             <span key={String(mobileMenuOpen)} className="ge-theme-icon">{mobileMenuOpen ? <X size={23} /> : <Menu size={23} />}</span>
           </button>
         </div>
       </div>
-      <div id="ge-mobile-navigation" className={`ge-mobile-menu xl:hidden ${mobileMenuOpen ? 'ge-mobile-menu-open' : ''}`} inert={!mobileMenuOpen} aria-hidden={!mobileMenuOpen}>
+      <div id="ge-mobile-navigation" className={`ge-mobile-menu lg:hidden ${mobileMenuOpen ? 'ge-mobile-menu-open' : ''}`} inert={!mobileMenuOpen} aria-hidden={!mobileMenuOpen}>
         <div className="ge-mobile-menu-inner">
           <div className="ge-mobile-class-picker"><p className="ge-class-disclosure-title">Chọn lớp học</p><ClassQuickLinks compact activeGrade={activeGrade} onNavigate={closeMenus}/></div>
           <nav className="flex flex-col gap-1 px-4 pt-3 pb-5" aria-label="Điều hướng di động">

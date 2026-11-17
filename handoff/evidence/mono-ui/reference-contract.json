@@ -1,0 +1,221 @@
+{
+  "source": "bs-mono-designer-portfolio-1.0.3",
+  "sourceFiles": [
+    "references/template.html",
+    "references/style-guide.md",
+    "references/visual-contract.md",
+    "references/motion-system.md"
+  ],
+  "date": "2026-11-17",
+  "scope": "Reference and font research only. No app/Git/deployment edits.",
+  "tokens": {
+    "paper": "#e6e6e3",
+    "paper2": "#eeeeeb",
+    "paper3": "#f7f7f5",
+    "ink": "#1c1c1b",
+    "ink2": "#2a2a28",
+    "ink3": "#3a3a37",
+    "muted": "#52524e",
+    "soft": "#63635e",
+    "onInk": "#f4f4f1",
+    "onInkSoft": "#b4b4ae",
+    "line": "rgba(28,28,27,.12)",
+    "lineStrong": "rgba(28,28,27,.26)",
+    "grid": "rgba(255,255,255,.66)",
+    "danger": "#8f2d1f"
+  },
+  "layout": {
+    "wrap": 1320,
+    "gutter": "clamp(20px,4vw,48px)",
+    "section": "clamp(88px,10vw,152px)",
+    "headerHeight": 72,
+    "mobileHeaderHeight": 64,
+    "hero": {
+      "columns": "300px minmax(0,1fr)",
+      "gap": 54,
+      "paddingTop": 40,
+      "paddingBottom": 56,
+      "copyPaddingBottom": 34,
+      "artAspect": "2 / 3",
+      "artWidthMax": 300,
+      "noMinHeight": true
+    },
+    "phoneHero": {
+      "breakpoint": 760,
+      "columns": "clamp(120px,26vw,190px) minmax(0,1fr)",
+      "gap": 18,
+      "padding": "40px 0 42px",
+      "alignment": "center",
+      "hide": [
+        "city chip",
+        "ghost button"
+      ]
+    },
+    "posters": {
+      "columnsDesktop": 4,
+      "columnsBelow1024": 2,
+      "aspectRatio": "2 / 3",
+      "gaps": "clamp(40px,4vw,56px) clamp(18px,2.4vw,34px)",
+      "captionMarginTop": 18
+    },
+    "radius": {
+      "paper": 0,
+      "control": 3,
+      "toolTile": 14
+    }
+  },
+  "typography": {
+    "sourceMain": "Schibsted Grotesk 400–900",
+    "sourceMono": "Geist Mono 400–500",
+    "heroTitle": {
+      "fontSize": "clamp(68px,10vw,142px)",
+      "weight": 800,
+      "letterSpacing": "-.05em",
+      "lineHeight": 0.9,
+      "whiteSpace": "nowrap",
+      "phone": "clamp(33px,10vw,64px); 39px at390"
+    },
+    "heroName": {
+      "fontSize": "clamp(26px,3.3vw,46px)",
+      "weight": 600,
+      "letterSpacing": "-.025em",
+      "lineHeight": 1.1
+    },
+    "heroRole": "clamp(18px,1.9vw,26px);15px at390",
+    "innerH1": "clamp(38px,4.7vw,68px);max16ch;weight800;-.045em;.98",
+    "sectionChip": "clamp(22px,2.15vw,31px);weight780;-.024em;line1;padding.36em .62em .42em",
+    "body": "17px/1.6;16px below760;max64ch",
+    "mono": "12–12.5px;letter-spacing .01em"
+  },
+  "grid": {
+    "asset": "mono-grid.svg",
+    "tilePixels": 700,
+    "viewBox": "0 0 37 37",
+    "cellPixelsApprox": 115,
+    "tiltDegrees": 9.4623,
+    "stroke": "white",
+    "strokeOpacity": 0.66,
+    "strokeWidthViewBox": 0.08,
+    "scrollsWithPage": true,
+    "optionalOmitGrainForPerformance": true
+  },
+  "motion": {
+    "easeOut": "cubic-bezier(.22,1,.36,1)",
+    "fastMs": 160,
+    "mediumMs": 280,
+    "slowMs": 700,
+    "heroLetterMs": 560,
+    "heroLetterStaggerMs": 28,
+    "posterHoverTranslateY": -6,
+    "posterHoverScaleImage": 1.03,
+    "reducedMotion": "instant final states, no transforms or loop",
+    "fallback": "content visible without animation/observer"
+  },
+  "adaptations": {
+    "heroArt": "original globe cut-out at left instead of designer portrait; keep same size/fade signature",
+    "display": "GEOEASY in Schibsted Grotesk Latin; one line",
+    "vietnamese": "Be Vietnam Pro for all Vietnamese headings/body because Schibsted has no Vietnamese subset",
+    "mono": "Geist Mono with latin+latin-ext+Vietnamese subsets for numeric captions",
+    "posterGrid": "seven grade links6–12 + review as eight2:3 posters; live HTML titles; geographical artwork",
+    "tools": "generic geography craft/tool icons; preserve real routes",
+    "controls": "preserve existing React Router/components/control behavior per repository/parent decision, not the template hash router/ReUI migration",
+    "semanticColours": "greyscale chrome; preserve chart/map/educational illustrations and success/error meanings",
+    "darkMode": "dark paper analogue; grid attenuation and token contrast checked separately",
+    "content": "all lesson data, question keys/source/IDs/storage preserved"
+  },
+  "fontDownloads": [
+    {
+      "filename": "schibsted-grotesk-latin-wght-normal.woff2",
+      "bytes": 46752,
+      "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "geist-mono-latin-wght-normal.woff2",
+      "bytes": 23128,
+      "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "geist-mono-latin-ext-wght-normal.woff2",
+      "bytes": 14696,
+      "sha256": "1a189eb997c3e2ece68373e387afaec9e8617424186c4b1ab3cff7c54ba6223b",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-mono/files/geist-mono-latin-ext-wght-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "geist-mono-vietnamese-wght-normal.woff2",
+      "bytes": 7696,
+      "sha256": "d39b60889a94a527a7f73c7988a2d6efb6c081614aef683b0b386c02d74c2175",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-mono/files/geist-mono-vietnamese-wght-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "be-vietnam-pro-latin-400-normal.woff2",
+      "bytes": 21168,
+      "sha256": "03d1b589cff172e1a670b3573e731d3380bc326f80cf83b0d3504e3188e2e074",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-400-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "be-vietnam-pro-latin-600-normal.woff2",
+      "bytes": 22032,
+      "sha256": "9503dec2a7c532c8331e9600bcafea287a4fd208573b8668d85ab8d8de1863c7",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-600-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "be-vietnam-pro-latin-800-normal.woff2",
+      "bytes": 22320,
+      "sha256": "7c5d0871188c09339a6eb46948420ed9b11f3d06ea3ff1c5d1cf41b06a3504e7",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-800-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "be-vietnam-pro-vietnamese-400-normal.woff2",
+      "bytes": 11532,
+      "sha256": "dc085e2fba3414e5c5bf1e6172f921a9f81c5859946a4ed3d63c1e470d96a9e2",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-400-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "be-vietnam-pro-vietnamese-600-normal.woff2",
+      "bytes": 12176,
+      "sha256": "97658c6f9a384f29a3005c3d96e2a0d1c810192cf68979071c290f5a377a9f99",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-600-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    },
+    {
+      "filename": "be-vietnam-pro-vietnamese-800-normal.woff2",
+      "bytes": 12404,
+      "sha256": "26b241d1d5f489c8a65c1a3c4cdcdb48dd114a9ed7e0c0180182191f087cbe96",
+      "source": "https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro/files/be-vietnam-pro-vietnamese-800-normal.woff2",
+      "resolvedPackageVersion": "5.3.0"
+    }
+  ],
+  "licenses": [
+    {
+      "file": "fonts/schibsted-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "file": "fonts/geist-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/geistmono/OFL.txt",
+      "license": "OFL-1.1"
+    },
+    {
+      "file": "fonts/be-vietnam-pro-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bevietnampro/OFL.txt",
+      "license": "OFL-1.1"
+    }
+  ],
+  "limits": [
+    "Reference metrics verified by source reading, not browser screenshots.",
+    "Schibsted lacks Vietnamese subset per Fontsource metadata/CSS Unicode ranges.",
+    "WOFF2 glyph-decoder check unavailable because Brotli Python extension is absent; no glyph coverage test claimed.",
+    "No browser/control tools used; no viewport/focus/rendering acceptance claimed."
+  ]
+}

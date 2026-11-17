@@ -26,7 +26,7 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 
 ## Trải nghiệm và học liệu
 
-- Giữ logo tại `public/assets/geoeasy/geoeasy-logo.png`, phong cách kính mờ nhẹ, giao diện sáng/tối và cấu trúc điều hướng.
+- Giữ logo tại `public/assets/geoeasy/geoeasy-logo.png`. Theo yêu cầu mới ngày17/11/2026, dùng phong cách Mono Portfolio: giấy xám/lưới nghiêng, chữ mực, nhãn tối và poster2:3; giữ sáng/tối, điều hướng và màu mang ý nghĩa của dữ liệu/đúng–sai. Người dùng đã cho phép sao chép/tối ưu mẫu trước U56.
 - Tương tác cần phản hồi khi chọn, kiểm tra, đổi mẫu và làm lại. Hỗ trợ bàn phím, tiêu điểm, nhãn đọc được và giảm chuyển động.
 - Kiểm tra màn hình hẹp khoảng 375 px và cả máy tính khi có trình duyệt thử nghiệm.
 - Atlat G01 dùng Leaflet. Các luồng lớp 7 Bài 1, 5, 9 mở châu Âu, châu Á, châu Phi và giữ đường quay lại bài.
@@ -57,4 +57,4 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Đã nạp cục bộ 8 skill trong `.agents/skills` và 2 mẫu tham khảo trong `.agents/reference-skills`. Đọc `handoff/SKILL_INTEGRATION_2026-11-17.md` và registry khi chọn; các thư mục này ngoài Git/gói web, có thể cần nạp lại trong môi trường mới.
 - Skill được chọn theo tác vụ, không tự chạy toàn bộ workflow trong gói. UI UX Pro Max là đầu mối tra cứu UI; design-system/ui-styling/brand hỗ trợ đúng phần cần giải quyết. Giữ `src/styles/theme.css` là nguồn token chuẩn, logo, component và stack hiện có.
 - Socratic hỗ trợ câu hỏi suy luận/luyện tập khi phù hợp; không tự mở phiên gia sư, đánh giá mastery hoặc đưa gợi ý vào chế độ thi. Kiến thức vẫn đối chiếu SGK/primary source, không dùng skill thay nguồn học thuật.
-- Hai BS chỉ tham khảo bố cục khi cần; chưa áp nguyên template, chưa dùng tài nguyên mẫu lên web hoặc cài ReUI/hash-router. Banner/slides chỉ khi có yêu cầu ấn phẩm. Nạp skill không tăng số đợt hoặc thay tổng69đợt; phân công đề xuất theo U56–U69 trong hồ sơ.
+- Mono Portfolio đã được người dùng chọn để chuyển giao diện trước U56; đọc `handoff/MONO_INTERFACE_BEFORE_U56_2026-11-17.md`. Giữ controller/Router hiện có khi chuyển mẫu, không thay nội dung hoặc logic học tập. Ember vẫn tham khảo theo tác vụ; banner/slides khi có yêu cầu ấn phẩm. Đợt giao diện bổ sung không tăng tổng69đợt; U56 chỉ bắt đầu khi được giao tiếp.

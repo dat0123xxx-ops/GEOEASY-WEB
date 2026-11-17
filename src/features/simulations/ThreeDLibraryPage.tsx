@@ -37,13 +37,13 @@ export function ThreeDLibraryPage() {
       <div className="ge-3d-library-stats" aria-label="Quy mô thư viện"><div><strong>{THREE_D_LIBRARY.length}</strong><span>mô hình</span></div><div><strong>{THREE_D_LESSON_COUNT}</strong><span>bài học liên kết</span></div></div>
     </header>
     <section className="ge-3d-chooser" aria-labelledby="library-choice-heading">
-      <div className="ge-3d-section-heading"><div><span className="ge-eyebrow">BẮT ĐẦU TỪ CÂU HỎI CỦA EM</span><h2 id="library-choice-heading">Em muốn khám phá điều gì?</h2></div><Compass size={26} aria-hidden="true"/></div>
+      <div className="ge-3d-section-heading"><div><span className="ge-eyebrow">BẮT ĐẦU TỪ CÂU HỎI CỦA EM</span><h2 id="library-choice-heading" className="ge-chip-label ge-chip-small">Em muốn khám phá điều gì?</h2></div><Compass size={26} aria-hidden="true"/></div>
       <div className="ge-3d-groups" role="group" aria-label="Nhóm mô hình">{THREE_D_GROUPS.map(group => <button type="button" key={group.id} aria-pressed={group.id === groupId} aria-controls="library-models" onClick={() => {
         const next = new URLSearchParams(params); if (group.id === 'all') next.delete('nhom'); else next.set('nhom', group.id); setParams(next, { replace: true });
       }}>{group.label}<span>{libraryItemsForGroup(group.id).length}</span></button>)}</div>
       <p className="ge-3d-filter-status" role="status" aria-live="polite" aria-atomic="true">{visible.length} mô hình · {selectedGroup.description}</p>
       <div id="library-models" className="ge-3d-model-grid">{visible.map(item => <ModelCard item={item} key={item.id}/>)}</div>
     </section>
-    <aside className="ge-3d-learning-guide" aria-labelledby="library-guide-heading"><div><span className="ge-eyebrow">QUAN SÁT CÓ MỤC ĐÍCH</span><h2 id="library-guide-heading">Đừng dừng lại ở việc xoay mô hình.</h2></div><ol><li><span>01</span>Đọc câu hỏi và quy ước của mô hình.</li><li><span>02</span>Thay đổi một lựa chọn, quan sát điều khác đi.</li><li><span>03</span>Trở lại bài học, giải thích và tự kiểm tra.</li></ol><p>Nội dung các mô hình đang chờ giáo viên duyệt. Màu, kích thước và thời gian minh hoạ có giới hạn được ghi trong từng mô hình.</p></aside>
+    <aside className="ge-3d-learning-guide" aria-labelledby="library-guide-heading"><div><span className="ge-eyebrow">QUAN SÁT CÓ MỤC ĐÍCH</span><h2 id="library-guide-heading" className="ge-chip-label ge-chip-small">Đừng dừng lại ở việc xoay mô hình.</h2></div><ol><li><span>01</span>Đọc câu hỏi và quy ước của mô hình.</li><li><span>02</span>Thay đổi một lựa chọn, quan sát điều khác đi.</li><li><span>03</span>Trở lại bài học, giải thích và tự kiểm tra.</li></ol><p>Nội dung các mô hình đang chờ giáo viên duyệt. Màu, kích thước và thời gian minh hoạ có giới hạn được ghi trong từng mô hình.</p></aside>
   </div>;
 }

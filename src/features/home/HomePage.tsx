@@ -1,110 +1,60 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, BookOpen, Compass, Globe, Layers, MousePointer2, ScanLine, ClipboardCheck } from 'lucide-react';
-import { ClassQuickLinks } from '../../components/ui/ClassQuickLinks';
+import { ArrowRight, ArrowUpRight, BookOpen, ChartColumn, ClipboardCheck, Globe, Map, MoveUpRight } from 'lucide-react';
 import { Reveal } from '../../components/ui/Reveal';
-import { ExplorePreview } from './ExplorePreview';
+import { GeographyArtwork, MonoGlobeArtwork } from '../../components/ui/GeographyArtwork';
 import { ContinueLearning } from './ContinueLearning';
-import { LEVEL_METADATA } from '../../content/curriculumData';
+import { GRADES_DATA } from '../../content/curriculumData';
 import { getAllContentStats } from '../../content/contentIndex';
+
 const contentStats = getAllContentStats();
+const tools = [
+  { label: 'Bản đồ', to: '/atlat', icon: Map },
+  { label: 'Biểu đồ', to: '/lop/6/geo6-b18', icon: ChartColumn },
+  { label: 'Mô hình 3D', to: '/thu-vien-3d', icon: Globe },
+  { label: 'Ôn tập', to: '/on-tap', icon: ClipboardCheck },
+];
+const subjects = ['Trái Đất & thiên nhiên', 'Các châu lục', 'Tự nhiên Việt Nam', 'Kinh tế Việt Nam', 'Địa lí đại cương', 'Thế giới & khu vực', 'Địa lí Việt Nam'];
 
-export const HomePage: React.FC = () => (
-  <div className="w-full ge-home">
-    <section className="ge-home-hero relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="ge-home-hero-layout">
-          <div className="ge-hero-copy">
-            <div className="ge-eyebrow ge-hero-reveal" style={{ '--ge-enter-delay': '0ms' } as React.CSSProperties}>
-              <span className="ge-eyebrow-line" />MỘT THẾ GIỚI, NHIỀU ĐIỀU ĐỂ HIỂU
-            </div>
-            <h1 className="ge-home-hero-title ge-hero-reveal" style={{ '--ge-enter-delay': '70ms' } as React.CSSProperties}>
-              Hiểu Trái Đất.<br /><span>Khám phá thế giới.</span>
-            </h1>
-            <p className="ge-hero-description ge-hero-reveal" style={{ '--ge-enter-delay': '130ms' } as React.CSSProperties}>
-              Chọn lớp, đọc bài và thực hành với bản đồ, biểu đồ, mô hình. Mỗi bài học là một cách hiểu thêm về thế giới.
-            </p>
-            <div className="ge-hero-actions ge-hero-reveal" style={{ '--ge-enter-delay': '190ms' } as React.CSSProperties}>
-              <Link to="/#chon-lop" className="ge-button ge-button-primary ge-button-large"><span>Chọn lớp học</span><ArrowUpRight size={18} /></Link>
-              <Link to="/on-tap" className="ge-button ge-button-quiet ge-button-large"><ClipboardCheck size={18} /><span>Ôn tập</span></Link>
-            </div>
-            <div className="ge-hero-meta ge-hero-reveal" style={{ '--ge-enter-delay': '250ms' } as React.CSSProperties}>
-              <span><strong>{contentStats.lessons}</strong> mục theo lớp</span><span className="ge-meta-divider" /><span>Địa lí lớp 6–12<br /><small>Chương trình GDPT 2018</small></span>
-            </div>
-          </div>
-          <section id="chon-lop" className="ge-home-study-entry ge-frosted-card" aria-labelledby="home-grade-title">
-            <div className="ge-eyebrow"><BookOpen size={15} aria-hidden="true"/>BẮT ĐẦU TỪ LỚP CỦA BẠN</div>
-            <h2 id="home-grade-title">Bạn đang học lớp mấy?</h2>
-            <p className="ge-home-study-note">Theo SGK Kết nối tri thức với cuộc sống.</p>
-            <ClassQuickLinks/>
-            <ContinueLearning/>
-          </section>
-        </div>
+export const HomePage: React.FC = () => <div className="ge-home ge-mono-home">
+  <div className="ge-mono-wrap">
+    <section className="ge-mono-hero" aria-labelledby="mono-home-title">
+      <div className="ge-mono-hero-art"><MonoGlobeArtwork/><span>GÓC NHÌN / TRÁI ĐẤT</span></div>
+      <div className="ge-mono-hero-copy">
+        <h1 id="mono-home-title" className="ge-mono-display" aria-label="GEOEASY"><span aria-hidden="true">{'GEOEASY'.split('').map((letter, index) => <span key={index} style={{ '--mono-letter': index } as React.CSSProperties}>{letter}</span>)}</span></h1>
+        <p className="ge-mono-hero-name">Hiểu Trái Đất.</p><p className="ge-mono-hero-role">Khám phá thế giới.</p>
+        <div className="ge-mono-meta-chips"><span>ĐỊA LÍ · LỚP 6–12</span><span>KẾT NỐI TRI THỨC</span></div>
+        <div className="ge-mono-hero-actions"><Link to="/#chon-lop" className="ge-button ge-button-primary">Chọn lớp học<ArrowUpRight size={17} aria-hidden="true"/></Link><Link to="/on-tap" className="ge-button ge-button-quiet">Ôn tập<ArrowUpRight size={17} aria-hidden="true"/></Link></div>
       </div>
     </section>
-
-    <section className="ge-home-levels ge-home-level-overview border-y" aria-labelledby="home-level-title">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="home-level-title">Muốn xem toàn bộ chương trình?</h2>
-        <div className="ge-level-overview-grid">
-          {(['thcs', 'thpt'] as const).map(level => {
-            const meta = LEVEL_METADATA[level];
-            return <Link to={`/cap-hoc/${level}`} key={level} className="ge-level-overview-link ge-frosted-card">
-              <span className="ge-level-overview-icon"><BookOpen size={22} aria-hidden="true"/></span>
-              <span><strong>{meta.title}</strong><span>{meta.gradeRange} · Xem chương trình và danh mục bài học</span></span>
-              <ArrowUpRight size={20} aria-hidden="true"/>
-            </Link>;
-          })}
-        </div>
-        <Reveal className="ge-curriculum-note mt-6" delay={120}><BookOpen size={15} aria-hidden="true" /><span>Các bài học có nhãn trạng thái biên soạn. Danh mục lớp 11–12 đang được tinh chỉnh.</span></Reveal>
-      </div>
+    <section className="ge-mono-about ge-mono-section" aria-labelledby="mono-about-title">
+      <Reveal><h2 id="mono-about-title" className="ge-chip-label">Một cách học gần gũi</h2><p className="ge-mono-about-copy">Bắt đầu từ một câu hỏi.<br/><strong>Đọc. Quan sát. Tự giải thích.</strong></p><p>Chọn lớp, đọc bài rồi thử với bản đồ, biểu đồ và mô hình. Mỗi bài học mở thêm một cách nhìn về thế giới.</p><div className="ge-mono-stats"><span><strong>{contentStats.lessons}</strong> mục học</span><span><strong>07</strong> khối lớp</span></div></Reveal>
+      <Reveal delay={70}><h2 className="ge-chip-label">Công cụ khám phá</h2><div className="ge-mono-toolkit">{tools.map(tool => <Link to={tool.to} key={tool.to}><span><tool.icon size={27} strokeWidth={1.3} aria-hidden="true"/></span>{tool.label}</Link>)}</div><ContinueLearning/></Reveal>
     </section>
-
-    <section className="ge-home-review max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <Reveal><div className="ge-review-promo"><div><div className="ge-eyebrow"><ClipboardCheck size={15} />ÔN TẬP GIỮA KỲ & CUỐI KỲ</div><h2>Học xong, thử sức ngay.</h2><p>{contentStats.mcq} câu 4 lựa chọn và {contentStats.cases} cụm dữ kiện đúng–sai cho lớp 6–12. Tự chọn phạm vi, làm đề và xem lời giải.</p></div><Link to="/on-tap" className="ge-button ge-button-primary">Vào khu ôn tập<ArrowRight size={18} /></Link></div></Reveal>
-    </section>
-
-    <section className="ge-home-features py-14 sm:py-20 lg:py-24">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8 sm:mb-10">
-          <div><div className="ge-eyebrow mb-3"><span className="ge-section-number">02</span>HỌC BẰNG CÁCH KHÁM PHÁ</div><h2 className="ge-section-heading">Thấy rõ hơn. Hiểu sâu hơn.</h2></div>
-          <p className="ge-section-description max-w-sm">Đưa những trang sách vào không gian trực quan. Chọn một công cụ và tự mình khám phá.</p>
-        </Reveal>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-7">
-          <Reveal>
-            <Link to="/thu-vien-3d" className="ge-tool-card ge-tool-earth group">
-              <div className="ge-tool-art ge-tool-art-earth" aria-hidden="true"><div className="ge-tool-orbit ge-tool-orbit-one" /><div className="ge-tool-orbit ge-tool-orbit-two" /><div className="ge-tool-globe"><Globe size={100} strokeWidth={.7} /></div><span className="ge-art-label"><MousePointer2 size={12} />Xoay · Zoom · Quan sát</span></div>
-              <div className="ge-tool-content"><span className="ge-eyebrow">MÔ HÌNH TƯƠNG TÁC</span><div className="ge-tool-title-row"><h3>Trái Đất trong tầm tay.</h3><span className="ge-tool-arrow"><ArrowUpRight size={21} /></span></div><p>Mở mặt cắt cấu tạo, khám phá các quyển và tìm ranh giới mảng kiến tạo trong không gian ba chiều.</p><span className="ge-tool-link">Mở thư viện 3D <ArrowRight size={15} /></span></div>
-            </Link>
-          </Reveal>
-          <Reveal delay={90}>
-            <Link to="/atlat" className="ge-tool-card ge-tool-atlas group">
-              <div className="ge-tool-art ge-tool-art-atlas" aria-hidden="true"><div className="ge-tool-layer ge-tool-layer-one" /><div className="ge-tool-layer ge-tool-layer-two" /><div className="ge-tool-layer ge-tool-layer-three"><Layers size={58} strokeWidth={1} /></div><span className="ge-art-label"><ScanLine size={12} />Địa hình · Sông · Núi · Quốc gia</span></div>
-              <div className="ge-tool-content"><span className="ge-eyebrow">ATLAT ĐỊA LÍ SỐ</span><div className="ge-tool-title-row"><h3>Đọc thế giới qua bản đồ.</h3><span className="ge-tool-arrow"><ArrowUpRight size={21} /></span></div><p>Khám phá bản đồ tự nhiên G01, chuyển chế độ hiển thị và bật các lớp dữ liệu.</p><span className="ge-tool-link">Khám phá Atlat <ArrowRight size={15} /></span></div>
-            </Link>
-          </Reveal>
-        </div>
+    <section id="chon-lop" className="ge-mono-section" aria-labelledby="home-grade-title">
+      <Reveal className="ge-mono-section-head"><div><span className="ge-mono-kicker">01 / DANH MỤC HỌC TẬP</span><h2 id="home-grade-title" className="ge-chip-label">Chọn lớp của bạn</h2></div><p>Theo SGK Kết nối tri thức với cuộc sống.<br/>Chọn một tấm thẻ để bắt đầu.</p></Reveal>
+      <div className="ge-mono-poster-grid">
+        {([6, 7, 8, 9, 10, 11, 12] as const).map((grade, index) => <Reveal key={grade} delay={index % 4 * 45}><Link to={`/lop/${grade}`} className="ge-mono-poster" aria-label={`Mở Địa lí lớp ${grade}`}>
+          <div className="ge-mono-poster-frame"><GeographyArtwork variant={index}/><div className="ge-mono-poster-type"><span>GEOEASY / ĐỊA LÍ</span><strong>Lớp {grade}</strong><span>{subjects[index]}</span></div><span className="ge-mono-poster-corner" aria-hidden="true"><MoveUpRight size={21}/></span></div>
+          <div className="ge-mono-poster-caption"><span>{String(index + 1).padStart(2, '0')}</span><div><h3>Địa lí lớp {grade}</h3><p>{grade <= 9 ? 'THCS' : 'THPT'} · {GRADES_DATA[grade].totalLessons} MỤC HỌC</p></div><ArrowUpRight size={17} aria-hidden="true"/></div>
+        </Link></Reveal>)}
+        <Reveal delay={135}><Link to="/on-tap" className="ge-mono-poster" aria-label="Mở khu ôn tập lớp 6 đến 12"><div className="ge-mono-poster-frame"><GeographyArtwork variant={7}/><div className="ge-mono-poster-type"><span>GEOEASY / TỰ KIỂM TRA</span><strong>Ôn tập</strong><span>Hiểu bài theo cách của bạn</span></div><span className="ge-mono-poster-corner" aria-hidden="true"><MoveUpRight size={21}/></span></div><div className="ge-mono-poster-caption"><span>08</span><div><h3>Ôn tập & tự kiểm tra</h3><p>LỚP 6–12 · CÓ LỜI GIẢI</p></div><ArrowUpRight size={17} aria-hidden="true"/></div></Link></Reveal>
       </div>
+      <p className="ge-mono-catalog-note"><BookOpen size={15} aria-hidden="true"/>Mỗi bài có nguồn đối chiếu và trạng thái biên soạn. Hình trên thẻ là đồ hoạ minh hoạ.</p>
     </section>
-
-    <section className="ge-home-method py-12 sm:py-16 border-t">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="ge-home-method-layout">
-          <div>
-            <Reveal><div className="ge-eyebrow mb-3"><span className="ge-section-number">03</span>MỘT CÁCH HỌC GẦN GŨI HƠN</div><h2 className="ge-section-heading mb-6">Từ quan sát đến thấu hiểu.</h2></Reveal>
-            <div className="ge-home-steps">
-          {[
-            { number: '01', icon: Compass, title: 'Chọn điểm bắt đầu', text: 'Tìm khối lớp và chủ đề bạn muốn khám phá trong danh mục học tập.' },
-            { number: '02', icon: Globe, title: 'Quan sát & tương tác', text: 'Kết hợp bài học với bản đồ và mô hình để hình dung không gian địa lí.' },
-            { number: '03', icon: BookOpen, title: 'Học theo nhịp riêng', text: 'Xem nội dung chi tiết hoặc ghi nhớ nhanh trong các bài đã có hai chế độ.' },
-          ].map((item, index) => (
-            <Reveal key={item.number} delay={index * 80}><div className="ge-method-card ge-home-step"><span className="ge-home-step-number">{item.number}</span><div><h3><item.icon size={19} strokeWidth={1.5} aria-hidden="true"/>{item.title}</h3><p>{item.text}</p></div></div></Reveal>
-          ))}
-            </div>
-          </div>
-          <Reveal className="ge-home-explorer"><ExplorePreview/></Reveal>
-        </div>
-      </div>
+    <section className="ge-mono-section ge-mono-feature" aria-labelledby="mono-explore-title">
+      <Reveal className="ge-mono-feature-art"><GeographyArtwork variant={1}/><span>QUAN SÁT / KHÔNG GIAN / KẾT NỐI</span></Reveal>
+      <Reveal className="ge-mono-feature-copy"><h2 id="mono-explore-title" className="ge-chip-label">Đi xa hơn trang sách</h2><h3>Thế giới có nhiều<br/>góc nhìn.</h3><p>Tìm một địa điểm trên Atlat. Mở một mô hình để nhìn bên trong Trái Đất. Rồi trở lại bài học và thử giải thích điều vừa thấy.</p><Link to="/atlat" className="ge-mono-text-link">Khám phá Atlat<ArrowUpRight size={19} aria-hidden="true"/></Link><Link to="/thu-vien-3d" className="ge-mono-text-link">Mở thư viện 3D<ArrowUpRight size={19} aria-hidden="true"/></Link></Reveal>
+    </section>
+    <section className="ge-mono-section" aria-labelledby="mono-method-title">
+      <Reveal><span className="ge-mono-kicker">02 / HỌC THEO NHỊP RIÊNG</span><h2 id="mono-method-title" className="ge-chip-label">Ba bước, một điều mới</h2></Reveal>
+      <div className="ge-mono-method-rows">{[
+        ['01', 'Chọn điểm bắt đầu', 'Tìm lớp và chủ đề bạn đang muốn hiểu.'],
+        ['02', 'Đọc và quan sát', 'Đổi giữa Học chi tiết và Ghi nhớ nhanh; kết hợp bản đồ, biểu đồ hoặc mô hình.'],
+        ['03', 'Thử tự giải thích', 'Làm câu hỏi, đối chiếu lời giải rồi trở lại ý cần học thêm.'],
+      ].map(([number, title, description]) => <Reveal key={number}><div className="ge-mono-method-row"><span>{number}</span><h3>{title}</h3><p>{description}</p><ArrowUpRight size={21} aria-hidden="true"/></div></Reveal>)}</div>
+      <div className="ge-mono-level-links"><Link to="/cap-hoc/thcs">Chương trình THCS · Lớp 6–9<ArrowUpRight size={17} aria-hidden="true"/></Link><Link to="/cap-hoc/thpt">Chương trình THPT · Lớp 10–12<ArrowUpRight size={17} aria-hidden="true"/></Link></div>
     </section>
   </div>
-);
+  <section className="ge-mono-cta" aria-labelledby="mono-review-title"><div className="ge-mono-wrap"><div><span className="ge-mono-kicker">ÔN TẬP / GIỮA KỲ & CUỐI KỲ</span><h2 id="mono-review-title">Học xong.<br/>Thử sức ngay.</h2><p>{contentStats.mcq} câu bốn lựa chọn và {contentStats.cases} cụm đúng–sai.<br/>Tự chọn phạm vi, làm bài và xem lời giải.</p></div><Link to="/on-tap" className="ge-button">Vào khu ôn tập<ArrowRight size={18} aria-hidden="true"/></Link></div></section>
+</div>;

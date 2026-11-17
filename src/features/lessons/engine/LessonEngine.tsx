@@ -112,7 +112,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
       {gradeNotice && <GradeNoticeBanner notice={gradeNotice}/>}
       <Link to={`/lop/${lesson.grade}`} className="ge-lesson-back"><ArrowLeft size={16} aria-hidden="true"/>Danh mục Lớp {lesson.grade}</Link>
 
-      <header className="ge-lesson-hero ge-frosted-card">
+      <header className="ge-lesson-hero">
         <div className="ge-lesson-meta">
           <span className="ge-lesson-grade">Địa lí Lớp {lesson.grade}</span>
           <span className="ge-lesson-chapter"><Layers size={14} aria-hidden="true"/>{lesson.chapterTitle}</span>

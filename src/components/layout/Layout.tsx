@@ -7,7 +7,7 @@ export const Layout: React.FC = () => {
   const { pathname } = useLocation();
   const isCanvasPage = pathname.startsWith('/atlat') || pathname === '/trai-dat-3d' || pathname.startsWith('/mo-hinh-3d/');
   return (
-    <div className="min-h-screen flex flex-col bg-[var(--color-bg)] text-[var(--color-text)] bg-topo-pattern relative selection:bg-[var(--color-accent-lime)] selection:text-[var(--color-on-accent)]">
+    <div className="ge-mono-site min-h-screen flex flex-col bg-[var(--color-bg)] text-[var(--color-text)] bg-topo-pattern relative selection:bg-[var(--color-accent-lime)] selection:text-[var(--color-on-accent)]">
       <Header />
       <a href="#main-content" className="ge-skip-link">Đến nội dung chính</a>
       <main id="main-content" className="flex-1 w-full contour-lines" tabIndex={-1}>

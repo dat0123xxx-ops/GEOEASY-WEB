@@ -31,7 +31,7 @@ function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?
   if (isPractice) {
     return {
       label: lessonNum ? `Thực hành (Bài ${lessonNum})` : 'Thực hành',
-      bg: 'bg-[#FEF6EE] text-[#B54708] dark:bg-[#3D2512] dark:text-[#F9BE8B]'
+      bg: 'ge-grade-badge'
     };
   }
 
@@ -39,18 +39,18 @@ function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?
     case 'intro':
       return {
         label: 'Bài mở đầu',
-        bg: 'bg-[#EBF5FB] text-[var(--color-primary-hover)] dark:bg-[#1B3B59] dark:text-[var(--color-primary-hover)]'
+        bg: 'ge-grade-badge'
       };
     case 'general_topic':
       return {
         label: lessonNum ? `Chủ đề chung ${lessonNum}` : 'Chủ đề chung',
-        bg: 'bg-[#F2EDFD] text-[#6941C6] dark:bg-[#2A234B] dark:text-[#CBB5F8]'
+        bg: 'ge-grade-badge'
       };
     case 'standard':
     default:
       return {
         label: lessonNum ? `Bài ${lessonNum < 10 ? `0${lessonNum}` : lessonNum}` : 'Bài học',
-        bg: 'bg-[var(--color-mist)] text-[#1E7051] dark:bg-[#133527] dark:text-[#78D3AB]'
+        bg: 'ge-grade-badge'
       };
   }
 }
@@ -101,8 +101,8 @@ export const GradePage: React.FC = () => {
   }, [filteredGroups]);
 
   return (
-    <div className="w-full py-8 sm:py-12 lg:py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="ge-grade-page ge-mono-inner w-full py-8 sm:py-12 lg:py-16">
+      <div className="ge-mono-wrap">
         
         {/* Breadcrumb Navigation */}
         <div className="mb-6">
@@ -122,14 +122,14 @@ export const GradePage: React.FC = () => {
         )}
 
         {/* Grade Hero Presentation */}
-        <div className="mb-10 sm:mb-12 p-6 sm:p-10 rounded-[var(--ge-radius-feature)] bg-[var(--color-surface)] border border-[var(--color-border)] shadow-[var(--ge-glass-shadow)] relative overflow-hidden">
+        <div className="ge-inner-intro ge-grade-intro">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             <div className="lg:col-span-8 space-y-4">
               
               <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[var(--color-primary)]">
-                <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-accent-lime)]" />
+                <span className="w-2.5 h-2.5 rounded-[var(--ge-radius-control)] bg-[var(--color-accent-lime)]" />
                 <span className="uppercase tracking-wider">{levelMeta.title}</span>
                 <span aria-hidden="true" className="text-[var(--color-muted)]">·</span>
                 <span className="inline-flex items-center gap-1 text-[var(--color-primary-hover)]">
@@ -137,13 +137,13 @@ export const GradePage: React.FC = () => {
                   Bộ sách {curriculum.bookSeries}
                 </span>
                 <span aria-hidden="true" className="text-[var(--color-muted)]">·</span>
-                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--color-mist)] text-[#1E7051] dark:text-[#78D3AB] font-bold">
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-[var(--ge-radius-control)] bg-[var(--color-mist)] text-[var(--color-heading)] dark:text-[var(--color-heading)] font-bold">
                   {curriculum.totalLessons} bài học & chuyên đề
                 </span>
               </div>
 
               <div className="flex items-baseline gap-4">
-                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[var(--color-heading)] tracking-tight">
+                <h1 className="ge-inner-title">
                   {curriculum.title}
                 </h1>
                 <span className="text-4xl sm:text-5xl font-black text-[var(--color-primary)]/30 select-none">
@@ -170,7 +170,7 @@ export const GradePage: React.FC = () => {
             </div>
 
             {/* Right highlight summary */}
-            <div className="lg:col-span-4 bg-[var(--color-bg)] p-6 rounded-2xl border border-[var(--color-border)] space-y-3">
+            <div className="lg:col-span-4 bg-[var(--color-bg)] p-6 rounded-[var(--ge-radius-control)] border border-[var(--color-border)] space-y-3">
               <div className="text-xs font-bold uppercase tracking-wider text-[var(--color-primary)] flex items-center gap-1.5">
                 <Compass size={14} />
                 <span>Trọng tâm kiến thức cốt lõi</span>
@@ -197,10 +197,10 @@ export const GradePage: React.FC = () => {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-[var(--color-border)]">
             <div>
               <div className="flex items-center gap-2">
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-[var(--color-heading)] tracking-tight">
+                <h2 className="ge-chip-label">
                   Danh mục bài học
                 </h2>
-                <span className="px-2.5 py-0.5 rounded-full bg-[var(--color-primary)]/10 dark:bg-[var(--color-primary)]/20 text-[var(--color-primary)] text-xs font-bold">
+                <span className="px-2.5 py-0.5 rounded-[var(--ge-radius-control)] bg-[var(--color-primary)]/10 dark:bg-[var(--color-primary)]/20 text-[var(--color-primary)] text-xs font-bold">
                   {curriculum.totalLessons} mục
                 </span>
               </div>
@@ -219,13 +219,13 @@ export const GradePage: React.FC = () => {
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Tìm kiếm bài học..."
                   aria-label="Tìm kiếm bài học trong lớp này"
-                  className="w-full pl-10 pr-9 py-2.5 rounded-xl bg-[var(--color-surface)] border border-[var(--color-border)] text-sm text-[var(--color-text)] placeholder:text-[var(--color-muted)]/60 dark:placeholder:text-[var(--color-muted)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)] transition-all"
+                  className="w-full pl-10 pr-12 py-2.5 rounded-[var(--ge-radius-control)] bg-[var(--color-surface)] border border-[var(--color-border)] text-sm text-[var(--color-text)] placeholder:text-[var(--color-muted)]/60 dark:placeholder:text-[var(--color-muted)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)] transition-all"
                 />
                 {searchQuery && (
                   <button
                     onClick={() => setSearchQuery('')}
                     aria-label="Xóa từ khóa tìm kiếm"
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-[var(--color-muted)] hover:text-[var(--color-text)]"
+                    className="ge-grade-clear absolute right-0 top-1/2 -translate-y-1/2 text-[var(--color-muted)] hover:text-[var(--color-text)]"
                   >
                     <X size={15} />
                   </button>
@@ -254,8 +254,8 @@ export const GradePage: React.FC = () => {
 
           {/* No results empty state */}
           {filteredGroups.length === 0 && (
-            <div className="p-10 rounded-2xl bg-[var(--color-surface)] border border-dashed border-[var(--color-border)] text-center space-y-3">
-              <div className="w-12 h-12 rounded-full bg-[#F0F5F8] dark:bg-[var(--color-bg)] mx-auto flex items-center justify-center text-[var(--color-muted)]">
+            <div className="p-10 rounded-[var(--ge-radius-control)] bg-[var(--color-surface)] border border-dashed border-[var(--color-border)] text-center space-y-3">
+              <div className="w-12 h-12 rounded-[var(--ge-radius-control)] bg-[var(--color-primary-subtle)] dark:bg-[var(--color-bg)] mx-auto flex items-center justify-center text-[var(--color-muted)]">
                 <Search size={22} />
               </div>
               <h3 className="text-base font-bold text-[var(--color-heading)]">
@@ -266,7 +266,7 @@ export const GradePage: React.FC = () => {
               </p>
               <button
                 onClick={() => setSearchQuery('')}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--color-primary)] text-[var(--color-on-primary)] text-sm font-semibold hover:bg-[var(--color-primary-hover)] transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-[var(--ge-radius-control)] bg-[var(--color-primary)] text-[var(--color-on-primary)] text-sm font-semibold hover:bg-[var(--color-primary-hover)] transition-colors"
               >
                 Xóa tìm kiếm
               </button>
@@ -278,14 +278,14 @@ export const GradePage: React.FC = () => {
             return (
               <div
                 key={group.id}
-                className="p-6 sm:p-8 rounded-[var(--ge-radius-card)] bg-[var(--color-surface)] border border-[var(--color-border)] shadow-[var(--ge-glass-shadow)] space-y-6"
+                className="ge-grade-chapter"
               >
                 {/* Group Header */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[var(--color-border)]/70">
                   <div className="space-y-1">
                     <div className="flex items-center gap-2">
-                      <span className="w-2 h-2 rounded-full bg-[var(--color-primary)]" />
-                      <h3 className="text-xl sm:text-2xl font-bold text-[var(--color-heading)] tracking-tight">
+                      <span className="w-2 h-2 rounded-[var(--ge-radius-control)] bg-[var(--color-primary)]" />
+                      <h3 className="ge-chip-label ge-chip-small">
                         {group.title}
                       </h3>
                     </div>
@@ -309,29 +309,25 @@ export const GradePage: React.FC = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                   {group.lessons.map((lesson) => {
                     const badge = lesson.catalogRole === 'supplement'
-                      ? { label: 'Bài bổ trợ', bg: 'bg-[#EBF5FB] text-[var(--color-primary-hover)] dark:bg-[#1B3B59] dark:text-[var(--color-primary-hover)]' }
+                      ? { label: 'Bài bổ trợ', bg: 'ge-grade-badge' }
                       : getContentTypeBadge(lesson.contentType, lesson.lessonNumber, lesson.title);
                     const hasEarth3D = lesson.simulationId === 'trai-dat-3d';
 
                     return (
                       <div
                         key={lesson.id}
-                        className={`ge-lift-card group relative rounded-2xl p-5 border flex flex-col justify-between ${
-                          hasEarth3D
-                            ? 'bg-gradient-to-br from-[var(--color-surface)] via-[#F4F9FD] to-[var(--color-heading)] dark:from-[var(--color-surface)] dark:via-[#132C42] dark:to-[#0F2436] border-[var(--color-primary)]/40 shadow-[var(--ge-glass-shadow)] ring-1 ring-[var(--color-primary)]/20'
-                            : 'bg-[var(--color-bg)] border-[var(--color-border)] hover:border-[var(--color-primary)]/50 hover:bg-[var(--color-surface)] shadow-[0_2px_8px_rgba(0,0,0,0.02)]'
-                        }`}
+                        className="ge-grade-lesson-card group" data-has-model={hasEarth3D || undefined}
                       >
                         <div className="space-y-3">
                           
                           {/* Top Badges */}
                           <div className="flex items-center justify-between gap-2 flex-wrap">
-                            <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold ${badge.bg}`}>
+                            <span className={`px-2.5 py-0.5 rounded-[var(--ge-radius-control)] text-xs font-bold ${badge.bg}`}>
                               {badge.label}
                             </span>
                             
                             {hasEarth3D ? (
-                              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold bg-[var(--color-accent-lime)] text-[var(--color-on-accent)] shadow-xs">
+                              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[var(--ge-radius-control)] text-xs font-bold bg-[var(--color-accent-lime)] text-[var(--color-on-accent)] shadow-xs">
                                 <Globe size={12} />
                                 Địa cầu 3D
                               </span>
@@ -343,14 +339,14 @@ export const GradePage: React.FC = () => {
                           </div>
 
                           {/* Lesson Title */}
-                          <h4 className="text-base font-bold text-[var(--color-heading)] leading-snug group-hover:text-[var(--color-primary)] transition-colors line-clamp-2">
+                          <h4 className="text-base font-bold text-[var(--color-heading)] leading-snug group-hover:text-[var(--color-primary)] transition-colors">
                             {lesson.title}
                           </h4>
 
                           {/* Lesson Source Footnote */}
-                          {getVisualLesson(lesson.id)&&<span className="inline-flex rounded-lg bg-[var(--color-mist)] px-2 py-1 text-[10px] font-semibold text-[#1E7051] dark:bg-[#133527] dark:text-[#78D3AB]">Minh họa tương tác</span>}
-                          {getEarthModulesForLesson(lesson.id).length>0&&<span className="inline-flex rounded-lg bg-[var(--color-pale-blue)] px-2 py-1 text-[10px] font-semibold text-[var(--color-primary-hover)] dark:bg-[var(--color-pale-blue)] dark:text-[var(--color-primary-hover)]">Mô hình 3D theo bài</span>}
-                          <div className="text-[11px] text-[var(--color-muted)]/80 dark:text-[var(--color-muted)]/70 truncate">
+                          {getVisualLesson(lesson.id)&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-mist)] px-2 py-1 text-[10px] font-semibold text-[var(--color-heading)] dark:bg-[var(--color-primary-subtle)] dark:text-[var(--color-heading)]">Minh họa tương tác</span>}
+                          {getEarthModulesForLesson(lesson.id).length>0&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-pale-blue)] px-2 py-1 text-[10px] font-semibold text-[var(--color-primary-hover)] dark:bg-[var(--color-pale-blue)] dark:text-[var(--color-primary-hover)]">Mô hình 3D theo bài</span>}
+                          <div className="text-[11px] text-[var(--color-muted)]/80 dark:text-[var(--color-muted)]/70">
                             {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · xem nguồn trong bài'}
                           </div>
 
@@ -371,7 +367,7 @@ export const GradePage: React.FC = () => {
                           {hasEarth3D && (
                             <Link
                               to="/trai-dat-3d"
-                              className="relative z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-[var(--color-on-primary)] dark:bg-[var(--color-primary)] dark:hover:bg-[var(--color-primary-hover)] dark:text-[var(--color-on-primary)] transition-colors shadow-xs"
+                              className="relative z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-[var(--ge-radius-control)] text-xs font-bold bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-[var(--color-on-primary)] dark:bg-[var(--color-primary)] dark:hover:bg-[var(--color-primary-hover)] dark:text-[var(--color-on-primary)] transition-colors shadow-xs"
                               title="Mở quả địa cầu 3D tương tác"
                             >
                               <Globe size={12} />
@@ -403,7 +399,7 @@ export const GradePage: React.FC = () => {
                 <Link
                   key={g}
                   to={`/lop/${g}`}
-                  className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all min-h-[44px] flex items-center justify-center ${
+                  className={`px-4 py-2 rounded-[var(--ge-radius-control)] text-sm font-semibold transition-all min-h-[44px] flex items-center justify-center ${
                     isCurrent
                       ? 'bg-[var(--color-primary)] text-[var(--color-on-primary)] dark:bg-[var(--color-primary)] dark:text-[var(--color-on-primary)] shadow-sm pointer-events-none'
                       : 'bg-[var(--color-surface)] text-[var(--color-heading)] border border-[var(--color-border)] hover:border-[var(--color-primary)]'

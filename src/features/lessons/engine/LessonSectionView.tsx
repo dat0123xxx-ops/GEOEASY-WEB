@@ -88,29 +88,29 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       <div className="ge-lesson-section-heading">
         <div className="ge-lesson-heading-copy space-y-1">
           <div className="flex items-center gap-2">
-            <span aria-hidden="true" className={`w-2.5 h-2.5 rounded-full shrink-0 ${learningMode === 'summary' ? 'bg-[#1E7051]' : 'bg-[#367EC7] dark:bg-[#79B9F2]'}`} />
+            <span aria-hidden="true" className={`w-2.5 h-2.5 rounded-[var(--ge-radius-control)] shrink-0 ${learningMode === 'summary' ? 'bg-[var(--color-primary-subtle)]' : 'bg-[var(--color-primary-subtle)] dark:bg-[var(--color-primary-subtle)]'}`} />
             <h2
               id={`heading-${section.id}`}
-              className="ge-lesson-section-title"
+              className="ge-lesson-section-title ge-chip-label ge-chip-small"
             >
               {section.title}
             </h2>
           </div>
           {section.curriculumSourceNote && (
-            <p className="text-xs text-[#607284] dark:text-[#B1C6D6] pl-4">
+            <p className="text-xs text-[var(--color-heading)] dark:text-[var(--color-heading)] pl-4">
               {section.curriculumSourceNote}
             </p>
           )}
         </div>
 
         <div className="flex items-center gap-2 self-start sm:self-auto">
-          {(section.reviewStatus==='draft'||section.reviewStatus==='needs_source')&&<span className={`px-2.5 py-1 rounded-full text-xs font-semibold border ${statusBadge.bg}`}>
+          {(section.reviewStatus==='draft'||section.reviewStatus==='needs_source')&&<span className={`px-2.5 py-1 rounded-[var(--ge-radius-control)] text-xs font-semibold border ${statusBadge.bg}`}>
             {statusBadge.label}
           </span>}
-          <span className={`px-2.5 py-1 rounded-full text-xs font-bold ${
+          <span className={`px-2.5 py-1 rounded-[var(--ge-radius-control)] text-xs font-bold ${
             learningMode === 'summary'
-              ? 'bg-[#1E7051]/10 text-[#1E7051] dark:text-[#78D3AB]'
-              : 'bg-[#367EC7]/10 text-[#367EC7] dark:text-[#79B9F2]'
+              ? 'bg-[var(--color-primary-subtle)]/10 text-[var(--color-heading)] dark:text-[var(--color-heading)]'
+              : 'bg-[var(--color-primary-subtle)]/10 text-[var(--color-heading)] dark:text-[var(--color-heading)]'
           }`}>
             {section.isApplication?'Em thử vận dụng':learningMode === 'summary' ? 'Ghi nhớ nhanh' : 'Kiến thức'}
           </span>
@@ -119,10 +119,10 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
       {/* Mandatory Unverified/Needs Source Notice Callout */}
       {(section.reviewStatus === 'needs_source' || section.reviewStatus === 'draft') && (
-        <div className="p-4 rounded-xl bg-[#F0F7FB] dark:bg-[#0E253A] border border-[#CDE5F6] dark:border-[#1E4566] text-xs text-[#3B5374] dark:text-[#B8D5EB] flex items-start gap-2.5">
-          <Info size={16} className="text-[#367EC7] dark:text-[#79B9F2] shrink-0 mt-0.5" />
+        <div className="p-4 rounded-[var(--ge-radius-panel)] bg-[var(--color-primary-subtle)] dark:bg-[var(--color-primary-subtle)] border border-[var(--color-border)] dark:border-[var(--color-border)] text-xs text-[var(--color-heading)] dark:text-[var(--color-heading)] flex items-start gap-2.5">
+          <Info size={16} className="text-[var(--color-heading)] dark:text-[var(--color-heading)] shrink-0 mt-0.5" />
           <div className="space-y-1">
-            <div className="font-bold text-[#1E3E62] dark:text-[#E4F1FA]">
+            <div className="font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)]">
               Nội dung đang được biên soạn đối với phần chưa được duyệt
             </div>
             <p className="leading-relaxed">
@@ -152,14 +152,14 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         <div key="summary" className="ge-content-switch space-y-6">
           {/* Summary Box */}
           <div className="ge-lesson-summary-box space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1E7051] dark:text-[#78D3AB]">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
               <Sparkles size={15} />
               <span>Tóm tắt ý chính cốt lõi</span>
             </div>
             <ul className="ge-lesson-summary-points space-y-2">
               {summaryPoints.map((point, idx) => (
                 <li key={idx} className="flex items-start gap-2.5">
-                  <span className="font-bold text-[#1E7051] dark:text-[#78D3AB] mt-0.5">▪</span>
+                  <span className="font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)] mt-0.5">▪</span>
                   <span className="leading-relaxed font-medium">{point}</span>
                 </li>
               ))}
@@ -171,7 +171,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
           {/* Quick Comparison Table if available */}
           {summary?.quickTable && (
             <div className="space-y-3">
-              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#367EC7] dark:text-[#79B9F2]">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
                 <TableIcon size={14} />
                 <span>Bảng so sánh nhanh</span>
               </div>
@@ -183,15 +183,15 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
           {/* Core Rule Callout */}
           {summary?.coreRule && (
-            <div className="p-4 rounded-xl bg-[#F0F7FB] dark:bg-[#0E253A] border border-[#367EC7]/40 dark:border-[#315066] flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full bg-[#367EC7]/10 dark:bg-[#79B9F2]/20 text-[#367EC7] dark:text-[#79B9F2] flex items-center justify-center shrink-0 font-black text-sm">
+            <div className="p-4 rounded-[var(--ge-radius-panel)] bg-[var(--color-primary-subtle)] dark:bg-[var(--color-primary-subtle)] border border-[var(--color-border)]/40 dark:border-[var(--color-border)] flex items-center gap-3">
+              <div className="w-8 h-8 rounded-[var(--ge-radius-control)] bg-[var(--color-primary-subtle)]/10 dark:bg-[var(--color-primary-subtle)]/20 text-[var(--color-heading)] dark:text-[var(--color-heading)] flex items-center justify-center shrink-0 font-black text-sm">
                 !
               </div>
               <div>
-                <div className="text-[11px] font-bold uppercase tracking-wider text-[#367EC7] dark:text-[#79B9F2]">
+                <div className="text-[11px] font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
                   Quy tắc ghi nhớ
                 </div>
-                <div className="text-xs sm:text-sm font-bold text-[#3B5374] dark:text-[#E9F4FC]">
+                <div className="text-xs sm:text-sm font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)]">
                   {summary.coreRule}
                 </div>
               </div>
@@ -206,7 +206,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
           {/* Concepts definition list if present */}
           {activeConcepts && activeConcepts.length > 0 && (
             <div className="space-y-3 pt-1">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#367EC7] dark:text-[#79B9F2] flex items-center gap-1.5">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)] flex items-center gap-1.5">
                 <Layers size={14} />
                 <span>Khái niệm và đặc điểm cốt lõi</span>
               </h4>
@@ -214,14 +214,14 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                 {activeConcepts.map((concept, idx) => (
                   <div
                     key={idx}
-                    className="p-4 rounded-xl bg-[#F9FBFA] dark:bg-[#0C1F31] border border-[#DDE6EA] dark:border-[#315066] space-y-1.5 hover:border-[#367EC7]/40 transition-colors"
+                    className="p-4 rounded-[var(--ge-radius-panel)] bg-[var(--color-primary-subtle)] dark:bg-[var(--color-primary-subtle)] border border-[var(--color-border)] dark:border-[var(--color-border)] space-y-1.5 hover:border-[var(--color-border)]/40 transition-colors"
                   >
                     <div className="flex items-baseline justify-between gap-2">
-                      <h5 className="text-sm font-bold text-[#3B5374] dark:text-[#E9F4FC]">
+                      <h5 className="text-sm font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)]">
                         {concept.term}
                       </h5>
                       {concept.keyCharacteristic && (
-                        <span className="text-[11px] font-medium text-[#367EC7] dark:text-[#79B9F2] bg-white dark:bg-[#152E45] px-2 py-0.5 rounded-md border border-[#DDE6EA] dark:border-[#315066]">
+                        <span className="text-[11px] font-medium text-[var(--color-heading)] dark:text-[var(--color-heading)] bg-white dark:bg-[var(--color-primary-subtle)] px-2 py-0.5 rounded-[var(--ge-radius-control)] border border-[var(--color-border)] dark:border-[var(--color-border)]">
                           {concept.keyCharacteristic}
                         </span>
                       )}
@@ -248,8 +248,8 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
           {/* Key Takeaways */}
           {activeTakeaways && activeTakeaways.length > 0 && (
-            <div className="p-4 rounded-xl bg-[#EAF6F1]/70 dark:bg-[#123023]/40 border border-[#A5DEC4]/60 dark:border-[#1E5039] space-y-2">
-              <div className="text-xs font-bold uppercase tracking-wider text-[#1E7051] dark:text-[#78D3AB] flex items-center gap-1.5">
+            <div className="p-4 rounded-[var(--ge-radius-panel)] bg-[var(--color-primary-subtle)]/70 dark:bg-[var(--color-primary-subtle)]/40 border border-[var(--color-border)]/60 dark:border-[var(--color-border)] space-y-2">
+              <div className="text-xs font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)] flex items-center gap-1.5">
                 <Sparkles size={14} />
                 <span>Kết luận trọng tâm</span>
               </div>
@@ -271,7 +271,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       )}
       {/* Footer completion action */}
       <div className="ge-lesson-completion">
-        <span className="text-xs text-[#607284] dark:text-[#B1C6D6]">
+        <span className="text-xs text-[var(--color-heading)] dark:text-[var(--color-heading)]">
           {isCompleted ? 'Bạn đã đánh dấu hoàn thành mục này' : 'Đánh dấu sau khi đã đọc và nắm vững'}
         </span>
         <button

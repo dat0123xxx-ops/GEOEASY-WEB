@@ -70,7 +70,7 @@
     },
     {
       "name": "bs-mono-designer-portfolio",
-      "mode": "reference_only_not_autoloaded",
+      "mode": "selected_for_adaptation_by_explicit_user_request",
       "path": ".agents/reference-skills/bs-mono-designer-portfolio",
       "skillSha256": "282969c8dee54cf82c866e1f588f7ec73cd777839c6207117b8c0f1254ed5afe",
       "files": 31
@@ -104,6 +104,8 @@
     }
   ],
   "sourceOfTruth": "src/styles/theme.css",
-  "recommendationsOnly": true,
-  "siteRuntimeUnchangedBySkillIntake": true
+  "recommendationsOnly": false,
+  "siteRuntimeUnchangedBySkillIntake": true,
+  "selectedVisualSkill": "bs-mono-designer-portfolio",
+  "selectionBasis": "User explicitly requested copying and optimizing Mono before U56 on2026-11-17; existingReactRouter/controllers retained."
 }

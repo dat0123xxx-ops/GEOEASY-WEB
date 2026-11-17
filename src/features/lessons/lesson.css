@@ -1,5 +1,5 @@
 @layer components {
-  .ge-lesson-textbook-note,.ge-lesson-goals { border:1px solid var(--color-border); border-radius:15px; background:var(--color-bg); color:var(--color-muted); }
+  .ge-lesson-textbook-note,.ge-lesson-goals { border:1px solid var(--color-border); border-radius:var(--ge-radius-control); background:var(--color-bg); color:var(--color-muted); }
   .ge-lesson-textbook-note summary,.ge-lesson-goals summary { display:flex; align-items:center; justify-content:space-between; gap:12px; cursor:pointer; list-style:none; padding:14px 17px; font-size:12px; font-weight:600; color:var(--color-heading); }
   .ge-lesson-textbook-note summary>span,.ge-lesson-goals summary>span { display:flex; align-items:center; gap:9px; }
   .ge-lesson-textbook-note summary svg,.ge-lesson-goals summary svg { color:var(--ge-teal); flex-shrink:0; }
@@ -22,14 +22,14 @@
   .ge-mobile-lesson-toc { display:none; }
   @media (max-width:1023px) {
     .ge-mobile-lesson-toc { display:block; }
-    .ge-mobile-lesson-toc>summary { list-style:none; display:flex; justify-content:space-between; align-items:center; padding:15px 18px; font-size:13px; font-weight:600; border:1px solid var(--color-border); border-radius:14px; background:var(--color-surface); color:var(--color-heading); cursor:pointer; }
+    .ge-mobile-lesson-toc>summary { list-style:none; display:flex; justify-content:space-between; align-items:center; padding:15px 18px; font-size:13px; font-weight:600; border:1px solid var(--color-border); border-radius:var(--ge-radius-control); background:var(--color-surface); color:var(--color-heading); cursor:pointer; }
     .ge-mobile-lesson-toc nav { margin-top:10px; }
     .ge-desktop-lesson-sidebar { display:none; }
     .ge-lesson-subsection { padding-left:13px; }
   }
-  .ge-lesson-review-note { display:flex; gap:10px; color:var(--color-muted); font-size:12px; line-height:1.9; padding:15px 18px; border:1px solid var(--color-border); border-radius:13px; background:var(--color-bg); }
+  .ge-lesson-review-note { display:flex; gap:10px; color:var(--color-muted); font-size:12px; line-height:1.9; padding:15px 18px; border:1px solid var(--color-border); border-radius:var(--ge-radius-control); background:var(--color-bg); }
   .ge-lesson-review-note svg { flex-shrink:0; color:var(--ge-teal); margin-top:3px; }
-  .ge-lesson-takeaways { padding:21px; border:1px solid var(--color-border); background:var(--ge-tint); border-radius:16px; }
+  .ge-lesson-takeaways { padding:21px; border:1px solid var(--color-border); background:var(--ge-tint); border-radius:var(--ge-radius-control); }
   .ge-lesson-takeaways h2 { color:var(--ge-teal); font-size:14px; font-weight:600; }
   .ge-lesson-takeaways ul { margin-top:12px; display:flex; flex-direction:column; gap:10px; }
   .ge-lesson-takeaways li { display:flex; gap:9px; color:var(--color-heading); font-size:13px; line-height:1.8; }
@@ -42,10 +42,10 @@
   .ge-section-source-details { font-size:11px; color:var(--color-muted); }
   .ge-section-source-details>summary { cursor:pointer; }
   .ge-section-source-details .ge-section-sources { display:flex; flex-direction:column; margin-top:8px; }
-  .ge-lesson-references { padding:25px; background:var(--color-bg); border:1px solid var(--color-border); border-radius:22px; }
+  .ge-lesson-references { padding:25px; background:var(--color-bg); border:1px solid var(--color-border); border-radius:var(--ge-radius-control); }
   .ge-lesson-references h3 { display:flex; align-items:center; gap:9px; color:var(--color-heading); font-size:17px; font-weight:600; line-height:1.6; }
   .ge-lesson-references > p { font-size:11px; color:var(--color-muted); line-height:1.9; margin:10px 0 20px; }
-  .ge-lesson-references article { background:var(--color-surface); border:1px solid var(--color-border); border-radius:12px; padding:16px; margin-top:10px; }
+  .ge-lesson-references article { background:var(--color-surface); border:1px solid var(--color-border); border-radius:var(--ge-radius-control); padding:16px; margin-top:10px; }
   .ge-lesson-references article a, .ge-lesson-references article > strong { font-size:12px; font-weight:600; line-height:1.8; color:var(--ge-teal); }
   .ge-lesson-references article a:hover { text-decoration:underline; text-underline-offset:3px; }
   .ge-lesson-references article a > svg { display:inline; margin-left:6px; }

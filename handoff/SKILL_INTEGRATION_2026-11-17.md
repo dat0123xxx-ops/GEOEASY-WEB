@@ -1,5 +1,7 @@
 # Nạp và phân công skill cho GEOEASY — 17/11/2026
 
+**Cập nhật ưu tiên:** Người dùng đã cho phép sao chép và tối ưu Mono Portfolio cho GEOEASY trước U56. Mono hiện được chọn để chuyển giao diện; ghi chú “hai BS chỉ tham khảo” dưới đây là phương án ban đầu. Quy tắc mới và kết quả ở `MONO_INTERFACE_BEFORE_U56_2026-11-17.md`; theme.css vẫn là nguồn token chuẩn với palette giấy–mực. Ember giữ chế độ tham khảo.
+
 Đã đọc bốn ZIP người dùng gửi, giải nén để kiểm tra và nạp **10 skill duy nhất** vào vùng làm việc của GEOEASY. Các bản sao phân phối CLI/Claude trong gói UI được gộp về một bản chuẩn; không đếm thành skill mới. Yêu cầu này là nạp, phân loại và đề xuất cách tích hợp, không phải lệnh áp tất cả workflow, template hay ví dụ trong tài liệu lên website.
 
 ## Trạng thái nạp

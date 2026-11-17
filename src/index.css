@@ -1,8 +1,10 @@
 @import "tailwindcss";
+@import "./styles/fonts.css";
 @import "./styles/theme.css";
 @import "./styles/homeLayout.css";
 @import "./styles/motion.css";
 @import "./components/learning/activityUI.css";
+@import "./styles/monoInterface.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -31,41 +33,10 @@
   }
 }
 
-/* Subtle topographical and flow water curve background inspired by Canva presentation */
-.bg-topo-pattern {
-  background-image: 
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(224, 240, 246, 0.5) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(234, 246, 241, 0.45) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(224, 240, 246, 0.4) 0%, transparent 60%);
-}
-
-.dark .bg-topo-pattern {
-  background-image: 
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(28, 61, 90, 0.4) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(22, 54, 74, 0.35) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(28, 61, 90, 0.3) 0%, transparent 60%);
-}
-
-/* Flow line contours */
-.contour-lines {
-  background-image: repeating-linear-gradient(
-    45deg,
-    transparent,
-    transparent 48px,
-    rgba(59, 83, 116, 0.02) 48px,
-    rgba(59, 83, 116, 0.02) 49px
-  );
-}
-
-.dark .contour-lines {
-  background-image: repeating-linear-gradient(
-    45deg,
-    transparent,
-    transparent 48px,
-    rgba(233, 244, 252, 0.025) 48px,
-    rgba(233, 244, 252, 0.025) 49px
-  );
-}
+/* The original Mono periodic paper tile scrolls with the application sheet. */
+.bg-topo-pattern { background-image: url('/assets/geoeasy/mono/grid-paper.svg'); background-size: 700px 700px; background-repeat: repeat; }
+.dark .bg-topo-pattern { background-image: url('/assets/geoeasy/mono/grid-paper-dark.svg'); }
+.contour-lines, .dark .contour-lines { background-image: none; }
 
 /* ==========================================================================
    GEOEASY FROSTED GLASS 1.0 PILOT STYLES (Light & Dark, Fallback resilient)
@@ -73,15 +44,14 @@
 
 /* Frosted Header */
 .ge-frosted-header {
-  background-color: var(--ge-glass-fallback-bg);
+  background-color: var(--color-bg);
   border-bottom: 1px solid var(--ge-glass-border-muted);
   box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02);
 }
 @supports (backdrop-filter: blur(8px)) or (-webkit-backdrop-filter: blur(8px)) {
   .ge-frosted-header {
-    background-color: var(--ge-glass-bg);
-    backdrop-filter: blur(var(--ge-glass-blur));
-    -webkit-backdrop-filter: blur(var(--ge-glass-blur));
+    background-color: var(--color-bg);
+    backdrop-filter: none;
     border-bottom: 1px solid var(--ge-glass-border-muted);
   }
 }
@@ -155,11 +125,11 @@
   .ge-button-quiet:not(:disabled):not([aria-disabled="true"]):hover { background: var(--color-surface-hover); border-color: var(--color-control-border); }
   .ge-button:disabled, .ge-button[aria-disabled="true"] { opacity: .55; box-shadow: none; }
   .ge-button-large { min-height: 52px; padding: 14px 24px; font-size: var(--ge-text-body); }
-  .ge-icon-button { display: inline-flex; align-items: center; justify-content: center; width: var(--ge-touch-target); height: var(--ge-touch-target); flex: 0 0 auto; border: 1px solid transparent; border-radius: 50%; color: var(--color-heading); }
+  .ge-icon-button { display: inline-flex; align-items: center; justify-content: center; width: var(--ge-touch-target); height: var(--ge-touch-target); flex: 0 0 auto; border: 1px solid transparent; border-radius: var(--ge-radius-control); color: var(--color-heading); }
   .ge-icon-button:hover, .ge-control-selected { background: var(--ge-tint); border-color: var(--color-border); color: var(--ge-teal); }
   .ge-theme-icon { display: flex; animation: ge-icon-enter var(--ge-motion-standard) var(--ge-ease) both; }
   .ge-header { transition: background-color 200ms, border-color 200ms; }
-  .ge-nav-link { position: relative; padding: 11px 13px; border-radius: 999px; color: var(--color-muted); white-space: nowrap; }
+  .ge-nav-link { position: relative; padding: 11px 13px; border-radius: var(--ge-radius-control); color: var(--color-muted); white-space: nowrap; }
   .ge-nav-link:hover { background: var(--ge-tint); color: var(--ge-teal); }
   .ge-nav-active { color: var(--ge-teal); background: var(--ge-tint); font-weight: 600; }
   .ge-nav-dot { display: block; position: absolute; bottom: 3px; left: calc(50% - 2px); width: 4px; height: 4px; border-radius: 50%; background: var(--ge-teal); opacity: 0; transform: scale(0); transition: opacity 180ms, transform 240ms var(--ge-ease); }
@@ -167,7 +137,7 @@
   .ge-mobile-menu { display: grid; grid-template-rows: 0fr; visibility: hidden; opacity: 0; transition: grid-template-rows var(--ge-motion-standard) var(--ge-ease), opacity 200ms, visibility var(--ge-motion-standard); }
   .ge-mobile-menu-open { grid-template-rows: 1fr; visibility: visible; opacity: 1; border-top: 1px solid var(--color-border); }
   .ge-mobile-menu-inner { overflow: hidden; }
-  .ge-mobile-link { display: flex; align-items: center; justify-content: space-between; padding: 14px 17px; border-radius: 14px; color: var(--color-muted); font-size: 14px; }
+  .ge-mobile-link { display: flex; align-items: center; justify-content: space-between; padding: 14px 17px; border-radius: var(--ge-radius-control); color: var(--color-muted); font-size: 14px; }
   .ge-mobile-link:hover, .ge-mobile-link-active { color: var(--ge-teal); background: var(--ge-tint); }
   .ge-mobile-link-active { font-weight: 600; }
   .ge-skip-link { position: fixed; top: 10px; left: 16px; z-index: 100; padding: 12px 20px; border-radius: 12px; background: var(--color-action); color: var(--color-on-action); transform: translateY(-150%); }
