@@ -40,10 +40,10 @@ test('all 196 items remain authored and revised grade 6–12 text returns to rev
   const lessons = getAllLessons().map(item => getLessonDetailContent(item.id)!);
   assert.equal(lessons.length, 196);
   assert.equal(new Set(lessons.map(lesson => lesson.lessonId)).size, 196);
-  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 20);
+  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 7);
   const reviewedGrade10 = new Set(Array.from({ length: 40 }, (_, i) => `geo10-b${String(i + 1).padStart(2, '0')}`));
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 10 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade10]);
-  const reviewedGrade12 = new Set(Array.from({ length: 15 }, (_, i) => `geo12-b${String(i + 1).padStart(2, '0')}`));
+  const reviewedGrade12 = new Set(Array.from({ length: 28 }, (_, i) => `geo12-b${String(i + 1).padStart(2, '0')}`));
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 12 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade12]);
   const reviewedGrade11 = new Set(Array.from({ length: 31 }, (_, i) => `geo11-b${String(i + 1).padStart(2, '0')}`));
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 11 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade11]);
