@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-17",
+  "timezone": "Asia/Bangkok",
+  "typecheck": "passed",
+  "tests": {
+    "passed": 288,
+    "failed": 0,
+    "skipped": 0
+  },
+  "newRegressionTests": 2,
+  "build": "passed",
+  "productionCSSLayerRegression": "passed",
+  "staticInterfaceStates": 32,
+  "catalogLinksVerified": 196,
+  "posterArtwork": {
+    "distinctScenes": 8,
+    "sameMappingOnHomeAndLevelPages": true,
+    "svgReferences": "unique and resolved",
+    "viewBox": "0 0 300 450",
+    "artInspection": "eight authored SVG scenes rendered with CairoSVG and visually inspected at 1300x1000 in an art contact sheet; HTML typography represented by illustrative SVG labels only, not a browser capture"
+  },
+  "academicContent": "unchanged; entire src/content tree identical to baseline",
+  "browserQA": "not_run_missing_supported_cua_browser_desktop_viewer_tools",
+  "scope": "SSR initial markup and standalone vector-art inspection only; no computed CSS, browser viewport, events, focus, theme interaction or WebGL acceptance.",
+  "tooling": "CairoSVG installed in /tmp for offline art inspection only, outside app dependencies; no new runtime dependency/assets/font request",
+  "plannedUpdatesCompleted": 55,
+  "plannedUpdatesTotal": 69,
+  "U56": "not_started"
+}

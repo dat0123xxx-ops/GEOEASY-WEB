@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, BookOpen, ChartColumn, ClipboardCheck, Globe, Map, MoveUpRight } from 'lucide-react';
 import { Reveal } from '../../components/ui/Reveal';
 import { GeographyArtwork, MonoGlobeArtwork } from '../../components/ui/GeographyArtwork';
+import { GRADE_POSTER_THEMES } from '../../components/ui/gradePosterThemes';
 import { ContinueLearning } from './ContinueLearning';
 import { GRADES_DATA } from '../../content/curriculumData';
 import { getAllContentStats } from '../../content/contentIndex';
@@ -14,7 +15,6 @@ const tools = [
   { label: 'Mô hình 3D', to: '/thu-vien-3d', icon: Globe },
   { label: 'Ôn tập', to: '/on-tap', icon: ClipboardCheck },
 ];
-const subjects = ['Trái Đất & thiên nhiên', 'Các châu lục', 'Tự nhiên Việt Nam', 'Kinh tế Việt Nam', 'Địa lí đại cương', 'Thế giới & khu vực', 'Địa lí Việt Nam'];
 
 export const HomePage: React.FC = () => <div className="ge-home ge-mono-home">
   <div className="ge-mono-wrap">
@@ -35,15 +35,15 @@ export const HomePage: React.FC = () => <div className="ge-home ge-mono-home">
       <Reveal className="ge-mono-section-head"><div><span className="ge-mono-kicker">01 / DANH MỤC HỌC TẬP</span><h2 id="home-grade-title" className="ge-chip-label">Chọn lớp của bạn</h2></div><p>Theo SGK Kết nối tri thức với cuộc sống.<br/>Chọn một tấm thẻ để bắt đầu.</p></Reveal>
       <div className="ge-mono-poster-grid">
         {([6, 7, 8, 9, 10, 11, 12] as const).map((grade, index) => <Reveal key={grade} delay={index % 4 * 45}><Link to={`/lop/${grade}`} className="ge-mono-poster" aria-label={`Mở Địa lí lớp ${grade}`}>
-          <div className="ge-mono-poster-frame"><GeographyArtwork variant={index}/><div className="ge-mono-poster-type"><span>GEOEASY / ĐỊA LÍ</span><strong>Lớp {grade}</strong><span>{subjects[index]}</span></div><span className="ge-mono-poster-corner" aria-hidden="true"><MoveUpRight size={21}/></span></div>
+          <div className="ge-mono-poster-frame"><GeographyArtwork topic={GRADE_POSTER_THEMES[grade].topic}/><div className="ge-mono-poster-type"><span>GEOEASY / ĐỊA LÍ</span><strong>Lớp {grade}</strong><span>{GRADE_POSTER_THEMES[grade].subtitle}</span></div><span className="ge-mono-poster-corner" aria-hidden="true"><MoveUpRight size={21}/></span></div>
           <div className="ge-mono-poster-caption"><span>{String(index + 1).padStart(2, '0')}</span><div><h3>Địa lí lớp {grade}</h3><p>{grade <= 9 ? 'THCS' : 'THPT'} · {GRADES_DATA[grade].totalLessons} MỤC HỌC</p></div><ArrowUpRight size={17} aria-hidden="true"/></div>
         </Link></Reveal>)}
-        <Reveal delay={135}><Link to="/on-tap" className="ge-mono-poster" aria-label="Mở khu ôn tập lớp 6 đến 12"><div className="ge-mono-poster-frame"><GeographyArtwork variant={7}/><div className="ge-mono-poster-type"><span>GEOEASY / TỰ KIỂM TRA</span><strong>Ôn tập</strong><span>Hiểu bài theo cách của bạn</span></div><span className="ge-mono-poster-corner" aria-hidden="true"><MoveUpRight size={21}/></span></div><div className="ge-mono-poster-caption"><span>08</span><div><h3>Ôn tập & tự kiểm tra</h3><p>LỚP 6–12 · CÓ LỜI GIẢI</p></div><ArrowUpRight size={17} aria-hidden="true"/></div></Link></Reveal>
+        <Reveal delay={135}><Link to="/on-tap" className="ge-mono-poster" aria-label="Mở khu ôn tập lớp 6 đến 12"><div className="ge-mono-poster-frame"><GeographyArtwork topic="review"/><div className="ge-mono-poster-type"><span>GEOEASY / TỰ KIỂM TRA</span><strong>Ôn tập</strong><span>Hiểu bài theo cách của bạn</span></div><span className="ge-mono-poster-corner" aria-hidden="true"><MoveUpRight size={21}/></span></div><div className="ge-mono-poster-caption"><span>08</span><div><h3>Ôn tập & tự kiểm tra</h3><p>LỚP 6–12 · CÓ LỜI GIẢI</p></div><ArrowUpRight size={17} aria-hidden="true"/></div></Link></Reveal>
       </div>
-      <p className="ge-mono-catalog-note"><BookOpen size={15} aria-hidden="true"/>Mỗi bài có nguồn đối chiếu và trạng thái biên soạn. Hình trên thẻ là đồ hoạ minh hoạ.</p>
+      <p className="ge-mono-catalog-note"><BookOpen size={15} aria-hidden="true"/>Mỗi bài có nguồn đối chiếu và trạng thái biên soạn. Hình trên thẻ gợi chủ đề học tập; bản đồ và số liệu nằm trong từng bài.</p>
     </section>
     <section className="ge-mono-section ge-mono-feature" aria-labelledby="mono-explore-title">
-      <Reveal className="ge-mono-feature-art"><GeographyArtwork variant={1}/><span>QUAN SÁT / KHÔNG GIAN / KẾT NỐI</span></Reveal>
+      <Reveal className="ge-mono-feature-art"><GeographyArtwork topic="atlas"/><span>QUAN SÁT / KHÔNG GIAN / KẾT NỐI</span></Reveal>
       <Reveal className="ge-mono-feature-copy"><h2 id="mono-explore-title" className="ge-chip-label">Đi xa hơn trang sách</h2><h3>Thế giới có nhiều<br/>góc nhìn.</h3><p>Tìm một địa điểm trên Atlat. Mở một mô hình để nhìn bên trong Trái Đất. Rồi trở lại bài học và thử giải thích điều vừa thấy.</p><Link to="/atlat" className="ge-mono-text-link">Khám phá Atlat<ArrowUpRight size={19} aria-hidden="true"/></Link><Link to="/thu-vien-3d" className="ge-mono-text-link">Mở thư viện 3D<ArrowUpRight size={19} aria-hidden="true"/></Link></Reveal>
     </section>
     <section className="ge-mono-section" aria-labelledby="mono-method-title">
