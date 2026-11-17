@@ -1,3 +1,4 @@
+import {GRADE_12_GDP_EXERCISE,GRADE_12_GDP_EXERCISE_NOTE,GRADE_12_U56_U58_VISUALS} from './grade12OpeningLearning';
 import {VisualLessonSpec} from '../types/visualLearning';
 import {GRADE_11_REGIONS_VISUALS} from './grade11RegionsLearning';
 import {GRADE_11_SOUTH_AFRICA_VISUALS} from './grade11SouthAfricaLearning';
@@ -89,7 +90,8 @@ const visualLessons:Omit<VisualLessonSpec,'reviewStatus'>[]=[
   ...GRADE_11_OPENING_VISUALS,
   ...GRADE_11_REGIONS_VISUALS,
   ...GRADE_11_SOUTH_AFRICA_VISUALS,
-  {lessonId:'geo12-b11',grade:12,kind:'sector_shares',title:'Tỉ trọng đổi bao nhiêu điểm phần trăm?',lead:'So sánh cơ cấu của ba nhóm ngành tại thời điểm A và B; chọn từng nhóm để đọc mức thay đổi.',sectionIds:['geo12-b11-sgk2-t2'],syntheticLabel:'Cơ cấu giá trị ba nhóm ngành giả định · không phải thống kê GDP thực',prompt:'Tỉ trọng giảm có đủ để kết luận giá trị sản xuất giảm không?',hint:'Chưa đủ. Tỉ trọng là phần của một tổng; giá trị tuyệt đối còn phụ thuộc quy mô tổng tại từng thời điểm.'},
+  ...GRADE_12_U56_U58_VISUALS,
+  {lessonId:'geo12-b11',grade:12,kind:'sector_shares',title:'Tỉ trọng đổi bao nhiêu điểm phần trăm?',lead:'So sánh cơ cấu của ba nhóm ngành tại thời điểm A và B; chọn từng nhóm để đọc mức thay đổi.',sectionIds:['geo12-b11-sgk2-t2'],syntheticLabel:'Cơ cấu giá trị ba nhóm ngành giả định · không phải thống kê GDP thực'+GRADE_12_GDP_EXERCISE_NOTE,updatedAt:'2026-11-17',exercise:GRADE_12_GDP_EXERCISE,prompt:'Tỉ trọng giảm có đủ để kết luận giá trị sản xuất giảm không?',hint:'Chưa đủ. Tỉ trọng là phần của một tổng; giá trị tuyệt đối còn phụ thuộc quy mô tổng tại từng thời điểm.'},
 ];
 export const VISUAL_LESSONS:VisualLessonSpec[]=visualLessons.map(spec=>({...spec,reviewStatus:'in_review'}));
 const byId=new Map(VISUAL_LESSONS.map(item=>[item.lessonId,item]));
