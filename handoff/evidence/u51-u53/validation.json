@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-17",
+  "timezone": "Asia/Bangkok",
+  "typecheck": "passed",
+  "tests": {
+    "passed": 276,
+    "failed": 0,
+    "skipped": 0,
+    "newRegressionTests": 7
+  },
+  "build": "passed",
+  "productionCSSLayerRegression": "passed",
+  "staticLessonStates": 20,
+  "staticQuestionStates": 19,
+  "questionTypes": {
+    "MCQ": 16,
+    "caseStudies": 3
+  },
+  "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
+  "academicApproval": "pending",
+  "limits": "SSR markup only; no DOM, effects, events, computed CSS/layout, click/focus, notebook persistence or WebGL. Existing >500kB build chunk warning retained."
+}
