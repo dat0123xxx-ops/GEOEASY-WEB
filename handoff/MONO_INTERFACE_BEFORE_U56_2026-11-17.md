@@ -35,6 +35,6 @@ Mẫu Mono yêu cầu “Review in a real browser”. Phiên hiện tại không
 
 ## Phát hành
 
-Đã xác minh cục bộ, đang chuẩn bị phát hành trên cùng Site riêng cho chủ sở hữu. Sẽ ghi version/source/deployment thực tế sau phản hồi Sites.
+Đã phát hành **Site v44** trên [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site), source `34f5e480865e7a78d9926225aff0ee60dfdf32c7`, deployment `appgdep_6afc3335edc88191890f118faff6fda8`. Native trả succeeded; đọc saved version đối chiếu source/version/deployment và archive59file. Push fast-forward và remote HEAD xác minh; gói chỉ manifest/dist,24199721byte,SHA-256 `e44b0b0ebe605a73af2c9568cc0aca8f15a9c33b904f715fea0eccdf52f12bad`. Native canonical tar hash `sha256:4bfa2212bd3451fca38755b004701f988cc8cb1ee443cceeb38cd5d0c3e95064`. Cả5entry references có file. Giữ owner-private;credential chỉ qua bộ nhớ/stdinẩn. Hồ sơ sau phát hành không thay ứng dụng đã triển khai.
 
 U56 **chưa bắt đầu**. Đợt Mono là ưu tiên người dùng đặt trước U56; tiến độ kế hoạch giữ55/69=79,7%, giai đoạn7 xong9/9. Bước tiếp theo trong69đợt vẫn U56 — lớp12B1–5; không tự phát sinh U70.

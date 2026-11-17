@@ -1,0 +1,50 @@
+{
+  "nativeDeployment": {
+    "id": "appgdep_6afc3335edc88191890f118faff6fda8",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "title": "GEOEASY – Học Địa lí trực quan",
+    "version_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a11a75c937d88191be0d933a752aebf6",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aeec6a1ed588191b4da481f7385b56e",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-17T10:58:19.529903+00:00"
+  },
+  "nativeSavedVersion": {
+    "id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a11a75c937d88191be0d933a752aebf6",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "version_number": 44,
+    "source": {
+      "commit_sha": "34f5e480865e7a78d9926225aff0ee60dfdf32c7"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_0000000035248207b7a86ac788a707e0",
+      "content_hash": "sha256:4bfa2212bd3451fca38755b004701f988cc8cb1ee443cceeb38cd5d0c3e95064",
+      "size_bytes": 27965440,
+      "file_count": 59
+    },
+    "deployment_id": "appgdep_6afc3335edc88191890f118faff6fda8"
+  },
+  "localArchive": {
+    "sourceCommit": "34f5e480865e7a78d9926225aff0ee60dfdf32c7",
+    "archivePath": "/workspace/work/mono-ui/site-artifact.tar.gz",
+    "archiveSha256": "e44b0b0ebe605a73af2c9568cc0aca8f15a9c33b904f715fea0eccdf52f12bad",
+    "sizeBytes": 24199721,
+    "fileCount": 59,
+    "manifestAndBuildOnly": true,
+    "entryReferences": {
+      "present": 5,
+      "missing": 0
+    }
+  },
+  "access": "owner_only_unchanged",
+  "sourcePushedAndRemoteHeadVerified": true,
+  "sourceVersionDeploymentAndArchiveFileCountMatched": true,
+  "archiveVerification": "Local gzip checksum and canonical native tar receipt hash recorded separately; no equality of reserialized tar bytes claimed.",
+  "credentialHandling": "short-lived credential in memory and hidden stdin; not stored in source/docs"
+}

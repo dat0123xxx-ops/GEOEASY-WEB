@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 17/11/2026
 
+## Mono Portfolio — giao diện mới trước U56, Site v44
+
+Người dùng đã cho phép sao chép và tối ưu Mono, ưu tiên giao diện trước U56. Đã áp nền giấy#e6e6e3/lưới gốc, chữ mực, hero địa cầu/GEOEASY, tám poster2:3,bốn/hai cột,nhãn tiêu đề tối,header/footer mới; đồng bộ trang cấp học/lớp/bài đọc/nguồn/bảng/ôn tập/thư viện. Schibsted cho GEOEASY,BeVietnamPro cho tiếng Việt,GeistMono cho meta;10WOFF2 cục bộ193.904byte/baOFL, bỏ GoogleFonts runtime. Theme.css vẫn là nguồn token chuẩn. Giữ controller/router hiện có,giảm chuyển động,sáng/tối và logo gốc.
+
+Typecheck, **286 kiểm thử**, build,392trạng thái bài/396câu/32trạng thái trang chính tĩnh đạt;26cặp token tương phản đạt;CSSv38 guard đạt. Mọi196bài/340MCQ/56case/162visual/nguồn/baseline/route/storage/logicôn/3D/GLB/camera/trục/zoom/deps không đổi;35provisional/161in_review. Chưa QA browser375px/desktop,computedCSS/font/menu/focus/shadow/clip/WebGL vì thiếu công cụ;chưa thay nghiệm thu giáo viên.
+
+Sites succeeded; source `34f5e480865e7a78d9926225aff0ee60dfdf32c7`, deployment `appgdep_6afc3335edc88191890f118faff6fda8`, saved version/source/deployment/59-file receipt đã đối chiếu. [Web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Giữ owner-private. **Tiến độ kế hoạch vẫn55/69=79,7%,giai đoạn7xong9/9. U56 chưa bắt đầu.** Đợt giao diện bổ sung không tạoU70. Bước tiếp trong lộ trình là U56 lớp12B1–5. Xem `MONO_INTERFACE_BEFORE_U56_2026-11-17.md`,`LATEST_RELEASE.json`,`evidence/mono-ui`; yêu cầu mới ưu tiên hơn khuyến nghị giữ kính xanh/Mono chỉ tham khảo trước đây.
+
 Đã nạp/phân loại10skill cục bộ theo yêu cầu mới; xem `SKILL_INTEGRATION_2026-11-17.md` và `skills/REGISTRY_2026-11-17.json`. Việc này không thay ứng dụng Site v43 hoặc số đợt đã phát hành.
 
 ## U54–U55 — hoàn tất lớp 11 và giao diện đọc bài, Site v43

@@ -6,7 +6,7 @@
   "stages": 10,
   "contentItems": 196,
   "nextDevelopmentUpdate": "U56",
-  "releaseLane": "U01–U55 đã phát hành; Site v43, source c834d690569a231eb79de77575b083e464a651d5.55/69=79,7%;giai đoạn7 hoàn tất9/9,lớp11 qua chuỗi31/31;tiếpU56 lớp12B1–5. Chờ giáo viên/browser nghiệm thu;giữ CSSv38.",
+  "releaseLane": "U01–U55 đã phát hành; Mono UI bổ sung trước U56 trên Site v44, source34f5e480865e7a78d9926225aff0ee60dfdf32c7. Giữ55/69=79,7%,giai đoạn7xong9/9;U56chưa bắt đầu. Chờ kiểm trực tiếp browser.",
   "updates": [
     {
       "id": "U01",
@@ -1107,14 +1107,14 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 43,
-    "sourceCommit": "c834d690569a231eb79de77575b083e464a651d5",
-    "deploymentId": "appgdep_6afc27387e2481918a3c7a6c65e69fa7",
+    "siteVersion": 44,
+    "sourceCommit": "34f5e480865e7a78d9926225aff0ee60dfdf32c7",
+    "deploymentId": "appgdep_6afc3335edc88191890f118faff6fda8",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   },
   "skillIntegration": {
-    "status": "recommendations_only",
+    "status": "mono_adapted_by_explicit_user_request_other_skills_on_demand",
     "catalog": "SKILL_INTEGRATION_2026-11-17.md",
     "registry": "skills/REGISTRY_2026-11-17.json",
     "totalLoaded": 10,
@@ -1128,6 +1128,16 @@
     "optionalDeliverables": [
       "banner-design",
       "slides"
-    ]
+    ],
+    "selectedVisualSkill": "bs-mono-designer-portfolio"
+  },
+  "interfaceCheckpointBeforeU56": {
+    "id": "MONO_UI_BEFORE_U56",
+    "status": "published_pending_browser_review",
+    "userRequested": true,
+    "countsAsNewPlannedUpdate": false,
+    "siteVersion": 44,
+    "sourceCommit": "34f5e480865e7a78d9926225aff0ee60dfdf32c7",
+    "report": "MONO_INTERFACE_BEFORE_U56_2026-11-17.md"
   }
 }
