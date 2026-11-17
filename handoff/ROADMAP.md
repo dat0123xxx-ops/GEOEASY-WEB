@@ -1,5 +1,13 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U56–U58 — lớp 12 Bài 1–15, Site v46
+
+Đã phát hành 15 bài ở cả hai chế độ: tự nhiên/lãnh thổ/tài nguyên, dân cư–lao động–đô thị, cơ cấu kinh tế và nông–lâm–thuỷ sản. Giữ39topicID/thứ tự, hoàn chỉnh nhãn và khôi phục8nhánh đánh số B7/B8;B9gạch đầu dòng ởbody/summary. Đã xem67ảnh SGK và3ảnh LuậtBiển. Giữ25nguồn/thêm9. Có15bài tập/4phiếu,14spec mới;B11giữscene3ngành giả định, thêmGDP4thành phần và phân biệt dữliệu.26MCQ chỉ lời giải/nguồn,4case chỉ nguồn; mọi đề/đápán/dữkiện/lời giải case/phạmvi không đổi.
+
+Typecheck, **294 kiểm thử**, build,392trạng thái bài/396thẻ câu hỏi SSR đạt. Giữ giao diện Mono/tám poster/CSS/phông,route/storage/logicôn/3D/GLB/camera/trục/zoom/deps vàbaseline duyệt. Tổng196mục/340MCQ/56case/176minhhoạ;20provisional/176in_review. Chưa nghiệmthu giáo viên/browser375px/desktop/thao tác/focus/giữphiếu/WebGL; SSR không chứng minh các phạmvi đó.
+
+Sites succeeded; source `176e28d6c7276454925f08adcb43f79a9bd94554`, deployment `appgdep_6afc732580cc8191bf2139f15b770759`; saved version/source/deployment/59-file receipt đã xác minh. [Web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/lop/12), giữ owner-private. **58/69đợt=84,1%;giai đoạn8 có3/8.** Ràsoát nội bộ176/196=89,8%,lớp12 15/35=42,9%,không là tỉlệ nghiệmthu hoặc thời gian. Tiếp **U59 — lớp12 B16–19**, chưa bắt đầu. Xem `U56_U58_GRADE12_2026-11-17.md`,`LATEST_RELEASE.json`,`evidence/u56-u58`.
+
 ## Poster theo nội dung khối lớp — Site v45
 
 Đã thay bốn hình lặp bằng tám bố cục SVG riêng: lớp6 địa cầu/thiên nhiên; lớp7 bản đồ gấp/châu lục; lớp8 rừng–sông–mưa/núi tròn nhiệt đới; lớp9 dân cư/nông nghiệp/công nghiệp/giao thông; lớp10 tự nhiên và kinh tế–xã hội qua các lớp bản đồ; lớp11 mạng quốc tế/cảng/tàu hàng; lớp12 cảnh quan/liên kết vùng; ôn tập sách/phiếu/bút. Trang chủ/cấp học dùng cùng bảng chủ đề và nhãn HTML. Giữ Mono: màu/lưới/nét/khung2:3/chữ/CSS/bố cục/animation/logo/hero; tranh chỉ gợi chủ đề, không thay bản đồ hoặc số liệu học tập.

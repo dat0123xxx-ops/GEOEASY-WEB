@@ -1,17 +1,18 @@
 {
   "date": "2026-11-17",
   "timezone": "Asia/Bangkok",
-  "update": "GRADE_POSTERS_MONO_BEFORE_U56",
-  "siteVersion": 45,
+  "update": "U56_U58_GRADE12",
+  "siteVersion": 46,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a9bb6945c6f88191beb453734e4b0e76",
-  "deploymentId": "appgdep_6afc39b189088191b4bcd13977ef2cfa",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_473abe32d52c81918b5860b284a2c798",
+  "deploymentId": "appgdep_6afc732580cc8191bf2139f15b770759",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "c27bb68da94da518e4b18f8ab90afd09398c5f43",
-  "archiveSha256": "01c66b60945aa9d6d5017eeddaa35080c0387309fe5c454bf5ae9e085222d6b4",
-  "siteArchiveContentHash": "sha256:7eae336ee6b10121a8d5d4bfa4c383209b3c9e0eb21e06193dca86dbddb9db7a",
+  "sourceCommit": "176e28d6c7276454925f08adcb43f79a9bd94554",
+  "archiveSha256": "cc26fdbcd01722f43699a6664e1079dab79f8e8b454f5335469ea5f4e8d70801",
+  "siteArchiveContentHash": "sha256:5c9d68d63de479cf81d9501be493518e87636920404bb911c95b586d933b9a1b",
   "includes": [
+    "U56–U58: lớp12 B1–15 ở hai chế độ;39topicID giữ nguyên,8nhánh đánh số khôi phục,67ảnhSGK và3ảnhLuậtBiển đã xem.15bài tập/4phiếu,14spec mới;B11 giữ scene3ngành giảđịnh và thêm bảngGDP4thànhphần độc lập.26MCQ chỉ lời giải/nguồn,4case chỉ nguồn,9nguồn mới/25cũ giữ nguyên. GiữMono/poster/route/storage/3D/baseline;20provisional/176in_review.58/69=84,1%,tiếpU59.",
     "Tám poster Mono riêng theo nội dung từng lớp6–12 và ôn tập: địa cầu,châu lục,thiên nhiên nhiệt đới,dân cư/kinh tế,bản đồ nhiều lớp,kết nối quốc tế,liên kết vùng và sách/phiếu bài làm. Gán cùng chủ đề ở trang chủ/cấp học; giữ toàn bộ CSS/phông/palette/bố cục/animation/hero và học liệu. Đợt bổ sung trướcU56,không tăng55/69đợt.",
     "Mono Portfolio chuyển sang GEOEASY trước U56 theo yêu cầu: nền giấy/lưới gốc, hero địa cầu/GEOEASY,8poster2:3,bốn/hai cột,nhãn tối,header/footer và giao diện lớp/bài đọc/ôn tập/thư viện đồng bộ;10phông cục bộ193.904byte. Dữ liệu học tập và logic học/ôn/storage/3D giữ nguyên;không tăng55/69đợt.",
     "U54: hai bài cuối lớp11 Nam Phi, hai hoạt động và bốn MCQ giải thích/nguồn; case final2-2 chỉ thêm nguồn, giữ U53. U55: điều hướng nhánh bài dài, bảng có caption/header/keyboard/giữ cột đầu và nguồn dễ đọc, link thông báo thẻ mới. Giữ bootstrap CSS v38 và trạng thái làm bài.",
@@ -63,64 +64,55 @@
     "timezone": "Asia/Bangkok",
     "typecheck": "passed",
     "tests": {
-      "passed": 288,
+      "passed": 294,
       "failed": 0,
       "skipped": 0
     },
-    "newRegressionTests": 2,
-    "build": "passed",
+    "newRegressionTests": 6,
     "productionCSSLayerRegression": "passed",
-    "staticInterfaceStates": 32,
-    "catalogLinksVerified": 196,
-    "posterArtwork": {
-      "distinctScenes": 8,
-      "sameMappingOnHomeAndLevelPages": true,
-      "svgReferences": "unique and resolved",
-      "viewBox": "0 0 300 450",
-      "artInspection": "eight authored SVG scenes rendered with CairoSVG and visually inspected at 1300x1000 in an art contact sheet; HTML typography represented by illustrative SVG labels only, not a browser capture"
-    },
-    "academicContent": "unchanged; entire src/content tree identical to baseline",
-    "browserQA": "not_run_missing_supported_cua_browser_desktop_viewer_tools",
-    "scope": "SSR initial markup and standalone vector-art inspection only; no computed CSS, browser viewport, events, focus, theme interaction or WebGL acceptance.",
-    "tooling": "CairoSVG installed in /tmp for offline art inspection only, outside app dependencies; no new runtime dependency/assets/font request",
-    "plannedUpdatesCompleted": 55,
-    "plannedUpdatesTotal": 69,
-    "U56": "not_started",
-    "nativePublication": "succeeded; native version45, exact source, deployment and59-file archive receipt verified",
+    "browserQA": "not_run_missing_supported_browser_controls",
+    "academicApproval": "pending_teacher_review;176lessons in_review,20provisional;baseline unchanged",
+    "scope": "Content/schema/arithmetical regression tests and React SSR initial markup only; no browser DOM, effects, events, computed layout, keyboard/focus, notebook persistence or WebGL acceptance. Build result recorded after completion.",
+    "build": "passed",
+    "staticLessonStates": 392,
+    "staticQuestionStates": 396,
+    "nativePublication": "succeeded; version46, source, deployment and59-file archive receipt verified",
     "localBuildEntryReferences": {
       "present": 5,
       "missing": 0
-    }
+    },
+    "sourceIntegrity": "15target lessons;39topicIDs stable;26MCQ explanations/sources only;4case sources only;25old sources unchanged;remaining20grade12 and allgrade6–11 unchanged",
+    "visualIntegrity": "161oldspecs identical;geo12-b11 only exercise/date/dataset-note added;14new evidence specs"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 162,
-    "provisionalLessons": 35,
-    "inReviewLessons": 161
+    "visualLessons": 176,
+    "provisionalLessons": 20,
+    "inReviewLessons": 176
   },
-  "nextDevelopmentUpdate": "U56",
-  "notes": "Grade-specific Mono posters published as Site v45 at the same owner-private URL. Eight distinct authored SVG scenes informed by the existing curriculum catalog; live HTML subtitles and one grade-to-topic mapping shared by home and level cards. CSS, fonts, grid, palette, motion, hero and original Atlat feature unchanged. Typecheck/288tests/build/32interfaceSSR states passed,196catalog links verified; standalone SVG contact sheet rendered and visually inspected. No browser375px/desktop/computedCSS/events/focus/WebGL acceptance due missing supported tools. All content/approval/source/baseline/routes/storage/review/3D unchanged;55/69=79.7%,U56notstarted. Postrelease bookkeeping changes documentation only.",
+  "nextDevelopmentUpdate": "U59",
+  "notes": "U56–U58 published as Site v46, same owner-private URL. Fifteen grade12 lessons in both modes,39main topicIDs stable,8numbered branches restored inB7/B8;B9bullet points stay in body/summary.67SGKimages/3lawimages viewed;25old sources kept/9added.15evidence exercises and4notebooks,14newvisualspecs;B11synthetic sector scene retained with independent4-component GDPexercise and clear labels.26MCQ explanation/source-only,4case source-only;all question data/answers/examScopes unchanged.294tests/typecheck/build/392lessonSSR/396questionSSR passed;browser and teacher acceptance pending. All Mono/poster/CSS/fonts/routes/storage/3D/assets/deps and approval baseline unchanged.196lessons/340MCQ/56case/176visuals,20provisional/176in_review.58/69=84.1%,stage8 3/8;grade12review15/35;nextU59B16–19. Postrelease metadata is documentation-only.",
   "developmentProgress": {
     "basis": "count of published updates, not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 55,
+    "publishedUpdates": 58,
     "totalUpdates": 69,
-    "percent": 79.7,
-    "currentStage": 7,
+    "percent": 84.1,
+    "currentStage": 8,
     "totalStages": 10,
-    "stagePublishedUpdates": 9,
-    "stageTotalUpdates": 9,
-    "stageStatus": "completed",
+    "stagePublishedUpdates": 3,
+    "stageTotalUpdates": 8,
+    "stageStatus": "in_progress",
     "completedStage6": {
       "published": 10,
       "total": 10
     },
-    "lastPublishedUpdate": "U55",
-    "nextUpdate": "U56",
-    "uniqueLessonIdsThroughReviewUpdates": 161,
+    "lastPublishedUpdate": "U58",
+    "nextUpdate": "U59",
+    "uniqueLessonIdsThroughReviewUpdates": 176,
     "totalCatalogItems": 196,
-    "reviewedLessonPercent": 82.1,
+    "reviewedLessonPercent": 89.8,
     "teacherAcceptance": "pending",
     "browserAcceptance": "pending",
     "grade6": {
@@ -157,10 +149,19 @@
       "published": 9,
       "total": 9
     },
-    "nextStage": 8,
-    "interfaceCheckpoint": "Grade-specific Mono posters published in Site v45 before U56; planned progress unchanged"
+    "nextStage": 9,
+    "interfaceCheckpoint": "Mono and grade-specific posters fromv45 unchanged duringU56–U58",
+    "grade12": {
+      "reviewed": 15,
+      "total": 35,
+      "percent": 42.9
+    }
   },
-  "completedUpdates": [],
-  "releaseType": "interface_checkpoint_between_planned_updates",
-  "lastPlannedUpdate": "U55"
+  "completedUpdates": [
+    "U56",
+    "U57",
+    "U58"
+  ],
+  "releaseType": "content_update_batch",
+  "lastPlannedUpdate": "U58"
 }
