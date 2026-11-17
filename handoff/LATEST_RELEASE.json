@@ -1,17 +1,18 @@
 {
   "date": "2026-11-17",
   "timezone": "Asia/Bangkok",
-  "update": "U56_U58_GRADE12",
-  "siteVersion": 46,
+  "update": "U59_U61_GRADE12",
+  "siteVersion": 47,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_473abe32d52c81918b5860b284a2c798",
-  "deploymentId": "appgdep_6afc732580cc8191bf2139f15b770759",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_b53c63983b4081919e7059ec1caa8882",
+  "deploymentId": "appgdep_6afc801ad8b48191bc3e453d090dbfdc",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "176e28d6c7276454925f08adcb43f79a9bd94554",
-  "archiveSha256": "cc26fdbcd01722f43699a6664e1079dab79f8e8b454f5335469ea5f4e8d70801",
-  "siteArchiveContentHash": "sha256:5c9d68d63de479cf81d9501be493518e87636920404bb911c95b586d933b9a1b",
+  "sourceCommit": "5276af9c44a7b8b729b5c913ec7ddcee2d477196",
+  "archiveSha256": "dc1550c0bbf300a445078d7b8f23cf8eff9adfe89b5cbf19793e6f083bb80296",
+  "siteArchiveContentHash": "sha256:b0ed27087a0e7ae70d39793c77f7ab7802a1b27b802df8d3e92ec003391cbe5d",
   "includes": [
+    "U59–U61: 13 bài lớp 12 B16–28 ở hai chế độ; giữ 38 topic ID, khôi phục 18 nhánh đánh số theo 72 ảnh SGK. Thêm 13 hoạt động và 4 phiếu bốn trường; 176 đặc tả cũ giữ nguyên. 23 MCQ chỉ lời giải/nguồn, 3 case chỉ nguồn; 34 nguồn cũ giữ nguyên, thêm 10. Giao diện Mono/poster, route/storage/3D và baseline không đổi. 7 provisional/189 in_review. Tiến độ 61/69=88,4%, tiếp U62.",
     "U56–U58: lớp12 B1–15 ở hai chế độ;39topicID giữ nguyên,8nhánh đánh số khôi phục,67ảnhSGK và3ảnhLuậtBiển đã xem.15bài tập/4phiếu,14spec mới;B11 giữ scene3ngành giảđịnh và thêm bảngGDP4thànhphần độc lập.26MCQ chỉ lời giải/nguồn,4case chỉ nguồn,9nguồn mới/25cũ giữ nguyên. GiữMono/poster/route/storage/3D/baseline;20provisional/176in_review.58/69=84,1%,tiếpU59.",
     "Tám poster Mono riêng theo nội dung từng lớp6–12 và ôn tập: địa cầu,châu lục,thiên nhiên nhiệt đới,dân cư/kinh tế,bản đồ nhiều lớp,kết nối quốc tế,liên kết vùng và sách/phiếu bài làm. Gán cùng chủ đề ở trang chủ/cấp học; giữ toàn bộ CSS/phông/palette/bố cục/animation/hero và học liệu. Đợt bổ sung trướcU56,không tăng55/69đợt.",
     "Mono Portfolio chuyển sang GEOEASY trước U56 theo yêu cầu: nền giấy/lưới gốc, hero địa cầu/GEOEASY,8poster2:3,bốn/hai cột,nhãn tối,header/footer và giao diện lớp/bài đọc/ôn tập/thư viện đồng bộ;10phông cục bộ193.904byte. Dữ liệu học tập và logic học/ôn/storage/3D giữ nguyên;không tăng55/69đợt.",
@@ -64,55 +65,55 @@
     "timezone": "Asia/Bangkok",
     "typecheck": "passed",
     "tests": {
-      "passed": 294,
+      "passed": 300,
       "failed": 0,
       "skipped": 0
     },
     "newRegressionTests": 6,
     "productionCSSLayerRegression": "passed",
-    "browserQA": "not_run_missing_supported_browser_controls",
-    "academicApproval": "pending_teacher_review;176lessons in_review,20provisional;baseline unchanged",
-    "scope": "Content/schema/arithmetical regression tests and React SSR initial markup only; no browser DOM, effects, events, computed layout, keyboard/focus, notebook persistence or WebGL acceptance. Build result recorded after completion.",
     "build": "passed",
     "staticLessonStates": 392,
     "staticQuestionStates": 396,
-    "nativePublication": "succeeded; version46, source, deployment and59-file archive receipt verified",
+    "browserQA": "not_run_missing_supported_browser_controls",
+    "academicApproval": "pending_teacher_review;189 lessons in_review,7 provisional;baseline unchanged",
+    "scope": "Content/schema/arithmetical regression tests and React SSR initial markup. No browser DOM/effects/events/computed layout/keyboard/focus/notebook persistence or WebGL acceptance.",
+    "nativePublication": "succeeded; version 47, source, deployment and 59-file archive receipt verified",
     "localBuildEntryReferences": {
       "present": 5,
       "missing": 0
     },
-    "sourceIntegrity": "15target lessons;39topicIDs stable;26MCQ explanations/sources only;4case sources only;25old sources unchanged;remaining20grade12 and allgrade6–11 unchanged",
-    "visualIntegrity": "161oldspecs identical;geo12-b11 only exercise/date/dataset-note added;14new evidence specs"
+    "sourceIntegrity": "13 target lessons; 38 topic IDs stable; 23 MCQ explanations/sources only; 3 cases sources only; 34 old sources unchanged; remaining 22 grade12 and all grades6–11 unchanged",
+    "visualIntegrity": "All 176 old specs identical; 13 new evidence specs"
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 176,
-    "provisionalLessons": 20,
-    "inReviewLessons": 176
+    "visualLessons": 189,
+    "provisionalLessons": 7,
+    "inReviewLessons": 189
   },
-  "nextDevelopmentUpdate": "U59",
-  "notes": "U56–U58 published as Site v46, same owner-private URL. Fifteen grade12 lessons in both modes,39main topicIDs stable,8numbered branches restored inB7/B8;B9bullet points stay in body/summary.67SGKimages/3lawimages viewed;25old sources kept/9added.15evidence exercises and4notebooks,14newvisualspecs;B11synthetic sector scene retained with independent4-component GDPexercise and clear labels.26MCQ explanation/source-only,4case source-only;all question data/answers/examScopes unchanged.294tests/typecheck/build/392lessonSSR/396questionSSR passed;browser and teacher acceptance pending. All Mono/poster/CSS/fonts/routes/storage/3D/assets/deps and approval baseline unchanged.196lessons/340MCQ/56case/176visuals,20provisional/176in_review.58/69=84.1%,stage8 3/8;grade12review15/35;nextU59B16–19. Postrelease metadata is documentation-only.",
+  "nextDevelopmentUpdate": "U62",
+  "notes": "U59–U61 published as Site v47, same owner-private URL. Thirteen grade12 lessons B16–28 in both modes; 38 main topic IDs stable, 18 numbered branches restored. Reviewed 72 SGK images. 34 old sources unchanged, 10 added; 13 evidence activities and 4 notebooks, all 176 old visual specs unchanged. 23 MCQ explanation/source-only, 3 cases source-only; question data/answers/examScopes and case explanations unchanged. 300 tests/typecheck/build/392 lesson states/396 question cards SSR passed; browser and teacher acceptance pending. Mono/posters/CSS/fonts/routes/storage/3D/assets/dependencies and approval baseline unchanged. 196 lessons/340 MCQ/56 cases/189 visuals,7 provisional/189 in_review. 61/69=88.4%,stage8 6/8; grade12 review28/35. Next U62 B29–32, not started. Postrelease metadata is documentation-only.",
   "developmentProgress": {
     "basis": "count of published updates, not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 58,
+    "publishedUpdates": 61,
     "totalUpdates": 69,
-    "percent": 84.1,
+    "percent": 88.4,
     "currentStage": 8,
     "totalStages": 10,
-    "stagePublishedUpdates": 3,
+    "stagePublishedUpdates": 6,
     "stageTotalUpdates": 8,
     "stageStatus": "in_progress",
     "completedStage6": {
       "published": 10,
       "total": 10
     },
-    "lastPublishedUpdate": "U58",
-    "nextUpdate": "U59",
-    "uniqueLessonIdsThroughReviewUpdates": 176,
+    "lastPublishedUpdate": "U61",
+    "nextUpdate": "U62",
+    "uniqueLessonIdsThroughReviewUpdates": 189,
     "totalCatalogItems": 196,
-    "reviewedLessonPercent": 89.8,
+    "reviewedLessonPercent": 96.4,
     "teacherAcceptance": "pending",
     "browserAcceptance": "pending",
     "grade6": {
@@ -150,18 +151,18 @@
       "total": 9
     },
     "nextStage": 9,
-    "interfaceCheckpoint": "Mono and grade-specific posters fromv45 unchanged duringU56–U58",
+    "interfaceCheckpoint": "Mono and grade-specific posters from v45 unchanged during U59–U61",
     "grade12": {
-      "reviewed": 15,
+      "reviewed": 28,
       "total": 35,
-      "percent": 42.9
+      "percent": 80.0
     }
   },
   "completedUpdates": [
-    "U56",
-    "U57",
-    "U58"
+    "U59",
+    "U60",
+    "U61"
   ],
   "releaseType": "content_update_batch",
-  "lastPlannedUpdate": "U58"
+  "lastPlannedUpdate": "U61"
 }

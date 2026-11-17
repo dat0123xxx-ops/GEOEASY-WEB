@@ -1,5 +1,13 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U59–U61 — lớp 12 Bài 16–28, Site v47
+
+Đã phát hành 13 bài ở hai chế độ: công nghiệp, dịch vụ và các vùng kinh tế. Giữ 38 topic ID/thứ tự; khôi phục 18 nhánh đánh số, tổng nhánh 32→50. Đã xem 72 ảnh SGK học sinh bản điện tử 2026 (tr.3,70–140). Thêm 13 hoạt động/4 phiếu; toàn bộ 176 đặc tả cũ giống nguyên bản. Rà 23 MCQ chỉ lời giải/nguồn và 3 case chỉ nguồn; đề, đáp án, dữ kiện, lời giải case, liên kết và phạm vi không đổi. Giữ 34 nguồn/thêm 10. Những số liệu SGK chưa khớp được ghi nhận, không tự sửa hoặc dùng làm đáp án cơ cấu.
+
+Typecheck, **300 kiểm thử**, guard CSS production, build và 392 trạng thái bài/396 thẻ câu hỏi SSR đạt. Tổng 196 mục/340 MCQ/56 case/189 minh hoạ; 7 provisional/189 in_review, baseline giữ nguyên. Giao diện Mono/tám poster/phông/CSS, route/storage, logic học/ôn, Atlat/3D/camera/trục/zoom/GLB và phụ thuộc không đổi. Chưa nghiệm thu giáo viên hoặc browser 375 px/máy tính, bố cục/thao tác/focus/giữ phiếu/WebGL; SSR không thay các bước này.
+
+Sites `succeeded`; source `5276af9c44a7b8b729b5c913ec7ddcee2d477196`, deployment `appgdep_6afc801ad8b48191bc3e453d090dbfdc`; saved version/source/deployment và archive 59 file đã đối chiếu. [Web thử lớp 12](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/lop/12), giữ owner-private. **61/69 đợt = 88,4%; giai đoạn 8 có 6/8 đợt.** Rà soát nội bộ 189/196=96,4%; lớp 12 28/35=80%. Phần trăm đếm đợt/mã bài, không đo thời gian hoặc nghiệm thu. Tiếp **U62 — lớp 12 B29–32**, chưa bắt đầu. Xem `U59_U61_GRADE12_2026-11-17.md`, `LATEST_RELEASE.json`, `evidence/u59-u61`.
+
 ## U56–U58 — lớp 12 Bài 1–15, Site v46
 
 Đã phát hành 15 bài ở cả hai chế độ: tự nhiên/lãnh thổ/tài nguyên, dân cư–lao động–đô thị, cơ cấu kinh tế và nông–lâm–thuỷ sản. Giữ39topicID/thứ tự, hoàn chỉnh nhãn và khôi phục8nhánh đánh số B7/B8;B9gạch đầu dòng ởbody/summary. Đã xem67ảnh SGK và3ảnh LuậtBiển. Giữ25nguồn/thêm9. Có15bài tập/4phiếu,14spec mới;B11giữscene3ngành giả định, thêmGDP4thành phần và phân biệt dữliệu.26MCQ chỉ lời giải/nguồn,4case chỉ nguồn; mọi đề/đápán/dữkiện/lời giải case/phạmvi không đổi.
