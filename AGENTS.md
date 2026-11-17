@@ -51,3 +51,10 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Thực hiện thay đổi quyền truy cập hoặc chuyển nơi lưu trữ theo yêu cầu cụ thể của người dùng.
 - Lấy quyền kết nối và thông tin xác thực mới qua công cụ của môi trường đang dùng khi cần. Quản lí chúng ngoài mã nguồn và tài liệu.
 - Mốc 13/11 là bàn giao để tiếp tục phát triển. Đọc yêu cầu mới để xác định phạm vi của phiên Codex.
+
+## Skill bổ sung ngày 17/11/2026
+
+- Đã nạp cục bộ 8 skill trong `.agents/skills` và 2 mẫu tham khảo trong `.agents/reference-skills`. Đọc `handoff/SKILL_INTEGRATION_2026-11-17.md` và registry khi chọn; các thư mục này ngoài Git/gói web, có thể cần nạp lại trong môi trường mới.
+- Skill được chọn theo tác vụ, không tự chạy toàn bộ workflow trong gói. UI UX Pro Max là đầu mối tra cứu UI; design-system/ui-styling/brand hỗ trợ đúng phần cần giải quyết. Giữ `src/styles/theme.css` là nguồn token chuẩn, logo, component và stack hiện có.
+- Socratic hỗ trợ câu hỏi suy luận/luyện tập khi phù hợp; không tự mở phiên gia sư, đánh giá mastery hoặc đưa gợi ý vào chế độ thi. Kiến thức vẫn đối chiếu SGK/primary source, không dùng skill thay nguồn học thuật.
+- Hai BS chỉ tham khảo bố cục khi cần; chưa áp nguyên template, chưa dùng tài nguyên mẫu lên web hoặc cài ReUI/hash-router. Banner/slides chỉ khi có yêu cầu ấn phẩm. Nạp skill không tăng số đợt hoặc thay tổng69đợt; phân công đề xuất theo U56–U69 trong hồ sơ.

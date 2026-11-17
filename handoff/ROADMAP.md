@@ -1,5 +1,17 @@
 # Lộ trình tiếp tục GEOEASY
 
+## Đề xuất dùng skill theo lộ trình
+
+Đã nạp10skill cục bộ (8theo tác vụ,2mẫu tham khảo). Xem [bảng phân công đầy đủ](SKILL_INTEGRATION_2026-11-17.md): U56–U63 soạn nội dung với câu hỏi suy luận; U64 kiểm toán; U65 luồng làm đề; U66 liên kết học liệu; U67 điều khiển3D và hiệu chuẩn riêng; U68 hiệu năng/motion; U69 nghiệm thu. Đây là khuyến nghị công cụ, không tự khởi động các đợt hoặc tăng tổng69đợt.
+
+## U54–U55 — hoàn tất lớp 11 và giao diện đọc bài, Site v43
+
+Đã phát hành B30–31 Nam Phi ở hai chế độ, hai hoạt động mới; giữ5đề mục/11nhánh,67nguồn cũ,thêm2;đã xem14ảnh SGK.4MCQ chỉ sửa giải thích/nguồn,case final2-2 chỉ thêm nguồn và giữ lời giải U53. U55 thêm điều hướng các nhánh trong mục dài, bảng dùng chung caption/tiêu đề hàng–cột/hướng dẫn bàn phím/cột đầu giữ khi cuộn, và nguồn dễ đọc/nhãn mở thẻ mới. Không đổi đề/đáp án/dữ kiện/liên kết/phạm vi,baseline,các160visualcũ hoặc logic làm bài/lưu tiến độ.
+
+Typecheck, **283 kiểm thử**, build, **392 trạng thái bài/396 thẻ câu hỏi tĩnh** đạt; guard CSS production v38 đạt. Tổng196mục/340MCQ/56case/162minhhoạ;35provisional/161in_review. Chưa giáo viên/trình duyệt nghiệm thu; SSR không kiểm CSS/layout/sticky/focus/click/giữ phiếu/WebGL. Desktop được khai báo nhưng thiếu công cụ điều khiển. Giữ camera/trục/zoom Earth Viewer cho cuối lộ trình.
+
+Sites succeeded; source `c834d690569a231eb79de77575b083e464a651d5`, deployment `appgdep_6afc27387e2481918a3c7a6c65e69fa7`, saved version/source/deployment/45-file receipt đã xác minh. **55/69 đợt = 79,7%; giai đoạn7 hoàn tất9/9.** Rà soát nội bộ161/196=82,1%;lớp11 31/31. Đây là tỉ lệ đếm đợt/mã bài, không là thời gian hay nghiệm thu. Tiếp **U56 — lớp12 Bài1–5**. Xem `U54_U55_GRADE11_READING_2026-11-17.md`, `LATEST_RELEASE.json`, `evidence/u54-u55`.
+
 ## U51–U53 — lớp 11 Bài 20–29, Site v42
 
 Đã phát hành 10 bài về Liên bang Nga, Nhật Bản, Trung Quốc và thực hành Ô-xtrây-li-a ở cả hai chế độ. Source `74e5251f861d4c8b24345f20c9d41aa587ccd557`, deployment `appgdep_6afbdd4e2a188191a095b682b6896fe0`; Sites succeeded, saved version/source/deployment/archive 45 file đã đối chiếu. Cùng Site riêng cho chủ sở hữu.

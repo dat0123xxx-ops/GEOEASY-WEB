@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U54",
-  "releaseLane": "U01–U53 đã phát hành; hiện Site v42, source 74e5251f861d4c8b24345f20c9d41aa587ccd557. 53/69 = 76,8%; giai đoạn 7 có 7/9 đợt; tiếp U54 lớp 11 B30–31. Chờ giáo viên/trình duyệt nghiệm thu, giữ CSS v38.",
+  "nextDevelopmentUpdate": "U56",
+  "releaseLane": "U01–U55 đã phát hành; Site v43, source c834d690569a231eb79de77575b083e464a651d5.55/69=79,7%;giai đoạn7 hoàn tất9/9,lớp11 qua chuỗi31/31;tiếpU56 lớp12B1–5. Chờ giáo viên/browser nghiệm thu;giữ CSSv38.",
   "updates": [
     {
       "id": "U01",
@@ -841,8 +841,11 @@
         "geo11-b30",
         "geo11-b31"
       ],
-      "note": "Xác nhận mục lục đang tinh chỉnh trước khi sửa từng cụm.",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v43. U54:hai bài Nam Phi/hai hoạt động/4MCQ;U55:nhánh bài dài,bảng,nguồn,bàn phím. Typecheck,283kiểm thử,build,392trạng thái bài/396thẻ câu hỏi tĩnh đạt. Giữ mọi đề/đáp án/dữ kiện/phạm vi và CSSv38;chờ giáo viên/browser nghiệm thu.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 43,
+      "sourceCommit": "c834d690569a231eb79de77575b083e464a651d5",
+      "publishedDate": "2026-11-17"
     },
     {
       "id": "U55",
@@ -850,8 +853,11 @@
       "kind": "interface",
       "title": "Rà soát giao diện bài dài, bảng lớn, nguồn tham khảo và khả năng dùng bàn phím",
       "lessonIds": [],
-      "note": "",
-      "status": "planned"
+      "note": "Đã phát hành chung Site v43. U54:hai bài Nam Phi/hai hoạt động/4MCQ;U55:nhánh bài dài,bảng,nguồn,bàn phím. Typecheck,283kiểm thử,build,392trạng thái bài/396thẻ câu hỏi tĩnh đạt. Giữ mọi đề/đáp án/dữ kiện/phạm vi và CSSv38;chờ giáo viên/browser nghiệm thu.",
+      "status": "published_pending_academic_and_browser_review",
+      "siteVersion": 43,
+      "sourceCommit": "c834d690569a231eb79de77575b083e464a651d5",
+      "publishedDate": "2026-11-17"
     },
     {
       "id": "U56",
@@ -866,7 +872,12 @@
         "geo12-b05"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U57",
@@ -881,7 +892,12 @@
         "geo12-b10"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U58",
@@ -896,7 +912,12 @@
         "geo12-b15"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U59",
@@ -910,7 +931,12 @@
         "geo12-b19"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U60",
@@ -924,7 +950,12 @@
         "geo12-b23"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U61",
@@ -939,7 +970,12 @@
         "geo12-b28"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U62",
@@ -953,7 +989,12 @@
         "geo12-b32"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U63",
@@ -966,7 +1007,12 @@
         "geo12-b35"
       ],
       "note": "Xác nhận mục lục, năm dữ liệu và phạm vi lãnh thổ trước khi sửa.",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor",
+        "brand",
+        "ui-ux-pro-max"
+      ]
     },
     {
       "id": "U64",
@@ -975,7 +1021,10 @@
       "title": "Kiểm toán độ bao phủ, câu hỏi, đáp án và lời giải trong ngân hàng ôn tập",
       "lessonIds": [],
       "note": "",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "socratic-tutor"
+      ]
     },
     {
       "id": "U65",
@@ -984,7 +1033,13 @@
       "title": "Nghiệm thu làm đề có giờ, khôi phục lượt làm, tự nộp, kết quả và lịch sử",
       "lessonIds": [],
       "note": "",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "ui-ux-pro-max",
+        "design-system",
+        "ui-styling",
+        "brand"
+      ]
     },
     {
       "id": "U66",
@@ -993,7 +1048,13 @@
       "title": "Nghiệm thu liên kết bài học – Atlat – biểu đồ – mô hình",
       "lessonIds": [],
       "note": "",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "ui-ux-pro-max",
+        "design-system",
+        "ui-styling",
+        "brand"
+      ]
     },
     {
       "id": "U67",
@@ -1002,7 +1063,11 @@
       "title": "Tinh chỉnh cuối camera, trục, zoom, ghim và hiệu chuẩn Earth Viewer",
       "lessonIds": [],
       "note": "",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "ui-ux-pro-max",
+        "ui-styling"
+      ]
     },
     {
       "id": "U68",
@@ -1011,7 +1076,11 @@
       "title": "Đo và tối ưu tải trang, mô hình, JavaScript và chuyển động trên thiết bị yếu",
       "lessonIds": [],
       "note": "",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "ui-ux-pro-max",
+        "design-system"
+      ]
     },
     {
       "id": "U69",
@@ -1020,7 +1089,13 @@
       "title": "Nghiệm thu toàn hệ thống trên desktop/375 px, sáng/tối và bàn phím; phát hành mốc tổng hợp",
       "lessonIds": [],
       "note": "",
-      "status": "planned"
+      "status": "planned",
+      "recommendedSkills": [
+        "ui-ux-pro-max",
+        "design-system",
+        "ui-styling",
+        "brand"
+      ]
     }
   ],
   "rules": [
@@ -1032,10 +1107,27 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 42,
-    "sourceCommit": "74e5251f861d4c8b24345f20c9d41aa587ccd557",
-    "deploymentId": "appgdep_6afbdd4e2a188191a095b682b6896fe0",
+    "siteVersion": 43,
+    "sourceCommit": "c834d690569a231eb79de77575b083e464a651d5",
+    "deploymentId": "appgdep_6afc27387e2481918a3c7a6c65e69fa7",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
+  },
+  "skillIntegration": {
+    "status": "recommendations_only",
+    "catalog": "SKILL_INTEGRATION_2026-11-17.md",
+    "registry": "skills/REGISTRY_2026-11-17.json",
+    "totalLoaded": 10,
+    "onDemand": 8,
+    "referenceOnly": 2,
+    "changesPlannedUpdateCount": false,
+    "optionalTemplates": [
+      "bs-ember-ebike-store",
+      "bs-mono-designer-portfolio"
+    ],
+    "optionalDeliverables": [
+      "banner-design",
+      "slides"
+    ]
   }
 }

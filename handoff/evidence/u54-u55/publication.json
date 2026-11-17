@@ -1,0 +1,50 @@
+{
+  "nativeDeployment": {
+    "id": "appgdep_6afc27387e2481918a3c7a6c65e69fa7",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "title": "GEOEASY – Học Địa lí trực quan",
+    "version_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_04fb4751d6a4819199016bcb02e4a23e",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aeec6a1ed588191b4da481f7385b56e",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-17T10:07:11.083155+00:00"
+  },
+  "nativeSavedVersion": {
+    "id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_04fb4751d6a4819199016bcb02e4a23e",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "version_number": 43,
+    "source": {
+      "commit_sha": "c834d690569a231eb79de77575b083e464a651d5"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000055c8207b38d3902bca58978",
+      "content_hash": "sha256:721e6af793cdc2f94002b602c9ef6ff51805f9226f712be00548cf9ae395a5a9",
+      "size_bytes": 27740160,
+      "file_count": 45
+    },
+    "deployment_id": "appgdep_6afc27387e2481918a3c7a6c65e69fa7"
+  },
+  "localArchive": {
+    "sourceCommit": "c834d690569a231eb79de77575b083e464a651d5",
+    "archivePath": "/workspace/work/u54-u55/site-artifact.tar.gz",
+    "archiveSha256": "747198f673582f3b80b7eca955aa06d7ff52b3320a7f3eb4bdee9e2f3445c499",
+    "sizeBytes": 23997091,
+    "fileCount": 45,
+    "manifestAndBuildOnly": true,
+    "entryReferences": {
+      "present": 4,
+      "missing": 0
+    }
+  },
+  "access": "owner_only_unchanged",
+  "sourcePushedAndRemoteHeadVerified": true,
+  "sourceVersionDeploymentAndFileCountMatched": true,
+  "archiveVerification": "Local gzip checksum and native tar receipt content hash recorded separately; no equality of reserialized tar bytes claimed.",
+  "credentialHandling": "short-lived credential in memory and hidden stdin; not persisted"
+}
