@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-17",
+  "timezone": "Asia/Bangkok",
+  "typecheck": "passed",
+  "tests": {
+    "passed": 283,
+    "failed": 0,
+    "skipped": 0
+  },
+  "newRegressionTests": 7,
+  "build": "passed",
+  "productionCSSLayerRegression": "passed",
+  "staticLessonStates": 392,
+  "staticQuestionStates": 396,
+  "staticQuestionTypes": {
+    "mcq": 340,
+    "caseStudies": 56
+  },
+  "browserQA": "not_run_remote_desktop_declared_but_no_cua_repl_browser_or_viewer_tools",
+  "academicApproval": "pending",
+  "scope": "SSR markup only; CSS skipped; no DOM/effects/events/layout/sticky/focus/click/notebook persistence/WebGL acceptance."
+}

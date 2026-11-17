@@ -89,7 +89,9 @@ test('unsubmitted exam case keeps every verdict hidden, including when all choic
   const html = renderToStaticMarkup(createElement(CaseStudyCard, { ...props, question: caseStudy, answers, canCheck: false }));
   assert.doesNotMatch(html, /Kết luận:|ge-tf-answer|ge-activity-feedback|<button/);
   for (const s of caseStudy.statements) assert.ok(!html.includes(escape(s.explanation)));
-  assert.match(html, /role="region"[^>]+aria-label="Bảng dữ kiện/);
+  const captionId = html.match(/role="region"[^>]+aria-labelledby="([^"]+)"/)?.[1];
+  assert.ok(captionId);
+  assert.ok(html.includes(`<caption id="${captionId}">Bảng dữ kiện: ${escape(caseStudy.title)}`));
   assert.match(html, /tabindex="0"/);
 });
 

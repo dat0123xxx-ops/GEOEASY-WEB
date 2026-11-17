@@ -7,6 +7,11 @@ export interface LessonOutlineEntry {
   kind: LessonOutlineKind;
   sectionId?: string;
   activityCount?: number;
+  subsectionIds?: string[];
+}
+
+export function getLessonSubsections(section: LessonDetailContent['sections'][number]) {
+  return (section.subsections ?? []).map((part, index) => ({ id: `section-${section.id}-part-${index + 1}`, title: part.title }));
 }
 
 /** Follow the rendered reading order, including tools even when no application exists. */
@@ -16,6 +21,7 @@ export function getLessonOutline(lesson: LessonDetailContent, hasEarthSystems: b
     title: section.isApplication ? `Vận dụng: ${section.title}` : section.title,
     kind: section.isApplication ? 'application' : 'knowledge',
     sectionId: section.id,
+    ...(section.subsections?.length ? { subsectionIds: getLessonSubsections(section).map(part => part.id) } : {}),
   });
   return [
     { id: 'section-objectives', title: 'Bài này giúp em hiểu gì?', kind: 'objectives' },
@@ -42,5 +48,5 @@ export function getActiveReadingSection(positions: { id: string; top: number }[]
 /** A model opened inside a lesson belongs to its parent entry in the outline. */
 export function getOutlineSectionId(id: string, entries: LessonOutlineEntry[]): string | null {
   const candidate = id === 'section-earth-model' ? 'section-earth-systems' : id;
-  return entries.some(entry => entry.id === candidate) ? candidate : null;
+  return entries.find(entry => entry.id === candidate || entry.subsectionIds?.includes(candidate))?.id ?? null;
 }

@@ -12,6 +12,10 @@ import {
   Table as TableIcon
 } from 'lucide-react';
 import { LessonSection, LessonReviewStatus } from '../../../types/lessonEngine';
+import { LearningTable } from '../../../components/learning/LearningTable';
+import { SourceLink } from '../../../components/learning/SourceLink';
+import { getLessonSubsections } from '../../../utils/lessonOutline';
+import { revealAndFocusSection } from '../../../utils/sectionNavigation';
 
 interface LessonSectionViewProps {
   section: LessonSection;
@@ -71,6 +75,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
     : undefined;
 
   const summaryPoints = summary?.summaryPoints || section.keyTakeaways || [];
+  const parts = getLessonSubsections(section);
 
   return (
     <article
@@ -129,6 +134,19 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         </div>
       )}
 
+      {parts.length > 1 && <details className="ge-lesson-part-navigation">
+        <summary>Trong mục này ({parts.length} phần)</summary>
+        <nav aria-label={`Các phần trong ${section.title}`}><ol>{parts.map(part => <li key={part.id}>
+          <a href={`#${part.id}`} onClick={event => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            const target = document.getElementById(part.id);
+            if (!target) return;
+            event.preventDefault();
+            revealAndFocusSection(target);
+          }}>{part.title}</a>
+        </li>)}</ol></nav>
+      </details>}
+
       {/* ================= CHẾ ĐỘ 2: GHI NHỚ NHANH ================= */}
       {learningMode === 'summary' && (
         <div key="summary" className="ge-content-switch space-y-6">
@@ -148,7 +166,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
             </ul>
           </div>
 
-          {section.subsections?.map((part,index)=><section key={index} className="ge-lesson-subsection"><h3>{part.title}</h3><ul className="ge-lesson-subsummary">{part.summaryPoints.map((point,i)=><li key={i}>{point}</li>)}</ul></section>)}
+          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><ul className="ge-lesson-subsummary">{part.summaryPoints.map((point,i)=><li key={i}>{point}</li>)}</ul></section>)}
 
           {/* Quick Comparison Table if available */}
           {summary?.quickTable && (
@@ -157,29 +175,9 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                 <TableIcon size={14} />
                 <span>Bảng so sánh nhanh</span>
               </div>
-              <p className="ge-lesson-table-hint">Cuộn ngang để xem đủ bảng trên màn hình hẹp.</p>
-              <div className="ge-lesson-table-scroll rounded-xl border border-[var(--color-border)]" role="region" aria-label="Bảng so sánh nhanh" tabIndex={0}>
-                <table className="w-full text-left border-collapse text-xs sm:text-sm">
-                  <thead>
-                    <tr className="bg-[#F0F5F8] dark:bg-[#152E45] border-b border-[#DDE6EA] dark:border-[#315066] text-[#3B5374] dark:text-[#E9F4FC] font-bold">
-                      {summary.quickTable.headers.map((th, idx) => (
-                        <th key={idx} scope="col" className="p-3.5">{th}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-[#DDE6EA] dark:divide-[#315066] text-[#476282] dark:text-[#C5DCED]">
-                    {summary.quickTable.rows.map((row, rIdx) => (
-                      <tr key={rIdx} className="hover:bg-[#F9FBFA] dark:hover:bg-[#122A40]/50 transition-colors">
-                        {row.map((cell, cIdx) => (
-                          <td key={cIdx} className={`p-3.5 ${cIdx === 0 ? 'font-bold text-[#3B5374] dark:text-[#E9F4FC]' : ''}`}>
-                            {cell}
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+              <LearningTable title={`Bảng so sánh nhanh — ${section.title}`}
+                columns={summary.quickTable.headers} rows={summary.quickTable.rows}
+                scrollClassName="ge-lesson-table-scroll"/>
             </div>
           )}
 
@@ -246,7 +244,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
             </div>
           )}
 
-          {section.subsections?.map((part,index)=><section key={index} className="ge-lesson-subsection"><h3>{part.title}</h3><div className="ge-lesson-prose space-y-4">{part.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</div></section>)}
+          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><div className="ge-lesson-prose space-y-4">{part.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</div></section>)}
 
           {/* Key Takeaways */}
           {activeTakeaways && activeTakeaways.length > 0 && (
@@ -269,7 +267,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       )}
 
       {section.sourceReferences && section.sourceReferences.length > 0 && (
-        <details className="ge-section-source-details"><summary>Nguồn của mục ({section.sourceReferences.length})</summary><div className="ge-section-sources">{section.sourceReferences.map((source,index)=>source.url?<a key={index} href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>:<span key={index}>{source.title}</span>)}</div></details>
+        <details className="ge-section-source-details"><summary>Nguồn của mục ({section.sourceReferences.length})<span className="sr-only">: {section.title}</span></summary><div className="ge-section-sources">{section.sourceReferences.map((source,index)=>source.url?<SourceLink key={index} href={source.url}>{source.title}</SourceLink>:<span key={index}>{source.title}</span>)}</div></details>
       )}
       {/* Footer completion action */}
       <div className="ge-lesson-completion">

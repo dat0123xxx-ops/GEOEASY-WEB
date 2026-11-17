@@ -1,11 +1,13 @@
-import React, { useId } from 'react';
-import { Check, CheckCircle2, ExternalLink, FileText, RotateCcw } from 'lucide-react';
+import React from 'react';
+import { Check, CheckCircle2, FileText, RotateCcw } from 'lucide-react';
 import { CaseStudy, LearningSource, ReviewAttempt, ReviewMCQ } from '../../types/learning';
 import { caseAnswerKey } from '../../utils/review';
+import { LearningTable } from '../../components/learning/LearningTable';
+import { SourceLink } from '../../components/learning/SourceLink';
 
 export function QuestionSources({ids,sources}:{ids:string[];sources:LearningSource[]}) {
   const refs=sources.filter(source=>ids.includes(source.id));
-  return refs.length?<details className="ge-question-sources"><summary>Nguồn đối chiếu ({refs.length})</summary><ul>{refs.map(source=><li key={source.id}>{source.url?<a href={source.url} target="_blank" rel="noreferrer">{source.publisher}: {source.title}<ExternalLink size={11}/></a>:<span>{source.publisher}: {source.title}</span>}</li>)}</ul></details>:null;
+  return refs.length?<details className="ge-question-sources"><summary>Nguồn đối chiếu ({refs.length})</summary><ul>{refs.map(source=><li key={source.id}>{source.url?<SourceLink href={source.url}>{source.publisher}: {source.title}</SourceLink>:<span>{source.publisher}: {source.title}</span>}</li>)}</ul></details>:null;
 }
 interface Props {index:number;answers:ReviewAttempt['answers'];reveal:boolean;canCheck:boolean;sources:LearningSource[];onAnswer:(key:string,value:ReviewAttempt['answers'][string])=>void;onCheck:()=>void;onReset:()=>void;}
 import { ActivityChoices, ActivityFeedback, ActivityStatus, useActivityResetFocus } from '../../components/learning/ActivityUI';
@@ -38,21 +40,14 @@ export function MCQCard({question,index,answers,reveal,canCheck,sources,onAnswer
 export function CaseStudyCard({question,index,answers,reveal,canCheck,sources,onAnswer,onCheck,onReset}:Props&{question:CaseStudy}) {
   const answered=question.statements.filter(s=>typeof answers[caseAnswerKey(question.id,s.id)]==='boolean').length;
   const rightCount=question.statements.filter(s=>answers[caseAnswerKey(question.id,s.id)]===s.answer).length;
-  const focus=useActivityResetFocus(reveal),scrollHint=useId();
+  const focus=useActivityResetFocus(reveal);
   return <article id={`question-${question.id}`} aria-labelledby={`title-${question.id}`} className="ge-question-card ge-case-card ge-practice-review">
     <div className="ge-question-meta"><span>DỮ KIỆN {index+1}</span><span>{question.statements.length} ý đúng – sai</span></div>
     <h3 id={`title-${question.id}`} tabIndex={-1}>{question.title}</h3>
     <div className="ge-case-passage"><div className="ge-case-passage-label"><FileText size={15} aria-hidden="true"/>Đọc dữ kiện trước khi trả lời</div>
       <p>{question.passage}</p>{question.simulated&&<span className="ge-simulated-data">Dữ liệu giả định phục vụ luyện tập</span>}
-      {question.table&&<><p id={scrollHint} className="ge-activity-table-hint">Nếu bảng rộng, cuộn ngang để đọc đủ các cột.</p>
-        <div className="ge-table-scroll ge-activity-table-scroll" role="region" aria-label={`Bảng dữ kiện: ${question.title}`} aria-describedby={scrollHint} tabIndex={0}>
-          <table><caption>{question.table.unit?`Đơn vị: ${question.table.unit}`:'Bảng dữ kiện'}</caption>
-            <thead><tr>{question.table.columns.map((column,i)=><th scope="col" key={i}>{column}</th>)}</tr></thead>
-            <tbody>{question.table.rows.map((row,i)=><tr key={i}>{row.map((cell,col)=>col===0
-              ?<th scope="row" key={col}>{typeof cell==='number'?cell.toLocaleString('vi-VN'):cell}</th>
-              :<td key={col}>{typeof cell==='number'?cell.toLocaleString('vi-VN'):cell}</td>)}</tr>)}</tbody>
-          </table>
-        </div></>}
+      {question.table&&<LearningTable title={`Bảng dữ kiện: ${question.title}${question.table.unit?` — Đơn vị: ${question.table.unit}`:''}`}
+        columns={question.table.columns} rows={question.table.rows} scrollClassName="ge-table-scroll"/>}
       <QuestionSources ids={question.sourceIds} sources={sources}/>
     </div>
     <fieldset ref={focus.ref} disabled={reveal} className="ge-true-false-statements">
