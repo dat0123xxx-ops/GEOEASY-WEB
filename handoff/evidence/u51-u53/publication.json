@@ -1,0 +1,54 @@
+{
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "siteVersion": 42,
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_29eb51286c208191a6622d13c2e56a41",
+  "deploymentId": "appgdep_6afbdd4e2a188191a095b682b6896fe0",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "sourceCommit": "74e5251f861d4c8b24345f20c9d41aa587ccd557",
+  "archiveSha256": "d708d3c0fad1eb0470d5cb94c7e18f22fe04ee4608b5ebf6c2ceaffe7d524c1c",
+  "archiveBytes": 23988091,
+  "archiveFileCount": 45,
+  "siteArchiveContentHash": "sha256:964aa7adde3fd0d486765e08a1e3887dfc28949fd067d4d745a20d9f0ada9348",
+  "entryReferences": {
+    "present": 4,
+    "missing": 0
+  },
+  "sourcePushedAndRemoteHeadVerified": true,
+  "manifestAndBuildOnly": true,
+  "access": "owner_only_unchanged",
+  "nativeSourceVersionDeploymentArchiveVerified": true,
+  "credentialHandling": "short-lived credential in memory and hidden stdin; not persisted",
+  "nativeDeployment": {
+    "id": "appgdep_6afbdd4e2a188191a095b682b6896fe0",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "title": "GEOEASY – Học Địa lí trực quan",
+    "version_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_29eb51286c208191a6622d13c2e56a41",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aeec6a1ed588191b4da481f7385b56e",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-17T04:51:41.275360+00:00"
+  },
+  "nativeSavedVersion": {
+    "id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_29eb51286c208191a6622d13c2e56a41",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "version_number": 42,
+    "source": {
+      "commit_sha": "74e5251f861d4c8b24345f20c9d41aa587ccd557"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_0000000037908206acda507bd5d16652",
+      "content_hash": "sha256:964aa7adde3fd0d486765e08a1e3887dfc28949fd067d4d745a20d9f0ada9348",
+      "size_bytes": 27709440,
+      "file_count": 45
+    },
+    "deployment_id": "appgdep_6afbdd4e2a188191a095b682b6896fe0"
+  },
+  "archiveVerification": "Local gzip checksum and native saved tar receipt hash recorded separately. Native source SHA, deployment ID and 45-file count match. An additional native-archive download was unavailable, so no comparison of reserialized tar bytes is claimed."
+}

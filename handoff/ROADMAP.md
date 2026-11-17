@@ -1,5 +1,15 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U51–U53 — lớp 11 Bài 20–29, Site v42
+
+Đã phát hành 10 bài về Liên bang Nga, Nhật Bản, Trung Quốc và thực hành Ô-xtrây-li-a ở cả hai chế độ. Source `74e5251f861d4c8b24345f20c9d41aa587ccd557`, deployment `appgdep_6afbdd4e2a188191a095b682b6896fe0`; Sites succeeded, saved version/source/deployment/archive 45 file đã đối chiếu. Cùng Site riêng cho chủ sở hữu.
+
+Đã xem 56 ảnh SGK tr.3, 97–151; giữ 31 đề mục/35 nhánh, ID, tên và thứ tự. Sửa bốn vùng kinh tế Nga, giữ đúng đơn vị dầu–khí, giới hạn thước đo FDI/ODA, GDP giá hiện hành vùng duyên hải và hàng thuế ròng GDP Australia. 59 nguồn cũ giữ nguyên, thêm 8. Thêm 10 hoạt động/4 phiếu; 150 đặc tả minh hoạ cũ giống hệt. 16 MCQ/3 case chỉ đổi giải thích/nguồn; giữ mọi đề/đáp án/dữ kiện/liên kết/phạm vi và sửa chữa trước. Baseline không đổi, 10 bài tự về in_review.
+
+Typecheck, **276 kiểm thử**, build, 20 trạng thái bài/19 thẻ câu hỏi tĩnh đạt; guard CSS production v38 đạt. Tổng 196 mục/340 MCQ/56 case/160 minh hoạ, 37 provisional/159 in_review. Chưa giáo viên và trình duyệt nghiệm thu; SSR không kiểm CSS/layout/click/focus/giữ phiếu/WebGL. Giữ UI/engine/routes/storage/assets/deps và hiệu chuẩn Earth Viewer cho cuối lộ trình.
+
+**53/69 đợt = 76,8%; giai đoạn 7 có 7/9 đợt.** Chuỗi rà soát nội bộ 159/196 = 81,1%; lớp 11 đạt 29/31 = 93,5%. Tỉ lệ đếm đợt/mã bài, không đo thời gian hay nghiệm thu. Tiếp **U54 — lớp 11 B30–31 (Cộng hoà Nam Phi)**, rồi U55 giao diện bài dài/bảng/nguồn/bàn phím. Xem `U51_U53_GRADE11_2026-11-17.md`, `LATEST_RELEASE.json`, `PROGRESS_2026-11-17.md`, `evidence/u51-u53`.
+
 ## U43–U50 — hoàn tất lớp10, mở đầu lớp11, Site v41
 
 Đã phát hành đủ tám đợt theo yêu cầu: 16 bài cuối lớp10 và19 bài đầu lớp11, cả hai chế độ. Source `d4788f35c71feeccceb405916e5ddb65cbd22d5c`, deployment `appgdep_6afbd73604408191be9852ca4ddbe209`; native saved version41/source/deployment/archive45file khớp. Giữ cùng Site riêng cho chủ sở hữu và CSShotfixv38.
