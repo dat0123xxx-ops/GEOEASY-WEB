@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-11-17",
   "timezone": "Asia/Bangkok",
-  "update": "U38–U42",
-  "siteVersion": 40,
+  "update": "U43–U50",
+  "siteVersion": 41,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_c0de6059d3588191b1a49333a1ddadff",
-  "deploymentId": "appgdep_6afb30b2a4088191853117f2daf22fba",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_eae7e32d1b648191a393ea2a67fac3ec",
+  "deploymentId": "appgdep_6afbd73604408191be9852ca4ddbe209",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "fc9d942f51be68d3afc3a9e60c82d94f00e53e9d",
-  "archiveSha256": "5243127dbb20aaf01a471738d20a493b278338fb69d484f802c16dab7f9413c2",
-  "siteArchiveContentHash": "sha256:b1bad300623ebac548157c4bed0e9374826853dcba2abce58d28fe6aca03c704",
+  "sourceCommit": "d4788f35c71feeccceb405916e5ddb65cbd22d5c",
+  "archiveSha256": "2e83a9d189145540120fac2516490652cb098638b417649d227a2ae6c7158ac6",
+  "siteArchiveContentHash": "sha256:48b8dbcedb9ee13c5b0f7fae3d2ff2fb49edcc64c65cb247d729ecb37db82849",
   "includes": [
+    "U43–U50: hoàn thiện16bài cuối lớp10 và19bài đầu lớp11 ởhai chếđộ;34minhhoạmới+B2lớp11exerciseđộc lập/7phiếu;62MCQ/9case chỉ lời giải/nguồn,giữ mọi keys/data/scopes. Xác nhận mục lục,phạm vi/năm/đơn vị,giữ CSSv38.",
     "U38–U42: lớp10B1–7/9–12/14–23,21bài haichếđộ/30nhãn hoànchỉnh,20minhhoạmới+B2exerciseđộclập/5phiếu;39MCQ/6case chỉ lờigiải/nguồn,giữallkeys/data vàU37sôngA.",
     "U37 Bài8/13/27 lớp10 ởhai chếđộ,đủ yêu cầu SGK cảđộngđất vànúilửaViệtNam; bảngHàNội12tháng/bảnglươngthực4nhóm2000/2019,3hoạtđộng/3phiếu; sửa trungbình sôngA940/12≈78,3 giữđápán/dữliệu. Giữ bản sửa CSSv38.",
     "v38 CSS hotfix: index.css imports before App, restoring theme/base/components/utilities order; fresh production-build regression guard. No planned-update increment.",
@@ -56,29 +57,29 @@
   "verification": {
     "typecheck": "passed",
     "tests": {
-      "passed": 259,
+      "passed": 269,
       "failed": 0,
       "skipped": 0
     },
     "build": "passed",
-    "newRegressionTests": 7,
-    "staticLessonStates": 42,
-    "staticQuestionStates": 45,
+    "newRegressionTests": 10,
+    "staticLessonStates": 70,
+    "staticQuestionStates": 71,
     "staticQuestionTypes": {
-      "mcq": 39,
-      "caseStudies": 6
+      "mcq": 62,
+      "caseStudies": 9
     },
-    "staticScope": "Real LessonEngine/InteractionFeedback and question cards, markup-only;no DOM/events/computedCSS/layout/click/focus/WebGL. CSS order checked separately by fresh production-build test.",
+    "staticScope": "Real LessonEngine/InteractionFeedback and QuestionCards markup-only;no browserDOM/effects/events/computedCSS/layout/click/focus/WebGL. CSS order checked separately by fresh production-build regression.",
     "browserQA": "not_run_missing_cua_repl_js_and_supported_browser_tools",
     "academicApproval": "pending",
-    "textbookImagesViewed": 64,
-    "textbookOutline": "10 main labels and20 branch labels completed;stable54topics/56branches,allIDs/order/counts preserved;B6three editorial branches distinguished from printed headings",
-    "existingVisualSpecs": "95 unchanged;B2 map_methods scene preserved and independent exercise added;20 new specs,116 total;21exercises/5notebooks",
-    "questionStemsStatementsOptionsAnswersDataAssociationsScopes": "unchanged;U37 river mean correction retained",
-    "approvalBaseline": "unchanged;21 revised lessons now in_review",
-    "previousSources": "40 old source records identical;16 added",
-    "preserved": "CSSv38/U12/U17/U20/U29/U36/U37/routes/storage/assets/deps/EarthViewer camera/axes/zoom/engine unchanged",
-    "nativePublication": "succeeded;native version40/source/deployment/45-file archive provenance verified",
+    "textbookImagesViewed": 141,
+    "textbookOutline": "98topics/139branches and allIDs/order/counts preserved;12branchlabels completed;grade11toc first19 mapping confirmed;deep printed hierarchy covered in parent body/summary without schema change",
+    "existingVisualSpecs": "115oldspecs identical;geo11-b02 production_chain scene retained with independent exercise;34new specs,total150;35exercises/7fourfieldnotebooks",
+    "questionStemsStatementsOptionsKeysDataAssociationsScopes": "unchanged;all earlier corrections retained",
+    "approvalBaseline": "unchanged;35revisedlessons in_review",
+    "previousSources": "56grade10/50grade11 oldsource records identical;17added",
+    "preserved": "CSSv38/U12/U17/U20/U29/U36/U37–U42/routes/storage/assets/deps/EarthViewer engines/cameras/axes/zoom unchanged",
+    "nativePublication": "succeeded;native version41/source/deployment/45-file archive provenance verified",
     "localBuildEntryReferences": {
       "present": 4,
       "missing": 0
@@ -88,27 +89,31 @@
     "catalogItems": 196,
     "mcq": 340,
     "caseStudies": 56,
-    "visualLessons": 116,
-    "provisionalLessons": 82,
-    "inReviewLessons": 114
+    "visualLessons": 150,
+    "provisionalLessons": 47,
+    "inReviewLessons": 149
   },
-  "nextDevelopmentUpdate": "U43",
-  "notes": "U38–U42 published together to same owner-private Site v40.21 grade10 lessons both modes;10main/20branch labels completed,stable54topics/56branches.64SGKpages viewed,40oldsources identical,16sources added.39MCQ/6cases explanations/sources only;allstems/statements/keys/data/scopes unchanged includingU37rivercorrection.20new visualspecs,B2independentexerciseadded preserving map_methodsscene,95otheroldspecs identical;21exercises/5notebooks. Typecheck/259tests/build and42staticlessonstates/45questioncards passed;teacher/browseracceptance pending.CSSv38/U12/U17/U20/U29/U36/U37/routes/storage/assets/deps/EarthViewer engines/cameras/axes/zoom unchanged.42/69=60.9%,stage6 6/10,review114/196=58.2%,grade10 24/40=60%.NextU43B24–26. Postpublicationbookkeepingdocsonly.",
+  "nextDevelopmentUpdate": "U51",
+  "notes": "U43–U50 published together to same owner-private Site v41.35 lessons in both modes:16 remaining grade10 and19 first grade11.98topics/139branches stable;12branchlabels completed;first19grade11toc mappings confirmed.141uniqueSGKpages viewed;56grade10/50grade11 oldsources identical,17added.62MCQ/9cases explanation/source changes only;allstems/statements/keys/data/associations/scopes and previous corrections preserved.34newvisuals plus independent exercise on existing geo11-b02 production_chain scene;115oldspecs identical,150total.35exercises/7fourfieldnotebooks. Typecheck/269tests/build and70staticlessonstates/71questioncards passed;teacher/browseracceptance pending. CSSv38/U12/U17/U20/U29/U36/U37–U42/routes/storage/assets/deps/3Dcamera/axes/zoom/engines unchanged.50/69=72.5%,stage6complete10/10,stage7 4/9;review149/196=76.0%,grade10 40/40,grade11 19/31=61.3%.NextU51grade11B20–22. Postreleasebookkeepingdocsonly.",
   "developmentProgress": {
     "basis": "count of published updates, not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 42,
+    "publishedUpdates": 50,
     "totalUpdates": 69,
-    "percent": 60.9,
-    "currentStage": 6,
+    "percent": 72.5,
+    "currentStage": 7,
     "totalStages": 10,
-    "stagePublishedUpdates": 6,
-    "stageTotalUpdates": 10,
+    "stagePublishedUpdates": 4,
+    "stageTotalUpdates": 9,
     "stageStatus": "in_progress",
-    "lastPublishedUpdate": "U42",
-    "nextUpdate": "U43",
-    "uniqueLessonIdsThroughReviewUpdates": 114,
+    "completedStage6": {
+      "published": 10,
+      "total": 10
+    },
+    "lastPublishedUpdate": "U50",
+    "nextUpdate": "U51",
+    "uniqueLessonIdsThroughReviewUpdates": 149,
     "totalCatalogItems": 196,
-    "reviewedLessonPercent": 58.2,
+    "reviewedLessonPercent": 76.0,
     "teacherAcceptance": "pending",
     "browserAcceptance": "pending",
     "grade6": {
@@ -132,16 +137,24 @@
       "percent": 100.0
     },
     "grade10": {
-      "reviewed": 24,
+      "reviewed": 40,
       "total": 40,
-      "percent": 60.0
+      "percent": 100.0
+    },
+    "grade11": {
+      "reviewed": 19,
+      "total": 31,
+      "percent": 61.3
     }
   },
   "completedUpdates": [
-    "U38",
-    "U39",
-    "U40",
-    "U41",
-    "U42"
+    "U43",
+    "U44",
+    "U45",
+    "U46",
+    "U47",
+    "U48",
+    "U49",
+    "U50"
   ]
 }

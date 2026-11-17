@@ -1,4 +1,15 @@
-# Trạng thái GEOEASY ngày 16/11/2026
+# Trạng thái GEOEASY ngày 17/11/2026
+
+## U43–U50 — hoàn tất lớp10, mở đầu lớp11, Site v41
+
+Đã phát hành đủ tám đợt theo yêu cầu: 16 bài cuối lớp10 và19 bài đầu lớp11, cả hai chế độ. Source `d4788f35c71feeccceb405916e5ddb65cbd22d5c`, deployment `appgdep_6afbd73604408191be9852ca4ddbe209`; native saved version41/source/deployment/archive45file khớp. Giữ cùng Site riêng cho chủ sở hữu và CSShotfixv38.
+
+Đã xem141ảnh SGK (lớp10:47,lớp11:94), xác nhận mục lục lớp11B1–19;106nguồn cũ giữ nguyên/thêm17. Giữ98topic/139nhánh/ID/thứ tự, hoàn chỉnh12nhãn nhánh. Thêm34đặc tả vàexerciseđộc lập choB2lớp11, giữproduction_chainscene;115đặc tả cũ khác giốnghệt.35exercise/7phiếu4trường.62MCQ/9case chỉ lời giải/nguồn, giữ đề/nhận định/đáp án/dữ kiện/liên kết/phạm vi và sửa trước đó;47case khác không đổi. Baseline không đổi,35bài tự vềin_review. Tổng196mục/340MCQ/56case/150minhhoạ;47provisional/149in_review.
+
+Typecheck,269kiểm thử,build,70trạng thái bài/71thẻ câu hỏi tĩnh đạt; chưa giáo viên/browser nghiệm thu, SSR không chạy DOM/effect/sự kiện/layout/WebGL. Giữ U12/U17/U20/U29/U36/U37–U42/routes/storage/assets/deps vàengine/camera/trục/zoom; EarthViewer hiệu chuẩn vẫn ở cuối.
+
+**50/69 đợt=72,5%; giai đoạn6 hoàn tất10/10, giai đoạn7/10 có4/9đợt.** Chuỗi rà soát149/196=76,0%; lớp10 40/40, lớp11 19/31=61,3%. Tỉ lệ đếm đợt/mã duy nhất, không là thời gian/khối lượng hoặc giáo viên–trình duyệt nghiệm thu. Tiếp **U51 — lớp11 B20–22**. Xem `U43_U50_GRADE10_11_2026-11-17.md`,`LATEST_RELEASE.json`,`PROGRESS_2026-11-17.md` và `evidence/u43-u50`.
+
 
 ## U38–U42 — 21 bài lớp 10, Site v40
 
