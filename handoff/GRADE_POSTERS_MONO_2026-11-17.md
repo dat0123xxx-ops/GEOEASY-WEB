@@ -40,6 +40,6 @@ Chưa thử trình duyệt 375 px/máy tính, CSS thực, thao tác, focus, menu
 
 ## Phát hành và bước tiếp
 
-Đã hoàn thành kiểm tra cục bộ; sẽ ghi số phiên bản và nguồn triển khai thực tế sau khi Sites xác nhận thành công. Giữ Site hiện tại, quyền riêng cho chủ sở hữu và đường dẫn web.
+Đã phát hành **Site v45**, trạng thái `succeeded`, cùng [đường dẫn web](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/#chon-lop) và quyền riêng cho chủ sở hữu. Source `c27bb68da94da518e4b18f8ab90afd09398c5f43`, deployment `appgdep_6afc39b189088191b4bcd13977ef2cfa`; phiên bản/source/deployment và archive 59 file đã đối chiếu qua Sites. Archive build SHA256 `01c66b60945aa9d6d5017eeddaa35080c0387309fe5c454bf5ae9e085222d6b4`; Sites canonical archive content hash `sha256:7eae336ee6b10121a8d5d4bfa4c383209b3c9e0eb21e06193dca86dbddb9db7a` (hai định dạng đóng gói khác nhau). Xem `evidence/grade-posters/publication.json`. Hồ sơ hậu phát hành được lưu bằng commit tài liệu riêng; nguồn đang chạy là SHA trên.
 
 Tiến độ kế hoạch vẫn **55/69 = 79,7%**, giai đoạn 7 hoàn tất 9/9. **U56 chưa bắt đầu**; đợt kế hoạch tiếp theo là lớp 12 Bài 1–5 khi được giao.

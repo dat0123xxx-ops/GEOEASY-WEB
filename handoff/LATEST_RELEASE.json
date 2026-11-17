@@ -1,17 +1,18 @@
 {
   "date": "2026-11-17",
   "timezone": "Asia/Bangkok",
-  "update": "MONO_UI_BEFORE_U56",
-  "siteVersion": 44,
+  "update": "GRADE_POSTERS_MONO_BEFORE_U56",
+  "siteVersion": 45,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a11a75c937d88191be0d933a752aebf6",
-  "deploymentId": "appgdep_6afc3335edc88191890f118faff6fda8",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a9bb6945c6f88191beb453734e4b0e76",
+  "deploymentId": "appgdep_6afc39b189088191b4bcd13977ef2cfa",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "34f5e480865e7a78d9926225aff0ee60dfdf32c7",
-  "archiveSha256": "e44b0b0ebe605a73af2c9568cc0aca8f15a9c33b904f715fea0eccdf52f12bad",
-  "siteArchiveContentHash": "sha256:4bfa2212bd3451fca38755b004701f988cc8cb1ee443cceeb38cd5d0c3e95064",
+  "sourceCommit": "c27bb68da94da518e4b18f8ab90afd09398c5f43",
+  "archiveSha256": "01c66b60945aa9d6d5017eeddaa35080c0387309fe5c454bf5ae9e085222d6b4",
+  "siteArchiveContentHash": "sha256:7eae336ee6b10121a8d5d4bfa4c383209b3c9e0eb21e06193dca86dbddb9db7a",
   "includes": [
+    "Tám poster Mono riêng theo nội dung từng lớp6–12 và ôn tập: địa cầu,châu lục,thiên nhiên nhiệt đới,dân cư/kinh tế,bản đồ nhiều lớp,kết nối quốc tế,liên kết vùng và sách/phiếu bài làm. Gán cùng chủ đề ở trang chủ/cấp học; giữ toàn bộ CSS/phông/palette/bố cục/animation/hero và học liệu. Đợt bổ sung trướcU56,không tăng55/69đợt.",
     "Mono Portfolio chuyển sang GEOEASY trước U56 theo yêu cầu: nền giấy/lưới gốc, hero địa cầu/GEOEASY,8poster2:3,bốn/hai cột,nhãn tối,header/footer và giao diện lớp/bài đọc/ôn tập/thư viện đồng bộ;10phông cục bộ193.904byte. Dữ liệu học tập và logic học/ôn/storage/3D giữ nguyên;không tăng55/69đợt.",
     "U54: hai bài cuối lớp11 Nam Phi, hai hoạt động và bốn MCQ giải thích/nguồn; case final2-2 chỉ thêm nguồn, giữ U53. U55: điều hướng nhánh bài dài, bảng có caption/header/keyboard/giữ cột đầu và nguồn dễ đọc, link thông báo thẻ mới. Giữ bootstrap CSS v38 và trạng thái làm bài.",
     "U51–U53: 10 bài lớp 11 B20–29 ở hai chế độ; 10 hoạt động và 4 phiếu bốn trường. Sửa bốn vùng kinh tế Nga; phân biệt đơn vị dầu/khí, FDI/ODA, GDP danh nghĩa duyên hải Trung Quốc và bốn thành phần GDP Australia. 16 MCQ/3 case chỉ sửa giải thích và nguồn; giữ đề, đáp án, dữ kiện, liên kết và phạm vi.",
@@ -62,30 +63,30 @@
     "timezone": "Asia/Bangkok",
     "typecheck": "passed",
     "tests": {
-      "passed": 286,
+      "passed": 288,
       "failed": 0,
       "skipped": 0
     },
-    "newRegressionTests": 3,
+    "newRegressionTests": 2,
     "build": "passed",
     "productionCSSLayerRegression": "passed",
-    "staticLessonStates": 392,
-    "staticQuestionStates": 396,
     "staticInterfaceStates": 32,
-    "browserQA": "not_run_missing_supported_cua_browser_desktop_viewer_tools",
-    "academicContent": "unchanged",
-    "scope": "SSR initial markup only; no browserCSS/layout/fontRendering/events/focus/375px/WebGL acceptance.",
-    "academicApproval": "pending_unchanged",
-    "allAcademicData": "196lessons/340MCQ/56cases/162visualspecs,all source records and approval baseline identical",
-    "localFonts": {
-      "count": 10,
-      "bytes": 193904,
-      "licenses": "threeOFL notices shipped",
-      "GoogleFontsRuntimeRequest": "removed"
+    "catalogLinksVerified": 196,
+    "posterArtwork": {
+      "distinctScenes": 8,
+      "sameMappingOnHomeAndLevelPages": true,
+      "svgReferences": "unique and resolved",
+      "viewBox": "0 0 300 450",
+      "artInspection": "eight authored SVG scenes rendered with CairoSVG and visually inspected at 1300x1000 in an art contact sheet; HTML typography represented by illustrative SVG labels only, not a browser capture"
     },
-    "solidTokenContrastPairs": 26,
-    "preserved": "bootstrap index.css beforeApp,rawcontent/routes/storage/reviewlogic/assets/GLB/Atlat/EarthViewer cameras/axes/zoom/dependencies unchanged",
-    "nativePublication": "succeeded; native version44, source, deployment and59-file archive receipt verified",
+    "academicContent": "unchanged; entire src/content tree identical to baseline",
+    "browserQA": "not_run_missing_supported_cua_browser_desktop_viewer_tools",
+    "scope": "SSR initial markup and standalone vector-art inspection only; no computed CSS, browser viewport, events, focus, theme interaction or WebGL acceptance.",
+    "tooling": "CairoSVG installed in /tmp for offline art inspection only, outside app dependencies; no new runtime dependency/assets/font request",
+    "plannedUpdatesCompleted": 55,
+    "plannedUpdatesTotal": 69,
+    "U56": "not_started",
+    "nativePublication": "succeeded; native version45, exact source, deployment and59-file archive receipt verified",
     "localBuildEntryReferences": {
       "present": 5,
       "missing": 0
@@ -100,7 +101,7 @@
     "inReviewLessons": 161
   },
   "nextDevelopmentUpdate": "U56",
-  "notes": "Mono interface checkpoint published as Site v44 to same owner-private URL. Explicit user request to copy/adapt Mono before U56 supersedes earlier glass branding/reference-only recommendation. Paper/ink theme,periodic grid,SVG globe and8posters,local Vietnamese-safe fonts,shared typography/surfaces/navigation across main flows. No content,keys,source,baseline,storage,routes,review logic or scientific3D changes. Typecheck/286tests/build and392lesson/396question/32interfaceSSR states passed;26solid token contrast pairs passed. Browser375px/desktop/theme/focus/font/clip/WebGL acceptance pending due missing supported tools.55/69=79.7%,grade11review31/31;U56notstarted. Postrelease bookkeeping changes documentation only.",
+  "notes": "Grade-specific Mono posters published as Site v45 at the same owner-private URL. Eight distinct authored SVG scenes informed by the existing curriculum catalog; live HTML subtitles and one grade-to-topic mapping shared by home and level cards. CSS, fonts, grid, palette, motion, hero and original Atlat feature unchanged. Typecheck/288tests/build/32interfaceSSR states passed,196catalog links verified; standalone SVG contact sheet rendered and visually inspected. No browser375px/desktop/computedCSS/events/focus/WebGL acceptance due missing supported tools. All content/approval/source/baseline/routes/storage/review/3D unchanged;55/69=79.7%,U56notstarted. Postrelease bookkeeping changes documentation only.",
   "developmentProgress": {
     "basis": "count of published updates, not weighted effort/time or teacher/browser acceptance",
     "publishedUpdates": 55,
@@ -157,7 +158,7 @@
       "total": 9
     },
     "nextStage": 8,
-    "interfaceCheckpoint": "Mono UI published before U56; planned progress unchanged"
+    "interfaceCheckpoint": "Grade-specific Mono posters published in Site v45 before U56; planned progress unchanged"
   },
   "completedUpdates": [],
   "releaseType": "interface_checkpoint_between_planned_updates",

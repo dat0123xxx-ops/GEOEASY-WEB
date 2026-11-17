@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 17/11/2026
 
+## Poster theo nội dung khối lớp — Site v45
+
+Đã thay bốn hình lặp bằng tám bố cục SVG riêng: lớp6 địa cầu/thiên nhiên; lớp7 bản đồ gấp/châu lục; lớp8 rừng–sông–mưa/núi tròn nhiệt đới; lớp9 dân cư/nông nghiệp/công nghiệp/giao thông; lớp10 tự nhiên và kinh tế–xã hội qua các lớp bản đồ; lớp11 mạng quốc tế/cảng/tàu hàng; lớp12 cảnh quan/liên kết vùng; ôn tập sách/phiếu/bút. Trang chủ/cấp học dùng cùng bảng chủ đề và nhãn HTML. Giữ Mono: màu/lưới/nét/khung2:3/chữ/CSS/bố cục/animation/logo/hero; tranh chỉ gợi chủ đề, không thay bản đồ hoặc số liệu học tập.
+
+Typecheck, **288 kiểm thử**, build,32trạng thái trang chính SSR/196liên kết bài và bản ghép tám tranh đã đạt. Chưa browser375px/desktop/computedCSS/thao tác/focus/WebGL do thiếu công cụ. Toàn bộ học liệu196/340/56/162,baseline/nguồn,trạng thái35provisional/161in_review,route/storage/ôn tập/3D/camera/trục/zoom/deps không đổi.
+
+Sites succeeded; source `c27bb68da94da518e4b18f8ab90afd09398c5f43`, deployment `appgdep_6afc39b189088191b4bcd13977ef2cfa`, saved version/source/deployment/59-file receipt đã xác minh. [Web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/#chon-lop), giữ owner-private. **Tiến độ55/69=79,7%,giai đoạn7xong9/9;U56chưa bắt đầu.** Xem `GRADE_POSTERS_MONO_2026-11-17.md`,`LATEST_RELEASE.json`,`evidence/grade-posters`. Đợt tiếp trong lộ trình vẫnU56lớp12B1–5 khi được giao.
+
 ## Mono Portfolio — giao diện mới trước U56, Site v44
 
 Người dùng đã cho phép sao chép và tối ưu Mono, ưu tiên giao diện trước U56. Đã áp nền giấy#e6e6e3/lưới gốc, chữ mực, hero địa cầu/GEOEASY, tám poster2:3,bốn/hai cột,nhãn tiêu đề tối,header/footer mới; đồng bộ trang cấp học/lớp/bài đọc/nguồn/bảng/ôn tập/thư viện. Schibsted cho GEOEASY,BeVietnamPro cho tiếng Việt,GeistMono cho meta;10WOFF2 cục bộ193.904byte/baOFL, bỏ GoogleFonts runtime. Theme.css vẫn là nguồn token chuẩn. Giữ controller/router hiện có,giảm chuyển động,sáng/tối và logo gốc.
