@@ -35,6 +35,14 @@ export function getGradeFromStudyPath(pathname: string): GradeNumber | null {
 }
 
 export type StudyNavigationGroup = 'home' | 'grades' | 'review' | 'atlas' | 'models';
+/** Retain lesson context when old bookmarks enter through the globe alias. */
+export function earthViewerAliasTarget(location: {search:string;hash:string}) {
+  return {pathname:'/trai-dat-3d',search:location.search,hash:location.hash};
+}
+export function canonicalLessonTarget(id:string,location:{search:string;hash:string}) {
+  const lesson=lessonsById.get(id.toLowerCase());
+  return lesson?{pathname:`/lop/${lesson.grade}/${lesson.id}`,search:location.search,hash:location.hash}:null;
+}
 export function getStudyNavigationGroup(pathname: string): StudyNavigationGroup | null {
   if (pathname === '/') return 'home';
   if (/^\/atlat(?:\/|$)/.test(pathname)) return 'atlas';

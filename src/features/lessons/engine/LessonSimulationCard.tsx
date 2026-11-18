@@ -23,16 +23,16 @@ export const LessonSimulationCard: React.FC<LessonSimulationCardProps> = ({
         <div className="flex items-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#B8FF70] text-[#0C1F31]">
             <Sparkles size={12} />
-            Mô hình 3D tương tác chính thức
+            Mô hình 3D hỗ trợ học tập
           </span>
           <span className="text-xs text-[#2968aa] dark:text-[#99ccf6] font-semibold">
-            Giai đoạn 3: Chuẩn hóa hệ quy chiếu
+            Xoay, quan sát và đọc tọa độ
           </span>
         </div>
 
         <div className="text-xs font-semibold text-[#367EC7] dark:text-[#79B9F2] flex items-center gap-1">
           <ShieldCheck size={14} />
-          <span>Mô hình GLB Supabase chuẩn</span>
+          <span>Địa cầu giản lược · chờ hiệu chuẩn</span>
         </div>
       </div>
 
@@ -52,7 +52,7 @@ export const LessonSimulationCard: React.FC<LessonSimulationCardProps> = ({
         <div className="p-3.5 rounded-xl bg-white/70 dark:bg-[#152E45]/80 border border-white/60 dark:border-[#315066] text-xs space-y-1">
           <div className="font-bold text-[#173859] dark:text-[#E9F4FC] flex items-center gap-1.5">
             <Globe size={14} className="text-[#367EC7] dark:text-[#79B9F2]" />
-            <span>Lưới kinh vĩ tuyến chuẩn</span>
+            <span>Lưới kinh vĩ tuyến</span>
           </div>
           <p className="text-[#607284] dark:text-[#B1C6D6]">
             Quan sát Xích đạo (0°), kinh tuyến gốc (0°), hai chí tuyến và hai vòng cực.
@@ -62,7 +62,7 @@ export const LessonSimulationCard: React.FC<LessonSimulationCardProps> = ({
         <div className="p-3.5 rounded-xl bg-white/70 dark:bg-[#152E45]/80 border border-white/60 dark:border-[#315066] text-xs space-y-1">
           <div className="font-bold text-[#173859] dark:text-[#E9F4FC] flex items-center gap-1.5">
             <Compass size={14} className="text-[#367EC7] dark:text-[#79B9F2]" />
-            <span>Đo tọa độ Raycasting</span>
+            <span>Đọc tọa độ trên địa cầu</span>
           </div>
           <p className="text-[#607284] dark:text-[#B1C6D6]">
             Nhấp bề mặt bất kỳ để đo vĩ độ và kinh độ trực tiếp theo thuật toán 3D.
@@ -90,7 +90,7 @@ export const LessonSimulationCard: React.FC<LessonSimulationCardProps> = ({
           <ExternalLink size={14} className="opacity-80" />
         </Link>
         <span className="text-xs text-[#607284] dark:text-[#B1C6D6]">
-          * Hệ thống tự động tạo nút quay lại bài học này trên Earth Viewer.
+          Trong không gian 3D, chọn “Quay lại bài” để tiếp tục học. Mô hình đang chờ hiệu chuẩn tọa độ.
         </span>
       </div>
     </section>

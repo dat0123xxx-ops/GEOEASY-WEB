@@ -1,0 +1,1692 @@
+{
+  "reviewPaperStates": 168,
+  "historyStates": 4,
+  "initialSetupStates": [
+    "expired",
+    "active",
+    "blocked-storage"
+  ],
+  "states": [
+    {
+      "grade": 6,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 6,
+      "period": "final2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 7,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 14
+    },
+    {
+      "grade": 7,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 7,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 7,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 7,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 7,
+      "period": "final2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 7,
+      "period": "final2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 8,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 17
+    },
+    {
+      "grade": 8,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 17
+    },
+    {
+      "grade": 8,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 17
+    },
+    {
+      "grade": 8,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 17
+    },
+    {
+      "grade": 8,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 17
+    },
+    {
+      "grade": 8,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 17
+    },
+    {
+      "grade": 8,
+      "period": "final1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 8,
+      "period": "final1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 8,
+      "period": "final1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 8,
+      "period": "final1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 8,
+      "period": "final1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 8,
+      "period": "final1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 8,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 8,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 14
+    },
+    {
+      "grade": 8,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 8,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 8,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 8,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 14
+    },
+    {
+      "grade": 8,
+      "period": "final2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 16
+    },
+    {
+      "grade": 8,
+      "period": "final2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 16
+    },
+    {
+      "grade": 8,
+      "period": "final2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 16
+    },
+    {
+      "grade": 8,
+      "period": "final2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 16
+    },
+    {
+      "grade": 8,
+      "period": "final2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 16
+    },
+    {
+      "grade": 8,
+      "period": "final2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 16
+    },
+    {
+      "grade": 9,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 13
+    },
+    {
+      "grade": 9,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 13
+    },
+    {
+      "grade": 9,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 13
+    },
+    {
+      "grade": 9,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 13
+    },
+    {
+      "grade": 9,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 13
+    },
+    {
+      "grade": 9,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 13
+    },
+    {
+      "grade": 9,
+      "period": "final2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 9,
+      "period": "final2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 10,
+      "period": "final2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 11,
+      "period": "final2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final1",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final1",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final1",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final1",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final1",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final1",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "mid2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final2",
+      "mode": "practice",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final2",
+      "mode": "practice",
+      "state": "middle",
+      "closed": false,
+      "reason": null,
+      "answered": 5,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final2",
+      "mode": "practice",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final2",
+      "mode": "exam",
+      "state": "active",
+      "closed": false,
+      "reason": null,
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final2",
+      "mode": "exam",
+      "state": "middle",
+      "closed": true,
+      "reason": "timeout",
+      "answered": 2,
+      "total": 18
+    },
+    {
+      "grade": 12,
+      "period": "final2",
+      "mode": "exam",
+      "state": "submitted",
+      "closed": true,
+      "reason": "manual",
+      "answered": 2,
+      "total": 18
+    }
+  ],
+  "limitations": "React SSR initial markup only. No browser effects/events/timers, keyboard/focus, computed CSS or actual storage. Lifecycle and persistence functions have separate tests with controlled clocks and Storage stubs."
+}

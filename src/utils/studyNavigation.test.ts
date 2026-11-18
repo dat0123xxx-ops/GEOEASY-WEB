@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { getGradeFromStudyPath, getMostRecentLesson, getStudyNavigationGroup } from './studyNavigation';
+import { canonicalLessonTarget, earthViewerAliasTarget, getGradeFromStudyPath, getMostRecentLesson, getStudyNavigationGroup } from './studyNavigation';
 
 test('recent lesson uses a known catalog route and the newest valid timestamp without changing stored progress', () => {
   const progress = { version: 1, openedLessons: {
@@ -46,4 +46,16 @@ test('header distinguishes Atlas, 3D, review and home without matching unrelated
   for (const path of ['/thu-vien-3d','/trai-dat-3d','/mo-hinh-3d/trai-dat']) assert.equal(getStudyNavigationGroup(path), 'models');
   assert.equal(getStudyNavigationGroup('/atlat-extra'), null);
   assert.equal(getStudyNavigationGroup('/404'), null);
+});
+
+test('old Earth Viewer bookmarks preserve the referring lesson and hash on the canonical route',()=>{
+  const old=new URL('https://geoeasy.test/kham-pha-3d?from=geo6-b01&view=coordinates#globe');
+  assert.deepEqual(earthViewerAliasTarget(old),{pathname:'/trai-dat-3d',search:'?from=geo6-b01&view=coordinates',hash:'#globe'});
+  assert.deepEqual(earthViewerAliasTarget({search:'',hash:''}),{pathname:'/trai-dat-3d',search:'',hash:''});
+});
+
+test('correcting a lesson grade retains its model, reading options and section anchor',()=>{
+  const old=new URL('https://geoeasy.test/lop/7/geo6-b10?mo-hinh=structure&doc=summary#section-earth-model');
+  assert.deepEqual(canonicalLessonTarget('GEO6-B10',old),{pathname:'/lop/6/geo6-b10',search:old.search,hash:'#section-earth-model'});
+  assert.equal(canonicalLessonTarget('removed-lesson',old),null);
 });

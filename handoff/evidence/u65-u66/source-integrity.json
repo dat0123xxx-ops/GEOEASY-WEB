@@ -1,0 +1,35 @@
+{
+  "baseCommit": "3e1493ad97fcf6f31bf429e16a83af4771b5d96b",
+  "unchangedSha256": {
+    "src/content/lessonApprovalBaseline.json": "95a2c87a6dfa45d8828aee8f888b722433a79f68c1caf1271f894cee6e102e19",
+    "src/content/contentIndex.json": "283adc368521d0700e681f4e58abfe6df6b72bef6916aa6982264966b31f7b11",
+    "src/content/visualLearning.ts": "b814096d778771a456418079269d1765a4ef29e61745a7693e4d73459b563024",
+    "src/content/earthSystems.ts": "7401cd393677a273523c6c2db45d2f1ae84bf79349005037d62006068b17aa5d",
+    "src/content/threeDLibrary.ts": "6dceb4c18dda8d32b1f2c92975512d3da786e1f87a3fb729e497e88334984285",
+    "pnpm-lock.yaml": "bfcbf8abb0d02c6ea41ac6f98399e061360164670d0a3838535327b39b3c0665",
+    "package.json": "3269b49f62072c77ae5a89967e9cac8e1b4039252db25141e0d704cc4351e453",
+    "public/assets/geoeasy/earth.glb": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+    "src/content/grades/grade6.json": "3e7523c2f273bec77e9d3e69303222da851b4d02aa4e0ad7578c9b11b859a8ab",
+    "src/content/grades/grade7.json": "6a34de7401bb29d69edc5fd8e3a0080847991fb2175f0a23b55cfbaa92bd74a3",
+    "src/content/grades/grade8.json": "068e8cc2fa1641aaf99ac38d7fff616107798650800d57eb2d82c8519b78ace9",
+    "src/content/grades/grade9.json": "3835ec92afd4f28acc45d851db8c94bd8e5f18fd8dc2af864baf7d4ecdc01ac7",
+    "src/content/grades/grade10.json": "43c1e050dedcfd21fb4e8d7c2d915d04c8c0746b92fa705c15afd56812448bf6",
+    "src/content/grades/grade11.json": "2ac658980f8ff10050f1101996f7f58f07409ca45534a8a9a4790645c4642d29",
+    "src/content/grades/grade12.json": "aaae92a7d765107d01b6ae9ef13c68e9011de51ff2a0c2c4d8b4c0274dfddf33"
+  },
+  "changedSourceFiles": [
+    "src/App.tsx",
+    "src/features/lessons/LessonDetailPage.tsx",
+    "src/features/lessons/engine/LessonSimulationCard.tsx",
+    "src/features/review/ReviewHistory.tsx",
+    "src/features/review/ReviewPage.tsx",
+    "src/features/review/ReviewPaper.tsx",
+    "src/utils/review.ts",
+    "src/utils/studyNavigation.test.ts",
+    "src/utils/studyNavigation.ts"
+  ],
+  "storageKeys": "geoeasy_review_attempt_v1 / geoeasy_review_history_v1 unchanged",
+  "bankVersion": "2026.11-sgk-student-2 unchanged; valid saved snapshots retain their paper/answers, corrupted snapshots rejected",
+  "ui": "Mono/posters/fonts/CSS unchanged; only review storage notices and model wording adjusted",
+  "U67": "Camera, axes, zoom, model GLB and calibration remain unchanged/unverified"
+}

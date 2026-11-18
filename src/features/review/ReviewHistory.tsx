@@ -8,9 +8,10 @@ interface Props {
   current: ReviewAttempt | null;
   onSetup: () => void;
   onResume: () => void;
+  storageFailed?: boolean;
 }
 
-export function ReviewHistory({ history, current, onSetup, onResume }: Props) {
+export function ReviewHistory({ history, current, onSetup, onResume, storageFailed=false }: Props) {
   const [grade, setGrade] = useState('all');
   const [mode, setMode] = useState('all');
   const entries = history.filter(entry => (grade === 'all' || String(entry.grade) === grade)
@@ -22,6 +23,7 @@ export function ReviewHistory({ history, current, onSetup, onResume }: Props) {
       <h1 id="review-history-heading" tabIndex={-1}>Nhìn lại những lần đã thử.</h1>
       <p>Lưu tóm tắt tối đa 12 lượt đã nộp trên trình duyệt này. Lượt còn giữ đề có nút xem kết quả và lời giải.</p>
     </header>
+    {storageFailed&&<div className="ge-storage-notice" role="status">Lịch sử mới chỉ đang giữ trong trang này. Trình duyệt chưa lưu được; tải lại hoặc đóng trang có thể làm mất các lượt mới.</div>}
     <div className="ge-review-history-toolbar">
       <label htmlFor="history-grade">Khối lớp<select id="history-grade" value={grade} onChange={e => setGrade(e.target.value)}>
         <option value="all">Tất cả khối lớp</option>{[6, 7, 8, 9, 10, 11, 12].map(n => <option key={n} value={n}>Lớp {n}</option>)}

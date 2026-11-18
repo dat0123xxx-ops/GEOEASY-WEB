@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Bangkok",
+  "typecheck": "passed",
+  "tests": {
+    "passed": 320,
+    "failed": 0,
+    "skipped": 0
+  },
+  "newRegressionTests": 9,
+  "productionCSSLayerRegression": "passed",
+  "build": "passed",
+  "reviewLifecycle": {
+    "scopeRoundTrips": 168,
+    "periods": 28,
+    "modes": [
+      "practice",
+      "exam"
+    ],
+    "seeds": [
+      0,
+      17,
+      421
+    ],
+    "storage": "Storage stubs including read/write failure,recovery,legacy summaries,duplicate/cross-tab history",
+    "deadline": "Controlled clocks; no background browser timer acceptance"
+  },
+  "reviewSSR": {
+    "paperStates": 168,
+    "historyStates": 4,
+    "initialSetupStates": 3
+  },
+  "integrationSSR": {
+    "lessonStates": 392,
+    "lessonReviewScopes": 196,
+    "outlineTargets": 4774,
+    "earthFlows": 26,
+    "atlasQueryStates": 12,
+    "internalUrls": 532,
+    "failures": 0
+  },
+  "browserQA": "not_run_missing_supported_browser_controls",
+  "limitations": "SSR initial markup/pure functions/Storage stubs only. No real browser history/events/focus/computed CSS, background-tab timer scheduling, Leaflet tiles or WebGL. Academic acceptance unchanged/pending."
+}

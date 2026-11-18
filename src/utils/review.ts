@@ -50,7 +50,7 @@ export function finishAttempt(attempt:ReviewAttempt,reason:'manual'|'timeout',no
   if(attempt.submittedAt!==null)return attempt;
   const expired=isAttemptExpired(attempt,now);
   if(reason==='timeout'&&!expired)return attempt;
-  return {...attempt,reason:expired?'timeout':reason,submittedAt:expired?attempt.deadline:now};
+  return {...attempt,reason:expired?'timeout':reason,submittedAt:expired?attempt.deadline:Math.max(attempt.startedAt,now)};
 }
 export function scoreReview(mcq:ReviewMCQ[],cases:CaseStudy[],answers:ReviewAttempt['answers']):ReviewScore {
   let mcqCorrect=0,tfCorrect=0,answered=0;
@@ -66,15 +66,24 @@ export function clearQuestionAnswers(attempt:ReviewAttempt,question:ReviewMCQ|Ca
   return {...attempt,answers,checkedIds:attempt.checkedIds.filter(id=>id!==question.id)};
 }
 export function restoreReviewAttempt(raw:unknown,banks:Record<number,GradeLearningContent>):ReviewAttempt|null {
-  if(!raw||typeof raw!=='object')return null;const a=raw as ReviewAttempt;
-  if(a.bankVersion!==REVIEW_BANK_VERSION||typeof a.id!=='string'||!a.settings||!isExamPeriod(a.settings.period))return null;
+  if(!raw||typeof raw!=='object'||Array.isArray(raw))return null;const a=raw as ReviewAttempt;
+  if(a.bankVersion!==REVIEW_BANK_VERSION||typeof a.id!=='string'||!a.id.trim()||!a.settings||!isExamPeriod(a.settings.period))return null;
   const bank=banks[a.settings.grade];
   if(!Number.isInteger(a.settings.grade)||a.settings.grade<6||a.settings.grade>12)return null;
   if(!bank||!['practice','exam'].includes(a.settings.mode)||!Array.isArray(a.settings.lessonIds)||!Array.isArray(a.mcqIds)||!Array.isArray(a.caseIds)||!Array.isArray(a.checkedIds))return null;
-  if(!Number.isFinite(a.startedAt)||a.startedAt<=0||!Number.isFinite(a.seed))return null;
-  if(a.settings.mode==='practice'&&a.deadline!==null)return null;
-  if(a.deadline!==null&&(!Number.isFinite(a.deadline)||a.deadline<a.startedAt||a.deadline>a.startedAt+120*60000))return null;
-  if(a.submittedAt!==null&&(!Number.isFinite(a.submittedAt)||a.submittedAt<a.startedAt))return null;
+  if(!Number.isFinite(a.startedAt)||a.startedAt<=0||!Number.isFinite(new Date(a.startedAt).getTime())||!Number.isInteger(a.seed)||a.seed<0||a.seed>0xffffffff)return null;
+  if(![a.settings.mcqCount,a.settings.caseCount,a.settings.durationMinutes].every(n=>Number.isInteger(n)&&n>=0)||a.settings.durationMinutes>120)return null;
+  if(a.settings.mcqCount!==a.mcqIds.length||a.settings.caseCount!==a.caseIds.length)return null;
+  if(a.settings.mode==='practice'&&a.settings.durationMinutes!==0)return null;
+  const expectedDeadline=a.settings.mode==='exam'&&a.settings.durationMinutes?a.startedAt+a.settings.durationMinutes*60000:null;
+  if(a.deadline!==expectedDeadline)return null;
+  if(a.submittedAt!==null&&(!Number.isFinite(a.submittedAt)||!Number.isFinite(new Date(a.submittedAt).getTime())||a.submittedAt<a.startedAt))return null;
+  if(a.submittedAt!==null&&a.deadline!==null&&a.submittedAt>a.deadline)return null;
+  if(a.reason!==undefined&&!['manual','timeout'].includes(a.reason))return null;
+  if(a.submittedAt===null&&a.reason!==undefined)return null;
+  if(a.reason==='timeout'&&(a.deadline===null||a.submittedAt!==a.deadline))return null;
+  const validLessons=new Set(bank.lessons.map(l=>l.lessonId));
+  if(!a.settings.lessonIds.length||a.settings.lessonIds.length!==new Set(a.settings.lessonIds).size||!a.settings.lessonIds.every(id=>validLessons.has(id)))return null;
   if(a.mcqIds.length!==new Set(a.mcqIds).size||a.caseIds.length!==new Set(a.caseIds).size||!a.mcqIds.length&&!a.caseIds.length)return null;
   const pool=getScopedQuestions(bank,a.settings.lessonIds);
   if(!a.mcqIds.every(id=>pool.mcq.some(q=>q.id===id))||!a.caseIds.every(id=>pool.cases.some(q=>q.id===id)))return null;
@@ -89,7 +98,25 @@ export function restoreReviewAttempt(raw:unknown,banks:Record<number,GradeLearni
 export function formatReviewTime(seconds:number){const time=Math.max(0,Math.ceil(seconds));return `${Math.floor(time/60).toString().padStart(2,'0')}:${(time%60).toString().padStart(2,'0')}`;}
 export function toHistoryEntry(a:ReviewAttempt,result:ReviewScore):ReviewHistoryEntry {const submitted=a.submittedAt??a.startedAt;return {...result,id:a.id,grade:a.settings.grade,period:a.settings.period,mode:a.settings.mode,lessonCount:a.settings.lessonIds.length,submittedAt:submitted,elapsedSeconds:Math.max(0,Math.floor((submitted-a.startedAt)/1000))};}
 const SESSION_KEY='geoeasy_review_attempt_v1',HISTORY_KEY='geoeasy_review_history_v1';
-export function readReviewSession(banks:Record<number,GradeLearningContent>):ReviewAttempt|null {try{return restoreReviewAttempt(JSON.parse(localStorage.getItem(SESSION_KEY)||'null'),banks);}catch{return null;}}
+export function readReviewSession(banks:Record<number,GradeLearningContent>,now=Date.now()):ReviewAttempt|null {try{const attempt=restoreReviewAttempt(JSON.parse(localStorage.getItem(SESSION_KEY)||'null'),banks);return attempt?finishAttempt(attempt,'timeout',now):null;}catch{return null;}}
 export function writeReviewSession(attempt:ReviewAttempt):boolean {try{localStorage.setItem(SESSION_KEY,JSON.stringify(attempt));return true;}catch{return false;}}
-export function readReviewHistory():ReviewHistoryEntry[]{try{const data=JSON.parse(localStorage.getItem(HISTORY_KEY)||'[]');return Array.isArray(data)?data.filter(i=>i&&typeof i.id==='string'&&Number.isFinite(i.grade)&&i.grade>=6&&i.grade<=12&&Number.isFinite(i.submittedAt)&&Number.isFinite(i.score)&&i.score>=0&&i.score<=10&&Number.isFinite(i.total)&&i.total>0).slice(0,12):[];}catch{return [];}}
-export function recordReviewResult(entry:ReviewHistoryEntry){const history=[entry,...readReviewHistory().filter(i=>i.id!==entry.id)].slice(0,12);try{localStorage.setItem(HISTORY_KEY,JSON.stringify(history));}catch{/* Results remain in memory. */}return history;}
+function cleanReviewHistory(raw:unknown):ReviewHistoryEntry[]{
+  if(!Array.isArray(raw))return [];
+  const valid=raw.filter(i=>{
+    if(!i||typeof i.id!=='string'||!i.id.trim()||!Number.isInteger(i.grade)||i.grade<6||i.grade>12||!Number.isFinite(i.submittedAt)||i.submittedAt<=0||!Number.isFinite(new Date(i.submittedAt).getTime())||!Number.isFinite(i.score)||i.score<0||i.score>10||!Number.isInteger(i.total)||i.total<=0)return false;
+    // Older summaries omit detailed counters. Keep those rows and their UI fallback.
+    for(const key of ['correct','answered','unanswered'])if(i[key]!==undefined&&(!Number.isInteger(i[key])||i[key]<0||i[key]>i.total))return false;
+    if(i.correct!==undefined&&i.answered!==undefined&&i.correct>i.answered)return false;
+    if(i.answered!==undefined&&i.unanswered!==undefined&&i.answered+i.unanswered!==i.total)return false;
+    if(i.elapsedSeconds!==undefined&&(!Number.isFinite(i.elapsedSeconds)||i.elapsedSeconds<0))return false;
+    if(i.lessonCount!==undefined&&(!Number.isInteger(i.lessonCount)||i.lessonCount<=0))return false;
+    return true;
+  }).sort((a,b)=>b.submittedAt-a.submittedAt);
+  const seen=new Set<string>();return valid.filter(i=>{if(seen.has(i.id))return false;seen.add(i.id);return true;}).slice(0,12);
+}
+export function readReviewHistory():ReviewHistoryEntry[]{try{return cleanReviewHistory(JSON.parse(localStorage.getItem(HISTORY_KEY)||'[]'));}catch{return [];}}
+export function persistReviewResult(entry:ReviewHistoryEntry,previous:ReviewHistoryEntry[]=[]){
+  const history=cleanReviewHistory([entry,...[...previous,...readReviewHistory()].filter(i=>i.id!==entry.id)]);
+  try{localStorage.setItem(HISTORY_KEY,JSON.stringify(history));return {history,saved:true};}catch{return {history,saved:false};}
+}
+export function recordReviewResult(entry:ReviewHistoryEntry){return persistReviewResult(entry).history;}

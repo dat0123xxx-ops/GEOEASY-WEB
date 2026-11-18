@@ -4,7 +4,8 @@
  */
 
 import React, { lazy } from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { earthViewerAliasTarget } from './utils/studyNavigation';
 import { ThemeProvider } from './components/layout/ThemeProvider';
 import { Layout } from './components/layout/Layout';
 import { ScrollToTop } from './components/layout/ScrollToTop';
@@ -23,6 +24,11 @@ const EarthExplorePage = lazy(() => import('./features/earth3d/EarthExplorePage'
 import { NotFoundPage } from './features/home/NotFoundPage';
 
 const ReviewPage = lazy(() => import('./features/review/ReviewPage').then(module => ({ default: module.ReviewPage })));
+
+function LegacyEarthRedirect() {
+  const location=useLocation();
+  return <Navigate to={earthViewerAliasTarget(location)} state={location.state} replace />;
+}
 
 export default function App() {
   return (
@@ -55,7 +61,7 @@ export default function App() {
 
             {/* Khám phá Trái Đất 3D chính thức (Giai đoạn 2) */}
             <Route path="trai-dat-3d" element={<ThreeDRouteBoundary kind="globe"><EarthExplorePage /></ThreeDRouteBoundary>} />
-            <Route path="kham-pha-3d" element={<Navigate to="/trai-dat-3d" replace />} />
+            <Route path="kham-pha-3d" element={<LegacyEarthRedirect />} />
 
             {/* Thư viện 3D tổng hợp */}
             <Route path="thu-vien-3d" element={<ThreeDRouteBoundary kind="library"><ThreeDLibraryPage /></ThreeDRouteBoundary>} />
