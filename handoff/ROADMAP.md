@@ -1,5 +1,13 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U62–U64 — lớp 12 hoàn tất chuỗi rà soát và kiểm toán ôn tập, Site v48
+
+Ngày 18/11/2026 đã phát hành 7 bài cuối lớp 12 (B29–35) ở hai chế độ; giữ 25 topic ID, khôi phục 30 nhánh đánh số. Thêm 7 hoạt động/4 phiếu, giữ nguyên 189 đặc tả cũ. Đối chiếu 37 ảnh SGK, giữ 44 nguồn/thêm 4;10 MCQ chỉ lời giải/nguồn,2 case lớp12 chỉ nguồn. U64 kiểm toán 340 MCQ/56 case/224 nhận định và 28 phạm vi; sửa nhãn lời giải sau shuffle (44→0 lỗi qua64seed/lớp), chuẩn hoá nhãn B12, làm rõ một nhận định lớp10 và đồng bộ chỉ mục. Mọi đáp án/dữ kiện/phạm vi/lưu trữ giữ nguyên.
+
+Typecheck, **311 kiểm thử**, guard CSS production, build và392trạng thái bài/396thẻ câu hỏi SSR đạt. Tổng196mục/340MCQ/56case/196minhhoạ;0provisional/196in_review,baseline bất biến. Giao diện Mono/poster/CSS/phông,route/storage/chấmđiểm/Atlat/3D/camera/trục/zoom/phụ thuộc không đổi. Chưa nghiệm thu giáo viên hoặc browser375px/desktop/thao tác/focus/giữphiếu/WebGL. Ngân hàng còn1–2MCQ/mục;quét đủ danh mục không đồng nghĩa bao phủ mọi kiến thức hoặc đủ đánh giá mastery.
+
+Sites `succeeded`; source `9cd7b3a4b2bb87b3d2611e83d9f8f92980bf2623`, deployment `appgdep_6afd0075a30c8191823b233f52737323`; saved version/source/deployment/archive59file đã xác minh. [Web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/lop/12), giữ owner-private. **64/69 đợt=92,8%;giai đoạn8 hoàn tất8/8,giai đoạn9 có1/3.** Chuỗi rà soát nội bộ196/196,lớp12 35/35;không là tỉlệ nghiệmthu hoặc thời gian. Tiếp **U65 — làm đề có giờ,khôi phục,tự nộp,kết quả,lịch sử**,chưa bắt đầu. Xem `U62_U64_GRADE12_ASSESSMENT_2026-11-18.md`,`LATEST_RELEASE.json`,`evidence/u62-u64`.
+
 ## U59–U61 — lớp 12 Bài 16–28, Site v47
 
 Đã phát hành 13 bài ở hai chế độ: công nghiệp, dịch vụ và các vùng kinh tế. Giữ 38 topic ID/thứ tự; khôi phục 18 nhánh đánh số, tổng nhánh 32→50. Đã xem 72 ảnh SGK học sinh bản điện tử 2026 (tr.3,70–140). Thêm 13 hoạt động/4 phiếu; toàn bộ 176 đặc tả cũ giống nguyên bản. Rà 23 MCQ chỉ lời giải/nguồn và 3 case chỉ nguồn; đề, đáp án, dữ kiện, lời giải case, liên kết và phạm vi không đổi. Giữ 34 nguồn/thêm 10. Những số liệu SGK chưa khớp được ghi nhận, không tự sửa hoặc dùng làm đáp án cơ cấu.
