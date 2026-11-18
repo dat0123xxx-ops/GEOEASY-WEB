@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U65",
-  "releaseLane": "U01–U64 đã phát hành;Site v48,source 9cd7b3a4b2bb87b3d2611e83d9f8f92980bf2623.64/69=92,8%;giai đoạn8 xong8/8,giai đoạn9 1/3.Đủ chuỗi rà soát196mục;học thuật/browser chờnghiệmthu.Ngân hàng340MCQ/56case đãkiểmtoán,giữMono.TiếpU65.",
+  "nextDevelopmentUpdate": "U67",
+  "releaseLane": "U01–U66 đã phát hành;Site v49,source 8a64f7e1f70a45da587625c71376211558bc95ef.66/69=95,7%;giai đoạn9 xong3/3,cònU67–U69.320tests/typecheck/build/SSR đạt;browser/học thuật còn chờ.Mono/bank/3D giữ nguyên.TiếpU67.",
   "updates": [
     {
       "id": "U01",
@@ -1050,14 +1050,16 @@
       "kind": "assessment",
       "title": "Nghiệm thu làm đề có giờ, khôi phục lượt làm, tự nộp, kết quả và lịch sử",
       "lessonIds": [],
-      "note": "",
-      "status": "planned",
+      "note": "Đã kiểm hàm/Storage stub/SSR và phát hành;U65 khôi phục deadline/lịch sử,U66 giữ query/hash/state và sửa nhãn địa cầu.Không đổi bank/storagekeys/CSS/camera.Browser thật/tile/WebGL còn chờ;không coi SSR là nghiệmthu trực tiếp.Xem U65_U66_REVIEW_INTEGRATION_2026-11-18.md.",
+      "status": "published_pending_browser_and_academic_review",
       "recommendedSkills": [
         "ui-ux-pro-max",
         "design-system",
         "ui-styling",
         "brand"
-      ]
+      ],
+      "siteVersion": 49,
+      "sourceCommit": "8a64f7e1f70a45da587625c71376211558bc95ef"
     },
     {
       "id": "U66",
@@ -1065,14 +1067,16 @@
       "kind": "integration",
       "title": "Nghiệm thu liên kết bài học – Atlat – biểu đồ – mô hình",
       "lessonIds": [],
-      "note": "",
-      "status": "planned",
+      "note": "Đã kiểm hàm/Storage stub/SSR và phát hành;U65 khôi phục deadline/lịch sử,U66 giữ query/hash/state và sửa nhãn địa cầu.Không đổi bank/storagekeys/CSS/camera.Browser thật/tile/WebGL còn chờ;không coi SSR là nghiệmthu trực tiếp.Xem U65_U66_REVIEW_INTEGRATION_2026-11-18.md.",
+      "status": "published_pending_browser_and_academic_review",
       "recommendedSkills": [
         "ui-ux-pro-max",
         "design-system",
         "ui-styling",
         "brand"
-      ]
+      ],
+      "siteVersion": 49,
+      "sourceCommit": "8a64f7e1f70a45da587625c71376211558bc95ef"
     },
     {
       "id": "U67",
@@ -1125,9 +1129,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 48,
-    "sourceCommit": "9cd7b3a4b2bb87b3d2611e83d9f8f92980bf2623",
-    "deploymentId": "appgdep_6afd0075a30c8191823b233f52737323",
+    "siteVersion": 49,
+    "sourceCommit": "8a64f7e1f70a45da587625c71376211558bc95ef",
+    "deploymentId": "appgdep_6afd05b6d0288191b53a4acec097455e",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   },

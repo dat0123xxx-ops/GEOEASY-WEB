@@ -42,6 +42,6 @@ Chưa nghiệm thu trực tiếp browser375px/máy tính, bàn phím/focus, comp
 
 ## Phát hành và bước tiếp
 
-Đã hoàn tất bản dựng cục bộ; số phiên bản, source và deployment sẽ được ghi sau khi Sites trả thành công. Giữ cùng Site và quyền riêng cho chủ sở hữu.
+Đã phát hành **Site v49**, trạng thái `succeeded`, cùng [web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/on-tap), giữ quyền riêng cho chủ sở hữu. Source `8a64f7e1f70a45da587625c71376211558bc95ef`, deployment `appgdep_6afd05b6d0288191b53a4acec097455e`; saved version/source/deployment và archive60file đã xác minh. Build archive SHA256 `3f657c78080dd38886105f21e4b68668de54475df9f44d9edbfb48fc6eb2d253`; Sites canonical archive content hash `sha256:7e824ad9ad7aad9a78a012e0a5378b706dd2c9dc3bd00ce0e6603bf930907381` (định dạng đóng gói khác nhau). Xem `evidence/u65-u66/publication.json`. Commit hậu phát hành chỉ ghi hồ sơ; nguồn đang chạy là SHA trên.
 
-Sau khi phát hành U65–U66: **66/69đợt =95,7%**, giai đoạn9 hoàn tất3/3đợt. Đây là tỉ lệ đợt đã phát hành, không phải tỉ lệ nghiệm thu trình duyệt hoặc thời gian. Còn U67–U69; bước tiếp **U67 — tinh chỉnh camera, trục, zoom, ghim và hiệu chuẩn Earth Viewer**.
+Đã phát hành U65–U66: **66/69đợt =95,7%**, giai đoạn9 hoàn tất3/3đợt. Đây là tỉ lệ đợt đã phát hành, không phải tỉ lệ nghiệm thu trình duyệt hoặc thời gian. Còn U67–U69; bước tiếp **U67 — tinh chỉnh camera, trục, zoom, ghim và hiệu chuẩn Earth Viewer**.

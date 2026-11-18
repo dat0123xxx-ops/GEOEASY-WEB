@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 18/11/2026
 
+## U65–U66 — lượt ôn tập và liên kết học liệu, Site v49
+
+Đã phát hành ngày18/11/2026. U65 mở lại đề hết hạn tự nộp ở deadline gốc, kiểm snapshot hỏng, giữ lịch sử trong state khi bộ nhớ lỗi, hợp nhất/sắp/xoá trùng/giữ12lượt và đọc tóm tắt cũ. U66 giữ query/hash/state ở alias địa cầu và URL bài sai lớp; sửa nhãn địa cầu thành giản lược/chờ hiệu chuẩn. Không đổi ngân hàng/đáp án/phạm vi,storagekeys/bankVersion,Mono/CSS/phông/poster hoặc camera/trục/zoom/GLB.
+
+Typecheck, **320 kiểm thử**, guard CSS production và build đạt;168lượt roundtrip/175trạng thái ôn SSR;392markup bài/196phạmvi ôn/4.774đích mục lục/26luồng mô hình/12queryG01/532URL đạt. Bảy bank,196visuals,baseline và phụ thuộc bất biến; tổng196mục/340MCQ/56case/196minhhoạ,0provisional/196in_review. Chưa nghiệmthu browser375px/desktop/focus/events/computedCSS/timer tab nền/bộ nhớ thật/tile/WebGL;G01 SSR dùng stubLeaflet. Học thuật vẫn chờ duyệt.
+
+Sites `succeeded`; source `8a64f7e1f70a45da587625c71376211558bc95ef`, deployment `appgdep_6afd05b6d0288191b53a4acec097455e`; saved version/source/deployment/archive60file đã xác minh. [Web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/on-tap), giữ owner-private. **66/69đợt=95,7%;giai đoạn9 hoàn tất3/3.** Còn U67–U69;tiếp **U67 — camera,trục,zoom,ghim và hiệu chuẩn Earth Viewer**,chưa bắt đầu. Phần trăm đếm đợt phát hành,không là nghiệmthu toàn hệ thống. Xem `U65_U66_REVIEW_INTEGRATION_2026-11-18.md`,`LATEST_RELEASE.json`,`evidence/u65-u66`.
+
 ## U62–U64 — lớp 12 hoàn tất chuỗi rà soát và kiểm toán ôn tập, Site v48
 
 Ngày 18/11/2026 đã phát hành 7 bài cuối lớp 12 (B29–35) ở hai chế độ; giữ 25 topic ID, khôi phục 30 nhánh đánh số. Thêm 7 hoạt động/4 phiếu, giữ nguyên 189 đặc tả cũ. Đối chiếu 37 ảnh SGK, giữ 44 nguồn/thêm 4;10 MCQ chỉ lời giải/nguồn,2 case lớp12 chỉ nguồn. U64 kiểm toán 340 MCQ/56 case/224 nhận định và 28 phạm vi; sửa nhãn lời giải sau shuffle (44→0 lỗi qua64seed/lớp), chuẩn hoá nhãn B12, làm rõ một nhận định lớp10 và đồng bộ chỉ mục. Mọi đáp án/dữ kiện/phạm vi/lưu trữ giữ nguyên.

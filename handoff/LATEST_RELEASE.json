@@ -1,17 +1,18 @@
 {
   "date": "2026-11-18",
   "timezone": "Asia/Bangkok",
-  "update": "U62_U64_GRADE12_ASSESSMENT",
-  "siteVersion": 48,
+  "update": "U65_U66_REVIEW_INTEGRATION",
+  "siteVersion": 49,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_afa8d642b13c81919ded87dd34c33142",
-  "deploymentId": "appgdep_6afd0075a30c8191823b233f52737323",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_aaf6a7548f088191a8b76c7772b0e165",
+  "deploymentId": "appgdep_6afd05b6d0288191b53a4acec097455e",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "9cd7b3a4b2bb87b3d2611e83d9f8f92980bf2623",
-  "archiveSha256": "d69d763535617a0a599bf6803b91d0771f5b7db15c2fbbb7dda517b3ee1f2fc4",
-  "siteArchiveContentHash": "sha256:3cd26809d86ba8632f6ea385fe27e7d07a3d232fc669a43a008fc64d6923db3b",
+  "sourceCommit": "8a64f7e1f70a45da587625c71376211558bc95ef",
+  "archiveSha256": "3f657c78080dd38886105f21e4b68668de54475df9f44d9edbfb48fc6eb2d253",
+  "siteArchiveContentHash": "sha256:7e824ad9ad7aad9a78a012e0a5378b706dd2c9dc3bd00ce0e6603bf930907381",
   "includes": [
+    "U65–U66: mở lại đề hết hạn tự đóng ở deadline gốc; kiểm snapshot hỏng; lịch sử giữ trong state khi bộ nhớ lỗi, hợp nhất dữ liệu tab khác, lọc/sắp/xoá trùng/giữ tóm tắt cũ. Hai chuyển hướng cũ giữ query/hash/state; sửa nhãn địa cầu chờ hiệu chuẩn.320tests/typecheck/build,168lượt roundtrip,175trạng thái ôn SSR,392bài/196phạmvi/532URL/26luồng mô hình/12G01query đạt. Không đổi bank196/340/56/196,baseline,Mono/CSS/storagekeys/camera/trục/zoom.66/69=95,7%,tiếpU67;browser/tile/WebGL còn chờ.",
     "U62–U64: 7 bài cuối lớp12 B29–35 hai chế độ;25 topic ID giữ nguyên,30 nhánh khôi phục,7 hoạt động/4 phiếu,189 đặc tả cũ bất biến.10 MCQ chỉ lời giải/nguồn,2 case chỉ nguồn;44 nguồn cũ giữ/thêm4. U64 kiểm toán340MCQ/56case/28phạm vi; sửa nhãn shuffle44→0 lỗi, chuẩn hoá nhãn b12, làm rõ một nhận định lớp10 và đồng bộ chỉ mục.311 tests/typecheck/build/SSR đạt;196in_review/baseline giữ nguyên. Mono/poster không đổi.64/69=92,8%;tiếpU65.",
     "U59–U61: 13 bài lớp 12 B16–28 ở hai chế độ; giữ 38 topic ID, khôi phục 18 nhánh đánh số theo 72 ảnh SGK. Thêm 13 hoạt động và 4 phiếu bốn trường; 176 đặc tả cũ giữ nguyên. 23 MCQ chỉ lời giải/nguồn, 3 case chỉ nguồn; 34 nguồn cũ giữ nguyên, thêm 10. Giao diện Mono/poster, route/storage/3D và baseline không đổi. 7 provisional/189 in_review. Tiến độ 61/69=88,4%, tiếp U62.",
     "U56–U58: lớp12 B1–15 ở hai chế độ;39topicID giữ nguyên,8nhánh đánh số khôi phục,67ảnhSGK và3ảnhLuậtBiển đã xem.15bài tập/4phiếu,14spec mới;B11 giữ scene3ngành giảđịnh và thêm bảngGDP4thànhphần độc lập.26MCQ chỉ lời giải/nguồn,4case chỉ nguồn,9nguồn mới/25cũ giữ nguyên. GiữMono/poster/route/storage/3D/baseline;20provisional/176in_review.58/69=84,1%,tiếpU59.",
@@ -66,37 +67,51 @@
     "timezone": "Asia/Bangkok",
     "typecheck": "passed",
     "tests": {
-      "passed": 311,
+      "passed": 320,
       "failed": 0,
       "skipped": 0
     },
-    "newRegressionTests": 11,
+    "newRegressionTests": 9,
     "productionCSSLayerRegression": "passed",
     "build": "passed",
-    "staticLessonStates": 392,
-    "staticQuestionStates": 396,
-    "audit": {
-      "mcq": 340,
-      "cases": 56,
-      "statements": 224,
-      "structuralErrors": 0,
-      "warnings": 197,
+    "reviewLifecycle": {
+      "scopeRoundTrips": 168,
       "periods": 28,
-      "shuffledLabelMismatchesBefore": 44,
-      "shuffledLabelMismatchesAfter": 0,
-      "seedsPerGrade": 64
+      "modes": [
+        "practice",
+        "exam"
+      ],
+      "seeds": [
+        0,
+        17,
+        421
+      ],
+      "storage": "Storage stubs including read/write failure,recovery,legacy summaries,duplicate/cross-tab history",
+      "deadline": "Controlled clocks; no background browser timer acceptance"
+    },
+    "reviewSSR": {
+      "paperStates": 168,
+      "historyStates": 4,
+      "initialSetupStates": 3
+    },
+    "integrationSSR": {
+      "lessonStates": 392,
+      "lessonReviewScopes": 196,
+      "outlineTargets": 4774,
+      "earthFlows": 26,
+      "atlasQueryStates": 12,
+      "internalUrls": 532,
+      "failures": 0
     },
     "browserQA": "not_run_missing_supported_browser_controls",
-    "academicApproval": "pending_teacher_review;196 in_review,0 provisional;baseline unchanged",
-    "scope": "Schema/coverage/arithmetic regression and React SSR initial markup; no browser DOM/events/computed layout/focus/notebook persistence/WebGL acceptance.",
-    "nativePublication": "succeeded; version 48, source, deployment and 59-file archive receipt verified",
+    "limitations": "SSR initial markup/pure functions/Storage stubs only. No real browser history/events/focus/computed CSS, background-tab timer scheduling, Leaflet tiles or WebGL. Academic acceptance unchanged/pending.",
+    "nativePublication": "succeeded; version 49, source, deployment and 60-file archive receipt verified",
     "localBuildEntryReferences": {
-      "present": 5,
+      "present": 6,
       "missing": 0
     },
-    "sourceIntegrity": "7 target lessons;25 main topic IDs stable;10 target MCQ explanation/source patches;2 grade12 cases source-only;U64 label typography b12 and one grade10 case statement clarified;all keys/data/examScopes/baseline unchanged",
-    "visualIntegrity": "All 189 old specs identical;7 new evidence specs",
-    "contentIndex": "Synchronized all bank metadata and date; regression guard added"
+    "sourceIntegrity": "All seven banks,approval baseline,visual specs,model definitions,GLB,CSS,fonts,posters and dependency inputs unchanged. Review storage keys/bankVersion/valid paper ordering retained; corrupted snapshots rejected.",
+    "academicApproval": "Unchanged/pending;0 provisional and196 in_review. U65/U66 programmatic checks are not browser or academic acceptance."
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -106,24 +121,24 @@
     "provisionalLessons": 0,
     "inReviewLessons": 196
   },
-  "nextDevelopmentUpdate": "U65",
-  "notes": "U62–U64 published as Site v48, same owner-private URL. Seven final grade12 lessons in both modes,25 topic IDs stable,30 numbered branches restored;37 SGK images reviewed across17–18Nov.7 activities/4 notebooks;189 old visual specs unchanged.44 old sources kept/4 added.10 target MCQ explanations/sources,2 grade12 cases sources only;U64 normalises b12 answer label and clarifies one grade10 statement without changing keys/data.340 MCQ/56 cases/224 statements/28 scopes audited;no structural errors,197 warnings reflect sparse coverage/custom scopes,semantic and teacher acceptance pending.Explicit shuffled labels44→0 mismatches across64seeds/grade.311tests/typecheck/build/392lessonSSR/396questionSSR passed;no supported browser QA.Mono/CSS/fonts/routes/storage/scoring/3D/dependencies/baseline unchanged.196items/340MCQ/56cases/196visuals;0provisional/196in_review.Content review count100%,not academic acceptance.64/69=92.8%,stage8 complete8/8,stage9 1/3.NextU65.Postrelease metadata is documentation-only.",
+  "nextDevelopmentUpdate": "U67",
+  "notes": "U65–U66 published as Site v49, same owner-private URL. Expired review recovery closes at the original deadline; snapshot validation strengthened; history survives in memory when Storage fails and merges persisted/cross-tab summaries, sorts/deduplicates/caps12,retains legacy fallback. Alias and wrong-grade redirects retain query/hash/state; reachable globe copy reflects unverified calibration.320tests/typecheck/build passed;168scope/mode/seed roundtrips,168paper+4history+3initial-setup SSR states;U66 392lesson/196review/4774outline/26model/12G01query/532URL checks passed. G01 SSR stubs Leaflet; browser/effects/events/focus/computedCSS/real Storage/background timers/tiles/WebGL not accepted. Banks/196visuals/baseline/Mono/assets/renderer/calibration/dependencies unchanged.66/69=95.7%,stage9 complete3/3,nextU67 camera/axes/zoom/pins/calibration. Postrelease metadata is documentation-only.",
   "developmentProgress": {
     "basis": "count of published updates, not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 64,
+    "publishedUpdates": 66,
     "totalUpdates": 69,
-    "percent": 92.8,
+    "percent": 95.7,
     "currentStage": 9,
     "totalStages": 10,
-    "stagePublishedUpdates": 1,
+    "stagePublishedUpdates": 3,
     "stageTotalUpdates": 3,
-    "stageStatus": "in_progress",
+    "stageStatus": "completed",
     "completedStage6": {
       "published": 10,
       "total": 10
     },
-    "lastPublishedUpdate": "U64",
-    "nextUpdate": "U65",
+    "lastPublishedUpdate": "U66",
+    "nextUpdate": "U67",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
@@ -164,7 +179,7 @@
       "total": 9
     },
     "nextStage": 10,
-    "interfaceCheckpoint": "Mono and grade-specific posters from v45 unchanged during U62–U64",
+    "interfaceCheckpoint": "Mono/posters/CSS/fonts unchanged during U65–U66; only storage notices and model copy adjusted",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -173,13 +188,16 @@
     "completedStage8": {
       "published": 8,
       "total": 8
+    },
+    "completedStage9": {
+      "published": 3,
+      "total": 3
     }
   },
   "completedUpdates": [
-    "U62",
-    "U63",
-    "U64"
+    "U65",
+    "U66"
   ],
-  "releaseType": "content_and_assessment_batch",
-  "lastPlannedUpdate": "U64"
+  "releaseType": "assessment_integration_batch",
+  "lastPlannedUpdate": "U66"
 }
