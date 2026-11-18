@@ -1,6 +1,6 @@
 # U67–U68 — điều khiển địa cầu và hiệu năng
 
-Ngày 18/11/2026, Asia/Saigon. Phạm vi được giao: U67 và U68; U69 chưa thực hiện. Đã hoàn tất thay đổi và kiểm tra cục bộ. Thông tin phiên bản phát hành được bổ sung sau khi Sites xác nhận. Giữ cùng Site và quyền riêng cho chủ sở hữu.
+Ngày 18/11/2026, Asia/Saigon. Phạm vi được giao: U67 và U68; U69 chưa thực hiện. Đã phát hành **Site v50**, trạng thái `succeeded`, cùng [web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/trai-dat-3d), giữ quyền riêng cho chủ sở hữu. Source `c9f632d8ae40af4747c4d1808506265f1cfc01a3`, deployment `appgdep_6afd0e4c828881919daa090ec7abae05`; saved version/source/deployment và archive59file đã xác minh. Bản dựng từ commit sạch khớp58hash đo. Archive gzip SHA256 `3ba7708054ebf9a01ce2d91cedf16b609ca09eccca1b801fc7fab3e2c2964c56`; Sites canonical tar content hash `sha256:772abe5f924092ba1eae3c2ae248a57ca854d1bf95dd16b81e0dbbedcd3ede7d` (định dạng đóng gói khác nhau). Xem `evidence/u67-u68/publication.json`. Commit hậu phát hành chỉ ghi hồ sơ; nguồn đang chạy là SHA trên.
 
 ## U67: hệ tọa độ và điều khiển
 
@@ -51,4 +51,4 @@ Không có bộ điều khiển trình duyệt được hỗ trợ trong phiên 
 
 Script đo nằm trong thư mục bằng chứng; cần truyền `--dist` bản cần đo và `--inputs` snapshot đầu vào baseline. Snapshot source có thể khôi phục riêng từ commit `00a7e9ab19256ec54d4d5ab5efb52b046ee28041`; baseline dist được cố định bởi tree hash trong JSON, không được cam kết tái tạo byte-for-byte chỉ từ một lần build khác. `U68-baseline-validation.json` kiểm bản chụp đầu phiên; không dùng trường `currentDistMatchesSnapshotFiles` của nó để mô tả bản sau sửa. Không đưa bản sao dist, nguyên JPEG, bundle SSR hoặc thông tin xác thực vào Git.
 
-Sau khi phát hành U67–U68, tiến độ kế hoạch là **68/69 = 98,6%**, giai đoạn 10 có 2/3 đợt phát hành. Phần trăm đếm đợt, không phải tỉ lệ nghiệm thu hay thời gian. Tiếp **U69 — nghiệm thu toàn hệ thống desktop/375 px, sáng/tối, bàn phím và mốc tổng hợp**, khi được giao. Các phép kiểm renderer và hiệu năng thiết bị thật còn chờ được ghi riêng để không mất khi bàn giao.
+Đã phát hành U67–U68, tiến độ kế hoạch là **68/69 = 98,6%**, giai đoạn 10 có 2/3 đợt phát hành. Phần trăm đếm đợt, không phải tỉ lệ nghiệm thu hay thời gian. Tiếp **U69 — nghiệm thu toàn hệ thống desktop/375 px, sáng/tối, bàn phím và mốc tổng hợp**, khi được giao. Các phép kiểm renderer và hiệu năng thiết bị thật còn chờ được ghi riêng để không mất khi bàn giao.

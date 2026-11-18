@@ -2,6 +2,16 @@
 
 Đây là ứng dụng React/Vite chạy ở trình duyệt, dùng TypeScript, Tailwind, Three.js, Leaflet và React Router. File `package.json` khai báo `pnpm@11.25.0`; dùng lockfile để lặp lại bộ phụ thuộc.
 
+## Mốc U67–U68, ngày 18/11/2026
+
+Earth Viewer tách vòng đời WebGL sang `EarthRuntime.ts`; các phép fit/zoom/điều hướng/pixel/frame nằm trong `earthViewerMath.ts`. Offset mặc định +90°, direction +1, root Bắc +Y; GLB/UV đã đối chiếu nhưng trạng thái vẫn `unverified` đến khi nghiệm thu renderer. Khóa mới `geoeasy_globe_calibration_v1` chỉ lưu hiệu chỉnh cá nhân; không thay khóa tiến độ/ôn tập hoặc cấp trạng thái verified.
+
+`createSharedResource` dùng chung một lần tải/giải mã GLB và cho phép thử lại sau lỗi. Geometry/material/texture gốc do cache sở hữu; không dispose chúng theo mỗi viewer. Runtime dispose renderer, lưới/ghim, observer, listener và RAF; chặn gắn scene sau khi viewer đã đóng. DPR tối đa1,5/vùng đệm tối đa2triệu pixel; pause khi ẩn/ngoài viewport, tôn trọng giảm chuyển động.
+
+Trang lớp dùng `visualLearningIndex.json` để tránh tải toàn bộ đặc tả chỉ cho badge. Khi thêm/bớt minh họa, chạy `node --import tsx scripts/refresh-visual-index.ts`; kiểm thử đối chiếu ID sẽ bắt chỉ mục cũ. Atlat/địa cầu dùng metadata danh mục cho backlink. Trang bài/ôn vẫn tải toàn bộ bank; GLB gốc22,67MB giữ nguyên. Báo cáo đo byte và giới hạn tại `U67_U68_EARTH_PERFORMANCE_2026-11-18.md`; chưa có số đo FPS/LCP/thiết bị yếu.
+
+TypeScript loại `handoff` là snapshot nghiên cứu lịch sử khỏi phạm vi ứng dụng; vẫn kiểm `src`, script và test. U69 là bước tiếp theo, chưa thực hiện.
+
 ## Lệnh làm việc
 
 ```sh

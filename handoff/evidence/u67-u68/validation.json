@@ -40,5 +40,13 @@
     "existingReviewProgressStorage": true
   },
   "browserQA": "not_run_missing_supported_browser_controls",
-  "limitations": "No browser/WebGL, texture-on-renderer acceptance, FPS/LCP/weak-device/GPU memory or actual storage/events/focus/layout measured. G01 SSR stubs Leaflet. Approval remains 0 provisional/196 in_review."
+  "limitations": "No browser/WebGL, texture-on-renderer acceptance, FPS/LCP/weak-device/GPU memory or actual storage/events/focus/layout measured. G01 SSR stubs Leaflet. Approval remains 0 provisional/196 in_review.",
+  "nativePublication": "succeeded; version 50, source, deployment and 59-file archive receipt verified",
+  "localBuildEntryReferences": {
+    "present": 6,
+    "missing": 0
+  },
+  "exactSourceBuild": "Clean committed source rebuilt; all 58 dist file hashes matched the measured artifact",
+  "academicApproval": "Unchanged/pending; 0 provisional/196 in_review",
+  "georeferenceStatus": "unverified; renderer acceptance pending"
 }

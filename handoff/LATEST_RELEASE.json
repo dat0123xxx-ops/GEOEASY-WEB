@@ -1,17 +1,18 @@
 {
   "date": "2026-11-18",
-  "timezone": "Asia/Bangkok",
-  "update": "U65_U66_REVIEW_INTEGRATION",
-  "siteVersion": 49,
+  "timezone": "Asia/Saigon",
+  "update": "U67_U68_EARTH_PERFORMANCE",
+  "siteVersion": 50,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_aaf6a7548f088191a8b76c7772b0e165",
-  "deploymentId": "appgdep_6afd05b6d0288191b53a4acec097455e",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_2c446581832c819197d719b897d95cb4",
+  "deploymentId": "appgdep_6afd0e4c828881919daa090ec7abae05",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "8a64f7e1f70a45da587625c71376211558bc95ef",
-  "archiveSha256": "3f657c78080dd38886105f21e4b68668de54475df9f44d9edbfb48fc6eb2d253",
-  "siteArchiveContentHash": "sha256:7e824ad9ad7aad9a78a012e0a5378b706dd2c9dc3bd00ce0e6603bf930907381",
+  "sourceCommit": "c9f632d8ae40af4747c4d1808506265f1cfc01a3",
+  "archiveSha256": "3ba7708054ebf9a01ce2d91cedf16b609ca09eccca1b801fc7fab3e2c2964c56",
+  "siteArchiveContentHash": "sha256:772abe5f924092ba1eae3c2ae248a57ca854d1bf95dd16b81e0dbbedcd3ede7d",
   "includes": [
+    "U67 thống nhất lưới/ghim/đọc tọa độ/điều hướng theo offset +90° đối chiếu GLB/UV; camera fit ngang/dọc, zoom có giới hạn, điều hướng giữ hướng Bắc và lưu hiệu chỉnh cá nhân luôn unverified. U68 bỏ bank khỏi metadata Atlat/địa cầu, thêm chỉ mục minh họa nhẹ; JS gzip9 lớp giảm43,71%,Atlat79,96%,địa cầu70,19%. Tải GLB dùng chung, dừng khung hình khi ẩn/ngoài viewport, tôn trọng giảm chuyển động, giới hạn DPR1,5 và2triệu pixel. Giữ GLB gốc22.669.004byte,Mono/bank/baseline/storage cũ.330tests/typecheck/build/SSR đạt.68/69=98,6%,giai đoạn10 có2/3;U69 chưa thực hiện. Chưa browser/WebGL/FPS/thiết bị yếu;page bài/ôn vẫn bank toàn bộ.",
     "U65–U66: mở lại đề hết hạn tự đóng ở deadline gốc; kiểm snapshot hỏng; lịch sử giữ trong state khi bộ nhớ lỗi, hợp nhất dữ liệu tab khác, lọc/sắp/xoá trùng/giữ tóm tắt cũ. Hai chuyển hướng cũ giữ query/hash/state; sửa nhãn địa cầu chờ hiệu chuẩn.320tests/typecheck/build,168lượt roundtrip,175trạng thái ôn SSR,392bài/196phạmvi/532URL/26luồng mô hình/12G01query đạt. Không đổi bank196/340/56/196,baseline,Mono/CSS/storagekeys/camera/trục/zoom.66/69=95,7%,tiếpU67;browser/tile/WebGL còn chờ.",
     "U62–U64: 7 bài cuối lớp12 B29–35 hai chế độ;25 topic ID giữ nguyên,30 nhánh khôi phục,7 hoạt động/4 phiếu,189 đặc tả cũ bất biến.10 MCQ chỉ lời giải/nguồn,2 case chỉ nguồn;44 nguồn cũ giữ/thêm4. U64 kiểm toán340MCQ/56case/28phạm vi; sửa nhãn shuffle44→0 lỗi, chuẩn hoá nhãn b12, làm rõ một nhận định lớp10 và đồng bộ chỉ mục.311 tests/typecheck/build/SSR đạt;196in_review/baseline giữ nguyên. Mono/poster không đổi.64/69=92,8%;tiếpU65.",
     "U59–U61: 13 bài lớp 12 B16–28 ở hai chế độ; giữ 38 topic ID, khôi phục 18 nhánh đánh số theo 72 ảnh SGK. Thêm 13 hoạt động và 4 phiếu bốn trường; 176 đặc tả cũ giữ nguyên. 23 MCQ chỉ lời giải/nguồn, 3 case chỉ nguồn; 34 nguồn cũ giữ nguyên, thêm 10. Giao diện Mono/poster, route/storage/3D và baseline không đổi. 7 provisional/189 in_review. Tiến độ 61/69=88,4%, tiếp U62.",
@@ -64,54 +65,55 @@
   "access": "owner_only_unchanged",
   "verification": {
     "date": "2026-11-18",
-    "timezone": "Asia/Bangkok",
-    "typecheck": "passed",
+    "timezone": "Asia/Saigon",
+    "typecheck": "passed; historical handoff snapshots excluded, application/scripts/tests still included",
     "tests": {
-      "passed": 320,
+      "passed": 330,
       "failed": 0,
-      "skipped": 0
+      "newRegressionTests": 10
     },
-    "newRegressionTests": 9,
-    "productionCSSLayerRegression": "passed",
-    "build": "passed",
-    "reviewLifecycle": {
-      "scopeRoundTrips": 168,
-      "periods": 28,
-      "modes": [
-        "practice",
-        "exam"
-      ],
-      "seeds": [
-        0,
-        17,
-        421
-      ],
-      "storage": "Storage stubs including read/write failure,recovery,legacy summaries,duplicate/cross-tab history",
-      "deadline": "Controlled clocks; no background browser timer acceptance"
-    },
-    "reviewSSR": {
-      "paperStates": 168,
-      "historyStates": 4,
-      "initialSetupStates": 3
+    "productionBuild": "passed; large-chunk advisory retained",
+    "cssProductionGuard": "passed within npm test",
+    "geometryChecks": {
+      "originalGLBNodeMatrix": "passed",
+      "uvVertexAudit": "passed",
+      "threeRaycasts": 15,
+      "threeRotations": 3,
+      "independentUVTriangleRayChecks": 648,
+      "rendererAcceptance": "pending; unverified"
     },
     "integrationSSR": {
+      "lessons": 196,
+      "visuals": 196,
+      "earthAssociations": 26,
+      "earthModuleLessons": 22,
+      "libraryLessons": 23,
+      "libraryModels": 5,
       "lessonStates": 392,
-      "lessonReviewScopes": 196,
       "outlineTargets": 4774,
-      "earthFlows": 26,
+      "reviewStates": 196,
       "atlasQueryStates": 12,
-      "internalUrls": 532,
+      "generatedUrls": 532,
       "failures": 0
     },
+    "performance": "byte/import graph/gzip9/Brotli11 before-after measured; 3 route budgets met",
+    "sourceIntegrity": {
+      "unchangedFiles": 102,
+      "originalGLB": true,
+      "allBanksAndBaseline": true,
+      "MonoCSSFontsPosters": true,
+      "existingReviewProgressStorage": true
+    },
     "browserQA": "not_run_missing_supported_browser_controls",
-    "limitations": "SSR initial markup/pure functions/Storage stubs only. No real browser history/events/focus/computed CSS, background-tab timer scheduling, Leaflet tiles or WebGL. Academic acceptance unchanged/pending.",
-    "nativePublication": "succeeded; version 49, source, deployment and 60-file archive receipt verified",
+    "limitations": "No browser/WebGL, texture-on-renderer acceptance, FPS/LCP/weak-device/GPU memory or actual storage/events/focus/layout measured. G01 SSR stubs Leaflet. Approval remains 0 provisional/196 in_review.",
+    "nativePublication": "succeeded; version 50, source, deployment and 59-file archive receipt verified",
     "localBuildEntryReferences": {
       "present": 6,
       "missing": 0
     },
-    "sourceIntegrity": "All seven banks,approval baseline,visual specs,model definitions,GLB,CSS,fonts,posters and dependency inputs unchanged. Review storage keys/bankVersion/valid paper ordering retained; corrupted snapshots rejected.",
-    "academicApproval": "Unchanged/pending;0 provisional and196 in_review. U65/U66 programmatic checks are not browser or academic acceptance."
+    "exactSourceBuild": "Clean committed source rebuilt; all 58 dist file hashes matched the measured artifact",
+    "academicApproval": "Unchanged/pending; 0 provisional/196 in_review",
+    "georeferenceStatus": "unverified; renderer acceptance pending"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -121,24 +123,24 @@
     "provisionalLessons": 0,
     "inReviewLessons": 196
   },
-  "nextDevelopmentUpdate": "U67",
-  "notes": "U65–U66 published as Site v49, same owner-private URL. Expired review recovery closes at the original deadline; snapshot validation strengthened; history survives in memory when Storage fails and merges persisted/cross-tab summaries, sorts/deduplicates/caps12,retains legacy fallback. Alias and wrong-grade redirects retain query/hash/state; reachable globe copy reflects unverified calibration.320tests/typecheck/build passed;168scope/mode/seed roundtrips,168paper+4history+3initial-setup SSR states;U66 392lesson/196review/4774outline/26model/12G01query/532URL checks passed. G01 SSR stubs Leaflet; browser/effects/events/focus/computedCSS/real Storage/background timers/tiles/WebGL not accepted. Banks/196visuals/baseline/Mono/assets/renderer/calibration/dependencies unchanged.66/69=95.7%,stage9 complete3/3,nextU67 camera/axes/zoom/pins/calibration. Postrelease metadata is documentation-only.",
+  "nextDevelopmentUpdate": "U69",
+  "notes": "U67–U68 published as Site v50, same owner-private URL. U67 thống nhất lưới/ghim/đọc tọa độ/điều hướng theo offset +90° đối chiếu GLB/UV; camera fit ngang/dọc, zoom có giới hạn, điều hướng giữ hướng Bắc và lưu hiệu chỉnh cá nhân luôn unverified. U68 bỏ bank khỏi metadata Atlat/địa cầu, thêm chỉ mục minh họa nhẹ; JS gzip9 lớp giảm43,71%,Atlat79,96%,địa cầu70,19%. Tải GLB dùng chung, dừng khung hình khi ẩn/ngoài viewport, tôn trọng giảm chuyển động, giới hạn DPR1,5 và2triệu pixel. Giữ GLB gốc22.669.004byte,Mono/bank/baseline/storage cũ.330 tests/typecheck/build/SSR passed. 392 lesson states/196 review scopes/4774 outline targets/26 model flows/12 G01 query states/532 URLs, no failures. Three geometry-only 15 raycasts and 648 UV triangle checks support the mapping; no browser/WebGL/texture-on-renderer/FPS/LCP/actual GPU memory or weak-device acceptance. GLB and lesson/review all-bank load remain limitations. 68/69=98.6%,stage10 2/3,nextU69 not started. Postrelease metadata is documentation-only.",
   "developmentProgress": {
     "basis": "count of published updates, not weighted effort/time or teacher/browser acceptance",
-    "publishedUpdates": 66,
+    "publishedUpdates": 68,
     "totalUpdates": 69,
-    "percent": 95.7,
-    "currentStage": 9,
+    "percent": 98.6,
+    "currentStage": 10,
     "totalStages": 10,
-    "stagePublishedUpdates": 3,
+    "stagePublishedUpdates": 2,
     "stageTotalUpdates": 3,
-    "stageStatus": "completed",
+    "stageStatus": "in_progress_pending_acceptance",
     "completedStage6": {
       "published": 10,
       "total": 10
     },
-    "lastPublishedUpdate": "U66",
-    "nextUpdate": "U67",
+    "lastPublishedUpdate": "U68",
+    "nextUpdate": "U69",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
@@ -179,7 +181,7 @@
       "total": 9
     },
     "nextStage": 10,
-    "interfaceCheckpoint": "Mono/posters/CSS/fonts unchanged during U65–U66; only storage notices and model copy adjusted",
+    "interfaceCheckpoint": "Mono/posters/CSS/fonts unchanged during U67–U68; globe controls and truthful notices updated",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -195,9 +197,9 @@
     }
   },
   "completedUpdates": [
-    "U65",
-    "U66"
+    "U67",
+    "U68"
   ],
-  "releaseType": "assessment_integration_batch",
-  "lastPlannedUpdate": "U66"
+  "releaseType": "earth_performance_batch",
+  "lastPlannedUpdate": "U68"
 }

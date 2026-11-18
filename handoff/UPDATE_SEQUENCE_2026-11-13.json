@@ -5,8 +5,8 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U67",
-  "releaseLane": "U01–U66 đã phát hành;Site v49,source 8a64f7e1f70a45da587625c71376211558bc95ef.66/69=95,7%;giai đoạn9 xong3/3,cònU67–U69.320tests/typecheck/build/SSR đạt;browser/học thuật còn chờ.Mono/bank/3D giữ nguyên.TiếpU67.",
+  "nextDevelopmentUpdate": "U69",
+  "releaseLane": "U01–U68 đã phát hành;Site v50,source c9f632d8ae40af4747c4d1808506265f1cfc01a3.68/69=98,6%;giai đoạn10 có2/3,cònU69.330tests/typecheck/build/SSR/đo byte đạt;hiệu chuẩn unverified,browser/học thuật/thiết bị thật còn chờ.Mono/bank/GLB gốc giữ nguyên.",
   "updates": [
     {
       "id": "U01",
@@ -1084,12 +1084,14 @@
       "kind": "earth_viewer",
       "title": "Tinh chỉnh cuối camera, trục, zoom, ghim và hiệu chuẩn Earth Viewer",
       "lessonIds": [],
-      "note": "",
-      "status": "planned",
+      "note": "Đã triển khai và phát hành;330tests/typecheck/build/SSR/đo byte đạt. U67 offset+90/camera/zoom/pins/navigation/lưu cá nhân nhưng georeference vẫn unverified. U68 giảm JS lớp43,71%,Atlat79,96%,globe70,19%,shared load/demand frames/DPR/reduced motion;GLB gốc và bank bài/ôn còn lớn.Chưa WebGL/FPS/thiết bị yếu.Xem U67_U68_EARTH_PERFORMANCE_2026-11-18.md.",
+      "status": "published_pending_browser_and_academic_review",
       "recommendedSkills": [
         "ui-ux-pro-max",
         "ui-styling"
-      ]
+      ],
+      "siteVersion": 50,
+      "sourceCommit": "c9f632d8ae40af4747c4d1808506265f1cfc01a3"
     },
     {
       "id": "U68",
@@ -1097,12 +1099,14 @@
       "kind": "performance",
       "title": "Đo và tối ưu tải trang, mô hình, JavaScript và chuyển động trên thiết bị yếu",
       "lessonIds": [],
-      "note": "",
-      "status": "planned",
+      "note": "Đã triển khai và phát hành;330tests/typecheck/build/SSR/đo byte đạt. U67 offset+90/camera/zoom/pins/navigation/lưu cá nhân nhưng georeference vẫn unverified. U68 giảm JS lớp43,71%,Atlat79,96%,globe70,19%,shared load/demand frames/DPR/reduced motion;GLB gốc và bank bài/ôn còn lớn.Chưa WebGL/FPS/thiết bị yếu.Xem U67_U68_EARTH_PERFORMANCE_2026-11-18.md.",
+      "status": "published_pending_browser_and_academic_review",
       "recommendedSkills": [
         "ui-ux-pro-max",
         "design-system"
-      ]
+      ],
+      "siteVersion": 50,
+      "sourceCommit": "c9f632d8ae40af4747c4d1808506265f1cfc01a3"
     },
     {
       "id": "U69",
@@ -1129,9 +1133,9 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 49,
-    "sourceCommit": "8a64f7e1f70a45da587625c71376211558bc95ef",
-    "deploymentId": "appgdep_6afd05b6d0288191b53a4acec097455e",
+    "siteVersion": 50,
+    "sourceCommit": "c9f632d8ae40af4747c4d1808506265f1cfc01a3",
+    "deploymentId": "appgdep_6afd0e4c828881919daa090ec7abae05",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
   },

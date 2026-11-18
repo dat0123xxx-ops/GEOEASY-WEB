@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 18/11/2026
 
+## U67–U68 — địa cầu và hiệu năng, Site v50
+
+Đã phát hành ngày 18/11/2026. U67 thống nhất lưới/ghim/đọc tọa độ/điều hướng theo offset +90° đối chiếu GLB/UV; camera fit ngang/dọc, zoom có giới hạn, điều hướng giữ hướng Bắc và lưu hiệu chỉnh cá nhân luôn unverified. U68 bỏ bank khỏi metadata Atlat/địa cầu, thêm chỉ mục minh họa nhẹ; JS gzip9 lớp giảm43,71%,Atlat79,96%,địa cầu70,19%. Tải GLB dùng chung, dừng khung hình khi ẩn/ngoài viewport, tôn trọng giảm chuyển động, giới hạn DPR1,5 và2triệu pixel. Giữ GLB gốc22.669.004byte,Mono/bank/baseline/storage cũ.
+
+Typecheck, **330/330 kiểm thử**, guard CSS production và build đạt. SSR392trạng thái bài/196phạmvi ôn/4.774đích mục lục/26luồng mô hình/12query G01/532URL không lỗi. Kiểm hình học/UV/ma trận GLB hỗ trợ công thức; **hiệu chuẩn vẫn `unverified`**, chờ xem texture/ghim/camera trong WebGL. Chưa đo FPS/LCP/mạng/thiết bị yếu/bộ nhớ GPU thật. Trang bài và ôn vẫn tải toàn bộ bank. Giữ196mục/340MCQ/56case/196minhhoạ;0provisional/196in_review.
+
+Sites `succeeded`; source `c9f632d8ae40af4747c4d1808506265f1cfc01a3`, deployment `appgdep_6afd0e4c828881919daa090ec7abae05`; saved version/source/deployment/archive59file đã đối chiếu. Bản dựng lại từ commit sạch khớp58hash đo. [Web thử](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/trai-dat-3d), giữ owner-private. **68/69đợt=98,6%;giai đoạn10 có2/3.** Tiếp **U69 — nghiệm thu desktop/375px,sáng/tối,bàn phím và mốc tổng hợp**, chưa thực hiện. Phần trăm đếm đợt phát hành,không là nghiệmthu toàn hệ thống. Xem `U67_U68_EARTH_PERFORMANCE_2026-11-18.md`,`LATEST_RELEASE.json`,`evidence/u67-u68`.
+
 ## U65–U66 — lượt ôn tập và liên kết học liệu, Site v49
 
 Đã phát hành ngày18/11/2026. U65 mở lại đề hết hạn tự nộp ở deadline gốc, kiểm snapshot hỏng, giữ lịch sử trong state khi bộ nhớ lỗi, hợp nhất/sắp/xoá trùng/giữ12lượt và đọc tóm tắt cũ. U66 giữ query/hash/state ở alias địa cầu và URL bài sai lớp; sửa nhãn địa cầu thành giản lược/chờ hiệu chuẩn. Không đổi ngân hàng/đáp án/phạm vi,storagekeys/bankVersion,Mono/CSS/phông/poster hoặc camera/trục/zoom/GLB.
