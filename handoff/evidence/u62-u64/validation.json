@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Bangkok",
+  "typecheck": "passed",
+  "tests": {
+    "passed": 311,
+    "failed": 0,
+    "skipped": 0
+  },
+  "newRegressionTests": 11,
+  "productionCSSLayerRegression": "passed",
+  "build": "passed",
+  "staticLessonStates": 392,
+  "staticQuestionStates": 396,
+  "audit": {
+    "mcq": 340,
+    "cases": 56,
+    "statements": 224,
+    "structuralErrors": 0,
+    "warnings": 197,
+    "periods": 28,
+    "shuffledLabelMismatchesBefore": 44,
+    "shuffledLabelMismatchesAfter": 0,
+    "seedsPerGrade": 64
+  },
+  "browserQA": "not_run_missing_supported_browser_controls",
+  "academicApproval": "pending_teacher_review;196 in_review,0 provisional;baseline unchanged",
+  "scope": "Schema/coverage/arithmetic regression and React SSR initial markup; no browser DOM/events/computed layout/focus/notebook persistence/WebGL acceptance."
+}

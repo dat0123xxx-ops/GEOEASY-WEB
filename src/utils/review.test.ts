@@ -47,3 +47,24 @@ test('deadlines use wall-clock time, auto-submit at the deadline, and completed 
   assert.equal(createReviewAttempt(bank,settings,5,1000).deadline,null);
 });
 test('every suggested grade/period has both MCQ and evidence-based true–false practice',()=>{for(const data of Object.values(GRADE_LEARNING_CONTENT))for(const scope of data.examScopes){const pool=getScopedQuestions(data,scope.lessonIds);assert.ok(pool.mcq.length>0,`${data.grade}-${scope.period}`);assert.ok(pool.cases.length>=2,`${data.grade}-${scope.period}`);}});
+
+// Labels in authored explanations must follow this paper, including colon and trailing forms.
+test('shuffled answer phrases stay aligned while scenario letters and units remain unchanged',()=>{
+  const examples:{grade:GradeNumber;id:string}[]=[{grade:6,id:'g6-mcq-001'},{grade:6,id:'g6-mcq-003'},{grade:6,id:'g6-mcq-008'},{grade:7,id:'g7-mcq-023'},{grade:11,id:'geo11-b23-q1'},{grade:12,id:'g12-b12-q1'}];
+  for(const sample of examples){
+    const data=GRADE_LEARNING_CONTENT[sample.grade],original=data.mcq.find(q=>q.id===sample.id)!;
+    let changed=false;
+    for(const seed of [0,1,17,421]){
+      const a=createReviewAttempt(data,{...settings,grade:data.grade,lessonIds:data.lessons.map(l=>l.lessonId),mcqCount:999,caseCount:0},seed,1000);
+      const q=getAttemptQuestions(data,a).mcq.find(q=>q.id===original.id)!;
+      if(q.answer!==original.answer)changed=true;
+      const labels=[...q.explanation.matchAll(/(?:[Cc]họn|[Đđ]áp án)\s+([ABCD])(?=[.:](?:\s|$))/g)].map(m=>m[1]);
+      assert.ok(labels.length>0,q.id);assert.ok(labels.every(label=>label===q.answer),q.id);
+    }
+    assert.ok(changed,sample.id);
+  }
+  const data=GRADE_LEARNING_CONTENT[6],original=data.mcq.find(q=>q.id==='g6-mcq-009')!;
+  const a=createReviewAttempt(data,{...settings,lessonIds:data.lessons.map(l=>l.lessonId),mcqCount:999,caseCount:0},17,1000);
+  const q=getAttemptQuestions(data,a).mcq.find(q=>q.id===original.id)!;
+  assert.equal(q.explanation.slice(q.explanation.indexOf(':')),original.explanation.slice(original.explanation.indexOf(':')));
+});

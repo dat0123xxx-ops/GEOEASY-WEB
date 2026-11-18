@@ -5,6 +5,8 @@ import { GRADE_LEARNING_CONTENT } from './learningContent';
 import { getAllLessons, getLessonsByGrade } from '../utils/curriculum';
 import { GradeNumber } from '../types';
 import { getLessonReviewStatus } from './lessonApproval';
+import approvedLessonFixture from './fixtures/approvedLesson.json';
+import type { AuthoredLesson } from '../types/learning';
 
 for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
   test(`grade ${grade}: lesson text follows its revision status and activities stay in review`,()=>{
@@ -40,10 +42,10 @@ test('all 196 items remain authored and revised grade 6–12 text returns to rev
   const lessons = getAllLessons().map(item => getLessonDetailContent(item.id)!);
   assert.equal(lessons.length, 196);
   assert.equal(new Set(lessons.map(lesson => lesson.lessonId)).size, 196);
-  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 7);
+  assert.equal(lessons.filter(lesson => lesson.reviewStatus === 'provisional').length, 0);
   const reviewedGrade10 = new Set(Array.from({ length: 40 }, (_, i) => `geo10-b${String(i + 1).padStart(2, '0')}`));
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 10 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade10]);
-  const reviewedGrade12 = new Set(Array.from({ length: 28 }, (_, i) => `geo12-b${String(i + 1).padStart(2, '0')}`));
+  const reviewedGrade12 = new Set(Array.from({ length: 35 }, (_, i) => `geo12-b${String(i + 1).padStart(2, '0')}`));
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 12 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade12]);
   const reviewedGrade11 = new Set(Array.from({ length: 31 }, (_, i) => `geo11-b${String(i + 1).padStart(2, '0')}`));
   assert.deepEqual(lessons.filter(lesson => lesson.grade === 11 && lesson.reviewStatus === 'in_review').map(lesson => lesson.lessonId), [...reviewedGrade11]);
@@ -53,9 +55,8 @@ test('all 196 items remain authored and revised grade 6–12 text returns to rev
     .every(lesson => (lesson.grade === 6 || reviewedGrade7.has(lesson.lessonId) || lesson.grade === 8 || lesson.grade === 9 || reviewedGrade10.has(lesson.lessonId) || reviewedGrade11.has(lesson.lessonId) || reviewedGrade12.has(lesson.lessonId)) && lesson.reviewStatus === 'in_review'));
 });
 test('temporary approval matches the recorded lesson revision', () => {
-  const original = Object.values(GRADE_LEARNING_CONTENT).flatMap(bank => bank.lessons)
-    .find(lesson => getLessonReviewStatus(lesson) === 'provisional');
-  assert.ok(original, 'An unchanged lesson still matches its recorded provisional revision');
+  // Historical text verifies the old approval without requiring current lessons to remain unchanged.
+  const original = approvedLessonFixture as AuthoredLesson;
   assert.equal(getLessonReviewStatus(original), 'provisional');
   assert.equal(getLessonReviewStatus({ ...original, overview: original.overview + ' Cập nhật.' }), 'in_review');
   assert.equal(getLessonReviewStatus({ ...original, lessonId: 'new-lesson' }), 'in_review');

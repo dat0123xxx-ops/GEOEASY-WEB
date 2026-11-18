@@ -1,0 +1,5390 @@
+{
+  "audit": "U64 independent read-only review bank audit",
+  "createdAtUTC": "2026-11-18T01:28:55.428019+00:00",
+  "root": "/workspace/sites/geoeasy",
+  "scope": {
+    "sourceValidation": "Referential/metadata/URL-syntax checks only; network and page-level evidentiary validation not performed by this script.",
+    "nearDuplicateMethod": "NFC casefold, punctuation removed; SequenceMatcher >=0.84 is candidate screening only, not duplicate finding.",
+    "defaultPaperCountMeaning": "C(M,min(10,M))*C(C,min(2,C)), unordered question ID sets only; not count of actual seeded papers, orders or option permutations. Actual observed distinct sets in seeds0..255 also provided.",
+    "parsedMCQIds": [
+      "g6-mcq-001",
+      "g6-mcq-002",
+      "g6-mcq-003",
+      "g6-mcq-004",
+      "g6-mcq-005",
+      "g6-mcq-006",
+      "g6-mcq-007",
+      "g6-mcq-008",
+      "g6-mcq-009",
+      "g6-mcq-010",
+      "g6-mcq-011",
+      "g6-mcq-012",
+      "g6-mcq-013",
+      "g6-mcq-014",
+      "g6-mcq-015",
+      "g6-mcq-016",
+      "g6-mcq-017",
+      "g6-mcq-018",
+      "g6-mcq-019",
+      "g6-mcq-020",
+      "g6-mcq-021",
+      "g6-mcq-022",
+      "g6-mcq-023",
+      "g6-mcq-024",
+      "g6-mcq-025",
+      "g6-mcq-026",
+      "g6-mcq-027",
+      "g6-mcq-028",
+      "g6-mcq-029",
+      "g6-mcq-030",
+      "g6-mcq-031",
+      "g6-mcq-032",
+      "g6-mcq-033",
+      "g6-mcq-034",
+      "g6-mcq-035",
+      "g6-mcq-036",
+      "g6-mcq-037",
+      "g6-mcq-038",
+      "g6-mcq-039",
+      "g6-mcq-040",
+      "g6-mcq-041",
+      "g6-mcq-042",
+      "g6-mcq-043",
+      "g6-mcq-044",
+      "g6-mcq-045",
+      "g6-mcq-046",
+      "g6-mcq-047",
+      "g6-mcq-048",
+      "g6-mcq-049",
+      "g6-mcq-050",
+      "g6-mcq-051",
+      "g6-mcq-052",
+      "g6-mcq-053",
+      "g6-mcq-054",
+      "g6-mcq-055",
+      "g7-mcq-001",
+      "g7-mcq-002",
+      "g7-mcq-003",
+      "g7-mcq-004",
+      "g7-mcq-005",
+      "g7-mcq-006",
+      "g7-mcq-007",
+      "g7-mcq-008",
+      "g7-mcq-009",
+      "g7-mcq-010",
+      "g7-mcq-011",
+      "g7-mcq-012",
+      "g7-mcq-013",
+      "g7-mcq-014",
+      "g7-mcq-015",
+      "g7-mcq-016",
+      "g7-mcq-017",
+      "g7-mcq-018",
+      "g7-mcq-019",
+      "g7-mcq-020",
+      "g7-mcq-021",
+      "g7-mcq-022-sgk2",
+      "g7-mcq-023",
+      "g7-mcq-024",
+      "g7-mcq-025",
+      "g7-mcq-026",
+      "g7-mcq-027",
+      "g7-mcq-028",
+      "g7-mcq-029",
+      "g7-mcq-030",
+      "g7-mcq-031",
+      "g7-mcq-032",
+      "g7-mcq-033",
+      "g7-mcq-034",
+      "g7-mcq-035",
+      "g7-mcq-036",
+      "g7-mcq-037",
+      "g7-mcq-urban-01",
+      "g7-mcq-urban-02",
+      "g8-mcq-001",
+      "g8-mcq-002",
+      "g8-mcq-003",
+      "g8-mcq-004",
+      "g8-mcq-005",
+      "g8-mcq-006",
+      "g8-mcq-007",
+      "g8-mcq-008",
+      "g8-mcq-009",
+      "g8-mcq-010",
+      "g8-mcq-011",
+      "g8-mcq-012",
+      "g8-mcq-013",
+      "g8-mcq-014",
+      "g8-mcq-015",
+      "g8-mcq-016",
+      "g8-mcq-017",
+      "g8-mcq-018",
+      "g8-mcq-019",
+      "g8-mcq-020",
+      "g8-mcq-021",
+      "g8-mcq-022",
+      "g8-mcq-023",
+      "g8-mcq-024",
+      "g8-mcq-025",
+      "g9-mcq-001",
+      "g9-mcq-002",
+      "g9-mcq-003",
+      "g9-mcq-004",
+      "g9-mcq-005",
+      "g9-mcq-006",
+      "g9-mcq-007",
+      "g9-mcq-008",
+      "g9-mcq-009",
+      "g9-mcq-010",
+      "g9-mcq-011",
+      "g9-mcq-012",
+      "g9-mcq-013",
+      "g9-mcq-014",
+      "g9-mcq-015-sgk2",
+      "g9-mcq-016",
+      "g9-mcq-017",
+      "g9-mcq-018",
+      "g9-mcq-019",
+      "g9-mcq-020",
+      "g9-mcq-021",
+      "g9-mcq-022",
+      "g9-mcq-023",
+      "g9-mcq-024",
+      "g9-mcq-025",
+      "g9-mcq-026",
+      "g9-mcq-027",
+      "g9-mcq-028",
+      "g9-mcq-029",
+      "g9-mcq-030",
+      "g9-mcq-031",
+      "g9-mcq-032",
+      "g9-mcq-033",
+      "g9-mcq-034",
+      "g9-mcq-035",
+      "g9-mcq-036",
+      "g9-mcq-037",
+      "g9-mcq-038",
+      "geo10-b01-q1",
+      "geo10-b02-q1",
+      "geo10-b02-q2",
+      "geo10-b03-q1",
+      "geo10-b03-q2",
+      "geo10-b04-q1",
+      "geo10-b04-q2",
+      "geo10-b05-q1",
+      "geo10-b05-q2",
+      "geo10-b06-q1",
+      "geo10-b06-q2",
+      "geo10-b07-q1",
+      "geo10-b07-q2",
+      "geo10-b08-q1",
+      "geo10-b09-q1",
+      "geo10-b09-q2",
+      "geo10-b10-q1",
+      "geo10-b11-q1",
+      "geo10-b11-q2",
+      "geo10-b12-q1",
+      "geo10-b12-q2",
+      "geo10-b13-q1",
+      "geo10-b14-q1",
+      "geo10-b14-q2",
+      "geo10-b15-q1",
+      "geo10-b15-q2",
+      "geo10-b16-q1",
+      "geo10-b17-q1",
+      "geo10-b17-q2",
+      "geo10-b18-q1",
+      "geo10-b18-q2",
+      "geo10-b19-q1",
+      "geo10-b19-q2",
+      "geo10-b20-q1",
+      "geo10-b20-q2",
+      "geo10-b21-q1",
+      "geo10-b21-q2",
+      "geo10-b22-q1",
+      "geo10-b22-q2",
+      "geo10-b23-q1",
+      "geo10-b23-q2",
+      "geo10-b24-q1",
+      "geo10-b24-q2",
+      "geo10-b25-q1",
+      "geo10-b25-q2",
+      "geo10-b26-q1",
+      "geo10-b26-q2",
+      "geo10-b27-q1",
+      "geo10-b28-q1",
+      "geo10-b28-q2",
+      "geo10-b29-q1",
+      "geo10-b29-q2",
+      "geo10-b30-q1",
+      "geo10-b30-q2-sgk2",
+      "geo10-b31-q1",
+      "geo10-b31-q2",
+      "geo10-b32-q1",
+      "geo10-b33-q1",
+      "geo10-b33-q2",
+      "geo10-b34-q1",
+      "geo10-b34-q2",
+      "geo10-b35-q1",
+      "geo10-b35-q2",
+      "geo10-b36-q1",
+      "geo10-b36-q2",
+      "geo10-b37-q1",
+      "geo10-b37-q2",
+      "geo10-b38-q1",
+      "geo10-b39-q1",
+      "geo10-b39-q2",
+      "geo10-b40-q1",
+      "geo10-b40-q2",
+      "geo11-b01-q1",
+      "geo11-b01-q2",
+      "geo11-b02-q1",
+      "geo11-b02-q2",
+      "geo11-b03-q1",
+      "geo11-b04-q1",
+      "geo11-b04-q2",
+      "geo11-b05-q1",
+      "geo11-b06-q1",
+      "geo11-b06-q2",
+      "geo11-b07-q1",
+      "geo11-b07-q2",
+      "geo11-b08-q1",
+      "geo11-b09-q1",
+      "geo11-b09-q2",
+      "geo11-b10-q1",
+      "geo11-b11-q1",
+      "geo11-b11-q2",
+      "geo11-b12-q1",
+      "geo11-b12-q2",
+      "geo11-b13-q1",
+      "geo11-b13-q2",
+      "geo11-b14-q1",
+      "geo11-b15-q1",
+      "geo11-b15-q2",
+      "geo11-b16-q1",
+      "geo11-b16-q2",
+      "geo11-b17-q1",
+      "geo11-b18-q1",
+      "geo11-b18-q2",
+      "geo11-b19-q1",
+      "geo11-b19-q2",
+      "geo11-b20-q1",
+      "geo11-b20-q2",
+      "geo11-b21-q1",
+      "geo11-b21-q2",
+      "geo11-b22-q1",
+      "geo11-b23-q1",
+      "geo11-b23-q2",
+      "geo11-b24-q1",
+      "geo11-b24-q2",
+      "geo11-b25-q1",
+      "geo11-b26-q1",
+      "geo11-b26-q2",
+      "geo11-b27-q1",
+      "geo11-b27-q2",
+      "geo11-b28-q1",
+      "geo11-b29-q1",
+      "geo11-b30-q1",
+      "geo11-b30-q2",
+      "geo11-b31-q1",
+      "geo11-b31-q2",
+      "g12-b01-q1",
+      "g12-b01-q2",
+      "g12-b02-q1",
+      "g12-b02-q2",
+      "g12-b03-q1",
+      "g12-b03-q2",
+      "g12-b04-q1",
+      "g12-b05-q1",
+      "g12-b05-q2",
+      "g12-b06-q1",
+      "g12-b07-q1",
+      "g12-b07-q2",
+      "g12-b08-q1",
+      "g12-b08-q2",
+      "g12-b09-q1",
+      "g12-b09-q2",
+      "g12-b10-q1",
+      "g12-b11-q1",
+      "g12-b11-q2",
+      "g12-b12-q1",
+      "g12-b12-q2",
+      "g12-b13-q1",
+      "g12-b13-q2",
+      "g12-b14-q1",
+      "g12-b14-q2",
+      "g12-b15-q1",
+      "g12-b16-q1",
+      "g12-b16-q2",
+      "g12-b17-q1",
+      "g12-b17-q2",
+      "g12-b18-q1",
+      "g12-b18-q2",
+      "g12-b19-q1",
+      "g12-b20-q1",
+      "g12-b20-q2",
+      "g12-b21-q1",
+      "g12-b21-q2",
+      "g12-b22-q1",
+      "g12-b22-q2",
+      "g12-b23-q1",
+      "g12-b24-q1",
+      "g12-b24-q2",
+      "g12-b25-q1",
+      "g12-b25-q2",
+      "g12-b26-q1",
+      "g12-b27-q1",
+      "g12-b27-q2",
+      "g12-b28-q1",
+      "g12-b28-q2",
+      "g12-b29-q1",
+      "g12-b30-q1",
+      "g12-b30-q2",
+      "g12-b31-q1",
+      "g12-b31-q2",
+      "g12-b32-q1",
+      "g12-b33-q1",
+      "g12-b33-q2",
+      "g12-b34-q1",
+      "g12-b35-q1"
+    ],
+    "parsedCaseIds": [
+      "g6-case-01",
+      "g6-case-02",
+      "g6-case-03",
+      "g6-case-04",
+      "g6-case-05",
+      "g6-case-06",
+      "g6-case-07",
+      "g6-case-08",
+      "g7-case-01",
+      "g7-case-02",
+      "g7-case-03",
+      "g7-case-04",
+      "g7-case-05",
+      "g7-case-06",
+      "g7-case-07",
+      "g7-case-08",
+      "g8-case-mid1-1",
+      "g8-case-mid1-2",
+      "g8-case-final1-1",
+      "g8-case-final1-2",
+      "g8-case-mid2-1",
+      "g8-case-mid2-2",
+      "g8-case-final2-1",
+      "g8-case-final2-2",
+      "g9-case-mid1-1",
+      "g9-case-mid1-2",
+      "g9-case-final1-1",
+      "g9-case-final1-2",
+      "g9-case-mid2-1",
+      "g9-case-mid2-2",
+      "g9-case-final2-1",
+      "g9-case-final2-2",
+      "geo10-mid1-case1",
+      "geo10-mid1-case2",
+      "geo10-final1-case1",
+      "geo10-final1-case2",
+      "geo10-mid2-case1",
+      "geo10-mid2-case2",
+      "geo10-final2-case1",
+      "geo10-final2-case2",
+      "geo11-case-mid1-1",
+      "geo11-case-mid1-2",
+      "geo11-case-final1-1",
+      "geo11-case-final1-2",
+      "geo11-case-mid2-1",
+      "geo11-case-mid2-2",
+      "geo11-case-final2-1",
+      "geo11-case-final2-2",
+      "g12-mid1-case1",
+      "g12-mid1-case2",
+      "g12-final1-case1",
+      "g12-final1-case2",
+      "g12-mid2-case1",
+      "g12-mid2-case2",
+      "g12-final2-case1",
+      "g12-final2-case2"
+    ],
+    "reviewMeaning": "Programmatic parsing and targeted manual review of identified issues; no exhaustive independent factual verification or teacher acceptance."
+  },
+  "snapshotSHA256": {
+    "src/content/grades/grade6.json": "3e7523c2f273bec77e9d3e69303222da851b4d02aa4e0ad7578c9b11b859a8ab",
+    "src/content/grades/grade7.json": "6a34de7401bb29d69edc5fd8e3a0080847991fb2175f0a23b55cfbaa92bd74a3",
+    "src/content/grades/grade8.json": "068e8cc2fa1641aaf99ac38d7fff616107798650800d57eb2d82c8519b78ace9",
+    "src/content/grades/grade9.json": "3835ec92afd4f28acc45d851db8c94bd8e5f18fd8dc2af864baf7d4ecdc01ac7",
+    "src/content/grades/grade10.json": "43c1e050dedcfd21fb4e8d7c2d915d04c8c0746b92fa705c15afd56812448bf6",
+    "src/content/grades/grade11.json": "2ac658980f8ff10050f1101996f7f58f07409ca45534a8a9a4790645c4642d29",
+    "src/content/grades/grade12.json": "aaae92a7d765107d01b6ae9ef13c68e9011de51ff2a0c2c4d8b4c0274dfddf33",
+    "src/utils/review.ts": "54b783eb7d5e661bfafd4c3bf8214716618380d2baef27276a4d6c16baa56cc4",
+    "src/content/curriculumData.ts": "e1d2a0737af64fd27d5bd7fd044d2bde945992a764413e2d031534f4af5811f9",
+    "src/content/contentIndex.json": "283adc368521d0700e681f4e58abfe6df6b72bef6916aa6982264966b31f7b11"
+  },
+  "totals": {
+    "lessons": 196,
+    "mcq": 340,
+    "cases": 56,
+    "statements": 224,
+    "answerKeys": {
+      "A": 86,
+      "B": 86,
+      "C": 84,
+      "D": 84
+    },
+    "trueFalseKeys": {
+      "True": 114,
+      "False": 110
+    },
+    "MCQPerLessonHistogram": {
+      "1": 52,
+      "2": 144
+    },
+    "gapTo5MCQ": 640,
+    "lessonsWithCaseLink": 141
+  },
+  "structuralErrors": [],
+  "contentIndexDifferences": [],
+  "grades": [
+    {
+      "grade": 6,
+      "lessons": 31,
+      "mcq": 55,
+      "cases": 8,
+      "statements": 32,
+      "MCQPerLessonHistogram": {
+        "1": 7,
+        "2": 24
+      },
+      "lessonsWithCaseLink": 25,
+      "lessonsWithoutCaseLink": [
+        "geo6-mo-dau",
+        "geo6-b05",
+        "geo6-b09",
+        "geo6-b10",
+        "geo6-b12",
+        "geo6-b15"
+      ],
+      "lessonsBelow5MCQ": 31,
+      "gapTo5MCQ": 100,
+      "answerKeys": {
+        "A": 14,
+        "B": 14,
+        "C": 14,
+        "D": 13
+      },
+      "trueFalsePatternHistogram": {
+        "TTFF": 6,
+        "TTFT": 2
+      },
+      "caseSelectableInOneLesson": 2,
+      "mcqOutsideEveryDefaultPreset": [],
+      "caseAvailability": [
+        {
+          "id": "g6-case-01",
+          "lessonIds": [
+            "geo6-b01",
+            "geo6-b02",
+            "geo6-b03",
+            "geo6-b04"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g6-case-02",
+          "lessonIds": [
+            "geo6-b06",
+            "geo6-b07",
+            "geo6-b08"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g6-case-03",
+          "lessonIds": [
+            "geo6-b11",
+            "geo6-b13",
+            "geo6-b14"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g6-case-04",
+          "lessonIds": [
+            "geo6-b16",
+            "geo6-b17",
+            "geo6-b18",
+            "geo6-b19",
+            "geo6-b20"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g6-case-05",
+          "lessonIds": [
+            "geo6-b21"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g6-case-06",
+          "lessonIds": [
+            "geo6-b22",
+            "geo6-b23",
+            "geo6-b24",
+            "geo6-b25",
+            "geo6-b26"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g6-case-07",
+          "lessonIds": [
+            "geo6-b27"
+          ],
+          "periods": [
+            "final2"
+          ]
+        },
+        {
+          "id": "g6-case-08",
+          "lessonIds": [
+            "geo6-b28",
+            "geo6-b29",
+            "geo6-b30"
+          ],
+          "periods": [
+            "final2"
+          ]
+        }
+      ],
+      "sources": {
+        "total": 62,
+        "withURL": 61,
+        "kinds": {
+          "curriculum_doc": 2,
+          "textbook": 2,
+          "official_standard": 58
+        },
+        "structuralIssues": [],
+        "networkChecked": false
+      },
+      "coverage": [
+        {
+          "lessonId": "geo6-mo-dau",
+          "title": "Bài mở đầu",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g6-mcq-001"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b01",
+          "title": "Hệ thống kinh, vĩ tuyến. Tọa độ địa lí",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-002",
+            "g6-mcq-003"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-01"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b02",
+          "title": "Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trên bản đồ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-004",
+            "g6-mcq-005"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-01"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b03",
+          "title": "Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-006",
+            "g6-mcq-007"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-01"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b04",
+          "title": "Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-008",
+            "g6-mcq-009"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-01"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b05",
+          "title": "Lược đồ trí nhớ",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g6-mcq-010"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b06",
+          "title": "Trái Đất trong hệ Mặt Trời",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-011",
+            "g6-mcq-012"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-02"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b07",
+          "title": "Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-013",
+            "g6-mcq-014"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-02"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b08",
+          "title": "Chuyển động của Trái Đất quanh Mặt Trời và hệ quả",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-015",
+            "g6-mcq-016"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-02"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b09",
+          "title": "Xác định phương hướng ngoài thực tế",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g6-mcq-017"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b10",
+          "title": "Cấu tạo của Trái Đất. Các mảng kiến tạo",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-018",
+            "g6-mcq-019"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b11",
+          "title": "Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-020",
+            "g6-mcq-021"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-03"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b12",
+          "title": "Núi lửa và động đất",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-022",
+            "g6-mcq-023"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b13",
+          "title": "Các dạng địa hình chính trên Trái Đất. Khoáng sản",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-024",
+            "g6-mcq-025"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-03"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b14",
+          "title": "Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g6-mcq-026"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-03"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b15",
+          "title": "Lớp vỏ khí của Trái Đất. Khí áp và gió",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-027",
+            "g6-mcq-028"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b16",
+          "title": "Nhiệt độ không khí. Mây và mưa",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-029",
+            "g6-mcq-030"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-04"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b17",
+          "title": "Thời tiết và khí hậu. Biến đổi khí hậu",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-031",
+            "g6-mcq-032"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-04"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b18",
+          "title": "Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g6-mcq-033"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-04"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b19",
+          "title": "Thủy quyển và vòng tuần hoàn lớn của nước",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-034",
+            "g6-mcq-035"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-04"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b20",
+          "title": "Sông và hồ. Nước ngầm và băng hà",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-036",
+            "g6-mcq-037"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-04"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b21",
+          "title": "Biển và đại dương",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-038",
+            "g6-mcq-039"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-05"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo6-b22",
+          "title": "Lớp đất trên Trái Đất",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-040",
+            "g6-mcq-041"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-06"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b23",
+          "title": "Sự sống trên Trái Đất",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-042",
+            "g6-mcq-043"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-06"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b24",
+          "title": "Rừng nhiệt đới",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-044",
+            "g6-mcq-045"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-06"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b25",
+          "title": "Sự phân bố các đới thiên nhiên trên Trái Đất",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-046",
+            "g6-mcq-047"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-06"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b26",
+          "title": "Thực hành: Tìm hiểu môi trường tự nhiên địa phương",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g6-mcq-048"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-06"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b27",
+          "title": "Dân số và sự phân bố dân cư trên thế giới",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-049",
+            "g6-mcq-050"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-07"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo6-b28",
+          "title": "Mối quan hệ giữa con người và thiên nhiên",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-051",
+            "g6-mcq-052"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-08"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b29",
+          "title": "Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên vì sự phát triển bền vững",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g6-mcq-053",
+            "g6-mcq-054"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-08"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b30",
+          "title": "Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên nhiên địa phương",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g6-mcq-055"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g6-case-08"
+          ],
+          "singleLessonCases": 0
+        }
+      ],
+      "periods": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 12,
+          "presetLessonCount": 12,
+          "rawMCQ": 21,
+          "rawCases": 2,
+          "presetMCQ": 21,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "352716",
+          "caseIds": [
+            "g6-case-01",
+            "g6-case-02"
+          ],
+          "caseIntersectsButNotContained": [
+            "g6-case-03"
+          ],
+          "note": "Gợi ý từ Mở đầu đến Bài 11 theo kế hoạch đã cung cấp. Điều chỉnh theo bài giáo viên đã dạy."
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 21,
+          "presetLessonCount": 21,
+          "rawMCQ": 37,
+          "rawCases": 4,
+          "presetMCQ": 37,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "2089980816",
+          "caseIds": [
+            "g6-case-01",
+            "g6-case-02",
+            "g6-case-03",
+            "g6-case-04"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn tích lũy từ Mở đầu đến Bài 20. Bài 21 chuyển tiếp giữa hai học kỳ; chỉ thêm khi giáo viên yêu cầu."
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 6,
+          "presetLessonCount": 6,
+          "rawMCQ": 11,
+          "rawCases": 2,
+          "presetMCQ": 11,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "11",
+          "caseIds": [
+            "g6-case-05",
+            "g6-case-06"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 21–26. Với Bài 21 chuyển tiếp giữa hai kỳ, chọn theo phần thực tế đã học."
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 10,
+          "presetLessonCount": 10,
+          "rawMCQ": 18,
+          "rawCases": 4,
+          "presetMCQ": 18,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "262548",
+          "caseIds": [
+            "g6-case-05",
+            "g6-case-06",
+            "g6-case-07",
+            "g6-case-08"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn Bài 21–30. Giáo viên xác nhận phạm vi học kỳ II và bổ sung kiến thức nền khi cần."
+        }
+      ]
+    },
+    {
+      "grade": 7,
+      "lessons": 21,
+      "mcq": 39,
+      "cases": 8,
+      "statements": 32,
+      "MCQPerLessonHistogram": {
+        "2": 18,
+        "1": 3
+      },
+      "lessonsWithCaseLink": 10,
+      "lessonsWithoutCaseLink": [
+        "geo7-b01",
+        "geo7-b03",
+        "geo7-b04",
+        "geo7-b07",
+        "geo7-b10",
+        "geo7-b12",
+        "geo7-b13",
+        "geo7-b14",
+        "geo7-b16",
+        "geo7-chude-51",
+        "geo7-chude-do-thi"
+      ],
+      "lessonsBelow5MCQ": 21,
+      "gapTo5MCQ": 66,
+      "answerKeys": {
+        "B": 11,
+        "C": 9,
+        "D": 9,
+        "A": 10
+      },
+      "trueFalsePatternHistogram": {
+        "TFTF": 5,
+        "TTFF": 3
+      },
+      "caseSelectableInOneLesson": 6,
+      "mcqOutsideEveryDefaultPreset": [
+        "g7-mcq-urban-01",
+        "g7-mcq-urban-02"
+      ],
+      "caseAvailability": [
+        {
+          "id": "g7-case-01",
+          "lessonIds": [
+            "geo7-b02"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g7-case-02",
+          "lessonIds": [
+            "geo7-b05",
+            "geo7-b06"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g7-case-03",
+          "lessonIds": [
+            "geo7-b09",
+            "geo7-b11"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g7-case-04",
+          "lessonIds": [
+            "geo7-b08"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g7-case-05",
+          "lessonIds": [
+            "geo7-b15"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g7-case-06",
+          "lessonIds": [
+            "geo7-b17"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g7-case-07",
+          "lessonIds": [
+            "geo7-b18"
+          ],
+          "periods": [
+            "final2"
+          ]
+        },
+        {
+          "id": "g7-case-08",
+          "lessonIds": [
+            "geo7-b19"
+          ],
+          "periods": [
+            "final2"
+          ]
+        }
+      ],
+      "sources": {
+        "total": 80,
+        "withURL": 79,
+        "kinds": {
+          "curriculum_doc": 2,
+          "textbook": 3,
+          "official_standard": 75
+        },
+        "structuralIssues": [],
+        "networkChecked": false
+      },
+      "coverage": [
+        {
+          "lessonId": "geo7-b01",
+          "title": "Vị trí địa lí, đặc điểm tự nhiên châu Âu",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-001",
+            "g7-mcq-002"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b02",
+          "title": "Đặc điểm dân cư xã hội Châu Âu",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-003",
+            "g7-mcq-004"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-01"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b03",
+          "title": "Khai thác sử dụng và bảo vệ thiên nhiên ở Châu Âu",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-005",
+            "g7-mcq-006"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b04",
+          "title": "Liên Minh Châu Âu",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-007",
+            "g7-mcq-008"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b05",
+          "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Á",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-009",
+            "g7-mcq-010"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-02"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b06",
+          "title": "Đặc điểm dân cư, xã hội châu Á",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-011",
+            "g7-mcq-012"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-02"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b07",
+          "title": "Bản đồ chính trị Châu Á, các khu vực của Châu Á",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-013",
+            "g7-mcq-014"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b08",
+          "title": "Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g7-mcq-015"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-04"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b09",
+          "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Phi",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-016",
+            "g7-mcq-017"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-03"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b10",
+          "title": "Đặc điểm dân cư xã hội Châu Phi",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-018",
+            "g7-mcq-019"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b11",
+          "title": "Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-020",
+            "g7-mcq-021"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-03"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b12",
+          "title": "Thực hành: Tìm hiểu khái quát Cộng hòa Nam Phi",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g7-mcq-022-sgk2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b13",
+          "title": "Vị trí địa lí, phạm vi châu Mĩ. Sự phát kiến ra châu Mĩ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-023",
+            "g7-mcq-024"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b14",
+          "title": "Đặc điểm tự nhiên Bắc Mĩ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-025",
+            "g7-mcq-026"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b15",
+          "title": "Đặc điểm dân cư, xã hội, phương thức khai thác tự nhiên bền vững ở Bắc Mĩ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-027",
+            "g7-mcq-028"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-05"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b16",
+          "title": "Đặc điểm tự nhiên Trung và Nam Mĩ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-029",
+            "g7-mcq-030"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b17",
+          "title": "Đặc điểm dân cư, xã hội Trung và Nam Mĩ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-031",
+            "g7-mcq-032"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-06"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b18",
+          "title": "Châu Đại Dương",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-033",
+            "g7-mcq-034"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-07"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b19",
+          "title": "Châu Nam Cực",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-035",
+            "g7-mcq-036"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g7-case-08"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-chude-51",
+          "title": "Chủ đề chung 1: Các cuộc đại phát kiến địa lý",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g7-mcq-037"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-chude-do-thi",
+          "title": "Chủ đề 2. Đô thị: Lịch sử và hiện tại",
+          "catalogRole": "textbook",
+          "mcq": 2,
+          "mcqIds": [
+            "g7-mcq-urban-01",
+            "g7-mcq-urban-02"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        }
+      ],
+      "periods": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 7,
+          "presetLessonCount": 7,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1001",
+          "caseIds": [
+            "g7-case-01",
+            "g7-case-02"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 1–6 và phần Bài 7 đã học. Bài 7 được dạy qua mốc giữa kỳ, không mặc định kiểm tra toàn bài."
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 14,
+          "presetLessonCount": 14,
+          "rawMCQ": 26,
+          "rawCases": 4,
+          "presetMCQ": 26,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "31870410",
+          "caseIds": [
+            "g7-case-01",
+            "g7-case-02",
+            "g7-case-03",
+            "g7-case-04"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn tích lũy Bài 1–14. Chọn lại theo tiến độ lớp và đề cương giáo viên."
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 3,
+          "presetLessonCount": 3,
+          "rawMCQ": 6,
+          "rawCases": 2,
+          "presetMCQ": 6,
+          "presetCases": 2,
+          "defaultMCQ": 6,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1",
+          "caseIds": [
+            "g7-case-05",
+            "g7-case-06"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn trọng tâm Bài 15–17; có thể thêm kiến thức nền Bài 13–14 theo yêu cầu giáo viên."
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 6,
+          "presetLessonCount": 6,
+          "rawMCQ": 11,
+          "rawCases": 4,
+          "presetMCQ": 11,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "66",
+          "caseIds": [
+            "g7-case-05",
+            "g7-case-06",
+            "g7-case-07",
+            "g7-case-08"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 15–19 và phần Địa lí của Chủ đề chung 1. Phạm vi cuối cùng theo hướng dẫn giáo viên. Chủ đề Đô thị có trong SGK nhưng chưa có trong kế hoạch đã cung cấp; chỉ thêm vào phạm vi nếu lớp đã học."
+        }
+      ]
+    },
+    {
+      "grade": 8,
+      "lessons": 14,
+      "mcq": 25,
+      "cases": 8,
+      "statements": 32,
+      "MCQPerLessonHistogram": {
+        "2": 11,
+        "1": 3
+      },
+      "lessonsWithCaseLink": 12,
+      "lessonsWithoutCaseLink": [
+        "geo8-b01",
+        "geo8-chude-65"
+      ],
+      "lessonsBelow5MCQ": 14,
+      "gapTo5MCQ": 45,
+      "answerKeys": {
+        "D": 7,
+        "C": 6,
+        "B": 6,
+        "A": 6
+      },
+      "trueFalsePatternHistogram": {
+        "TFTF": 4,
+        "TFFT": 2,
+        "TTFF": 2
+      },
+      "caseSelectableInOneLesson": 2,
+      "mcqOutsideEveryDefaultPreset": [],
+      "caseAvailability": [
+        {
+          "id": "g8-case-mid1-1",
+          "lessonIds": [
+            "geo8-b02",
+            "geo8-b03"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g8-case-mid1-2",
+          "lessonIds": [
+            "geo8-b04",
+            "geo8-b05"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g8-case-final1-1",
+          "lessonIds": [
+            "geo8-b06",
+            "geo8-b07"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g8-case-final1-2",
+          "lessonIds": [
+            "geo8-b08",
+            "geo8-b09"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g8-case-mid2-1",
+          "lessonIds": [
+            "geo8-b10"
+          ],
+          "periods": [
+            "final1",
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g8-case-mid2-2",
+          "lessonIds": [
+            "geo8-b11"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g8-case-final2-1",
+          "lessonIds": [
+            "geo8-b12",
+            "geo8-b10"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g8-case-final2-2",
+          "lessonIds": [
+            "geo8-chude-64",
+            "geo8-b12"
+          ],
+          "periods": [
+            "final2"
+          ]
+        }
+      ],
+      "sources": {
+        "total": 20,
+        "withURL": 19,
+        "kinds": {
+          "official_standard": 17,
+          "curriculum_doc": 2,
+          "textbook": 1
+        },
+        "structuralIssues": [],
+        "networkChecked": false
+      },
+      "coverage": [
+        {
+          "lessonId": "geo8-b01",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-001",
+            "g8-mcq-002"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b02",
+          "title": "Địa hình Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-003",
+            "g8-mcq-004"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-mid1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b03",
+          "title": "Khoáng sản Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-005",
+            "g8-mcq-006"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-mid1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b04",
+          "title": "Khí hậu Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-007",
+            "g8-mcq-008"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-mid1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b05",
+          "title": "Thực hành: Đọc biểu đồ khí hậu",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g8-mcq-009"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-mid1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b06",
+          "title": "Thủy văn Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-010",
+            "g8-mcq-011"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-final1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b07",
+          "title": "Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế-xã hội của nước ta",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-012",
+            "g8-mcq-013"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-final1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b08",
+          "title": "Tác động của biến đổi khí hậu đối với tự nhiên Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-014",
+            "g8-mcq-015"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-final1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b09",
+          "title": "Thổ nhưỡng Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-016",
+            "g8-mcq-017"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-final1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b10",
+          "title": "Sinh vật Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-018",
+            "g8-mcq-019"
+          ],
+          "linkedCases": 2,
+          "linkedCaseIds": [
+            "g8-case-mid2-1",
+            "g8-case-final2-1"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo8-b11",
+          "title": "Phạm vi Biển Đông. Vùng biển đảo và đặc điểm tự nhiên vùng biển đảo Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-020",
+            "g8-mcq-021"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-mid2-2"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo8-b12",
+          "title": "Môi trường và tài nguyên biển đảo Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g8-mcq-022",
+            "g8-mcq-023"
+          ],
+          "linkedCases": 2,
+          "linkedCaseIds": [
+            "g8-case-final2-1",
+            "g8-case-final2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-chude-64",
+          "title": "Chủ đề chung 1. Văn minh châu thổ sông Hồng và sông Cửu Long",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g8-mcq-024"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g8-case-final2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-chude-65",
+          "title": "Chủ đề chung 2: Bảo vệ chủ quyền. Các quyền và lợi ích hợp pháp của Việt Nam ở biển đông",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g8-mcq-025"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        }
+      ],
+      "periods": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 5,
+          "presetLessonCount": 5,
+          "rawMCQ": 9,
+          "rawCases": 2,
+          "presetMCQ": 9,
+          "presetCases": 2,
+          "defaultMCQ": 9,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1",
+          "caseIds": [
+            "g8-case-mid1-1",
+            "g8-case-mid1-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn Bài 1–5 theo kế hoạch đã cung cấp. Điều chỉnh theo tiến độ thực tế của lớp."
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 10,
+          "presetLessonCount": 10,
+          "rawMCQ": 19,
+          "rawCases": 5,
+          "presetMCQ": 19,
+          "presetCases": 5,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "923780",
+          "caseIds": [
+            "g8-case-mid1-1",
+            "g8-case-mid1-2",
+            "g8-case-final1-1",
+            "g8-case-final1-2",
+            "g8-case-mid2-1"
+          ],
+          "caseIntersectsButNotContained": [
+            "g8-case-final2-1"
+          ],
+          "note": "Ôn Bài 1–9 và phần Bài 10 đã học. Bài 10 còn được dạy ở học kỳ II; giáo viên cần chọn phần phù hợp."
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 3,
+          "presetLessonCount": 3,
+          "rawMCQ": 6,
+          "rawCases": 3,
+          "presetMCQ": 6,
+          "presetCases": 3,
+          "defaultMCQ": 6,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "3",
+          "caseIds": [
+            "g8-case-mid2-1",
+            "g8-case-mid2-2",
+            "g8-case-final2-1"
+          ],
+          "caseIntersectsButNotContained": [
+            "g8-case-final2-2"
+          ],
+          "note": "Ôn Bài 10–11 và phần Bài 12 đã học. Bài 12 tiếp tục sau giữa kỳ, chỉ dùng những nội dung đã học."
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 5,
+          "presetLessonCount": 5,
+          "rawMCQ": 8,
+          "rawCases": 4,
+          "presetMCQ": 8,
+          "presetCases": 4,
+          "defaultMCQ": 8,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "6",
+          "caseIds": [
+            "g8-case-mid2-1",
+            "g8-case-mid2-2",
+            "g8-case-final2-1",
+            "g8-case-final2-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 10–12 và hai chủ đề chung; vận dụng kiến thức về khí hậu, sông và đất đã học. Chọn chủ đề theo tiến độ lớp."
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "lessons": 24,
+      "mcq": 38,
+      "cases": 8,
+      "statements": 32,
+      "MCQPerLessonHistogram": {
+        "2": 14,
+        "1": 10
+      },
+      "lessonsWithCaseLink": 15,
+      "lessonsWithoutCaseLink": [
+        "geo9-b01",
+        "geo9-b02",
+        "geo9-b06",
+        "geo9-b08",
+        "geo9-b09",
+        "geo9-b10",
+        "geo9-b11",
+        "geo9-b13",
+        "geo9-chude-88"
+      ],
+      "lessonsBelow5MCQ": 24,
+      "gapTo5MCQ": 82,
+      "answerKeys": {
+        "A": 10,
+        "D": 10,
+        "C": 9,
+        "B": 9
+      },
+      "trueFalsePatternHistogram": {
+        "TTFF": 3,
+        "TFTF": 5
+      },
+      "caseSelectableInOneLesson": 1,
+      "mcqOutsideEveryDefaultPreset": [
+        "g9-mcq-038"
+      ],
+      "caseAvailability": [
+        {
+          "id": "g9-case-mid1-1",
+          "lessonIds": [
+            "geo9-b03",
+            "geo9-b04"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g9-case-mid1-2",
+          "lessonIds": [
+            "geo9-b05",
+            "geo9-b07"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g9-case-final1-1",
+          "lessonIds": [
+            "geo9-b12",
+            "geo9-b16"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g9-case-final1-2",
+          "lessonIds": [
+            "geo9-b14",
+            "geo9-b15"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g9-case-mid2-1",
+          "lessonIds": [
+            "geo9-b17",
+            "geo9-b18"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g9-case-mid2-2",
+          "lessonIds": [
+            "geo9-b19"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g9-case-final2-1",
+          "lessonIds": [
+            "geo9-b20",
+            "geo9-chude-87"
+          ],
+          "periods": [
+            "final2"
+          ]
+        },
+        {
+          "id": "g9-case-final2-2",
+          "lessonIds": [
+            "geo9-b21",
+            "geo9-chude-do-thi"
+          ],
+          "periods": [
+            "final2"
+          ]
+        }
+      ],
+      "sources": {
+        "total": 30,
+        "withURL": 29,
+        "kinds": {
+          "official_standard": 27,
+          "curriculum_doc": 1,
+          "textbook": 2
+        },
+        "structuralIssues": [],
+        "networkChecked": false
+      },
+      "coverage": [
+        {
+          "lessonId": "geo9-b01",
+          "title": "Dân tộc và dân số",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-001",
+            "g9-mcq-002"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b02",
+          "title": "Phân bố dân cư và các loại hình quần cư",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-003",
+            "g9-mcq-004"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b03",
+          "title": "Lao động và việc làm",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-005",
+            "g9-mcq-006"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-mid1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b04",
+          "title": "Thực hành: Tìm hiểu vấn đề việc làm ở địa phương và phân hóa thu nhập theo vùng",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-007"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-mid1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b05",
+          "title": "Nông nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-008",
+            "g9-mcq-009"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-mid1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b06",
+          "title": "Lâm nghiệp và thủy sản",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-010",
+            "g9-mcq-011"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b07",
+          "title": "Thực hành: viết báo cáo về một mô hình sản xuất nông nghiệp có hiệu quả",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-012"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-mid1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b08",
+          "title": "Công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-013",
+            "g9-mcq-014"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b09",
+          "title": "Thực hành: Xác định một số hình thức tổ chức lãnh thổ công nghiệp ở nước ta",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-015-sgk2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b10",
+          "title": "Dịch vụ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-016",
+            "g9-mcq-017"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b11",
+          "title": "Thực hành: Tìm hiểu xu hướng phát triển ngành thương mại, du lịch",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-018"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b12",
+          "title": "Vùng Trung du và miền núi Phía Bắc",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-019",
+            "g9-mcq-020"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b13",
+          "title": "Vùng Đồng bằng sông Hồng",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-021",
+            "g9-mcq-022"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b14",
+          "title": "Vùng Bắc Trung Bộ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-023",
+            "g9-mcq-024"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b15",
+          "title": "Thực hành: Tìm hiểu vấn đề phòng chống thiên tai và ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-025"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b16",
+          "title": "Vùng Duyên hải Nam Trung Bộ và Tây Nguyên",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-026",
+            "g9-mcq-027"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b17",
+          "title": "Vùng Đông Nam Bộ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-028",
+            "g9-mcq-029"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-mid2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b18",
+          "title": "Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-030"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-mid2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b19",
+          "title": "Vùng Đồng bằng sông Cửu Long",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-031",
+            "g9-mcq-032"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-mid2-2"
+          ],
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo9-b20",
+          "title": "Thực hành: Tìm hiểu về tác động của biến đổi khí hậu đối với vùng Đồng bằng sông Cửu Long",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-033"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b21",
+          "title": "Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi trường biển đảo",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g9-mcq-034",
+            "g9-mcq-035"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-chude-do-thi",
+          "title": "Chủ đề 1. Đô thị: Lịch sử và hiện tại (2)",
+          "catalogRole": "textbook",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-036"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-chude-87",
+          "title": "Chủ đề 2. Văn minh châu thổ sông Hồng và sông Cửu Long(2)",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-037"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g9-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-chude-88",
+          "title": "Bài bổ trợ: Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+          "catalogRole": "supplement",
+          "mcq": 1,
+          "mcqIds": [
+            "g9-mcq-038"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        }
+      ],
+      "periods": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 11,
+          "presetLessonCount": 11,
+          "rawMCQ": 18,
+          "rawCases": 2,
+          "presetMCQ": 18,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "43758",
+          "caseIds": [
+            "g9-case-mid1-1",
+            "g9-case-mid1-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn Bài 1–11, gồm thực hành xác định các trung tâm công nghiệp chính. Chọn theo đề cương giáo viên."
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 16,
+          "presetLessonCount": 16,
+          "rawMCQ": 27,
+          "rawCases": 4,
+          "presetMCQ": 27,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "50617710",
+          "caseIds": [
+            "g9-case-mid1-1",
+            "g9-case-mid1-2",
+            "g9-case-final1-1",
+            "g9-case-final1-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn tích lũy Bài 1–16 theo danh mục sách cập nhật. Điều chỉnh theo các bài lớp đã hoàn thành."
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 3,
+          "presetLessonCount": 3,
+          "rawMCQ": 5,
+          "rawCases": 2,
+          "presetMCQ": 5,
+          "presetCases": 2,
+          "defaultMCQ": 5,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1",
+          "caseIds": [
+            "g9-case-mid2-1",
+            "g9-case-mid2-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 17–19, trọng tâm Đông Nam Bộ và Đồng bằng sông Cửu Long; kết hợp đọc bản đồ và số liệu."
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 8,
+          "presetLessonCount": 7,
+          "rawMCQ": 11,
+          "rawCases": 4,
+          "presetMCQ": 10,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "6",
+          "caseIds": [
+            "g9-case-mid2-1",
+            "g9-case-mid2-2",
+            "g9-case-final2-1",
+            "g9-case-final2-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 17–21 và chủ đề Châu thổ. Chủ đề Đô thị được gợi ý thêm, cần giáo viên xác nhận tiến độ. Bài bổ trợ về chủ quyền biển không được chọn mặc định; chỉ thêm nếu đã học."
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "lessons": 40,
+      "mcq": 72,
+      "cases": 8,
+      "statements": 32,
+      "MCQPerLessonHistogram": {
+        "1": 8,
+        "2": 32
+      },
+      "lessonsWithCaseLink": 29,
+      "lessonsWithoutCaseLink": [
+        "geo10-b01",
+        "geo10-b04",
+        "geo10-b05",
+        "geo10-b09",
+        "geo10-b10",
+        "geo10-b12",
+        "geo10-b16",
+        "geo10-b21",
+        "geo10-b25",
+        "geo10-b29",
+        "geo10-b32"
+      ],
+      "lessonsBelow5MCQ": 40,
+      "gapTo5MCQ": 128,
+      "answerKeys": {
+        "C": 18,
+        "D": 18,
+        "B": 18,
+        "A": 18
+      },
+      "trueFalsePatternHistogram": {
+        "TFTF": 5,
+        "TFFT": 1,
+        "TTFF": 2
+      },
+      "caseSelectableInOneLesson": 0,
+      "mcqOutsideEveryDefaultPreset": [],
+      "caseAvailability": [
+        {
+          "id": "geo10-mid1-case1",
+          "lessonIds": [
+            "geo10-b02",
+            "geo10-b03"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "geo10-mid1-case2",
+          "lessonIds": [
+            "geo10-b06",
+            "geo10-b07",
+            "geo10-b08"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "geo10-final1-case1",
+          "lessonIds": [
+            "geo10-b11",
+            "geo10-b13"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "geo10-final1-case2",
+          "lessonIds": [
+            "geo10-b14",
+            "geo10-b15",
+            "geo10-b17",
+            "geo10-b18"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "geo10-mid2-case1",
+          "lessonIds": [
+            "geo10-b19",
+            "geo10-b20"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "geo10-mid2-case2",
+          "lessonIds": [
+            "geo10-b22",
+            "geo10-b23",
+            "geo10-b24",
+            "geo10-b26",
+            "geo10-b27"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "geo10-final2-case1",
+          "lessonIds": [
+            "geo10-b28",
+            "geo10-b30",
+            "geo10-b31",
+            "geo10-b39",
+            "geo10-b40"
+          ],
+          "periods": [
+            "final2"
+          ]
+        },
+        {
+          "id": "geo10-final2-case2",
+          "lessonIds": [
+            "geo10-b33",
+            "geo10-b34",
+            "geo10-b35",
+            "geo10-b36",
+            "geo10-b37",
+            "geo10-b38"
+          ],
+          "periods": [
+            "final2"
+          ]
+        }
+      ],
+      "sources": {
+        "total": 64,
+        "withURL": 64,
+        "kinds": {
+          "curriculum_doc": 2,
+          "official_standard": 51,
+          "textbook": 11
+        },
+        "structuralIssues": [],
+        "networkChecked": false
+      },
+      "coverage": [
+        {
+          "lessonId": "geo10-b01",
+          "title": "Môn Địa lí với định hướng nghề nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b01-q1"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b02",
+          "title": "Phương pháp biểu hiện các đối tượng địa lí trên bản đồ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b02-q1",
+            "geo10-b02-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b03",
+          "title": "Sử dụng bản đồ trong học tập và đời sống, một số ứng dụng của GPS và bản đồ số trong đời sống",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b03-q1",
+            "geo10-b03-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b04",
+          "title": "Sự hình thành Trái Đất, vỏ Trái Đất và vật liệu cấu tạo vỏ Trái đất",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b04-q1",
+            "geo10-b04-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b05",
+          "title": "Hệ quả địa lí các chuyển động của Trái Đất",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b05-q1",
+            "geo10-b05-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b06",
+          "title": "Thạch quyển, thuyết kiến tạo mảng",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b06-q1",
+            "geo10-b06-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b07",
+          "title": "Nội lực và ngoại lực",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b07-q1",
+            "geo10-b07-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b08",
+          "title": "Thực hành: Sự phân bố các vành đai động đất, núi lửa",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b08-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b09",
+          "title": "Khí quyển, các yếu tố khí hậu",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b09-q1",
+            "geo10-b09-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b10",
+          "title": "Thực hành: Đọc bản đồ các đới và các kiểu khí hậu trên Trái Đất, phân tích biểu đồ một số kiểu khí hậu",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b10-q1"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b11",
+          "title": "Thủy quyển, nước trên lục địa",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b11-q1",
+            "geo10-b11-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b12",
+          "title": "Nước biển và đại dương",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b12-q1",
+            "geo10-b12-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b13",
+          "title": "Thực hành: Phân tích chế độ nước của sông Hồng",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b13-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b14",
+          "title": "Đất trên Trái Đất",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b14-q1",
+            "geo10-b14-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b15",
+          "title": "Sinh quyển",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b15-q1",
+            "geo10-b15-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b16",
+          "title": "Thực hành: Tìm hiểu về sự phân bố đất và sinh vật trên Trái Đất",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b16-q1"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b17",
+          "title": "Vỏ địa lí, quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b17-q1",
+            "geo10-b17-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b18",
+          "title": "Quy luật địa đới và quy luật phi địa đới",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b18-q1",
+            "geo10-b18-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b19",
+          "title": "Quy mô dân số, gia tăng dân số và cơ cấu dân số thế giới",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b19-q1",
+            "geo10-b19-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b20",
+          "title": "Phân bố dân cư và đô thị hóa trên thế giới",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b20-q1",
+            "geo10-b20-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b21",
+          "title": "Các nguồn lực phát triển kinh tế",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b21-q1",
+            "geo10-b21-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b22",
+          "title": "Cơ cấu kinh tế, tổng sản phẩm trong nước và tổng thu nhập quốc gia",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b22-q1",
+            "geo10-b22-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b23",
+          "title": "Vai trò, đặc điểm, các nhân tố ảnh hưởng đến sự phát triển và phân bố nông nghiệp, lâm nghiệp, thủy sản",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b23-q1",
+            "geo10-b23-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b24",
+          "title": "Địa lí ngành nông nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b24-q1",
+            "geo10-b24-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b25",
+          "title": "Địa lí ngành lâm nghiệp và ngành thủy sản",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b25-q1",
+            "geo10-b25-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b26",
+          "title": "Tổ chức lãnh thổ nông nghiệp, một số vấn đề phát triển nông nghiệp hiện đại trên thế giới và định hướng phát triển nông nghiệp trong tương lai",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b26-q1",
+            "geo10-b26-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b27",
+          "title": "Thực hành: Vẽ và nhận xét biểu đồ về sản lượng lương thực của thế giới",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b27-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b28",
+          "title": "Vai trò, đặc điểm, cơ cấu ngành công nghiệp và các nhân tố ảnh hưởng đến sự phát triển và phân bố công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b28-q1",
+            "geo10-b28-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b29",
+          "title": "Địa lí một số ngành công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b29-q1",
+            "geo10-b29-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b30",
+          "title": "Tổ chức lãnh thổ công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b30-q1",
+            "geo10-b30-q2-sgk2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b31",
+          "title": "Tác động của công nghiệp đối với môi trường, phát triển năng lượng tái tạo, định hướng phát triển công nghiệp trong tương lai",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b31-q1",
+            "geo10-b31-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b32",
+          "title": "Thực hành: Viết báo cáo tìm hiểu một vấn đề về công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b32-q1"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b33",
+          "title": "Cơ cấu, vai trò, đặc điểm các nhân tố ảnh hưởng đến sự phát triển và phân bố dịch vụ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b33-q1",
+            "geo10-b33-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b34",
+          "title": "Địa lí ngành giao thông vận tải",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b34-q1",
+            "geo10-b34-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b35",
+          "title": "Địa lí ngành bưu chính viễn thông",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b35-q1",
+            "geo10-b35-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b36",
+          "title": "Địa lí ngành du lịch",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b36-q1",
+            "geo10-b36-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b37",
+          "title": "Địa lí ngành thương mại và ngành tài chính ngân hàng",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b37-q1",
+            "geo10-b37-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b38",
+          "title": "Thực hành: Viết báo cáo tìm hiểu về một ngành dịch vụ",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo10-b38-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b39",
+          "title": "Môi trường và tài nguyên thiên nhiên",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b39-q1",
+            "geo10-b39-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b40",
+          "title": "Phát triển bền vững và tăng trưởng xanh",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo10-b40-q1",
+            "geo10-b40-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo10-final2-case1"
+          ],
+          "singleLessonCases": 0
+        }
+      ],
+      "periods": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1001",
+          "caseIds": [
+            "geo10-mid1-case1",
+            "geo10-mid1-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn Bài 1–8 theo kế hoạch đã cung cấp. Giáo viên có thể điều chỉnh phạm vi và mức yêu cầu."
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 18,
+          "presetLessonCount": 18,
+          "rawMCQ": 31,
+          "rawCases": 4,
+          "presetMCQ": 31,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "266112990",
+          "caseIds": [
+            "geo10-mid1-case1",
+            "geo10-mid1-case2",
+            "geo10-final1-case1",
+            "geo10-final1-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 1–18: nhập môn, bản đồ và địa lí tự nhiên. Phạm vi theo đề cương của lớp."
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 9,
+          "presetLessonCount": 9,
+          "rawMCQ": 17,
+          "rawCases": 2,
+          "presetMCQ": 17,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "19448",
+          "caseIds": [
+            "geo10-mid2-case1",
+            "geo10-mid2-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 19–27: dân cư, nguồn lực và nông nghiệp, lâm nghiệp, thủy sản. Chọn theo bài đã học."
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 22,
+          "presetLessonCount": 22,
+          "rawMCQ": 41,
+          "rawCases": 4,
+          "presetMCQ": 41,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "6726596448",
+          "caseIds": [
+            "geo10-mid2-case1",
+            "geo10-mid2-case2",
+            "geo10-final2-case1",
+            "geo10-final2-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Ôn Bài 19–40: nội dung học kỳ II từ dân cư đến phát triển bền vững. Có thể thêm kiến thức nền theo yêu cầu giáo viên."
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "lessons": 31,
+      "mcq": 52,
+      "cases": 8,
+      "statements": 32,
+      "MCQPerLessonHistogram": {
+        "2": 21,
+        "1": 10
+      },
+      "lessonsWithCaseLink": 28,
+      "lessonsWithoutCaseLink": [
+        "geo11-b06",
+        "geo11-b07",
+        "geo11-b11"
+      ],
+      "lessonsBelow5MCQ": 31,
+      "gapTo5MCQ": 103,
+      "answerKeys": {
+        "B": 13,
+        "C": 13,
+        "D": 13,
+        "A": 13
+      },
+      "trueFalsePatternHistogram": {
+        "TFTF": 4,
+        "TTFF": 4
+      },
+      "caseSelectableInOneLesson": 0,
+      "mcqOutsideEveryDefaultPreset": [],
+      "caseAvailability": [
+        {
+          "id": "geo11-case-mid1-1",
+          "lessonIds": [
+            "geo11-b01",
+            "geo11-b03",
+            "geo11-b05"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "geo11-case-mid1-2",
+          "lessonIds": [
+            "geo11-b02",
+            "geo11-b03",
+            "geo11-b04"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "geo11-case-final1-1",
+          "lessonIds": [
+            "geo11-b09",
+            "geo11-b10",
+            "geo11-b13",
+            "geo11-b14"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "geo11-case-final1-2",
+          "lessonIds": [
+            "geo11-b08",
+            "geo11-b12",
+            "geo11-b14"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "geo11-case-mid2-1",
+          "lessonIds": [
+            "geo11-b15",
+            "geo11-b16",
+            "geo11-b17"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "geo11-case-mid2-2",
+          "lessonIds": [
+            "geo11-b18",
+            "geo11-b19",
+            "geo11-b20",
+            "geo11-b21",
+            "geo11-b22"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "geo11-case-final2-1",
+          "lessonIds": [
+            "geo11-b23",
+            "geo11-b24",
+            "geo11-b25",
+            "geo11-b26",
+            "geo11-b27",
+            "geo11-b28"
+          ],
+          "periods": [
+            "final2"
+          ]
+        },
+        {
+          "id": "geo11-case-final2-2",
+          "lessonIds": [
+            "geo11-b29",
+            "geo11-b30",
+            "geo11-b31"
+          ],
+          "periods": [
+            "final2"
+          ]
+        }
+      ],
+      "sources": {
+        "total": 69,
+        "withURL": 69,
+        "kinds": {
+          "curriculum_doc": 2,
+          "official_standard": 57,
+          "textbook": 10
+        },
+        "structuralIssues": [],
+        "networkChecked": false
+      },
+      "coverage": [
+        {
+          "lessonId": "geo11-b01",
+          "title": "Sự khác biệt về trình độ phát triển kinh tế – xã hội của các nhóm nước",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b01-q1",
+            "geo11-b01-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b02",
+          "title": "Toàn cầu hoá và khu vực hoá kinh tế",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b02-q1",
+            "geo11-b02-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b03",
+          "title": "Thực hành: Tìm hiểu về cơ hội và thách thức của toàn cầu hoá và khu vực hoá kinh tế",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b03-q1"
+          ],
+          "linkedCases": 2,
+          "linkedCaseIds": [
+            "geo11-case-mid1-1",
+            "geo11-case-mid1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b04",
+          "title": "Một số tổ chức quốc tế và khu vực, an ninh toàn cầu",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b04-q1",
+            "geo11-b04-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b05",
+          "title": "Thực hành: Viết báo cáo về đặc điểm và biểu hiện của nền kinh tế tri thức",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b05-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b06",
+          "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Mỹ La-tinh",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b06-q1",
+            "geo11-b06-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b07",
+          "title": "Kinh tế khu vực Mỹ La-tinh",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b07-q1",
+            "geo11-b07-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b08",
+          "title": "Thực hành: Viết báo cáo về tình hình phát triển kinh tế – xã hội ở Cộng hoà Liên bang Bra-xin",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b08-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b09",
+          "title": "Liên minh châu Âu – Một liên kết kinh tế khu vực lớn",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b09-q1",
+            "geo11-b09-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b10",
+          "title": "Thực hành: Viết báo cáo về sự phát triển công nghiệp của Cộng hoà Liên bang Đức",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b10-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b11",
+          "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Đông Nam Á",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b11-q1",
+            "geo11-b11-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b12",
+          "title": "Kinh tế khu vực Đông Nam Á",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b12-q1",
+            "geo11-b12-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b13",
+          "title": "Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b13-q1",
+            "geo11-b13-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final1-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b14",
+          "title": "Thực hành: Tìm hiểu hoạt động kinh tế đối ngoại của khu vực Đông Nam Á",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b14-q1"
+          ],
+          "linkedCases": 2,
+          "linkedCaseIds": [
+            "geo11-case-final1-1",
+            "geo11-case-final1-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b15",
+          "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Tây Nam Á",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b15-q1",
+            "geo11-b15-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b16",
+          "title": "Kinh tế khu vực Tây Nam Á",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b16-q1",
+            "geo11-b16-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b17",
+          "title": "Thực hành: Viết báo cáo về vấn đề dầu khí của khu vực Tây Nam Á",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b17-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b18",
+          "title": "Vị trí địa lí, điều kiện tự nhiên và dân cư Hoa Kỳ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b18-q1",
+            "geo11-b18-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b19",
+          "title": "Kinh tế Hoa Kỳ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b19-q1",
+            "geo11-b19-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b20",
+          "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Liên bang Nga",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b20-q1",
+            "geo11-b20-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b21",
+          "title": "Kinh tế Liên bang Nga",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b21-q1",
+            "geo11-b21-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b22",
+          "title": "Thực hành: Tìm hiểu về công nghiệp khai thác dầu khí của Liên bang Nga",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b22-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-mid2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b23",
+          "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Nhật Bản",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b23-q1",
+            "geo11-b23-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b24",
+          "title": "Kinh tế Nhật Bản",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b24-q1",
+            "geo11-b24-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b25",
+          "title": "Thực hành: Viết báo cáo về hoạt động kinh tế đối ngoại của Nhật Bản",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b25-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b26",
+          "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Trung Quốc",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b26-q1",
+            "geo11-b26-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b27",
+          "title": "Kinh tế Trung Quốc",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b27-q1",
+            "geo11-b27-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b28",
+          "title": "Thực hành: Viết báo cáo về sự thay đổi của kinh tế vùng duyên hải Trung Quốc",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b28-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b29",
+          "title": "Thực hành: Tìm hiểu về kinh tế của Ô-xtrây-li-a",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "geo11-b29-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b30",
+          "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Cộng hoà Nam Phi",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b30-q1",
+            "geo11-b30-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b31",
+          "title": "Kinh tế Cộng hoà Nam Phi",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "geo11-b31-q1",
+            "geo11-b31-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "geo11-case-final2-2"
+          ],
+          "singleLessonCases": 0
+        }
+      ],
+      "periods": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 13,
+          "rawCases": 2,
+          "presetMCQ": 13,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "286",
+          "caseIds": [
+            "geo11-case-mid1-1",
+            "geo11-case-mid1-2"
+          ],
+          "caseIntersectsButNotContained": [
+            "geo11-case-final1-2"
+          ],
+          "note": "Gợi ý Bài 1–8: vấn đề kinh tế–xã hội thế giới và Mỹ La-tinh. Chưa chốt theo kế hoạch trường; chọn theo hướng dẫn giáo viên."
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 14,
+          "presetLessonCount": 14,
+          "rawMCQ": 23,
+          "rawCases": 4,
+          "presetMCQ": 23,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "6864396",
+          "caseIds": [
+            "geo11-case-mid1-1",
+            "geo11-case-mid1-2",
+            "geo11-case-final1-1",
+            "geo11-case-final1-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý Bài 1–14: vấn đề thế giới, Mỹ La-tinh, EU và Đông Nam Á. Điều chỉnh theo tiến độ lớp."
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1001",
+          "caseIds": [
+            "geo11-case-mid2-1",
+            "geo11-case-mid2-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý Bài 15–22: Tây Nam Á, Hoa Kỳ và Liên bang Nga; kết hợp đọc bản đồ, xử lí số liệu. Điều chỉnh theo bài đã học."
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 17,
+          "presetLessonCount": 17,
+          "rawMCQ": 29,
+          "rawCases": 4,
+          "presetMCQ": 29,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "120180060",
+          "caseIds": [
+            "geo11-case-mid2-1",
+            "geo11-case-mid2-2",
+            "geo11-case-final2-1",
+            "geo11-case-final2-2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý Bài 15–31: Tây Nam Á, Hoa Kỳ, Nga, Nhật Bản, Trung Quốc, Ô-xtrây-li-a và Nam Phi. Có thể mở rộng cả năm theo đề cương giáo viên."
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "lessons": 35,
+      "mcq": 59,
+      "cases": 8,
+      "statements": 32,
+      "MCQPerLessonHistogram": {
+        "2": 24,
+        "1": 11
+      },
+      "lessonsWithCaseLink": 22,
+      "lessonsWithoutCaseLink": [
+        "geo12-b01",
+        "geo12-b08",
+        "geo12-b11",
+        "geo12-b13",
+        "geo12-b17",
+        "geo12-b18",
+        "geo12-b22",
+        "geo12-b24",
+        "geo12-b25",
+        "geo12-b27",
+        "geo12-b29",
+        "geo12-b30",
+        "geo12-b34"
+      ],
+      "lessonsBelow5MCQ": 35,
+      "gapTo5MCQ": 116,
+      "answerKeys": {
+        "A": 15,
+        "B": 15,
+        "C": 15,
+        "D": 14
+      },
+      "trueFalsePatternHistogram": {
+        "TTFF": 8
+      },
+      "caseSelectableInOneLesson": 0,
+      "mcqOutsideEveryDefaultPreset": [],
+      "caseAvailability": [
+        {
+          "id": "g12-mid1-case1",
+          "lessonIds": [
+            "geo12-b02",
+            "geo12-b05",
+            "geo12-b06"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g12-mid1-case2",
+          "lessonIds": [
+            "geo12-b03",
+            "geo12-b04"
+          ],
+          "periods": [
+            "mid1",
+            "final1"
+          ]
+        },
+        {
+          "id": "g12-final1-case1",
+          "lessonIds": [
+            "geo12-b07",
+            "geo12-b09",
+            "geo12-b10"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g12-final1-case2",
+          "lessonIds": [
+            "geo12-b12",
+            "geo12-b14",
+            "geo12-b15"
+          ],
+          "periods": [
+            "final1"
+          ]
+        },
+        {
+          "id": "g12-mid2-case1",
+          "lessonIds": [
+            "geo12-b16",
+            "geo12-b19"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g12-mid2-case2",
+          "lessonIds": [
+            "geo12-b20",
+            "geo12-b21",
+            "geo12-b23"
+          ],
+          "periods": [
+            "mid2",
+            "final2"
+          ]
+        },
+        {
+          "id": "g12-final2-case1",
+          "lessonIds": [
+            "geo12-b26",
+            "geo12-b28",
+            "geo12-b33"
+          ],
+          "periods": [
+            "final2"
+          ]
+        },
+        {
+          "id": "g12-final2-case2",
+          "lessonIds": [
+            "geo12-b31",
+            "geo12-b32",
+            "geo12-b35"
+          ],
+          "periods": [
+            "final2"
+          ]
+        }
+      ],
+      "sources": {
+        "total": 48,
+        "withURL": 48,
+        "kinds": {
+          "textbook": 11,
+          "curriculum_doc": 3,
+          "official_standard": 34
+        },
+        "structuralIssues": [],
+        "networkChecked": false
+      },
+      "coverage": [
+        {
+          "lessonId": "geo12-b01",
+          "title": "Vị trí địa lí và phạm vi lãnh thổ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b01-q1",
+            "g12-b01-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b02",
+          "title": "Thiên nhiên nhiệt đới ẩm gió mùa",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b02-q1",
+            "g12-b02-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b03",
+          "title": "Sự phân hoá đa dạng của thiên nhiên",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b03-q1",
+            "g12-b03-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b04",
+          "title": "Thực hành: Viết báo cáo về sự phân hoá tự nhiên Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b04-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b05",
+          "title": "Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b05-q1",
+            "g12-b05-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b06",
+          "title": "Thực hành: Tuyên truyền sử dụng hợp lí tài nguyên thiên nhiên hoặc bảo vệ môi trường ở địa phương",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b06-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b07",
+          "title": "Dân số Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b07-q1",
+            "g12-b07-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b08",
+          "title": "Lao động và việc làm",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b08-q1",
+            "g12-b08-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b09",
+          "title": "Đô thị hoá",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b09-q1",
+            "g12-b09-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b10",
+          "title": "Thực hành: Viết báo cáo về một chủ đề dân cư ở Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b10-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final1-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b11",
+          "title": "Chuyển dịch cơ cấu kinh tế",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b11-q1",
+            "g12-b11-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b12",
+          "title": "Vấn đề phát triển ngành nông nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b12-q1",
+            "g12-b12-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b13",
+          "title": "Vấn đề phát triển ngành lâm nghiệp và thuỷ sản",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b13-q1",
+            "g12-b13-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b14",
+          "title": "Tổ chức lãnh thổ nông nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b14-q1",
+            "g12-b14-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b15",
+          "title": "Thực hành: Tìm hiểu vai trò, tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thủy sản",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b15-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final1-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b16",
+          "title": "Chuyển dịch cơ cấu ngành công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b16-q1",
+            "g12-b16-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b17",
+          "title": "Một số ngành công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b17-q1",
+            "g12-b17-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b18",
+          "title": "Một số hình thức tổ chức lãnh thổ công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b18-q1",
+            "g12-b18-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b19",
+          "title": "Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b19-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b20",
+          "title": "Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b20-q1",
+            "g12-b20-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b21",
+          "title": "Giao thông vận tải và bưu chính viễn thông",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b21-q1",
+            "g12-b21-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b22",
+          "title": "Thương mại và du lịch",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b22-q1",
+            "g12-b22-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b23",
+          "title": "Thực hành: Tìm hiểu sự phát triển một số ngành dịch vụ",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b23-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-mid2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b24",
+          "title": "Khai thác thế mạnh ở Trung du và miền núi phía Bắc",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b24-q1",
+            "g12-b24-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b25",
+          "title": "Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b25-q1",
+            "g12-b25-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b26",
+          "title": "Thực hành: Tìm hiểu vấn đề phát triển kinh tế biển ở Đồng bằng sông Hồng",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b26-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b27",
+          "title": "Phát triển kinh tế – xã hội ở Bắc Trung Bộ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b27-q1",
+            "g12-b27-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b28",
+          "title": "Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b28-q1",
+            "g12-b28-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b29",
+          "title": "Thực hành: Phân tích ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b29-q1"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b30",
+          "title": "Phát triển kinh tế – xã hội ở Đông Nam Bộ",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b30-q1",
+            "g12-b30-q2"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b31",
+          "title": "Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b31-q1",
+            "g12-b31-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b32",
+          "title": "Thực hành: Viết báo cáo về biến đổi khí hậu ở Đồng bằng sông Cửu Long",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b32-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final2-case2"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b33",
+          "title": "Phát triển kinh tế và đảm bảo quốc phòng an ninh ở Biển Đông và các đảo, quần đảo",
+          "catalogRole": "lesson",
+          "mcq": 2,
+          "mcqIds": [
+            "g12-b33-q1",
+            "g12-b33-q2"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final2-case1"
+          ],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b34",
+          "title": "Thực hành: Viết báo cáo tuyên truyền về bảo vệ chủ quyền biển, đảo của Việt Nam",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b34-q1"
+          ],
+          "linkedCases": 0,
+          "linkedCaseIds": [],
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b35",
+          "title": "Thực hành: Tìm hiểu địa lí địa phương",
+          "catalogRole": "lesson",
+          "mcq": 1,
+          "mcqIds": [
+            "g12-b35-q1"
+          ],
+          "linkedCases": 1,
+          "linkedCaseIds": [
+            "g12-final2-case2"
+          ],
+          "singleLessonCases": 0
+        }
+      ],
+      "periods": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 6,
+          "presetLessonCount": 6,
+          "rawMCQ": 10,
+          "rawCases": 2,
+          "presetMCQ": 10,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1",
+          "caseIds": [
+            "g12-mid1-case1",
+            "g12-mid1-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn tự nhiên Việt Nam và kỹ năng báo cáo, truyền thông môi trường. Chọn theo bài đã học."
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 15,
+          "presetLessonCount": 15,
+          "rawMCQ": 26,
+          "rawCases": 4,
+          "presetMCQ": 26,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "31870410",
+          "caseIds": [
+            "g12-mid1-case1",
+            "g12-mid1-case2",
+            "g12-final1-case1",
+            "g12-final1-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn tự nhiên, dân cư, chuyển dịch cơ cấu và nông–lâm–thủy sản; kết hợp đọc bản đồ, số liệu. Điều chỉnh theo đề cương giáo viên."
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "1001",
+          "caseIds": [
+            "g12-mid2-case1",
+            "g12-mid2-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn công nghiệp, dịch vụ và kỹ năng biểu đồ, tính toán tương ứng. Phạm vi theo tiến độ lớp."
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 20,
+          "presetLessonCount": 20,
+          "rawMCQ": 33,
+          "rawCases": 4,
+          "presetMCQ": 33,
+          "presetCases": 4,
+          "defaultMCQ": 10,
+          "defaultCases": 2,
+          "defaultQuestionSetCombinatorialUpperBound": "555366240",
+          "caseIds": [
+            "g12-mid2-case1",
+            "g12-mid2-case2",
+            "g12-final2-case1",
+            "g12-final2-case2"
+          ],
+          "caseIntersectsButNotContained": [],
+          "note": "Gợi ý ôn công nghiệp, dịch vụ, các vùng, biển đảo và địa lí địa phương. Có thể thêm học kỳ I theo đề cương; đây không phải phạm vi đề thi quốc gia."
+        }
+      ]
+    }
+  ],
+  "duplicates": {
+    "exactQuestion": [],
+    "normalizedQuestion": [],
+    "normalizedStemAndSortedOptions": [],
+    "nearCandidates": [
+      {
+        "ids": [
+          "g6-mcq-033",
+          "g8-mcq-009"
+        ],
+        "ratio": 0.903,
+        "questions": [
+          "Dữ kiện giả định: nhiệt độ trung bình tháng cao nhất 29 °C, thấp nhất 18 °C. Biên độ nhiệt năm là bao nhiêu?",
+          "Một trạm giả định có nhiệt độ trung bình tháng cao nhất 29°C, thấp nhất 19°C. Biên độ nhiệt năm là bao nhiêu?"
+        ]
+      },
+      {
+        "ids": [
+          "g6-mcq-032",
+          "g8-mcq-015"
+        ],
+        "ratio": 0.889,
+        "questions": [
+          "Hoạt động nào chủ yếu là thích ứng với nguy cơ ngập?",
+          "Hoạt động nào chủ yếu là thích ứng với nguy cơ thiếu nước?"
+        ]
+      }
+    ]
+  },
+  "authoredExplanationLabels": {
+    "count": 60,
+    "ids": [
+      "g6-mcq-001",
+      "g6-mcq-002",
+      "g6-mcq-003",
+      "g6-mcq-004",
+      "g6-mcq-005",
+      "g6-mcq-006",
+      "g6-mcq-007",
+      "g6-mcq-008",
+      "g6-mcq-009",
+      "g6-mcq-010",
+      "g6-mcq-011",
+      "g6-mcq-012",
+      "g6-mcq-020",
+      "g6-mcq-021",
+      "g6-mcq-024",
+      "g6-mcq-025",
+      "g6-mcq-026",
+      "g6-mcq-027",
+      "g6-mcq-028",
+      "g6-mcq-034",
+      "g6-mcq-035",
+      "g6-mcq-040",
+      "g6-mcq-041",
+      "g6-mcq-046",
+      "g6-mcq-047",
+      "g6-mcq-049",
+      "g6-mcq-050",
+      "g6-mcq-053",
+      "g6-mcq-054",
+      "g7-mcq-023",
+      "g7-mcq-024",
+      "g7-mcq-025",
+      "g7-mcq-026",
+      "g7-mcq-027",
+      "g7-mcq-028",
+      "g7-mcq-029",
+      "g7-mcq-030",
+      "g7-mcq-031",
+      "g7-mcq-032",
+      "g7-mcq-033",
+      "g7-mcq-034",
+      "g7-mcq-035",
+      "g7-mcq-036",
+      "g7-mcq-037",
+      "g7-mcq-urban-01",
+      "g7-mcq-urban-02",
+      "g8-mcq-001",
+      "g8-mcq-002",
+      "g8-mcq-003",
+      "g8-mcq-004",
+      "g8-mcq-005",
+      "g8-mcq-006",
+      "g8-mcq-007",
+      "g8-mcq-008",
+      "geo11-b23-q1",
+      "geo11-b23-q2",
+      "geo11-b24-q1",
+      "geo11-b24-q2",
+      "geo11-b25-q1",
+      "g12-b12-q1"
+    ],
+    "runtimeMismatchesSeeds0to63": []
+  },
+  "papersObservedSeeds0to255": [
+    {
+      "grade": 6,
+      "period": "mid1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 6,
+      "period": "final1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 6,
+      "period": "mid2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 11
+    },
+    {
+      "grade": 6,
+      "period": "final2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 7,
+      "period": "mid1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 228
+    },
+    {
+      "grade": 7,
+      "period": "final1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 7,
+      "period": "mid2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 1
+    },
+    {
+      "grade": 7,
+      "period": "final2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 66
+    },
+    {
+      "grade": 8,
+      "period": "mid1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 1
+    },
+    {
+      "grade": 8,
+      "period": "final1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 8,
+      "period": "mid2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 3
+    },
+    {
+      "grade": 8,
+      "period": "final2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 6
+    },
+    {
+      "grade": 9,
+      "period": "mid1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 255
+    },
+    {
+      "grade": 9,
+      "period": "final1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 9,
+      "period": "mid2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 1
+    },
+    {
+      "grade": 9,
+      "period": "final2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 6
+    },
+    {
+      "grade": 10,
+      "period": "mid1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 228
+    },
+    {
+      "grade": 10,
+      "period": "final1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 10,
+      "period": "mid2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 10,
+      "period": "final2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 11,
+      "period": "mid1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 173
+    },
+    {
+      "grade": 11,
+      "period": "final1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 11,
+      "period": "mid2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 228
+    },
+    {
+      "grade": 11,
+      "period": "final2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 12,
+      "period": "mid1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 1
+    },
+    {
+      "grade": 12,
+      "period": "final1",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    },
+    {
+      "grade": 12,
+      "period": "mid2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 228
+    },
+    {
+      "grade": 12,
+      "period": "final2",
+      "seedsTested": 256,
+      "distinctQuestionSetsObserved": 256
+    }
+  ],
+  "qualityScreening": {
+    "correctIsLongestIncludingTies": 245,
+    "correctUniqueLongest": 232,
+    "correctUniqueLongestIds": [
+      "g6-mcq-001",
+      "g6-mcq-004",
+      "g6-mcq-005",
+      "g6-mcq-009",
+      "g6-mcq-010",
+      "g6-mcq-012",
+      "g6-mcq-015",
+      "g6-mcq-019",
+      "g6-mcq-020",
+      "g6-mcq-021",
+      "g6-mcq-023",
+      "g6-mcq-024",
+      "g6-mcq-025",
+      "g6-mcq-029",
+      "g6-mcq-031",
+      "g6-mcq-032",
+      "g6-mcq-035",
+      "g6-mcq-037",
+      "g6-mcq-039",
+      "g6-mcq-042",
+      "g6-mcq-043",
+      "g6-mcq-046",
+      "g6-mcq-050",
+      "g6-mcq-051",
+      "g6-mcq-053",
+      "g6-mcq-054",
+      "g6-mcq-055",
+      "g7-mcq-002",
+      "g7-mcq-003",
+      "g7-mcq-005",
+      "g7-mcq-006",
+      "g7-mcq-009",
+      "g7-mcq-010",
+      "g7-mcq-011",
+      "g7-mcq-012",
+      "g7-mcq-013",
+      "g7-mcq-017",
+      "g7-mcq-018",
+      "g7-mcq-020",
+      "g7-mcq-021",
+      "g7-mcq-022-sgk2",
+      "g7-mcq-024",
+      "g7-mcq-025",
+      "g7-mcq-026",
+      "g7-mcq-027",
+      "g7-mcq-028",
+      "g7-mcq-030",
+      "g7-mcq-031",
+      "g7-mcq-034",
+      "g7-mcq-036",
+      "g7-mcq-037",
+      "g7-mcq-urban-01",
+      "g7-mcq-urban-02",
+      "g8-mcq-001",
+      "g8-mcq-002",
+      "g8-mcq-003",
+      "g8-mcq-004",
+      "g8-mcq-006",
+      "g8-mcq-010",
+      "g8-mcq-011",
+      "g8-mcq-013",
+      "g8-mcq-014",
+      "g8-mcq-015",
+      "g8-mcq-017",
+      "g8-mcq-020",
+      "g8-mcq-021",
+      "g8-mcq-022",
+      "g8-mcq-023",
+      "g8-mcq-024",
+      "g8-mcq-025",
+      "g9-mcq-001",
+      "g9-mcq-002",
+      "g9-mcq-004",
+      "g9-mcq-007",
+      "g9-mcq-008",
+      "g9-mcq-009",
+      "g9-mcq-010",
+      "g9-mcq-013",
+      "g9-mcq-014",
+      "g9-mcq-016",
+      "g9-mcq-017",
+      "g9-mcq-018",
+      "g9-mcq-019",
+      "g9-mcq-020",
+      "g9-mcq-021",
+      "g9-mcq-022",
+      "g9-mcq-023",
+      "g9-mcq-024",
+      "g9-mcq-025",
+      "g9-mcq-026",
+      "g9-mcq-027",
+      "g9-mcq-028",
+      "g9-mcq-029",
+      "g9-mcq-031",
+      "g9-mcq-032",
+      "g9-mcq-033",
+      "g9-mcq-034",
+      "g9-mcq-035",
+      "g9-mcq-036",
+      "g9-mcq-037",
+      "g9-mcq-038",
+      "geo10-b01-q1",
+      "geo10-b02-q1",
+      "geo10-b03-q1",
+      "geo10-b03-q2",
+      "geo10-b05-q2",
+      "geo10-b06-q1",
+      "geo10-b06-q2",
+      "geo10-b09-q1",
+      "geo10-b11-q1",
+      "geo10-b11-q2",
+      "geo10-b12-q2",
+      "geo10-b13-q1",
+      "geo10-b14-q2",
+      "geo10-b15-q1",
+      "geo10-b15-q2",
+      "geo10-b17-q1",
+      "geo10-b18-q2",
+      "geo10-b20-q2",
+      "geo10-b21-q2",
+      "geo10-b22-q2",
+      "geo10-b23-q1",
+      "geo10-b24-q1",
+      "geo10-b24-q2",
+      "geo10-b25-q1",
+      "geo10-b25-q2",
+      "geo10-b26-q1",
+      "geo10-b26-q2",
+      "geo10-b28-q1",
+      "geo10-b28-q2",
+      "geo10-b29-q2",
+      "geo10-b30-q2-sgk2",
+      "geo10-b31-q1",
+      "geo10-b31-q2",
+      "geo10-b32-q1",
+      "geo10-b33-q1",
+      "geo10-b34-q1",
+      "geo10-b34-q2",
+      "geo10-b35-q2",
+      "geo10-b36-q1",
+      "geo10-b36-q2",
+      "geo10-b37-q2",
+      "geo10-b38-q1",
+      "geo10-b39-q1",
+      "geo10-b39-q2",
+      "geo10-b40-q2",
+      "geo11-b01-q2",
+      "geo11-b02-q1",
+      "geo11-b02-q2",
+      "geo11-b03-q1",
+      "geo11-b04-q1",
+      "geo11-b04-q2",
+      "geo11-b05-q1",
+      "geo11-b06-q1",
+      "geo11-b06-q2",
+      "geo11-b07-q1",
+      "geo11-b07-q2",
+      "geo11-b09-q1",
+      "geo11-b09-q2",
+      "geo11-b10-q1",
+      "geo11-b11-q1",
+      "geo11-b11-q2",
+      "geo11-b12-q1",
+      "geo11-b12-q2",
+      "geo11-b13-q1",
+      "geo11-b13-q2",
+      "geo11-b15-q1",
+      "geo11-b15-q2",
+      "geo11-b16-q1",
+      "geo11-b16-q2",
+      "geo11-b17-q1",
+      "geo11-b19-q1",
+      "geo11-b19-q2",
+      "geo11-b20-q1",
+      "geo11-b20-q2",
+      "geo11-b21-q1",
+      "geo11-b21-q2",
+      "geo11-b23-q1",
+      "geo11-b23-q2",
+      "geo11-b24-q1",
+      "geo11-b24-q2",
+      "geo11-b25-q1",
+      "geo11-b26-q2",
+      "geo11-b27-q2",
+      "geo11-b29-q1",
+      "geo11-b31-q2",
+      "g12-b01-q1",
+      "g12-b01-q2",
+      "g12-b02-q2",
+      "g12-b03-q1",
+      "g12-b05-q2",
+      "g12-b06-q1",
+      "g12-b08-q1",
+      "g12-b08-q2",
+      "g12-b09-q1",
+      "g12-b09-q2",
+      "g12-b10-q1",
+      "g12-b11-q1",
+      "g12-b11-q2",
+      "g12-b12-q1",
+      "g12-b12-q2",
+      "g12-b13-q1",
+      "g12-b13-q2",
+      "g12-b14-q1",
+      "g12-b15-q1",
+      "g12-b17-q1",
+      "g12-b18-q1",
+      "g12-b18-q2",
+      "g12-b19-q1",
+      "g12-b20-q1",
+      "g12-b21-q1",
+      "g12-b21-q2",
+      "g12-b22-q1",
+      "g12-b22-q2",
+      "g12-b24-q1",
+      "g12-b24-q2",
+      "g12-b25-q1",
+      "g12-b25-q2",
+      "g12-b26-q1",
+      "g12-b27-q1",
+      "g12-b27-q2",
+      "g12-b28-q1",
+      "g12-b28-q2",
+      "g12-b29-q1",
+      "g12-b30-q1",
+      "g12-b30-q2",
+      "g12-b31-q1",
+      "g12-b31-q2",
+      "g12-b32-q1",
+      "g12-b33-q2",
+      "g12-b34-q1",
+      "g12-b35-q1"
+    ],
+    "all3DistractorsContainAbsoluteOrOnlyPhrase": 110,
+    "all3DistractorsContainAbsoluteOrOnlyPhraseIds": [
+      "g6-mcq-005",
+      "g6-mcq-019",
+      "g6-mcq-021",
+      "g6-mcq-024",
+      "g6-mcq-028",
+      "g6-mcq-040",
+      "g6-mcq-042",
+      "g6-mcq-045",
+      "g6-mcq-050",
+      "g7-mcq-001",
+      "g7-mcq-003",
+      "g7-mcq-004",
+      "g7-mcq-009",
+      "g7-mcq-011",
+      "g7-mcq-013",
+      "g7-mcq-016",
+      "g7-mcq-017",
+      "g7-mcq-018",
+      "g7-mcq-019",
+      "g7-mcq-021",
+      "g7-mcq-024",
+      "g7-mcq-027",
+      "g7-mcq-028",
+      "g7-mcq-031",
+      "g7-mcq-033",
+      "g7-mcq-034",
+      "g8-mcq-010",
+      "g8-mcq-012",
+      "g8-mcq-017",
+      "g8-mcq-018",
+      "g8-mcq-024",
+      "g8-mcq-025",
+      "g9-mcq-004",
+      "g9-mcq-006",
+      "g9-mcq-013",
+      "g9-mcq-019",
+      "g9-mcq-021",
+      "g9-mcq-023",
+      "g9-mcq-026",
+      "g9-mcq-027",
+      "g9-mcq-028",
+      "g9-mcq-029",
+      "g9-mcq-035",
+      "g9-mcq-036",
+      "g9-mcq-038",
+      "geo10-b03-q2",
+      "geo10-b04-q1",
+      "geo10-b06-q1",
+      "geo10-b08-q1",
+      "geo10-b11-q1",
+      "geo10-b12-q2",
+      "geo10-b13-q1",
+      "geo10-b14-q2",
+      "geo10-b15-q1",
+      "geo10-b17-q1",
+      "geo10-b18-q2",
+      "geo10-b20-q2",
+      "geo10-b22-q2",
+      "geo10-b23-q1",
+      "geo10-b23-q2",
+      "geo10-b24-q1",
+      "geo10-b24-q2",
+      "geo10-b25-q2",
+      "geo10-b26-q2",
+      "geo10-b27-q1",
+      "geo10-b28-q2",
+      "geo10-b29-q2",
+      "geo10-b30-q1",
+      "geo10-b30-q2-sgk2",
+      "geo10-b31-q1",
+      "geo10-b33-q2",
+      "geo10-b34-q2",
+      "geo10-b36-q1",
+      "geo10-b36-q2",
+      "geo10-b40-q2",
+      "geo11-b05-q1",
+      "geo11-b06-q2",
+      "geo11-b09-q2",
+      "geo11-b10-q1",
+      "geo11-b12-q1",
+      "geo11-b16-q2",
+      "geo11-b17-q1",
+      "geo11-b18-q1",
+      "geo11-b18-q2",
+      "geo11-b20-q1",
+      "geo11-b20-q2",
+      "geo11-b21-q1",
+      "geo11-b26-q1",
+      "geo11-b27-q2",
+      "g12-b01-q2",
+      "g12-b02-q2",
+      "g12-b05-q1",
+      "g12-b08-q1",
+      "g12-b14-q1",
+      "g12-b14-q2",
+      "g12-b17-q1",
+      "g12-b17-q2",
+      "g12-b18-q1",
+      "g12-b20-q1",
+      "g12-b21-q2",
+      "g12-b22-q1",
+      "g12-b22-q2",
+      "g12-b24-q2",
+      "g12-b27-q1",
+      "g12-b28-q1",
+      "g12-b29-q1",
+      "g12-b30-q1",
+      "g12-b32-q1",
+      "g12-b33-q2",
+      "g12-b34-q1"
+    ],
+    "interpretation": "Text-length and cue words are descriptive; they do not prove an incorrect key or difficulty without learner data."
+  },
+  "filesChangedDuringAudit": []
+}
