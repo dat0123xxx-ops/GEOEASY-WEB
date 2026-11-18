@@ -19,7 +19,7 @@ import type { G01Panel } from './G01MapToolbar';
 import { G01MapWorkspace } from './G01MapWorkspace';
 import { observeG01MapSize } from './g01.observeMapSize';
 import { G01_SELECTION_MARKER } from './g01.selectionMarker';
-import { getLessonDetailContent } from '../../../../content/lessonData';
+import { getLessonById } from '../../../../utils/curriculum';
 
 function showMapPreset(map: L.Map, preset: MapPreset, animate: boolean) {
   map.stop();
@@ -42,8 +42,8 @@ export const G01MapPage: React.FC = () => {
   const fromLessonId = searchParams.get('from');
 
   const lessonLink = getLessonLink(fromLessonId) ?? getLessonLink(urlLessonId);
-  const referringLesson = (fromLessonId && getLessonDetailContent(fromLessonId))
-    || (urlLessonId && getLessonDetailContent(urlLessonId));
+  const referringLesson = (fromLessonId && getLessonById(fromLessonId))
+    || (urlLessonId && getLessonById(urlLessonId));
   const activePreset = resolveG01Preset(urlPreset, urlLessonId, fromLessonId);
   const activePresetId = activePreset.id;
   const hasMapTarget = Boolean(lessonLink || getPresetById(urlPreset));
@@ -445,7 +445,7 @@ export const G01MapPage: React.FC = () => {
               </div>
             </div>
             <Link
-              to={`/lop/${referringLesson ? referringLesson.grade : 7}/${referringLesson ? referringLesson.lessonId : (lessonLink ? lessonLink.lessonId : '')}`}
+              to={`/lop/${referringLesson ? referringLesson.grade : 7}/${referringLesson ? referringLesson.id : (lessonLink ? lessonLink.lessonId : '')}`}
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1E7051] hover:bg-[#16583f] text-white text-xs sm:text-sm font-bold shadow-xs transition-colors shrink-0 self-start sm:self-auto"
             >
               <ArrowLeft size={16} />
@@ -459,7 +459,7 @@ export const G01MapPage: React.FC = () => {
           items={[
             { label: 'Atlat Địa lí số', to: '/atlat' },
             ...(referringLesson
-              ? [{ label: `Bài ${referringLesson.title}`, to: `/lop/${referringLesson.grade}/${referringLesson.lessonId}` }]
+              ? [{ label: `Bài ${referringLesson.title}`, to: `/lop/${referringLesson.grade}/${referringLesson.id}` }]
               : []),
             { label: 'Bản đồ Tự nhiên Thế giới (G01)' }
           ]}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Saigon",
+  "typecheck": "passed; historical handoff snapshots excluded, application/scripts/tests still included",
+  "tests": {
+    "passed": 330,
+    "failed": 0,
+    "newRegressionTests": 10
+  },
+  "productionBuild": "passed; large-chunk advisory retained",
+  "cssProductionGuard": "passed within npm test",
+  "geometryChecks": {
+    "originalGLBNodeMatrix": "passed",
+    "uvVertexAudit": "passed",
+    "threeRaycasts": 15,
+    "threeRotations": 3,
+    "independentUVTriangleRayChecks": 648,
+    "rendererAcceptance": "pending; unverified"
+  },
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532,
+    "failures": 0
+  },
+  "performance": "byte/import graph/gzip9/Brotli11 before-after measured; 3 route budgets met",
+  "sourceIntegrity": {
+    "unchangedFiles": 102,
+    "originalGLB": true,
+    "allBanksAndBaseline": true,
+    "MonoCSSFontsPosters": true,
+    "existingReviewProgressStorage": true
+  },
+  "browserQA": "not_run_missing_supported_browser_controls",
+  "limitations": "No browser/WebGL, texture-on-renderer acceptance, FPS/LCP/weak-device/GPU memory or actual storage/events/focus/layout measured. G01 SSR stubs Leaflet. Approval remains 0 provisional/196 in_review."
+}

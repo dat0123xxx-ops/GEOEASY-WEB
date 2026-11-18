@@ -1,0 +1,993 @@
+{
+  "audit": "U67 bounded GLB/georeference research",
+  "audited_at_utc": "2026-11-18T02:11:59.335686+00:00",
+  "scope": "read-only site/asset inspection; scratch artifacts only; no app/Git/deployment change",
+  "georeference_status": "unverified",
+  "status_reason": "UV/geometry mapping and coarse texture coastlines support proposed transform; no WebGL browser interaction, exact city landmark ground truth, or user acceptance",
+  "asset": {
+    "path": "/workspace/sites/geoeasy/public/assets/geoeasy/earth.glb",
+    "bytes": 22669004,
+    "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+    "glb_version": 2,
+    "chunks": [
+      {
+        "type": "0x4e4f534a",
+        "payload_offset": 20,
+        "length": 2476
+      },
+      {
+        "type": "0x4e4942",
+        "payload_offset": 2504,
+        "length": 22666500
+      }
+    ],
+    "extras": {
+      "author": "Akshat (https://sketchfab.com/shooter24994)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/earth-41fc80d85dfd480281f21b74b2de2faa",
+      "title": "Earth"
+    },
+    "mesh_count": 1,
+    "vertex_count": 3223,
+    "triangle_count": 5888
+  },
+  "raw_glb_json": {
+    "accessors": [
+      {
+        "bufferView": 2,
+        "componentType": 5126,
+        "count": 3223,
+        "max": [
+          0.999999463558197,
+          0.9999982118606567,
+          1.0
+        ],
+        "min": [
+          -0.9999986290931702,
+          -0.999998927116394,
+          -1.0
+        ],
+        "type": "VEC3"
+      },
+      {
+        "bufferView": 2,
+        "byteOffset": 38676,
+        "componentType": 5126,
+        "count": 3223,
+        "max": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "min": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "type": "VEC3"
+      },
+      {
+        "bufferView": 1,
+        "componentType": 5126,
+        "count": 3223,
+        "max": [
+          1.0,
+          1.0
+        ],
+        "min": [
+          0.0,
+          0.0
+        ],
+        "type": "VEC2"
+      },
+      {
+        "bufferView": 0,
+        "componentType": 5125,
+        "count": 17664,
+        "type": "SCALAR"
+      }
+    ],
+    "asset": {
+      "extras": {
+        "author": "Akshat (https://sketchfab.com/shooter24994)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/earth-41fc80d85dfd480281f21b74b2de2faa",
+        "title": "Earth"
+      },
+      "generator": "Sketchfab-12.65.0",
+      "version": "2.0"
+    },
+    "bufferViews": [
+      {
+        "buffer": 0,
+        "byteLength": 70656,
+        "name": "floatBufferViews",
+        "target": 34963
+      },
+      {
+        "buffer": 0,
+        "byteLength": 25784,
+        "byteOffset": 70656,
+        "byteStride": 8,
+        "name": "floatBufferViews",
+        "target": 34962
+      },
+      {
+        "buffer": 0,
+        "byteLength": 77352,
+        "byteOffset": 96440,
+        "byteStride": 12,
+        "name": "floatBufferViews",
+        "target": 34962
+      },
+      {
+        "buffer": 0,
+        "byteLength": 22492705,
+        "byteOffset": 173792,
+        "name": "Material.002_diffuse.jpeg"
+      }
+    ],
+    "buffers": [
+      {
+        "byteLength": 22666497
+      }
+    ],
+    "extensionsRequired": [
+      "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "extensionsUsed": [
+      "KHR_materials_pbrSpecularGlossiness"
+    ],
+    "images": [
+      {
+        "bufferView": 3,
+        "mimeType": "image/jpeg"
+      }
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_pbrSpecularGlossiness": {
+            "diffuseFactor": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "diffuseTexture": {
+              "index": 0
+            },
+            "glossinessFactor": 0.0,
+            "specularFactor": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "name": "Material.002"
+      }
+    ],
+    "meshes": [
+      {
+        "name": "Sphere_Material.002_0",
+        "primitives": [
+          {
+            "attributes": {
+              "NORMAL": 1,
+              "POSITION": 0,
+              "TEXCOORD_0": 2
+            },
+            "indices": 3,
+            "material": 0,
+            "mode": 4
+          }
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "children": [
+          1
+        ],
+        "matrix": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.220446049250313e-16,
+          -1.0,
+          0.0,
+          0.0,
+          1.0,
+          2.220446049250313e-16,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "name": "Sketchfab_model"
+      },
+      {
+        "children": [
+          2
+        ],
+        "matrix": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "name": "8a888f66473549c99c3f97fb5030482f.fbx"
+      },
+      {
+        "children": [
+          3
+        ],
+        "name": "RootNode"
+      },
+      {
+        "children": [
+          4
+        ],
+        "matrix": [
+          100.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.629206793918314e-05,
+          -99.99999999999868,
+          0.0,
+          0.0,
+          99.99999999999868,
+          -1.629206793918314e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "name": "Sphere"
+      },
+      {
+        "mesh": 0,
+        "name": "Sphere_Material.002_0"
+      }
+    ],
+    "samplers": [
+      {
+        "magFilter": 9729,
+        "minFilter": 9987,
+        "wrapS": 10497,
+        "wrapT": 10497
+      }
+    ],
+    "scene": 0,
+    "scenes": [
+      {
+        "name": "Sketchfab_Scene",
+        "nodes": [
+          0
+        ]
+      }
+    ],
+    "textures": [
+      {
+        "sampler": 0,
+        "source": 0
+      }
+    ]
+  },
+  "geometry": {
+    "mesh_local_min": [
+      -0.9999986290931702,
+      -0.999998927116394,
+      -1.0
+    ],
+    "mesh_local_max": [
+      0.999999463558197,
+      0.9999982118606567,
+      1.0
+    ],
+    "mesh_local_aabb_center": [
+      4.172325134277344e-07,
+      -3.5762786865234375e-07,
+      0.0
+    ],
+    "vertex_radius": {
+      "min": 0.9999982118607126,
+      "max": 1.0000005048460152,
+      "mean": 0.9999997313569222,
+      "std": 3.4168525638828253e-07
+    },
+    "degenerate_triangles": 0,
+    "face_plane_distance_to_origin": {
+      "min": 0.997558499933193,
+      "max": 0.9978576604937016,
+      "mean": 0.997701869929278,
+      "std": 0.00010383587740364855
+    },
+    "max_vertex_normal_radial_angle_deg": 0.05791136424854269
+  },
+  "transforms": {
+    "node_chain": [
+      {
+        "index": 0,
+        "name": "Sketchfab_model",
+        "local_matrix_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cumulative_matrix_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "index": 1,
+        "name": "8a888f66473549c99c3f97fb5030482f.fbx",
+        "local_matrix_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cumulative_matrix_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "index": 2,
+        "name": "RootNode",
+        "local_matrix_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cumulative_matrix_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "index": 3,
+        "name": "Sphere",
+        "local_matrix_rows": [
+          [
+            100.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.629206793918314e-05,
+            99.99999999999868,
+            0.0
+          ],
+          [
+            0.0,
+            -99.99999999999868,
+            -1.629206793918314e-05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cumulative_matrix_rows": [
+          [
+            100.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.629206791697868e-05,
+            99.99999999999868,
+            0.0
+          ],
+          [
+            0.0,
+            -99.99999999999868,
+            -1.629206791697868e-05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "index": 4,
+        "name": "Sphere_Material.002_0",
+        "local_matrix_rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cumulative_matrix_rows": [
+          [
+            100.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.629206791697868e-05,
+            99.99999999999868,
+            0.0
+          ],
+          [
+            0.0,
+            -99.99999999999868,
+            -1.629206791697868e-05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "mesh_to_scene_matrix_rows": [
+      [
+        100.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.629206791697868e-05,
+        99.99999999999868,
+        0.0
+      ],
+      [
+        0.0,
+        -99.99999999999868,
+        -1.629206791697868e-05,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "raw_app_aabb_min": [
+      -99.99986290931702,
+      -100.00001629203746,
+      -99.99983747813226
+    ],
+    "raw_app_aabb_max": [
+      99.9999463558197,
+      100.00001629204911,
+      99.999909003706
+    ],
+    "raw_app_center": [
+      4.172325134277344e-05,
+      5.8264504332328215e-12,
+      3.5762786865234375e-05
+    ],
+    "raw_app_radius": 100.00001629204328,
+    "normalization_scale": 0.024999995926989843,
+    "mesh_to_normalized_root_matrix_rows": [
+      [
+        2.4999995926989844,
+        0.0,
+        0.0,
+        -1.0430811136301095e-06
+      ],
+      [
+        0.0,
+        -4.073016315667089e-07,
+        2.499999592698951,
+        -1.4566123709962875e-13
+      ],
+      [
+        0.0,
+        -2.499999592698951,
+        -4.073016315667089e-07,
+        -8.940695259686652e-07
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "normalized_vertex_radius": {
+      "min": 2.4999959243648697,
+      "max": 2.500002080583053,
+      "mean": 2.499998926029678,
+      "std": 1.0232233981013962e-06
+    },
+    "mesh_axis_to_root": {
+      "+X": "+X",
+      "+Y": "-Z",
+      "+Z": "+Y"
+    },
+    "small_residual_tilt_deg": 9.334667324555866e-06
+  },
+  "uv_mapping": {
+    "mesh_latitude_formula_deg": "180*v - 90",
+    "mesh_azimuth_formula_deg": "wrap(360*u - 180)",
+    "latitude_max_abs_residual_deg": 2.7453851146219677e-05,
+    "azimuth_nonpole_max_abs_residual_deg": 0.00020829204095207388,
+    "longitude_undefined_pole_vertices_excluded": 256,
+    "shader_image_origin": "upper-left with GLTFLoader texture.flipY=false",
+    "texture_orientation_observed": "south at top; north at bottom; west to east left to right"
+  },
+  "texture": {
+    "extracted_path": "/workspace/work/u67-u68/U67-original-diffuse.jpeg",
+    "bytes": 22492705,
+    "sha256": "f756869160529f667bbaf1316ce436a355d29d0b4b8a418eb141f79fe56b4f4f",
+    "width": 8192,
+    "height": 4096,
+    "mode": "RGB",
+    "uncompressed_rgb_bytes_without_mips": 100663296,
+    "estimated_rgba8_gpu_bytes_with_full_mips": 178956971,
+    "angular_pixel_size_deg": [
+      0.0439453125,
+      0.0439453125
+    ],
+    "manual_coastline_landmarks": [
+      {
+        "name": "Cape Agulhas",
+        "lat": -34.8333,
+        "lon": 20.0,
+        "picked_pixel": [
+          4551,
+          1256
+        ],
+        "uncertainty_pixels": 6,
+        "predicted_pixel": [
+          4551.111111111111,
+          1255.3489066666666
+        ],
+        "picked_lat": -34.8046875,
+        "picked_lon": 19.9951171875,
+        "lat_error_deg": 0.028612500000001262,
+        "lon_error_deg": -0.0048828125,
+        "interpretation": "coarse independent coastline visual evidence; not city/survey/browser verification"
+      },
+      {
+        "name": "Cape Comorin",
+        "lat": 8.08,
+        "lon": 77.55,
+        "picked_pixel": [
+          5859,
+          2233
+        ],
+        "uncertainty_pixels": 6,
+        "predicted_pixel": [
+          5860.693333333334,
+          2231.864888888889
+        ],
+        "picked_lat": 8.1298828125,
+        "picked_lon": 77.4755859375,
+        "lat_error_deg": 0.04988281249999993,
+        "lon_error_deg": -0.07441406249999716,
+        "interpretation": "coarse independent coastline visual evidence; not city/survey/browser verification"
+      },
+      {
+        "name": "Cape St Vincent",
+        "lat": 37.02,
+        "lon": -9.0,
+        "picked_pixel": [
+          3893,
+          2892
+        ],
+        "uncertainty_pixels": 6,
+        "predicted_pixel": [
+          3891.2,
+          2890.410666666667
+        ],
+        "picked_lat": 37.08984375,
+        "picked_lon": -8.9208984375,
+        "lat_error_deg": 0.06984374999999687,
+        "lon_error_deg": 0.0791015625,
+        "interpretation": "coarse independent coastline visual evidence; not city/survey/browser verification"
+      }
+    ],
+    "coarse_visual_tolerance_deg_per_axis": 0.35,
+    "limitations": "rounded landmark coordinates; hand-picked coastline pixels; clouds and composite texture; not a sourced geodetic control-point set"
+  },
+  "proposed_mapping": {
+    "root_north": "+Y",
+    "root_equator_greenwich": "+X",
+    "root_equator_90E": "-Z",
+    "mesh_local_formula": "R*(cos(lat)*cos(lon), cos(lat)*sin(lon), sin(lat))",
+    "root_ideal_formula": "R*(cos(lat)*cos(lon), sin(lat), -cos(lat)*sin(lon))",
+    "longitudeOffsetDeg": 90,
+    "longitudeDirection": 1,
+    "northPoleAxis": [
+      0,
+      1,
+      0
+    ],
+    "earthRadius": 2.5,
+    "overlayHeightRatio": 1.004,
+    "status_to_keep": "unverified",
+    "method": "Root-local shared mapping for grid/pins/navigation/inverse, or explicit mesh-to-root matrix for all paths; apply outer earthRoot.matrixWorld exactly once"
+  },
+  "baseline_findings": [
+    {
+      "severity": "high",
+      "finding": "Observed baseline generic longitude offset -90 conflicts by 180 degrees with mesh UV + texture; direction +1 is correct",
+      "impact": "grid prime-meridian highlighted half, root-local coordinate inverse, navigation; existing mesh-local pins use a different correct formula"
+    },
+    {
+      "severity": "low",
+      "finding": "Normalization radius/center are correct to a few millionths of root unit; no 100x radius error",
+      "impact": "geoToEarthMeshLocal radius 1.012 becomes about 2.53 after native scale100 and wrapper scale0.025; do not pass canonical2.5 as mesh radius"
+    },
+    {
+      "severity": "informational",
+      "finding": "northPoleAxis config is descriptive; current generic math/grid axis hard-code +Y; that is correct for this asset"
+    },
+    {
+      "severity": "informational",
+      "finding": "Full native matrices contain residual tilt about 9.33e-6 degrees and normalized center about 1.37e-6 units; ideal root formula is amply sufficient for coarse visual overlays"
+    }
+  ],
+  "mathematical_checks_not_texture_verification": {
+    "method": "Moller-Trumbore ray intersections against actual decoded GLB triangles; interpolate TEXCOORD_0; compare with analytic spherical coordinates",
+    "reference_points": [
+      {
+        "id": "hanoi",
+        "lat": 21.0285,
+        "lon": 105.8542,
+        "correct_root_ideal_position": [
+          -0.6374910900964226,
+          0.8970807142032289,
+          -2.244738582163255
+        ],
+        "baseline_offset_minus90_geodesic_error_deg": 137.943,
+        "baseline_surface_inverse_longitude": -74.14580000000001,
+        "mesh_triangle_raycast": {
+          "triangle": 5648,
+          "input_lat": 21.0285,
+          "input_lon": 105.8542,
+          "uv": [
+            0.7940138079964829,
+            0.6167839244928743
+          ],
+          "texture_latitude_deg": 21.021106408717387,
+          "texture_longitude_deg": 105.84497087873387,
+          "latitude_error_deg": -0.007393591282614409,
+          "longitude_error_deg": -0.009229121266116636,
+          "geodesic_uv_error_deg": 0.011352451330490678,
+          "mesh_surface_radius": 0.998402203111413
+        }
+      },
+      {
+        "id": "london",
+        "lat": 51.5074,
+        "lon": -0.1278,
+        "correct_root_ideal_position": [
+          1.5560300146256285,
+          1.9567213770182112,
+          0.0034707786045456257
+        ],
+        "baseline_offset_minus90_geodesic_error_deg": 76.98520000000002,
+        "baseline_surface_inverse_longitude": 179.87220000000002,
+        "mesh_triangle_raycast": {
+          "triangle": 1668,
+          "input_lat": 51.5074,
+          "input_lon": -0.1278,
+          "uv": [
+            0.4996372729712871,
+            0.7861340851052565
+          ],
+          "texture_latitude_deg": 51.50413531894617,
+          "texture_longitude_deg": -0.1305817303366439,
+          "latitude_error_deg": -0.0032646810538281557,
+          "longitude_error_deg": -0.002781730336636201,
+          "geodesic_uv_error_deg": 0.0036954102810414116,
+          "mesh_surface_radius": 0.9989939997293713
+        }
+      },
+      {
+        "id": "newyork",
+        "lat": 40.7128,
+        "lon": -74.006,
+        "correct_root_ideal_position": [
+          0.5221342026144272,
+          1.6306693909817276,
+          1.8216182947520805
+        ],
+        "baseline_offset_minus90_geodesic_error_deg": 98.57440000000001,
+        "baseline_surface_inverse_longitude": 105.99400000000003,
+        "mesh_triangle_raycast": {
+          "triangle": 2828,
+          "input_lat": 40.7128,
+          "input_lon": -74.006,
+          "uv": [
+            0.2942566172117571,
+            0.726145685611853
+          ],
+          "texture_latitude_deg": 40.70622341013353,
+          "texture_longitude_deg": -74.06761780376743,
+          "latitude_error_deg": -0.006576589866469362,
+          "longitude_error_deg": -0.06161780376743309,
+          "geodesic_uv_error_deg": 0.04716862850566239,
+          "mesh_surface_radius": 0.9977546959926391
+        }
+      },
+      {
+        "id": "sydney",
+        "lat": -33.8688,
+        "lon": 151.2093,
+        "correct_root_ideal_position": [
+          -1.8191906710232852,
+          -1.3932326228899816,
+          -0.9997240424121809
+        ],
+        "baseline_offset_minus90_geodesic_error_deg": 112.26240000000001,
+        "baseline_surface_inverse_longitude": -28.790700000000015,
+        "mesh_triangle_raycast": {
+          "triangle": 4944,
+          "input_lat": -33.8688,
+          "input_lon": 151.2093,
+          "uv": [
+            0.9201054815242793,
+            0.3118729692510591
+          ],
+          "texture_latitude_deg": -33.86286553480936,
+          "texture_longitude_deg": 151.23797334874052,
+          "latitude_error_deg": 0.005934465190641447,
+          "longitude_error_deg": 0.02867334874051153,
+          "geodesic_uv_error_deg": 0.02453721923437182,
+          "mesh_surface_radius": 0.9977104605241549
+        }
+      },
+      {
+        "id": "prime_equator",
+        "lat": 0,
+        "lon": 0,
+        "correct_root_ideal_position": [
+          2.5,
+          0.0,
+          -0.0
+        ],
+        "baseline_offset_minus90_geodesic_error_deg": 180.0,
+        "baseline_surface_inverse_longitude": -180.0,
+        "mesh_triangle_raycast": {
+          "triangle": 1666,
+          "input_lat": 0,
+          "input_lon": 0,
+          "uv": [
+            0.4999999779793558,
+            0.5000000570546801
+          ],
+          "texture_latitude_deg": 1.0269842420029818e-05,
+          "texture_longitude_deg": -7.92743190913825e-06,
+          "latitude_error_deg": 1.0269842420029818e-05,
+          "longitude_error_deg": -7.92743190913825e-06,
+          "geodesic_uv_error_deg": 1.2976235988020372e-05,
+          "mesh_surface_radius": 0.9999994474017724
+        }
+      }
+    ],
+    "sample_count": 648,
+    "sample_max_abs_uv_latitude_error_deg": 0.009683919642789363,
+    "sample_max_abs_uv_longitude_error_deg": 0.4606826557477177,
+    "sample_max_geodesic_uv_error_deg": 0.07321664578524809,
+    "sample_max_longitude_error_case": {
+      "triangle": 243,
+      "input_lat": -85.0,
+      "input_lon": 106.9,
+      "uv": [
+        0.7982241184881882,
+        0.027769247691048795
+      ],
+      "texture_latitude_deg": -85.00153541561122,
+      "texture_longitude_deg": 107.36068265574772,
+      "latitude_error_deg": -0.001535415611215285,
+      "longitude_error_deg": 0.4606826557477177,
+      "geodesic_uv_error_deg": 0.040174233707624345,
+      "mesh_surface_radius": 0.998096379271808
+    },
+    "note": "Triangle interpolation introduces small UV deviation. Analytic forward/inverse roundtrip is insufficient to establish texture geography or actual browser picking."
+  },
+  "materials": {
+    "extension_required": "KHR_materials_pbrSpecularGlossiness",
+    "baseline_compatibility": "custom GLTFLoader plugin assigns original diffuseTexture0 as sRGB MeshStandardMaterial map; roughness1, metalness0; GLTFLoader applies DoubleSide and flipY=false",
+    "approximation": "specularFactor[0,0,0] is not exactly represented by ordinary MeshStandard dielectric specular; no UV/radius/orientation change caused by this approximation",
+    "fallback": "texture0 fallback is correct for this single-texture asset; browser needed to verify real decoding/rendering"
+  },
+  "browser_verification": {
+    "performed": false,
+    "reason": "bounded research: no browser install/render fallback; no supported browser used",
+    "still_needed": [
+      "actual GLB texture render and city landmark placement",
+      "grid/prime meridian and poles",
+      "raycast after arbitrary root rotation",
+      "pins after calibration rebuild",
+      "mobile and desktop WebGL/context loss"
+    ]
+  },
+  "asset_unchanged_check": true
+}

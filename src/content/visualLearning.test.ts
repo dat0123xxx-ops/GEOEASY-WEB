@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {VISUAL_LESSONS,getGradeVisualLesson,getVisualLesson} from './visualLearning';
+import visualIds from './visualLearningIndex.json';
 import {getLessonDetailContent} from './lessonData';
+test('lightweight visual availability stays identical to full lesson specs',()=>{
+  assert.deepEqual(visualIds,VISUAL_LESSONS.map(l=>l.lessonId));
+});
 import {getAllLessons,getLessonsByGrade} from '../utils/curriculum';
 import {COORDINATE_PRACTICE} from './coordinatePractice';
 import {LATITUDE_TICKS,LONGITUDE_TICKS,coordinateLabel,sameGridCoordinate} from '../utils/visualLearning';

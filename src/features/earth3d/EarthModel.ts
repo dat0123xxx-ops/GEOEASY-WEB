@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { GLTFLoader, GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { EARTH_MODEL_CONFIG } from './earthModelConfig';
+import { createSharedResource } from '../../utils/sharedResource';
 import {
   RawGeometryBounds,
   ModelNormalization,
@@ -16,7 +17,7 @@ export interface LoadedEarthData {
 }
 
 // In-memory cache to prevent downloading 22.6MB GLB repeatedly when switching pages or themes
-let cachedGLTF: GLTF | null = null;
+
 
 /**
  * Minimal compatibility plugin for KHR_materials_pbrSpecularGlossiness
@@ -72,40 +73,16 @@ class GLTFMaterialsPbrSpecularGlossinessExtension {
  * Loads the official GEOEASY Earth GLB, calculates geometric bounding info,
  * centers the model at (0,0,0) and applies uniform scaling.
  */
-export async function loadEarthModel(
-  onProgress?: (percent: number) => void
-): Promise<LoadedEarthData> {
+const getSharedEarth = createSharedResource<GLTF>((report) => {
   const loader = new GLTFLoader();
+  loader.register(parser => new GLTFMaterialsPbrSpecularGlossinessExtension(parser));
+  return new Promise((resolve,reject) => loader.load(EARTH_MODEL_CONFIG.modelUrl,resolve,xhr => {
+    if(xhr.lengthComputable)report(Math.min(100,Math.round(xhr.loaded/xhr.total*100)));
+  },reject));
+});
 
-  // Register minimal compatibility extension for KHR_materials_pbrSpecularGlossiness
-  loader.register((parser) => new GLTFMaterialsPbrSpecularGlossinessExtension(parser));
-
-  const gltf = await new Promise<GLTF>((resolve, reject) => {
-    if (cachedGLTF) {
-      if (onProgress) onProgress(100);
-      resolve(cachedGLTF);
-      return;
-    }
-
-    loader.load(
-      EARTH_MODEL_CONFIG.modelUrl,
-      (loaded) => {
-        cachedGLTF = loaded;
-        resolve(loaded);
-      },
-      (xhr) => {
-        if (xhr.lengthComputable && onProgress) {
-          const percent = Math.min(100, Math.round((xhr.loaded / xhr.total) * 100));
-          onProgress(percent);
-        } else if (onProgress) {
-          onProgress(50);
-        }
-      },
-      (error) => {
-        reject(error);
-      }
-    );
-  });
+export async function loadEarthModel(onProgress?: (percent:number)=>void):Promise<LoadedEarthData> {
+  const gltf = await getSharedEarth(onProgress);
 
   // Clone or extract scene instance
   const earthScene = gltf.scene.clone(true);

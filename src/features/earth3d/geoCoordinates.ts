@@ -73,14 +73,14 @@ export interface LandmarkPoint {
  * Note: Starts as 'unverified' per instructions until verified against texture features.
  * In this GLB model:
  * - North Pole is along +Y, South Pole is along -Y.
- * - The Americas face towards +Z initially (~ -75° to -80° Lon).
- * - Therefore, Greenwich (0° Lon) is oriented at offset ~ -90° to -80° or +90° depending on direction.
+ * - Mesh +X maps to root +X; mesh +Y maps to root -Z.
+ * - UV and original texture registration place Greenwich at root +X: offset +90°.
  * The calibration panel allows visual fine-tuning to achieve exact ground-truth alignment.
  */
 export const DEFAULT_CALIBRATION_CONFIG: CalibrationConfig = {
   status: 'unverified',
-  statusNotice: 'Trạng thái hiệu chuẩn đang ở chế độ unverified. Đang đối chiếu vị trí tọa độ với texture bề mặt địa cầu.',
-  longitudeOffsetDeg: -90,
+  statusNotice: 'Đã căn công thức theo trục và UV của tệp gốc; đang chờ nghiệm thu trực quan trên mô hình 3D.',
+  longitudeOffsetDeg: 90,
   longitudeDirection: 1,
   northPoleAxis: [0, 1, 0],
   earthRadius: 2.5,
@@ -89,12 +89,12 @@ export const DEFAULT_CALIBRATION_CONFIG: CalibrationConfig = {
 };
 
 /**
- * Verified calibration preset once confirmed visually against continents
+ * Compatibility alias for the candidate preset; renderer acceptance remains unverified
  */
 export const VERIFIED_CALIBRATION_PRESET: CalibrationConfig = {
   status: 'unverified',
-  statusNotice: 'Trạng thái hiệu chuẩn đang ở chế độ unverified. Đang đối chiếu vị trí tọa độ với texture bề mặt địa cầu.',
-  longitudeOffsetDeg: -90,
+  statusNotice: 'Đã căn công thức theo trục và UV của tệp gốc; đang chờ nghiệm thu trực quan trên mô hình 3D.',
+  longitudeOffsetDeg: 90,
   longitudeDirection: 1,
   northPoleAxis: [0, 1, 0],
   earthRadius: 2.5,
@@ -123,7 +123,7 @@ export const REFERENCE_LANDMARKS: LandmarkPoint[] = [
     country: 'Vương quốc Anh',
     lat: 51.5074,
     lon: -0.1278,
-    description: 'Thủ đô Vương quốc Anh, điểm tựa đài thiên văn hoàng gia Greenwich (Kinh tuyến 0°).',
+    description: 'Thủ đô Vương quốc Anh, gần kinh tuyến gốc; tọa độ này là trung tâm London, không phải đài Greenwich.',
     type: 'city',
   },
   {

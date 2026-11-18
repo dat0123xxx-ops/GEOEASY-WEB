@@ -1,0 +1,87 @@
+{
+  "method": {
+    "snapshotDist": "/workspace/sites/geoeasy/dist",
+    "snapshotInputs": "/workspace/work/u67-u68/U68-baseline-inputs",
+    "parser": "Existing rolldown/parseAst resolved through vite; complete ESTree import/export/import-expression scan",
+    "compression": "Node zlib gzip level 9, Brotli quality 11, each file separately; route totals sum separately compressed files",
+    "coldRouteDefinition": "HTML module entry + modulepreloads + static transitive closure of selected React.lazy route; excludes follow-on dynamic imports, mount-time effects, images, fonts, tiles and GLB",
+    "timing": "No browser, WebGL, network transfer, FPS, CPU/GPU duration or device performance measured",
+    "proxy": "isolatedModuleProxy is esbuild minified ESM from the exact grade JSON; an estimate for possible per-grade chunks, not a produced Vite route or verified saving"
+  },
+  "baselineDistTreeSha256": "de56a9960b130c35508cfdd9457312601d4f5a18f1d11d61d1a689d109e5f7eb",
+  "afterDistTreeSha256": "84c3d9cbe813aea62b72039fb2edbd9a10d3fe6d1bf481062bd6b58fe965950d",
+  "routes": [
+    {
+      "route": "/",
+      "beforeGzip9Bytes": 116740,
+      "afterGzip9Bytes": 116710,
+      "savedBytes": 30,
+      "savedPercent": 0.03
+    },
+    {
+      "route": "/cap-hoc/thcs",
+      "beforeGzip9Bytes": 118502,
+      "afterGzip9Bytes": 118471,
+      "savedBytes": 31,
+      "savedPercent": 0.03
+    },
+    {
+      "route": "/lop/6",
+      "beforeGzip9Bytes": 232625,
+      "afterGzip9Bytes": 130949,
+      "savedBytes": 101676,
+      "savedPercent": 43.71
+    },
+    {
+      "route": "/lop/6/geo6-b01",
+      "beforeGzip9Bytes": 883444,
+      "afterGzip9Bytes": 883557,
+      "savedBytes": -113,
+      "savedPercent": -0.01
+    },
+    {
+      "route": "/on-tap",
+      "beforeGzip9Bytes": 743503,
+      "afterGzip9Bytes": 743465,
+      "savedBytes": 38,
+      "savedPercent": 0.01
+    },
+    {
+      "route": "/atlat/g01",
+      "beforeGzip9Bytes": 897656,
+      "afterGzip9Bytes": 179925,
+      "savedBytes": 717731,
+      "savedPercent": 79.96
+    },
+    {
+      "route": "/trai-dat-3d",
+      "beforeGzip9Bytes": 1020197,
+      "afterGzip9Bytes": 304117,
+      "savedBytes": 716080,
+      "savedPercent": 70.19
+    },
+    {
+      "route": "/thu-vien-3d",
+      "beforeGzip9Bytes": 129156,
+      "afterGzip9Bytes": 129126,
+      "savedBytes": 30,
+      "savedPercent": 0.02
+    },
+    {
+      "route": "/mo-hinh-3d/trai-dat",
+      "beforeGzip9Bytes": 402765,
+      "afterGzip9Bytes": 402714,
+      "savedBytes": 51,
+      "savedPercent": 0.01
+    }
+  ],
+  "achievedGzip9Budgets": {
+    "/lop/6": 135000,
+    "/atlat/g01": 200000,
+    "/trai-dat-3d": 325000
+  },
+  "originalGLBBytes": 22669004,
+  "originalGLBSha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+  "texturePercent": 99.22229048969244,
+  "remaining": "Lesson/review still import the whole bank; model remains 22.669 MB. No measured browser timings/FPS/actual GPU memory. Static closure excludes mount-time imports and non-JS assets."
+}

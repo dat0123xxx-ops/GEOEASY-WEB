@@ -5,7 +5,7 @@ import { EarthViewer } from './EarthViewer';
 import { Globe, Compass, ShieldAlert, Sparkles, BookOpen, Layers, ArrowLeft, Navigation } from 'lucide-react';
 import { EARTH_MODEL_CONFIG } from './earthModelConfig';
 import { REFERENCE_LANDMARKS, LandmarkPoint, formatLatLonVietnamese } from './geoCoordinates';
-import { getLessonDetailContent } from '../../content/lessonData';
+import { getLessonById } from '../../utils/curriculum';
 
 export const EarthExplorePage: React.FC = () => {
   const [selectedLandmark, setSelectedLandmark] = useState<LandmarkPoint | null>(null);
@@ -13,7 +13,7 @@ export const EarthExplorePage: React.FC = () => {
 
   const [searchParams] = useSearchParams();
   const fromLessonId = searchParams.get('from');
-  const referringLesson = fromLessonId ? getLessonDetailContent(fromLessonId) : null;
+  const referringLesson = fromLessonId ? getLessonById(fromLessonId) : null;
 
   const handleNavigateToLandmark = (lm: LandmarkPoint) => {
     setSelectedLandmark(lm);
@@ -45,7 +45,7 @@ export const EarthExplorePage: React.FC = () => {
               </div>
             </div>
             <Link
-              to={`/lop/${referringLesson.grade}/${referringLesson.lessonId}`}
+              to={`/lop/${referringLesson.grade}/${referringLesson.id}`}
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1E7051] hover:bg-[#16583f] text-white text-xs sm:text-sm font-bold shadow-xs transition-colors shrink-0 self-start sm:self-auto"
             >
               <ArrowLeft size={16} />
@@ -59,7 +59,7 @@ export const EarthExplorePage: React.FC = () => {
           items={[
             { label: 'Thư viện 3D', to: '/thu-vien-3d' },
             ...(referringLesson
-              ? [{ label: `Bài ${referringLesson.title}`, to: `/lop/${referringLesson.grade}/${referringLesson.lessonId}` }]
+              ? [{ label: `Bài ${referringLesson.title}`, to: `/lop/${referringLesson.grade}/${referringLesson.id}` }]
               : []),
             { label: 'Khám phá Trái Đất 3D' }
           ]}
@@ -70,7 +70,7 @@ export const EarthExplorePage: React.FC = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2 text-xs font-semibold text-[#367EC7] dark:text-[#79B9F2]">
               <span className="w-2 h-2 rounded-full bg-[#B8FF70]" />
-              <span>Giai đoạn 3: Chuẩn hóa tọa độ, lưới kinh vĩ tuyến & tương tác</span>
+              <span>Quan sát địa cầu, đọc kinh độ và vĩ độ</span>
               <span aria-hidden="true" className="text-[#607284]">·</span>
               <span className="text-[#607284] dark:text-[#B1C6D6]">SGK Kết nối tri thức</span>
             </div>
@@ -80,7 +80,7 @@ export const EarthExplorePage: React.FC = () => {
             </h1>
 
             <p className="text-sm sm:text-base text-[#607284] dark:text-[#B1C6D6] max-w-2xl leading-relaxed">
-              Địa cầu tương tác 3 chiều tích hợp hệ quy chiếu kinh vĩ tuyến chuẩn hóa. Tự do xoay, thu phóng, quan sát các đới vĩ độ đặc biệt và nhấp đúp vào tên thành phố để địa cầu tự động điều hướng đến vị trí chính xác.
+              Xoay, thu phóng, quan sát các đới vĩ độ và chọn một địa điểm để đưa về trước camera. Công thức tọa độ đã đối chiếu với trục và ảnh gốc; mô hình còn chờ nghiệm thu trực quan.
             </p>
           </div>
 

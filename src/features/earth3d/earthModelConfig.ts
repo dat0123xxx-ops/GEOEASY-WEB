@@ -3,7 +3,7 @@
  */
 
 export const EARTH_MODEL_CONFIG = {
-  // Official Supabase public URL provided for GEOEASY
+  // Original CC-BY-4.0 GLB bundled with the site
   modelUrl: '/assets/geoeasy/earth.glb',
   
   // Normalized world units
@@ -35,6 +35,6 @@ export const EARTH_MODEL_CONFIG = {
   // Georeference verification status
   georeference: {
     status: 'unverified' as const,
-    notice: 'Tọa độ kinh vĩ tuyến chưa được hiệu chuẩn với hệ trục hình học của file GLB gốc.',
+    notice: 'Công thức trục và UV đã đối chiếu; hiển thị 3D còn chờ nghiệm thu trực quan.',
   }
 } as const;

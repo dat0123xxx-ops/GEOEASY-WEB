@@ -1,0 +1,287 @@
+{
+  "type": "Three geometry-only crosscheck; mathematical validation, not texture/browser verification",
+  "source": "/workspace/sites/geoeasy/public/assets/geoeasy/earth.glb",
+  "three_revision": "187",
+  "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+  "raw_box": {
+    "min": [
+      -99.99986290931702,
+      -100.00001629203743,
+      -99.99983747813224
+    ],
+    "max": [
+      99.9999463558197,
+      100.00001629204908,
+      99.99990900370597
+    ],
+    "center": [
+      0.00004172325134277344,
+      5.8264504332328215e-12,
+      0.000035762786865234375
+    ],
+    "radius": 100.00001629204326
+  },
+  "scale": 0.02499999592698985,
+  "mesh_to_root_matrix_column_major": [
+    2.499999592698985,
+    0,
+    0,
+    0,
+    0,
+    -4.0730163101159767e-7,
+    -2.4999995926989516,
+    0,
+    0,
+    2.4999995926989516,
+    -4.0730163101159767e-7,
+    0,
+    -0.0000010430811136301097,
+    -1.456612370996288e-13,
+    -8.940695259686654e-7,
+    1
+  ],
+  "result_count": 15,
+  "results": [
+    {
+      "name": "hanoi",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "local_mapping_distance_error": 0.0000012645575484359004,
+      "hit_root_radius": 2.4960061972799417,
+      "hit_uv": [
+        0.7940137587426279,
+        0.6167840265489056
+      ],
+      "inverse_latitude": 21.028500000000005,
+      "inverse_longitude": 105.85419999999999
+    },
+    {
+      "name": "hanoi",
+      "rotation": [
+        0.31,
+        0.77,
+        -0.19
+      ],
+      "local_mapping_distance_error": 0.0000012645575484359004,
+      "hit_root_radius": 2.4960061972799394,
+      "hit_uv": [
+        0.7940137587426278,
+        0.6167840265489057
+      ],
+      "inverse_latitude": 21.02850000000001,
+      "inverse_longitude": 105.85419999999999
+    },
+    {
+      "name": "hanoi",
+      "rotation": [
+        -1.11,
+        2.43,
+        0.83
+      ],
+      "local_mapping_distance_error": 0.0000012645575484359004,
+      "hit_root_radius": 2.49600619727994,
+      "hit_uv": [
+        0.7940137587426278,
+        0.6167840265489057
+      ],
+      "inverse_latitude": 21.028500000000026,
+      "inverse_longitude": 105.85419999999999
+    },
+    {
+      "name": "london",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "local_mapping_distance_error": 0.0000018041102737645922,
+      "hit_root_radius": 2.497483884675401,
+      "hit_uv": [
+        0.499637146219746,
+        0.7861339779477388
+      ],
+      "inverse_latitude": 51.5074,
+      "inverse_longitude": -0.12779999999997926
+    },
+    {
+      "name": "london",
+      "rotation": [
+        0.31,
+        0.77,
+        -0.19
+      ],
+      "local_mapping_distance_error": 0.0000018041102737645922,
+      "hit_root_radius": 2.4974838846754013,
+      "hit_uv": [
+        0.4996371462197461,
+        0.7861339779477388
+      ],
+      "inverse_latitude": 51.507399999999976,
+      "inverse_longitude": -0.12779999999997926
+    },
+    {
+      "name": "london",
+      "rotation": [
+        -1.11,
+        2.43,
+        0.83
+      ],
+      "local_mapping_distance_error": 0.0000018041102737645922,
+      "hit_root_radius": 2.4974838846754035,
+      "hit_uv": [
+        0.4996371462197461,
+        0.786133977947739
+      ],
+      "inverse_latitude": 51.507400000000004,
+      "inverse_longitude": -0.12779999999997926
+    },
+    {
+      "name": "newyork",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "local_mapping_distance_error": 0.0000018425876666995979,
+      "hit_root_radius": 2.4943854795200715,
+      "hit_uv": [
+        0.2942566777048843,
+        0.7261455410199296
+      ],
+      "inverse_latitude": 40.71279999999998,
+      "inverse_longitude": -74.00600000000003
+    },
+    {
+      "name": "newyork",
+      "rotation": [
+        0.31,
+        0.77,
+        -0.19
+      ],
+      "local_mapping_distance_error": 0.0000018425876666995979,
+      "hit_root_radius": 2.4943854795200715,
+      "hit_uv": [
+        0.2942566777048843,
+        0.7261455410199298
+      ],
+      "inverse_latitude": 40.71280000000002,
+      "inverse_longitude": -74.00599999999997
+    },
+    {
+      "name": "newyork",
+      "rotation": [
+        -1.11,
+        2.43,
+        0.83
+      ],
+      "local_mapping_distance_error": 0.0000018425876666995979,
+      "hit_root_radius": 2.4943854795200715,
+      "hit_uv": [
+        0.2942566777048843,
+        0.7261455410199298
+      ],
+      "inverse_latitude": 40.712799999999994,
+      "inverse_longitude": -74.00599999999997
+    },
+    {
+      "name": "sydney",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "local_mapping_distance_error": 9.032680507658248e-7,
+      "hit_root_radius": 2.494276863584609,
+      "hit_uv": [
+        0.9201054878690407,
+        0.31187289862052897
+      ],
+      "inverse_latitude": -33.86879999999999,
+      "inverse_longitude": 151.20929999999998
+    },
+    {
+      "name": "sydney",
+      "rotation": [
+        0.31,
+        0.77,
+        -0.19
+      ],
+      "local_mapping_distance_error": 9.032680507658248e-7,
+      "hit_root_radius": 2.494276863584609,
+      "hit_uv": [
+        0.9201054878690407,
+        0.311872898620529
+      ],
+      "inverse_latitude": -33.86879999999999,
+      "inverse_longitude": 151.20929999999998
+    },
+    {
+      "name": "sydney",
+      "rotation": [
+        -1.11,
+        2.43,
+        0.83
+      ],
+      "local_mapping_distance_error": 9.032680507658248e-7,
+      "hit_root_radius": 2.49427686358461,
+      "hit_uv": [
+        0.9201054878690407,
+        0.31187289862052914
+      ],
+      "inverse_latitude": -33.86879999999998,
+      "inverse_longitude": 151.20929999999998
+    },
+    {
+      "name": "prime_equator",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "local_mapping_distance_error": 0.0000017038100353505513,
+      "hit_root_radius": 2.4999971461742234,
+      "hit_uv": [
+        0.49999992103843766,
+        0.5000000570546801
+      ],
+      "inverse_latitude": 1.1570803734383789e-27,
+      "inverse_longitude": 0
+    },
+    {
+      "name": "prime_equator",
+      "rotation": [
+        0.31,
+        0.77,
+        -0.19
+      ],
+      "local_mapping_distance_error": 0.0000017038100353505513,
+      "hit_root_radius": 2.4999971461742234,
+      "hit_uv": [
+        0.4999999210384377,
+        0.5000000570546801
+      ],
+      "inverse_latitude": -2.544446649733788e-15,
+      "inverse_longitude": 0
+    },
+    {
+      "name": "prime_equator",
+      "rotation": [
+        -1.11,
+        2.43,
+        0.83
+      ],
+      "local_mapping_distance_error": 0.0000017038100353505513,
+      "hit_root_radius": 2.499997146174223,
+      "hit_uv": [
+        0.49999992103843766,
+        0.5000000570546802
+      ],
+      "inverse_latitude": 1.0177786598935153e-14,
+      "inverse_longitude": 0
+    }
+  ],
+  "source_asset_unchanged": true
+}

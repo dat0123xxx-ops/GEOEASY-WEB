@@ -8,7 +8,6 @@ import {
   LandmarkPoint,
   REFERENCE_LANDMARKS,
   latLonToLocalPosition,
-  geoToEarthMeshLocal,
 } from './geoCoordinates';
 
 export interface MarkerMeshUserData {
@@ -20,27 +19,23 @@ export class EarthMarkers {
   public group: THREE.Group;
   private calibration: CalibrationConfig;
   private landmarks: LandmarkPoint[];
-  private earthMesh: THREE.Mesh | null;
   private disposables: (THREE.BufferGeometry | THREE.Material)[] = [];
   public interactiveMeshes: THREE.Mesh[] = [];
 
   constructor(
     calibration: CalibrationConfig,
-    earthMesh: THREE.Mesh | null = null,
     landmarks: LandmarkPoint[] = REFERENCE_LANDMARKS
   ) {
     this.group = new THREE.Group();
     this.group.name = 'GEOEASY_EARTH_MARKERS';
     this.calibration = calibration;
-    this.earthMesh = earthMesh;
     this.landmarks = landmarks;
 
     this.buildMarkers();
   }
 
-  public updateCalibration(newCalibration: CalibrationConfig, earthMesh: THREE.Mesh | null = null) {
+  public updateCalibration(newCalibration: CalibrationConfig) {
     this.calibration = newCalibration;
-    if (earthMesh) this.earthMesh = earthMesh;
     this.rebuild();
   }
 
@@ -99,16 +94,9 @@ export class EarthMarkers {
     this.landmarks.forEach((landmark) => {
       const markerGroup = new THREE.Group();
 
-      if (this.earthMesh) {
-        this.earthMesh.updateWorldMatrix(true, false);
-        const meshLocalPos = geoToEarthMeshLocal(landmark.lat, landmark.lon, 0.012);
-        const worldPos = this.earthMesh.localToWorld(meshLocalPos);
-        this.group.worldToLocal(worldPos);
-        markerGroup.position.copy(worldPos);
-      } else {
-        const pos = latLonToLocalPosition(landmark.lat, landmark.lon, this.calibration.earthRadius, this.calibration);
-        markerGroup.position.copy(pos);
-      }
+      // Pins, grid, picking and navigation share the same calibrated root frame.
+      const pos = latLonToLocalPosition(landmark.lat,landmark.lon,this.calibration.earthRadius*1.012,this.calibration);
+      markerGroup.position.copy(pos);
 
       // Orient marker along surface normal (pointing outward)
       const normal = markerGroup.position.clone().normalize();

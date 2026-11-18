@@ -1,521 +1,63 @@
-import React, { useEffect, useRef, useState, useCallback } from 'react';
-import * as THREE from 'three';
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
-import { loadEarthModel, LoadedEarthData } from './EarthModel';
-import { EARTH_MODEL_CONFIG } from './earthModelConfig';
+import React, { useEffect, useRef, useState, useCallback, useMemo } from 'react';
+import type { LoadedEarthData } from './EarthModel';
+import { EarthRuntime } from './EarthRuntime';
 import { EarthControls } from './EarthControls';
-import { EarthGrid } from './EarthGrid';
-import { EarthMarkers, MarkerMeshUserData } from './EarthMarkers';
 import { CalibrationPanel } from './CalibrationPanel';
-import {
-  CalibrationConfig,
-  DEFAULT_CALIBRATION_CONFIG,
-  LandmarkPoint,
-  latLonToLocalPosition,
-  localPositionToLatLon,
-  earthWorldToLocal,
-  formatLatLonVietnamese,
-} from './geoCoordinates';
-import {
-  AlertCircle,
-  RefreshCw,
-  Loader2,
-  Sparkles,
-  X,
-  MapPin,
-  CheckCircle2,
-  HelpCircle,
-} from 'lucide-react';
-import { useTheme } from '../../components/layout/ThemeProvider';
+import { type CalibrationConfig, type LandmarkPoint, formatLatLonVietnamese } from './geoCoordinates';
+import { readGlobeCalibration,writeGlobeCalibration } from './calibrationStorage';
+import { useFeedback } from '../../components/ui/InteractionFeedback';
+import { AlertCircle,RefreshCw,Loader2,Sparkles,X,MapPin,CheckCircle2,HelpCircle } from 'lucide-react';
+interface EarthViewerProps {className?:string;navigateToCoord?:{lat:number;lon:number;timestamp:number}|null}
 
-interface EarthViewerProps {
-  className?: string;
-  navigateToCoord?: { lat: number; lon: number; timestamp: number } | null;
-}
-
-export const EarthViewer: React.FC<EarthViewerProps> = ({ className = '', navigateToCoord }) => {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const canvasHostRef = useRef<HTMLDivElement>(null);
-
-  const [loading, setLoading] = useState(true);
-  const [loadProgress, setLoadProgress] = useState(0);
-  const [errorMessage, setErrorMessage] = useState<string | null>(null);
-  const [isFullscreen, setIsFullscreen] = useState(false);
-  const [showInfoModal, setShowInfoModal] = useState(false);
-  const [showLegend, setShowLegend] = useState(true);
-
-  // Auto-hide legend after 5 seconds
-  useEffect(() => {
-    if (!showLegend) return;
-    const timer = setTimeout(() => {
-      setShowLegend(false);
-    }, 5000);
-    return () => clearTimeout(timer);
-  }, [showLegend]);
-
-  // Auto-hide description/instruction frame (Guide Box) after 5 seconds
-  const [showGuideBox, setShowGuideBox] = useState(true);
-  const guideTimerRef = useRef<NodeJS.Timeout | null>(null);
-
-  const startGuideTimer = useCallback(() => {
-    if (guideTimerRef.current) clearTimeout(guideTimerRef.current);
-    setShowGuideBox(true);
-    guideTimerRef.current = setTimeout(() => {
-      setShowGuideBox(false);
-    }, 5000);
-  }, []);
-
-  useEffect(() => {
-    startGuideTimer();
-    return () => {
-      if (guideTimerRef.current) clearTimeout(guideTimerRef.current);
-    };
-  }, [startGuideTimer]);
-
-  const [modelStats, setModelStats] = useState<LoadedEarthData | null>(null);
-
-  // Auto-rotation state & ref (controls whether globe naturally spins)
-  const [isAutoRotating, setIsAutoRotating] = useState(true);
-  const isAutoRotatingRef = useRef(true);
-
-  const handleToggleAutoRotate = useCallback(() => {
-    setIsAutoRotating((prev) => {
-      const next = !prev;
-      isAutoRotatingRef.current = next;
-      return next;
-    });
-  }, []);
-
-  // Calibration and Overlays state
-  const [calibration, setCalibration] = useState<CalibrationConfig>(DEFAULT_CALIBRATION_CONFIG);
-  const [showGrid, setShowGrid] = useState(true);
-  const [showMarkers, setShowMarkers] = useState(true);
-  const [showCalibration, setShowCalibration] = useState(false);
-  const [showPolarAxis, setShowPolarAxis] = useState(false);
-
-  // Selected Landmark or Clicked Surface Point
-  const [selectedLandmark, setSelectedLandmark] = useState<LandmarkPoint | null>(null);
-  const [clickedCoord, setClickedCoord] = useState<{
-    lat: number;
-    lon: number;
-  } | null>(null);
-  const [toastMessage, setToastMessage] = useState<string | null>(null);
-
-  // References for Three.js instance
-  const sceneRef = useRef<THREE.Scene | null>(null);
-  const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
-  const rendererRef = useRef<THREE.WebGLRenderer | null>(null);
-  const controlsRef = useRef<OrbitControls | null>(null);
-  const animationFrameIdRef = useRef<number | null>(null);
-  const earthRootRef = useRef<THREE.Group | null>(null);
-  const earthMeshRef = useRef<THREE.Mesh | null>(null);
-  const isInteractingRef = useRef(false);
-
-  // Overlays references
-  const earthGridRef = useRef<EarthGrid | null>(null);
-  const earthMarkersRef = useRef<EarthMarkers | null>(null);
-
-  // Smooth rotation navigation animation ref
-  const navigationAnimationRef = useRef<{
-    animating: boolean;
-    startTime: number;
-    duration: number;
-    startQ: THREE.Quaternion;
-    targetQ: THREE.Quaternion;
-  }>({
-    animating: false,
-    startTime: 0,
-    duration: 1200,
-    startQ: new THREE.Quaternion(),
-    targetQ: new THREE.Quaternion(),
-  });
-
-  // Track click vs drag & dynamic states
-  const pointerDownPosRef = useRef<{ x: number; y: number; time: number }>({ x: 0, y: 0, time: 0 });
-  const calibrationRef = useRef<CalibrationConfig>(calibration);
-  const showMarkersRef = useRef<boolean>(showMarkers);
-  const showCalibrationRef = useRef<boolean>(showCalibration);
-
-  const { theme } = useTheme();
-
-  // Trigger smooth rotation to target lat/lon
-  const triggerNavigateToLatLon = useCallback((lat: number, lon: number) => {
-    if (!earthRootRef.current || !controlsRef.current) return;
-
-    // Pause auto-rotation immediately
-    setIsAutoRotating(false);
-    isAutoRotatingRef.current = false;
-
-    // Calculate local position of landmark
-    const localPos = latLonToLocalPosition(lat, lon, calibration.earthRadius, calibration);
-    const vLocal = localPos.clone().normalize();
-
-    // Rotate earthRoot so vLocal aligns with (0, 0, 1) facing camera
-    const qDelta = new THREE.Quaternion().setFromUnitVectors(vLocal, new THREE.Vector3(0, 0, 1));
-    const startQ = earthRootRef.current.quaternion.clone();
-    const targetQ = qDelta;
-
-    navigationAnimationRef.current = {
-      animating: true,
-      startTime: performance.now(),
-      duration: 1200,
-      startQ,
-      targetQ,
-    };
-  }, [calibration]);
-
-  // Handle external navigation request (e.g. double click or go button)
-  useEffect(() => {
-    if (navigateToCoord) {
-      triggerNavigateToLatLon(navigateToCoord.lat, navigateToCoord.lon);
-    }
-  }, [navigateToCoord, triggerNavigateToLatLon]);
-
-  // Initialize scene and load model
-  const initViewer = useCallback(async () => {
-    if (!canvasHostRef.current) return;
-
-    setLoading(true);
-    setErrorMessage(null);
-    setLoadProgress(0);
-
-    const container = canvasHostRef.current;
-    const width = container.clientWidth || 800;
-    const height = container.clientHeight || 550;
-
-    // Clean up previous renderer if any
-    if (rendererRef.current) {
-      if (animationFrameIdRef.current) {
-        cancelAnimationFrame(animationFrameIdRef.current);
-      }
-      rendererRef.current.dispose();
-      while (container.firstChild) {
-        container.removeChild(container.firstChild);
-      }
-    }
-
-    // 1. Scene setup
-    const scene = new THREE.Scene();
-    sceneRef.current = scene;
-
-    // 2. Camera setup
-    const camera = new THREE.PerspectiveCamera(
-      EARTH_MODEL_CONFIG.camera.fov,
-      width / height,
-      EARTH_MODEL_CONFIG.camera.near,
-      EARTH_MODEL_CONFIG.camera.far
-    );
-    camera.position.set(
-      EARTH_MODEL_CONFIG.camera.initialPosition.x,
-      EARTH_MODEL_CONFIG.camera.initialPosition.y,
-      EARTH_MODEL_CONFIG.camera.initialPosition.z
-    );
-    cameraRef.current = camera;
-
-    // 3. Renderer setup
-    let renderer: THREE.WebGLRenderer;
+export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoord})=>{
+  const containerRef=useRef<HTMLDivElement>(null),canvasHostRef=useRef<HTMLDivElement>(null);
+  const runtimeRef=useRef<EarthRuntime|null>(null),generation=useRef(0);
+  const {reducedMotion}=useFeedback();
+  const [loading,setLoading]=useState(true),[loadProgress,setLoadProgress]=useState(0),[errorMessage,setErrorMessage]=useState<string|null>(null);
+  const [isFullscreen,setIsFullscreen]=useState(false),[showInfoModal,setShowInfoModal]=useState(false);
+  const [showLegend,setShowLegend]=useState(true),[showGuideBox,setShowGuideBox]=useState(true);
+  const [modelStats,setModelStats]=useState<LoadedEarthData|null>(null);
+  const [isAutoRotating,setIsAutoRotating]=useState(!reducedMotion);
+  const [calibration,setCalibration]=useState<CalibrationConfig>(readGlobeCalibration);
+  const [showGrid,setShowGrid]=useState(true),[showMarkers,setShowMarkers]=useState(true),[showCalibration,setShowCalibration]=useState(false),[showPolarAxis,setShowPolarAxis]=useState(false);
+  const [selectedLandmark,setSelectedLandmark]=useState<LandmarkPoint|null>(null),[clickedCoord,setClickedCoord]=useState<{lat:number;lon:number}|null>(null),[toastMessage,setToastMessage]=useState<string|null>(null);
+  const guideTimerRef=useRef<ReturnType<typeof setTimeout>|null>(null),toastTimerRef=useRef<ReturnType<typeof setTimeout>|null>(null);
+  const options=useMemo(()=>({calibration,showGrid,showMarkers,showPolarAxis,calibrating:showCalibration,autoRotate:isAutoRotating,reducedMotion}),[calibration,showGrid,showMarkers,showPolarAxis,showCalibration,isAutoRotating,reducedMotion]);
+  const optionsRef=useRef(options);optionsRef.current=options;
+  const toast=useCallback((message:string)=>{setToastMessage(message);if(toastTimerRef.current)clearTimeout(toastTimerRef.current);toastTimerRef.current=setTimeout(()=>setToastMessage(null),3000);},[]);
+  const startGuideTimer=useCallback(()=>{if(guideTimerRef.current)clearTimeout(guideTimerRef.current);setShowGuideBox(true);guideTimerRef.current=setTimeout(()=>setShowGuideBox(false),5000);},[]);
+  useEffect(()=>{startGuideTimer();return()=>{if(guideTimerRef.current)clearTimeout(guideTimerRef.current);if(toastTimerRef.current)clearTimeout(toastTimerRef.current);};},[startGuideTimer]);
+  useEffect(()=>{if(!showLegend)return;const timer=setTimeout(()=>setShowLegend(false),5000);return()=>clearTimeout(timer);},[showLegend]);
+  useEffect(()=>{if(reducedMotion)setIsAutoRotating(false);},[reducedMotion]);
+  const initViewer=useCallback(async()=>{
+    if(!canvasHostRef.current)return;
+    runtimeRef.current?.dispose();const token=++generation.current;
+    setLoading(true);setLoadProgress(0);setErrorMessage(null);setModelStats(null);
     try {
-      renderer = new THREE.WebGLRenderer({
-        antialias: true,
-        alpha: true,
-        powerPreference: 'high-performance',
+      const current=()=>generation.current===token;
+      const runtime=new EarthRuntime(canvasHostRef.current,optionsRef.current,{
+        onProgress:percent=>{if(current())setLoadProgress(percent);},
+        onSelect:(landmark,coord)=>{if(current()){setSelectedLandmark(landmark);setClickedCoord(coord);}},
+        onError:message=>{if(current()){setErrorMessage(message);setLoading(false);}},
       });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-      renderer.setSize(width, height);
-      renderer.outputColorSpace = THREE.SRGBColorSpace;
-      renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 1.05;
-      container.appendChild(renderer.domElement);
-      rendererRef.current = renderer;
-    } catch (err) {
-      setErrorMessage(
-        'Không thể khởi tạo WebGL. Vui lòng kiểm tra hỗ trợ tăng tốc phần cứng trong trình duyệt.'
-      );
-      setLoading(false);
-      return;
+      runtimeRef.current=runtime;
+      const data=await runtime.start();
+      if(current()&&data){setModelStats(data);setLoading(false);}
+    } catch(error) {
+      if(generation.current!==token)return;
+      runtimeRef.current?.dispose();
+      setErrorMessage('Không thể mở mô hình 3D. Kiểm tra kết nối hoặc hỗ trợ WebGL, rồi thử lại.');setLoading(false);
     }
-
-    // 4. Lighting setup
-    const ambientLight = new THREE.AmbientLight(
-      EARTH_MODEL_CONFIG.lighting.ambientColor,
-      EARTH_MODEL_CONFIG.lighting.ambientIntensity
-    );
-    scene.add(ambientLight);
-
-    const dirLight = new THREE.DirectionalLight(
-      EARTH_MODEL_CONFIG.lighting.directionalColor,
-      EARTH_MODEL_CONFIG.lighting.directionalIntensity
-    );
-    dirLight.position.set(
-      EARTH_MODEL_CONFIG.lighting.directionalPosition.x,
-      EARTH_MODEL_CONFIG.lighting.directionalPosition.y,
-      EARTH_MODEL_CONFIG.lighting.directionalPosition.z
-    );
-    scene.add(dirLight);
-
-    const fillLight = new THREE.DirectionalLight(
-      EARTH_MODEL_CONFIG.lighting.fillLightColor,
-      EARTH_MODEL_CONFIG.lighting.fillLightIntensity
-    );
-    fillLight.position.set(
-      EARTH_MODEL_CONFIG.lighting.fillLightPosition.x,
-      EARTH_MODEL_CONFIG.lighting.fillLightPosition.y,
-      EARTH_MODEL_CONFIG.lighting.fillLightPosition.z
-    );
-    scene.add(fillLight);
-
-    // 5. Controls setup
-    const controls = new OrbitControls(camera, renderer.domElement);
-    controls.enableDamping = true;
-    controls.dampingFactor = 0.05;
-    controls.minDistance = EARTH_MODEL_CONFIG.camera.minDistance;
-    controls.maxDistance = EARTH_MODEL_CONFIG.camera.maxDistance;
-    controls.target.set(0, 0, 0);
-
-    const onControlStart = () => {
-      isInteractingRef.current = true;
-    };
-    const onControlEnd = () => {
-      isInteractingRef.current = false;
-    };
-    controls.addEventListener('start', onControlStart);
-    controls.addEventListener('end', onControlEnd);
-    controlsRef.current = controls;
-
-    // Pointer events on domElement for raycast inspection
-    let downX = 0;
-    let downY = 0;
-    let downTime = 0;
-
-    const onDomPointerDown = (e: PointerEvent) => {
-      downX = e.clientX;
-      downY = e.clientY;
-      downTime = Date.now();
-    };
-
-    const handleRaycastAt = (clientX: number, clientY: number) => {
-      if (!rendererRef.current || !cameraRef.current || !earthRootRef.current) return;
-
-      const rect = rendererRef.current.domElement.getBoundingClientRect();
-      const mouse = new THREE.Vector2(
-        ((clientX - rect.left) / rect.width) * 2 - 1,
-        -((clientY - rect.top) / rect.height) * 2 + 1
-      );
-
-      cameraRef.current.updateMatrixWorld(true);
-      earthRootRef.current.updateMatrixWorld(true);
-
-      const raycaster = new THREE.Raycaster();
-      raycaster.setFromCamera(mouse, cameraRef.current);
-
-      const allHits = raycaster.intersectObjects(earthRootRef.current.children, true);
-
-      for (const hit of allHits) {
-        if (!(hit.object as THREE.Mesh).isMesh) continue;
-
-        const userData = hit.object.userData as MarkerMeshUserData;
-        if (userData?.isLandmark && showMarkersRef.current) {
-          setSelectedLandmark(userData.landmark);
-          setClickedCoord(null);
-          return;
-        }
-
-        const localPt = earthWorldToLocal(hit.point, earthRootRef.current);
-        const coord = localPositionToLatLon(localPt, calibrationRef.current);
-
-        setClickedCoord({
-          lat: coord.latDeg,
-          lon: coord.lonDeg,
-        });
-        setSelectedLandmark(null);
-        return;
-      }
-    };
-
-    const onDomPointerUp = (e: PointerEvent) => {
-      const dist = Math.hypot(e.clientX - downX, e.clientY - downY);
-      const dt = Date.now() - downTime;
-      if (dist < 12 && dt < 500) {
-        handleRaycastAt(e.clientX, e.clientY);
-      }
-    };
-
-    renderer.domElement.addEventListener('pointerdown', onDomPointerDown);
-    renderer.domElement.addEventListener('pointerup', onDomPointerUp);
-
-    // 6. Load Earth GLB
-    try {
-      const data = await loadEarthModel((percent) => {
-        setLoadProgress(percent);
-      });
-
-      earthRootRef.current = data.rootGroup;
-      data.rootGroup.traverse((c) => {
-        if ((c as THREE.Mesh).isMesh && (c as THREE.Mesh).geometry && !earthMeshRef.current) {
-          earthMeshRef.current = c as THREE.Mesh;
-        }
-      });
-      scene.add(data.rootGroup);
-      setModelStats(data);
-
-      // 7. Attach Overlays
-      const grid = new EarthGrid(calibration, { showPolarAxis });
-      grid.setVisible(showGrid);
-      earthGridRef.current = grid;
-      data.rootGroup.add(grid.group);
-
-      const markers = new EarthMarkers(calibration, earthMeshRef.current);
-      markers.setVisible(showMarkers);
-      earthMarkersRef.current = markers;
-      data.rootGroup.add(markers.group);
-
-      setLoading(false);
-    } catch (err: any) {
-      console.error('Lỗi tải mô hình Earth GLB:', err);
-      setErrorMessage(
-        `Không thể tải mô hình Trái Đất 3D từ máy chủ (${err?.message || 'Lỗi mạng hoặc CORS'}). Tuyệt đối không thay thế bằng mô hình giả định.`
-      );
-      setLoading(false);
-      return;
-    }
-
-    // 8. Single Animation loop
-    const animate = () => {
-      animationFrameIdRef.current = requestAnimationFrame(animate);
-
-      // Handle smooth navigation rotation animation
-      if (navigationAnimationRef.current.animating && earthRootRef.current) {
-        const now = performance.now();
-        const elapsed = now - navigationAnimationRef.current.startTime;
-        const progress = Math.min(1, elapsed / navigationAnimationRef.current.duration);
-        const easeProgress = 1 - Math.pow(1 - progress, 3); // Cubic ease out
-
-        earthRootRef.current.quaternion.slerpQuaternions(
-          navigationAnimationRef.current.startQ,
-          navigationAnimationRef.current.targetQ,
-          easeProgress
-        );
-
-        if (progress >= 1) {
-          navigationAnimationRef.current.animating = false;
-        }
-      } else if (
-        earthRootRef.current &&
-        !isInteractingRef.current &&
-        !showCalibrationRef.current &&
-        isAutoRotatingRef.current
-      ) {
-        earthRootRef.current.rotation.y += 0.0008;
-      }
-
-      controls.update();
-      renderer.render(scene, camera);
-    };
-
-    animate();
-  }, []);
-
-  useEffect(() => {
-    initViewer();
-
-    return () => {
-      if (animationFrameIdRef.current) {
-        cancelAnimationFrame(animationFrameIdRef.current);
-      }
-      if (rendererRef.current) {
-        rendererRef.current.dispose();
-      }
-      if (controlsRef.current) {
-        controlsRef.current.dispose();
-      }
-      if (earthGridRef.current) {
-        earthGridRef.current.dispose();
-      }
-      if (earthMarkersRef.current) {
-        earthMarkersRef.current.dispose();
-      }
-    };
-  }, [initViewer]);
-
-  useEffect(() => {
-    calibrationRef.current = calibration;
-    showMarkersRef.current = showMarkers;
-    showCalibrationRef.current = showCalibration;
-
-    if (earthGridRef.current) {
-      earthGridRef.current.updateCalibration(calibration, { showPolarAxis });
-      earthGridRef.current.setVisible(showGrid);
-    }
-    if (earthMarkersRef.current) {
-      earthMarkersRef.current.updateCalibration(calibration);
-      earthMarkersRef.current.setVisible(showMarkers);
-    }
-  }, [calibration, showGrid, showMarkers, showPolarAxis, showCalibration]);
-
-  useEffect(() => {
-    const handleResize = () => {
-      if (!canvasHostRef.current || !rendererRef.current || !cameraRef.current) return;
-      const width = canvasHostRef.current.clientWidth;
-      const height = canvasHostRef.current.clientHeight;
-
-      if (width === 0 || height === 0) return;
-
-      cameraRef.current.aspect = width / height;
-      cameraRef.current.updateProjectionMatrix();
-      rendererRef.current.setSize(width, height);
-    };
-
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
-
-  const handleZoomIn = () => {
-    if (!controlsRef.current || !cameraRef.current) return;
-    const camera = cameraRef.current;
-    const dir = new THREE.Vector3();
-    camera.getWorldDirection(dir);
-    camera.position.addScaledVector(dir, 0.7);
-    controlsRef.current.update();
-  };
-
-  const handleZoomOut = () => {
-    if (!controlsRef.current || !cameraRef.current) return;
-    const camera = cameraRef.current;
-    const dir = new THREE.Vector3();
-    camera.getWorldDirection(dir);
-    camera.position.addScaledVector(dir, -0.7);
-    controlsRef.current.update();
-  };
-
-  const handleReset = () => {
-    if (!controlsRef.current || !cameraRef.current || !earthRootRef.current) return;
-    const camera = cameraRef.current;
-    camera.position.set(
-      EARTH_MODEL_CONFIG.camera.initialPosition.x,
-      EARTH_MODEL_CONFIG.camera.initialPosition.y,
-      EARTH_MODEL_CONFIG.camera.initialPosition.z
-    );
-    controlsRef.current.target.set(0, 0, 0);
-    earthRootRef.current.rotation.set(0, 0, 0);
-    controlsRef.current.update();
-  };
-
-  const handleToggleFullscreen = () => {
-    if (!containerRef.current) return;
-    if (!document.fullscreenElement) {
-      containerRef.current
-        .requestFullscreen()
-        .then(() => setIsFullscreen(true))
-        .catch(() => {});
-    } else {
-      document.exitFullscreen().then(() => setIsFullscreen(false)).catch(() => {});
-    }
-  };
-
-  const handleSaveCalibration = () => {
-    setToastMessage('Đã lưu thông số hiệu chuẩn tọa độ thành công!');
-    setTimeout(() => setToastMessage(null), 3000);
-  };
+  },[]);
+  useEffect(()=>{void initViewer();return()=>{generation.current++;runtimeRef.current?.dispose();runtimeRef.current=null;};},[initViewer]);
+  useEffect(()=>{runtimeRef.current?.setOptions(options);},[options]);
+  useEffect(()=>{if(navigateToCoord){setIsAutoRotating(false);runtimeRef.current?.navigate(navigateToCoord.lat,navigateToCoord.lon);}},[navigateToCoord,loading,calibration]);
+  useEffect(()=>{const update=()=>setIsFullscreen(document.fullscreenElement===containerRef.current);document.addEventListener('fullscreenchange',update);return()=>document.removeEventListener('fullscreenchange',update);},[]);
+  const handleZoomIn=()=>runtimeRef.current?.zoom(true),handleZoomOut=()=>runtimeRef.current?.zoom(false);
+  const handleReset=()=>{runtimeRef.current?.reset();setIsAutoRotating(false);setSelectedLandmark(null);setClickedCoord(null);};
+  const handleToggleAutoRotate=()=>{if(reducedMotion){toast('Tự xoay đang tắt theo thiết lập giảm chuyển động.');return;}setIsAutoRotating(value=>!value);};
+  const handleToggleFullscreen=()=>{if(!containerRef.current)return;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else containerRef.current.requestFullscreen().catch(()=>toast('Trình duyệt chưa cho mở toàn màn hình.'));};
+  const handleSaveCalibration=()=>toast(writeGlobeCalibration(calibration)?'Đã lưu căn chỉnh trên trình duyệt này; trạng thái nghiệm thu không thay đổi.':'Chưa lưu được căn chỉnh. Thông số vẫn giữ trong trang đang mở.');
 
   return (
     <div
@@ -600,7 +142,7 @@ export const EarthViewer: React.FC<EarthViewerProps> = ({ className = '', naviga
           onToggleMarkers={() => setShowMarkers(!showMarkers)}
           showCalibration={showCalibration}
           onToggleCalibration={() => setShowCalibration(!showCalibration)}
-          isAutoRotating={isAutoRotating}
+          isAutoRotating={isAutoRotating&&!reducedMotion}
           onToggleAutoRotate={handleToggleAutoRotate}
           georeferenceStatus={calibration.status}
           onOpenInfo={() => setShowInfoModal(true)}
@@ -731,7 +273,7 @@ export const EarthViewer: React.FC<EarthViewerProps> = ({ className = '', naviga
             Đang tải mô hình Trái Đất 3D...
           </h3>
           <p className="text-sm text-[#607284] dark:text-[#B1C6D6] max-w-sm mb-4">
-            Đang tải dữ liệu GLB chuẩn từ máy chủ lưu trữ (~22.6 MB).
+            Đang mở tệp địa cầu gốc (22,7 MB). Tệp được dùng lại khi quay lại trang trong cùng phiên.
           </p>
 
           <div className="w-64 max-w-full h-2 rounded-full bg-[#DDE6EA] dark:bg-[#315066] overflow-hidden mb-2">
@@ -776,7 +318,7 @@ export const EarthViewer: React.FC<EarthViewerProps> = ({ className = '', naviga
           <div className="relative w-full max-w-md bg-white dark:bg-[#152E45] rounded-3xl p-6 border border-[#DDE6EA] dark:border-[#315066] shadow-xl space-y-4">
             <div className="flex items-center justify-between">
               <h4 className="text-base font-bold text-[#3B5374] dark:text-[#E9F4FC]">
-                Thông số kỹ thuật mô hình Earth 3D
+                Thông tin mô hình địa cầu
               </h4>
               <button
                 type="button"
@@ -792,12 +334,12 @@ export const EarthViewer: React.FC<EarthViewerProps> = ({ className = '', naviga
               <div className="flex justify-between py-1 border-b border-[#DDE6EA]/60 dark:border-[#315066]/60">
                 <span>Nguồn tệp GLB:</span>
                 <span className="font-mono text-[#367EC7] dark:text-[#79B9F2] truncate max-w-[200px]">
-                  earth.glb (Supabase Storage)
+                  earth.glb · tài nguyên đi kèm
                 </span>
               </div>
               <div className="flex justify-between py-1 border-b border-[#DDE6EA]/60 dark:border-[#315066]/60">
                 <span>Dung lượng gốc:</span>
-                <span className="font-semibold text-[#17202B] dark:text-[#E4EEF6]">~22.6 MB</span>
+                <span className="font-semibold text-[#17202B] dark:text-[#E4EEF6]">22,7 MB</span>
               </div>
               <div className="flex justify-between py-1 border-b border-[#DDE6EA]/60 dark:border-[#315066]/60">
                 <span>Căn chỉnh tâm:</span>
@@ -826,13 +368,13 @@ export const EarthViewer: React.FC<EarthViewerProps> = ({ className = '', naviga
                       : 'text-amber-600 dark:text-amber-400'
                   }`}
                 >
-                  {calibration.status === 'verified' ? 'verified (Đã xác minh)' : 'unverified (Đang hiệu chuẩn)'}
+                  {calibration.status === 'verified' ? 'verified (Đã xác minh)' : 'Còn chờ nghiệm thu 3D'}
                 </span>
               </div>
             </div>
 
             <p className="text-[11px] text-[#607284] dark:text-[#B1C6D6] italic">
-              * Lưu ý: Mô hình 3D bảo tồn 100% hình học và texture gốc, không can thiệp hay thay thế bằng khối cầu nhân tạo.
+              <a href="https://sketchfab.com/3d-models/earth-41fc80d85dfd480281f21b74b2de2faa" target="_blank" rel="noopener noreferrer">Earth · Akshat (Sketchfab)</a>, giấy phép <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Giữ nguyên hình học và ảnh bề mặt gốc; công thức trục/UV đã đối chiếu, hiển thị 3D còn chờ nghiệm thu.
             </p>
           </div>
         </div>

@@ -23,7 +23,7 @@ import {
 import { LEVEL_METADATA } from '../../content/curriculumData';
 import { ContentType } from '../../types';
 import { isLessonAuthored, getGradeContentStats, getLessonOutlineStatus } from '../../content/contentIndex';
-import { getVisualLesson } from '../../content/visualLearning';
+import { hasVisualLesson } from '../../content/visualLearningIndex';
 import { getEarthModulesForLesson } from '../../content/earthSystems';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
@@ -344,7 +344,7 @@ export const GradePage: React.FC = () => {
                           </h4>
 
                           {/* Lesson Source Footnote */}
-                          {getVisualLesson(lesson.id)&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-mist)] px-2 py-1 text-[10px] font-semibold text-[var(--color-heading)] dark:bg-[var(--color-primary-subtle)] dark:text-[var(--color-heading)]">Minh họa tương tác</span>}
+                          {hasVisualLesson(lesson.id)&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-mist)] px-2 py-1 text-[10px] font-semibold text-[var(--color-heading)] dark:bg-[var(--color-primary-subtle)] dark:text-[var(--color-heading)]">Minh họa tương tác</span>}
                           {getEarthModulesForLesson(lesson.id).length>0&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-pale-blue)] px-2 py-1 text-[10px] font-semibold text-[var(--color-primary-hover)] dark:bg-[var(--color-pale-blue)] dark:text-[var(--color-primary-hover)]">Mô hình 3D theo bài</span>}
                           <div className="text-[11px] text-[var(--color-muted)]/80 dark:text-[var(--color-muted)]/70">
                             {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · xem nguồn trong bài'}

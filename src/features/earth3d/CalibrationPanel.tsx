@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import {
   CalibrationConfig,
+  DEFAULT_CALIBRATION_CONFIG,
   REFERENCE_LANDMARKS,
   formatLatLonVietnamese,
 } from './geoCoordinates';
@@ -52,25 +53,8 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
     });
   };
 
-  const handleStatusToggle = () => {
-    const nextStatus = calibration.status === 'unverified' ? 'verified' : 'unverified';
-    onChangeCalibration({
-      ...calibration,
-      status: nextStatus,
-      statusNotice:
-        nextStatus === 'verified'
-          ? 'Tọa độ đã được hiệu chuẩn và đối chiếu trực quan với bề mặt địa cầu GEOEASY.'
-          : 'Chế độ hiệu chuẩn tọa độ: Cần đối chiếu trực quan các điểm mốc trước khi đánh dấu verified.',
-    });
-  };
-
   const handleResetToDefault = () => {
-    onChangeCalibration({
-      ...calibration,
-      longitudeOffsetDeg: -90,
-      longitudeDirection: 1,
-      status: 'unverified',
-    });
+    onChangeCalibration({...DEFAULT_CALIBRATION_CONFIG});
   };
 
   return (
@@ -117,7 +101,7 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
         <div className="p-2.5 rounded-xl bg-[#EAF6F1] dark:bg-[#16364a] text-[#2968aa] dark:text-[#99ccf6] text-[11px] leading-relaxed">
           <strong>Cách đối chiếu:</strong> Xoay địa cầu để quan sát vị trí pin marker màu xanh:
           Hà Nội (Đông Dương), London (Tây Âu sát kinh tuyến gốc 0°), New York (Bờ đông Bắc Mỹ), Sydney (Đông Nam Úc).
-          Khi cả 4 điểm rơi đúng vị trí địa lí trên texture, nhấn <em>"Đánh dấu đã xác minh"</em>.
+          Đối chiếu cả hai bán cầu và các điểm bờ rõ; lưu thông số chỉ áp dụng trên trình duyệt này, không tự đánh dấu mô hình đã được nghiệm thu.
         </div>
       )}
 
@@ -138,23 +122,13 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
                 ) : (
                   <>
                     <AlertTriangle size={13} className="text-amber-500" />
-                    <span className="text-amber-600 dark:text-amber-400">Chưa hiệu chuẩn (Unverified)</span>
+                    <span className="text-amber-600 dark:text-amber-400">Chờ nghiệm thu trực quan</span>
                   </>
                 )}
               </div>
             </div>
 
-            <button
-              type="button"
-              onClick={handleStatusToggle}
-              className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-colors min-h-[32px] ${
-                calibration.status === 'verified'
-                  ? 'bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 hover:bg-amber-200'
-                  : 'bg-emerald-600 text-white hover:bg-emerald-700'
-              }`}
-            >
-              {calibration.status === 'verified' ? 'Bỏ xác minh' : 'Xác nhận chuẩn'}
-            </button>
+            <span className="text-[10px] max-w-32 text-right">Căn chỉnh không tự xác nhận chất lượng tọa độ.</span>
           </div>
 
           {/* Longitude Offset Slider */}
@@ -176,9 +150,9 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
             />
             <div className="flex justify-between text-[10px] text-[#607284] dark:text-[#B1C6D6]">
               <span>-180°</span>
-              <span>-90° (Mặc định)</span>
+              <span>-90°</span>
               <span>0°</span>
-              <span>+90°</span>
+              <span>+90° (Mặc định)</span>
               <span>+180°</span>
             </div>
           </div>
