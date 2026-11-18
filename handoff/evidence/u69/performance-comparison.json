@@ -1,0 +1,79 @@
+{
+  "method": {
+    "snapshotDist": "/workspace/sites/geoeasy/dist",
+    "snapshotInputs": "/workspace/work/u67-u68/U68-baseline-inputs",
+    "parser": "Existing rolldown/parseAst resolved through vite; complete ESTree import/export/import-expression scan",
+    "compression": "Node zlib gzip level 9, Brotli quality 11, each file separately; route totals sum separately compressed files",
+    "coldRouteDefinition": "HTML module entry + modulepreloads + static transitive closure of selected React.lazy route; excludes follow-on dynamic imports, mount-time effects, images, fonts, tiles and GLB",
+    "timing": "No browser, WebGL, network transfer, FPS, CPU/GPU duration or device performance measured",
+    "proxy": "isolatedModuleProxy is esbuild minified ESM from the exact grade JSON; an estimate for possible per-grade chunks, not a produced Vite route or verified saving"
+  },
+  "baselineIdentity": "v50 source c9f632d8ae40af4747c4d1808506265f1cfc01a3, 58 local dist file hashes matched recorded v50 measurements before copying",
+  "baselineDistTreeSha256": "84c3d9cbe813aea62b72039fb2edbd9a10d3fe6d1bf481062bd6b58fe965950d",
+  "candidateDistTreeSha256": "c31db5a5eb32d802b0c1304229e5de279475f934703c4244d67d052bd86a8b0a",
+  "routes": [
+    {
+      "route": "/",
+      "v50Gzip9Bytes": 116710,
+      "candidateGzip9Bytes": 116917,
+      "addedBytes": 207
+    },
+    {
+      "route": "/cap-hoc/thcs",
+      "v50Gzip9Bytes": 118471,
+      "candidateGzip9Bytes": 118678,
+      "addedBytes": 207
+    },
+    {
+      "route": "/lop/6",
+      "v50Gzip9Bytes": 130949,
+      "candidateGzip9Bytes": 131156,
+      "addedBytes": 207
+    },
+    {
+      "route": "/lop/6/geo6-b01",
+      "v50Gzip9Bytes": 883557,
+      "candidateGzip9Bytes": 883766,
+      "addedBytes": 209
+    },
+    {
+      "route": "/on-tap",
+      "v50Gzip9Bytes": 743465,
+      "candidateGzip9Bytes": 743674,
+      "addedBytes": 209
+    },
+    {
+      "route": "/atlat/g01",
+      "v50Gzip9Bytes": 179925,
+      "candidateGzip9Bytes": 180132,
+      "addedBytes": 207
+    },
+    {
+      "route": "/trai-dat-3d",
+      "v50Gzip9Bytes": 304117,
+      "candidateGzip9Bytes": 304995,
+      "addedBytes": 878
+    },
+    {
+      "route": "/thu-vien-3d",
+      "v50Gzip9Bytes": 129126,
+      "candidateGzip9Bytes": 129331,
+      "addedBytes": 205
+    },
+    {
+      "route": "/mo-hinh-3d/trai-dat",
+      "v50Gzip9Bytes": 402714,
+      "candidateGzip9Bytes": 402920,
+      "addedBytes": 206
+    }
+  ],
+  "gzip9Budgets": {
+    "/lop/6": 135000,
+    "/atlat/g01": 200000,
+    "/trai-dat-3d": 325000
+  },
+  "budgetsPassed": true,
+  "GLBBytes": 22669004,
+  "GLBSha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+  "limit": "Measurement script retains original v49 source-input snapshot metadata. This comparison identifies the actual v50 local baseline separately. Static import closure is not actual network/FPS/LCP/weak-device performance."
+}

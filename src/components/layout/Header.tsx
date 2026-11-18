@@ -60,7 +60,7 @@ export const Header: React.FC = () => {
   };
 
   return (
-    <header ref={header} className="sticky top-0 z-40 w-full ge-frosted-header ge-header">
+    <header ref={header} className="sticky top-0 z-40 w-full ge-frosted-header ge-header" onBlur={event=>{if(event.relatedTarget instanceof Node&&!event.currentTarget.contains(event.relatedTarget))closeMenus();}}>
       <div className="ge-header-inner ge-mono-wrap flex items-center justify-between gap-3">
         <Logo size="md" className="ge-header-logo"/>
         <nav className="ge-mono-nav hidden lg:flex items-center gap-1" aria-label="Điều hướng chính">

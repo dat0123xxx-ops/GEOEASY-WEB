@@ -72,7 +72,7 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
               Hiệu chuẩn Tọa độ
             </div>
             <div className="text-[11px] text-[#607284] dark:text-[#B1C6D6] mt-0.5">
-              Chế độ nhà phát triển & kiểm duyệt
+              Căn chỉnh trên trình duyệt này
             </div>
           </div>
         </div>
@@ -82,6 +82,8 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
             type="button"
             onClick={() => setShowGuide(!showGuide)}
             title="Hướng dẫn hiệu chuẩn đối chiếu"
+            aria-label="Hướng dẫn hiệu chuẩn đối chiếu"
+            aria-expanded={showGuide}
             className="w-7 h-7 rounded-lg flex items-center justify-center text-[#607284] dark:text-[#B1C6D6] hover:bg-slate-100 dark:hover:bg-[#1c3d5a]"
           >
             <HelpCircle size={15} />
@@ -141,6 +143,8 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
             </div>
             <input
               type="range"
+              aria-label="Độ lệch kinh tuyến"
+              aria-valuetext={`${calibration.longitudeOffsetDeg} độ`}
               min="-180"
               max="180"
               step="0.5"
@@ -173,6 +177,7 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
             <button
               type="button"
               onClick={() => onTogglePolarAxis(!showPolarAxis)}
+              aria-pressed={showPolarAxis}
               className={`flex items-center justify-between p-2 rounded-xl border transition-colors ${
                 showPolarAxis
                   ? 'border-red-400 bg-red-50 dark:bg-red-950/40 text-red-600 dark:text-red-300 font-bold'
@@ -224,7 +229,7 @@ export const CalibrationPanel: React.FC<CalibrationPanelProps> = ({
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-[#367EC7] text-white hover:bg-[#2968aa] shadow-sm transition-colors"
             >
               <Save size={12} />
-              <span>Lưu cấu hình</span>
+              <span>Lưu và đóng</span>
             </button>
           </div>
         </>

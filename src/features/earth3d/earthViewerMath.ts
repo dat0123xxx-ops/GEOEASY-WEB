@@ -11,6 +11,14 @@ export function globeZoomDistance(distance:number,inward:boolean,min:number,max:
   return THREE.MathUtils.clamp(distance*(inward?0.85:1/0.85),min,max);
 }
 
+/** Rotate in screen directions, including after the camera has been orbited. */
+export function globeKeyboardRotation(current:THREE.Quaternion,key:string,camera:THREE.Quaternion) {
+  const axis=key==='ArrowLeft'||key==='ArrowRight'?new THREE.Vector3(0,1,0):key==='ArrowUp'||key==='ArrowDown'?new THREE.Vector3(1,0,0):null;
+  if(!axis)return null;
+  const sign=key==='ArrowLeft'||key==='ArrowUp'?-1:1;
+  return new THREE.Quaternion().setFromAxisAngle(axis.applyQuaternion(camera),sign*Math.PI/36).multiply(current).normalize();
+}
+
 /** Keep the landmark facing the current camera, with geographic north upright. */
 export function globeNavigationQuaternion(localPoint:THREE.Vector3,cameraDirection:THREE.Vector3,cameraUp=new THREE.Vector3(0,1,0)) {
   const basis=(forward:THREE.Vector3,up:THREE.Vector3)=>{

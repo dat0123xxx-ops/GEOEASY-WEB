@@ -1,0 +1,1063 @@
+{
+  "method": "SSR initial markup only; stored theme/manual motion stubs; no viewport/DOM/effects/focus/layout/WebGL; Leaflet import stubbed; HTML attribute/name/reference checks approximate accessible names and do not execute an accessibility tree",
+  "states": 88,
+  "pages": [
+    {
+      "url": "/",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 40,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thcs",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 28,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thpt",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 27,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 60,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/7",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 49,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/8",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 42,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 52,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/10",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 67,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/11",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 58,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 62,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b01",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 60,
+        "button": 24,
+        "input": 10
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b10",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 56,
+        "button": 25,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9/geo9-b13",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 66,
+        "button": 23,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12/geo12-b35",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 67,
+        "button": 22,
+        "input": 8,
+        "textarea": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/on-tap?lop=12",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 21,
+        "button": 26,
+        "input": 35,
+        "select": 2
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 23,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat/g01?from=geo7-b05",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 25,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/trai-dat-3d?from=geo6-b01",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 26,
+        "button": 19
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/mo-hinh-3d/trai-dat?module=weather",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 30,
+        "button": 25,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/thu-vien-3d",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 54,
+        "button": 8
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/404",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 23,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/recovery-snapshot",
+      "theme": "light",
+      "motion": "full",
+      "counts": {
+        "a": 22,
+        "button": 5
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 40,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thcs",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 28,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thpt",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 27,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 60,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/7",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 49,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/8",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 42,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 52,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/10",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 67,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/11",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 58,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 62,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b01",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 60,
+        "button": 24,
+        "input": 10
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b10",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 56,
+        "button": 25,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9/geo9-b13",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 66,
+        "button": 23,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12/geo12-b35",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 67,
+        "button": 22,
+        "input": 8,
+        "textarea": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/on-tap?lop=12",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 21,
+        "button": 26,
+        "input": 35,
+        "select": 2
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 23,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat/g01?from=geo7-b05",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 25,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/trai-dat-3d?from=geo6-b01",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 26,
+        "button": 19
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/mo-hinh-3d/trai-dat?module=weather",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 30,
+        "button": 25,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/thu-vien-3d",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 54,
+        "button": 8
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/404",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 23,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/recovery-snapshot",
+      "theme": "light",
+      "motion": "reduced",
+      "counts": {
+        "a": 22,
+        "button": 5
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 40,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thcs",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 28,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thpt",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 27,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 60,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/7",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 49,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/8",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 42,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 52,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/10",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 67,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/11",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 58,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 62,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b01",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 60,
+        "button": 24,
+        "input": 10
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b10",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 56,
+        "button": 25,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9/geo9-b13",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 66,
+        "button": 23,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12/geo12-b35",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 67,
+        "button": 22,
+        "input": 8,
+        "textarea": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/on-tap?lop=12",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 21,
+        "button": 26,
+        "input": 35,
+        "select": 2
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 23,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat/g01?from=geo7-b05",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 25,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/trai-dat-3d?from=geo6-b01",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 26,
+        "button": 19
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/mo-hinh-3d/trai-dat?module=weather",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 30,
+        "button": 25,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/thu-vien-3d",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 54,
+        "button": 8
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/404",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 23,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/recovery-snapshot",
+      "theme": "dark",
+      "motion": "full",
+      "counts": {
+        "a": 22,
+        "button": 5
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 40,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thcs",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 28,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/cap-hoc/thpt",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 27,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 60,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/7",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 49,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/8",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 42,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 52,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/10",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 67,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/11",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 58,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 62,
+        "button": 4,
+        "input": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b01",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 60,
+        "button": 24,
+        "input": 10
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/6/geo6-b10",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 56,
+        "button": 25,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/9/geo9-b13",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 66,
+        "button": 23,
+        "input": 12
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/lop/12/geo12-b35",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 67,
+        "button": 22,
+        "input": 8,
+        "textarea": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/on-tap?lop=12",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 21,
+        "button": 26,
+        "input": 35,
+        "select": 2
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 23,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/atlat/g01?from=geo7-b05",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 25,
+        "button": 15,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/trai-dat-3d?from=geo6-b01",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 26,
+        "button": 19
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/mo-hinh-3d/trai-dat?module=weather",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 30,
+        "button": 25,
+        "input": 1,
+        "select": 1
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/thu-vien-3d",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 54,
+        "button": 8
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/404",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 23,
+        "button": 4
+      },
+      "h1": 1,
+      "issues": []
+    },
+    {
+      "url": "/recovery-snapshot",
+      "theme": "dark",
+      "motion": "reduced",
+      "counts": {
+        "a": 22,
+        "button": 5
+      },
+      "h1": 1,
+      "issues": []
+    }
+  ],
+  "dialogSnapshot": {
+    "counts": {
+      "button": 7,
+      "input": 1
+    },
+    "h1": 0,
+    "issues": []
+  },
+  "issueCount": 0
+}

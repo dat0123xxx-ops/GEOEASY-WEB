@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as THREE from 'three';
 import { DEFAULT_CALIBRATION_CONFIG,latLonToLocalPosition,geoToEarthMeshLocal } from './geoCoordinates';
-import { createGlobeFrameScheduler,globeFitDistance,globeNavigationQuaternion,globePixelRatio,globeZoomDistance } from './earthViewerMath';
+import { createGlobeFrameScheduler,globeFitDistance,globeKeyboardRotation,globeNavigationQuaternion,globePixelRatio,globeZoomDistance } from './earthViewerMath';
 
 test('root coordinates agree with original GLB transforms without self-referential roundtripping',()=>{
   const bytes=readFileSync(new URL('../../../public/assets/geoeasy/earth.glb',import.meta.url));
@@ -49,4 +49,24 @@ test('frame requests coalesce and stop while idle, hidden or disposed',()=>{
   scheduler.invalidate();scheduler.invalidate();assert.equal(pending.size,1);tick();assert.equal(draws,1);assert.equal(pending.size,0);
   continuous=true;scheduler.invalidate();tick();assert.equal(pending.size,1);scheduler.setActive(false);assert.equal(pending.size,0);
   scheduler.invalidate();assert.equal(pending.size,0);scheduler.setActive(true);assert.equal(pending.size,1);scheduler.dispose();assert.equal(pending.size,0);scheduler.invalidate();assert.equal(pending.size,0);
+});
+
+test('arrow rotation follows screen directions after orbiting the camera and preserves the original quaternion',()=>{
+  for(const euler of [new THREE.Euler(),new THREE.Euler(.42,1.2,-.3),new THREE.Euler(-.7,-1.8,.1)]){
+    const camera=new THREE.Quaternion().setFromEuler(euler),initial=new THREE.Quaternion().setFromEuler(new THREE.Euler(.2,.8,-.1));
+    const before=initial.clone();
+    const front=new THREE.Vector3(0,0,1).applyQuaternion(camera);
+    const local=front.clone().applyQuaternion(initial.clone().invert());
+    for(const [key,axis,sign] of [['ArrowRight','x',1],['ArrowLeft','x',-1],['ArrowUp','y',1],['ArrowDown','y',-1]] as const){
+      const result=globeKeyboardRotation(initial,key,camera)!;
+      const screen=local.clone().applyQuaternion(result).applyQuaternion(camera.clone().invert());
+      assert.ok(screen[axis]*sign>0.08);assert.ok(Math.abs(result.length()-1)<1e-12);
+    }
+    assert.ok(initial.angleTo(before)<1e-7);
+    let restored=initial.clone();
+    for(const key of ['ArrowRight','ArrowLeft','ArrowUp','ArrowDown'])restored=globeKeyboardRotation(restored,key,camera)!;
+    assert.ok(restored.angleTo(initial)<1e-7);
+    assert.equal(globeKeyboardRotation(initial,'Tab',camera),null);
+    assert.equal(globeKeyboardRotation(initial,'Escape',camera),null);
+  }
 });

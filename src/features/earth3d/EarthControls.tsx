@@ -63,19 +63,21 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
         type="button"
         onClick={() => setIsMinimized(!isMinimized)}
         aria-label={isMinimized ? 'Mở thanh công cụ điều khiển' : 'Thu nhỏ thanh công cụ'}
+        aria-expanded={!isMinimized}
         title={isMinimized ? 'Mở thanh công cụ' : 'Thu nhỏ'}
-        className="sm:hidden w-9 h-9 rounded-full bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-sm flex items-center justify-center text-[#3B5374] dark:text-[#E9F4FC]"
+        className="sm:hidden w-11 h-11 rounded-full bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-sm flex items-center justify-center text-[#3B5374] dark:text-[#E9F4FC]"
       >
         {isMinimized ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
       </button>
 
       {!isMinimized && (
-        <div className="flex flex-col bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md p-1.5 rounded-2xl border border-[#DDE6EA] dark:border-[#315066] shadow-[0_4px_24px_rgba(59,83,116,0.12)] gap-1">
+        <div role="group" aria-label="Điều khiển địa cầu" className="grid grid-cols-2 bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md p-1.5 rounded-2xl border border-[#DDE6EA] dark:border-[#315066] shadow-[0_4px_24px_rgba(59,83,116,0.12)] gap-1">
           
           {/* Toggle Auto-Rotation (Dừng quay / Tiếp tục quay) */}
           <button
             type="button"
             onClick={onToggleAutoRotate}
+            aria-pressed={isAutoRotating}
             aria-label={isAutoRotating ? 'Dừng quay' : 'Tiếp tục quay'}
             title={isAutoRotating ? 'Dừng quay' : 'Tiếp tục quay'}
             className={`w-11 h-11 rounded-xl flex items-center justify-center transition-colors focus-visible:ring-2 focus-visible:ring-[#367EC7] ${
@@ -95,6 +97,7 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
           <button
             type="button"
             onClick={onToggleGrid}
+            aria-pressed={showGrid}
             aria-label={showGrid ? 'Tắt lưới kinh vĩ tuyến' : 'Bật lưới kinh vĩ tuyến'}
             title={`Lưới kinh vĩ tuyến (${showGrid ? 'Đang bật' : 'Đang tắt'})`}
             className={`w-11 h-11 rounded-xl flex items-center justify-center transition-colors focus-visible:ring-2 focus-visible:ring-[#367EC7] ${
@@ -110,6 +113,7 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
           <button
             type="button"
             onClick={onToggleMarkers}
+            aria-pressed={showMarkers}
             aria-label={showMarkers ? 'Tắt điểm mốc địa lí' : 'Bật điểm mốc địa lí'}
             title={`Điểm mốc địa lí (${showMarkers ? 'Đang bật' : 'Đang tắt'})`}
             className={`w-11 h-11 rounded-xl flex items-center justify-center transition-colors focus-visible:ring-2 focus-visible:ring-[#367EC7] ${
@@ -125,6 +129,8 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
           <button
             type="button"
             onClick={onToggleCalibration}
+            aria-haspopup="dialog"
+            aria-expanded={showCalibration}
             aria-label={showCalibration ? 'Đóng chế độ hiệu chuẩn' : 'Mở chế độ hiệu chuẩn'}
             title={`Chế độ hiệu chuẩn (${showCalibration ? 'Đang mở' : 'Đóng'})`}
             className={`w-11 h-11 rounded-xl flex items-center justify-center transition-colors focus-visible:ring-2 focus-visible:ring-[#367EC7] ${
@@ -136,7 +142,7 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
             <Sliders size={18} />
           </button>
 
-          <div className="h-[1px] bg-[#DDE6EA] dark:bg-[#315066] mx-1 my-0.5" />
+          <div className="col-span-2 h-[1px] bg-[#DDE6EA] dark:bg-[#315066] mx-1 my-0.5" />
 
           {/* Zoom In */}
           <button
@@ -160,7 +166,7 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
             <ZoomOut size={19} />
           </button>
 
-          <div className="h-[1px] bg-[#DDE6EA] dark:bg-[#315066] mx-1 my-0.5" />
+          <div className="col-span-2 h-[1px] bg-[#DDE6EA] dark:bg-[#315066] mx-1 my-0.5" />
 
           {/* Reset View */}
           <button
@@ -189,8 +195,9 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
             <button
               type="button"
               onClick={onOpenInfo}
-              aria-label="Thông số kỹ thuật mô hình"
-              title="Thông số kỹ thuật mô hình"
+              aria-label="Thông tin mô hình địa cầu"
+              title="Thông tin mô hình địa cầu"
+              aria-haspopup="dialog"
               className="w-11 h-11 rounded-xl flex items-center justify-center text-[#3B5374] dark:text-[#E9F4FC] hover:bg-[#EAF6F1] dark:hover:bg-[#1c3d5a] hover:text-[#367EC7] dark:hover:text-[#79B9F2] transition-colors focus-visible:ring-2 focus-visible:ring-[#367EC7]"
             >
               <Info size={17} />
@@ -221,7 +228,7 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
                 : 'text-amber-600 dark:text-amber-400'
             }`}
           />
-          <span>Tọa độ: {georeferenceStatus}</span>
+          <span>{georeferenceStatus==='verified'?'Tọa độ đã xác minh':'Chờ nghiệm thu tọa độ'}</span>
         </div>
       )}
     </div>

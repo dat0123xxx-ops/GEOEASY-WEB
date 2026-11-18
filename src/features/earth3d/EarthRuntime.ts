@@ -5,13 +5,13 @@ import { loadEarthModel } from './EarthModel';
 import { EarthGrid } from './EarthGrid';
 import { EarthMarkers, type MarkerMeshUserData } from './EarthMarkers';
 import { earthWorldToLocal,latLonToLocalPosition,localPositionToLatLon,type CalibrationConfig,type LandmarkPoint } from './geoCoordinates';
-import { createGlobeFrameScheduler,globeFitDistance,globeNavigationQuaternion,globePixelRatio,globeZoomDistance } from './earthViewerMath';
+import { createGlobeFrameScheduler,globeFitDistance,globeKeyboardRotation,globeNavigationQuaternion,globePixelRatio,globeZoomDistance } from './earthViewerMath';
 
 export interface EarthRuntimeOptions {
   calibration:CalibrationConfig;showGrid:boolean;showMarkers:boolean;showPolarAxis:boolean;
   autoRotate:boolean;reducedMotion:boolean;calibrating:boolean;
 }
-interface Callbacks {onProgress:(percent:number)=>void;onSelect:(landmark:LandmarkPoint|null,coord:{lat:number;lon:number}|null)=>void;onError:(message:string)=>void}
+interface Callbacks {onProgress:(percent:number)=>void;onSelect:(landmark:LandmarkPoint|null,coord:{lat:number;lon:number}|null)=>void;onError:(message:string)=>void;onKeyboardInteraction:()=>void}
 
 /** One disposable viewer instance. A late asset load cannot resurrect an old scene. */
 export class EarthRuntime {
@@ -44,6 +44,10 @@ export class EarthRuntime {
     this.renderer.outputColorSpace=THREE.SRGBColorSpace;
     this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=1.05;
     host.appendChild(this.renderer.domElement);
+    this.renderer.domElement.tabIndex=0;
+    this.renderer.domElement.setAttribute('role','img');
+    this.renderer.domElement.setAttribute('aria-label','Địa cầu tương tác. Phím mũi tên để xoay, cộng hoặc trừ để thu phóng, Home để đặt lại góc nhìn.');
+    this.renderer.domElement.addEventListener('keydown',this.onKeyDown);
     this.controls=new OrbitControls(this.camera,this.renderer.domElement);
     // Keep the globe at the orbit target so zoom and landmark navigation share its centre.
     this.controls.enablePan=false;
@@ -129,6 +133,16 @@ export class EarthRuntime {
   }
   private onControlStart=()=>{this.interacting=true;this.navigation=null;this.invalidate();};
   private onControlEnd=()=>{this.interacting=false;this.invalidate();};
+  private onKeyDown=(event:KeyboardEvent)=>{
+    if(event.target!==this.renderer.domElement||event.altKey||event.ctrlKey||event.metaKey||!this.root)return;
+    const rotation=globeKeyboardRotation(this.root.quaternion,event.key,this.camera.quaternion);
+    if(!rotation&&!['+','=','-','_','Home'].includes(event.key))return;
+    event.preventDefault();this.callbacks.onKeyboardInteraction();this.navigation=null;this.clearDamping();
+    if(rotation)this.root.quaternion.copy(rotation);
+    else if(event.key==='Home')this.reset();
+    else this.zoom(event.key==='+'||event.key==='=');
+    this.invalidate();
+  };
   private onVisibility=()=>{this.lastFrame=null;this.frames.setActive(this.viewportVisible&&!document.hidden);};
   private resize=()=>{
     if(this.disposed)return;
@@ -177,6 +191,7 @@ export class EarthRuntime {
     this.resizeObserver?.disconnect();this.intersectionObserver?.disconnect();
     document.removeEventListener('visibilitychange',this.onVisibility);document.removeEventListener('fullscreenchange',this.resize);window.removeEventListener('resize',this.resize);
     this.controls.removeEventListener('change',this.invalidate);this.controls.removeEventListener('start',this.onControlStart);this.controls.removeEventListener('end',this.onControlEnd);this.controls.dispose();
+    this.renderer.domElement.removeEventListener('keydown',this.onKeyDown);
     this.renderer.domElement.removeEventListener('pointerdown',this.onPointerDown);this.renderer.domElement.removeEventListener('pointerup',this.onPointerUp);this.renderer.domElement.removeEventListener('pointercancel',this.onPointerCancel);this.renderer.domElement.removeEventListener('webglcontextlost',this.onContextLost);
     this.grid?.dispose();this.markers?.dispose();this.scene.clear();
     this.renderer.dispose();this.renderer.forceContextLoss();this.renderer.domElement.remove();

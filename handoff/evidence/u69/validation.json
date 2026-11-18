@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Bangkok",
+  "update": "U69_ACCEPTANCE_CANDIDATE",
+  "acceptanceStatus": "in_progress_browser_acceptance_blocked",
+  "typecheck": "passed",
+  "tests": {
+    "passed": 331,
+    "failed": 0,
+    "newRegressionTests": 1
+  },
+  "build": "passed; large-chunk advisory retained",
+  "cssProductionGuard": "passed within npm test",
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532,
+    "failures": 0
+  },
+  "staticSemanticChecks": {
+    "states": 88,
+    "dialogSnapshots": 1,
+    "issues": 0,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "motion": [
+      "full",
+      "reduced"
+    ],
+    "viewportEmulated": false,
+    "effectsAndEventsExecuted": false
+  },
+  "tokenContrast": {
+    "canonicalPairs": 26,
+    "failures": 0,
+    "computedCSS": false
+  },
+  "reviewBankAudit": {
+    "grades": 7,
+    "lessons": 196,
+    "mcq": 340,
+    "cases": 56,
+    "statements": 224,
+    "errors": 0,
+    "warnings": 197
+  },
+  "sourceIntegrityUnchangedFiles": 233,
+  "performanceBudgets": "3/3 passed; measured gzip static dependency closures only",
+  "browserQA": {
+    "environmentId": "ccarenv_b64_Y2NhcmVudl8xMTc4YWNmMGIwNzA4MTkxYjY3YTMzYTkyNDRlY2FiNw",
+    "runtimeReady": true,
+    "declaredRemoteDesktopEnabled": true,
+    "observedDesktopState": "unknown",
+    "requiredTool": "cua_repl.js",
+    "toolAvailable": false,
+    "previewStarted": false,
+    "browserInstalledOrImprovised": false,
+    "desktop375LightDarkKeyboard": "not_run",
+    "leafletTilesWebGL": "not_run",
+    "FPSLCPActualDevice": "not_run"
+  },
+  "georeferenceStatus": "unverified",
+  "academicStatus": "0 provisional/196 in_review; approval baseline unchanged",
+  "progress": {
+    "completedPlannedUpdates": 68,
+    "total": 69,
+    "percent": 98.6,
+    "currentUpdate": "U69",
+    "U69Complete": false,
+    "basis": "U69 acceptance candidate does not count as completed acceptance update"
+  },
+  "limitations": "SSR/HTML names/ARIA references/declared token arithmetic and pure math do not verify browser keyboard focus, native dialog interaction, error recovery events, 375px/desktop layout, actual storage/timers, tiles/WebGL or screen readers. Review bank retains 197 advisory warnings (196 low MCQ coverage, one custom-scope item)."
+}

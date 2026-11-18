@@ -319,6 +319,17 @@
 
 @layer components {
   .ge-route-loading { min-height:45vh; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:17px; color:var(--color-muted); font-size:13px; }
+  .ge-route-recovery { max-width:760px; margin:32px auto; padding:24px; border:1px solid var(--color-border); background:var(--color-surface); }
+  .ge-route-recovery h1 { font-size:24px; font-weight:700; line-height:1.5; color:var(--color-heading); }
+  .ge-route-recovery p { margin-block:14px 22px; line-height:1.8; color:var(--color-muted); }
+  .ge-route-recovery > div { display:flex; flex-wrap:wrap; gap:12px; }
+  .ge-modal-dialog { position:fixed; inset:0; margin:auto; width:calc(100% - 32px); max-width:440px; max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); padding:20px; overflow-y:auto; overscroll-behavior:contain; border:1px solid var(--color-control-border); border-radius:var(--ge-radius-panel); background:var(--color-surface); color:var(--color-text); }
+  .ge-modal-dialog::backdrop { background:#0008; }
+  .ge-modal-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px; }
+  .ge-modal-heading > h2 { min-width:0; font-size:18px; line-height:1.5; font-weight:700; color:var(--color-heading); }
+  .ge-modal-heading > button { flex-shrink:0; }
+  .ge-modal-dialog button, .ge-modal-dialog input[type='range'] { min-height:var(--ge-touch-target); }
+  .ge-modal-dialog button { min-width:var(--ge-touch-target); }
   .ge-route-loading > span { width:24px; height:24px; border:2px solid var(--color-border); border-top-color:var(--ge-teal); border-radius:50%; animation:ge-loading-spin .8s linear infinite; }
   .ge-review-promo { display:flex; align-items:center; justify-content:space-between; gap:25px; background:var(--ge-tint); border:1px solid var(--color-border); border-radius:22px; padding:30px; }
   .ge-home-review { margin-top:45px; }

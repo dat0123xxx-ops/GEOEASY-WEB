@@ -1,0 +1,58 @@
+# U69 — rà soát hệ thống và bản chờ nghiệm thu
+
+Ngày 18/11/2026, Asia/Bangkok. Tiếp từ Site v50, source `c9f632d8ae40af4747c4d1808506265f1cfc01a3`, trên nhánh `codex/u69-system-acceptance`.
+
+**U69 đang thực hiện, chưa xác nhận nghiệm thu toàn hệ thống.** Đã sửa các vấn đề xác nhận từ mã nguồn và hoàn tất các phép kiểm không cần trình duyệt. Bản sửa được chuẩn bị để người dùng duyệt trên cùng Site riêng cho chủ sở hữu; thông tin phát hành được bổ sung sau phản hồi thành công từ Sites. Không đánh dấu 69/69 hoặc đổi hiệu chuẩn thành verified.
+
+## Các lỗi và thay đổi
+
+1. **Bỏ qua điều hướng:** liên kết “Đến nội dung chính” trước đây đứng sau Header trong DOM. Đã đưa lên trước Header để là điểm Tab đầu tiên; đích main vẫn có `tabIndex=-1`. Khi tiêu điểm rời header, đóng bảng lớp/menu di động để không che phần nội dung được Tab tới.
+2. **Phục hồi trang:** các route lớp, bài học, ôn và Atlat chỉ có Suspense; lỗi tải/render route có thể vượt lên toàn ứng dụng. Thêm boundary quanh Outlet, giữ header/footer, thông báo lỗi, đưa tiêu điểm tới tiêu đề và cho tải lại hoặc về trang chủ. Đổi pathname/query tạo boundary mới. Nút tải lại dùng URL hiện tại, không xóa dữ liệu tiến độ/lượt ôn. Boundary chuyên cho 3D giữ nguyên. Chưa gây lỗi mạng thực trên browser để nghiệm thu sự kiện phục hồi.
+3. **Bảng công cụ địa cầu:** chín nút 44 px cùng khoảng cách/divider từng xếp một cột trong vùng xem cao từ480px. Chuyển thành hai cột để giảm chiều dài, giữ mỗi nút44px; nút thu gọn44px, thêm trạng thái pressed/expanded và tên tiếng Việt cho nhãn chờ nghiệm thu. Chưa đo bounding box/overflow thực ở375px hoặc desktop.
+4. **Hộp thông tin/hiệu chỉnh/chú giải:** lớp div nổi cũ không có cơ chế modal, Esc hoặc trả focus. Chuyển sang `dialog.showModal()` gốc của trình duyệt, có tên, nút đóng, xử lí cancel và khôi phục focus tới nút mở còn hợp lệ; nền được native modal giữ inert. Hộp thoại giới hạn theo chiều cao viewport và cuộn bên trong, giữ token Mono. Lưu hiệu chỉnh đóng hộp và thông báo trạng thái thật ở vùng status. Các điều khiển trong hộp có chiều cao tối thiểu44px, thanh range có tên/giá trị đọc được. Chưa thao tác dialog thật hoặc thử screen reader.
+5. **Bàn phím địa cầu:** canvas có tên và điểm Tab. Phím mũi tên xoay theo hướng nhìn của camera; cộng/trừ thu phóng, Home đặt lại. Chặn thao tác mặc định chỉ với các phím được hỗ trợ khi focus đúng canvas; không chiếm phím có Ctrl/Alt/Meta. Tương tác bàn phím dừng tự quay. Kiểm thử toán độc lập kiểm hướng chiếu sau các góc orbit, cặp phím đảo nhau, độ chuẩn quaternion và bảo toàn dữ liệu đầu vào. Chưa phát sự kiện phím trong WebGL/browser.
+
+Giữ toàn bộ mã bài/route, ngân hàng/đáp án, khóa và định dạng lưu tiến độ/ôn, baseline duyệt, mô hình GLB gốc, logo/tám poster/phông, palette và phong cách Mono. `src/index.css` chỉ thêm kiểu cho màn hình phục hồi và dialog; các file token/theme/Mono không đổi. Không đổi chuẩn tọa độ +90° của U67, vẫn `unverified`.
+
+## Kiểm tra thực tế
+
+| Phép kiểm | Kết quả | Giới hạn |
+| --- | --- | --- |
+| Typecheck | Đạt | Handoff là snapshot ngoài phạm vi ứng dụng |
+| Bộ kiểm thử | **331/331 đạt**, thêm1 kiểm thử quay theo màn hình | Hàm/Storage stub, không phải chuỗi thao tác browser |
+| Guard CSS production và build | Đạt | Cảnh báo chunk lớn vẫn còn |
+| Bài học và liên kết SSR | 392 trạng thái bài,196 phạm vi ôn,4.774 đích mục lục,26 luồng mô hình,12 query G01,532 URL;0 lỗi | Leaflet stub, không chạy effect/tile/WebGL |
+| Trạng thái giao diện SSR | 22 trang × sáng/tối × chuyển động đầy đủ/giảm = **88 trạng thái**, thêm1 snapshot hộp hiệu chỉnh;0 lỗi trong phép quét | Kiểm tên control/alt/tham chiếu ARIA/ID/thứ tự DOM; không tính accessibility tree, CSS hay viewport |
+| Tương phản token | **26/26 cặp** đạt ngưỡng khai báo | Phép tính sRGB với các cặp token chính; không kiểm alpha/hover/poster/biểu đồ/computed CSS |
+| Ngân hàng | 196 bài/340 MCQ/56 case/224 nhận định;0 lỗi cấu trúc | Giữ197 cảnh báo:196 bài ít MCQ,1 mục cần phạm vi tự chọn. Không chứng nhận phủ kiến thức/mastery hoặc học thuật |
+| Bảo toàn nguồn | 233 file được bảo vệ khớp SHA256 với v50 | Danh sách cụ thể trong source-integrity.json |
+
+JS gzip9 của các route được tối ưu U68 vẫn trong ngân sách: lớp6 **131.156byte** (≤135.000), Atlat **180.132byte** (≤200.000), địa cầu **304.995byte** (≤325.000). So v50 tăng lần lượt207/207/878byte để có phục hồi/điều khiển mới. Đây là bao đóng import tĩnh, không phải tốc độ tải; không gồm CSS/phông/tile/GLB/effect imports. GLB gốc22.669.004byte vẫn bất biến; trang bài/ôn vẫn tải bank toàn bộ. Chưa đo FPS/LCP/mạng/bộ nhớ GPU hoặc thiết bị yếu.
+
+## Phần còn chờ trước khi chốt U69
+
+Môi trường `ccarenv_b64_Y2NhcmVudl8xMTc4YWNmMGIwNzA4MTkxYjY3YTMzYTkyNDRlY2FiNw` đã sẵn sàng. Runtime khai báo hỗ trợ desktop nhưng trạng thái quan sát là `unknown`; danh sách công cụ không cung cấp `cua_repl.js` hay công cụ mở/điều khiển desktop/browser. Không suy readiness từ cờ enabled.
+
+[Sites SKILL.md](skill://plugin_connector_1p_689987207de08191979cf68eca2941c6/sites/SKILL.md) quy định: “If `cua_repl.js` is unavailable, skip browser QA: do not start a preview server, install a browser, or improvise another browser-control path.” Vì vậy không khởi động preview, cài browser, điều khiển Chrome bằng đường khác hoặc nhận rằng đã có ảnh chụp/nghiệm thu trực tiếp. Đây là giới hạn công cụ, không phải lỗi website hoặc phê duyệt bị từ chối.
+
+Các hàng sau phải chuyển sang có bằng chứng thực trước khi chốt U69:
+
+| Luồng | Cách nghiệm thu | Trạng thái |
+| --- | --- | --- |
+| Trang chủ/cấp học/lớp | Desktop và375px; sáng/tối; header/poster/search/filter không tràn ngang | Chờ browser |
+| Bàn phím toàn site | Tab đầu là skip; menu mở/đóng/Esc, focus không bị che, đổi route hợp lí | Chờ browser |
+| Bài dài/bảng/minh họa | Hai chế độ đọc, mục lục/hash, giữ cột/bảng cuộn, chọn/kiểm tra/làm lại | Chờ browser |
+| Ôn/làm đề/lịch sử | Chọn phạm vi, làm bài/nộp, mở lại quá hạn, tab nền, bộ nhớ bị chặn/cross-tab | Chờ browser |
+| Atlat lớp7B1/B5/B9 | Tile tải thật, đúng châu lục, tìm/chọn/legend/layers/fullscreen và quay lại bài | Chờ browser |
+| Địa cầu | GLB/texture, bốn ghim đối chiếu, click/kéo/multi-touch, fit/zoom, các phím và fullscreen/Esc | Chờ browser/WebGL;unverified |
+| Dialog | Giữ vòng Tab, đóng bằng Esc, focus trở về nút mở, nội dung cuộn trên viewport nhỏ | Chờ browser |
+| Chuyển động/hiệu năng | Giảm chuyển động hệ thống/cá nhân, tab ẩn, tải lại/cache, số đo thiết bị thật | Chờ browser/thiết bị |
+| Phục hồi lỗi route | Chặn/thất bại lazy chunk, màn hình phục hồi còn shell, reload giữURL và dữ liệu | Chờ browser |
+
+Phê duyệt học thuật vẫn riêng: **0 provisional/196 in_review**, baseline không đổi. Không dùng số kiểm thử hoặc bảng ở trên để tự duyệt nội dung.
+
+## Bằng chứng và bàn giao
+
+Xem `evidence/u69/validation.json`, `semantic-results.json`, `token-contrast.json`, `regression-links.json`, `regression-review-bank.json`, `performance-comparison.json`, `source-integrity.json` và các script audit. Bản SSR không mô phỏng375px bằng cách đổi biến môi trường: viewport vẫn ghi rõ chưa chạy.
+
+Tiến độ các đợt đã chốt vẫn **68/69 =98,6%**; **U69 là bản chờ nghiệm thu**, chưa có U70. Sau bản sửa này, tiếp phần kiểm trực tiếp trong bảng trên khi môi trường có công cụ, sửa phát sinh rồi phát hành mốc tổng hợp. Không cần làm lại các kiểm tra bất biến đã đạt nếu nguồn không đổi; chỉ chạy lại phần bị tác động.
