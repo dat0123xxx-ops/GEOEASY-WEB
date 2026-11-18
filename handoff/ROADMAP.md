@@ -1,5 +1,15 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U69 — bản chờ nghiệm thu, Site v51
+
+Đã phát hành bản sửa ngày18/11/2026. U69 bản chờ nghiệm thu: đưa skip link lên đầu, đóng menu khi focus rời header; thêm phục hồi lỗi route giữ shell/dữ liệu; bảng địa cầu hai cột44px; dialog thông tin/hiệu chỉnh/chú giải có cơ chế native modal/Esc/trả focus; canvas thêm phím mũi tên,+/−,Home. Chú giải không tự ẩn; hướng dẫn dừng hẹn giờ khi có focus. Giữ Mono/token/phông/poster/GLB/bank/route và storage cũ.
+
+Typecheck,**331/331 kiểm thử**,guard CSS production vàbuild đạt.SSR392bài/196phạmvi/4.774đích mục lục/26luồng3D/12queryG01/532URL đạt;88trạng thái HTML ban đầu/1snapshotdialog/26cặp token tương phản không lỗi trong phép kiểm. Bank196mục/340MCQ/56case/196minhhoạ giữ nguyên;0lỗi cấu trúc/197cảnhbáo đã biết (196 ít MCQ,1 cầnphạm vi tự chọn).233file được bảo vệ khớp v50;baseline/GLB/Mono/khóa lưu giữ nguyên,0provisional/196in_review.
+
+**Chưa chốt U69:** không có `cua_repl.js` trong danh sách công cụ của môi trường managed. Chưa browser desktop/375px,sáng/tối,keyboard/focus/dialog/recovery thực,Storage/timer thật,tile/WebGL hoặc FPS/LCP/thiết bị yếu. SSR và toán màu không chứng nhận những phần này. Hiệu chuẩn tiếp tục `unverified`. Chi tiết và ma trận chờ tại `U69_SYSTEM_ACCEPTANCE_2026-11-18.md`,`evidence/u69/validation.json`.
+
+Sites `succeeded`;[web duyệt](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site),source `cb1932609ca4b5916c17513e4c33b811dde8a6e2`,deployment `appgdep_6afd48db77248191892a7c2c584e4187`;version/source/deployment/archive59file đã xác minh.Bản dựng từ commit sạch khớp58hash đo.Giữ owner-private. **Tiến độ đã chốt68/69=98,6%;giai đoạn10 có2/3.** Bản duyệt U69 không tăng đợt đã hoàn tất. Bước tiếp: hoàn tất nghiệmthu trực tiếp U69,sửa lỗi phát sinh rồi chốt mốc tổng hợp;không có U70.
+
 ## U67–U68 — địa cầu và hiệu năng, Site v50
 
 Đã phát hành ngày 18/11/2026. U67 thống nhất lưới/ghim/đọc tọa độ/điều hướng theo offset +90° đối chiếu GLB/UV; camera fit ngang/dọc, zoom có giới hạn, điều hướng giữ hướng Bắc và lưu hiệu chỉnh cá nhân luôn unverified. U68 bỏ bank khỏi metadata Atlat/địa cầu, thêm chỉ mục minh họa nhẹ; JS gzip9 lớp giảm43,71%,Atlat79,96%,địa cầu70,19%. Tải GLB dùng chung, dừng khung hình khi ẩn/ngoài viewport, tôn trọng giảm chuyển động, giới hạn DPR1,5 và2triệu pixel. Giữ GLB gốc22.669.004byte,Mono/bank/baseline/storage cũ.

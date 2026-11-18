@@ -6,7 +6,7 @@
   "stages": 10,
   "contentItems": 196,
   "nextDevelopmentUpdate": "U69",
-  "releaseLane": "U01–U68 đã phát hành;Site v50,source c9f632d8ae40af4747c4d1808506265f1cfc01a3.68/69=98,6%;giai đoạn10 có2/3,cònU69.330tests/typecheck/build/SSR/đo byte đạt;hiệu chuẩn unverified,browser/học thuật/thiết bị thật còn chờ.Mono/bank/GLB gốc giữ nguyên.",
+  "releaseLane": "U01–U68 đã chốt;U69 candidate Site v51,source cb1932609ca4b5916c17513e4c33b811dde8a6e2.68/69=98,6%;giai đoạn10 có2/3.331tests/typecheck/build/SSR/HTML/token contrast đạt.U69 chưa nghiệmthu browser375px/desktop/keyboard/tiles/WebGL/thiết bị thật;tiếp U69,không tăng69/69.",
   "updates": [
     {
       "id": "U01",
@@ -1114,14 +1114,16 @@
       "kind": "acceptance",
       "title": "Nghiệm thu toàn hệ thống trên desktop/375 px, sáng/tối và bàn phím; phát hành mốc tổng hợp",
       "lessonIds": [],
-      "note": "",
-      "status": "planned",
+      "note": "Đã sửa skip/menu/route recovery/globe toolbar/native dialogs/keyboard và phát hành bản duyệt;331tests/typecheck/build/SSR/88HTML/26cặpmàu đạt.Chưa browser375px/desktop/focus/tile/WebGL/FPS do thiếu cua_repl.js.Giữunverified/baseline;không chốtU69 hoặc69/69.Xem U69_SYSTEM_ACCEPTANCE_2026-11-18.md.",
+      "status": "candidate_published_pending_browser_acceptance",
       "recommendedSkills": [
         "ui-ux-pro-max",
         "design-system",
         "ui-styling",
         "brand"
-      ]
+      ],
+      "siteVersion": 51,
+      "sourceCommit": "cb1932609ca4b5916c17513e4c33b811dde8a6e2"
     }
   ],
   "rules": [
@@ -1133,11 +1135,12 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 50,
-    "sourceCommit": "c9f632d8ae40af4747c4d1808506265f1cfc01a3",
-    "deploymentId": "appgdep_6afd0e4c828881919daa090ec7abae05",
+    "siteVersion": 51,
+    "sourceCommit": "cb1932609ca4b5916c17513e4c33b811dde8a6e2",
+    "deploymentId": "appgdep_6afd48db77248191892a7c2c584e4187",
     "status": "succeeded",
-    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "classification": "U69_acceptance_candidate"
   },
   "skillIntegration": {
     "status": "mono_adapted_by_explicit_user_request_other_skills_on_demand",

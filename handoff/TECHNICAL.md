@@ -2,6 +2,12 @@
 
 Đây là ứng dụng React/Vite chạy ở trình duyệt, dùng TypeScript, Tailwind, Three.js, Leaflet và React Router. File `package.json` khai báo `pnpm@11.25.0`; dùng lockfile để lặp lại bộ phụ thuộc.
 
+## U69 — bản chờ nghiệm thu, ngày18/11/2026
+
+Layout có `RouteErrorBoundary` quanh Outlet để giữ shell và phục hồi lỗi tải/render; không xóa dữ liệu. Skip link đứng đầu DOM. Header đóng menu khi focus rời vùng. `ModalDialog` dùng native dialog.showModal/cancel và trả focus; thông tin,hiệu chỉnh,chú giải địa cầu dùng chung. Toolbar địa cầu hai cột44px; canvas nhận phím xoay theo camera,+/− vàHome,chỉ khi focus đúngcanvas vàkhông Ctrl/Alt/Meta.
+
+U69 đã có bản duyệt v51 nhưng chưa chốt nghiệmthu desktop/375px,bàn phím/dialog/tile/WebGL/thiết bị thật do thiếu cua_repl.js.331tests/typecheck/build/SSR/HTML/tính màu đạt;không thay những phép thử trực tiếp. Tiếp U69,xem `U69_SYSTEM_ACCEPTANCE_2026-11-18.md`;giữ68/69,unverified vàbaseline duyệt.
+
 ## Mốc U67–U68, ngày 18/11/2026
 
 Earth Viewer tách vòng đời WebGL sang `EarthRuntime.ts`; các phép fit/zoom/điều hướng/pixel/frame nằm trong `earthViewerMath.ts`. Offset mặc định +90°, direction +1, root Bắc +Y; GLB/UV đã đối chiếu nhưng trạng thái vẫn `unverified` đến khi nghiệm thu renderer. Khóa mới `geoeasy_globe_calibration_v1` chỉ lưu hiệu chỉnh cá nhân; không thay khóa tiến độ/ôn tập hoặc cấp trạng thái verified.

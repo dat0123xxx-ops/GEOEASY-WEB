@@ -2,7 +2,7 @@
 
 Ngày 18/11/2026, Asia/Bangkok. Tiếp từ Site v50, source `c9f632d8ae40af4747c4d1808506265f1cfc01a3`, trên nhánh `codex/u69-system-acceptance`.
 
-**U69 đang thực hiện, chưa xác nhận nghiệm thu toàn hệ thống.** Đã sửa các vấn đề xác nhận từ mã nguồn và hoàn tất các phép kiểm không cần trình duyệt. Bản sửa được chuẩn bị để người dùng duyệt trên cùng Site riêng cho chủ sở hữu; thông tin phát hành được bổ sung sau phản hồi thành công từ Sites. Không đánh dấu 69/69 hoặc đổi hiệu chuẩn thành verified.
+**U69 đang thực hiện, chưa xác nhận nghiệm thu toàn hệ thống.** Đã sửa các vấn đề xác nhận từ mã nguồn và hoàn tất các phép kiểm không cần trình duyệt. Bản duyệt đã phát hành **Site v51**, `succeeded`, trên [cùng Site riêng cho chủ sở hữu](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Source `cb1932609ca4b5916c17513e4c33b811dde8a6e2`, deployment `appgdep_6afd48db77248191892a7c2c584e4187`;version/source/deployment/archive59file đã đối chiếu. Bản dựng từ commit sạch khớp58hash đo. Gzip archive SHA256 `a56497df7e76b6b0c57cea62c769c5a4149915413dfd510474a31e40aa474ddd`; Sites canonical tar hash `sha256:58aef29ba65f57d0a70ce7a8ee0bfdc1b4278b340ae115d4360584a66f79c25e` (hai định dạng đóng gói khác nhau). Commit hậu phát hành chỉ ghi hồ sơ; nguồn đang chạy là SHA trên. Không đánh dấu 69/69 hoặc đổi hiệu chuẩn thành verified.
 
 ## Các lỗi và thay đổi
 

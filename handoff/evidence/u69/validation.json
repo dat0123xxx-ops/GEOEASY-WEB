@@ -79,5 +79,11 @@
     "U69Complete": false,
     "basis": "U69 acceptance candidate does not count as completed acceptance update"
   },
-  "limitations": "SSR/HTML names/ARIA references/declared token arithmetic and pure math do not verify browser keyboard focus, native dialog interaction, error recovery events, 375px/desktop layout, actual storage/timers, tiles/WebGL or screen readers. Review bank retains 197 advisory warnings (196 low MCQ coverage, one custom-scope item)."
+  "limitations": "SSR/HTML names/ARIA references/declared token arithmetic and pure math do not verify browser keyboard focus, native dialog interaction, error recovery events, 375px/desktop layout, actual storage/timers, tiles/WebGL or screen readers. Review bank retains 197 advisory warnings (196 low MCQ coverage, one custom-scope item).",
+  "nativePublication": "succeeded; acceptance candidate v51; source/deployment/59-file archive verified",
+  "exactSourceBuild": "Clean committed source rebuilt; 58 dist file hashes match measured candidate",
+  "localBuildEntryReferences": {
+    "present": 6,
+    "missing": 0
+  }
 }
