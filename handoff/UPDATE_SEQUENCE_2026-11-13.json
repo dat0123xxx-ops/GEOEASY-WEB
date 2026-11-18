@@ -1146,8 +1146,8 @@
     "status": "mono_adapted_by_explicit_user_request_other_skills_on_demand",
     "catalog": "SKILL_INTEGRATION_2026-11-17.md",
     "registry": "skills/REGISTRY_2026-11-17.json",
-    "totalLoaded": 10,
-    "onDemand": 8,
+    "totalLoaded": 16,
+    "onDemand": 14,
     "referenceOnly": 2,
     "changesPlannedUpdateCount": false,
     "optionalTemplates": [
@@ -1158,7 +1158,17 @@
       "banner-design",
       "slides"
     ],
-    "selectedVisualSkill": "bs-mono-designer-portfolio"
+    "selectedVisualSkill": "bs-mono-designer-portfolio",
+    "latestRegistry": "skills/REGISTRY_2026-11-18.json",
+    "latestReport": "PONYTAIL_INTEGRATION_2026-11-18.md",
+    "ponytail": {
+      "version": "5.3.3",
+      "skills": 6,
+      "mode": "local_on_demand",
+      "nativePluginRegistered": false,
+      "hooksEnabled": false,
+      "websiteChanged": false
+    }
   },
   "interfaceCheckpointBeforeU56": {
     "id": "MONO_UI_BEFORE_U56",
@@ -1168,5 +1178,35 @@
     "siteVersion": 44,
     "sourceCommit": "34f5e480865e7a78d9926225aff0ee60dfdf32c7",
     "report": "MONO_INTERFACE_BEFORE_U56_2026-11-17.md"
+  },
+  "postU69Proposal": {
+    "date": "2026-11-18",
+    "report": "NEXT_UPDATES_2026-11-18.md",
+    "status": "proposed_not_started",
+    "userRequestedPlanning": true,
+    "updates": [
+      "U70",
+      "U71",
+      "U72",
+      "U73",
+      "U74",
+      "U75",
+      "U76",
+      "U77",
+      "U78",
+      "U79",
+      "U80",
+      "U81",
+      "U82",
+      "U83",
+      "U84",
+      "U85",
+      "U86"
+    ],
+    "proposedCount": 17,
+    "originalTotalUpdatesUnchanged": 69,
+    "originalCompletedUpdatesUnchanged": 68,
+    "currentExecutionPriority": "finish U69 browser acceptance; U70 report-only audit may be assigned independently",
+    "approvalToImplementNotAssumed": true
   }
 }

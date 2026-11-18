@@ -58,3 +58,10 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Skill được chọn theo tác vụ, không tự chạy toàn bộ workflow trong gói. UI UX Pro Max là đầu mối tra cứu UI; design-system/ui-styling/brand hỗ trợ đúng phần cần giải quyết. Giữ `src/styles/theme.css` là nguồn token chuẩn, logo, component và stack hiện có.
 - Socratic hỗ trợ câu hỏi suy luận/luyện tập khi phù hợp; không tự mở phiên gia sư, đánh giá mastery hoặc đưa gợi ý vào chế độ thi. Kiến thức vẫn đối chiếu SGK/primary source, không dùng skill thay nguồn học thuật.
 - Mono Portfolio đã được người dùng chọn để chuyển giao diện trước U56; đọc `handoff/MONO_INTERFACE_BEFORE_U56_2026-11-17.md`. Giữ controller/Router hiện có khi chuyển mẫu, không thay nội dung hoặc logic học tập. Ember vẫn tham khảo theo tác vụ; banner/slides khi có yêu cầu ấn phẩm. Đợt giao diện bổ sung không tăng tổng69đợt; U56 chỉ bắt đầu khi được giao tiếp.
+
+## Skill Ponytail và kế hoạch bổ sung ngày 18/11/2026
+
+- Đã nạp thêm6skill Ponytail5.3.3 vào `.agents/skills`, theo tác vụ; tổng16skill (14theo tác vụ,2mẫu tham khảo). Registry hiện hành: `handoff/skills/REGISTRY_2026-11-18.json`; đọc `handoff/PONYTAIL_INTEGRATION_2026-11-18.md` khi dùng. Không thay chỉ dẫn dự án bằng AGENTS.md trong ZIP.
+- Khi gọi Ponytail cho code, ưu tiên mứcFull: hiểu luồng/caller, tái sử dụng component/helper và thư viện đã có, sửa đủ yêu cầu, có kiểm tra phù hợp. Review/audit/debt là bước đọc/báo cáo; không tự refactor ngoài phạm vi. Dùng tiếng Việt, giữ Mono, dữ liệu, validation, xử lí lỗi, accessibility, hiệu chuẩn và phê duyệt học thuật.
+- Đây là thư viện cục bộ, chưa đăng ký plugin native hoặc hook/cấu hình toàn cục. Các bản benchmark của Ponytail không phải số đo GEOEASY; skill không thêm công cụ browser.
+- Người dùng đã yêu cầu đề xuất các đợt tiếp theo. `handoff/NEXT_UPDATES_2026-11-18.md` chứa U69chia việc và đề xuấtU70–U86, chưa phải lệnh triển khai. Chuỗi gốc vẫn69đợt,đãchốt68/69=98,6%;U69v51chờ nghiệmthu. Không tự khởi động hoặc cộng các đề xuất vào tiến độ.

@@ -1,0 +1,218 @@
+{
+  "date": "2026-11-18",
+  "timezone": "Asia/Bangkok",
+  "project": "/workspace/sites/geoeasy",
+  "activeSkillLibrary": 14,
+  "referenceSkillLibrary": 2,
+  "skills": [
+    {
+      "name": "socratic-tutor",
+      "mode": "on_demand",
+      "path": ".agents/skills/socratic-tutor",
+      "skillSha256": "9190b68440ad99be4d865c63b87939f23a362efac0776c5a67c93d1498bb5e37",
+      "files": 2
+    },
+    {
+      "name": "banner-design",
+      "mode": "on_demand",
+      "path": ".agents/skills/banner-design",
+      "skillSha256": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4",
+      "files": 3
+    },
+    {
+      "name": "brand",
+      "mode": "on_demand",
+      "path": ".agents/skills/brand",
+      "skillSha256": "1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
+      "files": 19
+    },
+    {
+      "name": "design",
+      "mode": "on_demand",
+      "path": ".agents/skills/design",
+      "skillSha256": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
+      "files": 39
+    },
+    {
+      "name": "design-system",
+      "mode": "on_demand",
+      "path": ".agents/skills/design-system",
+      "skillSha256": "8aa5ff93320559a6e5289d37b6b06b3307737dbfb4a6f3fc44135c705613c511",
+      "files": 29
+    },
+    {
+      "name": "slides",
+      "mode": "on_demand",
+      "path": ".agents/skills/slides",
+      "skillSha256": "86c07f19ec09f79441d3837e909cfcd51034b83bdcc88094c15e652be1e765cb",
+      "files": 7
+    },
+    {
+      "name": "ui-styling",
+      "mode": "on_demand",
+      "path": ".agents/skills/ui-styling",
+      "skillSha256": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e",
+      "files": 99
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "mode": "on_demand",
+      "path": ".agents/skills/ui-ux-pro-max",
+      "skillSha256": "af9cf89efd1eac29495fb44f25b3fae8b96bf9ddbaaa2a47c6e835d9aa568a6f",
+      "files": 79
+    },
+    {
+      "name": "bs-ember-ebike-store",
+      "mode": "reference_only_not_autoloaded",
+      "path": ".agents/reference-skills/bs-ember-ebike-store",
+      "skillSha256": "1d9e649da53a803f9f1617c3ae876b0ccd8e083bd491b8c8f6b507d3a9a625dd",
+      "files": 46
+    },
+    {
+      "name": "bs-mono-designer-portfolio",
+      "mode": "selected_for_adaptation_by_explicit_user_request",
+      "path": ".agents/reference-skills/bs-mono-designer-portfolio",
+      "skillSha256": "282969c8dee54cf82c866e1f588f7ec73cd777839c6207117b8c0f1254ed5afe",
+      "files": 31
+    },
+    {
+      "name": "ponytail",
+      "mode": "on_demand_default_level_full",
+      "path": ".agents/skills/ponytail",
+      "skillSha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-audit",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-audit",
+      "skillSha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-debt",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-debt",
+      "skillSha256": "b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-gain",
+      "mode": "on_demand_benchmark_reference_only",
+      "path": ".agents/skills/ponytail-gain",
+      "skillSha256": "231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-help",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-help",
+      "skillSha256": "86ab0ce0af70cbeeeef499d5c884873b393f87f86401dcc45553662ce2c1eff9",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-review",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-review",
+      "skillSha256": "33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    }
+  ],
+  "note": "Copied locally for on-demand use. Current-session native tool/skill catalogs are not dynamically registered by this copy. No bundled CLI install, browser, provider or dependency setup.",
+  "archives": [
+    {
+      "name": "agent_skills-master.zip",
+      "sha256": "e31fc205aeedabec0707c43c4976718f9486efabbd103d9ca95735a0f54c4af8",
+      "fileCount": 6,
+      "uncompressedBytes": 9482
+    },
+    {
+      "name": "bs-ember-ebike-store-1.0.3.zip",
+      "sha256": "13ccd1923899665079795497d8f98dae4e747fc43f7b8c191c9f1b3e8c7eea22",
+      "fileCount": 46,
+      "uncompressedBytes": 2662215
+    },
+    {
+      "name": "ui-ux-pro-max-skill-main.zip",
+      "sha256": "eb1a642367eea7197b2c4091c3c52bbb6b4afc4111e33416c2a9b17a3c5d390b",
+      "fileCount": 725,
+      "uncompressedBytes": 22596100
+    },
+    {
+      "name": "bs-mono-designer-portfolio-1.0.3.zip",
+      "sha256": "b73b9133bca9571bba4fbcefc2b4b0ae6395a083b43def6c9e5acba481d37c87",
+      "fileCount": 31,
+      "uncompressedBytes": 2747446
+    },
+    {
+      "name": "ponytail-main.zip",
+      "sha256": "fb1e4285aaa30fa1667d7c644f8a28142392d27ec719bf11564627c6fdb63d83",
+      "fileCount": 216,
+      "uncompressedBytes": 12291178,
+      "declaredPackage": "@dietrichgebert/ponytail",
+      "declaredVersion": "5.3.3",
+      "declaredRepository": "git+https://github.com/DietrichGebert/ponytail.git",
+      "provenance": "User-uploaded archive; declared upstream metadata not independently authenticated"
+    }
+  ],
+  "sourceOfTruth": "src/styles/theme.css",
+  "recommendationsOnly": false,
+  "siteRuntimeUnchangedBySkillIntake": true,
+  "selectedVisualSkill": "bs-mono-designer-portfolio",
+  "selectionBasis": "User explicitly requested copying and optimizing Mono before U56 on2026-11-17; existingReactRouter/controllers retained.",
+  "visualAdaptationNowApplied": {
+    "skill": "bs-mono-designer-portfolio",
+    "siteVersion": 44,
+    "sourceCommit": "34f5e480865e7a78d9926225aff0ee60dfdf32c7",
+    "scope": "GEOEASY interface adaptation before U56"
+  },
+  "totalUniqueSkills": 16,
+  "latestIntake": "PONYTAIL_INTEGRATION_2026-11-18.md",
+  "ponytailIntegration": {
+    "canonicalSkills": [
+      "ponytail",
+      "ponytail-audit",
+      "ponytail-debt",
+      "ponytail-gain",
+      "ponytail-help",
+      "ponytail-review"
+    ],
+    "packageReference": ".agents/skill-packages/ponytail-5.3.3",
+    "mode": "local_skill_library_on_demand",
+    "nativePluginRegistered": false,
+    "lifecycleHooksInstalled": false,
+    "modeFlagsWritten": false,
+    "globalConfigChanged": false,
+    "bundledScriptsExecuted": false,
+    "browserCapabilityAdded": false,
+    "websiteDependencyAdded": false,
+    "communicationLanguage": "Vietnamese",
+    "preserve": "Mono, data validation, storage compatibility, security/accessibility, GLB calibration checks and academic approval baseline",
+    "benchmarkUse": "Upstream benchmark only; no GEOEASY savings claim",
+    "referenceNote": "Gain/help source references and install documentation are retained in packageReference; CLI namespaces require a host-registered plugin. Use natural-language invocation for this local copy."
+  }
+}

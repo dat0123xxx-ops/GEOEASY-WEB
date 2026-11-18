@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## Nạp Ponytail và đề xuất mở rộng — 18/11/2026
+
+Đã nạp cục bộ Ponytail5.3.3gồm6skill,giữ nguyên SKILL.md/MIT;thư viện hiện16skill (14theo tác vụ,2mẫu). Không đổi website,không bật plugin/hook/cấu hình toàn cục. Xem `PONYTAIL_INTEGRATION_2026-11-18.md` và registry mới `skills/REGISTRY_2026-11-18.json`.
+
+Site vẫn v51,U69candidate;đãchốt68/69=98,6%,chờ nghiệmthu browser/WebGL vàhọc thuật riêng. Người dùng yêu cầu kế hoạch mới: `NEXT_UPDATES_2026-11-18.md` chia nhỏ U69 vàđềxuất U70–U86(gồm17đợt nhỏ),chưa triểnkhai/chưa cộng mẫu số chuỗi gốc. Bước thực hiện tiếp theo vẫn hoàn tất U69. Các mốc lịch sử dưới đây giữ nguyên phạmvi tại thời điểm ghi.
+
 ## U69 — bản chờ nghiệm thu, Site v51
 
 Đã phát hành bản sửa ngày18/11/2026. U69 bản chờ nghiệm thu: đưa skip link lên đầu, đóng menu khi focus rời header; thêm phục hồi lỗi route giữ shell/dữ liệu; bảng địa cầu hai cột44px; dialog thông tin/hiệu chỉnh/chú giải có cơ chế native modal/Esc/trả focus; canvas thêm phím mũi tên,+/−,Home. Chú giải không tự ẩn; hướng dẫn dừng hẹn giờ khi có focus. Giữ Mono/token/phông/poster/GLB/bank/route và storage cũ.
