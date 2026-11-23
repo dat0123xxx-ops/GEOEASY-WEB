@@ -27,7 +27,7 @@
     {
       "id": "V1-003",
       "priority": "P2",
-      "status": "open",
+      "status": "fixed_automated_retest_passed",
       "area": "EarthScene reset damping",
       "trigger": "Drag then immediately Home/reset with normal motion",
       "effect": "Camera keeps drifting after reset",
@@ -35,26 +35,33 @@
       "scheduled": "2026-11-28",
       "retest": "2026-11-28/2026-11-29",
       "proof": "3d-source-repro.mjs",
-      "limit": "CPU source fixture, no actual WebGL/browser"
+      "limit": "CPU source fixture, no actual WebGL/browser",
+      "resolvedOn": "2026-11-24",
+      "resolution": "handoff/V1_3D_CONTROLS_2026-11-24.md",
+      "browserRetestOfRepair": "not_run_by_agent"
     },
     {
       "id": "V1-004",
       "priority": "P2",
-      "status": "open",
+      "status": "fixed_automated_retest_passed",
       "area": "EarthScene multi-pointer picking",
       "trigger": "Two-finger pinch, lift the stationary finger",
       "effect": "Component can be picked unintentionally",
       "proposedFix": "Track pointer identity/active pointers; cancel picking for multitouch/cancel",
       "scheduled": "2026-11-28/2026-11-29",
       "proof": "3d-source-repro.mjs",
-      "limit": "CPU source fixture, no actual touchscreen/browser"
+      "limit": "CPU source fixture, no actual touchscreen/browser",
+      "resolvedOn": "2026-11-24",
+      "resolution": "handoff/V1_3D_CONTROLS_2026-11-24.md",
+      "browserRetestOfRepair": "not_run_by_agent"
     }
   ],
   "summary": {
     "P0confirmed": 0,
     "P1fixed": 2,
     "P1open": 0,
-    "P2open": 2
+    "P2open": 0,
+    "P2fixed": 2
   },
-  "browserRetest": "pending"
+  "browserRetest": "U69 accepted by owner24Nov onv53; later3Drepair hardware retest not run by agent"
 }

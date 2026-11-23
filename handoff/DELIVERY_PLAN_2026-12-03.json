@@ -86,6 +86,27 @@
       "next": "Confirm tester/path by24Nov; U69.1 actual desktop375/lightdark acceptance25Nov;3D fixes28-29Nov",
       "siteVersion": 53,
       "sourceCommit": "40aee55a4d163ae891dc6992420bee845a112268"
+    },
+    {
+      "date": "2026-11-24",
+      "update": "U69 acceptance + V1 3D control repairs",
+      "status": "automated_checks_passed_ready_to_publish",
+      "testsPassed": 344,
+      "findingsFixed": [
+        "V1-003",
+        "V1-004"
+      ],
+      "next": "Measured lesson/review bank loading audit for U71 subset; preserve acceptance record and existing data"
     }
-  ]
+  ],
+  "currentProgress": {
+    "date": "2026-11-24",
+    "originalCompleted": 69,
+    "originalTotal": 69,
+    "percent": 100,
+    "U69Complete": true,
+    "acceptance": "ACCEPTANCE_U69_2026-11-24.json",
+    "V1Complete": false,
+    "note": "Original sequence accepted by owner; V1 stabilization/regression/handoff remain. No inferred individual QA worksheet passes."
+  }
 }

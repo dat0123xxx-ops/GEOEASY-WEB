@@ -1,5 +1,7 @@
 # Kế hoạch bàn giao GEOEASY V1 ngày 03/12/2026
 
+**Cập nhật 24/11:** người dùng đã nghiệm thu U69, ghi ở `ACCEPTANCE_U69_2026-11-24.json`. Chuỗi gốc 69/69 = 100%; không còn yêu cầu chốt lại U69. Những đoạn 68/69/chờ U69 dưới đây là điểm xuất phát của bản kế hoạch23/11. Các mốc hoàn thiện V1/đóng băng 30/11/nghiệm thu hồi quy 01–02/12/bàn giao 03/12 giữ nguyên; 33 case không được tự điền kết quả khi chưa có chi tiết. Đã đưa sớm hai P2 điều khiển3D vào phiên 24/11; tiếp phần đo tải bank U71.
+
 Ngày lập: **23/11/2026**, giờ Việt Nam UTC+7 (Asia/Bangkok). Phạm vi đã được người dùng xác nhận: **V1 ổn định với 196 mục hiện có, giao diện hoàn thiện và nghiệm thu kỹ thuật/trải nghiệm đầy đủ**. Mốc bàn giao nội bộ đề xuất: **18:00 ngày 03/12/2026**.
 
 ## Điểm xuất phát và phạm vi bàn giao

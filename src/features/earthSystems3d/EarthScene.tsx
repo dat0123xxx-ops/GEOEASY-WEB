@@ -9,6 +9,7 @@ import {globePoint} from '../../utils/earthSystems';
 import {buildEarthScene,BuiltScene,EarthSceneState,SceneLabel} from './sceneBuilders';
 import {disposeObject} from './geometry';
 import {getMonsoonRegion} from '../../content/atmosphere';
+import {clearSceneMomentum,createSceneTapGesture} from '../../utils/earthSceneInteractions';
 
 export interface EarthSceneHandle {zoom:(inward:boolean)=>void;rotate:(horizontal:number,vertical?:number)=>void;reset:()=>void;}
 interface Props {state:EarthSceneState;autoRotate:boolean;reducedMotion:boolean;onSelect:(id:string)=>void;onBoundary:(id:string)=>void;onPause:()=>void;}
@@ -20,9 +21,9 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
   const labelNodes=useRef<Record<string,HTMLElement|null>>({}),[labels,setLabels]=useState<SceneLabel[]>([]),[error,setError]=useState(''),[attempt,setAttempt]=useState(0),[ready,setReady]=useState(false);
   const [backend,setBackend]=useState<'webgl'|'vector'>('webgl');
   useImperativeHandle(ref,()=>({
-    zoom(inward){const r=runtime.current;if(!r)return;onPause();r.camera.position.setLength(THREE.MathUtils.clamp(r.camera.position.length()*(inward?.85:1.18),r.controls.minDistance,r.controls.maxDistance));r.controls.update();r.requestDraw();},
-    rotate(horizontal,vertical=0){const r=runtime.current;if(!r)return;onPause();const position=new THREE.Spherical().setFromVector3(r.camera.position);position.theta+=horizontal*Math.PI/12;position.phi=THREE.MathUtils.clamp(position.phi+vertical*Math.PI/12,.12,Math.PI-.12);r.camera.position.setFromSpherical(position);r.controls.update();r.requestDraw();},
-    reset(){onPause();runtime.current?.reset();},
+    zoom(inward){const r=runtime.current;if(!r)return;onPause();r.controls.autoRotate=false;clearSceneMomentum(r.controls);r.camera.position.setLength(THREE.MathUtils.clamp(r.camera.position.length()*(inward?.85:1.18),r.controls.minDistance,r.controls.maxDistance));r.controls.update();r.requestDraw();},
+    rotate(horizontal,vertical=0){const r=runtime.current;if(!r)return;onPause();r.controls.autoRotate=false;clearSceneMomentum(r.controls);const position=new THREE.Spherical().setFromVector3(r.camera.position);position.theta+=horizontal*Math.PI/12;position.phi=THREE.MathUtils.clamp(position.phi+vertical*Math.PI/12,.12,Math.PI-.12);r.camera.position.setFromSpherical(position);r.controls.update();r.requestDraw();},
+    reset(){onPause();const r=runtime.current;if(!r)return;r.controls.autoRotate=false;r.reset();},
   }),[onPause]);
 
   useEffect(()=>{
@@ -45,6 +46,7 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
     const draw=(now:number)=>{frame=null;if(disposed||!visible||document.hidden)return;if(software&&controls.autoRotate&&now-lastDraw<60){requestDraw();return;}lastDraw=now;controls.update();renderer.render(scene,camera);positionLabels();if(controls.autoRotate)requestDraw();};
     const requestDraw=()=>{if(frame===null&&!disposed&&visible&&!document.hidden)frame=requestAnimationFrame(draw);};
     const reset=()=>{
+      clearSceneMomentum(controls);
       const s = current.current.state;
       let fit = 6.55;
       let direction = new THREE.Vector3(.5, 1.1, 6);
@@ -73,13 +75,16 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
     const intersectObserver=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;if(visible)requestDraw();},{rootMargin:'80px'});intersectObserver.observe(container);
     const visibility=()=>requestDraw();document.addEventListener('visibilitychange',visibility);
     controls.addEventListener('change',requestDraw);const pause=()=>{controls.autoRotate=false;current.current.onPause();};controls.addEventListener('start',pause);
-    let down={x:0,y:0};const pointerDown=(event:PointerEvent)=>{down={x:event.clientX,y:event.clientY};};
-    const pointerUp=(event:PointerEvent)=>{if(Math.hypot(event.clientX-down.x,event.clientY-down.y)>6||!runtime.current?.built)return;const rect=canvas.getBoundingClientRect(),pointer=new THREE.Vector2((event.clientX-rect.left)/rect.width*2-1,-(event.clientY-rect.top)/rect.height*2+1),raycaster=new THREE.Raycaster();raycaster.params.Line.threshold=.025;raycaster.setFromCamera(pointer,camera);for(const hit of raycaster.intersectObject(runtime.current.built.root,true)){let object:THREE.Object3D|null=hit.object;while(object){if(object.userData.occluder)return;if(object.userData.selection){current.current.onSelect(object.userData.selection);return;}if(object.userData.boundary){current.current.onBoundary(object.userData.boundary);return;}object=object.parent;}}};
-    const keyDown=(event:KeyboardEvent)=>{const delta:Record<string,[number,number]>={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(delta[event.key]){event.preventDefault();pause();const p=new THREE.Spherical().setFromVector3(camera.position);p.theta+=delta[event.key][0]*Math.PI/12;p.phi=THREE.MathUtils.clamp(p.phi+delta[event.key][1]*Math.PI/12,.12,Math.PI-.12);camera.position.setFromSpherical(p);}else if(['+','=','-','_'].includes(event.key)){event.preventDefault();pause();camera.position.setLength(THREE.MathUtils.clamp(camera.position.length()*(['+','='].includes(event.key)?.85:1.18),controls.minDistance,controls.maxDistance));}else if(event.key==='Home'){event.preventDefault();pause();reset();}else return;controls.update();requestDraw();};
+    const tap=createSceneTapGesture();
+    const pointerDown=(event:PointerEvent)=>tap.pointerDown(event);
+    const pointerMove=(event:PointerEvent)=>tap.pointerMove(event);
+    const pointerCancel=(event:PointerEvent)=>tap.pointerCancel(event);
+    const pointerUp=(event:PointerEvent)=>{if(!tap.pointerUp(event)||!runtime.current?.built)return;const rect=canvas.getBoundingClientRect();if(!rect.width||!rect.height)return;camera.updateMatrixWorld(true);runtime.current.built.root.updateMatrixWorld(true);const pointer=new THREE.Vector2((event.clientX-rect.left)/rect.width*2-1,-(event.clientY-rect.top)/rect.height*2+1),raycaster=new THREE.Raycaster();raycaster.params.Line.threshold=.025;raycaster.setFromCamera(pointer,camera);for(const hit of raycaster.intersectObject(runtime.current.built.root,true)){let object:THREE.Object3D|null=hit.object;while(object){if(object.userData.occluder)return;if(object.userData.selection){current.current.onSelect(object.userData.selection);return;}if(object.userData.boundary){current.current.onBoundary(object.userData.boundary);return;}object=object.parent;}}};
+    const keyDown=(event:KeyboardEvent)=>{const delta:Record<string,[number,number]>={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(!delta[event.key]&&!['+','=','-','_','Home'].includes(event.key))return;event.preventDefault();pause();clearSceneMomentum(controls);if(delta[event.key]){const p=new THREE.Spherical().setFromVector3(camera.position);p.theta+=delta[event.key][0]*Math.PI/12;p.phi=THREE.MathUtils.clamp(p.phi+delta[event.key][1]*Math.PI/12,.12,Math.PI-.12);camera.position.setFromSpherical(p);}else if(event.key==='Home')reset();else camera.position.setLength(THREE.MathUtils.clamp(camera.position.length()*(['+','='].includes(event.key)?.85:1.18),controls.minDistance,controls.maxDistance));controls.update();requestDraw();};
     const contextLost=(event:Event)=>{event.preventDefault();pause();setError('Kết nối đồ họa 3D đã tạm dừng. Nhấn Thử mở lại 3D để khởi động lại mô hình.');};
-    canvas.addEventListener('pointerdown',pointerDown as EventListener);canvas.addEventListener('pointerup',pointerUp as EventListener);canvas.addEventListener('keydown',keyDown as EventListener);canvas.addEventListener('webglcontextlost',contextLost);
+    canvas.addEventListener('pointerdown',pointerDown as EventListener);canvas.addEventListener('pointermove',pointerMove as EventListener);canvas.addEventListener('pointerup',pointerUp as EventListener);canvas.addEventListener('pointercancel',pointerCancel as EventListener);canvas.addEventListener('lostpointercapture',pointerCancel as EventListener);canvas.addEventListener('keydown',keyDown as EventListener);canvas.addEventListener('webglcontextlost',contextLost);
     setReady(true);
-    return ()=>{disposed=true;if(frame!==null)cancelAnimationFrame(frame);observer.disconnect();intersectObserver.disconnect();document.removeEventListener('visibilitychange',visibility);canvas.removeEventListener('pointerdown',pointerDown as EventListener);canvas.removeEventListener('pointerup',pointerUp as EventListener);canvas.removeEventListener('keydown',keyDown as EventListener);canvas.removeEventListener('webglcontextlost',contextLost);controls.removeEventListener('change',requestDraw);controls.removeEventListener('start',pause);controls.dispose();if(runtime.current?.built){disposeObject(runtime.current.built.root);scene.remove(runtime.current.built.root);}if(renderer instanceof THREE.WebGLRenderer)renderer.dispose();canvas.remove();runtime.current=null;};
+    return ()=>{disposed=true;if(frame!==null)cancelAnimationFrame(frame);observer.disconnect();intersectObserver.disconnect();document.removeEventListener('visibilitychange',visibility);canvas.removeEventListener('pointerdown',pointerDown as EventListener);canvas.removeEventListener('pointermove',pointerMove as EventListener);canvas.removeEventListener('pointerup',pointerUp as EventListener);canvas.removeEventListener('pointercancel',pointerCancel as EventListener);canvas.removeEventListener('lostpointercapture',pointerCancel as EventListener);canvas.removeEventListener('keydown',keyDown as EventListener);canvas.removeEventListener('webglcontextlost',contextLost);controls.removeEventListener('change',requestDraw);controls.removeEventListener('start',pause);controls.dispose();if(runtime.current?.built){disposeObject(runtime.current.built.root);scene.remove(runtime.current.built.root);}if(renderer instanceof THREE.WebGLRenderer)renderer.dispose();canvas.remove();runtime.current=null;};
   },[attempt]);
 
   useEffect(() => {
@@ -114,7 +119,7 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
   }, [state, ready, attempt]);
   useEffect(()=>{const r=runtime.current;if(!r)return;r.controls.enableDamping=!reducedMotion;r.controls.autoRotate=autoRotate&&!reducedMotion;r.requestDraw();},[autoRotate,reducedMotion,ready,attempt]);
   useEffect(()=>{runtime.current?.reset();},[state.module,state.plateView,state.weather.view,state.weather.region,ready]);
-  useEffect(()=>{const r=runtime.current;if(!r||state.module!=='plates'||state.plateView!=='globe')return;const plate=PLATE_LABELS.find(p=>p.id===state.selected);if(plate){r.camera.position.set(...globePoint(plate.longitude,plate.latitude,r.camera.position.length()));r.controls.update();r.requestDraw();}},[state.selected,state.module,state.plateView,ready]);
+  useEffect(()=>{const r=runtime.current;if(!r||state.module!=='plates'||state.plateView!=='globe')return;const plate=PLATE_LABELS.find(p=>p.id===state.selected);if(plate){clearSceneMomentum(r.controls);r.camera.position.set(...globePoint(plate.longitude,plate.latitude,r.camera.position.length()));r.controls.update();r.requestDraw();}},[state.selected,state.module,state.plateView,ready]);
   useEffect(()=>{runtime.current?.requestDraw();},[labels]);
   return <div className="ge-earth-scene" data-render-status={error?'error':ready?'ready':'loading'} data-renderer={backend}>
     <div className="ge-earth-canvas-host" ref={host}/>

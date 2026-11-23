@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-24",
+  "scope": "U69 owner acceptance recorded; two bounded EarthScene interaction fixes from U70",
+  "ownerAcceptance": "handoff/ACCEPTANCE_U69_2026-11-24.json",
+  "originalProgress": {
+    "completed": 69,
+    "total": 69,
+    "percent": 100,
+    "U69Complete": true
+  },
+  "tests": {
+    "total": 344,
+    "pass": 344,
+    "fail": 0,
+    "newRegressionTests": 5
+  },
+  "typecheck": "passed",
+  "productionBuild": "passed; existing chunk warning",
+  "cssProductionGuard": "passed in npm test",
+  "sourceProof": {
+    "before": "source-before.json",
+    "after": "source-after.json",
+    "method": "Actual reset/gesture handler source and installed OrbitControls/Raycaster, CPU fixture; no browser/GPU",
+    "resetDriftBeforeDegrees": 47.28399582429466,
+    "resetDriftAfterDegrees": 0,
+    "pinchFalsePicksBefore": 1,
+    "pinchFalsePicksAfter": 0
+  },
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532
+  },
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 131555,
+      "budget": 135000,
+      "pass": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 180528,
+      "budget": 200000,
+      "pass": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 305399,
+      "budget": 325000,
+      "pass": true
+    }
+  ],
+  "protectedUnchangedFiles": 234,
+  "contentTotals": {
+    "catalog": 196,
+    "mcq": 340,
+    "cases": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196
+  },
+  "calibration": "unverified",
+  "agentBrowserRetestOfNewRepair": "not_run_missing_supported_browser_controls; does not reopen owner acceptedU69",
+  "V1FinalDelivery": "pending stabilisation/regression/handoff through03Dec2026",
+  "nativePublication": "pending"
+}

@@ -151,29 +151,29 @@
     "provisionalLessons": 0,
     "inReviewLessons": 196
   },
-  "nextDevelopmentUpdate": "U69",
+  "nextDevelopmentUpdate": "V1 stability/performance",
   "notes": "U70 bounded audit completed; two learning Storage repairs published as Site v53. Source40aee55, deployment and59-file archive verified;58 committed-build file hashes match. TwoP2 EarthScene findings scheduled28–29Nov. Browser acceptance0/33; original progress68/69=98.6%,U69pending,calibrationunverified,academicbaselineunchanged. Documentation-only postrelease commit.",
   "developmentProgress": {
-    "basis": "68 planned updates completed/released; U69 acceptance candidate is deployed but not counted as completed acceptance. Not effort/time or academic acceptance.",
-    "publishedUpdates": 68,
+    "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
+    "publishedUpdates": 69,
     "totalUpdates": 69,
-    "percent": 98.6,
+    "percent": 100,
     "currentStage": 10,
     "totalStages": 10,
-    "stagePublishedUpdates": 2,
+    "stagePublishedUpdates": 3,
     "stageTotalUpdates": 3,
-    "stageStatus": "in_progress_pending_acceptance",
+    "stageStatus": "completed_owner_accepted",
     "completedStage6": {
       "published": 10,
       "total": 10
     },
-    "lastPublishedUpdate": "U68",
-    "nextUpdate": "U69",
+    "lastPublishedUpdate": "U69",
+    "nextUpdate": "V1 stability/performance",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
     "teacherAcceptance": "pending",
-    "browserAcceptance": "pending_real_browser_evidence",
+    "browserAcceptance": "U69 accepted_by_owner; case details not supplied; new repair agent hardware retest not run",
     "grade6": {
       "reviewed": 31,
       "total": 31,
@@ -208,7 +208,7 @@
       "published": 9,
       "total": 9
     },
-    "nextStage": 10,
+    "nextStage": null,
     "interfaceCheckpoint": "Mono assets/styles unchanged; temporary-learning-progress notice uses existing theme tokens",
     "grade12": {
       "reviewed": 35,
@@ -223,18 +223,16 @@
       "published": 3,
       "total": 3
     },
-    "currentCandidateUpdate": "U69",
-    "candidateSiteVersion": 53,
-    "U69Complete": false
+    "currentCandidateUpdate": null,
+    "candidateSiteVersion": null,
+    "U69Complete": true
   },
   "completedUpdates": [],
   "releaseType": "v1_stability_repair_acceptance_candidate",
-  "lastPlannedUpdate": "U68",
-  "publishedCandidateUpdates": [
-    "U69"
-  ],
-  "lastCandidateUpdate": "U69",
-  "acceptanceStatus": "pending_browser_acceptance",
+  "lastPlannedUpdate": "U69",
+  "publishedCandidateUpdates": [],
+  "lastCandidateUpdate": null,
+  "acceptanceStatus": "U69_accepted_by_owner_V1_delivery_in_progress",
   "deadlinePlan": {
     "file": "DELIVERY_PLAN_2026-12-03.md",
     "structured": "DELIVERY_PLAN_2026-12-03.json",
@@ -253,9 +251,9 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U70 bounded audit with two Storage repairs",
-    "next": "U69.1 desktop375/lightdark acceptance; confirm tester/path by24Nov",
-    "P2scheduled": "28–29Nov2026",
-    "report": "U70_V1_RISK_AUDIT_2026-11-23.md"
-  }
+    "current": "U70 V1-003/V1-004 interaction repairs ready",
+    "next": "U71 measured lesson/review bank loading",
+    "deadline": "2026-12-03"
+  },
+  "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"
 }

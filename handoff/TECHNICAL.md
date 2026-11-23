@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## Mốc hiện hành 24/11/2026
+
+U69 đã được chủ sở hữu nghiệm thu trên v53, ghi ở `ACCEPTANCE_U69_2026-11-24.json`;các ghi chú chờ U69 bên dưới là lịch sử. Bản sửa tiếp theo dùng `earthSceneInteractions.ts` cho momentum và gesture của EarthScene; đăng ký/dọn pointermove/cancel/lostcapture cùng runtime. GLB EarthRuntime giữ nguyên. Kiểm thử tương tác dùng OrbitControls thật trong CPU, không chứng nhận thao tác WebGL/cảm ứng mới.
+
 Đây là ứng dụng React/Vite chạy ở trình duyệt, dùng TypeScript, Tailwind, Three.js, Leaflet và React Router. File `package.json` khai báo `pnpm@11.25.0`; dùng lockfile để lặp lại bộ phụ thuộc.
 
 ## U69 — bản chờ nghiệm thu, ngày18/11/2026

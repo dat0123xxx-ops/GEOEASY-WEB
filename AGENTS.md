@@ -71,3 +71,8 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Người dùng đã chốt phạmvi V1ổn định với196mục hiện có,giao diện hoàn thiện vànghiệmthu kỹthuật/trải nghiệm trước03/12. Dùng `handoff/DELIVERY_PLAN_2026-12-03.md`/`.json` làmkếhoạch hiện hành;đềxuất mởrộng18/11làbacklog. U78–U85đểsauV1.
 - Đóngbăng phạmvi30/11,nghiệmthu01–02/12,bàn giao03/12;33case ở `handoff/QA_CHECKLIST_V1_2026-12-03.csv`. Kiểmtratrựcquan quaCloudđược hỗtrợ hoặcngười thửtrênwebhiệntại,ghi rõngười thử/bằngchứng;không yêu cầuCodexDesktop. Giữhọc thuật/calibration riêng,không tựđánh dấuđãduyệt.
 - Healthcheck16skill ngày23/11ở`handoff/skills/HEALTHCHECK_2026-11-23.json`;nạp theo tácvụ vàgiữtheme/component hiệncó. Sau mỗi phiên báođãxong/vướng/việctiếp;không suytiếnđộtừsốngày.
+
+## Người dùng đã nghiệm thu U69 — 24/11/2026
+
+- Người dùng xác nhận trực tiếp: “tôi đã nghiệm thu bước U69, hãy tiến hành tiếp tục”. Ghi nhận ở `handoff/ACCEPTANCE_U69_2026-11-24.json`, trên bản web v53 hiện có. Chuỗi gốc hoàn tất 69/69 = 100%; các ghi chú 68/69/chờ U69 phía trên là lịch sử.
+- Tiếp tục phần V1 đã được giao trong kế hoạch 03/12, bắt đầu sửa hai P2 từ audit U70. Không yêu cầu nghiệm thu lại U69 để mở công việc tiếp theo. Phân biệt xác nhận chủ sở hữu với phép thử browser của agent và dữ liệu từng case chưa được cung cấp; giữ baseline học thuật và calibration `unverified`.

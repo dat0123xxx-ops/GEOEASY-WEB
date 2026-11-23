@@ -1,5 +1,13 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U69 đã nghiệm thu; tiếp tục sửa điều khiển 3D — 24/11/2026
+
+Người dùng xác nhận trực tiếp đã nghiệm thu U69 trên bản v53. Chuỗi gốc hoàn tất **69/69 đợt = 100%**, giai đoạn 10 hoàn tất 3/3. Đây là xác nhận của chủ sở hữu, không phải phép chạy browser của agent; không điền giả kết quả33case hoặc thay baseline học thuật/calibration. Xem `ACCEPTANCE_U69_2026-11-24.json`. Các mốc chờ U69 phía dưới giữ lịch sử, không còn là điều kiện chặn công việc.
+
+Đã sửa hai P2 từ audit U70: xóa quán tính trước reset/điều khiển camera; gesture chọn phải có một pointer khớp, không chọn sau pinch/drag/cancel. Toàn bộ344kiểm thử/typecheck/build/SSR đạt. Proof source + OrbitControls/Raycaster CPU: reset sau kéo từtrôi47,28° về0°, pinch từchọnnhầm1lần về0. Chưa thử bản sửa trên màn cảm ứng/WebGL thật; giữMono/196mục/340MCQ/56cụm/196minhhọa/GLB/lưutrữ/baseline.
+
+Tiếp theo: đo tải bank ở trang bài/ôn cho phần V1 củaU71, chỉ tối ưu khi giữ khôi phục đề/deadline/phạm vi và có lợi ích đo được. Phần hoàn thiện V1, hồi quy30/11–02/12 và bàn giao 03/12 vẫn tiếp tục;100%chuỗi cũ không là tuyên bố toàn bộV1 đã bàn giao. Báo cáo `V1_3D_CONTROLS_2026-11-24.md`.
+
 ## U70 — audit rủi ro V1 và sửa lưu tiến độ, Site v53
 
 Site **v53** đã phát hành thành công, source `40aee55a4d163ae891dc6992420bee845a112268`, deployment `appgdep_6b047424e2cc8191a007f4db875c8cc5`. Đã đối chiếu archive 59 file và 58 hash bản dựng từ commit sạch. Giữ cùng [website](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.

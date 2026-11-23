@@ -1,5 +1,7 @@
 # U69 — rà soát hệ thống và bản chờ nghiệm thu
 
+**Chốt ngày24/11/2026:** chủ sở hữu xác nhận đã nghiệm thuU69 trênv53;chi tiết ở `ACCEPTANCE_U69_2026-11-24.json`. Chuỗi gốc69/69=100%. Các trạng thái chờ trong báo cáo18/11 dưới đây là lịch sử;không phát sinh yêu cầu nghiệmthu lạiU69. Không thay kết quả từng case chưa được cung cấp,baseline học thuật hoặc calibration.
+
 ## U69 tiếp tục và chốt phạm vi V1 — 23/11/2026, Site v52
 
 U69 sửa hồi quy query: boundary giữ page instance khi route khỏe, chỉ reset trạng thái lỗi khi context đổi; tránh mất trạng thái ôn chỉ giữ trong RAM/làm lại map khi đổi bộ lọc. Kiểm React Node trước1fail/1pass,sau333tests/0fail;typecheck/build/SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. Thêm react-test-renderer19.3.1 dev-only,không đổi dependency production/bank/GLB/Mono/Storage schema.
