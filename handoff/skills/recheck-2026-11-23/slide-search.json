@@ -1,0 +1,41 @@
+{
+  "domain": "layout",
+  "query": "learning comparison",
+  "file": "slide-layouts.csv",
+  "count": 3,
+  "results": [
+    {
+      "layout_name": "Comparison Table",
+      "keywords": "comparison, vs, versus, table, matrix",
+      "use_case": "Compare options or competitors",
+      "content_zones": "Top: Comparison title, Center: Feature comparison table, Bottom: Conclusion",
+      "visual_weight": "Table-heavy",
+      "cta_placement": "Highlight winner row",
+      "recommended_for": "Competitive analysis",
+      "avoid_for": "Storytelling",
+      "css_structure": "display:flex; flex-direction:column; table width:100%"
+    },
+    {
+      "layout_name": "Before After",
+      "keywords": "before, after, transformation, results, comparison",
+      "use_case": "Show transformation impact",
+      "content_zones": "Left: Before state (muted), Right: After state (vibrant), Center: Arrow or transition",
+      "visual_weight": "50/50 high contrast",
+      "cta_placement": "After column CTA",
+      "recommended_for": "Case studies results",
+      "avoid_for": "No transformation data",
+      "css_structure": "display:grid; grid-template-columns:1fr 1fr; .before:opacity(0.7)"
+    },
+    {
+      "layout_name": "Two Column Split",
+      "keywords": "split, two-column, side-by-side, comparison",
+      "use_case": "Present two related concepts",
+      "content_zones": "Left column: Content A, Right column: Content B",
+      "visual_weight": "50/50 balanced",
+      "cta_placement": "Either column bottom",
+      "recommended_for": "Comparisons before/after",
+      "avoid_for": "Single concept",
+      "css_structure": "display:grid; grid-template-columns:1fr 1fr; gap:48px"
+    }
+  ]
+}
