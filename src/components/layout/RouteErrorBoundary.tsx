@@ -15,14 +15,17 @@ export function RouteRecovery() {
   </section>;
 }
 
-class PageErrorBoundary extends Component<{ children:ReactNode },{failed:boolean}> {
+class PageErrorBoundary extends Component<{ children:ReactNode;resetKey:string },{failed:boolean}> {
   state={failed:false};
   static getDerivedStateFromError() { return {failed:true}; }
+  componentDidUpdate(previous:Readonly<{children:ReactNode;resetKey:string}>) {
+    if(this.state.failed&&previous.resetKey!==this.props.resetKey)this.setState({failed:false});
+  }
   render() { return this.state.failed?<RouteRecovery/>:this.props.children; }
 }
 
-/** Keep the shell available after a failed route; navigating mounts a fresh boundary. */
+/** Retry failures on navigation while preserving healthy page state across query changes. */
 export function RouteErrorBoundary({children}:{children:ReactNode}) {
   const location=useLocation();
-  return <PageErrorBoundary key={location.pathname+location.search}>{children}</PageErrorBoundary>;
+  return <PageErrorBoundary resetKey={location.pathname+location.search}>{children}</PageErrorBoundary>;
 }

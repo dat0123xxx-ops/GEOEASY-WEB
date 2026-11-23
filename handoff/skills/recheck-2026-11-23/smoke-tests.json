@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-23",
+  "passed": 8,
+  "failed": 0,
+  "method": "Only local read-only commands; no generator/install/provider/browser workflow activated",
+  "checks": [
+    {
+      "check": "data-validation",
+      "exitCode": 0,
+      "output": "OK: validated 12 domain files, 22 stack files, and ui-reasoning.csv\n"
+    },
+    {
+      "check": "Mono template-mode validator",
+      "exitCode": 0,
+      "output": "ok: .agents/reference-skills/bs-mono-designer-portfolio/references/template.html [template mode] (7 page sections, 8 projects, 141 KB)\n"
+    },
+    {
+      "check": "Ember template-mode validator",
+      "exitCode": 0,
+      "output": "ok: .agents/reference-skills/bs-ember-ebike-store/references/template.html [template mode] (20 pages, 6 static <img>, 262 KB)\n"
+    },
+    {
+      "check": "component installer help only",
+      "exitCode": 0,
+      "output": "usage: shadcn_add.py [-h] [--all] [--overwrite] [--dry-run] [--list]\n                     [--project-root PROJECT_ROOT]\n                     [components ...]\n\nAdd shadcn/ui components to your project\n\npositional arguments:\n  components            Component names to add (e.g., button, card, dialog)\n\noptions:\n  -h, --help            show this help message and exit\n  --all                 Add all available components\n  --overwrite           Overwrite existing components\n  --dry-run             Show what would be done without executing\n  --list                List installed components\n  --project-root PROJECT_ROOT\n                        Project root directory (default: current directory)\n\nExamples:\n  # Add single component\n  python shadcn_add.py button\n\n  # Add multiple components\n  python shadcn_add.py button card dialog\n\n  # Add all components\n  python shadcn_add.py --all\n\n  # Overwrite existing components\n  python shadcn_add.py button --overwrite\n\n  # Dry run (show what would be done)\n  python shadcn_add.py button card --dry-run\n\n  # List installed components\n  python shadcn_add.py --list\n        \n"
+    },
+    {
+      "check": "config generator help only",
+      "exitCode": 0,
+      "output": "usage: tailwind_config_gen.py [-h] [--framework {react,vue,svelte,nextjs}]\n                              [--js] [--output OUTPUT]\n                              [--colors [NAME:VALUE ...]]\n                              [--fonts [TYPE:FAMILY ...]]\n                              [--spacing [NAME:VALUE ...]]\n                              [--breakpoints [NAME:WIDTH ...]] [--plugins]\n                              [--validate-only] [--force]\n\nGenerate Tailwind CSS configuration\n\noptions:\n  -h, --help            show this help message and exit\n  --framework {react,vue,svelte,nextjs}\n                        Target framework (default: react)\n  --js                  Generate JavaScript config instead of TypeScript\n  --output OUTPUT       Output file path\n  --colors [NAME:VALUE ...]\n                        Custom colors (e.g., brand:#3b82f6)\n  --fonts [TYPE:FAMILY ...]\n                        Custom fonts (e.g., sans:'Inter,system-ui')\n  --spacing [NAME:VALUE ...]\n                        Custom spacing (e.g., navbar:4rem)\n  --breakpoints [NAME:WIDTH ...]\n                        Custom breakpoints (e.g., 3xl:1920px)\n  --plugins             Add recommended plugins\n  --validate-only       Validate config without writing file\n  --force               Overwrite an existing output file\n\nExamples:\n  # Generate TypeScript config for Next.js\n  python tailwind_config_gen.py --framework nextjs\n\n  # Generate JavaScript config with custom colors\n  python tailwind_config_gen.py --js --colors brand:#3b82f6 accent:#8b5cf6\n\n  # Add custom fonts\n  python tailwind_config_gen.py --fonts display:\"Playfair Display,serif\"\n\n  # Add custom spacing and breakpoints\n  python tailwind_config_gen.py --spacing navbar:4rem --breakpoints 3xl:1920px\n\n  # Add recommended plugins\n  python tailwind_config_gen.py --plugins\n        \n"
+    },
+    {
+      "check": "UI UX focus lookup",
+      "exitCode": 0,
+      "output": {
+        "domain": "ux",
+        "query": "keyboard focus modal",
+        "file": "ux-guidelines.csv",
+        "count": 3,
+        "results": [
+          {
+            "Category": "Interaction",
+            "Issue": "Focus States",
+            "Platform": "All",
+            "Description": "Keyboard focus, including controls inside a modal, needs a visible indicator",
+            "Do": "Use a visible focus ring on every interactive control, including modal controls",
+            "Don't": "Remove focus outline without replacement",
+            "Code Example Good": "focus:ring-2 focus:ring-blue-500",
+            "Code Example Bad": "outline-none without alternative",
+            "Severity": "High"
+          },
+          {
+            "Category": "Accessibility",
+            "Issue": "Focus Not Obscured (Enhanced)",
+            "Platform": "Web",
+            "Description": "WCAG 2.2 AAA requires keyboard focus to remain fully visible",
+            "Do": "Keep the entire focused component unobscured by author-created content",
+            "Don't": "Present this enhanced AAA criterion as an AA requirement or allow persistent UI to hide any part of focus",
+            "Code Example Good": "close persistent overlay before focus moves behind it",
+            "Code Example Bad": "sticky footer covers half the focused button",
+            "Severity": "Medium"
+          },
+          {
+            "Category": "Accessibility",
+            "Issue": "Focus Not Obscured (Minimum)",
+            "Platform": "Web",
+            "Description": "WCAG 2.2 AA requires keyboard focus to remain at least partially visible",
+            "Do": "Offset sticky UI with scroll-padding and dismiss or move persistent overlays",
+            "Don't": "Let headers footers banners or chat widgets fully cover focus",
+            "Code Example Good": "scroll-padding-top: var(--header-height)",
+            "Code Example Bad": "fixed overlay covers :focus",
+            "Severity": "High"
+          }
+        ]
+      }
+    },
+    {
+      "check": "slide layout lookup",
+      "exitCode": 0,
+      "output": {
+        "domain": "layout",
+        "query": "learning comparison",
+        "file": "slide-layouts.csv",
+        "count": 3,
+        "results": [
+          {
+            "layout_name": "Comparison Table",
+            "keywords": "comparison, vs, versus, table, matrix",
+            "use_case": "Compare options or competitors",
+            "content_zones": "Top: Comparison title, Center: Feature comparison table, Bottom: Conclusion",
+            "visual_weight": "Table-heavy",
+            "cta_placement": "Highlight winner row",
+            "recommended_for": "Competitive analysis",
+            "avoid_for": "Storytelling",
+            "css_structure": "display:flex; flex-direction:column; table width:100%"
+          },
+          {
+            "layout_name": "Before After",
+            "keywords": "before, after, transformation, results, comparison",
+            "use_case": "Show transformation impact",
+            "content_zones": "Left: Before state (muted), Right: After state (vibrant), Center: Arrow or transition",
+            "visual_weight": "50/50 high contrast",
+            "cta_placement": "After column CTA",
+            "recommended_for": "Case studies results",
+            "avoid_for": "No transformation data",
+            "css_structure": "display:grid; grid-template-columns:1fr 1fr; .before:opacity(0.7)"
+          },
+          {
+            "layout_name": "Two Column Split",
+            "keywords": "split, two-column, side-by-side, comparison",
+            "use_case": "Present two related concepts",
+            "content_zones": "Left column: Content A, Right column: Content B",
+            "visual_weight": "50/50 balanced",
+            "cta_placement": "Either column bottom",
+            "recommended_for": "Comparisons before/after",
+            "avoid_for": "Single concept",
+            "css_structure": "display:grid; grid-template-columns:1fr 1fr; gap:48px"
+          }
+        ]
+      }
+    },
+    {
+      "check": "logo style lookup",
+      "exitCode": 0,
+      "output": {
+        "domain": "style",
+        "query": "education minimal",
+        "file": "styles.csv",
+        "count": 3,
+        "results": [
+          {
+            "Style Name": "Education",
+            "Category": "Industry",
+            "Keywords": "knowledge, growth, trust, achievement",
+            "Primary Colors": "#4F46E5 #7C3AED #059669",
+            "Secondary Colors": "Blues purples greens",
+            "Typography": "Clear readable typeface",
+            "Effects": "Book, cap, torch, learning symbols",
+            "Best For": "Schools universities edtech",
+            "Avoid For": "Entertainment luxury consumer",
+            "Complexity": "Medium",
+            "Era": "Classic"
+          },
+          {
+            "Style Name": "Outline/Stroke",
+            "Category": "Minimal",
+            "Keywords": "hollow, transparent, modern, light",
+            "Primary Colors": "Single color or gradient",
+            "Secondary Colors": "Background contrast",
+            "Typography": "Matching weight typeface",
+            "Effects": "Stroke only, no fill, see-through",
+            "Best For": "Fashion tech modern minimal brands",
+            "Avoid For": "Bold impactful needs",
+            "Complexity": "Low",
+            "Era": "Modern"
+          },
+          {
+            "Style Name": "Flat Design",
+            "Category": "Modern",
+            "Keywords": "2D, solid colors, no shadows, minimal",
+            "Primary Colors": "Bright solid colors",
+            "Secondary Colors": "Limited palette 3-4 max",
+            "Typography": "Clean sans-serif",
+            "Effects": "No gradients, no shadows, simple shapes",
+            "Best For": "Apps websites digital products",
+            "Avoid For": "Luxury traditional premium",
+            "Complexity": "Low",
+            "Era": "2010s-Present"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-23",
+  "timezone": "Asia/Bangkok",
+  "scope": "U69 query-navigation state regression follow-up; original browser acceptance still pending",
+  "finding": {
+    "severity": "must_fix",
+    "sourceBefore": "src/components/layout/RouteErrorBoundary.tsx key={pathname+search}",
+    "trigger": "Review grade/period selection or Atlas preset changes the search string while the route is healthy",
+    "effect": "React remounts the whole page; ReviewPage can lose memory-only attempt/history when Storage fails, and form options can reset",
+    "fix": "Keep the boundary instance stable; reset failed state on a changed resetKey using the existing ThreeD boundary pattern",
+    "connectedCallers": [
+      "src/features/review/ReviewPage.tsx:updateSettings/setParams",
+      "src/features/atlas/maps/G01/G01MapPage.tsx:handleSelectPreset/setSearchParams",
+      "src/features/simulations/ThreeDLibraryPage.tsx:setParams"
+    ]
+  },
+  "regression": {
+    "before": {
+      "tests": 2,
+      "pass": 1,
+      "fail": 1,
+      "observedMounts": 2,
+      "expectedMounts": 1
+    },
+    "after": {
+      "fullSuitePassed": 333,
+      "fullSuiteFailed": 0,
+      "newReactTreeTests": 2,
+      "healthyQueryStateRetained": true,
+      "failedQueryRecoveryRetained": true
+    },
+    "method": "Real React reconciliation with react-test-renderer in Node, no DOM/browser/events/storage simulation or screenshot; generic stateful route probe plus caller trace",
+    "testDependency": "react-test-renderer pinned19.3.1 matching React19.3.1; dev-only, react-is is transitive; official deprecation warning logged. Not bundled in production imports."
+  },
+  "typecheck": "passed",
+  "productionBuild": "passed; existing large-chunk advisory retained",
+  "cssProductionGuard": "passed in npm test",
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532,
+    "failures": 0
+  },
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 131161,
+      "budget": 135000
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 180138,
+      "budget": 200000
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 305000,
+      "budget": 325000
+    }
+  ],
+  "browserAcceptance": "not_run_missing_supported_browser_controls",
+  "userSetup": "User does not have Codex Desktop; installing the desktop app is not required to use GEOEASY. No request to install it is pending.",
+  "skillHealthcheck": "handoff/skills/HEALTHCHECK_2026-11-23.json;16skills/366files/60syntax/8local smoke checks passed",
+  "originalProgress": {
+    "completed": 68,
+    "total": 69,
+    "percent": 98.6,
+    "U69Complete": false
+  },
+  "georeference": "unverified",
+  "academicBaseline": "unchanged;0provisional/196in_review"
+}
