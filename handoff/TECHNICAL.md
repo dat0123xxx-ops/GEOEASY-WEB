@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U71 — luồng dữ liệu theo lớp, 24/11/2026
+
+`gradeContentLoader.ts` dùng dynamic import riêng cho bảy bank; không import `learningContent.ts` hoặc `lessonData.ts` từ route runtime. `lessonBuilder.ts` nhận bank; `lessonLoader.ts` dùng cho bài đọc/followup. Facade đồng bộ cũ phục vụ kiểm toán và test. `ReviewLoader` bootstrap snapshot một lần, còn `ReviewSession` giữ state/clock khi tải lớp mới; validator, bankVersion và Storage schema cũ giữ nguyên. Có thể thử lại hoặc quay về nội dung đã mở khi tải lớp khác thất bại. Đọc `U71_GRADE_LOADING_2026-11-24.md` và chạy các hồi quy async khi đổi luồng này.
+
 ## Mốc hiện hành 24/11/2026
 
 U69 đã được chủ sở hữu nghiệm thu trên v53, ghi ở `ACCEPTANCE_U69_2026-11-24.json`;các ghi chú chờ U69 bên dưới là lịch sử. Bản sửa tiếp theo dùng `earthSceneInteractions.ts` cho momentum và gesture của EarthScene; đăng ký/dọn pointermove/cancel/lostcapture cùng runtime. GLB EarthRuntime giữ nguyên. Kiểm thử tương tác dùng OrbitControls thật trong CPU, không chứng nhận thao tác WebGL/cảm ứng mới.

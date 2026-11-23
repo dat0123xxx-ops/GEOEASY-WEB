@@ -1,0 +1,51 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {loadGradeLearningContent} from '../content/gradeContentLoader';
+import {loadLessonDetailContent} from '../content/lessonLoader';
+import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
+import {loadReviewBootstrap} from '../features/review/reviewData';
+import {createReviewAttempt,REVIEW_BANK_VERSION} from './review';
+import fingerprints from './fixtures/u71LessonFingerprints.json';
+import type {GradeNumber} from '../types';
+
+test('each lazy grade bank matches the existing content and concurrent requests reuse one promise',async()=>{
+  for(const grade of [6,7,8,9,10,11,12] as GradeNumber[]){
+    const first=loadGradeLearningContent(grade);
+    assert.equal(first,loadGradeLearningContent(grade));
+    assert.deepEqual(await first,GRADE_LEARNING_CONTENT[grade]);
+  }
+});
+
+test('all 196 async lesson models match verified v54 fingerprints including sections, questions and sources',async()=>{
+  assert.equal(Object.keys(fingerprints).length,196);
+  for(const [id,expected]of Object.entries(fingerprints)){
+    const lesson=await loadLessonDetailContent(id);
+    assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),expected,id);
+  }
+  assert.equal(await loadLessonDetailContent('missing-lesson'),null);
+});
+
+test('bootstrap loads only the selected grade plus a different saved attempt grade and closes expired attempts at their original deadline',async()=>{
+  const bank=GRADE_LEARNING_CONTENT[12],now=Date.now()-600_000;
+  const saved=createReviewAttempt(bank,{grade:12,period:'mid1',lessonIds:bank.examScopes[0].lessonIds,mode:'exam',mcqCount:2,caseCount:1,durationMinutes:1},42,now);
+  saved.answers[saved.mcqIds[0]]='A';
+  const calls:GradeNumber[]=[];
+  const data=await loadReviewBootstrap(new URLSearchParams('lop=6'),saved,async grade=>{calls.push(grade);return GRADE_LEARNING_CONTENT[grade];});
+  assert.deepEqual(calls,[6,12]);
+  assert.equal(data.attempt?.id,saved.id);
+  assert.equal(data.attempt?.submittedAt,saved.deadline);
+  assert.equal(data.attempt?.reason,'timeout');
+  assert.equal(data.attempt?.seed,42);
+  assert.deepEqual(data.attempt?.answers,saved.answers);
+  assert.equal(data.settings.grade,6);
+});
+
+test('invalid saved grade hints do not request arbitrary modules and a failed load is surfaced for retry',async()=>{
+  for(const hint of ['12',5,13,null]){
+    const calls:GradeNumber[]=[];
+    const data=await loadReviewBootstrap(new URLSearchParams('lop=7'),{bankVersion:REVIEW_BANK_VERSION,settings:{grade:hint}},async grade=>{calls.push(grade);return GRADE_LEARNING_CONTENT[grade];});
+    assert.deepEqual(calls,[7]);assert.equal(data.attempt,null);
+  }
+  await assert.rejects(loadReviewBootstrap(new URLSearchParams('lop=8'),null,async()=>{throw new Error('test network error');}),/test network error/);
+});

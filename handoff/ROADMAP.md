@@ -1,5 +1,13 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U71 — tải dữ liệu theo lớp, 24/11/2026
+
+Đã tách tải bank cho bài học, ôn tập và phần tiếp tục sau mô hình. Runtime dùng loader theo lớp; facade gom bank giữ cho script/test. Khi khôi phục lượt khác lớp URL, tải đủ hai lớp và dùng validator/deadline cũ. Session giữ trạng thái khi đổi lớp/tải lỗi; response cũ bị bỏ qua, có đường quay lại nội dung đã mở.
+
+353 kiểm thử, typecheck, build và SSR đạt; toàn bộ 196 mô hình bài học khớp dữ liệu v54. JS gzip9 đã cộng bank: bài học giảm 54,77–64,70%, ôn một lớp giảm 65,04–76,85%; trường hợp hai lớp tối đa 385.380 byte so với 744.084 byte trước sửa. Đây là đo graph bản build, chưa phải tốc độ trên thiết bị. Giữ Mono, nội dung, Storage, GLB và baseline.
+
+U69 vẫn đã được chủ sở hữu nghiệm thu: 69/69 = 100%. Phần V1 tiếp tục theo kế hoạch 03/12; tiếp U72 trong phạm vi tải/vòng đời 3D. Xem `U71_GRADE_LOADING_2026-11-24.md`, `evidence/u71-grade-loading-2026-11-24/validation.json` và `LATEST_RELEASE.json` cho trạng thái phát hành.
+
 ## U69 đã nghiệm thu; bản sửa điều khiển 3D v54 — 24/11/2026
 
 Bản sửa **Site v54** đã phát hành thành công, source `afa8a7bedc4652e60ecdfcd3dd841941f0fa0788`, deployment `appgdep_6b047803e7688191b73b7cde413d0b63`. Đã đối chiếu archive 59 file và 58 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.

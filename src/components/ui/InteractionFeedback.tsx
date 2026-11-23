@@ -11,7 +11,7 @@ interface FeedbackContextValue {
   toggleMotion: () => void;
 }
 
-const FeedbackContext = createContext<FeedbackContextValue | null>(null);
+export const FeedbackContext = createContext<FeedbackContextValue | null>(null);
 
 export function InteractionFeedback({ children }: { children: React.ReactNode }) {
   const [systemReduced, setSystemReduced] = useState(systemReducesMotion);

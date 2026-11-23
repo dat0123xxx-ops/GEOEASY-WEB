@@ -5,7 +5,7 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "V1 stability/performance",
+  "nextDevelopmentUpdate": "U72 V1 subset",
   "releaseLane": "Người dùng đã nghiệm thu U69 ngày24/11/2026 trênv53:69/69=100%. Tiếp phần V1 trong kế hoạch03/12;không gộp17đềxuất vào tiếnđộ gốc.",
   "updates": [
     {
@@ -1208,7 +1208,7 @@
     "proposedCount": 17,
     "originalTotalUpdatesUnchanged": 69,
     "originalCompletedUpdatesUnchanged": 69,
-    "currentExecutionPriority": "U70 findings fixes, then measured V1 performance/UI work",
+    "currentExecutionPriority": "U72 bounded3Dload/runtime checks within confirmed V1 scope",
     "approvalToImplementNotAssumed": false,
     "v1ScopeConfirmedByUser": true,
     "deadline": "2026-12-03",
@@ -1252,5 +1252,9 @@
     "originalComplete": 69,
     "originalTotal": 69,
     "percent": 100
+  },
+  "implementedV1Subsets": {
+    "U70": "bounded audit and4findings repaired",
+    "U71": "grade-specific loading; automated checks passed, ready to publish"
   }
 }

@@ -11,7 +11,7 @@ export function EarthLessonFollowup({lessonId,module,detail}:{lessonId:string;mo
   const [loaded,setLoaded]=useState<LessonDetailContent|null>(null),lesson=getEarthLessonContext(lessonId);
   useEffect(()=>{
     let active=true;setLoaded(null);
-    if(lesson&&!detail)import('../../content/lessonData').then(data=>{if(active)setLoaded(data.getLessonDetailContent(lesson.id));}).catch(()=>{/* Section links still work if optional labels have not loaded. */});
+    if(lesson&&!detail)import('../../content/lessonLoader').then(data=>data.loadLessonDetailContent(lesson.id)).then(content=>{if(active)setLoaded(content);}).catch(()=>{/* Section links still work if optional labels have not loaded. */});
     return()=>{active=false;};
   },[lessonId,!!detail]);
   if(!lesson)return null;

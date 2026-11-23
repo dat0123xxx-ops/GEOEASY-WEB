@@ -98,7 +98,8 @@ export function restoreReviewAttempt(raw:unknown,banks:Record<number,GradeLearni
 export function formatReviewTime(seconds:number){const time=Math.max(0,Math.ceil(seconds));return `${Math.floor(time/60).toString().padStart(2,'0')}:${(time%60).toString().padStart(2,'0')}`;}
 export function toHistoryEntry(a:ReviewAttempt,result:ReviewScore):ReviewHistoryEntry {const submitted=a.submittedAt??a.startedAt;return {...result,id:a.id,grade:a.settings.grade,period:a.settings.period,mode:a.settings.mode,lessonCount:a.settings.lessonIds.length,submittedAt:submitted,elapsedSeconds:Math.max(0,Math.floor((submitted-a.startedAt)/1000))};}
 const SESSION_KEY='geoeasy_review_attempt_v1',HISTORY_KEY='geoeasy_review_history_v1';
-export function readReviewSession(banks:Record<number,GradeLearningContent>,now=Date.now()):ReviewAttempt|null {try{const attempt=restoreReviewAttempt(JSON.parse(localStorage.getItem(SESSION_KEY)||'null'),banks);return attempt?finishAttempt(attempt,'timeout',now):null;}catch{return null;}}
+export function readReviewSnapshot():unknown {try{return JSON.parse(localStorage.getItem(SESSION_KEY)||'null');}catch{return null;}}
+export function readReviewSession(banks:Record<number,GradeLearningContent>,now=Date.now()):ReviewAttempt|null {try{const attempt=restoreReviewAttempt(readReviewSnapshot(),banks);return attempt?finishAttempt(attempt,'timeout',now):null;}catch{return null;}}
 export function writeReviewSession(attempt:ReviewAttempt):boolean {try{localStorage.setItem(SESSION_KEY,JSON.stringify(attempt));return true;}catch{return false;}}
 function cleanReviewHistory(raw:unknown):ReviewHistoryEntry[]{
   if(!Array.isArray(raw))return [];

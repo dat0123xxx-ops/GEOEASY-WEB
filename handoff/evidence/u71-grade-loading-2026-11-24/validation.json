@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-24",
+  "scope": "U71 V1 grade-specific content loading",
+  "tests": {
+    "passed": 353,
+    "failed": 0,
+    "new": 9
+  },
+  "typecheck": "passed",
+  "productionBuild": "passed; existing large chunk advisory",
+  "cssProductionGuard": "passed in npm test",
+  "lessonDataCompatibility": {
+    "modelsCompared": 196,
+    "baselineSource": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788",
+    "method": "SHA256 JSON models compared to builder loaded from verifiedv54 Git source",
+    "passed": 196
+  },
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532
+  },
+  "asyncReactRegressions": [
+    "failed bootstrap preserves Storage and retries same snapshot",
+    "out-of-order query loads preserve RAM attempt/history/form options",
+    "deadline continues and history records once while another grade loads",
+    "internal navigation error/retry rejects old responses and preserves mode",
+    "return to loaded content after a failed scope request",
+    "bootstrap follows current URL and ignores an old failure"
+  ],
+  "performance": "performance.json; route plus exact selected bank chunk(s),14same-grade and49restore scenarios",
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 131551,
+      "budget": 135000
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 180524,
+      "budget": 200000
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 305394,
+      "budget": 325000
+    }
+  ],
+  "protectedUnchangedFiles": 231,
+  "content": {
+    "catalog": 196,
+    "mcq": 340,
+    "cases": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196
+  },
+  "storageKeysAndSchemas": "unchanged",
+  "bankVersion": "2026.11-sgk-student-2 unchanged",
+  "academicApproval": "unchanged",
+  "calibration": "unverified",
+  "ownerAcceptedU69": "ACCEPTANCE_U69_2026-11-24.json;69/69=100% unchanged",
+  "browserTiming": "not_measured; no supported browser controls. Build bytes do not certifyLCP/FPS/network/device performance.",
+  "nativePublication": "pending"
+}

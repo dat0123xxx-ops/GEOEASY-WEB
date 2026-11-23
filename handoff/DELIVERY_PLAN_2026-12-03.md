@@ -85,3 +85,7 @@ Sau mỗi phiên ghi ba phần: **đã xong có bằng chứng; đang vướng; 
 ## Phiên tiếp tục U70 ngày 23/11
 
 Đã hoàn thành audit có giới hạn ở route, tiến độ/lượt ôn và vòng đời 3D. Hai lỗi P1 lưu/khôi phục tiến độ đã vá, có hồi quy và phát hành ở Site v53; 339 kiểm thử, typecheck, build và SSR đạt. Hai P2 điều khiển mô hình có proof CPU/source, xếp sửa/thử lại 28–29/11. Chi tiết ở `U70_V1_RISK_AUDIT_2026-11-23.md` và `evidence/u70-risk-2026-11-23/findings.json`. Các mốc 25/11, 30/11, 03/12 giữ nguyên; chưa có kết quả browser, chưa chốt U69.
+
+## U71 hoàn thiện trong phiên 24/11
+
+Đã tách tải bank theo lớp và kiểm khôi phục/đổi lớp/tải lỗi/deadline. 353 kiểm thử, typecheck/build/SSR đạt; giảm JS theo lớp đã đo cả bank tải sau shell, không coi là thời gian thiết bị. Chi tiết ở `U71_GRADE_LOADING_2026-11-24.md`. Tiếp phần V1 của U72; mốc đóng băng và bàn giao giữ nguyên.

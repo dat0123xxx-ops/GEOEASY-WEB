@@ -99,6 +99,15 @@
       "next": "Measured lesson/review bank loading audit for U71 subset; preserve acceptance record and existing data",
       "siteVersion": 54,
       "sourceCommit": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788"
+    },
+    {
+      "date": "2026-11-24",
+      "update": "U71 V1 grade bank loading",
+      "status": "checks_passed_ready_to_publish",
+      "testsPassed": 353,
+      "lessonModelsUnchanged": 196,
+      "report": "U71_GRADE_LOADING_2026-11-24.md",
+      "next": "U72 bounded3Dload/runtime checks; physical device timings require supported browser/tester"
     }
   ],
   "currentProgress": {

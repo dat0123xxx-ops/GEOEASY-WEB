@@ -1,0 +1,10 @@
+Focused regressions extracted from the final353-test run; ReactNode, no browser.
+✔ each lazy grade bank matches the existing content and concurrent requests reuse one promise (2.593721ms)
+✔ all 196 async lesson models match verified v54 fingerprints including sections, questions and sources (71.265252ms)
+✔ bootstrap loads only the selected grade plus a different saved attempt grade and closes expired attempts at their original deadline (2.114916ms)
+✔ invalid saved grade hints do not request arbitrary modules and a failed load is surfaced for retry (0.892685ms)
+✔ failed bootstrap does not overwrite saved attempt and retry restores it from the same snapshot (60.175121ms)
+✔ query loads resolve in order of latest navigation without resetting memory-only attempt/history or form options (80.46322ms)
+✔ an active exam times out once at the original deadline while a different grade is loading (1150.740824ms)
+✔ internal grade navigation can fail and retry without losing mode or accepting an older response (44.768926ms)
+✔ the initial loader follows a newer URL before its first bank resolves and ignores the failed older request (9.765452ms)

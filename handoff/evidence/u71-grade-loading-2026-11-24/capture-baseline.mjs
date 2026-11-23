@@ -1,0 +1,6 @@
+import {build} from '/workspace/sites/geoeasy/node_modules/esbuild/lib/main.js';
+import {execFileSync} from 'node:child_process';
+const repo='/workspace/sites/geoeasy',out='/workspace/work/u71-bank-2026-11-24';
+const original=execFileSync('git',['show','afa8a7bedc4652e60ecdfcd3dd841941f0fa0788:src/content/lessonData.ts'],{cwd:repo,encoding:'utf8'});
+await build({stdin:{contents:`import {getLessonDetailContent} from '${repo}/src/content/lessonData.ts';import {getAllLessons} from '${repo}/src/utils/curriculum.ts';import {createHash} from 'node:crypto';import {writeFileSync} from 'node:fs';const hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');writeFileSync('${out}/lesson-fingerprints.json',JSON.stringify(Object.fromEntries(getAllLessons().map(x=>[x.id,hash(getLessonDetailContent(x.id))])),null,2)+'\\n');`,resolveDir:repo,loader:'ts'},outfile:`${out}/baseline-model.mjs`,platform:'node',bundle:true,format:'esm',plugins:[{name:'baseline-from-verified-v54-source',setup(api){api.onLoad({filter:/src\/content\/lessonData\.ts$/},()=>({contents:original,loader:'ts',resolveDir:`${repo}/src/content`}));}}]});
+execFileSync(process.execPath,[`${out}/baseline-model.mjs`],{stdio:'inherit'});
