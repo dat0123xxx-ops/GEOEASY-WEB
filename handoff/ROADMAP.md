@@ -1,10 +1,12 @@
 # Lộ trình tiếp tục GEOEASY
 
-## U70 — audit rủi ro V1 và sửa lưu tiến độ, 23/11/2026
+## U70 — audit rủi ro V1 và sửa lưu tiến độ, Site v53
 
-Đã hoàn thành audit có giới hạn theo kế hoạch V1. Sửa hai P1: snapshot RAM được ưu tiên khi Storage ghi thất bại/đọc bị chặn; parser lọc entry hỏng để trang bài học vẫn mở và giữ phần dữ liệu hợp lệ. Trong bài có thông báo lưu tạm, cập nhật sau đánh dấu mục/quiz và bỏ khi ghi lại được. Sáu hồi quy trước0/6đạt,sau6/6;toàn bộ339tests/typecheck/build vàSSR392trạngthái bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. JSgzip9 lớp131557,Atlat180531,địacầu305403byte vẫn trong ngân sách. Nội dung196/340/56/196,Mono,GLB,baseline,key/version/deps giữ nguyên.
+Site **v53** đã phát hành thành công, source `40aee55a4d163ae891dc6992420bee845a112268`, deployment `appgdep_6b047424e2cc8191a007f4db875c8cc5`. Đã đối chiếu archive 59 file và 58 hash bản dựng từ commit sạch. Giữ cùng [website](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.
 
-Hai P2 có proof CPU/source được xếp28–29/11: reset mô hình còn quán tính và pinch có thể chọn nhầm thành phần. Chưa có kết quả browser của33case,chưa chốtU69;tiến độ gốc68/69=98,6%,hiệuchuẩn unverified,0provisional/196in_review. Tiếp theo chốt đường/người QA trước hết24/11,nghiệmthu desktop375/sángtối từ25/11. Xem `U70_V1_RISK_AUDIT_2026-11-23.md`, `evidence/u70-risk-2026-11-23/validation.json`;source/phát hành chính xác cập nhật ở `LATEST_RELEASE.json`.
+Đã hoàn thành audit có giới hạn theo kế hoạch V1. Sửa hai P1: ưu tiên snapshot RAM khi Storage ghi thất bại/đọc bị chặn; lọc entry hỏng để bài học vẫn mở và giữ dữ liệu hợp lệ. Trong bài có thông báo lưu tạm, cập nhật sau đánh dấu mục/quiz và bỏ khi ghi lại được. Sáu hồi quy trước sửa đều lỗi, sau sửa đều đạt; toàn bộ 339 kiểm thử, typecheck, build và SSR đạt. JS gzip9: trang lớp 131.557, Atlat 180.531, địa cầu 305.403 byte, trong ngân sách. Giữ 196 mục/340 MCQ/56 cụm/196 minh họa, Mono, GLB, baseline, key/version lưu và dependency.
+
+Hai P2 có proof CPU/source được xếp 28–29/11: reset mô hình còn quán tính và pinch có thể chọn nhầm thành phần. Chưa có kết quả browser cho 33 case; chưa chốt U69. Tiến độ chuỗi gốc 68/69 = 98,6%, hiệu chuẩn unverified, 0 provisional/196 in_review. Tiếp theo: chốt đường/người QA trước hết 24/11, nghiệm thu desktop/375 px và sáng/tối từ 25/11. Xem `U70_V1_RISK_AUDIT_2026-11-23.md`, `evidence/u70-risk-2026-11-23/validation.json` và `LATEST_RELEASE.json`.
 
 ## U69 tiếp tục và chốt phạm vi V1 — 23/11/2026, Site v52
 

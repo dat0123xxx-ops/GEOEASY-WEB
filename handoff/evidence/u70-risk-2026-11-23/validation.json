@@ -81,5 +81,18 @@
     "Sites: source/build/publication"
   ],
   "riskBacklog": "findings.json",
-  "nativePublication": "pending"
+  "nativePublication": {
+    "status": "succeeded",
+    "siteVersion": 53,
+    "sourceCommit": "40aee55a4d163ae891dc6992420bee845a112268",
+    "deploymentId": "appgdep_6b047424e2cc8191a007f4db875c8cc5",
+    "archiveFiles": 59,
+    "archiveSha256": "7bb337ad7640681abecd20bc4390a5df6b444f1b0cac3c49eabd2c356d4f9a81",
+    "exactSourceBuild": {
+      "sourceCommit": "40aee55a4d163ae891dc6992420bee845a112268",
+      "clean": true,
+      "matchedDistFileHashes": 58,
+      "measuredTreeSha256": "645251293caf931baec22339ca0b93cb5faf5100b30942ec986730cb2843e1bb"
+    }
+  }
 }

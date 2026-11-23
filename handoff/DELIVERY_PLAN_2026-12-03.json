@@ -77,13 +77,15 @@
     {
       "date": "2026-11-23",
       "update": "U70",
-      "status": "bounded_audit_completed_repairs_ready",
+      "status": "bounded_audit_completed_repairs_published",
       "report": "handoff/U70_V1_RISK_AUDIT_2026-11-23.md",
       "P1fixed": 2,
       "P2open": 2,
       "testsPassed": 339,
       "browserCasesCompleted": 0,
-      "next": "Confirm tester/path by24Nov; U69.1 actual desktop375/lightdark acceptance25Nov;3D fixes28-29Nov"
+      "next": "Confirm tester/path by24Nov; U69.1 actual desktop375/lightdark acceptance25Nov;3D fixes28-29Nov",
+      "siteVersion": 53,
+      "sourceCommit": "40aee55a4d163ae891dc6992420bee845a112268"
     }
   ]
 }
