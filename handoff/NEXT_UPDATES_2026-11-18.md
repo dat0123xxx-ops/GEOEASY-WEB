@@ -1,5 +1,7 @@
 # GEOEASY — tiến độ và đề xuất các đợt tiếp theo
 
+**Cập nhật23/11:** người dùng đã chốtV1ổn định trước03/12/2026. Kếhoạch điều hành hiện tại ở `DELIVERY_PLAN_2026-12-03.md`;U70–U77chỉ lấyphần phục vụV1,U78–U85đểsau,V1chưa đổi mẫu số69. Các đềxuất chi tiết bên dưới giữ làmbacklog,không đều thuộcdeadline.
+
 Ngày 18/11/2026, Asia/Bangkok. Tài liệu này đáp ứng yêu cầu nạp Ponytail và lập kế hoạch chi tiết. **Các mục U70–U86 là đề xuất, chưa triển khai hoặc được tính vào tổng tiến độ.** Chuỗi gốc vẫn69 đợt; U69 là bản chờ nghiệm thu. Các tài liệu lịch sử ghi “không cóU70” phản ánh phạm vi cũ trước yêu cầu lập đề xuất bổ sung này.
 
 ## Tiến độ có căn cứ

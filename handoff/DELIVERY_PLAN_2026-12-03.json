@@ -1,0 +1,76 @@
+{
+  "created": "2026-11-23",
+  "timezone": "Asia/Bangkok",
+  "deadline": "2026-12-03",
+  "internalDeliveryTarget": "2026-12-03T18:00:00+07:00",
+  "scopeConfirmedByUser": "Bản V1 ổn định với 196 mục hiện có, giao diện hoàn thiện và nghiệm thu đầy đủ",
+  "definitionOfAcceptance": "Technical and user-experience acceptance; academic approval tracked separately",
+  "plan": "handoff/DELIVERY_PLAN_2026-12-03.md",
+  "qaWorksheet": "handoff/QA_CHECKLIST_V1_2026-12-03.csv",
+  "qaCases": 33,
+  "browserCasesCompletedByThisPlan": 0,
+  "baseline": {
+    "siteVersion": 52,
+    "completedOriginalUpdates": 68,
+    "originalTotalUpdates": 69,
+    "percent": 98.6,
+    "U69Complete": false,
+    "testsPassed": 333,
+    "localSkills": 16,
+    "localSkillFilesVerified": 366
+  },
+  "authorizedV1Work": [
+    "U69 acceptance and fixes",
+    "U70 risk-focused audit",
+    "U71–U77 subsets needed for V1 stability/polish/measured performance",
+    "U86 regression/release and handoff activities"
+  ],
+  "deferred": [
+    "U78",
+    "U79",
+    "U80",
+    "U81",
+    "U82",
+    "U83",
+    "U84",
+    "U85",
+    "new accounts or cloud sync",
+    "complete redesign"
+  ],
+  "gates": [
+    {
+      "date": "2026-11-24",
+      "gate": "Confirm supported browser QA or named owner/tester on existing browser"
+    },
+    {
+      "date": "2026-11-25",
+      "gate": "Begin actual viewport/light-dark/keyboard acceptance evidence"
+    },
+    {
+      "date": "2026-11-30",
+      "gate": "Feature/scope freeze and release candidate"
+    },
+    {
+      "date": "2026-12-02",
+      "gate": "Zero unresolved P0/P1; final release and targeted retests"
+    },
+    {
+      "date": "2026-12-03",
+      "gate": "Production smoke check, handoff and explicit acceptance status"
+    }
+  ],
+  "dailyFocus": {
+    "2026-11-24": "Risk audit and QA path",
+    "2026-11-25": "Desktop375/lightdark acceptance",
+    "2026-11-26": "Observed layout and reading fixes",
+    "2026-11-27": "Review/storage/deadline/history acceptance",
+    "2026-11-28": "Atlas/3D and measured performance",
+    "2026-11-29": "Tool/mobile/motion polish and retest",
+    "2026-11-30": "P0/P1 closure and scope freeze",
+    "2026-12-01": "Full V1 acceptance matrix",
+    "2026-12-02": "Regression buffer and release",
+    "2026-12-03": "Final production check and handoff"
+  },
+  "execution": "Across subsequent working sessions; no scheduled automation created",
+  "risk": "Full acceptance requires real browser evidence; code/SSR/native homepage screenshot alone cannot complete U69."
+}

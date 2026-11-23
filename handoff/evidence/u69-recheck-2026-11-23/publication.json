@@ -1,0 +1,44 @@
+{
+  "deployment": {
+    "id": "appgdep_6b046d82c3f081919921ef32031915c4",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "title": "GEOEASY – Học Địa lí trực quan",
+    "version_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8f3aab4a4e3481919d44f459c045c115",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6aeec6a1ed588191b4da481f7385b56e",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-23T16:45:06.392351+00:00"
+  },
+  "version": {
+    "id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8f3aab4a4e3481919d44f459c045c115",
+    "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "version_number": 52,
+    "source": {
+      "commit_sha": "d519c01b2655148541d3d4cdda0aac700b11192d"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000d8248206813265e41ca139df",
+      "content_hash": "sha256:b41414cc876a175c8c02e584cb22d78665b9b2702fc0d6288f15ec2fad7e88f4",
+      "size_bytes": 28395520,
+      "file_count": 59
+    },
+    "screenshot_url": null,
+    "deployment_id": "appgdep_6b046d82c3f081919921ef32031915c4"
+  },
+  "classification": "U69 state-regression repair candidate; full browser acceptance pending",
+  "accessPreserved": {
+    "role": "owner",
+    "mode": "custom",
+    "allowedUsers": 1,
+    "editors": 0,
+    "groups": 0,
+    "externalVisitors": 0
+  },
+  "temporaryScreenshotUrlOmitted": true
+}

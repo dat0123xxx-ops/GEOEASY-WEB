@@ -1,5 +1,17 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U69 tiếp tục và chốt phạm vi V1 — 23/11/2026, Site v52
+
+U69 sửa hồi quy query: boundary giữ page instance khi route khỏe, chỉ reset trạng thái lỗi khi context đổi; tránh mất trạng thái ôn chỉ giữ trong RAM/làm lại map khi đổi bộ lọc. Kiểm React Node trước1fail/1pass,sau333tests/0fail;typecheck/build/SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. Thêm react-test-renderer19.3.1 dev-only,không đổi dependency production/bank/GLB/Mono/Storage schema.
+
+Đã kiểm lại16skill cục bộ:366/366tệp khớp nguồn đã lưu,16SKILL.md đúngchecksum,60script qua kiểm cú pháp,17JSON hợp lệ và8phép thử cục bộ đạt. Không kích hoạt toàn bộ workflow/provider/hook. Báo cáo từng skill ở `skills/HEALTHCHECK_2026-11-23.json`.
+
+Site v52 `succeeded`,source `d519c01b2655148541d3d4cdda0aac700b11192d`,deployment `appgdep_6b046d82c3f081919921ef32031915c4`;version/source/deployment/archive59file đã đối chiếu,58hash bản dựng từ commit sạch khớp. [Web hiện tại](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site),giữ owner-private. Đã xem ảnh trang chủ1200×750doSites cung cấp;chỉ là bằng chứng phần đầu trang sáng,không thay kiểmmobile/dark/events/WebGL. Native snapshot ở `evidence/u69-recheck-2026-11-23/native-home-1200x750.png`.
+
+Người dùng đã chốt **V1 ổn định với196mục hiện có,giao diện hoàn thiện và nghiệmthu kỹthuật/trải nghiệm trước03/12/2026**. Kếhoạch `DELIVERY_PLAN_2026-12-03.md`/`.json`,33case trong `QA_CHECKLIST_V1_2026-12-03.csv`;đóngbăng phạmvi30/11,nghiệmthu01–02/12,bàn giao03/12. U78–U84vàU85đểsauV1;U70–U77chỉ làmphần phục vụV1.
+
+**U69 vẫn chờ nghiệmthu trực tiếp;tiến độ đãchốt68/69=98,6%.** Giữunverified vàbaseline họcthuật,0provisional/196in_review. Người dùng dùng web hiện tại,không cần càiCodexDesktop. Theo kếhoạch,kiểm qua côngcụCloudđược hỗtrợ hoặcngười thử trênChrome/CốcCốc với kếtquả ghi tên/ngày/browser/viewport;không tự nhận đã thử thay người dùng.
+
 ## Nạp Ponytail và đề xuất mở rộng — 18/11/2026
 
 Đã nạp cục bộ Ponytail5.3.3gồm6skill,giữ nguyên SKILL.md/MIT;thư viện hiện16skill (14theo tác vụ,2mẫu). Không đổi website,không bật plugin/hook/cấu hình toàn cục. Xem `PONYTAIL_INTEGRATION_2026-11-18.md` và registry mới `skills/REGISTRY_2026-11-18.json`.

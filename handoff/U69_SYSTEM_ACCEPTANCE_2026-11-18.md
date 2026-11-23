@@ -1,5 +1,17 @@
 # U69 — rà soát hệ thống và bản chờ nghiệm thu
 
+## U69 tiếp tục và chốt phạm vi V1 — 23/11/2026, Site v52
+
+U69 sửa hồi quy query: boundary giữ page instance khi route khỏe, chỉ reset trạng thái lỗi khi context đổi; tránh mất trạng thái ôn chỉ giữ trong RAM/làm lại map khi đổi bộ lọc. Kiểm React Node trước1fail/1pass,sau333tests/0fail;typecheck/build/SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. Thêm react-test-renderer19.3.1 dev-only,không đổi dependency production/bank/GLB/Mono/Storage schema.
+
+Đã kiểm lại16skill cục bộ:366/366tệp khớp nguồn đã lưu,16SKILL.md đúngchecksum,60script qua kiểm cú pháp,17JSON hợp lệ và8phép thử cục bộ đạt. Không kích hoạt toàn bộ workflow/provider/hook. Báo cáo từng skill ở `skills/HEALTHCHECK_2026-11-23.json`.
+
+Site v52 `succeeded`,source `d519c01b2655148541d3d4cdda0aac700b11192d`,deployment `appgdep_6b046d82c3f081919921ef32031915c4`;version/source/deployment/archive59file đã đối chiếu,58hash bản dựng từ commit sạch khớp. [Web hiện tại](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site),giữ owner-private. Đã xem ảnh trang chủ1200×750doSites cung cấp;chỉ là bằng chứng phần đầu trang sáng,không thay kiểmmobile/dark/events/WebGL. Native snapshot ở `evidence/u69-recheck-2026-11-23/native-home-1200x750.png`.
+
+Người dùng đã chốt **V1 ổn định với196mục hiện có,giao diện hoàn thiện và nghiệmthu kỹthuật/trải nghiệm trước03/12/2026**. Kếhoạch `DELIVERY_PLAN_2026-12-03.md`/`.json`,33case trong `QA_CHECKLIST_V1_2026-12-03.csv`;đóngbăng phạmvi30/11,nghiệmthu01–02/12,bàn giao03/12. U78–U84vàU85đểsauV1;U70–U77chỉ làmphần phục vụV1.
+
+**U69 vẫn chờ nghiệmthu trực tiếp;tiến độ đãchốt68/69=98,6%.** Giữunverified vàbaseline họcthuật,0provisional/196in_review. Người dùng dùng web hiện tại,không cần càiCodexDesktop. Theo kếhoạch,kiểm qua côngcụCloudđược hỗtrợ hoặcngười thử trênChrome/CốcCốc với kếtquả ghi tên/ngày/browser/viewport;không tự nhận đã thử thay người dùng.
+
 Ngày 18/11/2026, Asia/Bangkok. Tiếp từ Site v50, source `c9f632d8ae40af4747c4d1808506265f1cfc01a3`, trên nhánh `codex/u69-system-acceptance`.
 
 **U69 đang thực hiện, chưa xác nhận nghiệm thu toàn hệ thống.** Đã sửa các vấn đề xác nhận từ mã nguồn và hoàn tất các phép kiểm không cần trình duyệt. Bản duyệt đã phát hành **Site v51**, `succeeded`, trên [cùng Site riêng cho chủ sở hữu](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site). Source `cb1932609ca4b5916c17513e4c33b811dde8a6e2`, deployment `appgdep_6afd48db77248191892a7c2c584e4187`;version/source/deployment/archive59file đã đối chiếu. Bản dựng từ commit sạch khớp58hash đo. Gzip archive SHA256 `a56497df7e76b6b0c57cea62c769c5a4149915413dfd510474a31e40aa474ddd`; Sites canonical tar hash `sha256:58aef29ba65f57d0a70ce7a8ee0bfdc1b4278b340ae115d4360584a66f79c25e` (hai định dạng đóng gói khác nhau). Commit hậu phát hành chỉ ghi hồ sơ; nguồn đang chạy là SHA trên. Không đánh dấu 69/69 hoặc đổi hiệu chuẩn thành verified.

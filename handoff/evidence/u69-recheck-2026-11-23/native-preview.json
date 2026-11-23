@@ -1,0 +1,26 @@
+{
+  "siteVersion": 52,
+  "sourceCommit": "d519c01b2655148541d3d4cdda0aac700b11192d",
+  "source": "Screenshot returned by native Sites get_site_version; no independent browser-control path was started",
+  "file": "native-home-1200x750.png",
+  "sha256": "82283126d682d4a43b31bf40dc9596dd950483b4a6d1661058b584595ef609e4",
+  "dimensions": [
+    1200,
+    750
+  ],
+  "reviewed": "assistant visual inspection",
+  "observed": [
+    "GEOEASY header and navigation visible",
+    "Mono paper/grid, globe artwork and hero text visible without obvious overlap in this frame"
+  ],
+  "notCovered": [
+    "full-page scroll/overflow",
+    "375px",
+    "dark mode",
+    "keyboard and pointer events",
+    "review persistence/timers",
+    "Leaflet tiles and WebGL",
+    "actual network/FPS metrics"
+  ],
+  "temporarySignedUrlStored": false
+}

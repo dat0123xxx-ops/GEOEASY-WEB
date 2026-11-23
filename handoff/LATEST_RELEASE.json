@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-18",
+  "date": "2026-11-23",
   "timezone": "Asia/Bangkok",
-  "update": "U69_ACCEPTANCE_CANDIDATE",
-  "siteVersion": 51,
+  "update": "U69_QUERY_STATE_REPAIR",
+  "siteVersion": 52,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_24267903340081919d637eec78942e2a",
-  "deploymentId": "appgdep_6afd48db77248191892a7c2c584e4187",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8f3aab4a4e3481919d44f459c045c115",
+  "deploymentId": "appgdep_6b046d82c3f081919921ef32031915c4",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "cb1932609ca4b5916c17513e4c33b811dde8a6e2",
-  "archiveSha256": "a56497df7e76b6b0c57cea62c769c5a4149915413dfd510474a31e40aa474ddd",
-  "siteArchiveContentHash": "sha256:58aef29ba65f57d0a70ce7a8ee0bfdc1b4278b340ae115d4360584a66f79c25e",
+  "sourceCommit": "d519c01b2655148541d3d4cdda0aac700b11192d",
+  "archiveSha256": "ea328e83476c921a4dd109abfb10d81314dc45a961beb820b21230bd8df4a56c",
+  "siteArchiveContentHash": "sha256:b41414cc876a175c8c02e584cb22d78665b9b2702fc0d6288f15ec2fad7e88f4",
   "includes": [
+    "U69 sửa hồi quy query: boundary giữ page instance khi route khỏe, chỉ reset trạng thái lỗi khi context đổi; tránh mất trạng thái ôn chỉ giữ trong RAM/làm lại map khi đổi bộ lọc. Kiểm React Node trước1fail/1pass,sau333tests/0fail;typecheck/build/SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. Thêm react-test-renderer19.3.1 dev-only,không đổi dependency production/bank/GLB/Mono/Storage schema. Skill healthcheck16/16,366tệp,60syntax,8smoke đạt;vẫn68/69=98,6%,U69chưa chốt. Scope V1đã xácnhận,deadline03/12/2026;U78–U85đểsauV1.",
     "U69 bản chờ nghiệm thu: đưa skip link lên đầu, đóng menu khi focus rời header; thêm phục hồi lỗi route giữ shell/dữ liệu; bảng địa cầu hai cột44px; dialog thông tin/hiệu chỉnh/chú giải có cơ chế native modal/Esc/trả focus; canvas thêm phím mũi tên,+/−,Home. Chú giải không tự ẩn; hướng dẫn dừng hẹn giờ khi có focus. Giữ Mono/token/phông/poster/GLB/bank/route và storage cũ.331tests/typecheck/build,CSSguard,SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL,88trạngthái HTML/26cặpmàu chuẩn đạt. Bank0lỗi/197cảnhbáo cũ. Chưa browser375px/desktop/keyboard/tiles/WebGL/FPS;không chốtU69. Tiến độ68/69=98,6%.",
     "U67 thống nhất lưới/ghim/đọc tọa độ/điều hướng theo offset +90° đối chiếu GLB/UV; camera fit ngang/dọc, zoom có giới hạn, điều hướng giữ hướng Bắc và lưu hiệu chỉnh cá nhân luôn unverified. U68 bỏ bank khỏi metadata Atlat/địa cầu, thêm chỉ mục minh họa nhẹ; JS gzip9 lớp giảm43,71%,Atlat79,96%,địa cầu70,19%. Tải GLB dùng chung, dừng khung hình khi ẩn/ngoài viewport, tôn trọng giảm chuyển động, giới hạn DPR1,5 và2triệu pixel. Giữ GLB gốc22.669.004byte,Mono/bank/baseline/storage cũ.330tests/typecheck/build/SSR đạt.68/69=98,6%,giai đoạn10 có2/3;U69 chưa thực hiện. Chưa browser/WebGL/FPS/thiết bị yếu;page bài/ôn vẫn bank toàn bộ.",
     "U65–U66: mở lại đề hết hạn tự đóng ở deadline gốc; kiểm snapshot hỏng; lịch sử giữ trong state khi bộ nhớ lỗi, hợp nhất dữ liệu tab khác, lọc/sắp/xoá trùng/giữ tóm tắt cũ. Hai chuyển hướng cũ giữ query/hash/state; sửa nhãn địa cầu chờ hiệu chuẩn.320tests/typecheck/build,168lượt roundtrip,175trạng thái ôn SSR,392bài/196phạmvi/532URL/26luồng mô hình/12G01query đạt. Không đổi bank196/340/56/196,baseline,Mono/CSS/storagekeys/camera/trục/zoom.66/69=95,7%,tiếpU67;browser/tile/WebGL còn chờ.",
@@ -65,18 +66,42 @@
   ],
   "access": "owner_only_unchanged",
   "verification": {
-    "date": "2026-11-18",
+    "date": "2026-11-23",
     "timezone": "Asia/Bangkok",
-    "update": "U69_ACCEPTANCE_CANDIDATE",
-    "acceptanceStatus": "in_progress_browser_acceptance_blocked",
-    "typecheck": "passed",
-    "tests": {
-      "passed": 331,
-      "failed": 0,
-      "newRegressionTests": 1
+    "scope": "U69 query-navigation state regression follow-up; original browser acceptance still pending",
+    "finding": {
+      "severity": "must_fix",
+      "sourceBefore": "src/components/layout/RouteErrorBoundary.tsx key={pathname+search}",
+      "trigger": "Review grade/period selection or Atlas preset changes the search string while the route is healthy",
+      "effect": "React remounts the whole page; ReviewPage can lose memory-only attempt/history when Storage fails, and form options can reset",
+      "fix": "Keep the boundary instance stable; reset failed state on a changed resetKey using the existing ThreeD boundary pattern",
+      "connectedCallers": [
+        "src/features/review/ReviewPage.tsx:updateSettings/setParams",
+        "src/features/atlas/maps/G01/G01MapPage.tsx:handleSelectPreset/setSearchParams",
+        "src/features/simulations/ThreeDLibraryPage.tsx:setParams"
+      ]
     },
-    "build": "passed; large-chunk advisory retained",
-    "cssProductionGuard": "passed within npm test",
+    "regression": {
+      "before": {
+        "tests": 2,
+        "pass": 1,
+        "fail": 1,
+        "observedMounts": 2,
+        "expectedMounts": 1
+      },
+      "after": {
+        "fullSuitePassed": 333,
+        "fullSuiteFailed": 0,
+        "newReactTreeTests": 2,
+        "healthyQueryStateRetained": true,
+        "failedQueryRecoveryRetained": true
+      },
+      "method": "Real React reconciliation with react-test-renderer in Node, no DOM/browser/events/storage simulation or screenshot; generic stateful route probe plus caller trace",
+      "testDependency": "react-test-renderer pinned19.3.1 matching React19.3.1; dev-only, react-is is transitive; official deprecation warning logged. Not bundled in production imports."
+    },
+    "typecheck": "passed",
+    "productionBuild": "passed; existing large-chunk advisory retained",
+    "cssProductionGuard": "passed in npm test",
     "integrationSSR": {
       "lessons": 196,
       "visuals": 196,
@@ -91,66 +116,46 @@
       "generatedUrls": 532,
       "failures": 0
     },
-    "staticSemanticChecks": {
-      "states": 88,
-      "dialogSnapshots": 1,
-      "issues": 0,
-      "themes": [
-        "light",
-        "dark"
-      ],
-      "motion": [
-        "full",
-        "reduced"
-      ],
-      "viewportEmulated": false,
-      "effectsAndEventsExecuted": false
-    },
-    "tokenContrast": {
-      "canonicalPairs": 26,
-      "failures": 0,
-      "computedCSS": false
-    },
-    "reviewBankAudit": {
-      "grades": 7,
-      "lessons": 196,
-      "mcq": 340,
-      "cases": 56,
-      "statements": 224,
-      "errors": 0,
-      "warnings": 197
-    },
-    "sourceIntegrityUnchangedFiles": 233,
-    "performanceBudgets": "3/3 passed; measured gzip static dependency closures only",
-    "browserQA": {
-      "environmentId": "ccarenv_b64_Y2NhcmVudl8xMTc4YWNmMGIwNzA4MTkxYjY3YTMzYTkyNDRlY2FiNw",
-      "runtimeReady": true,
-      "declaredRemoteDesktopEnabled": true,
-      "observedDesktopState": "unknown",
-      "requiredTool": "cua_repl.js",
-      "toolAvailable": false,
-      "previewStarted": false,
-      "browserInstalledOrImprovised": false,
-      "desktop375LightDarkKeyboard": "not_run",
-      "leafletTilesWebGL": "not_run",
-      "FPSLCPActualDevice": "not_run"
-    },
-    "georeferenceStatus": "unverified",
-    "academicStatus": "0 provisional/196 in_review; approval baseline unchanged",
-    "progress": {
-      "completedPlannedUpdates": 68,
+    "budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 131161,
+        "budget": 135000
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 180138,
+        "budget": 200000
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 305000,
+        "budget": 325000
+      }
+    ],
+    "browserAcceptance": "not_run_missing_supported_browser_controls",
+    "userSetup": "User does not have Codex Desktop; installing the desktop app is not required to use GEOEASY. No request to install it is pending.",
+    "skillHealthcheck": "handoff/skills/HEALTHCHECK_2026-11-23.json;16skills/366files/60syntax/8local smoke checks passed",
+    "originalProgress": {
+      "completed": 68,
       "total": 69,
       "percent": 98.6,
-      "currentUpdate": "U69",
-      "U69Complete": false,
-      "basis": "U69 acceptance candidate does not count as completed acceptance update"
+      "U69Complete": false
     },
-    "limitations": "SSR/HTML names/ARIA references/declared token arithmetic and pure math do not verify browser keyboard focus, native dialog interaction, error recovery events, 375px/desktop layout, actual storage/timers, tiles/WebGL or screen readers. Review bank retains 197 advisory warnings (196 low MCQ coverage, one custom-scope item).",
-    "nativePublication": "succeeded; acceptance candidate v51; source/deployment/59-file archive verified",
-    "exactSourceBuild": "Clean committed source rebuilt; 58 dist file hashes match measured candidate",
+    "georeference": "unverified",
+    "academicBaseline": "unchanged;0provisional/196in_review",
+    "nativePublication": "succeeded;candidate v52,source/deployment/59-file archive verified",
+    "exactSourceBuild": "Clean committed source rebuilt;58 file hashes matched measured output",
     "localBuildEntryReferences": {
       "present": 6,
       "missing": 0
+    },
+    "nativePreview": "One Sites-provided homepage screenshot1200x750 visually inspected; partial first-fold evidence only",
+    "inheritedEvidence": {
+      "siteVersion": 51,
+      "staticHTMLStates": 88,
+      "tokenContrastPairs": 26,
+      "note": "Prior initial-markup/token checks retained, not claimed rerun for this state-only repair."
     }
   },
   "contentTotals": {
@@ -162,7 +167,7 @@
     "inReviewLessons": 196
   },
   "nextDevelopmentUpdate": "U69",
-  "notes": "U69 candidate published as Site v51, same owner-private URL. U69 bản chờ nghiệm thu: đưa skip link lên đầu, đóng menu khi focus rời header; thêm phục hồi lỗi route giữ shell/dữ liệu; bảng địa cầu hai cột44px; dialog thông tin/hiệu chỉnh/chú giải có cơ chế native modal/Esc/trả focus; canvas thêm phím mũi tên,+/−,Home. Chú giải không tự ẩn; hướng dẫn dừng hẹn giờ khi có focus. Giữ Mono/token/phông/poster/GLB/bank/route và storage cũ.331 tests/typecheck/build/CSS guard passed. SSR392lesson/196review/4774outline/26model/12G01query/532URL,88initial HTML states and26canonical token contrast pairs passed; these do not execute browser events/effects/layout/focus/actual Storage/timers/tiles/WebGL/screen readers. Review bank0structural errors/197existing advisory warnings. Supported cua_repl.js absent; no preview/browser installation/improvised controls. U69 acceptance remains incomplete,68/69=98.6%,next finish U69 browser matrix. Calibration remains unverified; academic baseline unchanged,0provisional/196in_review. Postrelease documentation only.",
+  "notes": "U69 sửa hồi quy query: boundary giữ page instance khi route khỏe, chỉ reset trạng thái lỗi khi context đổi; tránh mất trạng thái ôn chỉ giữ trong RAM/làm lại map khi đổi bộ lọc. Kiểm React Node trước1fail/1pass,sau333tests/0fail;typecheck/build/SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. Thêm react-test-renderer19.3.1 dev-only,không đổi dependency production/bank/GLB/Mono/Storage schema.Published candidate v52,same owner-private URL. Native homepage snapshot1200x750 inspected;no mobile/dark/interactive browser acceptance. Skills16/366files intact;60syntax+8local smoke checks passed. User confirmed stable V1 deadline03Dec2026;33-case QA worksheet anddaily plan saved.68/69=98.6%,U69not complete,calibration unverified,0provisional/196in_review. Documentation-only postrelease commit.",
   "developmentProgress": {
     "basis": "68 planned updates completed/released; U69 acceptance candidate is deployed but not counted as completed acceptance. Not effort/time or academic acceptance.",
     "publishedUpdates": 68,
@@ -183,7 +188,7 @@
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
     "teacherAcceptance": "pending",
-    "browserAcceptance": "blocked_missing_supported_browser_controls",
+    "browserAcceptance": "pending_real_browser_evidence",
     "grade6": {
       "reviewed": 31,
       "total": 31,
@@ -219,7 +224,7 @@
       "total": 9
     },
     "nextStage": 10,
-    "interfaceCheckpoint": "Mono styles/tokens/fonts/posters unchanged; index.css adds recovery/modal styles; keyboard and globe controls repaired",
+    "interfaceCheckpoint": "Mono styles/tokens/posters unchanged;state retention repair only",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -234,15 +239,31 @@
       "total": 3
     },
     "currentCandidateUpdate": "U69",
-    "candidateSiteVersion": 51,
+    "candidateSiteVersion": 52,
     "U69Complete": false
   },
   "completedUpdates": [],
-  "releaseType": "acceptance_candidate",
+  "releaseType": "acceptance_candidate_state_repair",
   "lastPlannedUpdate": "U68",
   "publishedCandidateUpdates": [
     "U69"
   ],
   "lastCandidateUpdate": "U69",
-  "acceptanceStatus": "pending_browser_acceptance"
+  "acceptanceStatus": "pending_browser_acceptance",
+  "deadlinePlan": {
+    "file": "DELIVERY_PLAN_2026-12-03.md",
+    "structured": "DELIVERY_PLAN_2026-12-03.json",
+    "deadline": "2026-12-03",
+    "scope": "User-confirmed stable V1 with196existing items,complete interface and technical/experience acceptance",
+    "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
+    "qaCases": 33,
+    "status": "confirmed_scope_execution_in_progress"
+  },
+  "skillHealthcheck": {
+    "file": "skills/HEALTHCHECK_2026-11-23.json",
+    "skills": 16,
+    "files": 366,
+    "syntaxChecks": 60,
+    "safeLocalSmokeTests": 8
+  }
 }

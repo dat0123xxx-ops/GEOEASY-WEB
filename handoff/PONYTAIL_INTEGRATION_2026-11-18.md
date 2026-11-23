@@ -56,3 +56,7 @@ Cú pháp `$ponytail:ponytail-review` hoặc slash command trong tài liệu ch�
 Các mức giảm53% mã,41% thời gian,26% chi phí,45% token là số liệu benchmark do gói công bố trên39 tác vụ×5 lượt của Claude Code. Chưa tái lập và không phải kết quả của GEOEASY/Codex. Mức giảm JavaScript U68 đã có phép đo build riêng; không đổi nhãn thành thành quả Ponytail.
 
 Nạp skill không giải quyết điểm đang chờ của U69: desktop/375 px,sáng/tối,keyboard/focus/dialog,storage/timer thật,tile/WebGL và hiệu năng thiết bị thật. Tiến độ giữ **68/69 = 98,6%**, Site v51 là bản U69 chờ nghiệm thu; hiệu chuẩn `unverified`,0 provisional / 196 in_review. Xem `NEXT_UPDATES_2026-11-18.md` để biết đề xuất sau U69, chưa khởi động.
+
+## Kiểm lại ngày23/11/2026
+
+Toàn bộ16skill/366tệp khớp nguồn đãlưu;60script qua kiểm cú pháp và8phép thửcục bộ đạt. Xem `skills/HEALTHCHECK_2026-11-23.json`. Ponytail review đã hỗtrợ rà lỗiU69queryreset;kiểm Reacttái hiện lỗi trước sửa vàgiữ trạngthái sau sửa. ScopeV1vàphânvai cácskill đượcchốt trong `DELIVERY_PLAN_2026-12-03.md`.

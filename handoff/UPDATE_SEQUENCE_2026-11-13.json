@@ -6,7 +6,7 @@
   "stages": 10,
   "contentItems": 196,
   "nextDevelopmentUpdate": "U69",
-  "releaseLane": "U01–U68 đã chốt;U69 candidate Site v51,source cb1932609ca4b5916c17513e4c33b811dde8a6e2.68/69=98,6%;giai đoạn10 có2/3.331tests/typecheck/build/SSR/HTML/token contrast đạt.U69 chưa nghiệmthu browser375px/desktop/keyboard/tiles/WebGL/thiết bị thật;tiếp U69,không tăng69/69.",
+  "releaseLane": "U01–U68 đã chốt;U69candidatev52,333tests/typecheck/build/SSR vàskill healthcheck đạt.68/69=98,6%;U69còn browser acceptance. V1scope đã xácnhận,deadline03/12/2026;xem DELIVERY_PLAN_2026-12-03.md.",
   "updates": [
     {
       "id": "U01",
@@ -1114,7 +1114,7 @@
       "kind": "acceptance",
       "title": "Nghiệm thu toàn hệ thống trên desktop/375 px, sáng/tối và bàn phím; phát hành mốc tổng hợp",
       "lessonIds": [],
-      "note": "Đã sửa skip/menu/route recovery/globe toolbar/native dialogs/keyboard và phát hành bản duyệt;331tests/typecheck/build/SSR/88HTML/26cặpmàu đạt.Chưa browser375px/desktop/focus/tile/WebGL/FPS do thiếu cua_repl.js.Giữunverified/baseline;không chốtU69 hoặc69/69.Xem U69_SYSTEM_ACCEPTANCE_2026-11-18.md.",
+      "note": "v52sửa boundary query reset làm mất trạng thái;red/green ReactNode+333tests/typecheck/build/SSR đạt.Native homepage snapshotpartial;U69browserQA chưa chốt.V1deadline03/12,giữ196mục/Mono/storage/baseline.",
       "status": "candidate_published_pending_browser_acceptance",
       "recommendedSkills": [
         "ui-ux-pro-max",
@@ -1122,8 +1122,8 @@
         "ui-styling",
         "brand"
       ],
-      "siteVersion": 51,
-      "sourceCommit": "cb1932609ca4b5916c17513e4c33b811dde8a6e2"
+      "siteVersion": 52,
+      "sourceCommit": "d519c01b2655148541d3d4cdda0aac700b11192d"
     }
   ],
   "rules": [
@@ -1135,12 +1135,12 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 51,
-    "sourceCommit": "cb1932609ca4b5916c17513e4c33b811dde8a6e2",
-    "deploymentId": "appgdep_6afd48db77248191892a7c2c584e4187",
+    "siteVersion": 52,
+    "sourceCommit": "d519c01b2655148541d3d4cdda0aac700b11192d",
+    "deploymentId": "appgdep_6b046d82c3f081919921ef32031915c4",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-    "classification": "U69_acceptance_candidate"
+    "classification": "U69_state_repair_candidate"
   },
   "skillIntegration": {
     "status": "mono_adapted_by_explicit_user_request_other_skills_on_demand",
@@ -1168,7 +1168,8 @@
       "nativePluginRegistered": false,
       "hooksEnabled": false,
       "websiteChanged": false
-    }
+    },
+    "latestHealthcheck": "skills/HEALTHCHECK_2026-11-23.json"
   },
   "interfaceCheckpointBeforeU56": {
     "id": "MONO_UI_BEFORE_U56",
@@ -1207,6 +1208,40 @@
     "originalTotalUpdatesUnchanged": 69,
     "originalCompletedUpdatesUnchanged": 68,
     "currentExecutionPriority": "finish U69 browser acceptance; U70 report-only audit may be assigned independently",
-    "approvalToImplementNotAssumed": true
+    "approvalToImplementNotAssumed": false,
+    "v1ScopeConfirmedByUser": true,
+    "deadline": "2026-12-03",
+    "governingPlan": "DELIVERY_PLAN_2026-12-03.md",
+    "v1Subsets": [
+      "U70",
+      "U71",
+      "U72",
+      "U73",
+      "U74",
+      "U75",
+      "U76",
+      "U77",
+      "U86"
+    ],
+    "deferredAfterV1": [
+      "U78",
+      "U79",
+      "U80",
+      "U81",
+      "U82",
+      "U83",
+      "U84",
+      "U85"
+    ],
+    "scopeLimit": "Only stable V1 acceptance,bugs,existing UI and verified performance;not all original expansion specs"
+  },
+  "deliveryPlan": {
+    "file": "DELIVERY_PLAN_2026-12-03.md",
+    "structured": "DELIVERY_PLAN_2026-12-03.json",
+    "deadline": "2026-12-03",
+    "scope": "User-confirmed stable V1 with196existing items,complete interface and technical/experience acceptance",
+    "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
+    "qaCases": 33,
+    "status": "confirmed_scope_execution_in_progress"
   }
 }

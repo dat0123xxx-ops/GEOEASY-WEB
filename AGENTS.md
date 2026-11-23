@@ -65,3 +65,9 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Khi gọi Ponytail cho code, ưu tiên mứcFull: hiểu luồng/caller, tái sử dụng component/helper và thư viện đã có, sửa đủ yêu cầu, có kiểm tra phù hợp. Review/audit/debt là bước đọc/báo cáo; không tự refactor ngoài phạm vi. Dùng tiếng Việt, giữ Mono, dữ liệu, validation, xử lí lỗi, accessibility, hiệu chuẩn và phê duyệt học thuật.
 - Đây là thư viện cục bộ, chưa đăng ký plugin native hoặc hook/cấu hình toàn cục. Các bản benchmark của Ponytail không phải số đo GEOEASY; skill không thêm công cụ browser.
 - Người dùng đã yêu cầu đề xuất các đợt tiếp theo. `handoff/NEXT_UPDATES_2026-11-18.md` chứa U69chia việc và đề xuấtU70–U86, chưa phải lệnh triển khai. Chuỗi gốc vẫn69đợt,đãchốt68/69=98,6%;U69v51chờ nghiệmthu. Không tự khởi động hoặc cộng các đề xuất vào tiến độ.
+
+## Mốc bàn giao V1 ngày03/12/2026
+
+- Người dùng đã chốt phạmvi V1ổn định với196mục hiện có,giao diện hoàn thiện vànghiệmthu kỹthuật/trải nghiệm trước03/12. Dùng `handoff/DELIVERY_PLAN_2026-12-03.md`/`.json` làmkếhoạch hiện hành;đềxuất mởrộng18/11làbacklog. U78–U85đểsauV1.
+- Đóngbăng phạmvi30/11,nghiệmthu01–02/12,bàn giao03/12;33case ở `handoff/QA_CHECKLIST_V1_2026-12-03.csv`. Kiểmtratrựcquan quaCloudđược hỗtrợ hoặcngười thửtrênwebhiệntại,ghi rõngười thử/bằngchứng;không yêu cầuCodexDesktop. Giữhọc thuật/calibration riêng,không tựđánh dấuđãduyệt.
+- Healthcheck16skill ngày23/11ở`handoff/skills/HEALTHCHECK_2026-11-23.json`;nạp theo tácvụ vàgiữtheme/component hiệncó. Sau mỗi phiên báođãxong/vướng/việctiếp;không suytiếnđộtừsốngày.
