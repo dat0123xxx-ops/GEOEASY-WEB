@@ -7,6 +7,7 @@ import { ActivityChoices, ActivityFeedback, ActivityStatus, useActivityResetFocu
 interface LessonActivityBlockProps {
   activities: LearningActivity[];
   lessonId: string;
+  onProgressChange?: () => void;
 }
 
 export function LessonActivityQuestion({ activity, index, selected, checked, onSelect, onCheck, onReset }: {
@@ -45,7 +46,8 @@ export function LessonActivityQuestion({ activity, index, selected, checked, onS
 
 export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
   activities,
-  lessonId
+  lessonId,
+  onProgressChange
 }) => {
   const heading = useRef<HTMLHeadingElement>(null);
   const resetAllFocus = useRef(false);
@@ -73,6 +75,7 @@ export const LessonActivityBlock: React.FC<LessonActivityBlockProps> = ({
     const ids = activities.filter(activity => checked[activity.id]).map(activity => activity.id);
     const score = activities.filter(activity => checked[activity.id] && String(answers[activity.id]) === String(activity.correctAnswer)).length;
     saveQuizResult(lessonId, score, activities.length, answers, ids);
+    onProgressChange?.();
   };
   const handleSelectOption = (id: string, option: string | boolean) => {
     if (checkedQuestions[id]) return;

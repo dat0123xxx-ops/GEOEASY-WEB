@@ -79,3 +79,7 @@ Không đổi hiệu chuẩn thành `verified` hoặc baseline học thuật ch�
 ## Cách báo cáo tiến độ
 
 Sau mỗi phiên ghi ba phần: **đã xong có bằng chứng; đang vướng; việc tiếp theo và mốc ngày**. Theo dõi riêng: mã nguồn/kiểm tự động, ma trận browser đã chạy, P0/P1/P2, phát hành, duyệt học thuật. Giữ 98,6% của chuỗi cũ cho đến khi U69 đạt điều kiện; sau đó báo 69/69 đợt kỹ thuật đã chốt và trạng thái duyệt học thuật riêng. Không suy phần trăm từ số ngày đã trôi qua.
+
+## Phiên tiếp tục U70 ngày 23/11
+
+Đã hoàn thành audit có giới hạn ở route, tiến độ/lượt ôn và vòng đời 3D. Hai lỗi P1 lưu/khôi phục tiến độ đã vá và có hồi quy; 339 test/typecheck/build/SSR đạt. Hai P2 điều khiển mô hình đã có proof CPU/source, xếp sửa/thử lại28–29/11. Chi tiết ở `U70_V1_RISK_AUDIT_2026-11-23.md` và `evidence/u70-risk-2026-11-23/findings.json`. Các mốc25/11,30/11,03/12 giữ nguyên; chưa có kết quả browser, chưa chốtU69.

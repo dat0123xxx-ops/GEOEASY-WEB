@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U70 — audit rủi ro V1 và sửa lưu tiến độ, 23/11/2026
+
+Đã hoàn thành audit có giới hạn theo kế hoạch V1. Sửa hai P1: snapshot RAM được ưu tiên khi Storage ghi thất bại/đọc bị chặn; parser lọc entry hỏng để trang bài học vẫn mở và giữ phần dữ liệu hợp lệ. Trong bài có thông báo lưu tạm, cập nhật sau đánh dấu mục/quiz và bỏ khi ghi lại được. Sáu hồi quy trước0/6đạt,sau6/6;toàn bộ339tests/typecheck/build vàSSR392trạngthái bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. JSgzip9 lớp131557,Atlat180531,địacầu305403byte vẫn trong ngân sách. Nội dung196/340/56/196,Mono,GLB,baseline,key/version/deps giữ nguyên.
+
+Hai P2 có proof CPU/source được xếp28–29/11: reset mô hình còn quán tính và pinch có thể chọn nhầm thành phần. Chưa có kết quả browser của33case,chưa chốtU69;tiến độ gốc68/69=98,6%,hiệuchuẩn unverified,0provisional/196in_review. Tiếp theo chốt đường/người QA trước hết24/11,nghiệmthu desktop375/sángtối từ25/11. Xem `U70_V1_RISK_AUDIT_2026-11-23.md`, `evidence/u70-risk-2026-11-23/validation.json`;source/phát hành chính xác cập nhật ở `LATEST_RELEASE.json`.
+
 ## U69 tiếp tục và chốt phạm vi V1 — 23/11/2026, Site v52
 
 U69 sửa hồi quy query: boundary giữ page instance khi route khỏe, chỉ reset trạng thái lỗi khi context đổi; tránh mất trạng thái ôn chỉ giữ trong RAM/làm lại map khi đổi bộ lọc. Kiểm React Node trước1fail/1pass,sau333tests/0fail;typecheck/build/SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. Thêm react-test-renderer19.3.1 dev-only,không đổi dependency production/bank/GLB/Mono/Storage schema.

@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-23",
+  "scope": "Bounded V1 risk audit",
+  "findings": [
+    {
+      "id": "V1-001",
+      "priority": "P1",
+      "status": "fixed_automated_retest_passed",
+      "area": "Learning progress Storage fallback",
+      "trigger": "getItem works; setItem throws QuotaExceededError",
+      "effect": "Section toggle reads back stale state; lesson/quiz progress lost on same-session remount",
+      "fix": "Keep pending memory snapshot; retry on mutation; show temporary-storage notice",
+      "test": "src/utils/learningProgress.storage.test.ts"
+    },
+    {
+      "id": "V1-002",
+      "priority": "P1",
+      "conditional": true,
+      "status": "fixed_automated_retest_passed",
+      "area": "Learning progress schema recovery",
+      "trigger": "Valid JSON with completedSections[lesson]={} or quizResults[lesson].checkedIds={}",
+      "effect": "Lesson or activity restoration throws",
+      "fix": "Normalize map entries; keep valid other lessons and legacy optional checkedIds",
+      "test": "src/utils/learningProgress.storage.test.ts",
+      "limit": "No proof the current valid writer produces malformed entries"
+    },
+    {
+      "id": "V1-003",
+      "priority": "P2",
+      "status": "open",
+      "area": "EarthScene reset damping",
+      "trigger": "Drag then immediately Home/reset with normal motion",
+      "effect": "Camera keeps drifting after reset",
+      "proposedFix": "Clear damping before deterministic camera command using existing runtime pattern",
+      "scheduled": "2026-11-28",
+      "retest": "2026-11-28/2026-11-29",
+      "proof": "3d-source-repro.mjs",
+      "limit": "CPU source fixture, no actual WebGL/browser"
+    },
+    {
+      "id": "V1-004",
+      "priority": "P2",
+      "status": "open",
+      "area": "EarthScene multi-pointer picking",
+      "trigger": "Two-finger pinch, lift the stationary finger",
+      "effect": "Component can be picked unintentionally",
+      "proposedFix": "Track pointer identity/active pointers; cancel picking for multitouch/cancel",
+      "scheduled": "2026-11-28/2026-11-29",
+      "proof": "3d-source-repro.mjs",
+      "limit": "CPU source fixture, no actual touchscreen/browser"
+    }
+  ],
+  "summary": {
+    "P0confirmed": 0,
+    "P1fixed": 2,
+    "P1open": 0,
+    "P2open": 2
+  },
+  "browserRetest": "pending"
+}

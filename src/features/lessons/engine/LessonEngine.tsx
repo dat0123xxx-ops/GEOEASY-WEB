@@ -13,7 +13,7 @@ import { LessonReferences } from './LessonReferences';
 import { LessonTextbookNote } from './LessonTextbookNote';
 import { getGradeCurriculum, getGradeNotice, getLessonsByGrade } from '../../../utils/curriculum';
 import { LEVEL_METADATA } from '../../../content/curriculumData';
-import { markLessonOpened, getCompletedSectionsForLesson, toggleSectionCompleted } from '../../../utils/learningProgress';
+import { markLessonOpened, getCompletedSectionsForLesson, toggleSectionCompleted, hasUnsavedLearningProgress } from '../../../utils/learningProgress';
 import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
 import { useFeedback } from '../../../components/ui/InteractionFeedback';
@@ -43,6 +43,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
   const mobileToc = useRef<HTMLDetailsElement>(null);
   const mobileTocSummary = useRef<HTMLElement>(null);
   const [completedSectionIds, setCompletedSectionIds] = useState<string[]>([]);
+  const [storageFailed, setStorageFailed] = useState(false);
   const hasSimulation = lesson.relatedSimulationIds?.includes('trai-dat-3d');
   const hasEarthSystems = getEarthModulesForLesson(lesson.lessonId).length > 0;
   const outline = useMemo(() => getLessonOutline(lesson, hasEarthSystems), [lesson, hasEarthSystems]);
@@ -64,12 +65,14 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
   useEffect(() => {
     markLessonOpened(lesson.lessonId);
     setCompletedSectionIds(getCompletedSectionsForLesson(lesson.lessonId).filter(id => lesson.sections.some(section => section.id === id)));
+    setStorageFailed(hasUnsavedLearningProgress());
   }, [lesson.lessonId]);
 
   const handleToggleSectionCompleted = useCallback((sectionId: string) => {
     toggleSectionCompleted(lesson.lessonId, sectionId);
     const completed = getCompletedSectionsForLesson(lesson.lessonId).filter(id => lesson.sections.some(section => section.id === id));
     setCompletedSectionIds(completed);
+    setStorageFailed(hasUnsavedLearningProgress());
     notify(completed.includes(sectionId) ? 'Đã đánh dấu hoàn thành mục học.' : 'Đã bỏ đánh dấu hoàn thành.');
   }, [lesson.lessonId, notify]);
 
@@ -145,6 +148,9 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           <button type="button" aria-pressed={learningMode === 'summary'} onClick={() => setLearningMode('summary')}><Sparkles size={17} aria-hidden="true"/>Ghi nhớ nhanh</button>
         </div>
       </div>
+      {storageFailed && <p role="status" className="my-4 border border-[var(--color-control-border)] bg-[var(--color-primary-subtle)] p-4 text-base leading-relaxed text-[var(--color-text)]">
+        Tiến độ mới đang được giữ tạm trong trang này vì trình duyệt chưa lưu được. Bạn vẫn có thể học tiếp; tải lại hoặc đóng trang có thể làm mất phần mới.
+      </p>}
       <LessonLearningPath lesson={lesson} onNavigateTo={handleNavigateTo}/>
 
       <details ref={mobileToc} className="ge-mobile-lesson-toc" onKeyDown={event => {
@@ -172,7 +178,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           {lesson.sections.filter(section => section.isApplication).map(section => <LessonSectionView key={section.id} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted} learningMode={learningMode}/>)}
           {!!lesson.keyTakeaways?.length && <section id="section-takeaways" className="ge-lesson-takeaways" aria-labelledby="heading-takeaways"><h2 id="heading-takeaways">Nhớ nhanh sau bài học</h2><ul>{lesson.keyTakeaways.map((point, index) => <li key={index}><CheckCircle2 size={16} aria-hidden="true"/><span>{point}</span></li>)}</ul></section>}
           {hasSimulation && <LessonSimulationCard lessonId={lesson.lessonId} simulationId="trai-dat-3d"/>}
-          <LessonActivityBlock activities={lesson.activities} lessonId={lesson.lessonId}/>
+          <LessonActivityBlock activities={lesson.activities} lessonId={lesson.lessonId} onProgressChange={() => setStorageFailed(hasUnsavedLearningProgress())}/>
           <LessonReferences references={lesson.references} sources={lesson.sources}/>
 
           <nav className="ge-lesson-adjacent" aria-label="Bài trước và bài kế tiếp">

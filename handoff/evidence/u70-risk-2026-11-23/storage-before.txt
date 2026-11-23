@@ -1,0 +1,155 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ readable Storage with failed writes keeps all learning changes until the next successful save (6.122098ms)
+✖ Storage becoming available does not replace unsaved in-memory progress with an older snapshot (0.991039ms)
+✖ a denied read keeps the last known learning snapshot (0.749094ms)
+✖ malformed nested progress is filtered without losing valid lessons or legacy quiz answers (0.800439ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ the actual lesson activity restores malformed checked IDs without a route failure (31.631223ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ the actual lesson activity keeps answers and checked state after a remount with Storage full (29.818333ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 0
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 612.223953
+
+✖ failing tests:
+
+test at src/utils/learningProgress.storage.test.ts:1:1580
+✖ readable Storage with failed writes keeps all learning changes until the next successful save (6.122098ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + []
+  - [
+  -   'first'
+  - ]
+  
+      at <anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:50:10)
+      at withStorage (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:35:15)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:44:112)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [ 'first' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/learningProgress.storage.test.ts:1:2801
+✖ Storage becoming available does not replace unsaved in-memory progress with an older snapshot (0.991039ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'durable',
+  -   'temporary'
+    ]
+  
+      at <anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:73:10)
+      at withStorage (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:35:15)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:68:112)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'durable' ],
+    expected: [ 'durable', 'temporary' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/learningProgress.storage.test.ts:1:3267
+✖ a denied read keeps the last known learning snapshot (0.749094ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + []
+  - [
+  -   'saved'
+  - ]
+  
+      at <anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:82:10)
+      at withStorage (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:35:15)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:78:71)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [ 'saved' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/learningProgress.storage.test.ts:1:3556
+✖ malformed nested progress is filtered without losing valid lessons or legacy quiz answers (0.800439ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + {}
+  - []
+  
+      at <anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:96:10)
+      at withStorage (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:35:15)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:85:108)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: {},
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/learningProgress.storage.test.ts:1:5215
+✖ the actual lesson activity restores malformed checked IDs without a route failure (31.631223ms)
+  TypeError [Error]: ((intermediate value) || Object.keys(...)).filter is not a function
+      at <anonymous> (/workspace/sites/geoeasy/src/features/lessons/engine/LessonActivityBlock.tsx:60:88)
+      at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16775:20)
+      at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+      at commitHookEffectListMount (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:9946:29)
+      at commitHookPassiveMountEffects (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10033:11)
+      at commitPassiveMountOnFiber (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:12053:13)
+      at recursivelyTraversePassiveMountEffects (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:12001:11)
+      at commitPassiveMountOnFiber (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:12088:11)
+      at flushPendingEffects (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:15060:11)
+      at performWorkOnRootViaSchedulerTask (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:3112:11)
+
+test at src/utils/learningProgress.storage.test.ts:1:5813
+✖ the actual lesson activity keeps answers and checked state after a remount with Storage full (29.818333ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at <anonymous> (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:135:12)
+      at async withStorage (/workspace/sites/geoeasy/src/utils/learningProgress.storage.test.ts:35:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

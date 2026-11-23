@@ -1,0 +1,17 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ readable Storage with failed writes keeps all learning changes until the next successful save (2.263803ms)
+✔ Storage becoming available does not replace unsaved in-memory progress with an older snapshot (0.248065ms)
+✔ a denied read keeps the last known learning snapshot (0.271931ms)
+✔ malformed nested progress is filtered without losing valid lessons or legacy quiz answers (0.445857ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ the actual lesson activity restores malformed checked IDs without a route failure (24.386738ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ the actual lesson activity keeps answers and checked state after a remount with Storage full (14.04452ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 319.077182

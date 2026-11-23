@@ -1,0 +1,272 @@
+{
+  "method": {
+    "snapshotDist": "/workspace/sites/geoeasy/dist",
+    "snapshotInputs": "/workspace/sites/geoeasy",
+    "parser": "Existing rolldown/parseAst resolved through vite; complete ESTree import/export/import-expression scan",
+    "compression": "Node zlib gzip level 9, Brotli quality 11, each file separately; route totals sum separately compressed files",
+    "coldRouteDefinition": "HTML module entry + modulepreloads + static transitive closure of selected React.lazy route; excludes follow-on dynamic imports, mount-time effects, images, fonts, tiles and GLB",
+    "timing": "No browser, WebGL, network transfer, FPS, CPU/GPU duration or device performance measured",
+    "proxy": "isolatedModuleProxy is esbuild minified ESM from the exact grade JSON; an estimate for possible per-grade chunks, not a produced Vite route or verified saving"
+  },
+  "distTreeSha256": "645251293caf931baec22339ca0b93cb5faf5100b30942ec986730cb2843e1bb",
+  "distFileCount": 58,
+  "files": {
+    "assets/ActivityUI-DmRWd-wK.js": {
+      "sha256": "d83eed56d88ae116b06d00131f91d26d3fc4fcebf0e7487e68d301d5357ea28a",
+      "bytes": 4653
+    },
+    "assets/EarthExplorePage-CfjVDnCw.js": {
+      "sha256": "12166e6011574d23b3f038fa2bcbe8443c0e16d6f557b3f54e79727e5adb5c94",
+      "bytes": 108110
+    },
+    "assets/EarthLessonFollowup-DkR4n-U6.js": {
+      "sha256": "fa642b268019e060c28ef79eb94b552719acf577ce14a0d948af776bc5a94c04",
+      "bytes": 2004
+    },
+    "assets/EarthLessonFollowup-DvvJTvYy.css": {
+      "sha256": "766aff9a8e423625c81b468fd4849279c7924821f2fff13a79bb67119fa4f140",
+      "bytes": 21477
+    },
+    "assets/EarthSystemsPage-Lv-APQs2.js": {
+      "sha256": "f91026e5ab0405dae017292ccd69666e0d5689e02f1c2dcc9249a6f0ad700eb9",
+      "bytes": 2856
+    },
+    "assets/EarthSystemsPanel-Cg7ji5Ml.js": {
+      "sha256": "61beda14d25ed52f40a31363cd345b4d0ffa0487dd4f50f71eca42646877d430",
+      "bytes": 384518
+    },
+    "assets/EarthSystemsPanel-surWJXdd.css": {
+      "sha256": "8493cc5d445b8098ef852fefa20b371a39fd96aba8d62680942df9961aa08ec3",
+      "bytes": 13501
+    },
+    "assets/G01MapPage-DnYpVNO7.js": {
+      "sha256": "46a0b74700493b792bf88dc190ffbf9590bb4e71de176be88f2dd8faecf78202",
+      "bytes": 205800
+    },
+    "assets/G01MapPage-HyGBZd7z.css": {
+      "sha256": "96597a12eeb356dc4430a0d6845131f93dc0e3c76bb72325f62d89232ea93fa5",
+      "bytes": 24956
+    },
+    "assets/GradeNoticeBanner-CnFeyxBQ.js": {
+      "sha256": "1aada6a9e998d509dd29dd59c66e844ca22c0d93d87bb153cc22168d2694c034",
+      "bytes": 1739
+    },
+    "assets/GradePage-LGmEDx-3.js": {
+      "sha256": "446569e44805cdcd5bc3595203662dba2d0a67610bf45091f684b868d0ed705c",
+      "bytes": 15937
+    },
+    "assets/LearningUpdate-Blr812Y1.css": {
+      "sha256": "f466ba3dd9863367e4b4ce289eea4c48ad5335f398d11ba119bf110b174eea7d",
+      "bytes": 491
+    },
+    "assets/LearningUpdate-Br3Fo9ec.js": {
+      "sha256": "069a4e26be0ac83534feb792c8ba4750ae34846161ece6b89e3abfe0041bffc0",
+      "bytes": 7766
+    },
+    "assets/LessonDetailPage-TQqLCPO4.js": {
+      "sha256": "1a0577003f21d45af9063dd86b65b20efc64bd73502cd5524f9fd57e30443cef",
+      "bytes": 115590
+    },
+    "assets/LessonDetailPage-gmEILxKi.css": {
+      "sha256": "afb3c5e9d4a0bfd0e0145229330c8b6d114d57854af38db69d6f16bb66960738",
+      "bytes": 51158
+    },
+    "assets/LevelPage-DACJHJoL.js": {
+      "sha256": "bf2048bf0fc61ada782c4de193bb35ecf80ffb16626cc05458e9affd09b38a92",
+      "bytes": 4726
+    },
+    "assets/OrbitControls-D7Dr_c6C.js": {
+      "sha256": "340e35ae7a9ea8d312e64cdb8982060f0bc46b12cae08d45769378826958cf3a",
+      "bytes": 634924
+    },
+    "assets/ReviewPage-CUHLLlXZ.js": {
+      "sha256": "a4108b677d3c5edb2e6885257ce5ef76774b0adf5a4eb57e1d20ff6a8d821818",
+      "bytes": 42000
+    },
+    "assets/ReviewPage-DyG3Va3b.css": {
+      "sha256": "cca2a2ebdd508f82e390404aa77072a9f5841d52a4d65baadff07eeb9b7aa1e0",
+      "bytes": 28840
+    },
+    "assets/ThreeDLibraryPage-CP5wn_6r.js": {
+      "sha256": "21cc624d7e06f4b430b425a9a82df9b4a6ed80b2e6cb6178209610c774f00e63",
+      "bytes": 10167
+    },
+    "assets/check-DfPGgO0T.js": {
+      "sha256": "b20c4792a6107d1af055ec8994a8bdcd80c375edb54f7552089f204cef17f4e0",
+      "bytes": 124
+    },
+    "assets/chevron-up-O98THZnC.js": {
+      "sha256": "2ec2122fc97d0069c0b34dd232b5bc3a8fcfc499d1a648b47a31ff7266a4da56",
+      "bytes": 128
+    },
+    "assets/circle-question-mark-DZVTsnJL.js": {
+      "sha256": "667062d4d420473c4a461378c3c1f1d15c81e1d7d6cce7c1189138cf8d35ef00",
+      "bytes": 248
+    },
+    "assets/createLucideIcon-B4l2-NZU.js": {
+      "sha256": "5aa293c196edfb55ef61cf6f9022e068cbcd0e32556166e48fe534f15fff899e",
+      "bytes": 9905
+    },
+    "assets/curriculumData-4qrPnT6h.js": {
+      "sha256": "63891d3bd02967544f1e2829b2db3aa9e8109affd1e61a5c80b9b62a1a36cb34",
+      "bytes": 149072
+    },
+    "assets/earthLearningFlow-BDitsPIZ.js": {
+      "sha256": "6a73b13af0f541fc712ad5805f8d4931f7a6962f5558b8c52e772eb6e4450de4",
+      "bytes": 594
+    },
+    "assets/earthSystems-FP9wGNJh.js": {
+      "sha256": "d881ad56837c1ebb7c84ce84f164208eb8e1d394a092866ea7ed25fc1faa83c5",
+      "bytes": 25846
+    },
+    "assets/geoeasy/earth.glb": {
+      "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+      "bytes": 22669004
+    },
+    "assets/geoeasy/geoeasy-logo.png": {
+      "sha256": "8ffa601cec4aa61a4b8d1d7f05f5d96c65654ecc398618784345879cd255451c",
+      "bytes": 286550
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-OFL.txt": {
+      "sha256": "6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85",
+      "bytes": 4397
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-400-normal.woff2": {
+      "sha256": "03d1b589cff172e1a670b3573e731d3380bc326f80cf83b0d3504e3188e2e074",
+      "bytes": 21168
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-600-normal.woff2": {
+      "sha256": "9503dec2a7c532c8331e9600bcafea287a4fd208573b8668d85ab8d8de1863c7",
+      "bytes": 22032
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-800-normal.woff2": {
+      "sha256": "7c5d0871188c09339a6eb46948420ed9b11f3d06ea3ff1c5d1cf41b06a3504e7",
+      "bytes": 22320
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-400-normal.woff2": {
+      "sha256": "dc085e2fba3414e5c5bf1e6172f921a9f81c5859946a4ed3d63c1e470d96a9e2",
+      "bytes": 11532
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-600-normal.woff2": {
+      "sha256": "97658c6f9a384f29a3005c3d96e2a0d1c810192cf68979071c290f5a377a9f99",
+      "bytes": 12176
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-800-normal.woff2": {
+      "sha256": "26b241d1d5f489c8a65c1a3c4cdcdb48dd114a9ed7e0c0180182191f087cbe96",
+      "bytes": 12404
+    },
+    "assets/geoeasy/mono/fonts/geist-OFL.txt": {
+      "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+      "bytes": 4387
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-latin-ext-wght-normal.woff2": {
+      "sha256": "1a189eb997c3e2ece68373e387afaec9e8617424186c4b1ab3cff7c54ba6223b",
+      "bytes": 14696
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-latin-wght-normal.woff2": {
+      "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc",
+      "bytes": 23128
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-vietnamese-wght-normal.woff2": {
+      "sha256": "d39b60889a94a527a7f73c7988a2d6efb6c081614aef683b0b386c02d74c2175",
+      "bytes": 7696
+    },
+    "assets/geoeasy/mono/fonts/schibsted-OFL.txt": {
+      "sha256": "3b4f3063b6ac7c1e403e2c4a5e8ef3a58190ff83ed7b15af66511858699139ce",
+      "bytes": 4406
+    },
+    "assets/geoeasy/mono/fonts/schibsted-grotesk-latin-wght-normal.woff2": {
+      "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05",
+      "bytes": 46752
+    },
+    "assets/geoeasy/mono/grid-paper-dark.svg": {
+      "sha256": "74f09b0acb52cd64d0e33c04e10d4b2adc0782db85b87e5d611c343a3a38b740",
+      "bytes": 606
+    },
+    "assets/geoeasy/mono/grid-paper.svg": {
+      "sha256": "f38af635b808235b8c3a62e8535a3f49fc1a2efd0704de8fcf7a2ae166b9ee18",
+      "bytes": 606
+    },
+    "assets/index-5VDUDjqQ.js": {
+      "sha256": "f2b6ebbbc9bcb438b9d0c125b8fda424adf5cb5c4ba263e4fdc5d36a9e21b771",
+      "bytes": 333936
+    },
+    "assets/index-BlJDFDN_.css": {
+      "sha256": "89e9bbbb9bcf0af0c3337baa2e75a57691dba3009a3d9ba0e63548c5eb646793",
+      "bytes": 139771
+    },
+    "assets/info-BAcXxgsj.js": {
+      "sha256": "3be9b172a98f2a6c66091148bfad102a5a9c30ca5d7e4f83f1816d4904556abe",
+      "bytes": 204
+    },
+    "assets/learningContent-DmE5QxNo.js": {
+      "sha256": "3c20353b3cefda506af89fa947301962658d2ac7946b64674fb29a58144d0324",
+      "bytes": 2446244
+    },
+    "assets/lessonData-BCUYkwlZ.js": {
+      "sha256": "c77c1d5bdc8019c958500841b815b5329c735d74ecd601bc2936d39e6c577eb3",
+      "bytes": 390027
+    },
+    "assets/map-pin-CK32cWWC.js": {
+      "sha256": "04009b251be8fec66356887ae11057b65d23414695264d8463e0eec94cbc41fb",
+      "bytes": 259
+    },
+    "assets/minimize-2-Doy6OH63.js": {
+      "sha256": "71a7440cf9ef8621eb627ec415073a2259703361ccf4cca727f35c1aa1aeeae9",
+      "bytes": 425
+    },
+    "assets/mountain-ZaLFamrO.js": {
+      "sha256": "0a4d254b8bf43eb166bf4699276d7e5190f45e5ab27478cd42e7c25831ddb24f",
+      "bytes": 136
+    },
+    "assets/pause-Iu2AswEh.js": {
+      "sha256": "87fd0520ffb3f3672cee0a2f4cff42a8fa7881e9daa21d7a493ee8c4b6d48c1e",
+      "bytes": 211
+    },
+    "assets/play-D4IEKgfm.js": {
+      "sha256": "53b9cf690d7e6c0a287cc20330e20b0767d4205ea5d0ca6e87ee8f4f5ff776b9",
+      "bytes": 190
+    },
+    "assets/rotate-ccw-BOAhUGec.js": {
+      "sha256": "c09bf0f3917f82fbe0f097ecfbbaf9916f9745af8c24aced6e7cbc30cabacbce",
+      "bytes": 568
+    },
+    "assets/search-CFZcHEnA.js": {
+      "sha256": "a8ab95e2f1517aaf60c371111e4ec9cdcb060db12919eb90c3b23a3524d68d08",
+      "bytes": 174
+    },
+    "assets/triangle-alert-COILcTnq.js": {
+      "sha256": "6952c030f1705695bbafb8c5c15ac4f09eddd8b0503e37a9c85bc1fdd6667a0b",
+      "bytes": 265
+    },
+    "index.html": {
+      "sha256": "710ec9412e4b35eeaec085f76da7695e414f44c322777b0131d1ff5dfa20beb2",
+      "bytes": 1613
+    }
+  },
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 131557,
+      "budget": 135000,
+      "pass": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 180531,
+      "budget": 200000,
+      "pass": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 305403,
+      "budget": 325000,
+      "pass": true
+    }
+  ],
+  "glb": {
+    "bytes": 22669004,
+    "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa"
+  },
+  "note": "Measured local production build of the U70 repair; publication provenance is verified separately. No browser timings."
+}

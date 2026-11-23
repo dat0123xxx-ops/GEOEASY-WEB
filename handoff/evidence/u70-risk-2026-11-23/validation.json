@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-23",
+  "update": "U70_V1_RISK_AUDIT",
+  "sourceBefore": "d519c01b2655148541d3d4cdda0aac700b11192d",
+  "regressionBefore": {
+    "total": 6,
+    "pass": 0,
+    "fail": 6
+  },
+  "regressionAfter": {
+    "total": 6,
+    "pass": 6,
+    "fail": 0
+  },
+  "suite": {
+    "passed": 339,
+    "failed": 0
+  },
+  "typecheck": "passed",
+  "productionBuild": "passed; existing chunk advisory",
+  "cssProductionGuard": "passed in npm test",
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532
+  },
+  "integrationFailures": 0,
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 131557,
+      "budget": 135000,
+      "pass": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 180531,
+      "budget": 200000,
+      "pass": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 305403,
+      "budget": 325000,
+      "pass": true
+    }
+  ],
+  "protectedUnchangedFiles": 231,
+  "content": {
+    "lessons": 196,
+    "mcq": 340,
+    "cases": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196
+  },
+  "storageSchema": "Same key geoeasy_learning_progress_v1/version1, entry-level sanitization and RAM failure recovery; legacy optional checkedIds preserved",
+  "browserAcceptance": "pending, no supported browser controls",
+  "browserChecklist": {
+    "completed": 0,
+    "total": 33
+  },
+  "originalProgress": {
+    "completed": 68,
+    "total": 69,
+    "percent": 98.6,
+    "U69Complete": false
+  },
+  "calibration": "unverified",
+  "skillsUsed": [
+    "ponytail-audit: bounded research report",
+    "ponytail Full: narrow authorized repairs",
+    "Sites: source/build/publication"
+  ],
+  "riskBacklog": "findings.json",
+  "nativePublication": "pending"
+}
