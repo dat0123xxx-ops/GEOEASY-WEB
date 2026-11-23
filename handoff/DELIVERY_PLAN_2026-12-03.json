@@ -103,11 +103,13 @@
     {
       "date": "2026-11-24",
       "update": "U71 V1 grade bank loading",
-      "status": "checks_passed_ready_to_publish",
+      "status": "published",
       "testsPassed": 353,
       "lessonModelsUnchanged": 196,
       "report": "U71_GRADE_LOADING_2026-11-24.md",
-      "next": "U72 bounded3Dload/runtime checks; physical device timings require supported browser/tester"
+      "next": "U72 bounded3Dload/runtime checks; physical device timings require supported browser/tester",
+      "siteVersion": 55,
+      "sourceCommit": "502275bc0809b6ff82a3f929059aa118266e659b"
     }
   ],
   "currentProgress": {

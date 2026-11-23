@@ -69,5 +69,18 @@
   "calibration": "unverified",
   "ownerAcceptedU69": "ACCEPTANCE_U69_2026-11-24.json;69/69=100% unchanged",
   "browserTiming": "not_measured; no supported browser controls. Build bytes do not certifyLCP/FPS/network/device performance.",
-  "nativePublication": "pending"
+  "nativePublication": {
+    "status": "succeeded",
+    "siteVersion": 55,
+    "sourceCommit": "502275bc0809b6ff82a3f929059aa118266e659b",
+    "deploymentId": "appgdep_6b047da3acdc8191a1414112a871e8fd",
+    "archiveFiles": 66,
+    "archiveSha256": "3304a09e4b03900131b275eafc8f4540948cabefb39282edfcbcddc2ba02a1f1",
+    "exactSourceBuild": {
+      "sourceCommit": "502275bc0809b6ff82a3f929059aa118266e659b",
+      "clean": true,
+      "matchedDistFileHashes": 65,
+      "measuredTreeSha256": "10c4309755e4ba3311633314890c0d44650c8df1e024fb7030e4c2d70e92e58a"
+    }
+  }
 }

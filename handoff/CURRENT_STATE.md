@@ -1,6 +1,8 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
-## U71 — tải dữ liệu theo lớp, 24/11/2026
+## U71 — tải dữ liệu theo lớp, Site v55
+
+U71 đã phát hành thành công ở **Site v55**, source `502275bc0809b6ff82a3f929059aa118266e659b`, deployment `appgdep_6b047da3acdc8191a1414112a871e8fd`. Đã đối chiếu archive 66 file và 65 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.
 
 Đã tách tải bank cho bài học, ôn tập và phần tiếp tục sau mô hình. Runtime dùng loader theo lớp; facade gom bank giữ cho script/test. Khi khôi phục lượt khác lớp URL, tải đủ hai lớp và dùng validator/deadline cũ. Session giữ trạng thái khi đổi lớp/tải lỗi; response cũ bị bỏ qua, có đường quay lại nội dung đã mở.
 

@@ -39,3 +39,7 @@ Giữ ngân sách cũ: trang lớp 131.551/135.000 byte, Atlat 180.524/200.000 b
 Chưa chạy browser, mạng/thiết bị thật, layout/focus trong renderer, cold/warm timings hoặc nhiều tab ghi đồng thời. Giữ cơ chế lưu cục bộ hiện có; đợt này không bổ sung đồng bộ/khóa đa tab. Nghiệm thu U69 của chủ sở hữu vẫn có hiệu lực, bản thay đổi mới có kết quả tự động và giới hạn riêng.
 
 Tiếp phần V1 của U72: rà tải/vòng đời 3D và khả năng đo trên thiết bị được hỗ trợ; không thay GLB gốc nếu chưa có bằng chứng chất lượng/ghi công. Các mốc đóng băng 30/11, hồi quy 01–02/12, bàn giao 03/12 giữ nguyên. Receipt/source phát hành ở `LATEST_RELEASE.json` và thư mục bằng chứng của đợt này.
+
+## Phát hành đã xác minh
+
+U71 đã phát hành thành công ở **Site v55**, source `502275bc0809b6ff82a3f929059aa118266e659b`, deployment `appgdep_6b047da3acdc8191a1414112a871e8fd`. Đã đối chiếu archive 66 file và 65 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu. Receipt ở `evidence/u71-grade-loading-2026-11-24/publication.json`, `artifact-receipt.json` và `exact-build.json`.
