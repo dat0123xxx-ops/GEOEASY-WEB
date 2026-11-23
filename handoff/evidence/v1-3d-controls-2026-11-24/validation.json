@@ -71,5 +71,18 @@
   "calibration": "unverified",
   "agentBrowserRetestOfNewRepair": "not_run_missing_supported_browser_controls; does not reopen owner acceptedU69",
   "V1FinalDelivery": "pending stabilisation/regression/handoff through03Dec2026",
-  "nativePublication": "pending"
+  "nativePublication": {
+    "status": "succeeded",
+    "siteVersion": 54,
+    "sourceCommit": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788",
+    "deploymentId": "appgdep_6b047803e7688191b73b7cde413d0b63",
+    "archiveFiles": 59,
+    "archiveSha256": "1535c37a57c2e2776e9618443771f605353645699ec8e29ebaf2c30c98d99eae",
+    "exactSourceBuild": {
+      "sourceCommit": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788",
+      "clean": true,
+      "matchedDistFileHashes": 58,
+      "measuredTreeSha256": "9f552f0b12102d65306f34b5de3a370c711d45c55a68390ea12b9a07bb01feaf"
+    }
+  }
 }

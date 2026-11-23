@@ -90,13 +90,15 @@
     {
       "date": "2026-11-24",
       "update": "U69 acceptance + V1 3D control repairs",
-      "status": "automated_checks_passed_ready_to_publish",
+      "status": "published",
       "testsPassed": 344,
       "findingsFixed": [
         "V1-003",
         "V1-004"
       ],
-      "next": "Measured lesson/review bank loading audit for U71 subset; preserve acceptance record and existing data"
+      "next": "Measured lesson/review bank loading audit for U71 subset; preserve acceptance record and existing data",
+      "siteVersion": 54,
+      "sourceCommit": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788"
     }
   ],
   "currentProgress": {

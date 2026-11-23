@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-24",
   "timezone": "Asia/Bangkok",
-  "update": "U70_V1_RISK_AUDIT",
-  "siteVersion": 53,
+  "update": "V1_3D_CONTROLS_POST_U69",
+  "siteVersion": 54,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a43b1f4afaac81919707fe9adbb623a6",
-  "deploymentId": "appgdep_6b047424e2cc8191a007f4db875c8cc5",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_7c416bc877c881918948a31d59fb09fc",
+  "deploymentId": "appgdep_6b047803e7688191b73b7cde413d0b63",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "40aee55a4d163ae891dc6992420bee845a112268",
-  "archiveSha256": "7bb337ad7640681abecd20bc4390a5df6b444f1b0cac3c49eabd2c356d4f9a81",
-  "siteArchiveContentHash": "sha256:38419d3ddf72af1f462b7114e8b989b4b0568d3b4e9642aae21d82aabeb610c6",
+  "sourceCommit": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788",
+  "archiveSha256": "1535c37a57c2e2776e9618443771f605353645699ec8e29ebaf2c30c98d99eae",
+  "siteArchiveContentHash": "sha256:14c4a7f749f2cc78a2e6d9ea69cd4132d408e47897aabf7852333472923ca9a6",
   "includes": [
+    "Đã ghi nhận chủ sở hữu nghiệm thu U69 ngày24/11 trênv53:chuỗi gốc69/69=100%. Bản sửa sau nghiệm thu: xóa quán tính trước reset/lệnh camera và không chọn sau pinch/drag/cancel. 344 kiểm thử/typecheck/build/SSR đạt; proof source/CPU reset không còn trôi và pinch không còn chọn nhầm. GiữMono,196/340/56/196,GLB,storage,deps,baseline;hiệu chuẩnunverified. Bản sửa mới chưa có browser/touch run củaagent.",
     "U70 audit rủi ro V1: sửa fallback RAM khi Storage đọc được nhưng ghi thất bại; giữ snapshot khi đọc lỗi; lọc entry hỏng và giữ tương thích quiz cũ. Trong bài có thông báo lưu tạm. Sáu hồi quy trước sửa đều lỗi, sau sửa đều đạt; 339 kiểm thử/typecheck/build/SSR đạt. Hai P2 mô hình có proof CPU/source, xếp28–29/11. Giữ196/340/56/196,Mono,GLB,baseline,key/version/deps;68/69=98,6%,U69chưa chốt,browser0/33.",
     "U69 sửa hồi quy query: boundary giữ page instance khi route khỏe, chỉ reset trạng thái lỗi khi context đổi; tránh mất trạng thái ôn chỉ giữ trong RAM/làm lại map khi đổi bộ lọc. Kiểm React Node trước1fail/1pass,sau333tests/0fail;typecheck/build/SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL đạt. Thêm react-test-renderer19.3.1 dev-only,không đổi dependency production/bank/GLB/Mono/Storage schema. Skill healthcheck16/16,366tệp,60syntax,8smoke đạt;vẫn68/69=98,6%,U69chưa chốt. Scope V1đã xácnhận,deadline03/12/2026;U78–U85đểsauV1.",
     "U69 bản chờ nghiệm thu: đưa skip link lên đầu, đóng menu khi focus rời header; thêm phục hồi lỗi route giữ shell/dữ liệu; bảng địa cầu hai cột44px; dialog thông tin/hiệu chỉnh/chú giải có cơ chế native modal/Esc/trả focus; canvas thêm phím mũi tên,+/−,Home. Chú giải không tự ẩn; hướng dẫn dừng hẹn giờ khi có focus. Giữ Mono/token/phông/poster/GLB/bank/route và storage cũ.331tests/typecheck/build,CSSguard,SSR392bài/196phạmvi/4774đích/26luồng/12G01query/532URL,88trạngthái HTML/26cặpmàu chuẩn đạt. Bank0lỗi/197cảnhbáo cũ. Chưa browser375px/desktop/keyboard/tiles/WebGL/FPS;không chốtU69. Tiến độ68/69=98,6%.",
@@ -67,43 +68,50 @@
   ],
   "access": "owner_only_unchanged",
   "verification": {
-    "date": "2026-11-23",
+    "date": "2026-11-24",
     "timezone": "Asia/Bangkok",
-    "scope": "U70 bounded risk audit and learning Storage reliability repair",
-    "validation": "handoff/evidence/u70-risk-2026-11-23/validation.json",
-    "testsPassed": 339,
+    "scope": "Post-U69 EarthScene interaction repair",
+    "validation": "handoff/evidence/v1-3d-controls-2026-11-24/validation.json",
+    "ownerAcceptance": {
+      "update": "U69",
+      "acceptedOn": "2026-11-24",
+      "acceptedSiteVersion": 53,
+      "record": "handoff/ACCEPTANCE_U69_2026-11-24.json",
+      "basis": "Explicit owner statement, no case-level results invented"
+    },
+    "testsPassed": 344,
     "testsFailed": 0,
+    "newRegressions": 5,
     "typecheck": "passed",
     "productionBuild": "passed; existing chunk advisory",
-    "newRegressions": {
-      "beforePassed": 0,
-      "beforeFailed": 6,
-      "afterPassed": 6,
-      "afterFailed": 0,
-      "method": "Node Storage fixtures plus actual React activity trees, no browser"
+    "cssProductionGuard": "passed in npm test",
+    "sourceProof": {
+      "method": "actual reset/gesture source, real OrbitControls/Raycaster, CPU event fixture",
+      "resetDriftBeforeDegrees": 47.28399582429466,
+      "resetDriftAfterDegrees": 0,
+      "falsePinchPicksBefore": 1,
+      "falsePinchPicksAfter": 0
     },
-    "findings": {
-      "P0confirmed": 0,
-      "P1fixed": 2,
-      "P2open": 2,
-      "file": "handoff/evidence/u70-risk-2026-11-23/findings.json"
-    },
+    "findingsResolved": [
+      "V1-003",
+      "V1-004"
+    ],
     "budgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 131557,
+        "gzip9Bytes": 131555,
         "budget": 135000,
         "pass": true
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 180531,
+        "gzip9Bytes": 180528,
         "budget": 200000,
         "pass": true
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 305403,
+        "gzip9Bytes": 305399,
         "budget": 325000,
         "pass": true
       }
@@ -121,27 +129,23 @@
       "atlasQueryStates": 12,
       "generatedUrls": 532
     },
-    "protectedUnchangedFiles": 231,
+    "protectedUnchangedFiles": 234,
     "exactSourceBuild": {
-      "sourceCommit": "40aee55a4d163ae891dc6992420bee845a112268",
+      "sourceCommit": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788",
       "clean": true,
       "matchedDistFileHashes": 58,
-      "measuredTreeSha256": "645251293caf931baec22339ca0b93cb5faf5100b30942ec986730cb2843e1bb"
+      "measuredTreeSha256": "9f552f0b12102d65306f34b5de3a370c711d45c55a68390ea12b9a07bb01feaf"
     },
-    "nativePublication": "succeeded; v53/source/deployment/archive59files verified",
-    "browserAcceptance": "not_run_missing_supported_browser_controls",
-    "browserChecklist": {
-      "completed": 0,
-      "total": 33
+    "nativePublication": "succeeded;v54/source/deployment/archive59files verified",
+    "agentBrowserRetestOfNewRepair": "not_run_missing_supported_browser_controls",
+    "originalProgress": {
+      "completed": 69,
+      "total": 69,
+      "percent": 100,
+      "U69Complete": true
     },
     "academicBaseline": "unchanged;0provisional/196in_review",
-    "georeference": "unverified",
-    "inheritedU69Evidence": {
-      "sourceCommit": "d519c01b2655148541d3d4cdda0aac700b11192d",
-      "siteVersion": 52,
-      "queryStateRegression": "passed2ReactNodeTests",
-      "nativeHomePreview": "Prior v52 home1200x750 frame; not rerun or browser acceptance"
-    }
+    "georeference": "unverified"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -152,7 +156,7 @@
     "inReviewLessons": 196
   },
   "nextDevelopmentUpdate": "V1 stability/performance",
-  "notes": "U70 bounded audit completed; two learning Storage repairs published as Site v53. Source40aee55, deployment and59-file archive verified;58 committed-build file hashes match. TwoP2 EarthScene findings scheduled28–29Nov. Browser acceptance0/33; original progress68/69=98.6%,U69pending,calibrationunverified,academicbaselineunchanged. Documentation-only postrelease commit.",
+  "notes": "Đã ghi nhận chủ sở hữu nghiệm thu U69 ngày24/11 trênv53:chuỗi gốc69/69=100%. Bản sửa sau nghiệm thu: xóa quán tính trước reset/lệnh camera và không chọn sau pinch/drag/cancel. 344 kiểm thử/typecheck/build/SSR đạt; proof source/CPU reset không còn trôi và pinch không còn chọn nhầm. GiữMono,196/340/56/196,GLB,storage,deps,baseline;hiệu chuẩnunverified. Bản sửa mới chưa có browser/touch run củaagent. Sitev54/source/deployment/archive59files verified;58 committed-build hashes match. Documentation-only postrelease commit.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -209,7 +213,7 @@
       "total": 9
     },
     "nextStage": null,
-    "interfaceCheckpoint": "Mono assets/styles unchanged; temporary-learning-progress notice uses existing theme tokens",
+    "interfaceCheckpoint": "Mono styles/assets and data unchanged; 3D input behavior fixed",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -228,11 +232,11 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "v1_stability_repair_acceptance_candidate",
+  "releaseType": "post_acceptance_stability_patch",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
-  "acceptanceStatus": "U69_accepted_by_owner_V1_delivery_in_progress",
+  "acceptanceStatus": "original_U69_accepted_V1_delivery_in_progress",
   "deadlinePlan": {
     "file": "DELIVERY_PLAN_2026-12-03.md",
     "structured": "DELIVERY_PLAN_2026-12-03.json",
@@ -241,7 +245,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U70 audit completed;2P1fixed,2P2scheduled28–29Nov;U69.1realbrowser acceptance next"
+    "lastExecution": "U69 accepted by owner24Nov onv53; two3Drepairs published asv54; next measured U71 subset"
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -251,9 +255,11 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "current": "U70 V1-003/V1-004 interaction repairs ready",
-    "next": "U71 measured lesson/review bank loading",
-    "deadline": "2026-12-03"
+    "completed": "U70 V1-003 andV1-004 repairs published asv54",
+    "next": "U71 measured lesson/review bank loading; only demonstrated V1 performance improvements",
+    "deadline": "2026-12-03",
+    "V1Complete": false,
+    "report": "V1_3D_CONTROLS_2026-11-24.md"
   },
   "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"
 }

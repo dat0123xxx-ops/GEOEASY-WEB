@@ -1,12 +1,14 @@
 # Lộ trình tiếp tục GEOEASY
 
-## U69 đã nghiệm thu; tiếp tục sửa điều khiển 3D — 24/11/2026
+## U69 đã nghiệm thu; bản sửa điều khiển 3D v54 — 24/11/2026
 
-Người dùng xác nhận trực tiếp đã nghiệm thu U69 trên bản v53. Chuỗi gốc hoàn tất **69/69 đợt = 100%**, giai đoạn 10 hoàn tất 3/3. Đây là xác nhận của chủ sở hữu, không phải phép chạy browser của agent; không điền giả kết quả33case hoặc thay baseline học thuật/calibration. Xem `ACCEPTANCE_U69_2026-11-24.json`. Các mốc chờ U69 phía dưới giữ lịch sử, không còn là điều kiện chặn công việc.
+Bản sửa **Site v54** đã phát hành thành công, source `afa8a7bedc4652e60ecdfcd3dd841941f0fa0788`, deployment `appgdep_6b047803e7688191b73b7cde413d0b63`. Đã đối chiếu archive 59 file và 58 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.
 
-Đã sửa hai P2 từ audit U70: xóa quán tính trước reset/điều khiển camera; gesture chọn phải có một pointer khớp, không chọn sau pinch/drag/cancel. Toàn bộ344kiểm thử/typecheck/build/SSR đạt. Proof source + OrbitControls/Raycaster CPU: reset sau kéo từtrôi47,28° về0°, pinch từchọnnhầm1lần về0. Chưa thử bản sửa trên màn cảm ứng/WebGL thật; giữMono/196mục/340MCQ/56cụm/196minhhọa/GLB/lưutrữ/baseline.
+Người dùng đã nghiệm thu U69 trên bản v53. Chuỗi gốc hoàn tất **69/69 đợt = 100%**, giai đoạn 10 hoàn tất 3/3. Ghi nhận ở `ACCEPTANCE_U69_2026-11-24.json`; không điền giả kết quả từng case hoặc thay baseline học thuật/calibration. Các mốc chờ U69 phía dưới là lịch sử và không còn chặn công việc.
 
-Tiếp theo: đo tải bank ở trang bài/ôn cho phần V1 củaU71, chỉ tối ưu khi giữ khôi phục đề/deadline/phạm vi và có lợi ích đo được. Phần hoàn thiện V1, hồi quy30/11–02/12 và bàn giao 03/12 vẫn tiếp tục;100%chuỗi cũ không là tuyên bố toàn bộV1 đã bàn giao. Báo cáo `V1_3D_CONTROLS_2026-11-24.md`.
+Đã sửa hai P2 từ audit U70: reset/lệnh camera xóa quán tính; pinch, drag và cancel không phát sinh chọn nhầm thành phần. 344 kiểm thử, typecheck, build và SSR đạt. Proof source/CPU: sau kéo, reset không còn trôi; pinch không còn chọn nhầm. Giữ Mono, 196 mục/340 MCQ/56 cụm/196 minh họa, GLB, storage và baseline. Chưa có phép thử cảm ứng/WebGL mới của agent.
+
+Tiếp theo: đo tải bank trang bài/ôn cho phần V1 của U71 và chỉ tối ưu lợi ích đo được. Tiếp tục đóng băng tính năng 30/11, hồi quy 01–02/12 và bàn giao 03/12; 100% chuỗi cũ không là tuyên bố V1 đã bàn giao. Báo cáo `V1_3D_CONTROLS_2026-11-24.md` và `LATEST_RELEASE.json`.
 
 ## U70 — audit rủi ro V1 và sửa lưu tiến độ, Site v53
 
