@@ -1,5 +1,7 @@
 # Kế hoạch bàn giao GEOEASY V1 ngày 03/12/2026
 
+**U76 ngày24/11 đã phát hành v60:** sửa chọn địa danh bằng pointer và focus khi đóng/đổi panel, tăng chữ ô nhập mobile.372tests/typecheck/build/SSR đạt;4test trước1pass3fail/sau4pass. Chưa browser375px/light-dark/tile/fullscreen thật. Tiếp U77 V1 công cụ/chú giải địa cầu; U72thiết bị28/11 và mốc30/11–03/12 giữ nguyên.
+
 **U75 ngày24/11 đã phát hành v59:** sửa callback animation Reveal muộn/lặp và giữ nội dung hiện khi observer bị chặn.368tests/typecheck/build/SSR đạt,4hồi quy trước4fail/sau4pass. Chưa kiểm browser animation/375px/dark. Tiếp U76 V1 Atlat màn hình hẹp; U72thiết bị28/11 và mốc30/11–03/12 giữ nguyên.
 
 **U74 ngày24/11 đã phát hành v58:** sửa mục lục mobile khi focus rời bảng, thêm khoảng cuộn cho focus và tăng độ rõ nguồn/hướng dẫn bảng.364tests/typecheck/build/SSR đạt. Browser375px/dark/focus/cuộn thật chưa chạy; U72 vẫn chờ6phép đo thiết bị28/11. Tiếp U75 V1 chuyển động có mục đích/giảm chuyển động. Giữ đóng băng30/11 và bàn giao03/12; U69 đã nghiệm thu không bị mở lại.

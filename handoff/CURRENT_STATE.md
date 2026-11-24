@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
+## U76 — Atlat trên màn hình hẹp, Site v60
+
+Đã phát hành **v60**, source `4d92f14aed912030d53d3f982c578c9d600fb2e0`, deployment `appgdep_6b0510271468819188576c6dec5b08ef`; giữ website và owner-private. Gói66file/65hash build khớp bản dựng từ commit sạch; API version xác nhận source/deployment/filecount. Chưa tải lại archive native.
+
+Chọn địa danh bằng con trỏ không mở lại kết quả sau focus; đóng lớp/chú giải cho phép cuộn về toolbar; callback cũ không giành focus. Input/select trên màn hình hẹp dùng1rem và panel có scroll-margin cho header/fullscreen.372tests/typecheck/build/SSR đạt, bốn test trước1pass3fail/sau4pass.299file bảo vệ không đổi; giữ query/layers/preset/đường về bài/Mono/học liệu/Storage/GLB và U71–U75.
+
+Chưa có browser375px/light-dark, bàn phím ảo/cuộn/touch/fullscreen/tile/network thật; không dùng fixture thay các phép thử đó. Tiếp U77 V1 công cụ/chú giải địa cầu theo lỗi có căn cứ. U72 còn chờ6case thiết bị28/11, U69 giữ69/69=100% đã nghiệm thu. V1 chưa bàn giao, giữ30/11 và03/12. Chi tiết `U76_ATLAS_MOBILE_2026-11-24.md` và evidence.
+
 ## U75 — chuyển động có mục đích, Site v59
 
 Đã phát hành **v59**, source `8495faa74d061df759a06b4ecc14191a44682b7d`, deployment `appgdep_6b050d1518288191bb813ed444744f71`; giữ website và owner-private. Archive66file/65hash build khớp nguồn sạch; API version xác nhận source/deployment/filecount. Chưa tải lại archive native.

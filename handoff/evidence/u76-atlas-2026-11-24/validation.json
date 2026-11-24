@@ -19,7 +19,7 @@
   },
   "typecheck": "passed",
   "productionCSSGuard": "passed in npm test",
-  "productionBuild": "pending committed build",
+  "productionBuild": "passed; existing native-config/chunk advisories",
   "integrationSSR": {
     "lessons": 196,
     "visuals": 196,
@@ -58,5 +58,32 @@
   "ownerAcceptedU69": "unchanged69/69=100%",
   "browserQA": "not_run;no supported cua_repl.375px/light-dark/virtual keyboard/actual scroll/touch/fullscreen/tiles and network failures pending",
   "U72": "six physical-device cases pending28Nov",
-  "nativePublication": "pending"
+  "nativePublication": {
+    "date": "2026-11-24",
+    "timezone": "Asia/Bangkok",
+    "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "siteVersion": 60,
+    "sourceCommit": "4d92f14aed912030d53d3f982c578c9d600fb2e0",
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d55978d8ea8881919d9221f2d922eabd",
+    "deploymentId": "appgdep_6b0510271468819188576c6dec5b08ef",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "archiveSha256": "4076214d202508bee915f168c7599fe4560f994f4f848b1ccaaab48eb1910c81",
+    "siteArchiveContentHash": "sha256:85dc544784f9265af25a37da6f6e4c14c06a2c10ff489af902ec26efdf62b269",
+    "archiveFiles": 66,
+    "nativeArchiveFiles": 66,
+    "matchedPreparedBuildHashes": 65,
+    "access": "owner_only_unchanged",
+    "verificationLimit": "Native version/source/deployment/count checked; native archive bytes not downloaded; no real mobile/browser/tile/fullscreen run"
+  },
+  "sourceBuild": {
+    "sourceCommit": "4d92f14aed912030d53d3f982c578c9d600fb2e0",
+    "clean": true,
+    "archiveFiles": 66,
+    "matchedDistFileHashes": 65,
+    "entryReferences": {
+      "present": 6,
+      "missing": 0
+    }
+  }
 }

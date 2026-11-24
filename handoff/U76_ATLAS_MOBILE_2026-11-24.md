@@ -23,3 +23,7 @@ UI UX Pro Max: query combobox/focus restoration không cho match chính xác; re
 Môi trường managed chưa có cua_repl được hỗ trợ, nên chưa có browser375px/light-dark, bàn phím ảo, cuộn thật, tap/layer/search/preset, fullscreen và tile/network failure. Không cài browser hoặc dùng đường điều khiển thay thế. Không tự điền33case QA hoặc kết luận các số đo thiết bị từ SSR/fixture. Ba luồng lớp7B1/B5/B9 chỉ được kiểm context/đích liên kết ở đây, chưa thao tác bản đồ thật.
 
 Tiếp U77 phần V1 về công cụ/chú giải địa cầu theo lỗi có căn cứ. U72 sáu phép đo thiết bị thật vẫn chờ28/11; calibrationunverified và0provisional/196in_review giữ nguyên. U69 đã được chủ sở hữu nghiệm thu69/69=100%. Giữ đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12; V1 chưa bàn giao. Bằng chứng và checkpoint tại `evidence/u76-atlas-2026-11-24`.
+
+## Phát hành
+
+Site v60 đã phát hành thành công, source `4d92f14aed912030d53d3f982c578c9d600fb2e0`, deployment `appgdep_6b0510271468819188576c6dec5b08ef`; giữ website và owner-private. Archive66file/65hash build khớp bản dựng từ commit sạch;6tham chiếu index tồn tại. API version xác nhận source/deployment/filecount. Chưa tải lại archive native và chưa thao tác map trong browser. Mã và hồ sơ được đồng bộ GitHub main sau khi ghi receipt; giữ tách source commit ứng dụng với commit hồ sơ sau phát hành.

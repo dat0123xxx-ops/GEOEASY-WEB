@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U76 — Atlat search và focus panel, 24/11/2026
+
+`G01Search.tsx` focus input trước khi commit trạng thái đóng vì onFocus có thể mở kết quả. `G01MapWorkspace.tsx` dùng cờ cancelled để bỏ frame cũ và focus nút gọi với preventScroll:false khi đóng panel. `g01.workspace.css` chừa scroll-margin cho header/fullscreen và input/select1rem ở<=639px. Không thay MapPage/preset/tile/index/backlink/Storage. Bốn test React/ref/RAF không là browser/Leaflet/375px thực. v60/372tests đạt; tiếp U77 V1.
+
 ## U75 — callback Reveal, 24/11/2026
 
 `Reveal.tsx` dùng cờ disposed của effect và revealed của component để bỏ callback đã xếp hàng sau focus/cleanup/giảm chuyển động. Callback đóng đúng observer của effect; cleanup không can thiệp observer mới. Nếu constructor/observe ném lỗi, hiện nội dung ngay và dọn observer. Bốn test React với observer fixture cố tình phát sau disconnect; chưa là browser/perceptual motion. Giữ CSS/duration/Mono/FeedbackContext/learning cues. v59/368tests đạt; tiếp U76 V1.

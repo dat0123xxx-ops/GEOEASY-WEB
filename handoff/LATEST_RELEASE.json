@@ -1,17 +1,18 @@
 {
   "date": "2026-11-24",
   "timezone": "Asia/Bangkok",
-  "update": "U75_PURPOSEFUL_MOTION_V1",
-  "siteVersion": 59,
+  "update": "U76_ATLAS_MOBILE_V1",
+  "siteVersion": 60,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a5df4402066881918ceee1e18c07dc97",
-  "deploymentId": "appgdep_6b050d1518288191bb813ed444744f71",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d55978d8ea8881919d9221f2d922eabd",
+  "deploymentId": "appgdep_6b0510271468819188576c6dec5b08ef",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "8495faa74d061df759a06b4ecc14191a44682b7d",
-  "archiveSha256": "58f73a854092e0ac93df6f4d44908061227c251a98e93fdee521a963f89597ff",
-  "siteArchiveContentHash": "sha256:2732d0d78eb471af7513963ffdbec681aa11963a79fd1e9df6cfa00cb343ba32",
+  "sourceCommit": "4d92f14aed912030d53d3f982c578c9d600fb2e0",
+  "archiveSha256": "4076214d202508bee915f168c7599fe4560f994f4f848b1ccaaab48eb1910c81",
+  "siteArchiveContentHash": "sha256:85dc544784f9265af25a37da6f6e4c14c06a2c10ff489af902ec26efdf62b269",
   "includes": [
+    "U76: chọn địa danh bằng pointer không mở lại kết quả; đóng panel cho phép cuộn về toolbar, frame cũ không giành focus. Input/select16px màn hìnhhẹp,scroll margin theo header/fullscreen.372tests/typecheck/build/SSR đạt;4test trước3fail1pass/sau4pass. Giữ query/layers/preset/link bài/Mono/học liệu/Storage/GLB/U71–U75,299file bảo vệ. Chưa375px/tile/fullscreen/browser thực. TiếpU77V1;U72thiết bị còn chờ.",
     "U75: Reveal bỏ callback cũ sau focus/giảm chuyển động/unmount, không chạy lại khi callback lặp; fallback hiện nội dung nếu observer bị thiếu/chặn.368tests/typecheck/build/SSR đạt,4hồi quy trước4fail/sau4pass.300file bảo vệ không đổi, gồmCSS/Mono/học liệu/Storage/GLB/U71-U74. Chưa browser375/dark/cảm nhận motion. TiếpU76V1;U72thiết bị còn chờ.",
     "U74: mục lục mobile đóng khi focus ra nội dung, giữ Esc/chọn mục; thêm scroll margin/padding; nguồn14px, summary44px và chevron trạng thái; hint bảng14px.364tests/typecheck/build/SSR đạt,2test mới trước1fail1pass/sau2pass.298file bảo vệ không đổi. Giữ Mono,196mục,bank,Storage/ID/baseline/U71/U72. Chưa browser375/dark/focus thực. TiếpU75V1;U72thiết bị còn chờ.",
     "U73: chữ chú thích lớp lớn hơn, thêm chủ đề ngoài poster; nhãn tìm bài luôn hiện, kết quả hỗ trợ ngắt chuỗi dài, ba nút xóa trả focus về input. Giữ artwork2:3/Mono/token/196mục.362tests/typecheck/build/SSR đạt; hai hồi quy trước2fail/sau2pass. Chưa có browser375/dark/focus thực. TiếpU74, U72thiết bị còn chờ.",
@@ -75,14 +76,14 @@
   "verification": {
     "date": "2026-11-24",
     "timezone": "Asia/Bangkok",
-    "scope": "U75 V1 purposeful motion; suppress stale reveal callbacks and preserve visible fallback",
-    "validation": "handoff/evidence/u75-motion-2026-11-24/validation.json",
-    "testsPassed": 368,
+    "scope": "U76 V1 Atlas search selection, panel focus/scroll and narrow-screen input typography",
+    "validation": "handoff/evidence/u76-atlas-2026-11-24/validation.json",
+    "testsPassed": 372,
     "testsFailed": 0,
     "newRegressions": 4,
     "targetedBefore": {
-      "passed": 0,
-      "failed": 4
+      "passed": 1,
+      "failed": 3
     },
     "targetedAfter": {
       "passed": 4,
@@ -116,9 +117,9 @@
       "topicCaptions": 7,
       "failures": 0
     },
-    "protectedUnchangedFiles": 300,
+    "protectedUnchangedFiles": 299,
     "sourceBuild": {
-      "sourceCommit": "8495faa74d061df759a06b4ecc14191a44682b7d",
+      "sourceCommit": "4d92f14aed912030d53d3f982c578c9d600fb2e0",
       "clean": true,
       "archiveFiles": 66,
       "matchedDistFileHashes": 65,
@@ -127,8 +128,8 @@
         "missing": 0
       }
     },
-    "nativePublication": "succeeded;v59/source/deployment/archive66files verified;65prepared build hashes match clean build",
-    "browserQA": "not_run;React observer fixture cannot prove rendered motion/375px/dark/touch",
+    "nativePublication": "succeeded;v60/source/deployment/archive66files verified;65prepared build hashes match clean build",
+    "browserQA": "not_run;no supported cua_repl.375px/light-dark/virtual keyboard/actual scroll/touch/fullscreen/tiles and network failures pending",
     "U72Status": "six physical-device cases pending28Nov",
     "ownerAcceptedU69": "still accepted69/69=100%",
     "academicBaseline": "unchanged;0provisional/196in_review",
@@ -232,7 +233,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U75V1 motion subset published asv59;368tests;nextU76V1;U72hardware pending"
+    "lastExecution": "U76V1 Atlas subset published asv60;372tests;nextU77V1;U72hardware pending"
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -242,11 +243,11 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U75 V1 motion subset published asv59",
-    "next": "U76 V1 narrow-screen Atlas subset;U72 physical-device cases pending28Nov",
+    "completed": "U76 V1 Atlas mobile subset published asv60",
+    "next": "U77 V1 globe tools/legend subset;U72 physical-device cases pending28Nov",
     "deadline": "2026-12-03",
     "V1Complete": false,
-    "report": "U75_PURPOSEFUL_MOTION_2026-11-24.md",
+    "report": "U76_ATLAS_MOBILE_2026-11-24.md",
     "U72DeviceComplete": false
   },
   "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"

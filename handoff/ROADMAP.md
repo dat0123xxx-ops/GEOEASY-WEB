@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U76 đã phát hành v60 — 24/11/2026
+
+Sửa chọn địa danh và focus panel Atlat, tăng cỡ chữ ô nhập mobile.372tests/typecheck/build/SSR đạt; bốn test trước1pass3fail/sau4pass, chưa thao tác375px/tile/fullscreen thật. Xem `U76_ATLAS_MOBILE_2026-11-24.md` và `LATEST_RELEASE.json`.
+
+Tiếp U77 V1 công cụ/chú giải địa cầu dựa trên lỗi có căn cứ; calibration vẫn unverified. U72thiết bị28/11, đóng băng30/11 và bàn giao03/12 giữ nguyên. U69 đã nghiệm thu không bị mở lại.
+
 ## U75 đã phát hành v59 — 24/11/2026
 
 Sửa callback Reveal muộn/lặp và fallback khi observer lỗi.368tests/typecheck/build/SSR đạt; bốn hồi quy trước4fail/sau4pass, chưa kiểm animation trong browser. Mono và dữ liệu học giữ nguyên. Chi tiết `U75_PURPOSEFUL_MOTION_2026-11-24.md`.
