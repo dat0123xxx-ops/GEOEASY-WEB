@@ -1,5 +1,11 @@
 # Kế hoạch bàn giao GEOEASY V1 ngày 03/12/2026
 
+## Cập nhật ưu tiên 25/11 — U88–U91 phát hành sớm theo yêu cầu
+
+U88–U91 đã phát hành **v63**, source `51124d119af1028934e8550e23b65f917b13375f`: ba bài tóm tắt/sáu câu tự kiểm, mô hình Trái Đất–Mặt Trời 3D/2D ngày đêm–mùa và hoạt động dự đoán–thử–giải thích. **393 tests/typecheck/build/SSR đạt**; 196 mục/340 MCQ/56 cụm/196 minh họa và dữ liệu tiến độ giữ nguyên. Mới 6 mục thư viện/26 bài liên kết. Lộ trình mở rộng 5/24 bước =20,8% theo số bước (U87 chuẩn bị +4 đợt tính năng), chưa là nghiệm thu. Xem `U88_U91_SOLAR_LEARNING_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Người dùng giao trực tiếp U88–U91 nên bốn đợt được đưa lên web ngay; ghi chú tính năng sau V1 bên dưới là lịch sử đối với nhóm này. U92 tiếp địa hình/đọc bản đồ khi được giao. Mốc 03/12 không đổi: Q28 Đang kiểm, 32 ca V1 khác chưa bắt đầu, 6 phép đo U72 chờ; S01–S08 của mô hình mới chưa chạy browser/GPU. Giữ bằng chứng người dùng v61, 196 in_review/baseline và calibration unverified; U69 vẫn đã nghiệm thu 69/69=100%. Các mục cũ bên dưới giữ lịch sử.
+
 **U86 ngày24/11:** hoàn thành kiểm tự động và hồ sơ, web giữ v61.377tests/typecheck đạt; build đúng commit live khớp65hash, ngân hàng0lỗi/197cảnh báo cũ, ba tuyến JSđạt ngân sách.33case browser và6case thiết bị chưa chạy; không tự điền kết quả hoặc chốt V1. Đã có hướng dẫn vận hành/nghiệm thu. Tiếp bằng chứng thực, giữ28/11 đo thiết bị,30/11 đóng băng và03/12 bàn giao; U69 đã nghiệm thu, U78–U85 sau V1.
 
 **U77 ngày24/11 đã phát hành v61:** hướng dẫn modal mọi breakpoint, fullscreen lỗi có phản hồi, đóng tọa độ trả focus và chú giải dễ đọc.377tests/typecheck/build/SSR đạt;5test trước1pass4fail/sau5pass. Chưa native browser/WebGL375px/touch/calibration. Tiếp U86 phần V1 hồi quy/chuẩn bị nghiệm thu/bàn giao; U78–U85 sau V1, U72thiết bị28/11 và mốc30/11–03/12 giữ nguyên.

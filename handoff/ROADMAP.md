@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## Hiện hành 25/11 — U88–U91 đã phát hành v63
+
+U88–U91 đã phát hành **v63**, source `51124d119af1028934e8550e23b65f917b13375f`: ba bài tóm tắt/sáu câu tự kiểm, mô hình Trái Đất–Mặt Trời 3D/2D ngày đêm–mùa và hoạt động dự đoán–thử–giải thích. **393 tests/typecheck/build/SSR đạt**; 196 mục/340 MCQ/56 cụm/196 minh họa và dữ liệu tiến độ giữ nguyên. Mới 6 mục thư viện/26 bài liên kết. Lộ trình mở rộng 5/24 bước =20,8% theo số bước (U87 chuẩn bị +4 đợt tính năng), chưa là nghiệm thu. Xem `U88_U91_SOLAR_LEARNING_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Người dùng giao trực tiếp U88–U91 nên bốn đợt được đưa lên web ngay; ghi chú tính năng sau V1 bên dưới là lịch sử đối với nhóm này. U92 tiếp địa hình/đọc bản đồ khi được giao. Mốc 03/12 không đổi: Q28 Đang kiểm, 32 ca V1 khác chưa bắt đầu, 6 phép đo U72 chờ; S01–S08 của mô hình mới chưa chạy browser/GPU. Giữ bằng chứng người dùng v61, 196 in_review/baseline và calibration unverified; U69 vẫn đã nghiệm thu 69/69=100%. Các mục cũ bên dưới giữ lịch sử.
+
 ## Hiện hành 25/11 — U86 phát hành v62, tiếp nghiệm thu V1
 
 Đã sửa phản hồi lưu/fullscreen và phân biệt thông tin giảm chuyển động; 381 tests/typecheck/build đạt. Xem `U86_GLOBE_FEEDBACK_2026-11-25.md`. Q28 vẫn Đang kiểm; ba luồng cơ bản đã xác nhận trên v61, 32 ca browser chưa bắt đầu và sáu ca đo thiết bị U72 chờ. Tiếp browser/Tab/Esc/lưu và các case còn lại với bằng chứng thực tế trên bản mới; kiểm thử fixture không thay nghiệm thu thiết bị. Các mốc và nghiệm thu U69 giữ nguyên. Các mục dưới đây ghi lịch sử từng mốc.

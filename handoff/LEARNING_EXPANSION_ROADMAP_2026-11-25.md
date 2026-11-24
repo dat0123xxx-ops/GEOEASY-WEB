@@ -1,16 +1,16 @@
-# GEOEASY — đề xuất mở rộng học liệu và tư duy phản biện
+# GEOEASY — lộ trình mở rộng học liệu và tư duy phản biện
 
-**Ngày 25/11/2026 — đã bắt đầu U87–U110 theo yêu cầu người dùng. U87 hoàn thành phần chuẩn bị; 23 đợt còn lại chờ giai đoạn tính năng sau V1.** Giữ V1 ổn định ngày 03/12 và hoàn tất nghiệm thu U86 trước khi đưa các tính năng mới vào. Chuỗi U01–U69 vẫn 69/69 = 100%; 24 đề xuất không cộng vào tiến độ đã hoàn thành. Web hiện tại vẫn v62.
+**Ngày 25/11/2026 — U87 chuẩn bị và U88–U91 đã triển khai, phát hành Site v63.** Người dùng giao “tiến hành từ U88 đến U91”, thay ưu tiên tính năng sau V1 cho riêng bốn đợt. Giữ mốc bàn giao 03/12 và các ca nghiệm thu V1 đang chờ; U92+ vẫn theo lịch sau V1 trừ khi được giao sớm.
 
-Mục tiêu là giúp học sinh nhớ kiến thức cốt lõi, quan sát quan hệ không gian/quá trình và biết đưa kết luận có bằng chứng. Các bài giữ bộ Kết nối tri thức với cuộc sống, phong cách Mono và lớp 6–12. Đã có bộ chuẩn U87 và mẫu nội dung để dùng khi triển khai; chưa chỉnh học liệu đang chạy hoặc gán phê duyệt học thuật.
+**5/24 bước = 20,8% theo số bước**: một bước chuẩn bị, bốn đợt tính năng đã phát hành; không phải tỷ lệ nghiệm thu hoặc khối lượng toàn dự án. Chuỗi gốc U01–U69 vẫn 69/69 =100% đã nghiệm thu.
 
-**U87: 1/24 đợt = 4,2% theo số đợt; 0 tính năng mới đã phát hành.** Đã chuẩn bị 21 brief/51 đề mục/79 nhánh/42 câu tự kiểm, bốn đặc tả mô hình và rubric. Xem [báo cáo U87](U87_LEARNING_STANDARD_2026-11-25.md), [ma trận bài](U87_PILOT_MATRIX_2026-11-25.csv) và [đặc tả có cấu trúc](learning/U87_LEARNING_CONTRACT_2026-11-25.json). U87 dùng phần kiểm tự động/hồ sơ U86 đã xong; nghiệm thu V1 đầy đủ vẫn chưa chốt.
+U88 áp dụng 15 tóm tắt/3 danh sách ghi nhớ, điểm dễ nhầm và sáu câu tự kiểm cho L6 B7, L6 B8, L10 B5. U89–90 thêm cảnh Trái Đất–Mặt Trời dùng chung cho ngày đêm/mùa, sơ đồ 2D và bảng hai bán cầu. U91 có dự đoán, hai lượt dữ kiện bất biến, giữ biến và tự giải thích trước đối chiếu. Thư viện có 6 mục/26 bài liên kết. 393 tests/typecheck/build/SSR đạt; browser/GPU và học thuật chưa nghiệm thu. Xem [báo cáo U88–U91](U88_U91_SOLAR_LEARNING_2026-11-25.md).
 
-**U88 đã có bản biên soạn**, chưa chốt toàn đợt: ba bài, 15 trường tóm tắt/3 danh sách ghi nhớ và sáu câu tự kiểm. Patch đã được thử trên bản sao dữ liệu và render tĩnh hai chế độ; chưa thay bank/UI đang chạy. Xem [bản nội dung](U88_CONTENT_PREVIEW_2026-11-25.md) và [báo cáo U88](U88_EDITORIAL_2026-11-25.md). Giữ tính năng sau nghiệm thu V1; tiến độ chốt vẫn 1/24, thêm 1 đợt có bản biên soạn.
+U87 giữ 21 brief/51 đề mục/79 nhánh/42 câu tự kiểm và bốn đặc tả mô hình. Bước tiếp U92: tóm tắt địa hình và đọc bản đồ cho L6 B14, L7 B5, L8 B2. Q28 Đang kiểm, 32 ca V1 khác chưa bắt đầu, sáu phép đo thiết bị chờ; không suy hiệu quả tư duy phản biện từ kiểm phần mềm.
 
 ## 1. Căn cứ hiện tại và cách chọn việc
 
-- Thư viện đã có 5 mục: Cấu tạo Trái Đất, Các quyển tự nhiên, Các mảng kiến tạo, Khí áp & gió mùa, Địa cầu & tọa độ; liên kết 23 bài khác nhau.
+- Mốc lập đề xuất v62 có 5 mục: Cấu tạo Trái Đất, Các quyển tự nhiên, Các mảng kiến tạo, Khí áp & gió mùa, Địa cầu & tọa độ; liên kết 23 bài khác nhau.
 - 196 mục đã có minh họa. Tự quay (`earth_rotation`), quỹ đạo (`earth_orbit`), lát cắt (`relief_profile`), chuỗi sản xuất và cơ cấu ngành đã có bản tương tác; ưu tiên nâng đúng khoảng trống quan sát và suy luận.
 - Học chi tiết và Ghi nhớ nhanh đã tồn tại, lấy từ cùng bank. Nâng chất lượng `takeaways`, `topic.summary`, `subtopic.summary`; giữ mã và đề mục.
 - Chọn 21 bài pilot đủ cả 7 khối. Bốn mô hình ưu tiên chia thành hai đợt kỹ thuật mỗi mô hình. Nội dung dân cư–kinh tế dùng biểu đồ và mạng liên kết tương tác, có thể dùng sa bàn 2.5D khi giúp so sánh phương án.
@@ -34,7 +34,7 @@ Mô hình ngày đêm/mùa cần giữ đúng hướng trục trong năm và ph�
 
 Mỗi bài có khung đọc nhanh: **3–5 ý cốt lõi → một quan hệ cần hiểu → một điểm hay nhầm → hai câu tự kiểm → mở mô hình hoặc dữ liệu đúng bài**. Từng đề mục giữ 1–2 câu ngắn và mọi điều kiện, đơn vị, thời điểm cần thiết. Giữ phần mở rộng và nguồn trong cùng bài; nội dung dài được mở theo nhu cầu. Bài thực hành dùng nhiệm vụ, dữ kiện, bước làm và tiêu chí kiểm kết quả.
 
-Hai mẫu dưới là đề xuất để duyệt, chưa thay văn bản trên web.
+Các mẫu dưới ghi ý tưởng khi lập đề xuất; phần ba bài ngày đêm/mùa đã tích hợp U88, nội dung còn chờ duyệt học thuật.
 
 ### Mẫu lớp 6 Bài 8 — Trái Đất quanh Mặt Trời
 
@@ -162,10 +162,10 @@ Mỗi đợt có bản web để xem khi đã thay ứng dụng, kiểm đúng p
 - **Ponytail Full / review:** U87–U110 khi có công việc kỹ thuật; đọc caller, dùng lại cấu trúc hiện có, sửa đủ phạm vi và kiểm hồi quy. Audit/debt dùng cho vấn đề cụ thể.
 - **UI UX Pro Max + design-system + ui-styling + brand + Mono reference:** công cụ điều khiển mô hình, nhịp đọc ngắn, biểu đồ và phiếu lập luận; giữ token, logo, phông, màu ý nghĩa và giảm chuyển động.
 - **Socratic tutor:** chỉ tham khảo mẫu câu dự đoán/giải thích/phản ví dụ khi soạn hoạt động; không kích hoạt một phiên gia sư, diagnostic hoặc hệ mastery cho người dùng hay học sinh từ yêu cầu lập kế hoạch này.
-- **Sites:** khi thực hiện và phát hành thay đổi ứng dụng; giữ cùng Site/audience, kiểm source–build–phiên bản. Hồ sơ đề xuất này không cần bản web mới.
+- **Sites:** khi thực hiện và phát hành thay đổi ứng dụng; giữ cùng Site/audience, kiểm source–build–phiên bản. U88–U91 đã dùng để phát hành v63; những phiên chỉ đổi hồ sơ không tạo bản web mới.
 
-## 9. Phần làm trước được đề xuất
+## 9. Thứ tự tiếp sau v63
 
-U87 đã chuẩn bị xong. Sau nghiệm thu V1, triển khai U88–U91 và U92–U95. Hai mô hình đầu giúp quan sát quan hệ không gian rõ, dùng lại minh họa đã có và cho phép kiểm cách hỏi trước khi làm mô hình nước/khí hậu phức tạp hơn. Sau phản hồi pilot đầu mới tiếp U96–U107; U108–U110 chốt chất lượng và quyết định mở rộng. Các bước tính năng giữ lịch sau V1; không đổi deadline, tạo phiên bản Site hoặc tự chốt nghiệm thu V1.
+U87 đã chuẩn bị xong; U88–U91 đã triển khai và phát hành v63 theo yêu cầu mới. Tiếp U92–U95 về địa hình, đồng mức, lát cắt và lập luận khi được giao; mặc định giữ lịch sau V1 cho phần còn lại. Hai mô hình đầu cho phép kiểm cách hỏi trước khi làm mô hình nước/khí hậu phức tạp hơn. Sau phản hồi pilot đầu mới tiếp U96–U107; U108–U110 chốt chất lượng và quyết định mở rộng. Mốc 03/12 và nghiệm thu V1 theo dõi độc lập, chưa được tự chốt từ việc phát hành tính năng.
 
-Bản cấu trúc máy đọc: `LEARNING_EXPANSION_ROADMAP_2026-11-25.json`. Danh mục, ID và nguồn đầu vào đã được đối chiếu với mã ứng dụng v62; không thay nội dung, worksheet nghiệm thu hoặc dữ liệu người dùng.
+Bản cấu trúc máy đọc: `LEARNING_EXPANSION_ROADMAP_2026-11-25.json`. Danh mục, ID và nguồn đầu vào được lập từ v62; bản thực hiện v63 chỉ đổi nội dung của ba bài trong phạm vi U88. Worksheet nghiệm thu V1 và dữ liệu người dùng giữ nguyên.

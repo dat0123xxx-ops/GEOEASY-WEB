@@ -246,44 +246,69 @@
       "deviceCasesComplete": 0,
       "qaWorksheetUnchanged": true,
       "next": "Continue pending Q28 browser/keyboard/calibration-save observations on current v62, then fullscreen and remaining browser/device acceptance; no repeat of already confirmed basic dialog flows required."
+    },
+    {
+      "date": "2026-11-25",
+      "update": "U88–U91",
+      "authorizationQuote": "tiến hành từ U88 đến U91",
+      "status": "published_implementation_browser_QA_pending",
+      "siteVersion": 63,
+      "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
+      "report": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
+      "testsPassed": 393,
+      "browserCasesNewlyPassed": 0,
+      "deviceCasesNewlyPassed": 0,
+      "deadlineChanged": false,
+      "note": "Explicit user request overrides earlier after-V1 scheduling for these four only; existing QA cases and academic/calibration approvals remain open."
     }
   ],
   "currentProgress": {
-    "date": "2026-11-24",
+    "date": "2026-11-25",
     "originalCompleted": 69,
     "originalTotal": 69,
     "percent": 100,
     "U69Complete": true,
     "acceptance": "ACCEPTANCE_U69_2026-11-24.json",
     "V1Complete": false,
-    "note": "Original sequence accepted by owner; V1 stabilization/regression/handoff remain. No inferred individual QA worksheet passes."
+    "note": "Original sequence accepted by owner; V1 stabilization/regression/handoff remain. No inferred individual QA worksheet passes.",
+    "learningExpansion": {
+      "completedSteps": 5,
+      "totalSteps": 24,
+      "percentByCount": 20.8,
+      "publishedFeatureUpdates": 4,
+      "manualAcceptance": "pending"
+    }
   },
   "postDeliveryLearningProposal": {
     "created": "2026-11-25",
     "file": "LEARNING_EXPANSION_ROADMAP_2026-11-25.md",
     "structured": "LEARNING_EXPANSION_ROADMAP_2026-11-25.json",
-    "status": "authorized_U87_complete_U88_editorial_ready",
+    "status": "U87_complete_U88_U91_published_browser_QA_pending",
     "updates": "U87–U110",
     "proposedUpdates": 24,
-    "implemented": 0,
+    "implemented": 4,
     "primary3DModels": 4,
     "theoryPilotItems": 21,
     "criticalThinkingActivityPatterns": 4,
-    "timing": "U87 preparation done now; feature changes after V1 acceptance",
+    "timing": "User explicitly requested U88–U91 now; published v63. U92+ after V1 unless assigned earlier.",
     "original69ProgressUnchanged": true,
     "V1DeadlineUnchanged": "2026-12-03",
     "completedPreparatoryUpdates": 1,
     "completedUpdateIds": [
-      "U87"
+      "U87",
+      "U88",
+      "U89",
+      "U90",
+      "U91"
     ],
-    "completedUpdates": 1,
-    "percentByUpdateCount": 4.2,
-    "latestReport": "U87_LEARNING_STANDARD_2026-11-25.md",
-    "nextUpdate": "U88",
-    "draftReadyUpdates": [
-      "U88"
-    ],
-    "draftReadyLessons": 3,
-    "latestEditorialReport": "U88_EDITORIAL_2026-11-25.md"
+    "completedUpdates": 5,
+    "percentByUpdateCount": 20.8,
+    "latestReport": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
+    "nextUpdate": "U92",
+    "draftReadyUpdates": [],
+    "implementedTheoryLessons": 3,
+    "publishedSiteVersion": 63,
+    "manualAcceptance": "pending",
+    "academicApprovalGranted": false
   }
 }

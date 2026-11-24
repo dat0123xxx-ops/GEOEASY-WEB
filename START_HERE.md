@@ -1,6 +1,6 @@
 # Mở GEOEASY trong Codex
 
-**Trạng thái hiện hành 25/11/2026:** web v62, U86 đang nghiệm thu V1; bản sửa phản hồi lưu/fullscreen đã phát hành, 381 tests/typecheck/build đạt. Đọc [CURRENT_STATE](handoff/CURRENT_STATE.md), [LATEST_RELEASE](handoff/LATEST_RELEASE.json), [bản sửa v62](handoff/U86_GLOBE_FEEDBACK_2026-11-25.md), [vận hành](handoff/V1_OPERATIONS_2026-11-24.md) và [hướng dẫn nghiệm thu](handoff/V1_ACCEPTANCE_GUIDE_2026-11-24.md). Dùng website hiện tại để nghiệm thu, không cần cài Codex Desktop. Q28 đang kiểm; các xác nhận cơ bản trước đó giữ nguồn bằng chứng v61. Các hướng dẫn bộ bàn giao 13/11 bên dưới là lịch sử.
+U88–U91 đã phát hành **v63**, source `51124d119af1028934e8550e23b65f917b13375f`: ba bài tóm tắt/sáu câu tự kiểm, mô hình Trái Đất–Mặt Trời 3D/2D ngày đêm–mùa và hoạt động dự đoán–thử–giải thích. **393 tests/typecheck/build/SSR đạt**; 196 mục/340 MCQ/56 cụm/196 minh họa và dữ liệu tiến độ giữ nguyên. Mới 6 mục thư viện/26 bài liên kết. Lộ trình mở rộng 5/24 bước =20,8% theo số bước (U87 chuẩn bị +4 đợt tính năng), chưa là nghiệm thu. Xem `U88_U91_SOLAR_LEARNING_2026-11-25.md` và `LATEST_RELEASE.json`. Đọc [báo cáo U88–U91](handoff/U88_U91_SOLAR_LEARNING_2026-11-25.md) và [trạng thái](handoff/CURRENT_STATE.md). V1 còn nghiệm thu browser/thiết bị, giữ 03/12; U92 là bước tiếp của lộ trình mở rộng. Những mốc bên dưới là lịch sử.
 
 Bộ bàn giao ngày 13/11/2026 gồm mã nguồn của website đang chạy, tài nguyên gốc, hồ sơ tiếp tục dự án và một bản lịch sử Git tự chứa.
 

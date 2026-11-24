@@ -1,9 +1,9 @@
 {
   "created": "2026-11-25",
   "timezone": "Asia/Bangkok",
-  "status": "execution_started_U87_complete_U88_editorial_ready",
+  "status": "U87_preparation_complete_U88_U91_published",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
-  "scope": "User-authorized learning roadmap; U87 preparation completed in parallel with V1 acceptance; feature delivery remains after V1 under the current plan.",
+  "scope": "User authorized immediate implementation/publication of U88–U91 on 25 Nov; V1 acceptance remains open and 03 Dec deadline unchanged.",
   "baseline": {
     "siteVersion": 62,
     "appSourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U87 preparatory artifacts completed now; U88+ feature changes after V1 acceptance; no new completion date promised.",
+  "implementationTiming": "U88–U91 published now under explicit user request; U92+ retain after-V1 timing unless assigned earlier.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -54,7 +54,7 @@
     "relationship": "U78–U84 remain question-bank pilots and may share review sessions, not duplicate question writing; U85 remains optional local backup and needs schema design before persistent open-response drafts."
   },
   "proposedUpdates": 24,
-  "proposedCompleted": 1,
+  "proposedCompleted": 5,
   "addedToOriginalProgress": false,
   "pilot": {
     "theoryItems": 21,
@@ -180,7 +180,8 @@
           "U86_V1_REGRESSION_2026-11-24.md",
           "U86_GLOBE_FEEDBACK_2026-11-25.md"
         ],
-        "U86FullyAccepted": false
+        "U86FullyAccepted": false,
+        "currentOverride": "User explicitly assigned U88–U91 now; this does not close U86/V1 acceptance."
       },
       "completedOn": "2026-11-25",
       "artifacts": [
@@ -192,7 +193,7 @@
     {
       "id": "U88",
       "title": "Lý thuyết ngắn: ngày đêm và mùa",
-      "status": "editorial_ready_pending_integration",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo6-b07",
         "geo6-b08",
@@ -212,13 +213,19 @@
         "learning/U88_SUMMARY_PATCH_2026-11-25.json",
         "evidence/u88-editorial-2026-11-25/validation.json"
       ],
-      "featurePublished": false,
-      "integrationGate": "V1 acceptance under the existing plan"
+      "featurePublished": true,
+      "integrationGate": "Satisfied by explicit user instruction to proceed U88–U91 now; earlier after-V1 gate overridden for these four updates.",
+      "publishedOn": "2026-11-25",
+      "siteVersion": 63,
+      "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
+      "report": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted"
     },
     {
       "id": "U89",
       "title": "3D Trái Đất–Mặt Trời: tự quay",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo6-b07",
         "geo10-b05"
@@ -228,12 +235,19 @@
       "dependencies": [
         "U88"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 63,
+      "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
+      "report": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted"
     },
     {
       "id": "U90",
       "title": "3D Trái Đất–Mặt Trời: mùa",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo6-b08",
         "geo10-b05"
@@ -243,12 +257,19 @@
       "dependencies": [
         "U89"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 63,
+      "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
+      "report": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted"
     },
     {
       "id": "U91",
       "title": "Dự đoán–thử–giải thích: mùa",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo6-b08",
         "geo10-b05"
@@ -258,7 +279,14 @@
       "dependencies": [
         "U90"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 63,
+      "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
+      "report": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted"
     },
     {
       "id": "U92",
@@ -588,7 +616,10 @@
       "existing": "earth_rotation / earth_orbit là minh họa 2D; không làm lại mô hình Cấu tạo Trái Đất.",
       "interaction": "Đổi thời gian, mốc quỹ đạo và độ nghiêng; theo dõi hai bán cầu và một điểm quan sát.",
       "thinkingQuestion": "Trong cùng quỹ đạo mô phỏng, đổi độ nghiêng sẽ làm bằng chứng về mùa thay đổi thế nào?",
-      "complexity": "cao"
+      "complexity": "cao",
+      "status": "published_implementation_browser_QA_pending",
+      "href": "/mo-hinh-3d/trai-dat-mat-troi",
+      "siteVersion": 63
     },
     {
       "id": "relief-contours",
@@ -886,38 +917,52 @@
     "allGradesCovered": true,
     "orderedDependencies": true,
     "updateIdsUniqueAndContiguous": true,
-    "runtimeChanged": false,
+    "runtimeChanged": true,
     "QAWorksheetChanged": false,
-    "newSiteVersionRequired": false,
+    "newSiteVersionRequired": true,
     "U87Artifacts": "evidence/u87-learning-standard-2026-11-25/validation.json",
-    "U88EditorialArtifacts": "evidence/u88-editorial-2026-11-25/validation.json"
+    "U88EditorialArtifacts": "evidence/u88-editorial-2026-11-25/validation.json",
+    "U88U91Artifacts": "evidence/u88-u91-solar-2026-11-25/validation.json"
   },
   "execution": {
     "started": "2026-11-25",
-    "authorizationQuote": "v thì tiến hành thôi",
+    "authorizationQuote": "tiến hành từ U88 đến U91",
     "completedUpdates": [
-      "U87"
+      "U87",
+      "U88",
+      "U89",
+      "U90",
+      "U91"
     ],
-    "completedCount": 1,
+    "completedCount": 5,
     "totalUpdates": 24,
-    "percentByUpdateCount": 4.2,
-    "featureUpdatesPublished": 0,
-    "basis": "Count of completed roadmap steps; U87 is preparation, not a software feature or weighted project progress.",
-    "report": "U87_LEARNING_STANDARD_2026-11-25.md",
+    "percentByUpdateCount": 20.8,
+    "featureUpdatesPublished": 4,
+    "basis": "Completed implementation steps: one preparation and four published feature updates. Browser/academic acceptance and weighted project progress remain separate.",
+    "report": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
     "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
     "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
-    "nextUpdate": "U88",
-    "nextFeatureGate": "V1 technical/experience acceptance under the existing plan",
-    "draftReadyUpdates": [
-      "U88"
-    ],
-    "draftReadyCount": 1,
-    "draftReadyLessonIds": [
-      "geo6-b07",
-      "geo6-b08",
-      "geo10-b05"
-    ],
+    "nextUpdate": "U92",
+    "nextFeatureGate": "U92+ retain after-V1 plan unless the user assigns them earlier.",
+    "draftReadyUpdates": [],
+    "draftReadyCount": 0,
+    "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
-    "next": "Integrate U88 after V1 acceptance; U89 follows U88 integration."
+    "next": "U92: three theory summaries for terrain/map reading; continue pending V1 acceptance independently.",
+    "publishedSiteVersion": 63,
+    "publishedSourceCommit": "51124d119af1028934e8550e23b65f917b13375f"
+  },
+  "currentPublished": {
+    "siteVersion": 63,
+    "libraryModels": 6,
+    "libraryLinkedLessons": 26,
+    "theoryPilotItemsImplemented": 3,
+    "featureUpdateIds": [
+      "U88",
+      "U89",
+      "U90",
+      "U91"
+    ],
+    "manualAcceptance": "pending"
   }
 }

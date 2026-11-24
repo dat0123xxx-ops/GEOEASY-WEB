@@ -1,5 +1,13 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U88–U91 — mô hình Trái Đất–Mặt Trời, v63
+
+`solarLearning/solarGeometry.ts` dùng chung hình học cho Three.js, SVG và bảng; `solarSceneObjects.ts` sở hữu/dọn resource. `SolarScene.tsx` lazy, vẽ theo thay đổi, OrbitControls/nút/phím; `SolarLearningPage` xử lý chạy/dừng/từng bước/giảm chuyển động/fallback. `SolarInvestigation` giữ dự đoán và snapshot trong RAM phiên trang, kiểm giữ biến trước mở đối chiếu. Không thêm dependency hoặc Storage. `StudyGuide` tùy chọn cho ba bài, builder/outline/lesson engine dùng cùng ID; không đưa câu tự kiểm vào thi.
+
+U88–U91 đã phát hành **v63**, source `51124d119af1028934e8550e23b65f917b13375f`: ba bài tóm tắt/sáu câu tự kiểm, mô hình Trái Đất–Mặt Trời 3D/2D ngày đêm–mùa và hoạt động dự đoán–thử–giải thích. **393 tests/typecheck/build/SSR đạt**; 196 mục/340 MCQ/56 cụm/196 minh họa và dữ liệu tiến độ giữ nguyên. Mới 6 mục thư viện/26 bài liên kết. Lộ trình mở rộng 5/24 bước =20,8% theo số bước (U87 chuẩn bị +4 đợt tính năng), chưa là nghiệm thu. Xem `U88_U91_SOLAR_LEARNING_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+72 tệp gói khớp bản dựng từ commit sạch; native xác nhận version/source/deployment/file count. Kiểm CPU/React/SSR không thay browser/GPU. Người dùng giao trực tiếp U88–U91 nên bốn đợt được đưa lên web ngay; ghi chú tính năng sau V1 bên dưới là lịch sử đối với nhóm này. U92 tiếp địa hình/đọc bản đồ khi được giao. Mốc 03/12 không đổi: Q28 Đang kiểm, 32 ca V1 khác chưa bắt đầu, 6 phép đo U72 chờ; S01–S08 của mô hình mới chưa chạy browser/GPU. Giữ bằng chứng người dùng v61, 196 in_review/baseline và calibration unverified; U69 vẫn đã nghiệm thu 69/69=100%. Các mục cũ bên dưới giữ lịch sử.
+
 ## U86 phản hồi địa cầu — v62, 25/11/2026
 
 EarthViewer lưu message và tone (success/warning/info); dùng token giao diện và icon tương ứng. Logic lưu/fullscreen không đổi. 381 tests/typecheck/build đạt; ba test mới chạy lưu/cancel của UI thật với Storage/DOM/runtime fixture, một test mới cho thông tin giảm chuyển động; không browser/WebGL. Source `eff7049da4a3154916ea15275b4aebd1ab2f1813`, artifact từ commit sạch 66 file/65 hash output. Xem `U86_GLOBE_FEEDBACK_2026-11-25.md` và `LATEST_RELEASE.json` cho metadata native. Hồ sơ nghiệm thu của người dùng v61 giữ riêng; các mục dưới là lịch sử.
