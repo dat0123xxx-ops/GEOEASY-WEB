@@ -29,6 +29,7 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
   const used = new Set([
     ...lesson.topics.flatMap(topic=>[...topic.sourceIds,...(topic.subtopics??[]).flatMap(part=>part.sourceIds)]),
     ...lesson.application.sourceIds,...questions.flatMap(question=>question.sourceIds),...(lesson.textbookAlignment?.sourceIds??[]),
+    ...(lesson.studyGuide?.sourceIds??[]),...(lesson.studyGuide?.selfChecks.flatMap(check=>check.sourceIds)??[]),
   ]);
   const refs = bank.sources.filter(source=>used.has(source.id));
   const references: LessonReference[] = refs.map(source=>({title:source.title,authorOrPublisher:source.publisher,type:source.kind,url:source.url,note:source.note}));
@@ -36,6 +37,7 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
     lessonId:id,grade:item.grade,chapterId:group?.id || '',chapterTitle:item.group,title:item.title,subtitle:lesson.overview,
     objectives:lesson.objectives,reviewStatus,contentUpdatedAt:visualLearning?.updatedAt && visualLearning.updatedAt > CONTENT_UPDATED_AT ? visualLearning.updatedAt : CONTENT_UPDATED_AT,keyTakeaways:lesson.takeaways,
     textbookAlignment:lesson.textbookAlignment,
+    studyGuide:lesson.studyGuide,
     visualLearning,
     textbookLinks:refs.filter(source=>source.kind==='textbook'&&source.url&&lesson.textbookAlignment?.sourceIds.includes(source.id)).map(source=>({title:source.title,url:source.url!})),
     sources:[item.source],references,relatedSimulationIds:item.simulationId?[item.simulationId]:[],
@@ -49,6 +51,7 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
         detailedContent:{paragraphs:paragraphs(lesson.application.text)},summaryContent:{summaryPoints:[lesson.application.text]}}],
     activities:questions.map(question=>({id:question.id,type:'multiple_choice',question:question.question,options:question.options.map(option=>({...option,label:option.id})),correctAnswer:question.answer,explanation:question.explanation,reviewStatus:'in_review',verificationSource:bank.sources.filter(source=>question.sourceIds.includes(source.id)).map(source=>source.publisher).join(' · ')})),
   };
+  if(lesson.studyGuide && lesson.studyGuide.updatedAt>(result.contentUpdatedAt??''))result.contentUpdatedAt=lesson.studyGuide.updatedAt;
   cache.set(id,result);
   return result;
 }

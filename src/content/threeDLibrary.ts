@@ -2,6 +2,7 @@ import { EARTH_LESSON_MODULES, EARTH_MODULES, earthModuleUrl } from './earthSyst
 import { getAllLessons, getLessonById } from '../utils/curriculum';
 import { earthLessonHref } from '../utils/earthLearningFlow';
 import type { EarthModuleId } from '../types/earthSystems';
+import {SOLAR_LESSONS,SOLAR_ROUTE,solarLessonHref} from '../features/solarLearning/solarGeometry';
 
 export const THREE_D_GROUPS = [
   { id: 'all', label: 'Tất cả', description: 'Chọn một góc quan sát để bắt đầu.' },
@@ -10,7 +11,7 @@ export const THREE_D_GROUPS = [
   { id: 'coordinates', label: 'Địa cầu & tọa độ', description: 'Luyện đọc kinh tuyến, vĩ tuyến và vị trí địa lí.' },
 ] as const;
 export type ThreeDGroup = typeof THREE_D_GROUPS[number]['id'];
-export type ThreeDItemId = EarthModuleId | 'globe';
+export type ThreeDItemId = EarthModuleId | 'globe' | 'sun-earth';
 interface LibraryLesson { id: string; grade: number; title: string; href: string; task: string; }
 export interface ThreeDLibraryItem {
   id: ThreeDItemId; group: Exclude<ThreeDGroup, 'all'>; title: string; description: string;
@@ -23,6 +24,8 @@ const presentation: Record<EarthModuleId, { group: Exclude<ThreeDGroup, 'all'>; 
   atmosphere: { group: 'processes', question: 'Vì sao khí chuyển động, gió mùa đổi hướng?' },
 };
 export const THREE_D_LIBRARY: ThreeDLibraryItem[] = [
+  {id:'sun-earth',group:'processes',title:'Trái Đất và Mặt Trời',description:'Quan sát ngày đêm, trục nghiêng và mùa; thử thay một điều kiện rồi tự giải thích.',question:'Vì sao hai bán cầu có mùa trái nhau?',notice:'Quỹ đạo tròn giản lược; kích thước/thời gian quy ước, chưa xét khí quyển. Có sơ đồ 2D và bảng dữ liệu.',href:SOLAR_ROUTE,
+   lessons:SOLAR_LESSONS.map(id=>{const lesson=getLessonById(id)!;return{id,grade:lesson.grade,title:lesson.title,href:solarLessonHref(id)!,task:'Đọc tóm tắt, tự giải thích rồi mở mô hình từ bài để có đường quay lại.'};})},
   ...EARTH_MODULES.map(module => ({
     id: module.id, ...presentation[module.id], title: module.name, description: module.subtitle,
     notice: module.notice, href: earthModuleUrl(module.id),

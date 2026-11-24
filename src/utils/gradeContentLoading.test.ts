@@ -7,6 +7,7 @@ import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
 import {loadReviewBootstrap} from '../features/review/reviewData';
 import {createReviewAttempt,REVIEW_BANK_VERSION} from './review';
 import fingerprints from './fixtures/u71LessonFingerprints.json';
+import u88Fingerprints from './fixtures/u88LessonFingerprints.json';
 import type {GradeNumber} from '../types';
 
 test('each lazy grade bank matches the existing content and concurrent requests reuse one promise',async()=>{
@@ -17,11 +18,13 @@ test('each lazy grade bank matches the existing content and concurrent requests 
   }
 });
 
-test('all 196 async lesson models match verified v54 fingerprints including sections, questions and sources',async()=>{
+test('all 196 async lesson models match the v54 baseline with only three authorized U88 content updates',async()=>{
   assert.equal(Object.keys(fingerprints).length,196);
+  assert.deepEqual(Object.keys(u88Fingerprints).sort(),['geo10-b05','geo6-b07','geo6-b08']);
   for(const [id,expected]of Object.entries(fingerprints)){
     const lesson=await loadLessonDetailContent(id);
-    assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),expected,id);
+    const updated=u88Fingerprints[id as keyof typeof u88Fingerprints];
+    assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),updated??expected,id);
   }
   assert.equal(await loadLessonDetailContent('missing-lesson'),null);
 });

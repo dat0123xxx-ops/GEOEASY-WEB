@@ -5,6 +5,7 @@ import type { ThreeDItemId } from '../../content/threeDLibrary';
 export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
   return <svg viewBox="0 0 280 170" aria-hidden="true" focusable="false" className={`ge-3d-preview is-${kind}`}>
     <g fill="none" stroke="currentColor" strokeWidth="1" opacity=".18"><ellipse cx="140" cy="137" rx="101" ry="15"/><path d="M20 145H260M40 153H240"/></g>
+    {kind==='sun-earth'&&<g><ellipse cx="140" cy="86" rx="103" ry="44" fill="none" stroke="currentColor" strokeDasharray="4 5"/><circle cx="140" cy="86" r="24" fill="#d4b86c"/><circle cx="231" cy="65" r="21" fill="#91ada2" stroke="currentColor"/><path d="M222 94L241 35M225 59L237 71" fill="none" stroke="#385f51" strokeWidth="2"/><path d="M175 80L202 70" stroke="#a48b45" strokeWidth="2"/></g>}
     {kind === 'structure' && <g>
       <circle cx="140" cy="82" r="61" fill="#508f87"/><circle cx="140" cy="82" r="50" fill="#c28554"/>
       <circle cx="140" cy="82" r="34" fill="#b9564c"/><circle cx="140" cy="82" r="18" fill="#efcd7c"/>

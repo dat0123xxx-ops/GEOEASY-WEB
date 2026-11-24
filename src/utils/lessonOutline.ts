@@ -1,6 +1,6 @@
 import type { LessonDetailContent } from '../types/lessonEngine';
 
-export type LessonOutlineKind = 'objectives' | 'knowledge' | 'visual' | 'earth' | 'application' | 'takeaways' | 'simulation' | 'activities' | 'references';
+export type LessonOutlineKind = 'objectives' | 'knowledge' | 'visual' | 'earth' | 'application' | 'takeaways' | 'simulation' | 'self-check' | 'activities' | 'references';
 export interface LessonOutlineEntry {
   id: string;
   title: string;
@@ -31,6 +31,7 @@ export function getLessonOutline(lesson: LessonDetailContent, hasEarthSystems: b
     ...lesson.sections.filter(section => section.isApplication).map(sectionEntry),
     ...(lesson.keyTakeaways?.length ? [{ id: 'section-takeaways', title: 'Nhớ nhanh sau bài học', kind: 'takeaways' } as const] : []),
     ...(lesson.relatedSimulationIds?.includes('trai-dat-3d') ? [{ id: 'section-simulation', title: 'Thực hành Địa cầu 3D', kind: 'simulation' } as const] : []),
+    ...(lesson.studyGuide ? [{id:'section-self-check',title:'Em thử giải thích',kind:'self-check'} as const] : []),
     ...(lesson.activities.length ? [{ id: 'section-activities', title: 'Em tự kiểm tra', kind: 'activities', activityCount: lesson.activities.length } as const] : []),
     { id: 'section-references', title: 'Nguồn bài học', kind: 'references' },
   ];

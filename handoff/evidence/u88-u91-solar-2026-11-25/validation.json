@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "update": "U88–U91",
+  "authorizationQuote": "tiến hành từ U88 đến U91",
+  "status": "checks_passed_pending_publication",
+  "tests": {
+    "total": 393,
+    "passed": 393,
+    "failed": 0,
+    "new": 12
+  },
+  "targeted": {
+    "passed": 14,
+    "failed": 0
+  },
+  "typecheck": "passed",
+  "SSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 26,
+    "libraryModels": 6,
+    "lessonStates": 392,
+    "outlineTargets": 4780,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 543,
+    "solarContexts": 6
+  },
+  "SSRFailures": 0,
+  "contentIntegrity": "integrity.json",
+  "libraryModels": 6,
+  "libraryLinkedLessons": 26,
+  "scientificChecks": {
+    "known45DegreeDayLengthHours": 15.436447414432584,
+    "geometricHorizonDegrees": 90,
+    "NOAAApparentSunriseHorizonNotUsed": 90.833,
+    "cpuSceneObserverStates": 64,
+    "resourceDisposal": "exactly once",
+    "trialSnapshots": "immutable; one-variable comparison checked"
+  },
+  "scientificSourcesRead": [
+    "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+    "https://spaceplace.nasa.gov/seasons/en/"
+  ],
+  "browserQA": {
+    "newRealBrowserCasesRun": 0,
+    "reason": "No supported browser control/viewer tools supplied in this chat; no substitute browser installed",
+    "GPU": "not executed",
+    "newChecklist": "U88_U91_BROWSER_CHECKS_2026-11-25.csv"
+  },
+  "preserved": {
+    "catalog": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196,
+    "oldGlobeCalibration": "unverified",
+    "Q28": "in_progress",
+    "otherV1BrowserCasesNotStarted": 32,
+    "U72DeviceMeasurementsPending": 6,
+    "userV61EvidenceNotReassigned": true
+  },
+  "skillUse": [
+    "Sites: source and private publication",
+    "Ponytail Full: caller/context and bounded implementation checks",
+    "UI UX Pro Max: drag alternatives, keyboard and reduced motion",
+    "Socratic: question-design reference only; no tutoring session or NLP grading"
+  ],
+  "limitations": [
+    "React interaction and WebGL-error fixtures are not browser/GPU evidence",
+    "64 scene states check renderer-math consistency, not an independent astronomical ephemeris",
+    "Circular orbit, geometric horizon, no refraction or Sun-disc correction; no weather prediction",
+    "Software tests do not prove improved critical thinking or academic approval"
+  ]
+}

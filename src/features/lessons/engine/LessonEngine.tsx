@@ -23,6 +23,7 @@ import { getLessonOutline, getOutlineSectionId } from '../../../utils/lessonOutl
 import { useActiveLessonSection } from './useActiveLessonSection';
 import { LessonEarthModules } from '../../earthSystems3d/LessonEarthModules';
 import { getEarthModulesForLesson } from '../../../content/earthSystems';
+import { LessonStudyGuide } from './LessonStudyGuide';
 
 function getOverallStatusBadge(status: LessonReviewStatus) {
   switch (status) {
@@ -180,6 +181,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           {lesson.sections.filter(section => section.isApplication).map(section => <LessonSectionView key={section.id} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted} learningMode={learningMode}/>)}
           {!!lesson.keyTakeaways?.length && <section id="section-takeaways" className="ge-lesson-takeaways" aria-labelledby="heading-takeaways"><h2 id="heading-takeaways">Nhớ nhanh sau bài học</h2><ul>{lesson.keyTakeaways.map((point, index) => <li key={index}><CheckCircle2 size={16} aria-hidden="true"/><span>{point}</span></li>)}</ul></section>}
           {hasSimulation && <LessonSimulationCard lessonId={lesson.lessonId} simulationId="trai-dat-3d"/>}
+          {lesson.studyGuide && <LessonStudyGuide key={lesson.lessonId} lessonId={lesson.lessonId} guide={lesson.studyGuide}/>}
           <LessonActivityBlock activities={lesson.activities} lessonId={lesson.lessonId} onProgressChange={() => setStorageFailed(hasUnsavedLearningProgress())}/>
           <LessonReferences references={lesson.references} sources={lesson.sources}/>
 

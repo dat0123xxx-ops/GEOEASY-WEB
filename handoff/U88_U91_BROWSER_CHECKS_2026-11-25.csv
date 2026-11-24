@@ -1,0 +1,9 @@
+id,flow,target,expected,status,evidence
+S01,Mở từ ba bài và quay lại,Desktop và điện thoại; hai chế độ đọc,Mục tự kiểm có hai đáp án đóng sẵn; mở đúng chế độ mô hình và quay về đúng mục,Chưa chạy,
+S02,Quan sát ngày và đêm,WebGL trên máy tính,Chạy do người dùng bật; điểm A và số đọc nhất quán; camera và bước hoạt động,Chưa chạy,
+S03,Quan sát mùa và giả định,WebGL trên điện thoại,Trục giữ hướng; mẫu tháng 6 và 12 đổi quan hệ ngày hai bán cầu; bảng đọc được,Chưa chạy,
+S04,Sơ đồ và phục hồi lỗi,2D và khi mất WebGL,Giữ thông số; có bảng và sơ đồ; thử lại 3D; không lỗi trắng trang,Chưa chạy,
+S05,Giảm chuyển động và vòng đời,Hệ điều hành giảm chuyển động; ẩn tab; rời trang,Dùng từng bước; dừng khi ẩn; không canvas hay sự kiện cũ sau quay lại,Chưa chạy,
+S06,Dự đoán và giữ biến,U91 hai lượt đối chiếu,Chưa ghi dự đoán thì chưa có nút ghi lượt; cặp đổi nhiều biến bị cảnh báo; snapshot không tự sửa,Chưa chạy,
+S07,Lập luận và sửa kết luận,U91 với hai lượt hợp lệ,Tự viết ba phần trước mở đối chiếu; không tự chấm; đổi ghi chép hoặc ghi lại lượt thì đóng hướng dẫn,Chưa chạy,
+S08,Bố cục và bàn phím,375px và desktop; sáng/tối; Tab và phím canvas,Không tràn trang; bảng cuộn; nhãn và focus đọc được; nút thay thao tác kéo hoạt động,Chưa chạy,

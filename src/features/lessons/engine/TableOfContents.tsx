@@ -11,7 +11,7 @@ interface TableOfContentsProps {
 
 const icons = {
   objectives: BookOpen, knowledge: Circle, visual: MousePointer2, earth: Globe,
-  application: BookOpen, takeaways: Sparkles, simulation: Globe, activities: HelpCircle, references: BookOpen,
+  application: BookOpen, takeaways: Sparkles, simulation: Globe, 'self-check':HelpCircle, activities: HelpCircle, references: BookOpen,
 } satisfies Record<LessonOutlineKind, typeof BookOpen>;
 
 export const TableOfContents: React.FC<TableOfContentsProps> = ({ entries, completedSectionIds, activeSectionId, onNavigateTo }) => {

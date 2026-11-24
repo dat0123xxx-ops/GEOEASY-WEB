@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import React from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import {MemoryRouter} from 'react-router-dom';
+import {getAllLessons} from './curriculum';
+import {getLessonDetailContent} from '../content/lessonData';
+import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
+import {getLessonOutline,getLessonSubsections} from './lessonOutline';
+import {LessonStudyGuide} from '../features/lessons/engine/LessonStudyGuide';
+import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
+import {SOLAR_LESSONS} from '../features/solarLearning/solarGeometry';
+
+test('exactly three lesson guides resolve six unique, sourced checks and collapsed answers outside exams',()=>{
+ const ids:string[]=[];
+ for(const item of getAllLessons()){
+  const lesson=getLessonDetailContent(item.id)!;
+  const hasGuide=SOLAR_LESSONS.includes(item.id as typeof SOLAR_LESSONS[number]);
+  assert.equal(!!lesson.studyGuide,hasGuide);
+  assert.equal(getLessonOutline(lesson,false).some(x=>x.id==='section-self-check'),hasGuide);
+  if(!lesson.studyGuide)continue;
+  const guide=lesson.studyGuide;
+  assert.equal(guide.selfChecks.length,2);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-11-25');
+  for(const check of guide.selfChecks){ids.push(check.id);assert(check.answer.trim());assert(check.sourceIds.every(id=>GRADE_LEARNING_CONTENT[item.grade].sources.some(s=>s.id===id)));}
+  const html=renderToStaticMarkup(React.createElement(MemoryRouter,null,React.createElement(LessonStudyGuide,{guide,lessonId:item.id})));
+  assert.equal((html.match(/<details /g)??[]).length,2);assert(!html.includes('<details open'));
+  assert(html.includes('section-self-check'));assert(html.includes(`from=${item.id}`));
+  assert(!html.includes('<input'));assert(!html.includes('type="submit"'));
+ }
+ assert.equal(ids.length,6);assert.equal(new Set(ids).size,6);
+});
+test('U88 preserves all six topic and nine subsection targets in both reading modes',()=>{
+ let topics=0,subtopics=0;
+ for(const id of SOLAR_LESSONS){
+  const lesson=getLessonDetailContent(id)!;
+  for(const section of lesson.sections.filter(x=>!x.isApplication)){
+   topics++;subtopics+=section.subsections?.length??0;
+   for(const learningMode of ['detailed','summary'] as const){
+    const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,learningMode,isCompleted:false,onToggleCompleted(){}}));
+    assert(html.includes(`id="section-${section.id}"`));
+    for(const p of getLessonSubsections(section))assert(html.includes(`id="${p.id}"`));
+   }
+  }
+ }
+ assert.equal(topics,6);assert.equal(subtopics,9);
+});

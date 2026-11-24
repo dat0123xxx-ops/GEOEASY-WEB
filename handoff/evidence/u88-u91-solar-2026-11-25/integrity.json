@@ -1,0 +1,39 @@
+{
+  "baseline": "4e48b79013c5689ecb1ee3261ddda17b24a274b5",
+  "changedLessons": [
+    "geo6-b07",
+    "geo6-b08",
+    "geo10-b05"
+  ],
+  "unchangedLessons": 193,
+  "allowedChangedFields": [
+    "topic.summary",
+    "subtopic.summary",
+    "takeaways",
+    "studyGuide"
+  ],
+  "summaryFields": 15,
+  "selfChecks": 6,
+  "bankTotals": {
+    "lessons": 196,
+    "mcq": 340,
+    "caseStudies": 56
+  },
+  "otherBankFieldsUnchanged": true,
+  "protectedFileHashes": {
+    "src/content/lessonApprovalBaseline.json": "95a2c87a6dfa45d8828aee8f888b722433a79f68c1caf1271f894cee6e102e19",
+    "src/utils/review.ts": "8098d19de1445db1b5ba29b0ca176e67d89140f216c849692a130b66c265d585",
+    "src/utils/learningProgress.ts": "4906707527b51bf970dae445f5a00df6d84c2df478c3e213a7d21a1f4e2b2d29",
+    "src/features/earth3d/EarthRuntime.ts": "82a9ca4355030c17893753e5d065e94be174d1f7cafe8918001d9618125a9f53",
+    "src/styles/theme.css": "3bde1bec6f1393fa9445a82f1fc5cfa5e7cb8de6cf2b5aea9901201c8329eb0d",
+    "public/assets/geoeasy/earth.glb": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+    "package.json": "a4f619133318deb1c05408194eea8d1c5ac1dfd4dfc5519988b25b3f69c1dcb8",
+    "pnpm-lock.yaml": "f3ec708e1d6e954007d2616be5821ecb6a99c17c050eb38030047ea80b47078f",
+    ".openai/hosting.json": "21bb3e7d1b028988d14ad25256de31c9cbe10c683ab619a9747df48ba9ae52d9",
+    "handoff/QA_CHECKLIST_V1_2026-12-03.csv": "1cd536162921c8965a6410b058ddb27fbac3da138f4eefe3ba1f428a3a20a6c7",
+    "handoff/U72_DEVICE_MEASUREMENTS_2026-11-24.csv": "9315f9b67b67c5de56fffcc3f34fb82856dfec1a06c22a9af483c13add36fde7"
+  },
+  "oldGlobeCalibration": "unverified",
+  "academicApprovalGranted": false,
+  "browserOrDeviceCasesMarkedPassed": false
+}

@@ -10,7 +10,8 @@ export interface TextbookAlignment {
 }
 export interface AuthoredSubtopic { title: string; body: string; summary: string; sourceIds: string[]; }
 export interface AuthoredTopic extends AuthoredSubtopic { id: string; headingLabel?: string; subtopics?: AuthoredSubtopic[]; }
-export interface AuthoredLesson { lessonId: string; overview: string; objectives: string[]; topics: AuthoredTopic[]; takeaways: string[]; application: { title: string; text: string; sourceIds: string[] }; textbookAlignment?: TextbookAlignment; }
+export interface StudyGuide { updatedAt:string; misconception:string; sourceIds:string[]; selfChecks:{id:string;prompt:string;answer:string;sourceIds:string[]}[]; }
+export interface AuthoredLesson { lessonId: string; overview: string; objectives: string[]; topics: AuthoredTopic[]; takeaways: string[]; application: { title: string; text: string; sourceIds: string[] }; textbookAlignment?: TextbookAlignment; studyGuide?:StudyGuide; }
 export interface ReviewMCQ { id: string; lessonIds: string[]; question: string; options: { id: ChoiceId; text: string }[]; answer: ChoiceId; explanation: string; sourceIds: string[]; }
 export interface CaseStudy { id: string; lessonIds: string[]; title: string; passage: string; simulated: boolean; table?: { columns: string[]; rows: (string | number)[][]; unit?: string }; statements: { id: string; text: string; answer: boolean; explanation: string }[]; sourceIds: string[]; }
 export interface ExamScope { period: ExamPeriod; lessonIds: string[]; note: string; sourceIds: string[]; }

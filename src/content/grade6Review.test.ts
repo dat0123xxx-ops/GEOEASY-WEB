@@ -55,11 +55,11 @@ test('quick mode retains scientific reference angles, season scope, magnetic nor
   const angles = [...rotation.topics[0].body.matchAll(/(\d+)°(\d+)′/g)].map(match => Number(match[1]) + Number(match[2]) / 60);
   assert.equal(angles[0] + angles[1], 90, 'The tilt to the orbital plane and its normal must be complementary.');
   assert.match(rotation.topics[0].summary, /mặt phẳng quỹ đạo/);
-  assert.match(rotation.topics[1].subtopics![1].summary, /đổi cả ngày/);
-  assert.match(rotation.topics[1].subtopics![2].summary, /theo hướng đang chuyển động/);
+  assert.match(rotation.topics[1].subtopics![1].summary, /từ 24 giờ trở lên sang ngày sau, giờ âm lùi ngày/);
+  assert.match(rotation.topics[1].subtopics![2].summary, /Bắc bán cầu lệch phải, Nam bán cầu lệch trái theo hướng chuyển động/);
 
   const seasons = authored('geo6-b08').topics[1].subtopics!;
-  assert.match(seasons[0].summary, /đới ôn hoà/);
+  assert.match(seasons[0].summary, /Ở ôn đới/);
   assert.match(seasons[0].summary, /không phải gần\/xa Mặt Trời/);
   assert.match(seasons[1].summary, /Xích đạo gần 12 giờ/);
   assert.match(seasons[1].summary, /vùng cực/);
