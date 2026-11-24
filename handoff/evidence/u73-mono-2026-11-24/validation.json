@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Bangkok",
+  "scope": "U73 V1 Mono class selection readability and grade-search reset interaction",
+  "tests": {
+    "passed": 362,
+    "failed": 0,
+    "newRegressions": 2,
+    "beforeNewTests": {
+      "passed": 0,
+      "failed": 2
+    },
+    "afterNewTests": {
+      "passed": 2,
+      "failed": 0
+    },
+    "method": "React test renderer; input focus uses createNodeMock, not actual browser focus"
+  },
+  "typecheck": "passed",
+  "productionBuild": "passed; existing Vite native-config and chunk advisories",
+  "cssProductionGuard": "passed in npm test",
+  "catalogSSR": {
+    "method": "React SSR, no browser/CSS layout engine",
+    "homePosters": 8,
+    "gradePages": 7,
+    "levelCards": {
+      "thcs": 4,
+      "thpt": 3
+    },
+    "uniqueIdsAndDescriptionTargets": true,
+    "topicCaptions": 7,
+    "failures": 0
+  },
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532
+  },
+  "protectedUnchangedFiles": 296,
+  "styleChanges": {
+    "posterTitle": "1rem desktop/mobile",
+    "posterMetadata": ".75rem desktop/mobile",
+    "topicAndGradeDescription": ".875rem",
+    "mobileHeroCTA": ".875rem",
+    "posterTypeAndArtwork": "unchanged",
+    "searchSummary": "wrap plus min-inline-size:0 and overflow-wrap:anywhere",
+    "searchResetMinHeight": "existing --ge-touch-target 44px"
+  },
+  "content": {
+    "catalog": 196,
+    "mcq": 340,
+    "cases": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196
+  },
+  "calibration": "unverified",
+  "U69": "owner accepted;69/69=100%;unchanged",
+  "U72": "device worksheet6cases still pending",
+  "browserQA": "not_run:no supported cua control;375px/dark/layout/real focus not verified",
+  "nativeSnapshot": "baseline1200x750 light first fold inspected;poster grid below fold not shown",
+  "nativePublication": "pending"
+}

@@ -14,12 +14,20 @@
   .ge-chip-label.ge-chip-small { font-size: 18px; line-height: 1.5; color: var(--color-bg); }
   .ge-inner-intro { position: relative; overflow: hidden; margin-bottom: 48px; padding-block: 16px 30px; border-bottom: 1px solid var(--color-border); }
   .ge-inner-title { max-width: 18ch; color: var(--color-heading); font-size: clamp(34px, 4.7vw, 64px); line-height: 1.25; font-weight: 800; letter-spacing: -.05em; }
-  .ge-mono-grade-description { margin-top: 14px; color: var(--color-muted); font-size: 13px; line-height: 1.8; }
+  .ge-mono-grade-description { margin-top: 14px; color: var(--color-muted); font-size: .875rem; line-height: 1.8; }
   .ge-grade-chapter { display: grid; gap: 24px; padding-block: 18px; }
   .ge-grade-lesson-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; padding: 22px; border: 1px solid var(--color-border); background: var(--color-surface); transition: border-color 180ms, box-shadow 180ms; }
   .ge-grade-lesson-card:hover, .ge-grade-lesson-card:focus-within { border-color: var(--color-heading); box-shadow: 0 10px 20px -18px #00000055; }
   .ge-grade-badge { display: inline-flex; width: fit-content; padding: 4px 8px; border: 1px solid var(--color-border); border-radius: 3px; color: var(--color-heading); background: var(--color-primary-subtle); font-size: 11px; line-height: 1.7; }
   .ge-grade-clear { display: grid; place-items: center; width: 44px; height: 44px; }
+  .ge-grade-search-label { display: block; margin-bottom: 8px; color: var(--color-heading); font-size: .875rem; font-weight: 600; }
+  .ge-grade-search-summary { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; color: var(--color-muted); font-size: .875rem; }
+  .ge-grade-search-summary-copy { display: flex; flex: 1 1 16rem; align-items: flex-start; gap: .5rem; min-inline-size: 0; }
+  .ge-grade-search-summary-copy > svg { flex-shrink: 0; margin-top: .2em; }
+  .ge-grade-search-summary-copy > span, .ge-grade-empty-query { min-inline-size: 0; overflow-wrap: anywhere; }
+  .ge-grade-search-reset { min-block-size: var(--ge-touch-target); padding: .5rem .75rem; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-heading); font-size: .875rem; font-weight: 600; }
+  .ge-grade-search-reset:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .ge-grade-empty-reset { min-block-size: var(--ge-touch-target); }
   .ge-grade-page .ge-grade-review-promo { border-radius: 0; background: var(--color-surface); }
   .ge-level-grade-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .ge-level-grade-grid[data-columns="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -66,8 +74,9 @@
   .ge-mono-poster-caption { display: flex; gap: 10px; align-items: flex-start; margin-top: 18px; }
   .ge-mono-poster-caption > span { padding-top: 2px; color: var(--color-muted); font: 11px/1.6 var(--ge-font-mono); }
   .ge-mono-poster-caption > div { min-width: 0; flex: 1; }
-  .ge-mono-poster-caption h3 { color: var(--color-heading); font-size: 14px; line-height: 1.6; font-weight: 600; }
-  .ge-mono-poster-caption p { margin-top: 5px; color: var(--color-muted); font: 10px/1.8 var(--ge-font-mono); letter-spacing: .015em; }
+  .ge-mono-poster-caption h3 { color: var(--color-heading); font-size: 1rem; line-height: 1.6; font-weight: 600; }
+  .ge-mono-poster-caption p { margin-top: 5px; color: var(--color-muted); font: .75rem/1.8 var(--ge-font-mono); letter-spacing: .015em; }
+  .ge-mono-poster-caption .ge-mono-poster-topic { font: .875rem/1.6 var(--ge-font-family); letter-spacing: normal; }
   .ge-mono-poster-caption > svg { margin-top: 4px; flex-shrink: 0; }
   .ge-mono-catalog-note { display: flex; align-items: flex-start; gap: 8px; margin-top: 36px; color: var(--color-muted); font-size: 12px; line-height: 1.8; }
   .ge-mono-catalog-note svg { flex-shrink: 0; margin-top: 3px; }
@@ -123,15 +132,13 @@
     .ge-mono-meta-chips > span { font-size: 9px; padding: 4px 7px; min-height: 30px; }
     .ge-mono-meta-chips > span:last-child, .ge-mono-hero-actions > a:last-child { display: none; }
     .ge-mono-hero-actions { margin-top: 13px; }
-    .ge-mono-hero-actions > .ge-button { min-height: 44px; padding: 10px 11px; font-size: 11px; gap: 8px; }
+    .ge-mono-hero-actions > .ge-button { min-height: 44px; padding: 10px 11px; font-size: .875rem; gap: 8px; }
     .ge-mono-hero-art > span { font-size: 7px; bottom: 0; }
     .ge-mono-about { grid-template-columns: minmax(0, 1fr); gap: 38px; }
     .ge-mono-about-copy { font-size: 23px; }
     .ge-mono-section { padding-bottom: 72px; }
     .ge-mono-section-head { flex-direction: column; align-items: flex-start; gap: 15px; margin-bottom: 28px; }
     .ge-mono-poster-caption { gap: 7px; margin-top: 13px; }
-    .ge-mono-poster-caption h3 { font-size: 12px; }
-    .ge-mono-poster-caption p { font-size: 10px; }
     .ge-mono-poster-caption > svg { display: none; }
     .ge-mono-poster-type > span { font-size: max(8px, 4.2cqw); }
     .ge-mono-poster-type > span:last-child { font-size: max(9px, 4.8cqw); }

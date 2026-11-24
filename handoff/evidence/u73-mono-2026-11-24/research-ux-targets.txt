@@ -1,0 +1,37 @@
+## UI Pro Max Search Results
+**Domain:** ux | **Query:** target size web minimum
+**Source:** ux-guidelines.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Accessibility
+- **Issue:** Target Size (Minimum)
+- **Platform:** Web
+- **Description:** WCAG 2.2 AA requires 24 CSS px pointer targets or an applicable exception
+- **Do:** Use at least 24 by 24 CSS px or verify spacing equivalent inline user-agent or essential exceptions
+- **Don't:** Assume native 44pt or 48dp guidance defines web conformance
+- **Code Example Good:** min-width: 24px; min-height: 24px
+- **Code Example Bad:** tiny adjacent icon buttons
+- **Severity:** High
+
+### Result 2
+- **Category:** Touch
+- **Issue:** Touch Target Size
+- **Platform:** Mobile
+- **Description:** Touch target guidance depends on platform and web context
+- **Do:** Use 44pt on iOS and 48dp on Android; for web use the separate WCAG Target Size rule
+- **Don't:** Treat one unit or minimum as universal across platforms
+- **Code Example Good:** iOS 44pt; Android 48dp; Web 24 CSS px plus WCAG exceptions
+- **Code Example Bad:** w-6 h-6 buttons
+- **Severity:** High
+
+### Result 3
+- **Category:** Navigation
+- **Issue:** Smooth Scroll
+- **Platform:** Web
+- **Description:** Anchor links should scroll smoothly to target section
+- **Do:** Use scroll-behavior: smooth on html element
+- **Don't:** Jump directly without transition
+- **Code Example Good:** html { scroll-behavior: smooth; }
+- **Code Example Bad:** <a href='#section'> without CSS
+- **Severity:** High
+

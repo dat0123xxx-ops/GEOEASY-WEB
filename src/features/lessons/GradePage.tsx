@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import {
   BookOpen,
@@ -60,6 +60,11 @@ export const GradePage: React.FC = () => {
   const gradeNumber = parseGradeParam(gradeParam);
 
   const [searchQuery, setSearchQuery] = useState('');
+  const searchInputRef = useRef<HTMLInputElement>(null);
+  const clearSearch = () => {
+    setSearchQuery('');
+    searchInputRef.current?.focus({ preventScroll: true });
+  };
 
   if (!gradeNumber) {
     return <Navigate to="/404" replace />;
@@ -211,23 +216,27 @@ export const GradePage: React.FC = () => {
             
             {/* Search Input */}
             <div className="w-full md:w-80 relative">
+              <label htmlFor="grade-lesson-search" className="ge-grade-search-label">Tìm bài trong lớp {curriculum.grade}</label>
               <div className="relative">
-                <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--color-muted)]" />
+                <Search size={16} aria-hidden="true" className="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--color-muted)]" />
                 <input
+                  ref={searchInputRef}
+                  id="grade-lesson-search"
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Tìm kiếm bài học..."
-                  aria-label="Tìm kiếm bài học trong lớp này"
+                  aria-describedby={searchQuery ? 'grade-search-result' : undefined}
                   className="w-full pl-10 pr-12 py-2.5 rounded-[var(--ge-radius-control)] bg-[var(--color-surface)] border border-[var(--color-border)] text-sm text-[var(--color-text)] placeholder:text-[var(--color-muted)]/60 dark:placeholder:text-[var(--color-muted)]/50 focus:outline-none focus:ring-2 focus:ring-[var(--color-primary)] transition-all"
                 />
                 {searchQuery && (
                   <button
-                    onClick={() => setSearchQuery('')}
+                    type="button"
+                    onClick={clearSearch}
                     aria-label="Xóa từ khóa tìm kiếm"
                     className="ge-grade-clear absolute right-0 top-1/2 -translate-y-1/2 text-[var(--color-muted)] hover:text-[var(--color-text)]"
                   >
-                    <X size={15} />
+                    <X size={15} aria-hidden="true" />
                   </button>
                 )}
               </div>
@@ -236,16 +245,17 @@ export const GradePage: React.FC = () => {
 
           {/* Search Result Counter when searching */}
           {searchQuery && (
-            <div role="status" aria-live="polite" className="ge-content-switch flex items-center justify-between text-xs text-[var(--color-muted)]">
-              <div className="flex items-center gap-1.5 font-medium">
-                <Filter size={13} />
+            <div id="grade-search-result" role="status" aria-live="polite" className="ge-content-switch ge-grade-search-summary">
+              <div className="ge-grade-search-summary-copy">
+                <Filter size={16} aria-hidden="true" />
                 <span>
                   Tìm thấy <strong className="text-[var(--color-primary)]">{totalFilteredCount}</strong> kết quả cho từ khóa &ldquo;{searchQuery}&rdquo;
                 </span>
               </div>
               <button
-                onClick={() => setSearchQuery('')}
-                className="text-[var(--color-primary)] hover:underline font-semibold"
+                type="button"
+                onClick={clearSearch}
+                className="ge-grade-search-reset"
               >
                 Hiện tất cả bài học
               </button>
@@ -261,12 +271,13 @@ export const GradePage: React.FC = () => {
               <h3 className="text-base font-bold text-[var(--color-heading)]">
                 Không tìm thấy bài học nào phù hợp
               </h3>
-              <p className="text-sm text-[var(--color-muted)] max-w-md mx-auto">
+              <p className="ge-grade-empty-query text-sm text-[var(--color-muted)] max-w-md mx-auto">
                 Không có bài học nào chứa từ khóa &ldquo;{searchQuery}&rdquo;. Hãy thử tìm với từ khóa khác hoặc xóa bộ lọc.
               </p>
               <button
-                onClick={() => setSearchQuery('')}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-[var(--ge-radius-control)] bg-[var(--color-primary)] text-[var(--color-on-primary)] text-sm font-semibold hover:bg-[var(--color-primary-hover)] transition-colors"
+                type="button"
+                onClick={clearSearch}
+                className="ge-grade-empty-reset inline-flex items-center gap-2 px-4 py-2 rounded-[var(--ge-radius-control)] bg-[var(--color-primary)] text-[var(--color-on-primary)] text-sm font-semibold hover:bg-[var(--color-primary-hover)] transition-colors"
               >
                 Xóa tìm kiếm
               </button>

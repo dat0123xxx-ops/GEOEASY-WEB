@@ -1,0 +1,37 @@
+## UI Pro Max Search Results
+**Domain:** ux | **Query:** font size body text mobile
+**Source:** ux-guidelines.csv | **Found:** 3 results
+
+### Result 1
+- **Category:** Responsive
+- **Issue:** Readable Font Size
+- **Platform:** All
+- **Description:** Text must be readable on all devices
+- **Do:** Minimum 16px body text on mobile
+- **Don't:** Tiny text on mobile
+- **Code Example Good:** text-base or larger
+- **Code Example Bad:** text-xs for body text
+- **Severity:** High
+
+### Result 2
+- **Category:** Typography
+- **Issue:** Contrast Readability
+- **Platform:** All
+- **Description:** Body text needs good contrast
+- **Do:** Use darker text on light backgrounds
+- **Don't:** Gray text on gray background
+- **Code Example Good:** text-gray-900 on white
+- **Code Example Bad:** text-gray-400 on gray-100
+- **Severity:** High
+
+### Result 3
+- **Category:** Typography
+- **Issue:** Font Size Scale
+- **Platform:** All
+- **Description:** Consistent type hierarchy aids scanning
+- **Do:** Use consistent modular scale
+- **Don't:** Random font sizes
+- **Code Example Good:** Type scale (12 14 16 18 24 32)
+- **Code Example Bad:** Arbitrary sizes
+- **Severity:** Medium
+
