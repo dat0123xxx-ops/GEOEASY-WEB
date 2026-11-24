@@ -234,7 +234,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U86automated/docs subset complete;v61unchanged;377tests,65reproduced hashes;33browser/6device cases pending"
+    "lastExecution": "U86 automated/docs complete; v61 unchanged; user confirmed 3 basic dialog flows; Q28 in progress, 32 browser cases not started, 6 device cases pending."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -245,7 +245,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression, exact published build reproduction and operating/acceptance guide",
-    "next": "Actual browser evidence: guide/modal subcase first,then remaining33cases and6devicecases;desktop tools currently not exposed in this chat",
+    "next": "Continue Q28 keyboard/focus and calibration save; collect browser metadata, then fullscreen and remaining browser/device acceptance.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -278,5 +278,21 @@
       "runtimeChanged": false,
       "browserCasesNewlyPassed": 0
     }
+  },
+  "acceptanceTracking": {
+    "updated": "2026-11-25",
+    "lastUserFeedback": "evidence/user-acceptance-2026-11-25/USER_Q28_DIALOGS_2026-11-25.json",
+    "userReportedSubchecksPassed": 3,
+    "fullBrowserCasesComplete": 0,
+    "browserCasesInProgress": 1,
+    "browserCasesNotStarted": 32,
+    "deviceCasesComplete": 0,
+    "deviceCasesTotal": 6,
+    "note": "Guide basic flow confirmed on computer and phone; legend/information basic flows also confirmed without separate device mapping. Browser/version/viewport/theme and keyboard/calibration-save pending; Q28 not fully accepted.",
+    "V1Complete": false,
+    "deviceClassesReported": [
+      "computer",
+      "phone"
+    ]
   }
 }

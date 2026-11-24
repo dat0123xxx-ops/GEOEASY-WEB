@@ -1,4 +1,10 @@
-# Trạng thái GEOEASY ngày 24/11/2026
+# Trạng thái GEOEASY ngày 25/11/2026
+
+## U86 — ba luồng hộp thoại được người dùng xác nhận, Q28 đang kiểm
+
+Ngày 25/11, người dùng báo Hướng dẫn địa cầu mở/đọc/đóng được trên máy tính và điện thoại; Chú giải kinh vĩ tuyến và Thông tin mô hình cũng hoạt động được. Chưa tách kết quả hai hộp sau theo thiết bị. Ghi ba luồng cơ bản đạt theo báo cáo người dùng, không phải toàn Q28. Chưa có browser/phiên bản/viewport/theme; 0 case browser hoàn tất, 1 case đang kiểm, 32 case chưa bắt đầu; sáu ca đo thiết bị U72 vẫn chờ.
+
+Đã hỏi tiếp browser, Tab/Shift+Tab/Esc/trả focus và lưu hiệu chỉnh với thông số giữ nguyên; đang chờ trả lời. Tiếp các bước chưa xác nhận theo checklist, không bắt lặp ba luồng cơ bản. Giữ web v61, code/Storage/nội dung/calibration không đổi; 377 tests ngày 24/11 vẫn là kết quả tự động riêng. U69 đã nghiệm thu không mở lại; V1 chưa chốt, mốc 28/11–03/12 giữ nguyên. Xem `USER_ACCEPTANCE_2026-11-25.md` và bằng chứng liên quan. Các mục ngày 24/11 dưới đây giữ lại lịch sử tại thời điểm ghi.
 
 ## U86 tiếp tục — dịch vụ Atlat đạt15/15, browser còn cần bằng chứng
 

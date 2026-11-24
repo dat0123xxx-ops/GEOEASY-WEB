@@ -1,0 +1,51 @@
+{
+  "id": "USER-Q28-GUIDE-2026-11-25",
+  "parentCase": "Q28",
+  "subcase": "guide_open_read_close",
+  "reportedOnLocalDate": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "recordedAt": "2026-11-25T00:15:08.207279+07:00",
+  "reporter": "Người dùng trong cuộc trò chuyện",
+  "userQuote": "thực hiện được, hãy tiếp tục",
+  "previousRequest": "Mở /trai-dat-3d, bấm Hướng dẫn, cho biết thiết bị/browser và hộp thoại có mở, đọc, đóng được không.",
+  "interpretation": "Contextual user confirmation of basic guide open/read/close only; not fullQ28 or allV1 acceptance",
+  "result": "passed_user_report",
+  "actionsConfirmed": [
+    "open guide",
+    "read guide",
+    "close guide"
+  ],
+  "method": "User report in conversation; no agent browser interaction",
+  "targetRelease": {
+    "siteVersion": 61,
+    "sourceCommit": "093a3e33ea53af38b63cd073fb3c24bf7e4119e6",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/trai-dat-3d"
+  },
+  "testedReleaseExplicitlyConfirmed": false,
+  "testEnvironment": {
+    "device": "Máy tính và điện thoại (người dùng tự báo; chưa có model)",
+    "browser": null,
+    "browserVersion": null,
+    "viewport": null,
+    "theme": null,
+    "actualTrialAt": null,
+    "deviceClasses": [
+      "computer",
+      "phone"
+    ]
+  },
+  "notConfirmed": [
+    "Tab/ShiftTab focus loop",
+    "Escape behavior",
+    "return focus target",
+    "calibration dialog and personal calibration save feedback",
+    "fullscreen",
+    "touch/WebGL geography/calibration accuracy"
+  ],
+  "parentCaseStatus": "in_progress_partial_user_confirmation",
+  "fullBrowserCasesCompleted": 0,
+  "V1Complete": false,
+  "U69Acceptance": "unchanged;already accepted69/69=100%",
+  "followupEvidence": "USER_Q28_DIALOGS_2026-11-25.json",
+  "environmentUpdatedAt": "2026-11-25T00:20:32.230827+07:00"
+}

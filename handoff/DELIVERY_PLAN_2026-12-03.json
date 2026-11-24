@@ -201,6 +201,35 @@
       "webVersionUnchanged": 61,
       "browserCasesNewlyPassed": 0,
       "next": "Actual guide/modal subcase in owner browser;retain33browser/6device pending"
+    },
+    {
+      "date": "2026-11-25",
+      "update": "U86 first owner-reported guide subcheck",
+      "status": "Q28_in_progress_basic_guide_confirmed_environment_unspecified",
+      "evidence": "evidence/user-acceptance-2026-11-25/USER_Q28_GUIDE_2026-11-25.json",
+      "userQuote": "thực hiện được, hãy tiếp tục",
+      "fullBrowserCasesComplete": 0,
+      "browserCasesInProgress": 1,
+      "deviceCasesComplete": 0,
+      "webVersionUnchanged": 61,
+      "next": "Collect device/browser and legend/information dialog observations; retain incomplete keyboard/fullscreen/device checks"
+    },
+    {
+      "date": "2026-11-25",
+      "update": "U86 owner-reported device context and legend/information dialogs",
+      "status": "Q28_in_progress_three_basic_dialog_flows_confirmed",
+      "evidence": "evidence/user-acceptance-2026-11-25/USER_Q28_DIALOGS_2026-11-25.json",
+      "userQuotes": [
+        "máy tính và cả điện thoại",
+        "Cả hai hoạt động được"
+      ],
+      "userReportedSubchecksPassed": 3,
+      "fullBrowserCasesComplete": 0,
+      "browserCasesInProgress": 1,
+      "browserCasesNotStarted": 32,
+      "deviceCasesComplete": 0,
+      "webVersionUnchanged": 61,
+      "next": "Continue Q28 keyboard/focus and calibration save; collect browser metadata, then fullscreen and remaining browser/device acceptance."
     }
   ],
   "currentProgress": {
