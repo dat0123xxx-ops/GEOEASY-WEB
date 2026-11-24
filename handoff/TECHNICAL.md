@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U77 — hướng dẫn và fullscreen địa cầu, 24/11/2026
+
+`EarthViewer.tsx` dùng ModalDialog cho hướng dẫn theo yêu cầu; bỏ timer/hide mobile. Fullscreen try/catch, so sánh đúng container và xử lý API thiếu. Đóng tọa độ focus canvas; card cho chữ co và chú giải14px/nút44px. Năm test React với EarthRuntime/DOM/ref/fullscreen/timer fixture không là renderer/native modal. Giữ engine/GLB/calibration/Storage và nguồn CC BY. v61/377tests đạt; tiếp U86 V1 hồi quy/bàn giao, không chạy backlog U78–U85.
+
 ## U76 — Atlat search và focus panel, 24/11/2026
 
 `G01Search.tsx` focus input trước khi commit trạng thái đóng vì onFocus có thể mở kết quả. `G01MapWorkspace.tsx` dùng cờ cancelled để bỏ frame cũ và focus nút gọi với preventScroll:false khi đóng panel. `g01.workspace.css` chừa scroll-margin cho header/fullscreen và input/select1rem ở<=639px. Không thay MapPage/preset/tile/index/backlink/Storage. Bốn test React/ref/RAF không là browser/Leaflet/375px thực. v60/372tests đạt; tiếp U77 V1.

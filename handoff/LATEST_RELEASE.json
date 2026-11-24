@@ -1,17 +1,18 @@
 {
   "date": "2026-11-24",
-  "timezone": "Asia/Bangkok",
-  "update": "U76_ATLAS_MOBILE_V1",
-  "siteVersion": 60,
+  "timezone": "Asia/Saigon",
+  "update": "U77_GLOBE_TOOLS_V1",
+  "siteVersion": 61,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d55978d8ea8881919d9221f2d922eabd",
-  "deploymentId": "appgdep_6b0510271468819188576c6dec5b08ef",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_22ed1831cecc8191ba33635bd2b6b1ad",
+  "deploymentId": "appgdep_6b05886a54a081919bb117e32760b3f5",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "4d92f14aed912030d53d3f982c578c9d600fb2e0",
-  "archiveSha256": "4076214d202508bee915f168c7599fe4560f994f4f848b1ccaaab48eb1910c81",
-  "siteArchiveContentHash": "sha256:85dc544784f9265af25a37da6f6e4c14c06a2c10ff489af902ec26efdf62b269",
+  "sourceCommit": "093a3e33ea53af38b63cd073fb3c24bf7e4119e6",
+  "archiveSha256": "24c071e417465ff200ff9fb0e1839ff29f5703dc9682923e245ba908775147f6",
+  "siteArchiveContentHash": "sha256:c894b9b4674464d98f300103401b218e878c44f29c4ac02ec240182c6864a513",
   "includes": [
+    "U77: hướng dẫn thành modal theo yêu cầu/mọi breakpoint, bỏ timer5giây; fullscreen đúng viewer và phản hồi khi thiếu/từ chốiAPI; đóng tọa độ focuscanvas, chữ/card wrap/nút44px và chú giải14px.377tests/typecheck/build/SSR đạt;5test trước1pass4fail/sau5pass.302file bảo vệ giữ nguyên: Mono/GLB/runtime/math/calibration/Storage/học liệu/U71–U76. Chưa browser/WebGL375px/touch/fullscreen/calibration thật. TiếpU86V1hồi quy/bàn giao;U78–U85sauV1;U72thiết bị chờ.",
     "U76: chọn địa danh bằng pointer không mở lại kết quả; đóng panel cho phép cuộn về toolbar, frame cũ không giành focus. Input/select16px màn hìnhhẹp,scroll margin theo header/fullscreen.372tests/typecheck/build/SSR đạt;4test trước3fail1pass/sau4pass. Giữ query/layers/preset/link bài/Mono/học liệu/Storage/GLB/U71–U75,299file bảo vệ. Chưa375px/tile/fullscreen/browser thực. TiếpU77V1;U72thiết bị còn chờ.",
     "U75: Reveal bỏ callback cũ sau focus/giảm chuyển động/unmount, không chạy lại khi callback lặp; fallback hiện nội dung nếu observer bị thiếu/chặn.368tests/typecheck/build/SSR đạt,4hồi quy trước4fail/sau4pass.300file bảo vệ không đổi, gồmCSS/Mono/học liệu/Storage/GLB/U71-U74. Chưa browser375/dark/cảm nhận motion. TiếpU76V1;U72thiết bị còn chờ.",
     "U74: mục lục mobile đóng khi focus ra nội dung, giữ Esc/chọn mục; thêm scroll margin/padding; nguồn14px, summary44px và chevron trạng thái; hint bảng14px.364tests/typecheck/build/SSR đạt,2test mới trước1fail1pass/sau2pass.298file bảo vệ không đổi. Giữ Mono,196mục,bank,Storage/ID/baseline/U71/U72. Chưa browser375/dark/focus thực. TiếpU75V1;U72thiết bị còn chờ.",
@@ -75,18 +76,18 @@
   "access": "owner_only_unchanged",
   "verification": {
     "date": "2026-11-24",
-    "timezone": "Asia/Bangkok",
-    "scope": "U76 V1 Atlas search selection, panel focus/scroll and narrow-screen input typography",
-    "validation": "handoff/evidence/u76-atlas-2026-11-24/validation.json",
-    "testsPassed": 372,
+    "timezone": "Asia/Saigon",
+    "scope": "U77 V1 globe guide, fullscreen failures, coordinate focus and legend readability",
+    "validation": "handoff/evidence/u77-globe-2026-11-24/validation.json",
+    "testsPassed": 377,
     "testsFailed": 0,
-    "newRegressions": 4,
+    "newRegressions": 5,
     "targetedBefore": {
       "passed": 1,
-      "failed": 3
+      "failed": 4
     },
     "targetedAfter": {
-      "passed": 4,
+      "passed": 5,
       "failed": 0
     },
     "typecheck": "passed",
@@ -117,9 +118,9 @@
       "topicCaptions": 7,
       "failures": 0
     },
-    "protectedUnchangedFiles": 299,
+    "protectedUnchangedFiles": 302,
     "sourceBuild": {
-      "sourceCommit": "4d92f14aed912030d53d3f982c578c9d600fb2e0",
+      "sourceCommit": "093a3e33ea53af38b63cd073fb3c24bf7e4119e6",
       "clean": true,
       "archiveFiles": 66,
       "matchedDistFileHashes": 65,
@@ -128,8 +129,8 @@
         "missing": 0
       }
     },
-    "nativePublication": "succeeded;v60/source/deployment/archive66files verified;65prepared build hashes match clean build",
-    "browserQA": "not_run;no supported cua_repl.375px/light-dark/virtual keyboard/actual scroll/touch/fullscreen/tiles and network failures pending",
+    "nativePublication": "succeeded;v61/source/deployment/archive66files verified;65prepared build hashes match clean build",
+    "browserQA": "not_run;no supported cua_repl.375px/light-dark/native modal/fullscreen/touch/picking/WebGL/GPU calibration and device timing pending",
     "U72Status": "six physical-device cases pending28Nov",
     "ownerAcceptedU69": "still accepted69/69=100%",
     "academicBaseline": "unchanged;0provisional/196in_review",
@@ -233,7 +234,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U76V1 Atlas subset published asv60;372tests;nextU77V1;U72hardware pending"
+    "lastExecution": "U77V1 globe UI subset published asv61;377tests;nextU86V1regression/release;U72hardware pending"
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -243,11 +244,11 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U76 V1 Atlas mobile subset published asv60",
-    "next": "U77 V1 globe tools/legend subset;U72 physical-device cases pending28Nov",
+    "completed": "U77 V1 globe tools/legend subset published asv61",
+    "next": "U86 V1 regression/release/handoff subset;U72 physical-device cases pending28Nov;U78–U85 deferred",
     "deadline": "2026-12-03",
     "V1Complete": false,
-    "report": "U76_ATLAS_MOBILE_2026-11-24.md",
+    "report": "U77_GLOBE_TOOLS_2026-11-24.md",
     "U72DeviceComplete": false
   },
   "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"

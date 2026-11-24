@@ -23,3 +23,7 @@ UI UX Pro Max truy vấn focus/dialog và timing không có match chính xác ch
 Môi trường chưa có cua_repl được hỗ trợ. Chưa native browser375px/light-dark, dialog/focus loop/Esc/fullscreen gesture, cảm ứng/picking, WebGL renderer hoặc hiệu chuẩn địa lý. Không dùng các fixture để điền33case QA hay nhận FPS/LCP/GPU memory; U72 vẫn chờ6phép đo thiết bị28/11.
 
 Tiếp phần hồi quy/chuẩn bị nghiệm thu V1 của U86. U78–U85 để sau V1 như phạm vi đã chốt. U69 vẫn69/69=100% đã được chủ sở hữu nghiệm thu; V1 chưa bàn giao. Giữ đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12. Trạng thái học thuật0provisional/196in_review và calibrationunverified theo dõi độc lập.
+
+## Phát hành
+
+Site v61 đã phát hành thành công: source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`, deployment `appgdep_6b05886a54a081919bb117e32760b3f5`. Giữ website và owner-private. Gói66file/65hash build khớp bản dựng từ commit sạch;6tham chiếu index tồn tại. API version xác nhận source/deployment/filecount. Chưa tải lại archive native hoặc chạy kiểm browser/GPU. Mã và receipt được đồng bộ GitHub main sau khi ghi hồ sơ; source commit ứng dụng khác commit hồ sơ sau phát hành.

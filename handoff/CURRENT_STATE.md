@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
+## U77 — công cụ địa cầu, Site v61
+
+Đã phát hành **v61**, source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`, deployment `appgdep_6b05886a54a081919bb117e32760b3f5`; giữ website và owner-private. Gói66file/65hash build khớp nguồn sạch; API version xác nhận source/deployment/filecount, chưa tải lại archive native.
+
+Hướng dẫn mở theo yêu cầu trong modal ở mọi breakpoint, không timer5giây. Fullscreen xử lý đúng viewer và phản hồi API thiếu/từ chối; đóng tọa độ trả focus canvas, card wrap/nút44px và chú giải dễ đọc hơn.377tests/typecheck/build/SSR đạt,5test trước1pass4fail/sau5pass.302file bảo vệ giữ nguyên, gồm runtime/math/calibration/GLB22.669.004B/Storage/học liệu/Mono và U71–U76.
+
+Chưa có browser375px/light-dark/native dialog/fullscreen/chạm/WebGL/calibration; fixture không thay phép thử đó. Tiếp U86 phần V1 hồi quy/chuẩn bị nghiệm thu/bàn giao; U78–U85 để sau V1. U72 vẫn chờ6case thiết bị28/11; U69 giữ69/69=100% đã nghiệm thu, V1 chưa bàn giao. Giữ30/11 và03/12. Xem `U77_GLOBE_TOOLS_2026-11-24.md` và evidence.
+
 ## U76 — Atlat trên màn hình hẹp, Site v60
 
 Đã phát hành **v60**, source `4d92f14aed912030d53d3f982c578c9d600fb2e0`, deployment `appgdep_6b0510271468819188576c6dec5b08ef`; giữ website và owner-private. Gói66file/65hash build khớp bản dựng từ commit sạch; API version xác nhận source/deployment/filecount. Chưa tải lại archive native.

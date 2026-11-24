@@ -108,3 +108,7 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 ## U76 — trạng thái ngày 24/11/2026
 
 - Đã phát hành v60: search chọn xong không mở lại sau focus, panel đóng cho phép cuộn về nút gọi và bỏ frame cũ; input/select mobile1rem.372tests/typecheck/build/SSR đạt; bốn test React/ref/RAF không thay browser375px/light-dark/touch/fullscreen/tile/network thật. Đọc `handoff/U76_ATLAS_MOBILE_2026-11-24.md`; giữ MapPage/preset/tiles/query/link bài/Storage/Mono/U71–U75. Tiếp U77 V1 công cụ/chú giải địa cầu; U72thiết bị vẫn chờ và calibration unverified.
+
+## U77 — trạng thái ngày 24/11/2026
+
+- Đã phát hành v61: hướng dẫn ModalDialog theo yêu cầu/mọi breakpoint; fullscreen xử lý API thiếu/từ chối và đúng container; đóng tọa độ focuscanvas, card wrap/nút44px/chú giải14px.377tests/typecheck/build/SSR đạt;5test UI dùng EarthRuntime/DOM/ref/fullscreen/timer fixture, không chứng nhận native browser/WebGL375px/touch/calibration. Đọc `handoff/U77_GLOBE_TOOLS_2026-11-24.md`; giữ engine/math/GLB/Storage/Mono/học liệu/U71–U76. Tiếp U86 phần V1 hồi quy/nghiệm thu/bàn giao, U78–U85 sau V1; U72thiết bị vẫn chờ.

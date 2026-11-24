@@ -65,3 +65,8 @@ Cảnh báo chunk trên 500 kB, `__dirname` trong cấu hình Vite và cấu hì
 ## U76 V1 — ngày24/11/2026, Site v60
 
 372/372tests, typecheck/build và CSS production guard đạt. Bốn test React/DOM/ref/RAF fixture trước1pass3fail/sau4pass; không là browser/Leaflet/tile thật. SSR392trạng thái bài/196phạmvi ôn/4.774đích/12queryG01/532URL cùng tám thẻ/bảy danh mục/hai cấp học không lỗi.299file bảo vệ không đổi. Gói66file/65hash build khớp nguồn sạch và6tham chiếu index tồn tại; native version xác nhận source/deployment/filecount. Không hash bản archive native tải lại. Chưa375px/light-dark/virtual keyboard/cuộn/touch/fullscreen/tile/network failure. U72thiết bị và calibration vẫn riêng. Bằng chứng `evidence/u76-atlas-2026-11-24/validation.json`.
+
+
+## U77 V1 — ngày24/11/2026, Site v61
+
+377/377tests/typecheck/build/CSS guard đạt; sau chỉnh label/aria-expanded chú giải đã chạy lại5test đích. Năm test UI trước1pass4fail/sau5pass, dùng React EarthViewer/ModalDialog với EarthRuntime/DOM/ref/fullscreen/timer fixtures; không là browser/GPU.302file bảo vệ không đổi, GLB22.669.004B giữ nguyên. SSR392trạng thái bài/196phạmvi ôn/4.774đích/12queryG01/532URL cùng tám thẻ/bảy danh mục/hai cấp học không lỗi. Gói66file/65hash build khớp nguồn sạch và6tham chiếu index tồn tại; native version xác nhận source/deployment/filecount. Không hash archive native tải lại. Chưa browser375px/light-dark/native modal/fullscreen/touch/WebGL/calibration; U72thiết bị vẫn riêng. Bằng chứng `evidence/u77-globe-2026-11-24/validation.json`.

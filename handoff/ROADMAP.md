@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U77 đã phát hành v61 — 24/11/2026
+
+Sửa hướng dẫn mọi breakpoint, fullscreen thiếu/từ chối API và focus khi đóng tọa độ; tăng độ rõ chú giải/card.377tests/typecheck/build/SSR đạt,5test trước1pass4fail/sau5pass; chưa browser/WebGL thật. Chi tiết `U77_GLOBE_TOOLS_2026-11-24.md`.
+
+Tiếp U86 phần V1 hồi quy/nghiệm thu/bàn giao; U78–U85 để sau V1. U72thiết bị28/11, đóng băng30/11 và bàn giao03/12 giữ nguyên. Không mở lại nghiệm thu U69 hoặc tự đổi calibrationunverified.
+
 ## U76 đã phát hành v60 — 24/11/2026
 
 Sửa chọn địa danh và focus panel Atlat, tăng cỡ chữ ô nhập mobile.372tests/typecheck/build/SSR đạt; bốn test trước1pass3fail/sau4pass, chưa thao tác375px/tile/fullscreen thật. Xem `U76_ATLAS_MOBILE_2026-11-24.md` và `LATEST_RELEASE.json`.
