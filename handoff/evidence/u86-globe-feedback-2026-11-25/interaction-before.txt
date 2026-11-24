@@ -1,0 +1,61 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ globe help opens a persistent modal with a labelled mobile control and returns focus on close (53.369025ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ missing or rejected fullscreen APIs produce feedback without an unhandled UI error (17.451081ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ fullscreen targets this viewer and never exits an unrelated fullscreen element (15.915132ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ closing selected coordinates restores the keyboard target to the globe canvas (12.446435ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ legend and model information retain modal semantics, source credit and unverified status (15.282089ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ calibration save reports success, restores its trigger and survives a new viewer without verification (32.074811ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ a rejected calibration write warns, preserves the old preset and keeps unsaved edits in this viewer (19.728436ms)
+✔ each globe modal cancel callback dismisses once and restores its connected trigger (42.795401ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 6
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 858.892805
+
+✖ failing tests:
+
+test at src/utils/globeToolsInteraction.test.ts:4:4391
+✖ missing or rejected fullscreen APIs produce feedback without an unhandled UI error (17.451081ms)
+  AssertionError [ERR_ASSERTION]: Fullscreen failure must not show a success check
+
+  1 !== 0
+
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:95:14)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/globeToolsInteraction.test.ts:4:7970
+✖ a rejected calibration write warns, preserves the old preset and keeps unsaved edits in this viewer (19.728436ms)
+  AssertionError [ERR_ASSERTION]: Rejected storage writes must not show a success check
+
+  1 !== 0
+
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:172:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

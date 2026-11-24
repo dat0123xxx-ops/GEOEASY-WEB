@@ -7,8 +7,9 @@ import { type CalibrationConfig, type LandmarkPoint, formatLatLonVietnamese } fr
 import { readGlobeCalibration,writeGlobeCalibration } from './calibrationStorage';
 import { useFeedback } from '../../components/ui/InteractionFeedback';
 import { ModalDialog } from '../../components/ui/ModalDialog';
-import { AlertCircle,RefreshCw,Loader2,X,MapPin,CheckCircle2,HelpCircle } from 'lucide-react';
+import { AlertCircle,RefreshCw,Loader2,X,MapPin,CheckCircle2,HelpCircle,Info } from 'lucide-react';
 interface EarthViewerProps {className?:string;navigateToCoord?:{lat:number;lon:number;timestamp:number}|null}
+type ToastTone='success'|'warning'|'info';
 
 export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoord})=>{
   const containerRef=useRef<HTMLDivElement>(null),canvasHostRef=useRef<HTMLDivElement>(null);
@@ -21,11 +22,11 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
   const [isAutoRotating,setIsAutoRotating]=useState(!reducedMotion);
   const [calibration,setCalibration]=useState<CalibrationConfig>(readGlobeCalibration);
   const [showGrid,setShowGrid]=useState(true),[showMarkers,setShowMarkers]=useState(true),[showCalibration,setShowCalibration]=useState(false),[showPolarAxis,setShowPolarAxis]=useState(false);
-  const [selectedLandmark,setSelectedLandmark]=useState<LandmarkPoint|null>(null),[clickedCoord,setClickedCoord]=useState<{lat:number;lon:number}|null>(null),[toastMessage,setToastMessage]=useState<string|null>(null);
+  const [selectedLandmark,setSelectedLandmark]=useState<LandmarkPoint|null>(null),[clickedCoord,setClickedCoord]=useState<{lat:number;lon:number}|null>(null),[toastNotice,setToastNotice]=useState<{message:string;tone:ToastTone}|null>(null);
   const toastTimerRef=useRef<ReturnType<typeof setTimeout>|null>(null);
   const options=useMemo(()=>({calibration,showGrid,showMarkers,showPolarAxis,calibrating:showCalibration,autoRotate:isAutoRotating,reducedMotion}),[calibration,showGrid,showMarkers,showPolarAxis,showCalibration,isAutoRotating,reducedMotion]);
   const optionsRef=useRef(options);optionsRef.current=options;
-  const toast=useCallback((message:string)=>{setToastMessage(message);if(toastTimerRef.current)clearTimeout(toastTimerRef.current);toastTimerRef.current=setTimeout(()=>setToastMessage(null),3000);},[]);
+  const toast=useCallback((message:string,tone:ToastTone='info')=>{setToastNotice({message,tone});if(toastTimerRef.current)clearTimeout(toastTimerRef.current);toastTimerRef.current=setTimeout(()=>setToastNotice(null),3000);},[]);
   useEffect(()=>()=>{if(toastTimerRef.current)clearTimeout(toastTimerRef.current);},[]);
   useEffect(()=>{if(reducedMotion)setIsAutoRotating(false);},[reducedMotion]);
   const initViewer=useCallback(async()=>{
@@ -61,10 +62,10 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
     try{
       if(document.fullscreenElement===target)await document.exitFullscreen();
       else if(typeof target.requestFullscreen==='function')await target.requestFullscreen();
-      else toast('Trình duyệt chưa cho mở toàn màn hình. Em vẫn có thể khám phá địa cầu trong trang.');
-    }catch{toast('Chưa thay đổi được chế độ toàn màn hình. Em vẫn có thể khám phá địa cầu trong trang.');}
+      else toast('Trình duyệt chưa cho mở toàn màn hình. Em vẫn có thể khám phá địa cầu trong trang.','warning');
+    }catch{toast('Chưa thay đổi được chế độ toàn màn hình. Em vẫn có thể khám phá địa cầu trong trang.','warning');}
   };
-  const handleSaveCalibration=()=>{const saved=writeGlobeCalibration(calibration);setShowCalibration(false);toast(saved?'Đã lưu căn chỉnh trên trình duyệt này; trạng thái nghiệm thu không thay đổi.':'Chưa lưu được căn chỉnh. Thông số vẫn giữ trong trang đang mở.');};
+  const handleSaveCalibration=()=>{const saved=writeGlobeCalibration(calibration);setShowCalibration(false);toast(saved?'Đã lưu căn chỉnh trên trình duyệt này; trạng thái nghiệm thu không thay đổi.':'Chưa lưu được căn chỉnh. Thông số vẫn giữ trong trang đang mở.',saved?'success':'warning');};
 
   return (
     <div
@@ -231,10 +232,12 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
       )}
 
       {/* Toast Notification */}
-      {toastMessage && (
-        <div role="status" className="absolute top-4 left-1/2 -translate-x-1/2 z-30 w-max max-w-[calc(100%_-_32px)] px-4 py-2 rounded-full bg-emerald-600 text-white text-xs font-semibold shadow-lg flex items-center gap-2 animate-in fade-in duration-200">
-          <CheckCircle2 size={14} />
-          <span>{toastMessage}</span>
+      {toastNotice && (
+        <div role="status" aria-atomic="true" className="absolute top-4 left-1/2 -translate-x-1/2 z-30 w-max max-w-[calc(100%_-_32px)] px-4 py-2 rounded-2xl border border-[var(--color-control-border)] bg-[var(--color-surface)] text-[var(--color-text)] text-sm leading-relaxed shadow-lg flex items-start gap-2 animate-in fade-in duration-200">
+          {toastNotice.tone==='success'?<CheckCircle2 size={18} aria-hidden="true" className="shrink-0 mt-0.5 text-[var(--color-success)]"/>:
+            toastNotice.tone==='warning'?<AlertCircle size={18} aria-hidden="true" className="shrink-0 mt-0.5 text-[var(--color-warning)]"/>:
+            <Info size={18} aria-hidden="true" className="shrink-0 mt-0.5 text-[var(--color-action)]"/>}
+          <span>{toastNotice.message}</span>
         </div>
       )}
 

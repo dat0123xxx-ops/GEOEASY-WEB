@@ -2,7 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
 import {createRequire,registerHooks} from 'node:module';
+import {AlertCircle,CheckCircle2,Info} from 'lucide-react';
 import {FeedbackContext} from '../components/ui/InteractionFeedback';
+import {readGlobeCalibration,writeGlobeCalibration} from '../features/earth3d/calibrationStorage';
+import {DEFAULT_CALIBRATION_CONFIG} from '../features/earth3d/geoCoordinates';
 
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 // Test the real React UI without a renderer, model transfer or GPU.
@@ -16,7 +19,7 @@ const {EarthViewer}=await import('../features/earth3d/EarthViewer');
 hook.deregister();
 (globalThis as typeof globalThis & {IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
 
-async function fixture(){
+async function fixture(storage:Pick<Storage,'getItem'|'setItem'>={getItem(){return null;},setItem(){}}){
   const keys=['document','HTMLElement','localStorage','setTimeout','clearTimeout','__geGlobeUiFixture'];
   const previous=new Map(keys.map(key=>[key,Object.getOwnPropertyDescriptor(globalThis,key)]));
   const calls={request:0,exit:0,focus:[] as string[],modal:0};
@@ -37,7 +40,7 @@ async function fixture(){
   };
   Object.defineProperties(globalThis,{
     document:{configurable:true,value:doc},HTMLElement:{configurable:true,value:Element},
-    localStorage:{configurable:true,value:{getItem(){return null;},setItem(){}}},
+    localStorage:{configurable:true,value:storage},
     setTimeout:{configurable:true,value:(callback:()=>void,delay:number)=>{timers.set(++timerId,{callback,delay});return timerId;}},
     clearTimeout:{configurable:true,value:(id:number)=>timers.delete(id)},__geGlobeUiFixture:{configurable:true,value:state},
   });
@@ -52,8 +55,9 @@ async function fixture(){
         return null;
       },
     });});
-    const button=(label:string)=>tree.root.findAllByType('button').find((node:any)=>node.props['aria-label']===label||node.props.title===label);
+    const button=(label:string)=>tree.root.findAllByType('button').find((node:any)=>node.props['aria-label']===label||node.props.title===label||textOf(node)===label);
     return{tree,doc,target,calls,timers,state,trigger,button,
+      setTrigger(label:string){doc.activeElement=new Element(label);},
       async click(label:string){const node=button(label);assert.ok(node,`Missing ${label}`);await act(async()=>node.props.onClick());},
       async expireInitialGuide(){await act(async()=>{for(const[id,timer]of [...timers])if(timer.delay===5000){timers.delete(id);timer.callback();}});},
       async close(){try{await act(async()=>tree.unmount());}finally{restore();}},
@@ -87,6 +91,9 @@ test('missing or rejected fullscreen APIs produce feedback without an unhandled 
       await f.click('Bật toàn màn hình');
       const statuses=f.tree.root.findAllByProps({role:'status'}).map(textOf).join(' ');
       assert.match(statuses,/toàn màn hình/);
+      const notice=f.tree.root.findByProps({role:'status'});
+      assert.equal(notice.findAllByType(CheckCircle2).length,0,'Fullscreen failure must not show a success check');
+      assert.equal(notice.findAllByType(AlertCircle).length,1);
     }finally{await f.close();}
   }
 });
@@ -118,5 +125,88 @@ test('legend and model information retain modal semantics, source credit and unv
     await f.click('Đóng chú giải kinh vĩ tuyến');
     await f.click('Thông tin mô hình địa cầu');
     const content=textOf(f.tree.root.findByType('dialog'));assert.match(content,/CC BY 4\.0/);assert.match(content,/Còn chờ nghiệm thu 3D/);
+  }finally{await f.close();}
+});
+
+test('calibration save reports success, restores its trigger and survives a new viewer without verification',async()=>{
+  let saved:string|null=null;
+  const storage={getItem(){return saved;},setItem(_key:string,value:string){saved=value;}};
+  const f=await fixture(storage);
+  try{
+    f.setTrigger('calibration-trigger');await f.click('Mở chế độ hiệu chuẩn');
+    const slider=f.tree.root.findByProps({'aria-label':'Độ lệch kinh tuyến'});
+    await act(async()=>slider.props.onChange({target:{value:'88.5'}}));
+    await f.click('Lưu và đóng');
+    assert.equal(f.tree.root.findAllByType('dialog').length,0);
+    assert.equal(f.calls.focus.at(-1),'calibration-trigger');
+    const notice=f.tree.root.findByProps({role:'status'});
+    assert.match(textOf(notice),/Đã lưu căn chỉnh/);
+    assert.equal(notice.findAllByType(CheckCircle2).length,1);
+    assert.equal(notice.findAllByType(AlertCircle).length,0);
+    assert.equal(readGlobeCalibration(storage).longitudeOffsetDeg,88.5);
+    assert.equal(readGlobeCalibration(storage).status,'unverified');
+  }finally{await f.close();}
+  const reopened=await fixture(storage);
+  try{
+    await reopened.click('Mở chế độ hiệu chuẩn');
+    assert.equal(reopened.tree.root.findByProps({'aria-label':'Độ lệch kinh tuyến'}).props.value,88.5);
+    assert.match(textOf(reopened.tree.root.findByType('dialog')),/Chờ nghiệm thu trực quan/);
+  }finally{await reopened.close();}
+});
+
+test('a rejected calibration write warns, preserves the old preset and keeps unsaved edits in this viewer',async()=>{
+  let saved:string|null=null,blocked=false;
+  const storage={getItem(){return saved;},setItem(_key:string,value:string){if(blocked)throw Error('quota exceeded');saved=value;}};
+  assert.ok(writeGlobeCalibration({...DEFAULT_CALIBRATION_CONFIG,longitudeOffsetDeg:85},storage));
+  const previousPreset=saved;blocked=true;
+  const f=await fixture(storage);
+  try{
+    f.setTrigger('calibration-trigger');await f.click('Mở chế độ hiệu chuẩn');
+    await act(async()=>f.tree.root.findByProps({'aria-label':'Độ lệch kinh tuyến'}).props.onChange({target:{value:'92'}}));
+    await f.click('Lưu và đóng');
+    assert.equal(f.tree.root.findAllByType('dialog').length,0);
+    assert.equal(f.calls.focus.at(-1),'calibration-trigger');
+    const notice=f.tree.root.findByProps({role:'status'});
+    assert.match(textOf(notice),/Chưa lưu được căn chỉnh/);
+    assert.match(textOf(notice),/Thông số vẫn giữ trong trang đang mở/);
+    assert.equal(notice.findAllByType(CheckCircle2).length,0,'Rejected storage writes must not show a success check');
+    assert.equal(notice.findAllByType(AlertCircle).length,1);
+    assert.equal(saved,previousPreset);
+    await f.click('Mở chế độ hiệu chuẩn');
+    assert.equal(f.tree.root.findByProps({'aria-label':'Độ lệch kinh tuyến'}).props.value,92);
+    assert.match(textOf(f.tree.root.findByType('dialog')),/Chờ nghiệm thu trực quan/);
+  }finally{await f.close();}
+  const reopened=await fixture(storage);
+  try{
+    await reopened.click('Mở chế độ hiệu chuẩn');
+    assert.equal(reopened.tree.root.findByProps({'aria-label':'Độ lệch kinh tuyến'}).props.value,85);
+  }finally{await reopened.close();}
+});
+
+test('each globe modal cancel callback dismisses once and restores its connected trigger',async()=>{
+  const f=await fixture();
+  try{
+    for(const trigger of ['Mở hướng dẫn khám phá','Xem chú giải kinh vĩ tuyến','Thông tin mô hình địa cầu','Mở chế độ hiệu chuẩn']){
+      f.setTrigger(trigger);await f.click(trigger);
+      let prevented=0;
+      await act(async()=>f.tree.root.findByType('dialog').props.onCancel({preventDefault(){prevented++;}}));
+      assert.equal(prevented,1);
+      assert.equal(f.tree.root.findAllByType('dialog').length,0);
+      assert.equal(f.calls.focus.at(-1),trigger);
+      assert.equal(f.calls.modal,0);
+    }
+  }finally{await f.close();}
+});
+
+test('reduced-motion feedback is informational and does not claim a successful rotation change',async()=>{
+  const f=await fixture();
+  try{
+    await f.click('Tiếp tục quay');
+    const notice=f.tree.root.findByProps({role:'status'});
+    assert.match(textOf(notice),/Tự xoay đang tắt/);
+    assert.equal(notice.findAllByType(Info).length,1);
+    assert.equal(notice.findAllByType(CheckCircle2).length,0);
+    assert.equal(notice.findAllByType(AlertCircle).length,0);
+    assert.equal(f.button('Tiếp tục quay').props['aria-pressed'],false);
   }finally{await f.close();}
 });

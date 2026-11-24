@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "scope": "U86 bounded repair: globe feedback for storage/fullscreen failures and informational motion preference",
+  "tests": {
+    "passed": 381,
+    "failed": 0,
+    "new": 4,
+    "targetedBefore": {
+      "total": 8,
+      "passed": 6,
+      "failed": 2
+    },
+    "targetedAfter": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0
+    },
+    "beforeAfterNote": "After includes one additional informational feedback case added after the baseline run.",
+    "method": "Actual React UI and calibration storage functions; EarthRuntime/DOM/timer/Storage fixtures; no browser/WebGL."
+  },
+  "typecheck": "passed",
+  "productionCSSGuard": "passed in npm test",
+  "productionBuild": "pending from clean source commit",
+  "protectedUnchangedFiles": 303,
+  "runtimeChangedFiles": [
+    "src/features/earth3d/EarthViewer.tsx"
+  ],
+  "storageSchemaChanged": false,
+  "contentChanged": false,
+  "GLBChanged": false,
+  "calibration": "unverified",
+  "U69": "owner accepted 69/69 = 100%; unchanged",
+  "browserQA": "No new actual browser cases. Prior user reports remain attached to v61. Q28 in progress; 32 cases not started; 6 U72 device measurements pending.",
+  "qaWorksheetChanged": false,
+  "V1Complete": false,
+  "publication": "pending"
+}
