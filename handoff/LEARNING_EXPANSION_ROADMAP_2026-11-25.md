@@ -1,8 +1,10 @@
 # GEOEASY — đề xuất mở rộng học liệu và tư duy phản biện
 
-**Ngày 25/11/2026 — đề xuất U87–U110, gồm 24 đợt nhỏ; chưa triển khai tính năng.** Giữ V1 ổn định ngày 03/12 và hoàn tất nghiệm thu U86 trước khi đưa các tính năng mới vào. Chuỗi U01–U69 vẫn 69/69 = 100%; 24 đề xuất không cộng vào tiến độ đã hoàn thành. Web hiện tại vẫn v62.
+**Ngày 25/11/2026 — đã bắt đầu U87–U110 theo yêu cầu người dùng. U87 hoàn thành phần chuẩn bị; 23 đợt còn lại chờ giai đoạn tính năng sau V1.** Giữ V1 ổn định ngày 03/12 và hoàn tất nghiệm thu U86 trước khi đưa các tính năng mới vào. Chuỗi U01–U69 vẫn 69/69 = 100%; 24 đề xuất không cộng vào tiến độ đã hoàn thành. Web hiện tại vẫn v62.
 
-Mục tiêu là giúp học sinh nhớ kiến thức cốt lõi, quan sát quan hệ không gian/quá trình và biết đưa kết luận có bằng chứng. Các bài giữ bộ Kết nối tri thức với cuộc sống, phong cách Mono và lớp 6–12. Đợt này chỉ lập kế hoạch và mẫu nội dung để xem xét; không chỉnh học liệu đang chạy hoặc gán phê duyệt học thuật.
+Mục tiêu là giúp học sinh nhớ kiến thức cốt lõi, quan sát quan hệ không gian/quá trình và biết đưa kết luận có bằng chứng. Các bài giữ bộ Kết nối tri thức với cuộc sống, phong cách Mono và lớp 6–12. Đã có bộ chuẩn U87 và mẫu nội dung để dùng khi triển khai; chưa chỉnh học liệu đang chạy hoặc gán phê duyệt học thuật.
+
+**U87: 1/24 đợt = 4,2% theo số đợt; 0 tính năng mới đã phát hành.** Đã chuẩn bị 21 brief/51 đề mục/79 nhánh/42 câu tự kiểm, bốn đặc tả mô hình và rubric. Xem [báo cáo U87](U87_LEARNING_STANDARD_2026-11-25.md), [ma trận bài](U87_PILOT_MATRIX_2026-11-25.csv) và [đặc tả có cấu trúc](learning/U87_LEARNING_CONTRACT_2026-11-25.json). U87 dùng phần kiểm tự động/hồ sơ U86 đã xong; nghiệm thu V1 đầy đủ vẫn chưa chốt.
 
 ## 1. Căn cứ hiện tại và cách chọn việc
 
@@ -150,7 +152,7 @@ Mỗi đợt có bản web để xem khi đã thay ứng dụng, kiểm đúng p
 - **Nội dung:** mỗi hoạt động có mục tiêu gắn bài/đề mục, nguồn và giới hạn; tóm tắt khớp bản chi tiết; các nội dung mới chờ duyệt và không tự thay baseline học thuật hoặc hiệu chuẩn địa cầu.
 - **Tương tác:** biến thay đổi có đơn vị/phạm vi, hai lần thử so sánh được, dữ liệu và hình khớp nhau; có đặt lại, bước đơn, bàn phím và bản 2D/văn bản.
 - **Hiệu năng:** tải riêng từng mô hình, ưu tiên hình học gọn và thư viện sẵn; đo bằng thiết bị/browser/mạng/cache cụ thể, kiểm rời trang/ẩn tab/mở lại. Giữ các luồng cũ và phong cách Mono.
-- **Học tập:** rubric gồm kết luận đúng phạm vi, bằng chứng phù hợp, giải thích/giới hạn và khả năng xử lí phản chứng/sửa kết luận. Mỗi tiêu chí 0 chưa thể hiện / 1 làm với gợi ý / 2 tự làm; áp dụng cho bài làm được quan sát.
+- **Học tập:** rubric gồm kết luận đúng phạm vi, bằng chứng phù hợp, giải thích/giới hạn và khả năng xử lí phản chứng/sửa kết luận. Mỗi tiêu chí 0 chưa thể hiện/sai / 1 một phần / 2 đầy đủ, phù hợp; mức hỗ trợ ghi riêng theo quan sát. Áp dụng cho bài làm cụ thể.
 - **Đánh giá pilot:** có bài trước/sau tương đương và bài chuyển giao khác bối cảnh, ghi mức dùng gợi ý và phản hồi giáo viên/học sinh. Số lần mở mô hình hoặc tỉ lệ chọn đúng một câu không đủ để chốt hiệu quả học tập đại trà.
 
 ## 8. Dùng skill vào đúng chặng
@@ -162,6 +164,6 @@ Mỗi đợt có bản web để xem khi đã thay ứng dụng, kiểm đúng p
 
 ## 9. Phần làm trước được đề xuất
 
-Sau nghiệm thu V1, bắt đầu U87 rồi U88–U91 và U92–U95. Hai mô hình đầu giúp quan sát quan hệ không gian rõ, dùng lại minh họa đã có và cho phép kiểm cách hỏi trước khi làm mô hình nước/khí hậu phức tạp hơn. Sau phản hồi pilot đầu mới tiếp U96–U107; U108–U110 chốt chất lượng và quyết định mở rộng. Bước lập kế hoạch hiện tại không tự triển khai tính năng, đổi deadline, tạo phiên bản Site hoặc đánh dấu đợt mới hoàn tất.
+U87 đã chuẩn bị xong. Sau nghiệm thu V1, triển khai U88–U91 và U92–U95. Hai mô hình đầu giúp quan sát quan hệ không gian rõ, dùng lại minh họa đã có và cho phép kiểm cách hỏi trước khi làm mô hình nước/khí hậu phức tạp hơn. Sau phản hồi pilot đầu mới tiếp U96–U107; U108–U110 chốt chất lượng và quyết định mở rộng. Các bước tính năng giữ lịch sau V1; không đổi deadline, tạo phiên bản Site hoặc tự chốt nghiệm thu V1.
 
 Bản cấu trúc máy đọc: `LEARNING_EXPANSION_ROADMAP_2026-11-25.json`. Danh mục, ID và nguồn đầu vào đã được đối chiếu với mã ứng dụng v62; không thay nội dung, worksheet nghiệm thu hoặc dữ liệu người dùng.

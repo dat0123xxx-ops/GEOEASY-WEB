@@ -1,0 +1,3159 @@
+{
+  "id": "U87_LEARNING_STANDARD",
+  "version": 1,
+  "preparedOn": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "status": "completed_preparation_not_published_learning_content",
+  "authorization": {
+    "userQuote": "v thì tiến hành thôi",
+    "scope": "Bắt đầu lộ trình bằng U87 chuẩn bị; không tự chốt nghiệm thu V1 hoặc đưa tính năng mới vào v62."
+  },
+  "baseline": {
+    "repositoryCommit": "bf8ca7876c09bf6719125a188b2d3cb6ff067f59",
+    "appSourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
+    "siteVersion": 62,
+    "V1Complete": false
+  },
+  "summaryTemplate": {
+    "lessonOverview": {
+      "source": "takeaways + topics hiện có",
+      "target": "3–5 ý cốt lõi, giữ điều kiện và không bỏ đề mục"
+    },
+    "topicSummary": {
+      "source": "topic.summary / subtopic.summary",
+      "target": "1–2 câu cho từng đề mục; độ dài tăng khi cần giữ điều kiện/đơn vị"
+    },
+    "reasoning": [
+      "một quan hệ cần giải thích",
+      "một điểm hay nhầm có căn cứ bài",
+      "hai câu tự kiểm theo brief, có kỳ vọng đáp án cho người soạn"
+    ],
+    "practicalLesson": "Giữ nhiệm vụ, dữ kiện, bước làm, tiêu chí báo cáo/tự kiểm; không ép thành học thuộc hoặc MCQ.",
+    "studentFlow": [
+      "đọc mục tiêu",
+      "ghi dự đoán",
+      "chọn hoặc chạy cặp thử",
+      "đọc dữ liệu",
+      "giải thích",
+      "xem thông tin mới",
+      "giữ/sửa kết luận"
+    ],
+    "teacherOnlyUntilRequested": "teacherExpected là hướng dẫn biên soạn/đối chiếu, không tự hiện trước lượt tự làm trong tính năng tương lai.",
+    "storagePolicy": "Giữ schema và tiến độ cũ; chưa thêm lưu câu trả lời mở hoặc dịch vụ ngoài ở U87.",
+    "publicationPolicy": "Nội dung U88+ khi sửa được kiểm nguồn và giữ in_review đến khi có duyệt; U87 không thay bank/approval baseline."
+  },
+  "pilotLessons": [
+    {
+      "lessonId": "geo6-b07",
+      "grade": 6,
+      "title": "Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
+      "href": "/lop/6/geo6-b07",
+      "deliveryUpdate": "U88",
+      "baselineAuthoredSha256": "6bc27d072c8f474f06a92c9cad40190af6aac6bfde099b0e92088f8dcebc0f56",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Giải thích ngày đêm từ chuyển động tự quay",
+      "mustRetain": [
+        "Giữ hướng quay và hướng quan sát.",
+        "Giữ các hệ quả về giờ và lệch hướng trong tóm tắt toàn bài; cảnh U89 chỉ minh họa ngày đêm."
+      ],
+      "sections": [
+        {
+          "id": "geo6-b07-sgk-1",
+          "anchor": "section-geo6-b07-sgk-1",
+          "title": "1. Chuyển động tự quay quanh trục của Trái Đất",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "Facts About Earth",
+              "url": "https://science.nasa.gov/earth/facts/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b07-sgk-2",
+          "anchor": "section-geo6-b07-sgk-2",
+          "title": "2. Hệ quả chuyển động tự quay quanh trục của Trái Đất",
+          "subsections": [
+            {
+              "id": "section-geo6-b07-sgk-2-part-1",
+              "title": "a) Ngày đêm luân phiên"
+            },
+            {
+              "id": "section-geo6-b07-sgk-2-part-2",
+              "title": "b) Giờ trên Trái Đất"
+            },
+            {
+              "id": "section-geo6-b07-sgk-2-part-3",
+              "title": "c) Sự lệch hướng chuyển động của vật thể"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Facts About Earth",
+              "url": "https://science.nasa.gov/earth/facts/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            },
+            {
+              "title": "The Coriolis Effect — Currents Tutorial",
+              "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo6-b07-application-sgk2",
+      "currentVisual": {
+        "kind": "earth_rotation",
+        "title": "Theo dõi một điểm qua ngày và đêm",
+        "sectionIds": [
+          "geo6-b07-sgk-1",
+          "geo6-b07-sgk-2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "sun-earth"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "6/g6-reader-h26",
+        "6/g6-earth",
+        "6/g6-noaa-coriolis"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Vì sao một địa điểm lần lượt có ngày và đêm?",
+          "teacherExpected": "Tự quay đưa địa điểm qua vùng được chiếu sáng và vùng tối."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Hai điểm ở Xích đạo nằm đối diện qua tâm: khi A ở giữa vùng sáng, B ở đâu?",
+          "teacherExpected": "B ở vùng tối trong mô hình; cần giữ giả định hai điểm đối diện và cùng thời điểm."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo6-b08",
+      "grade": 6,
+      "title": "Chuyển động của Trái Đất quanh Mặt Trời và hệ quả",
+      "href": "/lop/6/geo6-b08",
+      "deliveryUpdate": "U88",
+      "baselineAuthoredSha256": "5351e00d8be25bfaf3df65e918598dbd41d2e42e55c5ed6ea0bab4b5756c3658",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Giải thích mùa bằng trục nghiêng và chuyển động quanh Mặt Trời",
+      "mustRetain": [
+        "Góc nghiêng phải ghi rõ mặt phẳng hoặc phương làm mốc.",
+        "Giữ mùa trái nhau, khác biệt theo vĩ độ và độ dài ngày; không áp bốn mùa cho mọi nơi."
+      ],
+      "sections": [
+        {
+          "id": "geo6-b08-sgk-1",
+          "anchor": "section-geo6-b08-sgk-1",
+          "title": "1. Chuyển động của Trái Đất quanh Mặt Trời",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            },
+            {
+              "title": "What Causes the Seasons?",
+              "url": "https://spaceplace.nasa.gov/seasons/en/"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b08-sgk-2",
+          "anchor": "section-geo6-b08-sgk-2",
+          "title": "2. Hệ quả chuyển động của Trái Đất quanh Mặt Trời",
+          "subsections": [
+            {
+              "id": "section-geo6-b08-sgk-2-part-1",
+              "title": "a) Mùa trên Trái Đất"
+            },
+            {
+              "id": "section-geo6-b08-sgk-2-part-2",
+              "title": "b) Hiện tượng ngày đêm dài ngắn theo mùa"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Changing of the Seasons",
+              "url": "https://www.nesdis.noaa.gov/our-environment/solar-phenomena/changing-of-the-seasons"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            },
+            {
+              "title": "What Causes the Seasons?",
+              "url": "https://spaceplace.nasa.gov/seasons/en/"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo6-b08-application-sgk2",
+      "currentVisual": {
+        "kind": "earth_orbit",
+        "title": "Một năm, hai bán cầu",
+        "sectionIds": [
+          "geo6-b08-sgk-1",
+          "geo6-b08-sgk-2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "sun-earth"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "6/g6-reader-h26",
+        "6/g6-nasa-seasons",
+        "6/g6-seasons"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Hai yếu tố nào cùng làm điều kiện chiếu sáng thay đổi trong năm?",
+          "teacherExpected": "Trục nghiêng giữ hướng gần như không đổi và chuyển động quanh Mặt Trời."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Cùng tháng 6, hai nơi ở vĩ độ ôn hòa đối xứng hai bán cầu có thể cùng giải thích mùa bằng khoảng cách tới Mặt Trời không?",
+          "teacherExpected": "Cần xét hướng ngả của từng bán cầu, góc chiếu và thời gian sáng; khoảng cách chung không giải thích mùa trái nhau."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo10-b05",
+      "grade": 10,
+      "title": "Hệ quả địa lí các chuyển động của Trái Đất",
+      "href": "/lop/10/geo10-b05",
+      "deliveryUpdate": "U88",
+      "baselineAuthoredSha256": "0e3e38f13c67423bcb58be956d68f1c2d3bd762c71a0dba1798314302d5c42f9",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Tách hệ quả tự quay và chuyển động quanh Mặt Trời",
+      "mustRetain": [
+        "Giữ giờ Mặt Trời, giờ khu vực, ngày lịch và quy ước của ví dụ.",
+        "Giữ hiện tượng Mặt Trời lên thiên đỉnh, mùa và ngày đêm theo vĩ độ ở các đề mục tương ứng."
+      ],
+      "sections": [
+        {
+          "id": "geo10-b05-sgk-1",
+          "anchor": "section-geo10-b05-sgk-1",
+          "title": "1. Hệ quả địa lí của chuyển động tự quay quanh trục",
+          "subsections": [
+            {
+              "id": "section-geo10-b05-sgk-1-part-1",
+              "title": "a) Sự luân phiên ngày đêm"
+            },
+            {
+              "id": "section-geo10-b05-sgk-1-part-2",
+              "title": "b) Giờ trên Trái Đất"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Địa lí 10 – Kết nối tri thức: Bài 5–7",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b05-sgk-2",
+          "anchor": "section-geo10-b05-sgk-2",
+          "title": "2. Hệ quả địa lí do chuyển động quanh Mặt Trời",
+          "subsections": [
+            {
+              "id": "section-geo10-b05-sgk-2-part-1",
+              "title": "a) Hiện tượng ngày đêm dài ngắn khác nhau"
+            },
+            {
+              "id": "section-geo10-b05-sgk-2-part-2",
+              "title": "b) Các mùa trong năm"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Địa lí 10 – Kết nối tri thức: Bài 5–7",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            },
+            {
+              "title": "What Causes the Seasons?",
+              "url": "https://spaceplace.nasa.gov/seasons/en/"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo10-b05-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Cùng thời điểm, hai ngày lịch",
+        "sectionIds": [
+          "geo10-b05-sgk-1"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "sun-earth"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "10/g10-sgk-u39",
+        "10/g10-nasa-seasons-u39"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Ngày đêm luân phiên và mùa gắn với những chuyển động nào?",
+          "teacherExpected": "Ngày đêm gắn tự quay; mùa gắn chuyển động quanh Mặt Trời kết hợp trục nghiêng giữ hướng."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Ví dụ chỉ cho UTC+7: lúc UTC là 20:00 ngày 10 thì giờ khu vực đó là khi nào?",
+          "teacherExpected": "03:00 ngày 11 theo độ lệch cho trước; không coi đây là giờ Mặt Trời địa phương."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo6-b14",
+      "grade": 6,
+      "title": "Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản",
+      "href": "/lop/6/geo6-b14",
+      "deliveryUpdate": "U92",
+      "baselineAuthoredSha256": "f6e104230408658ac97283cc11eab50bb6393a96a2b53bba5e7ea556fba48a83",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Đọc đồng mức, lát cắt và giới hạn của dữ kiện",
+      "mustRetain": [
+        "Giữ trị số, khoảng cao đều, hướng tuyến và hai thang đo.",
+        "Độ dốc phải đọc trên cùng tỉ lệ; nét vẽ trên màn hình có thể đã phóng đại."
+      ],
+      "sections": [
+        {
+          "id": "geo6-b14-sgk-1",
+          "anchor": "section-geo6-b14-sgk-1",
+          "title": "1. Đọc lược đồ địa hình tỉ lệ lớn",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            },
+            {
+              "title": "What is a topographic map?",
+              "url": "https://www.usgs.gov/faqs/what-a-topographic-map"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b14-sgk-2",
+          "anchor": "section-geo6-b14-sgk-2",
+          "title": "2. Đọc lát cắt địa hình đơn giản",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            },
+            {
+              "title": "What is a topographic map?",
+              "url": "https://www.usgs.gov/faqs/what-a-topographic-map"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo6-b14-application-sgk2",
+      "currentVisual": {
+        "kind": "relief_profile",
+        "title": "Từ đường đồng mức đến lát cắt A–B",
+        "sectionIds": [
+          "geo6-b14-sgk-1",
+          "geo6-b14-sgk-2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "relief-contours"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "6/g6-reader-h26",
+        "6/g6-usgs-contours-u23"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Đường đồng mức nối các điểm có đặc điểm gì?",
+          "teacherExpected": "Cùng độ cao theo mốc dùng trên bản đồ."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Tuyến ngắn hơn nhưng dốc hơn có chắc phù hợp hơn không?",
+          "teacherExpected": "Cần biết mục tiêu và điều kiện đi; dùng dữ kiện về độ dài, độ dốc thay cho kết luận chỉ từ một tiêu chí."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo7-b05",
+      "grade": 7,
+      "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Á",
+      "href": "/lop/7/geo7-b05",
+      "deliveryUpdate": "U92",
+      "baselineAuthoredSha256": "23c4d2913bd933b36dc766b9e4011e2750144fe4188cc9c116882b2eee82b705",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Kết hợp vị trí và địa hình để giải thích thiên nhiên châu Á",
+      "mustRetain": [
+        "Giữ lãnh thổ rộng, nhiều vĩ độ và phân hóa địa hình/khí hậu.",
+        "Một mặt cắt giả định không đại diện toàn châu Á; có khoảng cách tới biển và nguồn ẩm."
+      ],
+      "sections": [
+        {
+          "id": "geo7-b05-sgk-1",
+          "anchor": "section-geo7-b05-sgk-1",
+          "title": "1. Vị trí địa lí, hình dạng và kích thước",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+              "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+            }
+          ]
+        },
+        {
+          "id": "geo7-b05-sgk-2",
+          "anchor": "section-geo7-b05-sgk-2",
+          "title": "2. Đặc điểm tự nhiên",
+          "subsections": [
+            {
+              "id": "section-geo7-b05-sgk-2-part-1",
+              "title": "a) Địa hình"
+            },
+            {
+              "id": "section-geo7-b05-sgk-2-part-2",
+              "title": "b) Khoáng sản"
+            },
+            {
+              "id": "section-geo7-b05-sgk-2-part-3",
+              "title": "c) Khí hậu"
+            },
+            {
+              "id": "section-geo7-b05-sgk-2-part-4",
+              "title": "d) Sông, hồ"
+            },
+            {
+              "id": "section-geo7-b05-sgk-2-part-5",
+              "title": "e) Đới thiên nhiên"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Mission: Biomes",
+              "url": "https://science.nasa.gov/kids/earth/mission-biomes/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+              "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+            },
+            {
+              "title": "What Is a Monsoon?",
+              "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon"
+            },
+            {
+              "title": "Orographic influence on the windward side — International Cloud Atlas, Section 2.4.2",
+              "url": "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo7-b05-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "So sánh nhiệt và mưa, giữ đúng giới hạn",
+        "sectionIds": [
+          "geo7-b05-sgk-2"
+        ]
+      },
+      "currentEarthModules": [
+        {
+          "lessonId": "geo7-b05",
+          "module": "atmosphere",
+          "sectionIds": [
+            "geo7-b05-sgk-2"
+          ],
+          "focus": "monsoon",
+          "task": "Đối chiếu hướng gió mùa châu Á trong sơ đồ tháng 1 và tháng 7."
+        }
+      ],
+      "plannedModelIds": [
+        "relief-contours",
+        "orographic-weather"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "7/g7-reader-h26",
+        "7/g7-noaa-monsoon",
+        "7/g7-wmo-orography",
+        "7/g7-biome"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Vì sao tự nhiên châu Á phân hóa đa dạng?",
+          "teacherExpected": "Kết hợp quy mô, vị trí theo vĩ độ, địa hình, ảnh hưởng biển và hoàn lưu; không chỉ một nhân tố."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Hai nơi cùng vĩ độ có địa hình và khoảng cách tới biển khác nhau: có đủ cơ sở nói khí hậu giống nhau không?",
+          "teacherExpected": "Chưa đủ; cần xét độ cao, hướng sườn, nguồn ẩm, gió và ảnh hưởng biển."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo8-b02",
+      "grade": 8,
+      "title": "Địa hình Việt Nam",
+      "href": "/lop/8/geo8-b02",
+      "deliveryUpdate": "U92",
+      "baselineAuthoredSha256": "75186e4ab4a871c4d4e173268645c20771333bb6ee827581deaad7639bf4317d",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Liên hệ phân hóa địa hình với tự nhiên và khai thác kinh tế",
+      "mustRetain": [
+        "Giữ đặc điểm chung và các khu vực địa hình.",
+        "Thuận lợi tự nhiên không tự bảo đảm kết quả kinh tế; cần điều kiện hạ tầng và bảo vệ môi trường."
+      ],
+      "sections": [
+        {
+          "id": "geo8-b02-sgk-1",
+          "anchor": "section-geo8-b02-sgk-1",
+          "title": "1. Đặc điểm chung của địa hình",
+          "subsections": [
+            {
+              "id": "section-geo8-b02-sgk-1-part-1",
+              "title": "a) Địa hình đồi núi chiếm ưu thế"
+            },
+            {
+              "id": "section-geo8-b02-sgk-1-part-2",
+              "title": "b) Địa hình có hai hướng chính là tây bắc – đông nam và hướng vòng cung"
+            },
+            {
+              "id": "section-geo8-b02-sgk-1-part-3",
+              "title": "c) Địa hình có tính chất phân bậc khá rõ rệt"
+            },
+            {
+              "id": "section-geo8-b02-sgk-1-part-4",
+              "title": "d) Địa hình chịu tác động của khí hậu nhiệt đới ẩm gió mùa và con người"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        },
+        {
+          "id": "geo8-b02-sgk-2",
+          "anchor": "section-geo8-b02-sgk-2",
+          "title": "2. Các khu vực địa hình",
+          "subsections": [
+            {
+              "id": "section-geo8-b02-sgk-2-part-1",
+              "title": "a) Địa hình đồi núi"
+            },
+            {
+              "id": "section-geo8-b02-sgk-2-part-2",
+              "title": "b) Địa hình đồng bằng"
+            },
+            {
+              "id": "section-geo8-b02-sgk-2-part-3",
+              "title": "c) Địa hình bờ biển và thềm lục địa"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Luật Biển Việt Nam, số 18/2012/QH13",
+              "url": "https://vanban.chinhphu.vn/?docid=163056&pageid=27160"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        },
+        {
+          "id": "geo8-b02-sgk-3",
+          "anchor": "section-geo8-b02-sgk-3",
+          "title": "3. Ảnh hưởng của sự phân hoá địa hình đối với sự phân hoá tự nhiên và khai thác kinh tế",
+          "subsections": [
+            {
+              "id": "section-geo8-b02-sgk-3-part-1",
+              "title": "a) Đối với phân hoá tự nhiên"
+            },
+            {
+              "id": "section-geo8-b02-sgk-3-part-2",
+              "title": "b) Đối với khai thác kinh tế"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo8-b02-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Độ cao cho biết gì?",
+        "sectionIds": [
+          "geo8-b02-sgk-1",
+          "geo8-b02-sgk-2",
+          "geo8-b02-sgk-3"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "relief-contours"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "8/g8-sgk-student",
+        "8/sea-law"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Khi đọc một khu vực địa hình, cần xét những đặc điểm nào?",
+          "teacherExpected": "Độ cao, hướng, độ dốc, dạng địa hình và phạm vi; liên hệ các khu vực theo bài."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Có một tuyến đường mới qua vùng núi đã đủ kết luận kinh tế sẽ phát triển bền vững chưa?",
+          "teacherExpected": "Cần thêm thông tin về thị trường, nguồn lực, sử dụng đất và tác động môi trường; bản thân tuyến đường chưa đủ."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo6-b19",
+      "grade": 6,
+      "title": "Thủy quyển và vòng tuần hoàn lớn của nước",
+      "href": "/lop/6/geo6-b19",
+      "deliveryUpdate": "U96",
+      "baselineAuthoredSha256": "a44260cafd5257980247534adfe51d90e5f80906b951634494e33a1b83f51a15",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Phân biệt nơi chứa nước và quá trình luân chuyển",
+      "mustRetain": [
+        "Giữ các dạng nước và nhiều đường đi giữa khí quyển, lục địa, biển.",
+        "Mọi tỉ lệ nước cần ghi rõ tổng làm mẫu số."
+      ],
+      "sections": [
+        {
+          "id": "geo6-b19-sgk-1",
+          "anchor": "section-geo6-b19-sgk-1",
+          "title": "1. Thuỷ quyển",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "The Water Cycle",
+              "url": "https://www.usgs.gov/water-science-school/water-cycle"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            }
+          ]
+        },
+        {
+          "id": "geo6-b19-sgk-2",
+          "anchor": "section-geo6-b19-sgk-2",
+          "title": "2. Vòng tuần hoàn lớn của nước",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "The Water Cycle",
+              "url": "https://www.usgs.gov/water-science-school/water-cycle"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+              "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+            },
+            {
+              "title": "Groundwater: What is Groundwater?",
+              "url": "https://www.usgs.gov/water-science-school/science/groundwater-what-groundwater"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo6-b19-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Theo đường đi của một giọt nước",
+        "sectionIds": [
+          "geo6-b19-sgk-1",
+          "geo6-b19-sgk-2"
+        ]
+      },
+      "currentEarthModules": [
+        {
+          "lessonId": "geo6-b19",
+          "module": "spheres",
+          "sectionIds": [
+            "geo6-b19-sgk-1",
+            "geo6-b19-sgk-2"
+          ],
+          "focus": "hydrosphere",
+          "task": "Theo dõi nước đi giữa không khí, mặt nước và đất."
+        }
+      ],
+      "plannedModelIds": [
+        "watershed-runoff"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "6/g6-reader-h26",
+        "6/g6-water",
+        "6/g6-usgs-groundwater"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Thủy quyển và vòng tuần hoàn nước mô tả hai mặt nào khác nhau?",
+          "teacherExpected": "Thủy quyển nói về nước trên Trái Đất; vòng tuần hoàn nói quá trình nước chuyển giữa các nơi và trạng thái."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Tỉ lệ hồ trong nước ngọt có thể dùng ngay làm tỉ lệ hồ trong toàn bộ nước trên Trái Đất không?",
+          "teacherExpected": "Không; cần quy về cùng mẫu số và có đủ dữ kiện để đổi."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo8-b06",
+      "grade": 8,
+      "title": "Thủy văn Việt Nam",
+      "href": "/lop/8/geo8-b06",
+      "deliveryUpdate": "U96",
+      "baselineAuthoredSha256": "0b6414714419efa93867443f8608de83e6d03b238c07ade50b72eb1b7c85643d",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Đọc mạng lưới, mùa nước và các dạng nước Việt Nam",
+      "mustRetain": [
+        "Giữ khác nhau giữa hệ thống sông và lưu vực.",
+        "Giữ các mục hồ, đầm, nước ngầm và khác biệt mùa nước từng hệ thống."
+      ],
+      "sections": [
+        {
+          "id": "geo8-b06-sgk-1",
+          "anchor": "section-geo8-b06-sgk-1",
+          "title": "1. Sông ngòi",
+          "subsections": [
+            {
+              "id": "section-geo8-b06-sgk-1-part-1",
+              "title": "a) Đặc điểm chung"
+            },
+            {
+              "id": "section-geo8-b06-sgk-1-part-2",
+              "title": "b) Một số hệ thống sông lớn"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        },
+        {
+          "id": "geo8-b06-sgk-2",
+          "anchor": "section-geo8-b06-sgk-2",
+          "title": "2. Hồ, đầm",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        },
+        {
+          "id": "geo8-b06-sgk-3",
+          "anchor": "section-geo8-b06-sgk-3",
+          "title": "3. Nước ngầm",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo8-b06-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "So mùa nước của ba hệ thống",
+        "sectionIds": [
+          "geo8-b06-sgk-1"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "watershed-runoff"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "8/g8-sgk-student"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Hệ thống sông khác lưu vực sông như thế nào?",
+          "teacherExpected": "Hệ thống là mạng dòng chảy; lưu vực là vùng đất cung cấp nước cho hệ thống theo bài."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Hai lưu vực có cùng tháng mưa lớn nhất đã đủ kết luận lũ đạt đỉnh cùng lúc chưa?",
+          "teacherExpected": "Chưa; cần lượng/phân bố mưa, kích thước lưu vực, mặt phủ, trữ nước và độ trễ dòng chảy."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo9-b15",
+      "grade": 9,
+      "title": "Thực hành: Tìm hiểu vấn đề phòng chống thiên tai và ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ",
+      "href": "/lop/9/geo9-b15",
+      "deliveryUpdate": "U96",
+      "baselineAuthoredSha256": "fb42c524c4866601ab306e821b1f67cdb779d7e61c16df335c1405f84c3a493a",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Viết báo cáo thiên tai có nguồn và lập luận có điều kiện",
+      "mustRetain": [
+        "Giữ địa điểm, thời gian, loại thiên tai và phạm vi dữ liệu.",
+        "Tách phòng ngừa–ứng phó–khắc phục và giảm nhẹ–thích ứng; không suy một sự kiện thành bằng chứng duy nhất."
+      ],
+      "sections": [
+        {
+          "id": "geo9-b15-sgk-1",
+          "anchor": "section-geo9-b15-sgk-1",
+          "title": "1. Nội dung",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+              "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
+            }
+          ]
+        },
+        {
+          "id": "geo9-b15-sgk-2",
+          "anchor": "section-geo9-b15-sgk-2",
+          "title": "2. Nguồn tư liệu",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+              "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
+            }
+          ]
+        },
+        {
+          "id": "geo9-b15-sgk-3",
+          "anchor": "section-geo9-b15-sgk-3",
+          "title": "3. Gợi ý nội dung trình bày",
+          "subsections": [
+            {
+              "id": "section-geo9-b15-sgk-3-part-1",
+              "title": "a) Vấn đề phòng, chống thiên tai ở vùng Bắc Trung Bộ"
+            },
+            {
+              "id": "section-geo9-b15-sgk-3-part-2",
+              "title": "b) Vấn đề ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+              "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo9-b15-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Cùng mưa, tác động có giống nhau?",
+        "sectionIds": [
+          "geo9-b15-sgk-1",
+          "geo9-b15-sgk-3"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "watershed-runoff"
+      ],
+      "activityPattern": "decision-council",
+      "sourceRefs": [
+        "9/g9-kntt"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Báo cáo thiên tai cần ghi những thông tin nguồn nào?",
+          "teacherExpected": "Cơ quan/tác giả, thời gian dữ liệu và công bố, nơi/phạm vi, đơn vị và cách thu thập nếu có."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Một trận mưa cực đoan đã đủ để xác định toàn bộ nguyên nhân do biến đổi khí hậu chưa?",
+          "teacherExpected": "Chưa; cần chuỗi số liệu và phân tích các yếu tố liên quan, đồng thời ghi giới hạn bằng chứng."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo10-b11",
+      "grade": 10,
+      "title": "Thủy quyển, nước trên lục địa",
+      "href": "/lop/10/geo10-b11",
+      "deliveryUpdate": "U96",
+      "baselineAuthoredSha256": "c79ae4f79b6a7bc143d4375e618903801105065adae7ad26af83b71ec7326cf6",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Giải thích chế độ nước từ nguồn cấp và bề mặt lưu vực",
+      "mustRetain": [
+        "Giữ thủy quyển, sông, hồ, băng và nước ngầm theo đề mục.",
+        "Phân biệt lượng trữ m³ và lưu lượng m³/s; không đồng nhất lượng mưa với lưu lượng tức thời."
+      ],
+      "sections": [
+        {
+          "id": "geo10-b11-sgk-1",
+          "anchor": "section-geo10-b11-sgk-1",
+          "title": "1. Khái niệm thuỷ quyển",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "Water cycle processes",
+              "url": "https://pubs.usgs.gov/publication/gip235"
+            },
+            {
+              "title": "SGK Địa lí 10–Kết nối tri thức: Bài 9–12, tr. 28–44",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b11-sgk-2",
+          "anchor": "section-geo10-b11-sgk-2",
+          "title": "2. Nước trên lục địa",
+          "subsections": [
+            {
+              "id": "section-geo10-b11-sgk-2-part-1",
+              "title": "a) Các nhân tố ảnh hưởng đến chế độ nước sông"
+            },
+            {
+              "id": "section-geo10-b11-sgk-2-part-2",
+              "title": "b) Hồ"
+            },
+            {
+              "id": "section-geo10-b11-sgk-2-part-3",
+              "title": "c) Nước băng tuyết"
+            },
+            {
+              "id": "section-geo10-b11-sgk-2-part-4",
+              "title": "d) Nước ngầm"
+            },
+            {
+              "id": "section-geo10-b11-sgk-2-part-5",
+              "title": "e) Các giải pháp bảo vệ nguồn nước ngọt"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Water cycle processes",
+              "url": "https://pubs.usgs.gov/publication/gip235"
+            },
+            {
+              "title": "Streamflow and the Water Cycle",
+              "url": "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle"
+            },
+            {
+              "title": "SGK Địa lí 10–Kết nối tri thức: Bài 9–12, tr. 28–44",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            },
+            {
+              "title": "Groundwater: What is groundwater?",
+              "url": "https://www.usgs.gov/water-science-school/science/groundwater-what-groundwater"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo10-b11-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Nguồn cấp khác nhau, chưa chốt một nguyên nhân",
+        "sectionIds": [
+          "geo10-b11-sgk-2"
+        ]
+      },
+      "currentEarthModules": [
+        {
+          "lessonId": "geo10-b11",
+          "module": "spheres",
+          "sectionIds": [
+            "geo10-b11-sgk-1"
+          ],
+          "focus": "hydrosphere",
+          "task": "Chỉ ra các dạng nước và mối liên hệ với các quyển khác."
+        }
+      ],
+      "plannedModelIds": [
+        "watershed-runoff"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "10/g10-sgk-u40",
+        "10/g10-water",
+        "10/g10-stream",
+        "10/g10-usgs-groundwater-u40"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Những nhóm nhân tố nào ảnh hưởng chế độ nước sông?",
+          "teacherExpected": "Nguồn cấp và đặc điểm lưu vực như địa hình, đất, mặt phủ, trữ nước và tác động con người theo bài."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Hai bảng lần lượt ghi m³ và m³/s có so trực tiếp số lớn hơn để nói sông nhiều nước hơn không?",
+          "teacherExpected": "Cần phân biệt thể tích với tốc độ dòng; có thời gian và cùng chỉ tiêu mới so được."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo7-b01",
+      "grade": 7,
+      "title": "Vị trí địa lí, đặc điểm tự nhiên châu Âu",
+      "href": "/lop/7/geo7-b01",
+      "deliveryUpdate": "U100",
+      "baselineAuthoredSha256": "28f3bcbf050a4f9280304efe7a1fa7a08e2633b1f8c8d574004a2d4166830c5c",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Giải thích phân hóa tự nhiên châu Âu bằng nhiều nhân tố",
+      "mustRetain": [
+        "Giữ vị trí, bờ biển và các đặc điểm tự nhiên trong đề mục.",
+        "Tình huống mô hình giả định không thay bản đồ vị trí thực hoặc khí hậu mọi miền."
+      ],
+      "sections": [
+        {
+          "id": "geo7-b01-sgk-1",
+          "anchor": "section-geo7-b01-sgk-1",
+          "title": "1. Vị trí địa lí, hình dạng, kích thước",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+              "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+            }
+          ]
+        },
+        {
+          "id": "geo7-b01-sgk-2",
+          "anchor": "section-geo7-b01-sgk-2",
+          "title": "2. Đặc điểm tự nhiên",
+          "subsections": [
+            {
+              "id": "section-geo7-b01-sgk-2-part-1",
+              "title": "a) Địa hình"
+            },
+            {
+              "id": "section-geo7-b01-sgk-2-part-2",
+              "title": "b) Khí hậu"
+            },
+            {
+              "id": "section-geo7-b01-sgk-2-part-3",
+              "title": "c) Sông ngòi"
+            },
+            {
+              "id": "section-geo7-b01-sgk-2-part-4",
+              "title": "d) Đới thiên nhiên"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Mission: Biomes",
+              "url": "https://science.nasa.gov/kids/earth/mission-biomes/"
+            },
+            {
+              "title": "What is a current?",
+              "url": "https://oceanservice.noaa.gov/facts/current.html"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+              "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo7-b01-application-sgk2",
+      "currentVisual": {
+        "kind": "europe",
+        "title": "Kết nối các đặc điểm tự nhiên châu Âu",
+        "sectionIds": [
+          "geo7-b01-sgk-2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "orographic-weather"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "7/g7-reader-h26",
+        "7/g7-biome",
+        "7/g7-current"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Những yếu tố nào cần kết hợp khi giải thích khí hậu châu Âu?",
+          "teacherExpected": "Vĩ độ, biển, dòng biển, gió và địa hình; gắn từng khu vực cụ thể."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Chỉ biết một nơi gần biển có đủ suy ra lượng mưa và mùa đông của nơi đó không?",
+          "teacherExpected": "Chưa; cần xem hướng gió, địa hình, dòng biển và vị trí, rồi đối chiếu dữ liệu."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo8-b04",
+      "grade": 8,
+      "title": "Khí hậu Việt Nam",
+      "href": "/lop/8/geo8-b04",
+      "deliveryUpdate": "U100",
+      "baselineAuthoredSha256": "455e12ef911785dc20a183d0a3491f5ebbbcc724b752dc393bd5f6d4a18a2a61",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Đọc tính nhiệt đới ẩm gió mùa và phân hóa khí hậu",
+      "mustRetain": [
+        "Giữ các hướng phân hóa bắc–nam, đông–tây và theo độ cao.",
+        "Không dùng một quy tắc giảm nhiệt hoặc mưa cho mọi tình huống."
+      ],
+      "sections": [
+        {
+          "id": "geo8-b04-sgk-1",
+          "anchor": "section-geo8-b04-sgk-1",
+          "title": "1. Khí hậu nhiệt đới ẩm gió mùa",
+          "subsections": [
+            {
+              "id": "section-geo8-b04-sgk-1-part-1",
+              "title": "a) Tính chất nhiệt đới"
+            },
+            {
+              "id": "section-geo8-b04-sgk-1-part-2",
+              "title": "b) Tính chất ẩm"
+            },
+            {
+              "id": "section-geo8-b04-sgk-1-part-3",
+              "title": "c) Tính chất gió mùa"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        },
+        {
+          "id": "geo8-b04-sgk-2",
+          "anchor": "section-geo8-b04-sgk-2",
+          "title": "2. Sự phân hoá đa dạng của khí hậu Việt Nam",
+          "subsections": [
+            {
+              "id": "section-geo8-b04-sgk-2-part-1",
+              "title": "a) Phân hoá theo chiều bắc – nam"
+            },
+            {
+              "id": "section-geo8-b04-sgk-2-part-2",
+              "title": "b) Phân hoá theo chiều đông – tây"
+            },
+            {
+              "id": "section-geo8-b04-sgk-2-part-3",
+              "title": "c) Phân hoá theo độ cao"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo8-b04-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Đọc gió cùng mùa và hướng sườn",
+        "sectionIds": [
+          "geo8-b04-sgk-1",
+          "geo8-b04-sgk-2"
+        ]
+      },
+      "currentEarthModules": [
+        {
+          "lessonId": "geo8-b04",
+          "module": "atmosphere",
+          "sectionIds": [
+            "geo8-b04-sgk-1"
+          ],
+          "focus": "monsoon",
+          "task": "Xem gió mùa Đông Nam Á và liên hệ sự khác nhau về mưa giữa các miền Việt Nam."
+        }
+      ],
+      "plannedModelIds": [
+        "orographic-weather"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "8/g8-sgk-student",
+        "8/climate-method"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Gió và địa hình có thể cùng tạo khác biệt khí hậu giữa hai sườn thế nào?",
+          "teacherExpected": "Cần xét sườn theo hướng gió và nguồn ẩm; không khí đi lên/đi xuống có thể tạo điều kiện khác nhau."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Sườn đón gió trong một lượt thử khô có chắc tạo mưa như lượt thử ẩm không?",
+          "teacherExpected": "Không đủ điều kiện kết luận; phải xét độ ẩm, nhiệt và khả năng ngưng tụ của từng lượt."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo10-b09",
+      "grade": 10,
+      "title": "Khí quyển, các yếu tố khí hậu",
+      "href": "/lop/10/geo10-b09",
+      "deliveryUpdate": "U100",
+      "baselineAuthoredSha256": "f28fcd3644e0adc605dd485728dec4e03dcaf390be2997df066e845cce486bff",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Liên kết nhiệt độ, khí áp, gió và mưa có điều kiện",
+      "mustRetain": [
+        "Giữ đủ bốn mục khí quyển, nhiệt độ, khí áp/gió và mưa.",
+        "Suất giảm nhiệt, hướng gió và điều kiện ngưng tụ cần giả định rõ; ví dụ định tính khác dự báo."
+      ],
+      "sections": [
+        {
+          "id": "geo10-b09-sgk-1",
+          "anchor": "section-geo10-b09-sgk-1",
+          "title": "1. Khái niệm khí quyển",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "Weather observations",
+              "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-observations"
+            },
+            {
+              "title": "SGK Địa lí 10–Kết nối tri thức: Bài 9–12, tr. 28–44",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b09-sgk-2",
+          "anchor": "section-geo10-b09-sgk-2",
+          "title": "2. Nhiệt độ không khí",
+          "subsections": [
+            {
+              "id": "section-geo10-b09-sgk-2-part-1",
+              "title": "a) Nhiệt độ phân bố theo vĩ độ"
+            },
+            {
+              "id": "section-geo10-b09-sgk-2-part-2",
+              "title": "b) Nhiệt độ phân bố theo lục địa và đại dương"
+            },
+            {
+              "id": "section-geo10-b09-sgk-2-part-3",
+              "title": "c) Nhiệt độ phân bố theo địa hình"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Weather observations",
+              "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-observations"
+            },
+            {
+              "title": "SGK Địa lí 10–Kết nối tri thức: Bài 9–12, tr. 28–44",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b09-sgk-3",
+          "anchor": "section-geo10-b09-sgk-3",
+          "title": "3. Khí áp và gió",
+          "subsections": [
+            {
+              "id": "section-geo10-b09-sgk-3-part-1",
+              "title": "a) Khí áp"
+            },
+            {
+              "id": "section-geo10-b09-sgk-3-part-2",
+              "title": "b) Gió"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Learning Lesson: Drawing Conclusions – Surface Air Pressure Map",
+              "url": "https://www.noaa.gov/jetstream/analyze-appair-pressure-map"
+            },
+            {
+              "title": "SGK Địa lí 10–Kết nối tri thức: Bài 9–12, tr. 28–44",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        },
+        {
+          "id": "geo10-b09-sgk-4",
+          "anchor": "section-geo10-b09-sgk-4",
+          "title": "4. Mưa",
+          "subsections": [
+            {
+              "id": "section-geo10-b09-sgk-4-part-1",
+              "title": "a) Các nhân tố ảnh hưởng đến lượng mưa"
+            },
+            {
+              "id": "section-geo10-b09-sgk-4-part-2",
+              "title": "b) Phân bố mưa"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Weather observations",
+              "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-observations"
+            },
+            {
+              "title": "SGK Địa lí 10–Kết nối tri thức: Bài 9–12, tr. 28–44",
+              "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo10-b09-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Lên cao bao nhiêu, mô hình giảm nhiệt bao nhiêu?",
+        "sectionIds": [
+          "geo10-b09-sgk-2",
+          "geo10-b09-sgk-4"
+        ]
+      },
+      "currentEarthModules": [
+        {
+          "lessonId": "geo10-b09",
+          "module": "spheres",
+          "sectionIds": [
+            "geo10-b09-sgk-1"
+          ],
+          "focus": "atmosphere",
+          "task": "Phân biệt khí quyển với thủy quyển và sinh quyển."
+        },
+        {
+          "lessonId": "geo10-b09",
+          "module": "atmosphere",
+          "sectionIds": [
+            "geo10-b09-sgk-3"
+          ],
+          "focus": "circulation",
+          "task": "Đổi bán cầu và tâm áp để giải thích hướng gió. Liên hệ với gió mùa."
+        }
+      ],
+      "plannedModelIds": [
+        "orographic-weather"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "10/g10-sgk-u40",
+        "10/g10-weather",
+        "10/g10-pressure"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Không khí bị nâng lên có luôn tạo mưa không?",
+          "teacherExpected": "Cần đủ điều kiện về độ ẩm, làm lạnh/ngưng tụ và phát triển hạt; chuyển động đi lên riêng lẻ chưa đủ."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Hai lần mô phỏng đổi cả độ cao lẫn độ ẩm có chỉ ra riêng tác động của độ cao không?",
+          "teacherExpected": "Cần thử lại giữ độ ẩm và các biến khác để tách tác động trong phạm vi mô hình."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo12-b03",
+      "grade": 12,
+      "title": "Sự phân hoá đa dạng của thiên nhiên",
+      "href": "/lop/12/geo12-b03",
+      "deliveryUpdate": "U100",
+      "baselineAuthoredSha256": "eaffc4ee4022f0d09177b9dc1331859a623fe95d3f5b6a9edc8d57fa650c01ba",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Phân biệt hướng phân hóa tự nhiên và các miền địa lí",
+      "mustRetain": [
+        "Giữ ngưỡng đai cao khác nhau giữa Bắc/Nam theo SGK.",
+        "Ba miền tự nhiên khác hệ vùng kinh tế và đơn vị hành chính; ghi đúng phạm vi/năm khi liên hệ."
+      ],
+      "sections": [
+        {
+          "id": "geo12-b03-sgk2-t1",
+          "anchor": "section-geo12-b03-sgk2-t1",
+          "title": "I. Sự phân hoá đa dạng của thiên nhiên",
+          "subsections": [
+            {
+              "id": "section-geo12-b03-sgk2-t1-part-1",
+              "title": "1. Thiên nhiên phân hoá theo chiều bắc – nam"
+            },
+            {
+              "id": "section-geo12-b03-sgk2-t1-part-2",
+              "title": "2. Thiên nhiên phân hoá theo chiều đông – tây"
+            },
+            {
+              "id": "section-geo12-b03-sgk2-t1-part-3",
+              "title": "3. Thiên nhiên phân hoá theo độ cao"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK học sinh Địa lí 12 Kết nối tri thức — mục lục và Bài 1–5, tr.5–32",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        },
+        {
+          "id": "geo12-b03-sgk2-t2",
+          "anchor": "section-geo12-b03-sgk2-t2",
+          "title": "II. Các miền địa lí tự nhiên",
+          "subsections": [
+            {
+              "id": "section-geo12-b03-sgk2-t2-part-1",
+              "title": "1. Miền Bắc và Đông Bắc Bắc Bộ"
+            },
+            {
+              "id": "section-geo12-b03-sgk2-t2-part-2",
+              "title": "2. Miền Tây Bắc và Bắc Trung Bộ"
+            },
+            {
+              "id": "section-geo12-b03-sgk2-t2-part-3",
+              "title": "3. Miền Nam Trung Bộ và Nam Bộ"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK học sinh Địa lí 12 Kết nối tri thức — mục lục và Bài 1–5, tr.5–32",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        },
+        {
+          "id": "geo12-b03-sgk2-t3",
+          "anchor": "section-geo12-b03-sgk2-t3",
+          "title": "III. Ảnh hưởng của sự phân hoá đa dạng thiên nhiên đến phát triển kinh tế – xã hội",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK học sinh Địa lí 12 Kết nối tri thức — mục lục và Bài 1–5, tr.5–32",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo12-b03-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Đọc ngưỡng đai cao đúng phạm vi",
+        "sectionIds": [
+          "geo12-b03-sgk2-t1"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "orographic-weather"
+      ],
+      "activityPattern": "investigate",
+      "sourceRefs": [
+        "12/g12-sgk-u56"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Bài xem xét những hướng phân hóa tự nhiên nào?",
+          "teacherExpected": "Bắc–nam, đông–tây và theo độ cao, rồi xem các miền tự nhiên theo bài."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Cùng độ cao ở miền Bắc và miền Nam đã đủ để gán cùng một đai tự nhiên chưa?",
+          "teacherExpected": "Cần xét ngưỡng theo vùng và điều kiện địa phương; không áp một mốc cao cứng cho mọi nơi."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo9-b02",
+      "grade": 9,
+      "title": "Phân bố dân cư và các loại hình quần cư",
+      "href": "/lop/9/geo9-b02",
+      "deliveryUpdate": "U104",
+      "baselineAuthoredSha256": "69589a1fe27777333684f751857549f581a7d4be4d9ecfa220797a8b994a7f1b",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Phân biệt dân số, mật độ và loại hình quần cư",
+      "mustRetain": [
+        "Giữ cùng năm/phạm vi, diện tích và đơn vị người/km².",
+        "Mật độ trung bình không mô tả mọi điểm và không đủ suy chất lượng sống."
+      ],
+      "sections": [
+        {
+          "id": "geo9-b02-sgk-1",
+          "anchor": "section-geo9-b02-sgk-1",
+          "title": "1. Phân bố dân cư",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+              "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
+            }
+          ]
+        },
+        {
+          "id": "geo9-b02-sgk-2",
+          "anchor": "section-geo9-b02-sgk-2",
+          "title": "2. Các loại hình quần cư",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+              "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo9-b02-application-sgk2",
+      "currentVisual": {
+        "kind": "density",
+        "title": "Cùng số dân, mật độ có thể khác",
+        "sectionIds": [
+          "geo9-b02-sgk-1",
+          "geo9-b02-sgk-2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [],
+      "activityPattern": "data-detective",
+      "sourceRefs": [
+        "9/g9-kntt"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Cách tính mật độ dân số là gì?",
+          "teacherExpected": "Dân số chia diện tích cùng năm/phạm vi, đơn vị người/km²."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Cùng năm: A có 100.000 người/100 km², B có 200.000 người/400 km². B đông dân hơn có đồng nghĩa mật độ cao hơn?",
+          "teacherExpected": "A là 1.000, B là 500 người/km²; B đông dân hơn nhưng mật độ thấp hơn trong dữ kiện giả định."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo11-b01",
+      "grade": 11,
+      "title": "Sự khác biệt về trình độ phát triển kinh tế – xã hội của các nhóm nước",
+      "href": "/lop/11/geo11-b01",
+      "deliveryUpdate": "U104",
+      "baselineAuthoredSha256": "312baeb6947f8e4ed5fc85a6e22848abfefb5a7ed4a91b13844fbafbbbde2e0c",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "So trình độ phát triển bằng chỉ tiêu và nguồn phù hợp",
+      "mustRetain": [
+        "Phân biệt hai nhóm phát triển với bốn nhóm thu nhập theo năm.",
+        "Giữ GNI/người, GDP, HDI và năm dữ liệu/công bố; bình quân không mô tả mọi người."
+      ],
+      "sections": [
+        {
+          "id": "geo11-b01-sgk2-t1",
+          "anchor": "section-geo11-b01-sgk2-t1",
+          "title": "I. Các nhóm nước",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "How does the World Bank classify countries?",
+              "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries"
+            },
+            {
+              "title": "Human Development Index",
+              "url": "https://hdr.undp.org/data-center/human-development-index"
+            },
+            {
+              "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        },
+        {
+          "id": "geo11-b01-sgk2-t2",
+          "anchor": "section-geo11-b01-sgk2-t2",
+          "title": "II. Sự khác biệt về kinh tế – xã hội của các nhóm nước",
+          "subsections": [
+            {
+              "id": "section-geo11-b01-sgk2-t2-part-1",
+              "title": "1. Về kinh tế"
+            },
+            {
+              "id": "section-geo11-b01-sgk2-t2-part-2",
+              "title": "2. Về xã hội"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo11-b01-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Tổng thu nhập lớn hơn, bình quân có cao hơn?",
+        "sectionIds": [
+          "geo11-b01-sgk2-t1",
+          "geo11-b01-sgk2-t2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [],
+      "activityPattern": "source-argument",
+      "sourceRefs": [
+        "11/g11-sgk-u47",
+        "11/g11-income",
+        "11/g11-hdi"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Vì sao không chỉ dùng tổng GDP để so mức sống hoặc trình độ phát triển?",
+          "teacherExpected": "Tổng phụ thuộc quy mô; cần chỉ tiêu bình quân và kết quả sức khỏe, học vấn, phân bố cùng bối cảnh."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Một số bình quân cao hơn đã chứng minh mọi người dân đều khá giả hơn chưa?",
+          "teacherExpected": "Chưa; cần phân bố thu nhập và các chỉ tiêu khác, giữ đúng năm và phương pháp."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo11-b02",
+      "grade": 11,
+      "title": "Toàn cầu hoá và khu vực hoá kinh tế",
+      "href": "/lop/11/geo11-b02",
+      "deliveryUpdate": "U104",
+      "baselineAuthoredSha256": "21022fc4779adc2b168e3cee7bfabe8a00168f2e911c2d2d3b67be0dbfaa8a0c",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Phân tích cơ hội và phụ thuộc trong mạng kinh tế",
+      "mustRetain": [
+        "Giữ toàn cầu hóa/khu vực hóa, biểu hiện, hệ quả và ảnh hưởng.",
+        "Cam kết liên kết khác kết quả; lợi ích/rủi ro phụ thuộc điều kiện từng ngành và lãnh thổ."
+      ],
+      "sections": [
+        {
+          "id": "geo11-b02-sgk2-t1",
+          "anchor": "section-geo11-b02-sgk2-t1",
+          "title": "I. Toàn cầu hoá kinh tế",
+          "subsections": [
+            {
+              "id": "section-geo11-b02-sgk2-t1-part-1",
+              "title": "1. Biểu hiện của toàn cầu hoá kinh tế"
+            },
+            {
+              "id": "section-geo11-b02-sgk2-t1-part-2",
+              "title": "2. Hệ quả của toàn cầu hoá kinh tế"
+            },
+            {
+              "id": "section-geo11-b02-sgk2-t1-part-3",
+              "title": "3. Ảnh hưởng của toàn cầu hoá kinh tế đối với các nước trên thế giới"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "World Development Report 2020: Trading for Development in the Age of Global Value Chains",
+              "url": "https://www.worldbank.org/en/publication/wdr2020"
+            },
+            {
+              "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        },
+        {
+          "id": "geo11-b02-sgk2-t2",
+          "anchor": "section-geo11-b02-sgk2-t2",
+          "title": "II. Khu vực hoá kinh tế",
+          "subsections": [
+            {
+              "id": "section-geo11-b02-sgk2-t2-part-1",
+              "title": "1. Biểu hiện của khu vực hoá kinh tế"
+            },
+            {
+              "id": "section-geo11-b02-sgk2-t2-part-2",
+              "title": "2. Hệ quả của khu vực hoá kinh tế"
+            },
+            {
+              "id": "section-geo11-b02-sgk2-t2-part-3",
+              "title": "3. Ý nghĩa của khu vực hoá kinh tế đối với các nước trên thế giới"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "World Development Report 2020: Trading for Development in the Age of Global Value Chains",
+              "url": "https://www.worldbank.org/en/publication/wdr2020"
+            },
+            {
+              "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo11-b02-application-sgk2",
+      "currentVisual": {
+        "kind": "production_chain",
+        "title": "Theo dấu một chuỗi sản xuất",
+        "sectionIds": [
+          "geo11-b02-sgk2-t1"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [],
+      "activityPattern": "decision-council",
+      "sourceRefs": [
+        "11/g11-sgk-u47",
+        "11/g11-gvc"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Mạng sản xuất liên kết tạo cả cơ hội và rủi ro nào?",
+          "teacherExpected": "Có thể mở thị trường/chuyên môn hóa nhưng truyền gián đoạn giữa các công đoạn; tác động tùy mạng và điều kiện."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Chọn thêm nhà cung cấp có luôn giảm chi phí và rủi ro cùng lúc không?",
+          "teacherExpected": "Cần so giá, chất lượng, thời gian, mức phụ thuộc và chi phí phối hợp; có đánh đổi theo dữ kiện."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo12-b11",
+      "grade": 12,
+      "title": "Chuyển dịch cơ cấu kinh tế",
+      "href": "/lop/12/geo12-b11",
+      "deliveryUpdate": "U104",
+      "baselineAuthoredSha256": "ec7d927dcb12bab758c82bf430ecf984c9abd37fc9ad6d2203c9ef28d4af36ce",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Đọc cơ cấu khác quy mô và tăng trưởng",
+      "mustRetain": [
+        "Giữ ngành, thành phần, lãnh thổ và hàng thuế sản phẩm trừ trợ cấp trong dữ liệu GDP của bài.",
+        "So tỉ trọng bằng điểm phần trăm; muốn nói tăng trưởng thực phải kiểm hệ giá."
+      ],
+      "sections": [
+        {
+          "id": "geo12-b11-sgk2-t1",
+          "anchor": "section-geo12-b11-sgk2-t1",
+          "title": "I. Ý nghĩa của sự chuyển dịch cơ cấu kinh tế",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            },
+            {
+              "title": "Địa lí 12 – SGK học sinh Kết nối tri thức với cuộc sống, bản điện tử 2026: Bài 11–15",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        },
+        {
+          "id": "geo12-b11-sgk2-t2",
+          "anchor": "section-geo12-b11-sgk2-t2",
+          "title": "II. Chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hoá, hiện đại hoá",
+          "subsections": [
+            {
+              "id": "section-geo12-b11-sgk2-t2-part-1",
+              "title": "1. Chuyển dịch cơ cấu kinh tế theo ngành"
+            },
+            {
+              "id": "section-geo12-b11-sgk2-t2-part-2",
+              "title": "2. Chuyển dịch theo thành phần kinh tế"
+            },
+            {
+              "id": "section-geo12-b11-sgk2-t2-part-3",
+              "title": "3. Chuyển dịch cơ cấu kinh tế theo lãnh thổ"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            },
+            {
+              "title": "Địa lí 12 – SGK học sinh Kết nối tri thức với cuộc sống, bản điện tử 2026: Bài 11–15",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            },
+            {
+              "title": "HTCTTKQG – Tổng sản phẩm trong nước (GDP): khái niệm và phương pháp tính",
+              "url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-tong-san-pham-trong-nuoc-gdp/"
+            },
+            {
+              "title": "Điều chỉnh phân vùng kinh tế – xã hội và một số định hướng lớn cho các vùng sau sắp xếp đơn vị hành chính",
+              "url": "https://nief.mof.gov.vn/kinh-te-xa-hoi/die-u-chi-nh-phan-vu-ng-kinh-te-xa-ho-i-va-mo-t-so-di-nh-huo-ng-lo-n-cho-ca-c-vu-ng-sau-sa-p-xe-p-don-vi-ha-nh-chi-nh-11845.html"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo12-b11-application-sgk2",
+      "currentVisual": {
+        "kind": "sector_shares",
+        "title": "Tỉ trọng đổi bao nhiêu điểm phần trăm?",
+        "sectionIds": [
+          "geo12-b11-sgk2-t2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [],
+      "activityPattern": "data-detective",
+      "sourceRefs": [
+        "12/g12-sgk",
+        "12/g12-sgk-u58",
+        "12/g12-gdp-method-u58",
+        "12/g12-regions-u58"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Tỉ trọng và chênh lệch tỉ trọng được tính thế nào?",
+          "teacherExpected": "Giá trị bộ phận/tổng cùng năm ×100%; chênh lệch dùng điểm phần trăm."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Giả định cùng cách tính: tổng 100→200, tỉ trọng ngành 30%→20%. Giá trị ngành thay đổi ra sao?",
+          "teacherExpected": "30→40 đơn vị, tỉ trọng giảm 10 điểm phần trăm; chưa có hệ giá để kết luận tăng trưởng thực."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo7-b17",
+      "grade": 7,
+      "title": "Đặc điểm dân cư, xã hội Trung và Nam Mĩ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
+      "href": "/lop/7/geo7-b17",
+      "deliveryUpdate": "U108",
+      "baselineAuthoredSha256": "c8669f73632013158d06a5ed417f39362ac0e5c657b31ba776347b7e52adc5f5",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Đọc biến động rừng và hệ quả với cộng đồng",
+      "mustRetain": [
+        "Giữ đầy đủ dân cư/xã hội và rừng A-ma-dôn theo đề mục.",
+        "Phạm vi rừng, lưu vực, quốc gia khác nhau; diện tích khác chất lượng sinh cảnh và sinh kế."
+      ],
+      "sections": [
+        {
+          "id": "geo7-b17-sgk-1",
+          "anchor": "section-geo7-b17-sgk-1",
+          "title": "1. Đặc điểm dân cư, xã hội",
+          "subsections": [
+            {
+              "id": "section-geo7-b17-sgk-1-part-1",
+              "title": "a) Nguồn gốc dân cư Trung và Nam Mỹ"
+            },
+            {
+              "id": "section-geo7-b17-sgk-1-part-2",
+              "title": "b) Vấn đề đô thị hoá"
+            },
+            {
+              "id": "section-geo7-b17-sgk-1-part-3",
+              "title": "c) Văn hoá Mỹ La-tinh"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "1492: An Ongoing Voyage",
+              "url": "https://www.loc.gov/exhibits/1492/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+              "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+            },
+            {
+              "title": "World Urbanization Prospects 2025 — Frequently Asked Questions (November 2025)",
+              "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_faq_wup25.pdf"
+            },
+            {
+              "title": "UNESCO Universal Declaration on Cultural Diversity (2001)",
+              "url": "https://www.unesco.org/en/legal-affairs/unesco-universal-declaration-cultural-diversity"
+            },
+            {
+              "title": "Urban Development — context",
+              "url": "https://www.worldbank.org/ext/en/topic/urban-development"
+            },
+            {
+              "title": "The Samba de Roda of the Recôncavo of Bahia — collection description",
+              "url": "https://www.unesco.org/archives/multimedia/document-615"
+            }
+          ]
+        },
+        {
+          "id": "geo7-b17-sgk-2",
+          "anchor": "section-geo7-b17-sgk-2",
+          "title": "2. Khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
+          "subsections": [
+            {
+              "id": "section-geo7-b17-sgk-2-part-1",
+              "title": "a) Đặc điểm rừng A-ma-dôn"
+            },
+            {
+              "id": "section-geo7-b17-sgk-2-part-2",
+              "title": "b) Vấn đề khai thác, sử dụng và bảo vệ rừng A-ma-dôn"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Human Activities Are Drying Out the Amazon",
+              "url": "https://www.nasa.gov/earth-and-climate/human-activities-are-drying-out-the-amazon-nasa-study/"
+            },
+            {
+              "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+              "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+            },
+            {
+              "title": "Central Amazon Conservation Complex",
+              "url": "https://whc.unesco.org/en/list/998/"
+            },
+            {
+              "title": "Forest and Landscape Restoration — Basic knowledge",
+              "url": "https://www.fao.org/sustainable-forest-management/toolbox/modules/forest-and-landscape-restoration/basic-knowledge/en/"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo7-b17-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Rừng giảm chung khác với từng chuyển đổi",
+        "sectionIds": [
+          "geo7-b17-sgk-2"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [],
+      "activityPattern": "source-argument",
+      "sourceRefs": [
+        "7/g7-reader-h26",
+        "7/g7-voyages",
+        "7/g7-unesco-culture",
+        "7/g7-urban-definitions",
+        "7/g7-urban-services",
+        "7/g7-samba-roda",
+        "7/g7-amazon",
+        "7/g7-central-amazon",
+        "7/g7-forest-landscape-restoration"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Khi đọc diện tích rừng cần ghi những điều kiện dữ liệu nào?",
+          "teacherExpected": "Năm, phạm vi, đơn vị, loại rừng và phương pháp/nguồn nếu có."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Diện tích cây che phủ tăng đã đủ chứng minh hệ sinh thái rừng tự nhiên phục hồi đầy đủ chưa?",
+          "teacherExpected": "Cần xem loại rừng, đa dạng sinh học, kết nối sinh cảnh, nước và cộng đồng; một số diện tích chưa đủ."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo11-b03",
+      "grade": 11,
+      "title": "Thực hành: Tìm hiểu về cơ hội và thách thức của toàn cầu hoá và khu vực hoá kinh tế",
+      "href": "/lop/11/geo11-b03",
+      "deliveryUpdate": "U108",
+      "baselineAuthoredSha256": "9a341c4a9fbe4a3c12ac5fab911099335d996a3fa1bd13bfd94313f9bf70a525",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Viết báo cáo hội nhập bằng nguồn và giải thích cơ chế",
+      "mustRetain": [
+        "Giữ phạm vi nước/ngành/kỳ nghiên cứu và cấu trúc hai phần.",
+        "Ghi năm dữ liệu khác năm công bố; có cả cơ hội, thách thức và điều kiện."
+      ],
+      "sections": [
+        {
+          "id": "geo11-b03-sgk2-t1",
+          "anchor": "section-geo11-b03-sgk2-t1",
+          "title": "1. Nội dung",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "World Development Report 2020: Trading for Development in the Age of Global Value Chains",
+              "url": "https://www.worldbank.org/en/publication/wdr2020"
+            },
+            {
+              "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        },
+        {
+          "id": "geo11-b03-sgk2-t2",
+          "anchor": "section-geo11-b03-sgk2-t2",
+          "title": "2. Nguồn tư liệu",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "World Development Report 2020: Trading for Development in the Age of Global Value Chains",
+              "url": "https://www.worldbank.org/en/publication/wdr2020"
+            },
+            {
+              "title": "What is the WTO?",
+              "url": "https://www.wto.org/english/thewto_e/Whatis_e/whatis_e.htm"
+            },
+            {
+              "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        },
+        {
+          "id": "geo11-b03-sgk2-t3",
+          "anchor": "section-geo11-b03-sgk2-t3",
+          "title": "3. Gợi ý cấu trúc báo cáo",
+          "subsections": [],
+          "sourceReferences": [
+            {
+              "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+              "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo11-b03-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Cơ hội giảm thuế và bằng chứng còn thiếu",
+        "sectionIds": [
+          "geo11-b03-sgk2-t1",
+          "geo11-b03-sgk2-t2",
+          "geo11-b03-sgk2-t3"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [],
+      "activityPattern": "source-argument",
+      "sourceRefs": [
+        "11/g11-sgk-u47",
+        "11/g11-gvc",
+        "11/g11-wto"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Một luận điểm báo cáo cần những thành phần nào?",
+          "teacherExpected": "Nhận định, bằng chứng có nguồn, giải thích cơ chế, điều kiện và giới hạn."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Một thỏa thuận mới cùng lúc với xuất khẩu tăng có chứng minh thỏa thuận là nguyên nhân duy nhất không?",
+          "teacherExpected": "Cần phân tích các yếu tố khác, thời gian và bằng chứng về cơ chế; đồng biến chưa đủ chứng minh nguyên nhân duy nhất."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    },
+    {
+      "lessonId": "geo12-b31",
+      "grade": 12,
+      "title": "Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
+      "href": "/lop/12/geo12-b31",
+      "deliveryUpdate": "U108",
+      "baselineAuthoredSha256": "ad706c3ba5dd16a1eb45c8628ed33f6bbba436c0c82b6fe2447b5d4ae41b00f7",
+      "baselineReviewStatus": "in_review",
+      "baselineOutlineStatus": "verified_outline",
+      "focus": "Lựa chọn sử dụng tự nhiên theo đất, nước và sinh kế",
+      "mustRetain": [
+        "Giữ khái quát, sử dụng tự nhiên, lương thực/thực phẩm và du lịch.",
+        "Giữ phạm vi/năm SGK; phân biệt diện tích gieo trồng, năng suất, sản lượng và ngọt–lợ–mặn theo nơi/mùa."
+      ],
+      "sections": [
+        {
+          "id": "geo12-b31-sgk2-t1",
+          "anchor": "section-geo12-b31-sgk2-t1",
+          "title": "I. Khái quát",
+          "subsections": [
+            {
+              "id": "section-geo12-b31-sgk2-t1-part-1",
+              "title": "1. Vị trí địa lí và phạm vi lãnh thổ"
+            },
+            {
+              "id": "section-geo12-b31-sgk2-t1-part-2",
+              "title": "2. Dân số"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Điều chỉnh phân vùng kinh tế – xã hội và một số định hướng lớn cho các vùng sau sắp xếp đơn vị hành chính",
+              "url": "https://nief.mof.gov.vn/kinh-te-xa-hoi/die-u-chi-nh-phan-vu-ng-kinh-te-xa-ho-i-va-mo-t-so-di-nh-huo-ng-lo-n-cho-ca-c-vu-ng-sau-sa-p-xe-p-don-vi-ha-nh-chi-nh-11845.html"
+            },
+            {
+              "title": "SGK học sinh Địa lí 12 Kết nối tri thức, bản điện tử 2026: Bài 29–32",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        },
+        {
+          "id": "geo12-b31-sgk2-t2",
+          "anchor": "section-geo12-b31-sgk2-t2",
+          "title": "II. Sử dụng hợp lí tự nhiên",
+          "subsections": [
+            {
+              "id": "section-geo12-b31-sgk2-t2-part-1",
+              "title": "1. Các thế mạnh và hạn chế về tự nhiên"
+            },
+            {
+              "id": "section-geo12-b31-sgk2-t2-part-2",
+              "title": "2. Hướng sử dụng hợp lí tự nhiên"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Agricultural transformation model adapting to climate change in the Mekong Delta",
+              "url": "https://www.undp.org/vietnam/publications/agricultural-transformation-model-adapting-climate-change-mekong-delta"
+            },
+            {
+              "title": "Living or Leaving: Sustainable pathway for Viet Nam’s Mekong Delta",
+              "url": "https://www.worldbank.org/en/news/press-release/2025/12/17/world-bank-report-charts-a-sustainable-pathway-for-viet-nam-s-mekong-delta"
+            },
+            {
+              "title": "For Mekong Delta Farmers, Diversification is the Key to Climate Resilience",
+              "url": "https://www.worldbank.org/en/news/feature/2021/10/21/for-mekong-delta-farmers-diversification-is-the-key-to-climate-resilience"
+            },
+            {
+              "title": "SGK học sinh Địa lí 12 Kết nối tri thức, bản điện tử 2026: Bài 29–32",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        },
+        {
+          "id": "geo12-b31-sgk2-t3",
+          "anchor": "section-geo12-b31-sgk2-t3",
+          "title": "III. Phát triển sản xuất lương thực và thực phẩm",
+          "subsections": [
+            {
+              "id": "section-geo12-b31-sgk2-t3-part-1",
+              "title": "1. Vai trò của sản xuất lương thực và thực phẩm"
+            },
+            {
+              "id": "section-geo12-b31-sgk2-t3-part-2",
+              "title": "2. Tình hình phát triển"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "HTCTTKQG – Năng suất một số loại cây trồng chủ yếu",
+              "url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-nang-suat-mot-so-loai-cay-trong-chu-yeu/"
+            },
+            {
+              "title": "SGK học sinh Địa lí 12 Kết nối tri thức, bản điện tử 2026: Bài 29–32",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        },
+        {
+          "id": "geo12-b31-sgk2-t4",
+          "anchor": "section-geo12-b31-sgk2-t4",
+          "title": "IV. Phát triển du lịch",
+          "subsections": [
+            {
+              "id": "section-geo12-b31-sgk2-t4-part-1",
+              "title": "1. Tài nguyên du lịch"
+            },
+            {
+              "id": "section-geo12-b31-sgk2-t4-part-2",
+              "title": "2. Tình hình phát triển"
+            }
+          ],
+          "sourceReferences": [
+            {
+              "title": "Giải thích thuật ngữ, nội dung và phương pháp tính một số chỉ tiêu thống kê du lịch",
+              "url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/10/giai-thich-thuat-ngu-noi-dung-va-phuong-phap-tinh-mot-so-chi-tieu-thong-ke-du-lich/"
+            },
+            {
+              "title": "SGK học sinh Địa lí 12 Kết nối tri thức, bản điện tử 2026: Bài 29–32",
+              "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+            }
+          ]
+        }
+      ],
+      "applicationAnchor": "section-geo12-b31-application-sgk2",
+      "currentVisual": {
+        "kind": "evidence",
+        "title": "Diện tích giảm, sản lượng vẫn tăng?",
+        "sectionIds": [
+          "geo12-b31-sgk2-t2",
+          "geo12-b31-sgk2-t3"
+        ]
+      },
+      "currentEarthModules": [],
+      "plannedModelIds": [
+        "watershed-runoff"
+      ],
+      "activityPattern": "decision-council",
+      "sourceRefs": [
+        "12/g12-sgk-u62",
+        "12/g12-regions-u58",
+        "12/g12-wbdiv",
+        "12/g12-undpagri",
+        "12/g12-wbdelta",
+        "12/g12-yield-method-u58",
+        "12/g12-nso-tourism-methods-u60"
+      ],
+      "selfChecks": [
+        {
+          "kind": "recall",
+          "prompt": "Muốn tính sản lượng từ diện tích và năng suất cần điều kiện gì?",
+          "teacherExpected": "Cùng loại sản phẩm, thời gian và phạm vi; diện tích gieo trồng × năng suất với đơn vị tương thích."
+        },
+        {
+          "kind": "transfer",
+          "prompt": "Giả định diện tích gieo trồng 100→90 ha, năng suất 3→3,3 tấn/ha: sản lượng có tăng không?",
+          "teacherExpected": "300→297 tấn, giảm 3 tấn; năng suất tăng riêng lẻ chưa bảo đảm sản lượng tăng."
+        }
+      ],
+      "authoringStatus": "brief_ready_content_not_published",
+      "summaryCoverageRule": "Tóm tắt giữ đủ các đề mục và nhánh trong sections; focus chỉ chọn trọng tâm hoạt động, không thay toàn bộ bài."
+    }
+  ],
+  "bankSourceRegistry": [
+    {
+      "key": "6/g6-reader-h26",
+      "grade": 6,
+      "id": "g6-reader-h26",
+      "title": "SGK Lịch sử và Địa lí 6, phần Địa lí — bản điện tử mã G1HH6U001h26",
+      "kind": "textbook",
+      "url": "https://thxuanhong.olm.vn/index.php/thu-vien-so/doc-sach/sach.4496176334.4496176334"
+    },
+    {
+      "key": "6/g6-earth",
+      "grade": 6,
+      "id": "g6-earth",
+      "title": "Facts About Earth",
+      "kind": "official_standard",
+      "url": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "key": "6/g6-noaa-coriolis",
+      "grade": 6,
+      "id": "g6-noaa-coriolis",
+      "title": "The Coriolis Effect — Currents Tutorial",
+      "kind": "official_standard",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html"
+    },
+    {
+      "key": "6/g6-nasa-seasons",
+      "grade": 6,
+      "id": "g6-nasa-seasons",
+      "title": "What Causes the Seasons?",
+      "kind": "official_standard",
+      "url": "https://spaceplace.nasa.gov/seasons/en/"
+    },
+    {
+      "key": "6/g6-seasons",
+      "grade": 6,
+      "id": "g6-seasons",
+      "title": "Changing of the Seasons",
+      "kind": "official_standard",
+      "url": "https://www.nesdis.noaa.gov/our-environment/solar-phenomena/changing-of-the-seasons"
+    },
+    {
+      "key": "10/g10-sgk-u39",
+      "grade": 10,
+      "id": "g10-sgk-u39",
+      "title": "SGK Địa lí 10 – Kết nối tri thức: Bài 5–7",
+      "kind": "textbook",
+      "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+    },
+    {
+      "key": "10/g10-nasa-seasons-u39",
+      "grade": 10,
+      "id": "g10-nasa-seasons-u39",
+      "title": "What Causes the Seasons?",
+      "kind": "official_standard",
+      "url": "https://spaceplace.nasa.gov/seasons/en/"
+    },
+    {
+      "key": "6/g6-usgs-contours-u23",
+      "grade": 6,
+      "id": "g6-usgs-contours-u23",
+      "title": "What is a topographic map?",
+      "kind": "official_standard",
+      "url": "https://www.usgs.gov/faqs/what-a-topographic-map"
+    },
+    {
+      "key": "7/g7-reader-h26",
+      "grade": 7,
+      "id": "g7-reader-h26",
+      "title": "SGK Lịch sử và Địa lí 7, phần Địa lí — bản điện tử mã G1HH7U001h26",
+      "kind": "textbook",
+      "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-7.4496165284"
+    },
+    {
+      "key": "7/g7-noaa-monsoon",
+      "grade": 7,
+      "id": "g7-noaa-monsoon",
+      "title": "What Is a Monsoon?",
+      "kind": "official_standard",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon"
+    },
+    {
+      "key": "7/g7-wmo-orography",
+      "grade": 7,
+      "id": "g7-wmo-orography",
+      "title": "Orographic influence on the windward side — International Cloud Atlas, Section 2.4.2",
+      "kind": "official_standard",
+      "url": "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html"
+    },
+    {
+      "key": "7/g7-biome",
+      "grade": 7,
+      "id": "g7-biome",
+      "title": "Mission: Biomes",
+      "kind": "official_standard",
+      "url": "https://science.nasa.gov/kids/earth/mission-biomes/"
+    },
+    {
+      "key": "8/g8-sgk-student",
+      "grade": 8,
+      "id": "g8-sgk-student",
+      "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+      "kind": "textbook",
+      "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297"
+    },
+    {
+      "key": "8/sea-law",
+      "grade": 8,
+      "id": "sea-law",
+      "title": "Luật Biển Việt Nam, số 18/2012/QH13",
+      "kind": "official_standard",
+      "url": "https://vanban.chinhphu.vn/?docid=163056&pageid=27160"
+    },
+    {
+      "key": "6/g6-water",
+      "grade": 6,
+      "id": "g6-water",
+      "title": "The Water Cycle",
+      "kind": "official_standard",
+      "url": "https://www.usgs.gov/water-science-school/water-cycle"
+    },
+    {
+      "key": "6/g6-usgs-groundwater",
+      "grade": 6,
+      "id": "g6-usgs-groundwater",
+      "title": "Groundwater: What is Groundwater?",
+      "kind": "official_standard",
+      "url": "https://www.usgs.gov/water-science-school/science/groundwater-what-groundwater"
+    },
+    {
+      "key": "9/g9-kntt",
+      "grade": 9,
+      "id": "g9-kntt",
+      "title": "SGK Lịch sử và Địa lí 9 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật",
+      "kind": "textbook",
+      "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495357589"
+    },
+    {
+      "key": "10/g10-sgk-u40",
+      "grade": 10,
+      "id": "g10-sgk-u40",
+      "title": "SGK Địa lí 10–Kết nối tri thức: Bài 9–12, tr. 28–44",
+      "kind": "textbook",
+      "url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802"
+    },
+    {
+      "key": "10/g10-water",
+      "grade": 10,
+      "id": "g10-water",
+      "title": "Water cycle processes",
+      "kind": "official_standard",
+      "url": "https://pubs.usgs.gov/publication/gip235"
+    },
+    {
+      "key": "10/g10-stream",
+      "grade": 10,
+      "id": "g10-stream",
+      "title": "Streamflow and the Water Cycle",
+      "kind": "official_standard",
+      "url": "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle"
+    },
+    {
+      "key": "10/g10-usgs-groundwater-u40",
+      "grade": 10,
+      "id": "g10-usgs-groundwater-u40",
+      "title": "Groundwater: What is groundwater?",
+      "kind": "official_standard",
+      "url": "https://www.usgs.gov/water-science-school/science/groundwater-what-groundwater"
+    },
+    {
+      "key": "7/g7-current",
+      "grade": 7,
+      "id": "g7-current",
+      "title": "What is a current?",
+      "kind": "official_standard",
+      "url": "https://oceanservice.noaa.gov/facts/current.html"
+    },
+    {
+      "key": "8/climate-method",
+      "grade": 8,
+      "id": "climate-method",
+      "title": "Climate vs. Weather",
+      "kind": "official_standard",
+      "url": "https://www.noaa.gov/jetstream/global/climate-vs-weather"
+    },
+    {
+      "key": "10/g10-weather",
+      "grade": 10,
+      "id": "g10-weather",
+      "title": "Weather observations",
+      "kind": "official_standard",
+      "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/weather-observations"
+    },
+    {
+      "key": "10/g10-pressure",
+      "grade": 10,
+      "id": "g10-pressure",
+      "title": "Learning Lesson: Drawing Conclusions – Surface Air Pressure Map",
+      "kind": "official_standard",
+      "url": "https://www.noaa.gov/jetstream/analyze-appair-pressure-map"
+    },
+    {
+      "key": "12/g12-sgk-u56",
+      "grade": 12,
+      "id": "g12-sgk-u56",
+      "title": "SGK học sinh Địa lí 12 Kết nối tri thức — mục lục và Bài 1–5, tr.5–32",
+      "kind": "textbook",
+      "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+    },
+    {
+      "key": "11/g11-sgk-u47",
+      "grade": 11,
+      "id": "g11-sgk-u47",
+      "title": "SGK Địa lí 11 – Kết nối tri thức: Bài 1–5 và mục lục",
+      "kind": "textbook",
+      "url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998"
+    },
+    {
+      "key": "11/g11-income",
+      "grade": 11,
+      "id": "g11-income",
+      "title": "How does the World Bank classify countries?",
+      "kind": "official_standard",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries"
+    },
+    {
+      "key": "11/g11-hdi",
+      "grade": 11,
+      "id": "g11-hdi",
+      "title": "Human Development Index",
+      "kind": "official_standard",
+      "url": "https://hdr.undp.org/data-center/human-development-index"
+    },
+    {
+      "key": "11/g11-gvc",
+      "grade": 11,
+      "id": "g11-gvc",
+      "title": "World Development Report 2020: Trading for Development in the Age of Global Value Chains",
+      "kind": "official_standard",
+      "url": "https://www.worldbank.org/en/publication/wdr2020"
+    },
+    {
+      "key": "12/g12-sgk",
+      "grade": 12,
+      "id": "g12-sgk",
+      "title": "Địa lí 12, bản đọc điện tử cập nhật 2026",
+      "kind": "textbook",
+      "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+    },
+    {
+      "key": "12/g12-sgk-u58",
+      "grade": 12,
+      "id": "g12-sgk-u58",
+      "title": "Địa lí 12 – SGK học sinh Kết nối tri thức với cuộc sống, bản điện tử 2026: Bài 11–15",
+      "kind": "textbook",
+      "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+    },
+    {
+      "key": "12/g12-gdp-method-u58",
+      "grade": 12,
+      "id": "g12-gdp-method-u58",
+      "title": "HTCTTKQG – Tổng sản phẩm trong nước (GDP): khái niệm và phương pháp tính",
+      "kind": "official_standard",
+      "url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-tong-san-pham-trong-nuoc-gdp/"
+    },
+    {
+      "key": "12/g12-regions-u58",
+      "grade": 12,
+      "id": "g12-regions-u58",
+      "title": "Điều chỉnh phân vùng kinh tế – xã hội và một số định hướng lớn cho các vùng sau sắp xếp đơn vị hành chính",
+      "kind": "official_standard",
+      "url": "https://nief.mof.gov.vn/kinh-te-xa-hoi/die-u-chi-nh-phan-vu-ng-kinh-te-xa-ho-i-va-mo-t-so-di-nh-huo-ng-lo-n-cho-ca-c-vu-ng-sau-sa-p-xe-p-don-vi-ha-nh-chi-nh-11845.html"
+    },
+    {
+      "key": "7/g7-voyages",
+      "grade": 7,
+      "id": "g7-voyages",
+      "title": "1492: An Ongoing Voyage",
+      "kind": "official_standard",
+      "url": "https://www.loc.gov/exhibits/1492/"
+    },
+    {
+      "key": "7/g7-unesco-culture",
+      "grade": 7,
+      "id": "g7-unesco-culture",
+      "title": "UNESCO Universal Declaration on Cultural Diversity (2001)",
+      "kind": "official_standard",
+      "url": "https://www.unesco.org/en/legal-affairs/unesco-universal-declaration-cultural-diversity"
+    },
+    {
+      "key": "7/g7-urban-definitions",
+      "grade": 7,
+      "id": "g7-urban-definitions",
+      "title": "World Urbanization Prospects 2025 — Frequently Asked Questions (November 2025)",
+      "kind": "official_standard",
+      "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_faq_wup25.pdf"
+    },
+    {
+      "key": "7/g7-urban-services",
+      "grade": 7,
+      "id": "g7-urban-services",
+      "title": "Urban Development — context",
+      "kind": "official_standard",
+      "url": "https://www.worldbank.org/ext/en/topic/urban-development"
+    },
+    {
+      "key": "7/g7-samba-roda",
+      "grade": 7,
+      "id": "g7-samba-roda",
+      "title": "The Samba de Roda of the Recôncavo of Bahia — collection description",
+      "kind": "official_standard",
+      "url": "https://www.unesco.org/archives/multimedia/document-615"
+    },
+    {
+      "key": "7/g7-amazon",
+      "grade": 7,
+      "id": "g7-amazon",
+      "title": "Human Activities Are Drying Out the Amazon",
+      "kind": "official_standard",
+      "url": "https://www.nasa.gov/earth-and-climate/human-activities-are-drying-out-the-amazon-nasa-study/"
+    },
+    {
+      "key": "7/g7-central-amazon",
+      "grade": 7,
+      "id": "g7-central-amazon",
+      "title": "Central Amazon Conservation Complex",
+      "kind": "official_standard",
+      "url": "https://whc.unesco.org/en/list/998/"
+    },
+    {
+      "key": "7/g7-forest-landscape-restoration",
+      "grade": 7,
+      "id": "g7-forest-landscape-restoration",
+      "title": "Forest and Landscape Restoration — Basic knowledge",
+      "kind": "official_standard",
+      "url": "https://www.fao.org/sustainable-forest-management/toolbox/modules/forest-and-landscape-restoration/basic-knowledge/en/"
+    },
+    {
+      "key": "11/g11-wto",
+      "grade": 11,
+      "id": "g11-wto",
+      "title": "What is the WTO?",
+      "kind": "official_standard",
+      "url": "https://www.wto.org/english/thewto_e/Whatis_e/whatis_e.htm"
+    },
+    {
+      "key": "12/g12-sgk-u62",
+      "grade": 12,
+      "id": "g12-sgk-u62",
+      "title": "SGK học sinh Địa lí 12 Kết nối tri thức, bản điện tử 2026: Bài 29–32",
+      "kind": "textbook",
+      "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859"
+    },
+    {
+      "key": "12/g12-wbdiv",
+      "grade": 12,
+      "id": "g12-wbdiv",
+      "title": "For Mekong Delta Farmers, Diversification is the Key to Climate Resilience",
+      "kind": "official_standard",
+      "url": "https://www.worldbank.org/en/news/feature/2021/10/21/for-mekong-delta-farmers-diversification-is-the-key-to-climate-resilience"
+    },
+    {
+      "key": "12/g12-undpagri",
+      "grade": 12,
+      "id": "g12-undpagri",
+      "title": "Agricultural transformation model adapting to climate change in the Mekong Delta",
+      "kind": "official_standard",
+      "url": "https://www.undp.org/vietnam/publications/agricultural-transformation-model-adapting-climate-change-mekong-delta"
+    },
+    {
+      "key": "12/g12-wbdelta",
+      "grade": 12,
+      "id": "g12-wbdelta",
+      "title": "Living or Leaving: Sustainable pathway for Viet Nam’s Mekong Delta",
+      "kind": "official_standard",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/12/17/world-bank-report-charts-a-sustainable-pathway-for-viet-nam-s-mekong-delta"
+    },
+    {
+      "key": "12/g12-yield-method-u58",
+      "grade": 12,
+      "id": "g12-yield-method-u58",
+      "title": "HTCTTKQG – Năng suất một số loại cây trồng chủ yếu",
+      "kind": "official_standard",
+      "url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-nang-suat-mot-so-loai-cay-trong-chu-yeu/"
+    },
+    {
+      "key": "12/g12-nso-tourism-methods-u60",
+      "grade": 12,
+      "id": "g12-nso-tourism-methods-u60",
+      "title": "Giải thích thuật ngữ, nội dung và phương pháp tính một số chỉ tiêu thống kê du lịch",
+      "kind": "official_standard",
+      "url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/10/giai-thich-thuat-ngu-noi-dung-va-phuong-phap-tinh-mot-so-chi-tieu-thong-ke-du-lich/"
+    }
+  ],
+  "modelBlueprints": [
+    {
+      "id": "sun-earth",
+      "deliveryUpdates": [
+        "U89",
+        "U90"
+      ],
+      "sourceRefs": [
+        "nasa-seasons"
+      ],
+      "question": "Trục, thời gian và vị trí quan sát liên hệ thế nào với vùng sáng, mùa và độ dài ngày?",
+      "controls": [
+        "giờ mô hình tự quay",
+        "mốc trên quỹ đạo",
+        "độ nghiêng theo giả định",
+        "vĩ độ và bán cầu quan sát",
+        "bước đơn/phát/dừng/đặt lại"
+      ],
+      "outputs": [
+        "vị trí điểm trong vùng sáng/tối",
+        "hướng trục ở các mốc",
+        "bảng so hai bán cầu",
+        "mô tả bằng chữ của trạng thái"
+      ],
+      "heldVariables": "Khi thử độ nghiêng, giữ cùng quỹ đạo tròn giản lược, mốc và vĩ độ; khi thử tự quay, giữ mốc quỹ đạo.",
+      "assumptions": [
+        "Kích thước và tốc độ thời gian được phóng đại để học; ghi rõ.",
+        "Dùng quỹ đạo tròn trong thí nghiệm giữ biến; sơ đồ toàn bài vẫn nói quỹ đạo thật gần tròn.",
+        "Góc 23,5° với phương vuông góc tương đương 66,5° với mặt phẳng quỹ đạo.",
+        "Mô hình chiếu sáng hình học chưa xét khúc xạ khí quyển hoặc thời tiết."
+      ],
+      "scientificCases": [
+        {
+          "case": "Một điểm ở Xích đạo theo hết lượt tự quay",
+          "expect": "Lần lượt qua phần sáng/tối theo đúng chiều nhìn; trạng thái đầu/cuối khớp."
+        },
+        {
+          "case": "Quỹ đạo tròn, không nghiêng trục",
+          "expect": "Không xuất hiện cơ chế mùa do độ nghiêng; không diễn giải thành mọi yếu tố khí hậu đều mất."
+        },
+        {
+          "case": "Hai vĩ độ ôn hòa đối xứng, mốc khoảng tháng 6/tháng 12",
+          "expect": "Điều kiện chiếu sáng hai bán cầu đổi vai; độ dài ngày và góc chiếu đọc nhất quán."
+        }
+      ],
+      "independentEvidence": "Đối chiếu sơ đồ NASA và yêu cầu SGK; bảng do cùng mô hình sinh chỉ là kiểm tính nhất quán nội bộ.",
+      "fallback2D": "Giữ mốc, trục, bảng số và thao tác bước đơn trên sơ đồ; không yêu cầu xoay 3D để làm bài.",
+      "existingReuse": "Nâng earth_rotation/earth_orbit; giữ mô hình địa cầu gốc và trạng thái hiệu chuẩn riêng."
+    },
+    {
+      "id": "relief-contours",
+      "deliveryUpdates": [
+        "U93",
+        "U94"
+      ],
+      "sourceRefs": [
+        "usgs-topography"
+      ],
+      "question": "Cùng dữ liệu độ cao được biểu diễn bằng bề mặt, đồng mức và lát cắt ra sao?",
+      "controls": [
+        "mẫu địa hình",
+        "bật lớp đồng mức",
+        "chọn hai mốc A–B",
+        "vị trí quan sát bằng nút hoặc kéo",
+        "mức phóng đại cao ghi rõ"
+      ],
+      "outputs": [
+        "bề mặt",
+        "bản đồ đồng mức",
+        "lát cắt",
+        "bảng cự li/cao độ cùng dữ liệu"
+      ],
+      "heldVariables": "Dùng một nguồn cao độ và cùng hệ đơn vị cho 2D, 3D, lát cắt; chỉ đổi cách quan sát.",
+      "assumptions": [
+        "Địa hình nhỏ giả định; không phải bản đồ điều hướng thực tế.",
+        "Mọi phóng đại theo chiều cao được ghi riêng với thang khoảng cách."
+      ],
+      "scientificCases": [
+        {
+          "case": "Lưới 3×3 cao độ mét [[100,200,100],[200,400,200],[100,200,100]], bước lưới 100 m",
+          "expect": "Điểm giữa 400 m; lát cắt qua hàng giữa có cao độ 200→400→200 tại khoảng cách 0→100→200 m."
+        },
+        {
+          "case": "Lưới phẳng cùng cao độ",
+          "expect": "Không dựng sườn dốc giả; thuật toán đồng mức xử lí mặt phẳng/đỉnh mà không tạo đường sai."
+        },
+        {
+          "case": "Đổi mức phóng đại chiều cao hiển thị",
+          "expect": "Giá trị cao độ và kết luận định lượng về độ dốc theo dữ liệu không bị đổi."
+        }
+      ],
+      "independentEvidence": "Nguyên lí USGS; kiểm điểm/mặt cắt bằng số nguồn và các ca biết trước, không chỉ ảnh bề mặt.",
+      "fallback2D": "Lược đồ, chọn mốc bằng nút, bảng và lát cắt có mô tả; cùng dữ liệu với bề mặt 3D.",
+      "existingReuse": "relief_profile và LearningTable; không thay source cao độ riêng cho từng hình."
+    },
+    {
+      "id": "watershed-runoff",
+      "deliveryUpdates": [
+        "U97",
+        "U98"
+      ],
+      "sourceRefs": [
+        "usgs-runoff"
+      ],
+      "question": "Cùng đầu vào mưa, bề mặt và trữ nước làm các đường đi của nước khác nhau thế nào trong giả định?",
+      "controls": [
+        "mẫu lưu vực",
+        "lượng mưa/thời gian",
+        "mặt phủ",
+        "độ ẩm ban đầu",
+        "giải pháp giữ nước",
+        "chạy cặp A/B"
+      ],
+      "outputs": [
+        "đường phân thủy và hướng chảy",
+        "các phần nước theo ranh giới tính toán",
+        "bảng kết quả A/B",
+        "đồ thị theo thời gian khi mô hình có thời gian"
+      ],
+      "heldVariables": "Cặp thử mặt phủ giữ mưa, địa hình, diện tích, thời gian và độ ẩm ban đầu.",
+      "assumptions": [
+        "Cần công bố phạm vi cân bằng: mặt đất hoặc toàn hệ; nước thấm không bị trừ hai lần khi chuyển sang kho dưới đất.",
+        "Hệ số và số đầu ra thử nghiệm là giả định, chưa dự báo lũ của địa phương.",
+        "Không coi riêng cây xanh hoặc mặt phủ là nguyên nhân duy nhất của mọi trận lũ."
+      ],
+      "scientificCases": [
+        {
+          "case": "Không mưa, không có nước ban đầu hoặc nguồn vào khác",
+          "expect": "Không tự sinh nước."
+        },
+        {
+          "case": "Bảng kiểm giả định cho hộp mặt đất: vào 100 m³, thấm 60 m³, còn trữ 10 m³, ra 30 m³",
+          "expect": "Các phần bằng 100 m³; đây là ca kiểm kế toán, không phải hệ số khí hậu thực."
+        },
+        {
+          "case": "Đổi mặt phủ trong cặp A/B",
+          "expect": "Giữ đầu vào khác; công bố thay đổi cơ chế và kết quả; kiểm lượng trữ/ra/thấm không âm và đúng cân bằng."
+        }
+      ],
+      "independentEvidence": "USGS và tư liệu SGK; trước khi dùng số thực phải đối chiếu phép đo độc lập theo thời điểm, phạm vi và phương pháp.",
+      "fallback2D": "Sơ đồ đường đi, bảng cặp thử và dữ liệu có nhãn; không bắt đọc độ sâu nước qua màu.",
+      "existingReuse": "Các quyển, hoạt động nước và bảng hiện có; chưa dựng lại cảnh hệ Trái Đất."
+    },
+    {
+      "id": "orographic-weather",
+      "deliveryUpdates": [
+        "U101",
+        "U102"
+      ],
+      "sourceRefs": [
+        "wmo-orographic"
+      ],
+      "question": "Hướng gió, độ ẩm và địa hình cùng tạo điều kiện khác nhau ở hai sườn như thế nào?",
+      "controls": [
+        "hướng gió",
+        "độ ẩm ban đầu theo mẫu",
+        "mẫu độ cao",
+        "bước của khối khí",
+        "cặp thử giữ biến"
+      ],
+      "outputs": [
+        "sườn đón/khuất theo hướng gió",
+        "đường đi và trạng thái khối khí",
+        "mây/mưa khi đủ giả định",
+        "bảng so hai sườn"
+      ],
+      "heldVariables": "Đổi từng yếu tố; khi kiểm độ cao, giữ nguồn ẩm, dòng khí và điều kiện ban đầu.",
+      "assumptions": [
+        "Khởi đầu bằng mô tả định tính; hệ số nhiệt/mưa định lượng chỉ thêm khi có nguồn và giả định đủ.",
+        "Không đồng nhất có chuyển động nâng với luôn có mưa.",
+        "Không dùng một suất giảm nhiệt cho mọi trạng thái khối khí; không mô tả thời tiết thực từ một mặt cắt."
+      ],
+      "scientificCases": [
+        {
+          "case": "Giữ núi, đổi chiều gió",
+          "expect": "Nhãn sườn đổi theo hướng gió; không cố định đón gió ở trái màn hình."
+        },
+        {
+          "case": "Cùng dòng nâng, mẫu khí chưa đủ ẩm để ngưng tụ",
+          "expect": "Không buộc hiện mưa chỉ vì có núi."
+        },
+        {
+          "case": "Chạy và đặt lại cùng một mẫu",
+          "expect": "Bảng, bước thời gian và hình quay về cùng điều kiện, không còn vệt trạng thái lượt trước."
+        }
+      ],
+      "independentEvidence": "Điều kiện tạo mây của WMO và ví dụ SGK; giáo viên đối chiếu giới hạn trước khi duyệt hệ số hoặc suy rộng ra vùng.",
+      "fallback2D": "Mặt cắt, mũi tên có nhãn và bảng thông số; trạng thái bước đơn tương đương.",
+      "existingReuse": "Khí áp & gió mùa, bảng/phiếu; không thay hướng gió của mô-đun hiện có."
+    }
+  ],
+  "scienceAndPedagogySources": [
+    {
+      "id": "nasa-seasons",
+      "title": "NASA Space Place — What Causes the Seasons?",
+      "url": "https://spaceplace.nasa.gov/seasons/en/",
+      "role": "Cơ chế mùa, hướng trục và đối chiếu ngộ nhận khoảng cách."
+    },
+    {
+      "id": "usgs-topography",
+      "title": "USGS — Topographic Mapping",
+      "url": "https://www.usgs.gov/educational-resources/topographic-mapping",
+      "role": "Nguyên lí đồng mức và biểu diễn địa hình; không dùng phần lịch sử để mô tả công nghệ hiện hành."
+    },
+    {
+      "id": "usgs-runoff",
+      "title": "USGS — Surface Runoff and the Water Cycle",
+      "url": "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle",
+      "role": "Dòng chảy, mặt phủ và nhiều yếu tố ảnh hưởng; chưa xác lập hệ số mô phỏng địa phương."
+    },
+    {
+      "id": "wmo-orographic",
+      "title": "WMO International Cloud Atlas — Orographic influences on the windward side",
+      "url": "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html",
+      "role": "Nguồn tham khảo ảnh hưởng địa hình và điều kiện tạo mây; phải đối chiếu mô tả đầy đủ trước hiện thực mô hình."
+    },
+    {
+      "id": "ngss-argument",
+      "title": "National Academies / NGSS Appendix F — Science and Engineering Practices",
+      "url": "https://www.nationalacademies.org/read/18290/chapter/12",
+      "role": "Tham khảo thực hành dùng mô hình, lập luận và đánh giá bằng chứng theo lứa tuổi; không thay chương trình KNTT."
+    },
+    {
+      "id": "eef-metacognition",
+      "title": "EEF — Metacognition and Self-Regulated Learning, second edition",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition",
+      "role": "Gắn lập kế hoạch, tự theo dõi và tự đánh giá với bài học cụ thể; không suy số hiệu quả cho GEOEASY."
+    }
+  ],
+  "activityPatterns": [
+    {
+      "id": "investigate",
+      "title": "Dự đoán–thử–giải thích–sửa kết luận",
+      "studentPrompt": "Trong quỹ đạo tròn giản lược, dự đoán điều kiện chiếu sáng ở hai vĩ độ ôn hòa đối xứng khi đổi mốc tháng 6 sang tháng 12. Em cần giữ biến nào?",
+      "evidence": [
+        {
+          "id": "solar-a",
+          "type": "model_state",
+          "label": "Mốc khoảng tháng 6: giữ độ nghiêng và hai vĩ độ đối xứng."
+        },
+        {
+          "id": "solar-b",
+          "type": "model_state",
+          "label": "Mốc khoảng tháng 12: giữ cùng độ nghiêng và hai vĩ độ đó."
+        }
+      ],
+      "responseFields": [
+        "dự đoán trước",
+        "biến giữ nguyên",
+        "bằng chứng đọc được",
+        "giải thích và giới hạn",
+        "kết luận sau thử"
+      ],
+      "teacherExpected": [
+        "Hai bán cầu đổi vai theo điều kiện chiếu sáng.",
+        "Nêu ít nhất một quan sát liên quan góc chiếu hoặc độ dài ngày.",
+        "Giới hạn ở mô hình hình học và vĩ độ đã chọn; chưa suy thời tiết cụ thể."
+      ],
+      "newEvidencePrompt": "Nếu em đổi thêm vĩ độ cùng lúc, em cần sửa phép thử hoặc giới hạn kết luận ra sao?",
+      "scoring": "Dùng rubric chung; mức hỗ trợ ghi riêng. Chưa có đáp án số trước khi chọn công thức hình học ở U89/U90."
+    },
+    {
+      "id": "data-detective",
+      "title": "Thám tử dữ liệu",
+      "studentPrompt": "Nhận định: “Tỉ trọng ngành giảm nên giá trị ngành giảm”. Dùng bảng giả định để kiểm nhận định.",
+      "evidence": [
+        {
+          "id": "share-table",
+          "type": "synthetic_table",
+          "columns": [
+            "Mốc",
+            "Tổng cùng cách tính (đơn vị giả định)",
+            "Tỉ trọng ngành (%)"
+          ],
+          "rows": [
+            [
+              "A",
+              100,
+              30
+            ],
+            [
+              "B",
+              200,
+              20
+            ]
+          ]
+        }
+      ],
+      "responseFields": [
+        "nhận định ban đầu",
+        "phép tính và bằng chứng",
+        "kết luận trong phạm vi bảng",
+        "dữ kiện còn thiếu"
+      ],
+      "teacherExpected": [
+        "Giá trị ngành A=30, B=40; tỉ trọng giảm 10 điểm phần trăm.",
+        "Phản ví dụ bác việc suy giá trị giảm chỉ từ tỉ trọng.",
+        "Chưa kết luận tăng trưởng thực vì thiếu hệ giá."
+      ],
+      "newEvidencePrompt": "Nếu một nguồn khác dùng giá so sánh, em có gộp trực tiếp với bảng này không?",
+      "scoring": "Đánh giá cách tính, mẫu số và giới hạn; không chỉ chọn đúng/sai câu chữ."
+    },
+    {
+      "id": "decision-council",
+      "title": "Hội đồng lựa chọn phương án",
+      "studentPrompt": "Ngân sách giả định 10 đơn vị. Chọn phương án theo hai mục tiêu lần lượt được giao và giải thích.",
+      "evidence": [
+        {
+          "id": "retention-table",
+          "type": "synthetic_table",
+          "columns": [
+            "Phương án",
+            "Chi phí (đơn vị giả định)",
+            "Sức giữ nước thiết kế giả định (m³)"
+          ],
+          "rows": [
+            [
+              "A",
+              8,
+              30
+            ],
+            [
+              "B",
+              5,
+              20
+            ]
+          ]
+        }
+      ],
+      "goals": [
+        "Giữ nước nhiều nhất trong ngân sách 10.",
+        "Cần giữ tối thiểu 20 m³ và còn ít nhất 4 đơn vị cho mục tiêu khác."
+      ],
+      "responseFields": [
+        "mục tiêu đang xét",
+        "phương án và hai dữ kiện",
+        "hạn chế hoặc đánh đổi",
+        "điều kiện thay đổi lựa chọn"
+      ],
+      "teacherExpected": [
+        "Mục tiêu 1: A giữ 30 m³, chi phí 8 trong ngân sách.",
+        "Mục tiêu 2: B giữ 20 m³ và còn 5; A chỉ còn 2, không thỏa điều kiện.",
+        "Không gọi một phương án tốt nhất cho mọi tiêu chí; hiệu quả thực tế chưa được dữ liệu thiết kế giả định xác minh."
+      ],
+      "newEvidencePrompt": "Nếu hiệu quả đo thực tế khác sức giữ nước thiết kế, em cần thêm bằng chứng nào?",
+      "scoring": "Điểm theo điều kiện, bằng chứng và đánh đổi; không thưởng cố định cho A hoặc B."
+    },
+    {
+      "id": "source-argument",
+      "title": "Bàn kiểm chứng nguồn",
+      "studentPrompt": "Hai thẻ dữ kiện có đủ để so mật độ của A và B tại cùng thời điểm không? Nhận định “B có dân số gấp đôi nên mật độ gấp đôi” cần sửa ra sao?",
+      "evidence": [
+        {
+          "id": "source-a",
+          "type": "synthetic_source_card",
+          "label": "Thẻ giả định A",
+          "dataYear": 2020,
+          "population": 100000,
+          "areaKm2": 100,
+          "scope": "A theo ranh giới năm 2020"
+        },
+        {
+          "id": "source-b",
+          "type": "synthetic_source_card",
+          "label": "Thẻ giả định B",
+          "dataYear": 2024,
+          "population": 200000,
+          "areaKm2": 400,
+          "scope": "B theo ranh giới năm 2024"
+        }
+      ],
+      "responseFields": [
+        "nhận định có thể kiểm",
+        "nguồn/năm/phạm vi",
+        "tính toán trong từng thẻ",
+        "kết luận giới hạn",
+        "dữ kiện cần bổ sung"
+      ],
+      "teacherExpected": [
+        "A: 1000 người/km² ở 2020; B: 500 người/km² ở 2024.",
+        "Không suy mật độ chỉ từ dân số; mẫu số khác nhau.",
+        "Chưa so hiện trạng cùng năm; cần số liệu cùng kỳ và ranh giới tương thích."
+      ],
+      "newEvidencePrompt": "Một bảng mới cùng năm nhưng đổi địa giới có tự giải quyết việc so sánh chưa?",
+      "scoring": "Dữ kiện giả định có nhãn; không gán thẻ cho một cơ quan có thật. Rubric xét chất lượng kiểm nguồn, không chấm độ dài câu."
+    }
+  ],
+  "rubric": {
+    "criteria": [
+      {
+        "id": "claim",
+        "label": "Kết luận và phạm vi",
+        "levels": {
+          "0": "Chưa có kết luận hoặc trái dữ kiện.",
+          "1": "Có kết luận nhưng thiếu điều kiện/phạm vi.",
+          "2": "Kết luận phù hợp dữ kiện, rõ điều kiện và phạm vi."
+        }
+      },
+      {
+        "id": "evidence",
+        "label": "Bằng chứng",
+        "levels": {
+          "0": "Không dẫn dữ kiện phù hợp.",
+          "1": "Dẫn được dữ kiện nhưng chưa đọc đủ đơn vị/năm/nguồn hoặc so sánh.",
+          "2": "Chọn và viện dẫn đúng bằng chứng; có đơn vị, năm và nguồn khi tình huống cung cấp."
+        }
+      },
+      {
+        "id": "reasoning",
+        "label": "Giải thích và giới hạn",
+        "levels": {
+          "0": "Chưa nối được bằng chứng với kết luận.",
+          "1": "Có giải thích nhưng bỏ sót một giả định hoặc yếu tố quan trọng.",
+          "2": "Giải thích được mối liên hệ và chỉ rõ giả định hoặc dữ kiện còn thiếu."
+        }
+      },
+      {
+        "id": "revision",
+        "label": "Xem xét thông tin trái chiều",
+        "levels": {
+          "0": "Bỏ qua dữ kiện mới liên quan.",
+          "1": "Có nhắc dữ kiện mới nhưng chưa giải thích ảnh hưởng đến kết luận.",
+          "2": "Giải thích vì sao cần giữ, giới hạn hoặc sửa kết luận khi có bằng chứng mới."
+        }
+      }
+    ],
+    "maximum": 8,
+    "assistanceField": [
+      "none",
+      "hint",
+      "worked_example",
+      "unknown"
+    ],
+    "assistanceRule": "Ghi hỗ trợ quan sát được riêng; không suy học sinh tự làm chỉ từ nội dung câu trả lời.",
+    "evidenceRule": "Dùng cho bài làm cụ thể, có bối cảnh và nguồn bằng chứng; chưa xác nhận hiệu quả trên học sinh.",
+    "freeTextAutoScoring": false
+  },
+  "ux": {
+    "source": "UI UX Pro Max / ux-guidelines.csv; targeted queries verified on 25/11/2026",
+    "verifiedQueries": [
+      {
+        "query": "dragging movements",
+        "selectedIssue": "Dragging Movements",
+        "decision": "Có nút/chạm chọn thay thao tác kéo và có bàn phím."
+      },
+      {
+        "query": "simulation pause reduced motion",
+        "selectedIssue": "Reduced Motion",
+        "decision": "Tôn trọng thiết lập giảm chuyển động; dừng/phát và bước đơn vẫn đọc được dữ liệu."
+      }
+    ],
+    "rules": [
+      "Dùng src/styles/theme.css, logo/phông/Mono hiện có.",
+      "Nút cần nhãn, focus nhìn rõ và vùng chạm tối thiểu 44 px theo component chuẩn.",
+      "Bảng và mô tả đầy đủ thay cách đọc chỉ qua màu hoặc xoay 3D.",
+      "Thay dữ liệu hiện ngay; chuyển động minh họa có nút dừng, không trì hoãn đáp án.",
+      "Không tự đổi nhịp toàn trang, thêm thư viện hoặc tạo design system mới."
+    ]
+  },
+  "releaseGate": {
+    "preparationMayProceedNow": true,
+    "featureImplementation": "Sau nghiệm thu V1 theo kế hoạch hiện tại; user có thể thay đổi ưu tiên ở yêu cầu tiếp.",
+    "V1Deadline": "2026-12-03",
+    "newSiteVersionCreated": false
+  }
+}

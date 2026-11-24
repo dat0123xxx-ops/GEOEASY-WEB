@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 25/11/2026
 
+## U87 — chuẩn bị học liệu đã hoàn thành, web giữ v62
+
+Người dùng đã yêu cầu bắt đầu lộ trình mới. Đã hoàn thành U87 ở phạm vi chuẩn bị: 21 brief, 51 đề mục/79 nhánh giữ ID, 42 câu tự kiểm có kỳ vọng đáp án, bốn đặc tả mô hình/12 ca khoa học được định nghĩa, bốn mẫu hoạt động và rubric. Có JSON hợp đồng biên soạn và CSV ma trận; các nguồn/anchor được đối chiếu mã hiện tại. Xem `U87_LEARNING_STANDARD_2026-11-25.md` và evidence.
+
+Lộ trình mới 1/24 đợt = 4,2% theo số đợt; 0 tính năng mở rộng đã phát hành. U87 dùng phần U86 tự động/hồ sơ đã xong, không chốt nghiệm thu V1. Bước nội dung kế tiếp U88 có ba bài geo6-b07/geo6-b08/geo10-b05; giữ triển khai tính năng sau V1 theo kế hoạch hiện tại. Mã/bank/Storage/GLB/baseline/worksheet không đổi, web v62 giữ source cũ; không chạy lại 381 tests khi app không đổi. U69 vẫn đã nghiệm thu; Q28 đang kiểm, 32 ca khác chưa chạy và sáu ca đo thiết bị chờ; lịch 28/11–03/12 giữ nguyên.
+
 ## U86 — phản hồi địa cầu đã sửa và phát hành v62
 
 Ngày 25/11: sửa dấu tích xanh dùng sai khi lưu hiệu chỉnh hoặc fullscreen không thực hiện được; thông báo phân biệt success/warning/info và dùng token sáng/tối, chữ 14 px. 381/381 tests, typecheck và build đạt. Trước sửa tám ca đích có 6 đạt/2 lỗi; sau sửa 9/9 đạt, gồm ca thông tin bổ sung. Chỉ EarthViewer và test thay; 303 file ứng dụng/tài nguyên/phụ thuộc/hosting còn lại giữ nguyên. Source `eff7049da4a3154916ea15275b4aebd1ab2f1813`, native version/source/deployment/archive 66 file xác nhận; 65 hash output khớp artifact cục bộ.

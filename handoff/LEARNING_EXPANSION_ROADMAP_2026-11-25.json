@@ -1,9 +1,9 @@
 {
   "created": "2026-11-25",
   "timezone": "Asia/Bangkok",
-  "status": "proposal_only",
+  "status": "execution_started_U87_preparation_complete",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
-  "scope": "Post-V1 learning pilot; no feature implementation authorized by this planning request",
+  "scope": "User-authorized learning roadmap; U87 preparation completed in parallel with V1 acceptance; feature delivery remains after V1 under the current plan.",
   "baseline": {
     "siteVersion": 62,
     "appSourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "After V1 acceptance; suggested rolling stages, no new completion date promised",
+  "implementationTiming": "U87 preparatory artifacts completed now; U88+ feature changes after V1 acceptance; no new completion date promised.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -54,7 +54,7 @@
     "relationship": "U78–U84 remain question-bank pilots and may share review sessions, not duplicate question writing; U85 remains optional local backup and needs schema design before persistent open-response drafts."
   },
   "proposedUpdates": 24,
-  "proposedCompleted": 0,
+  "proposedCompleted": 1,
   "addedToOriginalProgress": false,
   "pilot": {
     "theoryItems": 21,
@@ -167,19 +167,32 @@
     {
       "id": "U87",
       "title": "Chuẩn bài học ngắn và ma trận mô hình",
-      "status": "proposed",
+      "status": "completed_preparation",
       "lessonIds": [],
       "output": "Chốt mẫu Ghi nhớ nhanh, ánh xạ mục tiêu–mô hình–câu hỏi, kịch bản quan sát và rubric; chọn 21 bài mẫu.",
       "acceptance": "Giữ đủ đề mục SGK; mỗi mô hình có câu hỏi cần giải quyết, nguồn, giới hạn và bản 2D tương đương; không đổi baseline duyệt.",
-      "dependencies": [
-        "U86"
-      ],
-      "theoryPilot": false
+      "dependencies": [],
+      "theoryPilot": false,
+      "prerequisiteResolution": {
+        "originalDependency": "U86",
+        "resolvedScope": "Completed U86 automated/docs subset is sufficient for preparatory work; full U86/V1 acceptance is still required by the plan before feature delivery.",
+        "evidence": [
+          "U86_V1_REGRESSION_2026-11-24.md",
+          "U86_GLOBE_FEEDBACK_2026-11-25.md"
+        ],
+        "U86FullyAccepted": false
+      },
+      "completedOn": "2026-11-25",
+      "artifacts": [
+        "U87_LEARNING_STANDARD_2026-11-25.md",
+        "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
+        "U87_PILOT_MATRIX_2026-11-25.csv"
+      ]
     },
     {
       "id": "U88",
       "title": "Lý thuyết ngắn: ngày đêm và mùa",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b07",
         "geo6-b08",
@@ -195,7 +208,7 @@
     {
       "id": "U89",
       "title": "3D Trái Đất–Mặt Trời: tự quay",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b07",
         "geo10-b05"
@@ -210,7 +223,7 @@
     {
       "id": "U90",
       "title": "3D Trái Đất–Mặt Trời: mùa",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b08",
         "geo10-b05"
@@ -225,7 +238,7 @@
     {
       "id": "U91",
       "title": "Dự đoán–thử–giải thích: mùa",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b08",
         "geo10-b05"
@@ -240,7 +253,7 @@
     {
       "id": "U92",
       "title": "Lý thuyết ngắn: địa hình và đọc bản đồ",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b14",
         "geo7-b05",
@@ -256,7 +269,7 @@
     {
       "id": "U93",
       "title": "3D địa hình và đường đồng mức",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b14",
         "geo8-b02"
@@ -271,7 +284,7 @@
     {
       "id": "U94",
       "title": "Lát cắt và so sánh tuyến đường",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b14",
         "geo7-b05"
@@ -286,7 +299,7 @@
     {
       "id": "U95",
       "title": "Lập luận bằng bằng chứng địa hình",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b14",
         "geo8-b02"
@@ -302,7 +315,7 @@
     {
       "id": "U96",
       "title": "Lý thuyết ngắn: nước và nguy cơ thiên tai",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b19",
         "geo8-b06",
@@ -319,7 +332,7 @@
     {
       "id": "U97",
       "title": "3D lưu vực sông và hướng dòng chảy",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo6-b19",
         "geo8-b06",
@@ -335,7 +348,7 @@
     {
       "id": "U98",
       "title": "Thử nghiệm thấm và dòng chảy",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo8-b06",
         "geo9-b15",
@@ -351,7 +364,7 @@
     {
       "id": "U99",
       "title": "Hội đồng lựa chọn giải pháp giữ nước",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo9-b15",
         "geo12-b31"
@@ -367,7 +380,7 @@
     {
       "id": "U100",
       "title": "Lý thuyết ngắn: gió và địa hình",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo7-b01",
         "geo8-b04",
@@ -384,7 +397,7 @@
     {
       "id": "U101",
       "title": "3D không khí vượt núi",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo8-b04",
         "geo10-b09",
@@ -400,7 +413,7 @@
     {
       "id": "U102",
       "title": "Đối chiếu nguồn ẩm và đổi hướng gió",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo7-b01",
         "geo8-b04",
@@ -417,7 +430,7 @@
     {
       "id": "U103",
       "title": "Kiểm chứng hai lời giải thích khí hậu",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo8-b04",
         "geo10-b09"
@@ -433,7 +446,7 @@
     {
       "id": "U104",
       "title": "Lý thuyết ngắn: dân cư và kinh tế",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo9-b02",
         "geo11-b01",
@@ -450,7 +463,7 @@
     {
       "id": "U105",
       "title": "Thám tử dữ liệu",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo9-b02",
         "geo11-b01",
@@ -466,7 +479,7 @@
     {
       "id": "U106",
       "title": "Phương án chuỗi cung ứng",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo11-b02",
         "geo11-b03"
@@ -482,7 +495,7 @@
     {
       "id": "U107",
       "title": "Bàn kiểm chứng nguồn và lập luận",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo11-b01",
         "geo11-b03",
@@ -499,7 +512,7 @@
     {
       "id": "U108",
       "title": "Bài chuyển giao và ba bản tóm tắt cuối pilot",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [
         "geo7-b17",
         "geo11-b03",
@@ -519,7 +532,7 @@
     {
       "id": "U109",
       "title": "Thiết bị, khả năng tiếp cận và tải mô hình",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [],
       "output": "Đo tải lạnh/mở lại/ẩn tab/rời trang, kiểm sáng/tối/375 px/phím/chạm và bản 2D của cả bốn mô hình.",
       "acceptance": "Số đo gắn thiết bị/browser/mạng/cache; không hồi quy tuyến cũ/Storage/GLB; không dùng CPU/SSR thay phép thử GPU.",
@@ -535,7 +548,7 @@
     {
       "id": "U110",
       "title": "Nghiệm thu pilot và quyết định mở rộng",
-      "status": "proposed",
+      "status": "queued_after_v1",
       "lessonIds": [],
       "output": "Báo cáo bốn mô hình, 21 bài và bốn mẫu hoạt động tư duy; sửa lỗi, giáo viên duyệt và công bố phần được nghiệm thu.",
       "acceptance": "Giữ bằng chứng trước/sau, nội dung/nguồn/giới hạn/khả năng dùng; chỉ lập tiếp nhóm bài mới khi pilot đủ điều kiện, chưa tuyên bố hiệu quả học tập đại trà.",
@@ -769,10 +782,11 @@
       "giải thích và giới hạn của suy luận",
       "xem phản chứng và sửa kết luận"
     ],
-    "scale": "Mỗi tiêu chí 0 chưa thể hiện / 1 có hỗ trợ / 2 tự làm, dùng cho bài làm; giáo viên hoặc tự kiểm theo mẫu",
+    "scale": "Mỗi tiêu chí 0 chưa thể hiện/sai, 1 một phần, 2 đầy đủ/phù hợp; mức hỗ trợ ghi riêng theo quan sát. Dùng cho bài làm, không suy năng lực dài hạn.",
     "pilotEvidence": "So bài trước/sau tương đương và một bài chuyển giao; ghi mức dùng gợi ý, bằng chứng chọn và chất lượng sửa kết luận; cần phản hồi giáo viên/học sinh.",
     "effectivenessNotYetEstablished": true,
-    "freeTextAutoScoring": false
+    "freeTextAutoScoring": false,
+    "U87Contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json"
   },
   "implementationPrinciples": [
     "Giữ Mono, logo, routes/lesson IDs, Storage tương thích và dữ liệu học đã có.",
@@ -864,6 +878,24 @@
     "updateIdsUniqueAndContiguous": true,
     "runtimeChanged": false,
     "QAWorksheetChanged": false,
-    "newSiteVersionRequired": false
+    "newSiteVersionRequired": false,
+    "U87Artifacts": "evidence/u87-learning-standard-2026-11-25/validation.json"
+  },
+  "execution": {
+    "started": "2026-11-25",
+    "authorizationQuote": "v thì tiến hành thôi",
+    "completedUpdates": [
+      "U87"
+    ],
+    "completedCount": 1,
+    "totalUpdates": 24,
+    "percentByUpdateCount": 4.2,
+    "featureUpdatesPublished": 0,
+    "basis": "Count of completed roadmap steps; U87 is preparation, not a software feature or weighted project progress.",
+    "report": "U87_LEARNING_STANDARD_2026-11-25.md",
+    "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
+    "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
+    "nextUpdate": "U88",
+    "nextFeatureGate": "V1 technical/experience acceptance under the existing plan"
   }
 }

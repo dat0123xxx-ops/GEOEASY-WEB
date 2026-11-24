@@ -4,9 +4,9 @@
 
 Đã sửa phản hồi lưu/fullscreen và phân biệt thông tin giảm chuyển động; 381 tests/typecheck/build đạt. Xem `U86_GLOBE_FEEDBACK_2026-11-25.md`. Q28 vẫn Đang kiểm; ba luồng cơ bản đã xác nhận trên v61, 32 ca browser chưa bắt đầu và sáu ca đo thiết bị U72 chờ. Tiếp browser/Tab/Esc/lưu và các case còn lại với bằng chứng thực tế trên bản mới; kiểm thử fixture không thay nghiệm thu thiết bị. Các mốc và nghiệm thu U69 giữ nguyên. Các mục dưới đây ghi lịch sử từng mốc.
 
-## Đề xuất học liệu sau V1 — U87–U110, chưa triển khai
+## Lộ trình học liệu U87–U110 — U87 đã xong phần chuẩn bị
 
-Theo yêu cầu ngày 25/11, đã lập [lộ trình mở rộng học liệu](LEARNING_EXPANSION_ROADMAP_2026-11-25.md): 24 đợt nhỏ, bốn mô hình 3D ưu tiên (Trái Đất–Mặt Trời, địa hình–đồng mức, lưu vực, gió vượt núi), nâng Ghi nhớ nhanh trên 21 bài pilot và bốn mẫu hoạt động lập luận bằng chứng. Mỗi cụm đi từ kiến thức → mô hình → suy luận. JSON cùng tên lưu ID bài, phụ thuộc và điều kiện chốt; mọi ID đã đối chiếu danh mục v62. Chưa sửa học liệu/app, chưa tính 24 đợt là hoàn tất và chưa mở rộng toàn bộ 196 bài theo mẫu mới. Giữ nghiệm thu U86/V1, lịch 03/12 và backlog U78–U85; đề xuất triển khai sau V1, bắt đầu U87 rồi U88–U95.
+Theo yêu cầu ngày 25/11, đã lập [lộ trình mở rộng học liệu](LEARNING_EXPANSION_ROADMAP_2026-11-25.md): 24 đợt nhỏ, bốn mô hình 3D ưu tiên (Trái Đất–Mặt Trời, địa hình–đồng mức, lưu vực, gió vượt núi), nâng Ghi nhớ nhanh trên 21 bài pilot và bốn mẫu hoạt động lập luận bằng chứng. Mỗi cụm đi từ kiến thức → mô hình → suy luận. JSON cùng tên lưu ID bài, phụ thuộc và điều kiện chốt; mọi ID đã đối chiếu danh mục v62. Người dùng đã yêu cầu bắt đầu: U87 hoàn thành chuẩn bị với 21 brief, 51 đề mục/79 nhánh, 42 câu tự kiểm và bốn đặc tả mô hình; xem `U87_LEARNING_STANDARD_2026-11-25.md`. Lộ trình mới 1/24=4,2% theo số đợt; 0 tính năng mới đã phát hành, chưa sửa học liệu/app hoặc mở rộng toàn bộ 196 bài theo mẫu mới. Giữ nghiệm thu U86/V1, lịch 03/12 và backlog U78–U85; U87 chuẩn bị được làm song song nghiệm thu V1, U88+ tính năng giữ lịch sau V1 theo kế hoạch hiện tại.
 
 ## U86 — kiểm tự động/hồ sơ xong, nghiệm thu browser/thiết bị còn chờ
 
