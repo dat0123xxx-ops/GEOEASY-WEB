@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Saigon",
+  "environmentId": "ccarenv_b64_Y2NhcmVudl8xMTc4YWNmMGIwNzA4MTkxYjY3YTMzYTkyNDRlY2FiNw",
+  "observationsCurrent": true,
+  "phase": "running",
+  "connectivity": "connected",
+  "network": {
+    "mode": "unrestricted",
+    "state": "enforced"
+  },
+  "remoteDesktop": {
+    "enabled": true,
+    "state": "unknown",
+    "description": "This environment supports a shared desktop and browser. In on-demand mode, use the desktop's NodeREPL js tool for your first action if it is available. A valid call such as js({\"code\":\"1 + 1\"}) starts the runtime. Connecting an authorized desktop viewer also starts it. Tool discovery and status polling leave it idle. To show the desktop in the Codex side panel, call open_in_codex with the cloud-desktop target if offered."
+  },
+  "desktopRuntimeFilesPresent": true,
+  "desktopControlToolOffered": false,
+  "viewerToolOffered": false,
+  "browserQAExecuted": false,
+  "diagnosis": "Desktop is declared enabled; readiness is unknown. Both runtime files exist, but this chat exposes no desktop JavaScript control tool/viewer. Do not call this desktop-disabled or browser-setup-failed.",
+  "supportedNextStep": "Owner/tester runs existing web in Chrome/CocCoc and supplies per-case evidence; do not install/enable a browser plugin or rebuild this environment as a workaround."
+}

@@ -245,7 +245,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression, exact published build reproduction and operating/acceptance guide",
-    "next": "Actual33browsercases plus6U72devicecases;record evidence/repair/retest before final V1 acceptance",
+    "next": "Actual browser evidence: guide/modal subcase first,then remaining33cases and6devicecases;desktop tools currently not exposed in this chat",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -268,6 +268,15 @@
     "browserCasesTotal": 33,
     "deviceCasesComplete": 0,
     "deviceCasesTotal": 6,
-    "V1Complete": false
+    "V1Complete": false,
+    "networkFollowup": {
+      "date": "2026-11-24",
+      "passedRequests": 15,
+      "totalRequests": 15,
+      "report": "U86_NETWORK_AND_BROWSER_2026-11-24.md",
+      "validation": "handoff/evidence/u86-network-2026-11-24/validation.json",
+      "runtimeChanged": false,
+      "browserCasesNewlyPassed": 0
+    }
   }
 }

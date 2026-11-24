@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
+## U86 tiếp tục — dịch vụ Atlat đạt15/15, browser còn cần bằng chứng
+
+Ba metadata Esri và12tile mẫu theo bốn preset đều HTTP200, ảnh256×256 giải mã hợp lệ, CORSheader`*`. Đây là kiểm dịch vụ từ Cloud; không đóng case browser/mobile/tile tương tác. Không thay ứng dụng, giữ v61 và kết quả377tests của U86 trước đó.
+
+Cloud khai báo desktop enabled nhưng tool điều khiển/viewer không được cung cấp trong cuộc chat. Không kết luận desktop bị tắt, không bật plugin/cài browser hoặc rebuild để thay đường kiểm.33case browser và6case thiết bị giữ Chưa chạy. Tiếp lấy bằng chứng thử hướng dẫn/modal địa cầu trên thiết bị người thử, rồi các case còn lại. Chi tiết `U86_NETWORK_AND_BROWSER_2026-11-24.md`; V1 chưa chốt, U69 vẫn đã nghiệm thu.
+
 ## U86 — kiểm tự động và hồ sơ đã xong; còn nghiệm thu thực tế
 
 Giữ **web v61/U77**, source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`; không đổi ứng dụng hay tạo phiên bản web mới.377/377tests/typecheck/CSS guard đạt. Build trong worktree sạch đúng commit live tái lập65/65hash build của gói đã phát hành,305file ứng dụng/asset/phụ thuộc khớp. Native xác nhận version/source/deployment/filecount và owner-private; không tải lại archive native.
