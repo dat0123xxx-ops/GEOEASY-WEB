@@ -234,7 +234,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U77V1 globe UI subset published asv61;377tests;nextU86V1regression/release;U72hardware pending"
+    "lastExecution": "U86automated/docs subset complete;v61unchanged;377tests,65reproduced hashes;33browser/6device cases pending"
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -244,12 +244,30 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U77 V1 globe tools/legend subset published asv61",
-    "next": "U86 V1 regression/release/handoff subset;U72 physical-device cases pending28Nov;U78–U85 deferred",
+    "completed": "U86 automated regression, exact published build reproduction and operating/acceptance guide",
+    "next": "Actual33browsercases plus6U72devicecases;record evidence/repair/retest before final V1 acceptance",
     "deadline": "2026-12-03",
     "V1Complete": false,
-    "report": "U77_GLOBE_TOOLS_2026-11-24.md",
+    "report": "U86_V1_REGRESSION_2026-11-24.md",
     "U72DeviceComplete": false
   },
-  "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"
+  "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json",
+  "lastAudit": {
+    "date": "2026-11-24",
+    "timezone": "Asia/Saigon",
+    "update": "U86 V1 automated regression and handoff preparation",
+    "report": "U86_V1_REGRESSION_2026-11-24.md",
+    "validation": "handoff/evidence/u86-v1-2026-11-24/validation.json",
+    "testsPassed": 377,
+    "reproducedBuildFiles": 65,
+    "bankErrors": 0,
+    "bankWarnings": 197,
+    "runtimeChanged": false,
+    "newSiteVersionCreated": false,
+    "browserCasesComplete": 0,
+    "browserCasesTotal": 33,
+    "deviceCasesComplete": 0,
+    "deviceCasesTotal": 6,
+    "V1Complete": false
+  }
 }

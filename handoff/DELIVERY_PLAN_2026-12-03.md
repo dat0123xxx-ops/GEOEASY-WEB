@@ -1,5 +1,7 @@
 # Kế hoạch bàn giao GEOEASY V1 ngày 03/12/2026
 
+**U86 ngày24/11:** hoàn thành kiểm tự động và hồ sơ, web giữ v61.377tests/typecheck đạt; build đúng commit live khớp65hash, ngân hàng0lỗi/197cảnh báo cũ, ba tuyến JSđạt ngân sách.33case browser và6case thiết bị chưa chạy; không tự điền kết quả hoặc chốt V1. Đã có hướng dẫn vận hành/nghiệm thu. Tiếp bằng chứng thực, giữ28/11 đo thiết bị,30/11 đóng băng và03/12 bàn giao; U69 đã nghiệm thu, U78–U85 sau V1.
+
 **U77 ngày24/11 đã phát hành v61:** hướng dẫn modal mọi breakpoint, fullscreen lỗi có phản hồi, đóng tọa độ trả focus và chú giải dễ đọc.377tests/typecheck/build/SSR đạt;5test trước1pass4fail/sau5pass. Chưa native browser/WebGL375px/touch/calibration. Tiếp U86 phần V1 hồi quy/chuẩn bị nghiệm thu/bàn giao; U78–U85 sau V1, U72thiết bị28/11 và mốc30/11–03/12 giữ nguyên.
 
 **U76 ngày24/11 đã phát hành v60:** sửa chọn địa danh bằng pointer và focus khi đóng/đổi panel, tăng chữ ô nhập mobile.372tests/typecheck/build/SSR đạt;4test trước1pass3fail/sau4pass. Chưa browser375px/light-dark/tile/fullscreen thật. Tiếp U77 V1 công cụ/chú giải địa cầu; U72thiết bị28/11 và mốc30/11–03/12 giữ nguyên.

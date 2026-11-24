@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U86 — kiểm tự động/hồ sơ xong, nghiệm thu browser/thiết bị còn chờ
+
+24/11:377tests/typecheck/build guard đạt; dựng lại đúng sourcev61 khớp65hash build, ngân hàng0lỗi/197cảnh báo đã biết; cả ba tuyến trong ngân sách. Không thay runtime hoặc tạo phiên bản Site mới. Hồ sơ ở `U86_V1_REGRESSION_2026-11-24.md`, hướng dẫn vận hành và nghiệm thu V1.
+
+Tiếp33case browser và6case thiết bị với bằng chứng thực, rồi sửa/kiểm lại lỗi phát sinh. Không đóng U86/V1 từ CPU/SSR. Giữ đo thiết bị28/11, đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12. U78–U85 sau V1; U69 đã nghiệm thu không bị mở lại.
+
 ## U77 đã phát hành v61 — 24/11/2026
 
 Sửa hướng dẫn mọi breakpoint, fullscreen thiếu/từ chối API và focus khi đóng tọa độ; tăng độ rõ chú giải/card.377tests/typecheck/build/SSR đạt,5test trước1pass4fail/sau5pass; chưa browser/WebGL thật. Chi tiết `U77_GLOBE_TOOLS_2026-11-24.md`.

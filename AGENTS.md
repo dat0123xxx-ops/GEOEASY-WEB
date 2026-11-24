@@ -112,3 +112,8 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 ## U77 — trạng thái ngày 24/11/2026
 
 - Đã phát hành v61: hướng dẫn ModalDialog theo yêu cầu/mọi breakpoint; fullscreen xử lý API thiếu/từ chối và đúng container; đóng tọa độ focuscanvas, card wrap/nút44px/chú giải14px.377tests/typecheck/build/SSR đạt;5test UI dùng EarthRuntime/DOM/ref/fullscreen/timer fixture, không chứng nhận native browser/WebGL375px/touch/calibration. Đọc `handoff/U77_GLOBE_TOOLS_2026-11-24.md`; giữ engine/math/GLB/Storage/Mono/học liệu/U71–U76. Tiếp U86 phần V1 hồi quy/nghiệm thu/bàn giao, U78–U85 sau V1; U72thiết bị vẫn chờ.
+
+## U86 — trạng thái ngày 24/11/2026
+
+- Phần kiểm tự động/hồ sơ U86 hoàn thành, không sửa ứng dụng và giữ webv61.377tests/typecheck/CSS guard/SSR đạt; build worktree đúng source live tái lập65hash; bank0lỗi/197cảnh báo cũ và ba ngân sáchJS đạt. Đọc `handoff/U86_V1_REGRESSION_2026-11-24.md`, `V1_OPERATIONS_2026-11-24.md`, `V1_ACCEPTANCE_GUIDE_2026-11-24.md`.
+- U86/V1 chưa được chốt:33case browser và6case thiết bị còn Chưa chạy; calibrationunverified/196in_review giữ riêng. Tiếp kiểm thực tế, ghi người thử/bằng chứng và sửa lỗi quan sát được; không suy kết quả từ CPU/SSR hoặc tạo thay đổi mới chỉ để tăng số đợt. U69 vẫn đã nghiệm thu69/69=100%; U78–U85 sau V1. Khi chỉ cập nhật hồ sơ, giữ version/source native hiện tại và đồng bộ GitHub riêng.

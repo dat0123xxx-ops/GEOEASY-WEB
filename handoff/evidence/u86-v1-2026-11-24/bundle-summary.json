@@ -1,0 +1,405 @@
+{
+  "method": {
+    "snapshotDist": "/workspace/work/u86-v1-2026-11-24/published-source/dist",
+    "snapshotInputs": "/workspace/sites/geoeasy",
+    "parser": "Existing rolldown/parseAst resolved through vite; complete ESTree import/export/import-expression scan",
+    "compression": "Node zlib gzip level 9, Brotli quality 11, each file separately; route totals sum separately compressed files",
+    "coldRouteDefinition": "HTML module entry + modulepreloads + static transitive closure of selected React.lazy route; excludes follow-on dynamic imports, mount-time effects, images, fonts, tiles and GLB",
+    "timing": "No browser, WebGL, network transfer, FPS, CPU/GPU duration or device performance measured",
+    "proxy": "isolatedModuleProxy is esbuild minified ESM from the exact grade JSON; an estimate for possible per-grade chunks, not a produced Vite route or verified saving"
+  },
+  "publishedSourceCommit": "093a3e33ea53af38b63cd073fb3c24bf7e4119e6",
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 131743,
+      "limit": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 180607,
+      "limit": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 305352,
+      "limit": 325000,
+      "withinBudget": true
+    }
+  ],
+  "files": {
+    "assets/ActivityUI-DMOFtVQ1.js": {
+      "sha256": "ba4dcccfac19fd6ecac2bc4a9c578f0507ad3264a701ae3589614633bb605e33",
+      "rawBytes": 5511,
+      "gzip9Bytes": 2305,
+      "brotli11Bytes": 2039
+    },
+    "assets/EarthExplorePage-Bo01aR7-.js": {
+      "sha256": "df5660628fd980bf2d28825930c709ce4727805a798d93eeb024cc3f231f5b49",
+      "rawBytes": 106895,
+      "gzip9Bytes": 29497,
+      "brotli11Bytes": 26381
+    },
+    "assets/EarthLessonFollowup-BGTdzBw5.js": {
+      "sha256": "45abad190b4425f0d69dbcbc059b4aee9933596b28a33a0561dbb9314c452386",
+      "rawBytes": 2023,
+      "gzip9Bytes": 1009,
+      "brotli11Bytes": 912
+    },
+    "assets/EarthLessonFollowup-DvvJTvYy.css": {
+      "sha256": "766aff9a8e423625c81b468fd4849279c7924821f2fff13a79bb67119fa4f140",
+      "rawBytes": 21477,
+      "gzip9Bytes": 4237,
+      "brotli11Bytes": 3709
+    },
+    "assets/EarthSystemsPage-4Yg9_IjH.js": {
+      "sha256": "dcbd0da441be885f1ec52ea842909c31aad610f89cfdd6e478afea44c70b612f",
+      "rawBytes": 2856,
+      "gzip9Bytes": 1307,
+      "brotli11Bytes": 1162
+    },
+    "assets/EarthSystemsPanel-VnOUvN0s.js": {
+      "sha256": "c5f3f3de02c422d1325acf827b28bf6d4089a1453a1d4e29dfdf4378ded6a660",
+      "rawBytes": 385616,
+      "gzip9Bytes": 117784,
+      "brotli11Bytes": 92776
+    },
+    "assets/EarthSystemsPanel-surWJXdd.css": {
+      "sha256": "8493cc5d445b8098ef852fefa20b371a39fd96aba8d62680942df9961aa08ec3",
+      "rawBytes": 13501,
+      "gzip9Bytes": 2290,
+      "brotli11Bytes": 1956
+    },
+    "assets/G01MapPage-DVvOTtrq.js": {
+      "sha256": "32ec921f9eb59dbbcaec813c3327f0daf226924f20764f980b58a09168f0723d",
+      "rawBytes": 205817,
+      "gzip9Bytes": 58791,
+      "brotli11Bytes": 51071
+    },
+    "assets/G01MapPage-P8CgwWMr.css": {
+      "sha256": "6952eda310c2a7d160cef85cda5e2b513cdaf7d2b05b4b8b3c4ac1d8587437e0",
+      "rawBytes": 25220,
+      "gzip9Bytes": 8507,
+      "brotli11Bytes": 7495
+    },
+    "assets/GradeNoticeBanner-CnFeyxBQ.js": {
+      "sha256": "1aada6a9e998d509dd29dd59c66e844ca22c0d93d87bb153cc22168d2694c034",
+      "rawBytes": 1739,
+      "gzip9Bytes": 807,
+      "brotli11Bytes": 732
+    },
+    "assets/GradePage-0Hmvgm33.js": {
+      "sha256": "5b73d4c92a89712c73414799e21e5caf1f71af6c5c2b21316f75d6d8060c22e4",
+      "rawBytes": 16227,
+      "gzip9Bytes": 4906,
+      "brotli11Bytes": 4170
+    },
+    "assets/LearningUpdate-Blr812Y1.css": {
+      "sha256": "f466ba3dd9863367e4b4ce289eea4c48ad5335f398d11ba119bf110b174eea7d",
+      "rawBytes": 491,
+      "gzip9Bytes": 294,
+      "brotli11Bytes": 215
+    },
+    "assets/LearningUpdate-C2iJCbCh.js": {
+      "sha256": "65bcc34fd6b3db1c95e6594fc46bf7be8299c263af57159178611671f8460353",
+      "rawBytes": 7766,
+      "gzip9Bytes": 2806,
+      "brotli11Bytes": 2511
+    },
+    "assets/LessonDetailPage-BJ9OODFr.css": {
+      "sha256": "4783c162952dfbe52e0b3986fffb64bc8b2dc06b1d0bb6f8fcf1007b7ffd118f",
+      "rawBytes": 51945,
+      "gzip9Bytes": 8744,
+      "brotli11Bytes": 7734
+    },
+    "assets/LessonDetailPage-Baa1kB3C.js": {
+      "sha256": "2ccaf4351c6269feb7c8e92e5dd9bbee3da6b674f6a9adc31c23a87225c4871d",
+      "rawBytes": 116140,
+      "gzip9Bytes": 32579,
+      "brotli11Bytes": 28264
+    },
+    "assets/LevelPage-EopP9o6B.js": {
+      "sha256": "14d00e9c05961bff10deb681105792abbf594668d5f1b26eba7a6cbd19a207eb",
+      "rawBytes": 4726,
+      "gzip9Bytes": 1762,
+      "brotli11Bytes": 1577
+    },
+    "assets/OrbitControls-D7Dr_c6C.js": {
+      "sha256": "340e35ae7a9ea8d312e64cdb8982060f0bc46b12cae08d45769378826958cf3a",
+      "rawBytes": 634924,
+      "gzip9Bytes": 156600,
+      "brotli11Bytes": 128234
+    },
+    "assets/ReviewPage-DhvxAGLa.js": {
+      "sha256": "c20f62a26b4f8506e9b89b1505016098149eaf3f5a0a3d5d86771f68194b1a21",
+      "rawBytes": 43876,
+      "gzip9Bytes": 13057,
+      "brotli11Bytes": 11782
+    },
+    "assets/ReviewPage-DyG3Va3b.css": {
+      "sha256": "cca2a2ebdd508f82e390404aa77072a9f5841d52a4d65baadff07eeb9b7aa1e0",
+      "rawBytes": 28840,
+      "gzip9Bytes": 4921,
+      "brotli11Bytes": 4280
+    },
+    "assets/ThreeDLibraryPage-BzB89cKk.js": {
+      "sha256": "c09f82acdfb9739e24202eb8056e0a7fb6dbe7496e4ee82d1ac8b20e1883337c",
+      "rawBytes": 10167,
+      "gzip9Bytes": 3782,
+      "brotli11Bytes": 3314
+    },
+    "assets/check-DfPGgO0T.js": {
+      "sha256": "b20c4792a6107d1af055ec8994a8bdcd80c375edb54f7552089f204cef17f4e0",
+      "rawBytes": 124,
+      "gzip9Bytes": 140,
+      "brotli11Bytes": 122
+    },
+    "assets/chevron-up-O98THZnC.js": {
+      "sha256": "2ec2122fc97d0069c0b34dd232b5bc3a8fcfc499d1a648b47a31ff7266a4da56",
+      "rawBytes": 128,
+      "gzip9Bytes": 141,
+      "brotli11Bytes": 129
+    },
+    "assets/circle-question-mark-DZVTsnJL.js": {
+      "sha256": "667062d4d420473c4a461378c3c1f1d15c81e1d7d6cce7c1189138cf8d35ef00",
+      "rawBytes": 248,
+      "gzip9Bytes": 211,
+      "brotli11Bytes": 178
+    },
+    "assets/createLucideIcon-B4l2-NZU.js": {
+      "sha256": "5aa293c196edfb55ef61cf6f9022e068cbcd0e32556166e48fe534f15fff899e",
+      "rawBytes": 9905,
+      "gzip9Bytes": 3880,
+      "brotli11Bytes": 3485
+    },
+    "assets/curriculumData-4qrPnT6h.js": {
+      "sha256": "63891d3bd02967544f1e2829b2db3aa9e8109affd1e61a5c80b9b62a1a36cb34",
+      "rawBytes": 149072,
+      "gzip9Bytes": 12636,
+      "brotli11Bytes": 10115
+    },
+    "assets/earthLearningFlow-zWN81IYf.js": {
+      "sha256": "97a196fce6858a00d731c180ce29cf6725bf80c192d943c8ec33a4e5bc86168e",
+      "rawBytes": 594,
+      "gzip9Bytes": 366,
+      "brotli11Bytes": 324
+    },
+    "assets/earthSystems-FP9wGNJh.js": {
+      "sha256": "d881ad56837c1ebb7c84ce84f164208eb8e1d394a092866ea7ed25fc1faa83c5",
+      "rawBytes": 25846,
+      "gzip9Bytes": 8267,
+      "brotli11Bytes": 7436
+    },
+    "assets/geoeasy/earth.glb": {
+      "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+      "rawBytes": 22669004
+    },
+    "assets/geoeasy/geoeasy-logo.png": {
+      "sha256": "8ffa601cec4aa61a4b8d1d7f05f5d96c65654ecc398618784345879cd255451c",
+      "rawBytes": 286550
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-OFL.txt": {
+      "sha256": "6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85",
+      "rawBytes": 4397,
+      "gzip9Bytes": 1981,
+      "brotli11Bytes": 1428
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-400-normal.woff2": {
+      "sha256": "03d1b589cff172e1a670b3573e731d3380bc326f80cf83b0d3504e3188e2e074",
+      "rawBytes": 21168
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-600-normal.woff2": {
+      "sha256": "9503dec2a7c532c8331e9600bcafea287a4fd208573b8668d85ab8d8de1863c7",
+      "rawBytes": 22032
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-800-normal.woff2": {
+      "sha256": "7c5d0871188c09339a6eb46948420ed9b11f3d06ea3ff1c5d1cf41b06a3504e7",
+      "rawBytes": 22320
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-400-normal.woff2": {
+      "sha256": "dc085e2fba3414e5c5bf1e6172f921a9f81c5859946a4ed3d63c1e470d96a9e2",
+      "rawBytes": 11532
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-600-normal.woff2": {
+      "sha256": "97658c6f9a384f29a3005c3d96e2a0d1c810192cf68979071c290f5a377a9f99",
+      "rawBytes": 12176
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-800-normal.woff2": {
+      "sha256": "26b241d1d5f489c8a65c1a3c4cdcdb48dd114a9ed7e0c0180182191f087cbe96",
+      "rawBytes": 12404
+    },
+    "assets/geoeasy/mono/fonts/geist-OFL.txt": {
+      "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+      "rawBytes": 4387,
+      "gzip9Bytes": 1969,
+      "brotli11Bytes": 1418
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-latin-ext-wght-normal.woff2": {
+      "sha256": "1a189eb997c3e2ece68373e387afaec9e8617424186c4b1ab3cff7c54ba6223b",
+      "rawBytes": 14696
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-latin-wght-normal.woff2": {
+      "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc",
+      "rawBytes": 23128
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-vietnamese-wght-normal.woff2": {
+      "sha256": "d39b60889a94a527a7f73c7988a2d6efb6c081614aef683b0b386c02d74c2175",
+      "rawBytes": 7696
+    },
+    "assets/geoeasy/mono/fonts/schibsted-OFL.txt": {
+      "sha256": "3b4f3063b6ac7c1e403e2c4a5e8ef3a58190ff83ed7b15af66511858699139ce",
+      "rawBytes": 4406,
+      "gzip9Bytes": 1975,
+      "brotli11Bytes": 1429
+    },
+    "assets/geoeasy/mono/fonts/schibsted-grotesk-latin-wght-normal.woff2": {
+      "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05",
+      "rawBytes": 46752
+    },
+    "assets/geoeasy/mono/grid-paper-dark.svg": {
+      "sha256": "74f09b0acb52cd64d0e33c04e10d4b2adc0782db85b87e5d611c343a3a38b740",
+      "rawBytes": 606,
+      "gzip9Bytes": 296,
+      "brotli11Bytes": 249
+    },
+    "assets/geoeasy/mono/grid-paper.svg": {
+      "sha256": "f38af635b808235b8c3a62e8535a3f49fc1a2efd0704de8fcf7a2ae166b9ee18",
+      "rawBytes": 606,
+      "gzip9Bytes": 298,
+      "brotli11Bytes": 253
+    },
+    "assets/grade10-BE8IYAJg.js": {
+      "sha256": "9c016ae0ad23d048713004d6107b3a0f5d2ed00c71b250607e14aaaaae1d7cbc",
+      "rawBytes": 415223,
+      "gzip9Bytes": 101823,
+      "brotli11Bytes": 84137
+    },
+    "assets/grade11-Bd4FHQxu.js": {
+      "sha256": "f400a8290920c159e5db51318e30f13d172656470c6f381a73d7dd3bf98f787f",
+      "rawBytes": 477785,
+      "gzip9Bytes": 125256,
+      "brotli11Bytes": 99535
+    },
+    "assets/grade12-DXJ4yv-A.js": {
+      "sha256": "2208fa7efe8fbb5834c7404f055046dad2bfc9224319e5af847231d63fa787f5",
+      "rawBytes": 522402,
+      "gzip9Bytes": 126279,
+      "brotli11Bytes": 101359
+    },
+    "assets/grade6-BJflbyup.js": {
+      "sha256": "465e913bde9733277f6b155bbe6cb417fc46aae680e9061d1f2ef1cda90478bc",
+      "rawBytes": 268059,
+      "gzip9Bytes": 68075,
+      "brotli11Bytes": 56582
+    },
+    "assets/grade7-CJRFdDSk.js": {
+      "sha256": "3c88fd2f6a20fe1762804b132f9460f70495ee87780e9203c46a12a10922d955",
+      "rawBytes": 277724,
+      "gzip9Bytes": 73628,
+      "brotli11Bytes": 60426
+    },
+    "assets/grade8-CD4kksXv.js": {
+      "sha256": "b72c1d4c747d9647c2e8680ee986068b521a767a9553244358a30f10050cfaf3",
+      "rawBytes": 145782,
+      "gzip9Bytes": 38392,
+      "brotli11Bytes": 32772
+    },
+    "assets/grade9-CKeRShgg.js": {
+      "sha256": "0525448da8b865662d9857700d21784528504145111226404da712a5b843021e",
+      "rawBytes": 339981,
+      "gzip9Bytes": 84012,
+      "brotli11Bytes": 68799
+    },
+    "assets/gradeContentLoader-CjwXe1TN.js": {
+      "sha256": "6b4b09b655bb64a18d616a6b3ad8d30477d16569c66d7321cb0e71ed05ff2310",
+      "rawBytes": 595,
+      "gzip9Bytes": 367,
+      "brotli11Bytes": 317
+    },
+    "assets/index-CwDmjks2.js": {
+      "sha256": "fe2507dd72873d641de57e8aa81652d31d35dcdecf5353ee76fb1f3793748d3b",
+      "rawBytes": 334219,
+      "gzip9Bytes": 100866,
+      "brotli11Bytes": 86682
+    },
+    "assets/index-DmLoheuU.css": {
+      "sha256": "f6cfded439432d45c0c6bea73b45f1575e339665f8ffeabb74308684680314e9",
+      "rawBytes": 140430,
+      "gzip9Bytes": 24640,
+      "brotli11Bytes": 20987
+    },
+    "assets/info-BAcXxgsj.js": {
+      "sha256": "3be9b172a98f2a6c66091148bfad102a5a9c30ca5d7e4f83f1816d4904556abe",
+      "rawBytes": 204,
+      "gzip9Bytes": 178,
+      "brotli11Bytes": 180
+    },
+    "assets/lessonLoader-DaA1_M3u.js": {
+      "sha256": "402bff6b2653dc2ec3614fc5d57af55f1592ab5072f99cd1821e001f4e21785a",
+      "rawBytes": 390168,
+      "gzip9Bytes": 106295,
+      "brotli11Bytes": 87818
+    },
+    "assets/map-pin-CK32cWWC.js": {
+      "sha256": "04009b251be8fec66356887ae11057b65d23414695264d8463e0eec94cbc41fb",
+      "rawBytes": 259,
+      "gzip9Bytes": 225,
+      "brotli11Bytes": 201
+    },
+    "assets/minimize-2-Doy6OH63.js": {
+      "sha256": "71a7440cf9ef8621eb627ec415073a2259703361ccf4cca727f35c1aa1aeeae9",
+      "rawBytes": 425,
+      "gzip9Bytes": 248,
+      "brotli11Bytes": 224
+    },
+    "assets/mountain-ZaLFamrO.js": {
+      "sha256": "0a4d254b8bf43eb166bf4699276d7e5190f45e5ab27478cd42e7c25831ddb24f",
+      "rawBytes": 136,
+      "gzip9Bytes": 150,
+      "brotli11Bytes": 130
+    },
+    "assets/pause-Iu2AswEh.js": {
+      "sha256": "87fd0520ffb3f3672cee0a2f4cff42a8fa7881e9daa21d7a493ee8c4b6d48c1e",
+      "rawBytes": 211,
+      "gzip9Bytes": 168,
+      "brotli11Bytes": 158
+    },
+    "assets/play-D4IEKgfm.js": {
+      "sha256": "53b9cf690d7e6c0a287cc20330e20b0767d4205ea5d0ca6e87ee8f4f5ff776b9",
+      "rawBytes": 190,
+      "gzip9Bytes": 179,
+      "brotli11Bytes": 178
+    },
+    "assets/rotate-ccw-BOAhUGec.js": {
+      "sha256": "c09bf0f3917f82fbe0f097ecfbbaf9916f9745af8c24aced6e7cbc30cabacbce",
+      "rawBytes": 568,
+      "gzip9Bytes": 309,
+      "brotli11Bytes": 301
+    },
+    "assets/search-CFZcHEnA.js": {
+      "sha256": "a8ab95e2f1517aaf60c371111e4ec9cdcb060db12919eb90c3b23a3524d68d08",
+      "rawBytes": 174,
+      "gzip9Bytes": 167,
+      "brotli11Bytes": 164
+    },
+    "assets/triangle-alert-COILcTnq.js": {
+      "sha256": "6952c030f1705695bbafb8c5c15ac4f09eddd8b0503e37a9c85bc1fdd6667a0b",
+      "rawBytes": 265,
+      "gzip9Bytes": 214,
+      "brotli11Bytes": 184
+    },
+    "index.html": {
+      "sha256": "91503fc51965ac86d590fb873dcf2d51aaaec375c371e8909cb8dde8bc4b9d0f",
+      "rawBytes": 1613,
+      "gzip9Bytes": 682,
+      "brotli11Bytes": 514
+    }
+  },
+  "glb": {
+    "bytes": 22669004,
+    "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa"
+  },
+  "note": "Only current build graph/bytes retained; historical baselineIdentity/isolated bank proxy metadata in legacy measurement script omitted. No device timing claim."
+}

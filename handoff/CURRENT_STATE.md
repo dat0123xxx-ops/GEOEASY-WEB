@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
+## U86 — kiểm tự động và hồ sơ đã xong; còn nghiệm thu thực tế
+
+Giữ **web v61/U77**, source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`; không đổi ứng dụng hay tạo phiên bản web mới.377/377tests/typecheck/CSS guard đạt. Build trong worktree sạch đúng commit live tái lập65/65hash build của gói đã phát hành,305file ứng dụng/asset/phụ thuộc khớp. Native xác nhận version/source/deployment/filecount và owner-private; không tải lại archive native.
+
+Ngân hàng0lỗi cấu trúc/197cảnh báo đã biết;196mục/340MCQ/56cụm/224nhận định/196minh họa giữ nguyên. Ba tuyến JSgzip9: lớp131.743/135.000byte,Atlat180.607/200.000byte,địa cầu305.352/325.000byte,đều đạt. Đây là build graph, không phải FPS/LCP. Không thấy lỗi runtime P0/P1 mới trong phạm vi rà mã/kiểm tự động; không là chứng nhận toàn bộ browser không lỗi.
+
+Đã sửa mốc cũ trong README/START_HERE và thêm `V1_OPERATIONS_2026-11-24.md`, `V1_ACCEPTANCE_GUIDE_2026-11-24.md`. **U86/V1 chưa đóng:**33case browser và6case thiết bị vẫn Chưa chạy; checklist không bị điền giả. U69 vẫn69/69=100% đã nghiệm thu; calibrationunverified và0provisional/196in_review riêng. Tiếp thử thực tế/ghi bằng chứng/sửa lỗi quan sát được; giữ28/11,30/11 và03/12. Xem `U86_V1_REGRESSION_2026-11-24.md` và `evidence/u86-v1-2026-11-24/validation.json`.
+
 ## U77 — công cụ địa cầu, Site v61
 
 Đã phát hành **v61**, source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`, deployment `appgdep_6b05886a54a081919bb117e32760b3f5`; giữ website và owner-private. Gói66file/65hash build khớp nguồn sạch; API version xác nhận source/deployment/filecount, chưa tải lại archive native.

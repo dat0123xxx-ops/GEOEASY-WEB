@@ -1,0 +1,3750 @@
+{
+  "schemaVersion": 1,
+  "scope": "Structural/coverage checks only. Pools require every linked lesson. Counts do not certify facts, one unambiguous correct choice or teacher acceptance; those need semantic review.",
+  "totals": {
+    "grades": 7,
+    "lessons": 196,
+    "mcq": 340,
+    "cases": 56,
+    "statements": 224,
+    "errors": 0,
+    "warnings": 197
+  },
+  "grades": [
+    {
+      "grade": 6,
+      "lessons": 31,
+      "mcq": 55,
+      "cases": 8,
+      "statements": 32,
+      "answerDistribution": {
+        "A": 14,
+        "B": 14,
+        "C": 14,
+        "D": 13
+      },
+      "coverage": [
+        {
+          "lessonId": "geo6-mo-dau",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b01",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b02",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b03",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b04",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b05",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b06",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b07",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b08",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b09",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b10",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b11",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b12",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b13",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b14",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b15",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b16",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b17",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b18",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b19",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b20",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b21",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo6-b22",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b23",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b24",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b25",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b26",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b27",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo6-b28",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b29",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo6-b30",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        }
+      ],
+      "scopes": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 12,
+          "presetLessonCount": 12,
+          "rawMCQ": 21,
+          "rawCases": 2,
+          "presetMCQ": 21,
+          "presetCases": 2
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 21,
+          "presetLessonCount": 21,
+          "rawMCQ": 37,
+          "rawCases": 4,
+          "presetMCQ": 37,
+          "presetCases": 4
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 6,
+          "presetLessonCount": 6,
+          "rawMCQ": 11,
+          "rawCases": 2,
+          "presetMCQ": 11,
+          "presetCases": 2
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 10,
+          "presetLessonCount": 10,
+          "rawMCQ": 18,
+          "rawCases": 4,
+          "presetMCQ": 18,
+          "presetCases": 4
+        }
+      ],
+      "outsidePresets": []
+    },
+    {
+      "grade": 7,
+      "lessons": 21,
+      "mcq": 39,
+      "cases": 8,
+      "statements": 32,
+      "answerDistribution": {
+        "A": 10,
+        "B": 11,
+        "C": 9,
+        "D": 9
+      },
+      "coverage": [
+        {
+          "lessonId": "geo7-b01",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b02",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b03",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b04",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b05",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b06",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b07",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b08",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b09",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b10",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b11",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b12",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b13",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b14",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b15",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b16",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-b17",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b18",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-b19",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo7-chude-51",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo7-chude-do-thi",
+          "catalogRole": "textbook",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        }
+      ],
+      "scopes": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 7,
+          "presetLessonCount": 7,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 14,
+          "presetLessonCount": 14,
+          "rawMCQ": 26,
+          "rawCases": 4,
+          "presetMCQ": 26,
+          "presetCases": 4
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 3,
+          "presetLessonCount": 3,
+          "rawMCQ": 6,
+          "rawCases": 2,
+          "presetMCQ": 6,
+          "presetCases": 2
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 6,
+          "presetLessonCount": 6,
+          "rawMCQ": 11,
+          "rawCases": 4,
+          "presetMCQ": 11,
+          "presetCases": 4
+        }
+      ],
+      "outsidePresets": [
+        "g7-mcq-urban-01",
+        "g7-mcq-urban-02"
+      ]
+    },
+    {
+      "grade": 8,
+      "lessons": 14,
+      "mcq": 25,
+      "cases": 8,
+      "statements": 32,
+      "answerDistribution": {
+        "A": 6,
+        "B": 6,
+        "C": 6,
+        "D": 7
+      },
+      "coverage": [
+        {
+          "lessonId": "geo8-b01",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b02",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b03",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b04",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b05",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b06",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b07",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b08",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b09",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-b10",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 2,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo8-b11",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo8-b12",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 2,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-chude-64",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo8-chude-65",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        }
+      ],
+      "scopes": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 5,
+          "presetLessonCount": 5,
+          "rawMCQ": 9,
+          "rawCases": 2,
+          "presetMCQ": 9,
+          "presetCases": 2
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 10,
+          "presetLessonCount": 10,
+          "rawMCQ": 19,
+          "rawCases": 5,
+          "presetMCQ": 19,
+          "presetCases": 5
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 3,
+          "presetLessonCount": 3,
+          "rawMCQ": 6,
+          "rawCases": 3,
+          "presetMCQ": 6,
+          "presetCases": 3
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 5,
+          "presetLessonCount": 5,
+          "rawMCQ": 8,
+          "rawCases": 4,
+          "presetMCQ": 8,
+          "presetCases": 4
+        }
+      ],
+      "outsidePresets": []
+    },
+    {
+      "grade": 9,
+      "lessons": 24,
+      "mcq": 38,
+      "cases": 8,
+      "statements": 32,
+      "answerDistribution": {
+        "A": 10,
+        "B": 9,
+        "C": 9,
+        "D": 10
+      },
+      "coverage": [
+        {
+          "lessonId": "geo9-b01",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b02",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b03",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b04",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b05",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b06",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b07",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b08",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b09",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b10",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b11",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b12",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b13",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b14",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b15",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b16",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b17",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b18",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b19",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 1
+        },
+        {
+          "lessonId": "geo9-b20",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-b21",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-chude-do-thi",
+          "catalogRole": "textbook",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-chude-87",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo9-chude-88",
+          "catalogRole": "supplement",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        }
+      ],
+      "scopes": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 11,
+          "presetLessonCount": 11,
+          "rawMCQ": 18,
+          "rawCases": 2,
+          "presetMCQ": 18,
+          "presetCases": 2
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 16,
+          "presetLessonCount": 16,
+          "rawMCQ": 27,
+          "rawCases": 4,
+          "presetMCQ": 27,
+          "presetCases": 4
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 3,
+          "presetLessonCount": 3,
+          "rawMCQ": 5,
+          "rawCases": 2,
+          "presetMCQ": 5,
+          "presetCases": 2
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 8,
+          "presetLessonCount": 7,
+          "rawMCQ": 11,
+          "rawCases": 4,
+          "presetMCQ": 10,
+          "presetCases": 4
+        }
+      ],
+      "outsidePresets": []
+    },
+    {
+      "grade": 10,
+      "lessons": 40,
+      "mcq": 72,
+      "cases": 8,
+      "statements": 32,
+      "answerDistribution": {
+        "A": 18,
+        "B": 18,
+        "C": 18,
+        "D": 18
+      },
+      "coverage": [
+        {
+          "lessonId": "geo10-b01",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b02",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b03",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b04",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b05",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b06",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b07",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b08",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b09",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b10",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b11",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b12",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b13",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b14",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b15",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b16",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b17",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b18",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b19",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b20",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b21",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b22",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b23",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b24",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b25",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b26",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b27",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b28",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b29",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b30",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b31",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b32",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b33",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b34",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b35",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b36",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b37",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b38",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b39",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo10-b40",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        }
+      ],
+      "scopes": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 18,
+          "presetLessonCount": 18,
+          "rawMCQ": 31,
+          "rawCases": 4,
+          "presetMCQ": 31,
+          "presetCases": 4
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 9,
+          "presetLessonCount": 9,
+          "rawMCQ": 17,
+          "rawCases": 2,
+          "presetMCQ": 17,
+          "presetCases": 2
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 22,
+          "presetLessonCount": 22,
+          "rawMCQ": 41,
+          "rawCases": 4,
+          "presetMCQ": 41,
+          "presetCases": 4
+        }
+      ],
+      "outsidePresets": []
+    },
+    {
+      "grade": 11,
+      "lessons": 31,
+      "mcq": 52,
+      "cases": 8,
+      "statements": 32,
+      "answerDistribution": {
+        "A": 13,
+        "B": 13,
+        "C": 13,
+        "D": 13
+      },
+      "coverage": [
+        {
+          "lessonId": "geo11-b01",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b02",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b03",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 2,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b04",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b05",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b06",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b07",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b08",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b09",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b10",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b11",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b12",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b13",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b14",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 2,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b15",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b16",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b17",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b18",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b19",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b20",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b21",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b22",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b23",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b24",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b25",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b26",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b27",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b28",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b29",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b30",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo11-b31",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        }
+      ],
+      "scopes": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 13,
+          "rawCases": 2,
+          "presetMCQ": 13,
+          "presetCases": 2
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 14,
+          "presetLessonCount": 14,
+          "rawMCQ": 23,
+          "rawCases": 4,
+          "presetMCQ": 23,
+          "presetCases": 4
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 17,
+          "presetLessonCount": 17,
+          "rawMCQ": 29,
+          "rawCases": 4,
+          "presetMCQ": 29,
+          "presetCases": 4
+        }
+      ],
+      "outsidePresets": []
+    },
+    {
+      "grade": 12,
+      "lessons": 35,
+      "mcq": 59,
+      "cases": 8,
+      "statements": 32,
+      "answerDistribution": {
+        "A": 15,
+        "B": 15,
+        "C": 15,
+        "D": 14
+      },
+      "coverage": [
+        {
+          "lessonId": "geo12-b01",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b02",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b03",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b04",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b05",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b06",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b07",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b08",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b09",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b10",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b11",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b12",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b13",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b14",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b15",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b16",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b17",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b18",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b19",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b20",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b21",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b22",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b23",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b24",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b25",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b26",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b27",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b28",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b29",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b30",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 0,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b31",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b32",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b33",
+          "catalogRole": "lesson",
+          "linkedMCQ": 2,
+          "linkedCases": 1,
+          "singleLessonMCQ": 2,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b34",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 0,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        },
+        {
+          "lessonId": "geo12-b35",
+          "catalogRole": "lesson",
+          "linkedMCQ": 1,
+          "linkedCases": 1,
+          "singleLessonMCQ": 1,
+          "singleLessonCases": 0
+        }
+      ],
+      "scopes": [
+        {
+          "period": "mid1",
+          "rawLessonCount": 6,
+          "presetLessonCount": 6,
+          "rawMCQ": 10,
+          "rawCases": 2,
+          "presetMCQ": 10,
+          "presetCases": 2
+        },
+        {
+          "period": "final1",
+          "rawLessonCount": 15,
+          "presetLessonCount": 15,
+          "rawMCQ": 26,
+          "rawCases": 4,
+          "presetMCQ": 26,
+          "presetCases": 4
+        },
+        {
+          "period": "mid2",
+          "rawLessonCount": 8,
+          "presetLessonCount": 8,
+          "rawMCQ": 14,
+          "rawCases": 2,
+          "presetMCQ": 14,
+          "presetCases": 2
+        },
+        {
+          "period": "final2",
+          "rawLessonCount": 20,
+          "presetLessonCount": 20,
+          "rawMCQ": 33,
+          "rawCases": 4,
+          "presetMCQ": 33,
+          "presetCases": 4
+        }
+      ],
+      "outsidePresets": []
+    }
+  ],
+  "repeatedStems": [],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-mo-dau"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b01"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b02"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b03"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b04"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b05"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b06"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b07"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b08"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b09"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b10"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b11"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b12"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b13"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b14"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b15"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b16"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b17"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b18"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b19"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b20"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b21"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b22"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b23"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b24"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b25"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b26"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b27"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b28"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b29"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 6,
+      "ids": [
+        "geo6-b30"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b01"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b02"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b03"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b04"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b05"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b06"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b07"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b08"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b09"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b10"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b11"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b12"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b13"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b14"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b15"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b16"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b17"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b18"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-b19"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-chude-51"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 7,
+      "ids": [
+        "geo7-chude-do-thi"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "custom_scope_required",
+      "grade": 7,
+      "ids": [
+        "g7-mcq-urban-01",
+        "g7-mcq-urban-02"
+      ],
+      "detail": "No complete raw period scope contains these items; custom all-lesson selection may still include them."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b01"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b02"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b03"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b04"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b05"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b06"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b07"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b08"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b09"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b10"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b11"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-b12"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-chude-64"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 8,
+      "ids": [
+        "geo8-chude-65"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b01"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b02"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b03"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b04"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b05"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b06"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b07"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b08"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b09"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b10"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b11"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b12"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b13"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b14"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b15"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b16"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b17"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b18"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b19"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b20"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-b21"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-chude-do-thi"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-chude-87"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 9,
+      "ids": [
+        "geo9-chude-88"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b01"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b02"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b03"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b04"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b05"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b06"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b07"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b08"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b09"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b10"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b11"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b12"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b13"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b14"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b15"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b16"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b17"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b18"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b19"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b20"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b21"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b22"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b23"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b24"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b25"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b26"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b27"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b28"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b29"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b30"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b31"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b32"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b33"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b34"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b35"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b36"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b37"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b38"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b39"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 10,
+      "ids": [
+        "geo10-b40"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b01"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b02"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b03"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b04"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b05"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b06"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b07"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b08"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b09"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b10"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b11"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b12"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b13"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b14"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b15"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b16"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b17"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b18"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b19"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b20"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b21"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b22"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b23"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b24"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b25"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b26"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b27"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b28"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b29"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b30"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 11,
+      "ids": [
+        "geo11-b31"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b01"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b02"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b03"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b04"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b05"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b06"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b07"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b08"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b09"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b10"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b11"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b12"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b13"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b14"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b15"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b16"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b17"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b18"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b19"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b20"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b21"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b22"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b23"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b24"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b25"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b26"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b27"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b28"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b29"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b30"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b31"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b32"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b33"
+      ],
+      "detail": "2 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b34"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    },
+    {
+      "severity": "warning",
+      "code": "limited_mcq_coverage",
+      "grade": 12,
+      "ids": [
+        "geo12-b35"
+      ],
+      "detail": "1 linked MCQ; this is coverage, not a sufficient sample for mastery assessment."
+    }
+  ],
+  "sourceSha256": {
+    "6": "3e7523c2f273bec77e9d3e69303222da851b4d02aa4e0ad7578c9b11b859a8ab",
+    "7": "6a34de7401bb29d69edc5fd8e3a0080847991fb2175f0a23b55cfbaa92bd74a3",
+    "8": "068e8cc2fa1641aaf99ac38d7fff616107798650800d57eb2d82c8519b78ace9",
+    "9": "3835ec92afd4f28acc45d851db8c94bd8e5f18fd8dc2af864baf7d4ecdc01ac7",
+    "10": "43c1e050dedcfd21fb4e8d7c2d915d04c8c0746b92fa705c15afd56812448bf6",
+    "11": "2ac658980f8ff10050f1101996f7f58f07409ca45534a8a9a4790645c4642d29",
+    "12": "aaae92a7d765107d01b6ae9ef13c68e9011de51ff2a0c2c4d8b4c0274dfddf33"
+  }
+}

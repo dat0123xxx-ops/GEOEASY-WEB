@@ -1,6 +1,13 @@
 # GEOEASY
 
-## Giao diện Mono trước U56
+Mốc hiện hành **24/11/2026**: website v61, đã triển khai phần sửa V1 đến U77; U86 đang kiểm hồi quy và chuẩn bị nghiệm thu. 377kiểm thử/typecheck/build đạt,196mục/340câu/56cụm/196minh họa; nghiệm thu browser/thiết bị và duyệt học thuật theo dõi riêng. V1 chưa bàn giao.
+
+- [Trạng thái và bản phát hành](handoff/LATEST_RELEASE.json)
+- [Kiểm hồi quy U86](handoff/U86_V1_REGRESSION_2026-11-24.md)
+- [Vận hành và hoàn nguyên](handoff/V1_OPERATIONS_2026-11-24.md)
+- [Hướng dẫn nghiệm thu trên web](handoff/V1_ACCEPTANCE_GUIDE_2026-11-24.md)
+
+## Mốc lịch sử: giao diện Mono trước U56
 
 Người dùng đã chọn và cho phép chuyển Mono Portfolio sang GEOEASY ngày17/11/2026. Quy tắc chính: giấy#e6e6e3/mực#1c1c1b, tilelưới700px gốc, hero chia đôi với địa cầu SVG và chữ GEOEASY, nhãn tiêu đề tối, poster2:3 bốn/hai cột, footer bốn cột. Nội dung học tập và controller React hiện có được giữ.
 
@@ -10,7 +17,7 @@ Người dùng đã chọn và cho phép chuyển Mono Portfolio sang GEOEASY ng
 - [x] Typecheck,286test,build; SSR392trạng thái bài/396câu và32trạng thái trang chính đạt.
 - [ ] Đối chiếu trực tiếp browser1440/1024/768/375px,focus/menu/theme/giảmchuyểnđộng/font/clip; hiện thiếu công cụ browser.
 
-Chi tiết và chứng cứ: `handoff/MONO_INTERFACE_BEFORE_U56_2026-11-17.md`, `handoff/evidence/mono-ui`. Giữ main.tsx nhập index.css trước App. U56 chưa bắt đầu; không thêm package hoặc đổi engine3D.
+Chi tiết và chứng cứ mốc17/11: `handoff/MONO_INTERFACE_BEFORE_U56_2026-11-17.md`, `handoff/evidence/mono-ui`. Giữ main.tsx nhập index.css trước App. Trạng thái sau mốc này xem `handoff/LATEST_RELEASE.json`.
 
 Website học Địa lí trực quan bằng tiếng Việt cho lớp 6–12, theo bộ Kết nối tri thức với cuộc sống.
 
@@ -18,7 +25,7 @@ Bộ bàn giao Codex ngày 13/11/2026 lấy ứng dụng từ Site phiên bản 
 
 Bắt đầu với `START_HERE.md`. Codex đọc `AGENTS.md` và `CODEX_START_PROMPT.md` để tiếp nhận yêu cầu, trạng thái và bước tiếp theo.
 
-Hiện có 196 mục bài học, 340 câu bốn lựa chọn, 56 cụm dữ kiện đúng–sai và 37 bài có minh họa tương tác. Lớp 6 có hoạt động cho đủ 31 mục. Nội dung có trạng thái duyệt theo phiên bản.
+Hiện có 196 mục bài học, 340 câu bốn lựa chọn, 56 cụm dữ kiện đúng–sai và 196 bài có minh họa tương tác. Nội dung có trạng thái duyệt theo phiên bản; hiện196bản biên soạn ở `in_review`, không tự xem là đã được giáo viên nghiệm thu.
 
 ```sh
 npx --yes pnpm@11.25.0 install --frozen-lockfile

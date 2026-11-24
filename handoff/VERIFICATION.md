@@ -1,5 +1,9 @@
 # Kiểm tra bộ bàn giao GEOEASY
 
+## Mốc kiểm hiện hành U86 — 24/11/2026
+
+377/377tests, typecheck và CSS production guard đạt. Build tách biệt đúng sourcev61 khớp65/65hash build +hosting manifest của gói deploy;305file ứng dụng/asset/dependency inputs khớp. Native version/source/deployment/count61/093a3e3/66file đã đối chiếu, quyền owner-private giữ nguyên; không tải lại archive native. Ngân hàng0lỗi/197cảnh báo cũ; các ngân sáchJS đều đạt. Không thay runtime hoặc tạo webversion mới.33case browser/6case thiết bị chưa chạy, V1 chưa chốt. Chi tiết `U86_V1_REGRESSION_2026-11-24.md` và `evidence/u86-v1-2026-11-24/validation.json`. Các mốc dưới là lịch sử bàn giao/phát triển.
+
 Báo cáo kiểm tra ngày 13/11/2026. Mã ứng dụng gốc là `ffc0bb0546a0b3d872c18e8bad323f7624788b83`, ứng với Site phiên bản 10.
 
 ## Môi trường

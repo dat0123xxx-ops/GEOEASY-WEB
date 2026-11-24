@@ -1,5 +1,7 @@
 # Mở GEOEASY trong Codex
 
+**Trạng thái hiện hành24/11/2026:** web v61, phần sửa V1 đã đến U77; U86 đang hồi quy/chuẩn bị nghiệm thu. Đọc [CURRENT_STATE](handoff/CURRENT_STATE.md), [LATEST_RELEASE](handoff/LATEST_RELEASE.json), [vận hành](handoff/V1_OPERATIONS_2026-11-24.md) và [hướng dẫn nghiệm thu](handoff/V1_ACCEPTANCE_GUIDE_2026-11-24.md). Dùng website hiện tại để nghiệm thu, không cần cài Codex Desktop. Các hướng dẫn bộ bàn giao13/11 bên dưới là lịch sử; không lấy số phiên bản cũ làm trạng thái live.
+
 Bộ bàn giao ngày 13/11/2026 gồm mã nguồn của website đang chạy, tài nguyên gốc, hồ sơ tiếp tục dự án và một bản lịch sử Git tự chứa.
 
 Mở thư mục `GEOEASY` có `package.json` và `AGENTS.md`. Đây là thư mục dự án cần chọn trong Codex.

@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U86 — mốc tái lập v61, 24/11/2026
+
+Không đổi ứng dụng. Build tại worktree tách biệt đúng source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`; dependency symlink tạm đã gỡ, worktree sạch.65hash build +hosting manifest khớp gói cục bộ đã dùng deploy v61; native xác nhận source/deployment/count, không hash archive tải lại.377tests/typecheck/SSR/bank0errors và JSbudgets đạt. Xem `evidence/u86-v1-2026-11-24/reproducibility.json`, validation và `V1_OPERATIONS_2026-11-24.md`. Tài liệu GitHub có thể đi trước source live mà ứng dụng vẫn khớp; không tạo Site version vì chỉ thay hồ sơ. Browser/thiết bị/calibration vẫn riêng.
+
 ## U77 — hướng dẫn và fullscreen địa cầu, 24/11/2026
 
 `EarthViewer.tsx` dùng ModalDialog cho hướng dẫn theo yêu cầu; bỏ timer/hide mobile. Fullscreen try/catch, so sánh đúng container và xử lý API thiếu. Đóng tọa độ focus canvas; card cho chữ co và chú giải14px/nút44px. Năm test React với EarthRuntime/DOM/ref/fullscreen/timer fixture không là renderer/native modal. Giữ engine/GLB/calibration/Storage và nguồn CC BY. v61/377tests đạt; tiếp U86 V1 hồi quy/bàn giao, không chạy backlog U78–U85.
