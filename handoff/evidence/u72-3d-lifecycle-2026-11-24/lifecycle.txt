@@ -1,0 +1,13 @@
+✔ a closed pending viewer cannot reattach; reopening shares transfer and its current progress (21.117567ms)
+✔ warm reopen reuses the model while each viewer owns and releases its overlays and renderer (41.72881ms)
+✔ hidden or offscreen viewers stop frames and resume one frame when visible (5.033863ms)
+✔ a failed transfer can be retried in a new viewer without stale canvas or listeners (2.012494ms)
+✔ context loss during loading disposes once and suppresses late progress or scene attachment (0.894584ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 680.690634

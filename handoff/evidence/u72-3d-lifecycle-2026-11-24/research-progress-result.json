@@ -1,0 +1,11 @@
+{
+  "method": "Actual createSharedResource with a controlled pending load; not browser or network timing",
+  "knownProgressBeforeReopen": 73,
+  "reopenedViewerInitialProgress": 0,
+  "eventsDeliveredAtSubscription": [],
+  "eventsAfterCompletion": [
+    100
+  ],
+  "loadCalls": 1,
+  "applicationCaller": "EarthViewer.initViewer resets loadProgress0 then EarthRuntime.start subscribes via loadEarthModel"
+}

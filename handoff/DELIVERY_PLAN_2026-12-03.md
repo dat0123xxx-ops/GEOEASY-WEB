@@ -89,3 +89,7 @@ Sau mỗi phiên ghi ba phần: **đã xong có bằng chứng; đang vướng; 
 ## U71 hoàn thiện trong phiên 24/11
 
 Đã tách tải bank theo lớp và kiểm khôi phục/đổi lớp/tải lỗi/deadline. 353 kiểm thử, typecheck/build/SSR đạt; giảm JS theo lớp đã đo cả bank tải sau shell, không coi là thời gian thiết bị. Chi tiết ở `U71_GRADE_LOADING_2026-11-24.md`. Tiếp phần V1 của U72; mốc đóng băng và bàn giao giữ nguyên.
+
+## U72 phần kỹ thuật trong phiên 24/11
+
+Đã sửa progress khi mở lại lượt tải dùng chung, kiểm lifecycle/retry/ẩn tab/dispose bằng runtime và fixture CPU; 360 kiểm thử, typecheck/build/SSR đạt. U72 chưa hoàn tất phần đo thiết bị thật: `U72_DEVICE_MEASUREMENTS_2026-11-24.csv` có sáu dòng chưa chạy, giữ lịch 28/11. Tiếp U73 độc lập, không thay mốc đóng băng 30/11 và bàn giao 03/12.

@@ -12,3 +12,22 @@ test('a failed shared load allows one fresh retry',async()=>{
   const first=await Promise.allSettled([load(),load()]);assert.ok(first.every(r=>r.status==='rejected'));assert.equal(calls,1);
   assert.equal(await load(),'ready');assert.equal(calls,2);
 });
+test('a viewer opened during a shared transfer immediately receives its last progress',async()=>{
+  let report!:(percent:number)=>void,finish!:(value:string)=>void,calls=0;
+  const load=createSharedResource<string>(progress=>{calls++;report=progress;return new Promise(resolve=>finish=resolve);});
+  const first:number[]=[],second:number[]=[];
+  const a=load(value=>first.push(value));await Promise.resolve();report(73);
+  const b=load(value=>second.push(value));
+  assert.deepEqual(second,[73],'Reopening a pending model must not show0% until another network event');
+  finish('original');await Promise.all([a,b]);
+  assert.equal(calls,1);assert.deepEqual(second,[73,100]);
+});
+test('a retry starts fresh without replaying progress from the failed transfer',async()=>{
+  let calls=0,report!:(percent:number)=>void,fail!:(reason:Error)=>void,finish!:(value:string)=>void;
+  const load=createSharedResource<string>(progress=>{calls++;report=progress;return new Promise((resolve,reject)=>{finish=resolve;fail=reject;});});
+  const a=load();await Promise.resolve();report(86);fail(new Error('network'));
+  await assert.rejects(a,/network/);
+  const seen:number[]=[],b=load(value=>seen.push(value));
+  assert.deepEqual(seen,[]);await Promise.resolve();report(12);
+  assert.deepEqual(seen,[12]);finish('ready');await b;assert.equal(calls,2);
+});

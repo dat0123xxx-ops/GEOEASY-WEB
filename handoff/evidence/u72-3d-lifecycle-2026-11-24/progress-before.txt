@@ -1,0 +1,35 @@
+✔ concurrent model requests share one load/decode and reuse the asset later (1.318291ms)
+✔ a failed shared load allows one fresh retry (0.473952ms)
+✖ a viewer opened during a shared transfer immediately receives its last progress (3.611045ms)
+✔ a retry starts fresh without replaying progress from the failed transfer (1.174976ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 237.882165
+
+✖ failing tests:
+
+test at src/utils/sharedResource.test.ts:1:1014
+✖ a viewer opened during a shared transfer immediately receives its last progress (3.611045ms)
+  AssertionError [ERR_ASSERTION]: Reopening a pending model must not show0% until another network event
+  + actual - expected
+  
+  + []
+  - [
+  -   73
+  - ]
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/sharedResource.test.ts:21:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [ 73 ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

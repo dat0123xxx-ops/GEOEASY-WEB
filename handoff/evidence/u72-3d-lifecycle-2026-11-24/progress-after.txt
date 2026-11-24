@@ -1,0 +1,12 @@
+✔ concurrent model requests share one load/decode and reuse the asset later (1.361445ms)
+✔ a failed shared load allows one fresh retry (0.57275ms)
+✔ a viewer opened during a shared transfer immediately receives its last progress (1.980826ms)
+✔ a retry starts fresh without replaying progress from the failed transfer (1.070078ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 286.606416

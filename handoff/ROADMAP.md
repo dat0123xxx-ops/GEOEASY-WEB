@@ -1,5 +1,13 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U72 — kiểm vòng đời 3D và sửa tiến độ tải, 24/11/2026
+
+Đã hoàn thành phần kỹ thuật: giữ tiến độ đã biết khi mở lại địa cầu trong cùng lượt tải và xóa progress cũ khi retry sau lỗi. Thêm bảy hồi quy, gồm năm test chạy EarthRuntime/Three/OrbitControls thật với renderer/transport/RAF fixture. Kiểm rời khi đang tải, mở lại, idle/ẩn tab/ngoài viewport, lỗi/thử lại và context loss; không có callback hoặc canvas cũ gắn lại sau dispose.
+
+360 kiểm thử, typecheck, build và SSR đạt. Proof lưới/ghim: 25 bộ tạo/đóng, 75 cặp rebuild, 3.200 resource dispose đúng một lần. Giữ GLB gốc 22.669.004 byte, Mono, toàn bộ U71 và dữ liệu học. Không suy GPU memory/FPS/LCP từ các phép kiểm CPU.
+
+**U72 vẫn chờ phần đo thiết bị thật**: sáu kịch bản trong `U72_DEVICE_MEASUREMENTS_2026-11-24.csv` đều chưa chạy. Giữ lịch đo 28/11, có thể tiếp U73 độc lập. U69 vẫn đã được chủ sở hữu nghiệm thu, chuỗi gốc 69/69 = 100%; mốc bàn giao V1 03/12 giữ nguyên. Xem `U72_3D_LIFECYCLE_2026-11-24.md`, `evidence/u72-3d-lifecycle-2026-11-24/validation.json` và `LATEST_RELEASE.json`.
+
 ## U71 — tải dữ liệu theo lớp, Site v55
 
 U71 đã phát hành thành công ở **Site v55**, source `502275bc0809b6ff82a3f929059aa118266e659b`, deployment `appgdep_6b047da3acdc8191a1414112a871e8fd`. Đã đối chiếu archive 66 file và 65 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.

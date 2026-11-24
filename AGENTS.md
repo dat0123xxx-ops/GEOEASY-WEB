@@ -87,3 +87,8 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Theo yêu cầu người dùng, `origin` là `https://github.com/dat0123xxx-ops/GEOEASY-WEB.git`, nhánh chính `main`. Mã nguồn và lịch sử được đồng bộ sang GitHub; cấu hình Site và quyền truy cập website giữ nguyên.
 - Remote managed của Site được giữ dưới tên `sites`. Khi phát hành bằng Sites, lấy credential mới cho đúng project, đối chiếu `credential.remote_url` và dùng remote tương ứng; nếu checkout mới chưa có `sites`, thêm từ URL do Sites trả về. Không đổi `origin` GitHub hoặc gửi credential Sites tới GitHub.
 - Push GitHub qua `origin`; push nguồn phát hành Sites qua `sites` tới nhánh do credential trả về, rồi đóng gói/triển khai đúng SHA theo quy trình Sites. Hai remote không tự đồng bộ; luôn xác nhận đích trước khi push. Không tự thay địa chỉ website hoặc công bố quyền truy cập rộng hơn khi đồng bộ Git.
+
+## U72 — trạng thái ngày 24/11/2026
+
+- Phần kiểm kỹ thuật/cached progress và lifecycle đã có hồi quy CPU. `EarthRuntime.lifecycle.test.ts` dùng renderer/transport fixture, không phải browser/GPU. Mọi thay đổi cache phải giữ dedupe/retry và progress đúng cho người tham gia giữa lượt tải.
+- Phần đo thiết bị thật vẫn chờ theo `handoff/U72_DEVICE_MEASUREMENTS_2026-11-24.csv`; không ghi U72 đã hoàn tất phần này từ kiểm CPU. Giữ GLB gốc, baseline học thuật và calibration `unverified`; không mở lại yêu cầu nghiệm thu U69 đã được người dùng chốt. Có thể tiếp phần V1 U73 độc lập.

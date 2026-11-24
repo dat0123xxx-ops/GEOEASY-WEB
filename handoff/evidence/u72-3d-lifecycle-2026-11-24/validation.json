@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Saigon",
+  "scope": "U72 technical lifecycle checks and progress replay repair; actual device measurements pending",
+  "tests": {
+    "passed": 360,
+    "failed": 0,
+    "new": 7
+  },
+  "progressRegression": {
+    "before": {
+      "total": 4,
+      "passed": 3,
+      "failed": 1
+    },
+    "after": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "runtimeLifecycle": {
+    "tests": 5,
+    "method": "Actual bundled EarthRuntime,Three scene/OrbitControls with fake renderer/transport/event/RAF fixtures;no browser/GPU",
+    "warmViewerCycles": 8,
+    "sharedTransferCalls": 1,
+    "lateAttachmentSuppressed": true,
+    "hiddenFramesStopped": true,
+    "errorRetryAndContextLossCleanup": "passed"
+  },
+  "overlayResourceProof": {
+    "cycles": 25,
+    "rebuildPairs": 75,
+    "resourcesDisposedExactlyOnce": 3200,
+    "GPUChecked": false
+  },
+  "typecheck": "passed",
+  "productionBuild": "passed; existing chunk advisory",
+  "cssProductionGuard": "passed in npm test",
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532
+  },
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 131559,
+      "budget": 135000
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 180531,
+      "budget": 200000
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 305420,
+      "budget": 325000
+    }
+  ],
+  "protectedUnchangedFiles": 242,
+  "glb": {
+    "bytes": 22669004,
+    "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+    "changed": false
+  },
+  "content": {
+    "catalog": 196,
+    "mcq": 340,
+    "cases": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196
+  },
+  "calibration": "unverified",
+  "ownerAcceptedU69": "unchanged69/69=100%",
+  "U72Status": "technical_subset_complete_device_measurements_pending",
+  "deviceWorksheet": "handoff/U72_DEVICE_MEASUREMENTS_2026-11-24.csv",
+  "browserHardwareTiming": "not_run_missing_supported_controls;no browser network/LCP/FPS/GPU-memory claims",
+  "nativePublication": "pending"
+}

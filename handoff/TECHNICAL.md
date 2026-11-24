@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U72 — kiểm cache/vòng đời, 24/11/2026
+
+`sharedResource.ts` lưu progress gần nhất của lượt đang chờ và replay cho subscriber mới; retry mới không dùng progress của lượt lỗi. Giữ ownership cache GLB và các khóa lưu. `EarthRuntime.lifecycle.test.ts` bundle runtime thật, thay renderer/transport/event/RAF bằng fixture CPU riêng; không import test harness từ ứng dụng hoặc dùng nó như số đo browser/GPU. Xem `U72_3D_LIFECYCLE_2026-11-24.md`; số đo thiết bị thật còn chờ.
+
 ## U71 — luồng dữ liệu theo lớp, 24/11/2026
 
 `gradeContentLoader.ts` dùng dynamic import riêng cho bảy bank; không import `learningContent.ts` hoặc `lessonData.ts` từ route runtime. `lessonBuilder.ts` nhận bank; `lessonLoader.ts` dùng cho bài đọc/followup. Facade đồng bộ cũ phục vụ kiểm toán và test. `ReviewLoader` bootstrap snapshot một lần, còn `ReviewSession` giữ state/clock khi tải lớp mới; validator, bankVersion và Storage schema cũ giữ nguyên. Có thể thử lại hoặc quay về nội dung đã mở khi tải lớp khác thất bại. Đọc `U71_GRADE_LOADING_2026-11-24.md` và chạy các hồi quy async khi đổi luồng này.
