@@ -1,7 +1,7 @@
 {
   "date": "2026-11-25",
   "timezone": "Asia/Bangkok",
-  "status": "checks_passed_pending_build_publication",
+  "status": "published_actual_browser_checks_pending",
   "baseline": "da2646f0f9f0f721b57f1970f3ba44d047181f37",
   "requested": "Automatic orbit and expanded model zoom",
   "testsPassed": 396,
@@ -363,5 +363,54 @@
     "learningExpansionCompleted": 5,
     "learningExpansionTotal": 24,
     "V1Complete": false
+  },
+  "productionBuild": "passed from clean source",
+  "sourceBuild": {
+    "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
+    "clean": true,
+    "archiveFiles": 72,
+    "localArchiveFileHashesVerified": 72,
+    "entryReferences": {
+      "present": 7,
+      "missing": 0
+    }
+  },
+  "publication": {
+    "siteVersion": 64,
+    "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5ae3fc9ba58c8191b575a2e55ab455cc",
+    "deploymentId": "appgdep_6b05e316b84481919d5532afd6457a6e",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
+    "siteArchive": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000b6788206bd9b10a0f884add7",
+      "content_hash": "sha256:3882d0b8abb37f161515f02ce391c5f1165717fa8d3c7551350c9e9b11f2b18a",
+      "size_bytes": 28456960,
+      "file_count": 72
+    },
+    "updatedAt": "2026-11-24T19:18:59.508676+00:00",
+    "audience": "owner-private, confirmed before deployment and enforced by private operation",
+    "nativeArchiveDownloadedAgain": false
+  },
+  "nativePublication": {
+    "siteVersion": 64,
+    "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5ae3fc9ba58c8191b575a2e55ab455cc",
+    "deploymentId": "appgdep_6b05e316b84481919d5532afd6457a6e",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
+    "siteArchive": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000b6788206bd9b10a0f884add7",
+      "content_hash": "sha256:3882d0b8abb37f161515f02ce391c5f1165717fa8d3c7551350c9e9b11f2b18a",
+      "size_bytes": 28456960,
+      "file_count": 72
+    },
+    "updatedAt": "2026-11-24T19:18:59.508676+00:00",
+    "audience": "owner-private, confirmed before deployment and enforced by private operation",
+    "nativeArchiveDownloadedAgain": false
   }
 }

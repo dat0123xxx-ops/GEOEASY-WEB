@@ -1,5 +1,11 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## 25/11 — quỹ đạo tự chạy và zoom, Site v64
+
+Đã phát hành **v64**, source `3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd`: Trái Đất tự chạy quanh quỹ đạo khi mở mô hình, nút Dừng/Chạy ngay trên khung, điều khiển ngày–đêm riêng; giảm chuyển động không tự chạy. Thêm Phóng to/Thu nhỏ và góc Xem Trái Đất gần hơn, camera theo quỹ đạo giữ zoom. **396 tests/typecheck/build đạt**, sáu ca đích đạt với fixture CPU; chưa kiểm browser/GPU/chạm thật. Xem `SOLAR_AUTOORBIT_ZOOM_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Đây là chỉnh sửa theo yêu cầu, không mở U92 hoặc tăng số đợt: lộ trình mở rộng vẫn5/24=20,8% theo số bước. Giữ dữ liệu học/Storage/Mono/GLB/địa cầu cũ và các ca nghiệm thu đang chờ; V1 chưa chốt, mốc03/12 không đổi. Các mục bên dưới giữ lịch sử từng bản.
+
 ## U88–U91 — mô hình Trái Đất–Mặt Trời, v63
 
 `solarLearning/solarGeometry.ts` dùng chung hình học cho Three.js, SVG và bảng; `solarSceneObjects.ts` sở hữu/dọn resource. `SolarScene.tsx` lazy, vẽ theo thay đổi, OrbitControls/nút/phím; `SolarLearningPage` xử lý chạy/dừng/từng bước/giảm chuyển động/fallback. `SolarInvestigation` giữ dự đoán và snapshot trong RAM phiên trang, kiểm giữ biến trước mở đối chiếu. Không thêm dependency hoặc Storage. `StudyGuide` tùy chọn cho ba bài, builder/outline/lesson engine dùng cùng ID; không đưa câu tự kiểm vào thi.

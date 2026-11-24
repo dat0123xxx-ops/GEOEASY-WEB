@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 25/11/2026
 
+## 25/11 — quỹ đạo tự chạy và zoom, Site v64
+
+Đã phát hành **v64**, source `3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd`: Trái Đất tự chạy quanh quỹ đạo khi mở mô hình, nút Dừng/Chạy ngay trên khung, điều khiển ngày–đêm riêng; giảm chuyển động không tự chạy. Thêm Phóng to/Thu nhỏ và góc Xem Trái Đất gần hơn, camera theo quỹ đạo giữ zoom. **396 tests/typecheck/build đạt**, sáu ca đích đạt với fixture CPU; chưa kiểm browser/GPU/chạm thật. Xem `SOLAR_AUTOORBIT_ZOOM_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Đây là chỉnh sửa theo yêu cầu, không mở U92 hoặc tăng số đợt: lộ trình mở rộng vẫn5/24=20,8% theo số bước. Giữ dữ liệu học/Storage/Mono/GLB/địa cầu cũ và các ca nghiệm thu đang chờ; V1 chưa chốt, mốc03/12 không đổi. Các mục bên dưới giữ lịch sử từng bản.
+
 ## Hiện hành 25/11 — U88–U91 đã phát hành v63
 
 U88–U91 đã phát hành **v63**, source `51124d119af1028934e8550e23b65f917b13375f`: ba bài tóm tắt/sáu câu tự kiểm, mô hình Trái Đất–Mặt Trời 3D/2D ngày đêm–mùa và hoạt động dự đoán–thử–giải thích. **393 tests/typecheck/build/SSR đạt**; 196 mục/340 MCQ/56 cụm/196 minh họa và dữ liệu tiến độ giữ nguyên. Mới 6 mục thư viện/26 bài liên kết. Lộ trình mở rộng 5/24 bước =20,8% theo số bước (U87 chuẩn bị +4 đợt tính năng), chưa là nghiệm thu. Xem `U88_U91_SOLAR_LEARNING_2026-11-25.md` và `LATEST_RELEASE.json`.

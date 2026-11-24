@@ -260,6 +260,19 @@
       "deviceCasesNewlyPassed": 0,
       "deadlineChanged": false,
       "note": "Explicit user request overrides earlier after-V1 scheduling for these four only; existing QA cases and academic/calibration approvals remain open."
+    },
+    {
+      "date": "2026-11-25",
+      "update": "Requested solar autoplay/zoom refinement",
+      "status": "published_actual_browser_checks_pending",
+      "siteVersion": 64,
+      "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
+      "report": "SOLAR_AUTOORBIT_ZOOM_2026-11-25.md",
+      "testsPassed": 396,
+      "browserCasesNewlyPassed": 0,
+      "deviceCasesNewlyPassed": 0,
+      "deadlineChanged": false,
+      "expansionStepsUnchanged": 5
     }
   ],
   "currentProgress": {

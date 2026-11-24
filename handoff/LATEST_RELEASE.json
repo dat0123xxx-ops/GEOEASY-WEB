@@ -1,17 +1,18 @@
 {
   "date": "2026-11-25",
   "timezone": "Asia/Bangkok",
-  "update": "U88_U91_SOLAR_LEARNING",
-  "siteVersion": 63,
+  "update": "SOLAR_AUTOORBIT_ZOOM",
+  "siteVersion": 64,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a04f0cc192748191a6ed94461f775a16",
-  "deploymentId": "appgdep_6b05de88fdf88191bea48e473f0f0dc4",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5ae3fc9ba58c8191b575a2e55ab455cc",
+  "deploymentId": "appgdep_6b05e316b84481919d5532afd6457a6e",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
-  "archiveSha256": "13808a7529600c7ca86c1a078993b4939144c688c45c4d7f458ee7f450347ba4",
-  "siteArchiveContentHash": "sha256:3d97829673cc3ee23de5dbe1246760fa5474622fa10269e67837fe4dba7b9593",
+  "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
+  "archiveSha256": "f5c53033bad57580cbecca3282d499d4c7bd1cf3e325af7bafa63f6fd9b6abc8",
+  "siteArchiveContentHash": "sha256:3882d0b8abb37f161515f02ce391c5f1165717fa8d3c7551350c9e9b11f2b18a",
   "includes": [
+    "v64 requested refinement: automatic solar orbit with nearby pause/resume, reduced-motion/visibility/manual-input safeguards; separate day-night playback. Camera bounds2–48 whole orbit and0.95–24 Earth; closer2.3-unit Earth preset; zoom buttons and +/- share limits.396tests/typecheck/build passed; browser/GPU/touch pending.",
     "U88–U91: three concise lesson summaries and six sourced self-checks; shared procedural Sun–Earth 3D/2D day-night/seasons model; fixed-axis orbit and hemisphere table; prediction and immutable A/B evidence investigation with controlled-variable checks. 393 tests/typecheck/build/SSR passed. Browser/GPU/teacher acceptance pending; Mono/Storage/old globe/bank question data preserved.",
     "U86: phân biệt phản hồi lưu thành công, cảnh báo khi lưu/fullscreen không thực hiện được và thông tin giảm chuyển động. Token sáng/tối, chữ14px, icon không co. 381tests/typecheck/build đạt; trước8ca6pass2fail, sau9/9; 4test mới. 303file còn lại giữ nguyên; Storage/GLB/calibration/bank/Mono không đổi. User đã xác nhận3luồng cơ bản trênv61; Q28vẫn đang kiểm, 6ca đo thiết bị chờ.",
     "U77: hướng dẫn thành modal theo yêu cầu/mọi breakpoint, bỏ timer5giây; fullscreen đúng viewer và phản hồi khi thiếu/từ chốiAPI; đóng tọa độ focuscanvas, chữ/card wrap/nút44px và chú giải14px.377tests/typecheck/build/SSR đạt;5test trước1pass4fail/sau5pass.302file bảo vệ giữ nguyên: Mono/GLB/runtime/math/calibration/Storage/học liệu/U71–U76. Chưa browser/WebGL375px/touch/fullscreen/calibration thật. TiếpU86V1hồi quy/bàn giao;U78–U85sauV1;U72thiết bị chờ.",
@@ -79,46 +80,32 @@
   "verification": {
     "date": "2026-11-25",
     "timezone": "Asia/Bangkok",
-    "scope": "U88–U91 content, Sun–Earth model and evidence investigation",
-    "validation": "handoff/evidence/u88-u91-solar-2026-11-25/validation.json",
-    "testsPassed": 393,
+    "scope": "Requested solar automatic orbit and expanded zoom",
+    "validation": "handoff/evidence/solar-autoorbit-zoom-2026-11-25/validation.json",
+    "testsPassed": 396,
     "testsFailed": 0,
-    "newTests": 12,
-    "targetedTestsPassed": 14,
+    "newTests": 3,
+    "targetedTestsPassed": 6,
     "typecheck": "passed",
-    "productionBuild": "passed from clean published source; native-config/chunk advisories retained",
+    "productionBuild": "passed from clean source; existing native-config/chunk advisories",
     "cssProductionGuard": "passed in npm test",
-    "SSR": {
-      "lessons": 196,
-      "visuals": 196,
-      "earthAssociations": 26,
-      "earthModuleLessons": 22,
-      "libraryLessons": 26,
-      "libraryModels": 6,
-      "lessonStates": 392,
-      "outlineTargets": 4780,
-      "reviewStates": 196,
-      "atlasQueryStates": 12,
-      "generatedUrls": 543,
-      "solarContexts": 6
-    },
-    "SSRFailures": 0,
+    "protectedUnchangedFiles": 320,
     "sourceBuild": {
-      "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
+      "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
       "clean": true,
       "archiveFiles": 72,
-      "allLocalArchiveFileHashesVerified": 72,
+      "localArchiveFileHashesVerified": 72,
       "entryReferences": {
         "present": 7,
         "missing": 0
       }
     },
-    "nativePublication": "succeeded; v63 source/deployment/72 archive files verified; 72 local archive file hashes match committed manifest and prepared build. Native normalized archive not downloaded again.",
-    "browserQA": "No new actual browser/GPU cases. New S01–S08 checklist not run. Prior user reports remain attached to v61; Q28 in progress, 32 V1 cases not started, 6 U72 device measurements pending.",
-    "contentIntegrity": "Only three allowed lesson summaries/takeaways/studyGuide changed; 193 lessons and all source/question/scope data unchanged. See integrity.json.",
-    "ownerAcceptedU69": "still accepted 69/69 = 100%",
-    "academicBaseline": "unchanged; 0 provisional/196 in_review",
-    "georeference": "unverified"
+    "nativePublication": "succeeded; v64 source/deployment/72 files verified; 72 local archive file hashes match manifest and build. Native normalized archive not downloaded again.",
+    "browserQA": "No new real browser/GPU/touch runs; React/Three tests use renderer/OrbitControls fixtures. Q28,32 other V1 cases,6 device measurements and S01–S08 remain pending.",
+    "previousFullRegression": "U88_U91_SOLAR_LEARNING_2026-11-25.md, actual SSR on v63; no fresh SSR count claimed for v64",
+    "academicBaseline": "unchanged;196 in_review,0 provisional",
+    "georeference": "unverified",
+    "ownerAcceptedU69": "still69/69=100%"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -133,7 +120,7 @@
     "studyGuideSelfChecks": 6
   },
   "nextDevelopmentUpdate": "U92 terrain/map-reading summaries when assigned; continue V1 browser/device acceptance on v63 independently. U78–U85 remain deferred.",
-  "notes": "v63 publishes U88–U91 on explicit user request. New expansion 5/24 steps =20.8% by count, including U87 preparation and four feature updates. Original U69 accepted; V1 and academic acceptance remain open. Deadline03Dec unchanged.",
+  "notes": "v64: orbit automatically runs on opening except reduced motion; pause at viewport, manual controls stop motion; independent local-hour playback. Expanded zoom and closer Earth focus follow the orbit.396tests/typecheck/build pass. Expansion stays5/24=20.8% by count; U92 not started; V1/physical QA pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -208,13 +195,8 @@
     "candidateSiteVersion": null,
     "U69Complete": true
   },
-  "completedUpdates": [
-    "U88",
-    "U89",
-    "U90",
-    "U91"
-  ],
-  "releaseType": "learning_expansion_U88_U91",
+  "completedUpdates": [],
+  "releaseType": "solar_controls_tuning",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -227,7 +209,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U88–U91 explicitly requested now and published v63;393tests/typecheck/build/SSR passed. V1 QA/device gates and03Dec deadline unchanged."
+    "lastExecution": "v64 requested solar autoplay/zoom refinement published;396tests/typecheck/build pass.03Dec deadline and V1 acceptance pending unchanged."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -238,7 +220,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
-    "next": "Continue pending Q28 and V1 browser/device observations on current v63; do not repeat already confirmed v61 basic dialog flows unnecessarily.",
+    "next": "Continue pending V1 observations on current v64; prior v61 receipts keep their original attribution.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -296,7 +278,7 @@
       "phone"
     ],
     "userFeedbackTargetVersion": 61,
-    "currentPublishedVersion": 63,
+    "currentPublishedVersion": 64,
     "currentRepairManualRetestPending": true
   },
   "learningExpansionProposal": {
@@ -337,11 +319,19 @@
     "next": "U92 terrain/map-reading summaries when assigned; V1 acceptance remains independent.",
     "V1Complete": false,
     "newFeaturePublished": true,
-    "siteVersion": 63,
-    "sourceCommit": "51124d119af1028934e8550e23b65f917b13375f",
+    "siteVersion": 64,
+    "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
     "publishedFeatureUpdates": 4,
     "completedCountIncludingPreparation": 5,
     "percentByUpdateCount": 20.8,
-    "manualAcceptance": "pending"
+    "manualAcceptance": "pending",
+    "latestRefinementReport": "SOLAR_AUTOORBIT_ZOOM_2026-11-25.md"
+  },
+  "latestRefinement": {
+    "date": "2026-11-25",
+    "report": "SOLAR_AUTOORBIT_ZOOM_2026-11-25.md",
+    "siteVersion": 64,
+    "newUpdateNumberAssigned": false,
+    "expansionStepsUnchanged": 5
   }
 }

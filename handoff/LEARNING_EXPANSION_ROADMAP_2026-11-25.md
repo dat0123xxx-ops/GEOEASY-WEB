@@ -1,5 +1,11 @@
 # GEOEASY — lộ trình mở rộng học liệu và tư duy phản biện
 
+## Chỉnh mô hình theo phản hồi — v64
+
+Đã phát hành **v64**, source `3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd`: Trái Đất tự chạy quanh quỹ đạo khi mở mô hình, nút Dừng/Chạy ngay trên khung, điều khiển ngày–đêm riêng; giảm chuyển động không tự chạy. Thêm Phóng to/Thu nhỏ và góc Xem Trái Đất gần hơn, camera theo quỹ đạo giữ zoom. **396 tests/typecheck/build đạt**, sáu ca đích đạt với fixture CPU; chưa kiểm browser/GPU/chạm thật. Xem `SOLAR_AUTOORBIT_ZOOM_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Tiến độ giữ5/24 bước; U88–U91 phát hành lần đầu ởv63, phần còn lại của lộ trình không đổi.
+
 **Ngày 25/11/2026 — U87 chuẩn bị và U88–U91 đã triển khai, phát hành Site v63.** Người dùng giao “tiến hành từ U88 đến U91”, thay ưu tiên tính năng sau V1 cho riêng bốn đợt. Giữ mốc bàn giao 03/12 và các ca nghiệm thu V1 đang chờ; U92+ vẫn theo lịch sau V1 trừ khi được giao sớm.
 
 **5/24 bước = 20,8% theo số bước**: một bước chuẩn bị, bốn đợt tính năng đã phát hành; không phải tỷ lệ nghiệm thu hoặc khối lượng toàn dự án. Chuỗi gốc U01–U69 vẫn 69/69 =100% đã nghiệm thu.
