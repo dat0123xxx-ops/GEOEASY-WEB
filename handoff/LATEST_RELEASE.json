@@ -1,17 +1,18 @@
 {
   "date": "2026-11-25",
   "timezone": "Asia/Bangkok",
-  "update": "SOLAR_AUTOORBIT_ZOOM",
-  "siteVersion": 64,
+  "update": "SOLAR_PAUSE_RESUME_SPIN",
+  "siteVersion": 65,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5ae3fc9ba58c8191b575a2e55ab455cc",
-  "deploymentId": "appgdep_6b05e316b84481919d5532afd6457a6e",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_10c562a93b8c819185db03aee46dd958",
+  "deploymentId": "appgdep_6b05e6bcf8508191b4fc4a08ce1fbe2a",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
-  "archiveSha256": "f5c53033bad57580cbecca3282d499d4c7bd1cf3e325af7bafa63f6fd9b6abc8",
-  "siteArchiveContentHash": "sha256:3882d0b8abb37f161515f02ce391c5f1165717fa8d3c7551350c9e9b11f2b18a",
+  "sourceCommit": "50aeb06522db155a9d210215df0f0c8696201a65",
+  "archiveSha256": "91cb6886d437996b89fa31211915725a6c9ae06f5fe47d9f970655d0045ed926",
+  "siteArchiveContentHash": "sha256:bf78eebcc36556e159c68179237d15835e16432e560c92884c9a5bd355457597",
   "includes": [
+    "v65 requested refinement: clear Tạm dừng/Phát tiếp with icons/status, one playback state for axial rotation and orbit; no reset or elapsed-time catch-up on resume. Displayed rate ratio disclosed as illustrative.398tests/typecheck/build pass; zoom/data/physics/old globe unchanged.",
     "v64 requested refinement: automatic solar orbit with nearby pause/resume, reduced-motion/visibility/manual-input safeguards; separate day-night playback. Camera bounds2–48 whole orbit and0.95–24 Earth; closer2.3-unit Earth preset; zoom buttons and +/- share limits.396tests/typecheck/build passed; browser/GPU/touch pending.",
     "U88–U91: three concise lesson summaries and six sourced self-checks; shared procedural Sun–Earth 3D/2D day-night/seasons model; fixed-axis orbit and hemisphere table; prediction and immutable A/B evidence investigation with controlled-variable checks. 393 tests/typecheck/build/SSR passed. Browser/GPU/teacher acceptance pending; Mono/Storage/old globe/bank question data preserved.",
     "U86: phân biệt phản hồi lưu thành công, cảnh báo khi lưu/fullscreen không thực hiện được và thông tin giảm chuyển động. Token sáng/tối, chữ14px, icon không co. 381tests/typecheck/build đạt; trước8ca6pass2fail, sau9/9; 4test mới. 303file còn lại giữ nguyên; Storage/GLB/calibration/bank/Mono không đổi. User đã xác nhận3luồng cơ bản trênv61; Q28vẫn đang kiểm, 6ca đo thiết bị chờ.",
@@ -80,18 +81,18 @@
   "verification": {
     "date": "2026-11-25",
     "timezone": "Asia/Bangkok",
-    "scope": "Requested solar automatic orbit and expanded zoom",
-    "validation": "handoff/evidence/solar-autoorbit-zoom-2026-11-25/validation.json",
-    "testsPassed": 396,
+    "scope": "Combined solar pause/resume and simultaneous axial rotation",
+    "validation": "handoff/evidence/solar-pause-resume-spin-2026-11-25/validation.json",
+    "testsPassed": 398,
     "testsFailed": 0,
-    "newTests": 3,
-    "targetedTestsPassed": 6,
+    "newTests": 2,
+    "targetedTestsPassed": 14,
     "typecheck": "passed",
     "productionBuild": "passed from clean source; existing native-config/chunk advisories",
     "cssProductionGuard": "passed in npm test",
-    "protectedUnchangedFiles": 320,
+    "protectedUnchangedFiles": 321,
     "sourceBuild": {
-      "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
+      "sourceCommit": "50aeb06522db155a9d210215df0f0c8696201a65",
       "clean": true,
       "archiveFiles": 72,
       "localArchiveFileHashesVerified": 72,
@@ -100,9 +101,9 @@
         "missing": 0
       }
     },
-    "nativePublication": "succeeded; v64 source/deployment/72 files verified; 72 local archive file hashes match manifest and build. Native normalized archive not downloaded again.",
-    "browserQA": "No new real browser/GPU/touch runs; React/Three tests use renderer/OrbitControls fixtures. Q28,32 other V1 cases,6 device measurements and S01–S08 remain pending.",
-    "previousFullRegression": "U88_U91_SOLAR_LEARNING_2026-11-25.md, actual SSR on v63; no fresh SSR count claimed for v64",
+    "nativePublication": "succeeded; v65 source/deployment/72 files verified;72 local archive hashes match manifest/build. Native normalized archive not downloaded again.",
+    "browserQA": "No real browser/GPU/touch run. CPU React/Three fixtures verify state and geometry. Q28/32 V1 cases/6 device cases/S01–S08 retain pending status.",
+    "previousFullRegression": "U88_U91_SOLAR_LEARNING_2026-11-25.md; SSR actual v63, no fresh SSR count claimed here.",
     "academicBaseline": "unchanged;196 in_review,0 provisional",
     "georeference": "unverified",
     "ownerAcceptedU69": "still69/69=100%"
@@ -120,7 +121,7 @@
     "studyGuideSelfChecks": 6
   },
   "nextDevelopmentUpdate": "U92 terrain/map-reading summaries when assigned; continue V1 browser/device acceptance on v63 independently. U78–U85 remain deferred.",
-  "notes": "v64: orbit automatically runs on opening except reduced motion; pause at viewport, manual controls stop motion; independent local-hour playback. Expanded zoom and closer Earth focus follow the orbit.396tests/typecheck/build pass. Expansion stays5/24=20.8% by count; U92 not started; V1/physical QA pending.",
+  "notes": "v65 combines axial rotation and orbital motion behind one Pause/Resume control. Resume preserves state without catching up paused time. Visual rates are adjusted and explicitly not a real day/year ratio.398tests/typecheck/build pass; browser/GPU pending. Expansion remains5/24; V1 not accepted.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -196,7 +197,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "solar_controls_tuning",
+  "releaseType": "solar_playback_refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -209,7 +210,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "v64 requested solar autoplay/zoom refinement published;396tests/typecheck/build pass.03Dec deadline and V1 acceptance pending unchanged."
+    "lastExecution": "v65 user-requested combined pause/resume and spin published;398tests/typecheck/build pass.03Dec and pending V1 acceptance unchanged."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -220,7 +221,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
-    "next": "Continue pending V1 observations on current v64; prior v61 receipts keep their original attribution.",
+    "next": "Continue pending V1 observations on current v65; keep original attribution of v61 user receipts.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -278,7 +279,7 @@
       "phone"
     ],
     "userFeedbackTargetVersion": 61,
-    "currentPublishedVersion": 64,
+    "currentPublishedVersion": 65,
     "currentRepairManualRetestPending": true
   },
   "learningExpansionProposal": {
@@ -319,18 +320,18 @@
     "next": "U92 terrain/map-reading summaries when assigned; V1 acceptance remains independent.",
     "V1Complete": false,
     "newFeaturePublished": true,
-    "siteVersion": 64,
-    "sourceCommit": "3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd",
+    "siteVersion": 65,
+    "sourceCommit": "50aeb06522db155a9d210215df0f0c8696201a65",
     "publishedFeatureUpdates": 4,
     "completedCountIncludingPreparation": 5,
     "percentByUpdateCount": 20.8,
     "manualAcceptance": "pending",
-    "latestRefinementReport": "SOLAR_AUTOORBIT_ZOOM_2026-11-25.md"
+    "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md"
   },
   "latestRefinement": {
     "date": "2026-11-25",
-    "report": "SOLAR_AUTOORBIT_ZOOM_2026-11-25.md",
-    "siteVersion": 64,
+    "report": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
+    "siteVersion": 65,
     "newUpdateNumberAssigned": false,
     "expansionStepsUnchanged": 5
   }

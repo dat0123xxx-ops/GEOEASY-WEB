@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 25/11 — tạm dừng/phát tiếp và tự quay, v65
+
+Đã phát hành **v65**, source `50aeb06522db155a9d210215df0f0c8696201a65`: một nút **Tạm dừng / Phát tiếp** giữ nguyên vị trí; Trái Đất vừa đi quanh Mặt Trời vừa tự quay. Nút có biểu tượng và trạng thái riêng ngay trên khung. Tốc độ hai chuyển động là quy ước hiển thị, không giữ tỉ lệ ngày–năm thực tế. **398 tests/typecheck/build đạt**, 14 ca đích đạt với fixture CPU; browser/GPU/chạm chưa kiểm trực tiếp. Xem `SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Giữ zoom v64, hình học, bài/câu hỏi, Storage, Mono và địa cầu cũ. Lộ trình vẫn 5/24 bước =20,8% theo số bước; U92 chưa bắt đầu. V1 chưa nghiệm thu, các ca thực tế đang chờ và mốc 03/12 không đổi. Các mục bên dưới giữ lịch sử.
+
 ## 25/11 — quỹ đạo tự chạy và zoom, Site v64
 
 Đã phát hành **v64**, source `3e410bc0cae700b17a3e2f199ec61a5fac5d4dbd`: Trái Đất tự chạy quanh quỹ đạo khi mở mô hình, nút Dừng/Chạy ngay trên khung, điều khiển ngày–đêm riêng; giảm chuyển động không tự chạy. Thêm Phóng to/Thu nhỏ và góc Xem Trái Đất gần hơn, camera theo quỹ đạo giữ zoom. **396 tests/typecheck/build đạt**, sáu ca đích đạt với fixture CPU; chưa kiểm browser/GPU/chạm thật. Xem `SOLAR_AUTOORBIT_ZOOM_2026-11-25.md` và `LATEST_RELEASE.json`.

@@ -1,0 +1,56 @@
+from pathlib import Path
+from html.parser import HTMLParser
+import hashlib, json, subprocess, tarfile
+
+root = Path('/workspace/sites/geoeasy')
+scratch = Path('/workspace/work/solar-pause-resume-spin-2026-11-25')
+assert not subprocess.check_output(['git', 'status', '--porcelain'], cwd=root, text=True).strip()
+commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
+manifest = root / '.openai/hosting.json'
+assert manifest.read_bytes() == subprocess.check_output(['git', 'show', 'HEAD:.openai/hosting.json'], cwd=root)
+hosting = json.loads(manifest.read_text())
+assert hosting['project_id'] == 'appgprj_6aeec6a1ed588191b4da481f7385b56e'
+directory = hosting['static']['directory']
+assert directory == 'dist'
+dist = root / directory
+
+class References(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.paths = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        value = attrs.get('src') if tag == 'script' else attrs.get('href') if tag == 'link' else None
+        if value and value.startswith('/'):
+            self.paths.append(value.split('?', 1)[0].lstrip('/'))
+
+parser = References()
+parser.feed((dist / 'index.html').read_text())
+assert parser.paths and all((dist / p).is_file() for p in parser.paths), parser.paths
+files = [manifest] + sorted(p for p in dist.rglob('*') if p.is_file())
+archive = scratch / 'site-artifact.tar.gz'
+assert not archive.exists(), 'Keep an existing archive unchanged until publication succeeds'
+with tarfile.open(archive, 'w:gz') as tar:
+    for path in files:
+        tar.add(path, arcname=str(path.relative_to(root)), recursive=False)
+assert archive.stat().st_size < 32 * 1024 * 1024
+with tarfile.open(archive) as tar:
+    names = tar.getnames()
+    assert len(names) == len(files)
+    assert set(names) == {str(p.relative_to(root)) for p in files}
+    for path in files:
+        assert tar.extractfile(str(path.relative_to(root))).read() == path.read_bytes()
+metadata = {
+    'sourceCommit': commit,
+    'archivePath': str(archive),
+    'archiveSha256': hashlib.sha256(archive.read_bytes()).hexdigest(),
+    'sizeBytes': archive.stat().st_size,
+    'fileCount': len(files),
+    'manifestAndBuildOnly': True,
+    'archiveFileHashesVerified': len(files),
+    'buildFileHashes': {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest() for p in files},
+    'entryReferences': {'present': len(parser.paths), 'missing': 0},
+}
+(scratch / 'artifact.json').write_text(json.dumps(metadata, indent=2) + '\n')
+print(json.dumps(metadata))
