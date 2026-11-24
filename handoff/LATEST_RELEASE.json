@@ -1,17 +1,18 @@
 {
   "date": "2026-11-24",
-  "timezone": "Asia/Bangkok",
-  "update": "U71_GRADE_LOADING",
-  "siteVersion": 55,
+  "timezone": "Asia/Saigon",
+  "update": "U72_3D_LIFECYCLE_TECHNICAL_SUBSET",
+  "siteVersion": 56,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_06518ed6ea8881919dbe3223daf1f3ca",
-  "deploymentId": "appgdep_6b047da3acdc8191a1414112a871e8fd",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_50a36517f50c819187ff3a8b05478b2a",
+  "deploymentId": "appgdep_6b04f9a2d7bc819184b2345e89675625",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "502275bc0809b6ff82a3f929059aa118266e659b",
-  "archiveSha256": "3304a09e4b03900131b275eafc8f4540948cabefb39282edfcbcddc2ba02a1f1",
-  "siteArchiveContentHash": "sha256:c798c5eed89583c35589cfbd4f25c037e246414eddcb83baa12623504185d37b",
+  "sourceCommit": "0e29992387bb3e260be2a1e4f2ad90ecea77f4b5",
+  "archiveSha256": "b1a4f469194613b7d61978b581569a24835df24a84381e6c764103e63db58596",
+  "siteArchiveContentHash": "sha256:afc1e77170a4ac05ea243502c07a5f229864bf729502a2021396c61bf1f874cf",
   "includes": [
+    "U72 phần kỹ thuật: replay tiến độ khi mở lại lượt tải chung, reset progress khi retry.360kiểm thử/typecheck/build/SSR đạt;7hồi quy mới gồm5EarthRuntime CPU tests với renderer/transport fixture. Warm8cycles dùng1load, late callbacks không gắn lại, hidden/offscreen dừngframe;3200overlay resources dispose một lần. GLB22.669.004B/bank/Mono/Storage/U71/deps/baseline giữ nguyên. U72đo thiết bị thật còn chờ6kịch bản;không tuyên bốGPU/FPS/LCP. U69owneraccept69/69=100%giữ nguyên,tiếpU73V1.",
     "U71: tải bank theo lớp ở bài đọc/ôn/followup, khôi phục lượt khác lớp bằng hai bank; session giữ RAM, mode, deadline khi đổi/tải lỗi, có retry/quay về nội dung đã mở và bỏ response cũ.353 tests/typecheck/build/SSR đạt,196lesson-model hashes khớpv54. JSgzip9 đã cộng bank: bài giảm54.77–64.70%,ôn một lớp65.04–76.85%;không phải timing thiết bị. Giữ196/340/56/196,Mono,GLB,Storage/bankVersion/deps/baseline. U69đãowneraccept69/69=100%,V1còn ổnđịnh/bàn giao03Dec.",
     "Đã ghi nhận chủ sở hữu nghiệm thu U69 ngày24/11 trênv53:chuỗi gốc69/69=100%. Bản sửa sau nghiệm thu: xóa quán tính trước reset/lệnh camera và không chọn sau pinch/drag/cancel. 344 kiểm thử/typecheck/build/SSR đạt; proof source/CPU reset không còn trôi và pinch không còn chọn nhầm. GiữMono,196/340/56/196,GLB,storage,deps,baseline;hiệu chuẩnunverified. Bản sửa mới chưa có browser/touch run củaagent.",
     "U70 audit rủi ro V1: sửa fallback RAM khi Storage đọc được nhưng ghi thất bại; giữ snapshot khi đọc lỗi; lọc entry hỏng và giữ tương thích quiz cũ. Trong bài có thông báo lưu tạm. Sáu hồi quy trước sửa đều lỗi, sau sửa đều đạt; 339 kiểm thử/typecheck/build/SSR đạt. Hai P2 mô hình có proof CPU/source, xếp28–29/11. Giữ196/340/56/196,Mono,GLB,baseline,key/version/deps;68/69=98,6%,U69chưa chốt,browser0/33.",
@@ -70,33 +71,42 @@
   "access": "owner_only_unchanged",
   "verification": {
     "date": "2026-11-24",
-    "timezone": "Asia/Bangkok",
-    "scope": "U71 V1 grade-specific bank loading",
-    "validation": "handoff/evidence/u71-grade-loading-2026-11-24/validation.json",
-    "testsPassed": 353,
+    "timezone": "Asia/Saigon",
+    "scope": "U72 technical lifecycle subset and progress replay repair",
+    "validation": "handoff/evidence/u72-3d-lifecycle-2026-11-24/validation.json",
+    "testsPassed": 360,
     "testsFailed": 0,
-    "newRegressions": 9,
+    "newRegressions": 7,
     "typecheck": "passed",
     "productionBuild": "passed; existing chunk advisory",
     "cssProductionGuard": "passed in npm test",
-    "lessonModelsUnchanged": 196,
-    "baselineSourceForLessonModels": "afa8a7bedc4652e60ecdfcd3dd841941f0fa0788",
-    "asyncRegressionMethod": "Actual React session/bootstrap trees with deferred promises and Storage fixtures in Node; no DOM/browser",
-    "performance": "handoff/evidence/u71-grade-loading-2026-11-24/performance.json;14same-grade+49restore scenarios,includes exact bank chunks",
+    "progressRegression": {
+      "beforePass": 3,
+      "beforeFail": 1,
+      "afterPass": 4,
+      "afterFail": 0
+    },
+    "runtimeTests": {
+      "count": 5,
+      "method": "Actual EarthRuntime/Three/OrbitControls with fake renderer,transport,event,RAF;not browser/GPU",
+      "warmCycles": 8,
+      "loadCalls": 1
+    },
+    "overlayResourcesDisposedExactlyOnce": 3200,
     "budgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 131551,
+        "gzip9Bytes": 131559,
         "budget": 135000
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 180524,
+        "gzip9Bytes": 180531,
         "budget": 200000
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 305394,
+        "gzip9Bytes": 305420,
         "budget": 325000
       }
     ],
@@ -113,21 +123,18 @@
       "atlasQueryStates": 12,
       "generatedUrls": 532
     },
-    "protectedUnchangedFiles": 231,
+    "protectedUnchangedFiles": 242,
     "exactSourceBuild": {
-      "sourceCommit": "502275bc0809b6ff82a3f929059aa118266e659b",
+      "sourceCommit": "0e29992387bb3e260be2a1e4f2ad90ecea77f4b5",
       "clean": true,
       "matchedDistFileHashes": 65,
-      "measuredTreeSha256": "10c4309755e4ba3311633314890c0d44650c8df1e024fb7030e4c2d70e92e58a"
+      "measuredTreeSha256": "7e11e6ce58bb6a1f040b27db6372ccb84cd7e9f76d1486eb74296d56945ad2f5"
     },
-    "nativePublication": "succeeded;v55/source/deployment/archive66files verified",
-    "browserTiming": "not_measured;no supported browser controls;JS byte reductions do not measure LCP/FPS/device timing",
-    "ownerAcceptance": {
-      "update": "U69",
-      "acceptedSiteVersion": 53,
-      "record": "ACCEPTANCE_U69_2026-11-24.json",
-      "stillAccepted": true
-    },
+    "nativePublication": "succeeded;v56/source/deployment/archive66files verified",
+    "U72Status": "technical_subset_complete_device_measurements_pending",
+    "deviceWorksheet": "U72_DEVICE_MEASUREMENTS_2026-11-24.csv;6cases not run",
+    "hardwareTiming": "not_measured;no browser/GPU/physical-device claims",
+    "ownerAcceptedU69": "still accepted69/69=100%;ACCEPTANCE_U69_2026-11-24.json",
     "academicBaseline": "unchanged;0provisional/196in_review",
     "georeference": "unverified"
   },
@@ -139,8 +146,8 @@
     "provisionalLessons": 0,
     "inReviewLessons": 196
   },
-  "nextDevelopmentUpdate": "U72 V1 subset",
-  "notes": "U71: tải bank theo lớp ở bài đọc/ôn/followup, khôi phục lượt khác lớp bằng hai bank; session giữ RAM, mode, deadline khi đổi/tải lỗi, có retry/quay về nội dung đã mở và bỏ response cũ.353 tests/typecheck/build/SSR đạt,196lesson-model hashes khớpv54. JSgzip9 đã cộng bank: bài giảm54.77–64.70%,ôn một lớp65.04–76.85%;không phải timing thiết bị. Giữ196/340/56/196,Mono,GLB,Storage/bankVersion/deps/baseline. U69đãowneraccept69/69=100%,V1còn ổnđịnh/bàn giao03Dec. Sitev55/source/deployment/archive66files verified;65 committed-build hashes match. Documentation-only postrelease commit.",
+  "nextDevelopmentUpdate": "U73 V1 subset; U72 device measurements pending",
+  "notes": "U72 phần kỹ thuật: replay tiến độ khi mở lại lượt tải chung, reset progress khi retry.360kiểm thử/typecheck/build/SSR đạt;7hồi quy mới gồm5EarthRuntime CPU tests với renderer/transport fixture. Warm8cycles dùng1load, late callbacks không gắn lại, hidden/offscreen dừngframe;3200overlay resources dispose một lần. GLB22.669.004B/bank/Mono/Storage/U71/deps/baseline giữ nguyên. U72đo thiết bị thật còn chờ6kịch bản;không tuyên bốGPU/FPS/LCP. U69owneraccept69/69=100%giữ nguyên,tiếpU73V1. Sitev56/source/deployment/archive66files verified;65 committed-build hashes match. Documentation-only postrelease commit.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -156,7 +163,7 @@
       "total": 10
     },
     "lastPublishedUpdate": "U69",
-    "nextUpdate": "U72 V1 subset",
+    "nextUpdate": "U73 V1 subset; U72 device measurements pending",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
@@ -197,7 +204,7 @@
       "total": 9
     },
     "nextStage": null,
-    "interfaceCheckpoint": "Mono styles/assets unchanged; async content loading/error/recovery states added",
+    "interfaceCheckpoint": "Mono/styles unchanged; shared model progress feedback corrected",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -216,7 +223,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "v1_performance_update",
+  "releaseType": "v1_3d_lifecycle_repair",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -229,7 +236,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U71 published asv55;353tests,196models unchanged,per-grade JS reduction measured;nextU72subset"
+    "lastExecution": "U72technical subset published asv56;360tests;hardware measurements pending,then U73V1"
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -239,11 +246,12 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U71 grade-specific loading published asv55",
-    "next": "U72 bounded3Dload/runtime checks within V1; true device timing requires supported browser/tester",
+    "completed": "U72 technical lifecycle subset/progress repair published asv56",
+    "next": "U73 V1 UI subset;U72 physical-device worksheet remains pending for28Nov",
     "deadline": "2026-12-03",
     "V1Complete": false,
-    "report": "U71_GRADE_LOADING_2026-11-24.md"
+    "report": "U72_3D_LIFECYCLE_2026-11-24.md",
+    "U72DeviceComplete": false
   },
   "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"
 }

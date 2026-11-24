@@ -1136,12 +1136,12 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 55,
-    "sourceCommit": "502275bc0809b6ff82a3f929059aa118266e659b",
-    "deploymentId": "appgdep_6b047da3acdc8191a1414112a871e8fd",
+    "siteVersion": 56,
+    "sourceCommit": "0e29992387bb3e260be2a1e4f2ad90ecea77f4b5",
+    "deploymentId": "appgdep_6b04f9a2d7bc819184b2345e89675625",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-    "classification": "U71_V1_performance_update"
+    "classification": "U72_technical_lifecycle_subset"
   },
   "skillIntegration": {
     "status": "mono_adapted_by_explicit_user_request_other_skills_on_demand",
@@ -1256,6 +1256,6 @@
   "implementedV1Subsets": {
     "U70": "bounded audit and4findings repaired",
     "U71": "published_v55;grade-specific loading,353tests,196models unchanged",
-    "U72": "technical_lifecycle_subset_complete;device_measurements_pending"
+    "U72": "technical_subset_published_v56;device_measurements_pending"
   }
 }

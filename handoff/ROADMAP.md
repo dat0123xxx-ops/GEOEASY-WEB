@@ -1,6 +1,8 @@
 # Lộ trình tiếp tục GEOEASY
 
-## U72 — kiểm vòng đời 3D và sửa tiến độ tải, 24/11/2026
+## U72 — kiểm vòng đời 3D và sửa tiến độ tải, Site v56
+
+Bản sửa U72 đã phát hành thành công ở **Site v56**, source `0e29992387bb3e260be2a1e4f2ad90ecea77f4b5`, deployment `appgdep_6b04f9a2d7bc819184b2345e89675625`. Đã đối chiếu archive 66 file và 65 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.
 
 Đã hoàn thành phần kỹ thuật: giữ tiến độ đã biết khi mở lại địa cầu trong cùng lượt tải và xóa progress cũ khi retry sau lỗi. Thêm bảy hồi quy, gồm năm test chạy EarthRuntime/Three/OrbitControls thật với renderer/transport/RAF fixture. Kiểm rời khi đang tải, mở lại, idle/ẩn tab/ngoài viewport, lỗi/thử lại và context loss; không có callback hoặc canvas cũ gắn lại sau dispose.
 
