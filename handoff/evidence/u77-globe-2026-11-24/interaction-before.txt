@@ -1,0 +1,84 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ globe help opens a persistent modal with a labelled mobile control and returns focus on close (43.139629ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ missing or rejected fullscreen APIs produce feedback without an unhandled UI error (10.073252ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ fullscreen targets this viewer and never exits an unrelated fullscreen element (14.830434ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ closing selected coordinates restores the keyboard target to the globe canvas (14.396221ms)
+✔ legend and model information retain modal semantics, source credit and unverified status (21.15481ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 1
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 680.476663
+
+✖ failing tests:
+
+test at src/utils/globeToolsInteraction.test.ts:4:3294
+✖ globe help opens a persistent modal with a labelled mobile control and returns focus on close (43.139629ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 1
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:69:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/globeToolsInteraction.test.ts:4:4298
+✖ missing or rejected fullscreen APIs produce feedback without an unhandled UI error (10.073252ms)
+  TypeError [Error]: containerRef.current.requestFullscreen is not a function
+      at Object.handleToggleFullscreen (/workspace/sites/geoeasy/src/features/earth3d/EarthViewer.tsx:60:165)
+      at <anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:57:123)
+      at process.env.NODE_ENV.exports.act (/workspace/sites/geoeasy/node_modules/.pnpm/react@19.3.1/node_modules/react/cjs/react.development.js:890:22)
+      at Object.click (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:57:99)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:87:15)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at src/utils/globeToolsInteraction.test.ts:4:4899
+✖ fullscreen targets this viewer and never exits an unrelated fullscreen element (14.830434ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 1
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:100:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/globeToolsInteraction.test.ts:4:5290
+✖ closing selected coordinates restores the keyboard target to the globe canvas (14.396221ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - 'canvas'
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:110:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 'canvas',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

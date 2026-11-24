@@ -7,7 +7,7 @@ import { type CalibrationConfig, type LandmarkPoint, formatLatLonVietnamese } fr
 import { readGlobeCalibration,writeGlobeCalibration } from './calibrationStorage';
 import { useFeedback } from '../../components/ui/InteractionFeedback';
 import { ModalDialog } from '../../components/ui/ModalDialog';
-import { AlertCircle,RefreshCw,Loader2,Sparkles,X,MapPin,CheckCircle2,HelpCircle } from 'lucide-react';
+import { AlertCircle,RefreshCw,Loader2,X,MapPin,CheckCircle2,HelpCircle } from 'lucide-react';
 interface EarthViewerProps {className?:string;navigateToCoord?:{lat:number;lon:number;timestamp:number}|null}
 
 export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoord})=>{
@@ -16,18 +16,17 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
   const {reducedMotion}=useFeedback();
   const [loading,setLoading]=useState(true),[loadProgress,setLoadProgress]=useState(0),[errorMessage,setErrorMessage]=useState<string|null>(null);
   const [isFullscreen,setIsFullscreen]=useState(false),[showInfoModal,setShowInfoModal]=useState(false);
-  const [showLegend,setShowLegend]=useState(false),[showGuideBox,setShowGuideBox]=useState(true);
+  const [showLegend,setShowLegend]=useState(false),[showGuideBox,setShowGuideBox]=useState(false);
   const [modelStats,setModelStats]=useState<LoadedEarthData|null>(null);
   const [isAutoRotating,setIsAutoRotating]=useState(!reducedMotion);
   const [calibration,setCalibration]=useState<CalibrationConfig>(readGlobeCalibration);
   const [showGrid,setShowGrid]=useState(true),[showMarkers,setShowMarkers]=useState(true),[showCalibration,setShowCalibration]=useState(false),[showPolarAxis,setShowPolarAxis]=useState(false);
   const [selectedLandmark,setSelectedLandmark]=useState<LandmarkPoint|null>(null),[clickedCoord,setClickedCoord]=useState<{lat:number;lon:number}|null>(null),[toastMessage,setToastMessage]=useState<string|null>(null);
-  const guideTimerRef=useRef<ReturnType<typeof setTimeout>|null>(null),toastTimerRef=useRef<ReturnType<typeof setTimeout>|null>(null);
+  const toastTimerRef=useRef<ReturnType<typeof setTimeout>|null>(null);
   const options=useMemo(()=>({calibration,showGrid,showMarkers,showPolarAxis,calibrating:showCalibration,autoRotate:isAutoRotating,reducedMotion}),[calibration,showGrid,showMarkers,showPolarAxis,showCalibration,isAutoRotating,reducedMotion]);
   const optionsRef=useRef(options);optionsRef.current=options;
   const toast=useCallback((message:string)=>{setToastMessage(message);if(toastTimerRef.current)clearTimeout(toastTimerRef.current);toastTimerRef.current=setTimeout(()=>setToastMessage(null),3000);},[]);
-  const startGuideTimer=useCallback(()=>{if(guideTimerRef.current)clearTimeout(guideTimerRef.current);setShowGuideBox(true);guideTimerRef.current=setTimeout(()=>setShowGuideBox(false),5000);},[]);
-  useEffect(()=>{startGuideTimer();return()=>{if(guideTimerRef.current)clearTimeout(guideTimerRef.current);if(toastTimerRef.current)clearTimeout(toastTimerRef.current);};},[startGuideTimer]);
+  useEffect(()=>()=>{if(toastTimerRef.current)clearTimeout(toastTimerRef.current);},[]);
   useEffect(()=>{if(reducedMotion)setIsAutoRotating(false);},[reducedMotion]);
   const initViewer=useCallback(async()=>{
     if(!canvasHostRef.current)return;
@@ -57,7 +56,14 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
   const handleZoomIn=()=>runtimeRef.current?.zoom(true),handleZoomOut=()=>runtimeRef.current?.zoom(false);
   const handleReset=()=>{runtimeRef.current?.reset();setIsAutoRotating(false);setSelectedLandmark(null);setClickedCoord(null);};
   const handleToggleAutoRotate=()=>{if(reducedMotion){toast('Tự xoay đang tắt theo thiết lập giảm chuyển động.');return;}setIsAutoRotating(value=>!value);};
-  const handleToggleFullscreen=()=>{if(!containerRef.current)return;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});else containerRef.current.requestFullscreen().catch(()=>toast('Trình duyệt chưa cho mở toàn màn hình.'));};
+  const handleToggleFullscreen=async()=>{
+    const target=containerRef.current;if(!target)return;
+    try{
+      if(document.fullscreenElement===target)await document.exitFullscreen();
+      else if(typeof target.requestFullscreen==='function')await target.requestFullscreen();
+      else toast('Trình duyệt chưa cho mở toàn màn hình. Em vẫn có thể khám phá địa cầu trong trang.');
+    }catch{toast('Chưa thay đổi được chế độ toàn màn hình. Em vẫn có thể khám phá địa cầu trong trang.');}
+  };
   const handleSaveCalibration=()=>{const saved=writeGlobeCalibration(calibration);setShowCalibration(false);toast(saved?'Đã lưu căn chỉnh trên trình duyệt này; trạng thái nghiệm thu không thay đổi.':'Chưa lưu được căn chỉnh. Thông số vẫn giữ trong trang đang mở.');};
 
   return (
@@ -74,50 +80,22 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
         className="absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing"
       />
 
-      {/* Auto-Hiding Description / Instruction Guide Box (Phần C) */}
-      {showGuideBox && (
-        <div inert={loading||!!errorMessage} onFocusCapture={()=>{if(guideTimerRef.current)clearTimeout(guideTimerRef.current);}} className="hidden sm:block absolute top-4 left-4 z-10 max-w-xs sm:max-w-sm transition-all duration-500 animate-in fade-in slide-in-from-top-2">
-          <div className="p-3 sm:p-4 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-sm space-y-1 relative">
-            <button
-              type="button"
-              onClick={() => setShowGuideBox(false)}
-              aria-label="Đóng hướng dẫn khám phá"
-              className="absolute top-2.5 right-2.5 w-5 h-5 rounded-full flex items-center justify-center text-[#607284] hover:bg-slate-100 dark:hover:bg-[#1c3d5a]"
-              title="Đóng hướng dẫn"
-            >
-              <X size={13} />
-            </button>
-            <div className="flex items-center gap-2 text-xs font-bold text-[#367EC7] dark:text-[#79B9F2] pr-5">
-              <Sparkles size={14} />
-              <span>Hướng dẫn khám phá địa cầu</span>
-            </div>
-            <p className="text-xs text-[#607284] dark:text-[#B1C6D6] leading-relaxed">
-              Kéo để xoay, cuộn để thu phóng. Dùng Tab đến địa cầu, phím mũi tên để xoay, +/− để thu phóng và Home để đặt lại. Chọn Đi đến cạnh tên thành phố để điều hướng.
-            </p>
-          </div>
-        </div>
-      )}
-
-      {/* Reopen Guide Button if hidden */}
-      {!showGuideBox && (
-        <button
-          type="button"
-          onClick={startGuideTimer}
-          className="absolute top-4 left-4 z-10 p-2.5 rounded-2xl bg-white/95 dark:bg-[#152E45]/95 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] shadow-sm text-[#367EC7] dark:text-[#79B9F2] hover:scale-105 transition-all flex items-center gap-1.5 text-xs font-bold"
-          title="Mở hướng dẫn khám phá"
-        >
-          <HelpCircle size={15} />
-          <span className="hidden sm:inline">Hướng dẫn</span>
-        </button>
-      )}
-
-      {/* Mobile Subtle Pill Badge */}
-      <div className="sm:hidden absolute top-3 left-3 z-10 pointer-events-none">
-        <div className="px-3 py-1 rounded-full bg-white/90 dark:bg-[#152E45]/90 backdrop-blur-md border border-[#DDE6EA] dark:border-[#315066] text-[11px] font-semibold text-[#367EC7] dark:text-[#79B9F2] shadow-sm flex items-center gap-1.5">
-          <Sparkles size={12} />
-          <span>Địa cầu tương tác</span>
-        </div>
-      </div>
+      <button
+        type="button"
+        onClick={()=>setShowGuideBox(true)}
+        aria-label="Mở hướng dẫn khám phá"
+        aria-haspopup="dialog"
+        aria-expanded={showGuideBox}
+        className="ge-button ge-button-quiet absolute top-4 left-4 z-10 text-sm"
+        title="Mở hướng dẫn khám phá"
+      >
+        <HelpCircle size={17} aria-hidden="true"/><span>Hướng dẫn</span>
+      </button>
+      {showGuideBox && <ModalDialog title="Hướng dẫn khám phá địa cầu" onDismiss={()=>setShowGuideBox(false)}>
+        <p className="text-sm leading-relaxed text-[var(--color-text)]">
+          Kéo để xoay; cuộn hoặc chụm hai ngón để thu phóng. Dùng Tab đến địa cầu, phím mũi tên để xoay, +/− để thu phóng và Home để đặt lại. Chọn Đi đến cạnh tên thành phố để điều hướng.
+        </p>
+      </ModalDialog>}
 
       {/* Developer Calibration Panel */}
       {showCalibration && (
@@ -159,12 +137,13 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
           <button
             type="button"
             onClick={() => setShowLegend(true)}
-            className="px-3 py-1.5 rounded-full bg-white/90 dark:bg-[#152E45]/90 backdrop-blur-sm border border-[#DDE6EA] dark:border-[#315066] shadow-sm text-xs font-semibold text-[#3B5374] dark:text-[#E9F4FC] hover:text-[#367EC7] transition-colors flex items-center gap-1.5"
+              className="min-h-11 px-3 py-1.5 rounded-full bg-white/90 dark:bg-[#152E45]/90 backdrop-blur-sm border border-[#DDE6EA] dark:border-[#315066] shadow-sm text-sm font-semibold text-[#3B5374] dark:text-[#E9F4FC] hover:text-[#367EC7] transition-colors flex items-center gap-1.5"
             title="Xem chú giải kinh vĩ tuyến"
             aria-haspopup="dialog"
+            aria-expanded={showLegend}
           >
             <HelpCircle size={13} />
-            <span>Chú giải lưới vĩ tuyến</span>
+            <span>Chú giải kinh vĩ tuyến</span>
           </button>
 
           {modelStats && (
@@ -180,7 +159,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
             <div className="w-8 h-8 rounded-xl bg-[#E0F0F6] dark:bg-[#1c3d5a] text-[#367EC7] dark:text-[#79B9F2] flex items-center justify-center shrink-0">
               <MapPin size={16} />
             </div>
-            <div>
+            <div className="min-w-0 flex-1">
               <div className="font-bold text-xs sm:text-sm text-[#3B5374] dark:text-[#E9F4FC]">
                 {selectedLandmark ? selectedLandmark.name : 'Vị trí tra cứu trực tiếp'}
               </div>
@@ -192,7 +171,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
                   : ''}
               </div>
               {selectedLandmark && (
-                <div className="text-[10px] text-[#607284] dark:text-[#B1C6D6] max-w-[220px] truncate">
+                <div className="text-xs text-[#607284] dark:text-[#B1C6D6] max-w-[220px] break-words">
                   {selectedLandmark.description}
                 </div>
               )}
@@ -202,9 +181,10 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
               onClick={() => {
                 setSelectedLandmark(null);
                 setClickedCoord(null);
+                canvasHostRef.current?.querySelector<HTMLCanvasElement>('canvas')?.focus({preventScroll:true});
               }}
               aria-label="Đóng bảng tọa độ"
-              className="w-6 h-6 rounded-full flex items-center justify-center hover:bg-slate-100 dark:hover:bg-[#1c3d5a] text-[#607284]"
+              className="ge-icon-button shrink-0 rounded-full hover:bg-slate-100 dark:hover:bg-[#1c3d5a] text-[#607284]"
             >
               <X size={14} />
             </button>
@@ -215,7 +195,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
       {/* Legend Popover */}
       {showLegend && (
         <ModalDialog title="Chú giải kinh vĩ tuyến" onDismiss={()=>setShowLegend(false)}>
-          <div className="space-y-1.5 text-[11px] text-[#607284] dark:text-[#B1C6D6]">
+          <div className="space-y-3 text-sm leading-relaxed text-[#607284] dark:text-[#B1C6D6]">
             <div className="flex items-center gap-2">
               <span className="w-3.5 h-0.5 bg-[#10b981] rounded" />
               <span>
