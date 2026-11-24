@@ -44,23 +44,21 @@ async function fixture(reducedMotion=false){
 test('solar playback pauses offscreen and on hidden tabs and cleans timers/listeners on leaving',async()=>{
  const f=await fixture();
  try{
-  assert(f.button('Dừng quỹ đạo'),'orbit starts without a click, including day/night lesson links');
+  assert(f.button('Tạm dừng'),'both movements start without a click, including day/night lesson links');
   await f.tick(0);await f.tick(100);
   assert.equal(f.tree.root.findByProps({id:'solar-orbit'}).props.value,1.5);
-  assert.equal(f.tree.root.findByProps({id:'solar-hour'}).props.value,12,'orbit must not silently start local rotation');
-  await f.click('Chạy ngày và đêm');await f.tick(200);await f.tick(300);
-  assert(f.tree.root.findByProps({id:'solar-hour'}).props.value>12);
+  assert(Math.abs(f.tree.root.findByProps({id:'solar-hour'}).props.value-12.4)<1e-8,'self-rotation advances together with the orbit');
   await f.visible(false);assert.equal(f.frames.size,0);
   await f.visible(true);await f.tick(50000);
   assert(f.tree.root.findByProps({id:'solar-hour'}).props.value<13,'resume must not jump by time spent offscreen');
-  await f.hide();assert.equal(f.frames.size,0);assert(f.button('Chạy quỹ đạo'));assert(f.button('Chạy ngày và đêm'));
+  await f.hide();assert.equal(f.frames.size,0);assert(f.button('Phát tiếp'));
  }finally{await f.close();}
 });
 test('reduced motion stops playback and leaves step controls and the same data usable',async()=>{
  const f=await fixture();
  try{
-  await f.click('Chạy ngày và đêm');await f.tick(0);await f.reduce();assert.equal(f.frames.size,0);
-  assert(f.button('Chạy quỹ đạo').props.disabled);assert(f.button('Chạy ngày và đêm').props.disabled);
+  await f.tick(0);await f.reduce();assert.equal(f.frames.size,0);
+  assert(f.button('Phát tiếp').props.disabled);
   const hour=f.tree.root.findByProps({id:'solar-hour'}).props.value;
   await f.click('Tiến một bước');assert.equal(f.tree.root.findByProps({id:'solar-hour'}).props.value,hour+1);
  }finally{await f.close();}
@@ -68,7 +66,7 @@ test('reduced motion stops playback and leaves step controls and the same data u
 test('opening with reduced motion never autoplays the orbit but retains seasonal stepping',async()=>{
  const f=await fixture(true);
  try{
-  assert.equal(f.frames.size,0);assert(f.button('Chạy quỹ đạo').props.disabled);
+  assert.equal(f.frames.size,0);assert(f.button('Phát tiếp').props.disabled);
   await f.click('Các mùa');await f.click('Tiến một bước');
   assert.equal(f.tree.root.findByProps({id:'solar-orbit'}).props.value,15);
  }finally{await f.close();}
@@ -76,14 +74,42 @@ test('opening with reduced motion never autoplays the orbit but retains seasonal
 test('manual controls and investigation presets stop all automatic motion before recording evidence',async()=>{
  const f=await fixture();
  try{
-  await f.click('Chạy ngày và đêm');await f.tick(0);await f.tick(100);
+  await f.tick(0);await f.tick(100);
   await act(async()=>f.tree.root.findByProps({id:'solar-latitude'}).props.onChange({target:{value:'40'}}));
-  assert.equal(f.frames.size,0);assert(f.button('Chạy quỹ đạo'));assert(f.button('Chạy ngày và đêm'));
-  await f.click('Chạy quỹ đạo');await f.click('Chạy ngày và đêm');
+  assert.equal(f.frames.size,0);assert(f.button('Phát tiếp'));
+  await f.click('Phát tiếp');
   await act(async()=>f.tree.root.findByProps({id:'solar-prediction'}).props.onChange({target:{value:'Hai bán cầu khác nhau'}}));
   await f.click('Ghi dự đoán và bắt đầu thử');await f.click('Đặt mẫu A: trục 0°');
   assert.equal(f.frames.size,0);assert.equal(f.tree.root.findByProps({id:'solar-orbit'}).props.value,0);
-  assert(f.button('Chạy quỹ đạo'));assert(f.button('Chạy ngày và đêm'));
+  assert(f.button('Phát tiếp'));
+ }finally{await f.close();}
+});
+test('pause freezes both movements and resume continues the same frame without catching up elapsed time',async()=>{
+ const f=await fixture();
+ const value=(id:string)=>f.tree.root.findByProps({id}).props.value;
+ try{
+  await f.tick(0);await f.tick(100);
+  const orbit=value('solar-orbit'),hour=value('solar-hour');
+  assert(orbit>0&&hour>12);
+  await f.click('Tạm dừng');assert.equal(f.frames.size,0);
+  assert.match(textOf(f.tree.root.findByProps({id:'solar-playback-status'})),/Phát tiếp từ vị trí hiện tại/);
+  await f.tick(50000);assert.equal(value('solar-orbit'),orbit);assert.equal(value('solar-hour'),hour);
+  await f.click('Phát tiếp');assert.equal(value('solar-orbit'),orbit);assert.equal(value('solar-hour'),hour);
+  await f.tick(100000);assert.equal(value('solar-orbit'),orbit);assert.equal(value('solar-hour'),hour);
+  await f.tick(100100);
+  assert(Math.abs(value('solar-orbit')-orbit-1.5)<1e-8);
+  assert(Math.abs(value('solar-hour')-hour-.4)<1e-8);
+ }finally{await f.close();}
+});
+test('combined playback crosses orbit and day boundaries without resetting the observation',async()=>{
+ const f=await fixture();
+ try{
+  await act(async()=>f.tree.root.findByProps({id:'solar-hour'}).props.onChange({target:{value:'23.5'}}));
+  await act(async()=>f.tree.root.findByProps({id:'solar-orbit'}).props.onChange({target:{value:'359'}}));
+  await f.click('Phát tiếp');await f.tick(0);await f.tick(100);await f.tick(200);
+  assert(Math.abs(f.tree.root.findByProps({id:'solar-hour'}).props.value-.3)<1e-8);
+  assert(Math.abs(f.tree.root.findByProps({id:'solar-orbit'}).props.value-2)<1e-8);
+  assert.match(textOf(f.tree.root),/không theo tỉ lệ ngày–năm thực tế/);
  }finally{await f.close();}
 });
 test('3D failure preserves the observation controls, exposes 2D and supports retry without resetting model data',async()=>{

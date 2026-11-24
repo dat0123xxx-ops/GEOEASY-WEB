@@ -9,6 +9,9 @@
  .ge-solar-card { min-width:0; padding:clamp(18px,3vw,30px); background:var(--color-surface); border:1px solid var(--color-border); margin-bottom:24px; }
  .ge-solar-card > * + * { margin-top:16px; }
  .ge-solar-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+ .ge-solar-playback { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+ .ge-solar-playback .ge-button { gap:8px; min-width:154px; }
+ .ge-solar-playback [role="status"] { color:var(--color-muted); font-size:14px; line-height:1.7; }
  .ge-solar-page button { min-height:44px; }
  .ge-solar-page button:disabled { opacity:.55; cursor:not-allowed; }
  .ge-solar-page button[aria-pressed="true"] { background:var(--color-action); color:var(--color-on-action); }

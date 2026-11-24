@@ -1,0 +1,30 @@
+✔ geometric day length respects equinox, equator and polar limits without refraction (1.007936ms)
+✔ a fixed axis yields opposite hemispheres and swaps seasons halfway around the circular orbit (1.154467ms)
+✔ solar hour drives day, night and the geometric horizon, separately from civil time (0.376106ms)
+✔ captured trials remain frozen and comparison rejects uncontrolled variables or identical tilts (0.291388ms)
+✔ Three geometry places the observer consistently with solar illumination and disposes owned resources once (28.500561ms)
+✔ solar lesson navigation accepts only the three supported lesson return destinations (0.498069ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ solar playback pauses offscreen and on hidden tabs and cleans timers/listeners on leaving (119.202592ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reduced motion stops playback and leaves step controls and the same data usable (30.880658ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ opening with reduced motion never autoplays the orbit but retains seasonal stepping (57.363336ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ manual controls and investigation presets stop all automatic motion before recording evidence (29.762528ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ pause freezes both movements and resume continues the same frame without catching up elapsed time (62.45435ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ combined playback crosses orbit and day boundaries without resetting the observation (25.084153ms)
+✔ 3D failure preserves the observation controls, exposes 2D and supports retry without resetting model data (15.465207ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ zoom buttons and keys reach the expanded bounds and follow the orbit relative to Earth (33.018324ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2719.753733
