@@ -1,5 +1,7 @@
 # Kế hoạch bàn giao GEOEASY V1 ngày 03/12/2026
 
+**U75 ngày24/11 đã phát hành v59:** sửa callback animation Reveal muộn/lặp và giữ nội dung hiện khi observer bị chặn.368tests/typecheck/build/SSR đạt,4hồi quy trước4fail/sau4pass. Chưa kiểm browser animation/375px/dark. Tiếp U76 V1 Atlat màn hình hẹp; U72thiết bị28/11 và mốc30/11–03/12 giữ nguyên.
+
 **U74 ngày24/11 đã phát hành v58:** sửa mục lục mobile khi focus rời bảng, thêm khoảng cuộn cho focus và tăng độ rõ nguồn/hướng dẫn bảng.364tests/typecheck/build/SSR đạt. Browser375px/dark/focus/cuộn thật chưa chạy; U72 vẫn chờ6phép đo thiết bị28/11. Tiếp U75 V1 chuyển động có mục đích/giảm chuyển động. Giữ đóng băng30/11 và bàn giao03/12; U69 đã nghiệm thu không bị mở lại.
 
 **U73 ngày24/11 đã phát hành v57:** chữ chú thích thẻ và nút chọn lớp dễ đọc hơn; chủ đề xuất hiện ngoài poster; tìm bài có nhãn, hỗ trợ query dài và trả focus khi xóa.362kiểm thử/typecheck/build/SSR đạt. Tiếp U74 bài dài/mục lục/bảng/nguồn. U72 vẫn chờ6phép đo thiết bị thật28/11; browser375px/dark/focus mới chưa chạy. Giữ đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12. Chi tiết ở `U73_MONO_CLASS_SELECTION_2026-11-24.md`.

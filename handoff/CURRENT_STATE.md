@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
+## U75 — chuyển động có mục đích, Site v59
+
+Đã phát hành **v59**, source `8495faa74d061df759a06b4ecc14191a44682b7d`, deployment `appgdep_6b050d1518288191bb813ed444744f71`; giữ website và owner-private. Archive66file/65hash build khớp nguồn sạch; API version xác nhận source/deployment/filecount. Chưa tải lại archive native.
+
+Reveal chặn callback muộn/lặp sau focus, giảm chuyển động hoặc unmount; nếu observer bị thiếu/chặn, nội dung vẫn hiện.368tests/typecheck/build/SSR đạt; bốn hồi quy trên mã cũ đều lỗi, sau sửa đều đạt.300file bảo vệ giữ nguyên, gồm toàn bộ CSS/artwork/Mono, học liệu, Storage và U71–U74.
+
+Chưa có kiểm browser về cảm nhận animation/375px/dark; fixture không thay phép thử đó. Tiếp U76 V1 Atlat màn hình hẹp. U72 vẫn chờ6phép đo thiết bị28/11; U69 giữ69/69=100% đã nghiệm thu. V1 chưa bàn giao, giữ30/11 đóng băng và03/12 bàn giao. Xem `U75_PURPOSEFUL_MOTION_2026-11-24.md` và evidence.
+
 ## U74 — bố cục đọc bài, Site v58
 
 Đã phát hành **v58**, source `00cc77714256bdbe342c59d8854295edf14645f2`, deployment `appgdep_6b050a776f708191930f994bcdd9a1c5`; giữ cùng website và owner-private. Nguồn/build sạch, gói66file/65hash build khớp; API version xác nhận source/deployment/filecount. Chưa tải lại archive native.

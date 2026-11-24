@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U75 — callback Reveal, 24/11/2026
+
+`Reveal.tsx` dùng cờ disposed của effect và revealed của component để bỏ callback đã xếp hàng sau focus/cleanup/giảm chuyển động. Callback đóng đúng observer của effect; cleanup không can thiệp observer mới. Nếu constructor/observe ném lỗi, hiện nội dung ngay và dọn observer. Bốn test React với observer fixture cố tình phát sau disconnect; chưa là browser/perceptual motion. Giữ CSS/duration/Mono/FeedbackContext/learning cues. v59/368tests đạt; tiếp U76 V1.
+
 ## U74 — mục lục và nguồn, 24/11/2026
 
 `LessonEngine.tsx` dùng onBlur của native details để đóng mục lục mobile khi relatedTarget là Node ngoài disclosure; không trả focus khi Tab ra. Esc/chọn mục/đổi desktop giữ logic cũ. `lessonLayout.css` thêm scroll-margin cho control trong cột đọc, scroll-padding trong mục lục; nguồn dùng14px/summary44px và chevron theo open. Hai test React fixture/CSS-empty-loader kiểm handler và ref; không thay kiểm keyboard/layout browser. Giữ ID/hash, kiến thức và Storage. v58/364tests đạt; tiếp U75 V1 chuyển động có mục đích.

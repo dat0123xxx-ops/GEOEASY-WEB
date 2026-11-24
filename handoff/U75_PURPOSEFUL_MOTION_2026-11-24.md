@@ -28,3 +28,7 @@ Môi trường managed không có cua_repl được hỗ trợ. Chưa kiểm bro
 ## Bước tiếp theo
 
 Tiếp U76 phần V1: Atlat trên màn hình hẹp, tìm/chọn/lớp/chú giải và đường về bài, theo lỗi có căn cứ. Giữ mốc đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12. Phần source/checks/receipt được lưu trong `evidence/u75-motion-2026-11-24` để tiếp nối nếu phiên kết thúc.
+
+## Phát hành
+
+Site v59 đã phát hành thành công: source `8495faa74d061df759a06b4ecc14191a44682b7d`, deployment `appgdep_6b050d1518288191bb813ed444744f71`. Giữ website và owner-private. Archive66file/65hash build khớp bản dựng từ commit sạch;6tham chiếu index tồn tại. API phiên bản xác nhận source/deployment/filecount. Chưa tải lại archive native và chưa có phép thử animation trong browser. Receipt và bằng chứng được lưu cùng báo cáo; GitHub main đồng bộ mã và hồ sơ sau khi ghi receipt.

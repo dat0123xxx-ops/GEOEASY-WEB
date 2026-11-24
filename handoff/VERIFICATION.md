@@ -55,3 +55,8 @@ Cảnh báo chunk trên 500 kB, `__dirname` trong cấu hình Vite và cấu hì
 ## U74 V1 — ngày24/11/2026, Site v58
 
 364/364tests, typecheck/build và CSS production guard đạt. Hai test mục lục trước1fail1pass/sau2pass, dùng React/ref/media/DOM fixture và loader CSS rỗng; không là keyboard/browser. SSR392trạng thái bài/196phạmvi ôn/4.774đích/532URL không lỗi.298file bảo vệ khớp baseline; gói66file/65hash build khớp nguồn sạch,6tham chiếu index tồn tại. Native version xác nhận source/deployment/filecount; không hash archive native tải lại. Chưa có375px/dark/focus/cuộn bảng thật. U72thiết bị và calibrationunverified giữ riêng. Bằng chứng `evidence/u74-reading-2026-11-24/validation.json`.
+
+
+## U75 V1 — ngày24/11/2026, Site v59
+
+368/368kiểm thử đạt; sau chỉnh kiểu prop và tăng assertion callback lặp, chạy lại4test đích và typecheck đạt. Bốn test trên mã cũ4fail/sau sửa4pass; dùng React và observer fixture, không phải browser. Build/CSS production guard đạt; SSR392trạng thái bài/196phạmvi ôn/4.774đích/532URL và tám thẻ/bảy danh mục/hai cấp học không lỗi.300file bảo vệ không đổi. Gói66file/65hash build khớp nguồn sạch,6tham chiếu index tồn tại; native version xác nhận source/deployment/filecount, không hash bản archive tải lại. Chưa có browser animation/375px/dark; U72thiết bị và hiệu chuẩn vẫn riêng. Bằng chứng `evidence/u75-motion-2026-11-24/validation.json`.

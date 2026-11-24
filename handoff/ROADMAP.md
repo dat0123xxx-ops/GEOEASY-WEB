@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U75 đã phát hành v59 — 24/11/2026
+
+Sửa callback Reveal muộn/lặp và fallback khi observer lỗi.368tests/typecheck/build/SSR đạt; bốn hồi quy trước4fail/sau4pass, chưa kiểm animation trong browser. Mono và dữ liệu học giữ nguyên. Chi tiết `U75_PURPOSEFUL_MOTION_2026-11-24.md`.
+
+Tiếp U76 phần V1 Atlat trên màn hình hẹp: tìm/chọn/lớp/chú giải/đường về bài, dựa trên lỗi có căn cứ. U72thiết bị28/11, đóng băng30/11 và bàn giao03/12 giữ nguyên; không mở lại nghiệm thu U69.
+
 ## U74 đã phát hành v58 — 24/11/2026
 
 Sửa đóng mục lục mobile khi focus ra nội dung, hỗ trợ scroll/focus và tăng độ rõ phần nguồn/hướng dẫn bảng.364tests/typecheck/build/SSR đạt; chưa có browser375px/dark/focus/cuộn thực. Xem `U74_READING_LAYOUT_2026-11-24.md`.

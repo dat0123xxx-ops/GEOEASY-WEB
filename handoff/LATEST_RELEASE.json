@@ -1,17 +1,18 @@
 {
   "date": "2026-11-24",
   "timezone": "Asia/Bangkok",
-  "update": "U74_READING_LAYOUT_V1",
-  "siteVersion": 58,
+  "update": "U75_PURPOSEFUL_MOTION_V1",
+  "siteVersion": 59,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d62cc81996f48191916f3e3bb5866a25",
-  "deploymentId": "appgdep_6b050a776f708191930f994bcdd9a1c5",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a5df4402066881918ceee1e18c07dc97",
+  "deploymentId": "appgdep_6b050d1518288191bb813ed444744f71",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "00cc77714256bdbe342c59d8854295edf14645f2",
-  "archiveSha256": "16f4643684552012d84a762e34855829a46d740aeabe3dd1c70e4ed30fc3e22f",
-  "siteArchiveContentHash": "sha256:c495cd7a92ccd4bf70b9b79642e214c296816d36e6af775a9a9d5bfa7bc1ca73",
+  "sourceCommit": "8495faa74d061df759a06b4ecc14191a44682b7d",
+  "archiveSha256": "58f73a854092e0ac93df6f4d44908061227c251a98e93fdee521a963f89597ff",
+  "siteArchiveContentHash": "sha256:2732d0d78eb471af7513963ffdbec681aa11963a79fd1e9df6cfa00cb343ba32",
   "includes": [
+    "U75: Reveal bỏ callback cũ sau focus/giảm chuyển động/unmount, không chạy lại khi callback lặp; fallback hiện nội dung nếu observer bị thiếu/chặn.368tests/typecheck/build/SSR đạt,4hồi quy trước4fail/sau4pass.300file bảo vệ không đổi, gồmCSS/Mono/học liệu/Storage/GLB/U71-U74. Chưa browser375/dark/cảm nhận motion. TiếpU76V1;U72thiết bị còn chờ.",
     "U74: mục lục mobile đóng khi focus ra nội dung, giữ Esc/chọn mục; thêm scroll margin/padding; nguồn14px, summary44px và chevron trạng thái; hint bảng14px.364tests/typecheck/build/SSR đạt,2test mới trước1fail1pass/sau2pass.298file bảo vệ không đổi. Giữ Mono,196mục,bank,Storage/ID/baseline/U71/U72. Chưa browser375/dark/focus thực. TiếpU75V1;U72thiết bị còn chờ.",
     "U73: chữ chú thích lớp lớn hơn, thêm chủ đề ngoài poster; nhãn tìm bài luôn hiện, kết quả hỗ trợ ngắt chuỗi dài, ba nút xóa trả focus về input. Giữ artwork2:3/Mono/token/196mục.362tests/typecheck/build/SSR đạt; hai hồi quy trước2fail/sau2pass. Chưa có browser375/dark/focus thực. TiếpU74, U72thiết bị còn chờ.",
     "U72 phần kỹ thuật: replay tiến độ khi mở lại lượt tải chung, reset progress khi retry.360kiểm thử/typecheck/build/SSR đạt;7hồi quy mới gồm5EarthRuntime CPU tests với renderer/transport fixture. Warm8cycles dùng1load, late callbacks không gắn lại, hidden/offscreen dừngframe;3200overlay resources dispose một lần. GLB22.669.004B/bank/Mono/Storage/U71/deps/baseline giữ nguyên. U72đo thiết bị thật còn chờ6kịch bản;không tuyên bốGPU/FPS/LCP. U69owneraccept69/69=100%giữ nguyên,tiếpU73V1.",
@@ -74,11 +75,19 @@
   "verification": {
     "date": "2026-11-24",
     "timezone": "Asia/Bangkok",
-    "scope": "U74 V1 reading layout: dismiss mobile TOC on focus leave; scroll margin/padding and reference disclosure typography",
-    "validation": "handoff/evidence/u74-reading-2026-11-24/validation.json",
-    "testsPassed": 364,
+    "scope": "U75 V1 purposeful motion; suppress stale reveal callbacks and preserve visible fallback",
+    "validation": "handoff/evidence/u75-motion-2026-11-24/validation.json",
+    "testsPassed": 368,
     "testsFailed": 0,
-    "newRegressions": 2,
+    "newRegressions": 4,
+    "targetedBefore": {
+      "passed": 0,
+      "failed": 4
+    },
+    "targetedAfter": {
+      "passed": 4,
+      "failed": 0
+    },
     "typecheck": "passed",
     "productionBuild": "passed; existing native-config/chunk advisories",
     "cssProductionGuard": "passed in npm test",
@@ -95,18 +104,31 @@
       "atlasQueryStates": 12,
       "generatedUrls": 532
     },
-    "protectedUnchangedFiles": 298,
+    "catalogSSR": {
+      "method": "React SSR, no browser/CSS layout engine",
+      "homePosters": 8,
+      "gradePages": 7,
+      "levelCards": {
+        "thcs": 4,
+        "thpt": 3
+      },
+      "uniqueIdsAndDescriptionTargets": true,
+      "topicCaptions": 7,
+      "failures": 0
+    },
+    "protectedUnchangedFiles": 300,
     "sourceBuild": {
-      "sourceCommit": "00cc77714256bdbe342c59d8854295edf14645f2",
+      "sourceCommit": "8495faa74d061df759a06b4ecc14191a44682b7d",
       "clean": true,
-      "matchedPreparedBuildHashes": 65,
+      "archiveFiles": 66,
+      "matchedDistFileHashes": 65,
       "entryReferences": {
         "present": 6,
         "missing": 0
       }
     },
-    "nativePublication": "succeeded;v58/source/deployment/archive66files verified;prepared archive65build hashes match clean build",
-    "browserQA": "not_run; no supported cua_repl tool.375px/dark/real focus/table scrolling need actual browser evidence",
+    "nativePublication": "succeeded;v59/source/deployment/archive66files verified;65prepared build hashes match clean build",
+    "browserQA": "not_run;React observer fixture cannot prove rendered motion/375px/dark/touch",
     "U72Status": "six physical-device cases pending28Nov",
     "ownerAcceptedU69": "still accepted69/69=100%",
     "academicBaseline": "unchanged;0provisional/196in_review",
@@ -210,7 +232,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U74V1 reading-layout subset published asv58;364tests;nextU75V1;U72hardware pending"
+    "lastExecution": "U75V1 motion subset published asv59;368tests;nextU76V1;U72hardware pending"
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -220,11 +242,11 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U74 V1 reading-layout subset published asv58",
-    "next": "U75 V1 purposeful motion/reduced-motion subset;U72 physical-device cases remain pending28Nov",
+    "completed": "U75 V1 motion subset published asv59",
+    "next": "U76 V1 narrow-screen Atlas subset;U72 physical-device cases pending28Nov",
     "deadline": "2026-12-03",
     "V1Complete": false,
-    "report": "U74_READING_LAYOUT_2026-11-24.md",
+    "report": "U75_PURPOSEFUL_MOTION_2026-11-24.md",
     "U72DeviceComplete": false
   },
   "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"

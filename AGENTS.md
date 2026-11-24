@@ -100,3 +100,7 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 ## U74 — trạng thái ngày 24/11/2026
 
 - Phần sửa U74 đã phát hành v58: mục lục mobile đóng khi focus ra ngoài, giữ Esc/chọn mục; scroll-margin/padding, nguồn14px/summary44px, hint bảng14px.364tests/typecheck/build/SSR đạt; hai test dùng React/ref fixtures và bỏ CSS trong test, chưa chứng nhận browser375px/dark/focus/cuộn thật. Đọc `handoff/U74_READING_LAYOUT_2026-11-24.md`; giữ ID/học liệu/Storage/Mono và U72thiết bị chờ. Tiếp U75 phần V1 chuyển động có mục đích/giảm chuyển động theo lỗi có căn cứ.
+
+## U75 — trạng thái ngày 24/11/2026
+
+- Đã phát hành v59: Reveal bỏ callback muộn/lặp sau focus/cleanup/giảm chuyển động và hiện nội dung nếu observer bị thiếu/chặn.368tests/typecheck/build/SSR đạt; bốn test React observer fixture không chứng nhận cảm nhận animation/browser375px/dark. Đọc `handoff/U75_PURPOSEFUL_MOTION_2026-11-24.md`; giữ CSS/Mono/học liệu/Storage/U71–U74. Tiếp U76 V1 Atlat màn hình hẹp, U72thiết bị còn chờ.
