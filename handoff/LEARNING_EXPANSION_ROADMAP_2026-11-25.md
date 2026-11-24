@@ -6,6 +6,8 @@ Mục tiêu là giúp học sinh nhớ kiến thức cốt lõi, quan sát quan 
 
 **U87: 1/24 đợt = 4,2% theo số đợt; 0 tính năng mới đã phát hành.** Đã chuẩn bị 21 brief/51 đề mục/79 nhánh/42 câu tự kiểm, bốn đặc tả mô hình và rubric. Xem [báo cáo U87](U87_LEARNING_STANDARD_2026-11-25.md), [ma trận bài](U87_PILOT_MATRIX_2026-11-25.csv) và [đặc tả có cấu trúc](learning/U87_LEARNING_CONTRACT_2026-11-25.json). U87 dùng phần kiểm tự động/hồ sơ U86 đã xong; nghiệm thu V1 đầy đủ vẫn chưa chốt.
 
+**U88 đã có bản biên soạn**, chưa chốt toàn đợt: ba bài, 15 trường tóm tắt/3 danh sách ghi nhớ và sáu câu tự kiểm. Patch đã được thử trên bản sao dữ liệu và render tĩnh hai chế độ; chưa thay bank/UI đang chạy. Xem [bản nội dung](U88_CONTENT_PREVIEW_2026-11-25.md) và [báo cáo U88](U88_EDITORIAL_2026-11-25.md). Giữ tính năng sau nghiệm thu V1; tiến độ chốt vẫn 1/24, thêm 1 đợt có bản biên soạn.
+
 ## 1. Căn cứ hiện tại và cách chọn việc
 
 - Thư viện đã có 5 mục: Cấu tạo Trái Đất, Các quyển tự nhiên, Các mảng kiến tạo, Khí áp & gió mùa, Địa cầu & tọa độ; liên kết 23 bài khác nhau.

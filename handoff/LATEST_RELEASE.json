@@ -290,7 +290,7 @@
     "created": "2026-11-25",
     "file": "LEARNING_EXPANSION_ROADMAP_2026-11-25.md",
     "structured": "LEARNING_EXPANSION_ROADMAP_2026-11-25.json",
-    "status": "authorized_U87_preparation_complete",
+    "status": "authorized_U87_complete_U88_editorial_ready",
     "updates": "U87–U110",
     "proposedUpdates": 24,
     "implemented": 0,
@@ -307,16 +307,25 @@
     "completedUpdates": 1,
     "percentByUpdateCount": 4.2,
     "latestReport": "U87_LEARNING_STANDARD_2026-11-25.md",
-    "nextUpdate": "U88"
+    "nextUpdate": "U88",
+    "draftReadyUpdates": [
+      "U88"
+    ],
+    "draftReadyLessons": 3,
+    "latestEditorialReport": "U88_EDITORIAL_2026-11-25.md"
   },
   "learningExpansionWork": {
     "completed": "U87 preparatory learning contract and pilot matrix",
     "report": "U87_LEARNING_STANDARD_2026-11-25.md",
     "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
     "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
-    "next": "U88 three lesson summaries and self-checks after V1 acceptance under the current plan",
+    "next": "Integrate U88 into bank/UI after V1 acceptance under existing plan, then U89; U88 not fully complete yet.",
     "V1Complete": false,
     "newFeaturePublished": false,
-    "siteVersionUnchanged": 62
+    "siteVersionUnchanged": 62,
+    "editorialReady": "U88 three summaries, six self-check drafts and guarded bank patch",
+    "editorialReport": "U88_EDITORIAL_2026-11-25.md",
+    "editorialPreview": "U88_CONTENT_PREVIEW_2026-11-25.md",
+    "editorialData": "learning/U88_CONTENT_DRAFT_2026-11-25.json"
   }
 }

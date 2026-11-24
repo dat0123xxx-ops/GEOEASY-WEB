@@ -1,7 +1,7 @@
 {
   "created": "2026-11-25",
   "timezone": "Asia/Bangkok",
-  "status": "execution_started_U87_preparation_complete",
+  "status": "execution_started_U87_complete_U88_editorial_ready",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
   "scope": "User-authorized learning roadmap; U87 preparation completed in parallel with V1 acceptance; feature delivery remains after V1 under the current plan.",
   "baseline": {
@@ -192,7 +192,7 @@
     {
       "id": "U88",
       "title": "Lý thuyết ngắn: ngày đêm và mùa",
-      "status": "queued_after_v1",
+      "status": "editorial_ready_pending_integration",
       "lessonIds": [
         "geo6-b07",
         "geo6-b08",
@@ -203,7 +203,17 @@
       "dependencies": [
         "U87"
       ],
-      "theoryPilot": true
+      "theoryPilot": true,
+      "editorialDate": "2026-11-25",
+      "artifacts": [
+        "U88_EDITORIAL_2026-11-25.md",
+        "U88_CONTENT_PREVIEW_2026-11-25.md",
+        "learning/U88_CONTENT_DRAFT_2026-11-25.json",
+        "learning/U88_SUMMARY_PATCH_2026-11-25.json",
+        "evidence/u88-editorial-2026-11-25/validation.json"
+      ],
+      "featurePublished": false,
+      "integrationGate": "V1 acceptance under the existing plan"
     },
     {
       "id": "U89",
@@ -879,7 +889,8 @@
     "runtimeChanged": false,
     "QAWorksheetChanged": false,
     "newSiteVersionRequired": false,
-    "U87Artifacts": "evidence/u87-learning-standard-2026-11-25/validation.json"
+    "U87Artifacts": "evidence/u87-learning-standard-2026-11-25/validation.json",
+    "U88EditorialArtifacts": "evidence/u88-editorial-2026-11-25/validation.json"
   },
   "execution": {
     "started": "2026-11-25",
@@ -896,6 +907,17 @@
     "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
     "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
     "nextUpdate": "U88",
-    "nextFeatureGate": "V1 technical/experience acceptance under the existing plan"
+    "nextFeatureGate": "V1 technical/experience acceptance under the existing plan",
+    "draftReadyUpdates": [
+      "U88"
+    ],
+    "draftReadyCount": 1,
+    "draftReadyLessonIds": [
+      "geo6-b07",
+      "geo6-b08",
+      "geo10-b05"
+    ],
+    "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
+    "next": "Integrate U88 after V1 acceptance; U89 follows U88 integration."
   }
 }

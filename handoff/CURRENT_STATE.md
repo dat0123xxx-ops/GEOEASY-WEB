@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 25/11/2026
 
+## U88 — đã có ba bản lý thuyết ngắn, chưa tích hợp vào web
+
+Theo yêu cầu tiếp tục, đã soạn geo6-b07/geo6-b08/geo10-b05: 15 trường tóm tắt, 3 danh sách ghi nhớ, điểm dễ nhầm và 6 câu tự kiểm/giải thích/nguồn. Giữ 6 đề mục và 9 nhánh. Có bản xem Markdown, JSON nội dung và patch có kiểm giá trị cũ. Đã thử trên bản sao bank trong bộ nhớ, dùng builder/component thật render tĩnh 6 trạng thái; không sửa src hoặc chạy browser. Xem `U88_EDITORIAL_2026-11-25.md` và evidence.
+
+U88 editorial_ready_pending_integration, chưa chốt toàn đợt. Ghi errata U87: yêu cầu Mặt Trời lên thiên đỉnh chưa có trong cấu trúc/body lớp10 B5 hiện tại, cần kiểm nguồn trước khi thêm. Tính năng vẫn sau nghiệm thu V1 theo kế hoạch; web v62, source cũ và 381 tests đã chạy giữ nguyên. Tiến độ mới vẫn 1/24 chốt (U87 chuẩn bị), thêm U88 có bản biên soạn; 0 tính năng mới đã phát hành. U86/Q28/32 ca browser/6 đo thiết bị còn chờ, U69 đã nghiệm thu và mốc 03/12 không đổi.
+
 ## U87 — chuẩn bị học liệu đã hoàn thành, web giữ v62
 
 Người dùng đã yêu cầu bắt đầu lộ trình mới. Đã hoàn thành U87 ở phạm vi chuẩn bị: 21 brief, 51 đề mục/79 nhánh giữ ID, 42 câu tự kiểm có kỳ vọng đáp án, bốn đặc tả mô hình/12 ca khoa học được định nghĩa, bốn mẫu hoạt động và rubric. Có JSON hợp đồng biên soạn và CSV ma trận; các nguồn/anchor được đối chiếu mã hiện tại. Xem `U87_LEARNING_STANDARD_2026-11-25.md` và evidence.

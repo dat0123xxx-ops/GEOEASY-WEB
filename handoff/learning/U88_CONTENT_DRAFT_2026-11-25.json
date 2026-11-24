@@ -1,0 +1,498 @@
+{
+  "id": "U88_CONCISE_THEORY_DRAFT",
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "status": "editorial_ready_pending_v1_integration",
+  "baselineRepositoryCommit": "1e28417ee4f4c4a5d631bb7cc4164a8abe4246e5",
+  "baselineSiteVersion": 62,
+  "liveContentChanged": false,
+  "featurePublished": false,
+  "lessons": [
+    {
+      "lessonId": "geo6-b07",
+      "grade": 6,
+      "title": "Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
+      "currentLessonUrl": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/lop/6/geo6-b07",
+      "status": "editorial_ready_pending_integration_and_publication",
+      "reviewStatus": "in_review",
+      "bankPath": "src/content/grades/grade6.json",
+      "baselineBankSha256": "3e7523c2f273bec77e9d3e69303222da851b4d02aa4e0ad7578c9b11b859a8ab",
+      "authoredLessonAfterSummaryPatch": {
+        "lessonId": "geo6-b07",
+        "overview": "Sự tự quay từ tây sang đông làm các địa điểm lần lượt qua phần sáng và tối, tạo sự khác nhau về giờ và làm lệch hướng chuyển động của vật thể.",
+        "objectives": [
+          "Trái Đất tự quay theo hướng nào và trục nghiêng ra sao?",
+          "Phân biệt giờ địa phương theo Mặt Trời với giờ khu vực như thế nào?",
+          "Đổi giờ kèm ngày và xác định phải/trái theo hướng chuyển động ra sao?"
+        ],
+        "topics": [
+          {
+            "title": "Chuyển động tự quay quanh trục của Trái Đất",
+            "body": "Trái Đất tự quay quanh trục tưởng tượng nối hai cực theo hướng từ tây sang đông; nhìn từ phía cực Bắc, đó là chiều ngược kim đồng hồ. Trục nghiêng 66°33′ so với mặt phẳng quỹ đạo, tương đương 23°27′ (khoảng 23,5°) so với đường vuông góc với mặt phẳng đó. Hai số đo có mốc so sánh khác nhau.\nTrong bài học, thời gian một vòng được lấy gần đúng là 24 giờ. Một chu kì ngày đêm theo Mặt Trời trung bình là 24 giờ; thời gian quay so với các ngôi sao xa ngắn hơn, khoảng 23 giờ 56 phút. Khi tính giờ sinh hoạt, em dùng ngày 24 giờ.",
+            "summary": "Tự quay tây → đông, ngược kim đồng hồ khi nhìn từ cực Bắc. Trục nghiêng 66°33′ với mặt phẳng quỹ đạo (23°27′ với phương vuông góc); bài tính giờ dùng ngày 24 giờ.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-earth"
+            ],
+            "id": "geo6-b07-sgk-1",
+            "headingLabel": "1. Chuyển động tự quay quanh trục của Trái Đất"
+          },
+          {
+            "title": "Hệ quả chuyển động tự quay quanh trục của Trái Đất",
+            "body": "Trái Đất có dạng gần hình cầu nên chỉ một nửa được chiếu sáng tại một thời điểm trên mô hình. Sự tự quay làm vị trí các địa điểm so với phần sáng thay đổi; từ đó có ngày đêm luân phiên, giờ khác nhau và sự lệch hướng khi quan sát chuyển động trên bề mặt.",
+            "summary": "Dạng cầu tạo phần sáng–tối; tự quay tạo ngày đêm luân phiên, sự khác nhau về giờ và lệch hướng chuyển động.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-earth",
+              "g6-noaa-coriolis"
+            ],
+            "subtopics": [
+              {
+                "title": "a) Ngày đêm luân phiên",
+                "body": "Phần hướng về Mặt Trời là ban ngày, phần khuất ánh sáng là ban đêm. Do tự quay, ở phần lớn các vĩ độ, một địa điểm lần lượt đi vào phần sáng rồi phần tối trong ngày. Vùng cực có thời kì ngày hoặc đêm kéo dài, không thể áp dụng máy móc mô hình 12 giờ ngày – 12 giờ đêm cho mọi nơi.",
+                "summary": "Tự quay đưa phần lớn địa điểm qua phần sáng và tối. Vùng cực có thời kì ngày hoặc đêm kéo dài.",
+                "sourceIds": [
+                  "g6-reader-h26"
+                ]
+              },
+              {
+                "title": "b) Giờ trên Trái Đất",
+                "body": "Giờ địa phương theo Mặt Trời thay đổi theo kinh độ. Để thuận tiện, người ta dùng giờ khu vực: trong cách chia lí thuyết có 24 múi giờ, mỗi múi rộng khoảng 15° kinh độ. Ranh giới giờ thực tế còn được điều chỉnh theo lãnh thổ. Việt Nam thống nhất dùng UTC+7.\nTrong bài tập đã cho độ lệch UTC cố định: giờ nơi cần tìm = giờ nơi đã biết + (độ lệch UTC nơi cần tìm − độ lệch UTC nơi đã biết). Nếu kết quả từ 24 giờ trở lên, trừ 24 giờ và sang ngày sau; nếu âm, cộng 24 giờ và về ngày trước. Ví dụ giả định UTC+0 là 20 giờ thứ Hai thì UTC+7 là 3 giờ thứ Ba.",
+                "summary": "Giờ Mặt Trời theo kinh độ; giờ khu vực theo quy ước. Việt Nam dùng UTC+7; cộng chênh lệch UTC, từ 24 giờ trở lên sang ngày sau, giờ âm lùi ngày.",
+                "sourceIds": [
+                  "g6-reader-h26"
+                ]
+              },
+              {
+                "title": "c) Sự lệch hướng chuyển động của vật thể",
+                "body": "Do Trái Đất tự quay, đường chuyển động của vật thể khi quan sát trên bề mặt có thể bị lệch: sang phải ở bán cầu Bắc, sang trái ở bán cầu Nam, tính theo hướng vật thể đang chuyển động. Đây không phải quy tắc luôn lệch về Đông hoặc luôn lệch về Tây. Chẳng hạn, một luồng khí đi về Bắc ở bán cầu Bắc lệch sang phía Đông.",
+                "summary": "Bắc bán cầu lệch phải, Nam bán cầu lệch trái theo hướng chuyển động; phải/trái không cố định là Đông/Tây.",
+                "sourceIds": [
+                  "g6-reader-h26",
+                  "g6-noaa-coriolis"
+                ]
+              }
+            ],
+            "id": "geo6-b07-sgk-2",
+            "headingLabel": "2. Hệ quả chuyển động tự quay quanh trục của Trái Đất"
+          }
+        ],
+        "takeaways": [
+          "Tự quay tây → đông; bài tính giờ dùng ngày 24 giờ.",
+          "Dạng cầu tạo phần sáng–tối; tự quay làm phần lớn nơi luân phiên ngày đêm.",
+          "Đổi giờ theo chênh lệch UTC và ghi cả ngày trước/sau.",
+          "Lệch phải ở bán cầu Bắc, trái ở bán cầu Nam theo hướng đang chuyển động."
+        ],
+        "application": {
+          "title": "Đổi giờ và kiểm tra ngày",
+          "text": "Tình huống giả định: nơi A dùng UTC+0 đang là 8 giờ thứ Hai. Tính giờ Việt Nam (UTC+7). Nếu A chỉ 20 giờ thứ Hai, ngày ở Việt Nam có còn là thứ Hai không? Viết phép tính và giải thích bước đổi ngày.",
+          "sourceIds": [
+            "g6-reader-h26"
+          ]
+        },
+        "textbookAlignment": {
+          "status": "verified_outline",
+          "sourceIds": [
+            "g6-reader-h26"
+          ],
+          "checkedAt": "2026-11-13",
+          "note": "Giữ đề mục SGK điện tử mã h26, tr. 118–121; rà soát lại văn bản và nguồn khoa học ngày 13/11/2026. Bản diễn giải do GEOEASY biên soạn. Đã đối chiếu ảnh trang liên quan; nội dung, câu hỏi và minh họa vẫn chờ giáo viên duyệt theo bản in đang dùng."
+        }
+      },
+      "summaryChanges": [
+        {
+          "path": "topics/0/summary",
+          "before": "Tự quay tây → đông, ngược kim đồng hồ khi nhìn từ cực Bắc. Trục tạo góc 66°33′ với mặt phẳng quỹ đạo (khoảng 23,5° với đường vuông góc). Bài học dùng một ngày 24 giờ.",
+          "after": "Tự quay tây → đông, ngược kim đồng hồ khi nhìn từ cực Bắc. Trục nghiêng 66°33′ với mặt phẳng quỹ đạo (23°27′ với phương vuông góc); bài tính giờ dùng ngày 24 giờ."
+        },
+        {
+          "path": "topics/1/summary",
+          "before": "Dạng cầu và sự tự quay giải thích ngày đêm luân phiên. Sự tự quay còn gắn với giờ trên Trái Đất và sự lệch hướng chuyển động.",
+          "after": "Dạng cầu tạo phần sáng–tối; tự quay tạo ngày đêm luân phiên, sự khác nhau về giờ và lệch hướng chuyển động."
+        },
+        {
+          "path": "topics/1/subtopics/0/summary",
+          "before": "Dạng cầu tạo phần sáng và tối; tự quay làm ngày đêm luân phiên ở phần lớn các nơi. Vùng cực có thời kì ngày hoặc đêm kéo dài.",
+          "after": "Tự quay đưa phần lớn địa điểm qua phần sáng và tối. Vùng cực có thời kì ngày hoặc đêm kéo dài."
+        },
+        {
+          "path": "topics/1/subtopics/1/summary",
+          "before": "Giờ theo Mặt Trời phụ thuộc kinh độ; giờ khu vực dùng chung trong khu vực quy ước. Việt Nam: UTC+7. Giờ đích = giờ gốc + chênh lệch UTC; qua 24 giờ hoặc dưới 0 giờ phải đổi cả ngày.",
+          "after": "Giờ Mặt Trời theo kinh độ; giờ khu vực theo quy ước. Việt Nam dùng UTC+7; cộng chênh lệch UTC, từ 24 giờ trở lên sang ngày sau, giờ âm lùi ngày."
+        },
+        {
+          "path": "topics/1/subtopics/2/summary",
+          "before": "Bán cầu Bắc lệch phải, bán cầu Nam lệch trái theo hướng đang chuyển động; không hiểu phải/trái là một hướng Đông/Tây cố định.",
+          "after": "Bắc bán cầu lệch phải, Nam bán cầu lệch trái theo hướng chuyển động; phải/trái không cố định là Đông/Tây."
+        }
+      ],
+      "quickStudySupplement": {
+        "misconception": "Giờ Mặt Trời địa phương phụ thuộc kinh độ; giờ khu vực là giờ dùng chung theo quy ước. Đề cho độ lệch UTC nào thì dùng độ lệch đó và kiểm cả ngày lịch.",
+        "sourceIds": [
+          "g6-earth",
+          "g6-noaa-coriolis",
+          "g6-reader-h26"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo6-b07-u88-recall",
+            "kind": "recall",
+            "prompt": "Vì sao một địa điểm lần lượt có ngày và đêm?",
+            "teacherExpected": "Tự quay đưa địa điểm qua vùng được chiếu sáng và vùng tối.",
+            "sourceIds": [
+              "g6-reader-h26"
+            ]
+          },
+          {
+            "id": "geo6-b07-u88-transfer",
+            "kind": "transfer",
+            "prompt": "Hai điểm ở Xích đạo nằm đối diện qua tâm: khi A ở giữa vùng sáng, B ở đâu?",
+            "teacherExpected": "B ở vùng tối trong mô hình; cần giữ giả định hai điểm đối diện và cùng thời điểm.",
+            "sourceIds": [
+              "g6-reader-h26"
+            ]
+          }
+        ],
+        "currentLearningLink": "/lop/6/geo6-b07#section-visual-learning",
+        "futureModelId": "sun-earth",
+        "futureModelUrl": null,
+        "integrationRule": "Chỉ mở gợi ý/đáp án theo yêu cầu trong bài học; chưa đưa vào đề thi, không tự chấm câu trả lời mở, không tạo liên kết mô hình chưa phát hành."
+      },
+      "wordCount": {
+        "method": "whitespace-separated tokens in topic/subtopic summaries only; not reading time",
+        "before": 158,
+        "after": 130
+      }
+    },
+    {
+      "lessonId": "geo6-b08",
+      "grade": 6,
+      "title": "Chuyển động của Trái Đất quanh Mặt Trời và hệ quả",
+      "currentLessonUrl": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/lop/6/geo6-b08",
+      "status": "editorial_ready_pending_integration_and_publication",
+      "reviewStatus": "in_review",
+      "bankPath": "src/content/grades/grade6.json",
+      "baselineBankSha256": "3e7523c2f273bec77e9d3e69303222da851b4d02aa4e0ad7578c9b11b859a8ab",
+      "authoredLessonAfterSummaryPatch": {
+        "lessonId": "geo6-b08",
+        "overview": "Trục nghiêng giữ hướng gần như không đổi khi Trái Đất đi quanh Mặt Trời làm hai bán cầu luân phiên nhận ánh sáng, nhiệt khác nhau. Vì thế có mùa trái ngược và độ dài ngày đêm thay đổi theo vĩ độ.",
+        "objectives": [
+          "Mô tả quỹ đạo, hướng chuyển động và hướng trục Trái Đất ra sao?",
+          "Vì sao không dùng khoảng cách đến Mặt Trời để giải thích mùa?",
+          "So sánh mùa và ngày đêm ở hai bán cầu, Xích đạo và vùng cực như thế nào?"
+        ],
+        "topics": [
+          {
+            "title": "Chuyển động của Trái Đất quanh Mặt Trời",
+            "body": "Trái Đất chuyển động quanh Mặt Trời trên quỹ đạo elip gần tròn, theo chiều từ tây sang đông; nhìn từ phía bắc mặt phẳng quỹ đạo là ngược kim đồng hồ. Một vòng mất khoảng 365 ngày và 6 giờ. Trong một năm, trục nghiêng khoảng 66,5° với mặt phẳng quỹ đạo và giữ hướng gần như không đổi.\nKhông vẽ trục luôn ngả về phía Mặt Trời ở mọi vị trí. Chính hướng trục gần như giữ nguyên làm hai bán cầu lần lượt ngả về phía Mặt Trời khi Trái Đất tới các vị trí khác nhau.",
+            "summary": "Quỹ đạo elip gần tròn, hướng tây → đông, một vòng khoảng 365 ngày 6 giờ. Trục nghiêng khoảng 66,5° với mặt phẳng quỹ đạo và gần giữ nguyên hướng trong năm.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-nasa-seasons"
+            ],
+            "id": "geo6-b08-sgk-1",
+            "headingLabel": "1. Chuyển động của Trái Đất quanh Mặt Trời"
+          },
+          {
+            "title": "Hệ quả chuyển động của Trái Đất quanh Mặt Trời",
+            "body": "Trục nghiêng kết hợp chuyển động quanh Mặt Trời làm góc chiếu của tia sáng và thời gian chiếu sáng thay đổi trong năm. Hai bán cầu nhận điều kiện chiếu sáng trái ngược nhau vào cùng một thời điểm.",
+            "summary": "Trục nghiêng giữ hướng + chuyển động quanh Mặt Trời → góc chiếu và thời gian sáng đổi → mùa và độ dài ngày đêm đổi.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-seasons",
+              "g6-nasa-seasons"
+            ],
+            "subtopics": [
+              {
+                "title": "a) Mùa trên Trái Đất",
+                "body": "Bán cầu ngả về phía Mặt Trời nhận tia sáng ít xiên hơn và thời gian sáng dài hơn ở nhiều vĩ độ; bán cầu kia nhận điều kiện ngược lại. Ở đới ôn hoà, khoảng tháng 6 là mùa hạ ở Bắc và mùa đông ở Nam; khoảng tháng 12 thì ngược lại. Hai bán cầu có mùa trái ngược, nên không thể giải thích mùa chủ yếu bằng việc cả Trái Đất ở gần hay xa Mặt Trời.\nBốn mùa xuân, hạ, thu, đông thể hiện rõ ở đới ôn hoà. Vĩ độ thấp nóng quanh năm, có nơi phân biệt mùa mưa – mùa khô; vĩ độ cao lạnh quanh năm. Không áp dụng đặc điểm bốn mùa giống nhau cho mọi địa phương.",
+                "summary": "Ở ôn đới, khoảng tháng 6: Bắc hạ–Nam đông; tháng 12 ngược lại. Biểu hiện mùa tùy vĩ độ; nguyên nhân chính không phải gần/xa Mặt Trời.",
+                "sourceIds": [
+                  "g6-reader-h26",
+                  "g6-seasons",
+                  "g6-nasa-seasons"
+                ]
+              },
+              {
+                "title": "b) Hiện tượng ngày đêm dài ngắn theo mùa",
+                "body": "Ở các vĩ độ ôn hoà, mùa hạ có ngày dài hơn đêm, mùa đông có ngày ngắn hơn đêm. Gần xuân phân tháng 3 và thu phân tháng 9, ngày đêm dài gần bằng nhau.\nỞ Xích đạo, ngày và đêm gần 12 giờ quanh năm. Càng xa Xích đạo, chênh lệch ngày đêm theo mùa càng lớn; trong vùng cực có thời kì ngày hoặc đêm kéo dài suốt 24 giờ và nhiều ngày liên tiếp. Các mốc ngày phân, ngày chí trong sơ đồ SGK là mốc gần đúng, có thể xê dịch theo năm.",
+                "summary": "Ôn đới: hạ ngày dài, đông ngày ngắn; gần các ngày phân, ngày đêm gần bằng nhau. Xích đạo gần 12 giờ ngày quanh năm, vùng cực có ngày/đêm kéo dài; mốc lịch trên sơ đồ là gần đúng.",
+                "sourceIds": [
+                  "g6-reader-h26",
+                  "g6-seasons"
+                ]
+              }
+            ],
+            "id": "geo6-b08-sgk-2",
+            "headingLabel": "2. Hệ quả chuyển động của Trái Đất quanh Mặt Trời"
+          }
+        ],
+        "takeaways": [
+          "Trục nghiêng giữ hướng kết hợp chuyển động quanh Mặt Trời tạo mùa.",
+          "Hai bán cầu trái mùa; bốn mùa rõ nhất ở ôn đới.",
+          "Khoảng cách tới Mặt Trời không phải nguyên nhân chính của mùa.",
+          "Độ dài ngày đêm thay đổi theo mùa và vĩ độ; Xích đạo gần 12 giờ ngày quanh năm."
+        ],
+        "application": {
+          "title": "Giải thích mùa ở hai bán cầu",
+          "text": "Vào tháng 6, một học sinh ở vùng ôn hoà phía nam Ô-xtrây-li-a chuẩn bị áo ấm. Hãy giải thích bằng hướng ngả của hai bán cầu, góc chiếu và độ dài ngày. Vì sao không thể suy ra mọi nơi ở Ô-xtrây-li-a đều có thời tiết giống nhau?",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-nasa-seasons"
+          ]
+        },
+        "textbookAlignment": {
+          "status": "verified_outline",
+          "sourceIds": [
+            "g6-reader-h26"
+          ],
+          "checkedAt": "2026-11-13",
+          "note": "Giữ đề mục SGK điện tử mã h26, tr. 122–124; rà soát lại văn bản và nguồn khoa học ngày 13/11/2026. Bản diễn giải do GEOEASY biên soạn. Đã đối chiếu ảnh trang liên quan; nội dung, câu hỏi và minh họa vẫn chờ giáo viên duyệt theo bản in đang dùng."
+        }
+      },
+      "summaryChanges": [
+        {
+          "path": "topics/0/summary",
+          "before": "Quỹ đạo elip gần tròn; hướng tây → đông; một vòng khoảng 365 ngày 6 giờ. Trục nghiêng khoảng 66,5° với mặt phẳng quỹ đạo, giữ hướng gần như không đổi trong năm.",
+          "after": "Quỹ đạo elip gần tròn, hướng tây → đông, một vòng khoảng 365 ngày 6 giờ. Trục nghiêng khoảng 66,5° với mặt phẳng quỹ đạo và gần giữ nguyên hướng trong năm."
+        },
+        {
+          "path": "topics/1/summary",
+          "before": "Trục nghiêng giữ hướng khi Trái Đất đi quanh Mặt Trời → góc chiếu và thời gian sáng thay đổi → mùa và ngày đêm dài ngắn khác nhau.",
+          "after": "Trục nghiêng giữ hướng + chuyển động quanh Mặt Trời → góc chiếu và thời gian sáng đổi → mùa và độ dài ngày đêm đổi."
+        },
+        {
+          "path": "topics/1/subtopics/0/summary",
+          "before": "Ở đới ôn hoà: tháng 6 Bắc hạ – Nam đông; tháng 12 ngược lại. Nguyên nhân là trục nghiêng và sự chuyển động, không phải gần/xa Mặt Trời. Biểu hiện mùa khác nhau theo vĩ độ.",
+          "after": "Ở ôn đới, khoảng tháng 6: Bắc hạ–Nam đông; tháng 12 ngược lại. Biểu hiện mùa tùy vĩ độ; nguyên nhân chính không phải gần/xa Mặt Trời."
+        },
+        {
+          "path": "topics/1/subtopics/1/summary",
+          "before": "Ôn hoà: hạ ngày dài, đông ngày ngắn; gần các ngày phân thì ngày đêm gần bằng nhau. Xích đạo gần 12 giờ ngày quanh năm; vùng cực có ngày/đêm kéo dài. Mốc lịch trên sơ đồ là gần đúng.",
+          "after": "Ôn đới: hạ ngày dài, đông ngày ngắn; gần các ngày phân, ngày đêm gần bằng nhau. Xích đạo gần 12 giờ ngày quanh năm, vùng cực có ngày/đêm kéo dài; mốc lịch trên sơ đồ là gần đúng."
+        }
+      ],
+      "quickStudySupplement": {
+        "misconception": "Trục không luôn ngả về phía Mặt Trời ở mọi vị trí. Hướng trục gần giữ nguyên trong năm làm hai bán cầu lần lượt ngả về phía Mặt Trời; khoảng cách chung không giải thích mùa trái nhau.",
+        "sourceIds": [
+          "g6-nasa-seasons",
+          "g6-reader-h26",
+          "g6-seasons"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo6-b08-u88-recall",
+            "kind": "recall",
+            "prompt": "Hai yếu tố nào cùng làm điều kiện chiếu sáng thay đổi trong năm?",
+            "teacherExpected": "Trục nghiêng giữ hướng gần như không đổi và chuyển động quanh Mặt Trời.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-nasa-seasons"
+            ]
+          },
+          {
+            "id": "geo6-b08-u88-transfer",
+            "kind": "transfer",
+            "prompt": "Cùng tháng 6, hai nơi ở vĩ độ ôn hòa đối xứng hai bán cầu có thể cùng giải thích mùa bằng khoảng cách tới Mặt Trời không?",
+            "teacherExpected": "Cần xét hướng ngả của từng bán cầu, góc chiếu và thời gian sáng; khoảng cách chung không giải thích mùa trái nhau.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-nasa-seasons"
+            ]
+          }
+        ],
+        "currentLearningLink": "/lop/6/geo6-b08#section-visual-learning",
+        "futureModelId": "sun-earth",
+        "futureModelUrl": null,
+        "integrationRule": "Chỉ mở gợi ý/đáp án theo yêu cầu trong bài học; chưa đưa vào đề thi, không tự chấm câu trả lời mở, không tạo liên kết mô hình chưa phát hành."
+      },
+      "wordCount": {
+        "method": "whitespace-separated tokens in topic/subtopic summaries only; not reading time",
+        "before": 139,
+        "after": 124
+      }
+    },
+    {
+      "lessonId": "geo10-b05",
+      "grade": 10,
+      "title": "Hệ quả địa lí các chuyển động của Trái Đất",
+      "currentLessonUrl": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/lop/10/geo10-b05",
+      "status": "editorial_ready_pending_integration_and_publication",
+      "reviewStatus": "in_review",
+      "bankPath": "src/content/grades/grade10.json",
+      "baselineBankSha256": "43c1e050dedcfd21fb4e8d7c2d915d04c8c0746b92fa705c15afd56812448bf6",
+      "authoredLessonAfterSummaryPatch": {
+        "lessonId": "geo10-b05",
+        "overview": "Tách hai nhóm hệ quả: tự quay tạo nhịp ngày đêm và sự khác nhau về giờ; chuyển động quanh Mặt Trời kết hợp trục nghiêng làm thay đổi độ dài ngày đêm và mùa.",
+        "objectives": [
+          "Giải thích sự luân phiên ngày đêm từ dạng cầu và chuyển động tự quay của Trái Đất.",
+          "Phân biệt giờ địa phương với giờ múi; tính chênh lệch giờ và điều chỉnh ngày lịch.",
+          "Giải thích ngày đêm dài ngắn theo mùa, vĩ độ và mùa trái ngược giữa hai bán cầu."
+        ],
+        "topics": [
+          {
+            "title": "Hệ quả địa lí của chuyển động tự quay quanh trục",
+            "body": "Trái Đất tự quay từ tây sang đông, tạo chu kì ngày đêm khoảng 24 giờ. Trên hình 5.1, trục nghiêng khoảng 66°33′ với mặt phẳng quỹ đạo, tương đương khoảng 23°27′ với phương vuông góc mặt phẳng đó; phải đọc đúng góc được vẽ. Nhịp ngày đêm và giờ theo kinh độ là hai hệ quả cần phân biệt.",
+            "summary": "Tự quay tây → đông tạo nhịp ngày đêm khoảng 24 giờ và khác biệt giờ theo kinh độ. Góc trục: 66°33′ với mặt phẳng quỹ đạo, 23°27′ với phương vuông góc.",
+            "sourceIds": [
+              "g10-sgk-u39"
+            ],
+            "subtopics": [
+              {
+                "title": "a) Sự luân phiên ngày đêm",
+                "body": "Dạng gần hình cầu làm Trái Đất có phần được chiếu sáng và phần khuất sáng ở cùng một thời điểm. Tự quay đưa phần lớn địa điểm lần lượt qua hai phần này, tạo ngày đêm luân phiên. Dạng cầu tạo sự phân chia sáng–tối; chuyển động tự quay tạo nhịp thay phiên khoảng một ngày. Ở vùng cực, trục nghiêng còn làm xuất hiện thời kì ngày hoặc đêm kéo dài, nên không hiểu mọi nơi đều có ngày và đêm trong từng khoảng 24 giờ.",
+                "summary": "Dạng cầu tạo phần sáng–tối; tự quay làm phần lớn nơi luân phiên ngày đêm khoảng 24 giờ. Vùng cực có thời kì ngày/đêm kéo dài.",
+                "sourceIds": [
+                  "g10-sgk-u39"
+                ]
+              },
+              {
+                "title": "b) Giờ trên Trái Đất",
+                "body": "Trong mô hình giờ Mặt Trời địa phương, các kinh tuyến khác nhau có giờ khác nhau; giờ địa phương phía đông đi trước phía tây. 360° quay trong khoảng 24 giờ tương ứng 15° kinh độ cho 1 giờ, hay 1° cho 4 phút. Giờ múi là giờ dùng chung theo quy ước; 24 múi lí thuyết rộng 15°, nhưng ranh giới và độ lệch giờ dân sự thực tế được điều chỉnh theo quốc gia. Không lấy kinh độ để tự thay giờ chính thức. SGK dùng mốc giờ múi 0 qua Greenwich (GMT); các bài đổi giờ trên web ghi độ lệch UTC để tính theo dữ kiện đã cho.\n\nKhi đề cho UTC và độ lệch, giờ nơi cần tìm = UTC + độ lệch; đủ 24 giờ chuyển sang ngày sau, âm thì lùi ngày. Ví dụ 20 giờ thứ Hai ở UTC tương ứng 3 giờ thứ Ba tại UTC+7. Đường chuyển ngày quốc tế nằm gần kinh tuyến 180° và uốn theo quy ước: đi qua từ phía tây sang phía đông thì lùi một ngày lịch, chiều ngược lại tăng một ngày. Việc đổi ngày ở đường này phải được phân biệt với phép cộng giờ thông thường.",
+                "summary": "Giờ Mặt Trời: phía đông đi trước, 15°≈1 giờ; giờ múi theo quy ước. Cộng độ lệch UTC, đủ 24 giờ sang ngày sau, âm lùi ngày; qua đường chuyển ngày gần 180°: tây→đông lùi 1 ngày, đông→tây thêm 1 ngày.",
+                "sourceIds": [
+                  "g10-sgk-u39"
+                ]
+              }
+            ],
+            "id": "geo10-b05-sgk-1",
+            "headingLabel": "1. Hệ quả địa lí của chuyển động tự quay quanh trục"
+          },
+          {
+            "title": "Hệ quả địa lí do chuyển động quanh Mặt Trời",
+            "body": "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo gần elip, hoàn thành một vòng trong khoảng một năm. Trong mô hình của bài, độ nghiêng và hướng của trục gần như được giữ nguyên trong một vòng quỹ đạo; do đó hai bán cầu thay phiên ngả về phía Mặt Trời. Quan sát góc chiếu và thời gian được chiếu sáng để giải thích hệ quả, thay vì chỉ nhìn khoảng cách trên hình không đúng tỉ lệ.",
+            "summary": "Trái Đất đi quanh Mặt Trời khoảng một năm; trục nghiêng gần giữ hướng làm góc chiếu và thời gian sáng thay đổi. Hình quỹ đạo là sơ đồ giản lược.",
+            "sourceIds": [
+              "g10-sgk-u39",
+              "g10-nasa-seasons-u39"
+            ],
+            "subtopics": [
+              {
+                "title": "a) Hiện tượng ngày đêm dài ngắn khác nhau",
+                "body": "Ở bán cầu đang ngả về Mặt Trời, ngày thường dài hơn đêm; bán cầu kia có ngày ngắn hơn đêm. Diễn biến đảo chiều sau khoảng nửa năm. Theo mô hình hình học, quanh Xích đạo ngày đêm gần 12 giờ quanh năm; càng xa Xích đạo, chênh lệch theo mùa càng lớn. Trong vùng từ vòng cực về cực có thể có ngày hoặc đêm 24 giờ; ở hai cực mỗi thời kì kéo dài gần nửa năm.\n\nCác mốc 21/3, 22/6, 23/9, 22/12 trên hình SGK là mốc quy ước để học: quanh xuân phân và thu phân, độ dài ngày đêm gần bằng nhau; gần hạ chí ở Bắc bán cầu, ngày phía Bắc dài còn phía Nam ngắn, và ngược lại gần đông chí. Ngày thiên văn chính xác có thể thay đổi theo năm; mô hình không tính chi tiết khúc xạ khí quyển.",
+                "summary": "Ngày đêm đổi theo mùa/vĩ độ, trái chiều ở hai bán cầu: Xích đạo gần 12 giờ ngày quanh năm, vùng cực có ngày/đêm kéo dài. Mốc chí–phân trong SGK là gần đúng; ở thời điểm phân ngày đêm gần bằng nhau.",
+                "sourceIds": [
+                  "g10-sgk-u39"
+                ]
+              },
+              {
+                "title": "b) Các mùa trong năm",
+                "body": "Mùa là phần thời gian trong năm có đặc trưng thời tiết và khí hậu riêng. Trục nghiêng kết hợp chuyển động quanh Mặt Trời làm thay đổi góc chiếu và số giờ nhận ánh sáng: bán cầu ngả về Mặt Trời nhận nhiều năng lượng hơn, bước vào mùa nóng; bán cầu kia ở mùa lạnh. Hai bán cầu có mùa trái nhau; chênh lệch khoảng cách tới Mặt Trời không phải nguyên nhân chính của chu kì mùa.\n\nTheo cách chia thiên văn trong hình 5.3 ở Bắc bán cầu, bốn mùa lần lượt bắt đầu quanh 21/3, 22/6, 23/9, 22/12; Nam bán cầu có mùa ngược lại. Cách tính mùa dân gian và lịch có thể khác. Bốn mùa thường thể hiện rõ ở ôn đới; ở nhiều vùng nhiệt đới, mùa mưa–khô nổi bật hơn, còn hàn đới có mùa lạnh kéo dài. Không áp dụng một lịch mùa giống nhau cho mọi nơi.",
+                "summary": "Trục nghiêng và chuyển động quanh Mặt Trời tạo mùa trái nhau ở hai bán cầu. Ôn đới thường rõ bốn mùa, nhiều vùng nhiệt đới rõ mưa–khô, hàn đới lạnh kéo dài; lịch mùa tùy cách chia.",
+                "sourceIds": [
+                  "g10-sgk-u39",
+                  "g10-nasa-seasons-u39"
+                ]
+              }
+            ],
+            "id": "geo10-b05-sgk-2",
+            "headingLabel": "2. Hệ quả địa lí do chuyển động quanh Mặt Trời"
+          }
+        ],
+        "takeaways": [
+          "Dạng cầu tạo phần sáng–tối; tự quay tạo nhịp luân phiên ở phần lớn nơi.",
+          "Giờ Mặt Trời theo kinh độ khác giờ múi theo quy ước; tính giờ phải ghi cả ngày.",
+          "Trục nghiêng kết hợp chuyển động quanh Mặt Trời tạo mùa trái nhau ở hai bán cầu.",
+          "Độ dài ngày đêm đổi theo mùa và vĩ độ; mốc chí–phân trên sơ đồ là gần đúng."
+        ],
+        "application": {
+          "title": "Em thử vận dụng",
+          "text": "Giả định một sự kiện được ghi lúc 23 giờ 30 phút ngày 30/6 theo UTC. Tính giờ tại UTC+7 và UTC−4 ở cùng thời điểm, ghi cả ngày tháng; các độ lệch này đã cho sẵn, không gán cho quốc gia đang dùng giờ mùa hè. Sau đó giải thích vì sao vào khoảng tháng 6, một nơi ở Bắc bán cầu có ngày dài hơn một nơi cùng độ lớn vĩ độ ở Nam bán cầu.",
+          "sourceIds": [
+            "g10-sgk-u39",
+            "g10-nasa-seasons-u39"
+          ]
+        },
+        "textbookAlignment": {
+          "status": "verified_outline",
+          "sourceIds": [
+            "g10-sgk-u39"
+          ],
+          "checkedAt": "2026-11-16",
+          "note": "U39 đã xem trực tiếp SGK tr.17–20, giữ hai mục chính và bốn nhánh, hoàn chỉnh tên theo ảnh. Ngày chí–phân và góc trục được đọc theo mô hình SGK; diễn giải bổ sung phân biệt giờ dân sự/giờ địa phương và giới hạn hình học. Đối chiếu đề mục không thay giáo viên duyệt nội dung."
+        }
+      },
+      "summaryChanges": [
+        {
+          "path": "topics/0/summary",
+          "before": "Tự quay từ tây sang đông: chu kì ngày đêm khoảng 24 giờ; hai hệ quả ở bài là luân phiên ngày đêm và giờ theo kinh độ. Góc trục 66°33′ với mặt phẳng quỹ đạo khác góc 23°27′ với phương vuông góc.",
+          "after": "Tự quay tây → đông tạo nhịp ngày đêm khoảng 24 giờ và khác biệt giờ theo kinh độ. Góc trục: 66°33′ với mặt phẳng quỹ đạo, 23°27′ với phương vuông góc."
+        },
+        {
+          "path": "topics/0/subtopics/0/summary",
+          "before": "Dạng cầu chia phần sáng–tối; tự quay làm phần lớn nơi luân phiên ngày đêm khoảng 24 giờ. Vùng cực có thời kì ngày/đêm kéo dài, không phải mọi nơi đều đổi sáng–tối mỗi ngày.",
+          "after": "Dạng cầu tạo phần sáng–tối; tự quay làm phần lớn nơi luân phiên ngày đêm khoảng 24 giờ. Vùng cực có thời kì ngày/đêm kéo dài."
+        },
+        {
+          "path": "topics/0/subtopics/1/summary",
+          "before": "Giờ địa phương theo kinh độ: phía đông đi trước, 15°≈1 giờ. Giờ múi theo quy ước, ranh giới thực tế không luôn thẳng. Cộng độ lệch UTC và đổi ngày nếu vượt 0–24 giờ; qua đường chuyển ngày gần 180° theo chiều tây→đông lùi 1 ngày, đông→tây tăng 1 ngày.",
+          "after": "Giờ Mặt Trời: phía đông đi trước, 15°≈1 giờ; giờ múi theo quy ước. Cộng độ lệch UTC, đủ 24 giờ sang ngày sau, âm lùi ngày; qua đường chuyển ngày gần 180°: tây→đông lùi 1 ngày, đông→tây thêm 1 ngày."
+        },
+        {
+          "path": "topics/1/summary",
+          "before": "Quanh Mặt Trời khoảng một năm; trục nghiêng và gần giữ hướng trong một vòng quỹ đạo làm góc chiếu, thời gian chiếu sáng của mỗi bán cầu thay đổi. Hình quỹ đạo chỉ là mô hình giản lược.",
+          "after": "Trái Đất đi quanh Mặt Trời khoảng một năm; trục nghiêng gần giữ hướng làm góc chiếu và thời gian sáng thay đổi. Hình quỹ đạo là sơ đồ giản lược."
+        },
+        {
+          "path": "topics/1/subtopics/0/summary",
+          "before": "Ngày đêm đổi theo mùa và vĩ độ, trái chiều giữa hai bán cầu. Xích đạo gần 12 giờ quanh năm; xa Xích đạo chênh lớn hơn, vùng cực có ngày/đêm kéo dài. Các mốc chí–phân trong SGK là quy ước; ngày đêm chỉ gần bằng nhau ở thời điểm phân.",
+          "after": "Ngày đêm đổi theo mùa/vĩ độ, trái chiều ở hai bán cầu: Xích đạo gần 12 giờ ngày quanh năm, vùng cực có ngày/đêm kéo dài. Mốc chí–phân trong SGK là gần đúng; ở thời điểm phân ngày đêm gần bằng nhau."
+        },
+        {
+          "path": "topics/1/subtopics/1/summary",
+          "before": "Mùa do trục nghiêng và chuyển động quanh Mặt Trời làm đổi góc chiếu/thời gian chiếu sáng, hai bán cầu trái mùa. Ôn đới thường rõ bốn mùa, nhiều vùng nhiệt đới nổi bật mưa–khô, hàn đới lạnh kéo dài; lịch mùa tuỳ cách chia.",
+          "after": "Trục nghiêng và chuyển động quanh Mặt Trời tạo mùa trái nhau ở hai bán cầu. Ôn đới thường rõ bốn mùa, nhiều vùng nhiệt đới rõ mưa–khô, hàn đới lạnh kéo dài; lịch mùa tùy cách chia."
+        }
+      ],
+      "quickStudySupplement": {
+        "misconception": "Phép cộng độ lệch UTC có thể làm đổi ngày do vượt 0–24 giờ; quy tắc qua đường chuyển ngày quốc tế là quy ước khác. Không tự dùng kinh độ để thay giờ dân sự của một nơi.",
+        "sourceIds": [
+          "g10-nasa-seasons-u39",
+          "g10-sgk-u39"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo10-b05-u88-recall",
+            "kind": "recall",
+            "prompt": "Ngày đêm luân phiên và mùa gắn với những chuyển động nào?",
+            "teacherExpected": "Ngày đêm gắn tự quay; mùa gắn chuyển động quanh Mặt Trời kết hợp trục nghiêng giữ hướng.",
+            "sourceIds": [
+              "g10-sgk-u39",
+              "g10-nasa-seasons-u39"
+            ]
+          },
+          {
+            "id": "geo10-b05-u88-transfer",
+            "kind": "transfer",
+            "prompt": "Ví dụ chỉ cho UTC+7: lúc UTC là 20:00 ngày 10 thì giờ khu vực đó là khi nào?",
+            "teacherExpected": "03:00 ngày 11 theo độ lệch cho trước; không coi đây là giờ Mặt Trời địa phương.",
+            "sourceIds": [
+              "g10-sgk-u39"
+            ]
+          }
+        ],
+        "currentLearningLink": "/lop/10/geo10-b05#section-visual-learning",
+        "futureModelId": "sun-earth",
+        "futureModelUrl": null,
+        "integrationRule": "Chỉ mở gợi ý/đáp án theo yêu cầu trong bài học; chưa đưa vào đề thi, không tự chấm câu trả lời mở, không tạo liên kết mô hình chưa phát hành."
+      },
+      "wordCount": {
+        "method": "whitespace-separated tokens in topic/subtopic summaries only; not reading time",
+        "before": 264,
+        "after": 210
+      }
+    }
+  ],
+  "errata": [
+    {
+      "source": "U87_LEARNING_CONTRACT_2026-11-25.json / geo10-b05 mustRetain",
+      "issue": "Brief nhắc Mặt Trời lên thiên đỉnh, nhưng mục này chưa nằm trong hai đề mục/bốn nhánh hoặc body đang dùng.",
+      "resolution": "Giữ cấu trúc và body hiện có; chưa tự bổ sung kiến thức/đề mục. Ghi để kiểm nguồn SGK trước khi mở rộng, không sửa hồi tố hồ sơ U87."
+    }
+  ],
+  "integrationRequirements": [
+    "Áp dụng patch có test/baseline guard vào bank đúng phiên bản; dựng lại model bài từ cùng bank.",
+    "Gắn điểm dễ nhầm và hai câu tự kiểm vào giao diện bài theo chuẩn U87; đáp án mở theo yêu cầu, không hiển thị trước lượt tự giải thích.",
+    "Kiểm nguồn, outline/progress/Storage, hồi quy, build và nghiệm thu/phát hành theo lịch sau V1 hiện tại."
+  ]
+}

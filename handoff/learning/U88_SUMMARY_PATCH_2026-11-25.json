@@ -1,0 +1,253 @@
+{
+  "format": "RFC6902 operation groups, apply sequentially to matching banks",
+  "guardPolicy": "Validate each bank baseline once before its first group, then apply groups in order.",
+  "status": "not_applied",
+  "operationsContainTests": true,
+  "groups": [
+    {
+      "bankPath": "src/content/grades/grade6.json",
+      "baselineBankSha256": "3e7523c2f273bec77e9d3e69303222da851b4d02aa4e0ad7578c9b11b859a8ab",
+      "lessonId": "geo6-b07",
+      "operations": [
+        {
+          "op": "test",
+          "path": "/lessons/7/lessonId",
+          "value": "geo6-b07"
+        },
+        {
+          "op": "test",
+          "path": "/lessons/7/topics/0/summary",
+          "value": "Tự quay tây → đông, ngược kim đồng hồ khi nhìn từ cực Bắc. Trục tạo góc 66°33′ với mặt phẳng quỹ đạo (khoảng 23,5° với đường vuông góc). Bài học dùng một ngày 24 giờ."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/7/topics/0/summary",
+          "value": "Tự quay tây → đông, ngược kim đồng hồ khi nhìn từ cực Bắc. Trục nghiêng 66°33′ với mặt phẳng quỹ đạo (23°27′ với phương vuông góc); bài tính giờ dùng ngày 24 giờ."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/7/topics/1/summary",
+          "value": "Dạng cầu và sự tự quay giải thích ngày đêm luân phiên. Sự tự quay còn gắn với giờ trên Trái Đất và sự lệch hướng chuyển động."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/7/topics/1/summary",
+          "value": "Dạng cầu tạo phần sáng–tối; tự quay tạo ngày đêm luân phiên, sự khác nhau về giờ và lệch hướng chuyển động."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/7/topics/1/subtopics/0/summary",
+          "value": "Dạng cầu tạo phần sáng và tối; tự quay làm ngày đêm luân phiên ở phần lớn các nơi. Vùng cực có thời kì ngày hoặc đêm kéo dài."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/7/topics/1/subtopics/0/summary",
+          "value": "Tự quay đưa phần lớn địa điểm qua phần sáng và tối. Vùng cực có thời kì ngày hoặc đêm kéo dài."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/7/topics/1/subtopics/1/summary",
+          "value": "Giờ theo Mặt Trời phụ thuộc kinh độ; giờ khu vực dùng chung trong khu vực quy ước. Việt Nam: UTC+7. Giờ đích = giờ gốc + chênh lệch UTC; qua 24 giờ hoặc dưới 0 giờ phải đổi cả ngày."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/7/topics/1/subtopics/1/summary",
+          "value": "Giờ Mặt Trời theo kinh độ; giờ khu vực theo quy ước. Việt Nam dùng UTC+7; cộng chênh lệch UTC, từ 24 giờ trở lên sang ngày sau, giờ âm lùi ngày."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/7/topics/1/subtopics/2/summary",
+          "value": "Bán cầu Bắc lệch phải, bán cầu Nam lệch trái theo hướng đang chuyển động; không hiểu phải/trái là một hướng Đông/Tây cố định."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/7/topics/1/subtopics/2/summary",
+          "value": "Bắc bán cầu lệch phải, Nam bán cầu lệch trái theo hướng chuyển động; phải/trái không cố định là Đông/Tây."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/7/takeaways",
+          "value": [
+            "Tự quay tây → đông; dùng ngày 24 giờ trong bài tính giờ.",
+            "Dạng cầu tạo phần sáng/tối, tự quay làm chúng lần lượt đi qua các địa điểm.",
+            "Đổi giờ theo chênh lệch UTC và kiểm tra cả ngày trước/ngày sau.",
+            "Phải/trái của sự lệch hướng được xét theo hướng đang chuyển động."
+          ]
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/7/takeaways",
+          "value": [
+            "Tự quay tây → đông; bài tính giờ dùng ngày 24 giờ.",
+            "Dạng cầu tạo phần sáng–tối; tự quay làm phần lớn nơi luân phiên ngày đêm.",
+            "Đổi giờ theo chênh lệch UTC và ghi cả ngày trước/sau.",
+            "Lệch phải ở bán cầu Bắc, trái ở bán cầu Nam theo hướng đang chuyển động."
+          ]
+        }
+      ]
+    },
+    {
+      "bankPath": "src/content/grades/grade6.json",
+      "baselineBankSha256": "3e7523c2f273bec77e9d3e69303222da851b4d02aa4e0ad7578c9b11b859a8ab",
+      "lessonId": "geo6-b08",
+      "operations": [
+        {
+          "op": "test",
+          "path": "/lessons/8/lessonId",
+          "value": "geo6-b08"
+        },
+        {
+          "op": "test",
+          "path": "/lessons/8/topics/0/summary",
+          "value": "Quỹ đạo elip gần tròn; hướng tây → đông; một vòng khoảng 365 ngày 6 giờ. Trục nghiêng khoảng 66,5° với mặt phẳng quỹ đạo, giữ hướng gần như không đổi trong năm."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/8/topics/0/summary",
+          "value": "Quỹ đạo elip gần tròn, hướng tây → đông, một vòng khoảng 365 ngày 6 giờ. Trục nghiêng khoảng 66,5° với mặt phẳng quỹ đạo và gần giữ nguyên hướng trong năm."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/8/topics/1/summary",
+          "value": "Trục nghiêng giữ hướng khi Trái Đất đi quanh Mặt Trời → góc chiếu và thời gian sáng thay đổi → mùa và ngày đêm dài ngắn khác nhau."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/8/topics/1/summary",
+          "value": "Trục nghiêng giữ hướng + chuyển động quanh Mặt Trời → góc chiếu và thời gian sáng đổi → mùa và độ dài ngày đêm đổi."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/8/topics/1/subtopics/0/summary",
+          "value": "Ở đới ôn hoà: tháng 6 Bắc hạ – Nam đông; tháng 12 ngược lại. Nguyên nhân là trục nghiêng và sự chuyển động, không phải gần/xa Mặt Trời. Biểu hiện mùa khác nhau theo vĩ độ."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/8/topics/1/subtopics/0/summary",
+          "value": "Ở ôn đới, khoảng tháng 6: Bắc hạ–Nam đông; tháng 12 ngược lại. Biểu hiện mùa tùy vĩ độ; nguyên nhân chính không phải gần/xa Mặt Trời."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/8/topics/1/subtopics/1/summary",
+          "value": "Ôn hoà: hạ ngày dài, đông ngày ngắn; gần các ngày phân thì ngày đêm gần bằng nhau. Xích đạo gần 12 giờ ngày quanh năm; vùng cực có ngày/đêm kéo dài. Mốc lịch trên sơ đồ là gần đúng."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/8/topics/1/subtopics/1/summary",
+          "value": "Ôn đới: hạ ngày dài, đông ngày ngắn; gần các ngày phân, ngày đêm gần bằng nhau. Xích đạo gần 12 giờ ngày quanh năm, vùng cực có ngày/đêm kéo dài; mốc lịch trên sơ đồ là gần đúng."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/8/takeaways",
+          "value": [
+            "Trục nghiêng giữ hướng cùng chuyển động quanh Mặt Trời là nguyên nhân tạo mùa.",
+            "Mùa hai bán cầu trái ngược; bốn mùa rõ nhất ở đới ôn hoà.",
+            "Không lấy khoảng cách đến Mặt Trời làm nguyên nhân chính của mùa.",
+            "Ngày đêm gần bằng nhau quanh năm ở Xích đạo, thay đổi rõ hơn khi xa Xích đạo."
+          ]
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/8/takeaways",
+          "value": [
+            "Trục nghiêng giữ hướng kết hợp chuyển động quanh Mặt Trời tạo mùa.",
+            "Hai bán cầu trái mùa; bốn mùa rõ nhất ở ôn đới.",
+            "Khoảng cách tới Mặt Trời không phải nguyên nhân chính của mùa.",
+            "Độ dài ngày đêm thay đổi theo mùa và vĩ độ; Xích đạo gần 12 giờ ngày quanh năm."
+          ]
+        }
+      ]
+    },
+    {
+      "bankPath": "src/content/grades/grade10.json",
+      "baselineBankSha256": "43c1e050dedcfd21fb4e8d7c2d915d04c8c0746b92fa705c15afd56812448bf6",
+      "lessonId": "geo10-b05",
+      "operations": [
+        {
+          "op": "test",
+          "path": "/lessons/4/lessonId",
+          "value": "geo10-b05"
+        },
+        {
+          "op": "test",
+          "path": "/lessons/4/topics/0/summary",
+          "value": "Tự quay từ tây sang đông: chu kì ngày đêm khoảng 24 giờ; hai hệ quả ở bài là luân phiên ngày đêm và giờ theo kinh độ. Góc trục 66°33′ với mặt phẳng quỹ đạo khác góc 23°27′ với phương vuông góc."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/4/topics/0/summary",
+          "value": "Tự quay tây → đông tạo nhịp ngày đêm khoảng 24 giờ và khác biệt giờ theo kinh độ. Góc trục: 66°33′ với mặt phẳng quỹ đạo, 23°27′ với phương vuông góc."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/4/topics/0/subtopics/0/summary",
+          "value": "Dạng cầu chia phần sáng–tối; tự quay làm phần lớn nơi luân phiên ngày đêm khoảng 24 giờ. Vùng cực có thời kì ngày/đêm kéo dài, không phải mọi nơi đều đổi sáng–tối mỗi ngày."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/4/topics/0/subtopics/0/summary",
+          "value": "Dạng cầu tạo phần sáng–tối; tự quay làm phần lớn nơi luân phiên ngày đêm khoảng 24 giờ. Vùng cực có thời kì ngày/đêm kéo dài."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/4/topics/0/subtopics/1/summary",
+          "value": "Giờ địa phương theo kinh độ: phía đông đi trước, 15°≈1 giờ. Giờ múi theo quy ước, ranh giới thực tế không luôn thẳng. Cộng độ lệch UTC và đổi ngày nếu vượt 0–24 giờ; qua đường chuyển ngày gần 180° theo chiều tây→đông lùi 1 ngày, đông→tây tăng 1 ngày."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/4/topics/0/subtopics/1/summary",
+          "value": "Giờ Mặt Trời: phía đông đi trước, 15°≈1 giờ; giờ múi theo quy ước. Cộng độ lệch UTC, đủ 24 giờ sang ngày sau, âm lùi ngày; qua đường chuyển ngày gần 180°: tây→đông lùi 1 ngày, đông→tây thêm 1 ngày."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/4/topics/1/summary",
+          "value": "Quanh Mặt Trời khoảng một năm; trục nghiêng và gần giữ hướng trong một vòng quỹ đạo làm góc chiếu, thời gian chiếu sáng của mỗi bán cầu thay đổi. Hình quỹ đạo chỉ là mô hình giản lược."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/4/topics/1/summary",
+          "value": "Trái Đất đi quanh Mặt Trời khoảng một năm; trục nghiêng gần giữ hướng làm góc chiếu và thời gian sáng thay đổi. Hình quỹ đạo là sơ đồ giản lược."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/4/topics/1/subtopics/0/summary",
+          "value": "Ngày đêm đổi theo mùa và vĩ độ, trái chiều giữa hai bán cầu. Xích đạo gần 12 giờ quanh năm; xa Xích đạo chênh lớn hơn, vùng cực có ngày/đêm kéo dài. Các mốc chí–phân trong SGK là quy ước; ngày đêm chỉ gần bằng nhau ở thời điểm phân."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/4/topics/1/subtopics/0/summary",
+          "value": "Ngày đêm đổi theo mùa/vĩ độ, trái chiều ở hai bán cầu: Xích đạo gần 12 giờ ngày quanh năm, vùng cực có ngày/đêm kéo dài. Mốc chí–phân trong SGK là gần đúng; ở thời điểm phân ngày đêm gần bằng nhau."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/4/topics/1/subtopics/1/summary",
+          "value": "Mùa do trục nghiêng và chuyển động quanh Mặt Trời làm đổi góc chiếu/thời gian chiếu sáng, hai bán cầu trái mùa. Ôn đới thường rõ bốn mùa, nhiều vùng nhiệt đới nổi bật mưa–khô, hàn đới lạnh kéo dài; lịch mùa tuỳ cách chia."
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/4/topics/1/subtopics/1/summary",
+          "value": "Trục nghiêng và chuyển động quanh Mặt Trời tạo mùa trái nhau ở hai bán cầu. Ôn đới thường rõ bốn mùa, nhiều vùng nhiệt đới rõ mưa–khô, hàn đới lạnh kéo dài; lịch mùa tùy cách chia."
+        },
+        {
+          "op": "test",
+          "path": "/lessons/4/takeaways",
+          "value": [
+            "Phân biệt phần sáng–tối do dạng cầu và nhịp luân phiên do tự quay.",
+            "Giờ địa phương theo kinh độ khác giờ múi theo quy ước; luôn kiểm tra cả ngày lịch.",
+            "Trục nghiêng và chuyển động quanh Mặt Trời tạo ngày đêm theo mùa/vĩ độ và mùa trái nhau giữa hai bán cầu."
+          ]
+        },
+        {
+          "op": "replace",
+          "path": "/lessons/4/takeaways",
+          "value": [
+            "Dạng cầu tạo phần sáng–tối; tự quay tạo nhịp luân phiên ở phần lớn nơi.",
+            "Giờ Mặt Trời theo kinh độ khác giờ múi theo quy ước; tính giờ phải ghi cả ngày.",
+            "Trục nghiêng kết hợp chuyển động quanh Mặt Trời tạo mùa trái nhau ở hai bán cầu.",
+            "Độ dài ngày đêm đổi theo mùa và vĩ độ; mốc chí–phân trên sơ đồ là gần đúng."
+          ]
+        }
+      ]
+    }
+  ]
+}
