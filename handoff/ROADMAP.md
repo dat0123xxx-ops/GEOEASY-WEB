@@ -4,6 +4,10 @@
 
 Đã sửa phản hồi lưu/fullscreen và phân biệt thông tin giảm chuyển động; 381 tests/typecheck/build đạt. Xem `U86_GLOBE_FEEDBACK_2026-11-25.md`. Q28 vẫn Đang kiểm; ba luồng cơ bản đã xác nhận trên v61, 32 ca browser chưa bắt đầu và sáu ca đo thiết bị U72 chờ. Tiếp browser/Tab/Esc/lưu và các case còn lại với bằng chứng thực tế trên bản mới; kiểm thử fixture không thay nghiệm thu thiết bị. Các mốc và nghiệm thu U69 giữ nguyên. Các mục dưới đây ghi lịch sử từng mốc.
 
+## Đề xuất học liệu sau V1 — U87–U110, chưa triển khai
+
+Theo yêu cầu ngày 25/11, đã lập [lộ trình mở rộng học liệu](LEARNING_EXPANSION_ROADMAP_2026-11-25.md): 24 đợt nhỏ, bốn mô hình 3D ưu tiên (Trái Đất–Mặt Trời, địa hình–đồng mức, lưu vực, gió vượt núi), nâng Ghi nhớ nhanh trên 21 bài pilot và bốn mẫu hoạt động lập luận bằng chứng. Mỗi cụm đi từ kiến thức → mô hình → suy luận. JSON cùng tên lưu ID bài, phụ thuộc và điều kiện chốt; mọi ID đã đối chiếu danh mục v62. Chưa sửa học liệu/app, chưa tính 24 đợt là hoàn tất và chưa mở rộng toàn bộ 196 bài theo mẫu mới. Giữ nghiệm thu U86/V1, lịch 03/12 và backlog U78–U85; đề xuất triển khai sau V1, bắt đầu U87 rồi U88–U95.
+
 ## U86 — kiểm tự động/hồ sơ xong, nghiệm thu browser/thiết bị còn chờ
 
 24/11:377tests/typecheck/build guard đạt; dựng lại đúng sourcev61 khớp65hash build, ngân hàng0lỗi/197cảnh báo đã biết; cả ba tuyến trong ngân sách. Không thay runtime hoặc tạo phiên bản Site mới. Hồ sơ ở `U86_V1_REGRESSION_2026-11-24.md`, hướng dẫn vận hành và nghiệm thu V1.

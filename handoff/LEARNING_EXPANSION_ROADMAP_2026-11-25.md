@@ -1,0 +1,167 @@
+# GEOEASY — đề xuất mở rộng học liệu và tư duy phản biện
+
+**Ngày 25/11/2026 — đề xuất U87–U110, gồm 24 đợt nhỏ; chưa triển khai tính năng.** Giữ V1 ổn định ngày 03/12 và hoàn tất nghiệm thu U86 trước khi đưa các tính năng mới vào. Chuỗi U01–U69 vẫn 69/69 = 100%; 24 đề xuất không cộng vào tiến độ đã hoàn thành. Web hiện tại vẫn v62.
+
+Mục tiêu là giúp học sinh nhớ kiến thức cốt lõi, quan sát quan hệ không gian/quá trình và biết đưa kết luận có bằng chứng. Các bài giữ bộ Kết nối tri thức với cuộc sống, phong cách Mono và lớp 6–12. Đợt này chỉ lập kế hoạch và mẫu nội dung để xem xét; không chỉnh học liệu đang chạy hoặc gán phê duyệt học thuật.
+
+## 1. Căn cứ hiện tại và cách chọn việc
+
+- Thư viện đã có 5 mục: Cấu tạo Trái Đất, Các quyển tự nhiên, Các mảng kiến tạo, Khí áp & gió mùa, Địa cầu & tọa độ; liên kết 23 bài khác nhau.
+- 196 mục đã có minh họa. Tự quay (`earth_rotation`), quỹ đạo (`earth_orbit`), lát cắt (`relief_profile`), chuỗi sản xuất và cơ cấu ngành đã có bản tương tác; ưu tiên nâng đúng khoảng trống quan sát và suy luận.
+- Học chi tiết và Ghi nhớ nhanh đã tồn tại, lấy từ cùng bank. Nâng chất lượng `takeaways`, `topic.summary`, `subtopic.summary`; giữ mã và đề mục.
+- Chọn 21 bài pilot đủ cả 7 khối. Bốn mô hình ưu tiên chia thành hai đợt kỹ thuật mỗi mô hình. Nội dung dân cư–kinh tế dùng biểu đồ và mạng liên kết tương tác, có thể dùng sa bàn 2.5D khi giúp so sánh phương án.
+
+## 2. Các mô hình nên làm
+
+| Ưu tiên | Mô hình | Bài tiêu biểu | Phần cần bổ sung | Câu hỏi học sinh phải giải thích |
+| --- | --- | --- | --- | --- |
+| P1 | Trái Đất–Mặt Trời: ngày đêm và mùa | L6 B7, L6 B8, L10 B5 | Đổi thời gian, mốc quỹ đạo và độ nghiêng; theo dõi hai bán cầu và một điểm quan sát. | Trong cùng quỹ đạo mô phỏng, đổi độ nghiêng sẽ làm bằng chứng về mùa thay đổi thế nào? |
+| P1 | Địa hình–đường đồng mức–lát cắt | L6 B14, L7 B5, L8 B2, L10 B3 | Xoay địa hình, bật đồng mức, chọn A–B và đọc hai tuyến theo mục tiêu cho trước. | Một tuyến ngắn hơn có đủ để kết luận là lựa chọn phù hợp hơn trong tình huống này? |
+| P1 | Lưu vực sông, thấm và dòng chảy | L6 B19, L6 B20, L8 B6, L9 B15, L10 B11, L12 B31 | Giữ cùng trận mưa và địa hình, so hai mặt phủ/độ ẩm đất; đọc bảng và đường diễn biến. | Kết quả hai lượt thử đủ để kết luận điều gì và còn thiếu điều kiện nào? |
+| P1 | Gió vượt núi, mưa địa hình và hiệu ứng phơn | L6 B16, L7 B1, L7 B5, L8 B4, L10 B9, L12 B2, L12 B3 | Đổi nguồn ẩm, hướng gió và địa hình; xem các bước đi lên/ngưng tụ/đi xuống theo giả định. | Thông tin về hướng gió đã đủ giải thích chênh lệch mưa giữa hai sườn chưa? |
+| P2 | Karst, hang động và nước ngầm | L6 B11, L6 B13, L6 B20, L8 B2, L10 B7 | Mặt cắt đá vôi, nước thấm và hòa tan; quy ước thời gian địa chất. | Quan sát hang động có cho biết toàn bộ đường đi của nước ngầm không? |
+| P2 | Xói mòn, vận chuyển và bồi tụ châu thổ | L6 B20, geo8-chude-64, L9 B19, L12 B31 | Đổi dòng nước và lượng vật liệu trong cảnh giả định, đối chiếu bồi/xói. | Bồi tụ ở một vị trí có chứng minh toàn vùng châu thổ đang mở rộng không? |
+
+P1 là phạm vi pilot U87–U110. P2 là ứng viên sau pilot, chưa đặt mã hay ngày triển khai; phải tìm nguồn, xác định mức giản lược và được duyệt trước. Cảnh thiên tai, mặt phủ, ngân sách và đường đi dùng dữ kiện học tập; bản mô phỏng không hiển thị như dự báo địa phương.
+
+Mô hình ngày đêm/mùa cần giữ đúng hướng trục trong năm và phân biệt hai cách đo góc nghiêng. Nguồn khoa học: [NASA — What Causes the Seasons?](https://spaceplace.nasa.gov/seasons/en/). Địa hình 2D và 3D cần khớp đường đồng mức: [USGS — Topographic Mapping](https://www.usgs.gov/educational-resources/topographic-mapping). Lưu vực phải xét mưa, đất, mặt phủ và địa hình: [USGS — Surface Runoff](https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle). Mô hình gió vượt núi cần điều kiện độ ẩm và dòng khí, tham khảo [WMO International Cloud Atlas](https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html). Các nguồn này hỗ trợ cơ chế; thông số mô hình cụ thể cần đối chiếu tiếp khi triển khai.
+
+## 3. Mẫu lý thuyết cô đọng
+
+Mỗi bài có khung đọc nhanh: **3–5 ý cốt lõi → một quan hệ cần hiểu → một điểm hay nhầm → hai câu tự kiểm → mở mô hình hoặc dữ liệu đúng bài**. Từng đề mục giữ 1–2 câu ngắn và mọi điều kiện, đơn vị, thời điểm cần thiết. Giữ phần mở rộng và nguồn trong cùng bài; nội dung dài được mở theo nhu cầu. Bài thực hành dùng nhiệm vụ, dữ kiện, bước làm và tiêu chí kiểm kết quả.
+
+Hai mẫu dưới là đề xuất để duyệt, chưa thay văn bản trên web.
+
+### Mẫu lớp 6 Bài 8 — Trái Đất quanh Mặt Trời
+
+- Trái Đất đi quanh Mặt Trời theo quỹ đạo elip gần tròn, một vòng khoảng 365 ngày 6 giờ.
+- Trục giữ hướng gần như không đổi trong năm, nghiêng khoảng 66,5° với mặt phẳng quỹ đạo, tương đương 23,5° với phương vuông góc mặt phẳng đó.
+- Chuyển động quanh Mặt Trời và trục nghiêng làm góc chiếu, thời gian chiếu sáng thay đổi; hai bán cầu có mùa trái ngược.
+- Bốn mùa rõ ở đới ôn hòa; Xích đạo có độ dài ngày gần 12 giờ quanh năm, chênh lệch ngày đêm theo mùa tăng khi xa Xích đạo.
+
+**Điểm cần tránh nhầm:** khoảng cách gần/xa Mặt Trời không giải thích nguyên nhân chính của mùa. **Tự kiểm:** Tháng 6, vùng ôn hòa ở hai bán cầu nhận điều kiện chiếu sáng khác nhau ra sao? Nếu trục không nghiêng trong quỹ đạo tròn giản lược, bằng chứng về mùa thay đổi thế nào? Dùng mô hình để kiểm câu trả lời, rồi ghi giới hạn của kết luận. Căn cứ: văn bản `geo6-b08` hiện có và NASA; giữ các nhánh đề mục đầy đủ khi đưa vào bài.
+
+### Mẫu lớp 12 Bài 11 — Chuyển dịch cơ cấu kinh tế
+
+- Xem cơ cấu theo ngành, thành phần kinh tế và lãnh thổ; ba mặt có quan hệ với nhau.
+- Tỉ trọng = giá trị bộ phận / tổng cùng năm × 100%; chênh lệch hai tỉ trọng tính bằng điểm phần trăm.
+- Muốn kết luận quy mô tăng hay giảm, cần đọc thêm giá trị tuyệt đối; muốn xét tăng trưởng thực, cần hệ giá phù hợp.
+- Khi đọc cơ cấu GDP trong bài, giữ riêng thuế sản phẩm trừ trợ cấp sản phẩm và kiểm năm, đơn vị, địa giới.
+
+**Tình huống giả định:** tổng tăng từ 100 lên 200 đơn vị, một ngành giảm tỉ trọng từ 30% xuống 20%. Giá trị ngành tăng từ 30 lên 40 đơn vị; chưa thể dùng hai tỉ trọng để nói ngành suy giảm hoặc kết luận tăng trưởng thực. **Tự kiểm:** tỉ trọng thay đổi bao nhiêu điểm phần trăm? Cần dữ kiện nào để nói về tăng trưởng thực? Đây là thẻ đọc chỉ tiêu của bài; các ý về vai trò, nguyên nhân, thành phần và lãnh thổ tiếp tục nằm ở những đề mục tương ứng.
+
+## 4. Bốn mẫu hoạt động tư duy phản biện
+
+| Mẫu hoạt động | Học sinh thực hiện | Hình thức phù hợp |
+| --- | --- | --- |
+| Dự đoán–thử–giải thích–sửa kết luận | Dự đoán mùa ở bán cầu Nam, kiểm bằng mô hình, rồi giải thích điều đã khiến em đổi hoặc giữ kết luận. | Mô hình 3D + bảng kết quả và phiếu ngắn |
+| Thám tử dữ liệu | Một ngành giảm tỉ trọng nhưng tăng giá trị tuyệt đối: nhận định nào còn đứng vững khi xem bảng gốc? | Biểu đồ/bảng 2D hiện có, thêm câu hỏi kiểm chứng |
+| Hội đồng lựa chọn phương án | Chọn giải pháp giữ nước trong ngân sách giả định, nêu hai bằng chứng và một hạn chế. | Lưu vực hoặc mạng chuỗi cung ứng/sa bàn 2.5D nếu có ích |
+| Bàn kiểm chứng nguồn và lập luận | Hai bảng khác năm hoặc địa giới đưa ra kết luận khác nhau; em cần kiểm gì trước khi lựa chọn nhận định? | Hai thẻ nguồn + kết luận/bằng chứng/giải thích |
+
+Luồng dùng chung: dự đoán hoặc nêu nhận định trước → chọn bằng chứng/thử nghiệm → giải thích → xem thông tin trái chiều → giữ hoặc sửa kết luận và nêu lý do. Gợi ý mở theo nhu cầu trong luyện tập; đề thi giữ quy tắc hiện có. Câu hỏi mở có mẫu tự kiểm và rubric, chưa thêm chatbot hoặc dịch vụ chấm tự động.
+
+Thiết kế này tham khảo thực hành lập luận từ bằng chứng của [NGSS Appendix F](https://www.nationalacademies.org/read/18290/chapter/12) và việc gắn lập kế hoạch, tự theo dõi, tự đánh giá vào bài học của [EEF](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition). Đây là định hướng thiết kế; chưa có kết quả đánh giá hiệu quả của các tính năng mới trên học sinh GEOEASY.
+
+| Khối | Mức hỗ trợ đề xuất |
+| --- | --- |
+| 6–7 | Một biến, hai tình huống, câu ngắn; nêu một bằng chứng và điền mẫu câu trước khi viết tự do. |
+| 8–9 | Kiểm nhiều yếu tố qua từng phép thử có giữ biến; nêu hai bằng chứng, dữ kiện thiếu và nhóm chịu ảnh hưởng. |
+| 10–12 | So nguồn và giả thuyết; kiểm chỉ tiêu, năm, phạm vi; bàn về nhân quả, bất định và đánh đổi; làm bài chuyển giao. |
+
+## 5. Lộ trình chi tiết 24 đợt
+
+Mỗi đợt có bản web để xem khi đã thay ứng dụng, kiểm đúng phần ảnh hưởng và ghi giới hạn. Kế hoạch hiện chưa gắn lịch hoàn tất mới; bắt đầu tính năng sau khi V1 được nghiệm thu. Có thể chia nhỏ tiếp một đợt có nhiều lỗi hoặc thiếu nguồn; không dùng số đợt để suy phần trăm khối lượng.
+
+### Chặng A — Chuẩn bị
+
+| Đợt | Kết quả nhỏ cần giao | Điều kiện chốt |
+| --- | --- | --- |
+| **U87 — Chuẩn bài học ngắn và ma trận mô hình** | Chốt mẫu Ghi nhớ nhanh, ánh xạ mục tiêu–mô hình–câu hỏi, kịch bản quan sát và rubric; chọn 21 bài mẫu. | Giữ đủ đề mục SGK; mỗi mô hình có câu hỏi cần giải quyết, nguồn, giới hạn và bản 2D tương đương; không đổi baseline duyệt. |
+
+### Chặng B — Ngày đêm và mùa
+
+| Đợt | Kết quả nhỏ cần giao | Điều kiện chốt |
+| --- | --- | --- |
+| **U88 — Lý thuyết ngắn: ngày đêm và mùa** | Ba bản tóm tắt theo cùng mẫu, có liên kết dữ liệu với Học chi tiết; một bản ngắn lớp 6 và mức mở rộng lớp 10. | Giữ các điều kiện trục nghiêng, góc tham chiếu, hướng nhìn và vĩ độ; lịch, giờ Mặt Trời và giờ khu vực phân biệt rõ. |
+| **U89 — 3D Trái Đất–Mặt Trời: tự quay** | Điểm quan sát, vùng sáng/tối, nút từng bước và thanh thời gian; đồng bộ mô tả văn bản/2D. | Chiếu sáng, hướng quay và vị trí điểm nhất quán; không gộp giờ Mặt Trời với múi giờ pháp định; điều khiển bằng phím/chạm. |
+| **U90 — 3D Trái Đất–Mặt Trời: mùa** | Thêm quỹ đạo, trục giữ hướng, hai bán cầu và so sánh góc chiếu/độ dài ngày; một cảnh dùng chung với U89. | Góc 23,5° đo với phương vuông góc mặt phẳng quỹ đạo, tương đương 66,5° với mặt phẳng; ghi thời gian/kích thước quy ước và phạm vi giản lược. |
+| **U91 — Dự đoán–thử–giải thích: mùa** | Phiếu dự đoán trước khi chạy, hai tình huống đối chiếu, bằng chứng và sửa kết luận; mẫu hoạt động điều tra dùng lại. | Giữ biến khác khi thử độ nghiêng; có câu hỏi chuyển sang bán cầu khác; gợi ý theo yêu cầu và lời giải sau bước tự giải thích. |
+
+### Chặng C — Địa hình và tư duy không gian
+
+| Đợt | Kết quả nhỏ cần giao | Điều kiện chốt |
+| --- | --- | --- |
+| **U92 — Lý thuyết ngắn: địa hình và đọc bản đồ** | Ba bản tóm tắt, quy tắc đọc đồng mức/lát cắt và ví dụ địa hình đúng lớp. | Giữ chú giải, đơn vị, khoảng cao đều và giới hạn của mô hình giả định; nội dung tự nhiên châu Á/Việt Nam đúng phạm vi. |
+| **U93 — 3D địa hình và đường đồng mức** | Địa hình sinh từ cùng dữ liệu độ cao; chế độ nhìn đứng, xoay và lớp đường đồng mức. | Đường đồng mức khớp bề mặt; đơn vị và mức phóng đại cao ghi rõ; bản 2D đọc được khi không có WebGL. |
+| **U94 — Lát cắt và so sánh tuyến đường** | Chọn lát cắt A–B, đọc cao độ và so sánh hai tuyến theo tiêu chí cho trước. | Bề mặt, lát cắt và bảng cao độ khớp cùng dữ liệu; chiều dài/độ dốc không suy từ nét vẽ trên màn hình. |
+| **U95 — Lập luận bằng bằng chứng địa hình** | Hoạt động chọn tuyến, viện dẫn hai điểm dữ liệu và phản biện một lựa chọn; mở rộng mẫu U91. | Nêu mục tiêu rõ: ngắn nhất hay ít dốc; chấp nhận lựa chọn có lập luận phù hợp mục tiêu, chỉ ra dữ kiện còn thiếu. |
+
+### Chặng D — Nước và lựa chọn giải pháp
+
+| Đợt | Kết quả nhỏ cần giao | Điều kiện chốt |
+| --- | --- | --- |
+| **U96 — Lý thuyết ngắn: nước và nguy cơ thiên tai** | Bốn bản tóm tắt; liên kết vòng tuần hoàn, lưu vực và chế độ nước theo đúng mức lớp. | Giữ yếu tố mưa, lưu vực, thấm, địa hình và bối cảnh mùa; không suy một lịch lũ cho mọi hệ thống sông. |
+| **U97 — 3D lưu vực sông và hướng dòng chảy** | Lưu vực giả định, đường phân thủy, mưa và luồng nước; nối lại mô-đun Các quyển đang có. | Hướng chảy phù hợp độ cao; ghi mô hình học tập/đơn vị/thời gian; không dựng lại toàn bộ mô-đun Các quyển. |
+| **U98 — Thử nghiệm thấm và dòng chảy** | So sánh mặt phủ, độ ẩm ban đầu và giữ nước; mỗi lượt đối chiếu thay một biến, hiện bảng kết quả. | Có cân bằng lượng nước theo giả định đã công bố; không dùng một hệ số cho mọi điều kiện; kết quả giả định không hiển thị như dự báo lũ thực tế. |
+| **U99 — Hội đồng lựa chọn giải pháp giữ nước** | Ba phương án với ngân sách giả định, lợi ích và hạn chế; học sinh chọn, dẫn bằng chứng và cân nhắc nhóm chịu tác động. | Chi phí và tiêu chí được công bố; chấm chất lượng lập luận, không khóa một lựa chọn đúng cho mọi mục tiêu; có lời giải mẫu nhiều hướng. |
+
+### Chặng E — Khí hậu và kiểm chứng nguyên nhân
+
+| Đợt | Kết quả nhỏ cần giao | Điều kiện chốt |
+| --- | --- | --- |
+| **U100 — Lý thuyết ngắn: gió và địa hình** | Bốn bản tóm tắt, giữ quan hệ hướng gió–sườn–độ ẩm và phân hóa khí hậu. | Đọc cùng gió theo mùa, nguồn ẩm và vị trí; ví dụ khác lớp dùng cùng cơ chế nhưng không tráo phạm vi bài. |
+| **U101 — 3D không khí vượt núi** | Mặt cắt núi, luồng khí và các bước đi lên/đi xuống, nối mô-đun Khí áp & gió mùa. | Đánh dấu sườn theo hướng gió; phân biệt chuyển động khí với cảnh mây; mô tả định tính và giả định khoa học được duyệt trước. |
+| **U102 — Đối chiếu nguồn ẩm và đổi hướng gió** | Hai tình huống nguồn ẩm/độ cao/hướng gió và số đọc theo thời điểm; THPT có phần mở rộng có nguồn. | Không mặc định mọi sườn đón gió đều mưa hoặc sườn khuất luôn khô; số liệu mô hình ghi là giả định; không gán suất giảm nhiệt cố định cho mọi khối khí. |
+| **U103 — Kiểm chứng hai lời giải thích khí hậu** | So sánh hai nhận định, chọn phép thử và thông tin bổ sung; dùng lại phiếu dự đoán/bằng chứng. | Đổi tình huống mà vẫn kiểm đúng cơ chế; có đáp án chưa đủ dữ kiện khi phù hợp; nguồn thực địa và dữ liệu do mô hình sinh được phân biệt. |
+
+### Chặng F — Dữ liệu, kinh tế và phản biện
+
+| Đợt | Kết quả nhỏ cần giao | Điều kiện chốt |
+| --- | --- | --- |
+| **U104 — Lý thuyết ngắn: dân cư và kinh tế** | Bốn bản tóm tắt và công cụ đọc chỉ tiêu, năm, phạm vi, mẫu số; nối minh họa mật độ/chuỗi sản xuất/cơ cấu hiện có. | Giữ phân biệt quy mô, bình quân, tỉ trọng, tăng trưởng, hệ giá; không coi một chỉ tiêu là đủ kết luận mức sống. |
+| **U105 — Thám tử dữ liệu** | Hoạt động 2D nhận xét biểu đồ, kiểm mẫu số/trục/đơn vị và so giá trị tuyệt đối với tỉ trọng. | Bảng gốc luôn xem được; mỗi nhận định có bằng chứng; không mặc định mọi trục không bắt đầu từ 0 đều sai; gắn bài gốc. |
+| **U106 — Phương án chuỗi cung ứng** | Mở rộng production_chain hiện có bằng hai kịch bản gián đoạn/đa dạng nguồn và tiêu chí chi phí–ổn định. | Giữ dữ kiện cùng phạm vi/đơn vị; học sinh nêu điều kiện đánh đổi; sơ đồ mạng không buộc tải 3D. |
+| **U107 — Bàn kiểm chứng nguồn và lập luận** | Hai thẻ nguồn có xuất xứ/năm/phạm vi; học sinh viết kết luận–bằng chứng–giải thích và dữ kiện cần kiểm tiếp. | Nguồn được đối chiếu; không tạo trích dẫn giả; câu trả lời mở dùng rubric tự kiểm/giáo viên, chưa tự chấm NLP hoặc gán năng lực lâu dài. |
+
+### Chặng G — Chuyển giao và nghiệm thu pilot
+
+| Đợt | Kết quả nhỏ cần giao | Điều kiện chốt |
+| --- | --- | --- |
+| **U108 — Bài chuyển giao và ba bản tóm tắt cuối pilot** | Hoàn tất 21 bài mẫu; thêm bài lập luận ở bối cảnh mới và phiếu trước/sau có độ khó tương đương. | Không chấm thuộc lời giải cũ; có lượt tự làm và phản hồi giáo viên; phân biệt chất lượng phần mềm với kết quả học tập. |
+| **U109 — Thiết bị, khả năng tiếp cận và tải mô hình** | Đo tải lạnh/mở lại/ẩn tab/rời trang, kiểm sáng/tối/375 px/phím/chạm và bản 2D của cả bốn mô hình. | Số đo gắn thiết bị/browser/mạng/cache; không hồi quy tuyến cũ/Storage/GLB; không dùng CPU/SSR thay phép thử GPU. |
+| **U110 — Nghiệm thu pilot và quyết định mở rộng** | Báo cáo bốn mô hình, 21 bài và bốn mẫu hoạt động tư duy; sửa lỗi, giáo viên duyệt và công bố phần được nghiệm thu. | Giữ bằng chứng trước/sau, nội dung/nguồn/giới hạn/khả năng dùng; chỉ lập tiếp nhóm bài mới khi pilot đủ điều kiện, chưa tuyên bố hiệu quả học tập đại trà. |
+
+## 6. Danh sách bài lý thuyết pilot
+
+| Đợt | Bài hiện có |
+| --- | --- |
+| U88 | `geo6-b07` — Chuyển động tự quay quanh trục của Trái Đất và hệ quả<br>`geo6-b08` — Chuyển động của Trái Đất quanh Mặt Trời và hệ quả<br>`geo10-b05` — Hệ quả địa lí các chuyển động của Trái Đất |
+| U92 | `geo6-b14` — Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản<br>`geo7-b05` — Vị trí địa lí, đặc điểm tự nhiên Châu Á<br>`geo8-b02` — Địa hình Việt Nam |
+| U96 | `geo6-b19` — Thủy quyển và vòng tuần hoàn lớn của nước<br>`geo8-b06` — Thủy văn Việt Nam<br>`geo9-b15` — Thực hành: Tìm hiểu vấn đề phòng chống thiên tai và ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ<br>`geo10-b11` — Thủy quyển, nước trên lục địa |
+| U100 | `geo7-b01` — Vị trí địa lí, đặc điểm tự nhiên châu Âu<br>`geo8-b04` — Khí hậu Việt Nam<br>`geo10-b09` — Khí quyển, các yếu tố khí hậu<br>`geo12-b03` — Sự phân hoá đa dạng của thiên nhiên |
+| U104 | `geo9-b02` — Phân bố dân cư và các loại hình quần cư<br>`geo11-b01` — Sự khác biệt về trình độ phát triển kinh tế – xã hội của các nhóm nước<br>`geo11-b02` — Toàn cầu hoá và khu vực hoá kinh tế<br>`geo12-b11` — Chuyển dịch cơ cấu kinh tế |
+| U108 | `geo7-b17` — Đặc điểm dân cư, xã hội Trung và Nam Mĩ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn<br>`geo11-b03` — Thực hành: Tìm hiểu về cơ hội và thách thức của toàn cầu hoá và khu vực hoá kinh tế<br>`geo12-b31` — Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long |
+
+**21 mục pilot / 196 mục**; còn 175 mục mở rộng sau khi mẫu được đánh giá. Chia tiếp thành cụm 3–5 bài và ưu tiên ngộ nhận/lỗi học tập quan sát được; đặt mã đợt theo phạm vi được giao. 24 đợt này chưa bao phủ việc biên soạn lại toàn bộ lý thuyết 196 mục. U78–U84 vẫn là đề xuất tăng câu hỏi theo khối, có thể ghép phiên duyệt với các bài liên quan mà giữ riêng đầu ra; U85 sao lưu vẫn giữ trong backlog.
+
+## 7. Tiêu chí nghiệm thu và đánh giá học tập
+
+- **Nội dung:** mỗi hoạt động có mục tiêu gắn bài/đề mục, nguồn và giới hạn; tóm tắt khớp bản chi tiết; các nội dung mới chờ duyệt và không tự thay baseline học thuật hoặc hiệu chuẩn địa cầu.
+- **Tương tác:** biến thay đổi có đơn vị/phạm vi, hai lần thử so sánh được, dữ liệu và hình khớp nhau; có đặt lại, bước đơn, bàn phím và bản 2D/văn bản.
+- **Hiệu năng:** tải riêng từng mô hình, ưu tiên hình học gọn và thư viện sẵn; đo bằng thiết bị/browser/mạng/cache cụ thể, kiểm rời trang/ẩn tab/mở lại. Giữ các luồng cũ và phong cách Mono.
+- **Học tập:** rubric gồm kết luận đúng phạm vi, bằng chứng phù hợp, giải thích/giới hạn và khả năng xử lí phản chứng/sửa kết luận. Mỗi tiêu chí 0 chưa thể hiện / 1 làm với gợi ý / 2 tự làm; áp dụng cho bài làm được quan sát.
+- **Đánh giá pilot:** có bài trước/sau tương đương và bài chuyển giao khác bối cảnh, ghi mức dùng gợi ý và phản hồi giáo viên/học sinh. Số lần mở mô hình hoặc tỉ lệ chọn đúng một câu không đủ để chốt hiệu quả học tập đại trà.
+
+## 8. Dùng skill vào đúng chặng
+
+- **Ponytail Full / review:** U87–U110 khi có công việc kỹ thuật; đọc caller, dùng lại cấu trúc hiện có, sửa đủ phạm vi và kiểm hồi quy. Audit/debt dùng cho vấn đề cụ thể.
+- **UI UX Pro Max + design-system + ui-styling + brand + Mono reference:** công cụ điều khiển mô hình, nhịp đọc ngắn, biểu đồ và phiếu lập luận; giữ token, logo, phông, màu ý nghĩa và giảm chuyển động.
+- **Socratic tutor:** chỉ tham khảo mẫu câu dự đoán/giải thích/phản ví dụ khi soạn hoạt động; không kích hoạt một phiên gia sư, diagnostic hoặc hệ mastery cho người dùng hay học sinh từ yêu cầu lập kế hoạch này.
+- **Sites:** khi thực hiện và phát hành thay đổi ứng dụng; giữ cùng Site/audience, kiểm source–build–phiên bản. Hồ sơ đề xuất này không cần bản web mới.
+
+## 9. Phần làm trước được đề xuất
+
+Sau nghiệm thu V1, bắt đầu U87 rồi U88–U91 và U92–U95. Hai mô hình đầu giúp quan sát quan hệ không gian rõ, dùng lại minh họa đã có và cho phép kiểm cách hỏi trước khi làm mô hình nước/khí hậu phức tạp hơn. Sau phản hồi pilot đầu mới tiếp U96–U107; U108–U110 chốt chất lượng và quyết định mở rộng. Bước lập kế hoạch hiện tại không tự triển khai tính năng, đổi deadline, tạo phiên bản Site hoặc đánh dấu đợt mới hoàn tất.
+
+Bản cấu trúc máy đọc: `LEARNING_EXPANSION_ROADMAP_2026-11-25.json`. Danh mục, ID và nguồn đầu vào đã được đối chiếu với mã ứng dụng v62; không thay nội dung, worksheet nghiệm thu hoặc dữ liệu người dùng.

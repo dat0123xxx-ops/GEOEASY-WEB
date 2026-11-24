@@ -1,0 +1,869 @@
+{
+  "created": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "status": "proposal_only",
+  "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
+  "scope": "Post-V1 learning pilot; no feature implementation authorized by this planning request",
+  "baseline": {
+    "siteVersion": 62,
+    "appSourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
+    "catalogItems": 196,
+    "visuals": 196,
+    "libraryItems": [
+      {
+        "id": "structure",
+        "title": "Cấu tạo Trái Đất"
+      },
+      {
+        "id": "spheres",
+        "title": "Các quyển tự nhiên"
+      },
+      {
+        "id": "plates",
+        "title": "Các mảng kiến tạo"
+      },
+      {
+        "id": "atmosphere",
+        "title": "Khí áp & gió mùa"
+      },
+      {
+        "id": "globe",
+        "title": "Địa cầu & tọa độ"
+      }
+    ],
+    "libraryLinkedLessons": 23,
+    "summaryModeAlreadyExists": true,
+    "originalCompleted": 69,
+    "originalTotal": 69,
+    "currentV1Work": "U86 in progress; Q28 partial user confirmation, 32 cases not started, 6 device measurements pending"
+  },
+  "v1Deadline": "2026-12-03",
+  "v1DeadlineChanged": false,
+  "implementationTiming": "After V1 acceptance; suggested rolling stages, no new completion date promised",
+  "priorBacklog": {
+    "retained": [
+      "U78",
+      "U79",
+      "U80",
+      "U81",
+      "U82",
+      "U83",
+      "U84",
+      "U85"
+    ],
+    "relationship": "U78–U84 remain question-bank pilots and may share review sessions, not duplicate question writing; U85 remains optional local backup and needs schema design before persistent open-response drafts."
+  },
+  "proposedUpdates": 24,
+  "proposedCompleted": 0,
+  "addedToOriginalProgress": false,
+  "pilot": {
+    "theoryItems": 21,
+    "theoryLessonIds": [
+      "geo6-b07",
+      "geo6-b08",
+      "geo10-b05",
+      "geo6-b14",
+      "geo7-b05",
+      "geo8-b02",
+      "geo6-b19",
+      "geo8-b06",
+      "geo9-b15",
+      "geo10-b11",
+      "geo7-b01",
+      "geo8-b04",
+      "geo10-b09",
+      "geo12-b03",
+      "geo9-b02",
+      "geo11-b01",
+      "geo11-b02",
+      "geo12-b11",
+      "geo7-b17",
+      "geo11-b03",
+      "geo12-b31"
+    ],
+    "gradeCounts": {
+      "10": 3,
+      "11": 3,
+      "12": 3,
+      "6": 4,
+      "7": 3,
+      "8": 3,
+      "9": 2
+    },
+    "primary3DModels": 4,
+    "criticalThinkingActivityPatterns": 4,
+    "fullTheoryRollout": false,
+    "remainingTheoryItemsAfterPilot": 175
+  },
+  "stages": [
+    {
+      "id": "A",
+      "name": "Chuẩn bị",
+      "updates": [
+        "U87"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Ngày đêm và mùa",
+      "updates": [
+        "U88",
+        "U89",
+        "U90",
+        "U91"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Địa hình và tư duy không gian",
+      "updates": [
+        "U92",
+        "U93",
+        "U94",
+        "U95"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Nước và lựa chọn giải pháp",
+      "updates": [
+        "U96",
+        "U97",
+        "U98",
+        "U99"
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Khí hậu và kiểm chứng nguyên nhân",
+      "updates": [
+        "U100",
+        "U101",
+        "U102",
+        "U103"
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Dữ liệu, kinh tế và phản biện",
+      "updates": [
+        "U104",
+        "U105",
+        "U106",
+        "U107"
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Chuyển giao và nghiệm thu pilot",
+      "updates": [
+        "U108",
+        "U109",
+        "U110"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "U87",
+      "title": "Chuẩn bài học ngắn và ma trận mô hình",
+      "status": "proposed",
+      "lessonIds": [],
+      "output": "Chốt mẫu Ghi nhớ nhanh, ánh xạ mục tiêu–mô hình–câu hỏi, kịch bản quan sát và rubric; chọn 21 bài mẫu.",
+      "acceptance": "Giữ đủ đề mục SGK; mỗi mô hình có câu hỏi cần giải quyết, nguồn, giới hạn và bản 2D tương đương; không đổi baseline duyệt.",
+      "dependencies": [
+        "U86"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U88",
+      "title": "Lý thuyết ngắn: ngày đêm và mùa",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b07",
+        "geo6-b08",
+        "geo10-b05"
+      ],
+      "output": "Ba bản tóm tắt theo cùng mẫu, có liên kết dữ liệu với Học chi tiết; một bản ngắn lớp 6 và mức mở rộng lớp 10.",
+      "acceptance": "Giữ các điều kiện trục nghiêng, góc tham chiếu, hướng nhìn và vĩ độ; lịch, giờ Mặt Trời và giờ khu vực phân biệt rõ.",
+      "dependencies": [
+        "U87"
+      ],
+      "theoryPilot": true
+    },
+    {
+      "id": "U89",
+      "title": "3D Trái Đất–Mặt Trời: tự quay",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b07",
+        "geo10-b05"
+      ],
+      "output": "Điểm quan sát, vùng sáng/tối, nút từng bước và thanh thời gian; đồng bộ mô tả văn bản/2D.",
+      "acceptance": "Chiếu sáng, hướng quay và vị trí điểm nhất quán; không gộp giờ Mặt Trời với múi giờ pháp định; điều khiển bằng phím/chạm.",
+      "dependencies": [
+        "U88"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U90",
+      "title": "3D Trái Đất–Mặt Trời: mùa",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b08",
+        "geo10-b05"
+      ],
+      "output": "Thêm quỹ đạo, trục giữ hướng, hai bán cầu và so sánh góc chiếu/độ dài ngày; một cảnh dùng chung với U89.",
+      "acceptance": "Góc 23,5° đo với phương vuông góc mặt phẳng quỹ đạo, tương đương 66,5° với mặt phẳng; ghi thời gian/kích thước quy ước và phạm vi giản lược.",
+      "dependencies": [
+        "U89"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U91",
+      "title": "Dự đoán–thử–giải thích: mùa",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b08",
+        "geo10-b05"
+      ],
+      "output": "Phiếu dự đoán trước khi chạy, hai tình huống đối chiếu, bằng chứng và sửa kết luận; mẫu hoạt động điều tra dùng lại.",
+      "acceptance": "Giữ biến khác khi thử độ nghiêng; có câu hỏi chuyển sang bán cầu khác; gợi ý theo yêu cầu và lời giải sau bước tự giải thích.",
+      "dependencies": [
+        "U90"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U92",
+      "title": "Lý thuyết ngắn: địa hình và đọc bản đồ",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b14",
+        "geo7-b05",
+        "geo8-b02"
+      ],
+      "output": "Ba bản tóm tắt, quy tắc đọc đồng mức/lát cắt và ví dụ địa hình đúng lớp.",
+      "acceptance": "Giữ chú giải, đơn vị, khoảng cao đều và giới hạn của mô hình giả định; nội dung tự nhiên châu Á/Việt Nam đúng phạm vi.",
+      "dependencies": [
+        "U87"
+      ],
+      "theoryPilot": true
+    },
+    {
+      "id": "U93",
+      "title": "3D địa hình và đường đồng mức",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b14",
+        "geo8-b02"
+      ],
+      "output": "Địa hình sinh từ cùng dữ liệu độ cao; chế độ nhìn đứng, xoay và lớp đường đồng mức.",
+      "acceptance": "Đường đồng mức khớp bề mặt; đơn vị và mức phóng đại cao ghi rõ; bản 2D đọc được khi không có WebGL.",
+      "dependencies": [
+        "U92"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U94",
+      "title": "Lát cắt và so sánh tuyến đường",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b14",
+        "geo7-b05"
+      ],
+      "output": "Chọn lát cắt A–B, đọc cao độ và so sánh hai tuyến theo tiêu chí cho trước.",
+      "acceptance": "Bề mặt, lát cắt và bảng cao độ khớp cùng dữ liệu; chiều dài/độ dốc không suy từ nét vẽ trên màn hình.",
+      "dependencies": [
+        "U93"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U95",
+      "title": "Lập luận bằng bằng chứng địa hình",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b14",
+        "geo8-b02"
+      ],
+      "output": "Hoạt động chọn tuyến, viện dẫn hai điểm dữ liệu và phản biện một lựa chọn; mở rộng mẫu U91.",
+      "acceptance": "Nêu mục tiêu rõ: ngắn nhất hay ít dốc; chấp nhận lựa chọn có lập luận phù hợp mục tiêu, chỉ ra dữ kiện còn thiếu.",
+      "dependencies": [
+        "U94",
+        "U91"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U96",
+      "title": "Lý thuyết ngắn: nước và nguy cơ thiên tai",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b19",
+        "geo8-b06",
+        "geo9-b15",
+        "geo10-b11"
+      ],
+      "output": "Bốn bản tóm tắt; liên kết vòng tuần hoàn, lưu vực và chế độ nước theo đúng mức lớp.",
+      "acceptance": "Giữ yếu tố mưa, lưu vực, thấm, địa hình và bối cảnh mùa; không suy một lịch lũ cho mọi hệ thống sông.",
+      "dependencies": [
+        "U87"
+      ],
+      "theoryPilot": true
+    },
+    {
+      "id": "U97",
+      "title": "3D lưu vực sông và hướng dòng chảy",
+      "status": "proposed",
+      "lessonIds": [
+        "geo6-b19",
+        "geo8-b06",
+        "geo10-b11"
+      ],
+      "output": "Lưu vực giả định, đường phân thủy, mưa và luồng nước; nối lại mô-đun Các quyển đang có.",
+      "acceptance": "Hướng chảy phù hợp độ cao; ghi mô hình học tập/đơn vị/thời gian; không dựng lại toàn bộ mô-đun Các quyển.",
+      "dependencies": [
+        "U96"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U98",
+      "title": "Thử nghiệm thấm và dòng chảy",
+      "status": "proposed",
+      "lessonIds": [
+        "geo8-b06",
+        "geo9-b15",
+        "geo10-b11"
+      ],
+      "output": "So sánh mặt phủ, độ ẩm ban đầu và giữ nước; mỗi lượt đối chiếu thay một biến, hiện bảng kết quả.",
+      "acceptance": "Có cân bằng lượng nước theo giả định đã công bố; không dùng một hệ số cho mọi điều kiện; kết quả giả định không hiển thị như dự báo lũ thực tế.",
+      "dependencies": [
+        "U97"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U99",
+      "title": "Hội đồng lựa chọn giải pháp giữ nước",
+      "status": "proposed",
+      "lessonIds": [
+        "geo9-b15",
+        "geo12-b31"
+      ],
+      "output": "Ba phương án với ngân sách giả định, lợi ích và hạn chế; học sinh chọn, dẫn bằng chứng và cân nhắc nhóm chịu tác động.",
+      "acceptance": "Chi phí và tiêu chí được công bố; chấm chất lượng lập luận, không khóa một lựa chọn đúng cho mọi mục tiêu; có lời giải mẫu nhiều hướng.",
+      "dependencies": [
+        "U98",
+        "U95"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U100",
+      "title": "Lý thuyết ngắn: gió và địa hình",
+      "status": "proposed",
+      "lessonIds": [
+        "geo7-b01",
+        "geo8-b04",
+        "geo10-b09",
+        "geo12-b03"
+      ],
+      "output": "Bốn bản tóm tắt, giữ quan hệ hướng gió–sườn–độ ẩm và phân hóa khí hậu.",
+      "acceptance": "Đọc cùng gió theo mùa, nguồn ẩm và vị trí; ví dụ khác lớp dùng cùng cơ chế nhưng không tráo phạm vi bài.",
+      "dependencies": [
+        "U87"
+      ],
+      "theoryPilot": true
+    },
+    {
+      "id": "U101",
+      "title": "3D không khí vượt núi",
+      "status": "proposed",
+      "lessonIds": [
+        "geo8-b04",
+        "geo10-b09",
+        "geo12-b03"
+      ],
+      "output": "Mặt cắt núi, luồng khí và các bước đi lên/đi xuống, nối mô-đun Khí áp & gió mùa.",
+      "acceptance": "Đánh dấu sườn theo hướng gió; phân biệt chuyển động khí với cảnh mây; mô tả định tính và giả định khoa học được duyệt trước.",
+      "dependencies": [
+        "U100"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U102",
+      "title": "Đối chiếu nguồn ẩm và đổi hướng gió",
+      "status": "proposed",
+      "lessonIds": [
+        "geo7-b01",
+        "geo8-b04",
+        "geo10-b09",
+        "geo12-b03"
+      ],
+      "output": "Hai tình huống nguồn ẩm/độ cao/hướng gió và số đọc theo thời điểm; THPT có phần mở rộng có nguồn.",
+      "acceptance": "Không mặc định mọi sườn đón gió đều mưa hoặc sườn khuất luôn khô; số liệu mô hình ghi là giả định; không gán suất giảm nhiệt cố định cho mọi khối khí.",
+      "dependencies": [
+        "U101"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U103",
+      "title": "Kiểm chứng hai lời giải thích khí hậu",
+      "status": "proposed",
+      "lessonIds": [
+        "geo8-b04",
+        "geo10-b09"
+      ],
+      "output": "So sánh hai nhận định, chọn phép thử và thông tin bổ sung; dùng lại phiếu dự đoán/bằng chứng.",
+      "acceptance": "Đổi tình huống mà vẫn kiểm đúng cơ chế; có đáp án chưa đủ dữ kiện khi phù hợp; nguồn thực địa và dữ liệu do mô hình sinh được phân biệt.",
+      "dependencies": [
+        "U102",
+        "U91"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U104",
+      "title": "Lý thuyết ngắn: dân cư và kinh tế",
+      "status": "proposed",
+      "lessonIds": [
+        "geo9-b02",
+        "geo11-b01",
+        "geo11-b02",
+        "geo12-b11"
+      ],
+      "output": "Bốn bản tóm tắt và công cụ đọc chỉ tiêu, năm, phạm vi, mẫu số; nối minh họa mật độ/chuỗi sản xuất/cơ cấu hiện có.",
+      "acceptance": "Giữ phân biệt quy mô, bình quân, tỉ trọng, tăng trưởng, hệ giá; không coi một chỉ tiêu là đủ kết luận mức sống.",
+      "dependencies": [
+        "U87"
+      ],
+      "theoryPilot": true
+    },
+    {
+      "id": "U105",
+      "title": "Thám tử dữ liệu",
+      "status": "proposed",
+      "lessonIds": [
+        "geo9-b02",
+        "geo11-b01",
+        "geo12-b11"
+      ],
+      "output": "Hoạt động 2D nhận xét biểu đồ, kiểm mẫu số/trục/đơn vị và so giá trị tuyệt đối với tỉ trọng.",
+      "acceptance": "Bảng gốc luôn xem được; mỗi nhận định có bằng chứng; không mặc định mọi trục không bắt đầu từ 0 đều sai; gắn bài gốc.",
+      "dependencies": [
+        "U104"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U106",
+      "title": "Phương án chuỗi cung ứng",
+      "status": "proposed",
+      "lessonIds": [
+        "geo11-b02",
+        "geo11-b03"
+      ],
+      "output": "Mở rộng production_chain hiện có bằng hai kịch bản gián đoạn/đa dạng nguồn và tiêu chí chi phí–ổn định.",
+      "acceptance": "Giữ dữ kiện cùng phạm vi/đơn vị; học sinh nêu điều kiện đánh đổi; sơ đồ mạng không buộc tải 3D.",
+      "dependencies": [
+        "U104",
+        "U99"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U107",
+      "title": "Bàn kiểm chứng nguồn và lập luận",
+      "status": "proposed",
+      "lessonIds": [
+        "geo11-b01",
+        "geo11-b03",
+        "geo12-b11"
+      ],
+      "output": "Hai thẻ nguồn có xuất xứ/năm/phạm vi; học sinh viết kết luận–bằng chứng–giải thích và dữ kiện cần kiểm tiếp.",
+      "acceptance": "Nguồn được đối chiếu; không tạo trích dẫn giả; câu trả lời mở dùng rubric tự kiểm/giáo viên, chưa tự chấm NLP hoặc gán năng lực lâu dài.",
+      "dependencies": [
+        "U105",
+        "U106"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U108",
+      "title": "Bài chuyển giao và ba bản tóm tắt cuối pilot",
+      "status": "proposed",
+      "lessonIds": [
+        "geo7-b17",
+        "geo11-b03",
+        "geo12-b31"
+      ],
+      "output": "Hoàn tất 21 bài mẫu; thêm bài lập luận ở bối cảnh mới và phiếu trước/sau có độ khó tương đương.",
+      "acceptance": "Không chấm thuộc lời giải cũ; có lượt tự làm và phản hồi giáo viên; phân biệt chất lượng phần mềm với kết quả học tập.",
+      "dependencies": [
+        "U91",
+        "U95",
+        "U99",
+        "U103",
+        "U107"
+      ],
+      "theoryPilot": true
+    },
+    {
+      "id": "U109",
+      "title": "Thiết bị, khả năng tiếp cận và tải mô hình",
+      "status": "proposed",
+      "lessonIds": [],
+      "output": "Đo tải lạnh/mở lại/ẩn tab/rời trang, kiểm sáng/tối/375 px/phím/chạm và bản 2D của cả bốn mô hình.",
+      "acceptance": "Số đo gắn thiết bị/browser/mạng/cache; không hồi quy tuyến cũ/Storage/GLB; không dùng CPU/SSR thay phép thử GPU.",
+      "dependencies": [
+        "U90",
+        "U94",
+        "U98",
+        "U102",
+        "U108"
+      ],
+      "theoryPilot": false
+    },
+    {
+      "id": "U110",
+      "title": "Nghiệm thu pilot và quyết định mở rộng",
+      "status": "proposed",
+      "lessonIds": [],
+      "output": "Báo cáo bốn mô hình, 21 bài và bốn mẫu hoạt động tư duy; sửa lỗi, giáo viên duyệt và công bố phần được nghiệm thu.",
+      "acceptance": "Giữ bằng chứng trước/sau, nội dung/nguồn/giới hạn/khả năng dùng; chỉ lập tiếp nhóm bài mới khi pilot đủ điều kiện, chưa tuyên bố hiệu quả học tập đại trà.",
+      "dependencies": [
+        "U109"
+      ],
+      "theoryPilot": false
+    }
+  ],
+  "models": [
+    {
+      "id": "sun-earth",
+      "title": "Trái Đất–Mặt Trời: ngày đêm và mùa",
+      "priority": "P1",
+      "deliveryUpdates": [
+        "U89",
+        "U90"
+      ],
+      "lessonIds": [
+        "geo6-b07",
+        "geo6-b08",
+        "geo10-b05"
+      ],
+      "sourceIds": [
+        "nasa-seasons"
+      ],
+      "existing": "earth_rotation / earth_orbit là minh họa 2D; không làm lại mô hình Cấu tạo Trái Đất.",
+      "interaction": "Đổi thời gian, mốc quỹ đạo và độ nghiêng; theo dõi hai bán cầu và một điểm quan sát.",
+      "thinkingQuestion": "Trong cùng quỹ đạo mô phỏng, đổi độ nghiêng sẽ làm bằng chứng về mùa thay đổi thế nào?",
+      "complexity": "cao"
+    },
+    {
+      "id": "relief-contours",
+      "title": "Địa hình–đường đồng mức–lát cắt",
+      "priority": "P1",
+      "deliveryUpdates": [
+        "U93",
+        "U94"
+      ],
+      "lessonIds": [
+        "geo6-b14",
+        "geo7-b05",
+        "geo8-b02",
+        "geo10-b03"
+      ],
+      "sourceIds": [
+        "usgs-topography"
+      ],
+      "existing": "Nâng relief_profile hiện có; 2D và 3D dùng chung dữ liệu độ cao.",
+      "interaction": "Xoay địa hình, bật đồng mức, chọn A–B và đọc hai tuyến theo mục tiêu cho trước.",
+      "thinkingQuestion": "Một tuyến ngắn hơn có đủ để kết luận là lựa chọn phù hợp hơn trong tình huống này?",
+      "complexity": "vừa"
+    },
+    {
+      "id": "watershed-runoff",
+      "title": "Lưu vực sông, thấm và dòng chảy",
+      "priority": "P1",
+      "deliveryUpdates": [
+        "U97",
+        "U98"
+      ],
+      "lessonIds": [
+        "geo6-b19",
+        "geo6-b20",
+        "geo8-b06",
+        "geo9-b15",
+        "geo10-b11",
+        "geo12-b31"
+      ],
+      "sourceIds": [
+        "usgs-runoff"
+      ],
+      "existing": "Bổ sung cảnh lưu vực và thí nghiệm vào học liệu nước; dùng lại liên kết Các quyển.",
+      "interaction": "Giữ cùng trận mưa và địa hình, so hai mặt phủ/độ ẩm đất; đọc bảng và đường diễn biến.",
+      "thinkingQuestion": "Kết quả hai lượt thử đủ để kết luận điều gì và còn thiếu điều kiện nào?",
+      "complexity": "cao"
+    },
+    {
+      "id": "orographic-weather",
+      "title": "Gió vượt núi, mưa địa hình và hiệu ứng phơn",
+      "priority": "P1",
+      "deliveryUpdates": [
+        "U101",
+        "U102"
+      ],
+      "lessonIds": [
+        "geo6-b16",
+        "geo7-b01",
+        "geo7-b05",
+        "geo8-b04",
+        "geo10-b09",
+        "geo12-b02",
+        "geo12-b03"
+      ],
+      "sourceIds": [
+        "wmo-orographic"
+      ],
+      "existing": "Mở rộng Khí áp & gió mùa bằng mặt cắt địa hình; không lặp mô-đun gió mùa.",
+      "interaction": "Đổi nguồn ẩm, hướng gió và địa hình; xem các bước đi lên/ngưng tụ/đi xuống theo giả định.",
+      "thinkingQuestion": "Thông tin về hướng gió đã đủ giải thích chênh lệch mưa giữa hai sườn chưa?",
+      "complexity": "cao"
+    },
+    {
+      "id": "karst-groundwater",
+      "title": "Karst, hang động và nước ngầm",
+      "priority": "P2",
+      "deliveryUpdates": [],
+      "lessonIds": [
+        "geo6-b11",
+        "geo6-b13",
+        "geo6-b20",
+        "geo8-b02",
+        "geo10-b07"
+      ],
+      "sourceIds": [],
+      "existing": "Ứng viên sau pilot; ưu tiên mặt cắt giải thích cơ chế, chưa giao dựng asset.",
+      "interaction": "Mặt cắt đá vôi, nước thấm và hòa tan; quy ước thời gian địa chất.",
+      "thinkingQuestion": "Quan sát hang động có cho biết toàn bộ đường đi của nước ngầm không?",
+      "complexity": "cao; cần nguồn và duyệt trước"
+    },
+    {
+      "id": "river-delta",
+      "title": "Xói mòn, vận chuyển và bồi tụ châu thổ",
+      "priority": "P2",
+      "deliveryUpdates": [],
+      "lessonIds": [
+        "geo6-b20",
+        "geo8-chude-64",
+        "geo9-b19",
+        "geo12-b31"
+      ],
+      "sourceIds": [],
+      "existing": "Ứng viên mở rộng mô hình lưu vực; chưa tự mô phỏng dự báo đường bờ.",
+      "interaction": "Đổi dòng nước và lượng vật liệu trong cảnh giả định, đối chiếu bồi/xói.",
+      "thinkingQuestion": "Bồi tụ ở một vị trí có chứng minh toàn vùng châu thổ đang mở rộng không?",
+      "complexity": "cao; cần nguồn và duyệt trước"
+    }
+  ],
+  "criticalThinkingActivities": [
+    {
+      "id": "investigate",
+      "name": "Dự đoán–thử–giải thích–sửa kết luận",
+      "updates": [
+        "U91",
+        "U95",
+        "U103"
+      ],
+      "format": "Mô hình 3D + bảng kết quả và phiếu ngắn",
+      "skills": [
+        "đặt giả thuyết",
+        "giữ biến kiểm soát",
+        "viện dẫn bằng chứng",
+        "nhận ra giới hạn"
+      ],
+      "example": "Dự đoán mùa ở bán cầu Nam, kiểm bằng mô hình, rồi giải thích điều đã khiến em đổi hoặc giữ kết luận."
+    },
+    {
+      "id": "data-detective",
+      "name": "Thám tử dữ liệu",
+      "updates": [
+        "U105"
+      ],
+      "format": "Biểu đồ/bảng 2D hiện có, thêm câu hỏi kiểm chứng",
+      "skills": [
+        "đọc trục và đơn vị",
+        "kiểm mẫu số",
+        "so sánh nguồn",
+        "phân biệt tương quan với kết luận nhân quả"
+      ],
+      "example": "Một ngành giảm tỉ trọng nhưng tăng giá trị tuyệt đối: nhận định nào còn đứng vững khi xem bảng gốc?"
+    },
+    {
+      "id": "decision-council",
+      "name": "Hội đồng lựa chọn phương án",
+      "updates": [
+        "U99",
+        "U106"
+      ],
+      "format": "Lưu vực hoặc mạng chuỗi cung ứng/sa bàn 2.5D nếu có ích",
+      "skills": [
+        "cân nhắc nhiều tiêu chí",
+        "chi phí cơ hội",
+        "nhìn nhóm chịu tác động",
+        "phản biện phương án"
+      ],
+      "example": "Chọn giải pháp giữ nước trong ngân sách giả định, nêu hai bằng chứng và một hạn chế."
+    },
+    {
+      "id": "source-argument",
+      "name": "Bàn kiểm chứng nguồn và lập luận",
+      "updates": [
+        "U107",
+        "U108"
+      ],
+      "format": "Hai thẻ nguồn + kết luận/bằng chứng/giải thích",
+      "skills": [
+        "kiểm năm và phạm vi",
+        "tìm dữ kiện thiếu",
+        "xem bằng chứng trái chiều",
+        "điều chỉnh mức chắc chắn"
+      ],
+      "example": "Hai bảng khác năm hoặc địa giới đưa ra kết luận khác nhau; em cần kiểm gì trước khi lựa chọn nhận định?"
+    }
+  ],
+  "theoryFormat": {
+    "overview": "3–5 ý cốt lõi lấy từ kiến thức và takeaways hiện có",
+    "topic": "1–2 câu ngắn cho mỗi đề mục; giữ mọi nhánh, điều kiện, đơn vị và quan hệ nhân quả cần thiết",
+    "additions": [
+      "một điểm hay nhầm",
+      "hai câu tự kiểm (nhớ lại và vận dụng)",
+      "đường mở mô hình đúng ngữ cảnh và quay lại bài"
+    ],
+    "practicalLessons": "Nhiệm vụ → dữ kiện → các bước → tự kiểm kết quả; không ép thành tóm tắt lý thuyết hoặc MCQ",
+    "reuse": [
+      "takeaways",
+      "topic.summary",
+      "subtopic.summary",
+      "Học chi tiết/Ghi nhớ nhanh existing preference and content flow"
+    ],
+    "approval": "Biên soạn và đối chiếu với bản chi tiết/SGK; nội dung mới in_review đến khi có duyệt; không tự thay baseline"
+  },
+  "ageScaffolding": {
+    "6–7": "Một biến, hai tình huống, câu hỏi ngắn, một bằng chứng và mẫu câu gợi ý.",
+    "8–9": "So sánh nhiều yếu tố nhưng giữ biến trong từng phép thử; hai bằng chứng, nhận ra dữ kiện thiếu và nhóm chịu tác động.",
+    "10–12": "Nguồn/đơn vị/phạm vi, nhiều giả thuyết, quan hệ nhân quả, bất định và đánh đổi; bài chuyển giao ở bối cảnh mới."
+  },
+  "assessment": {
+    "rubric": [
+      "kết luận rõ và đúng phạm vi",
+      "bằng chứng phù hợp dữ kiện/nguồn",
+      "giải thích và giới hạn của suy luận",
+      "xem phản chứng và sửa kết luận"
+    ],
+    "scale": "Mỗi tiêu chí 0 chưa thể hiện / 1 có hỗ trợ / 2 tự làm, dùng cho bài làm; giáo viên hoặc tự kiểm theo mẫu",
+    "pilotEvidence": "So bài trước/sau tương đương và một bài chuyển giao; ghi mức dùng gợi ý, bằng chứng chọn và chất lượng sửa kết luận; cần phản hồi giáo viên/học sinh.",
+    "effectivenessNotYetEstablished": true,
+    "freeTextAutoScoring": false
+  },
+  "implementationPrinciples": [
+    "Giữ Mono, logo, routes/lesson IDs, Storage tương thích và dữ liệu học đã có.",
+    "Nâng minh họa khi 3D làm rõ quan hệ không gian; dữ liệu kinh tế dùng bảng/biểu đồ/mạng tương tác.",
+    "Ba bước kiến thức–quan sát–lập luận cùng một bài; có back link và phương án bàn phím/2D.",
+    "Mô hình có giới hạn, dữ kiện giả định và nguồn; mô hình sinh bằng chứng trong giả định của nó, cần dữ liệu độc lập để khái quát ra thực tế.",
+    "Lazy-load từng mô hình, ưu tiên hình học gọn, dùng lại vòng đời/chất lượng theo thiết bị; không thêm GLB nặng hoặc dependency nếu không cần.",
+    "Dự thảo câu hỏi có nguồn và được duyệt; gợi ý trong luyện tập theo yêu cầu, không đưa gợi ý vào chế độ thi.",
+    "Bắt đầu bằng tương tác kịch bản và phiếu đã có; chưa thêm chatbot, backend hoặc dịch vụ AI để chấm câu trả lời mở."
+  ],
+  "skillUse": [
+    {
+      "stage": "Planning/implementation",
+      "skills": [
+        "ponytail",
+        "ponytail-review"
+      ],
+      "use": "Phạm vi nhỏ, dùng lại component/kiểm caller, review diff và hồi quy; audit/debt chỉ khi cần."
+    },
+    {
+      "stage": "UI and model interactions",
+      "skills": [
+        "ui-ux-pro-max",
+        "design-system",
+        "ui-styling",
+        "brand",
+        "bs-mono-designer-portfolio"
+      ],
+      "use": "Giữ Mono/token, công cụ không che mô hình, đọc được ở màn hình hẹp, focus/giảm chuyển động và bản thay thế."
+    },
+    {
+      "stage": "Question design reference",
+      "skills": [
+        "socratic-tutor"
+      ],
+      "use": "Chỉ tham khảo cách hỏi dự đoán/giải thích/đưa phản ví dụ. Không kích hoạt phiên gia sư, diagnostic, mastery hay sửa câu thi theo workflow skill này."
+    },
+    {
+      "stage": "Release",
+      "skills": [
+        "sites"
+      ],
+      "use": "Sau khi có thay đổi ứng dụng: cùng Site và audience, source/build/kiểm phù hợp và triển khai đúng phiên bản."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa-seasons",
+      "title": "NASA Space Place — What Causes the Seasons?",
+      "url": "https://spaceplace.nasa.gov/seasons/en/",
+      "role": "Cơ chế mùa, hướng trục và đối chiếu ngộ nhận khoảng cách."
+    },
+    {
+      "id": "usgs-topography",
+      "title": "USGS — Topographic Mapping",
+      "url": "https://www.usgs.gov/educational-resources/topographic-mapping",
+      "role": "Nguyên lí đồng mức và biểu diễn địa hình; không dùng phần lịch sử để mô tả công nghệ hiện hành."
+    },
+    {
+      "id": "usgs-runoff",
+      "title": "USGS — Surface Runoff and the Water Cycle",
+      "url": "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle",
+      "role": "Dòng chảy, mặt phủ và nhiều yếu tố ảnh hưởng; chưa xác lập hệ số mô phỏng địa phương."
+    },
+    {
+      "id": "wmo-orographic",
+      "title": "WMO International Cloud Atlas — Orographic influences on the windward side",
+      "url": "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html",
+      "role": "Nguồn tham khảo ảnh hưởng địa hình và điều kiện tạo mây; phải đối chiếu mô tả đầy đủ trước hiện thực mô hình."
+    },
+    {
+      "id": "ngss-argument",
+      "title": "National Academies / NGSS Appendix F — Science and Engineering Practices",
+      "url": "https://www.nationalacademies.org/read/18290/chapter/12",
+      "role": "Tham khảo thực hành dùng mô hình, lập luận và đánh giá bằng chứng theo lứa tuổi; không thay chương trình KNTT."
+    },
+    {
+      "id": "eef-metacognition",
+      "title": "EEF — Metacognition and Self-Regulated Learning, second edition",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition",
+      "role": "Gắn lập kế hoạch, tự theo dõi và tự đánh giá với bài học cụ thể; không suy số hiệu quả cho GEOEASY."
+    }
+  ],
+  "validation": {
+    "allLessonIdsExist": true,
+    "uniqueTheoryPilotItems": 21,
+    "allGradesCovered": true,
+    "orderedDependencies": true,
+    "updateIdsUniqueAndContiguous": true,
+    "runtimeChanged": false,
+    "QAWorksheetChanged": false,
+    "newSiteVersionRequired": false
+  }
+}
