@@ -1,0 +1,76 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ pointer search selection closes the list after returning focus and preserves the chosen place (41.385838ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ keyboard search can reopen after Escape, select with Enter and clear without losing the input (13.818658ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ Atlas panel close returns focus with scrolling enabled and keeps query and layer selection (49.360308ms)
+✖ superseded or unmounted Atlas panel frames cannot steal focus (15.930462ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 1
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 611.860809
+
+✖ failing tests:
+
+test at src/utils/atlasInteraction.test.ts:1:4110
+✖ pointer search selection closes the list after returning focus and preserves the chosen place (41.385838ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/atlasInteraction.test.ts:57:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/atlasInteraction.test.ts:1:5682
+✖ Atlas panel close returns focus with scrolling enabled and keeps query and layer selection (49.360308ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+      id: 'layers-button',
+      options: {
+  +     preventScroll: true
+  -     preventScroll: false
+      }
+    }
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/atlasInteraction.test.ts:85:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { id: 'layers-button', options: { preventScroll: true } },
+    expected: { id: 'layers-button', options: { preventScroll: false } },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/atlasInteraction.test.ts:1:7039
+✖ superseded or unmounted Atlas panel frames cannot steal focus (15.930462ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/atlasInteraction.test.ts:100:73)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

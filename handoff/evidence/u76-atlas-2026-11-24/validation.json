@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Bangkok",
+  "scope": "U76 V1 Atlas search selection, panel focus/scroll and narrow-screen input typography",
+  "tests": {
+    "passed": 372,
+    "failed": 0,
+    "new": 4,
+    "targetedBefore": {
+      "passed": 1,
+      "failed": 3
+    },
+    "targetedAfter": {
+      "passed": 4,
+      "failed": 0
+    },
+    "method": "React test renderer; refs/media/document/RAF fixtures;focus callback deliberately invokes onFocus and cancelled RAF can be delivered manually;CSS ignored in test",
+    "notBrowser": true
+  },
+  "typecheck": "passed",
+  "productionCSSGuard": "passed in npm test",
+  "productionBuild": "pending committed build",
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532
+  },
+  "catalogSSR": {
+    "method": "React SSR, no browser/CSS layout engine",
+    "homePosters": 8,
+    "gradePages": 7,
+    "levelCards": {
+      "thcs": 4,
+      "thpt": 3
+    },
+    "uniqueIdsAndDescriptionTargets": true,
+    "topicCaptions": 7,
+    "failures": 0
+  },
+  "protectedUnchangedFiles": 299,
+  "content": {
+    "catalog": 196,
+    "mcq": 340,
+    "cases": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196
+  },
+  "calibration": "unverified",
+  "ownerAcceptedU69": "unchanged69/69=100%",
+  "browserQA": "not_run;no supported cua_repl.375px/light-dark/virtual keyboard/actual scroll/touch/fullscreen/tiles and network failures pending",
+  "U72": "six physical-device cases pending28Nov",
+  "nativePublication": "pending"
+}

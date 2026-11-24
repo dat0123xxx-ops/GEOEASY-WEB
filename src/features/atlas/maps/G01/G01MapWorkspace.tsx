@@ -48,11 +48,13 @@ export function G01MapWorkspace(props: G01MapWorkspaceProps) {
     const previous = previousPanel.current;
     previousPanel.current = props.panel;
     if (!previous && !props.panel) return;
+    let cancelled = false;
     const frame = requestAnimationFrame(() => {
+      if (cancelled) return;
       if (props.panel) (props.panel === 'layers' ? layersRef : legendRef).current?.focus();
-      else (previous === 'layers' ? layersButtonRef : legendButtonRef).current?.focus({ preventScroll: true });
+      else (previous === 'layers' ? layersButtonRef : legendButtonRef).current?.focus({ preventScroll: false });
     });
-    return () => cancelAnimationFrame(frame);
+    return () => { cancelled = true; cancelAnimationFrame(frame); };
   }, [props.panel]);
 
   const escapePanel = (event: React.KeyboardEvent) => {

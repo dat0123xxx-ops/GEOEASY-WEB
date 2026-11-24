@@ -70,10 +70,11 @@ export function G01Search({ onSelectPlace, inputElementRef }: G01SearchProps) {
   };
   const select = (place: PlaceIndexItem) => {
     onSelectPlace(place);
+    // Returning from a pointer-selected option fires onFocus; close after it.
+    inputRef.current?.focus({ preventScroll: true });
     setQuery(place.nameVi);
     setSelectedIndex(0);
     setIsOpen(false);
-    inputRef.current?.focus({ preventScroll: true });
   };
   const keyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
     if (event.nativeEvent.isComposing) return;
