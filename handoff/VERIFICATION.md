@@ -50,3 +50,8 @@ Cảnh báo chunk trên 500 kB, `__dirname` trong cấu hình Vite và cấu hì
 ## U73 V1 — ngày24/11/2026, Site v57
 
 362/362 tests, typecheck/build và CSS layer guard đạt. Hai hồi quy search trước2fail/sau2pass; focus dùng node mock. SSR kiểm tám thẻ, bảy danh mục, hai cấp học và tiếp tục392trạng thái bài/196phạmvi ôn/4.774đích/532URL.296file ứng dụng/tài nguyên/phụ thuộc bảo vệ khớp baseline. Archive chuẩn bị66file/65hash build khớp rebuild sạch; API xác nhận version/source/deployment/filecount. Chưa tải lại được archive native qua Sediment nên không nhận kiểm hash archive native. Chưa có browser375px/dark/focus thực; ảnh native sau phát hành chỉ đầu trang sáng, trùng baseline. U72thiết bị và hiệu chuẩn unverified giữ nguyên. Bằng chứng tại `evidence/u73-mono-2026-11-24/validation.json`.
+
+
+## U74 V1 — ngày24/11/2026, Site v58
+
+364/364tests, typecheck/build và CSS production guard đạt. Hai test mục lục trước1fail1pass/sau2pass, dùng React/ref/media/DOM fixture và loader CSS rỗng; không là keyboard/browser. SSR392trạng thái bài/196phạmvi ôn/4.774đích/532URL không lỗi.298file bảo vệ khớp baseline; gói66file/65hash build khớp nguồn sạch,6tham chiếu index tồn tại. Native version xác nhận source/deployment/filecount; không hash archive native tải lại. Chưa có375px/dark/focus/cuộn bảng thật. U72thiết bị và calibrationunverified giữ riêng. Bằng chứng `evidence/u74-reading-2026-11-24/validation.json`.

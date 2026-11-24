@@ -1,17 +1,18 @@
 {
   "date": "2026-11-24",
   "timezone": "Asia/Bangkok",
-  "update": "U73_MONO_CLASS_SELECTION_V1",
-  "siteVersion": 57,
+  "update": "U74_READING_LAYOUT_V1",
+  "siteVersion": 58,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_515a391831dc8191b78801c510e9d83d",
-  "deploymentId": "appgdep_6b05075b151c81918ca3829a86515cfb",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d62cc81996f48191916f3e3bb5866a25",
+  "deploymentId": "appgdep_6b050a776f708191930f994bcdd9a1c5",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "6ba74162fd7c23ddfe363f6df68ffaa84bc44c5e",
-  "archiveSha256": "406a06f2ba56986df19501bd086011231b18ebafa9c1a4aa8576230966dbf62c",
-  "siteArchiveContentHash": "sha256:6ac966ac5ba1596209c03b5c281ddf6eb180cf16b52381f8e120adfc0d205655",
+  "sourceCommit": "00cc77714256bdbe342c59d8854295edf14645f2",
+  "archiveSha256": "16f4643684552012d84a762e34855829a46d740aeabe3dd1c70e4ed30fc3e22f",
+  "siteArchiveContentHash": "sha256:c495cd7a92ccd4bf70b9b79642e214c296816d36e6af775a9a9d5bfa7bc1ca73",
   "includes": [
+    "U74: mục lục mobile đóng khi focus ra nội dung, giữ Esc/chọn mục; thêm scroll margin/padding; nguồn14px, summary44px và chevron trạng thái; hint bảng14px.364tests/typecheck/build/SSR đạt,2test mới trước1fail1pass/sau2pass.298file bảo vệ không đổi. Giữ Mono,196mục,bank,Storage/ID/baseline/U71/U72. Chưa browser375/dark/focus thực. TiếpU75V1;U72thiết bị còn chờ.",
     "U73: chữ chú thích lớp lớn hơn, thêm chủ đề ngoài poster; nhãn tìm bài luôn hiện, kết quả hỗ trợ ngắt chuỗi dài, ba nút xóa trả focus về input. Giữ artwork2:3/Mono/token/196mục.362tests/typecheck/build/SSR đạt; hai hồi quy trước2fail/sau2pass. Chưa có browser375/dark/focus thực. TiếpU74, U72thiết bị còn chờ.",
     "U72 phần kỹ thuật: replay tiến độ khi mở lại lượt tải chung, reset progress khi retry.360kiểm thử/typecheck/build/SSR đạt;7hồi quy mới gồm5EarthRuntime CPU tests với renderer/transport fixture. Warm8cycles dùng1load, late callbacks không gắn lại, hidden/offscreen dừngframe;3200overlay resources dispose một lần. GLB22.669.004B/bank/Mono/Storage/U71/deps/baseline giữ nguyên. U72đo thiết bị thật còn chờ6kịch bản;không tuyên bốGPU/FPS/LCP. U69owneraccept69/69=100%giữ nguyên,tiếpU73V1.",
     "U71: tải bank theo lớp ở bài đọc/ôn/followup, khôi phục lượt khác lớp bằng hai bank; session giữ RAM, mode, deadline khi đổi/tải lỗi, có retry/quay về nội dung đã mở và bỏ response cũ.353 tests/typecheck/build/SSR đạt,196lesson-model hashes khớpv54. JSgzip9 đã cộng bank: bài giảm54.77–64.70%,ôn một lớp65.04–76.85%;không phải timing thiết bị. Giữ196/340/56/196,Mono,GLB,Storage/bankVersion/deps/baseline. U69đãowneraccept69/69=100%,V1còn ổnđịnh/bàn giao03Dec.",
@@ -73,9 +74,9 @@
   "verification": {
     "date": "2026-11-24",
     "timezone": "Asia/Bangkok",
-    "scope": "U73 V1 Mono class selection readability and grade-search reset interaction",
-    "validation": "handoff/evidence/u73-mono-2026-11-24/validation.json",
-    "testsPassed": 362,
+    "scope": "U74 V1 reading layout: dismiss mobile TOC on focus leave; scroll margin/padding and reference disclosure typography",
+    "validation": "handoff/evidence/u74-reading-2026-11-24/validation.json",
+    "testsPassed": 364,
     "testsFailed": 0,
     "newRegressions": 2,
     "typecheck": "passed",
@@ -94,29 +95,19 @@
       "atlasQueryStates": 12,
       "generatedUrls": 532
     },
-    "catalogSSR": {
-      "method": "React SSR, no browser/CSS layout engine",
-      "homePosters": 8,
-      "gradePages": 7,
-      "levelCards": {
-        "thcs": 4,
-        "thpt": 3
-      },
-      "uniqueIdsAndDescriptionTargets": true,
-      "topicCaptions": 7,
-      "failures": 0
-    },
-    "protectedUnchangedFiles": 296,
-    "exactSourceBuild": {
-      "sourceCommit": "6ba74162fd7c23ddfe363f6df68ffaa84bc44c5e",
+    "protectedUnchangedFiles": 298,
+    "sourceBuild": {
+      "sourceCommit": "00cc77714256bdbe342c59d8854295edf14645f2",
       "clean": true,
-      "matchedDistFileHashes": 65,
-      "method": "Clean committed build repeated; all hashes match unchanged prepared archive. Preliminary build preceded handoff documentation and was not used."
+      "matchedPreparedBuildHashes": 65,
+      "entryReferences": {
+        "present": 6,
+        "missing": 0
+      }
     },
-    "nativePublication": "succeeded;v57/source/deployment/archive66files;prepared archive65hashes match clean repeated build",
-    "nativeArchiveDownload": "not verified; download did not complete",
-    "browserQA": "not_run;SSR/React mock focus/native first-fold image do not prove375px/dark/real focus",
-    "U72Status": "device_measurements_pending;6cases not run",
+    "nativePublication": "succeeded;v58/source/deployment/archive66files verified;prepared archive65build hashes match clean build",
+    "browserQA": "not_run; no supported cua_repl tool.375px/dark/real focus/table scrolling need actual browser evidence",
+    "U72Status": "six physical-device cases pending28Nov",
     "ownerAcceptedU69": "still accepted69/69=100%",
     "academicBaseline": "unchanged;0provisional/196in_review",
     "georeference": "unverified"
@@ -219,7 +210,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U73V1 UI subset published asv57;362tests;nextU74;U72hardware pending"
+    "lastExecution": "U74V1 reading-layout subset published asv58;364tests;nextU75V1;U72hardware pending"
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -229,11 +220,11 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U73 V1 Mono class selection subset published asv57",
-    "next": "U74 V1 reading layout;U72 device measurements remain pending for28Nov",
+    "completed": "U74 V1 reading-layout subset published asv58",
+    "next": "U75 V1 purposeful motion/reduced-motion subset;U72 physical-device cases remain pending28Nov",
     "deadline": "2026-12-03",
     "V1Complete": false,
-    "report": "U73_MONO_CLASS_SELECTION_2026-11-24.md",
+    "report": "U74_READING_LAYOUT_2026-11-24.md",
     "U72DeviceComplete": false
   },
   "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json"

@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U74 — mục lục và nguồn, 24/11/2026
+
+`LessonEngine.tsx` dùng onBlur của native details để đóng mục lục mobile khi relatedTarget là Node ngoài disclosure; không trả focus khi Tab ra. Esc/chọn mục/đổi desktop giữ logic cũ. `lessonLayout.css` thêm scroll-margin cho control trong cột đọc, scroll-padding trong mục lục; nguồn dùng14px/summary44px và chevron theo open. Hai test React fixture/CSS-empty-loader kiểm handler và ref; không thay kiểm keyboard/layout browser. Giữ ID/hash, kiến thức và Storage. v58/364tests đạt; tiếp U75 V1 chuyển động có mục đích.
+
 ## U73 — lớp và tìm bài, 24/11/2026
 
 `HomePage.tsx` dùng chủ đề từ `GRADE_POSTER_THEMES` cho chú thích ngoài poster và aria-describedby; tranh/type bên trong không đổi. `monoInterface.css` tăng chữ chức năng và cho hàng kết quả tìm kiếm wrap/ngắt token dài. `GradePage.tsx` dùng một `clearSearch` cho ba nút: xóa query và focus ref input với preventScroll; input có visible label và mô tả thông báo kết quả. Giữ thuật toán lọc và route. Hai hồi quy React node mock không thay thử layout/focus trong browser. Đã phát hành v57; tiếp U74.

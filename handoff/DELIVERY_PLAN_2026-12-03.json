@@ -72,7 +72,7 @@
     "2026-12-03": "Final production check and handoff"
   },
   "execution": "Across subsequent working sessions; no scheduled automation created",
-  "risk": "Full acceptance requires real browser evidence; code/SSR/native homepage screenshot alone cannot complete U69.",
+  "risk": "Final V1 regression needs real browser evidence; code/SSR/React mocks do not prove viewport/keyboard/GPU behavior. U69 owner acceptance remains complete.",
   "executionLog": [
     {
       "date": "2026-11-23",
@@ -139,6 +139,16 @@
       "siteVersion": 57,
       "sourceCommit": "6ba74162fd7c23ddfe363f6df68ffaa84bc44c5e",
       "next": "U74 V1 reading layout;U72 six hardware scenarios pending28Nov"
+    },
+    {
+      "date": "2026-11-24",
+      "update": "U74 V1 reading-layout subset",
+      "status": "published_browser_visual_checks_pending",
+      "testsPassed": 364,
+      "report": "U74_READING_LAYOUT_2026-11-24.md",
+      "siteVersion": 58,
+      "sourceCommit": "00cc77714256bdbe342c59d8854295edf14645f2",
+      "next": "U75 V1 purposeful motion/reduced-motion subset;U72 hardware cases pending28Nov"
     }
   ],
   "currentProgress": {

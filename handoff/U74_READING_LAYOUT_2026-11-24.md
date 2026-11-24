@@ -24,3 +24,9 @@ Môi trường managed chưa có cua_repl được hỗ trợ. Không chạy pre
 ## Bước tiếp theo
 
 Tiếp phần V1 U75 về thao tác công cụ/Atlat theo lỗi tìm được và kế hoạch hiện hành; thử thực tế các sửa U73/U74 khi có công cụ/người thử. U72 vẫn chờ6kịch bản thiết bị thật ngày28/11. U69 đã nghiệm thu69/69=100%; đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12 giữ nguyên.
+
+## Phát hành và bước tiếp theo
+
+Site v58 đã phát hành thành công, source `00cc77714256bdbe342c59d8854295edf14645f2`, deployment `appgdep_6b050a776f708191930f994bcdd9a1c5`; giữ website và quyền owner-private. Bản dựng từ commit sạch;66file archive,65hash build được đối chiếu byte với gói chuẩn bị;6tham chiếu index tồn tại. API version xác nhận cùng source/deployment/66file; chưa tải lại archive native hoặc kiểm browser U74. Xem receipt trong evidence.
+
+Tiếp U75 phần V1 về chuyển động có mục đích/giảm chuyển động theo kế hoạch; không khởi động backlog mở rộng U78–U85. U72 sáu phép đo thiết bị thật vẫn chờ28/11. U69 đã được chủ sở hữu nghiệm thu69/69=100%; V1 chưa bàn giao, giữ đóng băng30/11 và bàn giao03/12. Mã và hồ sơ checkpoint trong nhánh riêng; đồng bộ GitHub main sau khi ghi receipt.

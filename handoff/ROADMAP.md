@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U74 đã phát hành v58 — 24/11/2026
+
+Sửa đóng mục lục mobile khi focus ra nội dung, hỗ trợ scroll/focus và tăng độ rõ phần nguồn/hướng dẫn bảng.364tests/typecheck/build/SSR đạt; chưa có browser375px/dark/focus/cuộn thực. Xem `U74_READING_LAYOUT_2026-11-24.md`.
+
+Tiếp U75 phần V1 về chuyển động có mục đích và giảm chuyển động theo lỗi có căn cứ. U72 vẫn chờ6case thiết bị thật28/11. U69 đã nghiệm thu69/69=100%; V1 còn hồi quy/bàn giao, mốc30/11 và03/12 giữ nguyên.
+
 ## U73 — Site v57; tiếp U74, 24/11/2026
 
 U73 phần V1 đã phát hành: tăng chữ chú thích thẻ, đưa chủ đề ra ngoài poster, nhãn tìm bài và ba nút xóa trả focus về input, kết quả dài có quy tắc wrap. Giữ artwork/token/196mục;362tests/typecheck/build/SSR đạt. Xem `U73_MONO_CLASS_SELECTION_2026-11-24.md` và `LATEST_RELEASE.json`. Chưa có phép thử browser375px/dark/focus thật; ảnh native chỉ có đầu trang sáng.

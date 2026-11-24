@@ -1,5 +1,7 @@
 # Kế hoạch bàn giao GEOEASY V1 ngày 03/12/2026
 
+**U74 ngày24/11 đã phát hành v58:** sửa mục lục mobile khi focus rời bảng, thêm khoảng cuộn cho focus và tăng độ rõ nguồn/hướng dẫn bảng.364tests/typecheck/build/SSR đạt. Browser375px/dark/focus/cuộn thật chưa chạy; U72 vẫn chờ6phép đo thiết bị28/11. Tiếp U75 V1 chuyển động có mục đích/giảm chuyển động. Giữ đóng băng30/11 và bàn giao03/12; U69 đã nghiệm thu không bị mở lại.
+
 **U73 ngày24/11 đã phát hành v57:** chữ chú thích thẻ và nút chọn lớp dễ đọc hơn; chủ đề xuất hiện ngoài poster; tìm bài có nhãn, hỗ trợ query dài và trả focus khi xóa.362kiểm thử/typecheck/build/SSR đạt. Tiếp U74 bài dài/mục lục/bảng/nguồn. U72 vẫn chờ6phép đo thiết bị thật28/11; browser375px/dark/focus mới chưa chạy. Giữ đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12. Chi tiết ở `U73_MONO_CLASS_SELECTION_2026-11-24.md`.
 
 **Cập nhật 24/11:** người dùng đã nghiệm thu U69, ghi ở `ACCEPTANCE_U69_2026-11-24.json`. Chuỗi gốc 69/69 = 100%; không còn yêu cầu chốt lại U69. Những đoạn 68/69/chờ U69 dưới đây là điểm xuất phát của bản kế hoạch23/11. Các mốc hoàn thiện V1/đóng băng 30/11/nghiệm thu hồi quy 01–02/12/bàn giao 03/12 giữ nguyên; 33 case không được tự điền kết quả khi chưa có chi tiết. Đã đưa sớm hai P2 điều khiển3D vào phiên 24/11; tiếp phần đo tải bank U71.

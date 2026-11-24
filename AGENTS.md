@@ -96,3 +96,7 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 ## U73 — trạng thái ngày 24/11/2026
 
 - Đã phát hành phần V1 U73 thành v57: chú thích lớp lớn hơn và chủ đề ngoài poster; nhãn tìm bài, wrap query dài và ba nút xóa dùng chung focus ref. Giữ tranh/type2:3, Mono/token và dữ liệu học.362tests/typecheck/build/SSR đạt. Đọc `handoff/U73_MONO_CLASS_SELECTION_2026-11-24.md`; hai test focus dùng mock, chưa thay browser375px/dark/keyboard thực. Tiếp U74 bài dài/mục lục/bảng/nguồn; U72 thiết bị vẫn chờ.
+
+## U74 — trạng thái ngày 24/11/2026
+
+- Phần sửa U74 đã phát hành v58: mục lục mobile đóng khi focus ra ngoài, giữ Esc/chọn mục; scroll-margin/padding, nguồn14px/summary44px, hint bảng14px.364tests/typecheck/build/SSR đạt; hai test dùng React/ref fixtures và bỏ CSS trong test, chưa chứng nhận browser375px/dark/focus/cuộn thật. Đọc `handoff/U74_READING_LAYOUT_2026-11-24.md`; giữ ID/học liệu/Storage/Mono và U72thiết bị chờ. Tiếp U75 phần V1 chuyển động có mục đích/giảm chuyển động theo lỗi có căn cứ.

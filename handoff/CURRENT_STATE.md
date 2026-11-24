@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
+## U74 — bố cục đọc bài, Site v58
+
+Đã phát hành **v58**, source `00cc77714256bdbe342c59d8854295edf14645f2`, deployment `appgdep_6b050a776f708191930f994bcdd9a1c5`; giữ cùng website và owner-private. Nguồn/build sạch, gói66file/65hash build khớp; API version xác nhận source/deployment/filecount. Chưa tải lại archive native.
+
+Mục lục mobile đóng khi focus ra nội dung, giữ Esc/chọn mục; thêm scroll-margin/padding cho focus. Nguồn có chữ14px, summary44px và chevron mở/đóng; hướng dẫn cuộn bảng14px. Giữ Mono/70ch/ID đề mục, nội dung và Storage.364tests/typecheck/build/SSR đạt; hai test mới trước1fail1pass/sau2pass.298file nguồn bảo vệ không đổi.
+
+Chưa có browser375px/dark/focus/cuộn bảng thực; fixture và CSS không chứng nhận các phần đó. Tiếp U75 phần V1 về chuyển động có mục đích/giảm chuyển động; U72 thiết bị vẫn chờ6case28/11. U69 giữ69/69=100% đã nghiệm thu; V1 chưa bàn giao, giữ30/11 đóng băng và03/12 bàn giao. Chi tiết `U74_READING_LAYOUT_2026-11-24.md` và evidence.
+
 ## U73 — hoàn thiện chọn lớp theo Mono, Site v57
 
 Đã phát hành U73 thành công ở **Site v57**, source `6ba74162fd7c23ddfe363f6df68ffaa84bc44c5e`, deployment `appgdep_6b05075b151c81918ca3829a86515cfb`. Giữ [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu. API xác nhận source/deployment/66file; 65hash build khớp archive chuẩn bị từ commit sạch và lần rebuild. Archive native chưa tải lại được, không nhận đã hash bản tải lại.
