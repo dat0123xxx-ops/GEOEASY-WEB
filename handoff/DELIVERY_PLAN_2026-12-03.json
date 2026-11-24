@@ -230,6 +230,22 @@
       "deviceCasesComplete": 0,
       "webVersionUnchanged": 61,
       "next": "Continue Q28 keyboard/focus and calibration save; collect browser metadata, then fullscreen and remaining browser/device acceptance."
+    },
+    {
+      "date": "2026-11-25",
+      "update": "U86 globe feedback repair",
+      "status": "published_actual_feedback_retest_pending",
+      "siteVersion": 62,
+      "sourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
+      "report": "U86_GLOBE_FEEDBACK_2026-11-25.md",
+      "testsPassed": 381,
+      "newTests": 4,
+      "fullBrowserCasesComplete": 0,
+      "browserCasesInProgress": 1,
+      "browserCasesNotStarted": 32,
+      "deviceCasesComplete": 0,
+      "qaWorksheetUnchanged": true,
+      "next": "Continue pending Q28 browser/keyboard/calibration-save observations on current v62, then fullscreen and remaining browser/device acceptance; no repeat of already confirmed basic dialog flows required."
     }
   ],
   "currentProgress": {

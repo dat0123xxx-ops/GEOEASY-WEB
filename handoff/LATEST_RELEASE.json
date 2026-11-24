@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-24",
-  "timezone": "Asia/Saigon",
-  "update": "U77_GLOBE_TOOLS_V1",
-  "siteVersion": 61,
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "update": "U86_GLOBE_FEEDBACK_REPAIR",
+  "siteVersion": 62,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_22ed1831cecc8191ba33635bd2b6b1ad",
-  "deploymentId": "appgdep_6b05886a54a081919bb117e32760b3f5",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_2e9ce3e36e348191bc6846233e7509a3",
+  "deploymentId": "appgdep_6b05cb437d508191b7252b23a2db7d0f",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "093a3e33ea53af38b63cd073fb3c24bf7e4119e6",
-  "archiveSha256": "24c071e417465ff200ff9fb0e1839ff29f5703dc9682923e245ba908775147f6",
-  "siteArchiveContentHash": "sha256:c894b9b4674464d98f300103401b218e878c44f29c4ac02ec240182c6864a513",
+  "sourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
+  "archiveSha256": "848b1cbfa1fa49ea207feffb4babfef006d3d43d18c68dfd97f51950b534d1b5",
+  "siteArchiveContentHash": "sha256:668909d19a0192a7da817bb4dc03b5dac88d844fcd08a38bb30ce4f21cec253e",
   "includes": [
+    "U86: phân biệt phản hồi lưu thành công, cảnh báo khi lưu/fullscreen không thực hiện được và thông tin giảm chuyển động. Token sáng/tối, chữ14px, icon không co. 381tests/typecheck/build đạt; trước8ca6pass2fail, sau9/9; 4test mới. 303file còn lại giữ nguyên; Storage/GLB/calibration/bank/Mono không đổi. User đã xác nhận3luồng cơ bản trênv61; Q28vẫn đang kiểm, 6ca đo thiết bị chờ.",
     "U77: hướng dẫn thành modal theo yêu cầu/mọi breakpoint, bỏ timer5giây; fullscreen đúng viewer và phản hồi khi thiếu/từ chốiAPI; đóng tọa độ focuscanvas, chữ/card wrap/nút44px và chú giải14px.377tests/typecheck/build/SSR đạt;5test trước1pass4fail/sau5pass.302file bảo vệ giữ nguyên: Mono/GLB/runtime/math/calibration/Storage/học liệu/U71–U76. Chưa browser/WebGL375px/touch/fullscreen/calibration thật. TiếpU86V1hồi quy/bàn giao;U78–U85sauV1;U72thiết bị chờ.",
     "U76: chọn địa danh bằng pointer không mở lại kết quả; đóng panel cho phép cuộn về toolbar, frame cũ không giành focus. Input/select16px màn hìnhhẹp,scroll margin theo header/fullscreen.372tests/typecheck/build/SSR đạt;4test trước3fail1pass/sau4pass. Giữ query/layers/preset/link bài/Mono/học liệu/Storage/GLB/U71–U75,299file bảo vệ. Chưa375px/tile/fullscreen/browser thực. TiếpU77V1;U72thiết bị còn chờ.",
     "U75: Reveal bỏ callback cũ sau focus/giảm chuyển động/unmount, không chạy lại khi callback lặp; fallback hiện nội dung nếu observer bị thiếu/chặn.368tests/typecheck/build/SSR đạt,4hồi quy trước4fail/sau4pass.300file bảo vệ không đổi, gồmCSS/Mono/học liệu/Storage/GLB/U71-U74. Chưa browser375/dark/cảm nhận motion. TiếpU76V1;U72thiết bị còn chờ.",
@@ -75,65 +76,44 @@
   ],
   "access": "owner_only_unchanged",
   "verification": {
-    "date": "2026-11-24",
-    "timezone": "Asia/Saigon",
-    "scope": "U77 V1 globe guide, fullscreen failures, coordinate focus and legend readability",
-    "validation": "handoff/evidence/u77-globe-2026-11-24/validation.json",
-    "testsPassed": 377,
+    "date": "2026-11-25",
+    "timezone": "Asia/Bangkok",
+    "scope": "U86 bounded repair: globe feedback for storage/fullscreen failures and informational motion preference",
+    "validation": "handoff/evidence/u86-globe-feedback-2026-11-25/validation.json",
+    "testsPassed": 381,
     "testsFailed": 0,
-    "newRegressions": 5,
+    "newRegressions": 4,
     "targetedBefore": {
-      "passed": 1,
-      "failed": 4
+      "total": 8,
+      "passed": 6,
+      "failed": 2
     },
     "targetedAfter": {
-      "passed": 5,
+      "total": 9,
+      "passed": 9,
       "failed": 0
     },
+    "targetedComparisonNote": "After includes one additional informational feedback case added after the baseline run.",
     "typecheck": "passed",
-    "productionBuild": "passed; existing native-config/chunk advisories",
+    "productionBuild": "passed from clean published source; existing native-config/chunk advisories",
     "cssProductionGuard": "passed in npm test",
-    "integrationSSR": {
-      "lessons": 196,
-      "visuals": 196,
-      "earthAssociations": 26,
-      "earthModuleLessons": 22,
-      "libraryLessons": 23,
-      "libraryModels": 5,
-      "lessonStates": 392,
-      "outlineTargets": 4774,
-      "reviewStates": 196,
-      "atlasQueryStates": 12,
-      "generatedUrls": 532
-    },
-    "catalogSSR": {
-      "method": "React SSR, no browser/CSS layout engine",
-      "homePosters": 8,
-      "gradePages": 7,
-      "levelCards": {
-        "thcs": 4,
-        "thpt": 3
-      },
-      "uniqueIdsAndDescriptionTargets": true,
-      "topicCaptions": 7,
-      "failures": 0
-    },
-    "protectedUnchangedFiles": 302,
+    "protectedUnchangedFiles": 303,
     "sourceBuild": {
-      "sourceCommit": "093a3e33ea53af38b63cd073fb3c24bf7e4119e6",
+      "sourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
       "clean": true,
       "archiveFiles": 66,
-      "matchedDistFileHashes": 65,
+      "matchedPreparedDistFileHashes": 65,
       "entryReferences": {
         "present": 6,
         "missing": 0
       }
     },
-    "nativePublication": "succeeded;v61/source/deployment/archive66files verified;65prepared build hashes match clean build",
-    "browserQA": "not_run;no supported cua_repl.375px/light-dark/native modal/fullscreen/touch/picking/WebGL/GPU calibration and device timing pending",
-    "U72Status": "six physical-device cases pending28Nov",
-    "ownerAcceptedU69": "still accepted69/69=100%",
-    "academicBaseline": "unchanged;0provisional/196in_review",
+    "nativePublication": "succeeded; v62 source/deployment/archive count verified; local archive matches 65 prepared build file hashes and committed manifest",
+    "browserQA": "No new actual browser cases. Prior user reports remain attached to v61. Q28 in progress; 32 cases not started; 6 U72 device measurements pending.",
+    "previousFullRegression": "handoff/U86_V1_REGRESSION_2026-11-24.md; actual 24 Nov source v61, not rerun SSR claimed for v62",
+    "U72Status": "six physical-device cases pending 28 Nov",
+    "ownerAcceptedU69": "still accepted 69/69 = 100%",
+    "academicBaseline": "unchanged; 0 provisional/196 in_review",
     "georeference": "unverified"
   },
   "contentTotals": {
@@ -144,8 +124,8 @@
     "provisionalLessons": 0,
     "inReviewLessons": 196
   },
-  "nextDevelopmentUpdate": "U73 V1 subset; U72 device measurements pending",
-  "notes": "U72 phần kỹ thuật: replay tiến độ khi mở lại lượt tải chung, reset progress khi retry.360kiểm thử/typecheck/build/SSR đạt;7hồi quy mới gồm5EarthRuntime CPU tests với renderer/transport fixture. Warm8cycles dùng1load, late callbacks không gắn lại, hidden/offscreen dừngframe;3200overlay resources dispose một lần. GLB22.669.004B/bank/Mono/Storage/U71/deps/baseline giữ nguyên. U72đo thiết bị thật còn chờ6kịch bản;không tuyên bốGPU/FPS/LCP. U69owneraccept69/69=100%giữ nguyên,tiếpU73V1. Sitev56/source/deployment/archive66files verified;65 committed-build hashes match. Documentation-only postrelease commit.",
+  "nextDevelopmentUpdate": "U86 remaining browser/device acceptance and observed repairs; U78–U85 deferred beyond V1",
+  "notes": "v62 corrects success/warning/information feedback in the globe. 381 tests/typecheck/build passed; user confirmations remain evidence for v61 basic dialog flows. Q28 in progress, 32 browser cases not started, 6 device measurements pending. V1 not complete.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -166,7 +146,7 @@
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
     "teacherAcceptance": "pending",
-    "browserAcceptance": "U69 accepted_by_owner; case details not supplied; new repair agent hardware retest not run",
+    "browserAcceptance": "U69 accepted; 3 basic dialog flows user-reported on v61; Q28 in progress; v62 feedback browser retest pending",
     "grade6": {
       "reviewed": 31,
       "total": 31,
@@ -202,7 +182,7 @@
       "total": 9
     },
     "nextStage": null,
-    "interfaceCheckpoint": "Mono/styles unchanged; shared model progress feedback corrected",
+    "interfaceCheckpoint": "Mono retained; globe notices use existing theme success/warning/information tokens",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -221,7 +201,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "v1_3d_lifecycle_repair",
+  "releaseType": "v1_globe_feedback_repair",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -234,7 +214,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U86 automated/docs complete; v61 unchanged; user confirmed 3 basic dialog flows; Q28 in progress, 32 browser cases not started, 6 device cases pending."
+    "lastExecution": "U86 bounded globe feedback repair published v62; 381 tests/typecheck/build passed; Q28 in progress, 32 browser cases not started, 6 device measurements pending."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -244,12 +224,13 @@
     "safeLocalSmokeTests": 8
   },
   "activeV1Work": {
-    "completed": "U86 automated regression, exact published build reproduction and operating/acceptance guide",
-    "next": "Continue Q28 keyboard/focus and calibration save; collect browser metadata, then fullscreen and remaining browser/device acceptance.",
+    "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
+    "next": "Continue pending Q28 browser/keyboard/calibration-save observations on current v62, then fullscreen and remaining browser/device acceptance; no repeat of already confirmed basic dialog flows required.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
-    "U72DeviceComplete": false
+    "U72DeviceComplete": false,
+    "latestRepairReport": "U86_GLOBE_FEEDBACK_2026-11-25.md"
   },
   "ownerAcceptance": "ACCEPTANCE_U69_2026-11-24.json",
   "lastAudit": {
@@ -277,6 +258,13 @@
       "validation": "handoff/evidence/u86-network-2026-11-24/validation.json",
       "runtimeChanged": false,
       "browserCasesNewlyPassed": 0
+    },
+    "repairFollowup": {
+      "date": "2026-11-25",
+      "siteVersion": 62,
+      "report": "U86_GLOBE_FEEDBACK_2026-11-25.md",
+      "testsPassed": 381,
+      "browserCasesNewlyPassed": 0
     }
   },
   "acceptanceTracking": {
@@ -293,6 +281,9 @@
     "deviceClassesReported": [
       "computer",
       "phone"
-    ]
+    ],
+    "userFeedbackTargetVersion": 61,
+    "currentPublishedVersion": 62,
+    "currentRepairManualRetestPending": true
   }
 }

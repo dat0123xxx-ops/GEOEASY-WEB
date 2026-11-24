@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 25/11/2026
 
+## U86 — phản hồi địa cầu đã sửa và phát hành v62
+
+Ngày 25/11: sửa dấu tích xanh dùng sai khi lưu hiệu chỉnh hoặc fullscreen không thực hiện được; thông báo phân biệt success/warning/info và dùng token sáng/tối, chữ 14 px. 381/381 tests, typecheck và build đạt. Trước sửa tám ca đích có 6 đạt/2 lỗi; sau sửa 9/9 đạt, gồm ca thông tin bổ sung. Chỉ EarthViewer và test thay; 303 file ứng dụng/tài nguyên/phụ thuộc/hosting còn lại giữ nguyên. Source `eff7049da4a3154916ea15275b4aebd1ab2f1813`, native version/source/deployment/archive 66 file xác nhận; 65 hash output khớp artifact cục bộ.
+
+Ba luồng cơ bản người dùng đã báo đạt vẫn là bằng chứng v61. Worksheet không đổi: Q28 Đang kiểm, 32 ca khác chưa bắt đầu, sáu ca đo thiết bị chờ. Test cancel/focus/Storage dùng fixture; chưa chứng nhận bàn phím, trình duyệt hoặc WebGL trên v62. Giữ các câu hỏi browser, Tab/Shift+Tab/Esc và Lưu và đóng đang chờ, không hỏi lặp hoặc điền đạt. Tiếp nghiệm thu phần còn lại trên v62, giữ U69 đã nghiệm thu và lịch 28/11–03/12. Xem `U86_GLOBE_FEEDBACK_2026-11-25.md`, `LATEST_RELEASE.json` và evidence. Các mục v61 dưới đây là lịch sử trước bản sửa này.
+
 ## U86 — ba luồng hộp thoại được người dùng xác nhận, Q28 đang kiểm
 
 Ngày 25/11, người dùng báo Hướng dẫn địa cầu mở/đọc/đóng được trên máy tính và điện thoại; Chú giải kinh vĩ tuyến và Thông tin mô hình cũng hoạt động được. Chưa tách kết quả hai hộp sau theo thiết bị. Ghi ba luồng cơ bản đạt theo báo cáo người dùng, không phải toàn Q28. Chưa có browser/phiên bản/viewport/theme; 0 case browser hoàn tất, 1 case đang kiểm, 32 case chưa bắt đầu; sáu ca đo thiết bị U72 vẫn chờ.

@@ -1,8 +1,9 @@
 # GEOEASY
 
-Mốc hiện hành **24/11/2026**: website v61, đã triển khai phần sửa V1 đến U77; U86 đang kiểm hồi quy và chuẩn bị nghiệm thu. 377kiểm thử/typecheck/build đạt,196mục/340câu/56cụm/196minh họa; nghiệm thu browser/thiết bị và duyệt học thuật theo dõi riêng. V1 chưa bàn giao.
+Mốc hiện hành **25/11/2026**: website v62, U86 đang nghiệm thu V1 sau bản sửa phản hồi lưu/fullscreen địa cầu. **381 kiểm thử**, typecheck và build đạt; 196 mục/340 câu/56 cụm/196 minh họa giữ nguyên. Q28 đang kiểm, ba luồng cơ bản được người dùng xác nhận trên v61; nghiệm thu browser/thiết bị và duyệt học thuật theo dõi riêng. V1 chưa bàn giao.
 
 - [Trạng thái và bản phát hành](handoff/LATEST_RELEASE.json)
+- [Bản sửa phản hồi địa cầu v62](handoff/U86_GLOBE_FEEDBACK_2026-11-25.md)
 - [Kiểm hồi quy U86](handoff/U86_V1_REGRESSION_2026-11-24.md)
 - [Vận hành và hoàn nguyên](handoff/V1_OPERATIONS_2026-11-24.md)
 - [Hướng dẫn nghiệm thu trên web](handoff/V1_ACCEPTANCE_GUIDE_2026-11-24.md)

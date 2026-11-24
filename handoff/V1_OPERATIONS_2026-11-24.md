@@ -1,6 +1,6 @@
 # Vận hành GEOEASY V1 — mốc kiểm 24/11/2026
 
-Web đang dùng: https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site — **Site v61**, source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`. Quyền xem hiện dành cho chủ sở hữu; dùng cùng tài khoản ChatGPT khi mở liên kết. Không cần cài Codex Desktop để dùng hoặc nghiệm thu website.
+Web đang dùng: https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site — **Site v62**, source `eff7049da4a3154916ea15275b4aebd1ab2f1813` (cập nhật 25/11). Quyền xem hiện dành cho chủ sở hữu; dùng cùng tài khoản ChatGPT khi mở liên kết. Không cần cài Codex Desktop để dùng hoặc nghiệm thu website.
 
 Mốc này là bản đang kiểm V1, chưa phải xác nhận bàn giao cuối. `LATEST_RELEASE.json` là thông tin phát hành hiện hành; `SOURCE_SNAPSHOT.json` và phần bàn giao13/11 lưu mốc lịch sử. GitHub có thể có commit tài liệu sau source web; kiểm diff ứng dụng thay vì yêu cầu hai SHA luôn bằng nhau.
 
@@ -43,3 +43,5 @@ Giữ logo, tám artwork Mono, fonts/OFL trong `public/assets/geoeasy/mono/fonts
 16skill cục bộ đã có registry/healthcheck trong `handoff/skills`; thư mục `.agents` không nằm trong gói web, có thể cần nạp lại khi chuyển môi trường. Chọn theo tác vụ; không tự cài hook/provider hoặc chạy toàn bộ workflow. Đọc AGENTS.md và `LATEST_RELEASE.json` trước phiên mới.
 
 Để chốt V1: hoàn thành checklist33case và6case thiết bị có người thử/browser/viewport/thời điểm/bằng chứng, xử lý lỗi phát hiện và kiểm lại. Hiệu chuẩn và duyệt học thuật theo dõi riêng; không tự chuyển `unverified` hoặc0provisional/196in_review chỉ để đạt hạn03/12.
+
+Mốc v62 và đường hoàn nguyên về v61: `evidence/u86-globe-feedback-2026-11-25/release.json`. Hoàn nguyên về v61 bỏ bản sửa biểu tượng/màu phản hồi lưu và fullscreen; thử lại các thông báo tương ứng.

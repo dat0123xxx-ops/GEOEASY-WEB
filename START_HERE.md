@@ -1,6 +1,6 @@
 # Mở GEOEASY trong Codex
 
-**Trạng thái hiện hành24/11/2026:** web v61, phần sửa V1 đã đến U77; U86 đang hồi quy/chuẩn bị nghiệm thu. Đọc [CURRENT_STATE](handoff/CURRENT_STATE.md), [LATEST_RELEASE](handoff/LATEST_RELEASE.json), [vận hành](handoff/V1_OPERATIONS_2026-11-24.md) và [hướng dẫn nghiệm thu](handoff/V1_ACCEPTANCE_GUIDE_2026-11-24.md). Dùng website hiện tại để nghiệm thu, không cần cài Codex Desktop. Các hướng dẫn bộ bàn giao13/11 bên dưới là lịch sử; không lấy số phiên bản cũ làm trạng thái live.
+**Trạng thái hiện hành 25/11/2026:** web v62, U86 đang nghiệm thu V1; bản sửa phản hồi lưu/fullscreen đã phát hành, 381 tests/typecheck/build đạt. Đọc [CURRENT_STATE](handoff/CURRENT_STATE.md), [LATEST_RELEASE](handoff/LATEST_RELEASE.json), [bản sửa v62](handoff/U86_GLOBE_FEEDBACK_2026-11-25.md), [vận hành](handoff/V1_OPERATIONS_2026-11-24.md) và [hướng dẫn nghiệm thu](handoff/V1_ACCEPTANCE_GUIDE_2026-11-24.md). Dùng website hiện tại để nghiệm thu, không cần cài Codex Desktop. Q28 đang kiểm; các xác nhận cơ bản trước đó giữ nguồn bằng chứng v61. Các hướng dẫn bộ bàn giao 13/11 bên dưới là lịch sử.
 
 Bộ bàn giao ngày 13/11/2026 gồm mã nguồn của website đang chạy, tài nguyên gốc, hồ sơ tiếp tục dự án và một bản lịch sử Git tự chứa.
 

@@ -5,7 +5,7 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "Continue Q28 keyboard/focus and calibration-save, collect browser metadata, then remaining browser/device acceptance; U78–U85 deferred.",
+  "nextDevelopmentUpdate": "Continue pending Q28 browser/keyboard/calibration-save observations on current v62, then fullscreen and remaining browser/device acceptance; no repeat of already confirmed basic dialog flows required. U78–U85 deferred.",
   "releaseLane": "Người dùng đã nghiệm thu U69 ngày24/11/2026 trênv53:69/69=100%. Tiếp phần V1 trong kế hoạch03/12;không gộp17đềxuất vào tiếnđộ gốc.",
   "updates": [
     {
@@ -1136,12 +1136,12 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 56,
-    "sourceCommit": "0e29992387bb3e260be2a1e4f2ad90ecea77f4b5",
-    "deploymentId": "appgdep_6b04f9a2d7bc819184b2345e89675625",
+    "siteVersion": 62,
+    "sourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
+    "deploymentId": "appgdep_6b05cb437d508191b7252b23a2db7d0f",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-    "classification": "U72_technical_lifecycle_subset"
+    "classification": "U86_bounded_globe_feedback_repair"
   },
   "skillIntegration": {
     "status": "mono_adapted_by_explicit_user_request_other_skills_on_demand",
@@ -1262,6 +1262,6 @@
     "U75": "published_v59;Reveal cancellation/fallback;368tests;browser motion375dark pending",
     "U76": "published_v60;search selection/panel focus/mobile input sizing;372tests;actual map375/tile/fullscreen pending",
     "U77": "published_v61;guide/fullscreen/coordinate-focus/legend;377tests;actual browser/globe/calibration pending",
-    "U86": "Automated/docs complete; user confirmed guide, legend and information basic flows on 25 Nov; guide device context computer and phone; Q28 in progress; 0/33 full browser cases complete, 32 not started, 6 device cases pending."
+    "U86": "Automated/docs complete; bounded feedback repair published v62 with 381 tests/typecheck/build passed; 3 basic dialog flows user-confirmed on v61. Q28 in progress; 0/33 full browser cases complete, 32 not started, 6 device measurements pending."
   }
 }

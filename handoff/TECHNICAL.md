@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U86 phản hồi địa cầu — v62, 25/11/2026
+
+EarthViewer lưu message và tone (success/warning/info); dùng token giao diện và icon tương ứng. Logic lưu/fullscreen không đổi. 381 tests/typecheck/build đạt; ba test mới chạy lưu/cancel của UI thật với Storage/DOM/runtime fixture, một test mới cho thông tin giảm chuyển động; không browser/WebGL. Source `eff7049da4a3154916ea15275b4aebd1ab2f1813`, artifact từ commit sạch 66 file/65 hash output. Xem `U86_GLOBE_FEEDBACK_2026-11-25.md` và `LATEST_RELEASE.json` cho metadata native. Hồ sơ nghiệm thu của người dùng v61 giữ riêng; các mục dưới là lịch sử.
+
 ## U86 — mốc tái lập v61, 24/11/2026
 
 Không đổi ứng dụng. Build tại worktree tách biệt đúng source `093a3e33ea53af38b63cd073fb3c24bf7e4119e6`; dependency symlink tạm đã gỡ, worktree sạch.65hash build +hosting manifest khớp gói cục bộ đã dùng deploy v61; native xác nhận source/deployment/count, không hash archive tải lại.377tests/typecheck/SSR/bank0errors và JSbudgets đạt. Xem `evidence/u86-v1-2026-11-24/reproducibility.json`, validation và `V1_OPERATIONS_2026-11-24.md`. Tài liệu GitHub có thể đi trước source live mà ứng dụng vẫn khớp; không tạo Site version vì chỉ thay hồ sơ. Browser/thiết bị/calibration vẫn riêng.

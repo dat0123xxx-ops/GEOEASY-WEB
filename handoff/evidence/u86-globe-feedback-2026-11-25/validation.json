@@ -21,7 +21,7 @@
   },
   "typecheck": "passed",
   "productionCSSGuard": "passed in npm test",
-  "productionBuild": "pending from clean source commit",
+  "productionBuild": "passed from clean published source; existing native-config/chunk advisories",
   "protectedUnchangedFiles": 303,
   "runtimeChangedFiles": [
     "src/features/earth3d/EarthViewer.tsx"
@@ -34,5 +34,32 @@
   "browserQA": "No new actual browser cases. Prior user reports remain attached to v61. Q28 in progress; 32 cases not started; 6 U72 device measurements pending.",
   "qaWorksheetChanged": false,
   "V1Complete": false,
-  "publication": "pending"
+  "publication": "succeeded",
+  "nativePublication": {
+    "date": "2026-11-25",
+    "timezone": "Asia/Bangkok",
+    "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "siteVersion": 62,
+    "sourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_2e9ce3e36e348191bc6846233e7509a3",
+    "deploymentId": "appgdep_6b05cb437d508191b7252b23a2db7d0f",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "archiveSha256": "848b1cbfa1fa49ea207feffb4babfef006d3d43d18c68dfd97f51950b534d1b5",
+    "siteArchiveContentHash": "sha256:668909d19a0192a7da817bb4dc03b5dac88d844fcd08a38bb30ce4f21cec253e",
+    "archiveFiles": 66,
+    "nativeArchiveFiles": 66,
+    "access": "owner_only_unchanged",
+    "verificationLimit": "Native version/source/deployment/file count verified; native archive bytes not downloaded; new feedback not tested in an actual browser. Prior user reports remain attached to v61."
+  },
+  "sourceBuild": {
+    "sourceCommit": "eff7049da4a3154916ea15275b4aebd1ab2f1813",
+    "clean": true,
+    "archiveFiles": 66,
+    "matchedPreparedDistFileHashes": 65,
+    "entryReferences": {
+      "present": 6,
+      "missing": 0
+    }
+  }
 }

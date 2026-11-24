@@ -1,8 +1,8 @@
 # Dùng bản web để nghiệm thu V1 — 24/11/2026
 
-Mở https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site bằng tài khoản chủ sở hữu. Mốc đối chiếu hiện tại **v61/U77**; ghi phiên bản được thử trong bằng chứng. Có thể dùng Chrome/Cốc Cốc đang có, không cần Codex Desktop.
+Mở https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site bằng tài khoản chủ sở hữu. Mốc đối chiếu hiện tại **v62/U86** (cập nhật 25/11); ghi phiên bản được thử trong bằng chứng. Có thể dùng Chrome/Cốc Cốc đang có, không cần Codex Desktop.
 
-Ghi kết quả trong `QA_CHECKLIST_V1_2026-12-03.csv`: người thử, browser/phiên bản, ngày giờ UTC+7, viewport, theme, kết quả thực tế, trạng thái và bằng chứng/lỗi. Dùng ảnh hoặc mô tả bước tái hiện để phân biệt lỗi UI với lỗi mạng. Đang có33case Chưa chạy; các bước dưới bổ sung chi tiết cho checklist, không là kết quả đã đạt.
+Ghi kết quả trong `QA_CHECKLIST_V1_2026-12-03.csv`: người thử, browser/phiên bản, ngày giờ UTC+7, viewport, theme, kết quả thực tế, trạng thái và bằng chứng/lỗi. Dùng ảnh hoặc mô tả bước tái hiện để phân biệt lỗi UI với lỗi mạng. Hiện Q28 Đang kiểm, 32 case Chưa chạy; ba luồng hộp thoại cơ bản được người dùng xác nhận trên v61, chưa có ca được chốt toàn bộ; các bước dưới bổ sung chi tiết cho checklist, không là kết quả đã đạt.
 
 ## Thứ tự thử đề xuất
 
@@ -37,3 +37,5 @@ Sáu dòng D01–D06 nằm trong `U72_DEVICE_MEASUREMENTS_2026-11-24.csv`: tải
 Với mỗi lỗi, ghi case, URL, bước thực hiện, mong đợi, thực tế, thiết bị/theme/viewport và bằng chứng. Lỗi chặn luồng/mất dữ liệu/chấm sai ưu tiên trước chỉnh trang trí. Sau sửa, thử lại case bị lỗi và các luồng liên quan.
 
 U69 đã được chủ sở hữu nghiệm thu; checklist này là hồi quy V1 sau các sửa tiếp theo, không yêu cầu chốt lại U69. 69/69=100% là chuỗi cũ, không là xác nhận V1 đã bàn giao. Giữ đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12 với kết quả thực tế/giới hạn còn lại.
+
+Cập nhật 25/11 cho v62: thử “Lưu và đóng” bằng thông số giữ nguyên. Thành công dùng dấu tích; nếu trình duyệt tự từ chối lưu, thông báo phải nói chưa lưu và dùng biểu tượng cảnh báo. Không cần chủ động gây lỗi hoặc sửa Storage của dữ liệu học thật để thử. Fullscreen thiếu/từ chối cũng dùng cảnh báo; thông tin giảm chuyển động dùng biểu tượng thông tin. Các kiểm tự động mới không thay quan sát trực tiếp này.

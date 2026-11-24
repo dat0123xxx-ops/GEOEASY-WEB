@@ -1,5 +1,9 @@
 # Lộ trình tiếp tục GEOEASY
 
+## Hiện hành 25/11 — U86 phát hành v62, tiếp nghiệm thu V1
+
+Đã sửa phản hồi lưu/fullscreen và phân biệt thông tin giảm chuyển động; 381 tests/typecheck/build đạt. Xem `U86_GLOBE_FEEDBACK_2026-11-25.md`. Q28 vẫn Đang kiểm; ba luồng cơ bản đã xác nhận trên v61, 32 ca browser chưa bắt đầu và sáu ca đo thiết bị U72 chờ. Tiếp browser/Tab/Esc/lưu và các case còn lại với bằng chứng thực tế trên bản mới; kiểm thử fixture không thay nghiệm thu thiết bị. Các mốc và nghiệm thu U69 giữ nguyên. Các mục dưới đây ghi lịch sử từng mốc.
+
 ## U86 — kiểm tự động/hồ sơ xong, nghiệm thu browser/thiết bị còn chờ
 
 24/11:377tests/typecheck/build guard đạt; dựng lại đúng sourcev61 khớp65hash build, ngân hàng0lỗi/197cảnh báo đã biết; cả ba tuyến trong ngân sách. Không thay runtime hoặc tạo phiên bản Site mới. Hồ sơ ở `U86_V1_REGRESSION_2026-11-24.md`, hướng dẫn vận hành và nghiệm thu V1.
