@@ -92,3 +92,7 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 
 - Phần kiểm kỹ thuật/cached progress và lifecycle đã có hồi quy CPU. `EarthRuntime.lifecycle.test.ts` dùng renderer/transport fixture, không phải browser/GPU. Mọi thay đổi cache phải giữ dedupe/retry và progress đúng cho người tham gia giữa lượt tải.
 - Phần đo thiết bị thật vẫn chờ theo `handoff/U72_DEVICE_MEASUREMENTS_2026-11-24.csv`; không ghi U72 đã hoàn tất phần này từ kiểm CPU. Giữ GLB gốc, baseline học thuật và calibration `unverified`; không mở lại yêu cầu nghiệm thu U69 đã được người dùng chốt. Có thể tiếp phần V1 U73 độc lập.
+
+## U73 — trạng thái ngày 24/11/2026
+
+- Đã phát hành phần V1 U73 thành v57: chú thích lớp lớn hơn và chủ đề ngoài poster; nhãn tìm bài, wrap query dài và ba nút xóa dùng chung focus ref. Giữ tranh/type2:3, Mono/token và dữ liệu học.362tests/typecheck/build/SSR đạt. Đọc `handoff/U73_MONO_CLASS_SELECTION_2026-11-24.md`; hai test focus dùng mock, chưa thay browser375px/dark/keyboard thực. Tiếp U74 bài dài/mục lục/bảng/nguồn; U72 thiết bị vẫn chờ.

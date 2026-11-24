@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## U73 — Site v57; tiếp U74, 24/11/2026
+
+U73 phần V1 đã phát hành: tăng chữ chú thích thẻ, đưa chủ đề ra ngoài poster, nhãn tìm bài và ba nút xóa trả focus về input, kết quả dài có quy tắc wrap. Giữ artwork/token/196mục;362tests/typecheck/build/SSR đạt. Xem `U73_MONO_CLASS_SELECTION_2026-11-24.md` và `LATEST_RELEASE.json`. Chưa có phép thử browser375px/dark/focus thật; ảnh native chỉ có đầu trang sáng.
+
+Tiếp U74 rà bài dài, mục lục, bảng, nguồn. Sáu phép đo thiết bị U72 vẫn chờ28/11; không dùng kiểm CPU/SSR thay kết quả thiết bị. Giữ nghiệm thu U69:69/69=100%; V1 vẫn trong giai đoạn hoàn thiện, đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12.
+
 ## U72 — kiểm vòng đời 3D và sửa tiến độ tải, Site v56
 
 Bản sửa U72 đã phát hành thành công ở **Site v56**, source `0e29992387bb3e260be2a1e4f2ad90ecea77f4b5`, deployment `appgdep_6b04f9a2d7bc819184b2345e89675625`. Đã đối chiếu archive 66 file và 65 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.

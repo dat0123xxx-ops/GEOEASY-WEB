@@ -45,3 +45,8 @@ Gói có mã nguồn, cấu hình, lockfile, tài nguyên, lịch sử nhánh Gi
 ## Giới hạn
 
 Cảnh báo chunk trên 500 kB, `__dirname` trong cấu hình Vite và cấu hình môi trường `http-proxy` của npm được giữ trong log. Windows, thiết bị học sinh và kết nối ngoài như tile Esri cần thử ở môi trường đích. Kết quả máy không thay thế nghiệm thu học thuật. Lần bàn giao này không phát hành thay đổi lên website.
+
+
+## U73 V1 — ngày24/11/2026, Site v57
+
+362/362 tests, typecheck/build và CSS layer guard đạt. Hai hồi quy search trước2fail/sau2pass; focus dùng node mock. SSR kiểm tám thẻ, bảy danh mục, hai cấp học và tiếp tục392trạng thái bài/196phạmvi ôn/4.774đích/532URL.296file ứng dụng/tài nguyên/phụ thuộc bảo vệ khớp baseline. Archive chuẩn bị66file/65hash build khớp rebuild sạch; API xác nhận version/source/deployment/filecount. Chưa tải lại được archive native qua Sediment nên không nhận kiểm hash archive native. Chưa có browser375px/dark/focus thực; ảnh native sau phát hành chỉ đầu trang sáng, trùng baseline. U72thiết bị và hiệu chuẩn unverified giữ nguyên. Bằng chứng tại `evidence/u73-mono-2026-11-24/validation.json`.

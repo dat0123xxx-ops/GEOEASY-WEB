@@ -1,5 +1,13 @@
 # Trạng thái GEOEASY ngày 24/11/2026
 
+## U73 — hoàn thiện chọn lớp theo Mono, Site v57
+
+Đã phát hành U73 thành công ở **Site v57**, source `6ba74162fd7c23ddfe363f6df68ffaa84bc44c5e`, deployment `appgdep_6b05075b151c81918ca3829a86515cfb`. Giữ [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu. API xác nhận source/deployment/66file; 65hash build khớp archive chuẩn bị từ commit sạch và lần rebuild. Archive native chưa tải lại được, không nhận đã hash bản tải lại.
+
+Chữ chú thích thẻ lớn hơn, chủ đề có thêm bên ngoài poster; ô tìm bài có nhãn và ba nút xóa đưa focus về input, hàng kết quả dài có quy tắc xuống dòng. Giữ artwork2:3/Mono/token/196mục. 362/362 kiểm thử, TypeScript và build đạt. SSR kiểm tám thẻ/bảy danh mục/hai cấp học. Focus dùng mock, chưa thử browser375px/dark/focus thực. Ảnh native1200×750 lấy sau phát hành trùng baseline và chỉ hiện đầu trang sáng; không chứng minh poster bên dưới.
+
+Tiếp U74 rà bài dài/mục lục/bảng/nguồn. U72 đo thiết bị thật vẫn chờ6kịch bản ngày28/11. U69 giữ69/69=100% đã nghiệm thu; V1 chưa bàn giao, giữ đóng băng30/11 và bàn giao03/12. Xem `U73_MONO_CLASS_SELECTION_2026-11-24.md`, evidence và `LATEST_RELEASE.json`.
+
 ## U72 — kiểm vòng đời 3D và sửa tiến độ tải, Site v56
 
 Bản sửa U72 đã phát hành thành công ở **Site v56**, source `0e29992387bb3e260be2a1e4f2ad90ecea77f4b5`, deployment `appgdep_6b04f9a2d7bc819184b2345e89675625`. Đã đối chiếu archive 66 file và 65 hash bản dựng từ commit sạch. Giữ cùng [GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site) và quyền riêng cho chủ sở hữu.

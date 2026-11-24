@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## U73 — lớp và tìm bài, 24/11/2026
+
+`HomePage.tsx` dùng chủ đề từ `GRADE_POSTER_THEMES` cho chú thích ngoài poster và aria-describedby; tranh/type bên trong không đổi. `monoInterface.css` tăng chữ chức năng và cho hàng kết quả tìm kiếm wrap/ngắt token dài. `GradePage.tsx` dùng một `clearSearch` cho ba nút: xóa query và focus ref input với preventScroll; input có visible label và mô tả thông báo kết quả. Giữ thuật toán lọc và route. Hai hồi quy React node mock không thay thử layout/focus trong browser. Đã phát hành v57; tiếp U74.
+
 ## U72 — kiểm cache/vòng đời, 24/11/2026
 
 `sharedResource.ts` lưu progress gần nhất của lượt đang chờ và replay cho subscriber mới; retry mới không dùng progress của lượt lỗi. Giữ ownership cache GLB và các khóa lưu. `EarthRuntime.lifecycle.test.ts` bundle runtime thật, thay renderer/transport/event/RAF bằng fixture CPU riêng; không import test harness từ ứng dụng hoặc dùng nó như số đo browser/GPU. Xem `U72_3D_LIFECYCLE_2026-11-24.md`; số đo thiết bị thật còn chờ.

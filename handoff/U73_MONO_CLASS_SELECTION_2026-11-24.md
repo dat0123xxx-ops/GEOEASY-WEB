@@ -9,6 +9,10 @@ Phần V1 của U73 hoàn thiện chữ chức năng và thao tác tìm bài the
 - `GradePage.tsx`: nhãn tìm bài luôn hiện; nối input với thông báo kết quả. Ba nút xóa đều khôi phục danh sách và gọi focus về input với preventScroll. Hàng kết quả cho phép xuống dòng; chuỗi dài không có khoảng trắng có quy tắc ngắt ở phần kết quả và trạng thái rỗng. Hai nút khôi phục có chiều cao tối thiểu44px theo token dự án.
 - `gradeSearchInteraction.test.ts`: hai hồi quy cho nhãn/mô tả đầy đủ và ba đường xóa tìm kiếm. Không đổi thuật toán lọc, route hoặc nội dung bài.
 
+## Phát hành
+
+Đã phát hành Site v57 thành công: source `6ba74162fd7c23ddfe363f6df68ffaa84bc44c5e`, deployment `appgdep_6b05075b151c81918ca3829a86515cfb`. Giữ website và owner-private. Nguồn được push remote `sites`; archive66file/65file build được đóng gói từ commit sạch, rebuild cùng commit cho cùng hash. API phiên bản xác nhận source/deployment/66file. Không đọc lại được archive native qua Sediment, nên không nhận đã hash toàn bộ archive tải lại. Ảnh trang chủ native lấy sau phát hành trùng byte baseline; chỉ quan sát phần đầu trang sáng, không dùng để chứng minh poster đã render trênv57.
+
 ## Kiểm tra và giới hạn
 
 362/362 kiểm thử, TypeScript và production build đạt; guard thứ tự CSS nằm trong bộ test. Hai hồi quy mới trước sửa đều lỗi, sau sửa đều đạt. Test React dùng node mock cho focus; chưa phải thử focus trong browser. Build còn cảnh báo cấu hình native/chunk đã có.
