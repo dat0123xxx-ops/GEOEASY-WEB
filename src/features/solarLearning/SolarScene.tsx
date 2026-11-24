@@ -6,7 +6,7 @@ import type {SolarConfig} from './solarGeometry';
 
 export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void}){
  const host=useRef<HTMLDivElement>(null),update=useRef<(c:SolarConfig)=>void>(()=>{}),latest=useRef(config),error=useRef(onError);
- const viewpoint=useRef<(view:'whole'|'earth'|'left'|'right')=>void>(()=>{});
+ const viewpoint=useRef<(view:'whole'|'earth'|'left'|'right'|'in'|'out')=>void>(()=>{});
  latest.current=config;error.current=onError;
  useEffect(()=>{
   const target=host.current!;
@@ -18,18 +18,19 @@ export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void
    if(closed)return;
    const w=Math.max(1,target.clientWidth),h=Math.max(1,target.clientHeight);
    camera.aspect=w/h;camera.updateProjectionMatrix();
-   if(controls){const offset=camera.position.clone().sub(controls.target),needed=(focusEarth ? .9 : 5)/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1));if(offset.length()<needed){camera.position.copy(controls.target).add(offset.setLength(needed));controls.update();}}
+   if(controls){const offset=camera.position.clone().sub(controls.target),needed=(focusEarth ? .82 : 5)/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1));if(offset.length()<needed){camera.position.copy(controls.target).add(offset.setLength(needed));controls.update();}}
    const dpr=Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(1800000/(w*h)));
    renderer?.setPixelRatio(dpr);renderer?.setSize(w,h,false);render();
   };
-  const whole=()=>{focusEarth=false;controls?.target.set(0,0,0);if(controls){controls.minDistance=7;controls.maxDistance=40;}camera.position.set(1.4,6.4,10.5).normalize().multiplyScalar(Math.max(13,5/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1))));controls?.update();render();};
+  const whole=()=>{focusEarth=false;controls?.target.set(0,0,0);if(controls){controls.minDistance=2;controls.maxDistance=48;}camera.position.set(1.4,6.4,10.5).normalize().multiplyScalar(Math.max(13,5/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1))));controls?.update();render();};
+  const zoom=(scale:number)=>{if(!controls)return;const offset=camera.position.clone().sub(controls.target).multiplyScalar(scale).clampLength(controls.minDistance,controls.maxDistance);camera.position.copy(controls.target).add(offset);controls.update();render();};
   const key=(event:KeyboardEvent)=>{
    if(event.altKey||event.ctrlKey||event.metaKey)return;
    if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-','Home'].includes(event.key))return;
    event.preventDefault();
    const target=controls?.target??new THREE.Vector3(),offset=camera.position.clone().sub(target);
    if(event.key==='Home'){whole();return;}
-   else if(event.key==='+'||event.key==='-')offset.multiplyScalar(event.key==='+'?.9:1.1).clampLength(controls?.minDistance??2,controls?.maxDistance??40);
+   else if(event.key==='+'||event.key==='-'){zoom(event.key==='+'?.8:1.25);return;}
    else{const s=new THREE.Spherical().setFromVector3(offset);s.theta+=(event.key==='ArrowLeft'?-.15:event.key==='ArrowRight'?.15:0);s.phi=THREE.MathUtils.clamp(s.phi+(event.key==='ArrowUp'?-.12:event.key==='ArrowDown'?.12:0),.15,Math.PI-.15);offset.setFromSpherical(s);}
    camera.position.copy(target).add(offset);
    controls?.update();render();
@@ -44,7 +45,8 @@ export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void
    update.current=c=>{const previous=objects.earth.position.clone();objects.update(c);if(focusEarth){camera.position.add(objects.earth.position.clone().sub(previous));controls?.target.copy(objects.earth.position);controls?.update();}render();};objects.update(latest.current);controls.update();
    viewpoint.current=view=>{
     if(view==='whole'){whole();return;}
-    if(view==='earth'){focusEarth=true;controls!.target.copy(objects.earth.position);controls!.minDistance=1.6;controls!.maxDistance=12;camera.position.copy(objects.earth.position).add(new THREE.Vector3(1.1,1.2,2.8).setLength(Math.max(3.2,.9/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1)))));}
+    if(view==='in'||view==='out'){zoom(view==='in'?.8:1.25);return;}
+    if(view==='earth'){focusEarth=true;controls!.target.copy(objects.earth.position);controls!.minDistance=.95;controls!.maxDistance=24;camera.position.copy(objects.earth.position).add(new THREE.Vector3(1.1,1.2,2.8).setLength(Math.max(2.3,.82/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1)))));}
     else{const offset=camera.position.clone().sub(controls!.target).applyAxisAngle(new THREE.Vector3(0,1,0),view==='left'?-.3:.3);camera.position.copy(controls!.target).add(offset);}
     controls?.update();render();
    };
@@ -55,5 +57,5 @@ export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void
   return()=>{closed=true;update.current=()=>{};viewpoint.current=()=>{};resize?.disconnect();window.removeEventListener('resize',fit);controls?.removeEventListener('change',render);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();renderer?.dispose();renderer?.domElement.remove();};
  },[]);
  useEffect(()=>update.current(config),[config]);
- return <><div ref={host} className="ge-solar-canvas"/><div className="ge-solar-actions" role="group" aria-label="Góc nhìn không gian"><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('whole')}>Toàn quỹ đạo</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('earth')}>Xem Trái Đất</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('left')}>Xoay trái</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('right')}>Xoay phải</button></div></>;
+ return <><div ref={host} className="ge-solar-canvas"/><div className="ge-solar-actions" role="group" aria-label="Góc nhìn không gian"><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('whole')}>Toàn quỹ đạo</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('earth')}>Xem Trái Đất</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('in')}>Phóng to</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('out')}>Thu nhỏ</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('left')}>Xoay trái</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('right')}>Xoay phải</button></div></>;
 }

@@ -1,6 +1,6 @@
 id,flow,target,expected,status,evidence
 S01,Mở từ ba bài và quay lại,Desktop và điện thoại; hai chế độ đọc,Mục tự kiểm có hai đáp án đóng sẵn; mở đúng chế độ mô hình và quay về đúng mục,Chưa chạy,
-S02,Quan sát ngày và đêm,WebGL trên máy tính,Chạy do người dùng bật; điểm A và số đọc nhất quán; camera và bước hoạt động,Chưa chạy,
+S02,Quan sát ngày và đêm,WebGL trên máy tính,Quỹ đạo tự chạy trừ giảm chuyển động; nút dừng hoạt động; ngày đêm điều khiển riêng; điểm A và số đọc nhất quán,Chưa chạy,
 S03,Quan sát mùa và giả định,WebGL trên điện thoại,Trục giữ hướng; mẫu tháng 6 và 12 đổi quan hệ ngày hai bán cầu; bảng đọc được,Chưa chạy,
 S04,Sơ đồ và phục hồi lỗi,2D và khi mất WebGL,Giữ thông số; có bảng và sơ đồ; thử lại 3D; không lỗi trắng trang,Chưa chạy,
 S05,Giảm chuyển động và vòng đời,Hệ điều hành giảm chuyển động; ẩn tab; rời trang,Dùng từng bước; dừng khi ẩn; không canvas hay sự kiện cũ sau quay lại,Chưa chạy,
