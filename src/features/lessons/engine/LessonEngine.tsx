@@ -153,7 +153,9 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
       </p>}
       <LessonLearningPath lesson={lesson} onNavigateTo={handleNavigateTo}/>
 
-      <details ref={mobileToc} className="ge-mobile-lesson-toc" onKeyDown={event => {
+      <details ref={mobileToc} className="ge-mobile-lesson-toc" onBlur={event => {
+        if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
+      }} onKeyDown={event => {
         if (event.key === 'Escape' && mobileToc.current?.open) {
           event.preventDefault();
           event.stopPropagation();

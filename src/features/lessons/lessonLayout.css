@@ -37,6 +37,7 @@
   .ge-lesson-page .ge-learning-path > button { min-width: 0; min-height: var(--ge-touch-target); padding: 13px 16px; }
   .ge-lesson-reading-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; }
   .ge-lesson-reading-column { width: 100%; min-width: 0; max-width: 800px; margin-inline: auto; }
+  .ge-lesson-reading-column :is(a[href], button, input, select, textarea, summary, [tabindex]) { scroll-margin-block: var(--ge-lesson-scroll-offset) 24px; }
   .ge-lesson-reading-column > * + * { margin-top: 24px; }
   .ge-lesson-page .ge-desktop-lesson-sidebar { display: none; }
   .ge-lesson-page .ge-mobile-lesson-toc { display: block; position: sticky; top: 80px; z-index: 30; }
@@ -47,7 +48,7 @@
   .ge-mobile-lesson-toc > summary > span > span { font-size: var(--ge-text-caption); color: var(--color-muted); font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ge-mobile-lesson-toc > summary > svg { flex-shrink: 0; color: var(--color-primary); }
   .ge-mobile-lesson-toc[open] > summary > svg:last-child { transform: rotate(180deg); }
-  .ge-mobile-lesson-toc-panel { position: absolute; top: calc(100% + 6px); inset-inline: 0; max-height: calc(100vh - 168px); max-height: calc(100dvh - 168px); overflow-y: auto; overscroll-behavior: contain; border-radius:var(--ge-radius-control); border: 1px solid var(--color-border); background: var(--color-surface); box-shadow: var(--ge-glass-shadow-hover); }
+  .ge-mobile-lesson-toc-panel { position: absolute; top: calc(100% + 6px); inset-inline: 0; max-height: calc(100vh - 168px); max-height: calc(100dvh - 168px); overflow-y: auto; overscroll-behavior: contain; scroll-padding-block: 12px; border-radius:var(--ge-radius-control); border: 1px solid var(--color-border); background: var(--color-surface); box-shadow: var(--ge-glass-shadow-hover); }
   .ge-lesson-page .ge-mobile-lesson-toc nav { margin-top: 0; border: 0; box-shadow: none; }
   .ge-lesson-toc { min-width: 0; padding: 20px 14px 14px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--ge-radius-panel); }
   .ge-lesson-toc-heading { display: flex; align-items: center; gap: 8px; margin-inline: 7px; color: var(--color-heading); }
@@ -86,12 +87,13 @@
   .ge-lesson-table-scroll { max-width: 100%; overflow-x: auto; background: var(--color-surface); }
   .ge-lesson-table-scroll table { min-width: 480px; }
   .ge-lesson-table-hint { color: var(--color-muted); font-size: var(--ge-text-caption); line-height: 1.75; }
-  .ge-lesson-page .ge-section-source-details > summary { min-height: var(--ge-touch-target); display: flex; align-items: center; font-size: var(--ge-text-caption); }
+  .ge-lesson-page .ge-section-source-details > summary { min-height: var(--ge-touch-target); display: flex; align-items: center; font-size: var(--ge-text-small); }
   .ge-lesson-page .ge-section-sources { font-size: var(--ge-text-caption); overflow-wrap: anywhere; }
   .ge-lesson-page .ge-lesson-goals summary, .ge-lesson-page .ge-lesson-textbook-note summary { min-height: 52px; font-size: var(--ge-text-small); }
   .ge-lesson-page .ge-lesson-goals ul, .ge-lesson-page .ge-lesson-takeaways li { font-size: var(--ge-text-body); line-height: 1.85; }
   .ge-lesson-page .ge-lesson-takeaways h2 { font-size: var(--ge-text-lead); }
-  .ge-lesson-page .ge-lesson-references { overflow-wrap: anywhere; }
+  .ge-lesson-page .ge-lesson-references { padding: clamp(16px, 2.5vw, 25px); overflow-wrap: anywhere; }
+  .ge-lesson-page .ge-reference-details { margin-top: 0; }
   .ge-lesson-part-navigation { padding: 12px 16px; border: 1px solid var(--color-border); border-radius:var(--ge-radius-control); background: var(--color-bg); }
   .ge-lesson-part-navigation > summary { min-height: var(--ge-touch-target); padding-block: 10px; cursor: pointer; color: var(--color-primary); font-size: var(--ge-text-small); font-weight: 600; }
   .ge-lesson-part-navigation ol { display: grid; gap: 4px; padding-top: 8px; }
@@ -99,12 +101,17 @@
   .ge-lesson-part-navigation a:hover { background: var(--color-primary-subtle); text-decoration: underline; }
   .ge-lesson-page .ge-section-sources a { display: inline-flex; align-items: baseline; gap: 6px; min-height: var(--ge-touch-target); padding-block: 8px; }
   .ge-section-sources a > svg { flex-shrink: 0; }
-  .ge-lesson-page .ge-reference-details > summary h2 { display: flex; align-items: center; gap: 9px; font-size: var(--ge-text-lead); line-height: 1.6; font-weight: 650; }
-  .ge-lesson-page .ge-reference-details > summary { min-height: var(--ge-touch-target); }
+  .ge-lesson-page .ge-reference-details > summary h2 { display: flex; flex: 1; min-width: 0; align-items: center; gap: 9px; font-size: var(--ge-text-lead); line-height: 1.6; font-weight: 650; }
+  .ge-lesson-page .ge-reference-details > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: var(--ge-touch-target); list-style: none; }
+  .ge-reference-details > summary::-webkit-details-marker { display: none; }
+  .ge-reference-details > summary svg { flex-shrink: 0; }
+  .ge-reference-details[open] > summary > svg { transform: rotate(180deg); }
+  .ge-lesson-page .ge-reference-details details > summary { min-height: var(--ge-touch-target); padding-block: 10px; font-size: var(--ge-text-small); }
   .ge-lesson-page .ge-reference-details .ge-reference-intro { margin-block: 12px; color: var(--color-muted); font-size: var(--ge-text-small); line-height: 1.8; }
   .ge-lesson-page .ge-lesson-references article a, .ge-lesson-page .ge-lesson-references article > strong { font-size: var(--ge-text-small); }
   .ge-lesson-page .ge-lesson-references article a { display: inline-block; padding-block: 8px; min-height: var(--ge-touch-target); }
-  .ge-lesson-page .ge-lesson-references article p, .ge-lesson-page .ge-lesson-references small, .ge-lesson-page .ge-lesson-references details { font-size: var(--ge-text-caption); line-height: 1.8; }
+  .ge-lesson-page .ge-lesson-references article p, .ge-lesson-page .ge-lesson-references small, .ge-lesson-page .ge-lesson-references details { font-size: var(--ge-text-small); line-height: 1.8; }
+  .ge-lesson-page .ge-learning-table > .ge-activity-table-hint { font-size: var(--ge-text-small); }
   .ge-lesson-adjacent { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding-top: 24px; border-top: 1px solid var(--color-border); }
   .ge-lesson-adjacent > a { display: grid; align-content: start; gap: 8px; padding: 20px; border: 1px solid var(--color-border); border-radius: var(--ge-radius-panel); background: var(--color-surface); }
   .ge-lesson-adjacent > a:hover { border-color: var(--color-primary); }
@@ -114,7 +121,7 @@
   @media (min-width: 1024px) {
     .ge-lesson-page { --ge-lesson-scroll-offset: 108px; padding-block: 32px 72px; }
     .ge-lesson-reading-layout { grid-template-columns: minmax(0, 1fr) 280px; }
-    .ge-lesson-page .ge-desktop-lesson-sidebar { display: block; position: sticky; top: 104px; max-height: calc(100vh - 128px); max-height: calc(100dvh - 128px); overflow-y: auto; overscroll-behavior: contain; border-radius: var(--ge-radius-panel); scrollbar-gutter: stable; }
+    .ge-lesson-page .ge-desktop-lesson-sidebar { display: block; position: sticky; top: 104px; max-height: calc(100vh - 128px); max-height: calc(100dvh - 128px); overflow-y: auto; overscroll-behavior: contain; scroll-padding-block: 12px; border-radius: var(--ge-radius-panel); scrollbar-gutter: stable; }
     .ge-lesson-page .ge-mobile-lesson-toc { display: none; }
   }
   @media (max-width: 639px) {

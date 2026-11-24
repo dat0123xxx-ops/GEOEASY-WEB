@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Bangkok",
+  "scope": "U74 V1 reading layout: dismiss mobile TOC on focus leave; scroll margin/padding and reference disclosure typography",
+  "tests": {
+    "passed": 364,
+    "failed": 0,
+    "newRegressions": 2,
+    "before": {
+      "passed": 1,
+      "failed": 1
+    },
+    "after": {
+      "passed": 2,
+      "failed": 0
+    },
+    "method": "React test renderer with minimal lesson and DOM/media/ref fixtures; CSS loader disabled in this test; not actual keyboard/browser/layout"
+  },
+  "typecheck": "passed",
+  "productionCSSGuard": "passed in npm test",
+  "productionBuild": "pending final committed build",
+  "integrationSSR": {
+    "lessons": 196,
+    "visuals": 196,
+    "earthAssociations": 26,
+    "earthModuleLessons": 22,
+    "libraryLessons": 23,
+    "libraryModels": 5,
+    "lessonStates": 392,
+    "outlineTargets": 4774,
+    "reviewStates": 196,
+    "atlasQueryStates": 12,
+    "generatedUrls": 532
+  },
+  "protectedUnchangedFiles": 298,
+  "content": {
+    "catalog": 196,
+    "mcq": 340,
+    "cases": 56,
+    "visuals": 196,
+    "provisional": 0,
+    "inReview": 196
+  },
+  "calibration": "unverified",
+  "U69": "owner_accepted69/69=100% unchanged",
+  "browserQA": "not_run; no supported cua_repl tool.375px/dark/real focus/table scrolling need actual browser evidence",
+  "U72": "six physical-device cases pending28Nov",
+  "nativePublication": "pending"
+}
