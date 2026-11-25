@@ -1,5 +1,11 @@
 # GEOEASY — lộ trình mở rộng học liệu và tư duy phản biện
 
+## 25/11 — U93–U95 đã phát hành v67
+
+U93–U95 đã phát hành **v67**, source `74689bb70d0a963cfb9fc3862767119d12c78106`: địa hình3D/2D và đồng mức cùng lưới, chọn A–B/lát cắt/hai tuyến, bảng cự li–cao độ–độ dốc và phiếu lập luận có hai dữ kiện/phản biện. Ba mẫu giả định, phóng đại cao có nhãn; không là bản đồ tìm đường thực. **411 tests/typecheck/build đạt**, thêm11test. Thư viện có7mô hình/28bài liên kết. Xem `U93_U95_TERRAIN_MODEL_2026-11-25.md`, `LATEST_RELEASE.json` và checklist T01–T07.
+
+Lộ trình mở rộng **9/24 bước =37,5% theo số bước**, gồm U87 chuẩn bị và8đợt tính năng; lý thuyết pilot vẫn6/21. Tiếp U96 nước/nguy cơ thiên tai. Giữ toàn bộ196bài/bank/Storage/Mono/GLB/solar65 và baseline duyệt; browser/GPU/touch/giáo viên/V1 chưa nghiệm thu, mốc03/12 không đổi. Các mục dưới giữ lịch sử.
+
 ## 25/11 — U92 đã phát hành v66
 
 U92 đã phát hành **v66**, source `4f379521fc8ede815f63d6fd1bd170a895f76ffb`: L6 B14 đọc đồng mức/lát cắt, L7 B5 tự nhiên châu Á, L8 B2 địa hình Việt Nam. Viết lại21 summary/3 danh sách ghi nhớ, thêm6 câu tự giải thích, giữ7 đề mục/14 nhánh và nội dung chi tiết. Guide mở đúng minh họa/bản đồ châu Á, ba guide Mặt Trời cũ giữ liên kết. **400 tests/typecheck/build và6 trạng thái SSR đạt**. Xem `U92_TERRAIN_LEARNING_2026-11-25.md` và `LATEST_RELEASE.json`.
@@ -178,6 +184,6 @@ Mỗi đợt có bản web để xem khi đã thay ứng dụng, kiểm đúng p
 
 ## 9. Thứ tự tiếp sau v63
 
-U87 đã chuẩn bị xong; U88–U91 đã triển khai và phát hành v63 theo yêu cầu mới. U92 đã phát hành v66; tiếp U93–U95 về địa hình, đồng mức, lát cắt và lập luận; mặc định giữ lịch sau V1 cho phần còn lại. Hai mô hình đầu cho phép kiểm cách hỏi trước khi làm mô hình nước/khí hậu phức tạp hơn. Sau phản hồi pilot đầu mới tiếp U96–U107; U108–U110 chốt chất lượng và quyết định mở rộng. Mốc 03/12 và nghiệm thu V1 theo dõi độc lập, chưa được tự chốt từ việc phát hành tính năng.
+U87 đã chuẩn bị xong; U88–U91 đã triển khai và phát hành v63 theo yêu cầu mới. U92 phát hành v66; U93–U95 cũng đã phát hành v67. Tiếp U96–U99 về nước và lựa chọn giải pháp; mặc định giữ lịch sau V1 cho phần còn lại. Hai mô hình đầu cho phép kiểm cách hỏi trước khi làm mô hình nước/khí hậu phức tạp hơn. Sau phản hồi pilot đầu mới tiếp U96–U107; U108–U110 chốt chất lượng và quyết định mở rộng. Mốc 03/12 và nghiệm thu V1 theo dõi độc lập, chưa được tự chốt từ việc phát hành tính năng.
 
 Bản cấu trúc máy đọc: `LEARNING_EXPANSION_ROADMAP_2026-11-25.json`. Danh mục, ID và nguồn đầu vào được lập từ v62; bản thực hiện v63 chỉ đổi nội dung của ba bài trong phạm vi U88. Worksheet nghiệm thu V1 và dữ liệu người dùng giữ nguyên.

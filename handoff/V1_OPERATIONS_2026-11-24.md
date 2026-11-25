@@ -1,6 +1,6 @@
 # Vận hành GEOEASY V1 — mốc kiểm 24/11/2026
 
-Web đang dùng: https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site — **Site v66**, source `4f379521fc8ede815f63d6fd1bd170a895f76ffb` (cập nhật 25/11). Quyền xem hiện dành cho chủ sở hữu; dùng cùng tài khoản ChatGPT khi mở liên kết. Không cần cài Codex Desktop để dùng hoặc nghiệm thu website.
+Web đang dùng: https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site — **Site v67**, source `74689bb70d0a963cfb9fc3862767119d12c78106` (cập nhật 25/11). Quyền xem hiện dành cho chủ sở hữu; dùng cùng tài khoản ChatGPT khi mở liên kết. Không cần cài Codex Desktop để dùng hoặc nghiệm thu website.
 
 Mốc này là bản đang kiểm V1, chưa phải xác nhận bàn giao cuối. `LATEST_RELEASE.json` là thông tin phát hành hiện hành; `SOURCE_SNAPSHOT.json` và phần bàn giao13/11 lưu mốc lịch sử. GitHub có thể có commit tài liệu sau source web; kiểm diff ứng dụng thay vì yêu cầu hai SHA luôn bằng nhau.
 

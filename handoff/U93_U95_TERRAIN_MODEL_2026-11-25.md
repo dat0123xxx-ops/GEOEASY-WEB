@@ -1,6 +1,6 @@
 # U93–U95 — Địa hình, đồng mức, lát cắt và lập luận
 
-25/11/2026, Asia/Bangkok. Người dùng giao trực tiếp “tiến hành U93,94,95”. Triển khai ba đợt ngay theo yêu cầu này, giữ mốc V1 03/12 và các nghiệm thu đang chờ. Trạng thái tại commit ứng dụng: kiểm tự động đạt, chuẩn bị phát hành.
+25/11/2026, Asia/Bangkok. Người dùng giao trực tiếp “tiến hành U93,94,95”. Triển khai ba đợt ngay theo yêu cầu này, giữ mốc V1 03/12 và các nghiệm thu đang chờ. Đã phát hành Site v67 thành công, source `74689bb70d0a963cfb9fc3862767119d12c78106`, cùng địa chỉ và owner-private. Metadata ở `LATEST_RELEASE.json` và evidence/publication.json.
 
 | Đợt | Kết quả trên ứng dụng |
 | --- | --- |
@@ -29,10 +29,10 @@ Nguyên lí đối chiếu [USGS — What is a topographic map?](https://www.usg
 - Phiếu lập luận chặn chọn trùng/không có thật hai dữ kiện; giữ ghi chép khi đổi cách xem/phóng đại/khoảng cao đều, bắt đầu lượt mới khi đổi mẫu/A–B. Lời gợi ý ẩn lại khi sửa câu trả lời. Ghi chép chỉ trong phiên trang, có nhắc sao chép trước khi rời; không thêm Storage.
 - SSR kiểm sáu ngữ cảnh mở mô hình, ID/nguồn/giới hạn và hai sơ đồ; sáu trạng thái bài U92 vẫn đạt. CSS/renderer là fixture, không chứng nhận layout/tiles/WebGL/chạm. Nguồn SVG được xuất để đối chiếu, chưa có lần kiểm hình trực tiếp. Không cài browser hoặc gán kiểm CPU thành nghiệm thu thật.
 
-Chứng cứ: `evidence/u93-u95-terrain-2026-11-25/validation.json`, log và `integrity.json`. Build từ commit sạch và metadata Site được bổ sung sau phát hành.
+Chứng cứ: `evidence/u93-u95-terrain-2026-11-25/validation.json`, log và `integrity.json`. Build từ commit sạch `74689bb70d0a963cfb9fc3862767119d12c78106` đạt. Native xác nhận v67/source/deployment/76 tệp;76 hash archive cục bộ khớp manifest và build,7 tham chiếu entry không thiếu. Archive chuẩn hóa native chưa tải lại.
 
 ## Phạm vi và bước tiếp
 
 Giữ nguyên196 bài,340MCQ/56cụm/196minh họa, sáu guide/12câu tự kiểm; không sửa bank/source/body hoặc fingerprint nội dung. Giữ Mono/token/logo, solar pause/resume/zoom v65 hiện hành, GLB, tiến độ, bankVersion, baseline học thuật và hai worksheet V1/U72. Các câu gợi ý lập luận nằm ngoài thi; không thêm backend/NLP hoặc tuyên bố hiệu quả tư duy phản biện từ kiểm phần mềm.
 
-Không đóng nghiệm thu: Q28 đang kiểm,32caV1 khác,6đo thiết bị và các ca mô hình còn chờ. 196in_review/0provisional và hiệu chuẩn địa cầu cũ unverified giữ riêng. Sau phát hành, lộ trình mở rộng đạt9/24bước =37,5% theo số bước, gồm U87 chuẩn bị và8đợt tính năng; bài lý thuyết pilot vẫn6/21. Tiếp U96: tóm tắt nước/nguy cơ thiên tai trước mô hình lưu vực. Giữ đo thiết bị28/11, đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12.
+Không đóng nghiệm thu: Q28 đang kiểm,32caV1 khác,6đo thiết bị và các ca mô hình còn chờ. 196in_review/0provisional và hiệu chuẩn địa cầu cũ unverified giữ riêng. Đã phát hành; lộ trình mở rộng đạt9/24bước =37,5% theo số bước, gồm U87 chuẩn bị và8đợt tính năng; bài lý thuyết pilot vẫn6/21. Tiếp U96: tóm tắt nước/nguy cơ thiên tai trước mô hình lưu vực. Giữ đo thiết bị28/11, đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12.
