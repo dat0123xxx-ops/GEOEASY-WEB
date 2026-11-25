@@ -11,11 +11,11 @@ import {LessonStudyGuide} from '../features/lessons/engine/LessonStudyGuide';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import {SOLAR_LESSONS} from '../features/solarLearning/solarGeometry';
 
-test('exactly three lesson guides resolve six unique, sourced checks and collapsed answers outside exams',()=>{
+test('six pilot lesson guides resolve twelve sourced checks with collapsed answers and topic-appropriate exploration',()=>{
  const ids:string[]=[];
  for(const item of getAllLessons()){
   const lesson=getLessonDetailContent(item.id)!;
-  const hasGuide=SOLAR_LESSONS.includes(item.id as typeof SOLAR_LESSONS[number]);
+  const hasGuide=[...SOLAR_LESSONS,'geo6-b14','geo7-b05','geo8-b02'].includes(item.id);
   assert.equal(!!lesson.studyGuide,hasGuide);
   assert.equal(getLessonOutline(lesson,false).some(x=>x.id==='section-self-check'),hasGuide);
   if(!lesson.studyGuide)continue;
@@ -24,10 +24,13 @@ test('exactly three lesson guides resolve six unique, sourced checks and collaps
   for(const check of guide.selfChecks){ids.push(check.id);assert(check.answer.trim());assert(check.sourceIds.every(id=>GRADE_LEARNING_CONTENT[item.grade].sources.some(s=>s.id===id)));}
   const html=renderToStaticMarkup(React.createElement(MemoryRouter,null,React.createElement(LessonStudyGuide,{guide,lessonId:item.id})));
   assert.equal((html.match(/<details /g)??[]).length,2);assert(!html.includes('<details open'));
-  assert(html.includes('section-self-check'));assert(html.includes(`from=${item.id}`));
+  assert(html.includes('section-self-check'));
+  if(SOLAR_LESSONS.includes(item.id as typeof SOLAR_LESSONS[number]))assert(html.includes(`from=${item.id}`));
+  else if(item.id==='geo7-b05'){assert(html.includes('/atlat?lessonId=geo7-b05&amp;from=geo7-b05'));assert(!html.includes('trai-dat-mat-troi'));}
+  else{assert(html.includes('href="#section-visual-learning"'));assert(!html.includes('trai-dat-mat-troi'));}
   assert(!html.includes('<input'));assert(!html.includes('type="submit"'));
  }
- assert.equal(ids.length,6);assert.equal(new Set(ids).size,6);
+ assert.equal(ids.length,12);assert.equal(new Set(ids).size,12);
 });
 test('U88 preserves all six topic and nine subsection targets in both reading modes',()=>{
  let topics=0,subtopics=0;

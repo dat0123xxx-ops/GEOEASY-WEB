@@ -1,0 +1,16 @@
+✔ each lazy grade bank matches the existing content and concurrent requests reuse one promise (3.535649ms)
+✔ all 196 async lesson models match the v54 baseline with only the six authorized U88/U92 content updates (108.264649ms)
+✔ bootstrap loads only the selected grade plus a different saved attempt grade and closes expired attempts at their original deadline (2.035136ms)
+✔ invalid saved grade hints do not request arbitrary modules and a failed load is surfaced for retry (1.548125ms)
+✔ six pilot lesson guides resolve twelve sourced checks with collapsed answers and topic-appropriate exploration (97.802744ms)
+✔ U88 preserves all six topic and nine subsection targets in both reading modes (66.4676ms)
+✔ U92 renders all seven knowledge headings and fourteen branches in both modes with complete outline targets (299.77414ms)
+✔ terrain guides target existing lesson visuals or the Asia map and retain reading URL context (2.178005ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3135.808485

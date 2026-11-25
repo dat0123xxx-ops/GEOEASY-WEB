@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "update": "U92",
+  "status": "checks_passed_pending_publication",
+  "testsPassed": 400,
+  "testsFailed": 0,
+  "newTests": 2,
+  "targetedPassed": 8,
+  "typecheck": "passed",
+  "SSR": {
+    "lessonStates": 6,
+    "knowledgeHeadings": 7,
+    "branches": 14,
+    "outlineAndText": "passed",
+    "limitations": "CSS omitted; no DOM/layout/tiles/GPU execution"
+  },
+  "contentIntegrity": "integrity.json",
+  "newSummaryFields": 21,
+  "newGuides": 3,
+  "newSelfChecks": 6,
+  "totalGuides": 6,
+  "totalSelfChecks": 12,
+  "bankTotals": {
+    "lessons": 196,
+    "mcq": 340,
+    "caseStudies": 56
+  },
+  "protectedUnchangedFiles": 318,
+  "sourceReview": {
+    "primaryReadNow": [
+      "https://www.usgs.gov/faqs/what-a-topographic-map",
+      "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+      "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html"
+    ],
+    "textbookStructure": "Retained earlier source verification recorded in unchanged textbookAlignment; no claim of rereading full SGK images now"
+  },
+  "browserAndAcademicAcceptance": "pending; no new cases marked passed",
+  "oldGlobeCalibration": "unverified",
+  "V1Complete": false,
+  "deadlineUnchanged": "2026-12-03",
+  "skillWorkflow": "Ponytail Full and existing U87 question-design standard; Sites publication. No tutor/NLP grading or new dependency."
+}

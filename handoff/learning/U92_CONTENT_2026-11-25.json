@@ -1,0 +1,236 @@
+{
+  "updatedOn": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "baseline": "e379c18123b96c25dd1b74a11f4d2148c25abd95",
+  "status": "integrated_pending_publication",
+  "lessons": [
+    {
+      "lessonId": "geo6-b14",
+      "grade": 6,
+      "baselineAuthoredSha256": "f6e104230408658ac97283cc11eab50bb6393a96a2b53bba5e7ea556fba48a83",
+      "summaries": [
+        {
+          "id": "geo6-b14-sgk-1",
+          "heading": "1. Đọc lược đồ địa hình tỉ lệ lớn",
+          "summary": "Đọc chú giải, tỉ lệ, hướng và mốc độ cao; đường đồng mức nối điểm cùng độ cao, khoảng cao đều là chênh cao giữa hai đường kề. Với cùng tỉ lệ và khoảng cao đều, đường sít hơn là dốc hơn; độ cao giữa hai đường chỉ ước lượng được, chưa đủ kết luận tuyến đi an toàn.",
+          "branches": []
+        },
+        {
+          "id": "geo6-b14-sgk-2",
+          "heading": "2. Đọc lát cắt địa hình đơn giản",
+          "summary": "Đọc đầu–cuối tuyến, hướng, đơn vị và cả thang ngang lẫn thang đứng để mô tả lên–xuống; lát cắt chỉ thể hiện tuyến đó. Hai thang có thể khác nhau; hình minh họa cho riêng đỉnh 360 m và thiếu thang ngang m/km, nên không đo góc trên màn hình hoặc tính độ dốc phần trăm.",
+          "branches": []
+        }
+      ],
+      "takeaways": [
+        "Đọc chú giải, tỉ lệ, hướng, mốc độ cao và đơn vị trước khi nhận xét.",
+        "Khoảng cao đều là chênh cao; điểm giữa hai đường chưa có độ cao chính xác.",
+        "Chỉ so độ sít của đường khi cùng tỉ lệ và khoảng cao đều; độ dốc chưa đủ để chọn tuyến an toàn.",
+        "Lát cắt chỉ theo một tuyến; kiểm cả hai thang đo và phần phóng đại trước khi suy độ dốc."
+      ],
+      "studyGuide": {
+        "updatedAt": "2026-11-25",
+        "misconception": "Điểm giữa đường 300 m và 400 m không mặc nhiên cao đúng 350 m; hình vẽ dốc hơn cũng chưa chứng minh sườn ngoài thực tế dốc hơn nếu khác thang đo.",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-usgs-contours-u23"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo6-b14-self-check-1",
+            "prompt": "Đường đồng mức nối các điểm có đặc điểm gì? Khoảng cao đều khác khoảng cách trên trang thế nào?",
+            "answer": "Các điểm trên cùng một đường đồng mức có cùng độ cao theo mốc của bản đồ. Khoảng cao đều là chênh lệch độ cao giữa hai đường kề, còn khoảng cách đo trên trang là khoảng ngang; phải đọc đúng đơn vị, tỉ lệ và trị số.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-usgs-contours-u23"
+            ]
+          },
+          {
+            "id": "geo6-b14-self-check-2",
+            "prompt": "Trong một tình huống giả định, tuyến A ngắn nhưng dốc, tuyến B dài nhưng thoải. Có thể khẳng định A phù hợp hơn chỉ vì ngắn hơn không?",
+            "answer": "Chưa thể. Cần biết mục tiêu, người và phương tiện đi, độ dài thực tế, độ dốc và điều kiện tuyến. Nếu lát cắt thiếu thang ngang thì chưa tính được độ dốc phần trăm; không dùng nét vẽ để khẳng định tuyến an toàn hoặc nhanh nhất.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-usgs-contours-u23"
+            ]
+          }
+        ]
+      },
+      "reviewStatus": "in_review"
+    },
+    {
+      "lessonId": "geo7-b05",
+      "grade": 7,
+      "baselineAuthoredSha256": "23c4d2913bd933b36dc766b9e4011e2750144fe4188cc9c116882b2eee82b705",
+      "summaries": [
+        {
+          "id": "geo7-b05-sgk-1",
+          "heading": "1. Vị trí địa lí, hình dạng và kích thước",
+          "summary": "Châu Á thuộc lục địa Á–Âu, phần lớn ở bán cầu Bắc nhưng có đảo phía nam Xích đạo; giáp Bắc Băng Dương, Thái Bình Dương và Ấn Độ Dương. Theo SGK, diện tích kể cả đảo khoảng 44,4 triệu km²; lãnh thổ rộng dạng hình khối làm nhiều miền nội địa xa biển.",
+          "branches": []
+        },
+        {
+          "id": "geo7-b05-sgk-2",
+          "heading": "2. Đặc điểm tự nhiên",
+          "summary": "Đọc đủ năm thành phần: địa hình, khoáng sản, khí hậu, sông hồ và đới thiên nhiên. Kết hợp vị trí, ảnh hưởng biển và địa hình để giải thích sự phân hóa, rồi liên hệ sử dụng và bảo vệ tài nguyên.",
+          "branches": [
+            {
+              "title": "a) Địa hình",
+              "summary": "Núi và sơn nguyên cao tập trung ở trung tâm; phía bắc có đồng bằng, cao nguyên thấp, phía đông thấp dần ra biển, phía nam và tây nam xen kẽ nhiều dạng địa hình. Đất dốc cần giữ lớp phủ, hạn chế xói mòn và sạt lở."
+            },
+            {
+              "title": "b) Khoáng sản",
+              "summary": "Khoáng sản đa dạng nhưng phân bố không đều; kí hiệu bản đồ cho biết loại và nơi có mỏ, chưa xác định trữ lượng. Cần sử dụng tiết kiệm và hạn chế tác động tới đất, nước, sinh vật."
+            },
+            {
+              "title": "c) Khí hậu",
+              "summary": "Vĩ độ, biển và địa hình làm khí hậu đa dạng; miền nội địa thường ít mưa và chênh nhiệt mùa lớn. Đông Á, Nam Á, Đông Nam Á nổi bật gió mùa đổi hướng; mưa còn tùy nguồn ẩm, đường gió và địa hình, không giống nhau mọi nơi; sơ đồ tháng 1/7 không phải dự báo."
+            },
+            {
+              "title": "d) Sông, hồ",
+              "summary": "Bắc Á có nhiều sông đóng băng mùa đông, tăng nước mùa băng tuyết tan; Đông Á, Nam Á, Đông Nam Á thường nhiều nước mùa mưa, còn vùng khô Trung Á, Tây Á có sông thưa. Hồ có cả nước ngọt và nước mặn; khai thác nước phải xét nguồn cấp, lũ và chất lượng nước."
+            },
+            {
+              "title": "e) Đới thiên nhiên",
+              "summary": "Ba đới khái quát: lạnh có đài nguyên; ôn hòa có rừng, thảo nguyên hoặc hoang mạc tùy ẩm; nóng có các kiểu rừng nhiệt đới ở nơi phù hợp. Độ cao, đất và con người làm cảnh quan từng nơi khác nhau, nên cần bảo vệ phù hợp từng môi trường."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "Lãnh thổ châu Á rộng, trải nhiều vĩ độ, có đảo phía nam Xích đạo và nhiều miền nội địa xa biển.",
+        "Đọc đủ địa hình, khoáng sản, khí hậu, sông hồ và đới thiên nhiên; dùng đúng chú giải để so sánh.",
+        "Vị trí, biển, địa hình và gió cùng tạo sự phân hóa; hai nơi cùng vĩ độ chưa chắc có khí hậu giống nhau.",
+        "Gió mùa đổi hướng theo mùa, nhưng mưa tùy đường gió và địa hình; khai thác tài nguyên phải đi cùng bảo vệ đất, nước, sinh cảnh."
+      ],
+      "studyGuide": {
+        "updatedAt": "2026-11-25",
+        "misconception": "Hai nơi cùng vĩ độ chưa chắc có khí hậu giống nhau; một lát cắt hoặc tình huống giả định cũng không đại diện cho toàn châu Á.",
+        "sourceIds": [
+          "g7-reader-h26",
+          "g7-noaa-monsoon",
+          "g7-wmo-orography"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo7-b05-self-check-1",
+            "prompt": "Vì sao thiên nhiên châu Á phân hóa đa dạng?",
+            "answer": "Lãnh thổ rộng, trải nhiều vĩ độ, nhiều miền xa biển và địa hình cao thấp khác nhau. Kết hợp ảnh hưởng biển, hướng núi và hoàn lưu gió để giải thích khí hậu, nước và cảnh quan; không quy mọi khác biệt về một nhân tố.",
+            "sourceIds": [
+              "g7-reader-h26",
+              "g7-noaa-monsoon",
+              "g7-wmo-orography"
+            ]
+          },
+          {
+            "id": "geo7-b05-self-check-2",
+            "prompt": "Giả sử hai nơi cùng vĩ độ: một gần biển đón luồng khí ẩm, một ở sâu nội địa. Có đủ cơ sở nói khí hậu giống nhau không?",
+            "answer": "Chưa đủ. Cần xét độ cao, hướng sườn, mùa và đường đi của gió, nguồn ẩm, khoảng cách tới biển. Luồng khí đủ ẩm bị nâng lên có thể tạo mây, mưa; không phải mọi sườn đón gió đều luôn mưa. Tình huống này chỉ minh họa cách xét nhiều điều kiện.",
+            "sourceIds": [
+              "g7-reader-h26",
+              "g7-noaa-monsoon",
+              "g7-wmo-orography"
+            ]
+          }
+        ]
+      },
+      "reviewStatus": "in_review"
+    },
+    {
+      "lessonId": "geo8-b02",
+      "grade": 8,
+      "baselineAuthoredSha256": "75186e4ab4a871c4d4e173268645c20771333bb6ee827581deaad7639bf4317d",
+      "summaries": [
+        {
+          "id": "geo8-b02-sgk-1",
+          "heading": "1. Đặc điểm chung của địa hình",
+          "summary": "Bốn đặc điểm: đồi núi chủ yếu thấp, hai hướng chính, phân bậc rõ và chịu tác động của khí hậu cùng con người. Đọc đúng chú giải độ cao; hướng dãy núi khác chiều đi lên hoặc xuống của một tuyến.",
+          "branches": [
+            {
+              "title": "a) Địa hình đồi núi chiếm ưu thế",
+              "summary": "Theo SGK, đồi núi chiếm khoảng 3/4 diện tích phần đất liền nhưng chủ yếu thấp, đồng bằng khoảng 1/4. Đây là tỉ lệ diện tích, không phải số đỉnh núi hoặc độ cao trung bình."
+            },
+            {
+              "title": "b) Địa hình có hai hướng chính là tây bắc – đông nam và hướng vòng cung",
+              "summary": "Hướng tây bắc–đông nam nổi bật ở Hoàng Liên Sơn, Trường Sơn Bắc; hướng vòng cung rõ ở Đông Bắc. Hai hướng chính vẫn có các nhánh theo hướng khác."
+            },
+            {
+              "title": "c) Địa hình có tính chất phân bậc khá rõ rệt",
+              "summary": "Nâng lên và bào mòn tạo các bậc địa hình từ núi, đồi đến đồng bằng, bờ biển và thềm lục địa. Xu hướng thấp dần ra biển không có nghĩa mọi tuyến đều hạ thấp liên tục."
+            },
+            {
+              "title": "d) Địa hình chịu tác động của khí hậu nhiệt đới ẩm gió mùa và con người",
+              "summary": "Nóng ẩm thúc đẩy phong hóa; mưa và dòng chảy gây xói mòn, bồi tụ, còn nước hòa tan đá vôi góp phần tạo các-xtơ. San gạt, đê đập và khai thác cũng làm thay đổi bề mặt."
+            }
+          ]
+        },
+        {
+          "id": "geo8-b02-sgk-2",
+          "heading": "2. Các khu vực địa hình",
+          "summary": "Địa hình chia thành ba nhóm: đồi núi; đồng bằng; bờ biển và thềm lục địa. So sánh vị trí, độ cao, hình dạng và nguồn gốc, chưa suy toàn bộ điều kiện kinh tế từ độ cao.",
+          "branches": [
+            {
+              "title": "a) Địa hình đồi núi",
+              "summary": "Đông Bắc chủ yếu thấp, hướng vòng cung; Tây Bắc cao, chia cắt mạnh, nổi bật hướng tây bắc–đông nam. Trường Sơn Bắc kéo tới Bạch Mã, có nhánh ra biển; Trường Sơn Nam gồm khối núi, cao nguyên xếp tầng và hai sườn bất đối xứng."
+            },
+            {
+              "title": "b) Địa hình đồng bằng",
+              "summary": "Phù sa sông Hồng tạo đồng bằng có đê, ô trũng; phù sa Mê Công tạo đồng bằng sông Cửu Long thấp rộng, nhiều sông rạch và có nơi ngập theo mùa. Đồng bằng duyên hải miền Trung thường nhỏ hẹp, chia cắt, có vật liệu sông–biển; mỗi vùng khác đất, nước và nguy cơ thiên tai."
+            },
+            {
+              "title": "c) Địa hình bờ biển và thềm lục địa",
+              "summary": "Bờ biển có dạng bồi tụ và mài mòn, thay đổi tùy nơi. Xét địa hình, thềm thường rộng và nông hơn ở Bắc Bộ, Nam Bộ, hẹp và sâu hơn ở miền Trung; màu độ sâu không xác định ranh giới thềm theo pháp lí."
+            }
+          ]
+        },
+        {
+          "id": "geo8-b02-sgk-3",
+          "heading": "3. Ảnh hưởng của sự phân hoá địa hình đối với sự phân hoá tự nhiên và khai thác kinh tế",
+          "summary": "Độ cao và hướng sườn làm thiên nhiên phân hóa, tạo thế mạnh và hạn chế khai thác. Hiệu quả kinh tế còn phụ thuộc đất, nước, hạ tầng và cách bảo vệ môi trường.",
+          "branches": [
+            {
+              "title": "a) Đối với phân hoá tự nhiên",
+              "summary": "Lên cao, nhiệt nhìn chung giảm và hình thành đai tự nhiên; hướng núi làm khác biệt giữa sườn và miền. Khi giải thích mưa, phải xét mùa, hướng gió và nguồn ẩm, không coi một sườn luôn mưa."
+            },
+            {
+              "title": "b) Đối với khai thác kinh tế",
+              "summary": "Đồi núi có thế mạnh rừng, cây lâu năm, thủy điện, du lịch; đồng bằng thuận nông nghiệp, cư trú; biển thuận thủy sản, cảng, năng lượng, du lịch. Phải xét hạ tầng, tài nguyên, người dân và môi trường cùng nguy cơ thiên tai; độ cao không cho biết trữ lượng mỏ hay bảo đảm hiệu quả dự án."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "Địa hình chủ yếu là đồi núi thấp, nổi bật hai hướng tây bắc–đông nam và vòng cung; còn có tính phân bậc và tác động khí hậu, con người.",
+        "Phân biệt bốn vùng núi và ba nhóm khu vực địa hình; đọc vị trí, độ cao, dạng địa hình cùng chú giải.",
+        "Độ cao, hướng núi và sườn kết hợp với mùa, gió, nguồn ẩm để tạo phân hóa tự nhiên.",
+        "Mỗi khu vực có thế mạnh và giới hạn khai thác; một bảng độ cao hoặc một công trình chưa bảo đảm hiệu quả kinh tế, an toàn hay bền vững."
+      ],
+      "studyGuide": {
+        "updatedAt": "2026-11-25",
+        "misconception": "Độ cao không cho biết đầy đủ độ dốc, trữ lượng khoáng sản hoặc hiệu quả dự án; thuận lợi về địa hình chưa tự bảo đảm phát triển bền vững.",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo8-b02-self-check-1",
+            "prompt": "Khi đọc và so sánh một khu vực địa hình, em cần xét những đặc điểm nào?",
+            "answer": "Xác định phạm vi, vị trí, độ cao, hướng, độ dốc và dạng địa hình theo chú giải, đơn vị và tỉ lệ. Đặt khu vực trong các nhóm đồi núi, đồng bằng, bờ biển và thềm lục địa; không dùng một điểm cao thấp để đại diện toàn vùng.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ]
+          },
+          {
+            "id": "geo8-b02-self-check-2",
+            "prompt": "Có một tuyến đường mới qua vùng núi đã đủ kết luận kinh tế sẽ phát triển bền vững chưa? Em cần biết thêm gì?",
+            "answer": "Chưa. Đường mới chỉ cải thiện một điều kiện tiếp cận; cần thêm thông tin về thị trường, hạ tầng, đất và nước, sinh kế người dân, tác động môi trường và nguy cơ thiên tai. Phải cân nhắc lợi ích cùng giới hạn, không coi một công trình là bảo đảm kết quả.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ]
+          }
+        ]
+      },
+      "reviewStatus": "in_review"
+    }
+  ]
+}

@@ -1517,7 +1517,7 @@
         {
           "title": "Đọc lược đồ địa hình tỉ lệ lớn",
           "body": "Đường đồng mức nối các điểm có cùng độ cao theo một mặt chuẩn, thường là mực nước biển trung bình. Khoảng cao đều là chênh lệch độ cao giữa hai đường đồng mức liên tiếp, không phải khoảng cách đo ngang trên trang. Đọc chú giải, tỉ lệ, hướng và trị số trước khi tìm độ cao.\n\nĐiểm trên đường mang số 300 m có độ cao 300 m theo mốc bản đồ. Điểm ở giữa đường 300 và 400 m trên sườn tăng dần chỉ xác định được trong khoảng đó nếu không có số đo thêm; không mặc định chính xác 350 m. Theo cùng hướng lên cao, các đường cách nhau 100 m sau đường 300 m là 400 m. Muốn nhận biết đỉnh hoặc chỗ trũng, đọc chiều tăng/giảm trị số và kí hiệu, không chỉ thấy đường khép kín.\n\nTrên cùng bản đồ, với cùng khoảng cao đều, các đường sít hơn cho biết cùng chênh cao xảy ra trên khoảng ngang ngắn hơn, nên sườn dốc hơn; đường thưa hơn là thoải hơn. Khi so hai bản đồ phải xét cả tỉ lệ và khoảng cao đều. Độ dốc chưa đủ kết luận tuyến đi được, an toàn hoặc mất ít thời gian nhất.",
-          "summary": "Đường đồng mức: cùng độ cao theo một mốc; khoảng cao đều là chênh cao hai đường kề. Đọc trị số/hướng; điểm giữa hai đường chưa có độ cao chính xác. Cùng tỉ lệ và khoảng cao đều: sít dốc, thưa thoải; chưa suy điều kiện đi lại.",
+          "summary": "Đọc chú giải, tỉ lệ, hướng và mốc độ cao; đường đồng mức nối điểm cùng độ cao, khoảng cao đều là chênh cao giữa hai đường kề. Với cùng tỉ lệ và khoảng cao đều, đường sít hơn là dốc hơn; độ cao giữa hai đường chỉ ước lượng được, chưa đủ kết luận tuyến đi an toàn.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-usgs-contours-u23"
@@ -1528,7 +1528,7 @@
         {
           "title": "Đọc lát cắt địa hình đơn giản",
           "body": "Lát cắt thể hiện hình dạng và độ cao địa hình dọc một tuyến. Đọc hai điểm đầu–cuối, hướng tuyến, đơn vị và thang ngang/đứng; theo từng đoạn để mô tả các dạng địa hình, nơi lên cao, hạ thấp và vị trí điểm đặc biệt. Theo tỉ lệ ngang có thể tính khoảng cách; không coi hai trục luôn cùng tỉ lệ.\n\nNếu thang đứng được phóng đại hơn thang ngang, sườn trông dốc hơn hình dạng thật; không đo góc trên màn hình để kết luận góc dốc ngoài thực tế. Một lát cắt chỉ mô tả dọc tuyến ấy, chưa đại diện toàn khu vực. Trong mô hình giả định của bài, đỉnh 360 m là dữ kiện được cho riêng; ba đường 100, 200, 300 m không tự xác định chính xác độ cao đỉnh. Hình chưa có thang khoảng cách ngang theo m/km nên chỉ so sánh dạng và khoảng cách tương đối, chưa tính độ dốc phần trăm.",
-          "summary": "Đọc đầu–cuối, hướng tuyến, thang ngang/đứng và đơn vị rồi mô tả lên–xuống. Hai thang có thể khác nhau, lát cắt chỉ đại diện tuyến. Mô hình cho riêng đỉnh 360 m, thiếu thang ngang m/km nên chưa tính độ dốc %.",
+          "summary": "Đọc đầu–cuối tuyến, hướng, đơn vị và cả thang ngang lẫn thang đứng để mô tả lên–xuống; lát cắt chỉ thể hiện tuyến đó. Hai thang có thể khác nhau; hình minh họa cho riêng đỉnh 360 m và thiếu thang ngang m/km, nên không đo góc trên màn hình hoặc tính độ dốc phần trăm.",
           "sourceIds": [
             "g6-reader-h26",
             "g6-usgs-contours-u23"
@@ -1538,9 +1538,10 @@
         }
       ],
       "takeaways": [
-        "Đọc cùng mặt chuẩn, khoảng cao đều, tỉ lệ và hướng trước khi so địa hình.",
-        "Độ cao giữa hai đường cần được ước lượng có giới hạn, không tự nhận là chính xác.",
-        "Lát cắt và độ dốc cần đúng thang; không thay dữ kiện đường đi hoặc toàn bộ khu vực."
+        "Đọc chú giải, tỉ lệ, hướng, mốc độ cao và đơn vị trước khi nhận xét.",
+        "Khoảng cao đều là chênh cao; điểm giữa hai đường chưa có độ cao chính xác.",
+        "Chỉ so độ sít của đường khi cùng tỉ lệ và khoảng cao đều; độ dốc chưa đủ để chọn tuyến an toàn.",
+        "Lát cắt chỉ theo một tuyến; kiểm cả hai thang đo và phần phóng đại trước khi suy độ dốc."
       ],
       "application": {
         "title": "Đọc độ cao",
@@ -1557,6 +1558,34 @@
         ],
         "checkedAt": "2026-11-15",
         "note": "U23: xem trực tiếp ảnh SGK học sinh mãG1HH6U001h26 tr.139–140; giữ ID/tên/thứ tự/số mục và nhánh đã có. Văn bản, ví dụ và giới hạn do GEOEASY biên soạn. verified_outline chỉ xác nhận cấu trúc; đối chiếu bản in của lớp và chờ giáo viên duyệt nội dung."
+      },
+      "studyGuide": {
+        "updatedAt": "2026-11-25",
+        "misconception": "Điểm giữa đường 300 m và 400 m không mặc nhiên cao đúng 350 m; hình vẽ dốc hơn cũng chưa chứng minh sườn ngoài thực tế dốc hơn nếu khác thang đo.",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-usgs-contours-u23"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo6-b14-self-check-1",
+            "prompt": "Đường đồng mức nối các điểm có đặc điểm gì? Khoảng cao đều khác khoảng cách trên trang thế nào?",
+            "answer": "Các điểm trên cùng một đường đồng mức có cùng độ cao theo mốc của bản đồ. Khoảng cao đều là chênh lệch độ cao giữa hai đường kề, còn khoảng cách đo trên trang là khoảng ngang; phải đọc đúng đơn vị, tỉ lệ và trị số.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-usgs-contours-u23"
+            ]
+          },
+          {
+            "id": "geo6-b14-self-check-2",
+            "prompt": "Trong một tình huống giả định, tuyến A ngắn nhưng dốc, tuyến B dài nhưng thoải. Có thể khẳng định A phù hợp hơn chỉ vì ngắn hơn không?",
+            "answer": "Chưa thể. Cần biết mục tiêu, người và phương tiện đi, độ dài thực tế, độ dốc và điều kiện tuyến. Nếu lát cắt thiếu thang ngang thì chưa tính được độ dốc phần trăm; không dùng nét vẽ để khẳng định tuyến an toàn hoặc nhanh nhất.",
+            "sourceIds": [
+              "g6-reader-h26",
+              "g6-usgs-contours-u23"
+            ]
+          }
+        ]
       }
     },
     {
