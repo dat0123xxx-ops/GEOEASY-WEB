@@ -1,0 +1,45 @@
+✔ library groups partition the existing models and unknown links fall back to the full catalog (1.829418ms)
+✔ library lesson links retain every module association and open the matching inline model (1.074785ms)
+✔ known3×3 source produces the required 200–400–200 profile at0–100–200 metres (1.747305ms)
+✔ triangle-plane interpolation and profile cuts preserve the diagonal break instead of bilinear smoothing (0.296716ms)
+✔ analytic plane and contour endpoints agree with independent elevation equations across the grid (2.568269ms)
+✔ flat and saddle cases avoid invented isolines, duplicate segments and zero-length edges (20.029016ms)
+✔ routes share endpoints while distinguishing horizontal length, surface length, ascent and maximum grade (15.880846ms)
+✔ actual Three surface vertices match source heights; display exaggeration never changes route data and resources dispose once (6.781917ms)
+✔ terrain context allows only three lesson returns and invalid node/data selections stay bounded (0.770998ms)
+✔ U92 renders all seven knowledge headings and fourteen branches in both modes with complete outline targets (391.927734ms)
+✔ terrain guides target existing lesson visuals or the Asia map and retain reading URL context (3.22781ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ terrain renderer failure preserves source, endpoints, exaggeration and 2D/profile access through retry (400.406543ms)
+✔ terrain argument requires two real distinct facts and own reasoning, retains notes for view changes, resets changed evidence (149.528984ms)
+✔ terrain SSR keeps safe lesson returns, unique diagram IDs, units and scientific limits (217.240958ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ terrain scene keeps source data through display changes and releases old canvases, observers and geometry on replacement (30.418181ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 14
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4789.668042
+
+✖ failing tests:
+
+test at src/utils/terrainSceneControls.test.ts:13:322
+✖ terrain scene keeps source data through display changes and releases old canvases, observers and geometry on replacement (30.418181ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+    assert(Math.abs(distance()-2)<1e-7)
+
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/terrainSceneControls.test.ts:50:30)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

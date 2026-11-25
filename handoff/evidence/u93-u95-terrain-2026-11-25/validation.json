@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "updates": [
+    "U93",
+    "U94",
+    "U95"
+  ],
+  "authorizationQuote": "tiến hành U93,94,95",
+  "status": "checks_passed_pending_publication",
+  "testsPassed": 411,
+  "testsFailed": 0,
+  "newTests": 11,
+  "typecheck": "passed",
+  "libraryModels": 7,
+  "libraryLinkedLessons": 28,
+  "modelRoute": "/mo-hinh-3d/dia-hinh",
+  "scientificCases": {
+    "known3x3Profile": "200→400→200m at0→100→200m",
+    "diagonalProfile": "0→50→0 on triangulated nonplanar square; no bilinear mismatch",
+    "analyticPlane": "h=100+0.5x+0.2y matches sampling and isoline endpoints/midpoints",
+    "flat": "no invented isolines; zero slope",
+    "saddle": "two nonzero segments without ambiguous joining",
+    "defaultRoutes": {
+      "directHorizontalMetres": 600,
+      "directSurfaceMetres": 848.5281374238571,
+      "directAscentMetres": 300,
+      "directMaxGradePercent": 100,
+      "southRimHorizontalMetres": 1200,
+      "southRimMaxGradePercent": 0
+    },
+    "exaggeration": "source route metrics invariant; actual Three positions transform only for display",
+    "float32VertexToleranceMetres": 0.0001
+  },
+  "interactionChecks": [
+    "safe from whitelist and native guide/atlas links retained",
+    "fallback to2D preserves selected data/endpoints/exaggeration",
+    "duplicate or invalid evidence blocked; own text required before rubric",
+    "display-only changes retain notes; source/endpoints changes reset investigation",
+    "renderer creation failure/context-loss callbacks and teardown",
+    "old callbacks ignored; resources/canvas/listeners disposed exactly once"
+  ],
+  "preFixTargeted": {
+    "total": 15,
+    "passed": 14,
+    "failed": 1,
+    "case": "new scene zoom mutation order collapsed offset; fixed before publication",
+    "postFix": "full411 tests including expanded constructor-failure coverage passed"
+  },
+  "SSR": {
+    "terrainContexts": 6,
+    "bothDiagramsUniqueIds": true,
+    "U92ModesRetained": 6,
+    "limitations": "CSS omitted/renderer stubbed; no actual layout, tiles or GPU tested"
+  },
+  "sourceIntegrity": "integrity.json",
+  "protectedUnchangedFiles": 322,
+  "manualQA": {
+    "realBrowserCasesNewlyRun": 0,
+    "GPUAndTouch": "pending",
+    "SVGSourceExportedButNotVisuallyInspected": true
+  },
+  "sourceScience": "USGS topographic-map principles read in prior U92 session on25Nov; analytic/known-grid checks independently verify the new implementation",
+  "limits": [
+    "Synthetic terrain and reference heights; not a real location/navigation surface",
+    "Two candidate routes, not a global optimum or travel-time/safety estimate",
+    "Vertical exaggeration and separately scaled profile axes are disclosed",
+    "Model-generated numbers do not independently prove real-world conclusions or learning gains"
+  ],
+  "contentTotalsUnchanged": {
+    "lessons": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visuals": 196,
+    "guides": 6,
+    "guideSelfChecks": 12
+  },
+  "academicApprovalGranted": false,
+  "oldGlobeCalibration": "unverified",
+  "V1Complete": false,
+  "deadlineUnchanged": "2026-12-03"
+}

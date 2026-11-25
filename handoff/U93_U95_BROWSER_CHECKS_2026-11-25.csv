@@ -1,0 +1,8 @@
+id,flow,target,expected,status,evidence
+T01,Mở mô hình và quay lại,Library và ba bài L6B14/L7B5/L8B2,Mở đúng ngữ cảnh; về mục tự kiểm; các liên kết minh họa và Atlat cũ còn dùng được,Chưa chạy,
+T02,Bề mặt và đồng mức,Desktop và điện thoại; sáng/tối,Bề mặt và đường đúng mẫu; bật tắt và khoảng cao đều; nhìn trên và xoay/zoom bằng nút/phím/chạm,Chưa chạy,
+T03,Phóng đại và số đo,Chiều cao1–3×,Hình cao thay đổi; cự li/cao độ/dốc không đổi; nhãn và bảng đọc được,Chưa chạy,
+T04,Lát cắt và chọn A–B,Ba mẫu; mốc trùng và mốc khác,Tuyến chung đầu cuối; số bảng và lát cắt khớp; A=B báo chọn lại; mặt phẳng không đường giả,Chưa chạy,
+T05,Fallback và vòng đời,Không WebGL hoặc mất context; rời và mở lại,Bản2D/bảng tiếp tục dùng; không canvas cũ; thử lại giữ thông số,Chưa chạy,
+T06,Lập luận và đổi dữ kiện,Hai mục tiêu và hai tuyến,Chọn hai dữ kiện khác nhau và tự viết trước mở rubric; không tự chấm; đổi góc giữ ghi chép và đổi dữ liệu bắt đầu lượt mới,Chưa chạy,
+T07,Khả năng tiếp cận,375px và desktop; Tab/ShiftTab; SVG và bảng,Không tràn trang; sơ đồ/bảng cuộn; nhãn và focus dễ đọc; thao tác không bắt buộc kéo,Chưa chạy,

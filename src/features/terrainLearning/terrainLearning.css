@@ -1,0 +1,39 @@
+@layer components {
+ .ge-terrain-page { max-width:1280px; margin:auto; padding:32px clamp(16px,4vw,48px) 64px; color:var(--color-text); }
+ .ge-terrain-header { max-width:850px; padding:36px 0; }
+ .ge-terrain-header h1 { font-size:clamp(36px,5.5vw,68px); line-height:1.13; letter-spacing:-.045em; font-weight:750; color:var(--color-heading); margin:18px 0; }
+ .ge-terrain-page p { line-height:1.8; overflow-wrap:anywhere; }
+ .ge-terrain-page h2 { font-size:clamp(21px,2.5vw,28px); font-weight:700; color:var(--color-heading); }
+ .ge-terrain-page h3 { font-size:18px; font-weight:650; }
+ .ge-terrain-layout { display:grid; grid-template-columns:minmax(260px,.8fr) minmax(0,1.6fr); gap:24px; align-items:start; }
+ .ge-terrain-card { min-width:0; padding:clamp(18px,3vw,30px); margin-bottom:24px; background:var(--color-surface); border:1px solid var(--color-border); }
+ .ge-terrain-card > * + * { margin-top:16px; }
+ .ge-terrain-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+ .ge-terrain-page button,.ge-terrain-page select { min-height:44px; }
+ .ge-terrain-page button:disabled { opacity:.55; cursor:not-allowed; }
+ .ge-terrain-page button[aria-pressed="true"] { background:var(--color-action); color:var(--color-on-action); }
+ .ge-terrain-page label { display:block; font-weight:600; }
+ .ge-terrain-page select,.ge-terrain-page textarea { width:100%; min-width:0; border:1px solid var(--color-control-border); color:var(--color-text); background:var(--color-bg); font-size:16px; padding:10px; line-height:1.7; }
+ .ge-terrain-page textarea { min-height:90px; resize:vertical; }
+ .ge-terrain-page input[type="range"] { width:100%; min-height:44px; accent-color:var(--color-action); }
+ .ge-terrain-page .ge-terrain-check { display:flex; align-items:center; gap:10px; min-height:44px; }
+ .ge-terrain-check input { width:20px; height:20px; accent-color:var(--color-action); }
+ .ge-terrain-note { font-size:14px; color:var(--color-muted); line-height:1.7; }
+ .ge-terrain-scroll { max-width:100%; overflow:auto; overscroll-behavior-x:contain; }
+ .ge-terrain-map,.ge-terrain-profile { display:block; width:100%; min-width:520px; height:auto; }
+ .ge-terrain-canvas { width:100%; height:clamp(320px,48vh,460px); }
+ .ge-terrain-canvas canvas { display:block; width:100%; height:100%; }
+ .ge-terrain-page table { border-collapse:collapse; width:100%; font-size:15px; font-variant-numeric:tabular-nums; }
+ .ge-terrain-page th,.ge-terrain-page td { padding:12px 10px; border-bottom:1px solid var(--color-border); text-align:left; white-space:nowrap; }
+ .ge-terrain-page caption { text-align:left; font-size:14px; color:var(--color-muted); padding:8px 0 16px; }
+ .ge-terrain-page summary { min-height:44px; padding:12px 0; cursor:pointer; font-weight:600; }
+ .ge-terrain-legend { display:flex; flex-wrap:wrap; gap:12px; font-size:14px; }
+ .ge-terrain-legend span { display:flex; align-items:center; gap:5px; }
+ .ge-terrain-legend i { width:20px; height:14px; border:1px solid var(--color-control-border); }
+ .ge-terrain-related { display:grid; gap:12px; }
+ .ge-terrain-related a { padding:14px; border:1px solid var(--color-border); text-decoration:underline; text-underline-offset:4px; }
+ .ge-terrain-page a[target="_blank"] { text-decoration:underline; text-underline-offset:3px; }
+ .ge-terrain-reflection { padding:20px; border:1px solid var(--color-control-border); background:var(--color-primary-subtle); }
+ .ge-terrain-reflection ul { list-style:disc; padding-left:22px; line-height:1.8; }
+ @media(max-width:850px) { .ge-terrain-layout { grid-template-columns:minmax(0,1fr); } }
+}

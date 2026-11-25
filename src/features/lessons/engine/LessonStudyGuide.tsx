@@ -3,10 +3,12 @@ import {Link} from 'react-router-dom';
 import type {StudyGuide} from '../../../types/learning';
 import {SOLAR_LESSONS,solarModelHref} from '../../solarLearning/solarGeometry';
 import {getLessonLink} from '../../atlas/maps/G01/g01.lessonLink';
+import {TERRAIN_LESSONS,terrainModelHref} from '../../terrainLearning/terrainNavigation';
 
 export function LessonStudyGuide({guide,lessonId}:{guide:StudyGuide;lessonId:string}){
  const isSolar=SOLAR_LESSONS.includes(lessonId as typeof SOLAR_LESSONS[number]);
  const atlas=getLessonLink(lessonId);
+ const isTerrain=TERRAIN_LESSONS.includes(lessonId as typeof TERRAIN_LESSONS[number]);
  return <section id="section-self-check" className="ge-lesson-section" aria-labelledby="heading-self-check">
   <h2 id="heading-self-check" className="ge-lesson-section-title">Em thử giải thích</h2>
   <p><strong>Điểm dễ nhầm:</strong> {guide.misconception}</p>
@@ -15,8 +17,11 @@ export function LessonStudyGuide({guide,lessonId}:{guide:StudyGuide;lessonId:str
    <h3 className="text-base font-semibold">{index+1}. {check.prompt}</h3>
    <details className="ge-section-source-details"><summary>Gợi ý đối chiếu câu {index+1}</summary><p>{check.answer}</p></details>
   </div>)}
-  {isSolar?<Link className="ge-button ge-button-primary" to={solarModelHref(lessonId)}>Thử với mô hình ngày đêm và mùa ↗</Link>
+  <div className="flex flex-wrap gap-3 mt-4">{isSolar?<Link className="ge-button ge-button-primary" to={solarModelHref(lessonId)}>Thử với mô hình ngày đêm và mùa ↗</Link>
+   :isTerrain?<Link className="ge-button ge-button-primary" to={terrainModelHref(lessonId)}>Khám phá địa hình, đồng mức và lát cắt ↗</Link>
    :atlas?<Link className="ge-button ge-button-primary" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>
    :<a className="ge-button ge-button-primary" href="#section-visual-learning">Xem minh họa và dữ kiện của bài ↑</a>}
+   {isTerrain&&<><a className="ge-button ge-button-quiet" href="#section-visual-learning">Minh họa trong bài ↑</a>{atlas&&<Link className="ge-button ge-button-quiet" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>}</>}
+  </div>
  </section>;
 }
