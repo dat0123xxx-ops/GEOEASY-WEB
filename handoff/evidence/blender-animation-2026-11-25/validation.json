@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "scope": "User-requested Blender skill intake + all9model motion/UI refinement",
+  "status": "implementation_tested_publication_pending",
+  "testsPassed": 443,
+  "testsFailed": 0,
+  "newTests": 8,
+  "typecheck": "passed",
+  "testProcessExitCode": 0,
+  "build": "pending_clean_source_commit",
+  "skills": {
+    "oldEntries": 16,
+    "newBlenderEntries": 94,
+    "total": 110,
+    "canonicalMarkdown": 269,
+    "fullSkillPagesReviewed": 8,
+    "intake": "handoff/skills/BLENDER_INTAKE_2026-11-25.json",
+    "nativePluginOrMCPInstalled": false
+  },
+  "blender": {
+    "version": "4.3.2",
+    "actualCPUTextureBake": true,
+    "pngWidth": 256,
+    "pngHeight": 256,
+    "pngBytes": 59282,
+    "bakeTrianglesOfflineOnly": 133128,
+    "actualMaterialLookdev": "CPU512x384/8samples; inspected; subtle detail/noisy, not target-engine/browser proof"
+  },
+  "motion": {
+    "libraryModelsCovered": 9,
+    "sharedClockLimitFPS": 30,
+    "solarExistingClockHz": 20,
+    "rendererPixelBudget": 1800000,
+    "maxTerrainAndSystemsDPR": 1.5,
+    "sessionCheckpointMillis": 750,
+    "finiteProcesses": "stop at end; restored completed state restarts once on entry",
+    "symbolicWaterAndWindLoops": "no accumulation of new physical inputs or scientific forecast",
+    "manualPauseResumesWithoutHiddenTime": true,
+    "reducedMotionPreserved": true
+  },
+  "checks": [
+    "same scientific world vertices/labels after incremental tectonic poses",
+    "fixed formation pool shows correct thermal counts",
+    "water/air root object and scientific geometry identities unchanged across60updates",
+    "terrain renderer same instance across120frames",
+    "Space/repeat/modifier/focus guards and camera pause",
+    "clock hidden/offscreen/cleanup/clamp; latest session state checkpointed/flushed",
+    "texture load success/failure/late callback and exactly-once dispose",
+    "old data/science/calibration/worksheet hashes unchanged"
+  ],
+  "integrity": "integrity.json",
+  "protectedUnchangedFiles": 342,
+  "content": {
+    "lessonsUnchanged": 196,
+    "MCQ": 340,
+    "caseStudies": 56,
+    "studyGuides": 18,
+    "selfChecks": 36,
+    "inReview": 196,
+    "provisional": 0
+  },
+  "academicApproval": "not granted",
+  "globeCalibration": "unverified unchanged",
+  "newManualCases": "M01–M12 not run",
+  "actualBrowserCasesRun": 0,
+  "realDeviceMeasurements": "pending; no FPS or device GPU claim",
+  "V1Deadline": "2026-12-03 unchanged",
+  "original69Progress": "69/69 owner accepted unchanged",
+  "expansionProgress": "21/24=87.5% step count unchanged;18/21theory;4/4primarymodels",
+  "newPlannedUpdateAssigned": false,
+  "nextUpdate": "U108"
+}

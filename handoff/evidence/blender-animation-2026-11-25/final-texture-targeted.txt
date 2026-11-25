@@ -1,0 +1,14 @@
+✔ tectonic incremental poses match a fresh scientific build while retaining mesh/material objects within a stage (59.84211ms)
+✔ formation reuses a fixed particle pool and column geometry without changing thermal counts or shape (4.048126ms)
+✔ rain/flow/air updates preserve scene geometry and materials, and dry/unknown weather states hide the appropriate symbols (38.82857ms)
+✔ Blender normal detail is a small RGB256px asset and never changes terrain vertex data (3.049535ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ terrain scene keeps source data through display changes and releases old canvases, observers and geometry on replacement (42.705345ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 966.737914

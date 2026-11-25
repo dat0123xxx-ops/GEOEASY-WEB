@@ -1,0 +1,64 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ globe help opens a persistent modal with a labelled mobile control and returns focus on close (52.873267ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ missing or rejected fullscreen APIs produce feedback without an unhandled UI error (16.80675ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ fullscreen targets this viewer and never exits an unrelated fullscreen element (20.636327ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ closing selected coordinates restores the keyboard target to the globe canvas (15.436009ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ legend and model information retain modal semantics, source credit and unverified status (18.1635ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ calibration save reports success, restores its trigger and survives a new viewer without verification (28.260861ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ a rejected calibration write warns, preserves the old preset and keeps unsaved edits in this viewer (18.113609ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ each globe modal cancel callback dismisses once and restores its connected trigger (47.166247ms)
+✖ reduced-motion feedback is informational and does not claim a successful rotation change (12.481406ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 5
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 941.649112
+
+✖ failing tests:
+
+test at src/utils/globeToolsInteraction.test.ts:4:4391
+✖ missing or rejected fullscreen APIs produce feedback without an unhandled UI error (16.80675ms)
+  Error: Expected 1 but found 2 instances with props: {"role":"status"}
+      at expectOne (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16157:13)
+      at process.env.NODE_ENV._proto.findByProps (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:18256:18)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:94:32)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at src/utils/globeToolsInteraction.test.ts:4:6570
+✖ calibration save reports success, restores its trigger and survives a new viewer without verification (28.260861ms)
+  Error: Expected 1 but found 2 instances with props: {"role":"status"}
+      at expectOne (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16157:13)
+      at process.env.NODE_ENV._proto.findByProps (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:18256:18)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:142:30)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at src/utils/globeToolsInteraction.test.ts:4:7970
+✖ a rejected calibration write warns, preserves the old preset and keeps unsaved edits in this viewer (18.113609ms)
+  Error: Expected 1 but found 2 instances with props: {"role":"status"}
+      at expectOne (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16157:13)
+      at process.env.NODE_ENV._proto.findByProps (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:18256:18)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:169:30)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at src/utils/globeToolsInteraction.test.ts:4:10441
+✖ reduced-motion feedback is informational and does not claim a successful rotation change (12.481406ms)
+  Error: Expected 1 but found 2 instances with props: {"role":"status"}
+      at expectOne (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16157:13)
+      at process.env.NODE_ENV._proto.findByProps (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:18256:18)
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/globeToolsInteraction.test.ts:205:30)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

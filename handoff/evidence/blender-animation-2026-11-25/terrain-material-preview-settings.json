@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "purpose": "Offline material lookdev, not browser/GPU website QA or approval",
+  "blender": "4.3.2",
+  "engine": "Cycles CPU",
+  "samples": 8,
+  "denoising": false,
+  "renderSize": [
+    512,
+    384
+  ],
+  "actualElapsedSeconds": 2.5122005500015803,
+  "image": "/workspace/work/blender-animation-20261125/asset/material-preview.png",
+  "imageSHA256": "1543c96916e25a616bf1b3c794f643cadfb2a2a18dddeddbc4d8ff8cbcd7c892",
+  "textureSHA256": "a8cf9dc8d404c02470d002f258c6b1f7a45d171add0931d41d1706eeff8e4c4d",
+  "textureUnchanged": true,
+  "comparison": {
+    "left": "same material flat normal",
+    "right": "actual terrain-detail-normal.png, tangent strength0.12, UV6repeat"
+  },
+  "surface": {
+    "baseColourLinearRGB": [
+      0.21,
+      0.25,
+      0.17
+    ],
+    "roughness": 0.88,
+    "metalness": 0
+  },
+  "lighting": {
+    "worldLinearRGB": [
+      0.72,
+      0.82,
+      1
+    ],
+    "worldStrength": 0.5,
+    "areaEnergyW": 650,
+    "areaSizeM": 3
+  },
+  "viewTransform": "AgX",
+  "limits": [
+    "No source terrain displacement or geographic data",
+    "No public asset modification",
+    "No actual web scene/material import tested",
+    "Blender normal strength and Three normalScale are comparable intent, not guaranteed identical rendering"
+  ],
+  "renderExitCode": 0,
+  "imageSizeBytes": 230832,
+  "imageDimensionsVerifiedFromPNG": [
+    512,
+    384
+  ],
+  "visualInspection": {
+    "performed": true,
+    "tool": "view_image on actual rendered material-preview.png",
+    "observations": [
+      "Left flat and right normal tile labels and planar silhouettes are readable.",
+      "Both retain a neutral desaturated material with broad daylight shading; no obvious repeating-tile boundary is visible at this resolution.",
+      "Strength0.12 and UV6repeat give very subtle micro-detail at512x384.8sample render noise limits reliable visual comparison; this image does not prove a large realism improvement."
+    ],
+    "limits": "No web shader/camera/browser/GPU parity or approval; numeric seam checks remain separate."
+  },
+  "denoiseFallback": {
+    "firstAttempt": "Failed: Blender build has no OpenImageDenoise support",
+    "completedAttempt": "Denoising disabled, CPU8samples,renderexit0",
+    "failureLog": "terrain-material-preview-denoise-unavailable.log"
+  }
+}

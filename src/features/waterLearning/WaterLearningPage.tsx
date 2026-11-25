@@ -1,4 +1,4 @@
-import React,{lazy,Suspense,useMemo,useState} from 'react';
+import React,{lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {Breadcrumb} from '../../components/ui/Breadcrumb';
 import {getLessonById} from '../../utils/curriculum';
@@ -10,13 +10,20 @@ import {WATER_LESSONS,waterLessonHref} from './waterNavigation';
 import {DEFAULT_WATER,COVERS,MEASURES,FLOW_CELLS,OUTLETS,normalizeWater,simulateWater,waterNumber as fmt,type WaterConfig} from './waterModel';
 import '../terrainLearning/terrainLearning.css';
 import './waterLearning.css';
+import {useFeedback} from '../../components/ui/InteractionFeedback';
+import {useAnimationClock} from '../modelMotion/useAnimationClock';
+import {ModelPlaybackBar} from '../modelMotion/ModelPlaybackBar';
 
 const WaterScene=lazy(()=>import('./WaterScene').then(m=>({default:m.WaterScene})));
 export function WaterLearningPage(){
+ const {reducedMotion}=useFeedback(),[playing,setPlaying]=useState(()=>!reducedMotion),viewport=useRef<HTMLElement>(null),frame=useRef<(seconds:number)=>void>(()=>{}),phase=useRef(0);
  const [params]=useSearchParams(),from=params.get('from')??'',back=waterLessonHref(from);
- const [config,setConfig]=useState<WaterConfig>({...DEFAULT_WATER}),[stepIndex,setStepIndex]=useState(6),[view,setView]=useState<'3d'|'map'>('3d'),[error,setError]=useState(false),[exaggeration,setExaggeration]=useState(1);
+ const [config,setConfig]=useState<WaterConfig>({...DEFAULT_WATER}),[stepIndex,setStepIndex]=useState(0),[view,setView]=useState<'3d'|'map'>('3d'),[error,setError]=useState(false),[exaggeration,setExaggeration]=useState(1);
  const result=useMemo(()=>simulateWater(config),[config]),step=result.steps[stepIndex],raining=stepIndex>0&&stepIndex<=6&&config.rainMm>0;
- const change=(patch:Partial<WaterConfig>)=>setConfig(c=>normalizeWater({...c,...patch}));
+ const clock=useAnimationClock({playing,reducedMotion,target:viewport,enabled:view==='3d'&&!error,onFrame:seconds=>{phase.current=(phase.current+seconds*.5)%9;setStepIndex(Math.min(8,Math.floor(phase.current)));frame.current(seconds);}});
+ useEffect(()=>{if(reducedMotion)setPlaying(false);},[reducedMotion]);
+ const seek=(index:number)=>{setPlaying(false);phase.current=index;setStepIndex(index);};
+ const change=(patch:Partial<WaterConfig>)=>{setPlaying(false);setConfig(c=>normalizeWater({...c,...patch}));};
  const spheresContext=EARTH_LESSON_MODULES.some(l=>l.lessonId===from&&l.module==='spheres')?from:undefined;
  return <div className="ge-terrain-page ge-water-page">
   <Breadcrumb items={[{label:'Thư viện 3D',to:'/thu-vien-3d'},{label:'Lưu vực và dòng chảy'}]}/>
@@ -31,25 +38,25 @@ export function WaterLearningPage(){
     <label htmlFor="water-wetness">Độ đầy kho đất ban đầu: <output>{fmt(config.wetness*100)}</output>%</label><input id="water-wetness" type="range" min="0" max="1" step="0.1" value={config.wetness} onChange={e=>change({wetness:Number(e.target.value)})}/>
     <label htmlFor="water-measure">Giải pháp đang thử</label><select id="water-measure" value={config.measure} onChange={e=>change({measure:e.target.value as WaterConfig['measure']})}>{Object.entries(MEASURES).map(([id,m])=><option key={id} value={id}>{m.label}</option>)}</select>
     <p className="ge-terrain-note">Kho đất giả định tối đa 80 mm, đang có {fmt(result.soilInitialMm)} mm lúc đầu. Phần này nằm ngoài hộp nước mặt, không cộng vào lượng mưa mới. “100%” là đầy kho giả định, không phải phép đo độ ẩm đất thực.</p>
-    <button type="button" className="ge-button ge-button-quiet" onClick={()=>{setConfig({...DEFAULT_WATER});setStepIndex(6);setExaggeration(1);}}>Đặt lại điều kiện</button>
+    <button type="button" className="ge-button ge-button-quiet" onClick={()=>{setConfig({...DEFAULT_WATER});seek(0);setExaggeration(1);}}>Đặt lại điều kiện</button>
    </section>
-   <section className="ge-terrain-card" aria-labelledby="water-view-heading"><h2 id="water-view-heading">Đường phân thủy chia hai hướng thoát</h2>
+   <section ref={viewport} className="ge-terrain-card" aria-labelledby="water-view-heading"><h2 id="water-view-heading">Đường phân thủy chia hai hướng thoát</h2><ModelPlaybackBar playing={playing} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} reducedMotion={reducedMotion} running={clock.running} label="Mưa và dòng chảy · Lặp lượt minh hoạ"/>
     <div className="ge-terrain-actions" role="group" aria-label="Cách xem lưu vực"><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='3d'} onClick={()=>{setError(false);setView('3d');}}>Không gian 3D</button><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='map'} onClick={()=>setView('map')}>Bản đồ 2D</button></div>
-    {view==='3d'?<Suspense fallback={<p role="status">Đang mở lưu vực…</p>}><WaterScene basin={config.basin} raining={raining} exaggeration={exaggeration} onError={()=>{setError(true);setView('map');}}/></Suspense>:<div className="ge-terrain-scroll" role="region" tabIndex={0} aria-label="Bản đồ hai lưu vực"><WaterMap basin={config.basin}/></div>}
+    {view==='3d'?<Suspense fallback={<p role="status">Đang mở lưu vực…</p>}><WaterScene basin={config.basin} raining={raining} flowing={config.rainMm>0&&stepIndex>0} exaggeration={exaggeration} frameRef={frame} onPause={()=>setPlaying(false)} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} onError={()=>{setPlaying(false);setError(true);setView('map');}}/></Suspense>:<div className="ge-terrain-scroll" role="region" tabIndex={0} aria-label="Bản đồ hai lưu vực"><WaterMap basin={config.basin}/></div>}
     {error&&<p role="status">Chưa mở được 3D. Bản đồ 2D, bảng và các hoạt động vẫn dùng được; chọn Không gian 3D để thử lại.</p>}
     <label htmlFor="water-exaggeration">Phóng đại chiều cao: <output>{exaggeration}</output>×</label><input id="water-exaggeration" type="range" min="1" max="3" step="0.5" value={exaggeration} onChange={e=>setExaggeration(Number(e.target.value))}/>
-    <p className="ge-terrain-note">Ô tô xanh trong bản đồ 2D là lưu vực đang nhận mưa. Nét đứt: đường phân thủy X = 300 m. Mũi tên xanh: hướng từ ô cao xuống ô thấp; hai nét xanh dài: rãnh thoát ở X = 150/450 m. Vạch mưa chỉ báo đang ở bước có mưa, không biểu diễn số giọt hoặc tốc độ. Phóng đại chỉ thay hình vẽ.</p>
+    <p className="ge-terrain-note">Ô tô xanh trong bản đồ 2D là lưu vực đang nhận mưa. Nét đứt: đường phân thủy X = 300 m. Mũi tên xanh: hướng từ ô cao xuống ô thấp; hai nét xanh dài: rãnh thoát ở X = 150/450 m. Vạch mưa và hạt xanh chuyển động chỉ minh hoạ; không biểu diễn thể tích hoặc thời gian nước tập trung tại cửa ra. Mỗi vòng phát lặp lại cùng lượt mưa giả định, không cộng thêm mưa vào bảng. Phóng đại chỉ thay hình vẽ.</p>
     <p>Địa hình và lưới ô xác định hướng chảy, không tính thời gian nước đi dọc sông. Bảng cân bằng dưới đây là một hộp bề mặt gộp cho lưu vực đã chọn; lượng ra khỏi hộp chưa phải lưu lượng tại cửa sông.</p>
    </section>
   </div>
   <section className="ge-terrain-card" aria-labelledby="water-balance-heading"><span className="ge-eyebrow">CÂN BẰNG LƯỢNG NƯỚC · M³</span><h2 id="water-balance-heading">Mưa = đã thấm + còn trữ mặt + đã ra</h2>
-   <label htmlFor="water-step">Bước xem: <output>{stepIndex}/8 · phút {fmt(step.minute)}</output></label><input id="water-step" type="range" min="0" max="8" step="1" value={stepIndex} onChange={e=>setStepIndex(Number(e.target.value))}/>
-   <div className="ge-terrain-actions"><button type="button" className="ge-button ge-button-quiet" disabled={stepIndex===0} onClick={()=>setStepIndex(i=>Math.max(0,i-1))}>Bước trước</button><button type="button" className="ge-button ge-button-quiet" disabled={stepIndex===8} onClick={()=>setStepIndex(i=>Math.min(8,i+1))}>Bước tiếp</button></div>
-   <p role="status">{stepIndex===0?'Ban đầu hộp mặt chưa có nước.':raining?'Bước có mưa đều.':'Không có mưa mới ở bước đang xem.'} Mỗi bước {fmt(result.dtMinutes)} phút; 6 bước mưa và 2 bước theo dõi sau mưa.</p><WaterBudget step={step}/>
+   <label htmlFor="water-step">Bước xem: <output>{stepIndex}/8 · phút {fmt(step.minute)}</output></label><input id="water-step" type="range" min="0" max="8" step="1" value={stepIndex} onChange={e=>seek(Number(e.target.value))}/>
+   <div className="ge-terrain-actions"><button type="button" className="ge-button ge-button-quiet" disabled={stepIndex===0} onClick={()=>seek(Math.max(0,stepIndex-1))}>Bước trước</button><button type="button" className="ge-button ge-button-quiet" disabled={stepIndex===8} onClick={()=>seek(Math.min(8,stepIndex+1))}>Bước tiếp</button></div>
+   <p role="status" aria-live={playing?'off':'polite'}>{stepIndex===0?'Ban đầu hộp mặt chưa có nước.':raining?'Bước có mưa đều.':'Không có mưa mới ở bước đang xem.'} Mỗi bước {fmt(result.dtMinutes)} phút; 6 bước mưa và 2 bước theo dõi sau mưa.</p><WaterBudget step={step}/>
    <div className="ge-terrain-scroll" role="region" tabIndex={0} aria-label="Bảng cân bằng nước theo thời gian"><table><caption>Tích luỹ từ đầu lượt (m³), trừ cột trữ là lượng còn tại thời điểm đó</caption><thead><tr><th scope="col">Bước / phút</th><th scope="col">Mưa tích luỹ</th><th scope="col">Thấm tích luỹ</th><th scope="col">Trữ mặt hiện tại</th><th scope="col">Ra tích luỹ</th><th scope="col">Sai số cân bằng</th></tr></thead><tbody>{result.steps.map((s,i)=><tr key={i} aria-current={i===stepIndex?'step':undefined}><th scope="row">{i} / {fmt(s.minute)}</th><td>{fmt(s.rain)}</td><td>{fmt(s.infiltration)}</td><td>{fmt(s.stored)}</td><td>{fmt(s.outflow)}</td><td>{fmt(Math.abs(s.rain-s.infiltration-s.stored-s.outflow))}</td></tr>)}</tbody></table></div>
    <p className="ge-terrain-note">1 mm trên 1 m² = 0,001 m³. Lượng ra trong bước đang xem: {fmt(step.stepOutflow)} m³; chia cho {fmt(result.dtMinutes*60)} giây được tốc độ ra trung bình của hộp {fmt(step.meanSurfaceOutflow)} m³/s. Đại lượng này chưa có thời gian tập trung nước, không là dự báo lưu lượng sông/đỉnh lũ.</p>
   </section>
-  <WaterExperiment config={config} onPreset={c=>setConfig(normalizeWater(c))}/>
+  <WaterExperiment config={config} onPreset={c=>{setPlaying(false);setConfig(normalizeWater(c));}}/>
   <WaterCouncil key={JSON.stringify(config)} config={config}/>
   <section className="ge-terrain-card" aria-labelledby="water-assumptions-heading"><h2 id="water-assumptions-heading">Giả định để kiểm lại kết quả</h2>
    <p>Địa hình giả định ghép tam giác từ lưới 50 m; hướng thoát chọn ô thấp hơn theo độ dốc lớn nhất trong 8 ô kề trên lưới 100 m. Hai lưu vực đối xứng có cùng diện tích, đổi tây/đông chưa tự làm khác lượng nước. Không có địa điểm hay số liệu đo thực tế.</p>

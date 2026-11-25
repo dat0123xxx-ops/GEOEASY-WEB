@@ -1,0 +1,79 @@
+{
+  "generator": "Blender CPU Cycles normal bake",
+  "blenderVersion": "4.3.2",
+  "source": "Self-authored periodic high-detail plane, not a photograph or geological sample",
+  "size": [
+    256,
+    256
+  ],
+  "format": "PNG RGB8 tangent-space OpenGL +Y normal, Non-Color",
+  "periodicFrequencies": [
+    [
+      3,
+      2,
+      0.0034,
+      0.2
+    ],
+    [
+      5,
+      -4,
+      0.0018,
+      1.3
+    ],
+    [
+      9,
+      7,
+      0.0009,
+      0.7
+    ],
+    [
+      13,
+      -11,
+      0.00036,
+      2.1
+    ],
+    [
+      17,
+      3,
+      0.00012,
+      3.2
+    ],
+    [
+      4,
+      19,
+      0.0001,
+      4.1
+    ],
+    [
+      23,
+      -7,
+      7e-05,
+      1.7
+    ]
+  ],
+  "modelUnits": "1 Blender unit = 1 metre for bake plane only; texture is illustrative, not terrain measurement",
+  "sourceVertices": 67081,
+  "sourceQuads": 66564,
+  "sourceTriangles": 133128,
+  "targetTriangles": 2,
+  "targetUVBounds": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "sourceMaterialCount": 1,
+  "targetMaterialCount": 1,
+  "roughnessReference": 0.88,
+  "metalnessReference": 0,
+  "recommendedWebNormalScale": [
+    0.12,
+    0.12
+  ],
+  "recommendedWebWrap": "RepeatWrapping S/T; preserve source terrain vertex heights and colour data",
+  "estimatedDecodedRGBBytes": 196608,
+  "estimatedRGBWithMipmapsBytes": 262144,
+  "includesProductionMesh": false,
+  "license": "Self-authored GEOEASY asset; no third-party image/mesh input",
+  "validationLimit": "Browser/GPU target-lighting import remains for parent; Blender bake is not browser QA"
+}

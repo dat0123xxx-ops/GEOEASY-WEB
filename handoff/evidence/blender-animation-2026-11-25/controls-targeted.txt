@@ -1,0 +1,18 @@
+✔ Space toggles loaded globe playback once and camera interaction requests a pause (20.270608ms)
+✔ a closed pending viewer cannot reattach; reopening shares transfer and its current progress (10.014888ms)
+✔ warm reopen reuses the model while each viewer owns and releases its overlays and renderer (34.714315ms)
+✔ hidden or offscreen viewers stop frames and resume one frame when visible (4.624073ms)
+✔ a failed transfer can be retried in a new viewer without stale canvas or listeners (2.470154ms)
+✔ context loss during loading disposes once and suppresses late progress or scene attachment (0.887725ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ zoom buttons and keys reach the expanded bounds and follow the orbit relative to Earth (30.715307ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ terrain scene keeps source data through display changes and releases old canvases, observers and geometry on replacement (49.002338ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1555.637891

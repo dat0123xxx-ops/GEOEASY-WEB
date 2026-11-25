@@ -8,6 +8,7 @@ import { readGlobeCalibration,writeGlobeCalibration } from './calibrationStorage
 import { useFeedback } from '../../components/ui/InteractionFeedback';
 import { ModalDialog } from '../../components/ui/ModalDialog';
 import { AlertCircle,RefreshCw,Loader2,X,MapPin,CheckCircle2,HelpCircle,Info } from 'lucide-react';
+import {ModelPlaybackBar} from '../modelMotion/ModelPlaybackBar';
 interface EarthViewerProps {className?:string;navigateToCoord?:{lat:number;lon:number;timestamp:number}|null}
 type ToastTone='success'|'warning'|'info';
 
@@ -40,6 +41,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
         onSelect:(landmark,coord)=>{if(current()){setSelectedLandmark(landmark);setClickedCoord(coord);}},
         onError:message=>{if(current()){setErrorMessage(message);setLoading(false);}},
         onKeyboardInteraction:()=>{if(current())setIsAutoRotating(false);},
+        onTogglePlayback:()=>{if(current()&&!optionsRef.current.reducedMotion)setIsAutoRotating(v=>!v);},
       });
       runtimeRef.current=runtime;
       const data=await runtime.start();
@@ -68,7 +70,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
   const handleSaveCalibration=()=>{const saved=writeGlobeCalibration(calibration);setShowCalibration(false);toast(saved?'Đã lưu căn chỉnh trên trình duyệt này; trạng thái nghiệm thu không thay đổi.':'Chưa lưu được căn chỉnh. Thông số vẫn giữ trong trang đang mở.',saved?'success':'warning');};
 
   return (
-    <div
+    <>{!loading&&!errorMessage&&<ModelPlaybackBar playing={isAutoRotating} onToggle={handleToggleAutoRotate} reducedMotion={reducedMotion} label="Địa cầu · Xoay chậm để quan sát"/>}<div
       ref={containerRef}
       aria-busy={loading}
       className={`relative w-full rounded-[28px] overflow-hidden bg-gradient-to-b from-[#F2F7F9] to-[#E5EFF4] dark:from-[#081524] dark:to-[#0D2236] border border-[#DDE6EA] dark:border-[#315066] shadow-[0_12px_40px_rgba(59,83,116,0.08)] select-none ${className}`}
@@ -124,7 +126,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
           showMarkers={showMarkers}
           onToggleMarkers={() => setShowMarkers(!showMarkers)}
           showCalibration={showCalibration}
-          onToggleCalibration={() => setShowCalibration(!showCalibration)}
+          onToggleCalibration={() => {setIsAutoRotating(false);setShowCalibration(!showCalibration);}}
           isAutoRotating={isAutoRotating&&!reducedMotion}
           onToggleAutoRotate={handleToggleAutoRotate}
           georeferenceStatus={calibration.status}
@@ -343,6 +345,6 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
           </div>
         </ModalDialog>
       )}
-    </div>
+    </div></>
   );
 };

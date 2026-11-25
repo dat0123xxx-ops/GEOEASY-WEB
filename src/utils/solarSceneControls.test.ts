@@ -45,13 +45,14 @@ test('zoom buttons and keys reach the expanded bounds and follow the orbit relat
   window:{configurable:true,value:{devicePixelRatio:1,addEventListener:(key:string,handler:any)=>windowListeners.set(key,handler),removeEventListener:(key:string)=>windowListeners.delete(key)}},
   ResizeObserver:{configurable:true,value:class{constructor(callback:any){state.resize=callback;}observe(){}disconnect(){state.disconnected=true;}}},
  });
- let tree:any,failures=0;
+ let tree:any,failures=0,toggles=0,interactions=0;
  const distance=()=>state.controls.camera.position.distanceTo(state.controls.target);
  const click=async(label:string,count=1)=>{const b=tree.root.findAllByType('button').find((n:any)=>textOf(n)===label);assert(b);await act(async()=>{for(let i=0;i<count;i++)b.props.onClick();});};
  try{
-  await act(async()=>{tree=create(React.createElement(SolarScene,{config:DEFAULT_SOLAR_CONFIG,onError(){failures++;}}),{createNodeMock:()=>host});});
+  await act(async()=>{tree=create(React.createElement(SolarScene,{config:DEFAULT_SOLAR_CONFIG,onError(){failures++;},onToggle(){toggles++;},onInteract(){interactions++;}}),{createNodeMock:()=>host});});
+  keys.get('keydown')!({key:' ',preventDefault(){}});keys.get('keydown')!({key:' ',repeat:true,preventDefault(){}});assert.equal(toggles,1);
   assert.equal(failures,0);assert.equal(state.controls.minDistance,2);assert.equal(state.controls.maxDistance,48);
-  await click('Phóng to',30);near(distance(),2);await click('Thu nhỏ',30);near(distance(),48);
+  await click('Phóng to',30);assert(interactions>0);near(distance(),2);await click('Thu nhỏ',30);near(distance(),48);
   await click('Xem Trái Đất');near(distance(),2.3);assert.equal(state.controls.minDistance,.95);
   await click('Phóng to',30);near(distance(),.95);assert(distance()>.7+.1,'camera stays beyond the Earth surface and near plane');
   const offset=state.controls.camera.position.clone().sub(state.controls.target);

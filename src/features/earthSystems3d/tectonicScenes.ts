@@ -17,23 +17,33 @@ export function layeredVolume(width:number,depth:number,top:(u:number,z:number)=
   const side=(a:number,b:number)=>indices.push(a,b,b+offset,a,b+offset,a+offset);
   for(let i=0;i<nx;i++){side(i,i+1);side(nz*row+i+1,nz*row+i);}
   for(let j=0;j<nz;j++){side((j+1)*row,j*row);side(j*row+nx,(j+1)*row+nx);}
-  const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.setIndex(indices);geometry.computeVertexNormals();return geometry;
+  const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.setIndex(indices);geometry.computeVertexNormals();geometry.userData.grid={nx,nz};return geometry;
+}
+function updateLayered(geometry:THREE.BufferGeometry,width:number,depth:number,top:(u:number,z:number)=>number,bottom:(u:number,z:number)=>number){
+ const {nx,nz}=geometry.userData.grid,positions=geometry.getAttribute('position');let index=0;
+ for(const surface of [top,bottom])for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){const u=i/nx*2-1,z=(j/nz-.5)*depth;positions.setXYZ(index++,u*width/2,surface(u,z),z);}
+ positions.needsUpdate=true;geometry.computeVertexNormals();geometry.computeBoundingSphere();
 }
 function base(root:THREE.Group,width=4.7,depth=2.25){const mantle=block(width,.32,depth,'#536974',0,-1.36);mantle.name='solid-mantle-context';root.add(mantle);}
 function highlight(root:THREE.Object3D,id:string){root.traverse(object=>{const mesh=object as THREE.Mesh;if(!mesh.material)return;let parent:THREE.Object3D|null=mesh;while(parent&&!parent.userData.selection)parent=parent.parent;if(parent?.userData.selection===id)for(const m of Array.isArray(mesh.material)?mesh.material:[mesh.material]){const standard=m as THREE.MeshStandardMaterial;if(standard.emissive){standard.emissive.set('#6b552f');standard.emissiveIntensity=.35;}}});}
 function collision(state:EarthSceneState,software:boolean):BuiltScene{
   const root=new THREE.Group(),labels:SceneLabel[]=[],f=tectonicFrame('collision',state.progress),colors=['#778e83','#b29a78','#d1b58a','#9aa67b','#b7c693'];
-  const mantle=new THREE.Mesh(layeredVolume(f.halfWidth*2,2.05,(u,z)=>collisionSection(u,z,f.p).bottom-.01,()=>-1.65,software?36:64,software?5:12),mat('#536974'));mantle.name='solid-mantle-context';root.add(mantle);
+  const layers:THREE.BufferGeometry[]=[];
+  const mantle=new THREE.Mesh(layeredVolume(f.halfWidth*2,2.05,(u,z)=>collisionSection(u,z,f.p).bottom-.01,()=>-1.65,software?36:64,software?5:12),mat('#536974'));mantle.name='solid-mantle-context';root.add(mantle);layers.push(mantle.geometry);
   for(let band=0;band<colors.length;band++){
     const surface=(portion:number)=>(u:number,z:number)=>{const section=collisionSection(u,z,f.p);return section.bottom+(section.top-section.bottom)*portion;};
     const geometry=layeredVolume(f.halfWidth*2,2.05,surface((band+1)/colors.length),surface(band/colors.length),software?36:64,software?5:12);
-    const id=band===0?'crustal-root':band===colors.length-1?'folded-range':'continental-crust';root.add(feature(new THREE.Mesh(geometry,mat(colors[band])),id,`folded-rock-band-${band}`));
+    layers.push(geometry);const id=band===0?'crustal-root':band===colors.length-1?'folded-range':'continental-crust';root.add(feature(new THREE.Mesh(geometry,mat(colors[band])),id,`folded-rock-band-${band}`));
   }
   arrow(root,[-2.05,.65,0],[-1.15,.65,0],'#b7e1dc');arrow(root,[2.05,.65,0],[1.15,.65,0],'#dce9b6');
   labels.push({id:'continental-crust',name:'Vỏ lục địa',number:1,point:new THREE.Vector3(-f.halfWidth*.77,.12,1.04)},
     {id:'folded-range',name:'Nếp uốn và dãy núi',number:2,point:new THREE.Vector3(0,collisionSection(0,.1,f.p).top+.05,.1)},
     {id:'crustal-root',name:'Phần vỏ dày lên',number:3,point:new THREE.Vector3(0,collisionSection(0,1,f.p).bottom+.12,1.055)});
-  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[]};
+  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[],advance:next=>{
+   const f=tectonicFrame('collision',next.progress);updateLayered(layers[0],f.halfWidth*2,2.05,(u,z)=>collisionSection(u,z,f.p).bottom-.01,()=>-1.65);
+   for(let band=0;band<colors.length;band++){const surface=(portion:number)=>(u:number,z:number)=>{const section=collisionSection(u,z,f.p);return section.bottom+(section.top-section.bottom)*portion;};updateLayered(layers[band+1],f.halfWidth*2,2.05,surface((band+1)/colors.length),surface(band/colors.length));}
+   labels[0].point.x=-f.halfWidth*.77;labels[1].point.y=collisionSection(0,.1,f.p).top+.05;labels[2].point.y=collisionSection(0,1,f.p).bottom+.12;
+  }};
 }
 function subduction(state:EarthSceneState,software:boolean):BuiltScene{
   const root=new THREE.Group(),labels:SceneLabel[]=[],f=tectonicFrame('subduction',state.progress);base(root);
@@ -52,7 +62,12 @@ function subduction(state:EarthSceneState,software:boolean):BuiltScene{
   labels.push({id:'subducting-slab',name:'Phần mảng hút chìm',number:1,point:new THREE.Vector3(f.slabReach*.72,-f.slabDepth*.66,1.055)},
     {id:'trench',name:'Rãnh sâu',number:2,point:new THREE.Vector3(-.04,.16,1.04)});
   if(f.volcano>0)labels.push({id:'volcanic-arc',name:'Dãy núi lửa',number:3,point:new THREE.Vector3(.75,.47+f.volcano*.66,.68)});
-  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[]};
+  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[],advance:next=>{
+   const f=tectonicFrame('subduction',next.progress),shape=new THREE.Shape();shape.moveTo(-.125,.14);shape.quadraticCurveTo(.28,.02,f.slabReach,-f.slabDepth);shape.lineTo(f.slabReach,-f.slabDepth-.18);shape.quadraticCurveTo(.28,-.16,-.125,-.11);shape.closePath();
+   const geometry=new THREE.ExtrudeGeometry(shape,{depth:2.05,bevelEnabled:false,curveSegments:software?12:24});slab.geometry.dispose();slab.geometry=geometry;
+   root.traverse(o=>{if(o.name==='volcanic-mountain'){const cone=o.children[0] as THREE.Mesh<THREE.CylinderGeometry>,crater=o.children[1],h=.08+f.volcano*.66;cone.scale.y=h/cone.geometry.parameters.height;cone.position.y=.305+h/2;crater.position.y=.31+h;}});
+   labels[0].point.set(f.slabReach*.72,-f.slabDepth*.66,1.055);if(labels[2])labels[2].point.y=.47+f.volcano*.66;
+  }};
 }
 function divergent(state:EarthSceneState,software:boolean):BuiltScene{
   const root=new THREE.Group(),f=tectonicFrame('divergent',state.progress);base(root,5.05);
@@ -65,7 +80,11 @@ function divergent(state:EarthSceneState,software:boolean):BuiltScene{
   const labels:SceneLabel[]=[{id:'new-crust',name:'Vỏ đại dương mới',number:1,point:new THREE.Vector3(f.gapHalf*.75,top(.75)+.04,1.04)},
     {id:'ocean-ridge',name:'Sống núi giữa đại dương',number:2,point:new THREE.Vector3(-f.gapHalf*.2,top(.2)+.07,-.15)},
     {id:'upwelling',name:'Vật chất đi lên',number:3,point:new THREE.Vector3(0,-.7,1.06)}];
-  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[]};
+  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[],advance:next=>{
+   const f=tectonicFrame('divergent',next.progress),top=(u:number)=>.165+f.ridgeHeight*Math.exp(-u*u*7)*(1-.27*Math.exp(-u*u*160));
+   root.children[1].position.x=-f.gapHalf-.85;root.children[2].position.x=f.gapHalf+.85;updateLayered(fresh.geometry,f.gapHalf*2,2.05,top,()=>-.27);
+   ridge.children.forEach((stripe,i)=>{stripe.position.x=(i===0?-1:1)*f.gapHalf*.25;stripe.position.y=top(.25)+.01;});labels[0].point.set(f.gapHalf*.75,top(.75)+.04,1.04);labels[1].point.set(-f.gapHalf*.2,top(.2)+.07,-.15);
+  }};
 }
 function transform(state:EarthSceneState):BuiltScene{
   const root=new THREE.Group(),f=tectonicFrame('transform',state.progress);base(root,4.2,3.4);
@@ -77,7 +96,7 @@ function transform(state:EarthSceneState):BuiltScene{
   const labels:SceneLabel[]=[{id:'fault',name:'Đứt gãy',number:1,point:new THREE.Vector3(0,.2,-.6)},
     {id:'offset-marker',name:'Dấu mốc lệch',number:2,point:new THREE.Vector3(-.88,.21,f.leftZ)}];
   if(f.release)labels.push({id:'earthquake',name:'Giải phóng năng lượng',number:3,point:new THREE.Vector3(.17,.23,.38)});
-  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[]};
+  highlight(root,state.tectonicFeature);return {root,labels,wideLines:[],advance:next=>{const f=tectonicFrame('transform',next.progress);for(const i of [1,3])root.children[i].position.z=f.leftZ;for(const i of [2,4])root.children[i].position.z=f.rightZ;labels[1].point.z=f.leftZ;}};
 }
 export function buildTectonicScene(state:EarthSceneState,software:boolean):BuiltScene{
   const id=getTectonicScenario(state.tectonicScenario)?.id??'collision';

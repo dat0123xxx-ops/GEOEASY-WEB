@@ -1,0 +1,1090 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "project": "GEOEASY",
+  "totalUniqueSkills": 110,
+  "existingProjectSkills": 16,
+  "blenderReferenceSkills": 94,
+  "installation": "Local reference libraries only; no global hooks/MCP/native plugin install",
+  "previousRegistry": "REGISTRY_2026-11-18.json",
+  "latestIntake": "BLENDER_INTAKE_2026-11-25.json",
+  "skills": [
+    {
+      "name": "socratic-tutor",
+      "mode": "on_demand",
+      "path": ".agents/skills/socratic-tutor",
+      "skillSha256": "9190b68440ad99be4d865c63b87939f23a362efac0776c5a67c93d1498bb5e37",
+      "files": 2
+    },
+    {
+      "name": "banner-design",
+      "mode": "on_demand",
+      "path": ".agents/skills/banner-design",
+      "skillSha256": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4",
+      "files": 3
+    },
+    {
+      "name": "brand",
+      "mode": "on_demand",
+      "path": ".agents/skills/brand",
+      "skillSha256": "1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
+      "files": 19
+    },
+    {
+      "name": "design",
+      "mode": "on_demand",
+      "path": ".agents/skills/design",
+      "skillSha256": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
+      "files": 39
+    },
+    {
+      "name": "design-system",
+      "mode": "on_demand",
+      "path": ".agents/skills/design-system",
+      "skillSha256": "8aa5ff93320559a6e5289d37b6b06b3307737dbfb4a6f3fc44135c705613c511",
+      "files": 29
+    },
+    {
+      "name": "slides",
+      "mode": "on_demand",
+      "path": ".agents/skills/slides",
+      "skillSha256": "86c07f19ec09f79441d3837e909cfcd51034b83bdcc88094c15e652be1e765cb",
+      "files": 7
+    },
+    {
+      "name": "ui-styling",
+      "mode": "on_demand",
+      "path": ".agents/skills/ui-styling",
+      "skillSha256": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e",
+      "files": 99
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "mode": "on_demand",
+      "path": ".agents/skills/ui-ux-pro-max",
+      "skillSha256": "af9cf89efd1eac29495fb44f25b3fae8b96bf9ddbaaa2a47c6e835d9aa568a6f",
+      "files": 79
+    },
+    {
+      "name": "bs-ember-ebike-store",
+      "mode": "reference_only_not_autoloaded",
+      "path": ".agents/reference-skills/bs-ember-ebike-store",
+      "skillSha256": "1d9e649da53a803f9f1617c3ae876b0ccd8e083bd491b8c8f6b507d3a9a625dd",
+      "files": 46
+    },
+    {
+      "name": "bs-mono-designer-portfolio",
+      "mode": "selected_for_adaptation_by_explicit_user_request",
+      "path": ".agents/reference-skills/bs-mono-designer-portfolio",
+      "skillSha256": "282969c8dee54cf82c866e1f588f7ec73cd777839c6207117b8c0f1254ed5afe",
+      "files": 31
+    },
+    {
+      "name": "ponytail",
+      "mode": "on_demand_default_level_full",
+      "path": ".agents/skills/ponytail",
+      "skillSha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-audit",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-audit",
+      "skillSha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-debt",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-debt",
+      "skillSha256": "b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-gain",
+      "mode": "on_demand_benchmark_reference_only",
+      "path": ".agents/skills/ponytail-gain",
+      "skillSha256": "231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-help",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-help",
+      "skillSha256": "86ab0ce0af70cbeeeef499d5c884873b393f87f86401dcc45553662ce2c1eff9",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "ponytail-review",
+      "mode": "on_demand_report_only",
+      "path": ".agents/skills/ponytail-review",
+      "skillSha256": "33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e",
+      "files": 2,
+      "package": "ponytail",
+      "packageVersion": "5.3.3",
+      "license": "MIT",
+      "sourceArchive": "ponytail-main.zip"
+    },
+    {
+      "name": "analog-found-footage-horror",
+      "namespace": "blender:analog-found-footage-horror",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/analog-found-footage-horror/SKILL.md",
+      "sha256": "d847723638791210fa207b08fa97c6b32a096ab2bda779fe4c9aeb475fcd84ae",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "animation",
+      "namespace": "blender:animation",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/animation/SKILL.md",
+      "sha256": "a7c5fcef13d4f68c017a3f5052194cea3b359e38fb0807eb308f8075b1f398d6",
+      "referenceFiles": 2,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "anime-style",
+      "namespace": "blender:anime-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/anime-style/SKILL.md",
+      "sha256": "db0cd6332505265cca20828f5a4042db8fb5db5751fb3fc020c49b97f31ea74f",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "apocalypse-worlds",
+      "namespace": "blender:apocalypse-worlds",
+      "category": "worlds",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/apocalypse-worlds/SKILL.md",
+      "sha256": "20231b4b129f9c07fa169e47a53193152dbaa5b5a861ca283e7c3f63a849ac88",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "archviz",
+      "namespace": "blender:archviz",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/archviz/SKILL.md",
+      "sha256": "3b74d2914d7ff31a017d1948fca6c746676f71b4ab80bc87c25c9a7aca1d28b8",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "asset-optimization",
+      "namespace": "blender:asset-optimization",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/asset-optimization/SKILL.md",
+      "sha256": "37a0f4a04b9015ca892a4c87529737e900e77e58f3022b886e932ab5cb28533c",
+      "referenceFiles": 1,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "biome-worlds",
+      "namespace": "blender:biome-worlds",
+      "category": "worlds",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/biome-worlds/SKILL.md",
+      "sha256": "3989f679d289b1d4455fe9b40804a6351d61587caf893c90f04e25469a799423",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "blender-director",
+      "namespace": "blender:blender-director",
+      "category": "orchestration",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/blender-director/SKILL.md",
+      "sha256": "ba10ae3243590f94fb114b6cb1e476f8f0510f0a99de100e8c14651d081bc008",
+      "referenceFiles": 1,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "blender-modeler",
+      "namespace": "blender:blender-modeler",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/blender-modeler/SKILL.md",
+      "sha256": "00835b5d2281ae056e4bd4b167540a10c39ae95d9a9a4f12828ce875dce8c12c",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "body-horror-style",
+      "namespace": "blender:body-horror-style",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/body-horror-style/SKILL.md",
+      "sha256": "a4fb0440ef386441a98eaafdae5b80e9488eae2ec7e8490036fbedfde05317d3",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "brutalist-mood",
+      "namespace": "blender:brutalist-mood",
+      "category": "moods",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/brutalist-mood/SKILL.md",
+      "sha256": "b59a857a600d8c7c38ae7bf6663dad494ce64f30a03edae527bdb449774e3141",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "camera-cinematography",
+      "namespace": "blender:camera-cinematography",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/camera-cinematography/SKILL.md",
+      "sha256": "0838fe51a882af69b47d598b09ef3c921852e498a394d35b793d607826e43ece",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "cartoon-style",
+      "namespace": "blender:cartoon-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/cartoon-style/SKILL.md",
+      "sha256": "9825cdd0501fed306ee94f05820d1a84198b9a007c50a16bf3a5aee4ea43b0fe",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "character-archetypes",
+      "namespace": "blender:character-archetypes",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/character-archetypes/SKILL.md",
+      "sha256": "8a105e03c2b67e6d129cc72016640b0ba0e2cafd36bc8560b1d1c993bebf57d4",
+      "referenceFiles": 4,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "character-artist",
+      "namespace": "blender:character-artist",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/character-artist/SKILL.md",
+      "sha256": "bf51f1a2be3e8804b83a7ef97278e37308870aaff81c7aa2a3e012ff8c837054",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "chibi-style",
+      "namespace": "blender:chibi-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/chibi-style/SKILL.md",
+      "sha256": "8359bbfaba12b298c4028c7a0bb1d1ed9a0c28ab40ea18d44e021c1ea28030fd",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "cloth-sim",
+      "namespace": "blender:cloth-sim",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/cloth-sim/SKILL.md",
+      "sha256": "adc458f300a734c647ff3d4f83ea8c06fbb73859f0be89693d7057848175ea22",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "collision-proxy",
+      "namespace": "blender:collision-proxy",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/collision-proxy/SKILL.md",
+      "sha256": "35c3b05ea2b31591cfe9c480730e2963887d7dcc88c80eb891d0c4abdc820af6",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "comic-book-style",
+      "namespace": "blender:comic-book-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/comic-book-style/SKILL.md",
+      "sha256": "82833b34215774d2ee2df3f2ef3055340322e3b0112f869e60fd6f6c4cd09735",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "compositing",
+      "namespace": "blender:compositing",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/compositing/SKILL.md",
+      "sha256": "d33e636d269511fb3b4bb5769562ded33533d9d4b2dce7c67b128d6cbe65ddbd",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "cosmic-eldritch-horror",
+      "namespace": "blender:cosmic-eldritch-horror",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/cosmic-eldritch-horror/SKILL.md",
+      "sha256": "e8300004e948d25dfe22fd203234b5788797790e81b71f2bdb8af27f5ba28621",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "cozy-wholesome-mood",
+      "namespace": "blender:cozy-wholesome-mood",
+      "category": "moods",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/cozy-wholesome-mood/SKILL.md",
+      "sha256": "66acfd75a99beb56174e5b318a8af23d364daede3f81999a0525d767ecd2e9c3",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "creature-artist",
+      "namespace": "blender:creature-artist",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/creature-artist/SKILL.md",
+      "sha256": "06176b12ab1b84fcfc0bc0d15952ff744948496908461a947da42c6f5ec3a0c7",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "dark-gritty-mood",
+      "namespace": "blender:dark-gritty-mood",
+      "category": "moods",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/dark-gritty-mood/SKILL.md",
+      "sha256": "30de630a0278f4b0e8690bca0858f127448cfbb4b3884d45b54853f2a5f9c53e",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "dream-surreal-mood",
+      "namespace": "blender:dream-surreal-mood",
+      "category": "moods",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/dream-surreal-mood/SKILL.md",
+      "sha256": "610484250488b7f5ce6ed0dc0ef2a5567a792550cda8de1209b84ebf65dc1003",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "dream-weirdcore-style",
+      "namespace": "blender:dream-weirdcore-style",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/dream-weirdcore-style/SKILL.md",
+      "sha256": "0d932dc319e043ae748bd99bee57b4a35d587f70633ce396ff6868a38ccb7d72",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "environment-artist",
+      "namespace": "blender:environment-artist",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/environment-artist/SKILL.md",
+      "sha256": "989c55a26e5db78bf719bfbbe0ba00e0fb1319a4816bce07c08a11472b2cd321",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "export-pipeline",
+      "namespace": "blender:export-pipeline",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/export-pipeline/SKILL.md",
+      "sha256": "5e754b14b0cad83a6a9fa939c64082be3b2358c74f4cdad637c8bd179d3314e1",
+      "referenceFiles": 1,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "fantasy-worlds",
+      "namespace": "blender:fantasy-worlds",
+      "category": "worlds",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/fantasy-worlds/SKILL.md",
+      "sha256": "6586b1353684f32be7a5aee74e7e0746b67d706d155e05395c69622b22412887",
+      "referenceFiles": 4,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "folk-horror-style",
+      "namespace": "blender:folk-horror-style",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/folk-horror-style/SKILL.md",
+      "sha256": "2244503d14789a67ef575110b5021532903649ee057b3d6b41d78cd93bce9987",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "frutiger-aero-style",
+      "namespace": "blender:frutiger-aero-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/frutiger-aero-style/SKILL.md",
+      "sha256": "df1f254eb43008ec596929bf5a4637edca7890efacff01175b0ad29c08be8d4d",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-action-combat",
+      "namespace": "blender:genre-action-combat",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-action-combat/SKILL.md",
+      "sha256": "ddc4f4337e4393a719686fbb361ea301068117785d437bc3786bd84dae6a5874",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-card-party-idle",
+      "namespace": "blender:genre-card-party-idle",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-card-party-idle/SKILL.md",
+      "sha256": "c99cc3778d6116478fb5e429145fbbf547f146caa49a61d2fbc7bd903a84b4ae",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-metroidvania-roguelike",
+      "namespace": "blender:genre-metroidvania-roguelike",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-metroidvania-roguelike/SKILL.md",
+      "sha256": "76a2081f80e1cae07e0965de51a5598f27faa202c5bfa24dc6dc5ae7ab1d0adf",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-narrative-vn",
+      "namespace": "blender:genre-narrative-vn",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-narrative-vn/SKILL.md",
+      "sha256": "1735186be7eac4a163bb386710935303140b9b643f9595a5e3597eb93f49f122",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-open-world-sandbox",
+      "namespace": "blender:genre-open-world-sandbox",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-open-world-sandbox/SKILL.md",
+      "sha256": "13ecd9b25663d115e5295df190c1660c64e467362588ef7c7bd7f34ebf4bc589",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-puzzle-platformer",
+      "namespace": "blender:genre-puzzle-platformer",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-puzzle-platformer/SKILL.md",
+      "sha256": "bc84121ef1cbaa8848d7f896e7de50984cafada33781d9cae949ad5b044b6fef",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-racing-sports",
+      "namespace": "blender:genre-racing-sports",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-racing-sports/SKILL.md",
+      "sha256": "76d5979443d3c1064453a1d93c5c99668f7d98fff5081a7c12437b4cb04532c8",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-rpg",
+      "namespace": "blender:genre-rpg",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-rpg/SKILL.md",
+      "sha256": "677769b0c5ecaa6d88922a9f0e388ab78311f600480d076d459dbdd0dc7ef2d9",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-shooter",
+      "namespace": "blender:genre-shooter",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-shooter/SKILL.md",
+      "sha256": "2e26afab8838150687ed3120b5f9b62d8bf14f0ad7522f730699fc30ecd5f12e",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-soulslike",
+      "namespace": "blender:genre-soulslike",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-soulslike/SKILL.md",
+      "sha256": "5aed9670100a27af1873f29eef7f0438d41c23b46711bac26d5399ca006352c4",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-stealth",
+      "namespace": "blender:genre-stealth",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-stealth/SKILL.md",
+      "sha256": "c0f465acb37d661ee9712d85e2a164f8f4f4a2c4a4cdbabe2441ca499385737e",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-strategy-sim",
+      "namespace": "blender:genre-strategy-sim",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-strategy-sim/SKILL.md",
+      "sha256": "18caa20a9f0b306a2bcd72377b5bb82f2dc1a97d0de647e83caaf5269cdea1e5",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "genre-survival",
+      "namespace": "blender:genre-survival",
+      "category": "genres",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/genre-survival/SKILL.md",
+      "sha256": "489f09af57c57bfb89a7c08ed37f05ee68a25715953515465cf87859ff31fd53",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "geometry-nodes",
+      "namespace": "blender:geometry-nodes",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/geometry-nodes/SKILL.md",
+      "sha256": "f04add65d17201c3d58d09575fc1da7408e95e270b35614e66bf0928663196d9",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "godot-export",
+      "namespace": "blender:godot-export",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/godot-export/SKILL.md",
+      "sha256": "262eeeffea3a67c7ab5c8165f8ec92f7605b63fd97c878acc92e4c25812ee96b",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "hair-groom",
+      "namespace": "blender:hair-groom",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/hair-groom/SKILL.md",
+      "sha256": "e812c1c8a205515a811dbbd405e2529250bacee7726e8efa222bbd5b58400476",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "hand-painted-style",
+      "namespace": "blender:hand-painted-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/hand-painted-style/SKILL.md",
+      "sha256": "fd8c4418c2f3c51ddb494d51a558b935dc6c3de7aa9bf65f45349e4b1aa0022f",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "hard-surface",
+      "namespace": "blender:hard-surface",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/hard-surface/SKILL.md",
+      "sha256": "353ea5be095fd3cc9d3b4651a23087e3b20b43eb8a0759f99c227031ae96cb37",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "hd-2d-style",
+      "namespace": "blender:hd-2d-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/hd-2d-style/SKILL.md",
+      "sha256": "99e8833cee66d720b662643f51eb5ca42643ed35228d953a178eafe86c25b9c3",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "historical-worlds",
+      "namespace": "blender:historical-worlds",
+      "category": "worlds",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/historical-worlds/SKILL.md",
+      "sha256": "4c1dfa736de10462bd362e4f438ce3d8f1862aeb04502d7a3cfbd8b1b3cbb2d3",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "horror-style",
+      "namespace": "blender:horror-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/horror-style/SKILL.md",
+      "sha256": "ba007d86309da1569e30972f04d67ff2f2ed405b3c6d6a806642c0180ecae847",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "indie-horror-aesthetics",
+      "namespace": "blender:indie-horror-aesthetics",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/indie-horror-aesthetics/SKILL.md",
+      "sha256": "1017c5f6adf8b3b6cc83a7a41ce4fda573f662be6d026641ae6905da509f0e1e",
+      "referenceFiles": 5,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "isometric-style",
+      "namespace": "blender:isometric-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/isometric-style/SKILL.md",
+      "sha256": "e6d15bb0b630709116109a60176c96e284a6a7760aacd53c6578c1f6c3e04a91",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "lighting",
+      "namespace": "blender:lighting",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/lighting/SKILL.md",
+      "sha256": "a9ad1a183a4294c3e87101b63d26303ea499cfe8edc25c3b9a4c73f5e7b34232",
+      "referenceFiles": 2,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "liminal-space-style",
+      "namespace": "blender:liminal-space-style",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/liminal-space-style/SKILL.md",
+      "sha256": "b048ac56ef898ef3a4c528cc91581f51bb73e8a43442abf9d00a71f7ab31c6eb",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "lod-pipeline",
+      "namespace": "blender:lod-pipeline",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/lod-pipeline/SKILL.md",
+      "sha256": "8025238b3ef5238e9d5304d8014645df2889e0fc09aa5d86de5fea57eafd5b0e",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "lookdev",
+      "namespace": "blender:lookdev",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/lookdev/SKILL.md",
+      "sha256": "7eb0de0bebf2c3235f46272f93aafc66c72b10493e0e84d42a5cb7c79395e6ce",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "lowpoly-style",
+      "namespace": "blender:lowpoly-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/lowpoly-style/SKILL.md",
+      "sha256": "614123f0f61c42963be1fc854b87d6f4f57a1ac601c724bb81355dd83230d57f",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "manga-style",
+      "namespace": "blender:manga-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/manga-style/SKILL.md",
+      "sha256": "32895485256920528b4d56794f4dfbbf4a317e6b5f0d328ea5088df438b6da08",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "mascot-puppet-horror",
+      "namespace": "blender:mascot-puppet-horror",
+      "category": "horror",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/mascot-puppet-horror/SKILL.md",
+      "sha256": "21de6064e1a8dafea6be9a4050f033d47b49db93db604dbd58f35eae075efd47",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "materials",
+      "namespace": "blender:materials",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/materials/SKILL.md",
+      "sha256": "fc86c8f2e292791a3bc4f238ae0f2120c52d61b393ef922c55860dd2b78e43b6",
+      "referenceFiles": 2,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "minimalist-style",
+      "namespace": "blender:minimalist-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/minimalist-style/SKILL.md",
+      "sha256": "cd4cf9141a1c5c0b16b25c53c7fa9958addaddb4051e8eb9ce24f95565001b6d",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "neon-retrofuturism",
+      "namespace": "blender:neon-retrofuturism",
+      "category": "moods",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/neon-retrofuturism/SKILL.md",
+      "sha256": "06cf7b0d833b698e2129bf4285791ff616c45a738af84f3212fdbc4c45a4aed5",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "noir-style",
+      "namespace": "blender:noir-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/noir-style/SKILL.md",
+      "sha256": "f8179d4612fa288606116dfa42ac95bdba5cc9117677dc092ef716070616e039",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "painterly-style",
+      "namespace": "blender:painterly-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/painterly-style/SKILL.md",
+      "sha256": "a5b263460a1a384d56151bedf7163611df1df6bcb9fe298b74066c87ffbadbbe",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "physics-sim",
+      "namespace": "blender:physics-sim",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/physics-sim/SKILL.md",
+      "sha256": "fa6a137145e5917b819b9948fcbae3614d3373190175193269ad152c67082d7c",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "pixel-art-style",
+      "namespace": "blender:pixel-art-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/pixel-art-style/SKILL.md",
+      "sha256": "456abb3101ed885ec733ecbdeb9b9834b77d48e3fdb0b13a10e0040d54f15a34",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "procedural-modeling",
+      "namespace": "blender:procedural-modeling",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/procedural-modeling/SKILL.md",
+      "sha256": "143556702f08e2bcab1d61dc38c0ee953bf90835483ebbaf1058c9e8c2364e03",
+      "referenceFiles": 0,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "prop-artist",
+      "namespace": "blender:prop-artist",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/prop-artist/SKILL.md",
+      "sha256": "f8db44db9707474893cf265592242148cbe7b4a597eed1f017c25131fb2b91ff",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "psx-horror-style",
+      "namespace": "blender:psx-horror-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/psx-horror-style/SKILL.md",
+      "sha256": "50e981f2544c40cebd765d13ea487568b9ff50ac173e38d167d5373fa303d815",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "qa-review",
+      "namespace": "blender:qa-review",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/qa-review/SKILL.md",
+      "sha256": "14bd366e4c7831973d67e74580ebfeafb1749ce1530ef64ba900d097ac38fce0",
+      "referenceFiles": 2,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "realistic-style",
+      "namespace": "blender:realistic-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/realistic-style/SKILL.md",
+      "sha256": "1e61757ec4f9fed5502e7a2c145bf1a8b01da3a6e0988b32c042d1eeeab1b491",
+      "referenceFiles": 2,
+      "reviewedInFull": true,
+      "mode": "selected_reference_for_current_refinement"
+    },
+    {
+      "name": "rendering",
+      "namespace": "blender:rendering",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/rendering/SKILL.md",
+      "sha256": "abf41a30b17a29cc09efcbecf9e163e7f0d30a2b5d6c2f2700acf85a788deff1",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "retopology",
+      "namespace": "blender:retopology",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/retopology/SKILL.md",
+      "sha256": "cbb994cb58dae09252fada1304f1de9f01a4eff1faec6dac5120427d10fff083",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "retro-16bit-style",
+      "namespace": "blender:retro-16bit-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/retro-16bit-style/SKILL.md",
+      "sha256": "ed44909913fc534a1960533b82381a35baca326830a52f2969af2a52997f7223",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "retro-8bit-style",
+      "namespace": "blender:retro-8bit-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/retro-8bit-style/SKILL.md",
+      "sha256": "0a079ab1525070e824d19da58f691a42ea9768e7ed17b37e6a0c2cf9d45eaa4a",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "rigging",
+      "namespace": "blender:rigging",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/rigging/SKILL.md",
+      "sha256": "a5469b3a46f46e659b17e0afd0fb0b1c41751e60246205af785d1dc316a32f9a",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "scene-assembly",
+      "namespace": "blender:scene-assembly",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/scene-assembly/SKILL.md",
+      "sha256": "9aad0ebdeac897304989b9a06efdaa566a76962ef9409e6e4076474dec23e34f",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "sci-fi-punk-worlds",
+      "namespace": "blender:sci-fi-punk-worlds",
+      "category": "worlds",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/sci-fi-punk-worlds/SKILL.md",
+      "sha256": "e1aaeddf86711bad2547b8ef445347a3f51c1e580472a06c91612fc60e2356f9",
+      "referenceFiles": 5,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "sculpting",
+      "namespace": "blender:sculpting",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/sculpting/SKILL.md",
+      "sha256": "fa84c5b530fe66ab335c6c766ffb10e49152b05b45adfbe316b0de306e3a98a0",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "set-dressing",
+      "namespace": "blender:set-dressing",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/set-dressing/SKILL.md",
+      "sha256": "c35d19573a97282de73f1fe1e1ab9e447d279052a98db76c8faec8a3cd3fbd6b",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "stop-motion-craft-style",
+      "namespace": "blender:stop-motion-craft-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/stop-motion-craft-style/SKILL.md",
+      "sha256": "4459f37cfbbd0f9c812fa9c36c1a7206296413ec998ddb5d25f5299c29443cce",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "stylized-style",
+      "namespace": "blender:stylized-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/stylized-style/SKILL.md",
+      "sha256": "3e819081e503a6de37ae4f2e9ffc2fa54ba4b08808eeb764c2f2a19519094129",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "texture-workflow",
+      "namespace": "blender:texture-workflow",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/texture-workflow/SKILL.md",
+      "sha256": "9f8b86bc7fb7350d3195c7a641fa6fc33e6350fbf1364ed55330ff8b04249a9b",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "unity-export",
+      "namespace": "blender:unity-export",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/unity-export/SKILL.md",
+      "sha256": "a3d58deb6512e979a4a3cdcfeafde97c6bfb5c743975025bd58279a73bcb452a",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "unreal-export",
+      "namespace": "blender:unreal-export",
+      "category": "pipeline",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/unreal-export/SKILL.md",
+      "sha256": "9109f7964bb14d3bbad2a5f97fc7a0612317f5790dff638642801d1ea81f5a01",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "uv-workflow",
+      "namespace": "blender:uv-workflow",
+      "category": "production",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/uv-workflow/SKILL.md",
+      "sha256": "1e55a08843199640cc9d6a957ff40f96d077c00d74d6e1d95b81da8adceaba8b",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "vector-style",
+      "namespace": "blender:vector-style",
+      "category": "extended_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/vector-style/SKILL.md",
+      "sha256": "ed736c9aaeb13152087dd743e3b3d9dadbbc14b10f764545413bb596338767e9",
+      "referenceFiles": 1,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "vegetation-artist",
+      "namespace": "blender:vegetation-artist",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/vegetation-artist/SKILL.md",
+      "sha256": "3b1f43f0f456b95f5c00f1372f64db75f34967c581b02068d80ee6ef63d476ec",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "vehicle-artist",
+      "namespace": "blender:vehicle-artist",
+      "category": "modeling",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/vehicle-artist/SKILL.md",
+      "sha256": "5a2414566399167883d947e0cbf5149ca056b52334d2a5ad341948f6241db6b8",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "vfx-fx",
+      "namespace": "blender:vfx-fx",
+      "category": "technical",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/vfx-fx/SKILL.md",
+      "sha256": "4ea783380362cab44aa635f5cc967e46d6b1bf74061341a576aa4f37b3c72b0c",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "visual-console-eras",
+      "namespace": "blender:visual-console-eras",
+      "category": "eras",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/visual-console-eras/SKILL.md",
+      "sha256": "1f8b5bd4909902ae48f3408cc8f5aa15f027fe95a35dc4929318a15ba315be6a",
+      "referenceFiles": 3,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    },
+    {
+      "name": "voxel-style",
+      "namespace": "blender:voxel-style",
+      "category": "core_styles",
+      "path": ".agents/reference-skills/blender-library/.claude/skills/voxel-style/SKILL.md",
+      "sha256": "1c1f73db79a3b1bab0a6ca90805a766328b1200965c6b4d70a34268514e52309",
+      "referenceFiles": 2,
+      "reviewedInFull": false,
+      "mode": "available_on_demand_reference"
+    }
+  ],
+  "note": "94 Blender skills available on demand;8 relevant full skill pages read in intake. Do not auto-apply unrelated genres/styles or replace user/AGENTS instructions. Existing Mono branding/scientific data controls remain authoritative."
+}

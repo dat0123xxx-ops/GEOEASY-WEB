@@ -2,6 +2,7 @@ import test,{after} from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
+import {FeedbackContext} from '../components/ui/InteractionFeedback';
 import {MemoryRouter} from 'react-router-dom';
 import {createRequire,registerHooks} from 'node:module';
 import {WATER_LESSONS,waterLessonHref} from '../features/waterLearning/waterNavigation';
@@ -12,12 +13,13 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 // Real UI/state; only CSS and the WebGL surface are fixtures. No browser/GPU claim.
 const hook=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:url.endsWith('/WaterScene.tsx')?{format:'module',shortCircuit:true,source:`import React,{useEffect} from 'react';export function WaterScene(props){const f=globalThis.__waterUi;f.error=props.onError;f.props=props;useEffect(()=>{f.mounts++;return()=>f.unmounts++;},[]);return React.createElement('div',{'data-fixture':'water-scene'});}`}:next(url,context)});
 const {WaterLearningPage}=await import('../features/waterLearning/WaterLearningPage');after(()=>hook.deregister());
+const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,systemReduced:false,notify(){},toggleMotion(){}}},element);
 const textOf=(n:any):string=>typeof n==='string'?n:(n.children??[]).map(textOf).join('');
 async function fixture(){
  const original=Object.getOwnPropertyDescriptor(globalThis,'__waterUi'),scene:any={mounts:0,unmounts:0,error:null,props:null};
  Object.defineProperty(globalThis,'__waterUi',{configurable:true,value:scene});let tree:any;
  try{
-  await act(async()=>{tree=create(React.createElement(MemoryRouter,{initialEntries:['/mo-hinh-3d/luu-vuc?from=geo8-b06']},React.createElement(WaterLearningPage)));});
+  await act(async()=>{tree=create(React.createElement(MemoryRouter,{initialEntries:['/mo-hinh-3d/luu-vuc?from=geo8-b06']},withMotion(React.createElement(WaterLearningPage))));});
   const button=(label:string)=>tree.root.findAllByType('button').find((n:any)=>textOf(n)===label);
   return{tree,scene,button,async click(label:string){const b=button(label);assert(b&&!b.props.disabled,label);await act(async()=>b.props.onClick());},
    async change(id:string,value:string){await act(async()=>tree.root.findByProps({id}).props.onChange({target:{value}}));},
@@ -59,7 +61,7 @@ test('water council requires a feasible choice, two real distinct facts and own 
 });
 test('water SSR validates all five returns, rejects foreign contexts, and exposes units, sources and unique diagram IDs',()=>{
  for(const id of [...WATER_LESSONS,'https://example.test','__proto__','']){
-  const html=renderToStaticMarkup(React.createElement(MemoryRouter,{initialEntries:[`/mo-hinh-3d/luu-vuc?from=${encodeURIComponent(id)}`]},React.createElement(WaterLearningPage))),expected=waterLessonHref(id);
+  const html=renderToStaticMarkup(React.createElement(MemoryRouter,{initialEntries:[`/mo-hinh-3d/luu-vuc?from=${encodeURIComponent(id)}`]},withMotion(React.createElement(WaterLearningPage)))),expected=waterLessonHref(id);
   assert.equal(html.includes('← Trở lại bài đang học'),!!expected);if(expected)assert(html.includes(`href="${expected}"`));
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);assert(html.includes('Mưa = đã thấm'));assert(html.includes('mm/giờ'));assert(html.includes('không là dự báo'));assert(html.includes('usgs.gov'));assert(!html.includes('Đối chiếu phép thử</button><div class="ge-terrain-reflection'));
  }

@@ -28,6 +28,17 @@ function cleaned(){
   for(const renderer of harness.state.renderers){assert.equal(renderer.disposals,1);assert.equal(renderer.contextLosses,1);assert.equal(renderer.domElement.listenerCount,0);}
 }
 
+test('Space toggles loaded globe playback once and camera interaction requests a pause',async()=>{
+ const restore=harness.install();let toggles=0,pauses=0;
+ const runtime=new harness.EarthRuntime(harness.host(),{...options(),autoRotate:true,reducedMotion:false},{...callbacks(),onTogglePlayback(){toggles++;},onKeyboardInteraction(){pauses++;}});
+ try{
+  const opening=runtime.start();await harness.flush();harness.complete();await opening;
+  const canvas=harness.state.renderers[0].domElement;
+  canvas.emit('keydown',{key:' ',repeat:false});canvas.emit('keydown',{key:' ',repeat:true});canvas.emit('keydown',{key:' ',ctrlKey:true});canvas.emit('keydown',{key:' ',target:{}});assert.equal(toggles,1);
+  runtime.controls.dispatchEvent({type:'start'});assert.equal(pauses,1);
+ }finally{runtime.dispose();cleaned();restore();}
+});
+
 test('a closed pending viewer cannot reattach; reopening shares transfer and its current progress',async()=>{
   const restore=harness.install(),first:number[]=[],second:number[]=[];
   const a=new harness.EarthRuntime(harness.host(),options(),callbacks(first));let b:any;

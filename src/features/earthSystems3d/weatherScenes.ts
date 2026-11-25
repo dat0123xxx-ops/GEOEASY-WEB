@@ -88,6 +88,8 @@ function buildFormation(state: EarthSceneState, software: boolean): BuiltScene {
   const columns = thermalColumns(state.progress);
   root.add(selectable(tile(2.03, .17, 2, '#ad8265', -1.035, -.48), 'warm-column'));
   root.add(selectable(tile(2.03, .17, 2, '#6c9cab', 1.035, -.48), 'cold-column'));
+  const pools:{outline:THREE.LineSegments;parcels:THREE.Mesh[];x:number;baseHeight:number}[]=[];
+  const parcelGeometry=new THREE.SphereGeometry(.044,software?6:12,software?4:8);
   const sides = [
     { x: -1.05, height: columns.warmHeight, count: columns.warmCount, color: color.low, id: 'warm-column' },
     { x: 1.05, height: columns.coldHeight, count: columns.coldCount, color: color.high, id: 'cold-column' },
@@ -100,12 +102,13 @@ function buildFormation(state: EarthSceneState, software: boolean): BuiltScene {
     outline.position.set(side.x, -.34 + side.height / 2, 0);
     group.add(outline);
     const rows = Math.ceil(side.count / 4);
-    for (let i = 0; i < side.count; i++) {
-      const parcel = marker(.044, side.color, software);
+    const parcels:THREE.Mesh[]=[],parcelMaterial=material(side.color);
+    for (let i = 0; i < 20; i++) {
+      const parcel = new THREE.Mesh(parcelGeometry,parcelMaterial);parcel.visible=i<side.count;parcels.push(parcel);
       parcel.position.set(side.x + (i % 2 - .5) * .35, -.29 + (Math.floor(i / 4) + .5) / rows * side.height, (Math.floor(i / 2) % 2 - .5) * .35);
       group.add(parcel);
     }
-    root.add(group);
+    pools.push({outline,parcels,x:side.x,baseHeight:side.height});root.add(group);
   }
   if (state.progress >= .25) {
     const up = selectable(new THREE.Group(), 'warm-column');
@@ -129,7 +132,9 @@ function buildFormation(state: EarthSceneState, software: boolean): BuiltScene {
   highlight(root, state.weather.thermal === 'warm' ? 'warm-column' : 'cold-column');
   highlight(root, state.weather.feature);
   move(motions, state.progress);
-  return { root, labels, wideLines: [] };
+  return { root, labels, wideLines: [],advance:next=>{
+   const c=thermalColumns(next.progress);pools.forEach((pool,i)=>{const height=i===0?c.warmHeight:c.coldHeight,count=i===0?c.warmCount:c.coldCount,rows=Math.ceil(count/4);pool.outline.scale.y=height/pool.baseHeight;pool.outline.position.y=-.34+height/2;pool.parcels.forEach((parcel,j)=>{parcel.visible=j<count;parcel.position.set(pool.x+(j%2-.5)*.35,-.29+(Math.floor(j/4)+.5)/rows*height,(Math.floor(j/2)%2-.5)*.35);});});move(motions,next.progress);
+  }};
 }
 
 class SpiralCurve extends THREE.Curve<THREE.Vector3> {

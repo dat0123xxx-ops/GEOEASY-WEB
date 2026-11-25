@@ -3,13 +3,14 @@ import {terrainBounds,terrainColor,terrainTriangles,type TerrainData,type Contou
 
 export function createTerrainObjects(data:TerrainData,contours:ContourSegment[],routes:TerrainRoute[]){
  const group=new THREE.Group(),b=terrainBounds(data),point=(x:number,y:number,h:number)=>new THREE.Vector3((x-b.width/2)/100,h/100,-(y-b.depth/2)/100);
- const positions:number[]=[],colors:number[]=[];
+ const positions:number[]=[],colors:number[]=[],uvs:number[]=[];
  for(const t of terrainTriangles(data)){
   const color=new THREE.Color(terrainColor(t.reduce((n,p)=>n+p.height,0)/3));
-  for(const p of t){positions.push(...point(p.x,p.y,p.height).toArray());colors.push(color.r,color.g,color.b);}
+  for(const p of t){positions.push(...point(p.x,p.y,p.height).toArray());colors.push(color.r,color.g,color.b);uvs.push(p.x/b.width*6,p.y/b.depth*6);}
  }
  const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));geometry.computeVertexNormals();
- const surface=new THREE.Mesh(geometry,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));group.add(surface);
+ geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));
+ const surface=new THREE.Mesh(geometry,new THREE.MeshStandardMaterial({vertexColors:true,side:THREE.DoubleSide,roughness:.88,metalness:0}));group.add(surface);
  const contourPositions=contours.flatMap(c=>[...point(c.a.x,c.a.y,c.level+1).toArray(),...point(c.b.x,c.b.y,c.level+1).toArray()]);
  const contourLines=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(contourPositions,3)),new THREE.LineBasicMaterial({color:0x263e2f}));group.add(contourLines);
  for(const [i,route]of routes.entries()){

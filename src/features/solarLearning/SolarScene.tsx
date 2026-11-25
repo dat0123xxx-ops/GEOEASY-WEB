@@ -4,10 +4,11 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createSolarObjects} from './solarSceneObjects';
 import type {SolarConfig} from './solarGeometry';
 
-export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void}){
+export function SolarScene({config,onError,onInteract,onToggle}:{config:SolarConfig;onError:()=>void;onInteract?:()=>void;onToggle?:()=>void}){
  const host=useRef<HTMLDivElement>(null),update=useRef<(c:SolarConfig)=>void>(()=>{}),latest=useRef(config),error=useRef(onError);
  const viewpoint=useRef<(view:'whole'|'earth'|'left'|'right'|'in'|'out')=>void>(()=>{});
  latest.current=config;error.current=onError;
+ const motion=useRef({onInteract,onToggle});motion.current={onInteract,onToggle};
  useEffect(()=>{
   const target=host.current!;
   let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,resize:ResizeObserver|undefined,closed=false,focusEarth=false;
@@ -26,8 +27,9 @@ export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void
   const zoom=(scale:number)=>{if(!controls)return;const offset=camera.position.clone().sub(controls.target).multiplyScalar(scale).clampLength(controls.minDistance,controls.maxDistance);camera.position.copy(controls.target).add(offset);controls.update();render();};
   const key=(event:KeyboardEvent)=>{
    if(event.altKey||event.ctrlKey||event.metaKey)return;
+   if(event.key===' '||event.code==='Space'){event.preventDefault();if(!event.repeat)motion.current.onToggle?.();return;}
    if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-','Home'].includes(event.key))return;
-   event.preventDefault();
+   event.preventDefault();motion.current.onInteract?.();
    const target=controls?.target??new THREE.Vector3(),offset=camera.position.clone().sub(target);
    if(event.key==='Home'){whole();return;}
    else if(event.key==='+'||event.key==='-'){zoom(event.key==='+'?.8:1.25);return;}
@@ -41,9 +43,11 @@ export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void
    target.append(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);
    controls.enablePan=false;controls.enableDamping=false;controls.minDistance=4;controls.maxDistance=24;
    controls.addEventListener('change',render);renderer.domElement.addEventListener('keydown',key);
+   controls.addEventListener('start',interact);
    renderer.domElement.addEventListener('webglcontextlost',lost);
    update.current=c=>{const previous=objects.earth.position.clone();objects.update(c);if(focusEarth){camera.position.add(objects.earth.position.clone().sub(previous));controls?.target.copy(objects.earth.position);controls?.update();}render();};objects.update(latest.current);controls.update();
    viewpoint.current=view=>{
+    motion.current.onInteract?.();
     if(view==='whole'){whole();return;}
     if(view==='in'||view==='out'){zoom(view==='in'?.8:1.25);return;}
     if(view==='earth'){focusEarth=true;controls!.target.copy(objects.earth.position);controls!.minDistance=.95;controls!.maxDistance=24;camera.position.copy(objects.earth.position).add(new THREE.Vector3(1.1,1.2,2.8).setLength(Math.max(2.3,.82/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1)))));}
@@ -54,7 +58,8 @@ export function SolarScene({config,onError}:{config:SolarConfig;onError:()=>void
    window.addEventListener('resize',fit);fit();whole();
   }catch{error.current();}
   function lost(event:Event){event.preventDefault();error.current();}
-  return()=>{closed=true;update.current=()=>{};viewpoint.current=()=>{};resize?.disconnect();window.removeEventListener('resize',fit);controls?.removeEventListener('change',render);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();renderer?.dispose();renderer?.domElement.remove();};
+  function interact(){motion.current.onInteract?.();}
+  return()=>{closed=true;update.current=()=>{};viewpoint.current=()=>{};resize?.disconnect();window.removeEventListener('resize',fit);controls?.removeEventListener('change',render);controls?.removeEventListener('start',interact);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();renderer?.dispose();renderer?.domElement.remove();};
  },[]);
  useEffect(()=>update.current(config),[config]);
  return <><div ref={host} className="ge-solar-canvas"/><div className="ge-solar-actions" role="group" aria-label="Góc nhìn không gian"><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('whole')}>Toàn quỹ đạo</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('earth')}>Xem Trái Đất</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('in')}>Phóng to</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('out')}>Thu nhỏ</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('left')}>Xoay trái</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('right')}>Xoay phải</button></div></>;

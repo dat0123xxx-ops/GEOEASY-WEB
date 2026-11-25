@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Bangkok",
+  "blenderVersion": "4.3.2",
+  "bakeExitCode": 0,
+  "commandTimeoutSeconds": 115,
+  "actualPNG": {
+    "width": 256,
+    "height": 256,
+    "bitDepth": 8,
+    "channels": 3,
+    "sizeBytes": 59282,
+    "sha256": "a8cf9dc8d404c02470d002f258c6b1f7a45d171add0931d41d1706eeff8e4c4d",
+    "colourSpace": "Non-Color tangent-space +Y normals",
+    "uniqueRGBValues": 1260
+  },
+  "seam": {
+    "analyticPeriodicEndpointDerivativeMaxError": 8.135853102331225e-16,
+    "actualFirstLastColumnRGBMaxDifference": 4,
+    "actualFirstLastColumnRGBMeanDifference": 0.8515625,
+    "actualFirstLastRowRGBMaxDifference": 3,
+    "actualFirstLastRowRGBMeanDifference": 0.6080729166666666,
+    "interiorHorizontalNeighbourRGBMaxDifference": 6,
+    "interiorHorizontalNeighbourRGBMeanDifference": 0.7859885620915033,
+    "note": "Periodic continuous surface. Pixel-centre samples at opposite borders are adjacent across wrap, not the same position; actual first/last PNG pixels are close rather than forced identical."
+  },
+  "normalLength": {
+    "min": 0.9955765294105272,
+    "max": 1.0044958528997954,
+    "largestDeviationFromUnit": 0.004495852899795372
+  },
+  "budgets": {
+    "bakeSourceTriangles": 133128,
+    "exportedMeshTriangles": 0,
+    "productionTextureFiles": 1,
+    "additionalTextureSlotsPerTerrainMaterial": 1,
+    "decodedRGBBytes": 196608,
+    "typicalGPU_RGBA8BaseBytes": 262144,
+    "typicalGPU_RGBA8FullMipChainBytes": 349524,
+    "blenderReportedPeakMB": 59.79,
+    "memoryLimit": "Blender log memory, not process RSS or measured browser GPU memory"
+  },
+  "application": {
+    "normalScale": [
+      0.12,
+      0.12
+    ],
+    "roughnessReference": 0.88,
+    "metalnessReference": 0,
+    "wrap": "RepeatWrapping both axes",
+    "geometryPolicy": "Illustrative shading only; no vertex-height displacement and no source terrain/data/GLB replacement"
+  },
+  "license": "New self-authored GEOEASY procedural asset, no third-party images/mesh or executable addon used",
+  "sourceBlend": {
+    "path": "/workspace/work/blender-animation-20261125/asset/terrain-normal-bake-source.blend",
+    "sha256": "51702f38c33245aa0c2bc43c257cc6dc0850c3430cc9756c548bb964f6d25a94",
+    "sizeBytes": 5112124,
+    "tracked": false,
+    "reproducibleFromCommittedPython": true
+  },
+  "visualInspection": "Baked PNG inspected: coherent subtle purple/blue tangent-normal field, no empty/black blocks. This is not target-scene or browser/GPU QA.",
+  "targetEngineImport": "Parent pending; do not label complete from this asset task",
+  "skillScope": "animation/materials/asset-optimization/realistic-style/export-pipeline read fully; no bundled scripts executed; no Blender MCP available/claimed"
+}

@@ -1,0 +1,13 @@
+Mã,Phạm vi,Cách thử,Kỳ vọng,Trạng thái,Người thử,Bằng chứng
+M01,Tự phát9mô hình,Vào lần lượt9mục thư viện với giảm chuyển động tắt,Globe/solar/địa hình/cấu tạo/quyển tự xoay; cảnh quá trình tự phát đúng nội dung,Chưa chạy,,
+M02,Phát và tạm dừng,Đợi chạy rồi dừng vài giây; phát tiếp; thử quá trình kiến tạo đã hết,Giữ vị trí khi dừng; tiếp không nhảy thời gian; cuối quá trình có thể phát lại,Chưa chạy,,
+M03,Space và biểu mẫu,Tab vào canvas; Space/giữSpace/CtrlSpace; gõ câu trong phiếu,Space đổi phát1lần; không lặp do giữ; không chặn nhập khoảng trắng ngoài canvas,Chưa chạy,,
+M04,Ẩn tab và ngoài màn,Chuyển tab10giây; cuộn mô hình ra ngoài rồi trở lại,Ngừng công việc khi không hiển thị; trở lại không cộng thời gian ẩn; manualpause giữ nguyên,Chưa chạy,,
+M05,Giảm chuyển động,Bật trước khi vào; bật trong khi chạy; tắt lại và dùng từng bước,Không tự phát khi giảm; từng bước dùng được; không tự bật lại do bỏ giảm,Chưa chạy,,
+M06,Camera và chú giải,Kéo/xoay/zoom/Home/chọn đối tượng trong9cảnh,Thao tác tạm dừng; lựa chọn/focus/nút rõ; không mất trạng thái hoặc canvas,Chưa chạy,,
+M07,Nước và gió,Theo mốc0–8; dừng/đổi mẫu/ghiA/B; nhìn các ký hiệu,Lặp minh hoạ không cộng mưa; hạt không là thể tích; khí liên tục còn bảng ghi mốc; nhánh hạ không bị gọi là luôn khô,Chưa chạy,,
+M08,Vật liệu và màu,So mặt terrain/water/núi ở light-dark; tải texture lỗi có kiểm soát,Chi tiết nhẹ không che contour/nhãn; màu dữ liệu đọc được; lỗi texture vẫn có bề mặt,Chưa chạy,,
+M09,Kỹ thuật trên thiết bị,Đo FPS/bộ nhớ/lượt dựng canvas trước-sau khi chạy và chuyển trang,Không tạo renderer theo từng bước; không tăng bộ nhớ vô hạn; báo số đo và môi trường thực,Chưa chạy,,
+M10,Mobile375px,Thử điện thoại thật; nút/range/chạm/cuộn/light-dark,Thanh điều khiển không chồng nhãn; nút44px; text/focus/tương phản đọc được; bảng có vùng cuộn,Chưa chạy,,
+M11,Lỗi và phục hồi,ThiếuWebGL/contextloss; retry; chuyển3D/2D; rời và mở lại,Không loop mồ côi; trạng thái lỗi rõ; bản2D/bảng/phiếu còn dùng; dọn renderer/texture,Chưa chạy,,
+M12,Hồi quy học tập,Đối chiếu cân bằng nước/cao độ/độ dốc/đơn vị/nguồn; thử phiếu và ôn tập,Học liệu/bank/GLB/calibration không đổi; phát không sửa A/B đã chốt hoặc tự chấm câu mở,Chưa chạy,,

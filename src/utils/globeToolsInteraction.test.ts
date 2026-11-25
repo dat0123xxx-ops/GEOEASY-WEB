@@ -9,7 +9,7 @@ import {DEFAULT_CALIBRATION_CONFIG} from '../features/earth3d/geoCoordinates';
 
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 // Test the real React UI without a renderer, model transfer or GPU.
-const hook=registerHooks({load:(url,context,next)=>url.endsWith('/EarthRuntime.ts')?{
+const hook=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:url.endsWith('/EarthRuntime.ts')?{
   format:'module',shortCircuit:true,source:`export class EarthRuntime {
     constructor(host,options,callbacks){globalThis.__geGlobeUiFixture.callbacks=callbacks;}
     async start(){return {meshCount:7};} dispose(){} setOptions(){} zoom(){} reset(){} navigate(){}
@@ -91,7 +91,7 @@ test('missing or rejected fullscreen APIs produce feedback without an unhandled 
       await f.click('Bật toàn màn hình');
       const statuses=f.tree.root.findAllByProps({role:'status'}).map(textOf).join(' ');
       assert.match(statuses,/toàn màn hình/);
-      const notice=f.tree.root.findByProps({role:'status'});
+      const notice=f.tree.root.findByProps({role:'status','aria-atomic':'true'});
       assert.equal(notice.findAllByType(CheckCircle2).length,0,'Fullscreen failure must not show a success check');
       assert.equal(notice.findAllByType(AlertCircle).length,1);
     }finally{await f.close();}
@@ -139,7 +139,7 @@ test('calibration save reports success, restores its trigger and survives a new 
     await f.click('Lưu và đóng');
     assert.equal(f.tree.root.findAllByType('dialog').length,0);
     assert.equal(f.calls.focus.at(-1),'calibration-trigger');
-    const notice=f.tree.root.findByProps({role:'status'});
+    const notice=f.tree.root.findByProps({role:'status','aria-atomic':'true'});
     assert.match(textOf(notice),/Đã lưu căn chỉnh/);
     assert.equal(notice.findAllByType(CheckCircle2).length,1);
     assert.equal(notice.findAllByType(AlertCircle).length,0);
@@ -166,7 +166,7 @@ test('a rejected calibration write warns, preserves the old preset and keeps uns
     await f.click('Lưu và đóng');
     assert.equal(f.tree.root.findAllByType('dialog').length,0);
     assert.equal(f.calls.focus.at(-1),'calibration-trigger');
-    const notice=f.tree.root.findByProps({role:'status'});
+    const notice=f.tree.root.findByProps({role:'status','aria-atomic':'true'});
     assert.match(textOf(notice),/Chưa lưu được căn chỉnh/);
     assert.match(textOf(notice),/Thông số vẫn giữ trong trang đang mở/);
     assert.equal(notice.findAllByType(CheckCircle2).length,0,'Rejected storage writes must not show a success check');
@@ -202,7 +202,7 @@ test('reduced-motion feedback is informational and does not claim a successful r
   const f=await fixture();
   try{
     await f.click('Tiếp tục quay');
-    const notice=f.tree.root.findByProps({role:'status'});
+    const notice=f.tree.root.findByProps({role:'status','aria-atomic':'true'});
     assert.match(textOf(notice),/Tự xoay đang tắt/);
     assert.equal(notice.findAllByType(Info).length,1);
     assert.equal(notice.findAllByType(CheckCircle2).length,0);

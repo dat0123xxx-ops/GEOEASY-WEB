@@ -1,31 +1,43 @@
-import React,{useMemo} from 'react';
+import React,{useEffect,useMemo,useRef} from 'react';
 import * as THREE from 'three';
-import {TerrainScene} from '../terrainLearning/TerrainScene';
+import {TerrainScene,type SceneFrame} from '../terrainLearning/TerrainScene';
 import {createTerrainObjects} from '../terrainLearning/terrainSceneObjects';
 import {terrainBounds,terrainHeight,type TerrainData,type ContourSegment,type TerrainRoute} from '../terrainLearning/terrainGeometry';
 import {FLOW_CELLS,OUTLETS,WATERSHED_TERRAIN,type BasinId} from './waterModel';
 
 const contours:ContourSegment[]=[],routes:TerrainRoute[]=[];
 export function createWaterObjects(data:TerrainData,basin:BasinId,raining:boolean){
- const objects=createTerrainObjects(data,contours,routes),b=terrainBounds(data);
+ const objects=createTerrainObjects(data,contours,routes),b=terrainBounds(data),cells=FLOW_CELLS.filter(c=>c.outlet===OUTLETS[basin==='west'?0:1]);
  const point=(x:number,y:number,lift=5)=>new THREE.Vector3((x-b.width/2)/100,(terrainHeight(data,{x,y})+lift)/100,-(y-b.depth/2)/100);
- const arrows:number[]=[],rain:number[]=[];
- for(const cell of FLOW_CELLS.filter(c=>c.outlet===OUTLETS[basin==='west'?0:1])){
-  const next=cell.next===null?{x:cell.x,y:0}:FLOW_CELLS[cell.next];
-  const dx=next.x-cell.x,dy=next.y-cell.y,length=Math.hypot(dx,dy),head=18;
+ const arrows:number[]=[];
+ for(const cell of cells){
+  const next=cell.next===null?{x:cell.x,y:0}:FLOW_CELLS[cell.next],dx=next.x-cell.x,dy=next.y-cell.y,length=Math.hypot(dx,dy),head=18;
   const tip={x:cell.x+dx*.8,y:cell.y+dy*.8},start=point(cell.x,cell.y),end=point(tip.x,tip.y);
   for(const side of [-1,1])arrows.push(...end.toArray(),...point(tip.x-dx/length*head+side*dy/length*head*.45,tip.y-dy/length*head-side*dx/length*head*.45).toArray());
   arrows.push(...start.toArray(),...end.toArray());
-  if(raining)rain.push(...point(cell.x,cell.y,100).toArray(),...point(cell.x,cell.y,40).toArray());
  }
  objects.group.add(new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(arrows,3)),new THREE.LineBasicMaterial({color:0x083f73})));
- const divide=Array.from({length:13},(_,i)=>point(300,i*50,8));
- const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(divide),new THREE.LineDashedMaterial({color:0x191d19,dashSize:.12,gapSize:.08}));line.computeLineDistances();objects.group.add(line);
+ const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({length:13},(_,i)=>point(300,i*50,8))),new THREE.LineDashedMaterial({color:0x191d19,dashSize:.12,gapSize:.08}));line.computeLineDistances();objects.group.add(line);
  for(const x of [150,450])objects.group.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({length:13},(_,i)=>point(x,i*50,6))),new THREE.LineBasicMaterial({color:0x083f73})));
- if(raining)objects.group.add(new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(rain,3)),new THREE.LineBasicMaterial({color:0x126aa0})));
- return objects;
+ const rainPositions=new THREE.Float32BufferAttribute(new Float32Array(cells.length*6),3),flowPositions=new THREE.Float32BufferAttribute(new Float32Array(cells.length*3),3);
+ rainPositions.setUsage(THREE.DynamicDrawUsage);flowPositions.setUsage(THREE.DynamicDrawUsage);
+ const rain=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',rainPositions),new THREE.LineBasicMaterial({color:0x2476a3,transparent:true,opacity:.75}));rain.name='symbolic-rain';
+ const flow=new THREE.Points(new THREE.BufferGeometry().setAttribute('position',flowPositions),new THREE.PointsMaterial({color:0x0a5688,size:.1,sizeAttenuation:true}));flow.name='symbolic-downhill-flow';objects.group.add(rain,flow);
+ let elapsed=0;
+ const updateMotion=(isRaining:boolean,isFlowing:boolean,seconds:number)=>{
+  elapsed+=seconds;rain.visible=isRaining;flow.visible=isFlowing;
+  cells.forEach((cell,i)=>{
+   const fall=(elapsed*.8+i*.37)%1,lift=30+(1-fall)*160,a=point(cell.x,cell.y,lift),b=point(cell.x,cell.y,lift+32);
+   rainPositions.setXYZ(i*2,a.x,a.y,a.z);rainPositions.setXYZ(i*2+1,b.x,b.y,b.z);
+   const next=cell.next===null?{x:cell.x,y:0}:FLOW_CELLS[cell.next],t=(elapsed*.35+i*.17)%1,p=point(cell.x+(next.x-cell.x)*t,cell.y+(next.y-cell.y)*t,8);flowPositions.setXYZ(i,p.x,p.y,p.z);
+  });rainPositions.needsUpdate=true;flowPositions.needsUpdate=true;
+ };
+ updateMotion(raining,raining,0);
+ return {...objects,updateMotion};
 }
-export function WaterScene({basin,raining,exaggeration,onError}:{basin:BasinId;raining:boolean;exaggeration:number;onError:()=>void}){
- const factory=useMemo(()=>(data:TerrainData)=>createWaterObjects(data,basin,raining),[basin,raining]);
- return <TerrainScene data={WATERSHED_TERRAIN} contours={contours} routes={routes} showContours={false} exaggeration={exaggeration} createObjects={factory} onError={onError} canvasLabel="Lưu vực 3D. Nét đứt là đường phân thủy, mũi tên xanh chỉ hướng xuống thấp. Dùng phím mũi tên, cộng trừ hoặc các nút góc nhìn. Có bản đồ 2D và bảng thay thế."/>;
+export function WaterScene({basin,raining,flowing=raining,exaggeration,onError,frameRef,onPause,onToggle}:{basin:BasinId;raining:boolean;flowing?:boolean;exaggeration:number;onError:()=>void;frameRef?:SceneFrame;onPause?:()=>void;onToggle?:()=>void}){
+ const current=useRef({raining,flowing}),objects=useRef<ReturnType<typeof createWaterObjects>|null>(null);current.current={raining,flowing};
+ const factory=useMemo(()=>(data:TerrainData)=>{const built=createWaterObjects(data,basin,current.current.raining);objects.current=built;return{...built,advance:(seconds:number)=>built.updateMotion(current.current.raining,current.current.flowing,seconds)};},[basin]);
+ useEffect(()=>{objects.current?.updateMotion(raining,flowing,0);frameRef?.current(0);},[raining,flowing,frameRef]);
+ return <TerrainScene data={WATERSHED_TERRAIN} contours={contours} routes={routes} showContours={false} exaggeration={exaggeration} createObjects={factory} frameRef={frameRef} onPause={onPause} onToggle={onToggle} onError={onError} canvasLabel="Lưu vực 3D. Nét đứt phân thủy, mũi tên xanh chỉ hướng xuống thấp. Space phát/tạm dừng; mũi tên, cộng trừ đổi góc nhìn. Có bản đồ2D và bảng thay thế."/>;
 }

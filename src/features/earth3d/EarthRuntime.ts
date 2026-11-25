@@ -11,7 +11,7 @@ export interface EarthRuntimeOptions {
   calibration:CalibrationConfig;showGrid:boolean;showMarkers:boolean;showPolarAxis:boolean;
   autoRotate:boolean;reducedMotion:boolean;calibrating:boolean;
 }
-interface Callbacks {onProgress:(percent:number)=>void;onSelect:(landmark:LandmarkPoint|null,coord:{lat:number;lon:number}|null)=>void;onError:(message:string)=>void;onKeyboardInteraction:()=>void}
+interface Callbacks {onProgress:(percent:number)=>void;onSelect:(landmark:LandmarkPoint|null,coord:{lat:number;lon:number}|null)=>void;onError:(message:string)=>void;onKeyboardInteraction:()=>void;onTogglePlayback?:()=>void}
 
 /** One disposable viewer instance. A late asset load cannot resurrect an old scene. */
 export class EarthRuntime {
@@ -131,10 +131,11 @@ export class EarthRuntime {
     this.controls.enableDamping=false;this.controls.update();
     this.camera.position.copy(position);this.controls.target.copy(target);this.controls.update();this.controls.enableDamping=damping;
   }
-  private onControlStart=()=>{this.interacting=true;this.navigation=null;this.invalidate();};
+  private onControlStart=()=>{this.interacting=true;this.navigation=null;this.callbacks.onKeyboardInteraction();this.invalidate();};
   private onControlEnd=()=>{this.interacting=false;this.invalidate();};
   private onKeyDown=(event:KeyboardEvent)=>{
     if(event.target!==this.renderer.domElement||event.altKey||event.ctrlKey||event.metaKey||!this.root)return;
+    if(event.key===' '||event.code==='Space'){event.preventDefault();if(!event.repeat)this.callbacks.onTogglePlayback?.();return;}
     const rotation=globeKeyboardRotation(this.root.quaternion,event.key,this.camera.quaternion);
     if(!rotation&&!['+','=','-','_','Home'].includes(event.key))return;
     event.preventDefault();this.callbacks.onKeyboardInteraction();this.navigation=null;this.clearDamping();

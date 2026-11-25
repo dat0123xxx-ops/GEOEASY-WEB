@@ -1,0 +1,160 @@
+✔ a closed pending viewer cannot reattach; reopening shares transfer and its current progress (20.182555ms)
+✔ warm reopen reuses the model while each viewer owns and releases its overlays and renderer (34.345099ms)
+✔ hidden or offscreen viewers stop frames and resume one frame when visible (5.343594ms)
+✔ a failed transfer can be retried in a new viewer without stale canvas or listeners (2.160258ms)
+✔ context loss during loading disposes once and suppresses late progress or scene attachment (0.706732ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ weather fallback/retry retains scientific controls and step; a dry scenario never shows model rain (123.3075ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ weather trial freezes A/B and guards held variables; field inference and model inference reveal different scoped guidance (4.547158ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ detective needs real distinct evidence, keeps notes through axis zoom, and distinguishes support/refute/insufficient cases (77.755925ms)
+✔ supply and source activities retain truthful units, reset changed scenarios and hide guidance until own evidence-based attempt (33.181651ms)
+✖ new pages SSR accept only whitelisted lesson returns and keep unique IDs, source attribution and scientific limits (3.412771ms)
+✔ wind reversal swaps the geographic slopes and every sampled air height agrees with the same triangulated terrain (1.379163ms)
+✔ uplift alone does not force cloud or rain, cloud without rain is represented, and descending cloud/rain remains explicitly unknown (0.524799ms)
+✔ weather captures freeze inputs; one-variable guards reject changed held conditions and invalid controls normalize safely (0.80484ms)
+✖ procedural wind/cloud/rain geometry is owned by each scene and disposed once, with no state copied from an older scenario (11.219879ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ solar playback pauses offscreen and on hidden tabs and cleans timers/listeners on leaving (77.989561ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reduced motion stops playback and leaves step controls and the same data usable (19.056422ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ opening with reduced motion never autoplays the orbit but retains seasonal stepping (25.963164ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ manual controls and investigation presets stop all automatic motion before recording evidence (22.060899ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ pause freezes both movements and resume continues the same frame without catching up elapsed time (20.586988ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ combined playback crosses orbit and day boundaries without resetting the observation (20.630991ms)
+✔ 3D failure preserves the observation controls, exposes 2D and supports retry without resetting model data (13.074448ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✖ terrain renderer failure preserves source, endpoints, exaggeration and 2D/profile access through retry (57.798534ms)
+✖ terrain argument requires two real distinct facts and own reasoning, retains notes for view changes, resets changed evidence (3.334213ms)
+✖ terrain SSR keeps safe lesson returns, unique diagram IDs, units and scientific limits (3.755918ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ terrain scene keeps source data through display changes and releases old canvases, observers and geometry on replacement (30.974567ms)
+✔ D8 drains two exact 0.18 km² basins downhill on the actual triangulated surface without crossing the divide (22.120189ms)
+✔ surface box handles no rain, impermeable ground, saturated soil and mm-to-m³ independently known cases (0.65223ms)
+✔ every step conserves rain as infiltration plus surface storage plus outflow across wetness, duration, cover and measure boundaries (4.450432ms)
+✔ trial captures are immutable and one-variable comparison rejects identical targets or a changed held variable (0.558229ms)
+✔ council keeps hydrologic inputs fixed and enforces both cost and optional three-unit reserve without a universal winning option (0.392099ms)
+✔ water scene owns all added flow, divide and rain resources and disposal releases each once (8.849736ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 24
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3905.939041
+
+✖ failing tests:
+
+test at src/utils/expansionPagesInteraction.test.ts:1:2964
+✖ weather fallback/retry retains scientific controls and step; a dry scenario never shows model rain (123.3075ms)
+  Error: useFeedback must be used within InteractionFeedback
+      at useFeedback (/workspace/sites/geoeasy/src/components/ui/InteractionFeedback.tsx:141:23)
+      at OrographicLearningPage (/workspace/sites/geoeasy/src/features/orographicLearning/OrographicLearningPage.tsx:16:24)
+      at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+      at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+      at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+      at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+      at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+      at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+      at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+      at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+
+test at src/utils/expansionPagesInteraction.test.ts:1:3911
+✖ weather trial freezes A/B and guards held variables; field inference and model inference reveal different scoped guidance (4.547158ms)
+  Error: useFeedback must be used within InteractionFeedback
+      at useFeedback (/workspace/sites/geoeasy/src/components/ui/InteractionFeedback.tsx:141:23)
+      at OrographicLearningPage (/workspace/sites/geoeasy/src/features/orographicLearning/OrographicLearningPage.tsx:16:24)
+      at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+      at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+      at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+      at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+      at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+      at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+      at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+      at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+
+test at src/utils/expansionPagesInteraction.test.ts:1:8847
+✖ new pages SSR accept only whitelisted lesson returns and keep unique IDs, source attribution and scientific limits (3.412771ms)
+  Error: useFeedback must be used within InteractionFeedback
+      at useFeedback (/workspace/sites/geoeasy/src/components/ui/InteractionFeedback.tsx:141:23)
+      at OrographicLearningPage (/workspace/sites/geoeasy/src/features/orographicLearning/OrographicLearningPage.tsx:16:24)
+      at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:10371:18)
+      at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:5361:19)
+      at renderElement (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:5796:23)
+      at retryNode (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6772:31)
+      at renderNodeDestructive (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6717:11)
+      at renderElement (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6390:15)
+      at retryNode (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6772:31)
+      at renderNodeDestructive (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6717:11)
+
+test at src/utils/orographicModel.test.ts:1:2690
+✖ procedural wind/cloud/rain geometry is owned by each scene and disposed once, with no state copied from an older scenario (11.219879ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(wet.group.children.length>dry.group.children.length)
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/orographicModel.test.ts:27:2)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at src/utils/terrainPageInteraction.test.ts:1:2760
+✖ terrain renderer failure preserves source, endpoints, exaggeration and 2D/profile access through retry (57.798534ms)
+  Error: useFeedback must be used within InteractionFeedback
+      at useFeedback (/workspace/sites/geoeasy/src/components/ui/InteractionFeedback.tsx:141:23)
+      at TerrainLearningPage (/workspace/sites/geoeasy/src/features/terrainLearning/TerrainLearningPage.tsx:15:24)
+      at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+      at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+      at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+      at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+      at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+      at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+      at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+      at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+
+test at src/utils/terrainPageInteraction.test.ts:1:3788
+✖ terrain argument requires two real distinct facts and own reasoning, retains notes for view changes, resets changed evidence (3.334213ms)
+  Error: useFeedback must be used within InteractionFeedback
+      at useFeedback (/workspace/sites/geoeasy/src/components/ui/InteractionFeedback.tsx:141:23)
+      at TerrainLearningPage (/workspace/sites/geoeasy/src/features/terrainLearning/TerrainLearningPage.tsx:15:24)
+      at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+      at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+      at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+      at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+      at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+      at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+      at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+      at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+
+test at src/utils/terrainPageInteraction.test.ts:1:5857
+✖ terrain SSR keeps safe lesson returns, unique diagram IDs, units and scientific limits (3.755918ms)
+  Error: useFeedback must be used within InteractionFeedback
+      at useFeedback (/workspace/sites/geoeasy/src/components/ui/InteractionFeedback.tsx:141:23)
+      at TerrainLearningPage (/workspace/sites/geoeasy/src/features/terrainLearning/TerrainLearningPage.tsx:15:24)
+      at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:10371:18)
+      at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:5361:19)
+      at renderElement (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:5796:23)
+      at retryNode (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6772:31)
+      at renderNodeDestructive (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6717:11)
+      at renderElement (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6390:15)
+      at retryNode (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6772:31)
+      at renderNodeDestructive (/workspace/sites/geoeasy/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6717:11)

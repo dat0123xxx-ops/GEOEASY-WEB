@@ -2,6 +2,7 @@ import test,{after} from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
+import {FeedbackContext} from '../components/ui/InteractionFeedback';
 import {MemoryRouter} from 'react-router-dom';
 import {createRequire,registerHooks} from 'node:module';
 import {TERRAIN_LESSONS,terrainLessonHref} from '../features/terrainLearning/terrainNavigation';
@@ -11,12 +12,13 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as typeof globalThis&{IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
 const hook=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:url.endsWith('/TerrainScene.tsx')?{format:'module',shortCircuit:true,source:`import React,{useEffect} from 'react';export function TerrainScene(props){const f=globalThis.__terrainUi;f.error=props.onError;f.props=props;useEffect(()=>{f.mounts++;return()=>f.unmounts++;},[]);return React.createElement('div',{'data-fixture':'terrain-scene'});}`}:next(url,context)});
 const {TerrainLearningPage}=await import('../features/terrainLearning/TerrainLearningPage');after(()=>hook.deregister());
+const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,systemReduced:false,notify(){},toggleMotion(){}}},element);
 const textOf=(n:any):string=>typeof n==='string'?n:(n.children??[]).map(textOf).join('');
 async function fixture(){
  const original=Object.getOwnPropertyDescriptor(globalThis,'__terrainUi'),scene:any={mounts:0,unmounts:0,error:null,props:null};
  Object.defineProperty(globalThis,'__terrainUi',{configurable:true,value:scene});let tree:any;
  try{
-  await act(async()=>{tree=create(React.createElement(MemoryRouter,{initialEntries:['/mo-hinh-3d/dia-hinh?from=geo6-b14']},React.createElement(TerrainLearningPage)));});
+  await act(async()=>{tree=create(React.createElement(MemoryRouter,{initialEntries:['/mo-hinh-3d/dia-hinh?from=geo6-b14']},withMotion(React.createElement(TerrainLearningPage))));});
   const button=(label:string)=>tree.root.findAllByType('button').find((n:any)=>textOf(n)===label);
   return{tree,scene,button,async click(label:string){const b=button(label);assert(b&&!b.props.disabled,label);await act(async()=>b.props.onClick());},
    async change(id:string,value:string){await act(async()=>tree.root.findByProps({id}).props.onChange({target:{value}}));},
@@ -55,7 +57,7 @@ test('terrain argument requires two real distinct facts and own reasoning, retai
 });
 test('terrain SSR keeps safe lesson returns, unique diagram IDs, units and scientific limits',()=>{
  for(const id of [...TERRAIN_LESSONS,'https://example.test','__proto__','']){
-  const html=renderToStaticMarkup(React.createElement(MemoryRouter,{initialEntries:[`/mo-hinh-3d/dia-hinh?from=${encodeURIComponent(id)}`]},React.createElement(TerrainLearningPage)));
+  const html=renderToStaticMarkup(React.createElement(MemoryRouter,{initialEntries:[`/mo-hinh-3d/dia-hinh?from=${encodeURIComponent(id)}`]},withMotion(React.createElement(TerrainLearningPage))));
   const expected=terrainLessonHref(id);assert.equal(html.includes('← Trở lại bài đang học'),!!expected);if(expected)assert(html.includes(`href="${expected}"`));
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);assert(html.includes('không dùng để tìm đường'));assert(html.includes('Dốc lớn nhất (%)'));
  }

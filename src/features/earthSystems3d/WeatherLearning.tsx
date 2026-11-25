@@ -4,6 +4,7 @@ import { EarthSceneState, WeatherState, WeatherView } from '../../types/earthSys
 import { FORMATION_STAGES, getMonsoonRegion, getWeatherFeatures, getWeatherTopic, hemisphereName, MONSOON_REGIONS, WEATHER_COLORS, WEATHER_TOPICS } from '../../content/atmosphere';
 import { pressureRotation, seasonLabel, weatherStage } from '../../utils/atmosphere';
 import './weather.css';
+import {useAnimationClock} from '../modelMotion/useAnimationClock';
 
 type Change = React.Dispatch<React.SetStateAction<EarthSceneState>>;
 
@@ -52,40 +53,24 @@ const PLAY_NOTES: Record<WeatherView, string> = {
   monsoon: 'Các chấm sáng di chuyển theo gió trong sơ đồ đang chọn. Dùng thanh mùa để so sánh hai trạng thái.',
 };
 
-export function WeatherPlayback({ state, onChange, reducedMotion }: { state: EarthSceneState; onChange: Change; reducedMotion: boolean }) {
+export function WeatherPlayback({ state, onChange, reducedMotion,playing:controlled,onPlayingChange,viewport }: { state: EarthSceneState; onChange: Change; reducedMotion: boolean;playing?:boolean;onPlayingChange?:(value:boolean)=>void;viewport?:React.RefObject<HTMLElement|null> }) {
   const weather = state.weather;
-  const [playing, setPlaying] = useState(false);
+  const [localPlaying,setLocalPlaying]=useState(()=>!reducedMotion),playing=controlled??localPlaying,setPlaying=onPlayingChange??setLocalPlaying,elapsed=useRef(0);
+  const settings=JSON.stringify([weather.view,weather.pressure,weather.hemisphere,weather.region,weather.thermal]),previousSettings=useRef(settings);
   const id = useId();
   const root = useRef<HTMLElement>(null);
   const isSeason = weather.view === 'belts' || weather.view === 'monsoon';
   const loop = weather.view === 'circulation' || weather.view === 'monsoon';
   const phase = weather.view === 'belts' ? weather.season : state.progress;
   const stage = weatherStage(state.progress);
+  const resumeAtEnd=useRef(phase>=1);
 
   const reveal = () => root.current?.closest('.ge-earth-view-column')?.querySelector('.ge-earth-view-frame')?.scrollIntoView({ block: 'start', behavior: reducedMotion ? 'instant' : 'smooth' });
 
-  useEffect(() => { setPlaying(false); }, [weather.view, weather.pressure, weather.hemisphere, weather.region, weather.thermal, reducedMotion]);
-  useEffect(() => { if (!loop && phase >= 1) setPlaying(false); }, [loop, phase]);
-  useEffect(() => {
-    if (!playing || reducedMotion) return;
-    const timer = window.setInterval(() => onChange(previous => {
-      if (previous.weather.view === 'belts') {
-        return { ...previous, weather: { ...previous.weather, season: Math.min(1, previous.weather.season + .015) } };
-      }
-      const next = previous.progress + (loop ? .02 : .015);
-      return { ...previous, progress: loop ? next % 1 : Math.min(1, next) };
-    }), 150);
-    const hide = () => { if (document.hidden) setPlaying(false); };
-    document.addEventListener('visibilitychange', hide);
-    const frame = root.current?.closest('.ge-earth-view-column')?.querySelector('.ge-earth-view-frame');
-    const observer = new IntersectionObserver(entries => { if (!entries[0]?.isIntersecting) setPlaying(false); }, { rootMargin: '100px' });
-    if (frame) observer.observe(frame);
-    return () => {
-      window.clearInterval(timer);
-      document.removeEventListener('visibilitychange', hide);
-      observer.disconnect();
-    };
-  }, [playing, reducedMotion, onChange, loop, weather.view]);
+  useEffect(()=>{if(previousSettings.current!==settings){setPlaying(false);previousSettings.current=settings;}},[settings]);
+  useEffect(()=>{if(reducedMotion)setPlaying(false);},[reducedMotion]);
+  useEffect(()=>{if(phase<1)resumeAtEnd.current=false;else if(!loop){if(resumeAtEnd.current&&playing&&!reducedMotion)onChange(previous=>weather.view==='belts'?{...previous,weather:{...previous.weather,season:0}}:{...previous,progress:0});else setPlaying(false);}},[loop,phase]);
+  useAnimationClock({playing,reducedMotion,target:viewport??root,onFrame:seconds=>{elapsed.current+=seconds;if(elapsed.current<.1)return;const delta=elapsed.current;elapsed.current=0;onChange(previous=>{if(previous.weather.view==='belts')return {...previous,weather:{...previous.weather,season:Math.min(1,previous.weather.season+delta*.1)}};const next=previous.progress+delta*(loop?.13:.1);return {...previous,progress:loop?next%1:Math.min(1,next)};});}});
 
   const play = () => {
     if (playing) {
@@ -119,7 +104,7 @@ export function WeatherPlayback({ state, onChange, reducedMotion }: { state: Ear
   return <section ref={root} className="ge-weather-playback" aria-label="Điều khiển khí áp và gió">
     <div className="ge-weather-playbar">
       <button type="button" className="ge-button ge-button-primary" disabled={reducedMotion} aria-pressed={playing} onClick={play}>
-        {playing ? <Pause size={15}/> : <Play size={15}/>}<span>{playing ? 'Dừng chuyển động' : PLAY_NAMES[weather.view]}</span>
+        {playing ? <Pause size={15}/> : <Play size={15}/>}<span>{playing ? 'Tạm dừng' : 'Phát tiếp'}</span>
       </button>
       <button type="button" aria-label="Đặt lại diễn biến khí áp" onClick={reset}><RotateCcw size={16}/></button>
     </div>

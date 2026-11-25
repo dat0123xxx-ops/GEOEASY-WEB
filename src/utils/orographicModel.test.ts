@@ -24,7 +24,7 @@ test('weather captures freeze inputs; one-variable guards reject changed held co
 });
 test('procedural wind/cloud/rain geometry is owned by each scene and disposed once, with no state copied from an older scenario',()=>{
  const c={...DEFAULT_OROGRAPHIC},d=orographicTerrain(c),wet=createOrographicObjects(d,c,4),dry=createOrographicObjects(d,{...c,moisture:'limited'},4),resources=new Map<any,number>();
- assert(wet.group.children.length>dry.group.children.length);
+ assert.equal(wet.group.children.length,dry.group.children.length);assert.equal(wet.group.getObjectByName('condensation-symbol')?.visible,true);assert.equal(dry.group.getObjectByName('condensation-symbol')?.visible,false);
  for(const objects of [wet,dry]){objects.group.traverse(o=>{const m=o as any;for(const r of [m.geometry,...(Array.isArray(m.material)?m.material:[m.material])].filter(Boolean))if(!resources.has(r)){resources.set(r,0);r.addEventListener('dispose',()=>resources.set(r,resources.get(r)!+1));}});objects.dispose();}
  for(const n of resources.values())assert.equal(n,1);
 });
