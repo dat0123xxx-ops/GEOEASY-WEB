@@ -1,7 +1,7 @@
 {
   "created": "2026-11-25",
   "timezone": "Asia/Saigon",
-  "status": "U87_complete_U88_U108_published",
+  "status": "U109_in_progress_automated_verified_real_device_pending",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
   "scope": "User explicitly assigned U93,U94,U95; preparation and implementation complete through U95. V1/browser/academic acceptance stays separate.",
   "baseline": {
@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U108publishedv71, requested lesson3Dtag refinementv72 separately.22/24steps,21/21pilotguides unchanged;U109/U110andV1acceptance stillpending.",
+  "implementationTiming": "U108implementation complete;U109technical fixesv73,real device cases pending.22/24steps and21/21pilotguides unchanged;U110andV1acceptance pending.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -708,7 +708,7 @@
     {
       "id": "U109",
       "title": "Thiết bị, khả năng tiếp cận và tải mô hình",
-      "status": "queued_after_v1",
+      "status": "in_progress_automated_verified_real_device_pending",
       "lessonIds": [],
       "output": "Đo tải lạnh/mở lại/ẩn tab/rời trang, kiểm sáng/tối/375 px/phím/chạm và bản 2D của cả bốn mô hình.",
       "acceptance": "Số đo gắn thiết bị/browser/mạng/cache; không hồi quy tuyến cũ/Storage/GLB; không dùng CPU/SSR thay phép thử GPU.",
@@ -719,7 +719,18 @@
         "U102",
         "U108"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "startedOn": "2026-11-26",
+      "partialTechnicalFixPublished": true,
+      "partialSiteVersion": 73,
+      "partialSourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
+      "report": "U109_MODEL_RESILIENCE_2026-11-26.md",
+      "automatedChecks": "450tests/typecheck/build,8SSRsemantic states and3AST code budgets passed;not GPU/device",
+      "manualAcceptance": "pending",
+      "manualMatrix": "U109_DEVICE_CHECKS_2026-11-26.csv",
+      "manualCases": 48,
+      "manualCasesRun": 0,
+      "completed": false
     },
     {
       "id": "U110",
@@ -1134,18 +1145,22 @@
     "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
     "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
     "nextUpdate": "U109",
-    "nextFeatureGate": "U109 real-device/accessibility evidence, thenU110;V1 acceptance remains independent.",
+    "nextFeatureGate": "Finish U109 real-device evidence before U110 pilot acceptance.",
     "draftReadyUpdates": [],
     "draftReadyCount": 0,
     "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
-    "next": "U109: real device/browser/accessibility/model loading checks with environment evidence; U110: teacher/pilot acceptance. V1 deadline03Dec unchanged.",
-    "publishedSiteVersion": 72,
-    "publishedSourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
-    "latestAuthorizationOn": "2026-11-26"
+    "next": "U109 real device/browser/accessibility/load measurements pending;U110 evidence-based pilot/teacher acceptance afterU109. V1deadline03Dec unchanged.",
+    "publishedSiteVersion": 73,
+    "publishedSourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
+    "latestAuthorizationOn": "2026-11-26",
+    "currentUpdate": "U109",
+    "inProgressReport": "U109_MODEL_RESILIENCE_2026-11-26.md",
+    "currentWorkStartedOn": "2026-11-26",
+    "currentWorkAuthorization": "tiếp tục tiến độ"
   },
   "currentPublished": {
-    "siteVersion": 72,
+    "siteVersion": 73,
     "libraryModels": 9,
     "libraryLinkedLessons": 33,
     "theoryPilotItemsImplemented": 21,
@@ -1183,7 +1198,8 @@
     "criticalThinkingPatternsImplemented": 4,
     "latestTransferReport": "U108_TRANSFER_2026-11-26.md",
     "transferPairSets": 3,
-    "transferSheets": 6
+    "transferSheets": 6,
+    "latestTechnicalReport": "U109_MODEL_RESILIENCE_2026-11-26.md"
   },
   "requestedRefinements": [
     {

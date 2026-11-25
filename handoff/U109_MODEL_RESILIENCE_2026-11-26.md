@@ -2,6 +2,8 @@
 
 26/11/2026, Asia/Bangkok. Người dùng yêu cầu tiếp tục tiến độ sau v72. Đã thực hiện phần kiểm kỹ thuật và sửa lỗi có bằng chứng của U109; **U109 còn đang thực hiện vì chưa có phép thử trình duyệt/thiết bị thật**. Lộ trình mở rộng giữ 22/24 = 91,7%, U110 chưa bắt đầu; không đổi mốc 03/12 hoặc nghiệm thu U69.
 
+Phần sửa kỹ thuật đã phát hành **v73**, source `8b8edba0e921c162856aa8564667d60543aaed87`, cùng địa chỉ/quyền truy cập. 450 kiểm thử/typecheck/build đạt; 94 file archive khớp manifest/build, native xác nhận version/source/deployment/file count. U109 vẫn chờ kiểm thực tế.
+
 ## Lỗi và bản sửa
 
 Lỗi import/render của scene trước đây thoát lên RouteErrorBoundary, thay cả trang bằng màn hình lỗi; dữ kiện/2D/ghi chép trong trang bị unmount. Kiểm trước sửa đã tái hiện trên trang Trái Đất–Mặt Trời: 0/1 đạt. Bốn trang có cùng cấu trúc Suspense nhưng chưa có ranh giới lỗi cục bộ.
@@ -29,3 +31,14 @@ Giữ toàn bộ 196 bài/340 MCQ/56 cụm/21 guide/42 câu tự kiểm, nguồn
 [Sites SKILL.md](skill://plugin_connector_1p_689987207de08191979cf68eca2941c6/sites/SKILL.md) quy định: “If `cua_repl.js` is unavailable, skip browser QA”. Vì thế không có ca browser/GPU/thiết bị thật mới trong phiên này. Bằng chứng ở browser-capability.json; không dùng 450 kiểm thử CPU/React thay kết quả thiết bị.
 
 Chuẩn bị `U109_DEVICE_CHECKS_2026-11-26.csv`: 48 dòng chưa chạy, bốn mô hình × hai loại thiết bị × sáu nhóm thử. `U109_MANUAL_GUIDE_2026-11-26.md` có URL, phương pháp, bảo vệ dữ liệu học và điều kiện chốt. Các cột quan sát/người thử/thời gian/bằng chứng đều trống. Sau khi nhận kết quả cụ thể hoặc có công cụ browser được hỗ trợ, tiếp kiểm từng ca và sửa lỗi quan sát được; chưa đánh dấu U109/U110 hay V1 hoàn tất.
+
+
+## Ngân sách mã bản dựng đã phát hành
+
+| Tuyến | Gzip9 byte | Ngân sách byte |
+| --- | ---: | ---: |
+| /lop/6 | 134,307 | 135,000 |
+| /atlat/g01 | 181,422 | 200,000 |
+| /trai-dat-3d | 307,353 | 325,000 |
+
+Đây là tổng gzip9 của closure import, không phải số byte wire hoặc thời gian quan sát trên thiết bị. Bản 2D của bốn mô hình không có renderer WebGL trong closure tĩnh; không suy từ đó rằng đã đo mạng/GPU. Archive native chuẩn hoá chưa tải lại.

@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 26/11 — U109 đang thực hiện, bản sửa kỹ thuật v73
+
+Đã phát hành **v73**, mã nguồn `8b8edba0e921c162856aa8564667d60543aaed87`: lỗi import/render của khung 3D chuyển về bản 2D và giữ điều khiển/ghi chép của bốn mô hình; thử lại dùng lượt lazy mới. Tách metadata tag/Solar giúp trang lớp giảm từ 137.158 xuống 134.307 byte gzip9, trở lại ngân sách 135.000; đủ 33 bài/42 liên kết giữ nguyên. **450 kiểm thử, typecheck và build đạt**, hai kiểm thử mới; tám trạng thái SSR kiểm nhãn/ID đạt, ba ngân sách mã đạt. Đây là kiểm artifact/CPU, chưa là số đo tải/GPU hoặc bàn phím thật. Xem `U109_MODEL_RESILIENCE_2026-11-26.md` và `LATEST_RELEASE.json`.
+
+**U109 chưa hoàn tất**, lộ trình giữ **22/24 = 91,7% theo số bước**, pilot 21 bài/42 câu tự kiểm. Đã chuẩn bị `U109_DEVICE_CHECKS_2026-11-26.csv` gồm 48 dòng chưa chạy và `U109_MANUAL_GUIDE_2026-11-26.md`; đã hỏi kết quả thử Solar trên điện thoại v73, đang chờ dữ kiện. Cloud desktop enabled/unknown nhưng phiên chat không cung cấp control/viewer tool; không tự điều khiển bằng đường khác hoặc gán SSR thành browser. Giữ 371 file cũ được bảo vệ, toàn bộ 196 bài/bank/Storage/GLB/science/baseline và worksheet cũ; U69 accepted, V1 chưa chốt, calibration unverified/196in_review và mốc 03/12 không đổi. Tiếp phép thử thực tế U109, rồi U110; các mục bên dưới là lịch sử.
+
 ## 26/11 — tag 3D trên bài học, v72
 
 Đã phát hành **v72**, mã nguồn `8036fe24187ba485b112d90db132a155785f6819`, theo yêu cầu gắn tag giống mẫu Địa cầu 3D. Danh sách lớp 6–12 có **33 bài với 42 tag và 42 nút mở**, đủ 9 mô hình hiện có; tám bài có nhiều mô hình giữ đủ lựa chọn. Đọc liên kết từ thư viện, mở đúng mô hình/chế độ và giữ đường quay lại bài; không tự gắn nhãn cho bài chưa có mô hình. Cụm tag/nút xuống dòng, nút tối thiểu 44 px và giữ Mono/sáng–tối. **448 kiểm thử, typecheck và build đạt**, hai kiểm thử mới. Xem `LESSON_3D_TAGS_2026-11-26.md` và `LATEST_RELEASE.json`.

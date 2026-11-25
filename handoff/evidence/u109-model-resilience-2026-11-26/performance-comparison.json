@@ -1,0 +1,31 @@
+{
+  "baselineSiteVersion": 72,
+  "baselineSource": "8036fe24187ba485b112d90db132a155785f6819",
+  "sourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
+  "method": "artifactAST/gzip9;not device/browser latency",
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 134307,
+      "budget": 135000,
+      "withinBudget": true,
+      "baselineGzip9Bytes": 137158
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 181422,
+      "budget": 200000,
+      "withinBudget": true,
+      "baselineGzip9Bytes": 181373
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 307353,
+      "budget": 325000,
+      "withinBudget": true,
+      "baselineGzip9Bytes": 307304
+    }
+  ],
+  "all4TwoDCodePathsExcludeRenderer": true,
+  "deviceMeasurements": "pending"
+}
