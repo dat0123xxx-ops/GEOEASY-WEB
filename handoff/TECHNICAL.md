@@ -1,5 +1,11 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## 25/11 — U92 đã phát hành v66
+
+U92 đã phát hành **v66**, source `4f379521fc8ede815f63d6fd1bd170a895f76ffb`: L6 B14 đọc đồng mức/lát cắt, L7 B5 tự nhiên châu Á, L8 B2 địa hình Việt Nam. Viết lại21 summary/3 danh sách ghi nhớ, thêm6 câu tự giải thích, giữ7 đề mục/14 nhánh và nội dung chi tiết. Guide mở đúng minh họa/bản đồ châu Á, ba guide Mặt Trời cũ giữ liên kết. **400 tests/typecheck/build và6 trạng thái SSR đạt**. Xem `U92_TERRAIN_LEARNING_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Lộ trình mở rộng **6/24 bước =25% theo số bước**, gồm U87 chuẩn bị và5 đợt tính năng;6/21 bài pilot đã tích hợp, vẫn chờ duyệt. Tiếp U93 mô hình địa hình–đồng mức, chưa dựng trong U92. Giữ solar playback/zoom v65,193 bài còn lại, bank/Storage/Mono/GLB; browser/giáo viên/V1 chưa nghiệm thu và mốc03/12 không đổi. Các mục dưới giữ lịch sử.
+
 ## 25/11 — tạm dừng/phát tiếp và tự quay, v65
 
 Đã phát hành **v65**, source `50aeb06522db155a9d210215df0f0c8696201a65`: một nút **Tạm dừng / Phát tiếp** giữ nguyên vị trí; Trái Đất vừa đi quanh Mặt Trời vừa tự quay. Nút có biểu tượng và trạng thái riêng ngay trên khung. Tốc độ hai chuyển động là quy ước hiển thị, không giữ tỉ lệ ngày–năm thực tế. **398 tests/typecheck/build đạt**, 14 ca đích đạt với fixture CPU; browser/GPU/chạm chưa kiểm trực tiếp. Xem `SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md` và `LATEST_RELEASE.json`.

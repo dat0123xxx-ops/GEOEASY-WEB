@@ -1,6 +1,6 @@
 # U92 — Lý thuyết ngắn: địa hình và đọc bản đồ
 
-25/11/2026, Asia/Saigon. Theo yêu cầu “Tiếp tục”, thực hiện bước kế tiếp U92 trong lộ trình mở rộng; đưa nhóm này vào ứng dụng, giữ mốc V1 03/12. U93 chưa bắt đầu. Trạng thái tại commit triển khai: nội dung đã tích hợp, kiểm tự động đạt, đang chuẩn bị phát hành.
+25/11/2026, Asia/Saigon. Theo yêu cầu “Tiếp tục”, thực hiện bước kế tiếp U92 trong lộ trình mở rộng; đưa nhóm này vào ứng dụng, giữ mốc V1 03/12. U93 chưa bắt đầu. Đã phát hành Site v66 thành công, source `4f379521fc8ede815f63d6fd1bd170a895f76ffb`, cùng địa chỉ và owner-private. Metadata ở `LATEST_RELEASE.json` và evidence/publication.json.
 
 | Bài | Nội dung đọc nhanh và tự giải thích | Học liệu mở từ bài |
 | --- | --- | --- |
@@ -28,6 +28,6 @@ Giữ rõ diện tích châu Á kể cả đảo khoảng44,4triệu km² là s�
 - 318 file được bảo vệ bằng hash, gồm Mono/token, Storage/bankVersion, solar playback/camera, GLB, baseline duyệt và hai worksheet V1/U72. Không đổi hiệu chuẩn unverified hoặc trạng thái196 in_review/0 provisional.
 - Fixture U71/U88 giữ nguyên, thêm đúng ba fingerprint U92; các thay đổi nội dung khác vẫn bị bắt. Chứng cứ: `evidence/u92-terrain-2026-11-25/validation.json`, `integrity.json` và log; nội dung để xem lại ở `learning/U92_CONTENT_2026-11-25.json`.
 
-Build từ commit sạch và metadata Site được bổ sung sau khi phát hành. Browser375px/desktop/sáng–tối và duyệt giáo viên chưa chạy trong đợt này. Q28 đang kiểm, 32 ca V1 khác, sáu ca đo thiết bị và các ca mô hình mới vẫn chờ; không gán bằng chứng v61 sang bản mới. Kiểm phần mềm không chứng minh hiệu quả tư duy phản biện của học sinh.
+Build từ commit sạch `4f379521fc8ede815f63d6fd1bd170a895f76ffb` đạt. Native xác nhận v66/source/deployment/72 tệp;72 hash archive cục bộ khớp manifest và build,7 tham chiếu entry không thiếu. Archive chuẩn hóa native chưa tải lại. Browser375px/desktop/sáng–tối và duyệt giáo viên chưa chạy trong đợt này. Q28 đang kiểm, 32 ca V1 khác, sáu ca đo thiết bị và các ca mô hình mới vẫn chờ; không gán bằng chứng v61 sang bản mới. Kiểm phần mềm không chứng minh hiệu quả tư duy phản biện của học sinh.
 
-Sau phát hành, lộ trình đạt6/24 bước =25% theo số bước (U87 chuẩn bị, U88–U92 triển khai), năm đợt tính năng; sáu trong21 bài pilot đã được tích hợp, chưa được duyệt học thuật. U93 tiếp dựng địa hình–đường đồng mức với dữ liệu chung cho2D/3D. Giữ mốc đo thiết bị28/11, đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12.
+Đã phát hành; lộ trình đạt6/24 bước =25% theo số bước (U87 chuẩn bị, U88–U92 triển khai), năm đợt tính năng; sáu trong21 bài pilot đã được tích hợp, chưa được duyệt học thuật. U93 tiếp dựng địa hình–đường đồng mức với dữ liệu chung cho2D/3D. Giữ mốc đo thiết bị28/11, đóng băng30/11, nghiệm thu01–02/12 và bàn giao03/12.

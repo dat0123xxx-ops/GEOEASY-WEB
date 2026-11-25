@@ -1,17 +1,18 @@
 {
   "date": "2026-11-25",
-  "timezone": "Asia/Bangkok",
-  "update": "SOLAR_PAUSE_RESUME_SPIN",
-  "siteVersion": 65,
+  "timezone": "Asia/Saigon",
+  "update": "U92_TERRAIN_LEARNING",
+  "siteVersion": 66,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_10c562a93b8c819185db03aee46dd958",
-  "deploymentId": "appgdep_6b05e6bcf8508191b4fc4a08ce1fbe2a",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_3f579229207c8191adaa3e34c1008317",
+  "deploymentId": "appgdep_6b067d02d2a08191ad85a47fa655f43e",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "50aeb06522db155a9d210215df0f0c8696201a65",
-  "archiveSha256": "91cb6886d437996b89fa31211915725a6c9ae06f5fe47d9f970655d0045ed926",
-  "siteArchiveContentHash": "sha256:bf78eebcc36556e159c68179237d15835e16432e560c92884c9a5bd355457597",
+  "sourceCommit": "4f379521fc8ede815f63d6fd1bd170a895f76ffb",
+  "archiveSha256": "f4a8dccae61caa304f656be41ec57831f1ce10f57df13de9617055f1725b3376",
+  "siteArchiveContentHash": "sha256:77aa5e44a2c3d39694b658dbbe31316567e8cfcc898e3d3c4e74ed5b97c5ca97",
   "includes": [
+    "U92: concise terrain/map-reading content for geo6-b14/geo7-b05/geo8-b02;7topic/14branch headings retained,21 summaries and3 takeaway lists updated;3 guides/6 questions added outside exams. Correct contextual visual/Asia-map links; old solar guides retained.400tests/typecheck/build and6SSR states passed;193other lessons/bank/Storage/Mono/solar65/GLB unchanged.",
     "v65 requested refinement: clear Tạm dừng/Phát tiếp with icons/status, one playback state for axial rotation and orbit; no reset or elapsed-time catch-up on resume. Displayed rate ratio disclosed as illustrative.398tests/typecheck/build pass; zoom/data/physics/old globe unchanged.",
     "v64 requested refinement: automatic solar orbit with nearby pause/resume, reduced-motion/visibility/manual-input safeguards; separate day-night playback. Camera bounds2–48 whole orbit and0.95–24 Earth; closer2.3-unit Earth preset; zoom buttons and +/- share limits.396tests/typecheck/build passed; browser/GPU/touch pending.",
     "U88–U91: three concise lesson summaries and six sourced self-checks; shared procedural Sun–Earth 3D/2D day-night/seasons model; fixed-axis orbit and hemisphere table; prediction and immutable A/B evidence investigation with controlled-variable checks. 393 tests/typecheck/build/SSR passed. Browser/GPU/teacher acceptance pending; Mono/Storage/old globe/bank question data preserved.",
@@ -80,19 +81,27 @@
   "access": "owner_only_unchanged",
   "verification": {
     "date": "2026-11-25",
-    "timezone": "Asia/Bangkok",
-    "scope": "Combined solar pause/resume and simultaneous axial rotation",
-    "validation": "handoff/evidence/solar-pause-resume-spin-2026-11-25/validation.json",
-    "testsPassed": 398,
+    "timezone": "Asia/Saigon",
+    "scope": "U92 terrain/map-reading summaries and contextual self-check guides",
+    "validation": "handoff/evidence/u92-terrain-2026-11-25/validation.json",
+    "testsPassed": 400,
     "testsFailed": 0,
     "newTests": 2,
-    "targetedTestsPassed": 14,
+    "targetedTestsPassed": 8,
     "typecheck": "passed",
     "productionBuild": "passed from clean source; existing native-config/chunk advisories",
     "cssProductionGuard": "passed in npm test",
-    "protectedUnchangedFiles": 321,
+    "SSR": {
+      "lessonStates": 6,
+      "knowledgeHeadings": 7,
+      "branches": 14,
+      "outlineAndText": "passed",
+      "limitations": "CSS omitted; no DOM/layout/tiles/GPU execution"
+    },
+    "protectedUnchangedFiles": 318,
+    "unchangedLessons": 193,
     "sourceBuild": {
-      "sourceCommit": "50aeb06522db155a9d210215df0f0c8696201a65",
+      "sourceCommit": "4f379521fc8ede815f63d6fd1bd170a895f76ffb",
       "clean": true,
       "archiveFiles": 72,
       "localArchiveFileHashesVerified": 72,
@@ -101,9 +110,16 @@
         "missing": 0
       }
     },
-    "nativePublication": "succeeded; v65 source/deployment/72 files verified;72 local archive hashes match manifest/build. Native normalized archive not downloaded again.",
-    "browserQA": "No real browser/GPU/touch run. CPU React/Three fixtures verify state and geometry. Q28/32 V1 cases/6 device cases/S01–S08 retain pending status.",
-    "previousFullRegression": "U88_U91_SOLAR_LEARNING_2026-11-25.md; SSR actual v63, no fresh SSR count claimed here.",
+    "nativePublication": "succeeded; v66 source/deployment/72 files verified;72 local archive hashes match manifest/build. Native normalized archive not downloaded again.",
+    "browserQA": "No new actual browser/layout/tiles/GPU/touch runs. U92SSR does not close device cases; Q28/32V1/6U72 and existing model cases retain pending status.",
+    "sourceReview": {
+      "primaryReadNow": [
+        "https://www.usgs.gov/faqs/what-a-topographic-map",
+        "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+        "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html"
+      ],
+      "textbookStructure": "Retained earlier source verification recorded in unchanged textbookAlignment; no claim of rereading full SGK images now"
+    },
     "academicBaseline": "unchanged;196 in_review,0 provisional",
     "georeference": "unverified",
     "ownerAcceptedU69": "still69/69=100%"
@@ -117,11 +133,11 @@
     "inReviewLessons": 196,
     "libraryModels": 6,
     "libraryLinkedLessons": 26,
-    "studyGuides": 3,
-    "studyGuideSelfChecks": 6
+    "studyGuides": 6,
+    "studyGuideSelfChecks": 12
   },
-  "nextDevelopmentUpdate": "U92 terrain/map-reading summaries when assigned; continue V1 browser/device acceptance on v63 independently. U78–U85 remain deferred.",
-  "notes": "v65 combines axial rotation and orbital motion behind one Pause/Resume control. Resume preserves state without catching up paused time. Visual rates are adjusted and explicitly not a real day/year ratio.398tests/typecheck/build pass; browser/GPU pending. Expansion remains5/24; V1 not accepted.",
+  "nextDevelopmentUpdate": "U93 terrain and contour model; continue V1 browser/device acceptance independently.",
+  "notes": "v66 publishes U92: three terrain/map-reading lessons,21 summary fields,3 takeaway lists and6 new self-checks. Contextual guide links preserve solar pilots and open current lesson visuals/Asia atlas.400tests/typecheck/build and6SSR states passed.6/24=25% by step count; V1/teacher/physical acceptance pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -137,7 +153,7 @@
       "total": 10
     },
     "lastPublishedUpdate": "U69",
-    "nextUpdate": "U92 learning expansion when assigned; pending V1 acceptance in parallel",
+    "nextUpdate": "U93 terrain and contour model; continue V1 browser/device acceptance independently.",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
@@ -196,8 +212,10 @@
     "candidateSiteVersion": null,
     "U69Complete": true
   },
-  "completedUpdates": [],
-  "releaseType": "solar_playback_refinement",
+  "completedUpdates": [
+    "U92"
+  ],
+  "releaseType": "learning_expansion_U92",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -210,7 +228,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "v65 user-requested combined pause/resume and spin published;398tests/typecheck/build pass.03Dec and pending V1 acceptance unchanged."
+    "lastExecution": "U92 published v66 on user continuation;400tests/typecheck/build and6SSR states pass.03Dec deadline and V1 acceptance unchanged."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -221,7 +239,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
-    "next": "Continue pending V1 observations on current v65; keep original attribution of v61 user receipts.",
+    "next": "Continue pending V1 observations on current v66; keep v61 user receipts at their original release.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -279,21 +297,21 @@
       "phone"
     ],
     "userFeedbackTargetVersion": 61,
-    "currentPublishedVersion": 65,
+    "currentPublishedVersion": 66,
     "currentRepairManualRetestPending": true
   },
   "learningExpansionProposal": {
     "created": "2026-11-25",
     "file": "LEARNING_EXPANSION_ROADMAP_2026-11-25.md",
     "structured": "LEARNING_EXPANSION_ROADMAP_2026-11-25.json",
-    "status": "U87_complete_U88_U91_published_browser_QA_pending",
+    "status": "U87_complete_U88_U92_published_browser_and_teacher_review_pending",
     "updates": "U87–U110",
     "proposedUpdates": 24,
-    "implemented": 4,
+    "implemented": 5,
     "primary3DModels": 4,
     "theoryPilotItems": 21,
     "criticalThinkingActivityPatterns": 4,
-    "timing": "User explicitly requested U88–U91 now; published v63. U92+ after V1 unless assigned earlier.",
+    "timing": "User continuation assigned U92 now; U93 is next. V1 acceptance and03Dec remain independent.",
     "original69ProgressUnchanged": true,
     "V1DeadlineUnchanged": "2026-12-03",
     "completedPreparatoryUpdates": 1,
@@ -302,31 +320,33 @@
       "U88",
       "U89",
       "U90",
-      "U91"
+      "U91",
+      "U92"
     ],
-    "completedUpdates": 5,
-    "percentByUpdateCount": 20.8,
-    "latestReport": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
-    "nextUpdate": "U92",
+    "completedUpdates": 6,
+    "percentByUpdateCount": 25.0,
+    "latestReport": "U92_TERRAIN_LEARNING_2026-11-25.md",
+    "nextUpdate": "U93",
     "draftReadyUpdates": [],
-    "implementedTheoryLessons": 3,
-    "publishedSiteVersion": 63,
+    "implementedTheoryLessons": 6,
+    "publishedSiteVersion": 66,
     "manualAcceptance": "pending",
     "academicApprovalGranted": false
   },
   "learningExpansionWork": {
-    "completed": "U87 preparation plus U88–U91 published implementation",
-    "report": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
-    "next": "U92 terrain/map-reading summaries when assigned; V1 acceptance remains independent.",
+    "completed": "U87 preparation plus U88–U92 published implementation",
+    "report": "U92_TERRAIN_LEARNING_2026-11-25.md",
+    "next": "U93 terrain/contour model; V1 acceptance remains independent.",
     "V1Complete": false,
     "newFeaturePublished": true,
-    "siteVersion": 65,
-    "sourceCommit": "50aeb06522db155a9d210215df0f0c8696201a65",
-    "publishedFeatureUpdates": 4,
-    "completedCountIncludingPreparation": 5,
-    "percentByUpdateCount": 20.8,
+    "siteVersion": 66,
+    "sourceCommit": "4f379521fc8ede815f63d6fd1bd170a895f76ffb",
+    "publishedFeatureUpdates": 5,
+    "completedCountIncludingPreparation": 6,
+    "percentByUpdateCount": 25.0,
     "manualAcceptance": "pending",
-    "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md"
+    "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
+    "implementedTheoryLessons": 6
   },
   "latestRefinement": {
     "date": "2026-11-25",

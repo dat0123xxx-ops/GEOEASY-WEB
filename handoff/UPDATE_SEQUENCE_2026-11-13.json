@@ -5,7 +5,7 @@
   "totalUpdates": 69,
   "stages": 10,
   "contentItems": 196,
-  "nextDevelopmentUpdate": "U92 terrain/map-reading summaries when assigned; continue V1 browser/device acceptance on v63 independently. U78–U85 remain deferred.",
+  "nextDevelopmentUpdate": "U93 terrain and contour model; continue V1 browser/device acceptance independently.",
   "releaseLane": "Người dùng đã nghiệm thu U69 ngày24/11/2026 trênv53:69/69=100%. Tiếp phần V1 trong kế hoạch03/12;không gộp17đềxuất vào tiếnđộ gốc.",
   "updates": [
     {
@@ -1136,12 +1136,12 @@
     "Yêu cầu sắp xếp kế hoạch hiện tại không phải đồng ý tải mã nguồn lên GitHub; yêu cầu cho phép trước đó vẫn chờ trả lời."
   ],
   "publication": {
-    "siteVersion": 65,
-    "sourceCommit": "50aeb06522db155a9d210215df0f0c8696201a65",
-    "deploymentId": "appgdep_6b05e6bcf8508191b4fc4a08ce1fbe2a",
+    "siteVersion": 66,
+    "sourceCommit": "4f379521fc8ede815f63d6fd1bd170a895f76ffb",
+    "deploymentId": "appgdep_6b067d02d2a08191ad85a47fa655f43e",
     "status": "succeeded",
     "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-    "classification": "solar_pause_resume_spin_refinement"
+    "classification": "U92_terrain_learning"
   },
   "skillIntegration": {
     "status": "mono_adapted_by_explicit_user_request_other_skills_on_demand",
@@ -1268,14 +1268,14 @@
     "created": "2026-11-25",
     "file": "LEARNING_EXPANSION_ROADMAP_2026-11-25.md",
     "structured": "LEARNING_EXPANSION_ROADMAP_2026-11-25.json",
-    "status": "U87_complete_U88_U91_published_browser_QA_pending",
+    "status": "U87_complete_U88_U92_published_browser_and_teacher_review_pending",
     "updates": "U87–U110",
     "proposedUpdates": 24,
-    "implemented": 4,
+    "implemented": 5,
     "primary3DModels": 4,
     "theoryPilotItems": 21,
     "criticalThinkingActivityPatterns": 4,
-    "timing": "User explicitly requested U88–U91 now; published v63. U92+ after V1 unless assigned earlier.",
+    "timing": "User continuation assigned U92 now; U93 is next. V1 acceptance and03Dec remain independent.",
     "original69ProgressUnchanged": true,
     "V1DeadlineUnchanged": "2026-12-03",
     "completedPreparatoryUpdates": 1,
@@ -1284,15 +1284,16 @@
       "U88",
       "U89",
       "U90",
-      "U91"
+      "U91",
+      "U92"
     ],
-    "completedUpdates": 5,
-    "percentByUpdateCount": 20.8,
-    "latestReport": "U88_U91_SOLAR_LEARNING_2026-11-25.md",
-    "nextUpdate": "U92",
+    "completedUpdates": 6,
+    "percentByUpdateCount": 25.0,
+    "latestReport": "U92_TERRAIN_LEARNING_2026-11-25.md",
+    "nextUpdate": "U93",
     "draftReadyUpdates": [],
-    "implementedTheoryLessons": 3,
-    "publishedSiteVersion": 63,
+    "implementedTheoryLessons": 6,
+    "publishedSiteVersion": 66,
     "manualAcceptance": "pending",
     "academicApprovalGranted": false
   }
