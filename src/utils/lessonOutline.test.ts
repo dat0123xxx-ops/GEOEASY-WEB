@@ -16,13 +16,13 @@ test('lesson outline follows reading order and inserts visual tools once with mu
   assert.deepEqual(entries.map(entry => entry.id), [
     'section-objectives', `section-${main.id}`, 'section-visual-learning', 'section-earth-systems',
     `section-${application.id}`, 'section-second-application', 'section-takeaways',
-    'section-simulation', 'section-activities', 'section-references',
+    'section-simulation', 'section-self-check', 'section-activities', 'section-references',
   ]);
   assert.equal(JSON.stringify(lesson), snapshot);
 });
 
 test('outline has no absent tool or activity targets and still exposes visuals without an application', () => {
-  const minimal = { ...original, sections: [], visualLearning: undefined, relatedSimulationIds: [], activities: [], keyTakeaways: [] };
+  const minimal = { ...original, sections: [], visualLearning: undefined, relatedSimulationIds: [], activities: [], keyTakeaways: [], studyGuide: undefined };
   assert.deepEqual(getLessonOutline(minimal, false).map(entry => entry.id), ['section-objectives', 'section-references']);
   const withVisual = getLessonOutline({ ...minimal, visualLearning: original.visualLearning }, true);
   assert.deepEqual(withVisual.map(entry => entry.id), ['section-objectives', 'section-visual-learning', 'section-earth-systems', 'section-references']);
@@ -42,6 +42,7 @@ test('all 196 lesson outlines preserve section IDs and have unique, conditional 
     assert.equal(ids.includes('section-earth-systems'), earth, item.id);
     assert.equal(ids.includes('section-activities'), lesson.activities.length > 0, item.id);
     assert.equal(ids.includes('section-takeaways'), !!lesson.keyTakeaways?.length, item.id);
+    assert.equal(ids.includes('section-self-check'), !!lesson.studyGuide, item.id);
   }
 });
 

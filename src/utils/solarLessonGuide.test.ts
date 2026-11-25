@@ -11,12 +11,14 @@ import {LessonStudyGuide} from '../features/lessons/engine/LessonStudyGuide';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import {SOLAR_LESSONS} from '../features/solarLearning/solarGeometry';
 import {WATER_THEORY_LESSONS} from '../features/waterLearning/waterNavigation';
+import {OROGRAPHIC_LESSONS} from '../features/orographicLearning/orographicNavigation';
+import {REASONING_THEORY_LESSONS} from '../features/reasoningLearning/reasoningNavigation';
 
-test('ten pilot lesson guides resolve twenty sourced checks with collapsed answers and topic-appropriate exploration',()=>{
+test('eighteen pilot lesson guides resolve thirty-six sourced checks with collapsed answers and topic-appropriate exploration',()=>{
  const ids:string[]=[];
  for(const item of getAllLessons()){
   const lesson=getLessonDetailContent(item.id)!;
-  const hasGuide=[...SOLAR_LESSONS,'geo6-b14','geo7-b05','geo8-b02',...WATER_THEORY_LESSONS].includes(item.id);
+  const hasGuide=[...SOLAR_LESSONS,'geo6-b14','geo7-b05','geo8-b02',...WATER_THEORY_LESSONS,...OROGRAPHIC_LESSONS,...REASONING_THEORY_LESSONS].includes(item.id);
   assert.equal(!!lesson.studyGuide,hasGuide);
   assert.equal(getLessonOutline(lesson,false).some(x=>x.id==='section-self-check'),hasGuide);
   if(!lesson.studyGuide)continue;
@@ -27,12 +29,13 @@ test('ten pilot lesson guides resolve twenty sourced checks with collapsed answe
   assert.equal((html.match(/<details /g)??[]).length,2);assert(!html.includes('<details open'));
   assert(html.includes('section-self-check'));
   if(SOLAR_LESSONS.includes(item.id as typeof SOLAR_LESSONS[number]))assert(html.includes(`from=${item.id}`));
+  else if([...OROGRAPHIC_LESSONS,...REASONING_THEORY_LESSONS].includes(item.id as any)){assert(html.includes(`from=${item.id}`));assert(html.includes('href="#section-visual-learning"'));}
   else if(WATER_THEORY_LESSONS.includes(item.id as typeof WATER_THEORY_LESSONS[number])){assert(html.includes(`/mo-hinh-3d/luu-vuc?from=${item.id}`));assert(html.includes('href="#section-visual-learning"'));}
   else if(item.id==='geo7-b05'){assert(html.includes('/atlat?lessonId=geo7-b05&amp;from=geo7-b05'));assert(!html.includes('trai-dat-mat-troi'));}
   else{assert(html.includes('href="#section-visual-learning"'));assert(!html.includes('trai-dat-mat-troi'));}
   assert(!html.includes('<input'));assert(!html.includes('type="submit"'));
  }
- assert.equal(ids.length,20);assert.equal(new Set(ids).size,20);
+ assert.equal(ids.length,36);assert.equal(new Set(ids).size,36);
 });
 test('U88 preserves all six topic and nine subsection targets in both reading modes',()=>{
  let topics=0,subtopics=0;

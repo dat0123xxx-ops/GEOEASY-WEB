@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "modelPrinciples": [
+    {
+      "url": "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html",
+      "publisher": "WMO International Cloud Atlas",
+      "edition": 2017,
+      "read": "2026-11-25",
+      "paraphrase": "Nâng khí do núi có thể tạo mây khi đủ ẩm; mưa còn theo điều kiện, mây không luôn cho mưa."
+    },
+    {
+      "url": "https://cloudatlas.wmo.int/en/orographic-influence-on-the-leeward-side.html",
+      "publisher": "WMO International Cloud Atlas",
+      "edition": 2017,
+      "read": "2026-11-25",
+      "paraphrase": "Phía khuất gió vẫn có thể có sóng và mây; mây gần đứng yên không đồng nghĩa không khí đứng yên."
+    }
+  ],
+  "assumptionsChosenBeforeImplementation": "Qualitative model per U87, no °C/mm estimates or universal lapse rate. 800/4000m thresholds are explicit authored scenario parameters, no teacher approval implied. Descending cloud/rain deliberately not evaluated.",
+  "realData": "World Bank two indicator pages read directly and two API responses read with urllib by bounded research agent; raw snapshots committed, card values matched by regression. Observation2020/2021 != update2026-11-11 != access2026-11-25.",
+  "SGK": "Existing outlines/bodies/sources preserved; no claim of newly viewed textbook pages or academic approval.",
+  "researchDelegation": "Sites skill requested bounded research;3 agents prepared U100/U104 content and U105–107 data/source drafts in scratch. Parent integrated application and ran checks; no delegated native publication."
+}

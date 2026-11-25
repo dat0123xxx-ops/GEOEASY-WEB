@@ -1,0 +1,60 @@
+[
+  {
+    "id": "wb-current",
+    "title": "GDP bình quân đầu người theo US$ hiện hành",
+    "publisher": "World Bank · World Development Indicators",
+    "indicator": "NY.GDP.PCAP.CD",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+    "apiUrl": "https://api.worldbank.org/v2/country/VNM/indicator/NY.GDP.PCAP.CD?date=2020:2021&format=json",
+    "dataYears": [
+      2020,
+      2021
+    ],
+    "scope": "Việt Nam (VNM), toàn nền kinh tế; chỉ tiêu bình quân đầu người",
+    "unit": "US$/người theo giá hiện hành",
+    "priceBasis": "Giá hiện hành, không phải US$ cố định hoặc PPP",
+    "values": [
+      {
+        "year": 2020,
+        "value": 3534.03953482647
+      },
+      {
+        "year": 2021,
+        "value": 3704.1935590038
+      }
+    ],
+    "sourceLastUpdated": "2026-11-11",
+    "checkedAt": "2026-11-25",
+    "license": "CC BY 4.0 theo trang chỉ tiêu WB",
+    "limitations": "Không đồng nghĩa thu nhập thực nhận từng người; đổi theo giá và quy đổi tiền tệ, không tự là tăng trưởng thực."
+  },
+  {
+    "id": "wb-constant",
+    "title": "GDP bình quân đầu người theo US$ giá cố định 2015",
+    "publisher": "World Bank · World Development Indicators",
+    "indicator": "NY.GDP.PCAP.KD",
+    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD",
+    "apiUrl": "https://api.worldbank.org/v2/country/VNM/indicator/NY.GDP.PCAP.KD?date=2020:2021&format=json",
+    "dataYears": [
+      2020,
+      2021
+    ],
+    "scope": "Việt Nam (VNM), toàn nền kinh tế; chỉ tiêu bình quân đầu người",
+    "unit": "US$/người theo giá cố định 2015",
+    "priceBasis": "Giá cố định 2015; không cùng hệ giá với thẻ hiện hành",
+    "values": [
+      {
+        "year": 2020,
+        "value": 3303.16949807493
+      },
+      {
+        "year": 2021,
+        "value": 3358.21734764714
+      }
+    ],
+    "sourceLastUpdated": "2026-11-11",
+    "checkedAt": "2026-11-25",
+    "license": "CC BY 4.0 theo trang chỉ tiêu WB",
+    "limitations": "Bình quân của nền kinh tế, không đo phân phối hoặc hoàn cảnh từng hộ; đây không là chỉ tiêu tổng GDP."
+  }
+]

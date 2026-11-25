@@ -351,7 +351,7 @@
           "title": "Phân bố dân cư",
           "headingLabel": "1. Phân bố dân cư",
           "body": "Mật độ dân số = số dân ÷ diện tích, thường tính người/km²; hai đại lượng phải thuộc cùng thời điểm và phạm vi. Đây là mức trung bình, không có nghĩa mỗi ô 1 km² có đúng số người ấy. Địa bàn nhiều dân hơn chưa chắc có mật độ cao hơn nếu diện tích cũng lớn hơn.\n\nDân cư tập trung ở nhiều đồng bằng, ven biển, đô thị và thường thưa hơn tại vùng núi. Nguồn nước, địa hình, lịch sử cư trú, giao thông, việc làm và dịch vụ cùng tác động; không có một nguyên nhân duy nhất cho mọi nơi. Công nghiệp hoá, đô thị hoá và di cư làm phân bố thay đổi, tạo cả cơ hội lẫn sức ép lên hạ tầng, môi trường.\n\nBản đồ hình 2 SGK ghi dân số năm 2024: màu nền biểu thị khoảng mật độ, kí hiệu điểm biểu thị nhóm quy mô dân cư. Phải đọc cả hai chú giải; màu đậm không tự cho dân số tuyệt đối hoặc xác định loại quần cư. Khi so nguồn khác hoặc địa giới mới, đối chiếu phạm vi trước, không ghép số của một ranh giới với diện tích ranh giới khác.",
-          "summary": "Mật độ = dân số/diện tích (người/km²), cùng năm/phạm vi; trung bình không là từng ô, đông dân chưa chắc mật độ cao. Tự nhiên+lịch sử+việc làm/hạ tầng cùng chi phối. Bản đồ SGK 2024: màu = khoảng mật độ, kí hiệu điểm = quy mô; kiểm tra địa giới trước khi so.",
+          "summary": "Mật độ = dân số ÷ diện tích (người/km²), cùng năm và địa giới; đây là số trung bình, không mô tả từng ô. Phân bố chịu tác động của nước, địa hình, lịch sử, giao thông, việc làm và dịch vụ, còn đổi theo công nghiệp hoá, đô thị hoá, di cư. Bản đồ SGK 2024: màu chỉ khoảng mật độ, kí hiệu điểm chỉ nhóm quy mô dân cư; đông dân hơn chưa chắc mật độ cao hơn.",
           "sourceIds": [
             "g9-kntt"
           ]
@@ -361,16 +361,17 @@
           "title": "Các loại hình quần cư",
           "headingLabel": "2. Các loại hình quần cư",
           "body": "Quần cư nông thôn và thành thị khác nhau theo một số nét điển hình về mật độ, cấu trúc nơi ở, hoạt động kinh tế và chức năng. Nông thôn thường có làng, thôn, bản và liên hệ chặt với nông nghiệp, nhưng công nghiệp, dịch vụ ngày càng phát triển. Thành thị thường tập trung dân và xây dựng cao hơn, hoạt động công nghiệp, dịch vụ cùng các chức năng trung tâm kinh tế, văn hoá, quản lí.\n\nCác đặc điểm biến đổi và liên kết qua lao động, hàng hoá, dịch vụ. Không chỉ nhìn một toà nhà, mật độ hoặc nghề của một người để kết luận địa bàn là thành thị; phân loại thống kê còn theo tiêu chí của nguồn tại thời điểm xác định. Khác biệt loại hình không phải đánh giá mọi nơi sống tốt hơn hoặc mọi người có cùng thu nhập.",
-          "summary": "So bốn mặt: mật độ–cấu trúc–kinh tế–chức năng. Nông thôn có nông nghiệp và ngành khác; thành thị nổi bật công nghiệp/dịch vụ/trung tâm. Đang biến đổi, liên kết; không phân loại chỉ từ một dấu hiệu hoặc suy chất lượng sống từng người.",
+          "summary": "So quần cư theo mật độ, cấu trúc nơi ở, hoạt động kinh tế và chức năng. Nông thôn gắn nông nghiệp nhưng có thêm ngành khác; thành thị nổi bật công nghiệp, dịch vụ và chức năng trung tâm. Hai loại đang biến đổi, liên kết; không phân loại từ một toà nhà/mật độ hoặc suy mức sống của từng người.",
           "sourceIds": [
             "g9-kntt"
           ]
         }
       ],
       "takeaways": [
-        "Mật độ và số dân khác nhau; dữ liệu phải khớp năm và ranh giới.",
-        "Màu mật độ khác kí hiệu quy mô điểm dân cư trên bản đồ SGK 2024.",
-        "Nông thôn–thành thị có nhiều tiêu chí, biến đổi và liên hệ, không chỉ một mật độ."
+        "Số dân là quy mô; mật độ chia cho diện tích cùng năm, cùng địa giới và có đơn vị người/km².",
+        "Trên bản đồ SGK 2024, màu mật độ và kí hiệu quy mô điểm dân cư cung cấp hai thông tin khác nhau.",
+        "Phân bố dân cư có nhiều nguyên nhân; công nghiệp hoá, đô thị hoá và di cư tạo cả cơ hội lẫn sức ép.",
+        "Nông thôn–thành thị cần nhiều tiêu chí, không dùng tên loại hình hoặc mật độ để đánh giá đời sống mọi cư dân."
       ],
       "application": {
         "title": "Tính mật độ",
@@ -386,6 +387,31 @@
         ],
         "note": "Đã đọc ảnh SGK học sinh ngày 16/11/2026, tr.120–122; Bài 2 giữ hai mục chính, không thêm nhánh. Bản đồ dân số mang năm 2024, cần đọc phạm vi và chú giải. Giữ IDs/thứ tự; bản diễn đạt lại chờ giáo viên duyệt với bản in đang dùng.",
         "checkedAt": "2026-11-16"
+      },
+      "studyGuide": {
+        "updatedAt": "2026-11-25",
+        "misconception": "Nơi đông dân hơn chưa chắc có mật độ cao hơn. Mật độ trung bình không cho biết dân cư trong từng ô, loại quần cư hoặc chất lượng sống.",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "selfChecks": [
+          {
+            "id": "geo9-b02-self-check-1",
+            "prompt": "Muốn tính mật độ dân số đúng, em cần khớp những thông tin nào? Số trung bình đó có mô tả từng ô 1 km² không?",
+            "answer": "Lấy dân số chia diện tích cùng năm/thời điểm và cùng phạm vi địa giới; đơn vị thường là người/km². Kết quả là bình quân toàn địa bàn, không có nghĩa mỗi ô 1 km² có đúng số dân ấy. Khi địa giới đổi phải đối chiếu lại cả tử số và mẫu số.",
+            "sourceIds": [
+              "g9-kntt"
+            ]
+          },
+          {
+            "id": "geo9-b02-self-check-2",
+            "prompt": "Cùng năm và địa giới thống nhất: A có 100.000 người trên 100 km², B có 200.000 người trên 400 km². B đông dân hơn có đồng nghĩa mật độ cao hơn hoặc đời sống tốt hơn không?",
+            "answer": "Không. Dữ kiện giả định cho A = 1.000 người/km², B = 500 người/km²: B có số dân lớn hơn nhưng mật độ thấp hơn. Hai số chưa cho biết mức sống, phân bố từng điểm hay loại quần cư; cần thêm dữ liệu phù hợp.",
+            "sourceIds": [
+              "g9-kntt"
+            ]
+          }
+        ]
       }
     },
     {

@@ -1,0 +1,306 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "scope": "Research only U105–U107; parent implements UI",
+  "U105": {
+    "datasets": [
+      {
+        "id": "share",
+        "title": "Tỉ trọng khác quy mô",
+        "synthetic": true,
+        "scope": "Một ngành trong cùng tổng, hai mốc A/B giả định; cùng đơn vị/cách tính, chưa biết hệ giá",
+        "columns": [
+          "Mốc",
+          "Tổng (đơn vị giả định)",
+          "Tỉ trọng ngành (%)",
+          "Giá trị ngành (tự tính)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            30,
+            30
+          ],
+          [
+            "B",
+            200,
+            20,
+            40
+          ]
+        ],
+        "claim": "Tỉ trọng ngành giảm nên giá trị ngành giảm.",
+        "judgement": "Bị dữ kiện bác bỏ",
+        "evidence": "30% × 100 = 30; 20% × 200 = 40; tỉ trọng giảm10điểm phần trăm nhưng giá trị số tăng10đơn vị.",
+        "limits": "Không suy tăng trưởng thực vì chưa có hệ giá; không lấy mức giảm10điểm% thành giảm10% tương đối."
+      },
+      {
+        "id": "density",
+        "title": "Đông dân khác mật độ",
+        "synthetic": true,
+        "scope": "Hai địa bàn giả định cùng năm N và ranh giới đã biết",
+        "columns": [
+          "Địa bàn",
+          "Dân số (người)",
+          "Diện tích (km²)",
+          "Mật độ (tự tính)"
+        ],
+        "rows": [
+          [
+            "A",
+            100000,
+            100,
+            1000
+          ],
+          [
+            "B",
+            200000,
+            400,
+            500
+          ]
+        ],
+        "claim": "B có dân số gấp đôi nên mật độ gấp đôi.",
+        "judgement": "Bị dữ kiện bác bỏ",
+        "evidence": "A100000/100=1000người/km²; B200000/400=500người/km². Bđông dân hơn nhưng mật độ chỉ bằng nửa.",
+        "limits": "Không suy mọi nơi trong địa bàn đều mật độ đó, không dùng để phân loại thành thị/nông thôn hoặc mức sống."
+      },
+      {
+        "id": "average",
+        "title": "Tổng thu nhập khác bình quân",
+        "synthetic": true,
+        "scope": "R/S giả định, cùng năm N, cùng cách tính GNI; dùng số của visual đang có để giữ liên tục",
+        "columns": [
+          "Nền kinh tế",
+          "GNI (tỉ US$)",
+          "Dân số (triệu người)",
+          "GNI/người (tự tính)"
+        ],
+        "rows": [
+          [
+            "R",
+            600,
+            30,
+            20000
+          ],
+          [
+            "S",
+            900,
+            90,
+            10000
+          ]
+        ],
+        "claim": "S có GNI tổng lớn hơn nên GNI/người cao hơn R.",
+        "judgement": "Bị dữ kiện bác bỏ",
+        "evidence": "600tỉ/30triệu=20000US$/người;900tỉ/90triệu=10000US$/người.",
+        "limits": "Chưa đủ kết luận mức sống/HDI chỉ từ GNI; không tính HDI trực tiếp từ vài cột."
+      }
+    ],
+    "axisActivity": {
+      "claim": "Mọi trục không bắt đầu từ0đều sai.",
+      "judgement": "Không thể khẳng định như vậy",
+      "recommendedChart": "Biểu đồ đường hai mốc tỉ trọng30→20%; chuyển giữa miền0–100% và miền15–35%, nhãn trục/đơn vị/điểm dữ liệu luôn hiện. Bảng gốc luôn mở.",
+      "explanation": "Miền trục hẹp nhấn biến thiên nhưng phải nói rõ thang; cùng dữ liệu không đổi10điểm phần trăm. Cột so độ dài nên bắt đầu0; không lấy độ dốc đường trên màn hình làm phép tính."
+    }
+  },
+  "U106": {
+    "synthetic": true,
+    "scope": "Một kỳ giao hàng giả định; cùng100linh kiện/chất lượng và thời hạn, nguồn M/N; không phải thống kê doanh nghiệp hay xác suất rủi ro",
+    "demand": 100,
+    "unit": "linh kiện; chi phí theo đơn vị tiền giả định",
+    "suppliers": [
+      {
+        "id": "M",
+        "unitPrice": 10
+      },
+      {
+        "id": "N",
+        "unitPrice": 12
+      }
+    ],
+    "plans": [
+      {
+        "id": "concentrated",
+        "label": "Tập trung M",
+        "orders": {
+          "M": 100,
+          "N": 0
+        },
+        "coordinationPlannedCost": 0,
+        "plannedCost": 1000
+      },
+      {
+        "id": "diversified",
+        "label": "Chia M và N",
+        "orders": {
+          "M": 60,
+          "N": 40
+        },
+        "coordinationPlannedCost": 40,
+        "plannedCost": 1120
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "normal",
+        "label": "Cả hai giao đủ kế hoạch",
+        "fractions": {
+          "M": 1,
+          "N": 1
+        },
+        "result": {
+          "concentrated": {
+            "delivered": 100,
+            "shortage": 0
+          },
+          "diversified": {
+            "delivered": 100,
+            "shortage": 0
+          }
+        }
+      },
+      {
+        "id": "M-disrupted",
+        "label": "M không giao trong kỳ; N giữ khả năng giao",
+        "fractions": {
+          "M": 0,
+          "N": 1
+        },
+        "result": {
+          "concentrated": {
+            "delivered": 0,
+            "shortage": 100
+          },
+          "diversified": {
+            "delivered": 40,
+            "shortage": 60
+          }
+        }
+      },
+      {
+        "id": "N-disrupted",
+        "label": "N không giao trong kỳ; M giữ khả năng giao",
+        "fractions": {
+          "M": 1,
+          "N": 0
+        },
+        "result": {
+          "concentrated": {
+            "delivered": 100,
+            "shortage": 0
+          },
+          "diversified": {
+            "delivered": 60,
+            "shortage": 40
+          }
+        }
+      }
+    ],
+    "goals": [
+      "Ưu tiên chi phí kế hoạch thấp hơn trong điều kiện giao bình thường.",
+      "Ưu tiên giảm thiếu hàng nếu M gián đoạn trong đúng kịch bản; vẫn nêu phần thiếu."
+    ],
+    "costRule": "Chi phí kế hoạch = số đặt M×10 + số đặt N×12 + phối hợp. Bảng không cho hợp đồng hoàn tiền/đền bù nên KHÔNG gọi đây là thực chi sau gián đoạn hoặc lợi nhuận. Không cho xác suất, không tính chi phí kỳ vọng.",
+    "tradeoff": "Kế hoạch chia nguồn đắt hơn120đơn vị, giao được thêm40khi Mngừng nhưng vẫn thiếu60; khi chỉ Nngừng thì chia nguồn không hơn tập trungM. Không suy đa dạng nguồn luôn đủ hàng hoặc mọi nguồn độc lập rủi ro.",
+    "newEvidence": "Nếu M/N cùng dùng một cảng bị đóng, kết quả giả định nguồn còn lại giao đủ phải xem lại; cần năng lực thay thế, tồn kho, thời hạn, chất lượng, vận chuyển và điều khoản hợp đồng.",
+    "reuse": "Giữ ProductionChainVisual4công đoạn/gián đoạn cũ; thêm bảng/2phương án/kịch bản như phần mở rộng riêng có nhãn. Không đổi GRADE_11_CHAIN_EXERCISE bảng cũ60/40."
+  },
+  "U107": {
+    "sourceCards": [
+      {
+        "id": "wb-current",
+        "title": "GDP bình quân đầu người theo US$ hiện hành",
+        "publisher": "World Bank · World Development Indicators",
+        "indicator": "NY.GDP.PCAP.CD",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+        "apiUrl": "https://api.worldbank.org/v2/country/VNM/indicator/NY.GDP.PCAP.CD?date=2020:2021&format=json",
+        "dataYears": [
+          2020,
+          2021
+        ],
+        "scope": "Việt Nam (VNM), toàn nền kinh tế; chỉ tiêu bình quân đầu người",
+        "unit": "US$/người theo giá hiện hành",
+        "priceBasis": "Giá hiện hành, không phải US$ cố định hoặc PPP",
+        "values": [
+          {
+            "year": 2020,
+            "value": 3534.03953482647
+          },
+          {
+            "year": 2021,
+            "value": 3704.1935590038
+          }
+        ],
+        "sourceLastUpdated": "2026-11-11",
+        "checkedAt": "2026-11-25",
+        "license": "CC BY 4.0 theo trang chỉ tiêu WB",
+        "limitations": "Không đồng nghĩa thu nhập thực nhận từng người; đổi theo giá và quy đổi tiền tệ, không tự là tăng trưởng thực."
+      },
+      {
+        "id": "wb-constant",
+        "title": "GDP bình quân đầu người theo US$ giá cố định 2015",
+        "publisher": "World Bank · World Development Indicators",
+        "indicator": "NY.GDP.PCAP.KD",
+        "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD",
+        "apiUrl": "https://api.worldbank.org/v2/country/VNM/indicator/NY.GDP.PCAP.KD?date=2020:2021&format=json",
+        "dataYears": [
+          2020,
+          2021
+        ],
+        "scope": "Việt Nam (VNM), toàn nền kinh tế; chỉ tiêu bình quân đầu người",
+        "unit": "US$/người theo giá cố định 2015",
+        "priceBasis": "Giá cố định 2015; không cùng hệ giá với thẻ hiện hành",
+        "values": [
+          {
+            "year": 2020,
+            "value": 3303.16949807493
+          },
+          {
+            "year": 2021,
+            "value": 3358.21734764714
+          }
+        ],
+        "sourceLastUpdated": "2026-11-11",
+        "checkedAt": "2026-11-25",
+        "license": "CC BY 4.0 theo trang chỉ tiêu WB",
+        "limitations": "Bình quân của nền kinh tế, không đo phân phối hoặc hoàn cảnh từng hộ; đây không là chỉ tiêu tổng GDP."
+      }
+    ],
+    "claim": "US$ hiện hành/người tăng2020→2021 cho thấy cùng mức tăng trưởng thực và mức sống của mọi người đều tăng đúng tỉ lệ đó.",
+    "arithmetic": {
+      "currentGrowthPercent": 4.81471761989456,
+      "constantGrowthPercent": 1.6665160417681069,
+      "currentRounded2": "4,81%",
+      "constantRounded2": "1,67%"
+    },
+    "sampleArguments": [
+      {
+        "direction": "Bác cách suy tăng trưởng thực từ giá hiện hành",
+        "claim": "Hai thẻ cùng quốc gia/kỳ nhưng khác hệ giá; không dùng tăng4,81% của giá hiện hành làm tăng thực.",
+        "evidence": "Thẻ WB hiện hành từ3534,04lên3704,19US$/người; thẻ cố định2015 từ3303,17lên3358,22US$/người. Tính riêng mỗi chuỗi khoảng4,81%và1,67%.",
+        "reasoning": "Mỗi chuỗi phải so trong cùng chỉ tiêu/hệ giá. Không lấy một mức từchuỗi này chia mức chuỗi kia để gọi tăng trưởng.",
+        "missing": "Cần đọc phương pháp, bản dữ liệu, quy đổi, dân số/mẫu số và độ bất định; phân biệt GDP/người với tổng GDP."
+      },
+      {
+        "direction": "Giới hạn kết luận về mức sống",
+        "claim": "Dữ liệu hỗ trợ nhận xét GDP/người theo hai hệ giá của Việt Nam ở hai năm đó; chưa chứng minh mọi hộ đều có đời sống tăng.",
+        "evidence": "Cả hai là GDPbình quân đầu người toàn nền kinh tế, không phải phân phối thu nhập hộ hoặc bộ chỉ tiêu y tế/giáo dục.",
+        "reasoning": "Số bình quân không mô tả từng người. Cần thêm thu nhập/tiêu dùng/phân phối/giá sinh hoạt và phát triển con người, cùng kỳ/phạm vi.",
+        "missing": "Nên đối chiếu khảo sát hộ, bất bình đẳng và chỉ tiêu xã hội; HDI cũng có giới hạn, không thay toàn bộ phát triển con người."
+      }
+    ],
+    "rubric": "Chỉ yêu cầu học sinh viết kết luận, chọn đúnghai bằng chứng, giải thích hệgiá/năm/phạmvi vàdữ kiệnthiếu; rubric tự kiểm/giáo viên, không NLP, không gán năng lực lâu dài. Gợi ý chỉ mở sau tự làm.",
+    "provenance": "Hai thẻ làhai chỉ tiêu WB có phương pháp khác nhau, không phải hai cơ quan độc lập xác nhận cùng một kết quả. API snapshot cố định đọc25/11/2026; không gắn nhãn dữ liệu mới nhất hoặc mức sống hiện tại.",
+    "verification": {
+      "dataPages": "Opened directly by web tool; current and constant titles, source agencies and CC BY4.0 confirmed",
+      "apiTransport": "Read actual WorldBank JSON using urllib.request on2026-11-25 after web open API unsupported. Raw parsed snapshots in scratch wb-*.json.",
+      "yearDistinction": "2020/2021 observation years;2026-11-11 source update date;2026-11-25 access date. Do not interchange them."
+    }
+  },
+  "additionalSource": {
+    "publisher": "UNDP Human Development Reports",
+    "url": "https://hdr.undp.org/data-center/human-development-index",
+    "verifiedAt": "2026-11-25",
+    "principleParaphrase": "HDI gộp ba mặt sức khoẻ, giáo dục, mức sống; đánh giá phát triển không chỉ từ tăng trưởng. HDI chưa bao phủ bất bình đẳng/nghèo/an ninh con người, cần thêm thông tin.",
+    "use": "Optional further-reading, not a fabricated numerical HDI observation."
+  }
+}

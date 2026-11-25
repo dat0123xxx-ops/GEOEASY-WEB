@@ -5,6 +5,8 @@ import {SOLAR_LESSONS,solarModelHref} from '../../solarLearning/solarGeometry';
 import {getLessonLink} from '../../atlas/maps/G01/g01.lessonLink';
 import {TERRAIN_LESSONS,terrainModelHref} from '../../terrainLearning/terrainNavigation';
 import {WATER_THEORY_LESSONS,waterModelHref} from '../../waterLearning/waterNavigation';
+import {isOrographicLesson,orographicModelHref} from '../../orographicLearning/orographicNavigation';
+import {isReasoningLesson,reasoningHref} from '../../reasoningLearning/reasoningNavigation';
 
 export function LessonStudyGuide({guide,lessonId}:{guide:StudyGuide;lessonId:string}){
  const isSolar=SOLAR_LESSONS.includes(lessonId as typeof SOLAR_LESSONS[number]);
@@ -22,9 +24,11 @@ export function LessonStudyGuide({guide,lessonId}:{guide:StudyGuide;lessonId:str
   <div className="flex flex-wrap gap-3 mt-4">{isSolar?<Link className="ge-button ge-button-primary" to={solarModelHref(lessonId)}>Thử với mô hình ngày đêm và mùa ↗</Link>
    :isTerrain?<Link className="ge-button ge-button-primary" to={terrainModelHref(lessonId)}>Khám phá địa hình, đồng mức và lát cắt ↗</Link>
    :isWater?<Link className="ge-button ge-button-primary" to={waterModelHref(lessonId)}>Thử với lưu vực và cân bằng nước ↗</Link>
+   :isOrographicLesson(lessonId)?<Link className="ge-button ge-button-primary" to={orographicModelHref(lessonId)}>Thử với gió vượt núi ↗</Link>
+   :isReasoningLesson(lessonId)?<Link className="ge-button ge-button-primary" to={reasoningHref(lessonId)}>Thực hành dữ liệu và lập luận ↗</Link>
    :atlas?<Link className="ge-button ge-button-primary" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>
    :<a className="ge-button ge-button-primary" href="#section-visual-learning">Xem minh họa và dữ kiện của bài ↑</a>}
-   {(isTerrain||isWater)&&<><a className="ge-button ge-button-quiet" href="#section-visual-learning">Minh họa trong bài ↑</a>{atlas&&<Link className="ge-button ge-button-quiet" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>}</>}
+   {(isTerrain||isWater||isOrographicLesson(lessonId)||isReasoningLesson(lessonId))&&<><a className="ge-button ge-button-quiet" href="#section-visual-learning">Minh họa trong bài ↑</a>{atlas&&<Link className="ge-button ge-button-quiet" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>}</>}
   </div>
  </section>;
 }

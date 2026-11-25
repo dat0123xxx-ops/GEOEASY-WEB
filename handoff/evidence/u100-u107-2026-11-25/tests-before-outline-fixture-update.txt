@@ -1,0 +1,586 @@
+
+> geoeasy@0.0.0 test
+> node --import tsx --test src/utils/*.test.ts src/content/*.test.ts src/features/earth3d/*.test.ts src/features/atlas/maps/G01/*.test.ts
+
+✔ published content index matches lesson outlines and question coverage in every bank (3.913805ms)
+✔ all four 3D modules attach to actual lesson sections across 22 relevant lessons (16.729133ms)
+✔ bundled tectonic dataset is complete, valid and retains the four source classifications (18.84178ms)
+✔ crop output multiplies harvested area and yield instead of equating area loss with output loss (1.530451ms)
+✔ power, operating hours and electricity per product lead to distinct energy comparisons (0.351168ms)
+✔ freight distance is weighted by tonnes and tourism intensity can fall while total water rises (0.257978ms)
+✔ trade balance, trade ratio and renewable stock use their own operations and units (0.218849ms)
+✔ green-growth example distinguishes a 25 percent intensity cut from a 10 percent total cut (0.25922ms)
+✔ three textbook practice task sets retain section IDs and the Vietnam research requirement (3.151759ms)
+✔ Hanoi monthly flow yields the textbook threshold and the cross-year low-water season (0.610368ms)
+✔ four crop categories close both totals and rounded shares; area and radius remain distinct (0.346712ms)
+✔ synthetic river case keeps its own threshold and high-water months separate from Hanoi (0.195333ms)
+✔ reviewed grade10 lessons keep printed task hierarchy separate from editorial tectonic branches (7.269621ms)
+✔ map-method practice has its own dot value and route times use the stated map scale (0.873043ms)
+✔ fixed UTC offsets preserve the day rollover without applying the date-line rule twice (0.647293ms)
+✔ independent climate and runoff tables retain temperature, rainfall, depth and discharge units (0.406652ms)
+✔ salinity and tidal-range exercise uses mass fraction and differences from the same datum (0.280712ms)
+✔ soil comparison and Caucasus altitude intervals keep separate data sets and local limits (0.169525ms)
+✔ population, urban share and resident income exercises use compatible denominators and signed flows (0.363256ms)
+✔ income-per-person converts billions and millions, while chain delivery remains separate from its plan (1.444362ms)
+✔ Brazil, Latin America and USA GDP tables retain the tax adjustment instead of renormalizing three sectors (0.353442ms)
+✔ post-harvest loss reduction and regional trade do not change their denominators or scope (0.277056ms)
+✔ oil and gas export shares divide flows with matching units instead of adding tonnes and cubic metres (0.211018ms)
+✔ fixed transport fees and quantities keep the existing true-false cost answers consistent (0.30635ms)
+✔ Russia uses the four textbook economic regions and subtracts imports to compare trade balances (1.339784ms)
+✔ Russian oil and gas export ratios use separate matching physical units (0.531028ms)
+✔ age structures distinguish ratios between age groups from percentage-point changes (0.191789ms)
+✔ Japan trade balances and the fictional report keep trade, FDI, ODA and time periods separate (0.31962ms)
+✔ coastal China sums exactly eleven localities and labels nominal GDP comparisons (0.338129ms)
+✔ Australia GDP retains net product taxes while the separate fictional case has exactly three sectors (0.37885ms)
+✔ shared cases distinguish absolute values from shares and processing from guaranteed profit (0.191047ms)
+✔ South Africa combines same-year totals and shares before concluding whether the child population falls (1.439013ms)
+✔ South Africa GDP keeps net taxes and the earlier mining case keeps its conditional profit answer (0.306141ms)
+✔ closing lessons keep textbook IDs and restore numbered branches without inventing B29/B34 steps (5.732629ms)
+✔ rice calculations convert million tonnes and thousand hectares before comparing yields (0.356907ms)
+✔ offshore oil and gas preserve different units and nonmonotonic series (0.264277ms)
+✔ marine legal evidence separates the EEZ baseline limit from territorial sovereignty (0.129084ms)
+✔ local density uses total population over total area and practical reports keep four labelled fields (0.227853ms)
+✔ industry and regional lessons preserve topic IDs and restore only printed numbered branches (9.71084ms)
+✔ industrial shares and electricity evidence distinguish absolute value, denominator and units (0.661134ms)
+✔ industrial practice uses the actual production-value table and separates index from increase (0.338989ms)
+✔ transport and travel-agency evidence preserve their measures and avoid incompatible totals (0.321173ms)
+✔ northern population and herd evidence use distinct denominators and percentage points (0.45897ms)
+✔ forest and water activities retain component arithmetic and four-field practical notebooks (0.484969ms)
+✔ grade12 opening keeps textbook topic IDs, restores printed branches and separates the three urbanisation bullet points (7.729592ms)
+✔ marine and monsoon explanations retain their distinct regimes and physical conditions (0.344558ms)
+✔ population, employment and urbanisation activities preserve distinct denominators and dated textbook evidence (0.417227ms)
+✔ GDP exercise includes net product taxes and stays separate from the original synthetic sector scene (0.196385ms)
+✔ forest area and aquaculture share calculations keep totals, units and rounding consistent (0.210697ms)
+✔ practical report exercises provide four labelled fields and use square-root scaling for circular area (0.27893ms)
+✔ map directions follow the arrow for each practice drawing (1.241387ms)
+✔ numeric scales and scale bar segments use the same centimetre to kilometre conversion (0.290547ms)
+✔ the shortest eligible route depends on the road closure (0.190276ms)
+✔ route recall checks the order of landmarks and direction per leg (0.377457ms)
+✔ map lessons restore textbook branches without moving main anchors or merging review gates (2.731497ms)
+✔ map reading and memory examples agree with existing route conditions and compass data (0.400052ms)
+✔ Earth lesson keeps equatorial radius distinct from diameter and surface area in both modes (0.374503ms)
+✔ surface-process explanations distinguish weathering, transport, deposition and simultaneous uplift (0.251749ms)
+✔ opening and first three lessons keep textbook anchors and independent review gates (2.644737ms)
+✔ opening evidence supports a limited observation and a sourced four-field notebook (0.597708ms)
+✔ textbook coordinate notation and rotated-map explanation agree with existing practice functions (0.562737ms)
+✔ shared route case keeps centimetre conversion, distance difference and limits on travel time (0.395124ms)
+✔ relief, atmosphere and water lessons retain textbook main anchors and landform branches (3.18608ms)
+✔ relief case uses horizontal distance for percent slope, not an angle or path length (0.443056ms)
+✔ air composition, pressure and directional limits survive quick mode and practice (0.335604ms)
+✔ water percentages retain their denominators and cycle diagram is only one possible path (0.3058ms)
+✔ reviewed grade 6 lessons keep stable knowledge/application anchors and stay in teacher review (3.302726ms)
+✔ fixed UTC exercises and the shared true-false case retain numerically correct hours and dates (0.65829ms)
+✔ quick mode retains scientific reference angles, season scope, magnetic north and physical layer states (0.338629ms)
+✔ grade 6 visual tasks disclose their limits and separate solar-model time from fixed UTC clocks (0.184477ms)
+✔ local fieldwork restores the five textbook method branches in order without losing existing anchors (3.324098ms)
+✔ school water case distinguishes the remaining percentage, reduction and totals from meter readings (0.39258ms)
+✔ litter exercise correct option follows every table row without inferring culprit or cause (0.250947ms)
+✔ second grade 6 review preserves topic/application anchors, textbook branches and pending approval (2.641792ms)
+✔ thermometer averages, three-day rainfall and the negative-temperature example have correct independent arithmetic (0.482024ms)
+✔ partial-year case distinguishes confirmed annual temperature extremes from incomplete rainfall and climate trends (0.360342ms)
+✔ quick mode retains indoor shaking conditions, humidity limits and distinct climate responses (0.212709ms)
+✔ salinity per mille, seawater mass and percentage describe the same concentration (0.966103ms)
+✔ cover experiment answers agree with the table while covered soil still erodes (0.256115ms)
+✔ quick lessons and visual feedback retain the limits that prevent invalid inference (0.335504ms)
+✔ Africa revisions keep student outline IDs and the referring lesson on the Africa map preset (3.226321ms)
+✔ quick mode retains climate versus environment, dryland limits and historical population scope (0.545861ms)
+✔ Africa exercises use table-derived rainfall differences and per-mille to percent conversion (0.496516ms)
+✔ savanna model includes the exact100mm boundary and all12months without inferring herd capacity (0.309395ms)
+✔ Africa practice revisions keep textbook section IDs and restore full preparation branch names (2.302271ms)
+✔ quick mode retains production conditions, grazing recovery and water constraints on planting (0.380602ms)
+✔ South Africa timeline separates the1961 republic, April election and May1994 inauguration (0.371889ms)
+✔ practice evidence spans all four environments and historical notebook separates event and document dates (0.410287ms)
+✔ Asia revisions keep textbook anchors and the Asia preset, referring lesson and monsoon target (3.177828ms)
+✔ Asia climate case computes annual mean-month ranges including negative temperatures (0.314123ms)
+✔ new Asia exercises choose table-derived climate ranges and density rather than population size (0.31236ms)
+✔ quick mode preserves the year and Russian Federation exclusions instead of combining incompatible totals (0.435815ms)
+✔ Asia regional lessons retain student outline anchors and return revised text to review (2.532117ms)
+✔ regional quick mode retains scope and physical differences instead of universal climate claims (0.428915ms)
+✔ GDP practice computes growth over the full interval and does not infer annual growth or income distribution (0.394022ms)
+✔ GDP case converts billions per million correctly while separating total size from per capita (0.294353ms)
+✔ common topics keep integrated textbook branches and stable anchors with separate review gates (8.502744ms)
+✔ historical timeline distinguishes expedition completion from Magellan personally finishing (0.416346ms)
+✔ urban evidence connects location with activity without claiming a shared date or a sufficient natural cause (0.398169ms)
+✔ quick modes retain indigenous presence, economic causes, both urban roles and limits of historical comparison (0.494223ms)
+✔ three existing MCQ keys remain consistent with historical roles and conditional urban explanations (0.356065ms)
+✔ Europe historical data preserves age totals, percentage-point change and GDP units (1.860417ms)
+✔ all twelve Europe scenarios have evidence, unambiguous choices and connected lesson sections (1.94902ms)
+✔ Europe revisions keep textbook hierarchy, both reading modes and the Atlas link (0.45889ms)
+✔ North America revisions preserve section anchors and restore the four textbook resource branches (3.789518ms)
+✔ opposite-hemisphere latitude span uses addition and does not erase pre1492 communities (1.560787ms)
+✔ mountain rainfall comparison holds elevation constant and keeps wind and inference limits (0.251428ms)
+✔ urban share distinguishes denominator, absolute population and unavailable time change (0.461364ms)
+✔ quick mode retains tropical climate, tundra distinction, dated urban data and resource conditions (0.329936ms)
+✔ existing farm evidence compares reductions against B without inventing profit data (0.264488ms)
+✔ Oceania and Antarctica retain section anchors, textbook branches and review gates (2.616254ms)
+✔ water budget reserves all fixed needs before irrigation and keeps units (0.321523ms)
+✔ sea-ice comparison matches months and never infers volume or a climate trend from two years (0.336406ms)
+✔ existing cases keep density and seasonal area calculations distinct from causal claims (0.285139ms)
+✔ quick modes preserve geographic scope, dated population, ice origins and conditional scenarios (0.63844ms)
+✔ South America revisions keep section anchors and the five climate branches (3.257778ms)
+✔ Andes evidence compares height and temperature without inventing universal vegetation thresholds (0.405139ms)
+✔ paired land-cover evidence conserves area and distinguishes gross transitions from net change (0.284168ms)
+✔ forest case separates regional share, percentage points and relative loss without an annual rate (0.376797ms)
+✔ quick mode retains dated textbook scope and original culture, water and restoration limits (0.550177ms)
+✔ grade8 terrain and climate keep existing section anchors and restore textbook branches (2.809244ms)
+✔ terrain evidence cannot turn a height difference into slope or mineral reserves (0.392551ms)
+✔ recycling comparison conserves finished metal and does not equate it to ore (0.266611ms)
+✔ climate case derives extrema and total from all months without treating synthetic data as a trend (0.454112ms)
+✔ grade6 closing lessons keep averages, historical years and natural-zone limits in quick mode (0.389035ms)
+✔ territory quick mode distinguishes legal rights and keeps a dated administrative example (0.167112ms)
+✔ climate practice keeps independent chart samples and a complete synthetic K table with units (1.607066ms)
+✔ basin allocation adds only independent needs and distinguishes inflow from storage (0.318439ms)
+✔ sea and common-topic textbook branches are restored without creating extra top-level sections (1.84217ms)
+✔ marine litter result is collection reduction and species counts do not measure genes or a sole cause (0.348694ms)
+✔ legal sea exercise keeps baseline, overlap assumption and sovereignty distinction (0.384047ms)
+✔ harvested area can outweigh lower crop yield without proving higher economic efficiency (1.022497ms)
+✔ forest total growth does not imply natural forest growth or restored ecosystem functions (0.280883ms)
+✔ farm report uses the same case data and a baseline water saving rather than the remaining share (0.772832ms)
+✔ industrial electricity intensity can fall while total electricity use rises (0.289795ms)
+✔ urban population proportions can rank groups differently from their headcounts (0.889637ms)
+✔ station temperature differences compare decadal means rather than every location or day (0.72483ms)
+✔ lower positive population growth still increases the population and is not a demographic structure (1.040755ms)
+✔ unemployment exercise excludes outside-labour-force respondents from the denominator (0.261924ms)
+✔ income practice separates difference, ratio, per-person mean and purchasing power (0.822006ms)
+✔ transport work can rise while transported tonnes fall (1.035156ms)
+✔ tourism goal attainment uses the target denominator and does not turn visits into people (0.375214ms)
+✔ a declining economic share can accompany growth of the sector value (0.226661ms)
+✔ same rainfall need not imply equal exposure outcomes or a climate attribution (0.254283ms)
+✔ food-chain losses distinguish percentage points from baseline-relative reduction (0.777318ms)
+✔ a city already included in a regional total must not be added a second time (0.311949ms)
+✔ logistics cost and duration use their separate quantities and denominators (0.238509ms)
+✔ not exceeding a fictional salinity threshold includes equality and is not universal crop advice (0.273812ms)
+✔ grade 6: lesson text follows its revision status and activities stay in review (12.329639ms)
+✔ grade 7: lesson text follows its revision status and activities stay in review (6.501696ms)
+✔ grade 8: lesson text follows its revision status and activities stay in review (4.339785ms)
+✔ grade 9: lesson text follows its revision status and activities stay in review (4.392304ms)
+✔ grade 10: lesson text follows its revision status and activities stay in review (14.988325ms)
+✔ grade 11: lesson text follows its revision status and activities stay in review (16.857807ms)
+✔ grade 12: lesson text follows its revision status and activities stay in review (8.622224ms)
+✔ all 196 items remain authored and revised grade 6–12 text returns to review (2.796204ms)
+✔ temporary approval matches the recorded lesson revision (0.407242ms)
+✔ unknown lessons do not fabricate content (0.317698ms)
+✔ pilot keeps geographic reference lines and textbook coordinate notation (0.29929ms)
+✔ student lessons retain missing textbook branches and do not force a three-part template (0.584919ms)
+✔ teacher books cannot be labelled as student textbook evidence (0.307553ms)
+✔ lesson explanations do not contain teacher lesson-plan instructions (7.797674ms)
+✔ library groups partition the existing models and unknown links fall back to the full catalog (1.316419ms)
+✔ library lesson links retain every module association and open the matching inline model (1.377461ms)
+✔ lightweight visual availability stays identical to full lesson specs (1.963042ms)
+✔ visual lessons attach to student textbook sections and cover all 31 grade 6 lessons (37.316817ms)
+✔ grade 6 practice has distinct choices, valid evidence and notebook tasks for opening and two local studies (0.593612ms)
+✔ grade 6 coordinate practice matches the textbook notation and has one answer for each reading task (0.758511ms)
+✔ getLessonLink returns verified metadata for geo7-b01 (Châu Âu) (1.040895ms)
+✔ getLessonLink returns verified metadata for geo7-b05 (Châu Á) with antimeridian normalization (0.15923ms)
+✔ getLessonLink returns verified metadata for geo7-b09 (Châu Phi) (0.165549ms)
+✔ getLessonLink returns null for unsupported or non-existent lessons (0.134202ms)
+✔ normalizeAntimeridianBounds correctly detects and unwraps crossing 180° (0.393001ms)
+✔ normalizeAntimeridianBounds handles standard non-crossing bounds without modification (0.220522ms)
+✔ getLessonLinkByRegion finds lesson links by regionId (0.179039ms)
+✔ normalizeSearchQuery strips diacritics and converts to lowercase (1.617401ms)
+✔ searchG01Places finds places with Vietnamese accented query (1.440846ms)
+✔ searchG01Places finds places with unaccented Vietnamese query (0.715576ms)
+✔ searchG01Places finds places with English names (1.789821ms)
+✔ G01 search accepts typographic dashes and ranks exact aliases first (1.765054ms)
+✔ G01 presets are configured with valid coordinates and lesson links (0.171548ms)
+✔ G01 URL preset can override the return lesson, including reset and history (0.160612ms)
+✔ G01 layers include all 4 required layers with attribution (0.128813ms)
+✔ GeoJSON geometries have valid coordinates within WGS84 bounds (0.341814ms)
+✔ ELEVATION_COLOR_SCALE has full hypsometric progression from 0 to 3000m (0.297988ms)
+✔ map search can reopen after Escape, wrap through actual results and select with Enter (3.566352ms)
+✔ map search handles disappearing results and leaves text editing and Tab to the input (0.213981ms)
+✔ map size changes coalesce into one invalidation and cleanup removes queued work and listeners (0.600983ms)
+✔ map size tracking retains resize and fullscreen fallbacks without ResizeObserver (0.190136ms)
+✔ a closed pending viewer cannot reattach; reopening shares transfer and its current progress (21.57556ms)
+✔ warm reopen reuses the model while each viewer owns and releases its overlays and renderer (27.93376ms)
+✔ hidden or offscreen viewers stop frames and resume one frame when visible (14.746783ms)
+✔ a failed transfer can be retried in a new viewer without stale canvas or listeners (1.955951ms)
+✔ context loss during loading disposes once and suppresses late progress or scene attachment (1.100224ms)
+✔ personal calibration saves offsets without fabricating a verified model (1.485153ms)
+✔ blocked storage or invalid JSON preserves a usable calibration default (0.22662ms)
+✔ root coordinates agree with original GLB transforms without self-referential roundtripping (10.948572ms)
+✔ sphere fitting stays in both frustum dimensions in portrait and landscape (4.944114ms)
+✔ navigation faces the current camera and keeps projected north upright (2.273869ms)
+✔ zoom respects bounds and the render buffer stays under its pixel budget (0.214482ms)
+✔ frame requests coalesce and stop while idle, hidden or disposed (0.317057ms)
+✔ arrow rotation follows screen directions after orbiting the camera and preserves the original quaternion (0.828156ms)
+✔ normalizeLongitude normalizes angles into [-180, 180] (0.754224ms)
+✔ validateLatitude clamps into [-90, 90] and handles NaNs (0.178528ms)
+✔ latLonToLocalPosition and localPositionToLatLon round-trip accurately (0.466301ms)
+✔ polar coordinates do not result in NaN or math explosion (0.15327ms)
+✔ localToEarthWorld and earthWorldToLocal transform positions correctly (0.774634ms)
+✔ formatLatLonVietnamese formats coordinates with B/N and Đ/T notation (0.145589ms)
+✔ geoToEarthMeshLocal calculates correct mesh-local coordinates for Earth GLB (0.231267ms)
+✔ shared options keep native single-choice grouping and textual checked-result markers (12.879195ms)
+✔ lesson question keeps explanation hidden until checked, then locks choices and exposes retry (8.787372ms)
+✔ exam MCQ never exposes answer or explanation before reveal and has no practice controls (5.712018ms)
+✔ true-false practice counts false as answered and requires all statements before checking (12.680116ms)
+✔ unsubmitted exam case keeps every verdict hidden, including when all choices are filled (3.791671ms)
+✔ visual checks start without solutions and number entry exposes units and decimal help (2.661752ms)
+✔ feedback announces the result separately from long explanations and keeps invalid input distinct (0.889718ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ pointer search selection closes the list after returning focus and preserves the chosen place (21.874809ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ keyboard search can reopen after Escape, select with Enter and clear without losing the input (8.846291ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ Atlas panel close returns focus with scrolling enabled and keeps query and layer selection (39.875325ms)
+✔ superseded or unmounted Atlas panel frames cannot steal focus (25.734794ms)
+✔ weather topics and monsoon patterns have traceable sources and teacher review status (0.941055ms)
+✔ thermal expansion precedes mass transfer and preserves the number of teaching markers (0.906964ms)
+✔ surface paths converge or diverge with the proper rotation for each hemisphere (0.446982ms)
+✔ moving a pressure center translates the paths without changing the spiral (0.149885ms)
+✔ the seven belts stay ordered and the polar rings remain fixed through seasonal movement (0.348955ms)
+✔ the schematic convergence line joins the date line and shifts farther in the land sectors (0.251648ms)
+✔ monsoon paths point away from the named wind source direction (0.298729ms)
+✔ weather scenes build finite geometry and unique selectable labels for both renderers (124.369155ms)
+✔ wind playback moves parcels above the globe without replacing static geometry (5.820712ms)
+✔ seasonal belt animation moves the label latitudes and reuses its scene root (5.576895ms)
+✔ weather choices survive a lesson session and older records get valid defaults (0.755125ms)
+✔ the five textbook entry points open the intended weather view (0.17984ms)
+✔ isValidGrade accepts grades 6 through 12 (0.799512ms)
+✔ parseGradeParam handles raw numbers and prefixed grade slugs (0.177126ms)
+✔ getGradesForLevel returns correct grade lists for THCS and THPT (0.604749ms)
+✔ isGradeInLevel correctly identifies level membership (0.12639ms)
+✔ getLevelFromGrade maps grade to correct tier (0.862777ms)
+✔ getGradeCurriculum returns verified data with bookSeries and status notice (0.185489ms)
+✔ curriculum dataset has exactly 196 lessons with correct distribution across grades (0.459962ms)
+✔ grade9 catalog includes current urban topic and distinguishes the teacher supplement (0.215484ms)
+✔ model, textbook and practice links return to existing sections of all linked lessons (8.052407ms)
+✔ unknown or unrelated lesson/model combinations cannot fabricate a learning context (0.235825ms)
+✔ encoded and malformed anchor links are decoded safely (0.157076ms)
+✔ observation choices round trip across full-page and inline views within the same lesson (1.817422ms)
+✔ reset removes only the selected model/session scope and restores the lesson focus (0.251668ms)
+✔ corrupted, obsolete or blocked storage cannot stop a model from opening (0.483918ms)
+✔ restored values are bounded, selected parts are visible, and unclassified boundaries stay on the globe (0.237147ms)
+✔ a camera reset after a real OrbitControls drag stays at its requested view (4.44272ms)
+✔ clearing momentum preserves camera, target and normal/reduced-motion settings (0.552441ms)
+✔ single pointer selection requires a matching left-button press and release (0.303266ms)
+✔ a two-finger gesture never selects on either lift order and a later single tap still works (0.178058ms)
+✔ dragging away and returning to the start does not become a tap (0.153821ms)
+✔ geographic vectors and texture coordinates share cardinal axes and radius (13.117953ms)
+✔ boundary arcs cross the antimeridian without drawing through the planet (7.518825ms)
+✔ cutaway caps stay between their radial boundaries and have finite normals (1.10439ms)
+✔ contact mechanisms separate, approach and slide without classifying unknown boundaries (0.820023ms)
+✔ all software fallback scenes build real 3D objects without a browser or a GPU (51.310107ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ weather fallback/retry retains scientific controls and step; a dry scenario never shows model rain (109.876014ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ weather trial freezes A/B and guards held variables; field inference and model inference reveal different scoped guidance (77.641257ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ detective needs real distinct evidence, keeps notes through axis zoom, and distinguishes support/refute/insufficient cases (27.871377ms)
+✔ supply and source activities retain truthful units, reset changed scenarios and hide guidance until own evidence-based attempt (28.307001ms)
+✔ new pages SSR accept only whitelisted lesson returns and keep unique IDs, source attribution and scientific limits (184.68919ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ globe help opens a persistent modal with a labelled mobile control and returns focus on close (36.364256ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ missing or rejected fullscreen APIs produce feedback without an unhandled UI error (27.509612ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ fullscreen targets this viewer and never exits an unrelated fullscreen element (5.383374ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ closing selected coordinates restores the keyboard target to the globe canvas (8.467ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ legend and model information retain modal semantics, source credit and unverified status (12.004419ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ calibration save reports success, restores its trigger and survives a new viewer without verification (25.531638ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ a rejected calibration write warns, preserves the old preset and keeps unsaved edits in this viewer (28.640062ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ each globe modal cancel callback dismisses once and restores its connected trigger (24.168648ms)
+✔ reduced-motion feedback is informational and does not claim a successful rotation change (6.772904ms)
+✔ each lazy grade bank matches the existing content and concurrent requests reuse one promise (2.277715ms)
+✔ all 196 async lesson models match the v54 baseline with only the eighteen authorized pilot content updates (53.555103ms)
+✔ bootstrap loads only the selected grade plus a different saved attempt grade and closes expired attempts at their original deadline (1.69593ms)
+✔ invalid saved grade hints do not request arbitrary modules and a failed load is surfaced for retry (0.919162ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ class search has a persistent visible label and describes its full result summary (60.490731ms)
+✔ each search reset restores lesson links and returns focus to the existing input (100.753958ms)
+✔ learning cues skip the initial state and unchanged values (1.914028ms)
+✔ rapid learning updates cancel the previous cue and disposal is idempotent (0.717389ms)
+✔ reduction stops a running cue, tracks new values silently and does not replay on restoration (0.141633ms)
+✔ the visual cue animates only decorative opacity, once for 200ms, and cancels once (0.360933ms)
+✔ cue playback checks current device/site reduction and document visibility before invoking animation (0.354974ms)
+✔ unavailable animation support, detached elements and API failure preserve a usable fallback (0.588405ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ readable Storage with failed writes keeps all learning changes until the next successful save (2.062751ms)
+✔ Storage becoming available does not replace unsaved in-memory progress with an older snapshot (0.27911ms)
+✔ a denied read keeps the last known learning snapshot (0.211999ms)
+✔ malformed nested progress is filtered without losing valid lessons or legacy quiz answers (0.389846ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ the actual lesson activity restores malformed checked IDs without a route failure (18.668289ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ the actual lesson activity keeps answers and checked state after a remount with Storage full (10.732366ms)
+✔ learningProgress starts with default empty structure (0.899403ms)
+✔ markLessonOpened increments counter and records timestamp (0.176886ms)
+✔ toggleSectionCompleted marks and unmarks sections accurately (0.762597ms)
+✔ saveQuizResult persists answers and score (0.233571ms)
+✔ resetLessonProgress cleans up completed sections and quiz results (0.158438ms)
+✔ tentative answers are restored separately from checked questions and resets persist (0.134232ms)
+✖ lesson outline follows reading order and inserts visual tools once with multiple application sections (3.489406ms)
+✖ outline has no absent tool or activity targets and still exposes visuals without an application (0.402836ms)
+✔ all 196 lesson outlines preserve section IDs and have unique, conditional navigation targets (36.813612ms)
+✔ reading position stays on the current long section until the next heading clears the sticky controls (0.235424ms)
+✔ deep links into the Earth model activate its parent without exposing unrelated or unavailable targets (0.216816ms)
+✔ multiple learning tables have unique accessible names, keyboard hints and real row headers (7.647027ms)
+✔ long section links reach the same labelled subsection in both reading modes without changing content (7.124241ms)
+✔ subsection deep links activate their exact parent while unknown branches cannot change the outline (0.384648ms)
+✔ quick comparison tables have a caption and first-column headers in summary mode (2.80055ms)
+✔ reference disclosure is a heading and external link names announce the new tab (1.507356ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ mobile lesson contents stays open within the panel and closes when focus moves to the reading content (60.413405ms)
+✔ Escape restores the contents summary while choosing a section closes it and focuses the reading target (36.666519ms)
+✔ Mono home keeps seven real grade destinations, review and the class anchor (28.99164ms)
+✔ all decorative poster and globe references resolve to unique SVG definitions (18.872035ms)
+✔ level poster cards retain catalog titles, item counts and routes (11.199829ms)
+✔ each grade keeps the same curriculum artwork and live subtitle on home and level pages (27.450202ms)
+✔ all eight posters have distinct geometry rather than cycling four motifs through different colors (3.965493ms)
+✔ reads the existing boolean preference without changing its key or treating false as true (0.699282ms)
+✔ unavailable preference storage does not prevent page initialization (0.35871ms)
+✔ initial render respects saved reduction or device reduction, never overriding either (0.321504ms)
+✔ device changes are respected by scroll/ripple checks before React updates the dataset (0.19295ms)
+✔ wind reversal swaps the geographic slopes and every sampled air height agrees with the same triangulated terrain (2.796615ms)
+✔ uplift alone does not force cloud or rain, cloud without rain is represented, and descending cloud/rain remains explicitly unknown (0.3521ms)
+✔ weather captures freeze inputs; one-variable guards reject changed held conditions and invalid controls normalize safely (0.983739ms)
+✔ procedural wind/cloud/rain geometry is owned by each scene and disposed once, with no state copied from an older scenario (5.849195ms)
+✔ notice expires once after six seconds of unpaused reading time (0.880083ms)
+✔ pointer leave cannot resume a notice still focused or in a hidden tab (0.229155ms)
+✔ duplicate enter events preserve remaining time and need one matching leave (0.165199ms)
+✔ replacing or dismissing a paused notice cancels its old expiration (0.681665ms)
+✔ detective tables keep absolute values, ratios and compatible unit conversions separate (0.85842ms)
+✔ supply arithmetic separates planned cost from delivery; the same plan does not win in every disruption (0.773974ms)
+✔ both real World Bank source cards reproduce the captured API values, observation years and update date without mixing price bases (0.536767ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ a focused reveal cannot restart its entrance from an already queued intersection (13.306898ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reducing motion and unmounting invalidate old callbacks without replaying on restoration (5.531787ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ missing or blocked observation preserves visible content and usable links (3.158609ms)
+✔ normal observation reveals once with a bounded delay and leaves semantic content available (1.575018ms)
+✔ sampling stays within the complete selected lesson scope and has no duplicates (1.626756ms)
+✔ empty scopes cannot produce an empty exam and requested counts clamp to the available pool (0.283567ms)
+✔ seeded order is reproducible without mutating the source array (0.683427ms)
+✔ grade 6: shuffled choices and true–false statements retain the correct content and score 10/10 for all correct responses (1.693787ms)
+✔ grade 7: shuffled choices and true–false statements retain the correct content and score 10/10 for all correct responses (1.094005ms)
+✔ grade 8: shuffled choices and true–false statements retain the correct content and score 10/10 for all correct responses (0.840624ms)
+✔ grade 9: shuffled choices and true–false statements retain the correct content and score 10/10 for all correct responses (0.938571ms)
+✔ grade 10: shuffled choices and true–false statements retain the correct content and score 10/10 for all correct responses (1.548999ms)
+✔ grade 11: shuffled choices and true–false statements retain the correct content and score 10/10 for all correct responses (1.221867ms)
+✔ grade 12: shuffled choices and true–false statements retain the correct content and score 10/10 for all correct responses (1.354627ms)
+✔ false is an answered true–false response and missing values do not count as false (0.234713ms)
+✔ save and restore preserve the exact shuffled paper and checked state; stale or unknown papers are rejected (1.007024ms)
+✔ resetting a question removes both its saved answers and checked marker (0.290587ms)
+✔ deadlines use wall-clock time, auto-submit at the deadline, and completed attempts are idempotent (0.299049ms)
+✔ every suggested grade/period has both MCQ and evidence-based true–false practice (0.30582ms)
+✔ shuffled answer phrases stay aligned while scenario letters and units remain unchanged (9.22468ms)
+✔ all grades retain scoped coverage, distinct valid answers and complete case structures (32.953778ms)
+✔ audit catches invalid answer keys, equivalent option text and missing lesson/source links (3.939854ms)
+✔ duplicate detection compares choice content across order and detects conflicting keys (5.720101ms)
+✔ linked case coverage stays distinct from a selectable single-lesson pool (2.258005ms)
+✔ all 28 scopes restore the same paper, false answers and score in practice and timed exam modes (32.656481ms)
+✔ opening an expired paper closes at its original deadline and records one stable result (0.841425ms)
+✔ unlimited exams and practice survive a long absence while early timeout and clock rollback stay safe (0.595545ms)
+✔ corrupt snapshots cannot change a deadline, paper size, seed or lesson scope during restoration (0.214383ms)
+✔ blocked storage preserves successive results in memory and can save them after recovery (0.57897ms)
+✔ history merges another tab, sorts before the 12-result cap and removes duplicate IDs (0.508124ms)
+✔ legacy summaries remain readable while impossible counters and malformed records are filtered (0.400422ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ failed bootstrap does not overwrite saved attempt and retry restores it from the same snapshot (57.944353ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ query loads resolve in order of latest navigation without resetting memory-only attempt/history or form options (63.63947ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ an active exam times out once at the original deadline while a different grade is loading (1175.70756ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ internal grade navigation can fail and retry without losing mode or accepting an older response (56.516114ms)
+✔ the initial loader follows a newer URL before its first bank resolves and ignores the failed older request (8.921444ms)
+✔ paper navigation counts false and partial answers without exposing correctness before submission (1.307936ms)
+✔ submitted navigation distinguishes incorrect, unattempted and partially completed evidence cases (0.257337ms)
+✔ shuffled explanations name the displayed answer and saved choices keep the same meaning (29.440625ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+Error: Expected test-only route failure
+    at Page (/workspace/sites/geoeasy/src/utils/routeErrorBoundary.test.ts:36:30)
+    at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+    at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+    at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+    at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+    at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+    at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+    at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+    at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+    at performWorkOnRoot (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13153:39) {
+  [stack]: [Getter/Setter],
+  [message]: 'Expected test-only route failure'
+}
+
+The above error occurred in the <Page> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, PageErrorBoundary.
+
+✔ healthy query navigation keeps the mounted page and its memory-only review state (21.823182ms)
+✔ a failed route recovers on a new query without requiring a keyed page remount (59.558419ms)
+✔ concurrent model requests share one load/decode and reuse the asset later (1.168256ms)
+✔ a failed shared load allows one fresh retry (0.347803ms)
+✔ a viewer opened during a shared transfer immediately receives its last progress (0.939343ms)
+✔ a retry starts fresh without replaying progress from the failed transfer (0.918101ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ investigation requires a prediction and controlled evidence before opening a reasoning guide (46.548488ms)
+✔ geometric day length respects equinox, equator and polar limits without refraction (0.854645ms)
+✔ a fixed axis yields opposite hemispheres and swaps seasons halfway around the circular orbit (1.014946ms)
+✔ solar hour drives day, night and the geometric horizon, separately from civil time (0.360232ms)
+✔ captured trials remain frozen and comparison rejects uncontrolled variables or identical tilts (0.265128ms)
+✔ Three geometry places the observer consistently with solar illumination and disposes owned resources once (16.403815ms)
+✔ solar lesson navigation accepts only the three supported lesson return destinations (0.343166ms)
+✔ eighteen pilot lesson guides resolve thirty-six sourced checks with collapsed answers and topic-appropriate exploration (108.546736ms)
+✔ U88 preserves all six topic and nine subsection targets in both reading modes (24.58853ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ solar playback pauses offscreen and on hidden tabs and cleans timers/listeners on leaving (65.086301ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reduced motion stops playback and leaves step controls and the same data usable (26.321315ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ opening with reduced motion never autoplays the orbit but retains seasonal stepping (23.746244ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ manual controls and investigation presets stop all automatic motion before recording evidence (34.190507ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ pause freezes both movements and resume continues the same frame without catching up elapsed time (38.431033ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ combined playback crosses orbit and day boundaries without resetting the observation (19.000768ms)
+✔ 3D failure preserves the observation controls, exposes 2D and supports retry without resetting model data (13.152536ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ zoom buttons and keys reach the expanded bounds and follow the orbit relative to Earth (25.244187ms)
+✔ recent lesson uses a known catalog route and the newest valid timestamp without changing stored progress (0.86511ms)
+✔ recent lesson ignores malformed storage, invalid timestamps and obsolete IDs (0.277096ms)
+✔ header keeps the class group active for grade and shortcut lesson routes (0.65189ms)
+✔ header distinguishes Atlas, 3D, review and home without matching unrelated route prefixes (0.208794ms)
+✔ old Earth Viewer bookmarks preserve the referring lesson and hash on the canonical route (1.067175ms)
+✔ correcting a lesson grade retains its model, reading options and section anchor (0.213811ms)
+✔ production entry registers reset, component and utility CSS layers in the intended order (1961.315051ms)
+✔ four sourced mechanisms distinguish mountain collision, subduction, spreading and strike slip (1.531342ms)
+✔ collision starts flat, then shortens, folds, uplifts and thickens the crust (2.169161ms)
+✔ spreading widens, subduction deepens, and locked transform blocks release only in the later stage (0.306381ms)
+✔ folded rock volumes are closed indexed geometry with finite positions and normals (6.55771ms)
+✔ all four mechanisms build valid selectable 3D scenes across phases in both rendering paths (159.810573ms)
+✔ continental collision does not invent a volcano, while subduction shows local melt above its slab (8.906582ms)
+✔ lesson entry and resets select mountain collision or subduction intentionally (0.257447ms)
+✔ session restoration preserves the new scenario, migrates old contacts, and rejects unrelated feature IDs (0.692702ms)
+✔ known3×3 source produces the required 200–400–200 profile at0–100–200 metres (1.736511ms)
+✔ triangle-plane interpolation and profile cuts preserve the diagonal break instead of bilinear smoothing (0.506952ms)
+✔ analytic plane and contour endpoints agree with independent elevation equations across the grid (1.876702ms)
+✔ flat and saddle cases avoid invented isolines, duplicate segments and zero-length edges (14.733772ms)
+✔ routes share endpoints while distinguishing horizontal length, surface length, ascent and maximum grade (12.441046ms)
+✔ actual Three surface vertices match source heights; display exaggeration never changes route data and resources dispose once (5.843036ms)
+✔ terrain context allows only three lesson returns and invalid node/data selections stay bounded (0.460262ms)
+✔ U92 renders all seven knowledge headings and fourteen branches in both modes with complete outline targets (199.185204ms)
+✔ terrain guides target existing lesson visuals or the Asia map and retain reading URL context (3.268885ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ terrain renderer failure preserves source, endpoints, exaggeration and 2D/profile access through retry (161.662986ms)
+✔ terrain argument requires two real distinct facts and own reasoning, retains notes for view changes, resets changed evidence (128.055055ms)
+✔ terrain SSR keeps safe lesson returns, unique diagram IDs, units and scientific limits (162.410039ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ terrain scene keeps source data through display changes and releases old canvases, observers and geometry on replacement (27.778155ms)
+✔ U100/U104 preserve nineteen headings and thirty-four branches in both reading modes with correct tools/visual returns (530.28505ms)
+✔ coordinate grid round trips across quadrants and keeps boundary/pole meanings (1.595338ms)
+✔ practice selects the nearest grid intersection and accepts either edge of the 180° meridian (0.354843ms)
+✔ climate measures use all 12 months and report all tied extremes (0.423137ms)
+✔ population density uses people divided by square kilometres (0.243796ms)
+✔ symbol area scales with quantity instead of circle radius (0.363977ms)
+✔ sector changes are percentage point differences and preserve a complete composition (0.318789ms)
+✔ U96 retains ten SGK headings and nine branches in both modes; all five water contexts remain reachable without adding a grade12 guide (315.907237ms)
+✔ D8 drains two exact 0.18 km² basins downhill on the actual triangulated surface without crossing the divide (20.555015ms)
+✔ surface box handles no rain, impermeable ground, saturated soil and mm-to-m³ independently known cases (0.539982ms)
+✔ every step conserves rain as infiltration plus surface storage plus outflow across wetness, duration, cover and measure boundaries (5.44671ms)
+✔ trial captures are immutable and one-variable comparison rejects identical targets or a changed held variable (0.660863ms)
+✔ council keeps hydrologic inputs fixed and enforces both cost and optional three-unit reserve without a universal winning option (0.611319ms)
+✔ water scene owns all added flow, divide and rain resources and disposal releases each once (8.312157ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ water view failure preserves rain, basin, step and 2D/data access through retry; display changes preserve council notes (197.577685ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ water trial requires prediction, freezes captures, detects held changes, and hides rubric after edits or changing the tested variable (130.027601ms)
+✔ water council requires a feasible choice, two real distinct facts and own reasoning; changed goals invalidate hints (36.964787ms)
+✔ water SSR validates all five returns, rejects foreign contexts, and exposes units, sources and unique diagram IDs (152.35445ms)
+ℹ tests 435
+ℹ suites 0
+ℹ pass 433
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 30618.616426
+
+✖ failing tests:
+
+test at src/utils/lessonOutline.test.ts:1:368
+✖ lesson outline follows reading order and inserts visual tools once with multiple application sections (3.489406ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      'section-objectives',
+      'section-geo7-b01-sgk-1',
+      'section-visual-learning',
+      'section-earth-systems',
+  ...
+      'section-simulation',
+  +   'section-self-check',
+      'section-activities',
+      'section-references'
+    ]
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/lessonOutline.test.ts:16:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'section-objectives', 'section-geo7-b01-sgk-1', 'section-visual-learning', 'section-earth-systems', 'section-geo7-b01-application-sgk2', 'section-second-application', 'section-takeaways', 'section-simulation', 'section-self-check', 'section-activities', 'section-references' ],
+    expected: [ 'section-objectives', 'section-geo7-b01-sgk-1', 'section-visual-learning', 'section-earth-systems', 'section-geo7-b01-application-sgk2', 'section-second-application', 'section-takeaways', 'section-simulation', 'section-activities', 'section-references' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at src/utils/lessonOutline.test.ts:1:1166
+✖ outline has no absent tool or activity targets and still exposes visuals without an application (0.402836ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'section-objectives',
+  +   'section-self-check',
+      'section-references'
+    ]
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/lessonOutline.test.ts:26:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'section-objectives', 'section-self-check', 'section-references' ],
+    expected: [ 'section-objectives', 'section-references' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+npm notice
+npm notice New major version of npm available! 11.9.0 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

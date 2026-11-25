@@ -1,4 +1,6 @@
 import React,{useId,useState} from 'react';
+import {Link} from 'react-router-dom';
+import {reasoningHref} from '../../reasoningLearning/reasoningNavigation';
 import {ArrowRight,FlaskConical,Layers,Mountain,Package,Route,ShoppingBag,Trees,Waves,CloudSun} from 'lucide-react';
 import {LessonDetailContent} from '../../../types/lessonEngine';
 import {formatNumber,proportionalRadius,SECTOR_A,SECTOR_B,SECTOR_NAMES,shareChanges} from '../../../utils/visualLearning';
@@ -44,6 +46,7 @@ export function ProductionChainVisual(){
     <LearningUpdate updateKey={selected} className="ge-visual-explanation" role="status"><h3>{stages[selected].title}</h3><p>{stages[selected].text}</p></LearningUpdate>
     <button type="button" className="ge-chain-toggle" aria-pressed={broken} onClick={()=>setBroken(!broken)}><Route size={18}/>{broken?'Khôi phục nguồn linh kiện':'Thử gián đoạn nguồn linh kiện'}<span>{broken?'Đang gián đoạn':'Chuỗi đang liên kết'}</span></button>
     <p className={`ge-chain-result ${broken?'is-disrupted':''}`} role="status">{broken?'Trong tình huống giả định này, thiếu linh kiện có thể làm chậm lắp ráp và giao hàng. Mức ảnh hưởng còn phụ thuộc nguồn thay thế và cách tổ chức của từng doanh nghiệp.':'Các công đoạn liên kết tạo cơ hội hợp tác giữa nhiều nơi. Chuỗi sản xuất thực tế có thể gồm nhiều công đoạn và cách tổ chức khác nhau.'}</p>
+    <Link className="ge-button ge-button-quiet" to={reasoningHref('geo11-b02','chuoi-cung-ung')}>So hai phương án chi phí và gián đoạn ↗</Link>
   </>;
 }
 

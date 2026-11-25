@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "authorization": "Tiến hành từ U100-107",
+  "updates": [
+    "U100",
+    "U101",
+    "U102",
+    "U103",
+    "U104",
+    "U105",
+    "U106",
+    "U107"
+  ],
+  "status": "implementation_tested_publication_pending",
+  "testsPassed": 435,
+  "testsFailed": 0,
+  "testProcessExitCode": 0,
+  "testProcessEvidence": "test-process-result.json",
+  "newTests": 13,
+  "typecheck": "passed",
+  "build": "pending_exact_clean_source_commit",
+  "content": {
+    "changedLessons": 8,
+    "preservedOtherLessons": 188,
+    "summaryFields": 53,
+    "topicHeadings": 19,
+    "branchHeadings": 34,
+    "studyGuidesTotal": 18,
+    "selfChecksTotal": 36,
+    "pilotTheory": 18,
+    "pilotTheoryTotal": 21,
+    "catalog": 196,
+    "mcq": 340,
+    "caseStudies": 56,
+    "visuals": 196,
+    "inReview": 196,
+    "provisional": 0
+  },
+  "libraryModels": 9,
+  "libraryLinkedLessons": 33,
+  "primaryModelsImplemented": 4,
+  "primaryModelsPlanned": 4,
+  "scientificCases": {
+    "orographicConfigs": 24,
+    "sampledPositionsPerConfig": 9,
+    "knownDefaultCloudPositions": 2,
+    "knownDefaultRainConditionPositions": 2,
+    "limitedMoisture": "no forced condensation in500–2500m models",
+    "cloudWithoutRain": "rich1500m + precipitationfalse =>2cloud positions/0rain positions",
+    "descendingBranch": "cloud/rain null, not false/dry",
+    "windReversal": "swaps geographic windward/leeward; symmetric mountain counts invariant",
+    "airHeight": "same triangulated surface +100m at every sample",
+    "supplyPlannedCost": [
+      1000,
+      1120
+    ],
+    "supplyMStopDelivery": [
+      0,
+      40
+    ],
+    "supplyNStopDelivery": [
+      100,
+      60
+    ],
+    "realSourceObservations": "two WB indicators; Viet Nam2020/2021; actual API snapshot values matched",
+    "sourceGrowthPercent": [
+      4.81471761989456,
+      1.6665160417681069
+    ]
+  },
+  "interactionChecks": [
+    "A/B prediction/frozen captures/held-variable guards",
+    "scope-specific climate guidance includes insufficient-field-data answer",
+    "fallback/retry preserves source and selected step",
+    "two valid distinct facts and own text before rubric",
+    "axis view changes preserve notes/data; source/scenario changes reset with notice",
+    "guidance hides after input/choice changes; no NLP or long-term mastery inference",
+    "Three geometry/material ownership and disposal, existing terrain renderer regressions unchanged"
+  ],
+  "SSR": {
+    "readingModes": 18,
+    "modelContexts": 7,
+    "reasoningContexts": 21,
+    "uniqueIds": true,
+    "sourceAndUnitLabels": true,
+    "limit": "CSS omitted/WebGL fixture; no browser/GPU/touch/layout result"
+  },
+  "integrity": "integrity.json",
+  "protectedUnchangedFiles": 331,
+  "manualQA": {
+    "actualBrowserCasesRun": 0,
+    "newChecklist": "O01–O08/R01–R07",
+    "pendingNewCases": 15,
+    "V1": "Q28 in progress;32 others not started;6 device measurements pending",
+    "oldModelCases": "S/T/W pending unchanged"
+  },
+  "academicApproval": "not granted",
+  "oldGlobeCalibration": "unverified unchanged",
+  "deadline": "2026-12-03 unchanged",
+  "preFixRegression": {
+    "tests": 435,
+    "passed": 433,
+    "failed": 2,
+    "cause": "old outline fixtures inherited newly added guide on geo7-b01",
+    "fix": "new guide ordered in expected outline; minimal fixture explicitly removes guide; conditional guide assertion for196lessons",
+    "postFix": "435passed/0failed; explicit captured subprocess exit0"
+  },
+  "shellResultRecheck": "One shell wrapper reported exit1 alongside435pass/0fail; exact suite repeated unchanged with Python subprocess returncode0 and stored result. No additional app changes from this recheck."
+}
