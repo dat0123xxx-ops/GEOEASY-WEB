@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-25",
+  "timezone": "Asia/Saigon",
+  "updates": [
+    "U96",
+    "U97",
+    "U98",
+    "U99"
+  ],
+  "authorizationQuote": "Tiếp tục thực hiện u96-u99",
+  "status": "implementation_tested_publication_pending",
+  "testsPassed": 422,
+  "testsFailed": 0,
+  "newTests": 11,
+  "typecheck": "passed",
+  "build": "pending_clean_source_commit",
+  "libraryModels": 8,
+  "libraryLinkedLessons": 31,
+  "theoryPilotItemsImplemented": 10,
+  "studyGuides": 10,
+  "selfChecks": 20,
+  "scientificCases": {
+    "twoBasinsSquareMetresEach": 180000,
+    "outletCellZeroBasedIds": [
+      1,
+      4
+    ],
+    "parameterCombinations": 288,
+    "stepsPerRun": 8,
+    "noRain": "zero new infiltration/storage/outflow even with initial soil water",
+    "impermeable10mm": {
+      "rainM3": 1800,
+      "infiltrationM3": 0,
+      "storedM3": 180,
+      "outflowM3": 1620
+    },
+    "massBalanceToleranceM3": 1e-07,
+    "gridDirection": "every edge and intermediate terrain sample nonincreasing; no cycle/cross-divide",
+    "council": "default: C smallest outflow; fully wet: B smallest outflow; budget and reserve separately constrain feasible set"
+  },
+  "interactionChecks": [
+    "prediction before A/B capture",
+    "frozen config and totals; held-variable mismatch rejected",
+    "two distinct valid table facts plus own reasoning required for council",
+    "budget/reserve failures block rubric; no free-text grading",
+    "fallback/retry preserves conditions, step and exaggeration",
+    "display changes retain notes; scientific change resets council with disclosed notice",
+    "native Three resource cleanup and existing renderer/controls regression pass"
+  ],
+  "SSR": {
+    "modelContexts": 8,
+    "lessonModes": 10,
+    "uniqueDiagramIds": true,
+    "limitations": "CSS omitted / WebGL surface fixture; no browser/GPU/layout test"
+  },
+  "sourceIntegrity": "integrity.json",
+  "protectedUnchangedFiles": 322,
+  "manualQA": {
+    "newCases": "W01–W08",
+    "realBrowserCasesNewlyRun": 0,
+    "browserControlToolAvailable": false,
+    "status": "pending"
+  },
+  "academicApproval": "not granted;196 in_review",
+  "calibration": "old globe unverified unchanged",
+  "V1": "Q28 in progress;32 other cases not started;6 device measurements pending;03Dec deadline unchanged",
+  "skills": [
+    "Ponytail Full: reuse shared scene/components, no dependencies, bounded regression",
+    "UI UX Pro Max project guidance: labelled controls, button/keyboard alternatives, responsive scroll regions",
+    "Socratic: only rubric/question-design reference; no tutoring/mastery/exam hints"
+  ],
+  "limitations": [
+    "Synthetic terrain and lumped surface-box; flow-direction display does not route water in time",
+    "All coefficients and costs authored assumptions; no flood/discharge/damage forecast",
+    "Soil initial water outside surface balance; no evaporation/groundwater return/external inflow",
+    "No browser screenshot or teacher approval; no claims of learning-effect measurement"
+  ]
+}

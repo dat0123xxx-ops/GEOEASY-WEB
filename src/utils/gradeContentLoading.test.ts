@@ -9,6 +9,7 @@ import {createReviewAttempt,REVIEW_BANK_VERSION} from './review';
 import fingerprints from './fixtures/u71LessonFingerprints.json';
 import u88Fingerprints from './fixtures/u88LessonFingerprints.json';
 import u92Fingerprints from './fixtures/u92LessonFingerprints.json';
+import u96Fingerprints from './fixtures/u96LessonFingerprints.json';
 import type {GradeNumber} from '../types';
 
 test('each lazy grade bank matches the existing content and concurrent requests reuse one promise',async()=>{
@@ -19,13 +20,14 @@ test('each lazy grade bank matches the existing content and concurrent requests 
   }
 });
 
-test('all 196 async lesson models match the v54 baseline with only the six authorized U88/U92 content updates',async()=>{
+test('all 196 async lesson models match the v54 baseline with only the ten authorized U88/U92/U96 content updates',async()=>{
   assert.equal(Object.keys(fingerprints).length,196);
   assert.deepEqual(Object.keys(u88Fingerprints).sort(),['geo10-b05','geo6-b07','geo6-b08']);
   assert.deepEqual(Object.keys(u92Fingerprints).sort(),['geo6-b14','geo7-b05','geo8-b02']);
+  assert.deepEqual(Object.keys(u96Fingerprints).sort(),['geo10-b11','geo6-b19','geo8-b06','geo9-b15']);
   for(const [id,expected]of Object.entries(fingerprints)){
     const lesson=await loadLessonDetailContent(id);
-    const updated=u92Fingerprints[id as keyof typeof u92Fingerprints]??u88Fingerprints[id as keyof typeof u88Fingerprints];
+    const updated=u96Fingerprints[id as keyof typeof u96Fingerprints]??u92Fingerprints[id as keyof typeof u92Fingerprints]??u88Fingerprints[id as keyof typeof u88Fingerprints];
     assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),updated??expected,id);
   }
   assert.equal(await loadLessonDetailContent('missing-lesson'),null);

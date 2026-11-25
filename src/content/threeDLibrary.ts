@@ -4,6 +4,7 @@ import { earthLessonHref } from '../utils/earthLearningFlow';
 import type { EarthModuleId } from '../types/earthSystems';
 import {SOLAR_LESSONS,SOLAR_ROUTE,solarLessonHref} from '../features/solarLearning/solarGeometry';
 import {TERRAIN_LESSONS,TERRAIN_ROUTE,terrainLessonHref} from '../features/terrainLearning/terrainNavigation';
+import {WATER_LESSONS,WATER_ROUTE,waterLessonHref} from '../features/waterLearning/waterNavigation';
 
 export const THREE_D_GROUPS = [
   { id: 'all', label: 'Tất cả', description: 'Chọn một góc quan sát để bắt đầu.' },
@@ -13,7 +14,7 @@ export const THREE_D_GROUPS = [
   { id: 'coordinates', label: 'Địa cầu & tọa độ', description: 'Luyện đọc kinh tuyến, vĩ tuyến và vị trí địa lí.' },
 ] as const;
 export type ThreeDGroup = typeof THREE_D_GROUPS[number]['id'];
-export type ThreeDItemId = EarthModuleId | 'globe' | 'sun-earth' | 'terrain';
+export type ThreeDItemId = EarthModuleId | 'globe' | 'sun-earth' | 'terrain' | 'watershed';
 interface LibraryLesson { id: string; grade: number; title: string; href: string; task: string; }
 export interface ThreeDLibraryItem {
   id: ThreeDItemId; group: Exclude<ThreeDGroup, 'all'>; title: string; description: string;
@@ -26,6 +27,8 @@ const presentation: Record<EarthModuleId, { group: Exclude<ThreeDGroup, 'all'>; 
   atmosphere: { group: 'processes', question: 'Vì sao khí chuyển động, gió mùa đổi hướng?' },
 };
 export const THREE_D_LIBRARY: ThreeDLibraryItem[] = [
+  {id:'watershed',group:'processes',title:'Lưu vực và cân bằng nước',description:'Đọc đường phân thủy, thử mặt phủ và độ ẩm, cân nhắc ba phương án giữ nước.',question:'Cùng lượng mưa, vì sao lượng nước ra có thể khác?',notice:'Địa hình, mưa và hệ số giả định; thể tích m³ khác tốc độ m³/s. Có bản2D và bảng; không dự báo lũ.',href:WATER_ROUTE,
+   lessons:WATER_LESSONS.map(id=>{const lesson=getLessonById(id)!;return{id,grade:lesson.grade,title:lesson.title,href:waterLessonHref(id)!,task:'Đọc bài, thử một biến và giải thích phương án giữ nước bằng bằng chứng.'};})},
   {id:'terrain',group:'landforms',title:'Địa hình, đồng mức và lát cắt',description:'Xoay địa hình giả định, đọc cao độ và so hai tuyến theo mục tiêu đã chọn.',question:'Tuyến ngắn hơn có luôn phù hợp hơn?',notice:'Cao độ/cự li theo mét; phóng đại cao được ghi riêng. Mẫu giả định không dùng tìm đường thực tế; có bản2D và bảng.',href:TERRAIN_ROUTE,
    lessons:TERRAIN_LESSONS.map(id=>{const lesson=getLessonById(id)!;return{id,grade:lesson.grade,title:lesson.title,href:terrainLessonHref(id)!,task:'Đọc bài, mở mẫu địa hình và giải thích lựa chọn bằng hai dữ kiện.'};})},
   {id:'sun-earth',group:'processes',title:'Trái Đất và Mặt Trời',description:'Quan sát ngày đêm, trục nghiêng và mùa; thử thay một điều kiện rồi tự giải thích.',question:'Vì sao hai bán cầu có mùa trái nhau?',notice:'Quỹ đạo tròn giản lược; kích thước/thời gian quy ước, chưa xét khí quyển. Có sơ đồ 2D và bảng dữ liệu.',href:SOLAR_ROUTE,

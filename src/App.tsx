@@ -20,6 +20,7 @@ const ThreeDLibraryPage = lazy(() => import('./features/simulations/ThreeDLibrar
 const EarthSystemsPage = lazy(() => import('./features/earthSystems3d/EarthSystemsPage').then(module => ({default:module.EarthSystemsPage})));
 const SolarLearningPage = lazy(() => import('./features/solarLearning/SolarLearningPage').then(module => ({default:module.SolarLearningPage})));
 const TerrainLearningPage = lazy(() => import('./features/terrainLearning/TerrainLearningPage').then(module => ({default:module.TerrainLearningPage})));
+const WaterLearningPage = lazy(() => import('./features/waterLearning/WaterLearningPage').then(module => ({default:module.WaterLearningPage})));
 import { AtlasPlaceholder } from './features/atlas/AtlasPlaceholder';
 const G01MapPage = lazy(() => import('./features/atlas/maps/G01/G01MapPage').then(module => ({ default: module.G01MapPage })));
 const EarthExplorePage = lazy(() => import('./features/earth3d/EarthExplorePage').then(module => ({ default: module.EarthExplorePage })));
@@ -70,6 +71,7 @@ export default function App() {
             <Route path="mo-hinh-3d/trai-dat" element={<ThreeDRouteBoundary kind="model"><EarthSystemsPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/trai-dat-mat-troi" element={<ThreeDRouteBoundary kind="model"><SolarLearningPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/dia-hinh" element={<ThreeDRouteBoundary kind="model"><TerrainLearningPage /></ThreeDRouteBoundary>} />
+            <Route path="mo-hinh-3d/luu-vuc" element={<ThreeDRouteBoundary kind="model"><WaterLearningPage /></ThreeDRouteBoundary>} />
 
             {/* Atlat Địa lí số: Module G01 Bản đồ Tự nhiên Thế giới */}
             <Route path="atlat" element={<G01MapPage />} />

@@ -1,0 +1,6 @@
+@layer components {
+ .ge-water-map { width:100%; min-width:520px; height:auto; display:block; }
+ .ge-water-budget { width:100%; height:auto; display:block; }
+ .ge-water-page tr[aria-current="step"] { background:var(--color-primary-subtle); }
+ .ge-water-page td { vertical-align:top; }
+}

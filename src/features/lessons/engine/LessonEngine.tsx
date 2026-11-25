@@ -16,6 +16,7 @@ import { LEVEL_METADATA } from '../../../content/curriculumData';
 import { markLessonOpened, getCompletedSectionsForLesson, toggleSectionCompleted, hasUnsavedLearningProgress } from '../../../utils/learningProgress';
 import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
+import {WATER_LESSONS,waterModelHref} from '../../waterLearning/waterNavigation';
 import { useFeedback } from '../../../components/ui/InteractionFeedback';
 import { LessonLearningPath, LessonVisualLearning } from '../visuals/LessonVisualLearning';
 import { revealAndFocusSection } from '../../../utils/sectionNavigation';
@@ -104,6 +105,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
   const nextLesson = currentIndex >= 0 && currentIndex < gradeLessons.length - 1 ? gradeLessons[currentIndex + 1] : null;
   const atlasPreset = getPresetByLessonId(lesson.lessonId);
   const lessonLink = getLessonLink(lesson.lessonId);
+  const hasWaterModel = WATER_LESSONS.includes(lesson.lessonId as typeof WATER_LESSONS[number]);
   const tocProps = { entries: outline, completedSectionIds, activeSectionId, onNavigateTo: handleNavigateTo };
 
   return <div ref={root} className="ge-lesson-page">
@@ -135,10 +137,11 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           {lesson.contentUpdatedAt && <span><Calendar size={14} aria-hidden="true"/>Cập nhật: {new Date(`${lesson.contentUpdatedAt}T00:00:00`).toLocaleDateString('vi-VN')}</span>}
         </div>
         <LessonTextbookNote lesson={lesson}/>
-        {(hasSimulation || lessonLink || atlasPreset) && <nav className="ge-lesson-tools" aria-label="Công cụ liên quan đến bài">
+        {(hasSimulation || lessonLink || atlasPreset || hasWaterModel) && <nav className="ge-lesson-tools" aria-label="Công cụ liên quan đến bài">
           <span>Khám phá cùng bài:</span>
           {(lessonLink || atlasPreset) && <Link to={`/atlat?lessonId=${lesson.lessonId}&from=${lesson.lessonId}`}><Map size={16} aria-hidden="true"/>{lessonLink?.buttonLabelVi ?? 'Mở bản đồ tự nhiên thế giới'}<ArrowRight size={14} aria-hidden="true"/></Link>}
           {hasSimulation && <Link to={`/trai-dat-3d?from=${lesson.lessonId}`}><Globe size={16} aria-hidden="true"/>Mở quả địa cầu 3D<ArrowRight size={14} aria-hidden="true"/></Link>}
+          {hasWaterModel && <Link to={waterModelHref(lesson.lessonId)}><Globe size={16} aria-hidden="true"/>Lưu vực và cân bằng nước<ArrowRight size={14} aria-hidden="true"/></Link>}
         </nav>}
       </header>
 

@@ -4,12 +4,12 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createTerrainObjects} from './terrainSceneObjects';
 import {terrainBounds,type TerrainData,type ContourSegment,type TerrainRoute} from './terrainGeometry';
 
-export function TerrainScene({data,contours,routes,exaggeration,showContours,onError}:{data:TerrainData;contours:ContourSegment[];routes:TerrainRoute[];exaggeration:number;showContours:boolean;onError:()=>void}){
+export function TerrainScene({data,contours,routes,exaggeration,showContours,onError,createObjects=createTerrainObjects,canvasLabel='Địa hình 3D. Mũi tên đổi góc nhìn, cộng trừ thu phóng, Home đặt lại. Có bản đồ và bảng 2D thay thế.'}:{data:TerrainData;contours:ContourSegment[];routes:TerrainRoute[];exaggeration:number;showContours:boolean;onError:()=>void;createObjects?:typeof createTerrainObjects;canvasLabel?:string}){
  const host=useRef<HTMLDivElement>(null),error=useRef(onError),latest=useRef({exaggeration,showContours});
  const transform=useRef<(height:number,lines:boolean)=>void>(()=>{}),viewpoint=useRef<(v:'reset'|'top'|'left'|'right'|'in'|'out')=>void>(()=>{});
  error.current=onError;latest.current={exaggeration,showContours};
  useEffect(()=>{
-  const target=host.current!,objects=createTerrainObjects(data,contours,routes),bounds=terrainBounds(data),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(42,1,.1,200);
+  const target=host.current!,objects=createObjects(data,contours,routes),bounds=terrainBounds(data),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(42,1,.1,200);
   let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,observer:ResizeObserver|undefined,closed=false;
   const render=()=>{if(!closed)renderer?.render(scene,camera);};
   const light=new THREE.DirectionalLight(0xffffff,2.2);light.position.set(-3,9,5);scene.add(objects.group,light,new THREE.AmbientLight(0xffffff,1.2));
@@ -28,7 +28,7 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
   };
   const lost=(event:Event)=>{event.preventDefault();error.current();};
   try{
-   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label','Địa hình 3D. Mũi tên đổi góc nhìn, cộng trừ thu phóng, Home đặt lại. Có bản đồ và bảng 2D thay thế.');target.append(renderer.domElement);
+   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label',canvasLabel);target.append(renderer.domElement);
    controls=new OrbitControls(camera,renderer.domElement);controls.enablePan=false;controls.enableDamping=false;controls.minDistance=2;controls.maxDistance=150;controls.minPolarAngle=.02;controls.maxPolarAngle=Math.PI/2-.03;controls.addEventListener('change',render);
    renderer.domElement.addEventListener('keydown',key);renderer.domElement.addEventListener('webglcontextlost',lost);
    transform.current=(height,lines)=>{if(closed)return;const changed=objects.group.scale.y!==height;objects.group.scale.y=height;objects.contourLines.visible=lines;if(changed)reset();else render();};
@@ -37,7 +37,7 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
    if(typeof ResizeObserver!=='undefined'){observer=new ResizeObserver(resize);observer.observe(target);}window.addEventListener('resize',resize);resize();
   }catch{error.current();}
   return()=>{closed=true;transform.current=()=>{};viewpoint.current=()=>{};observer?.disconnect();window.removeEventListener('resize',resize);controls?.removeEventListener('change',render);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();renderer?.dispose();renderer?.domElement.remove();};
- },[data,contours,routes]);
+ },[data,contours,routes,createObjects,canvasLabel]);
  useEffect(()=>transform.current(exaggeration,showContours),[exaggeration,showContours]);
  return <><div className="ge-terrain-canvas" ref={host}/><div className="ge-terrain-actions" role="group" aria-label="Góc nhìn địa hình">{([['top','Nhìn từ trên'],['reset','Góc nghiêng'],['left','Xoay trái'],['right','Xoay phải'],['in','Phóng to'],['out','Thu nhỏ']] as const).map(([v,label])=><button type="button" className="ge-button ge-button-quiet" key={v} onClick={()=>viewpoint.current(v)}>{label}</button>)}</div></>;
 }

@@ -1,0 +1,30 @@
+✔ relief, atmosphere and water lessons retain textbook main anchors and landform branches (4.028417ms)
+✔ relief case uses horizontal distance for percent slope, not an angle or path length (0.493131ms)
+✔ air composition, pressure and directional limits survive quick mode and practice (0.410597ms)
+✔ water percentages retain their denominators and cycle diagram is only one possible path (0.423737ms)
+✔ each lazy grade bank matches the existing content and concurrent requests reuse one promise (2.82658ms)
+✔ all 196 async lesson models match the v54 baseline with only the ten authorized U88/U92/U96 content updates (79.287746ms)
+✔ bootstrap loads only the selected grade plus a different saved attempt grade and closes expired attempts at their original deadline (2.016271ms)
+✔ invalid saved grade hints do not request arbitrary modules and a failed load is surfaced for retry (1.373335ms)
+✔ U96 retains ten SGK headings and nine branches in both modes; all five water contexts remain reachable without adding a grade12 guide (350.750179ms)
+✔ D8 drains two exact 0.18 km² basins downhill on the actual triangulated surface without crossing the divide (30.880297ms)
+✔ surface box handles no rain, impermeable ground, saturated soil and mm-to-m³ independently known cases (0.586702ms)
+✔ every step conserves rain as infiltration plus surface storage plus outflow across wetness, duration, cover and measure boundaries (5.347639ms)
+✔ trial captures are immutable and one-variable comparison rejects identical targets or a changed held variable (0.691159ms)
+✔ council keeps hydrologic inputs fixed and enforces both cost and optional three-unit reserve without a universal winning option (0.554994ms)
+✔ water scene owns all added flow, divide and rain resources and disposal releases each once (9.160548ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ water view failure preserves rain, basin, step and 2D/data access through retry; display changes preserve council notes (224.068513ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ water trial requires prediction, freezes captures, detects held changes, and hides rubric after edits or changing the tested variable (108.350918ms)
+✔ water council requires a feasible choice, two real distinct facts and own reasoning; changed goals invalidate hints (33.415749ms)
+✔ water SSR validates all five returns, rejects foreign contexts, and exposes units, sources and unique diagram IDs (275.104651ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3368.609024
