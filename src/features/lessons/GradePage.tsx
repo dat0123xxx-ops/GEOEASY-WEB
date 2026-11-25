@@ -7,6 +7,7 @@ import {
   Search,
   ShieldCheck,
   Globe,
+  Box,
   ArrowRight,
   Filter,
   X
@@ -24,7 +25,7 @@ import { LEVEL_METADATA } from '../../content/curriculumData';
 import { ContentType } from '../../types';
 import { isLessonAuthored, getGradeContentStats, getLessonOutlineStatus } from '../../content/contentIndex';
 import { hasVisualLesson } from '../../content/visualLearningIndex';
-import { getEarthModulesForLesson } from '../../content/earthSystems';
+import { getLessonThreeDLinks } from '../../content/threeDLibrary';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
   const isPractice = title?.toLowerCase().includes('thực hành');
@@ -322,12 +323,12 @@ export const GradePage: React.FC = () => {
                     const badge = lesson.catalogRole === 'supplement'
                       ? { label: 'Bài bổ trợ', bg: 'ge-grade-badge' }
                       : getContentTypeBadge(lesson.contentType, lesson.lessonNumber, lesson.title);
-                    const hasEarth3D = lesson.simulationId === 'trai-dat-3d';
+                    const models = getLessonThreeDLinks(lesson.id);
 
                     return (
                       <div
                         key={lesson.id}
-                        className="ge-grade-lesson-card group" data-has-model={hasEarth3D || undefined}
+                        className="ge-grade-lesson-card group" data-has-model={models.length>0 || undefined}
                       >
                         <div className="space-y-3">
                           
@@ -337,10 +338,12 @@ export const GradePage: React.FC = () => {
                               {badge.label}
                             </span>
                             
-                            {hasEarth3D ? (
-                              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[var(--ge-radius-control)] text-xs font-bold bg-[var(--color-accent-lime)] text-[var(--color-on-accent)] shadow-xs">
-                                <Globe size={12} />
-                                Địa cầu 3D
+                            {models.length>0 ? (
+                              <span className="ge-grade-model-tags" role="group" aria-label="Mô hình 3D liên quan">
+                                {models.map(model=><span key={model.id} className="ge-grade-model-tag inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[var(--ge-radius-control)] text-xs font-bold bg-[var(--color-accent-lime)] text-[var(--color-on-accent)] shadow-xs">
+                                  {model.id==='globe'?<Globe size={12} aria-hidden="true"/>:<Box size={12} aria-hidden="true"/>}
+                                  {model.tagLabel}
+                                </span>)}
                               </span>
                             ) : (
                               <span className="text-[11px] font-medium text-[var(--color-muted)]">
@@ -356,7 +359,6 @@ export const GradePage: React.FC = () => {
 
                           {/* Lesson Source Footnote */}
                           {hasVisualLesson(lesson.id)&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-mist)] px-2 py-1 text-[10px] font-semibold text-[var(--color-heading)] dark:bg-[var(--color-primary-subtle)] dark:text-[var(--color-heading)]">Minh họa tương tác</span>}
-                          {getEarthModulesForLesson(lesson.id).length>0&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-pale-blue)] px-2 py-1 text-[10px] font-semibold text-[var(--color-primary-hover)] dark:bg-[var(--color-pale-blue)] dark:text-[var(--color-primary-hover)]">Mô hình 3D theo bài</span>}
                           <div className="text-[11px] text-[var(--color-muted)]/80 dark:text-[var(--color-muted)]/70">
                             {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · xem nguồn trong bài'}
                           </div>
@@ -364,7 +366,7 @@ export const GradePage: React.FC = () => {
                         </div>
 
                         {/* Bottom Actions */}
-                        <div className="pt-4 mt-3 border-t border-[var(--color-border)]/60 flex items-center justify-between gap-2">
+                        <div className="pt-4 mt-3 border-t border-[var(--color-border)]/60 flex flex-wrap items-center justify-between gap-3">
                           
                           <Link
                             to={`/lop/${curriculum.grade}/${lesson.id}`}
@@ -375,16 +377,18 @@ export const GradePage: React.FC = () => {
                             <ArrowRight size={13} className="transition-transform group-hover:translate-x-0.5" />
                           </Link>
 
-                          {hasEarth3D && (
+                          {models.length>0 && <div className="ge-grade-model-actions" role="group" aria-label={`Mở mô hình 3D của bài: ${lesson.title}`}>{models.map(model=>(
                             <Link
-                              to="/trai-dat-3d"
-                              className="relative z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-[var(--ge-radius-control)] text-xs font-bold bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-[var(--color-on-primary)] dark:bg-[var(--color-primary)] dark:hover:bg-[var(--color-primary-hover)] dark:text-[var(--color-on-primary)] transition-colors shadow-xs"
-                              title="Mở quả địa cầu 3D tương tác"
+                              key={model.id}
+                              to={model.href}
+                              className="ge-grade-model-link relative z-10 inline-flex items-center gap-1 px-2.5 py-1 rounded-[var(--ge-radius-control)] text-xs font-bold bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-[var(--color-on-primary)] dark:bg-[var(--color-primary)] dark:hover:bg-[var(--color-primary-hover)] dark:text-[var(--color-on-primary)] transition-colors shadow-xs"
+                              title={`Mở mô hình ${model.title}`}
+                              aria-label={`Mở mô hình ${model.title} cho bài: ${lesson.title}`}
                             >
-                              <Globe size={12} />
-                              <span>Mở 3D</span>
+                              {model.id==='globe'?<Globe size={12} aria-hidden="true"/>:<Box size={12} aria-hidden="true"/>}
+                              <span>{models.length===1?'Mở 3D':`Mở ${model.tagLabel}`}</span>
                             </Link>
-                          )}
+                          ))}</div>}
 
                         </div>
                       </div>

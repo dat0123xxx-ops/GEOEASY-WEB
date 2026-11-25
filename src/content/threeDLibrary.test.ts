@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { THREE_D_GROUPS, THREE_D_LIBRARY, THREE_D_LESSON_COUNT, libraryItemsForGroup, parseThreeDGroup } from './threeDLibrary';
+import { THREE_D_GROUPS, THREE_D_LIBRARY, THREE_D_LESSON_COUNT, libraryItemsForGroup, parseThreeDGroup, getLessonThreeDLinks } from './threeDLibrary';
 import { EARTH_LESSON_MODULES, EARTH_MODULES, earthModuleUrl } from './earthSystems';
 import { getInlineEarthModule } from '../utils/earthLearningFlow';
-import { getLessonById } from '../utils/curriculum';
+import { getAllLessons, getLessonById } from '../utils/curriculum';
 import {SOLAR_ROUTE} from '../features/solarLearning/solarGeometry';
 import {TERRAIN_ROUTE} from '../features/terrainLearning/terrainNavigation';
 import {WATER_ROUTE,waterLessonHref} from '../features/waterLearning/waterNavigation';
@@ -17,6 +17,23 @@ test('library groups partition the existing models and unknown links fall back t
   assert.equal(parseThreeDGroup('missing'), 'all'); assert.equal(parseThreeDGroup(null), 'all');
   assert.equal(libraryItemsForGroup(parseThreeDGroup('missing')).length, 9);
   for (const group of THREE_D_GROUPS) assert.equal(parseThreeDGroup(group.id), group.id);
+});
+
+test('lesson 3D links cover all42 library associations and retain lesson/module/solar-mode context without tagging unrelated lessons',()=>{
+ let linkedLessons=0,links=0;const models=new Set<string>();
+ for(const lesson of getAllLessons()){
+  const actual=getLessonThreeDLinks(lesson.id),expected=THREE_D_LIBRARY.filter(item=>item.lessons.some(l=>l.id===lesson.id));
+  assert.deepEqual(actual.map(m=>m.id),expected.map(m=>m.id));if(actual.length)linkedLessons++;
+  for(const model of actual){links++;models.add(model.id);const url=new URL(model.href,'https://geoeasy.test');
+   assert.equal(url.origin,'https://geoeasy.test');assert.equal(url.searchParams.get('from'),lesson.id);assert(model.tagLabel.endsWith('3D'));
+   const item=expected.find(m=>m.id===model.id)!;assert.equal(url.pathname,new URL(item.href,'https://geoeasy.test').pathname);
+   if(model.id==='sun-earth')assert.equal(url.searchParams.get('che-do'),lesson.id==='geo6-b07'?'tu-quay':'mua');
+   else if(EARTH_MODULES.some(m=>m.id===model.id))assert.equal(url.searchParams.get('modun'),model.id);
+  }
+ }
+ assert.equal(linkedLessons,33);assert.equal(links,42);assert.equal(models.size,9);
+ assert.deepEqual(getLessonThreeDLinks('geo6-b02'),[]);assert.deepEqual(getLessonThreeDLinks('https://example.test'),[]);
+ assert.deepEqual(getLessonThreeDLinks('geo6-b10').map(m=>m.id),['structure','plates']);
 });
 
 test('library lesson links retain every module association and open the matching inline model', () => {

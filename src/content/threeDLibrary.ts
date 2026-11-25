@@ -2,7 +2,7 @@ import { EARTH_LESSON_MODULES, EARTH_MODULES, earthModuleUrl } from './earthSyst
 import { getAllLessons, getLessonById } from '../utils/curriculum';
 import { earthLessonHref } from '../utils/earthLearningFlow';
 import type { EarthModuleId } from '../types/earthSystems';
-import {SOLAR_LESSONS,SOLAR_ROUTE,solarLessonHref} from '../features/solarLearning/solarGeometry';
+import {SOLAR_LESSONS,SOLAR_ROUTE,solarLessonHref,solarModelHref} from '../features/solarLearning/solarGeometry';
 import {TERRAIN_LESSONS,TERRAIN_ROUTE,terrainLessonHref} from '../features/terrainLearning/terrainNavigation';
 import {WATER_LESSONS,WATER_ROUTE,waterLessonHref} from '../features/waterLearning/waterNavigation';
 import {OROGRAPHIC_LESSONS,OROGRAPHIC_ROUTE,orographicLessonHref} from '../features/orographicLearning/orographicNavigation';
@@ -63,3 +63,15 @@ export function libraryItemsForGroup(group: ThreeDGroup) {
   return group === 'all' ? THREE_D_LIBRARY : THREE_D_LIBRARY.filter(item => item.group === group);
 }
 export const THREE_D_LESSON_COUNT = new Set(THREE_D_LIBRARY.flatMap(item => item.lessons.map(lesson => lesson.id))).size;
+
+const lessonTagLabels:Record<ThreeDItemId,string>={
+ globe:'Địa cầu 3D',structure:'Cấu tạo Trái Đất 3D',spheres:'Các quyển 3D',plates:'Mảng kiến tạo 3D',
+ atmosphere:'Khí áp và gió mùa 3D','sun-earth':'Ngày đêm và mùa 3D',terrain:'Địa hình 3D',
+ watershed:'Lưu vực 3D',orographic:'Gió vượt núi 3D',
+};
+export function getLessonThreeDLinks(lessonId:string){
+ return THREE_D_LIBRARY.filter(item=>item.lessons.some(lesson=>lesson.id===lessonId)).map(item=>({
+  id:item.id,title:item.title,tagLabel:lessonTagLabels[item.id],
+  href:item.id==='sun-earth'?solarModelHref(lessonId):`${item.href}${item.href.includes('?')?'&':'?'}from=${encodeURIComponent(lessonId)}`,
+ }));
+}

@@ -18,6 +18,10 @@
   .ge-grade-chapter { display: grid; gap: 24px; padding-block: 18px; }
   .ge-grade-lesson-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; padding: 22px; border: 1px solid var(--color-border); background: var(--color-surface); transition: border-color 180ms, box-shadow 180ms; }
   .ge-grade-lesson-card:hover, .ge-grade-lesson-card:focus-within { border-color: var(--color-heading); box-shadow: 0 10px 20px -18px #00000055; }
+  .ge-grade-model-tags, .ge-grade-model-actions { display: flex; min-width: 0; max-width: 100%; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-inline-start: auto; }
+  .ge-grade-model-tag, .ge-grade-model-link { max-width: 100%; overflow-wrap: anywhere; }
+  .ge-grade-model-tag svg, .ge-grade-model-link svg { flex-shrink: 0; }
+  .ge-grade-model-link { min-height: var(--ge-touch-target); }
   .ge-grade-badge { display: inline-flex; width: fit-content; padding: 4px 8px; border: 1px solid var(--color-border); border-radius: 3px; color: var(--color-heading); background: var(--color-primary-subtle); font-size: 11px; line-height: 1.7; }
   .ge-grade-clear { display: grid; place-items: center; width: 44px; height: 44px; }
   .ge-grade-search-label { display: block; margin-bottom: 8px; color: var(--color-heading); font-size: .875rem; font-weight: 600; }
