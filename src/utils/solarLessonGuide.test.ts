@@ -12,18 +12,18 @@ import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import {SOLAR_LESSONS} from '../features/solarLearning/solarGeometry';
 import {WATER_THEORY_LESSONS} from '../features/waterLearning/waterNavigation';
 import {OROGRAPHIC_LESSONS} from '../features/orographicLearning/orographicNavigation';
-import {REASONING_THEORY_LESSONS} from '../features/reasoningLearning/reasoningNavigation';
+import {REASONING_THEORY_LESSONS,TRANSFER_LESSONS} from '../features/reasoningLearning/reasoningNavigation';
 
-test('eighteen pilot lesson guides resolve thirty-six sourced checks with collapsed answers and topic-appropriate exploration',()=>{
+test('twenty-one pilot lesson guides resolve forty-two sourced checks with collapsed answers and topic-appropriate exploration',()=>{
  const ids:string[]=[];
  for(const item of getAllLessons()){
   const lesson=getLessonDetailContent(item.id)!;
-  const hasGuide=[...SOLAR_LESSONS,'geo6-b14','geo7-b05','geo8-b02',...WATER_THEORY_LESSONS,...OROGRAPHIC_LESSONS,...REASONING_THEORY_LESSONS].includes(item.id);
+  const hasGuide=[...SOLAR_LESSONS,'geo6-b14','geo7-b05','geo8-b02',...WATER_THEORY_LESSONS,...OROGRAPHIC_LESSONS,...REASONING_THEORY_LESSONS,...TRANSFER_LESSONS].includes(item.id);
   assert.equal(!!lesson.studyGuide,hasGuide);
   assert.equal(getLessonOutline(lesson,false).some(x=>x.id==='section-self-check'),hasGuide);
   if(!lesson.studyGuide)continue;
   const guide=lesson.studyGuide;
-  assert.equal(guide.selfChecks.length,2);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-11-25');
+  assert.equal(guide.selfChecks.length,2);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,guide.updatedAt);
   for(const check of guide.selfChecks){ids.push(check.id);assert(check.answer.trim());assert(check.sourceIds.every(id=>GRADE_LEARNING_CONTENT[item.grade].sources.some(s=>s.id===id)));}
   const html=renderToStaticMarkup(React.createElement(MemoryRouter,null,React.createElement(LessonStudyGuide,{guide,lessonId:item.id})));
   assert.equal((html.match(/<details /g)??[]).length,2);assert(!html.includes('<details open'));
@@ -35,7 +35,7 @@ test('eighteen pilot lesson guides resolve thirty-six sourced checks with collap
   else{assert(html.includes('href="#section-visual-learning"'));assert(!html.includes('trai-dat-mat-troi'));}
   assert(!html.includes('<input'));assert(!html.includes('type="submit"'));
  }
- assert.equal(ids.length,36);assert.equal(new Set(ids).size,36);
+ assert.equal(ids.length,42);assert.equal(new Set(ids).size,42);
 });
 test('U88 preserves all six topic and nine subsection targets in both reading modes',()=>{
  let topics=0,subtopics=0;

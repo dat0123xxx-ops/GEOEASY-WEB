@@ -13,12 +13,12 @@ import {ThemeProvider} from '../components/layout/ThemeProvider';
 const css=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:next(url,context)});
 const {LessonEngine}=await import('../features/lessons/engine/LessonEngine');after(()=>css.deregister());
 const escape=(text:string)=>renderToStaticMarkup(React.createElement('span',null,text)).slice(6,-7);
-test('U96 retains ten SGK headings and nine branches in both modes; all five water contexts remain reachable without adding a grade12 guide',()=>{
+test('U96 retains ten SGK headings and nine branches in both modes; all five water contexts remain reachable with U108 grade12 guide',()=>{
  const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');let mode='detailed',topics=0,branches=0;
  Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>key==='geoeasy_learning_mode_pref'?mode:null,setItem(){}}});
  try{
   for(const id of WATER_LESSONS){const lesson=getLessonDetailContent(id)!,theory=WATER_THEORY_LESSONS.includes(id as typeof WATER_THEORY_LESSONS[number]);
-   assert.equal(!!lesson.studyGuide,theory);assert.equal(lesson.reviewStatus,'in_review');
+   assert(lesson.studyGuide);assert.equal(lesson.reviewStatus,'in_review');
    const sections=lesson.sections.filter(s=>!s.isApplication);if(theory){topics+=sections.length;branches+=sections.reduce((n,s)=>n+(s.subsections?.length??0),0);}
    for(mode of ['detailed','summary']){
     const html=renderToStaticMarkup(React.createElement(ThemeProvider,null,React.createElement(InteractionFeedback,null,React.createElement(MemoryRouter,{initialEntries:[`/lop/${lesson.grade}/${id}?doc=${mode}`]},React.createElement(LessonEngine,{lesson}))))),ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);

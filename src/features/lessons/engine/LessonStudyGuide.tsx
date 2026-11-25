@@ -4,15 +4,16 @@ import type {StudyGuide} from '../../../types/learning';
 import {SOLAR_LESSONS,solarModelHref} from '../../solarLearning/solarGeometry';
 import {getLessonLink} from '../../atlas/maps/G01/g01.lessonLink';
 import {TERRAIN_LESSONS,terrainModelHref} from '../../terrainLearning/terrainNavigation';
-import {WATER_THEORY_LESSONS,waterModelHref} from '../../waterLearning/waterNavigation';
+import {WATER_LESSONS,waterModelHref} from '../../waterLearning/waterNavigation';
 import {isOrographicLesson,orographicModelHref} from '../../orographicLearning/orographicNavigation';
-import {isReasoningLesson,reasoningHref} from '../../reasoningLearning/reasoningNavigation';
+import {TRANSFER_LESSONS,isReasoningLesson,reasoningHref} from '../../reasoningLearning/reasoningNavigation';
 
 export function LessonStudyGuide({guide,lessonId}:{guide:StudyGuide;lessonId:string}){
  const isSolar=SOLAR_LESSONS.includes(lessonId as typeof SOLAR_LESSONS[number]);
  const atlas=getLessonLink(lessonId);
  const isTerrain=TERRAIN_LESSONS.includes(lessonId as typeof TERRAIN_LESSONS[number]);
- const isWater=WATER_THEORY_LESSONS.includes(lessonId as typeof WATER_THEORY_LESSONS[number]);
+ const isWater=WATER_LESSONS.includes(lessonId as typeof WATER_LESSONS[number]);
+ const isTransfer=TRANSFER_LESSONS.includes(lessonId as typeof TRANSFER_LESSONS[number]);
  return <section id="section-self-check" className="ge-lesson-section" aria-labelledby="heading-self-check">
   <h2 id="heading-self-check" className="ge-lesson-section-title">Em thử giải thích</h2>
   <p><strong>Điểm dễ nhầm:</strong> {guide.misconception}</p>
@@ -25,9 +26,10 @@ export function LessonStudyGuide({guide,lessonId}:{guide:StudyGuide;lessonId:str
    :isTerrain?<Link className="ge-button ge-button-primary" to={terrainModelHref(lessonId)}>Khám phá địa hình, đồng mức và lát cắt ↗</Link>
    :isWater?<Link className="ge-button ge-button-primary" to={waterModelHref(lessonId)}>Thử với lưu vực và cân bằng nước ↗</Link>
    :isOrographicLesson(lessonId)?<Link className="ge-button ge-button-primary" to={orographicModelHref(lessonId)}>Thử với gió vượt núi ↗</Link>
-   :isReasoningLesson(lessonId)?<Link className="ge-button ge-button-primary" to={reasoningHref(lessonId)}>Thực hành dữ liệu và lập luận ↗</Link>
+   :isReasoningLesson(lessonId)?<Link className="ge-button ge-button-primary" to={reasoningHref(lessonId)}>{isTransfer?'Tự làm và chuyển giao':'Thực hành dữ liệu và lập luận'} ↗</Link>
    :atlas?<Link className="ge-button ge-button-primary" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>
    :<a className="ge-button ge-button-primary" href="#section-visual-learning">Xem minh họa và dữ kiện của bài ↑</a>}
+   {isTransfer&&isWater&&<Link className="ge-button ge-button-quiet" to={reasoningHref(lessonId)}>Tự làm và chuyển giao ↗</Link>}
    {(isTerrain||isWater||isOrographicLesson(lessonId)||isReasoningLesson(lessonId))&&<><a className="ge-button ge-button-quiet" href="#section-visual-learning">Minh họa trong bài ↑</a>{atlas&&<Link className="ge-button ge-button-quiet" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>}</>}
   </div>
  </section>;

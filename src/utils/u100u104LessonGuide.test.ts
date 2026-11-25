@@ -18,7 +18,7 @@ test('U100/U104 preserve nineteen headings and thirty-four branches in both read
  const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');let mode='detailed',topics=0,branches=0;
  Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>key==='geoeasy_learning_mode_pref'?mode:null,setItem(){}}});
  try{
-  for(const id of [...OROGRAPHIC_LESSONS,...REASONING_THEORY_LESSONS,'geo11-b03']){const lesson=getLessonDetailContent(id)!,theory=id!=='geo11-b03';assert.equal(!!lesson.studyGuide,theory);assert.equal(lesson.reviewStatus,'in_review');
+  for(const id of [...OROGRAPHIC_LESSONS,...REASONING_THEORY_LESSONS,'geo11-b03']){const lesson=getLessonDetailContent(id)!,theory=id!=='geo11-b03';assert(lesson.studyGuide);assert.equal(lesson.reviewStatus,'in_review');
    const sections=lesson.sections.filter(s=>!s.isApplication);if(theory){topics+=sections.length;branches+=sections.reduce((n,s)=>n+(s.subsections?.length??0),0);}
    for(mode of ['detailed','summary']){const html=renderToStaticMarkup(React.createElement(ThemeProvider,null,React.createElement(InteractionFeedback,null,React.createElement(MemoryRouter,{initialEntries:[`/lop/${lesson.grade}/${id}?doc=${mode}`]},React.createElement(LessonEngine,{lesson}))))),ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);
     for(const e of getLessonOutline(lesson,getEarthModulesForLesson(id).length>0))for(const target of [e.id,...e.subsectionIds??[]])assert(ids.includes(target),`${id}/${mode}/${target}`);

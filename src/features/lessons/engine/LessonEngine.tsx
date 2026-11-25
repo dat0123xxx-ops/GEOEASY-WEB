@@ -145,7 +145,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           {hasSimulation && <Link to={`/trai-dat-3d?from=${lesson.lessonId}`}><Globe size={16} aria-hidden="true"/>Mở quả địa cầu 3D<ArrowRight size={14} aria-hidden="true"/></Link>}
           {hasWaterModel && <Link to={waterModelHref(lesson.lessonId)}><Globe size={16} aria-hidden="true"/>Lưu vực và cân bằng nước<ArrowRight size={14} aria-hidden="true"/></Link>}
           {isOrographicLesson(lesson.lessonId) && <Link to={orographicModelHref(lesson.lessonId)}>Gió vượt núi<ArrowRight size={14} aria-hidden="true"/></Link>}
-          {isReasoningLesson(lesson.lessonId) && <><Link to={reasoningHref(lesson.lessonId)}>Thực hành dữ liệu/chuỗi cung ứng<ArrowRight size={14} aria-hidden="true"/></Link><Link to={reasoningHref(lesson.lessonId,'kiem-nguon')}>Kiểm chứng nguồn<ArrowRight size={14} aria-hidden="true"/></Link></>}
+          {isReasoningLesson(lesson.lessonId) && <><Link to={reasoningHref(lesson.lessonId)}>Thực hành dữ liệu và lập luận<ArrowRight size={14} aria-hidden="true"/></Link><Link to={reasoningHref(lesson.lessonId,'kiem-nguon')}>Kiểm chứng nguồn<ArrowRight size={14} aria-hidden="true"/></Link></>}
         </nav>}
       </header>
 

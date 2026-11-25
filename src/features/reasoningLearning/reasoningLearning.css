@@ -8,5 +8,8 @@
  .ge-source-card dt { font-weight:650; margin-top:10px; }
  .ge-source-card a { text-decoration:underline; text-underline-offset:4px; min-height:44px; display:inline-flex; align-items:center; }
  .ge-supply-network { display:flex; flex-wrap:wrap; gap:14px; padding:20px; border:1px solid var(--color-border); font-weight:650; line-height:1.8; }
+ .ge-transfer-draft dt { margin-top:12px; font-weight:650; }
+ .ge-transfer-draft dd { white-space:pre-wrap; overflow-wrap:anywhere; }
+ .ge-transfer-rubric { list-style:disc; padding-left:22px; line-height:1.8; }
  @media(max-width:750px) { .ge-source-cards { grid-template-columns:minmax(0,1fr); } }
 }

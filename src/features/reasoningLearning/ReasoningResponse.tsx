@@ -1,6 +1,7 @@
 import React,{useEffect,useState} from 'react';
 export interface EvidenceFact {id:string;label:string;}
-export function ReasoningResponse({id,facts,ready=true,revision='',children}:{id:string;facts:EvidenceFact[];ready?:boolean;revision?:string;children:React.ReactNode}){
+export interface ReasoningDraft {first:string;second:string;conclusion:string;reason:string;missing:string;}
+export function ReasoningResponse({id,facts,ready=true,revision='',children,submitLabel='Đối chiếu lập luận',onSubmit}:{id:string;facts:EvidenceFact[];ready?:boolean;revision?:string;children?:React.ReactNode;submitLabel?:string;onSubmit?:(draft:Readonly<ReasoningDraft>)=>void}){
  const [first,setFirst]=useState(''),[second,setSecond]=useState(''),[conclusion,setConclusion]=useState(''),[reason,setReason]=useState(''),[missing,setMissing]=useState(''),[show,setShow]=useState(false);
  useEffect(()=>setShow(false),[revision]);
  const valid=ready&&first!==second&&[first,second].every(key=>facts.some(f=>f.id===key))&&[conclusion,reason,missing].every(s=>s.trim());
@@ -11,7 +12,7 @@ export function ReasoningResponse({id,facts,ready=true,revision='',children}:{id
   {first&&first===second&&<p role="status">Hai bằng chứng cần là hai dữ kiện khác nhau.</p>}
   <label htmlFor={`${id}-reason`}>Giải thích bằng chứng, phản biện và điều kiện đổi kết luận</label><textarea id={`${id}-reason`} rows={3} maxLength={2000} value={reason} onChange={e=>edit(setReason,e.target.value)}/>
   <label htmlFor={`${id}-missing`}>Cần kiểm thêm dữ kiện hoặc nguồn nào?</label><textarea id={`${id}-missing`} rows={2} maxLength={2000} value={missing} onChange={e=>edit(setMissing,e.target.value)}/>
-  <button type="button" className="ge-button ge-button-primary" disabled={!valid} onClick={()=>setShow(true)}>Đối chiếu lập luận</button>
+  <button type="button" className="ge-button ge-button-primary" disabled={!valid} onClick={()=>{if(!valid)return;if(onSubmit)onSubmit(Object.freeze({first,second,conclusion,reason,missing}));else setShow(true);}}>{submitLabel}</button>
   {show&&<div className="ge-terrain-reflection" role="status">{children}<p>Em đã kết nối kết luận với hai bằng chứng liên quan, kiểm đơn vị/năm/phạm vi và chỉ rõ điều chưa biết? Đây là rubric tự kiểm/giáo viên, không tự chấm nội dung câu mở hoặc gán năng lực dài hạn.</p></div>}
  </div>;
 }

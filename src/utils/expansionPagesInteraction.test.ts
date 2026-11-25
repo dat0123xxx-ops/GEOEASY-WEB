@@ -6,7 +6,7 @@ import {FeedbackContext} from '../components/ui/InteractionFeedback';
 import {MemoryRouter} from 'react-router-dom';
 import {createRequire,registerHooks} from 'node:module';
 import {OROGRAPHIC_LESSONS,orographicLessonHref} from '../features/orographicLearning/orographicNavigation';
-import {REASONING_LESSONS,reasoningLessonHref} from '../features/reasoningLearning/reasoningNavigation';
+import {REASONING_LESSONS,REASONING_ACTIVITIES,reasoningLessonHref} from '../features/reasoningLearning/reasoningNavigation';
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as typeof globalThis&{IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
 // UI/state and SSR only; CSS and the WebGL surface are replaced, no browser/GPU result.
@@ -46,5 +46,5 @@ test('supply and source activities retain truthful units, reset changed scenario
 });
 test('new pages SSR accept only whitelisted lesson returns and keep unique IDs, source attribution and scientific limits',()=>{
  for(const id of [...OROGRAPHIC_LESSONS,'https://example.test','__proto__','']){const html=renderToStaticMarkup(React.createElement(MemoryRouter,{initialEntries:[`/mo-hinh-3d/gio-vuot-nui?from=${encodeURIComponent(id)}`]},withMotion(React.createElement(OrographicLearningPage)))),back=orographicLessonHref(id);assert.equal(html.includes('← Trở lại bài đang học'),!!back);if(back)assert(html.includes(`href="${back}"`));assert(html.includes('không dùng để dự báo'));assert(html.includes('WMO'));const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);}
- for(const id of [...REASONING_LESSONS,'https://example.test',''])for(const activity of ['du-lieu','chuoi-cung-ung','kiem-nguon']){const html=renderToStaticMarkup(React.createElement(MemoryRouter,{initialEntries:[`/thuc-hanh/lap-luan?hoat-dong=${activity}&from=${encodeURIComponent(id)}`]},React.createElement(ReasoningLearningPage))),back=reasoningLessonHref(id);assert.equal(html.includes('← Trở lại bài đang học'),!!back);if(back)assert(html.includes(`href="${back}"`));const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);if(activity==='kiem-nguon'){assert(html.includes('World Bank'));assert(html.includes('NY.GDP.PCAP.KD'));assert(html.includes('2020'));assert(html.includes('cùng World Bank'));}}
+ for(const id of [...REASONING_LESSONS,'https://example.test',''])for(const {id:activity} of REASONING_ACTIVITIES){const html=renderToStaticMarkup(React.createElement(MemoryRouter,{initialEntries:[`/thuc-hanh/lap-luan?hoat-dong=${activity}&from=${encodeURIComponent(id)}`]},React.createElement(ReasoningLearningPage))),back=reasoningLessonHref(id);assert.equal(html.includes('← Trở lại bài đang học'),!!back);if(back)assert(html.includes(`href="${back}"`));const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);if(activity==='kiem-nguon'){assert(html.includes('World Bank'));assert(html.includes('NY.GDP.PCAP.KD'));assert(html.includes('2020'));assert(html.includes('cùng World Bank'));}}
 });

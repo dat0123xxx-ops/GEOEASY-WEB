@@ -1,0 +1,9 @@
+id,scope,procedure,expected,status,tester,evidence
+C01,"Ba bài L7B17/L11B3/L12B31","Đọc chi tiết/ghi nhớ ở 375px và máy tính, sáng/tối; mở đủ nhánh và gợi ý","9 đề mục/13 nhánh, đơn vị/phạm vi và 6 câu tự kiểm đọc được, không tràn trang",Chưa chạy,,
+C02,"Ba bộ phiếu chuyển giao","Thử bỏ trống/chọn trùng dữ kiện; chốt phiếu trước rồi tự làm phiếu sau","Nút chốt chỉ mở khi đủ trường và hai dữ kiện khác nhau; chưa lộ hướng đối chiếu trước khi chốt cả hai",Chưa chạy,,
+C03,"Hai bài làm và ghi chú","Chốt cả hai, mở hướng đối chiếu, ghi hỗ trợ/nhận xét/tự sửa","Hai bản độc lập giữ nguyên; mức hỗ trợ trước/sau mặc định chưa ghi nhận, không có điểm tự động",Chưa chạy,,
+C04,"Làm lại và đổi bộ","Huỷ làm lại, xác nhận làm lại ở phiếu đầu và sau khi chốt; đổi bộ/tab","Huỷ giữ bài; xác nhận xoá đúng lượt; cảnh báo đổi/rời trang và nhắc sao chép đọc được",Chưa chạy,,
+C05,"Bàn phím và đọc màn hình","Tab/Shift+Tab/Enter/Space, theo tiêu điểm khi chuyển bước, đọc nhãn/trạng thái","Điều khiển có nhãn/tiêu điểm, bảng cuộn cục bộ; không chặn khoảng trắng trong câu trả lời",Chưa chạy,,
+C06,"Đi và trở lại bài","Từ ba bài mở chuyển giao đúng bộ, trở lại tự kiểm/minh hoạ; L12B31 mở lưu vực","Whitelist/anchor đúng, giữ route cũ, lưu vực và chuyển giao đều truy cập được",Chưa chạy,,
+C07,"Giáo viên và pilot","Giáo viên đối chiếu ba bài, độ khó hai phiếu, phép tính/giới hạn và rubric","Ghi nhận xét/bằng chứng riêng; chưa công bố tương đương chuẩn hoá hoặc hiệu quả học tập khi chưa có dữ liệu",Chưa chạy,,
+C08,"Tiến độ và đề thi","Kiểm bài đã đánh dấu/phiên ôn trước đó sau đi về; thử mở lại hoạt động","Tiến độ/đề thi cũ giữ; ghi chép mở chỉ thuộc lượt hiện tại, không xuất hiện trong đề thi",Chưa chạy,,
