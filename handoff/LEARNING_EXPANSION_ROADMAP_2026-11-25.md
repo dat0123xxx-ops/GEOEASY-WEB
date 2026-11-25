@@ -1,5 +1,11 @@
 # GEOEASY — lộ trình mở rộng học liệu và tư duy phản biện
 
+## 26/11 — U108 đã phát hành v71
+
+Đã phát hành **v71**, mã nguồn `cf1a7764045bb8bb3832e9046c521acf94e86ae1`: ba bài L7 B17, L11 B3 và L12 B31 có tóm tắt/ghi nhớ và sáu câu tự kiểm; hoạt động **Tự làm và chuyển giao** có ba cặp phiếu dữ kiện giả định. Hai bài làm được chốt riêng trước khi mở hướng đối chiếu; mức hỗ trợ, nhận xét giáo viên và tự sửa ghi riêng, chưa có chấm điểm tự động. **446 kiểm thử, typecheck và build đạt**, gồm ba kiểm thử mới. Xem `U108_TRANSFER_2026-11-26.md`, `LATEST_RELEASE.json` và checklist `U108_MANUAL_QA_2026-11-26.csv`.
+
+Lộ trình mở rộng đạt **22/24 bước = 91,7% theo số bước**, gồm một chuẩn bị và 21 đợt tính năng; pilot **21/21 bài, 42 câu tự kiểm**, 4/4 mô hình ưu tiên đã triển khai. Tiếp U109 kiểm thiết bị/khả năng tiếp cận/tải, rồi U110 nghiệm thu pilot có bằng chứng. Giữ 193 bài khác, body/cấu trúc ba bài, ngân hàng câu hỏi, mô hình/animation v70, Storage, Mono, GLB và baseline; 359 file cũ được bảo vệ không đổi. 196 bài vẫn `in_review`, calibration `unverified`. C01–C08 và các ca V1/thiết bị/giáo viên còn chờ; chưa xác nhận độ khó chuẩn hoá hoặc hiệu quả học tập. U69 đã nghiệm thu và mốc 03/12 giữ nguyên; các mục bên dưới là lịch sử.
+
 ## 25/11 — Blender và animation, v70
 
 Đã phát hành **v70**, mã nguồn `e410e4d5594ff686e2be0c7a83849769e6987951`, theo yêu cầu nạp Blender Skills và tinh chỉnh chuyển động/giao diện của cả 9 mô hình. Mô hình tự phát theo thiết lập giảm chuyển động; có nút Phát tiếp/Tạm dừng và phím Space trong khung 3D, tạm dừng khi thao tác hoặc ẩn trang. Cảnh nước/gió cập nhật đối tượng sẵn có; cảnh kiến tạo/cột khí giảm dựng lại hình học; trạng thái phiên được lưu theo khoảng 750 ms. Blender CPU đã tạo normal map 59 KB và ảnh kiểm vật liệu. **443 kiểm thử, typecheck và build đạt**, gồm 8 kiểm thử mới. Đã nạp 94 skill tham khảo, tổng danh mục cục bộ 110 mục; xem báo cáo `BLENDER_ANIMATION_2026-11-25.md`, hồ sơ `BLENDER_SKILL_INTEGRATION_2026-11-25.md` và `LATEST_RELEASE.json`.

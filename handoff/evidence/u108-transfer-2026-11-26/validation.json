@@ -2,13 +2,13 @@
   "date": "2026-11-26",
   "timezone": "Asia/Bangkok",
   "update": "U108",
-  "status": "implementation_checked_build_publication_pending",
+  "status": "published_implementation_browser_teacher_review_pending",
   "testsPassed": 446,
   "testsFailed": 0,
   "newTests": 3,
   "testExitCode": 0,
   "typecheck": "passed",
-  "build": "pending_exact_source_build",
+  "build": "passed_from_exact_clean_source_commit",
   "testSummary": [
     "ℹ tests 446",
     "ℹ suites 0",
@@ -39,5 +39,13 @@
   "storageSchemaChanges": 0,
   "V1Complete": false,
   "original69Progress": "69/69 owner accepted unchanged",
-  "progressOnPublication": "22/24=91.7% step count;21/21theory;4/4primary models implemented"
+  "progressOnPublication": "22/24=91.7% step count;21/21theory;4/4primary models implemented",
+  "siteVersion": 71,
+  "sourceCommit": "cf1a7764045bb8bb3832e9046c521acf94e86ae1",
+  "archiveFileHashesVerified": 91,
+  "entryReferences": {
+    "present": 7,
+    "missing": 0
+  },
+  "nativePublication": "succeeded; version/source/deployment/91files confirmed; native normalized archive not downloaded again"
 }

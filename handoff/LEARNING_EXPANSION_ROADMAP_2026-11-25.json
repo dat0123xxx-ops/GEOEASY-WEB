@@ -1,7 +1,7 @@
 {
   "created": "2026-11-25",
   "timezone": "Asia/Saigon",
-  "status": "U87_complete_U88_U107_published",
+  "status": "U87_complete_U88_U108_published",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
   "scope": "User explicitly assigned U93,U94,U95; preparation and implementation complete through U95. V1/browser/academic acceptance stays separate.",
   "baseline": {
@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U100–U107 implemented/published v69; requested all-model motion refinement v70 separately.21/24step count unchanged; U108 next and03DecV1 unchanged.",
+  "implementationTiming": "U108 published v71: final3pilot guides and transfer practice;22/24step count. U109 real-device/accessibility andU110pilot acceptance remain pending;V1/03Dec unchanged.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -54,7 +54,7 @@
     "relationship": "U78–U84 remain question-bank pilots and may share review sessions, not duplicate question writing; U85 remains optional local backup and needs schema design before persistent open-response drafts."
   },
   "proposedUpdates": 24,
-  "proposedCompleted": 21,
+  "proposedCompleted": 22,
   "addedToOriginalProgress": false,
   "pilot": {
     "theoryItems": 21,
@@ -678,7 +678,7 @@
     {
       "id": "U108",
       "title": "Bài chuyển giao và ba bản tóm tắt cuối pilot",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_teacher_QA_pending",
       "lessonIds": [
         "geo7-b17",
         "geo11-b03",
@@ -693,7 +693,17 @@
         "U103",
         "U107"
       ],
-      "theoryPilot": true
+      "theoryPilot": true,
+      "featurePublished": true,
+      "publishedOn": "2026-11-26",
+      "siteVersion": 71,
+      "sourceCommit": "cf1a7764045bb8bb3832e9046c521acf94e86ae1",
+      "report": "U108_TRANSFER_2026-11-26.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "User continuation after publishedv70 and explicit identification ofU108asnextstep",
+      "transferPairSets": 3,
+      "transferSheets": 6
     },
     {
       "id": "U109",
@@ -1090,7 +1100,7 @@
   },
   "execution": {
     "started": "2026-11-25",
-    "authorizationQuote": "Tiến hành từ U100-107",
+    "authorizationQuote": "tiếp tục công việc",
     "completedUpdates": [
       "U87",
       "U88",
@@ -1112,31 +1122,33 @@
       "U104",
       "U105",
       "U106",
-      "U107"
+      "U107",
+      "U108"
     ],
-    "completedCount": 21,
+    "completedCount": 22,
     "totalUpdates": 24,
-    "percentByUpdateCount": 87.5,
-    "featureUpdatesPublished": 20,
-    "basis": "Implementation step count: one preparation and20published feature updates. Browser/academic/pilot acceptance and weighted project progress separate.",
-    "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+    "percentByUpdateCount": 91.7,
+    "featureUpdatesPublished": 21,
+    "basis": "Implementation step count: one preparation and21published feature updates, percentage rounded to1decimal. Browser/academic/pilot acceptance and weighted project progress separate.",
+    "report": "U108_TRANSFER_2026-11-26.md",
     "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
     "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
-    "nextUpdate": "U108",
-    "nextFeatureGate": "U108 then U109/U110; V1 acceptance remains independent.",
+    "nextUpdate": "U109",
+    "nextFeatureGate": "U109 real-device/accessibility evidence, thenU110;V1 acceptance remains independent.",
     "draftReadyUpdates": [],
     "draftReadyCount": 0,
     "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
-    "next": "U108 final3pilot summaries/transfer activity; U109 real devices/accessibility/model loading; U110 evidence-based pilot acceptance. Animation refinement published separately; V1/03Dec unchanged.",
-    "publishedSiteVersion": 70,
-    "publishedSourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951"
+    "next": "U109: real device/browser/accessibility/model loading checks with environment evidence; U110: teacher/pilot acceptance. V1 deadline03Dec unchanged.",
+    "publishedSiteVersion": 71,
+    "publishedSourceCommit": "cf1a7764045bb8bb3832e9046c521acf94e86ae1",
+    "latestAuthorizationOn": "2026-11-26"
   },
   "currentPublished": {
-    "siteVersion": 70,
+    "siteVersion": 71,
     "libraryModels": 9,
     "libraryLinkedLessons": 33,
-    "theoryPilotItemsImplemented": 18,
+    "theoryPilotItemsImplemented": 21,
     "featureUpdateIds": [
       "U88",
       "U89",
@@ -1157,17 +1169,21 @@
       "U104",
       "U105",
       "U106",
-      "U107"
+      "U107",
+      "U108"
     ],
     "manualAcceptance": "pending",
     "latestRefinementReport": "BLENDER_ANIMATION_2026-11-25.md",
-    "latestContentReport": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
-    "totalStudyGuides": 18,
-    "totalSelfChecks": 36,
+    "latestContentReport": "U108_TRANSFER_2026-11-26.md",
+    "totalStudyGuides": 21,
+    "totalSelfChecks": 42,
     "latestModelReport": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
     "primaryModelsImplemented": 4,
-    "argumentActivitiesImplemented": 8,
-    "criticalThinkingPatternsImplemented": 4
+    "argumentActivitiesImplemented": 9,
+    "criticalThinkingPatternsImplemented": 4,
+    "latestTransferReport": "U108_TRANSFER_2026-11-26.md",
+    "transferPairSets": 3,
+    "transferSheets": 6
   },
   "requestedRefinements": [
     {
