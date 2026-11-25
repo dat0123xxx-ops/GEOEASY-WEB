@@ -1,6 +1,6 @@
 # U96–U99 — Nước, lưu vực và lựa chọn giải pháp
 
-25/11/2026, Asia/Saigon. Người dùng giao trực tiếp “Tiếp tục thực hiện u96-u99”. Phần ứng dụng đã triển khai và đạt 422 kiểm thử/typecheck; đang chuẩn bị bản dựng và phát hành vào đúng Site hiện có. Mốc V1 03/12 và nghiệm thu còn chờ giữ nguyên. Metadata phát hành sẽ được ghi từ kết quả native, không đoán phiên bản.
+25/11/2026, Asia/Saigon. Người dùng giao trực tiếp “Tiếp tục thực hiện u96-u99”. Đã phát hành **Site v68** thành công, source `b7764301f0f62ef885b705df3fe834e6a7b20cee`, cùng địa chỉ và owner-private. 422 kiểm thử/typecheck/build và19ca đích cuối đạt. Mốc V1 03/12 và nghiệm thu còn chờ giữ nguyên. Metadata native ở `LATEST_RELEASE.json` và evidence/publication.json.
 
 | Đợt | Nội dung thực hiện |
 | --- | --- |
@@ -35,11 +35,11 @@ Giữ nguồn/đối chiếu SGK cũ cho4bài, không khai đã xem lại bản 
 
 Một guard cũ phát hiện cách viết “khác nước đang trữ” không khớp cụm kiểm “khác lượng trữ”; đã dùng lại cụm rõ nghĩa trước bộ422tests. Typecheck của test phát hiện thao tác cố sửa readonly; test chuyển sang Reflect.set để kiểm freeze đúng mà không vi phạm kiểu. Không có lỗi sản phẩm cũ được gán từ các lần chỉnh test này.
 
-Chứng cứ trong `evidence/u96-u99-water-2026-11-25/`. Integrity so baseline `3ea9860ddd2af3472229671af72e0c6955405668`:322file cũ được bảo vệ nguyên vẹn;192bài khác nguyên vẹn;4bài chỉ đổi summary/takeaways/guide. 196bài/340MCQ/56cụm/196minh họa, bank/scopes/sources/bankVersion/Storage/Mono/logo/solar/GLB/baseline duyệt giữ nguyên; tổng10guide/20câu tự kiểm.196in_review/0provisional và calibration cũ unverified.
+Chứng cứ trong `evidence/u96-u99-water-2026-11-25/`. Build từ commit sạch đúng nguồn phát hành;81file trong archive khớp manifest/build,7tham chiếu entry không thiếu. Native xác nhận version/source/deployment/81file; archive chuẩn hoá native chưa tải lại. Gói tar.gz24.349.872bytes, không chứa mã nguồn hoặc credential. Cảnh báo chunk lớn cũ còn trong log.19ca đích sau sửa câu chữ/chú giải cuối đạt. Integrity so baseline `3ea9860ddd2af3472229671af72e0c6955405668`:322file cũ được bảo vệ nguyên vẹn;192bài khác nguyên vẹn;4bài chỉ đổi summary/takeaways/guide. 196bài/340MCQ/56cụm/196minh họa, bank/scopes/sources/bankVersion/Storage/Mono/logo/solar/GLB/baseline duyệt giữ nguyên; tổng10guide/20câu tự kiểm.196in_review/0provisional và calibration cũ unverified.
 
 ## Nghiệm thu và bước tiếp
 
-U96–U99 hoàn tất phần triển khai/kiểm tự động; phát hành được ghi riêng sau khi native xác nhận. Sau phát hành, lộ trình mở rộng là13/24bước=54,2% theo số bước (U87 chuẩn bị +12đợt tính năng), lý thuyết pilot10/21,3/4mô hình ưu tiên. Đây không phải phần trăm nghiệm thu hoặc tiến độ có trọng số toàn dự án. Chuỗi gốc69/69 đã được người dùng nghiệm thu giữ nguyên.
+U96–U99 đã triển khai/kiểm tự động và native xác nhận phát hành v68; lộ trình mở rộng là13/24bước=54,2% theo số bước (U87 chuẩn bị +12đợt tính năng), lý thuyết pilot10/21,3/4mô hình ưu tiên. Đây không phải phần trăm nghiệm thu hoặc tiến độ có trọng số toàn dự án. Chuỗi gốc69/69 đã được người dùng nghiệm thu giữ nguyên.
 
 Browser/GPU/touch/layout375px/light-dark/Tab/Esc thật và giáo viên còn chờ; công cụ hiện không có browser control/viewer. Không cài công cụ thay thế hoặc gán CPU/SSR thành nghiệm thu thật. Checklist W01–W08 mới chưa chạy; các case S/T/V1/U72 không đổi (Q28 Đang kiểm,32case V1 khác chưa bắt đầu,6đo thiết bị chờ). Không mở lại U69.
 

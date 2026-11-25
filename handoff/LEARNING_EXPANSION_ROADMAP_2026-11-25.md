@@ -1,5 +1,11 @@
 # GEOEASY — lộ trình mở rộng học liệu và tư duy phản biện
 
+## 25/11 — U96–U99 đã phát hành v68
+
+U96–U99 đã phát hành **v68**, source `b7764301f0f62ef885b705df3fe834e6a7b20cee`:4bài nước/nguy cơ thiên tai có tóm tắt và8câu tự kiểm; mô hình lưu vực3D/2D, cân bằng nước8bước, phép thử A/B một biến và hội đồng3giải pháp với ngân sách giả định. **422tests/typecheck/build đạt**, thêm11test;19ca đích cuối đạt. Thư viện8mô hình/31bài liên kết;10guide/20câu tự kiểm. Xem `U96_U99_WATER_LEARNING_2026-11-25.md`, `LATEST_RELEASE.json`, checklist W01–W08.
+
+Lộ trình mở rộng **13/24bước=54,2% theo số bước**, gồm U87chuẩn bị và12đợt tính năng; lý thuyết pilot10/21,3/4mô hình ưu tiên. TiếpU100 khí hậu/địa hình. Giữ192bài khác, toàn bộ body/nguồn/bank/Storage/Mono/solar/GLB/baseline;196in_review và calibrationunverified. Browser/GPU/touch/giáo viên/V1 chưa nghiệm thu; mốc03/12 không đổi. Các mục dưới giữ lịch sử.
+
 ## 25/11 — U93–U95 đã phát hành v67
 
 U93–U95 đã phát hành **v67**, source `74689bb70d0a963cfb9fc3862767119d12c78106`: địa hình3D/2D và đồng mức cùng lưới, chọn A–B/lát cắt/hai tuyến, bảng cự li–cao độ–độ dốc và phiếu lập luận có hai dữ kiện/phản biện. Ba mẫu giả định, phóng đại cao có nhãn; không là bản đồ tìm đường thực. **411 tests/typecheck/build đạt**, thêm11test. Thư viện có7mô hình/28bài liên kết. Xem `U93_U95_TERRAIN_MODEL_2026-11-25.md`, `LATEST_RELEASE.json` và checklist T01–T07.

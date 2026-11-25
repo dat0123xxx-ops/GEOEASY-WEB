@@ -1,7 +1,7 @@
 {
   "created": "2026-11-25",
-  "timezone": "Asia/Bangkok",
-  "status": "U87_complete_U88_U95_published",
+  "timezone": "Asia/Saigon",
+  "status": "U87_complete_U88_U99_published",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
   "scope": "User explicitly assigned U93,U94,U95; preparation and implementation complete through U95. V1/browser/academic acceptance stays separate.",
   "baseline": {
@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U93–U95 published now on explicit request; U96 next.03Dec V1 deadline unchanged.",
+  "implementationTiming": "U96–U99 published now on explicit request; U100 next.03Dec V1 deadline unchanged.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -54,7 +54,7 @@
     "relationship": "U78–U84 remain question-bank pilots and may share review sessions, not duplicate question writing; U85 remains optional local backup and needs schema design before persistent open-response drafts."
   },
   "proposedUpdates": 24,
-  "proposedCompleted": 9,
+  "proposedCompleted": 13,
   "addedToOriginalProgress": false,
   "pilot": {
     "theoryItems": 21,
@@ -385,7 +385,7 @@
     {
       "id": "U96",
       "title": "Lý thuyết ngắn: nước và nguy cơ thiên tai",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo6-b19",
         "geo8-b06",
@@ -397,12 +397,20 @@
       "dependencies": [
         "U87"
       ],
-      "theoryPilot": true
+      "theoryPilot": true,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 68,
+      "sourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee",
+      "report": "U96_U99_WATER_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiếp tục thực hiện u96-u99"
     },
     {
       "id": "U97",
       "title": "3D lưu vực sông và hướng dòng chảy",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo6-b19",
         "geo8-b06",
@@ -413,12 +421,20 @@
       "dependencies": [
         "U96"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 68,
+      "sourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee",
+      "report": "U96_U99_WATER_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiếp tục thực hiện u96-u99"
     },
     {
       "id": "U98",
       "title": "Thử nghiệm thấm và dòng chảy",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo8-b06",
         "geo9-b15",
@@ -429,12 +445,20 @@
       "dependencies": [
         "U97"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 68,
+      "sourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee",
+      "report": "U96_U99_WATER_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiếp tục thực hiện u96-u99"
     },
     {
       "id": "U99",
       "title": "Hội đồng lựa chọn giải pháp giữ nước",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo9-b15",
         "geo12-b31"
@@ -445,7 +469,15 @@
         "U98",
         "U95"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 68,
+      "sourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee",
+      "report": "U96_U99_WATER_LEARNING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiếp tục thực hiện u96-u99"
     },
     {
       "id": "U100",
@@ -701,7 +733,21 @@
       "existing": "Bổ sung cảnh lưu vực và thí nghiệm vào học liệu nước; dùng lại liên kết Các quyển.",
       "interaction": "Giữ cùng trận mưa và địa hình, so hai mặt phủ/độ ẩm đất; đọc bảng và đường diễn biến.",
       "thinkingQuestion": "Kết quả hai lượt thử đủ để kết luận điều gì và còn thiếu điều kiện nào?",
-      "complexity": "cao"
+      "complexity": "cao",
+      "status": "published_implementation_browser_teacher_review_pending",
+      "siteVersion": 68,
+      "route": "/mo-hinh-3d/luu-vuc",
+      "implementedLessonIds": [
+        "geo6-b19",
+        "geo8-b06",
+        "geo9-b15",
+        "geo10-b11",
+        "geo12-b31"
+      ],
+      "remainingProposedLessonIds": [
+        "geo6-b20"
+      ],
+      "report": "U96_U99_WATER_LEARNING_2026-11-25.md"
     },
     {
       "id": "orographic-weather",
@@ -964,7 +1010,7 @@
   },
   "execution": {
     "started": "2026-11-25",
-    "authorizationQuote": "tiến hành U93,94,95",
+    "authorizationQuote": "Tiếp tục thực hiện u96-u99",
     "completedUpdates": [
       "U87",
       "U88",
@@ -974,31 +1020,35 @@
       "U92",
       "U93",
       "U94",
-      "U95"
+      "U95",
+      "U96",
+      "U97",
+      "U98",
+      "U99"
     ],
-    "completedCount": 9,
+    "completedCount": 13,
     "totalUpdates": 24,
-    "percentByUpdateCount": 37.5,
-    "featureUpdatesPublished": 8,
-    "basis": "Completed implementation steps: one preparation and four published feature updates. Browser/academic acceptance and weighted project progress remain separate.",
-    "report": "U93_U95_TERRAIN_MODEL_2026-11-25.md",
+    "percentByUpdateCount": 54.2,
+    "featureUpdatesPublished": 12,
+    "basis": "Completed implementation steps: one preparation and twelve published feature updates. Browser/academic acceptance and weighted project progress remain separate.",
+    "report": "U96_U99_WATER_LEARNING_2026-11-25.md",
     "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
     "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
-    "nextUpdate": "U96",
-    "nextFeatureGate": "Next stage U96; V1 acceptance remains independent.",
+    "nextUpdate": "U100",
+    "nextFeatureGate": "U100 next; V1 acceptance remains independent.",
     "draftReadyUpdates": [],
     "draftReadyCount": 0,
     "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
-    "next": "U96 water/disaster-risk concise content before watershed model.",
-    "publishedSiteVersion": 67,
-    "publishedSourceCommit": "74689bb70d0a963cfb9fc3862767119d12c78106"
+    "next": "U100 climate/terrain concise content for L7B1/L8B4/L10B9/L12B3; V1 browser/device acceptance remains independent.",
+    "publishedSiteVersion": 68,
+    "publishedSourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee"
   },
   "currentPublished": {
-    "siteVersion": 67,
-    "libraryModels": 7,
-    "libraryLinkedLessons": 28,
-    "theoryPilotItemsImplemented": 6,
+    "siteVersion": 68,
+    "libraryModels": 8,
+    "libraryLinkedLessons": 31,
+    "theoryPilotItemsImplemented": 10,
     "featureUpdateIds": [
       "U88",
       "U89",
@@ -1007,15 +1057,19 @@
       "U92",
       "U93",
       "U94",
-      "U95"
+      "U95",
+      "U96",
+      "U97",
+      "U98",
+      "U99"
     ],
     "manualAcceptance": "pending",
     "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
-    "latestContentReport": "U92_TERRAIN_LEARNING_2026-11-25.md",
-    "totalStudyGuides": 6,
-    "totalSelfChecks": 12,
-    "latestModelReport": "U93_U95_TERRAIN_MODEL_2026-11-25.md",
-    "primaryModelsImplemented": 2,
-    "argumentActivitiesImplemented": 2
+    "latestContentReport": "U96_U99_WATER_LEARNING_2026-11-25.md",
+    "totalStudyGuides": 10,
+    "totalSelfChecks": 20,
+    "latestModelReport": "U96_U99_WATER_LEARNING_2026-11-25.md",
+    "primaryModelsImplemented": 3,
+    "argumentActivitiesImplemented": 4
   }
 }
