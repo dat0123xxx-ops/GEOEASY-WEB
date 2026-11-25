@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 25/11/2026
 
+## 25/11 — Blender và animation, v70
+
+Đã phát hành **v70**, mã nguồn `e410e4d5594ff686e2be0c7a83849769e6987951`, theo yêu cầu nạp Blender Skills và tinh chỉnh chuyển động/giao diện của cả 9 mô hình. Mô hình tự phát theo thiết lập giảm chuyển động; có nút Phát tiếp/Tạm dừng và phím Space trong khung 3D, tạm dừng khi thao tác hoặc ẩn trang. Cảnh nước/gió cập nhật đối tượng sẵn có; cảnh kiến tạo/cột khí giảm dựng lại hình học; trạng thái phiên được lưu theo khoảng 750 ms. Blender CPU đã tạo normal map 59 KB và ảnh kiểm vật liệu. **443 kiểm thử, typecheck và build đạt**, gồm 8 kiểm thử mới. Đã nạp 94 skill tham khảo, tổng danh mục cục bộ 110 mục; xem báo cáo `BLENDER_ANIMATION_2026-11-25.md`, hồ sơ `BLENDER_SKILL_INTEGRATION_2026-11-25.md` và `LATEST_RELEASE.json`.
+
+Đợt tinh chỉnh này **giữ tiến độ 21/24 bước = 87,5%**; lý thuyết pilot vẫn 18/21 bài, 4/4 mô hình ưu tiên đã triển khai. Các bước kế tiếp là U108–U110. Toàn bộ 196 bài và 342 file được bảo vệ giữ nguyên, gồm ngân hàng câu hỏi, toán học mô hình, GLB và baseline duyệt; 196 bài vẫn `in_review`, calibration vẫn `unverified`. M01–M12 cùng các ca V1/thiết bị/giáo viên còn chờ. Kiểm thử CPU và ảnh Blender chưa xác nhận WebGL/cảm ứng/hiệu năng trên thiết bị thật. Mốc 03/12 không đổi; các mục bên dưới giữ lịch sử.
+
 ## 25/11 — U100–U107 đã phát hành v69
 
 U100–U107 đã phát hành **v69**, source`4ab3b6a382a28c5127fb83f0b296f3388079ff8c`:8bài khí hậu/dân cư–kinh tế được bổ sung53summary/8guide/16selfChecks; gió vượt núi3D/2D, A/B một biến và kiểm lời giải thích; phòng thực hành thám tử dữ liệu/chuỗi cung ứng/kiểm nguồn WB. **435tests/typecheck/build đạt**,13test mới. Thư viện9mô hình/33bài;18guide/36câu tự kiểm. Xem `U100_U107_CLIMATE_REASONING_2026-11-25.md`, `LATEST_RELEASE.json`, checklist O01–O08/R01–R07.

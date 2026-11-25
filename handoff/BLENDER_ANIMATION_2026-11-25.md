@@ -1,6 +1,6 @@
 # Blender Skills và tinh chỉnh chuyển động 3D
 
-25/11/2026, Asia/Bangkok. Người dùng giao nạp `blender-skills-main.zip`, tối ưu animation của mọi mô hình, tự chuyển động khi truy cập, tăng độ chân thật, bổ sung phát/ngưng và cải thiện giao diện; sau đó yêu cầu tiếp tục. Đã triển khai/kiểm tự động, đang chuẩn bị bản dựng và phát hành cùng Site owner-private. Đây là tinh chỉnh được giao riêng, không tự mở U108 hoặc tăng tiến độ21/24bước=87,5% của lộ trình mở rộng.
+25/11/2026, Asia/Bangkok. Người dùng giao nạp `blender-skills-main.zip`, tối ưu animation của mọi mô hình, tự chuyển động khi truy cập, tăng độ chân thật, bổ sung phát/ngưng và cải thiện giao diện; sau đó yêu cầu tiếp tục. Đã phát hành **Site v70** thành công, source`e410e4d5594ff686e2be0c7a83849769e6987951`, cùng địa chỉ/owner-private.443test/typecheck/build đạt; metadata native ở `LATEST_RELEASE.json` và evidence/publication.json. Đây là tinh chỉnh được giao riêng, không tự mở U108 hoặc tăng tiến độ21/24bước=87,5% của lộ trình mở rộng.
 
 ## Skill đã nạp và sử dụng
 
@@ -49,3 +49,6 @@ Integrity so baseline `e5fd9cdb495d8ee6497ebd0f00d4baf82078f7f3`:342file cũ b�
 Chưa có browser control/viewer/cua_repl.js được hỗ trợ: chưa kiểm liveWebGL/touch/layout375px/theme/Space thật/FPS/memory thiết bị. Không cài trình duyệt hoặc dựng đường điều khiển thay thế. Checklist M01–M12 mới chưa chạy; các ca V1/Q28/S/T/W/O/R và6đo thiết bị giữ trạng thái cũ. Hướng dẫn/Chú giải/Thông tin cơ bản người dùng xác nhận trên v61 không được gán thành test bản mới. UI/CPU/Blender lookdev không thay duyệt giáo viên hoặc chứng minh hiệu quả học tập.
 
 Giữ hạn03/12/2026 và tiến độ mở rộng21/24=87,5% theo số bước;18/21bài pilot,4/4mô hình ưu tiên đã triển khai. Bước phát triển tiếp vẫn U108, sau đó U109thiết bị/khả năng tiếp cận/tải mô hình và U110nghiệm thu pilot. Đợt hiện tại không tự chốt các mục này.
+
+
+Build từ đúng commit sạch nêu trên;91file archive khớp manifest/build,7tham chiếu entry không thiếu. Native xác nhận version/source/deployment/91file; archive chuẩn hoá native chưa tải lại. Gói nén24.434.214bytes, chỉ manifest+dist; không có skill library, mã nguồn, Blender source hoặc credential. Build còn cảnh báo chunk lớn cũ. Log Blender được lưu thêm bản.txt trong evidence để theo dõi qua Git; PNGlookdev và.blend nguồn ởscratch, không đưa vào web.

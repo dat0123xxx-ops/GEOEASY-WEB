@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U100–U107 explicitly assigned and published v69; U108 next;03Dec V1 deadline unchanged.",
+  "implementationTiming": "U100–U107 implemented/published v69; requested all-model motion refinement v70 separately.21/24step count unchanged; U108 next and03DecV1 unchanged.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -1128,12 +1128,12 @@
     "draftReadyCount": 0,
     "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
-    "next": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
-    "publishedSiteVersion": 69,
-    "publishedSourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c"
+    "next": "U108 final3pilot summaries/transfer activity; U109 real devices/accessibility/model loading; U110 evidence-based pilot acceptance. Animation refinement published separately; V1/03Dec unchanged.",
+    "publishedSiteVersion": 70,
+    "publishedSourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951"
   },
   "currentPublished": {
-    "siteVersion": 69,
+    "siteVersion": 70,
     "libraryModels": 9,
     "libraryLinkedLessons": 33,
     "theoryPilotItemsImplemented": 18,
@@ -1160,7 +1160,7 @@
       "U107"
     ],
     "manualAcceptance": "pending",
-    "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
+    "latestRefinementReport": "BLENDER_ANIMATION_2026-11-25.md",
     "latestContentReport": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
     "totalStudyGuides": 18,
     "totalSelfChecks": 36,
@@ -1168,5 +1168,16 @@
     "primaryModelsImplemented": 4,
     "argumentActivitiesImplemented": 8,
     "criticalThinkingPatternsImplemented": 4
-  }
+  },
+  "requestedRefinements": [
+    {
+      "date": "2026-11-25",
+      "report": "BLENDER_ANIMATION_2026-11-25.md",
+      "siteVersion": 70,
+      "sourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951",
+      "scope": "94Blenderreference skills + motion/UI across9library models",
+      "countsAsPlannedUpdate": false,
+      "browserAndDeviceAcceptance": "pending"
+    }
+  ]
 }

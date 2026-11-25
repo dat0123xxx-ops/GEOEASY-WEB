@@ -1,17 +1,18 @@
 {
   "date": "2026-11-25",
-  "timezone": "Asia/Saigon",
-  "update": "U100_U107_CLIMATE_REASONING",
-  "siteVersion": 69,
+  "timezone": "Asia/Bangkok",
+  "update": "BLENDER_SKILLS_3D_ANIMATION_REFINEMENT",
+  "siteVersion": 70,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_ae4c74c9a59081918c78b442dfb18a13",
-  "deploymentId": "appgdep_6b06fa43314c8191b2cb0d111c019adc",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_6b6acac660b881919fc3a89861128bf9",
+  "deploymentId": "appgdep_6b0711b6269881918fdfa8b0e53a9505",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
-  "archiveSha256": "9a70dc98f81c695af029c45de720d0af272357b75191493ff6280a37debd3daf",
-  "siteArchiveContentHash": "sha256:a8816363b4c757cfe5a6f531b79698a6a46220cb976f398b91ef6718669d5dbe",
+  "sourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951",
+  "archiveSha256": "5b150eb06f50af0d6e7a6f335691c58dc55ea65e8c700113f206de814a838457",
+  "siteArchiveContentHash": "sha256:63246843b4aa6d3c3505e688dca54b3af1e7129cbad7475ca5117c090a9661d4",
   "includes": [
+    "Requested Blender/3D animation refinement:94canonical local reference skills loaded,110total;8relevant pages reviewed.9models start moving where motion preference allows, visible play/pause and canvasSpace; bounded clocks/no hidden-time catchup/manual interaction pause. Water/wind keep scene objects, tectonics deform within stage, formation pools correct counts, session writes checkpoint750ms. BlenderCPU baked256px59KB normal and512pxlookdev; PBR/light detail preserves data geometry.443tests/typecheck/build pass;342protected files/196authored lessons/old GLB unchanged; no U108 increment or browser/device acceptance claimed.",
     "U100–U107:53summaries/8takeaway lists/8guides/16sourced self-checks;19SGK headings/34branches preserved. Wind3D/2D with hypothetical moisture/uplift thresholds, air/cloud/rain distinction and unknown descending precipitation; one-variable A/B plus model/field explanation scope. Three2D reasoning activities:3datasets/axis domains, supply planned cost/delivery scenarios,2actualWB sourcecards/snapshots.435tests/typecheck/build pass;331protected oldfiles/188other lessons unchanged. Original bank/Storage/Mono/solar/terrain/water/GLB/baseline preserved.",
     "U96–U99:19summaries/4takeaway lists/4guides/8sourced self-checks;10SGK topics/9branches preserved. Two synthetic watersheds, downhill flow3D/2D and mass-balanced8step surface budget; A/B frozen trials with held-variable guards;3water options with fictional budget/reserve, real evidence and own reasoning before rubric.422tests/typecheck/build pass;322protected oldfiles and192other lessons unchanged; bank/Storage/Mono/solar/GLB/baseline preserved.",
     "U93–U95: procedural terrain3D with top/oblique/rotate/zoom and2D fallback,3synthetic datasets and contour intervals, A–B selectors, exact triangle-split profiles and route length/ascent/grade metrics. U95 requires2distinct real facts and own reasoning/counterargument/missing-data responses before rubric; no NLP grading.411tests/typecheck/build pass;322oldfiles/196lessons/bank/Storage/Mono/solar65/GLB unchanged.",
@@ -84,68 +85,32 @@
   "access": "owner_only_unchanged",
   "verification": {
     "date": "2026-11-25",
-    "timezone": "Asia/Saigon",
-    "scope": "U100–U107 climate/model/reasoning expansion",
-    "validation": "handoff/evidence/u100-u107-2026-11-25/validation.json",
-    "testsPassed": 435,
+    "timezone": "Asia/Bangkok",
+    "scope": "Blender skill intake +9model animation/UI refinement",
+    "validation": "handoff/evidence/blender-animation-2026-11-25/validation.json",
+    "testsPassed": 443,
     "testsFailed": 0,
     "testProcessExitCode": 0,
-    "newTests": 13,
+    "newTests": 8,
     "typecheck": "passed",
     "productionBuild": "passed from exact clean source; existing chunk advisories",
     "cssProductionGuard": "passed in npm test",
-    "scientificCases": {
-      "orographicConfigs": 24,
-      "sampledPositionsPerConfig": 9,
-      "knownDefaultCloudPositions": 2,
-      "knownDefaultRainConditionPositions": 2,
-      "limitedMoisture": "no forced condensation in500–2500m models",
-      "cloudWithoutRain": "rich1500m + precipitationfalse =>2cloud positions/0rain positions",
-      "descendingBranch": "cloud/rain null, not false/dry",
-      "windReversal": "swaps geographic windward/leeward; symmetric mountain counts invariant",
-      "airHeight": "same triangulated surface +100m at every sample",
-      "supplyPlannedCost": [
-        1000,
-        1120
-      ],
-      "supplyMStopDelivery": [
-        0,
-        40
-      ],
-      "supplyNStopDelivery": [
-        100,
-        60
-      ],
-      "realSourceObservations": "two WB indicators; Viet Nam2020/2021; actual API snapshot values matched",
-      "sourceGrowthPercent": [
-        4.81471761989456,
-        1.6665160417681069
-      ]
-    },
-    "SSR": {
-      "readingModes": 18,
-      "modelContexts": 7,
-      "reasoningContexts": 21,
-      "uniqueIds": true,
-      "sourceAndUnitLabels": true,
-      "limit": "CSS omitted/WebGL fixture; no browser/GPU/touch/layout result"
-    },
-    "protectedUnchangedFiles": 331,
-    "unchangedLessons": 188,
+    "protectedUnchangedFiles": 342,
+    "unchangedLessons": 196,
     "sourceBuild": {
+      "sourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951",
       "clean": true,
-      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
-      "archiveFiles": 87,
-      "archiveFileHashesVerified": 87,
+      "archiveFiles": 91,
+      "archiveFileHashesVerified": 91,
       "entryReferences": {
         "present": 7,
         "missing": 0
       }
     },
-    "nativePublication": "succeeded; version/source/deployment/87files verified;87 local archive hashes match build/manifest; normalized native archive not downloaded again.",
-    "browserQA": "0new actual browser/GPU/touch/layout cases;15new O/R cases pending; S/T/W/V1/U72 and user receipts retain original attribution.",
+    "nativePublication": "succeeded; native version/source/deployment/91files verified;91local archive file hashes match build/manifest; normalized native archive not downloaded again.",
+    "browserQA": "0actual browser/GPU/touch/layout or device-FPS measurements added; M01–M12 and prior V1/model/device cases pending. Blender material lookdev not a web screenshot.",
     "academicBaseline": "unchanged;196in_review/0provisional",
-    "georeference": "old globe unverified; new procedural model synthetic/not georeferenced",
+    "georeference": "old globe unverified; no GLB/calibration/physics changes",
     "ownerAcceptedU69": "still69/69=100%"
   },
   "contentTotals": {
@@ -167,8 +132,8 @@
     "supplyCouncilActivities": 1,
     "sourceArgumentActivities": 1
   },
-  "nextDevelopmentUpdate": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
-  "notes": "v69 publishes U100–U107:8concise guides/16checks, qualitative wind-over-mountain3D/2D with one-variable frozen trials and scoped explanation checks, detective/supply/source reasoning lab with actual WorldBank snapshots.435tests/typecheck/build pass.9models/33linkedlessons;188other lessons and all body/bank/source unchanged.21/24=87.5% step count;18/21theory;4/4primarymodels implemented; browser/teacher/V1 acceptance pending.",
+  "nextDevelopmentUpdate": "U108 final3pilot summaries/transfer activity; U109 real devices/accessibility/model loading; U110 evidence-based pilot acceptance. Animation refinement published separately; V1/03Dec unchanged.",
+  "notes": "v70 user-requested animation/UI refinement across9library models: autoplay guarded by motion preference/visibility, play-pause and canvasSpace, stable water/wind scenes, incremental tectonic/formation poses, checkpointed sessionStorage and Blender-baked normal detail.443tests/typecheck/build pass;196lessons/bank/physics/GLB/calibration/baseline unchanged.94Blender reference skills loaded;110local entries. Expansion still21/24=87.5%; U108 next; real-device/browser/teacher/V1 acceptance pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -184,12 +149,12 @@
       "total": 10
     },
     "lastPublishedUpdate": "U69",
-    "nextUpdate": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
+    "nextUpdate": "U108 final3pilot summaries/transfer activity; U109 real devices/accessibility/model loading; U110 evidence-based pilot acceptance. Animation refinement published separately; V1/03Dec unchanged.",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
     "teacherAcceptance": "pending",
-    "browserAcceptance": "U69 owner accepted;v61basic dialog receipts kept;Q28 in progress. S/T/W/O/R and remaining V1/device cases pending.",
+    "browserAcceptance": "U69 accepted;v61basic-dialog receipts kept;Q28in progress. All prior S/T/W/O/R plus new M01–M12 and remaining V1/device checks pending.",
     "grade6": {
       "reviewed": 31,
       "total": 31,
@@ -225,7 +190,7 @@
       "total": 9
     },
     "nextStage": null,
-    "interfaceCheckpoint": "Mono retained; new model/lab reuse theme tokens, scene controls, responsive table/form patterns",
+    "interfaceCheckpoint": "Mono retained; common motion bar44px labels/Space hints and reduced-motion guards; actual375px/keyboard/touch still pending",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -243,17 +208,8 @@
     "candidateSiteVersion": null,
     "U69Complete": true
   },
-  "completedUpdates": [
-    "U100",
-    "U101",
-    "U102",
-    "U103",
-    "U104",
-    "U105",
-    "U106",
-    "U107"
-  ],
-  "releaseType": "learning_expansion_U100_U107",
+  "completedUpdates": [],
+  "releaseType": "user_requested_3d_motion_refinement_no_planned_update_increment",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -266,7 +222,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U100–U107 published v69 on explicit assignment;435tests/typecheck/build pass;03Dec/V1 acceptance unchanged."
+    "lastExecution": "User-requested3D motion/Blender refinement published v70;443tests/typecheck/build pass; no planned update increment or V1 deadline change."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -277,7 +233,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
-    "next": "Continue V1 observations on current v69; preserve historical v61 receipts and pending device cases.",
+    "next": "Continue observations on v70; preserve original v61 user receipts and pending U72device measurements.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -335,7 +291,7 @@
       "phone"
     ],
     "userFeedbackTargetVersion": 61,
-    "currentPublishedVersion": 69,
+    "currentPublishedVersion": 70,
     "currentRepairManualRetestPending": true
   },
   "learningExpansionProposal": {
@@ -349,7 +305,7 @@
     "primary3DModels": 4,
     "theoryPilotItems": 21,
     "criticalThinkingActivityPatterns": 4,
-    "timing": "U100–U107 assigned/published v69; U108 next; V1 and03Dec unchanged.",
+    "timing": "U100–U107 published v69, separately requested animation refinement v70; U108 next;21/24step count and V1 unchanged.",
     "original69ProgressUnchanged": true,
     "V1DeadlineUnchanged": "2026-12-03",
     "completedPreparatoryUpdates": 1,
@@ -382,7 +338,7 @@
     "nextUpdate": "U108",
     "draftReadyUpdates": [],
     "implementedTheoryLessons": 18,
-    "publishedSiteVersion": 69,
+    "publishedSiteVersion": 70,
     "manualAcceptance": "pending",
     "academicApprovalGranted": false,
     "implementedPrimary3DModels": 4
@@ -390,24 +346,39 @@
   "learningExpansionWork": {
     "completed": "U87 preparation plus U88–U107 published implementation",
     "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
-    "next": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
+    "next": "U108 final3pilot summaries/transfer activity; U109 real devices/accessibility/model loading; U110 evidence-based pilot acceptance. Animation refinement published separately; V1/03Dec unchanged.",
     "V1Complete": false,
     "newFeaturePublished": true,
-    "siteVersion": 69,
-    "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+    "siteVersion": 70,
+    "sourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951",
     "publishedFeatureUpdates": 20,
     "completedCountIncludingPreparation": 21,
     "percentByUpdateCount": 87.5,
     "manualAcceptance": "pending",
-    "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
+    "latestRefinementReport": "BLENDER_ANIMATION_2026-11-25.md",
     "implementedTheoryLessons": 18,
     "implementedPrimary3DModels": 4
   },
   "latestRefinement": {
     "date": "2026-11-25",
-    "report": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
-    "siteVersion": 65,
+    "timezone": "Asia/Bangkok",
+    "report": "BLENDER_ANIMATION_2026-11-25.md",
+    "siteVersion": 70,
     "newUpdateNumberAssigned": false,
-    "expansionStepsUnchanged": 5
+    "expansionStepsUnchanged": 21,
+    "modelsCovered": 9,
+    "skillIntake": "skills/BLENDER_INTAKE_2026-11-25.json"
+  },
+  "skillLibrary": {
+    "registry": "skills/REGISTRY_2026-11-25.json",
+    "localUniqueEntries": 110,
+    "priorEntries": 16,
+    "newBlenderReferenceEntries": 94,
+    "intake": "skills/BLENDER_INTAKE_2026-11-25.json",
+    "fullRelevantSkillPagesRead": 8,
+    "nativePluginOrMCPInstalled": false,
+    "BlenderCLIVersion": "4.3.2",
+    "actualCPUAssetBake": true,
+    "oldHealthcheckPreservedAsDatedSnapshot": true
   }
 }

@@ -2,13 +2,13 @@
   "date": "2026-11-25",
   "timezone": "Asia/Bangkok",
   "scope": "User-requested Blender skill intake + all9model motion/UI refinement",
-  "status": "implementation_tested_publication_pending",
+  "status": "published_implementation_real_browser_device_review_pending",
   "testsPassed": 443,
   "testsFailed": 0,
   "newTests": 8,
   "typecheck": "passed",
   "testProcessExitCode": 0,
-  "build": "pending_clean_source_commit",
+  "build": "passed_from_exact_clean_source_commit",
   "skills": {
     "oldEntries": 16,
     "newBlenderEntries": 94,
@@ -69,5 +69,18 @@
   "original69Progress": "69/69 owner accepted unchanged",
   "expansionProgress": "21/24=87.5% step count unchanged;18/21theory;4/4primarymodels",
   "newPlannedUpdateAssigned": false,
-  "nextUpdate": "U108"
+  "nextUpdate": "U108",
+  "siteVersion": 70,
+  "sourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951",
+  "sourceBuild": {
+    "sourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951",
+    "clean": true,
+    "archiveFiles": 91,
+    "archiveFileHashesVerified": 91,
+    "entryReferences": {
+      "present": 7,
+      "missing": 0
+    }
+  },
+  "nativePublication": "succeeded; native version/source/deployment/91files verified;91local archive file hashes match build/manifest; normalized native archive not downloaded again."
 }
