@@ -1,0 +1,126 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ weather fallback/retry retains scientific controls and step; a dry scenario never shows model rain (93.123534ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ weather trial freezes A/B and guards held variables; field inference and model inference reveal different scoped guidance (59.720375ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ detective needs real distinct evidence, keeps notes through axis zoom, and distinguishes support/refute/insufficient cases (43.826117ms)
+✔ supply and source activities retain truthful units, reset changed scenarios and hide guidance until own evidence-based attempt (29.070889ms)
+✔ new pages SSR accept only whitelisted lesson returns and keep unique IDs, source attribution and scientific limits (212.828709ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+Error: Test scene render failure
+    at SolarScene (file:///workspace/sites/geoeasy/src/features/solarLearning/SolarScene.tsx:1:98)
+    at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+    at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+    at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+    at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+    at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+    at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+    at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+    at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+    at performWorkOnRoot (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13153:39) {
+  [stack]: [Getter/Setter],
+  [message]: 'Test scene render failure'
+}
+
+The above error occurred in the <SolarScene> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ModelSceneBoundary.
+
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+Error: Test scene render failure
+    at TerrainScene (file:///workspace/sites/geoeasy/src/features/terrainLearning/TerrainScene.tsx:1:100)
+    at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+    at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+    at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+    at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+    at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+    at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+    at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+    at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+    at performWorkOnRoot (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13153:39) {
+  [stack]: [Getter/Setter],
+  [message]: 'Test scene render failure'
+}
+
+The above error occurred in the <TerrainScene> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ModelSceneBoundary.
+
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+Error: Test scene render failure
+    at WaterScene (file:///workspace/sites/geoeasy/src/features/waterLearning/WaterScene.tsx:1:98)
+    at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+    at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+    at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+    at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+    at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+    at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+    at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+    at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+    at performWorkOnRoot (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13153:39) {
+  [stack]: [Getter/Setter],
+  [message]: 'Test scene render failure'
+}
+
+The above error occurred in the <WaterScene> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ModelSceneBoundary.
+
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+Error: Test scene render failure
+    at OrographicScene (file:///workspace/sites/geoeasy/src/features/orographicLearning/OrographicScene.tsx:1:103)
+    at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+    at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+    at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+    at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+    at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+    at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+    at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+    at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+    at performWorkOnRoot (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13153:39) {
+  [stack]: [Getter/Setter],
+  [message]: 'Test scene render failure'
+}
+
+The above error occurred in the <OrographicScene> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ModelSceneBoundary.
+
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ all four model pages retain scientific controls and 2D data through scene failure and a fresh retry, without triggering whole-page recovery (373.125422ms)
+Error: Test scene chunk download failed
+    at <anonymous> (/workspace/sites/geoeasy/src/utils/modelSceneRecovery.test.ts:61:34)
+    at process.env.NODE_ENV.exports.act (/workspace/sites/geoeasy/node_modules/.pnpm/react@19.3.1/node_modules/react/cjs/react.development.js:890:22)
+    at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/modelSceneRecovery.test.ts:61:9)
+    at async Test.run (node:internal/test_runner/test:1409:7)
+    at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+  [stack]: [Getter/Setter],
+  [message]: 'Test scene chunk download failed'
+}
+
+The above error occurred in one of your React components.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ModelSceneBoundary.
+
+✔ rejected lazy scene load keeps the parent draft and 2D fallback; a new attempt calls the loader again and late failures after unmount do not update the parent (5.939629ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ terrain renderer failure preserves source, endpoints, exaggeration and 2D/profile access through retry (168.387492ms)
+✔ terrain argument requires two real distinct facts and own reasoning, retains notes for view changes, resets changed evidence (147.786487ms)
+✔ terrain SSR keeps safe lesson returns, unique diagram IDs, units and scientific limits (176.918469ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ water view failure preserves rain, basin, step and 2D/data access through retry; display changes preserve council notes (198.211682ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ water trial requires prediction, freezes captures, detects held changes, and hides rubric after edits or changing the tested variable (122.746941ms)
+✔ water council requires a feasible choice, two real distinct facts and own reasoning; changed goals invalidate hints (52.378181ms)
+✔ water SSR validates all five returns, rejects foreign contexts, and exposes units, sources and unique diagram IDs (105.04733ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3609.869276

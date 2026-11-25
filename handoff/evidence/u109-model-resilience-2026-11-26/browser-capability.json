@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Asia/Bangkok",
+  "environmentId": "ccarenv_b64_Y2NhcmVudl8xMTc4YWNmMGIwNzA4MTkxYjY3YTMzYTkyNDRlY2FiNw",
+  "source": "cloud_environment.environment_status and read-only filesystem/tool inventory",
+  "environment": "running and connected",
+  "observationsCurrent": true,
+  "remoteDesktopEnabled": true,
+  "remoteDesktopState": "unknown",
+  "browserRuntimeAndPluginFilesExist": true,
+  "offeredDesktopControlOrViewerTool": false,
+  "actualBrowserActions": 0,
+  "previewServerStarted": false,
+  "alternativeBrowserInstalledOrControlled": false,
+  "interpretation": "Desktop capability exists but no control/viewer tool offered in this chat;not disabled or setup_failed. Project checks continue;real browser/device cases remain pending.",
+  "siteSkillRule": "If cua_repl.js is unavailable,skip browser QA"
+}

@@ -26,7 +26,7 @@ test('lesson 3D links cover all42 library associations and retain lesson/module/
   assert.deepEqual(actual.map(m=>m.id),expected.map(m=>m.id));if(actual.length)linkedLessons++;
   for(const model of actual){links++;models.add(model.id);const url=new URL(model.href,'https://geoeasy.test');
    assert.equal(url.origin,'https://geoeasy.test');assert.equal(url.searchParams.get('from'),lesson.id);assert(model.tagLabel.endsWith('3D'));
-   const item=expected.find(m=>m.id===model.id)!;assert.equal(url.pathname,new URL(item.href,'https://geoeasy.test').pathname);
+   const item=expected.find(m=>m.id===model.id)!;assert.equal(model.title,item.title);assert.equal(url.pathname,new URL(item.href,'https://geoeasy.test').pathname);
    if(model.id==='sun-earth')assert.equal(url.searchParams.get('che-do'),lesson.id==='geo6-b07'?'tu-quay':'mua');
    else if(EARTH_MODULES.some(m=>m.id===model.id))assert.equal(url.searchParams.get('modun'),model.id);
   }

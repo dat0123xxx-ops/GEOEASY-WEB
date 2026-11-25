@@ -1,0 +1,48 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+Error: Test scene render failure
+    at SolarScene (file:///workspace/sites/geoeasy/src/features/solarLearning/SolarScene.tsx:1:98)
+    at Object.react_stack_bottom_frame (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:16690:20)
+    at renderWithHooks (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:5126:22)
+    at updateFunctionComponent (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7302:19)
+    at beginWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:8851:18)
+    at runWithFiberInDEV (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:2503:30)
+    at performUnitOfWork (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:14142:22)
+    at workLoopSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13986:41)
+    at renderRootSync (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13967:11)
+    at performWorkOnRoot (/workspace/sites/geoeasy/node_modules/.pnpm/react-test-renderer@19.3.1_react@19.3.1/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:13153:39) {
+  [stack]: [Getter/Setter],
+  [message]: 'Test scene render failure'
+}
+
+The above error occurred in the <SolarScene> component.
+
+React will try to recreate this component tree from scratch using the error boundary you provided, PageErrorBoundary.
+
+✖ all four model pages retain scientific controls and 2D data through scene failure and a fresh retry, without triggering whole-page recovery (166.52189ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 973.314825
+
+✖ failing tests:
+
+test at src/utils/modelSceneRecovery.test.ts:1:1950
+✖ all four model pages retain scientific controls and 2D data through scene failure and a fresh retry, without triggering whole-page recovery (166.52189ms)
+  AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /Chưa mở được trang học tập/. Input:
+  
+  'Chưa mở được trang học tậpEm kiểm tra kết nối rồi tải lại trang. Tiến độ và lượt ôn đã lưu trên trình duyệt vẫn được giữ.Tải lại trangVề trang chủ'
+  
+      at TestContext.<anonymous> (/workspace/sites/geoeasy/src/utils/modelSceneRecovery.test.ts:40:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Chưa mở được trang học tậpEm kiểm tra kết nối rồi tải lại trang. Tiến độ và lượt ôn đã lưu trên trình duyệt vẫn được giữ.Tải lại trangVề trang chủ',
+    expected: /Chưa mở được trang học tập/,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }

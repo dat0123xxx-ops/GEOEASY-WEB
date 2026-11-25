@@ -1,3 +1,4 @@
+import {ModelSceneBoundary} from '../modelMotion/ModelSceneBoundary';
 import React,{lazy,Suspense,useEffect,useMemo,useRef,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {Breadcrumb} from '../../components/ui/Breadcrumb';
@@ -14,8 +15,9 @@ import {useFeedback} from '../../components/ui/InteractionFeedback';
 import {useAnimationClock} from '../modelMotion/useAnimationClock';
 import {ModelPlaybackBar} from '../modelMotion/ModelPlaybackBar';
 
-const WaterScene=lazy(()=>import('./WaterScene').then(m=>({default:m.WaterScene})));
+const loadWaterScene=()=>import('./WaterScene').then(m=>({default:m.WaterScene}));
 export function WaterLearningPage(){
+ const [WaterScene,setWaterScene]=useState(()=>lazy(loadWaterScene));
  const {reducedMotion}=useFeedback(),[playing,setPlaying]=useState(()=>!reducedMotion),viewport=useRef<HTMLElement>(null),frame=useRef<(seconds:number)=>void>(()=>{}),phase=useRef(0);
  const [params]=useSearchParams(),from=params.get('from')??'',back=waterLessonHref(from);
  const [config,setConfig]=useState<WaterConfig>({...DEFAULT_WATER}),[stepIndex,setStepIndex]=useState(0),[view,setView]=useState<'3d'|'map'>('3d'),[error,setError]=useState(false),[exaggeration,setExaggeration]=useState(1);
@@ -25,6 +27,7 @@ export function WaterLearningPage(){
  const seek=(index:number)=>{setPlaying(false);phase.current=index;setStepIndex(index);};
  const change=(patch:Partial<WaterConfig>)=>{setPlaying(false);setConfig(c=>normalizeWater({...c,...patch}));};
  const spheresContext=EARTH_LESSON_MODULES.some(l=>l.lessonId===from&&l.module==='spheres')?from:undefined;
+ const failScene=()=>{setPlaying(false);setError(true);setView('map');};
  return <div className="ge-terrain-page ge-water-page">
   <Breadcrumb items={[{label:'Thư viện 3D',to:'/thu-vien-3d'},{label:'Lưu vực và dòng chảy'}]}/>
   <header className="ge-terrain-header"><span className="ge-eyebrow">GEOEASY · THEO DẤU NƯỚC BẰNG DỮ KIỆN</span><h1>Cùng một trận mưa.<br/>Nước đi về đâu?</h1><p>Đọc đường phân thủy và hướng xuống thấp, theo dõi cân bằng nước, rồi thử một thay đổi và bảo vệ lựa chọn bằng chứng cứ.</p><div className="ge-terrain-actions">{back&&<Link className="ge-button ge-button-primary" to={back}>← Trở lại bài đang học</Link>}<Link className="ge-button ge-button-quiet" to="/thu-vien-3d">Thư viện 3D</Link><Link className="ge-button ge-button-quiet" to={earthModuleUrl('spheres',spheresContext)}>Nối với mô-đun Các quyển ↗</Link></div></header>
@@ -41,8 +44,8 @@ export function WaterLearningPage(){
     <button type="button" className="ge-button ge-button-quiet" onClick={()=>{setConfig({...DEFAULT_WATER});seek(0);setExaggeration(1);}}>Đặt lại điều kiện</button>
    </section>
    <section ref={viewport} className="ge-terrain-card" aria-labelledby="water-view-heading"><h2 id="water-view-heading">Đường phân thủy chia hai hướng thoát</h2><ModelPlaybackBar playing={playing} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} reducedMotion={reducedMotion} running={clock.running} label="Mưa và dòng chảy · Lặp lượt minh hoạ"/>
-    <div className="ge-terrain-actions" role="group" aria-label="Cách xem lưu vực"><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='3d'} onClick={()=>{setError(false);setView('3d');}}>Không gian 3D</button><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='map'} onClick={()=>setView('map')}>Bản đồ 2D</button></div>
-    {view==='3d'?<Suspense fallback={<p role="status">Đang mở lưu vực…</p>}><WaterScene basin={config.basin} raining={raining} flowing={config.rainMm>0&&stepIndex>0} exaggeration={exaggeration} frameRef={frame} onPause={()=>setPlaying(false)} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} onError={()=>{setPlaying(false);setError(true);setView('map');}}/></Suspense>:<div className="ge-terrain-scroll" role="region" tabIndex={0} aria-label="Bản đồ hai lưu vực"><WaterMap basin={config.basin}/></div>}
+    <div className="ge-terrain-actions" role="group" aria-label="Cách xem lưu vực"><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='3d'} onClick={()=>{if(error)setWaterScene(()=>lazy(loadWaterScene));setError(false);setView('3d');}}>Không gian 3D</button><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='map'} onClick={()=>setView('map')}>Bản đồ 2D</button></div>
+    {view==='3d'?<ModelSceneBoundary onError={failScene}><Suspense fallback={<p role="status">Đang mở lưu vực…</p>}><WaterScene basin={config.basin} raining={raining} flowing={config.rainMm>0&&stepIndex>0} exaggeration={exaggeration} frameRef={frame} onPause={()=>setPlaying(false)} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} onError={failScene}/></Suspense></ModelSceneBoundary>:<div className="ge-terrain-scroll" role="region" tabIndex={0} aria-label="Bản đồ hai lưu vực"><WaterMap basin={config.basin}/></div>}
     {error&&<p role="status">Chưa mở được 3D. Bản đồ 2D, bảng và các hoạt động vẫn dùng được; chọn Không gian 3D để thử lại.</p>}
     <label htmlFor="water-exaggeration">Phóng đại chiều cao: <output>{exaggeration}</output>×</label><input id="water-exaggeration" type="range" min="1" max="3" step="0.5" value={exaggeration} onChange={e=>setExaggeration(Number(e.target.value))}/>
     <p className="ge-terrain-note">Ô tô xanh trong bản đồ 2D là lưu vực đang nhận mưa. Nét đứt: đường phân thủy X = 300 m. Mũi tên xanh: hướng từ ô cao xuống ô thấp; hai nét xanh dài: rãnh thoát ở X = 150/450 m. Vạch mưa và hạt xanh chuyển động chỉ minh hoạ; không biểu diễn thể tích hoặc thời gian nước tập trung tại cửa ra. Mỗi vòng phát lặp lại cùng lượt mưa giả định, không cộng thêm mưa vào bảng. Phóng đại chỉ thay hình vẽ.</p>

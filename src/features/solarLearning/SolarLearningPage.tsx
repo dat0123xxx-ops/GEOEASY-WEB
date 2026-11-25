@@ -1,3 +1,4 @@
+import {ModelSceneBoundary} from '../modelMotion/ModelSceneBoundary';
 import React,{lazy,Suspense,useEffect,useRef,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {Pause,Play} from 'lucide-react';
@@ -9,9 +10,10 @@ import {SolarDiagram} from './SolarDiagram';
 import {SolarInvestigation} from './SolarInvestigation';
 import './solarLearning.css';
 
-const SolarScene=lazy(()=>import('./SolarScene').then(m=>({default:m.SolarScene})));
+const loadSolarScene=()=>import('./SolarScene').then(m=>({default:m.SolarScene}));
 const SEASONS=[{angle:270,label:'Gần tháng 3'},{angle:0,label:'Gần tháng 6'},{angle:90,label:'Gần tháng 9'},{angle:180,label:'Gần tháng 12'}];
 export function SolarLearningPage(){
+ const [SolarScene,setSolarScene]=useState(()=>lazy(loadSolarScene));
  const [params,setParams]=useSearchParams(),mode=params.get('che-do')==='mua'?'mua':'tu-quay';
  const {reducedMotion}=useFeedback();
  const [config,setConfig]=useState<SolarConfig>({...DEFAULT_SOLAR_CONFIG});
@@ -19,6 +21,7 @@ export function SolarLearningPage(){
  const [visible,setVisible]=useState(true),viewport=useRef<HTMLDivElement>(null);
  const s=solarState(config),back=solarLessonHref(params.get('from')??'');
  const stop=()=>setPlaying(false);
+ const failScene=()=>{setSceneError(true);setView('2d');stop();};
  const apply=(next:SolarConfig)=>{stop();setConfig(normalizeSolar(next));};
  const change=(key:keyof SolarConfig,value:number)=>apply({...config,[key]:value});
  useEffect(()=>{if(reducedMotion)setPlaying(false);},[reducedMotion]);
@@ -71,8 +74,8 @@ export function SolarLearningPage(){
    <div className="ge-solar-observation">
     <section ref={viewport} className="ge-solar-card ge-solar-view" aria-label="Khung quan sát">
      <div className="ge-solar-playback"><button type="button" className="ge-button ge-button-primary" disabled={reducedMotion} aria-describedby="solar-playback-status" onClick={()=>setPlaying(v=>!v)}>{playing?<Pause size={20} aria-hidden="true"/>:<Play size={20} aria-hidden="true"/>}{playing?'Tạm dừng':'Phát tiếp'}</button><span id="solar-playback-status" role="status">{reducedMotion?'Giảm chuyển động · Dùng nút Tiến một bước':playing?(visible?'Đang phát · Quỹ đạo và tự quay':'Tạm ngừng khi khung mô hình ở ngoài màn hình'):'Đã tạm dừng · Phát tiếp từ vị trí hiện tại · Space trong khung3D để phát/tạm dừng'}</span></div>
-     <div className="ge-solar-actions" role="group" aria-label="Cách quan sát"><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='3d'} onClick={()=>{setSceneError(false);setView('3d');}}>Không gian 3D</button><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='2d'} onClick={()=>setView('2d')}>Sơ đồ 2D</button></div>
-     {view==='3d'?<Suspense fallback={<p role="status">Đang mở không gian quan sát…</p>}><SolarScene config={config} onInteract={stop} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} onError={()=>{setSceneError(true);setView('2d');stop();}}/></Suspense>:<SolarDiagram config={config}/>}
+     <div className="ge-solar-actions" role="group" aria-label="Cách quan sát"><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='3d'} onClick={()=>{if(sceneError)setSolarScene(()=>lazy(loadSolarScene));setSceneError(false);setView('3d');}}>Không gian 3D</button><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='2d'} onClick={()=>setView('2d')}>Sơ đồ 2D</button></div>
+     {view==='3d'?<ModelSceneBoundary onError={failScene}><Suspense fallback={<p role="status">Đang mở không gian quan sát…</p>}><SolarScene config={config} onInteract={stop} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} onError={failScene}/></Suspense></ModelSceneBoundary>:<SolarDiagram config={config}/>}
      {sceneError&&<p role="status">Chưa mở được khung 3D. Em vẫn có thể dùng sơ đồ và bảng; chọn Không gian 3D để thử lại.</p>}
      <p className="ge-solar-note">Vàng: Mặt Trời · đường xanh: trục Bắc–Nam · chấm A: vị trí quan sát. Kích thước, khoảng cách và tốc độ là quy ước; lưới là sơ đồ, không phải bản đồ địa lí.</p>
      <p className="ge-solar-note">Tốc độ tự quay và quỹ đạo được điều chỉnh riêng để dễ quan sát, không theo tỉ lệ ngày–năm thực tế. Space trong khung3D: phát/tạm dừng; kéo hoặc dùng phím đổi góc nhìn sẽ tạm dừng để em quan sát.</p>

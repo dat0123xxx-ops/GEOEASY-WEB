@@ -25,7 +25,7 @@ import { LEVEL_METADATA } from '../../content/curriculumData';
 import { ContentType } from '../../types';
 import { isLessonAuthored, getGradeContentStats, getLessonOutlineStatus } from '../../content/contentIndex';
 import { hasVisualLesson } from '../../content/visualLearningIndex';
-import { getLessonThreeDLinks } from '../../content/threeDLibrary';
+import { getLessonThreeDLinks } from '../../content/lessonThreeDLinks';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
   const isPractice = title?.toLowerCase().includes('thực hành');
