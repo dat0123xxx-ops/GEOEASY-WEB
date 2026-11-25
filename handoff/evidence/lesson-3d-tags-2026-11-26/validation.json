@@ -2,13 +2,13 @@
   "date": "2026-11-26",
   "timezone": "Asia/Bangkok",
   "scope": "User-requested 3D tags and contextual open links on related grade lesson cards",
-  "status": "checked_build_publication_pending",
+  "status": "published_UI_refinement_real_browser_check_pending",
   "testsPassed": 448,
   "testsFailed": 0,
   "newTests": 2,
   "testExitCode": 0,
   "typecheck": "passed",
-  "build": "pending_exact_clean_source",
+  "build": "passed_from_exact_clean_source_commit",
   "models": 9,
   "taggedLessons": 33,
   "tags": 42,
@@ -32,5 +32,13 @@
   "globeCalibration": "unverified unchanged",
   "expansionProgress": "22/24=91.7% unchanged;U109/U110not executed",
   "newPlannedUpdateAssigned": false,
-  "V1Complete": false
+  "V1Complete": false,
+  "siteVersion": 72,
+  "sourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
+  "archiveFileHashesVerified": 92,
+  "entryReferences": {
+    "present": 7,
+    "missing": 0
+  },
+  "nativePublication": "succeeded; native version/source/deployment/file count confirmed; normalized native archive not downloaded again"
 }

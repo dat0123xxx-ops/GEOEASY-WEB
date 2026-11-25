@@ -1,5 +1,11 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 26/11 — tag 3D trên bài học, v72
+
+Đã phát hành **v72**, mã nguồn `8036fe24187ba485b112d90db132a155785f6819`, theo yêu cầu gắn tag giống mẫu Địa cầu 3D. Danh sách lớp 6–12 có **33 bài với 42 tag và 42 nút mở**, đủ 9 mô hình hiện có; tám bài có nhiều mô hình giữ đủ lựa chọn. Đọc liên kết từ thư viện, mở đúng mô hình/chế độ và giữ đường quay lại bài; không tự gắn nhãn cho bài chưa có mô hình. Cụm tag/nút xuống dòng, nút tối thiểu 44 px và giữ Mono/sáng–tối. **448 kiểm thử, typecheck và build đạt**, hai kiểm thử mới. Xem `LESSON_3D_TAGS_2026-11-26.md` và `LATEST_RELEASE.json`.
+
+Đây là tinh chỉnh giao diện riêng, **giữ tiến độ 22/24 = 91,7% theo số bước**, pilot 21 bài/42 câu tự kiểm; U109/U110 chưa triển khai. 374 file cũ được bảo vệ và toàn bộ 196 bài, ngân hàng câu hỏi, mô hình/animation, Storage, GLB, baseline không đổi. Kiểm hiển thị 375 px/sáng–tối, chạm, bàn phím và vùng bấm trên trình duyệt thật còn chờ; các ca nghiệm thu cũ giữ trạng thái/bằng chứng. U69 đã nghiệm thu, V1 chưa chốt; 196 bài `in_review`, calibration `unverified`, mốc 03/12 giữ nguyên. Các mục bên dưới là lịch sử.
+
 ## 26/11 — U108 đã phát hành v71
 
 Đã phát hành **v71**, mã nguồn `cf1a7764045bb8bb3832e9046c521acf94e86ae1`: ba bài L7 B17, L11 B3 và L12 B31 có tóm tắt/ghi nhớ và sáu câu tự kiểm; hoạt động **Tự làm và chuyển giao** có ba cặp phiếu dữ kiện giả định. Hai bài làm được chốt riêng trước khi mở hướng đối chiếu; mức hỗ trợ, nhận xét giáo viên và tự sửa ghi riêng, chưa có chấm điểm tự động. **446 kiểm thử, typecheck và build đạt**, gồm ba kiểm thử mới. Xem `U108_TRANSFER_2026-11-26.md`, `LATEST_RELEASE.json` và checklist `U108_MANUAL_QA_2026-11-26.csv`.

@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U108 published v71: final3pilot guides and transfer practice;22/24step count. U109 real-device/accessibility andU110pilot acceptance remain pending;V1/03Dec unchanged.",
+  "implementationTiming": "U108publishedv71, requested lesson3Dtag refinementv72 separately.22/24steps,21/21pilotguides unchanged;U109/U110andV1acceptance stillpending.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -1140,12 +1140,12 @@
     "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
     "next": "U109: real device/browser/accessibility/model loading checks with environment evidence; U110: teacher/pilot acceptance. V1 deadline03Dec unchanged.",
-    "publishedSiteVersion": 71,
-    "publishedSourceCommit": "cf1a7764045bb8bb3832e9046c521acf94e86ae1",
+    "publishedSiteVersion": 72,
+    "publishedSourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
     "latestAuthorizationOn": "2026-11-26"
   },
   "currentPublished": {
-    "siteVersion": 71,
+    "siteVersion": 72,
     "libraryModels": 9,
     "libraryLinkedLessons": 33,
     "theoryPilotItemsImplemented": 21,
@@ -1173,7 +1173,7 @@
       "U108"
     ],
     "manualAcceptance": "pending",
-    "latestRefinementReport": "BLENDER_ANIMATION_2026-11-25.md",
+    "latestRefinementReport": "LESSON_3D_TAGS_2026-11-26.md",
     "latestContentReport": "U108_TRANSFER_2026-11-26.md",
     "totalStudyGuides": 21,
     "totalSelfChecks": 42,
@@ -1192,6 +1192,15 @@
       "siteVersion": 70,
       "sourceCommit": "e410e4d5594ff686e2be0c7a83849769e6987951",
       "scope": "94Blenderreference skills + motion/UI across9library models",
+      "countsAsPlannedUpdate": false,
+      "browserAndDeviceAcceptance": "pending"
+    },
+    {
+      "date": "2026-11-26",
+      "report": "LESSON_3D_TAGS_2026-11-26.md",
+      "siteVersion": 72,
+      "sourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
+      "scope": "Specific3Dtags/contextual model actions on33related lesson cards/42associations",
       "countsAsPlannedUpdate": false,
       "browserAndDeviceAcceptance": "pending"
     }

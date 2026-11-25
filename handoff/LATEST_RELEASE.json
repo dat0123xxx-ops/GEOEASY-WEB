@@ -1,17 +1,18 @@
 {
   "date": "2026-11-26",
   "timezone": "Asia/Bangkok",
-  "update": "U108",
-  "siteVersion": 71,
+  "update": "LESSON_3D_TAGS",
+  "siteVersion": 72,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_be8e3fec45b88191a9a57479e3a772ed",
-  "deploymentId": "appgdep_6b0718ec446c8191a2cb432f9d8675ed",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8a9da0049b0c81919aa48ced821ba831",
+  "deploymentId": "appgdep_6b071b7bd3e8819191ed238cc41652c3",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "cf1a7764045bb8bb3832e9046c521acf94e86ae1",
-  "archiveSha256": "793bb329d41f4057dde7e084a36cb9eda8ecbe0947a6643f6b9d7314ac0fc4fd",
-  "siteArchiveContentHash": "sha256:f78aa50d8d5bcb9f6f2c4d3929a06e3b718fb6fa96cca2fa329196d15d248a53",
+  "sourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
+  "archiveSha256": "1a208d90da5e7d2be2a926cc830213b1d1ac8ce95c2b752e147c4b04cfe4164c",
+  "siteArchiveContentHash": "sha256:e82713ec3349db3a628ff1e683eda680c5b44acf8258f80636c19dad8a7048e2",
   "includes": [
+    "v72 requested lesson-card3D tags:33related lessons/42tags/42contextual model actions,9models;8multimodel lessons retain all choices. Library metadata is authoritative, no unrelated lesson tagged. Links retain from/modun/solar mode, separate lesson-detail link; Mono tokens/wrapping/44px actions.448tests/typecheck/build pass;374protected oldfiles and196authored lessons unchanged. No U109/U110 progress or browser acceptance added.",
     "U108: final3pilot lessons/22summary fields/3takeaway lists/3guides/6self-checks,9SGK headings/13branches preserved. Three synthetic before-after transfer pair sets with independent frozen responses; guidance after both, teacher/support/revision notes.446tests/typecheck/build pass;359protected oldfiles/193other lessons unchanged.21guides/42checks;22/24=91.7% step count. No measured learning-effect, real-browser or V1 acceptance claim.",
     "Requested Blender/3D animation refinement:94canonical local reference skills loaded,110total;8relevant pages reviewed.9models start moving where motion preference allows, visible play/pause and canvasSpace; bounded clocks/no hidden-time catchup/manual interaction pause. Water/wind keep scene objects, tectonics deform within stage, formation pools correct counts, session writes checkpoint750ms. BlenderCPU baked256px59KB normal and512pxlookdev; PBR/light detail preserves data geometry.443tests/typecheck/build pass;342protected files/196authored lessons/old GLB unchanged; no U108 increment or browser/device acceptance claimed.",
     "U100–U107:53summaries/8takeaway lists/8guides/16sourced self-checks;19SGK headings/34branches preserved. Wind3D/2D with hypothetical moisture/uplift thresholds, air/cloud/rain distinction and unknown descending precipitation; one-variable A/B plus model/field explanation scope. Three2D reasoning activities:3datasets/axis domains, supply planned cost/delivery scenarios,2actualWB sourcecards/snapshots.435tests/typecheck/build pass;331protected oldfiles/188other lessons unchanged. Original bank/Storage/Mono/solar/terrain/water/GLB/baseline preserved.",
@@ -87,31 +88,31 @@
   "verification": {
     "date": "2026-11-26",
     "timezone": "Asia/Bangkok",
-    "scope": "U108 final3pilot summaries and transfer practice",
-    "validation": "handoff/evidence/u108-transfer-2026-11-26/validation.json",
-    "testsPassed": 446,
+    "scope": "Requested3Dtags/contextual open actions on grade lesson cards",
+    "validation": "handoff/evidence/lesson-3d-tags-2026-11-26/validation.json",
+    "testsPassed": 448,
     "testsFailed": 0,
     "testProcessExitCode": 0,
-    "newTests": 3,
+    "newTests": 2,
     "typecheck": "passed",
     "productionBuild": "passed from exact clean source; existing chunk advisories",
     "cssProductionGuard": "passed in npm test",
-    "protectedUnchangedFiles": 359,
-    "unchangedOtherLessons": 193,
+    "protectedUnchangedFiles": 374,
+    "unchangedLessons": 196,
     "sourceBuild": {
-      "sourceCommit": "cf1a7764045bb8bb3832e9046c521acf94e86ae1",
+      "sourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
       "clean": true,
-      "archiveFiles": 91,
-      "archiveFileHashesVerified": 91,
+      "archiveFiles": 92,
+      "archiveFileHashesVerified": 92,
       "entryReferences": {
         "present": 7,
         "missing": 0
       }
     },
-    "nativePublication": "succeeded; native version/source/deployment/91files confirmed; local archive91files verified; native normalized archive not downloaded again",
-    "browserQA": "0actual browser/device cases added; new C01–C08 plus prior V1/S/T/W/O/R/M/device cases pending",
-    "academicBaseline": "unchanged;196in_review/0provisional;teacher review pending",
-    "georeference": "old globe unverified;models/physics/GLB unchanged",
+    "nativePublication": "succeeded; native version/source/deployment/file count confirmed; local archive hashes verified; normalized native archive not downloaded again",
+    "browserQA": "0new real browser/touch/keyboard/layout measurements. New lesson-tag manual checks and prior V1/S/T/W/O/R/M/C/device cases pending.",
+    "academicBaseline": "unchanged;196in_review/0provisional",
+    "georeference": "old globe unverified;all models/physics/GLB unchanged",
     "ownerAcceptedU69": "still69/69=100%"
   },
   "contentTotals": {
@@ -137,7 +138,7 @@
     "transferSheets": 6
   },
   "nextDevelopmentUpdate": "U109: real device/browser/accessibility/model loading checks with environment evidence; U110: teacher/pilot acceptance. V1 deadline03Dec unchanged.",
-  "notes": "v71 U108: final3pilot summaries and before-after transfer practice;21/21pilot guides/42self-checks,22/24=91.7% by step count.446tests/typecheck/build pass.193other lessons, bank, original models/animationv70, Storage schema, GLB, calibration and approval baseline preserved. Teacher equivalence/outcomes, real-browser/device and V1 acceptance pending; nextU109/U110.",
+  "notes": "v72 separate requested UI refinement: all33known3D-related lesson cards show42specific tags and42model actions. All9existing models covered,8multimodel cards keep choices/context.448tests/typecheck/build pass;196lessons/bank/Storage/models/animation/GLB/calibration/baseline unchanged. Expansion remains22/24=91.7%,21/21guides;U109/U110next,real-device/browser/teacher/V1acceptance pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -194,7 +195,7 @@
       "total": 9
     },
     "nextStage": null,
-    "interfaceCheckpoint": "Mono retained; common motion bar44px labels/Space hints and reduced-motion guards; actual375px/keyboard/touch still pending",
+    "interfaceCheckpoint": "Mono retained; specific3D tags andcontextual44px model links across33related lessons, multiple models wrap;actual375px/keyboard/touch remains pending",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -212,10 +213,8 @@
     "candidateSiteVersion": null,
     "U69Complete": true
   },
-  "completedUpdates": [
-    "U108"
-  ],
-  "releaseType": "learning_expansion_U108_published_implementation_browser_teacher_review_pending",
+  "completedUpdates": [],
+  "releaseType": "user_requested_lesson_3D_tags_refinement_no_planned_update_increment",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -228,7 +227,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U108 published v71;446tests/typecheck/build pass;21/21pilot guides. V1 acceptance and03Dec deadline unchanged."
+    "lastExecution": "Requested lesson3Dtag refinement publishedv72;448tests/typecheck/build pass;22/24step count and03DecV1deadline unchanged."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -239,7 +238,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
-    "next": "Continue observations on v71; preserve original v61 user receipts and pending U72device measurements. U109 overlaps device/accessibility evidence, not automatic acceptance.",
+    "next": "Continue observations onv72; preserve originalv61user receipts and pendingU72device measurements. U109/U110not executed by this UI refinement.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -297,7 +296,7 @@
       "phone"
     ],
     "userFeedbackTargetVersion": 61,
-    "currentPublishedVersion": 71,
+    "currentPublishedVersion": 72,
     "currentRepairManualRetestPending": true
   },
   "learningExpansionProposal": {
@@ -311,7 +310,7 @@
     "primary3DModels": 4,
     "theoryPilotItems": 21,
     "criticalThinkingActivityPatterns": 4,
-    "timing": "U108 published v71 after v70 animation refinement;22/24step count,21/21pilot theory implemented;V1 separate.",
+    "timing": "U108content/transfer publishedv71; lesson-card3D tags refinedv72 separately.22/24step count andV1acceptance unchanged.",
     "original69ProgressUnchanged": true,
     "V1DeadlineUnchanged": "2026-12-03",
     "completedPreparatoryUpdates": 1,
@@ -345,10 +344,11 @@
     "nextUpdate": "U109",
     "draftReadyUpdates": [],
     "implementedTheoryLessons": 21,
-    "publishedSiteVersion": 71,
+    "publishedSiteVersion": 72,
     "manualAcceptance": "pending",
     "academicApprovalGranted": false,
-    "implementedPrimary3DModels": 4
+    "implementedPrimary3DModels": 4,
+    "latestRefinementReport": "LESSON_3D_TAGS_2026-11-26.md"
   },
   "learningExpansionWork": {
     "completed": "U87 preparation plus U88–U108 published implementation",
@@ -356,27 +356,30 @@
     "next": "U109: real device/browser/accessibility/model loading checks with environment evidence; U110: teacher/pilot acceptance. V1 deadline03Dec unchanged.",
     "V1Complete": false,
     "newFeaturePublished": true,
-    "siteVersion": 71,
-    "sourceCommit": "cf1a7764045bb8bb3832e9046c521acf94e86ae1",
+    "siteVersion": 72,
+    "sourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
     "publishedFeatureUpdates": 21,
     "completedCountIncludingPreparation": 22,
     "percentByUpdateCount": 91.7,
     "manualAcceptance": "pending",
-    "latestRefinementReport": "BLENDER_ANIMATION_2026-11-25.md",
+    "latestRefinementReport": "LESSON_3D_TAGS_2026-11-26.md",
     "implementedTheoryLessons": 21,
     "implementedPrimary3DModels": 4,
     "transferPairSets": 3,
     "transferSheets": 6
   },
   "latestRefinement": {
-    "date": "2026-11-25",
+    "date": "2026-11-26",
     "timezone": "Asia/Bangkok",
-    "report": "BLENDER_ANIMATION_2026-11-25.md",
-    "siteVersion": 70,
+    "report": "LESSON_3D_TAGS_2026-11-26.md",
+    "siteVersion": 72,
+    "sourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
+    "type": "lesson_cards_3D_tags",
     "newUpdateNumberAssigned": false,
-    "expansionStepsUnchanged": 21,
+    "expansionStepsUnchanged": 22,
     "modelsCovered": 9,
-    "skillIntake": "skills/BLENDER_INTAKE_2026-11-25.json"
+    "taggedLessons": 33,
+    "tagsAndOpenActions": 42
   },
   "skillLibrary": {
     "registry": "skills/REGISTRY_2026-11-25.json",
@@ -389,5 +392,15 @@
     "BlenderCLIVersion": "4.3.2",
     "actualCPUAssetBake": true,
     "oldHealthcheckPreservedAsDatedSnapshot": true
+  },
+  "lesson3DDiscoverability": {
+    "report": "LESSON_3D_TAGS_2026-11-26.md",
+    "taggedLessons": 33,
+    "tagCount": 42,
+    "modelActions": 42,
+    "models": 9,
+    "multipleModelLessons": 8,
+    "metadataSource": "src/content/threeDLibrary.ts",
+    "actualBrowserCheck": "pending"
   }
 }

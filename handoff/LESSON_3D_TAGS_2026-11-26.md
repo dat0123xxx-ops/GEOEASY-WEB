@@ -2,6 +2,8 @@
 
 26/11/2026, Asia/Bangkok. Người dùng gửi ảnh thẻ L6 B1 có nhãn Địa cầu 3D/nút Mở 3D và yêu cầu gắn các tag tương tự cho bài liên quan. Đây là tinh chỉnh giao diện được giao riêng, không triển khai hoặc tăng tiến độ U109/U110.
 
+Đã phát hành **v72**, source `8036fe24187ba485b112d90db132a155785f6819`, cùng địa chỉ/quyền truy cập. **448 kiểm thử, typecheck và build đạt**; 92 file gói dựng khớp manifest/build, native xác nhận version/source/deployment/file count.
+
 ## Kết quả
 
 Danh sách lớp 6–12 hiện đọc liên kết từ `THREE_D_LIBRARY`, thay cho kiểm riêng `simulationId === 'trai-dat-3d'`. Có **33 bài, 42 liên kết, đủ 9 mô hình**. Tám bài có nhiều mô hình giữ đủ lựa chọn, tối đa ba mô hình/bài. 163 bài chưa có liên kết 3D trong thư viện không được tự gắn nhãn.
