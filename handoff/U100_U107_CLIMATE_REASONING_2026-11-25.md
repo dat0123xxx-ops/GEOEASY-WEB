@@ -1,6 +1,6 @@
 # U100–U107 — Gió vượt núi và thực hành lập luận
 
-25/11/2026, Asia/Saigon. Người dùng giao trực tiếp “Tiến hành từ U100-107”. Đã triển khai tám đợt;435/435test và typecheck đạt,13test mới. Đang chuẩn bị bản dựng/phát hành vào cùng Site owner-private. Mốc V1 03/12 và các ca nghiệm thu đang chờ không đổi. Không triển khai U108–U110 trong phiên này.
+25/11/2026, Asia/Saigon. Người dùng giao trực tiếp “Tiến hành từ U100-107”. Đã phát hành **Site v69** thành công, source`4ab3b6a382a28c5127fb83f0b296f3388079ff8c`, cùng địa chỉ/owner-private.435/435test, typecheck và build đạt;13test mới. Metadata native ở `LATEST_RELEASE.json` và evidence/publication.json. Mốc V1 03/12 và các ca nghiệm thu đang chờ không đổi. Không triển khai U108–U110 trong phiên này.
 
 | Đợt | Kết quả ứng dụng |
 | --- | --- |
@@ -43,4 +43,7 @@ Bộ đầu phát hiện2fixture mục lục cũ kế thừa L7B1 trước khi c
 
 CSS bỏ qua/renderer-controls dùng fixture CPU, không phải browser/GPU/touch hoặc đánh giá layout. Chưa có công cụ browser control/viewer/cua_repl.js trong môi trường; không mở server preview hoặc cài browser thay thế. Checklist O01–O08/R01–R07 mới chưa chạy; S/T/W/V1/U72 cũ giữ trạng thái. Q28Đang kiểm,32caseV1khác chưa bắt đầu,6đo thiết bị chờ. Không gán phản hồi v61 hoặc nghiệm thuU69 thành kết quả bản mới.
 
-Sau khi native xác nhận phát hành, tiến độ mở rộng là21/24bước=87,5% theo số bước:U87chuẩn bị và20đợt tính năng. Lý thuyết pilot18/21,4/4mô hình ưu tiên được triển khai, chưa phải duyệt học thuật/hiệu quả học tập hoặc phần trăm có trọng số toàn dự án. Chuỗi gốc69/69 đã nghiệm thu giữ nguyên. TiếpU108ba bản tóm tắt cuối và bài chuyển giao, rồiU109thiết bị/accessibility/tải mô hình,U110nghiệmthu pilot theo nguồn bằng chứng. Không tự đánh dấu các ca này hoàn tất. Giữ mốc đo28/11,đóng băng30/11,nghiệmthu01–02/12,bàn giao03/12.
+Native đã xác nhận phát hành; tiến độ mở rộng là21/24bước=87,5% theo số bước:U87chuẩn bị và20đợt tính năng. Lý thuyết pilot18/21,4/4mô hình ưu tiên được triển khai, chưa phải duyệt học thuật/hiệu quả học tập hoặc phần trăm có trọng số toàn dự án. Chuỗi gốc69/69 đã nghiệm thu giữ nguyên. TiếpU108ba bản tóm tắt cuối và bài chuyển giao, rồiU109thiết bị/accessibility/tải mô hình,U110nghiệmthu pilot theo nguồn bằng chứng. Không tự đánh dấu các ca này hoàn tất. Giữ mốc đo28/11,đóng băng30/11,nghiệmthu01–02/12,bàn giao03/12.
+
+
+Build từ commit sạch đúng source phát hành;87file archive khớp manifest/build,7tham chiếu entry không thiếu. Native xác nhận v69/source/deployment/87file; archive chuẩn hoá native chưa tải lại. Gói nén24.370.080bytes; chỉ manifest+dist,khôngcredential/source. Các cảnh báo chunk lớn cũ được giữ tronglog. Một shell wrapper từng báoexit1 cạnh435pass/0fail; đã chạy lại nguyên trạng bằng Python subprocess, exit0được lưu rõ trong test-process-result.json. Không sửa app để xử lí lần kiểm wrapper này.

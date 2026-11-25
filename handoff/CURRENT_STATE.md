@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 25/11/2026
 
+## 25/11 — U100–U107 đã phát hành v69
+
+U100–U107 đã phát hành **v69**, source`4ab3b6a382a28c5127fb83f0b296f3388079ff8c`:8bài khí hậu/dân cư–kinh tế được bổ sung53summary/8guide/16selfChecks; gió vượt núi3D/2D, A/B một biến và kiểm lời giải thích; phòng thực hành thám tử dữ liệu/chuỗi cung ứng/kiểm nguồn WB. **435tests/typecheck/build đạt**,13test mới. Thư viện9mô hình/33bài;18guide/36câu tự kiểm. Xem `U100_U107_CLIMATE_REASONING_2026-11-25.md`, `LATEST_RELEASE.json`, checklist O01–O08/R01–R07.
+
+Lộ trình mở rộng **21/24bước=87,5% theo số bước**,20đợt tính năng+U87chuẩn bị; lý thuyết pilot18/21,4/4mô hình ưu tiên triển khai. TiếpU108ba bài cuối/chuyển giao, U109thiết bị/accessibility/tải, U110nghiệmthu pilot. Giữ188bài khác, mọi body/nguồn/bank/Storage/Mono/mô hình cũ/GLB/baseline;196in_review và calibrationunverified. Browser/GPU/touch/giáo viên/V1 chưa nghiệm thu,03/12 không đổi. Các mục dưới giữ lịch sử.
+
 ## 25/11 — U96–U99 đã phát hành v68
 
 U96–U99 đã phát hành **v68**, source `b7764301f0f62ef885b705df3fe834e6a7b20cee`:4bài nước/nguy cơ thiên tai có tóm tắt và8câu tự kiểm; mô hình lưu vực3D/2D, cân bằng nước8bước, phép thử A/B một biến và hội đồng3giải pháp với ngân sách giả định. **422tests/typecheck/build đạt**, thêm11test;19ca đích cuối đạt. Thư viện8mô hình/31bài liên kết;10guide/20câu tự kiểm. Xem `U96_U99_WATER_LEARNING_2026-11-25.md`, `LATEST_RELEASE.json`, checklist W01–W08.

@@ -1,7 +1,7 @@
 {
   "created": "2026-11-25",
   "timezone": "Asia/Saigon",
-  "status": "U87_complete_U88_U99_published",
+  "status": "U87_complete_U88_U107_published",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
   "scope": "User explicitly assigned U93,U94,U95; preparation and implementation complete through U95. V1/browser/academic acceptance stays separate.",
   "baseline": {
@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U96–U99 published now on explicit request; U100 next.03Dec V1 deadline unchanged.",
+  "implementationTiming": "U100–U107 explicitly assigned and published v69; U108 next;03Dec V1 deadline unchanged.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -54,7 +54,7 @@
     "relationship": "U78–U84 remain question-bank pilots and may share review sessions, not duplicate question writing; U85 remains optional local backup and needs schema design before persistent open-response drafts."
   },
   "proposedUpdates": 24,
-  "proposedCompleted": 13,
+  "proposedCompleted": 21,
   "addedToOriginalProgress": false,
   "pilot": {
     "theoryItems": 21,
@@ -482,7 +482,7 @@
     {
       "id": "U100",
       "title": "Lý thuyết ngắn: gió và địa hình",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo7-b01",
         "geo8-b04",
@@ -494,12 +494,20 @@
       "dependencies": [
         "U87"
       ],
-      "theoryPilot": true
+      "theoryPilot": true,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U101",
       "title": "3D không khí vượt núi",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo8-b04",
         "geo10-b09",
@@ -510,12 +518,20 @@
       "dependencies": [
         "U100"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U102",
       "title": "Đối chiếu nguồn ẩm và đổi hướng gió",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo7-b01",
         "geo8-b04",
@@ -527,12 +543,20 @@
       "dependencies": [
         "U101"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U103",
       "title": "Kiểm chứng hai lời giải thích khí hậu",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo8-b04",
         "geo10-b09"
@@ -543,12 +567,20 @@
         "U102",
         "U91"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U104",
       "title": "Lý thuyết ngắn: dân cư và kinh tế",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo9-b02",
         "geo11-b01",
@@ -560,12 +592,20 @@
       "dependencies": [
         "U87"
       ],
-      "theoryPilot": true
+      "theoryPilot": true,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U105",
       "title": "Thám tử dữ liệu",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo9-b02",
         "geo11-b01",
@@ -576,12 +616,20 @@
       "dependencies": [
         "U104"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U106",
       "title": "Phương án chuỗi cung ứng",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo11-b02",
         "geo11-b03"
@@ -592,12 +640,20 @@
         "U104",
         "U99"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U107",
       "title": "Bàn kiểm chứng nguồn và lập luận",
-      "status": "queued_after_v1",
+      "status": "published_implementation_browser_QA_pending",
       "lessonIds": [
         "geo11-b01",
         "geo11-b03",
@@ -609,7 +665,15 @@
         "U105",
         "U106"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "featurePublished": true,
+      "publishedOn": "2026-11-25",
+      "siteVersion": 69,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "manualAcceptance": "pending",
+      "academicApproval": "not granted",
+      "authorization": "Tiến hành từ U100-107"
     },
     {
       "id": "U108",
@@ -772,7 +836,23 @@
       "existing": "Mở rộng Khí áp & gió mùa bằng mặt cắt địa hình; không lặp mô-đun gió mùa.",
       "interaction": "Đổi nguồn ẩm, hướng gió và địa hình; xem các bước đi lên/ngưng tụ/đi xuống theo giả định.",
       "thinkingQuestion": "Thông tin về hướng gió đã đủ giải thích chênh lệch mưa giữa hai sườn chưa?",
-      "complexity": "cao"
+      "complexity": "cao",
+      "status": "published_implementation_browser_teacher_review_pending",
+      "siteVersion": 69,
+      "route": "/mo-hinh-3d/gio-vuot-nui",
+      "implementedLessonIds": [
+        "geo7-b01",
+        "geo8-b04",
+        "geo10-b09",
+        "geo12-b03"
+      ],
+      "remainingProposedLessonIds": [
+        "geo6-b16",
+        "geo7-b05",
+        "geo12-b02"
+      ],
+      "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+      "scientificScope": "Qualitative ascent/air/cloud distinction with authored thresholds; descending cloud/rain unknown, no °C/mm forecast or fixed parcel lapse rate."
     },
     {
       "id": "karst-groundwater",
@@ -1010,7 +1090,7 @@
   },
   "execution": {
     "started": "2026-11-25",
-    "authorizationQuote": "Tiếp tục thực hiện u96-u99",
+    "authorizationQuote": "Tiến hành từ U100-107",
     "completedUpdates": [
       "U87",
       "U88",
@@ -1024,31 +1104,39 @@
       "U96",
       "U97",
       "U98",
-      "U99"
+      "U99",
+      "U100",
+      "U101",
+      "U102",
+      "U103",
+      "U104",
+      "U105",
+      "U106",
+      "U107"
     ],
-    "completedCount": 13,
+    "completedCount": 21,
     "totalUpdates": 24,
-    "percentByUpdateCount": 54.2,
-    "featureUpdatesPublished": 12,
-    "basis": "Completed implementation steps: one preparation and twelve published feature updates. Browser/academic acceptance and weighted project progress remain separate.",
-    "report": "U96_U99_WATER_LEARNING_2026-11-25.md",
+    "percentByUpdateCount": 87.5,
+    "featureUpdatesPublished": 20,
+    "basis": "Implementation step count: one preparation and20published feature updates. Browser/academic/pilot acceptance and weighted project progress separate.",
+    "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
     "contract": "learning/U87_LEARNING_CONTRACT_2026-11-25.json",
     "matrix": "U87_PILOT_MATRIX_2026-11-25.csv",
-    "nextUpdate": "U100",
-    "nextFeatureGate": "U100 next; V1 acceptance remains independent.",
+    "nextUpdate": "U108",
+    "nextFeatureGate": "U108 then U109/U110; V1 acceptance remains independent.",
     "draftReadyUpdates": [],
     "draftReadyCount": 0,
     "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
-    "next": "U100 climate/terrain concise content for L7B1/L8B4/L10B9/L12B3; V1 browser/device acceptance remains independent.",
-    "publishedSiteVersion": 68,
-    "publishedSourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee"
+    "next": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
+    "publishedSiteVersion": 69,
+    "publishedSourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c"
   },
   "currentPublished": {
-    "siteVersion": 68,
-    "libraryModels": 8,
-    "libraryLinkedLessons": 31,
-    "theoryPilotItemsImplemented": 10,
+    "siteVersion": 69,
+    "libraryModels": 9,
+    "libraryLinkedLessons": 33,
+    "theoryPilotItemsImplemented": 18,
     "featureUpdateIds": [
       "U88",
       "U89",
@@ -1061,15 +1149,24 @@
       "U96",
       "U97",
       "U98",
-      "U99"
+      "U99",
+      "U100",
+      "U101",
+      "U102",
+      "U103",
+      "U104",
+      "U105",
+      "U106",
+      "U107"
     ],
     "manualAcceptance": "pending",
     "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
-    "latestContentReport": "U96_U99_WATER_LEARNING_2026-11-25.md",
-    "totalStudyGuides": 10,
-    "totalSelfChecks": 20,
-    "latestModelReport": "U96_U99_WATER_LEARNING_2026-11-25.md",
-    "primaryModelsImplemented": 3,
-    "argumentActivitiesImplemented": 4
+    "latestContentReport": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+    "totalStudyGuides": 18,
+    "totalSelfChecks": 36,
+    "latestModelReport": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+    "primaryModelsImplemented": 4,
+    "argumentActivitiesImplemented": 8,
+    "criticalThinkingPatternsImplemented": 4
   }
 }

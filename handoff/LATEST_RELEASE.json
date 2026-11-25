@@ -1,17 +1,18 @@
 {
   "date": "2026-11-25",
   "timezone": "Asia/Saigon",
-  "update": "U96_U99_WATER_LEARNING",
-  "siteVersion": 68,
+  "update": "U100_U107_CLIMATE_REASONING",
+  "siteVersion": 69,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_35ba07abed008191b9b45afc83f90aba",
-  "deploymentId": "appgdep_6b06cdb8e87081918e4e9966504087e9",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_ae4c74c9a59081918c78b442dfb18a13",
+  "deploymentId": "appgdep_6b06fa43314c8191b2cb0d111c019adc",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee",
-  "archiveSha256": "b433f2e8e7f0a4623fc592e8039d918d8830ff55b2129f51314b603843e565e6",
-  "siteArchiveContentHash": "sha256:2c665adcc2a2ba0caea5a2a69f4633463157fb20190adbf4d59cef6420c1af25",
+  "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+  "archiveSha256": "9a70dc98f81c695af029c45de720d0af272357b75191493ff6280a37debd3daf",
+  "siteArchiveContentHash": "sha256:a8816363b4c757cfe5a6f531b79698a6a46220cb976f398b91ef6718669d5dbe",
   "includes": [
+    "U100–U107:53summaries/8takeaway lists/8guides/16sourced self-checks;19SGK headings/34branches preserved. Wind3D/2D with hypothetical moisture/uplift thresholds, air/cloud/rain distinction and unknown descending precipitation; one-variable A/B plus model/field explanation scope. Three2D reasoning activities:3datasets/axis domains, supply planned cost/delivery scenarios,2actualWB sourcecards/snapshots.435tests/typecheck/build pass;331protected oldfiles/188other lessons unchanged. Original bank/Storage/Mono/solar/terrain/water/GLB/baseline preserved.",
     "U96–U99:19summaries/4takeaway lists/4guides/8sourced self-checks;10SGK topics/9branches preserved. Two synthetic watersheds, downhill flow3D/2D and mass-balanced8step surface budget; A/B frozen trials with held-variable guards;3water options with fictional budget/reserve, real evidence and own reasoning before rubric.422tests/typecheck/build pass;322protected oldfiles and192other lessons unchanged; bank/Storage/Mono/solar/GLB/baseline preserved.",
     "U93–U95: procedural terrain3D with top/oblique/rotate/zoom and2D fallback,3synthetic datasets and contour intervals, A–B selectors, exact triangle-split profiles and route length/ascent/grade metrics. U95 requires2distinct real facts and own reasoning/counterargument/missing-data responses before rubric; no NLP grading.411tests/typecheck/build pass;322oldfiles/196lessons/bank/Storage/Mono/solar65/GLB unchanged.",
     "U92: concise terrain/map-reading content for geo6-b14/geo7-b05/geo8-b02;7topic/14branch headings retained,21 summaries and3 takeaway lists updated;3 guides/6 questions added outside exams. Correct contextual visual/Asia-map links; old solar guides retained.400tests/typecheck/build and6SSR states passed;193other lessons/bank/Storage/Mono/solar65/GLB unchanged.",
@@ -84,56 +85,67 @@
   "verification": {
     "date": "2026-11-25",
     "timezone": "Asia/Saigon",
-    "scope": "U96–U99 water/disaster-risk concise content, watershed, surface balance, one-variable trial and water council",
-    "validation": "handoff/evidence/u96-u99-water-2026-11-25/validation.json",
-    "testsPassed": 422,
+    "scope": "U100–U107 climate/model/reasoning expansion",
+    "validation": "handoff/evidence/u100-u107-2026-11-25/validation.json",
+    "testsPassed": 435,
     "testsFailed": 0,
-    "newTests": 11,
-    "finalTargetedPassed": 19,
+    "testProcessExitCode": 0,
+    "newTests": 13,
     "typecheck": "passed",
-    "productionBuild": "passed from clean exact source; existing chunk advisories",
+    "productionBuild": "passed from exact clean source; existing chunk advisories",
     "cssProductionGuard": "passed in npm test",
     "scientificCases": {
-      "twoBasinsSquareMetresEach": 180000,
-      "outletCellZeroBasedIds": [
-        1,
-        4
+      "orographicConfigs": 24,
+      "sampledPositionsPerConfig": 9,
+      "knownDefaultCloudPositions": 2,
+      "knownDefaultRainConditionPositions": 2,
+      "limitedMoisture": "no forced condensation in500–2500m models",
+      "cloudWithoutRain": "rich1500m + precipitationfalse =>2cloud positions/0rain positions",
+      "descendingBranch": "cloud/rain null, not false/dry",
+      "windReversal": "swaps geographic windward/leeward; symmetric mountain counts invariant",
+      "airHeight": "same triangulated surface +100m at every sample",
+      "supplyPlannedCost": [
+        1000,
+        1120
       ],
-      "parameterCombinations": 288,
-      "stepsPerRun": 8,
-      "noRain": "zero new infiltration/storage/outflow even with initial soil water",
-      "impermeable10mm": {
-        "rainM3": 1800,
-        "infiltrationM3": 0,
-        "storedM3": 180,
-        "outflowM3": 1620
-      },
-      "massBalanceToleranceM3": 1e-07,
-      "gridDirection": "every edge and intermediate terrain sample nonincreasing; no cycle/cross-divide",
-      "council": "default: C smallest outflow; fully wet: B smallest outflow; budget and reserve separately constrain feasible set"
+      "supplyMStopDelivery": [
+        0,
+        40
+      ],
+      "supplyNStopDelivery": [
+        100,
+        60
+      ],
+      "realSourceObservations": "two WB indicators; Viet Nam2020/2021; actual API snapshot values matched",
+      "sourceGrowthPercent": [
+        4.81471761989456,
+        1.6665160417681069
+      ]
     },
     "SSR": {
-      "modelContexts": 8,
-      "lessonModes": 10,
-      "uniqueDiagramIds": true,
-      "limitations": "CSS omitted / WebGL surface fixture; no browser/GPU/layout test"
+      "readingModes": 18,
+      "modelContexts": 7,
+      "reasoningContexts": 21,
+      "uniqueIds": true,
+      "sourceAndUnitLabels": true,
+      "limit": "CSS omitted/WebGL fixture; no browser/GPU/touch/layout result"
     },
-    "protectedUnchangedFiles": 322,
-    "unchangedLessons": 192,
+    "protectedUnchangedFiles": 331,
+    "unchangedLessons": 188,
     "sourceBuild": {
       "clean": true,
-      "sourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee",
-      "archiveFiles": 81,
-      "archiveFileHashesVerified": 81,
+      "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+      "archiveFiles": 87,
+      "archiveFileHashesVerified": 87,
       "entryReferences": {
         "present": 7,
         "missing": 0
       }
     },
-    "nativePublication": "succeeded; source/deployment/81 files verified;81 local archive file hashes match manifest/build; native normalized archive not downloaded again.",
-    "browserQA": "No new actual browser/layout/WebGL/touch checks. W01–W08 pending; prior V1/solar/terrain/device cases and user receipts retain attribution.",
-    "academicBaseline": "unchanged;196 in_review,0 provisional",
-    "georeference": "old globe unverified; new watershed synthetic/not georeferenced",
+    "nativePublication": "succeeded; version/source/deployment/87files verified;87 local archive hashes match build/manifest; normalized native archive not downloaded again.",
+    "browserQA": "0new actual browser/GPU/touch/layout cases;15new O/R cases pending; S/T/W/V1/U72 and user receipts retain original attribution.",
+    "academicBaseline": "unchanged;196in_review/0provisional",
+    "georeference": "old globe unverified; new procedural model synthetic/not georeferenced",
     "ownerAcceptedU69": "still69/69=100%"
   },
   "contentTotals": {
@@ -143,16 +155,20 @@
     "visualLessons": 196,
     "provisionalLessons": 0,
     "inReviewLessons": 196,
-    "libraryModels": 8,
-    "libraryLinkedLessons": 31,
-    "studyGuides": 10,
-    "studyGuideSelfChecks": 20,
+    "libraryModels": 9,
+    "libraryLinkedLessons": 33,
+    "studyGuides": 18,
+    "studyGuideSelfChecks": 36,
     "terrainArgumentActivities": 1,
     "waterTrialActivities": 1,
-    "waterCouncilActivities": 1
+    "waterCouncilActivities": 1,
+    "orographicInvestigationActivities": 1,
+    "dataDetectiveActivities": 1,
+    "supplyCouncilActivities": 1,
+    "sourceArgumentActivities": 1
   },
-  "nextDevelopmentUpdate": "U100 climate/terrain concise content for L7B1/L8B4/L10B9/L12B3; V1 browser/device acceptance remains independent.",
-  "notes": "v68 publishes U96–U99:4concise water/disaster-risk guides, same-terrain watershed3D/2D, surface-box balance, frozen one-variable A/B trials and budget-constrained water council.422tests/typecheck/build pass.8models/31linkedlessons;192other lessons and all bank/source/body unchanged.13/24=54.2% by step count; teacher/browser/V1 acceptance pending.",
+  "nextDevelopmentUpdate": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
+  "notes": "v69 publishes U100–U107:8concise guides/16checks, qualitative wind-over-mountain3D/2D with one-variable frozen trials and scoped explanation checks, detective/supply/source reasoning lab with actual WorldBank snapshots.435tests/typecheck/build pass.9models/33linkedlessons;188other lessons and all body/bank/source unchanged.21/24=87.5% step count;18/21theory;4/4primarymodels implemented; browser/teacher/V1 acceptance pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -168,12 +184,12 @@
       "total": 10
     },
     "lastPublishedUpdate": "U69",
-    "nextUpdate": "U100 climate/terrain concise content for L7B1/L8B4/L10B9/L12B3; V1 browser/device acceptance remains independent.",
+    "nextUpdate": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
     "teacherAcceptance": "pending",
-    "browserAcceptance": "U69 owner accepted; basic dialog flows user-reported on v61; Q28 in progress. Solar S01–S08, terrain T01–T07, water W01–W08 and other V1/device checks pending.",
+    "browserAcceptance": "U69 owner accepted;v61basic dialog receipts kept;Q28 in progress. S/T/W/O/R and remaining V1/device cases pending.",
     "grade6": {
       "reviewed": 31,
       "total": 31,
@@ -209,7 +225,7 @@
       "total": 9
     },
     "nextStage": null,
-    "interfaceCheckpoint": "Mono retained; water page reuses theme tokens and terrain scene controls",
+    "interfaceCheckpoint": "Mono retained; new model/lab reuse theme tokens, scene controls, responsive table/form patterns",
     "grade12": {
       "reviewed": 35,
       "total": 35,
@@ -228,12 +244,16 @@
     "U69Complete": true
   },
   "completedUpdates": [
-    "U96",
-    "U97",
-    "U98",
-    "U99"
+    "U100",
+    "U101",
+    "U102",
+    "U103",
+    "U104",
+    "U105",
+    "U106",
+    "U107"
   ],
-  "releaseType": "learning_expansion_U96_U99",
+  "releaseType": "learning_expansion_U100_U107",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -246,7 +266,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U96–U99 published v68 on explicit assignment;422tests/typecheck/build pass.03Dec and V1 acceptance unchanged."
+    "lastExecution": "U100–U107 published v69 on explicit assignment;435tests/typecheck/build pass;03Dec/V1 acceptance unchanged."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -257,7 +277,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
-    "next": "Continue pending V1 observations on current v68; preserve v61 user receipts as historical evidence.",
+    "next": "Continue V1 observations on current v69; preserve historical v61 receipts and pending device cases.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -315,21 +335,21 @@
       "phone"
     ],
     "userFeedbackTargetVersion": 61,
-    "currentPublishedVersion": 68,
+    "currentPublishedVersion": 69,
     "currentRepairManualRetestPending": true
   },
   "learningExpansionProposal": {
     "created": "2026-11-25",
     "file": "LEARNING_EXPANSION_ROADMAP_2026-11-25.md",
     "structured": "LEARNING_EXPANSION_ROADMAP_2026-11-25.json",
-    "status": "U87_complete_U88_U99_published_browser_and_teacher_review_pending",
+    "status": "U87_complete_U88_U107_published_browser_teacher_review_pending",
     "updates": "U87–U110",
     "proposedUpdates": 24,
-    "implemented": 12,
+    "implemented": 20,
     "primary3DModels": 4,
     "theoryPilotItems": 21,
     "criticalThinkingActivityPatterns": 4,
-    "timing": "U96–U99 explicitly assigned and published v68; U100 next; V1 acceptance and03Dec unchanged.",
+    "timing": "U100–U107 assigned/published v69; U108 next; V1 and03Dec unchanged.",
     "original69ProgressUnchanged": true,
     "V1DeadlineUnchanged": "2026-12-03",
     "completedPreparatoryUpdates": 1,
@@ -346,34 +366,42 @@
       "U96",
       "U97",
       "U98",
-      "U99"
+      "U99",
+      "U100",
+      "U101",
+      "U102",
+      "U103",
+      "U104",
+      "U105",
+      "U106",
+      "U107"
     ],
-    "completedUpdates": 13,
-    "percentByUpdateCount": 54.2,
-    "latestReport": "U96_U99_WATER_LEARNING_2026-11-25.md",
-    "nextUpdate": "U100",
+    "completedUpdates": 21,
+    "percentByUpdateCount": 87.5,
+    "latestReport": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+    "nextUpdate": "U108",
     "draftReadyUpdates": [],
-    "implementedTheoryLessons": 10,
-    "publishedSiteVersion": 68,
+    "implementedTheoryLessons": 18,
+    "publishedSiteVersion": 69,
     "manualAcceptance": "pending",
     "academicApprovalGranted": false,
-    "implementedPrimary3DModels": 3
+    "implementedPrimary3DModels": 4
   },
   "learningExpansionWork": {
-    "completed": "U87 preparation plus U88–U99 published implementation",
-    "report": "U96_U99_WATER_LEARNING_2026-11-25.md",
-    "next": "U100 climate/terrain concise content for L7B1/L8B4/L10B9/L12B3; V1 browser/device acceptance remains independent.",
+    "completed": "U87 preparation plus U88–U107 published implementation",
+    "report": "U100_U107_CLIMATE_REASONING_2026-11-25.md",
+    "next": "U108 final3pilot summaries/transfer activity, then U109 devices/accessibility/model loading and U110 evidence-based pilot acceptance; V1 acceptance and03Dec remain independent.",
     "V1Complete": false,
     "newFeaturePublished": true,
-    "siteVersion": 68,
-    "sourceCommit": "b7764301f0f62ef885b705df3fe834e6a7b20cee",
-    "publishedFeatureUpdates": 12,
-    "completedCountIncludingPreparation": 13,
-    "percentByUpdateCount": 54.2,
+    "siteVersion": 69,
+    "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+    "publishedFeatureUpdates": 20,
+    "completedCountIncludingPreparation": 21,
+    "percentByUpdateCount": 87.5,
     "manualAcceptance": "pending",
     "latestRefinementReport": "SOLAR_PAUSE_RESUME_SPIN_2026-11-25.md",
-    "implementedTheoryLessons": 10,
-    "implementedPrimary3DModels": 3
+    "implementedTheoryLessons": 18,
+    "implementedPrimary3DModels": 4
   },
   "latestRefinement": {
     "date": "2026-11-25",

@@ -12,14 +12,14 @@
     "U106",
     "U107"
   ],
-  "status": "implementation_tested_publication_pending",
+  "status": "published_implementation_browser_teacher_review_pending",
   "testsPassed": 435,
   "testsFailed": 0,
   "testProcessExitCode": 0,
   "testProcessEvidence": "test-process-result.json",
   "newTests": 13,
   "typecheck": "passed",
-  "build": "pending_exact_clean_source_commit",
+  "build": "passed_from_exact_clean_source_commit",
   "content": {
     "changedLessons": 8,
     "preservedOtherLessons": 188,
@@ -106,5 +106,18 @@
     "fix": "new guide ordered in expected outline; minimal fixture explicitly removes guide; conditional guide assertion for196lessons",
     "postFix": "435passed/0failed; explicit captured subprocess exit0"
   },
-  "shellResultRecheck": "One shell wrapper reported exit1 alongside435pass/0fail; exact suite repeated unchanged with Python subprocess returncode0 and stored result. No additional app changes from this recheck."
+  "shellResultRecheck": "One shell wrapper reported exit1 alongside435pass/0fail; exact suite repeated unchanged with Python subprocess returncode0 and stored result. No additional app changes from this recheck.",
+  "siteVersion": 69,
+  "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+  "sourceBuild": {
+    "clean": true,
+    "sourceCommit": "4ab3b6a382a28c5127fb83f0b296f3388079ff8c",
+    "archiveFiles": 87,
+    "archiveFileHashesVerified": 87,
+    "entryReferences": {
+      "present": 7,
+      "missing": 0
+    }
+  },
+  "nativePublication": "succeeded; version/source/deployment/87files verified;87 local archive hashes match build/manifest; normalized native archive not downloaded again."
 }

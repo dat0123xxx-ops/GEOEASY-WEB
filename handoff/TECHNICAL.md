@@ -1,5 +1,11 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## 25/11 — U100–U107 đã phát hành v69
+
+U100–U107 đã phát hành **v69**, source`4ab3b6a382a28c5127fb83f0b296f3388079ff8c`:8bài khí hậu/dân cư–kinh tế được bổ sung53summary/8guide/16selfChecks; gió vượt núi3D/2D, A/B một biến và kiểm lời giải thích; phòng thực hành thám tử dữ liệu/chuỗi cung ứng/kiểm nguồn WB. **435tests/typecheck/build đạt**,13test mới. Thư viện9mô hình/33bài;18guide/36câu tự kiểm. Xem `U100_U107_CLIMATE_REASONING_2026-11-25.md`, `LATEST_RELEASE.json`, checklist O01–O08/R01–R07.
+
+Lộ trình mở rộng **21/24bước=87,5% theo số bước**,20đợt tính năng+U87chuẩn bị; lý thuyết pilot18/21,4/4mô hình ưu tiên triển khai. TiếpU108ba bài cuối/chuyển giao, U109thiết bị/accessibility/tải, U110nghiệmthu pilot. Giữ188bài khác, mọi body/nguồn/bank/Storage/Mono/mô hình cũ/GLB/baseline;196in_review và calibrationunverified. Browser/GPU/touch/giáo viên/V1 chưa nghiệm thu,03/12 không đổi. Các mục dưới giữ lịch sử.
+
 ## 25/11 — U93–U95 đã phát hành v67
 
 U93–U95 đã phát hành **v67**, source `74689bb70d0a963cfb9fc3862767119d12c78106`: địa hình3D/2D và đồng mức cùng lưới, chọn A–B/lát cắt/hai tuyến, bảng cự li–cao độ–độ dốc và phiếu lập luận có hai dữ kiện/phản biện. Ba mẫu giả định, phóng đại cao có nhãn; không là bản đồ tìm đường thực. **411 tests/typecheck/build đạt**, thêm11test. Thư viện có7mô hình/28bài liên kết. Xem `U93_U95_TERRAIN_MODEL_2026-11-25.md`, `LATEST_RELEASE.json` và checklist T01–T07.
