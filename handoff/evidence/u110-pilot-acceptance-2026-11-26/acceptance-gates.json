@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Asia/Saigon",
+  "siteVersion": 73,
+  "sourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
+  "U109Complete": false,
+  "U110Complete": false,
+  "completedSteps": 22,
+  "totalSteps": 24,
+  "percentByStepCount": 91.7,
+  "decision": "hold_final_pilot_acceptance_pending_device_teacher_and_observation_evidence",
+  "currentWebsiteRemainsAvailable": true,
+  "next175LessonsAuthorized": false,
+  "learningEffectClaim": "not established;no classroom sample size or impact promised",
+  "checks": [
+    {
+      "id": "implemented_scope",
+      "scope": "21bài/4môhình/4mẫu/3cặp chuyển giao",
+      "status": "passed_implementation",
+      "evidence": "pilot-audit.json"
+    },
+    {
+      "id": "reading_structure",
+      "scope": "51đề mục/79nhánh/42tự kiểm/42SSR",
+      "status": "passed_automated",
+      "evidence": "pilot-audit.json"
+    },
+    {
+      "id": "science_cases",
+      "scope": "12ca khoa học biết trước",
+      "status": "passed_CPU",
+      "evidence": "pilot-audit.json"
+    },
+    {
+      "id": "software_regression",
+      "scope": "450tests/typecheck/build,3artifactbudgets",
+      "status": "passed_at_published_source",
+      "evidence": "../u109-model-resilience-2026-11-26/validation.json"
+    },
+    {
+      "id": "device_acceptance",
+      "scope": "48điều kiện U109trên4môhình và2loại thiết bị",
+      "status": "pending",
+      "casesRun": 0,
+      "casesTotal": 48,
+      "evidence": "../../U109_DEVICE_CHECKS_2026-11-26.csv"
+    },
+    {
+      "id": "teacher_content_review",
+      "scope": "21bài đúng revision hiện hành",
+      "status": "pending",
+      "approved": 0,
+      "total": 21,
+      "evidence": "../../U110_TEACHER_REVIEW_2026-11-26.csv"
+    },
+    {
+      "id": "before_after_evidence",
+      "scope": "Bài làm/nhận xét có ngữ cảnh và hỗ trợ được ghi riêng",
+      "status": "pending",
+      "observedRecords": 0,
+      "evidence": "../../U110_BEFORE_AFTER_TEMPLATE_2026-11-26.csv"
+    }
+  ]
+}

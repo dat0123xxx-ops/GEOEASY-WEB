@@ -1,5 +1,13 @@
 # Mở GEOEASY trong Codex
 
+## 26/11 — bộ duyệt U110 đã sẵn sàng, chờ căn cứ chốt U109–U110
+
+Theo yêu cầu hoàn thành mở rộng đến 100%, đã rà **21/21 bài, 51 đề mục, 79 nhánh, 42 câu tự kiểm**, render cả hai chế độ thành 42 trạng thái đạt và kiểm 12 ca khoa học trên CPU. Đã tạo **U110_PILOT_REVIEW_2026-11-26.html** chứa toàn bộ nội dung/nguồn/giới hạn, rubric và sáu phiếu chuyển giao; phiếu duyệt 21 bài gắn revision/hash và mẫu bằng chứng trước–sau. Xem `U110_ACCEPTANCE_REPORT_2026-11-26.md` và `evidence/u110-pilot-acceptance-2026-11-26/acceptance-gates.json`. Các biểu mẫu chưa có kết quả thực tế; script tạo gói không được ghi đè dữ liệu người duyệt/học sinh.
+
+**Giữ web v73/source `8b8edba0e921c162856aa8564667d60543aaed87`**, không đổi app, không chạy lại build/450tests hoặc phát hành bản web chỉ cho hồ sơ. 94 hash bản dựng vẫn khớp; native v73/source/archive đã đối chiếu. U110 đã hoàn tất chuẩn bị độc lập, **chưa nghiệm thu**: 48 dòng thiết bị U109 và 21 phiếu duyệt bài còn trống; chưa có bài làm trước–sau thực tế. Câu hỏi Solar trên điện thoại trước vẫn chờ, đã hỏi thêm kết quả duyệt bộ 21 bài đúng vai trò. Tool desktop/control/viewer vẫn chưa được cung cấp; không suy browser từ SSR/CPU. Tiến độ đã chốt **22/24 = 91,7%**, chưa tự ghi 24/24; U69 accepted, V1/hiệu chuẩn/học thuật/mốc03Dec giữ nguyên, chưa mở thêm175bài. Các mục dưới giữ lịch sử.
+
+[Mở bộ duyệt 21 bài](handoff/U110_PILOT_REVIEW_2026-11-26.html) · [Báo cáo nghiệm thu](handoff/U110_ACCEPTANCE_REPORT_2026-11-26.md).
+
 ## 26/11 — U109 đang thực hiện, bản sửa kỹ thuật v73
 
 Đã phát hành **v73**, mã nguồn `8b8edba0e921c162856aa8564667d60543aaed87`: lỗi import/render của khung 3D chuyển về bản 2D và giữ điều khiển/ghi chép của bốn mô hình; thử lại dùng lượt lazy mới. Tách metadata tag/Solar giúp trang lớp giảm từ 137.158 xuống 134.307 byte gzip9, trở lại ngân sách 135.000; đủ 33 bài/42 liên kết giữ nguyên. **450 kiểm thử, typecheck và build đạt**, hai kiểm thử mới; tám trạng thái SSR kiểm nhãn/ID đạt, ba ngân sách mã đạt. Đây là kiểm artifact/CPU, chưa là số đo tải/GPU hoặc bàn phím thật. Xem `U109_MODEL_RESILIENCE_2026-11-26.md` và `LATEST_RELEASE.json`.

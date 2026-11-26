@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-26",
+  "timezone": "Asia/Saigon",
+  "method": "Search Service open primary URLs; principles/limits reviewed;not new teacher/textbook approval",
+  "sources": [
+    {
+      "id": "nasa-seasons",
+      "title": "NASA Space Place — What Causes the Seasons?",
+      "url": "https://spaceplace.nasa.gov/seasons/en/",
+      "toolRef": "turn16view0",
+      "reviewUse": "Cơ chế mùa do hướng trục và chiếu sáng hai bán cầu; không xác nhận tốc độ hiển thị riêng của mô hình."
+    },
+    {
+      "id": "usgs-topography",
+      "title": "USGS — Topographic Mapping",
+      "url": "https://www.usgs.gov/educational-resources/topographic-mapping",
+      "toolRef": "turn16view1",
+      "reviewUse": "Chỉ dùng nguyên lí đồng mức/bề mặt; trang ghi historical reference, không lấy lịch sử công nghệ làm hiện trạng."
+    },
+    {
+      "id": "usgs-runoff",
+      "title": "USGS — Surface Runoff and the Water Cycle",
+      "url": "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle",
+      "toolRef": "turn16view2",
+      "reviewUse": "Chảy theo độ cao, ảnh hưởng thấm/bão hoà/mặt phủ và nhiều yếu tố; không xác nhận hệ số giả định hoặc dự báo lũ."
+    },
+    {
+      "id": "wmo-orographic",
+      "title": "WMO — Orographic influence on the windward side",
+      "url": "https://cloudatlas.wmo.int/en/orographic-influences-on-the-windward-side.html",
+      "toolRef": "turn16view3",
+      "reviewUse": "Nâng địa hình cần đủ ẩm để tạo mây; mưa còn cần điều kiện, không đồng nhất có núi với luôn mưa."
+    }
+  ]
+}

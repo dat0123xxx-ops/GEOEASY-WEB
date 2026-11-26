@@ -165,8 +165,8 @@
     "transferPairSets": 3,
     "transferSheets": 6
   },
-  "nextDevelopmentUpdate": "U109 real device/browser/accessibility/load measurements pending;U110 evidence-based pilot/teacher acceptance afterU109. V1deadline03Dec unchanged.",
-  "notes": "v73 publishes U109technical fixes and preflight,not completeU109.450tests/typecheck/build pass;local scene recovery preserves2D/drafts/controls,light metadata restores grade budget.196lessons/bank/Storage/GLB/science/calibration/academic baseline retained.22/24=91.7% step count unchanged;48real-device cases pending;no browser/GPU/FPS or learning-outcome claim.",
+  "nextDevelopmentUpdate": "Collect observedU109device results and signed/role-attributedU110content/before-after evidence;fix findings,then close24/24only when supported. No next175lessons or deadline change.",
+  "notes": "v73 publishes U109technical fixes and preflight,not completeU109.450tests/typecheck/build pass;local scene recovery preserves2D/drafts/controls,light metadata restores grade budget.196lessons/bank/Storage/GLB/science/calibration/academic baseline retained.22/24=91.7% step count unchanged;48real-device cases pending;no browser/GPU/FPS or learning-outcome claim. U110read-only review kit prepared26Nov:21lessons/51topics/79branches/42selfchecks/42SSRstates/12CPUsciencecases;no app/source/website-version change.48device rows,21teacher reviews and actual before-after evidence pending;completed step count remains22/24.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -182,7 +182,7 @@
       "total": 10
     },
     "lastPublishedUpdate": "U69",
-    "nextUpdate": "U109 real device/browser/accessibility/load measurements pending;U110 evidence-based pilot/teacher acceptance afterU109. V1deadline03Dec unchanged.",
+    "nextUpdate": "Collect observedU109device results and signed/role-attributedU110content/before-after evidence;fix findings,then close24/24only when supported. No next175lessons or deadline change.",
     "uniqueLessonIdsThroughReviewUpdates": 196,
     "totalCatalogItems": 196,
     "reviewedLessonPercent": 100.0,
@@ -255,7 +255,7 @@
     "qaChecklist": "QA_CHECKLIST_V1_2026-12-03.csv",
     "qaCases": 33,
     "status": "confirmed_scope_execution_in_progress",
-    "lastExecution": "U109technical fixes/preflight publishedv73;450tests/typecheck/build and3artifact budgets pass;0/48device rows executed;V1/03Dec unchanged."
+    "lastExecution": "26Nov:U110read-only21lesson/42SSR/12CPUcase audit and reviewkit ready;v73unchanged.U109real devices/U110human evidence pending;22/24and03Dec unchanged."
   },
   "skillHealthcheck": {
     "file": "skills/HEALTHCHECK_2026-11-23.json",
@@ -326,13 +326,21 @@
     ],
     "userFeedbackTargetVersion": 61,
     "currentPublishedVersion": 73,
-    "currentRepairManualRetestPending": true
+    "currentRepairManualRetestPending": true,
+    "expansionFinalAcceptance": {
+      "report": "U110_ACCEPTANCE_REPORT_2026-11-26.md",
+      "U109DeviceCases": "0/48 observed",
+      "U110TeacherReviews": "0/21 approved",
+      "beforeAfterObservedRecords": 0,
+      "complete": false,
+      "newBrowserEvidenceAdded": false
+    }
   },
   "learningExpansionProposal": {
     "created": "2026-11-25",
     "file": "LEARNING_EXPANSION_ROADMAP_2026-11-25.md",
     "structured": "LEARNING_EXPANSION_ROADMAP_2026-11-25.json",
-    "status": "U87_complete_U88_U108_published_U109_in_progress_device_teacher_review_pending",
+    "status": "U109_device_and_U110_pilot_acceptance_pending",
     "updates": "U87–U110",
     "proposedUpdates": 24,
     "implemented": 21,
@@ -379,12 +387,13 @@
     "implementedPrimary3DModels": 4,
     "latestRefinementReport": "LESSON_3D_TAGS_2026-11-26.md",
     "currentWorkReport": "U109_MODEL_RESILIENCE_2026-11-26.md",
-    "currentWorkUpdate": "U109"
+    "currentWorkUpdate": "U109",
+    "currentAcceptanceReport": "U110_ACCEPTANCE_REPORT_2026-11-26.md"
   },
   "learningExpansionWork": {
     "completed": "U87 preparation plus U88–U108 published implementation",
     "report": "U108_TRANSFER_2026-11-26.md",
-    "next": "U109 real device/browser/accessibility/load measurements pending;U110 evidence-based pilot/teacher acceptance afterU109. V1deadline03Dec unchanged.",
+    "next": "Collect observedU109device results and signed/role-attributedU110content/before-after evidence;fix findings,then close24/24only when supported. No next175lessons or deadline change.",
     "V1Complete": false,
     "newFeaturePublished": true,
     "siteVersion": 73,
@@ -402,7 +411,12 @@
     "inProgressReport": "U109_MODEL_RESILIENCE_2026-11-26.md",
     "U109Complete": false,
     "U109ManualCasesRun": 0,
-    "U109ManualCases": 48
+    "U109ManualCases": 48,
+    "acceptancePreparationUpdate": "U110",
+    "acceptancePreparationReport": "U110_ACCEPTANCE_REPORT_2026-11-26.md",
+    "U110Complete": false,
+    "U110TeacherApprovals": 0,
+    "U110BeforeAfterObservedRecords": 0
   },
   "latestRefinement": {
     "date": "2026-11-26",
@@ -440,7 +454,8 @@
     "actualBrowserCheck": "pending"
   },
   "inProgressUpdates": [
-    "U109"
+    "U109",
+    "U110"
   ],
   "latestTechnicalWork": {
     "update": "U109",
@@ -455,5 +470,41 @@
     "manualCases": 48,
     "manualCasesRun": 0,
     "U109Complete": false
+  },
+  "latestAcceptanceWork": {
+    "date": "2026-11-26",
+    "timezone": "Asia/Saigon",
+    "authorization": "Tiếp tục hoàn thành đến 100% tiếng độ mở rộng",
+    "report": "U110_ACCEPTANCE_REPORT_2026-11-26.md",
+    "reviewBook": "U110_PILOT_REVIEW_2026-11-26.html",
+    "teacherReview": "U110_TEACHER_REVIEW_2026-11-26.csv",
+    "beforeAfterTemplate": "U110_BEFORE_AFTER_TEMPLATE_2026-11-26.csv",
+    "gateReport": "evidence/u110-pilot-acceptance-2026-11-26/acceptance-gates.json",
+    "status": "read_only_audit_and_review_pack_ready_external_evidence_pending",
+    "sourceSnapshot": "8b8edba0e921c162856aa8564667d60543aaed87",
+    "websiteVersion": 73,
+    "newSiteVersionCreated": false,
+    "publishedOnWebsite": false,
+    "appSourceChanged": false,
+    "lessonAudit": {
+      "lessons": 21,
+      "topics": 51,
+      "branches": 79,
+      "selfChecks": 42,
+      "SSRStates": 42
+    },
+    "scienceCasesPassedCPU": 12,
+    "teacherApprovals": 0,
+    "U109DeviceCasesRun": 0,
+    "U109DeviceCasesTotal": 48,
+    "beforeAfterObservedRecords": 0,
+    "U109Complete": false,
+    "U110Complete": false,
+    "completedStepsUnchanged": 22,
+    "bookSha256": "f9c8dfc37ba365674e7907dea62d59cfb2a15c2e9366a65ae516b7c7a6b546e7",
+    "pendingRequests": [
+      "Existing phoneSolarv73measurement request remains pending;not repeated.",
+      "New question requests lessonids/reviewerrole/decisions after reviewing concrete21lessonkit;no reply received."
+    ]
   }
 }

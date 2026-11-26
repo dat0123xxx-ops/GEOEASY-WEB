@@ -1,7 +1,7 @@
 {
   "created": "2026-11-25",
   "timezone": "Asia/Saigon",
-  "status": "U109_in_progress_automated_verified_real_device_pending",
+  "status": "U109_device_and_U110_pilot_acceptance_pending",
   "userRequest": "Thêm lộ trình cập nhật; đề xuất mô hình 3D cần thiết, lý thuyết tóm gọn và hoạt động cải thiện tư duy phản biện.",
   "scope": "User explicitly assigned U93,U94,U95; preparation and implementation complete through U95. V1/browser/academic acceptance stays separate.",
   "baseline": {
@@ -39,7 +39,7 @@
   },
   "v1Deadline": "2026-12-03",
   "v1DeadlineChanged": false,
-  "implementationTiming": "U108implementation complete;U109technical fixesv73,real device cases pending.22/24steps and21/21pilotguides unchanged;U110andV1acceptance pending.",
+  "implementationTiming": "U108implementation complete andU109technical fixesv73. U110read-only audit/review kit prepared26Nov in parallel;real device/content/before-after evidence pending.22/24step count and03Dec unchanged.",
   "priorBacklog": {
     "retained": [
       "U78",
@@ -735,14 +735,29 @@
     {
       "id": "U110",
       "title": "Nghiệm thu pilot và quyết định mở rộng",
-      "status": "queued_after_v1",
+      "status": "review_pack_prepared_final_evidence_pending",
       "lessonIds": [],
       "output": "Báo cáo bốn mô hình, 21 bài và bốn mẫu hoạt động tư duy; sửa lỗi, giáo viên duyệt và công bố phần được nghiệm thu.",
       "acceptance": "Giữ bằng chứng trước/sau, nội dung/nguồn/giới hạn/khả năng dùng; chỉ lập tiếp nhóm bài mới khi pilot đủ điều kiện, chưa tuyên bố hiệu quả học tập đại trà.",
       "dependencies": [
         "U109"
       ],
-      "theoryPilot": false
+      "theoryPilot": false,
+      "startedOn": "2026-11-26",
+      "preparationComplete": true,
+      "completed": false,
+      "report": "U110_ACCEPTANCE_REPORT_2026-11-26.md",
+      "reviewBook": "U110_PILOT_REVIEW_2026-11-26.html",
+      "reviewedSiteVersion": 73,
+      "sourceSnapshot": "8b8edba0e921c162856aa8564667d60543aaed87",
+      "teacherReview": "U110_TEACHER_REVIEW_2026-11-26.csv",
+      "teacherAcceptedLessons": 0,
+      "beforeAfterObservedRecords": 0,
+      "pilotSSRStates": 42,
+      "scienceCasesPassedCPU": 12,
+      "manualAcceptance": "pending",
+      "dependencyU109Complete": false,
+      "authorization": "User requests completing expansion to100%;independent preparation performed while final observed acceptance remains pending."
     }
   ],
   "models": [
@@ -1150,14 +1165,17 @@
     "draftReadyCount": 0,
     "draftReadyLessonIds": [],
     "lastEditorialReport": "U88_EDITORIAL_2026-11-25.md",
-    "next": "U109 real device/browser/accessibility/load measurements pending;U110 evidence-based pilot/teacher acceptance afterU109. V1deadline03Dec unchanged.",
+    "next": "Collect observedU109device results and signed/role-attributedU110content/before-after evidence;fix findings,then close24/24only when supported. No next175lessons or deadline change.",
     "publishedSiteVersion": 73,
     "publishedSourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
     "latestAuthorizationOn": "2026-11-26",
     "currentUpdate": "U109",
     "inProgressReport": "U109_MODEL_RESILIENCE_2026-11-26.md",
     "currentWorkStartedOn": "2026-11-26",
-    "currentWorkAuthorization": "tiếp tục tiến độ"
+    "currentWorkAuthorization": "tiếp tục tiến độ",
+    "acceptancePreparationUpdate": "U110",
+    "acceptancePreparationReport": "U110_ACCEPTANCE_REPORT_2026-11-26.md",
+    "latestAuthorizationQuote": "Tiếp tục hoàn thành đến 100% tiếng độ mở rộng"
   },
   "currentPublished": {
     "siteVersion": 73,
@@ -1199,7 +1217,8 @@
     "latestTransferReport": "U108_TRANSFER_2026-11-26.md",
     "transferPairSets": 3,
     "transferSheets": 6,
-    "latestTechnicalReport": "U109_MODEL_RESILIENCE_2026-11-26.md"
+    "latestTechnicalReport": "U109_MODEL_RESILIENCE_2026-11-26.md",
+    "latestAcceptanceReport": "U110_ACCEPTANCE_REPORT_2026-11-26.md"
   },
   "requestedRefinements": [
     {
