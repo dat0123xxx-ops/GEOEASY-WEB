@@ -25,7 +25,7 @@ test('U92 renders all seven knowledge headings and fourteen branches in both mod
  try{
   for(const id of LESSONS){
    const lesson=getLessonDetailContent(id)!;
-   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-11-25');
+   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-12-01');
    assert.equal(lesson.studyGuide?.selfChecks.length,2);
    const sections=lesson.sections.filter(s=>!s.isApplication);topics+=sections.length;branches+=sections.reduce((n,s)=>n+(s.subsections?.length??0),0);
    for(mode of ['detailed','summary']){

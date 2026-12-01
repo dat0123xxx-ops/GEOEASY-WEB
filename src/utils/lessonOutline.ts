@@ -29,7 +29,7 @@ export function getLessonOutline(lesson: LessonDetailContent, hasEarthSystems: b
     ...(lesson.visualLearning ? [{ id: 'section-visual-learning', title: 'Quan sát để hiểu', kind: 'visual' } as const] : []),
     ...(hasEarthSystems ? [{ id: 'section-earth-systems', title: 'Mô hình Trái Đất 3D', kind: 'earth' } as const] : []),
     ...lesson.sections.filter(section => section.isApplication).map(sectionEntry),
-    ...(lesson.keyTakeaways?.length ? [{ id: 'section-takeaways', title: 'Nhớ nhanh sau bài học', kind: 'takeaways' } as const] : []),
+    ...(lesson.keyTakeaways?.length ? [{ id: 'section-takeaways', title: 'Kiến thức trọng tâm', kind: 'takeaways' } as const] : []),
     ...(lesson.relatedSimulationIds?.includes('trai-dat-3d') ? [{ id: 'section-simulation', title: 'Thực hành Địa cầu 3D', kind: 'simulation' } as const] : []),
     ...(lesson.studyGuide ? [{id:'section-self-check',title:'Em thử giải thích',kind:'self-check'} as const] : []),
     ...(lesson.activities.length ? [{ id: 'section-activities', title: 'Em tự kiểm tra', kind: 'activities', activityCount: lesson.activities.length } as const] : []),

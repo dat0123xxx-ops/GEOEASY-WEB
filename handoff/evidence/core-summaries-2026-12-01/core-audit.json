@@ -1,0 +1,5139 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Saigon",
+  "baselineSource": "38a8c78e882f8bbb3f45de6b814429bd1bab7a35",
+  "protectedUnchangedFiles": 363,
+  "method": "Internal editorial comparison with existing authored text and linked sources;protected-data/React SSR checks;not fresh external textbook validation, browser/device testing or teacher approval",
+  "lessons": 196,
+  "SSRStates": 392,
+  "grades": [
+    {
+      "grade": 6,
+      "lessons": 31,
+      "topics": 75,
+      "branches": 53,
+      "corePoints": 124,
+      "changedCoreLists": 31,
+      "changedSummaries": 0,
+      "summaryCharsBefore": 21005,
+      "summaryCharsAfter": 21005,
+      "protectedBankHash": "0b225f0da6572220324e770e8747db00624af9b7edd3d9f6bcc5139a017e67a4"
+    },
+    {
+      "grade": 7,
+      "lessons": 21,
+      "topics": 58,
+      "branches": 61,
+      "corePoints": 97,
+      "changedCoreLists": 21,
+      "changedSummaries": 20,
+      "summaryCharsBefore": 25207,
+      "summaryCharsAfter": 25727,
+      "protectedBankHash": "a9307f457199c494f5a8b93f7472fa1d86051f52073d75ce126cd2ac0edcae77"
+    },
+    {
+      "grade": 8,
+      "lessons": 14,
+      "topics": 37,
+      "branches": 40,
+      "corePoints": 55,
+      "changedCoreLists": 14,
+      "changedSummaries": 57,
+      "summaryCharsBefore": 14198,
+      "summaryCharsAfter": 15935,
+      "protectedBankHash": "1945a5470447e2290db430aa101ebca46e8f01c4109a9bc9d6ed3421e96a791c"
+    },
+    {
+      "grade": 9,
+      "lessons": 24,
+      "topics": 76,
+      "branches": 114,
+      "corePoints": 99,
+      "changedCoreLists": 24,
+      "changedSummaries": 190,
+      "summaryCharsBefore": 33479,
+      "summaryCharsAfter": 32880,
+      "protectedBankHash": "dc7c0659e38890b08bd577781cc6b8c5ca3632a42a44c335d93ee185200b52ea"
+    },
+    {
+      "grade": 10,
+      "lessons": 40,
+      "topics": 102,
+      "branches": 114,
+      "corePoints": 126,
+      "changedCoreLists": 40,
+      "changedSummaries": 216,
+      "summaryCharsBefore": 39790,
+      "summaryCharsAfter": 30109,
+      "protectedBankHash": "1d30fcd5fb83c9a843a2b9118c4c60ab4582d6babb05a18049ddef1aa9aedfc4"
+    },
+    {
+      "grade": 11,
+      "lessons": 31,
+      "topics": 93,
+      "branches": 127,
+      "corePoints": 143,
+      "changedCoreLists": 31,
+      "changedSummaries": 144,
+      "summaryCharsBefore": 47945,
+      "summaryCharsAfter": 52469,
+      "protectedBankHash": "94c931f6c5abf1c69a641c7548716f5969eb5a0d4f1be9d6c3c89378b7cd0343"
+    },
+    {
+      "grade": 12,
+      "lessons": 35,
+      "topics": 102,
+      "branches": 136,
+      "corePoints": 151,
+      "changedCoreLists": 35,
+      "changedSummaries": 238,
+      "summaryCharsBefore": 46549,
+      "summaryCharsAfter": 55141,
+      "protectedBankHash": "607dcaa69c593168f591301626682d703b69152b5ecc4dd0d7f76a52289a4250"
+    }
+  ],
+  "totals": {
+    "topics": 543,
+    "branches": 645,
+    "corePoints": 795,
+    "changedCoreLists": 196,
+    "changedSummaries": 865,
+    "summaryCharsBefore": 228173,
+    "summaryCharsAfter": 233266
+  },
+  "reviewBookSha256": "334e3a83208f4a25ddf2baf289357d8ae9ad28b683c2abb30d388d5d186bc94d",
+  "teacherApprovals": 0,
+  "lessonsReviewed": [
+    {
+      "lessonId": "geo6-mo-dau",
+      "grade": 6,
+      "title": "Bài mở đầu",
+      "revision": "4150:fcae4a5f",
+      "sha256": "335dca5d590ea6643574135abc498136e684f43a37bde855f466ace4b1e2d128",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26"
+      ]
+    },
+    {
+      "lessonId": "geo6-b01",
+      "grade": 6,
+      "title": "Hệ thống kinh, vĩ tuyến. Tọa độ địa lí",
+      "revision": "3870:c54aed95",
+      "sha256": "dd73f41530af69be294744ac383f293adce22ccbc1e110dbfdc9011c9a34f46e",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-noaa-lat",
+        "g6-noaa-lon"
+      ]
+    },
+    {
+      "lessonId": "geo6-b02",
+      "grade": 6,
+      "title": "Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trên bản đồ",
+      "revision": "4498:033e2664",
+      "sha256": "b3737bc5b41e59081ba1d5a803f846b318cd283bdc391d227b3d7b617389b9b3",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 17
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 17
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21",
+        "g6-usgs-projections-u21"
+      ]
+    },
+    {
+      "lessonId": "geo6-b03",
+      "grade": 6,
+      "title": "Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ",
+      "revision": "3977:2f9dcc84",
+      "sha256": "5fd076e3bf511a1efa0e89a79b2b8aa525ca3a325f72c805af3388b3b2c0aad6",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21",
+        "g6-topo"
+      ]
+    },
+    {
+      "lessonId": "geo6-b04",
+      "grade": 6,
+      "title": "Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ",
+      "revision": "6077:5f974c11",
+      "sha256": "0c979e944146970cfa85ef227597b5ac3d5e309ac8517f84e7a00d0061eca658",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 25
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 25
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21"
+      ]
+    },
+    {
+      "lessonId": "geo6-b05",
+      "grade": 6,
+      "title": "Lược đồ trí nhớ",
+      "revision": "4064:eeb8f401",
+      "sha256": "1843e3a45f4e316a245b17ba5079af060e45e372ae56fffdaf4d4c656946ad33",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26"
+      ]
+    },
+    {
+      "lessonId": "geo6-b06",
+      "grade": 6,
+      "title": "Trái Đất trong hệ Mặt Trời",
+      "revision": "4151:3a4c8eb8",
+      "sha256": "77534f18c6f887f1e3e86a81c6d0b5855c2e569ddb471e2bb6aaa5a90a6140be",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-earth",
+        "g6-nasa-planets-u22",
+        "g6-noaa-shape-u22"
+      ]
+    },
+    {
+      "lessonId": "geo6-b07",
+      "grade": 6,
+      "title": "Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
+      "revision": "5460:a6df21cf",
+      "sha256": "49755d1766fbc8f1320290eda101ac000963e3f870a0acde8d88b09d505a21f5",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-earth",
+        "g6-noaa-coriolis"
+      ]
+    },
+    {
+      "lessonId": "geo6-b08",
+      "grade": 6,
+      "title": "Chuyển động của Trái Đất quanh Mặt Trời và hệ quả",
+      "revision": "5381:38f0ad05",
+      "sha256": "df35590d864ce691ebdae94f7eca7e6a0269562ade654b83907b4ca294e2e9be",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-nasa-seasons",
+        "g6-seasons"
+      ]
+    },
+    {
+      "lessonId": "geo6-b09",
+      "grade": 6,
+      "title": "Xác định phương hướng ngoài thực tế",
+      "revision": "4123:94532c4d",
+      "sha256": "bfad1d376d3dd534068d038c7d39326fb69338698fbc970bf1d163d46ec2e74e",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-noaa-declination"
+      ]
+    },
+    {
+      "lessonId": "geo6-b10",
+      "grade": 6,
+      "title": "Cấu tạo của Trái Đất. Các mảng kiến tạo",
+      "revision": "3885:3a4ddc55",
+      "sha256": "6986b85bb66716e583d6c1778ce64b114086813d63bfe05670b5ec96dae5cfef",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-nps-inner-earth"
+      ]
+    },
+    {
+      "lessonId": "geo6-b11",
+      "grade": 6,
+      "title": "Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi",
+      "revision": "4199:5ae43372",
+      "sha256": "6a56c2964b55099c52457e8c5ed2b93a3a1ae1fa9b14e633af05500563d81eb9",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 17
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 17
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-plates",
+        "g6-nps-surface-u22"
+      ]
+    },
+    {
+      "lessonId": "geo6-b12",
+      "grade": 6,
+      "title": "Núi lửa và động đất",
+      "revision": "3526:af19d05d",
+      "sha256": "5d1ac97c0302b73027ce3006101f22aee60aee94e62dcee44ab07969c1a21443",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-nps-eruptions",
+        "g6-cdc-quake"
+      ]
+    },
+    {
+      "lessonId": "geo6-b13",
+      "grade": 6,
+      "title": "Các dạng địa hình chính trên Trái Đất. Khoáng sản",
+      "revision": "5509:eab318d2",
+      "sha256": "cb3a8ddf1f95edb26335368e6b10ed5e147afbe44f48183442e866a86c35b168",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-contours-u23"
+      ]
+    },
+    {
+      "lessonId": "geo6-b14",
+      "grade": 6,
+      "title": "Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản",
+      "revision": "5433:ab0107aa",
+      "sha256": "77a37aa7e1bb43b699f3c096e8a35e23416e6a3406efdfb8dfd3df53d66a47a6",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-contours-u23"
+      ]
+    },
+    {
+      "lessonId": "geo6-b15",
+      "grade": 6,
+      "title": "Lớp vỏ khí của Trái Đất. Khí áp và gió",
+      "revision": "7358:70697e90",
+      "sha256": "a624c63e0ca3c6dc26d1a97c9a7382f7b15c79abd63e2f213ad855732344f576",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 25
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 25
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-noaa-composition-u23",
+        "g6-noaa-layers-u23",
+        "g6-noaa-pressure-u23",
+        "g6-noaa-circulation-u23",
+        "g6-wind"
+      ]
+    },
+    {
+      "lessonId": "geo6-b16",
+      "grade": 6,
+      "title": "Nhiệt độ không khí. Mây và mưa",
+      "revision": "5323:6a1d5a92",
+      "sha256": "df655ddcc62b3894bf26cc144f571b4c05d277bc71c0dbe127ab282ac8f4982a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-weather",
+        "g6-noaa-clouds",
+        "g6-nws-humidity"
+      ]
+    },
+    {
+      "lessonId": "geo6-b17",
+      "grade": 6,
+      "title": "Thời tiết và khí hậu. Biến đổi khí hậu",
+      "revision": "5702:9cbe38af",
+      "sha256": "5e3261189e4cca52abdc26d2d3b6addc48339c8af041f439882f795394e3d29d",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-climate",
+        "g6-climate-evidence",
+        "g6-nasa-response"
+      ]
+    },
+    {
+      "lessonId": "geo6-b18",
+      "grade": 6,
+      "title": "Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa",
+      "revision": "4123:0657b5c9",
+      "sha256": "32d028e63b66fcdc8da27a80bf9d8f77aae5fde931121405c424cc1abf789120",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-climate"
+      ]
+    },
+    {
+      "lessonId": "geo6-b19",
+      "grade": 6,
+      "title": "Thủy quyển và vòng tuần hoàn lớn của nước",
+      "revision": "5957:7d98267f",
+      "sha256": "5b343e9dce9c55266407b5ead9150644b5a4a74714a420a5de79ff26abbb8950",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-water",
+        "g6-usgs-groundwater"
+      ]
+    },
+    {
+      "lessonId": "geo6-b20",
+      "grade": 6,
+      "title": "Sông và hồ. Nước ngầm và băng hà",
+      "revision": "5838:770d3690",
+      "sha256": "55d01a203f59c3affdbf6f1c0cd058176ceba143a59c9c9e0f0d08f5caaa5550",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 23
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 23
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-streamflow",
+        "g6-usgs-groundwater",
+        "g6-usgs-subsidence",
+        "g6-usgs-glaciers"
+      ]
+    },
+    {
+      "lessonId": "geo6-b21",
+      "grade": 6,
+      "title": "Biển và đại dương",
+      "revision": "6846:ced63a64",
+      "sha256": "ae388fa94506f0c092489954c9a3455e7c9910f8b777c7914528d94fc1edd89f",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-ocean-names",
+        "g6-noaa-salinity",
+        "g6-noaa-currents",
+        "g6-noaa-waves",
+        "g6-noaa-tides"
+      ]
+    },
+    {
+      "lessonId": "geo6-b22",
+      "grade": 6,
+      "title": "Lớp đất trên Trái Đất",
+      "revision": "4944:96648ce3",
+      "sha256": "5642fe68507f51274ca4956fd95f45f14272d6c74b2f5579538a7fc114e18b0f",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 23
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 23
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-fao-soil-definitions-u24"
+      ]
+    },
+    {
+      "lessonId": "geo6-b23",
+      "grade": 6,
+      "title": "Sự sống trên Trái Đất",
+      "revision": "4731:930312c1",
+      "sha256": "4525a7d1195bbfd69a8d2284788031a81f07a41441cf02d5b519ce0d041bb189",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 21
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 21
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-noaa-ocean-light",
+        "g6-biome",
+        "g6-nasa-rainforest"
+      ]
+    },
+    {
+      "lessonId": "geo6-b24",
+      "grade": 6,
+      "title": "Rừng nhiệt đới",
+      "revision": "4141:6658bb56",
+      "sha256": "b677a6d1cc41851e259aa597841245d918c1ab9a6956555e04fea3e00abd112d",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-nasa-rainforest",
+        "g6-fao-forest-water",
+        "g6-land"
+      ]
+    },
+    {
+      "lessonId": "geo6-b25",
+      "grade": 6,
+      "title": "Sự phân bố các đới thiên nhiên trên Trái Đất",
+      "revision": "3443:8d4fb64a",
+      "sha256": "2cb3ff1b8d7a0ec00950294d93a641f1a75b6b6ab5c7faca4e6e1d76ec7166b7",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26"
+      ]
+    },
+    {
+      "lessonId": "geo6-b26",
+      "grade": 6,
+      "title": "Thực hành: Tìm hiểu môi trường tự nhiên địa phương",
+      "revision": "7981:b029c74c",
+      "sha256": "b392495e57a7758053d7278015bed05e09821bea51242802f9b0d22dff789708",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 45
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 45
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-epa-field-documentation",
+        "g6-topo",
+        "g6-climate",
+        "g6-usgs-streamflow",
+        "g6-soil",
+        "g6-biome"
+      ]
+    },
+    {
+      "lessonId": "geo6-b27",
+      "grade": 6,
+      "title": "Dân số và sự phân bố dân cư trên thế giới",
+      "revision": "4260:81b023b0",
+      "sha256": "481a95f2c4fb0b17b11b9c559146b4122df769611139a900da45dd9542dfe361",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26"
+      ]
+    },
+    {
+      "lessonId": "geo6-b28",
+      "grade": 6,
+      "title": "Mối quan hệ giữa con người và thiên nhiên",
+      "revision": "5371:24ea738a",
+      "sha256": "2950e759588fdb32924b6c8ec14b8f53f251125e918ee961e7cfe57c1762551e",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-land",
+        "g6-undrr-risk",
+        "g6-fao-forest-water",
+        "g6-usgs-streamflow",
+        "g6-epa-field-documentation"
+      ]
+    },
+    {
+      "lessonId": "geo6-b29",
+      "grade": 6,
+      "title": "Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên vì sự phát triển bền vững",
+      "revision": "3493:5b708474",
+      "sha256": "9e2c1aad17e0984e84d0f313cafce0819229cc4c09a845bf214b7c6ab5a319f2",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-un-agenda-u24"
+      ]
+    },
+    {
+      "lessonId": "geo6-b30",
+      "grade": 6,
+      "title": "Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên nhiên địa phương",
+      "revision": "8061:041905e4",
+      "sha256": "8f0acd04c23a237e46447608a8e65354083da6aa7b25d065d7d49dd684b12422",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 45
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 45
+        }
+      ],
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-epa-field-documentation",
+        "g6-land",
+        "g6-usgs-turbidity",
+        "g6-undrr-risk",
+        "g6-epa-water-metering"
+      ]
+    },
+    {
+      "lessonId": "geo7-b01",
+      "grade": 7,
+      "title": "Vị trí địa lí, đặc điểm tự nhiên châu Âu",
+      "revision": "7527:6e26a535",
+      "sha256": "21bb77b78b52660bbb6edb31a17aa681476ae745cb26ed2398f5816445b9ddf5",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-biome",
+        "g7-current"
+      ]
+    },
+    {
+      "lessonId": "geo7-b02",
+      "grade": 7,
+      "title": "Đặc điểm dân cư xã hội Châu Âu",
+      "revision": "4066:30ca61c9",
+      "sha256": "159472223d01d076fb522d7f57c64541055bafe32dcaaaad27197c69f22ee8c9",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-pop",
+        "g7-urban"
+      ]
+    },
+    {
+      "lessonId": "geo7-b03",
+      "grade": 7,
+      "title": "Khai thác sử dụng và bảo vệ thiên nhiên ở Châu Âu",
+      "revision": "5148:037c4937",
+      "sha256": "d2fde48de3fa7a32885eff70576cc146487a3c653a5a1cca879a40c206718034",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-europe-nature",
+        "g7-europe-water",
+        "g7-europe-forest",
+        "g7-europe-climate"
+      ]
+    },
+    {
+      "lessonId": "geo7-b04",
+      "grade": 7,
+      "title": "Liên Minh Châu Âu",
+      "revision": "3490:8f7610a5",
+      "sha256": "99b2d266d965b4e63a649a7ca2c002119545c8500c9d1e73c0410d7c75c074a3",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-eu",
+        "g7-euro"
+      ]
+    },
+    {
+      "lessonId": "geo7-b05",
+      "grade": 7,
+      "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Á",
+      "revision": "9682:555a5ca7",
+      "sha256": "94fd37bdd8758b9a4da7aa98775adf40f9ff7344d7aa39c44c3fa5ae20e76e49",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-noaa-monsoon",
+        "g7-wmo-orography",
+        "g7-biome"
+      ]
+    },
+    {
+      "lessonId": "geo7-b06",
+      "grade": 7,
+      "title": "Đặc điểm dân cư, xã hội châu Á",
+      "revision": "6067:2b47074b",
+      "sha256": "764fc703138026b311a451c8e748af6cd4c3992df4efb9b2e60cdb77963d157b",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-pop-methods",
+        "g7-unesco-culture",
+        "g7-density",
+        "g7-urban-definitions"
+      ]
+    },
+    {
+      "lessonId": "geo7-b07",
+      "grade": 7,
+      "title": "Bản đồ chính trị Châu Á, các khu vực của Châu Á",
+      "revision": "8943:a58c335d",
+      "sha256": "1372bd03c684e5dc332e8717f8673a73e45ccb35d1fdc423d089e5c07a683030",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-region-method",
+        "g7-aral-water",
+        "g7-noaa-monsoon",
+        "g7-wmo-orography"
+      ]
+    },
+    {
+      "lessonId": "geo7-b08",
+      "grade": 7,
+      "title": "Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á",
+      "revision": "7503:49caa865",
+      "sha256": "fe6b750c11844a8bd7017cc9360523ea338f4ca7468acaa2b683ddb213c9fc43",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-gdp",
+        "g7-gdp-basics",
+        "g7-gdp-growth"
+      ]
+    },
+    {
+      "lessonId": "geo7-b09",
+      "grade": 7,
+      "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Phi",
+      "revision": "9694:fdabddfd",
+      "sha256": "a4749529c2b2e76bda59e3a4879f07bb4c1ab33cd18cbec3f97a89c3adfedac7",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-namib-current",
+        "g7-global-air",
+        "g7-unccd-drylands"
+      ]
+    },
+    {
+      "lessonId": "geo7-b10",
+      "grade": 7,
+      "title": "Đặc điểm dân cư xã hội Châu Phi",
+      "revision": "7363:2524f3f1",
+      "sha256": "29d00243fd4ac95315da4caae405c82135e32c219b5746effd1a6b0317847100",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-conflict-food",
+        "g7-birth-rate",
+        "g7-death-rate",
+        "g7-memphis",
+        "g7-meroe"
+      ]
+    },
+    {
+      "lessonId": "geo7-b11",
+      "grade": 7,
+      "title": "Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi",
+      "revision": "7311:721b0ff3",
+      "sha256": "d5963a9a9a4872260ea45bd30b6a9af8a173d3ea514bfaaf6f54d40dfc0d481c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-fao-dryland-systems",
+        "g7-fao-dryland-water",
+        "g7-unccd-drylands"
+      ]
+    },
+    {
+      "lessonId": "geo7-b12",
+      "grade": 7,
+      "title": "Thực hành: Tìm hiểu khái quát Cộng hòa Nam Phi",
+      "revision": "7954:ae3d1abb",
+      "sha256": "5a5447191d8a9c232935a96e6c62274f0803e7eb8f972255a5e2f801794caae1",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-southafrica",
+        "g7-sa-republic",
+        "g7-sa-inauguration",
+        "g7-sa-mandela-life"
+      ]
+    },
+    {
+      "lessonId": "geo7-b13",
+      "grade": 7,
+      "title": "Vị trí địa lí, phạm vi châu Mĩ. Sự phát kiến ra châu Mĩ",
+      "revision": "4430:13a6da48",
+      "sha256": "cba22d4afd5e7dbc7c9166df320a1eaeadf2d990c149938a55b44f22fb1c7526",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-columbus",
+        "g7-voyages",
+        "g7-norse-site"
+      ]
+    },
+    {
+      "lessonId": "geo7-b14",
+      "grade": 7,
+      "title": "Đặc điểm tự nhiên Bắc Mĩ",
+      "revision": "6200:994190f3",
+      "sha256": "6c9f9333b7ae64e8d8a10fdabb7cff0c7d47972d72f6a655c225a86105ecb36a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-northamerica",
+        "g7-plains",
+        "g7-wmo-orography",
+        "g7-great-lakes-water",
+        "g7-biome",
+        "g7-nasa-coniferous",
+        "g7-nasa-tundra",
+        "g7-america-grass"
+      ]
+    },
+    {
+      "lessonId": "geo7-b15",
+      "grade": 7,
+      "title": "Đặc điểm dân cư, xã hội, phương thức khai thác tự nhiên bền vững ở Bắc Mĩ",
+      "revision": "9876:357a4f16",
+      "sha256": "0e07adb8454797e14934a1a9d7ee562737bc1c4862a9a95c84490d91caeb226a",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-voyages",
+        "g7-unesco-culture",
+        "g7-columbus",
+        "g7-urban-definitions",
+        "g7-soil-health",
+        "g7-great-lakes-water",
+        "g7-forest-management",
+        "g7-materials-lifecycle"
+      ]
+    },
+    {
+      "lessonId": "geo7-b16",
+      "grade": 7,
+      "title": "Đặc điểm tự nhiên Trung và Nam Mĩ",
+      "revision": "7896:b93eab40",
+      "sha256": "db795a4c7a707318f5adc60ae40db9993e70859c2794cb40b14d35e970a2dc46",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-biome",
+        "g7-central-amazon",
+        "g7-current",
+        "g7-andes",
+        "g7-atacama-rain-shadow"
+      ]
+    },
+    {
+      "lessonId": "geo7-b17",
+      "grade": 7,
+      "title": "Đặc điểm dân cư, xã hội Trung và Nam Mĩ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
+      "revision": "10839:c71c2274",
+      "sha256": "19aed913987b6203fede478d94e12e645c0b55dca94bc7183ed1e51c75d41004",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-voyages",
+        "g7-unesco-culture",
+        "g7-urban-definitions",
+        "g7-urban-services",
+        "g7-samba-roda",
+        "g7-amazon",
+        "g7-central-amazon",
+        "g7-forest-landscape-restoration"
+      ]
+    },
+    {
+      "lessonId": "geo7-b18",
+      "grade": 7,
+      "title": "Châu Đại Dương",
+      "revision": "10928:5dd0a0ef",
+      "sha256": "998a74fc7735e2c510e3020953530279b461ed6af7f834fa35b9a192cbf159ed",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-australia-land",
+        "g7-australia-climate",
+        "g7-biome",
+        "g7-australia-mammals",
+        "g7-australia-first-peoples"
+      ]
+    },
+    {
+      "lessonId": "geo7-b19",
+      "grade": 7,
+      "title": "Châu Nam Cực",
+      "revision": "9085:26054305",
+      "sha256": "baa05c837fe70a090e3fa67c5780699683d727ef3eeef8dae512afd76adc5f1b",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-antarctic-treaty",
+        "g7-antarctica-geo",
+        "g7-sea-ice-facts",
+        "g7-antarctic-weather",
+        "g7-antarctic-protocol",
+        "g7-antarctic-ice-response",
+        "g7-ice-sea-level"
+      ]
+    },
+    {
+      "lessonId": "geo7-chude-51",
+      "grade": 7,
+      "title": "Chủ đề chung 1: Các cuộc đại phát kiến địa lý",
+      "revision": "8586:5ccdfc46",
+      "sha256": "6b1ca4b3b6ba91cd7ec4514b63173bdfe51688d10a0b0689bc3142b686cb589c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-navigation-nautics",
+        "g7-navigation-history",
+        "g7-columbus",
+        "g7-voyages",
+        "g7-circumnavigation-records",
+        "g7-magellan-chronology"
+      ]
+    },
+    {
+      "lessonId": "geo7-chude-do-thi",
+      "grade": 7,
+      "title": "Chủ đề 2. Đô thị: Lịch sử và hiện tại",
+      "revision": "9794:fe104d4c",
+      "sha256": "ec11180f17bbffbb2c2ae85d62c908d5cbe5ee1edf804964086ae4a790fcd060",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        }
+      ],
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-mesopotamian-cities",
+        "g7-hanseatic-lubeck"
+      ]
+    },
+    {
+      "lessonId": "geo8-b01",
+      "grade": 8,
+      "title": "Vị trí địa lí và phạm vi lãnh thổ Việt Nam",
+      "revision": "4640:2769898c",
+      "sha256": "4a298ec01a5a0f7632d85cf8b463a9e53af0455d546df7abec72a6022bdaf5ce",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "vn-geography",
+        "sea-law"
+      ]
+    },
+    {
+      "lessonId": "geo8-b02",
+      "grade": 8,
+      "title": "Địa hình Việt Nam",
+      "revision": "10562:141d2853",
+      "sha256": "5a25f127c0e0573b39ff564461fd4ecb729474eca93b4e8d132d58642bbd0351",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "sea-law"
+      ]
+    },
+    {
+      "lessonId": "geo8-b03",
+      "grade": 8,
+      "title": "Khoáng sản Việt Nam",
+      "revision": "4489:49a5005e",
+      "sha256": "09408f2f7cf172d5399c889c1d687c1e20b0fd204f06ef6092bdd011f830998c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "minerals"
+      ]
+    },
+    {
+      "lessonId": "geo8-b04",
+      "grade": 8,
+      "title": "Khí hậu Việt Nam",
+      "revision": "8467:868c2036",
+      "sha256": "8ca4b049b9709f9498814a293bd8859b0265bc158411b1254bf66180abc1e312",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student"
+      ]
+    },
+    {
+      "lessonId": "geo8-b05",
+      "grade": 8,
+      "title": "Thực hành: Đọc biểu đồ khí hậu",
+      "revision": "3071:f91a438f",
+      "sha256": "b4e3ae9f6a8e5ef3b36efa17a8ac91a6ed43bf8cfd6311f55966ef88b4e2d420",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "climate-method"
+      ]
+    },
+    {
+      "lessonId": "geo8-b06",
+      "grade": 8,
+      "title": "Thủy văn Việt Nam",
+      "revision": "7281:8990feb5",
+      "sha256": "bc6dca339afc8321b1e08604ceacc77fb61e64d15612c4e931d8a4e555937074",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student"
+      ]
+    },
+    {
+      "lessonId": "geo8-b07",
+      "grade": 8,
+      "title": "Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế-xã hội của nước ta",
+      "revision": "4632:416616ec",
+      "sha256": "2b02bbe94e036ee4d734da286442d0b24b3d082769985a387975744b90e12b82",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student"
+      ]
+    },
+    {
+      "lessonId": "geo8-b08",
+      "grade": 8,
+      "title": "Tác động của biến đổi khí hậu đối với tự nhiên Việt Nam",
+      "revision": "6398:381a23c6",
+      "sha256": "daacb92aadd6bc3e7d963c7c6b766ebdfdfe33b6b331adbec0213dea0d766d23",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "climate-method",
+        "g8-nasa-response-u26"
+      ]
+    },
+    {
+      "lessonId": "geo8-b09",
+      "grade": 8,
+      "title": "Thổ nhưỡng Việt Nam",
+      "revision": "6513:31d9e851",
+      "sha256": "f2366c53f1c529f5d13febd1de6d131aed0b97335844ec2f7725e5671b025e76",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "g8-fao-soil-u27"
+      ]
+    },
+    {
+      "lessonId": "geo8-b10",
+      "grade": 8,
+      "title": "Sinh vật Việt Nam",
+      "revision": "3921:9badc778",
+      "sha256": "c1cf381ef2f67e836fbc0ceff69cd5fe17a0b15edf3a84b087ab30e7e0e4a2ba",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "g8-cbd-terms-u27",
+        "g8-cbd-insitu-u27"
+      ]
+    },
+    {
+      "lessonId": "geo8-b11",
+      "grade": 8,
+      "title": "Phạm vi Biển Đông. Vùng biển đảo và đặc điểm tự nhiên vùng biển đảo Việt Nam",
+      "revision": "6926:b83ed01f",
+      "sha256": "ff5fa243fbff36c80ff60616682decc634aa5c126fd8771974586101770cc49d",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "sea-law"
+      ]
+    },
+    {
+      "lessonId": "geo8-b12",
+      "grade": 8,
+      "title": "Môi trường và tài nguyên biển đảo Việt Nam",
+      "revision": "4636:6536771a",
+      "sha256": "1f20dab71641286ca0e2bd27a43d331f209e4974c56dfee6a2ce4a8ee1a28232",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student"
+      ]
+    },
+    {
+      "lessonId": "geo8-chude-64",
+      "grade": 8,
+      "title": "Chủ đề chung 1. Văn minh châu thổ sông Hồng và sông Cửu Long",
+      "revision": "8054:6f0f50bc",
+      "sha256": "d984fda39efa33a3ff4aa35d1dac3e7190157f608e847b834e83b7bc448eceb8",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student"
+      ]
+    },
+    {
+      "lessonId": "geo8-chude-65",
+      "grade": 8,
+      "title": "Chủ đề chung 2: Bảo vệ chủ quyền. Các quyền và lợi ích hợp pháp của Việt Nam ở biển đông",
+      "revision": "9470:c1223953",
+      "sha256": "e572fc0678e4398ca1cdecc136c4025c27e9aba4c31a6dd00809d0a56c230ddd",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 41
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 41
+        }
+      ],
+      "sourceIds": [
+        "g8-sgk-student",
+        "sea-law"
+      ]
+    },
+    {
+      "lessonId": "geo9-b01",
+      "grade": 9,
+      "title": "Dân tộc và dân số",
+      "revision": "7055:58962a5e",
+      "sha256": "b817ddd17c5528229861a11c88b5af106d479aae28d14eb051f67f6b0f7ee476",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b02",
+      "grade": 9,
+      "title": "Phân bố dân cư và các loại hình quần cư",
+      "revision": "5031:c84209ae",
+      "sha256": "6913a84f41d03e6809a8e69929ea1a6be2f9bc9d37573ee9a1ed5b9892cee0dc",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b03",
+      "grade": 9,
+      "title": "Lao động và việc làm",
+      "revision": "6642:99ea8df9",
+      "sha256": "1d386a34eac2ee075efbae8d71f083258ac7840cc9a29e6dd0d8cf4bed201cdc",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt",
+        "labour-2024"
+      ]
+    },
+    {
+      "lessonId": "geo9-b04",
+      "grade": 9,
+      "title": "Thực hành: Tìm hiểu vấn đề việc làm ở địa phương và phân hóa thu nhập theo vùng",
+      "revision": "5627:1dfcf990",
+      "sha256": "49fb384984de705da2ec326adfe12a9964bb4e6732f3080b24e418d9f41ef08e",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt",
+        "living-2024"
+      ]
+    },
+    {
+      "lessonId": "geo9-b05",
+      "grade": 9,
+      "title": "Nông nghiệp",
+      "revision": "9675:51c8cdc1",
+      "sha256": "28124e2f44c1f3612ab84cf982ac33e0308a1e54ba24c6fdf88635418f51fb87",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b06",
+      "grade": 9,
+      "title": "Lâm nghiệp và thủy sản",
+      "revision": "9225:8fca2a3d",
+      "sha256": "594dded813df091a1caa7a762ffb3a1860d1136b5cdf4b4978fdce532ac0bff3",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b07",
+      "grade": 9,
+      "title": "Thực hành: viết báo cáo về một mô hình sản xuất nông nghiệp có hiệu quả",
+      "revision": "8461:769783ae",
+      "sha256": "9ba07360a429e137a5ad9910f4378e5324cf192ba91c558ece765bd32a793ed4",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 41
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 41
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b08",
+      "grade": 9,
+      "title": "Công nghiệp",
+      "revision": "13488:f1412b09",
+      "sha256": "f78ecf8e748b71af4a9d906348108a71139b2b2dbbb0834740c07e60c247470a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt",
+        "g9-unido-cleaner-u31"
+      ]
+    },
+    {
+      "lessonId": "geo9-b09",
+      "grade": 9,
+      "title": "Thực hành: Xác định một số hình thức tổ chức lãnh thổ công nghiệp ở nước ta",
+      "revision": "4658:80e335b4",
+      "sha256": "6f40d00ee16efa80fab4dc22e23206b1d680f8c7cd97fbcd596d4da0c1c8cb9a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b10",
+      "grade": 9,
+      "title": "Dịch vụ",
+      "revision": "9380:df1eccfd",
+      "sha256": "f537b1b0c89f834791f5a826095eb6f0c10ac89db4d21b97be0ffb2b2315e8c3",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b11",
+      "grade": 9,
+      "title": "Thực hành: Tìm hiểu xu hướng phát triển ngành thương mại, du lịch",
+      "revision": "6384:7f1a2191",
+      "sha256": "10695f24f3f7d67c3f493e221c04ebfb7e775ddd3dd9c4407d27f0d05beb7dfa",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b12",
+      "grade": 9,
+      "title": "Vùng Trung du và miền núi Phía Bắc",
+      "revision": "13141:97192159",
+      "sha256": "b5b9f9abaf78810b5034f90ec271f628b5b04ebf2f23b65dd3f54fdec9078eb2",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b13",
+      "grade": 9,
+      "title": "Vùng Đồng bằng sông Hồng",
+      "revision": "12682:41c27451",
+      "sha256": "9192b6e3acba266748337269494299a89de6cab4a148a48cc888dbb5bba0bd20",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b14",
+      "grade": 9,
+      "title": "Vùng Bắc Trung Bộ",
+      "revision": "11723:2122e33a",
+      "sha256": "74dcbf89e2fe7852017222fba9bbc23f7fc037f102d88356c5ccd1ee4f7d5871",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b15",
+      "grade": 9,
+      "title": "Thực hành: Tìm hiểu vấn đề phòng chống thiên tai và ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ",
+      "revision": "7258:b02a6225",
+      "sha256": "065c1d7080c9325f17d8fb6ecf9520aad1d80affc0e94a6a12814be8e2ff181b",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b16",
+      "grade": 9,
+      "title": "Vùng Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "revision": "11923:82644375",
+      "sha256": "7aa0ffc1efa118875333249a08233a56c9f6088da51922b1e154ccbd2c6fbb32",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b17",
+      "grade": 9,
+      "title": "Vùng Đông Nam Bộ",
+      "revision": "12665:2937de87",
+      "sha256": "088fd95f9e61d9d0c0b753536fad9f88dd75671f8bed6afe70447ee9a7986e2c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b18",
+      "grade": 9,
+      "title": "Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ",
+      "revision": "6739:126c7941",
+      "sha256": "60cf4acb3f020f72a0908b7f0ba47487cf6e273a13862aae3f40107bf6499312",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b19",
+      "grade": 9,
+      "title": "Vùng Đồng bằng sông Cửu Long",
+      "revision": "11090:6229f79e",
+      "sha256": "8906f6c41ba1dce25e366c39e14ce6e3066ba1a107fda319f67b50f95e40eff5",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-b20",
+      "grade": 9,
+      "title": "Thực hành: Tìm hiểu về tác động của biến đổi khí hậu đối với vùng Đồng bằng sông Cửu Long",
+      "revision": "6033:9134e49c",
+      "sha256": "cde620deb1d4fcc69b7ac44660790e9b29178cd110cae5ed61774c175ee25376",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt",
+        "g9-noaa-impacts-u34"
+      ]
+    },
+    {
+      "lessonId": "geo9-b21",
+      "grade": 9,
+      "title": "Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi trường biển đảo",
+      "revision": "13745:f6a2cbc9",
+      "sha256": "d386dff3df00c1b84f746d9fe0b163df3257c0087399c5424f2679e409a81b91",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 42
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 42
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt",
+        "sea-law"
+      ]
+    },
+    {
+      "lessonId": "geo9-chude-do-thi",
+      "grade": 9,
+      "title": "Chủ đề 1. Đô thị: Lịch sử và hiện tại (2)",
+      "revision": "8540:f9f01889",
+      "sha256": "4eaaa12c21d6e967ffe4f45c07f80d72569dc893e0f94ada496126d46f1a507e",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-chude-87",
+      "grade": 9,
+      "title": "Chủ đề 2. Văn minh châu thổ sông Hồng và sông Cửu Long(2)",
+      "revision": "10714:004d45e0",
+      "sha256": "ff4d817429e917cf270fcde89ad75019800adde73257ca04b2b67726299c31e0",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        }
+      ],
+      "sourceIds": [
+        "g9-kntt"
+      ]
+    },
+    {
+      "lessonId": "geo9-chude-88",
+      "grade": 9,
+      "title": "Bài bổ trợ: Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+      "revision": "6328:caee52ac",
+      "sha256": "75e16b5f7946f1099795ecd3ded207c8d1f1db3494f51ae6226192cd499654ce",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 18
+        }
+      ],
+      "sourceIds": [
+        "sea-law"
+      ]
+    },
+    {
+      "lessonId": "geo10-b01",
+      "grade": 10,
+      "title": "Môn Địa lí với định hướng nghề nghiệp",
+      "revision": "4325:08064d40",
+      "sha256": "2bd8cca497fc188ee32d6a67f986277619a8d04ddca3cab7c14637a8df563b3f",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u38"
+      ]
+    },
+    {
+      "lessonId": "geo10-b02",
+      "grade": 10,
+      "title": "Phương pháp biểu hiện các đối tượng địa lí trên bản đồ",
+      "revision": "5812:2224c9c7",
+      "sha256": "ae0c436cf6b7c324798a85f58187a973e5af2aad710083cdc3e1bd5dc985d729",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u38"
+      ]
+    },
+    {
+      "lessonId": "geo10-b03",
+      "grade": 10,
+      "title": "Sử dụng bản đồ trong học tập và đời sống, một số ứng dụng của GPS và bản đồ số trong đời sống",
+      "revision": "5289:85b2afd5",
+      "sha256": "378517e46baa50e62d8be356b52e990460eef8fd260550cdfa7214506cfad70b",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u38",
+        "g10-gps",
+        "g10-gps-accuracy-u38"
+      ]
+    },
+    {
+      "lessonId": "geo10-b04",
+      "grade": 10,
+      "title": "Sự hình thành Trái Đất, vỏ Trái Đất và vật liệu cấu tạo vỏ Trái đất",
+      "revision": "5399:686358ad",
+      "sha256": "739c8cbf8862115d741467cbd2e4ade020e852e182fd2b35603732311bef5359",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 21
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 21
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u38",
+        "g10-earth",
+        "g10-mineral-u38",
+        "g10-igneous-u38",
+        "g10-sedimentary-u38",
+        "g10-metamorphic-u38"
+      ]
+    },
+    {
+      "lessonId": "geo10-b05",
+      "grade": 10,
+      "title": "Hệ quả địa lí các chuyển động của Trái Đất",
+      "revision": "7485:24fa87d8",
+      "sha256": "597b1c1fd40b51eacdd030efc137a4d7ebfd6a4611632e6c1a287c9400acaecc",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u39",
+        "g10-nasa-seasons-u39"
+      ]
+    },
+    {
+      "lessonId": "geo10-b06",
+      "grade": 10,
+      "title": "Thạch quyển, thuyết kiến tạo mảng",
+      "revision": "5365:048df500",
+      "sha256": "3dfa4fbe0c57ae58d5456d022c31fe29c25478a0c3219fd2758f897790470c0b",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 25
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 25
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u39",
+        "g10-noaa-lithosphere-u39",
+        "g10-nps-boundaries-u39"
+      ]
+    },
+    {
+      "lessonId": "geo10-b07",
+      "grade": 10,
+      "title": "Nội lực và ngoại lực",
+      "revision": "5898:a7105180",
+      "sha256": "5399c77a7987f1634928f17c8f2d0e90951fa31f90e7ab2fce9a6daf22f7085b",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u39",
+        "g10-erosion"
+      ]
+    },
+    {
+      "lessonId": "geo10-b08",
+      "grade": 10,
+      "title": "Thực hành: Sự phân bố các vành đai động đất, núi lửa",
+      "revision": "4102:b4cae616",
+      "sha256": "0474c1b19fbb5d6cee0c7d3292fefcf4b081d738b4d1b47db093f49efcbbe83c",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g10-practice-sgk-u37",
+        "g10-plate-map",
+        "g10-tectonics"
+      ]
+    },
+    {
+      "lessonId": "geo10-b09",
+      "grade": 10,
+      "title": "Khí quyển, các yếu tố khí hậu",
+      "revision": "13317:797f33ab",
+      "sha256": "128e29ef18c649e6c288dbb9b3cb4af091a73dade5a3426a7d92b4e4d286349a",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 39
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 39
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u40",
+        "g10-weather",
+        "g10-pressure"
+      ]
+    },
+    {
+      "lessonId": "geo10-b10",
+      "grade": 10,
+      "title": "Thực hành: Đọc bản đồ các đới và các kiểu khí hậu trên Trái Đất, phân tích biểu đồ một số kiểu khí hậu",
+      "revision": "4208:b45b9063",
+      "sha256": "92141c9418b6605e7c8aa889abbe6231a0317d3f2fca384b8e8b4cef1db4cbbd",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u40"
+      ]
+    },
+    {
+      "lessonId": "geo10-b11",
+      "grade": 10,
+      "title": "Thủy quyển, nước trên lục địa",
+      "revision": "9044:e366e8c8",
+      "sha256": "5366ac553c1d6f3797de03436e038797fec98c20e330870da9b5db95440f1448",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u40",
+        "g10-water",
+        "g10-stream",
+        "g10-usgs-groundwater-u40"
+      ]
+    },
+    {
+      "lessonId": "geo10-b12",
+      "grade": 10,
+      "title": "Nước biển và đại dương",
+      "revision": "8279:f5b3d49e",
+      "sha256": "64eef5271125db41577e4a26e68c47b911f659b8b3724cc7979b996bc9f56190",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u40",
+        "g10-currents",
+        "g10-noaa-tides-u40"
+      ]
+    },
+    {
+      "lessonId": "geo10-b13",
+      "grade": 10,
+      "title": "Thực hành: Phân tích chế độ nước của sông Hồng",
+      "revision": "3822:38f862be",
+      "sha256": "c7117167b90bec26d00db24906c79865051e45361080cebf3a03d84a390c11dc",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g10-practice-sgk-u37",
+        "g10-stream"
+      ]
+    },
+    {
+      "lessonId": "geo10-b14",
+      "grade": 10,
+      "title": "Đất trên Trái Đất",
+      "revision": "4008:c6907b7f",
+      "sha256": "f177086bd23c13d0881d1851440ccd834f3b43c853e45db09d8a62cd9421e1de",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 19
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u41",
+        "g10-soil",
+        "g10-land"
+      ]
+    },
+    {
+      "lessonId": "geo10-b15",
+      "grade": 10,
+      "title": "Sinh quyển",
+      "revision": "4867:a2d88334",
+      "sha256": "42f77a41077480db10d36e115f0940542ef1667c42ab9b1f5b646e91e1e04b0f",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 21
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 21
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u41",
+        "g10-biome",
+        "g10-water",
+        "g10-land"
+      ]
+    },
+    {
+      "lessonId": "geo10-b16",
+      "grade": 10,
+      "title": "Thực hành: Tìm hiểu về sự phân bố đất và sinh vật trên Trái Đất",
+      "revision": "5217:f72f552c",
+      "sha256": "2f60a7bc061b10ad60e229f5bde4767d76491336076224d19f376fa7e0808ef2",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u41",
+        "g10-soil",
+        "g10-biome"
+      ]
+    },
+    {
+      "lessonId": "geo10-b17",
+      "grade": 10,
+      "title": "Vỏ địa lí, quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+      "revision": "5418:93ec28d8",
+      "sha256": "2ee19537a3d684d0e3d9ea095befb196bb9147efefa2ee48929925d51a6d13e3",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u41",
+        "g10-water",
+        "g10-land"
+      ]
+    },
+    {
+      "lessonId": "geo10-b18",
+      "grade": 10,
+      "title": "Quy luật địa đới và quy luật phi địa đới",
+      "revision": "6086:5fa32819",
+      "sha256": "cd62f7158f2339cc558392b54e8aba56bd33bf395b2cc9849eae7a815e3bd9de",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u41"
+      ]
+    },
+    {
+      "lessonId": "geo10-b19",
+      "grade": 10,
+      "title": "Quy mô dân số, gia tăng dân số và cơ cấu dân số thế giới",
+      "revision": "8527:73d899ab",
+      "sha256": "87f810dce0359924765fee75a54647aa5b99201b07a99c4324441f9f6518cec1",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u42"
+      ]
+    },
+    {
+      "lessonId": "geo10-b20",
+      "grade": 10,
+      "title": "Phân bố dân cư và đô thị hóa trên thế giới",
+      "revision": "6648:eabc5962",
+      "sha256": "a70a9180a2a69e386153acec5a80cf73d08ec1543fe0c46a92c8665b07602c7a",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u42",
+        "g10-urban"
+      ]
+    },
+    {
+      "lessonId": "geo10-b21",
+      "grade": 10,
+      "title": "Các nguồn lực phát triển kinh tế",
+      "revision": "4086:7ff225fb",
+      "sha256": "3f59b8fe38b7648a23a6bda81e239430e0612b3e67f3b59c2f57f4b18c8576b7",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u42"
+      ]
+    },
+    {
+      "lessonId": "geo10-b22",
+      "grade": 10,
+      "title": "Cơ cấu kinh tế, tổng sản phẩm trong nước và tổng thu nhập quốc gia",
+      "revision": "4881:35172ee9",
+      "sha256": "b28d6f7cbc5bd6db74342bb9c805f9b381b23a3166c5ccfb2880a9e6b69d7a9b",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u42",
+        "g10-gdp",
+        "g10-oecd-gni-u42"
+      ]
+    },
+    {
+      "lessonId": "geo10-b23",
+      "grade": 10,
+      "title": "Vai trò, đặc điểm, các nhân tố ảnh hưởng đến sự phát triển và phân bố nông nghiệp, lâm nghiệp, thủy sản",
+      "revision": "4574:27b60d23",
+      "sha256": "28a5cad61d074e770f196380414466bc3f7e42d55e7f9d6da7afcd90d00491aa",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u42"
+      ]
+    },
+    {
+      "lessonId": "geo10-b24",
+      "grade": 10,
+      "title": "Địa lí ngành nông nghiệp",
+      "revision": "7309:4a654c92",
+      "sha256": "377d9098f548a0822b913928dbcbad4d1be7b6779bdb55488daf0833c258d955",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u43"
+      ]
+    },
+    {
+      "lessonId": "geo10-b25",
+      "grade": 10,
+      "title": "Địa lí ngành lâm nghiệp và ngành thủy sản",
+      "revision": "6619:532a63b3",
+      "sha256": "aa029c95c3760fad04502b37a22e04705de46ed7446fe3b1707b5550f939f6d4",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u43"
+      ]
+    },
+    {
+      "lessonId": "geo10-b26",
+      "grade": 10,
+      "title": "Tổ chức lãnh thổ nông nghiệp, một số vấn đề phát triển nông nghiệp hiện đại trên thế giới và định hướng phát triển nông nghiệp trong tương lai",
+      "revision": "5648:dffd025f",
+      "sha256": "2c0518ebcce193b07c0a5f4321a4decab32beb83968323b331ff019cab8eceae",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 35
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u43"
+      ]
+    },
+    {
+      "lessonId": "geo10-b27",
+      "grade": 10,
+      "title": "Thực hành: Vẽ và nhận xét biểu đồ về sản lượng lương thực của thế giới",
+      "revision": "4787:473af67c",
+      "sha256": "539c1744a0d2df779ba84108e24d39726e7b95114870e566c614dac3b224b8bd",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g10-practice-sgk-u37"
+      ]
+    },
+    {
+      "lessonId": "geo10-b28",
+      "grade": 10,
+      "title": "Vai trò, đặc điểm, cơ cấu ngành công nghiệp và các nhân tố ảnh hưởng đến sự phát triển và phân bố công nghiệp",
+      "revision": "5582:4079c34f",
+      "sha256": "3872a8f690e539c5498bfbbbf48d926b7bd4f7cc63ac096901ae8e9bccc1339c",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u44"
+      ]
+    },
+    {
+      "lessonId": "geo10-b29",
+      "grade": 10,
+      "title": "Địa lí một số ngành công nghiệp",
+      "revision": "8191:d8ffe81e",
+      "sha256": "832794ef50978205523fd251657e7c4b71f8c0a51d05c95578b358f32fcf7026",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u44",
+        "g10-eia-storage-u44"
+      ]
+    },
+    {
+      "lessonId": "geo10-b30",
+      "grade": 10,
+      "title": "Tổ chức lãnh thổ công nghiệp",
+      "revision": "4586:70afde32",
+      "sha256": "005afb9be114122781d00c26ddae071df286f998358ad859beb98c0ac32b4ccc",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u44",
+        "g10-industry"
+      ]
+    },
+    {
+      "lessonId": "geo10-b31",
+      "grade": 10,
+      "title": "Tác động của công nghiệp đối với môi trường, phát triển năng lượng tái tạo, định hướng phát triển công nghiệp trong tương lai",
+      "revision": "4340:2a898cfd",
+      "sha256": "c3027366712cf00daca8900ac9b5837edd8eeb5b13f9580ae51d294045f8165d",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u44",
+        "g10-eia-storage-u44"
+      ]
+    },
+    {
+      "lessonId": "geo10-b32",
+      "grade": 10,
+      "title": "Thực hành: Viết báo cáo tìm hiểu một vấn đề về công nghiệp",
+      "revision": "4505:603036ee",
+      "sha256": "52f5d85b314c5cb2b825d10cde3cca888f6ef112544696752f4cc582f847b9ee",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u44"
+      ]
+    },
+    {
+      "lessonId": "geo10-b33",
+      "grade": 10,
+      "title": "Cơ cấu, vai trò, đặc điểm các nhân tố ảnh hưởng đến sự phát triển và phân bố dịch vụ",
+      "revision": "4926:a25d5639",
+      "sha256": "c1396e3fc449ef75a6ba224701f3236c8f4722f53939750604940d67543588b4",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u45"
+      ]
+    },
+    {
+      "lessonId": "geo10-b34",
+      "grade": 10,
+      "title": "Địa lí ngành giao thông vận tải",
+      "revision": "7417:4189d75b",
+      "sha256": "ad0b82826a68dc07c22041619c5c16391eb793d16003235e26fe57fc3028ec70",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u45"
+      ]
+    },
+    {
+      "lessonId": "geo10-b35",
+      "grade": 10,
+      "title": "Địa lí ngành bưu chính viễn thông",
+      "revision": "4956:1d07b8ed",
+      "sha256": "7d1fde8ae5d7f6d93f7375e92516273c87ac4e10e46d4f80d379b0a39422a7c1",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u45",
+        "g10-cern-web-u45"
+      ]
+    },
+    {
+      "lessonId": "geo10-b36",
+      "grade": 10,
+      "title": "Địa lí ngành du lịch",
+      "revision": "4915:aa44dfb1",
+      "sha256": "aac3270a56da362297833a39e1fdaf12f81126fc19938274c0f64d4c78cfabfe",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u45"
+      ]
+    },
+    {
+      "lessonId": "geo10-b37",
+      "grade": 10,
+      "title": "Địa lí ngành thương mại và ngành tài chính ngân hàng",
+      "revision": "7164:3b564b95",
+      "sha256": "827af4231be567082b441cf083e8efa44cff18e9abd04496cc34e9b3505d069f",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u46",
+        "g10-finance"
+      ]
+    },
+    {
+      "lessonId": "geo10-b38",
+      "grade": 10,
+      "title": "Thực hành: Viết báo cáo tìm hiểu về một ngành dịch vụ",
+      "revision": "4295:7afc268d",
+      "sha256": "d288c2a9290e792d32a20d9582efe5960a22a333e962e067ae34213b71748424",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u46"
+      ]
+    },
+    {
+      "lessonId": "geo10-b39",
+      "grade": 10,
+      "title": "Môi trường và tài nguyên thiên nhiên",
+      "revision": "5323:061a245a",
+      "sha256": "4a198cdcd33c75d37127d5c200daef746e5a6f8b1b813a8478714952bcf20b68",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u46"
+      ]
+    },
+    {
+      "lessonId": "geo10-b40",
+      "grade": 10,
+      "title": "Phát triển bền vững và tăng trưởng xanh",
+      "revision": "5272:3d85ffdd",
+      "sha256": "31a2560ce51e25eaea1195cc776db204aa91f7bfa1fb3d9c88c1d9e41d67b703",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g10-sgk-u46",
+        "g10-un-goals-u46",
+        "g10-oecd-green-u46"
+      ]
+    },
+    {
+      "lessonId": "geo11-b01",
+      "grade": 11,
+      "title": "Sự khác biệt về trình độ phát triển kinh tế – xã hội của các nhóm nước",
+      "revision": "7887:b82ab24f",
+      "sha256": "aa5142e6aabc0341f7d18b3f2fa535f7e2463fb969056dae66f47611551495c6",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u47",
+        "g11-income",
+        "g11-hdi"
+      ]
+    },
+    {
+      "lessonId": "geo11-b02",
+      "grade": 11,
+      "title": "Toàn cầu hoá và khu vực hoá kinh tế",
+      "revision": "9805:c290d65c",
+      "sha256": "2fa742d82f6c748fd08dc549796c0546cd17390dac5afe4d55ce4860199c7693",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u47",
+        "g11-gvc"
+      ]
+    },
+    {
+      "lessonId": "geo11-b03",
+      "grade": 11,
+      "title": "Thực hành: Tìm hiểu về cơ hội và thách thức của toàn cầu hoá và khu vực hoá kinh tế",
+      "revision": "5474:20588f51",
+      "sha256": "a77b899dab0e5bd6e3214dd73f79bf71bff8c8c5809629a39ced474be2c3abe5",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u47",
+        "g11-gvc",
+        "g11-wto"
+      ]
+    },
+    {
+      "lessonId": "geo11-b04",
+      "grade": 11,
+      "title": "Một số tổ chức quốc tế và khu vực, an ninh toàn cầu",
+      "revision": "9713:147da33e",
+      "sha256": "0a493f4b217ad5c7ff497561cce6dfffae7cab3f79432ae07eb9b296f9072001",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u47",
+        "g11-wto",
+        "g11-imf",
+        "g11-un"
+      ]
+    },
+    {
+      "lessonId": "geo11-b05",
+      "grade": 11,
+      "title": "Thực hành: Viết báo cáo về đặc điểm và biểu hiện của nền kinh tế tri thức",
+      "revision": "5731:fa7006fb",
+      "sha256": "7cf3a14ce328de8ae9df4794c4da423888a9859f4bb24f56d8e8c5371d8d940a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u47",
+        "g11-knowledge"
+      ]
+    },
+    {
+      "lessonId": "geo11-b06",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Mỹ La-tinh",
+      "revision": "11727:fcad1206",
+      "sha256": "2109f05104ab9c5f8197b49f73ab81cabd14ab69f0ae6ab17328e2cbf113886d",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u48"
+      ]
+    },
+    {
+      "lessonId": "geo11-b07",
+      "grade": 11,
+      "title": "Kinh tế khu vực Mỹ La-tinh",
+      "revision": "7573:3e9223b8",
+      "sha256": "f8c724cb6687f229d0a7dfee11f14d21b7f9b12290a4ef25202c644d2866e054",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u48"
+      ]
+    },
+    {
+      "lessonId": "geo11-b08",
+      "grade": 11,
+      "title": "Thực hành: Viết báo cáo về tình hình phát triển kinh tế – xã hội ở Cộng hoà Liên bang Bra-xin",
+      "revision": "5282:7c9175d9",
+      "sha256": "9afd8904a43f0014efbd860e55a666f90f7f9805e5f6c894dcf73c929f7f48ce",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u48"
+      ]
+    },
+    {
+      "lessonId": "geo11-b09",
+      "grade": 11,
+      "title": "Liên minh châu Âu – Một liên kết kinh tế khu vực lớn",
+      "revision": "11947:0532408c",
+      "sha256": "da2f4ed29dd2be69b8fe97ee6efc87180993e48f0f0b78d3ec6a1c6204245e7f",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u48",
+        "g11-eu-institutions-u48",
+        "g11-eu-market"
+      ]
+    },
+    {
+      "lessonId": "geo11-b10",
+      "grade": 11,
+      "title": "Thực hành: Viết báo cáo về sự phát triển công nghiệp của Cộng hoà Liên bang Đức",
+      "revision": "5460:fd95f8fd",
+      "sha256": "c78b572672fb0d3d6b909040ee38ba96e11bbfcd854aeb92bfb6951743089f3d",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u48",
+        "g11-germany",
+        "g11-germany-industry"
+      ]
+    },
+    {
+      "lessonId": "geo11-b11",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Đông Nam Á",
+      "revision": "11527:9048ee4e",
+      "sha256": "d2d9b5d0e9488519209f23f1b56fe2336ffef6ad5ecba0344b0a22db9d02f2eb",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u49",
+        "g11-mekong"
+      ]
+    },
+    {
+      "lessonId": "geo11-b12",
+      "grade": 11,
+      "title": "Kinh tế khu vực Đông Nam Á",
+      "revision": "7599:21e1ee57",
+      "sha256": "ed8bafa96cf6eea7a3bb259e379cc85832cc96d67e32548485baf5cb5c16d97c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u49"
+      ]
+    },
+    {
+      "lessonId": "geo11-b13",
+      "grade": 11,
+      "title": "Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
+      "revision": "10611:0987c667",
+      "sha256": "5870085a9642254c04fc2f62cbe6f89bf9cbaf0f0af1c04b39ce9a0a52fd1a71",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u49",
+        "g11-timorleste-admission-u49"
+      ]
+    },
+    {
+      "lessonId": "geo11-b14",
+      "grade": 11,
+      "title": "Thực hành: Tìm hiểu hoạt động kinh tế đối ngoại của khu vực Đông Nam Á",
+      "revision": "5635:81e5c89b",
+      "sha256": "d37e82f26cbc793c2cc5f59d82d3157eac89776965455b4248fde67eeb30561f",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u49"
+      ]
+    },
+    {
+      "lessonId": "geo11-b15",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Tây Nam Á",
+      "revision": "10245:afc77d1b",
+      "sha256": "4e32cec7c6b421588e3662a783912748061de169496532c05505d0e04483b772",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u50",
+        "g11-eia-hormuz-u50"
+      ]
+    },
+    {
+      "lessonId": "geo11-b16",
+      "grade": 11,
+      "title": "Kinh tế khu vực Tây Nam Á",
+      "revision": "7696:18104ad8",
+      "sha256": "b20f04392e258f8a9ed1757ff725e6a0535aa64949c69c183a4d2e25bcc392e8",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u50"
+      ]
+    },
+    {
+      "lessonId": "geo11-b17",
+      "grade": 11,
+      "title": "Thực hành: Viết báo cáo về vấn đề dầu khí của khu vực Tây Nam Á",
+      "revision": "5955:a4f5f132",
+      "sha256": "0a06048d50235977b5da442be18de3a2c4dba7f8820819881ac2329538581a5b",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u50",
+        "g11-eia-hormuz-u50",
+        "g11-opec-history-u50"
+      ]
+    },
+    {
+      "lessonId": "geo11-b18",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên và dân cư Hoa Kỳ",
+      "revision": "11005:6aba46a6",
+      "sha256": "a861fc0a4fb6e2cc8c639c073d15b9ec61ebc8640bc96354ff3b3bbff5e0a2e5",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 38
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u50",
+        "g11-us-pop"
+      ]
+    },
+    {
+      "lessonId": "geo11-b19",
+      "grade": 11,
+      "title": "Kinh tế Hoa Kỳ",
+      "revision": "9889:e60040e4",
+      "sha256": "9e976c186600a4edcd0a5634c02a86a6ed4e28295e687f47b11dff7b37341953",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u50",
+        "g11-bea-gdp-u50",
+        "g11-us-farm"
+      ]
+    },
+    {
+      "lessonId": "geo11-b20",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Liên bang Nga",
+      "revision": "16581:8444b7eb",
+      "sha256": "25eadb7691c4df3ef54b6f59794dcf7a14661ddd7ed2aade14762a9a06e0bd91",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u51",
+        "g11-baikal-u51"
+      ]
+    },
+    {
+      "lessonId": "geo11-b21",
+      "grade": 11,
+      "title": "Kinh tế Liên bang Nga",
+      "revision": "13360:71dda185",
+      "sha256": "277abaf45a205afa6254d5cee35b9b93c38c79161da67a3729ae11fc249434b6",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u51",
+        "g11-wb-gdp-u51"
+      ]
+    },
+    {
+      "lessonId": "geo11-b22",
+      "grade": 11,
+      "title": "Thực hành: Tìm hiểu về công nghiệp khai thác dầu khí của Liên bang Nga",
+      "revision": "8123:22f0ecf2",
+      "sha256": "5a4c80b278dcd6f2a1a7f7eb5823e2ba8511f27916b1555fc0ab4b614e631086",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u51"
+      ]
+    },
+    {
+      "lessonId": "geo11-b23",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Nhật Bản",
+      "revision": "15523:54e3b706",
+      "sha256": "00ff3c39cb8c26f4cee5cb2142dcfd1ea59fb4c7220d4830374b49a85f068bcf",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u52",
+        "g11-japan-quake"
+      ]
+    },
+    {
+      "lessonId": "geo11-b24",
+      "grade": 11,
+      "title": "Kinh tế Nhật Bản",
+      "revision": "14898:67eb8eb4",
+      "sha256": "746b0ca5129536646fe1bb1c22876138526dfcc5596a91825899de384682545b",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u52",
+        "g11-gvc",
+        "g11-japan-trade"
+      ]
+    },
+    {
+      "lessonId": "geo11-b25",
+      "grade": 11,
+      "title": "Thực hành: Viết báo cáo về hoạt động kinh tế đối ngoại của Nhật Bản",
+      "revision": "10372:3eb734b1",
+      "sha256": "2cf7fbf3fabac19c606a3fe847ea57cb89e8ed8bc1136296c8a53bf8f12a78de",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u52",
+        "g11-oecd-fdi-u52",
+        "g11-oecd-oda-u52",
+        "g11-japan-trade"
+      ]
+    },
+    {
+      "lessonId": "geo11-b26",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Trung Quốc",
+      "revision": "16697:8cf7e200",
+      "sha256": "2f071899b8377c61bef6c9cb26d161a912c5c5e549ae7d48e30697160b5e8c6d",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u53",
+        "g11-china-relief"
+      ]
+    },
+    {
+      "lessonId": "geo11-b27",
+      "grade": 11,
+      "title": "Kinh tế Trung Quốc",
+      "revision": "13632:cee20978",
+      "sha256": "02af0f63da086e78fc80b3efb87b0c133c0d9c5c95d07a12ee97d5d6bdb805cf",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u53",
+        "g11-china-coast"
+      ]
+    },
+    {
+      "lessonId": "geo11-b28",
+      "grade": 11,
+      "title": "Thực hành: Viết báo cáo về sự thay đổi của kinh tế vùng duyên hải Trung Quốc",
+      "revision": "8386:66b3f931",
+      "sha256": "6470ead4a91bc877f78bac43221a059e0a081fbb3a570a7cbe10228f61c9e77a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u53",
+        "g11-china-coast"
+      ]
+    },
+    {
+      "lessonId": "geo11-b29",
+      "grade": 11,
+      "title": "Thực hành: Tìm hiểu về kinh tế của Ô-xtrây-li-a",
+      "revision": "9454:7e29c387",
+      "sha256": "c515fe8802f7afdf439d9ff4ee009292b327646829af66b8a09a524495566984",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u53",
+        "g11-abs-method-u53",
+        "g11-australia-industry",
+        "g11-australia-farm",
+        "g11-australia-trade"
+      ]
+    },
+    {
+      "lessonId": "geo11-b30",
+      "grade": 11,
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Cộng hoà Nam Phi",
+      "revision": "14949:89613165",
+      "sha256": "d75f1ab85efd23adb0f05649482089fce36c99d2c64a29308e614b01507efb6d",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 36
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u54",
+        "g11-sa-relief",
+        "g11-sa-minerals"
+      ]
+    },
+    {
+      "lessonId": "geo11-b31",
+      "grade": 11,
+      "title": "Kinh tế Cộng hoà Nam Phi",
+      "revision": "11410:8ff0c7c9",
+      "sha256": "47b767d88bee13b808b427c1c8274690699321a7583e0bb8fcae7995d4ea367e",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 24
+        }
+      ],
+      "sourceIds": [
+        "g11-sgk-u54",
+        "g11-sa-gdp-u54",
+        "g11-sa-minerals"
+      ]
+    },
+    {
+      "lessonId": "geo12-b01",
+      "grade": 12,
+      "title": "Vị trí địa lí và phạm vi lãnh thổ",
+      "revision": "8157:e3443bcb",
+      "sha256": "44695897a2d539d22d8110c77926cdc09220c13b1907f0128d6a582630c2c707",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 26
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u56",
+        "g12-sea-law-u56",
+        "g12-admin25"
+      ]
+    },
+    {
+      "lessonId": "geo12-b02",
+      "grade": 12,
+      "title": "Thiên nhiên nhiệt đới ẩm gió mùa",
+      "revision": "9726:4a53ce0a",
+      "sha256": "107302dfa6c4d65564590eca34789d8947a45c6d48fc6816761fba8a555b514a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 33
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u56"
+      ]
+    },
+    {
+      "lessonId": "geo12-b03",
+      "grade": 12,
+      "title": "Sự phân hoá đa dạng của thiên nhiên",
+      "revision": "11958:8a3bdc0a",
+      "sha256": "fd4748f7092b678f5730a1a436a1fd728f43d1442b4e6acb06e837adead148cb",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u56"
+      ]
+    },
+    {
+      "lessonId": "geo12-b04",
+      "grade": 12,
+      "title": "Thực hành: Viết báo cáo về sự phân hoá tự nhiên Việt Nam",
+      "revision": "4181:da646595",
+      "sha256": "4588a61f3de858f23825a1d87ee0ca309b70dd9ee46a8621e3d25396d7907d73",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u56"
+      ]
+    },
+    {
+      "lessonId": "geo12-b05",
+      "grade": 12,
+      "title": "Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường",
+      "revision": "8150:e8bac518",
+      "sha256": "3f52e02e15009d7fe18b8bc7cc7ca2f33e962392195c93077dcf4094ccb9593c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u56"
+      ]
+    },
+    {
+      "lessonId": "geo12-b06",
+      "grade": 12,
+      "title": "Thực hành: Tuyên truyền sử dụng hợp lí tài nguyên thiên nhiên hoặc bảo vệ môi trường ở địa phương",
+      "revision": "4983:06316b7c",
+      "sha256": "1966bda9f4de4ba87ea3259e842dc9d60762694ffa4cc522ad550e2fa5454949",
+      "corePoints": 3,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57"
+      ]
+    },
+    {
+      "lessonId": "geo12-b07",
+      "grade": 12,
+      "title": "Dân số Việt Nam",
+      "revision": "11451:1fc1b14f",
+      "sha256": "be43e5d4e7507e5a8a6affb7ad1489366c116895033c95dbcd7461ccfa57119f",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57",
+        "g12-nso-annual24-u57",
+        "g12-pop24"
+      ]
+    },
+    {
+      "lessonId": "geo12-b08",
+      "grade": 12,
+      "title": "Lao động và việc làm",
+      "revision": "11347:3d4aa6f4",
+      "sha256": "dfa1646744a537d9342b61763841e4c2277e88475e4b2644f0eeb01e8ac057fa",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57",
+        "g12-nso-labor24-u57"
+      ]
+    },
+    {
+      "lessonId": "geo12-b09",
+      "grade": 12,
+      "title": "Đô thị hoá",
+      "revision": "7276:0d2d629d",
+      "sha256": "8aebe96b1b111117703dfd24fbf15aa0ce1dc22b58078325f27ca4da3267c58c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 22
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57"
+      ]
+    },
+    {
+      "lessonId": "geo12-b10",
+      "grade": 12,
+      "title": "Thực hành: Viết báo cáo về một chủ đề dân cư ở Việt Nam",
+      "revision": "5603:f43509e6",
+      "sha256": "d6e09594339723fb9cc213e6993a1a9ec7fb7f342963cf762adc1f100e59b145",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57",
+        "g12-pop24",
+        "g12-nso-labor24-u57"
+      ]
+    },
+    {
+      "lessonId": "geo12-b11",
+      "grade": 12,
+      "title": "Chuyển dịch cơ cấu kinh tế",
+      "revision": "10480:b7054f2d",
+      "sha256": "ca353bb88ea02941a819332cc589672ec9d7bdc1586ee237373f47895e7045e8",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58",
+        "g12-gdp-method-u58",
+        "g12-regions-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b12",
+      "grade": 12,
+      "title": "Vấn đề phát triển ngành nông nghiệp",
+      "revision": "12825:f0363d18",
+      "sha256": "f40610b73afd6612654374b7c8f472695df3bf008f06591de0d6d1ce6a8eff5c",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 30
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58",
+        "g12-yield-method-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b13",
+      "grade": 12,
+      "title": "Vấn đề phát triển ngành lâm nghiệp và thuỷ sản",
+      "revision": "10243:785960dd",
+      "sha256": "4152deb5d326162dd911500459d079fb0757b94fa5e797d2ec422de5a70fd68c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b14",
+      "grade": 12,
+      "title": "Tổ chức lãnh thổ nông nghiệp",
+      "revision": "6675:7a45674d",
+      "sha256": "b96a70a1f2f3c6605ebde811f139f454924226b3560ced87d141c4e2c0add638",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b15",
+      "grade": 12,
+      "title": "Thực hành: Tìm hiểu vai trò, tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thủy sản",
+      "revision": "5369:c3256c38",
+      "sha256": "346f6b0679cf406a6072d5bbe0f994cf94a2a1e471330830e2ad2d481656ca30",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58",
+        "g12-gdp-method-u58",
+        "g12-statmethods"
+      ]
+    },
+    {
+      "lessonId": "geo12-b16",
+      "grade": 12,
+      "title": "Chuyển dịch cơ cấu ngành công nghiệp",
+      "revision": "5930:2237431c",
+      "sha256": "2b66d8fbd190da0bad62fa4cb1a7f39bb1730275a60caab738f9310816cdc01c",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 20
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u59"
+      ]
+    },
+    {
+      "lessonId": "geo12-b17",
+      "grade": 12,
+      "title": "Một số ngành công nghiệp",
+      "revision": "12161:eb40765f",
+      "sha256": "ac29d7d9c97f7721bb643ffc6b98817acbe395fd50ffe40f619db838cdbbd400",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u59",
+        "g12-evn-u59"
+      ]
+    },
+    {
+      "lessonId": "geo12-b18",
+      "grade": 12,
+      "title": "Một số hình thức tổ chức lãnh thổ công nghiệp",
+      "revision": "4535:9ee0bb14",
+      "sha256": "7715f32f590facf4f2a1328e42f975224e484956b80901c544ea120c54530a25",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 16
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u59"
+      ]
+    },
+    {
+      "lessonId": "geo12-b19",
+      "grade": 12,
+      "title": "Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp",
+      "revision": "4329:600786df",
+      "sha256": "558fb4a99ec8f2592e51b8a5cf20a238099ebbca768676f71607ed707420be3f",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u59",
+        "g12-iip-u59"
+      ]
+    },
+    {
+      "lessonId": "geo12-b20",
+      "grade": 12,
+      "title": "Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ",
+      "revision": "8726:76f7f7a6",
+      "sha256": "14aa50937dabdc14185a3363513640bca390d84e0ffe37c843731dd67f4e2b04",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u60"
+      ]
+    },
+    {
+      "lessonId": "geo12-b21",
+      "grade": 12,
+      "title": "Giao thông vận tải và bưu chính viễn thông",
+      "revision": "13159:dbbd1d5c",
+      "sha256": "de43275394a42d8c89980bf921ef529f99d75c71150885b2d84273d23250d034",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 34
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u60",
+        "g12-transport",
+        "g12-gso-transport-guide-u60"
+      ]
+    },
+    {
+      "lessonId": "geo12-b22",
+      "grade": 12,
+      "title": "Thương mại và du lịch",
+      "revision": "12374:e94528ca",
+      "sha256": "05c425fe2e273072568d102a2bc05064a1253fbb914f76f66f14434e5b308a5c",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 28
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u60",
+        "g12-nso-trade-methods-u60",
+        "g12-trade",
+        "g12-nso-tourism-methods-u60"
+      ]
+    },
+    {
+      "lessonId": "geo12-b23",
+      "grade": 12,
+      "title": "Thực hành: Tìm hiểu sự phát triển một số ngành dịch vụ",
+      "revision": "5675:c54a4407",
+      "sha256": "c5338929817312b72fe70500ae6e52a19a9e2ee775b178cf285ffa283511c26b",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u60"
+      ]
+    },
+    {
+      "lessonId": "geo12-b24",
+      "grade": 12,
+      "title": "Khai thác thế mạnh ở Trung du và miền núi phía Bắc",
+      "revision": "13209:90f01dbb",
+      "sha256": "b2379b8eb936f5500ccd11a736fdadcc3334e77492c9e62531b379c88cc9356d",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61a",
+        "g12-regions-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b25",
+      "grade": 12,
+      "title": "Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng",
+      "revision": "13400:7e691b91",
+      "sha256": "0c5a498c0086269f954f2be726bdf1c8d410e3d8a9ba45f1106fc653dd7591c8",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 32
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61a",
+        "g12-regions-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b26",
+      "grade": 12,
+      "title": "Thực hành: Tìm hiểu vấn đề phát triển kinh tế biển ở Đồng bằng sông Hồng",
+      "revision": "6634:fe46883f",
+      "sha256": "dc0e352a89b78eb49a775c0e30932bf96114f52f682288e02062e03c53073ab8",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61a",
+        "g12-regions-u58",
+        "g12-seaspace24-u61a"
+      ]
+    },
+    {
+      "lessonId": "geo12-b27",
+      "grade": 12,
+      "title": "Phát triển kinh tế – xã hội ở Bắc Trung Bộ",
+      "revision": "12973:34d45ed8",
+      "sha256": "68e65039ef8314be7126af8d2cc81fc2ca9fa309ec0829576e2853ad418ac26a",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 41
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 41
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61b",
+        "g12-regions-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b28",
+      "grade": 12,
+      "title": "Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
+      "revision": "18100:3a431751",
+      "sha256": "817dfeb30dda804c66f15995b08e845d5291746f8b60ccce23e37db34f01ac33",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 42
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 42
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61b",
+        "g12-regions-u58"
+      ]
+    },
+    {
+      "lessonId": "geo12-b29",
+      "grade": 12,
+      "title": "Thực hành: Phân tích ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
+      "revision": "6334:dbd35746",
+      "sha256": "de9ef86fb233cb538c45d9be6f6fa9c0a42aa28b7a8b51c2435b58f06908a31b",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 27
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u62",
+        "g12-regions-u58",
+        "g12-qptd-u62"
+      ]
+    },
+    {
+      "lessonId": "geo12-b30",
+      "grade": 12,
+      "title": "Phát triển kinh tế – xã hội ở Đông Nam Bộ",
+      "revision": "18643:450b690d",
+      "sha256": "dd6bc1cbc17b5dfe5122645c608b0da654240b461162fdf81a036ce863a93459",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 42
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 42
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u62",
+        "g12-regions-u58",
+        "g12-nso-tourism-methods-u60"
+      ]
+    },
+    {
+      "lessonId": "geo12-b31",
+      "grade": 12,
+      "title": "Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
+      "revision": "17481:dafcd68b",
+      "sha256": "d4af6d66f612aa21bc2cb423831d4db916d725a7886d3af9c5057a1e4a5448b9",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 40
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u62",
+        "g12-regions-u58",
+        "g12-wbdiv",
+        "g12-undpagri",
+        "g12-wbdelta",
+        "g12-yield-method-u58",
+        "g12-nso-tourism-methods-u60"
+      ]
+    },
+    {
+      "lessonId": "geo12-b32",
+      "grade": 12,
+      "title": "Thực hành: Viết báo cáo về biến đổi khí hậu ở Đồng bằng sông Cửu Long",
+      "revision": "8730:885e202b",
+      "sha256": "bc98ae54f76823242bfa02b02c74f2d4eef1e8a85136010770f05d5e16d2a635",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 31
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk-u62",
+        "g12-regions-u58",
+        "g12-wbdiv",
+        "g12-ccdr",
+        "g12-undpagri",
+        "g12-wbdelta"
+      ]
+    },
+    {
+      "lessonId": "geo12-b33",
+      "grade": 12,
+      "title": "Phát triển kinh tế và đảm bảo quốc phòng an ninh ở Biển Đông và các đảo, quần đảo",
+      "revision": "20769:a5532a81",
+      "sha256": "c3d1f0dfac4b95bdfc2af7949bd38e52e010eead9c3dd124d2ab3db5475e41e4",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 48
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 48
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u63",
+        "g12-sea-law-u56",
+        "g12-unclos-text-u63",
+        "g12-admin25",
+        "g12-seaspace24-u61a"
+      ]
+    },
+    {
+      "lessonId": "geo12-b34",
+      "grade": 12,
+      "title": "Thực hành: Viết báo cáo tuyên truyền về bảo vệ chủ quyền biển, đảo của Việt Nam",
+      "revision": "7338:2e61bcce",
+      "sha256": "ab4c6f94c9e176a24d1cb5e51f7ce75ddd4a4ed616a0d24abab73044b8fdeccc",
+      "corePoints": 4,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 29
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u63",
+        "g12-sea-law-u56",
+        "g12-unclos-text-u63"
+      ]
+    },
+    {
+      "lessonId": "geo12-b35",
+      "grade": 12,
+      "title": "Thực hành: Tìm hiểu địa lí địa phương",
+      "revision": "9946:d9a9f64d",
+      "sha256": "4e6de53ba8b8a6bb12a74f37b830f1f637dbf6fd7ab4f3610ed5b3d10080193c",
+      "corePoints": 5,
+      "reviewStatus": "in_review",
+      "SSR": [
+        {
+          "mode": "detailed",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        },
+        {
+          "mode": "summary",
+          "allTextAndTargetsPresent": true,
+          "targetCount": 37
+        }
+      ],
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u63",
+        "g12-admin25",
+        "g12-statmethods"
+      ]
+    }
+  ]
+}
