@@ -1,17 +1,18 @@
 {
-  "date": "2026-11-26",
-  "timezone": "Asia/Bangkok",
-  "update": "U109_PARTIAL",
-  "siteVersion": 73,
+  "date": "2026-12-01",
+  "timezone": "Asia/Saigon",
+  "update": "CORE_KNOWLEDGE_REFINEMENT",
+  "siteVersion": 74,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_2eb6980433e0819180ef74e7da637515",
-  "deploymentId": "appgdep_6b07217d97b88191962b02bcc8aa92c5",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_26965a3c30188191ba8cfb7d7b232974",
+  "deploymentId": "appgdep_6b0efeb59e648191b2e7cc35f2c3d63f",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
-  "archiveSha256": "3ef4dd1a054c94a805e1fc390a8defcb0667b1a2c4dfb9f95f9d905a46a62fef",
-  "siteArchiveContentHash": "sha256:fe7fd1273d2bcec1d88673ddf9d1da853cd64c1210455d3e671ca2bebd53d4f9",
+  "sourceCommit": "c66b0a007d4bb5aff9c4eae845ab22a122af42fd",
+  "archiveSha256": "49896c698a9e2bf5b2eb73703801b7c658be22dc3386a7f2603778cd67f8ece1",
+  "siteArchiveContentHash": "sha256:ad06c71351f13a5aefa17eab7307e2bded2938c4167dd836593f61b71f4a5c92",
   "includes": [
+    "v74:196lessons/795core points;3–5each,865of1188summaries revised. Existing detail/SGK/source/bank/guide/Storage/models preserved. 452tests/typecheck/build and392SSRstates pass;teacher/browser acceptance pending,22/24unchanged.",
     "v73 U109technical phase:scene import/render failures locally retain parent controls/drafts/2D across4primary models;fresh Reactlazy retry,late failure guard. Lightweight lesson3D/Solar navigation restores grade route137158to134307gzip9bytes under135000budget;all42links retained.450tests/typecheck/exactbuild,8SSRsemantic states/184control occurrences and3artifact budgets pass;371protected oldfiles/196authored lessons unchanged.0/48real-device cases;U109not completed,22/24progress unchanged.",
     "v72 requested lesson-card3D tags:33related lessons/42tags/42contextual model actions,9models;8multimodel lessons retain all choices. Library metadata is authoritative, no unrelated lesson tagged. Links retain from/modun/solar mode, separate lesson-detail link; Mono tokens/wrapping/44px actions.448tests/typecheck/build pass;374protected oldfiles and196authored lessons unchanged. No U109/U110 progress or browser acceptance added.",
     "U108: final3pilot lessons/22summary fields/3takeaway lists/3guides/6self-checks,9SGK headings/13branches preserved. Three synthetic before-after transfer pair sets with independent frozen responses; guidance after both, teacher/support/revision notes.446tests/typecheck/build pass;359protected oldfiles/193other lessons unchanged.21guides/42checks;22/24=91.7% step count. No measured learning-effect, real-browser or V1 acceptance claim.",
@@ -87,61 +88,62 @@
   ],
   "access": "owner_only_unchanged",
   "verification": {
-    "date": "2026-11-26",
-    "timezone": "Asia/Bangkok",
-    "scope": "U109technical resilience/loading/semantic preflight;real device phase pending",
-    "validation": "handoff/evidence/u109-model-resilience-2026-11-26/validation.json",
-    "testsPassed": 450,
+    "testsPassed": 452,
     "testsFailed": 0,
-    "testProcessExitCode": 0,
     "newTests": 2,
     "typecheck": "passed",
-    "productionBuild": "passed from exact clean source;existing chunk advisories",
-    "cssProductionGuard": "passed in npm test",
-    "protectedUnchangedFiles": 371,
-    "unchangedLessons": 196,
-    "sourceBuild": {
-      "sourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
-      "clean": true,
-      "archiveFiles": 94,
-      "archiveFileHashesVerified": 94,
-      "entryReferences": {
-        "present": 7,
-        "missing": 0
-      }
-    },
-    "nativePublication": "succeeded;native version/source/deployment/file count confirmed;local archive hashes verified;normalized native archive not downloaded again",
-    "semanticPreflight": {
-      "SSRStates": 8,
-      "controlOccurrences": 184,
-      "missingNames": 0,
-      "duplicateIds": 0,
-      "actualKeyboardScreenReaderContrastMeasured": false
-    },
+    "productionBuild": "passed from exact clean source",
+    "SSRStates": 392,
+    "lessonCoreLists": 196,
+    "corePoints": 795,
+    "reviewedSummaryFields": 1188,
+    "revisedSummaryFields": 865,
+    "protectedUnchangedFiles": 363,
+    "protectedGradeBanks": 7,
     "productionCodeBudgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 134307,
+        "gzip9Bytes": 134322,
         "budget": 135000,
-        "passed": true
+        "withinBudget": true
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 181422,
+        "gzip9Bytes": 181438,
         "budget": 200000,
-        "passed": true
+        "withinBudget": true
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 307353,
+        "gzip9Bytes": 307367,
         "budget": 325000,
-        "passed": true
+        "withinBudget": true
       }
     ],
-    "browserQA": "0actual browser/device cases;48U109rows unrun,prior V1/S/T/W/O/R/M/C/device cases keep attribution;desktop enabled/unknown but control/viewer tools not offered",
+    "browserCasesRun": 0,
+    "teacherApprovals": 0,
+    "academicStatus": "196in_review/0provisional",
+    "calibration": "unverified",
+    "sourceCommit": "c66b0a007d4bb5aff9c4eae845ab22a122af42fd",
+    "archiveFileHashesVerified": 94,
+    "fixtureDateExpectationsUpdated": [
+      "terrainLessonGuide",
+      "solarLessonGuide"
+    ],
+    "initialRegression": "451passed/1old date expectation;updated expectation after196lesson content-date revision,final452passed",
+    "date": "2026-12-01",
+    "timezone": "Asia/Saigon",
+    "scope": "196lesson core-knowledge internal editorial/SSR/protected-source checks",
+    "sourceBuild": {
+      "sourceCommit": "c66b0a007d4bb5aff9c4eae845ab22a122af42fd",
+      "clean": true,
+      "archiveFiles": 94,
+      "archiveFileHashesVerified": 94
+    },
+    "validation": "handoff/evidence/core-summaries-2026-12-01/checks.json",
     "academicBaseline": "unchanged;196in_review/0provisional",
-    "georeference": "old globe unverified;renderers/scientific math/GLB unchanged",
-    "ownerAcceptedU69": "still69/69=100%"
+    "browserQA": "No actual browser/device case in this content edit;earlier observations retain their source revision",
+    "nativePublication": "succeeded;exact source and archive provenance verified"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -165,8 +167,8 @@
     "transferPairSets": 3,
     "transferSheets": 6
   },
-  "nextDevelopmentUpdate": "Collect observedU109device results and signed/role-attributedU110content/before-after evidence;fix findings,then close24/24only when supported. No next175lessons or deadline change.",
-  "notes": "v73 publishes U109technical fixes and preflight,not completeU109.450tests/typecheck/build pass;local scene recovery preserves2D/drafts/controls,light metadata restores grade budget.196lessons/bank/Storage/GLB/science/calibration/academic baseline retained.22/24=91.7% step count unchanged;48real-device cases pending;no browser/GPU/FPS or learning-outcome claim. U110read-only review kit prepared26Nov:21lessons/51topics/79branches/42selfchecks/42SSRstates/12CPUsciencecases;no app/source/website-version change.48device rows,21teacher reviews and actual before-after evidence pending;completed step count remains22/24.",
+  "nextDevelopmentUpdate": "Collect observed U109 device results and reviewer-attributed U110 evidence against the current revision;fix observed findings,then close24/24only with support. Core-knowledge editing of196existing lessons is complete;deadline unchanged.",
+  "notes": "v74completes requested core-knowledge editing of196existing lessons;not teacher or V1acceptance. All detail/source/quizzes/models/Storage preserved;196in_review/calibrationunverified. U109/U110 remain pending at22/24;old review records keepv73attribution. 03Decdeadline unchanged.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -242,7 +244,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "U109_partial_technical_fixes_published_real_device_measurements_pending",
+  "releaseType": "requested_content_refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -266,7 +268,7 @@
   },
   "activeV1Work": {
     "completed": "U86 automated regression and handoff preparation; v62 globe feedback repair with persistence/cancel callback tests",
-    "next": "Collect v73 real-device/browser evidence, preserve v61user receipts and pendingU72measurements. U109automated phase is not V1acceptance.",
+    "next": "Collect real-device/browser evidence with the observed version recorded;preserve prior v61receipts and pending device measurements. Current content editing does not complete U109 or V1acceptance.",
     "deadline": "2026-12-03",
     "V1Complete": false,
     "report": "U86_V1_REGRESSION_2026-11-24.md",
@@ -393,16 +395,16 @@
   "learningExpansionWork": {
     "completed": "U87 preparation plus U88–U108 published implementation",
     "report": "U108_TRANSFER_2026-11-26.md",
-    "next": "Collect observedU109device results and signed/role-attributedU110content/before-after evidence;fix findings,then close24/24only when supported. No next175lessons or deadline change.",
+    "next": "Collect observed U109 device results and reviewer-attributed U110 evidence against the current revision;fix observed findings,then close24/24only with support. Core-knowledge editing of196existing lessons is complete;deadline unchanged.",
     "V1Complete": false,
     "newFeaturePublished": true,
-    "siteVersion": 73,
-    "sourceCommit": "8b8edba0e921c162856aa8564667d60543aaed87",
+    "siteVersion": 74,
+    "sourceCommit": "c66b0a007d4bb5aff9c4eae845ab22a122af42fd",
     "publishedFeatureUpdates": 21,
     "completedCountIncludingPreparation": 22,
     "percentByUpdateCount": 91.7,
     "manualAcceptance": "pending",
-    "latestRefinementReport": "LESSON_3D_TAGS_2026-11-26.md",
+    "latestRefinementReport": "CORE_KNOWLEDGE_2026-12-01.md",
     "implementedTheoryLessons": 21,
     "implementedPrimary3DModels": 4,
     "transferPairSets": 3,
@@ -416,20 +418,23 @@
     "acceptancePreparationReport": "U110_ACCEPTANCE_REPORT_2026-11-26.md",
     "U110Complete": false,
     "U110TeacherApprovals": 0,
-    "U110BeforeAfterObservedRecords": 0
+    "U110BeforeAfterObservedRecords": 0,
+    "coreKnowledgeLessons": 196
   },
   "latestRefinement": {
-    "date": "2026-11-26",
-    "timezone": "Asia/Bangkok",
-    "report": "LESSON_3D_TAGS_2026-11-26.md",
-    "siteVersion": 72,
-    "sourceCommit": "8036fe24187ba485b112d90db132a155785f6819",
-    "type": "lesson_cards_3D_tags",
+    "date": "2026-12-01",
+    "timezone": "Asia/Saigon",
+    "type": "core_knowledge_all_existing_lessons",
+    "report": "CORE_KNOWLEDGE_2026-12-01.md",
+    "siteVersion": 74,
+    "sourceCommit": "c66b0a007d4bb5aff9c4eae845ab22a122af42fd",
+    "lessons": 196,
+    "corePoints": 795,
+    "reviewedSummaryFields": 1188,
+    "revisedSummaryFields": 865,
     "newUpdateNumberAssigned": false,
     "expansionStepsUnchanged": 22,
-    "modelsCovered": 9,
-    "taggedLessons": 33,
-    "tagsAndOpenActions": 42
+    "teacherApprovals": 0
   },
   "skillLibrary": {
     "registry": "skills/REGISTRY_2026-11-25.json",
@@ -505,6 +510,10 @@
     "pendingRequests": [
       "Existing phoneSolarv73measurement request remains pending;not repeated.",
       "New question requests lessonids/reviewerrole/decisions after reviewing concrete21lessonkit;no reply received."
-    ]
+    ],
+    "historicalSnapshotRetained": true,
+    "summaryTextSupersededByVersion": 74,
+    "currentSummaryReviewBook": "CORE_KNOWLEDGE_REVIEW_2026-12-01.html",
+    "currentTeacherReview": "U110_TEACHER_REVIEW_CORE_2026-12-01.csv"
   }
 }

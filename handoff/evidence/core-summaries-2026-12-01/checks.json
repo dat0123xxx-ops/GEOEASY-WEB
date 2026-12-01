@@ -1,0 +1,45 @@
+{
+  "testsPassed": 452,
+  "testsFailed": 0,
+  "newTests": 2,
+  "typecheck": "passed",
+  "productionBuild": "passed from exact clean source",
+  "SSRStates": 392,
+  "lessonCoreLists": 196,
+  "corePoints": 795,
+  "reviewedSummaryFields": 1188,
+  "revisedSummaryFields": 865,
+  "protectedUnchangedFiles": 363,
+  "protectedGradeBanks": 7,
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 134322,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 181438,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 307367,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "browserCasesRun": 0,
+  "teacherApprovals": 0,
+  "academicStatus": "196in_review/0provisional",
+  "calibration": "unverified",
+  "sourceCommit": "c66b0a007d4bb5aff9c4eae845ab22a122af42fd",
+  "archiveFileHashesVerified": 94,
+  "fixtureDateExpectationsUpdated": [
+    "terrainLessonGuide",
+    "solarLessonGuide"
+  ],
+  "initialRegression": "451passed/1old date expectation;updated expectation after196lesson content-date revision,final452passed"
+}

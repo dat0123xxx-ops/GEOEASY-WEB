@@ -1,5 +1,14 @@
 # Mở GEOEASY trong Codex
 
+## 01/12 — kiến thức trọng tâm toàn bộ 196 bài, v74
+
+Theo yêu cầu mới, đã rà và biên tập **196/196 mục lớp 6–12**, thành **795 ý cốt lõi**, mỗi bài 3–5 ý. Rà 1188 summary đề mục/nhánh, chỉnh 865; đổi nhãn trong bài và mục lục thành **Kiến thức trọng tâm**. Giữ nội dung chi tiết, đề mục/ID/thứ tự SGK, nguồn, vận dụng, 340 MCQ, 56 cụm và 21 guide/42 câu tự kiểm. Xem `CORE_KNOWLEDGE_2026-12-01.md` và `CORE_KNOWLEDGE_REVIEW_2026-12-01.html`.
+
+Đã phát hành **v74**, source `c66b0a007d4bb5aff9c4eae845ab22a122af42fd`. **452 kiểm thử, typecheck và build đạt**; 392 trạng thái SSR giữ đủ văn bản/đích mục lục, 363 file ứng dụng/tài nguyên ngoài phạm vi giữ nguyên, bảy bank chỉ đổi takeaway/summary. Đây là rà biên tập trên nội dung và nguồn đã gắn; chưa đối chiếu mới toàn bộ bản SGK bên ngoài hoặc thay cho giáo viên duyệt. Cả 196 bài vẫn `in_review`, calibration `unverified`.
+
+Đợt này là tinh chỉnh nội dung theo yêu cầu. Tiến độ nghiệm thu U109/U110 vẫn **22/24 = 91,7%**; 48 dòng thiết bị và bằng chứng giáo viên/học sinh còn chờ. U69 đã nghiệm thu, V1 chưa chốt, mốc 03/12 giữ nguyên. Bộ U110 ngày 26/11 là snapshot v73; bản tóm tắt mới dùng sách đối chiếu 196 bài và `U110_TEACHER_REVIEW_CORE_2026-12-01.csv` cho 21 bài pilot. Giữ nguyên mọi phiếu/bằng chứng cũ; kết quả tới muộn phải gắn đúng revision đã thử. Các mục dưới là lịch sử.
+
+
 ## 26/11 — bộ duyệt U110 đã sẵn sàng, chờ căn cứ chốt U109–U110
 
 Theo yêu cầu hoàn thành mở rộng đến 100%, đã rà **21/21 bài, 51 đề mục, 79 nhánh, 42 câu tự kiểm**, render cả hai chế độ thành 42 trạng thái đạt và kiểm 12 ca khoa học trên CPU. Đã tạo **U110_PILOT_REVIEW_2026-11-26.html** chứa toàn bộ nội dung/nguồn/giới hạn, rubric và sáu phiếu chuyển giao; phiếu duyệt 21 bài gắn revision/hash và mẫu bằng chứng trước–sau. Xem `U110_ACCEPTANCE_REPORT_2026-11-26.md` và `evidence/u110-pilot-acceptance-2026-11-26/acceptance-gates.json`. Các biểu mẫu chưa có kết quả thực tế; script tạo gói không được ghi đè dữ liệu người duyệt/học sinh.
