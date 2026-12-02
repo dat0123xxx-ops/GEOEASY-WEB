@@ -21,7 +21,7 @@ function speechError(error: string): string {
   return 'Giọng đọc bị gián đoạn. Em có thể bấm Nghe bài để thử lại.';
 }
 
-type SpeechPort = Pick<SpeechSynthesis, 'speak' | 'cancel' | 'getVoices'>;
+type SpeechPort = Pick<SpeechSynthesis, 'speak' | 'cancel' | 'getVoices'> & {prefetch?: (text: string, rate: number) => void};
 
 /** One bounded utterance at a time; stale native callbacks cannot restart audio. */
 export function createLessonSpeechPlayer(
@@ -83,7 +83,12 @@ export function createLessonSpeechPlayer(
       utterance.volume = 1;
       utterance.voice = voice;
       const current = () => !disposed && generation === session && active === utterance;
-      utterance.onstart = () => { if (current()) { clearTimer(); emit({phase: 'playing'}); } };
+      utterance.onstart = () => {
+        if (!current()) return;
+        clearTimer(); emit({phase: 'playing'});
+        const next = segments[state.index + 1];
+        if (next) try { synthesis.prefetch?.(next.text, rate); } catch { /* Prepare on demand if warming fails. */ }
+      };
       utterance.onend = () => {
         if (!current()) return;
         clearTimer();

@@ -1,0 +1,20 @@
+{
+  "method": "actual WASM in isolated browser-worker VM contexts with CacheStorage fixture; not a real browser",
+  "results": [
+    {
+      "mode": "cold",
+      "modelFetches": 3,
+      "pcmSha256": "38123c3d5b9c190aa751aa5c119818b0b257a13b7a3e01701b2fc6df00d4304b"
+    },
+    {
+      "mode": "warm",
+      "modelFetches": 0,
+      "pcmSha256": "38123c3d5b9c190aa751aa5c119818b0b257a13b7a3e01701b2fc6df00d4304b"
+    },
+    {
+      "mode": "blocked",
+      "modelFetches": 3,
+      "pcmSha256": "38123c3d5b9c190aa751aa5c119818b0b257a13b7a3e01701b2fc6df00d4304b"
+    }
+  ]
+}

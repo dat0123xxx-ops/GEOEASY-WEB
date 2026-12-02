@@ -1,5 +1,9 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 03/12 — đợt A1–A4 đã triển khai, đang chốt kiểm chứng/phát hành
+
+Theo yêu cầu triển khai toàn bộA: A1chuẩn bị một ý đọc kế/cached model/VI-only; A2CI+release manifest/hash/kiểmSPA/voiceMIME+runbook; A3token/controls/readability; A4mobilewrap/form16px/header/breadcrumb/safearea/mèo nhường ô nhập.514tests/typecheck đạt; cache cold/warm/blocked sinh cùngPCM. Đọc handoff/UPDATE_A_2026-12-03.md, DEPLOYMENT_RUNBOOK.md và phiếu A_DEVICE_REVIEW. Cloudflare connection, CI run và browser/thiết bị thật còn cần xác nhận. Từ đây dùng đợtA/B/C và bảnA1/A2…, không tiếp tục mãU mới; B/C còn là đề xuất. Giữ nguồn GitHub duy nhất,196revision/bank/Storage/3D/Mono/audience và22/24/V1/nghiệmthu. Chờ biên nhận bản web.
+
 ## 26/11 — bộ duyệt U110 đã sẵn sàng, chờ căn cứ chốt U109–U110
 
 Theo yêu cầu hoàn thành mở rộng đến 100%, đã rà **21/21 bài, 51 đề mục, 79 nhánh, 42 câu tự kiểm**, render cả hai chế độ thành 42 trạng thái đạt và kiểm 12 ca khoa học trên CPU. Đã tạo **U110_PILOT_REVIEW_2026-11-26.html** chứa toàn bộ nội dung/nguồn/giới hạn, rubric và sáu phiếu chuyển giao; phiếu duyệt 21 bài gắn revision/hash và mẫu bằng chứng trước–sau. Xem `U110_ACCEPTANCE_REPORT_2026-11-26.md` và `evidence/u110-pilot-acceptance-2026-11-26/acceptance-gates.json`. Các biểu mẫu chưa có kết quả thực tế; script tạo gói không được ghi đè dữ liệu người duyệt/học sinh.

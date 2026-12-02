@@ -1,0 +1,53 @@
+✔ voice choice prefers Vietnamese local speech and never explicitly selects an English fallback (1.120967ms)
+✔ speech starts only on demand, queues one short utterance at a time and finishes without looping (4.695261ms)
+✔ pause, resume, speed changes, stop, content replacement and disposal reject late native callbacks (0.856546ms)
+✔ language, permission, network and thrown engine failures show a recoverable error (0.743999ms)
+✔ a silent engine times out; start, cancel and disposal clean up pending watchdogs (0.856496ms)
+✔ missing or still-loading Vietnamese voices cannot fall back to the English system default (0.379481ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reader uses integrated Vietnamese without OS voices, shows loading and supports toggle, pause/resume and three speeds (84.566811ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ visibility, mode, unlocking, navigation, pagehide and unmount stop both preparing and playing Vietnamese audio (105.20682ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ unsupported browsers and failed voice downloads show guidance without using a native English voice (12.912927ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ autonomous walk starts immediately; all poses stay finite inside resized and narrow viewports (25.020432ms)
+✔ follow stops beside the cursor, playing has an expiry and rest recovers without changing study state (0.359742ms)
+✔ commands understand Vietnamese accents; unknown input never masquerades as a generated AI answer (0.954161ms)
+✔ roaming runtime auto walks, batches pointer bursts, sleeps while engaged and never accumulates frames (35.290332ms)
+✔ blur, hidden tabs, modals, fullscreen and unmount invalidate late callbacks and restart without catch-up (2.382722ms)
+✔ underlying controls remain clickable, external typing freezes travel and reduced motion has no animation loop (0.833502ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ React pet has no control menu; direct greeting, keyboard lift/drop and unmount remain accessible (40.278596ms)
+✔ decorative fall accelerates downward, bounces softly and settles; bad clocks cannot teleport the pet (1.242296ms)
+✔ mouse and touch drag across the viewport, clamp at edges, release capture, fall and resume without a menu (3.359095ms)
+✔ hold cancellation, lost capture, missing capture API and reduced motion never strand the pet above the page (2.392336ms)
+✔ a short click does not become a drag and late hold callbacks cannot revive a released or disabled pet (0.325251ms)
+✔ foreground study grows joy, excludes hidden/non-study time, survives route cleanup and never punishes a break (53.568799ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ pet visibility can be disabled, remembered and restored even with blocked storage; study mood stays in memory (6.675868ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ disabling the actual dock during a drag unmounts the pet and releases every capture/frame/interval; enabling restores its session joy (14.308509ms)
+✔ high release claws first, slides slowly, falls feet first and settles once without bouncing or skipping phases (0.687536ms)
+✔ desk routing identifies actual lesson pages, keeping grade lists, review, models and foreign routes free to roam (0.099046ms)
+✔ real pointer runtime exposes claw/slide/four-paw landing poses then returns to its current lesson desk (0.90673ms)
+✔ clawing interrupted by modal, blur or disposal never leaves stale frames or a floating cat on return (0.493159ms)
+✔ lesson navigation updates the real SVG desk automatically and removes the name badge from every rendered pose (28.980615ms)
+✔ text entry hides the companion on compact screens and soft-keyboard resize, then restores it without changing the preference (0.685864ms)
+✔ release hashes identify the exact source and reject changed, missing, dirty, duplicate or unsafe artifacts (29.719729ms)
+✔ deployment checks prove SPA paths and voice MIME sizes, rejecting stale commits and HTML asset fallbacks (72.242981ms)
+✔ the bundled Vietnamese engine loads only on click and unlocks audio before worker loading, without native English speech (2.060366ms)
+✔ one prepared next idea is reused without another synthesis request and is discarded on stop or speed changes (0.430226ms)
+✔ a failed prepared idea is retried on demand; non-finite PCM is never played (0.313333ms)
+✔ cancelling during download, playback or disposal blocks late PCM and releases workers, sources and audio contexts (0.58189ms)
+✔ wrong-language, malformed, stale and failed worker responses cannot produce an English or invalid audio fallback (1.276256ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3299.416869

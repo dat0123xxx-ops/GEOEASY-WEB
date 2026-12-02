@@ -97,3 +97,9 @@ test('missing or still-loading Vietnamese voices cannot fall back to the English
     } finally { f.player.dispose(); }
   }
 });
+
+test('failure to prepare the next idea does not interrupt the current narration',()=>{
+ const f=fixture();Object.assign(f.synth,{prefetch(){throw Error('unavailable');}});
+ try{f.player.start();assert.equal(f.states.at(-1)?.phase,'playing');f.end();assert.equal(f.current().text,'Hai');assert.equal(f.states.at(-1)?.phase,'playing');}
+ finally{f.player.dispose();}
+});

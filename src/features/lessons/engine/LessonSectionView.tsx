@@ -197,10 +197,10 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                 !
               </div>
               <div>
-                <div className="text-[11px] font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
+                <div className="text-sm font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
                   Quy tắc ghi nhớ
                 </div>
-                <div className="text-xs sm:text-sm font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)]">
+                <div className="text-base font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)]">
                   {summary.coreRule}
                 </div>
               </div>

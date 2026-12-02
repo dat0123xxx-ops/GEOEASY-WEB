@@ -1,0 +1,41 @@
+/* Shared Mono controls. Scientific charts and model colours keep their own rules. */
+@layer components {
+  .ge-mono-site .ge-button { min-block-size: var(--ge-touch-target); max-inline-size: 100%; gap: var(--ge-control-gap); padding: var(--ge-control-padding); border-radius: var(--ge-radius-control); font-size: var(--ge-text-small); line-height: 1.5; white-space: normal; overflow-wrap: anywhere; text-align: center; }
+  .ge-mono-site .ge-button > svg { flex-shrink: 0; }
+  .ge-mono-site .ge-button-large { font-size: var(--ge-text-body); min-block-size: 52px; }
+  .ge-mono-site .ge-button:disabled, .ge-mono-site .ge-button[aria-disabled='true'] { cursor: not-allowed; }
+  .ge-mono-site .ge-button-quiet { border-color: var(--color-control-border); }
+  .ge-mono-site .ge-review-promo > .ge-button { font-size: var(--ge-text-small); }
+  .ge-mono-site .ge-route-loading { font-size: var(--ge-text-body); padding: var(--ge-panel-padding); text-align: center; }
+  .ge-mono-site .ge-route-recovery { padding: var(--ge-panel-padding); }
+  .ge-mono-site .ge-route-recovery > div { display: flex; flex-wrap: wrap; gap: var(--ge-space-3); }
+  .ge-mono-site .ge-lesson-audio { padding: var(--ge-panel-padding); }
+  .ge-mono-site main :where(input:not([type='radio']):not([type='checkbox']):not([type='range']):not([type='color']):not([type='hidden']), textarea, select) { min-block-size: var(--ge-touch-target); max-inline-size: 100%; border-radius: var(--ge-radius-control); }
+  .ge-mono-site :where(button, a, input, textarea, select, summary):focus-visible { scroll-margin-block: calc(var(--ge-header-height) + 16px) 24px; }
+  .ge-mono-site :where(button, a, input, textarea, select, summary) { -webkit-tap-highlight-color: transparent; }
+  .ge-mono-site .ge-breadcrumb li { min-inline-size: 0; max-inline-size: 100%; }
+  .ge-mono-site .ge-breadcrumb [aria-current='page'] { overflow-wrap: anywhere; }
+  .ge-mono-site .ge-class-disclosure-panel { max-block-size: calc(100dvh - var(--ge-header-height) - 32px); overflow-y: auto; overscroll-behavior: contain; }
+  .ge-mono-site .ge-learning-table-scroll { max-inline-size: 100%; overscroll-behavior-inline: contain; }
+  .ge-mono-site :where(.ge-lesson-mode-bar, .ge-lesson-audio-controls, .ge-lesson-entry-actions, .ge-model-playback-controls) { min-inline-size: 0; }
+
+  @media (max-width: 767px) {
+    .ge-mono-site .ge-header-logo { min-inline-size: 0; flex-shrink: 1; }
+    .ge-mono-site .ge-header-logo .ge-logo-mark { flex-shrink: 0; }
+    .ge-mono-site .ge-header-logo .ge-logo-word { min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ge-mono-site #main-content :is(input:not([type='radio']):not([type='checkbox']):not([type='range']):not([type='color']):not([type='hidden']), textarea, select) { font-size: var(--ge-text-body); }
+    .ge-mono-site .ge-mobile-menu-inner { padding-bottom: max(16px, env(safe-area-inset-bottom, 0px)); }
+    .ge-mono-site .ge-lesson-mode-options { width: 100%; min-inline-size: 0; flex-wrap: wrap; }
+    .ge-mono-site .ge-lesson-mode-options > button { flex: 1 1 130px; min-inline-size: 0; }
+    .ge-mono-site .ge-lesson-audio-controls { align-items: stretch; }
+    .ge-mono-site .ge-lesson-audio-controls > button { flex: 1 1 130px; }
+    .ge-mono-site .ge-lesson-audio-rate { min-inline-size: 0; flex-wrap: wrap; }
+    .ge-mono-site .ge-lesson-tools > a { max-inline-size: 100%; overflow-wrap: anywhere; }
+    .ge-mono-site .ge-lesson-mode-bar p, .ge-mono-site .ge-lesson-facts, .ge-mono-site .ge-lesson-status { font-size: var(--ge-text-small); }
+  }
+  @media (max-width: 480px) {
+    .ge-mono-site .ge-header-inner { gap: var(--ge-space-2); padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+    .ge-mono-site .ge-lesson-entry-actions > .ge-button { width: 100%; }
+    .ge-mono-site .ge-lesson-shell { padding-inline: var(--ge-space-4); }
+  }
+}

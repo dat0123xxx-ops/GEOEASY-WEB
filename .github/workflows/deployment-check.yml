@@ -1,0 +1,28 @@
+name: Check published GEOEASY
+on:
+  workflow_dispatch:
+    inputs:
+      site_url:
+        description: Public Cloudflare website origin (https://.../)
+        required: true
+        type: string
+      expected_commit:
+        description: Full published source commit
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify routes and Vietnamese voice assets
+        env:
+          GEOEASY_SITE_URL: ${{ inputs.site_url }}
+          GEOEASY_EXPECT_COMMIT: ${{ inputs.expected_commit }}
+        run: node scripts/release.mjs live "$GEOEASY_SITE_URL"

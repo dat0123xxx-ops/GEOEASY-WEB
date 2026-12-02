@@ -54,6 +54,10 @@
     --ge-radius-pill: 3px;
     --ge-touch-target: 44px;
     --ge-card-padding: var(--ge-space-5);
+    --ge-control-gap: var(--ge-space-2);
+    --ge-control-padding: var(--ge-space-3) var(--ge-space-4);
+    --ge-panel-padding: clamp(16px, 3vw, 24px);
+    --ge-header-height: 72px;
     --ge-glass-blur: 0px;
     --ge-glass-bg: var(--color-surface);
     --ge-glass-bg-hover: var(--color-surface-hover);

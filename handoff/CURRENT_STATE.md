@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 03/12 — đợt A1–A4 đã triển khai, đang chốt kiểm chứng/phát hành
+
+Theo yêu cầu triển khai toàn bộA: A1chuẩn bị một ý đọc kế/cached model/VI-only; A2CI+release manifest/hash/kiểmSPA/voiceMIME+runbook; A3token/controls/readability; A4mobilewrap/form16px/header/breadcrumb/safearea/mèo nhường ô nhập.514tests/typecheck đạt; cache cold/warm/blocked sinh cùngPCM. Đọc handoff/UPDATE_A_2026-12-03.md, DEPLOYMENT_RUNBOOK.md và phiếu A_DEVICE_REVIEW. Cloudflare connection, CI run và browser/thiết bị thật còn cần xác nhận. Từ đây dùng đợtA/B/C và bảnA1/A2…, không tiếp tục mãU mới; B/C còn là đề xuất. Giữ nguồn GitHub duy nhất,196revision/bank/Storage/3D/Mono/audience và22/24/V1/nghiệmthu. Chờ biên nhận bản web.
+
 ## 03/12 — sửa giọng Anh bằng bộ giọng Việt tích hợp
 
 Người dùng báo v86 đọc bằng tiếng Anh; nguyên nhân lang=vi-VN vẫn để browser chọn giọng mặc định khi thiếuVI. Đã bỏ đường mặc địnhOS, dùng sanoTTS Vietnamese/VAIS1000 tự host, phonemizer vi/slot3 + Worker/WASM + WebAudio, tải khi bấm nghe. Giữ gate/controls/tốc độ, có trạng thái chuẩn bị và hủy worker/context khi pause/stop/rời bài.508tests/typecheck/build,8mẫu CPU/WASM và3ngân sách mã đạt; chưa browser/nghe/điện thoại thật. Đọc handoff/VIETNAMESE_VOICE_2026-12-03.md; nguồn/giấy phép/169file corresponding-source đã cung cấp. Đã phát hành Sitesv87, source`4525c35f8020610e4fd9bcb3fa7c7c43ba3f6ac9`, biên nhận pending/publishing; giữ196revision/bank/Storage/3D/mèo/Mono/quyền riêng/22of24 và nghiệmthu. GitHub chỉ GEOEASY-WEB/main.

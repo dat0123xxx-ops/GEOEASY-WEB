@@ -6,13 +6,29 @@ let runtime;
 async function loadRuntime() {
   importScripts('./snt_g2p.js', './snt_voice.js');
   const locateFile = name => new URL(name, self.location.href).href;
+  let cache;
+  try { cache = await self.caches?.open('geoeasy-voice-vi-v1'); } catch { /* Private mode or full storage: use the network. */ }
+  const sizes = {'front_f32.bin': 3339620, 'dec_f32.bin': 2923300, 'snt_g2p.data': 3266545};
   const binary = async name => {
+    const url = locateFile(name);
+    try {
+      const stored = await cache?.match(url);
+      if (stored) {
+        const bytes = new Uint8Array(await stored.arrayBuffer());
+        if (bytes.length === sizes[name]) return bytes;
+        await cache.delete(url);
+      }
+    } catch { /* A cache failure must not prevent listening. */ }
     const response = await fetch(locateFile(name));
     if (!response.ok) throw Error('Voice asset unavailable');
-    return new Uint8Array(await response.arrayBuffer());
+    const copy = response.clone();
+    const bytes = new Uint8Array(await response.arrayBuffer());
+    if (bytes.length !== sizes[name]) throw Error('Incomplete voice asset');
+    try { await cache?.put(url, copy); } catch { /* Listening works without persistent cache. */ }
+    return bytes;
   };
   const [g2p, voice, front, decoder, meta] = await Promise.all([
-    SaanoG2P({locateFile}), SaanoVoice({locateFile}),
+    binary('snt_g2p.data').then(bytes => SaanoG2P({locateFile, getPreloadedPackage: () => bytes.buffer})), SaanoVoice({locateFile}),
     binary('front_f32.bin'), binary('dec_f32.bin'),
     fetch(locateFile('meta.json')).then(response => {
       if (!response.ok) throw Error('Voice metadata unavailable');

@@ -50,7 +50,7 @@ function fixture(){
  const events=()=>({listeners:new Map<string,Set<(event:any)=>void>>(),addEventListener(type:string,fn:(event:any)=>void){if(!this.listeners.has(type))this.listeners.set(type,new Set());this.listeners.get(type)!.add(fn);},removeEventListener(type:string,fn:(event:any)=>void){this.listeners.get(type)?.delete(fn);},emit(type:string,e:any={}){this.listeners.get(type)?.forEach(fn=>fn(e));}});
  let clock=0,counter=0,focus=true,modal=false,width=351,obstruction=false;
  const intervals=new Map<number,{at:number;ms:number;fn:()=>void}>(),frames=new Map<number,FrameRequestCallback>(),timers=new Map<number,{at:number;fn:()=>void}>(),observers:any[]=[],styles=new Map<string,string>();
- class Node {editable=false;inStage=false;closest(){return this.editable?this:null;}}
+ class Node {editable=false;inStage=false;type='text';getAttribute(name:string){return name==='type'?this.type:null;}closest(){return this.editable?this:null;}}
  const captures=new Set<number>(),captureOps:string[]=[];const stored=new Map<string,string>();let storageBlocked=false,captureBlocked=false;
  const actor=Object.assign(new Node(),{...events(),offsetHeight:116,setPointerCapture(id:number){if(captureBlocked)throw Error('unavailable');captures.add(id);captureOps.push('capture:'+id);},hasPointerCapture:(id:number)=>captures.has(id),releasePointerCapture(id:number){captures.delete(id);captureOps.push('release:'+id);},inStage:true,dataset:{} as Record<string,string>,style:{setProperty:(k:string,v:string)=>styles.set(k,v),removeProperty:(k:string)=>styles.delete(k)},focus(){doc.activeElement=actor;},blur(){doc.activeElement=null;},matches:()=>doc.activeElement===actor});
  const stage=Object.assign(new Node(),{dataset:{} as Record<string,string>,style:{setProperty:(k:string,v:string)=>styles.set(k,v)},contains:(node:any)=>!!node?.inStage,getBoundingClientRect:()=>({left:12,top:690,bottom:800,width,height:110,right:12+width})});
@@ -258,4 +258,17 @@ test('lesson navigation updates the real SVG desk automatically and removes the 
   await act(async()=>{navigate!('/bai-hoc/geo7-b1');});assert.equal(tree.root.findByProps({'data-mascot-species':'tabby-cat'}).props['data-cat-pose'],'study');
   await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);
  }finally{if(tree)await act(async()=>tree.unmount());f.restore();}
+});
+
+test('text entry hides the companion on compact screens and soft-keyboard resize, then restores it without changing the preference',()=>{
+ const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+ try{
+  Object.assign(f.win,{innerWidth:375});f.doc.activeElement=f.control;f.doc.emit('focusin');
+  assert.equal(f.stage.dataset.suspended,'true');assert.equal(f.frames.size,0);assert.equal(f.timers.size,0);
+  f.control.type='radio';f.doc.emit('focusin');assert.equal(f.stage.dataset.suspended,'false');
+  f.control.type='text';Object.assign(f.win,{innerWidth:1024});f.win.visualViewport.height=500;f.win.visualViewport.emit('resize');
+  assert.equal(f.stage.dataset.suspended,'true');assert.equal(f.frames.size,0);
+  f.win.visualViewport.height=800;f.win.visualViewport.emit('resize');assert.equal(f.stage.dataset.suspended,'false');
+  f.doc.activeElement=null;f.doc.emit('focusout');assert.equal(f.stage.dataset.suspended,'false');
+ }finally{pet.dispose();f.restore();}
 });

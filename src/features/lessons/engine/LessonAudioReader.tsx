@@ -45,7 +45,7 @@ export function LessonAudioReader({lesson, mode, answers}: {
   const available = capability === 'available' && segments.length > 0;
   const status = capability === 'unsupported'
     ? 'Trình duyệt này chưa hỗ trợ đọc bài bằng giọng nói. Em vẫn có thể đọc nội dung bên dưới.'
-    : reading.phase === 'loading' ? 'Đang chuẩn bị giọng tiếng Việt. Lần đầu có thể cần chờ tải bộ giọng đọc.'
+    : reading.phase === 'loading' ? (reading.index === 0 ? 'Đang chuẩn bị giọng tiếng Việt. Lần đầu có thể cần chờ tải bộ giọng đọc.' : 'Đang chuẩn bị đoạn tiếp theo…')
     : reading.phase === 'playing' ? 'Đang đọc bài bằng tiếng Việt.'
     : reading.phase === 'paused' ? 'Đã tạm dừng. Tiếp tục sẽ đọc lại ý đang nghe.'
     : reading.phase === 'finished' ? 'Đã đọc xong các phần có thể nghe.'

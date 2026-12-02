@@ -24,8 +24,15 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   const maxLift=()=>Math.max(0,box.bottom-actorHeight()-(window.visualViewport?.offsetTop||0)-8);
   const clearGaze=()=>{point=null;['--mascot-eye-x','--mascot-eye-y','--mascot-head-x','--mascot-head-y','--mascot-turn'].forEach(key=>actor.style.removeProperty(key));};
   const stop=()=>{generation++;if(frame!==null)window.cancelAnimationFrame(frame);if(timer!==null)window.clearTimeout(timer);frame=timer=null;};
-  const blocked=()=>document.hidden||!document.hasFocus()||!!document.fullscreenElement||!!document.querySelector('dialog[open], [aria-modal="true"]');
   const typing=()=>!!(document.activeElement instanceof Element&&!stage.contains(document.activeElement)&&document.activeElement.closest('input, textarea, select, [contenteditable="true"]'));
+  const keyboardEditing=()=>{
+    const element=document.activeElement;
+    if(!(element instanceof Element)||stage.contains(element))return false;
+    const field=element.closest('textarea,[contenteditable="true"],input');
+    if(!field||/^(radio|checkbox|range|color|file|button|submit|reset|hidden)$/.test(field.getAttribute('type')??''))return false;
+    return window.innerWidth<=767||!!(window.visualViewport&&window.innerHeight-window.visualViewport.height>150);
+  };
+  const blocked=()=>document.hidden||!document.hasFocus()||!!document.fullscreenElement||!!document.querySelector('dialog[open], [aria-modal="true"]')||keyboardEditing();
   const flying=()=>!fall.landed&&!grab&&!keyboardLift;
   const sitAtDesk=()=>{if(lesson&&fall.landed&&!grab&&!keyboardLift)state={...state,mode:'study',target:state.x};};
   const inspect=()=>{
@@ -102,6 +109,7 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   };
   const resize=()=>{
     if(disposed)return;
+    if(blocked()!==suspended){activity();return;}
     measuredHeight=actor.offsetHeight||116;
     const viewport=window.visualViewport;
     const inset=viewport?.height?Math.max(0,window.innerHeight-viewport.height-viewport.offsetTop):0;

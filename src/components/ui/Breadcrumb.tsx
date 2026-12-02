@@ -33,7 +33,7 @@ export const Breadcrumb: React.FC<BreadcrumbProps> = ({ items, className = '' })
             <li key={index} className="inline-flex items-center gap-1.5 sm:gap-2">
               <ChevronRight size={14} className="text-[var(--color-muted)]/60 shrink-0" aria-hidden="true" />
               {isLast || !item.to ? (
-                <span className="font-medium text-[var(--color-text)] truncate max-w-[200px] sm:max-w-none" aria-current="page">
+                <span className="font-medium text-[var(--color-text)]" aria-current="page">
                   {item.label}
                 </span>
               ) : (
