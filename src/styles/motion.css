@@ -15,6 +15,8 @@
   --ge-hover-layer-up: -7px;
   --ge-hover-layer-down: 5px;
   --ge-choice-offset: -5px;
+  --ge-poster-art-scale: 1.025;
+  --ge-tool-tilt: -5deg;
 }
 
 @layer components {
@@ -22,7 +24,44 @@
   .ge-reveal[data-ge-reveal='pending'] { opacity: 0; transform: translateY(8px); }
   .ge-class-disclosure-panel:not([hidden]),
   .ge-mobile-lesson-toc[open] .ge-mobile-lesson-toc-panel { animation: ge-preview-in var(--ge-motion-standard) var(--ge-ease) both; }
+
+  /* Finite paper/ink entrances; the SVG's geometry and reading text stay fixed. */
+  .ge-mono-hero-art > svg { animation: ge-paper-ink 850ms cubic-bezier(.22,1,.36,1); }
+  .ge-mono-meta-chips > span { animation: ge-meta-arrival 320ms var(--ge-ease) 80ms backwards; }
+  .ge-mono-meta-chips > span:nth-child(2) { animation-delay: 130ms; }
+  .ge-mono-hero-actions { animation: ge-meta-arrival 320ms var(--ge-ease) 180ms backwards; }
+  .ge-mono-home .ge-reveal-visible { animation-duration: 480ms; }
+
+  .ge-mono-poster:focus-visible .ge-mono-poster-frame { transform: translateY(calc(var(--ge-hover-card) * 2)); }
+  .ge-mono-poster:focus-visible .ge-mono-poster-frame > svg { transform: scale(var(--ge-poster-art-scale)); }
+  .ge-mono-toolkit a:focus-visible > span { transform: translateY(var(--ge-hover-small)) rotate(var(--ge-tool-tilt)); }
+  .ge-grade-lesson-card:focus-within { transform: translateY(var(--ge-hover-card)); }
+
+  .ge-mono-poster-caption h3 { position: relative; width: fit-content; }
+  .ge-mono-poster-caption h3::after, .ge-nav-link::after {
+    content: ''; position: absolute; pointer-events: none; height: 1px;
+    background: currentColor; transform: scaleX(0); transform-origin: left;
+    transition: transform var(--ge-motion-standard) var(--ge-ease);
+  }
+  .ge-mono-poster-caption h3::after { inset-inline: 0; bottom: 0; }
+  .ge-nav-link::after { inset-inline: 13px; bottom: 7px; }
+  .ge-mono-poster:focus-visible h3::after, .ge-nav-link:focus-visible::after { transform: scaleX(1); }
+
+  @media (hover: hover) and (pointer: fine) {
+    .ge-mono-poster:hover .ge-mono-poster-frame > svg { transform: scale(var(--ge-poster-art-scale)); }
+    .ge-mono-poster:hover h3::after, .ge-nav-link:hover::after { transform: scaleX(1); }
+    .ge-grade-lesson-card:hover { transform: translateY(var(--ge-hover-card)); }
+  }
+
+  /* Feedback is short and local; no stagger or looping beside lesson content. */
+  .ge-activity-feedback[data-outcome='correct'] .ge-activity-result > svg { animation: ge-answer-ack 280ms var(--ge-ease); }
+  .ge-lesson-entry-help:not([hidden]), .ge-teacher-timer[data-phase='finished'] .ge-timer-status { animation: ge-feedback-ink 180ms ease-out; }
 }
+
+@keyframes ge-paper-ink { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes ge-meta-arrival { from { opacity: .6; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes ge-answer-ack { from { opacity: .45; transform: scale(.8); } to { opacity: 1; transform: scale(1); } }
+@keyframes ge-feedback-ink { from { opacity: .55; } to { opacity: 1; } }
 
 /* Native disclosure semantics remain the fallback; no fixed height clips long text.
    The mobile outline is positioned absolutely and deliberately excluded. */
@@ -56,6 +95,8 @@
   --ge-hover-layer-up: 0px;
   --ge-hover-layer-down: 0px;
   --ge-choice-offset: 0px;
+  --ge-poster-art-scale: 1;
+  --ge-tool-tilt: 0deg;
 }
 :root[data-ge-motion='reduced'] *, :root[data-ge-motion='reduced'] *::before, :root[data-ge-motion='reduced'] *::after {
   animation-duration: .01ms !important;
@@ -81,6 +122,8 @@
     --ge-hover-layer-up: 0px;
     --ge-hover-layer-down: 0px;
     --ge-choice-offset: 0px;
+    --ge-poster-art-scale: 1;
+    --ge-tool-tilt: 0deg;
   }
   *, *::before, *::after {
     animation-duration: .01ms !important;

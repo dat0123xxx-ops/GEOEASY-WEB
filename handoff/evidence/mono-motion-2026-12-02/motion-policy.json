@@ -1,0 +1,45 @@
+{
+  "baseline": "554c060c36b4c27f0697dcbf3b5a5e56a189429d",
+  "parser": "existing transitive PostCSS;no dependency added",
+  "newKeyframes": [
+    "ge-paper-ink",
+    "ge-meta-arrival",
+    "ge-answer-ack",
+    "ge-feedback-ink"
+  ],
+  "animatedProperties": [
+    "clip-path",
+    "opacity",
+    "transform"
+  ],
+  "finiteAnimationTracks": [
+    {
+      "selector": ".ge-mono-hero-art > svg",
+      "value": "ge-paper-ink 850ms cubic-bezier(.22,1,.36,1)"
+    },
+    {
+      "selector": ".ge-mono-meta-chips > span",
+      "value": "ge-meta-arrival 320ms var(--ge-ease) 80ms backwards"
+    },
+    {
+      "selector": ".ge-mono-hero-actions",
+      "value": "ge-meta-arrival 320ms var(--ge-ease) 180ms backwards"
+    },
+    {
+      "selector": ".ge-activity-feedback[data-outcome='correct'] .ge-activity-result > svg",
+      "value": "ge-answer-ack 280ms var(--ge-ease)"
+    },
+    {
+      "selector": ".ge-lesson-entry-help:not([hidden]), .ge-teacher-timer[data-phase='finished'] .ge-timer-status",
+      "value": "ge-feedback-ink 180ms ease-out"
+    }
+  ],
+  "maxDurationMs": 850,
+  "reducedTokenScopes": [
+    ":root[data-ge-motion='reduced']",
+    ":root"
+  ],
+  "newJavascriptModules": 0,
+  "newDependencies": 0,
+  "scope": "Static CSS parse/policy checks;not computed browser style,visual testing or FPS measurement"
+}
