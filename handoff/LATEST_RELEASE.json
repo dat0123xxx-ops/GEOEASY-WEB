@@ -1,17 +1,18 @@
 {
   "date": "2026-12-02",
   "timezone": "Asia/Bangkok",
-  "update": "SHORT_STUDY_POINTS_PRESENTATION",
-  "siteVersion": 78,
+  "update": "MONO_UI_MOTION_REFINEMENT",
+  "siteVersion": 79,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5c9363d1ef688191be9804fa1c86c349",
-  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_1ffbe917ce8081919ec4169d2935ab8c",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a28fb569c0f0819185b166d1b65d1f28",
+  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_57438c4a9230819186ce860e939065cf",
   "status": "pending",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
-  "archiveSha256": "a1a61ade4decc97cd6f6f924b3e45dfcf5c8119fb73a11a465b1e39d080e6f3f",
-  "siteArchiveContentHash": "sha256:c7caba0aca8809e0c7e35f2c6366571a79202e30196324877c0ccb280851319c",
+  "sourceCommit": "dd2db97f4a1656e23ed34e226428db71755f6e21",
+  "archiveSha256": "10271b0a47f2f69d68d1c1141b7abe4233b958bca1da12ddfb4cac899734fef4",
+  "siteArchiveContentHash": "sha256:47ec3f9051f06724f9667f5e180dd54629c1e0b00561976487e36e6194ab83c0",
   "includes": [
+    "v79:finite Mono motion forhomehero,posterzoom/lift/underlines,tool/card hover-focus andlocal correct/hint/finishedtimer feedback.4newkeyframes180–850ms,onlytransform/opacity/clip-path;manual/device reduction preserved.467tests/typecheck/build,12productionCSShashes and3budgets pass.Only2CSSchanged,396oldfiles incl7banks/revisions/Storage/shortpoints/timers/models preserved;noJS/deps or browser/FPS claims.",
     "v78:196lessons/543headings/645branches use short native study lists inbothmodes;max35words,152curated long-point boundaries,keywords emphasized.5488summary/10396detailed rendered occurrences;allsourcewords/numbers/order preserved.467tests/typecheck/build/784SSR/3budgets and102archivehashes passed.7bankfiles byteidentical,196models/revisions/studentprogress andquizzes preserved;386oldfiles unchanged. No browser/learner acceptance added.",
     "v77:543entry preparations across196lessons,539shortened prompts,77manual rewrites/59option sets;max28prompt words/63preparation. Hint before firstanswer,explanation/answer guidance after2wrong attempts;stillcorrect-only submitted unlock,no score/mastery.464tests/typecheck/build/784SSR,3budgets,102archivehashes;378oldfiles andall757review questions preserved. No device/learner calibration added.",
     "v76:home independent teacher countdown5–180minutes/presets15,45,60,90;start,pause,resume,reset,fullscreen andexpiry. Deadline/restoration/storagefailure support;home lazy preserves route budgets.462tests/typecheck/build,6SSRstates,102archivehashes;383oldfiles unchanged. No content or acceptance update.",
@@ -94,38 +95,25 @@
   "verification": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
+    "sourceCommit": "dd2db97f4a1656e23ed34e226428db71755f6e21",
     "testsPassed": 467,
     "testsFailed": 0,
-    "newTests": 3,
-    "finalTargetTestsPassed": 14,
+    "newTests": 0,
     "typecheck": "passed",
     "productionBuild": "passed from clean exact committed source",
-    "SSRStates": 784,
-    "lessons": 196,
-    "mainHeadings": 543,
-    "branches": 645,
-    "curatedLongPointBoundaries": 152,
-    "maxStudyPointWords": 35,
-    "pointStats": {
-      "summary": {
-        "points": 5488,
-        "words": 80000,
-        "maxWords": 35
-      },
-      "detailed": {
-        "points": 10396,
-        "words": 180067,
-        "maxWords": 35
-      }
-    },
-    "pointStatisticsScope": "Occurrences of knowledge list items in unlocked SSR for196lessons per reading mode,including example/application lists;not a new authored knowledge count.",
-    "protectedUnchangedAppAndAssetFiles": 386,
+    "onlyTwoStylesheetsChanged": true,
+    "newKeyframes": 4,
+    "finiteMaximumDurationMs": 850,
+    "reducedMotionSupported": "saved site preference and device media query;transform tokens disabled and important durations present in productionCSS",
+    "productionCSSFilesVerified": 12,
+    "protectedUnchangedAppAndAssetFiles": 396,
     "fullGradeBankFilesByteIdentical": 7,
     "authoredLessonRevisionsPreserved": 196,
-    "asyncLessonModelsUnchanged": 196,
-    "existingStudentProgressCompatible": true,
-    "entryQuestionAndQuizDataUnchanged": true,
+    "studentProgressPreserved": true,
+    "newRuntimeDependencies": 0,
+    "newJavascriptModules": 0,
+    "fullLessonSSRMatrixRerun": false,
+    "previousUnchangedContentSSRStates": 784,
     "browserCasesRun": 0,
     "teacherApprovals": 0,
     "academicBaseline": "unchanged;196in_review/0provisional",
@@ -133,32 +121,31 @@
     "productionCodeBudgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 125662,
+        "gzip9Bytes": 125678,
         "budget": 135000,
         "withinBudget": true
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 171701,
+        "gzip9Bytes": 171716,
         "budget": 200000,
         "withinBudget": true
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 297846,
+        "gzip9Bytes": 297860,
         "budget": 325000,
         "withinBudget": true
       }
     ],
-    "validation": "handoff/evidence/short-study-points-2026-12-02/checks.json",
-    "browserQA": "0actual browser/device cases;all-corpus token-preservation and React/SSR checks only",
+    "validation": "handoff/evidence/mono-motion-2026-12-02/checks.json",
+    "browserQA": "0actual browser/device animation or FPS cases;existing React/reveal/preference tests and static source/productionCSS checks only",
     "sourceBuild": {
-      "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
+      "sourceCommit": "dd2db97f4a1656e23ed34e226428db71755f6e21",
       "clean": true,
       "archiveFiles": 102,
       "archiveFileHashesVerified": 102
     },
-    "verificationNotes": "Initial new fixture counted6instead of5listitems;corrected.467full tests pass.Whole-site SSR verifier then normalized authored dash markers replaced by native bullets;final14target tests and784SSR pass. No knowledge text removed.",
     "nativePublication": "pending;source/archive provenance verified"
   },
   "contentTotals": {
@@ -188,7 +175,7 @@
     "lessonExamples": 196
   },
   "nextDevelopmentUpdate": "Collect observed U109 device/browser results and reviewer-attributed U110 evidence for the observed version;fix findings,then close24/24only with support.196lesson inquiry editing complete;deadline03Dec unchanged.",
-  "notes": "Both reading modes now use short study points, preserving complete knowledge text.7bankfiles andall196authored/model revisions remain identical tov77;no student unlock reset. Existing content review sheets retained.467tests/14finaltargetchecks/784SSR and3budgets passed;no real-browser/learner or academic acceptance added.196in_review/calibrationunverified,22/24,V1pending,03Dec unchanged.",
+  "notes": "CSS-only finite animation refinement keeps Mono,reading focus andbothreducedmotion preferences;alllesson/gate/quiz/progress/timer/3D code unchanged.467tests/typecheck/build,12CSSproductionhashes and3budgets pass. No actual browser/device/FPS or acceptance evidence added;196in_review/calibrationunverified,22/24,V1pending,03Dec unchanged.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -264,7 +251,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "requested_short_study_point_presentation",
+  "releaseType": "requested_ui_animation_refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -445,14 +432,14 @@
   "latestRefinement": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "type": "short_study_point_presentation",
-    "report": "SHORT_STUDY_POINTS_2026-12-02.md",
-    "siteVersion": 78,
-    "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
-    "lessons": 196,
-    "maxPointWords": 35,
-    "curatedLongPointBoundaries": 152,
-    "authoredRevisionsPreserved": 196,
+    "type": "finite_mono_ui_animation",
+    "report": "MONO_MOTION_2026-12-02.md",
+    "siteVersion": 79,
+    "sourceCommit": "dd2db97f4a1656e23ed34e226428db71755f6e21",
+    "stylesheetsChanged": 2,
+    "newKeyframes": 4,
+    "maxFiniteDurationMs": 850,
+    "manualAndDeviceReducedMotion": true,
     "newUpdateNumberAssigned": false,
     "expansionStepsUnchanged": 22,
     "teacherApprovals": 0

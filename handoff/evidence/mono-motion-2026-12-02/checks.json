@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "dd2db97f4a1656e23ed34e226428db71755f6e21",
+  "testsPassed": 467,
+  "testsFailed": 0,
+  "newTests": 0,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "onlyTwoStylesheetsChanged": true,
+  "newKeyframes": 4,
+  "finiteMaximumDurationMs": 850,
+  "reducedMotionSupported": "saved site preference and device media query;transform tokens disabled and important durations present in productionCSS",
+  "productionCSSFilesVerified": 12,
+  "protectedUnchangedAppAndAssetFiles": 396,
+  "fullGradeBankFilesByteIdentical": 7,
+  "authoredLessonRevisionsPreserved": 196,
+  "studentProgressPreserved": true,
+  "newRuntimeDependencies": 0,
+  "newJavascriptModules": 0,
+  "fullLessonSSRMatrixRerun": false,
+  "previousUnchangedContentSSRStates": 784,
+  "browserCasesRun": 0,
+  "teacherApprovals": 0,
+  "academicBaseline": "unchanged;196in_review/0provisional",
+  "calibration": "unverified",
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 125678,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 171716,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 297860,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "validation": "handoff/evidence/mono-motion-2026-12-02/checks.json",
+  "browserQA": "0actual browser/device animation or FPS cases;existing React/reveal/preference tests and static source/productionCSS checks only",
+  "sourceBuild": {
+    "sourceCommit": "dd2db97f4a1656e23ed34e226428db71755f6e21",
+    "clean": true,
+    "archiveFiles": 102,
+    "archiveFileHashesVerified": 102
+  }
+}

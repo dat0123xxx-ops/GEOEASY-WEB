@@ -1,5 +1,11 @@
 # Mở GEOEASY trong Codex
 
+## 02/12 — chuyển động giao diện Mono, v79
+
+Theo yêu cầu, thêm hiệu ứng in địa cầu và thông tin trang chủ, tranh poster zoom nhẹ/gạch chân/nâng khi hover hoặcfocus, nhấc ô công cụ và thẻ bài học; biểu tượng trả lời đúng, gợi ý và trạng thái hết giờ có phản hồi ngắn. Bốn keyframe mới hữu hạn180–850ms; giữ chế độ giảm chuyển động thủ công/hệ thống, đọc bài tĩnh và phong cách Mono. Source `dd2db97f4a1656e23ed34e226428db71755f6e21`; đọc `handoff/MONO_MOTION_2026-12-02.md`.
+
+**467tests/typecheck/build/3ngân sách đạt**,102hash archive và12CSSproduction đã kiểm. Chỉ2CSS đổi,396file cũ khác/bảybank/revision/ýngắn v78/gate/Storage/timer/3D giữ nguyên; không thêmJS/dependency hoặc mất tiếnđộ. Chưa có browser/device/FPS mới; không chạy lại784SSR chỉ vìCSS. U69accepted/U109U11022/24=91,7%/V1pending/196in_review/calibrationunverified/03Dec giữ nguyên. Các mục dưới là lịch sử.
+
 ## 02/12 — kiến thức theo từng ý ngắn, v78
 
 Theo yêu cầu, **196bài/543đề mục/645nhánh** chuyển sang các ý ngắn ở cả Học chi tiết/Ghi nhớ nhanh, cả mục tiêu/trọng tâm/ví dụ/vận dụng. Mỗiý tối đa35từ;152câu dài có ranh giới chia riêng, giữ liền tên/số/đơn vị và điều kiện. SSR mở đủ đề mục ghi nhận5.488lượt ý nhanh/10.396lượt ý chi tiết (không thay số1.551keyIdeas biên soạn). Source `a47edf65ff65dd376e49bc9d9e8905d31e20a592`; đọc `handoff/SHORT_STUDY_POINTS_2026-12-02.md` và bộ đối chiếu `SHORT_STUDY_POINTS_REVIEW_2026-12-02.html`.
