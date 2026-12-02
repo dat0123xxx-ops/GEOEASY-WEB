@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## Cloudflare Workers — 03/12/2026
+
+Đã bổ sung cấu hình assets-only `wrangler.jsonc` cho `geoeasy-v01` và cho phép script `workerd` trong pnpm. Đọc `CLOUDFLARE_DEPLOY_FIX_2026-12-03.md`. Build và dry-run Wrangler đạt ở kho gốc/bản sao; không suy dry-run thành xuất bản Cloudflare. Giao diện Sites v85 và học liệu giữ nguyên.
+
 ## 26/11 — bộ duyệt U110 đã sẵn sàng, chờ căn cứ chốt U109–U110
 
 Theo yêu cầu hoàn thành mở rộng đến 100%, đã rà **21/21 bài, 51 đề mục, 79 nhánh, 42 câu tự kiểm**, render cả hai chế độ thành 42 trạng thái đạt và kiểm 12 ca khoa học trên CPU. Đã tạo **U110_PILOT_REVIEW_2026-11-26.html** chứa toàn bộ nội dung/nguồn/giới hạn, rubric và sáu phiếu chuyển giao; phiếu duyệt 21 bài gắn revision/hash và mẫu bằng chứng trước–sau. Xem `U110_ACCEPTANCE_REPORT_2026-11-26.md` và `evidence/u110-pilot-acceptance-2026-11-26/acceptance-gates.json`. Các biểu mẫu chưa có kết quả thực tế; script tạo gói không được ghi đè dữ liệu người duyệt/học sinh.

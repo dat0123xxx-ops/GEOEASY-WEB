@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Bangkok",
+  "sourceRepository": "dat0123xxx-ops/GEOEASY-WEB",
+  "cloudflareRepository": "dat0123xxx-ops/geoeasy-v01",
+  "sourceBaseline": "d8bdccd85808b48ce941fe09bc497f4069bc9230",
+  "cloudflareBaseline": "7a8503e306685660dddf1d1c62f40a062d2685cb",
+  "workerName": "geoeasy-v01",
+  "filesChanged": [
+    "pnpm-workspace.yaml",
+    "wrangler.jsonc",
+    ".gitignore"
+  ],
+  "pnpmFrozenInstall": "passed;pnpm11.25.0",
+  "builds": "passed in both repositories",
+  "wranglerVersion": "4.170.0",
+  "wranglerDryRun": "passed in both repositories; no autoconfiguration or adapter install",
+  "applicationTreesIdenticalBeforeFix": true,
+  "dependencyInputsUnchanged": true,
+  "builtFilesMatched": 102,
+  "staticSPAFallbackConfigured": true,
+  "cloudflareAPICredentialsUsed": false,
+  "actualCloudflarePublication": "not yet confirmed; Git integration may run after push",
+  "cloudflareConnectorDiscovery": "no matching plugin or callable account-management tool",
+  "originalSitesVersionUnchanged": 85,
+  "academicAcceptanceUnchanged": true,
+  "configSha256": {
+    "pnpm-workspace.yaml": "d8125ea03efa3c32d778375ee8a5277c4a4ed856d07b7d9dfd953e48465968f7",
+    "wrangler.jsonc": "e1f275dc7465c4444ed374e199839fbe2c4504dfe4746cb302e5b7526211fc1e",
+    ".gitignore": "44bc64246ecf62f4ba90c7b6ef43b3de8873ad100f8762052d1f2ebf9179b13f"
+  },
+  "cloudflareFixCommit": "2d69baf02697618c282d77b723204c7d80363fc6",
+  "cloudflarePush": "confirmed on main",
+  "githubChecksReported": 0,
+  "githubStatusesReported": 0,
+  "githubDeploymentRead": "403 Resource not accessible by integration"
+}

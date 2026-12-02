@@ -10,5 +10,8 @@ coverage/
 
 .sites-runtime/
 
+# Local Cloudflare CLI state.
+.wrangler/
+
 # Source reference documents are not deployed assets.
 public/assets/aistudio/

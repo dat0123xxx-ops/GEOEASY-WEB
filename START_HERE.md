@@ -1,5 +1,9 @@
 # Mở GEOEASY trong Codex
 
+## 03/12 — sửa cấu hình triển khai Cloudflare
+
+Đã thêm `wrangler.jsonc` phục vụ `dist` với fallback SPA cho Worker `geoeasy-v01`, cho phép script `workerd` và bỏ qua trạng thái `.wrangler/`. Áp dụng riêng ở cả kho gốc và kho bản sao Cloudflare, giữ tên package/lịch sử mỗi kho. Build và Wrangler4.170.0 dry-run đạt ở cả hai; 102 file output khớp. Đọc `handoff/CLOUDFLARE_DEPLOY_FIX_2026-12-03.md` và evidence. Chưa suy dry-run thành đã xuất bản Cloudflare. Native Sites vẫn v85; ứng dụng/học liệu, dependencies/lockfile, dữ liệu học và trạng thái nghiệm thu giữ nguyên. Các mục dưới là lịch sử.
+
 ## 03/12 — mèo bám tường, bốn chân và bàn học, v85
 
 Theo yêu cầu, bỏ tên hiển thị/tooltip/lời chào; thả cao≥96px thì bám/cào1,05s, trượt chậm≤1,3s rồi rơi, duỗi bốn chân và tiếp đất êm500ms, không nảy. Trang bài học tự có mèo ngồi bàn/sách/bút; nhấc được, thả xong trở lại bàn; rời bài đi dạo. Giữ toggle/no-menu/joy/reduced motion. Source `6b6af1d38e42399376a1de5d35afde9d5e55fc38`; đọc `handoff/CAT_WALL_STUDY_2026-12-03.md`.
