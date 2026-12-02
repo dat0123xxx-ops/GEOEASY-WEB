@@ -1,5 +1,11 @@
 # Mở GEOEASY trong Codex
 
+## 02/12 — animation mặc định, bỏ nút tắt trên web, v80
+
+Theo yêu cầu mới, animation mặc định bật; header không còn nút Giảm chuyển động, provider bỏ API/lựa chọn thủ công và không đọc/lưu giá trị `geoeasy_reduce_motion` cũ. Giữ ngoại lệ accessibility của thiết bị và nút phát/tạm dừng3D đã thông báo. Source `c58c4e7095e6d3af78eb70eb7a628b2245450267`; đọc `handoff/DEFAULT_ANIMATION_2026-12-02.md`. Không phải U80 trong backlog.
+
+**468tests/typecheck/build,15targetchecks/4header-providerSSRstates và3ngân sách đạt**;70JSproduction không còn legacykey/control,102archivehash khớp.3runtimefile đổi/12fixture-test cập nhật;383file cũ khác/bảybank/196revision/ýngắn/CSSv79/gate/Storage học–thi/timer/3D giữ, không resettiếnđộ. Chưa có browser/device mới; U69accepted/U109U11022/24/V1pending/196in_review/calibrationunverified/03Dec giữ nguyên. Các mục dưới là lịch sử.
+
 ## 02/12 — chuyển động giao diện Mono, v79
 
 Theo yêu cầu, thêm hiệu ứng in địa cầu và thông tin trang chủ, tranh poster zoom nhẹ/gạch chân/nâng khi hover hoặcfocus, nhấc ô công cụ và thẻ bài học; biểu tượng trả lời đúng, gợi ý và trạng thái hết giờ có phản hồi ngắn. Bốn keyframe mới hữu hạn180–850ms; giữ chế độ giảm chuyển động thủ công/hệ thống, đọc bài tĩnh và phong cách Mono. Source `dd2db97f4a1656e23ed34e226428db71755f6e21`; đọc `handoff/MONO_MOTION_2026-12-02.md`.

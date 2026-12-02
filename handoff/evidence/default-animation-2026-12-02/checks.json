@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "c58c4e7095e6d3af78eb70eb7a628b2245450267",
+  "testsPassed": 468,
+  "testsFailed": 0,
+  "newTests": 1,
+  "targetTestsPassed": 15,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "headerProviderSSRStates": 4,
+  "websiteAnimationDefault": "enabled;no website opt-out UI or API;former saved key ignored",
+  "deviceReducedMotionPreserved": true,
+  "threeDPlayPausePreserved": true,
+  "productionJSFilesVerified": 70,
+  "protectedUnchangedAppAndAssetFiles": 383,
+  "fullGradeBankFilesByteIdentical": 7,
+  "authoredLessonRevisionsPreserved": 196,
+  "studentProgressPreserved": true,
+  "newDependencies": 0,
+  "fullLessonSSRMatrixRerun": false,
+  "browserCasesRun": 0,
+  "academicBaseline": "unchanged;196in_review/0provisional",
+  "calibration": "unverified",
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 125267,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 171444,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 297443,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "validation": "handoff/evidence/default-animation-2026-12-02/checks.json",
+  "browserQA": "0actual browser/device cases;actual header/providerSSR,initialization/preference fixtures and fulltest suite only",
+  "sourceBuild": {
+    "sourceCommit": "c58c4e7095e6d3af78eb70eb7a628b2245450267",
+    "clean": true,
+    "archiveFiles": 102,
+    "archiveFileHashesVerified": 102
+  }
+}
