@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Saigon",
+  "testsPassed": 456,
+  "testsFailed": 0,
+  "newTests": 4,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact source",
+  "sourceCommit": "4f8fde0cd2eb09ac26bcb138cbb2949b68620ea9",
+  "archiveFiles": 94,
+  "archiveFileHashesVerified": 94,
+  "SSRStates": 784,
+  "lessons": 196,
+  "topics": 543,
+  "branches": 645,
+  "entryQuestions": 543,
+  "reviewQuestions": 757,
+  "keyIdeas": 1551,
+  "examples": 196,
+  "protectedUnchangedAppAndAssetFiles": 357,
+  "legacyGradeBanksPreserved": 7,
+  "browserCasesRun": 0,
+  "teacherApprovals": 0,
+  "academicBaseline": "unchanged;196in_review/0provisional",
+  "calibration": "unverified",
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 134310,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 181424,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 307355,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "initialRegression": "455pass/1failure:restored latitude-before-longitude clause in new compact content;updated obsolete2-question count to requested3;final456pass"
+}

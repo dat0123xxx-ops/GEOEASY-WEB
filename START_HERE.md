@@ -1,5 +1,14 @@
 # Mở GEOEASY trong Codex
 
+## 02/12 — học qua câu hỏi, v75
+
+Đã phát hành **v75**, source `4f8fde0cd2eb09ac26bcb138cbb2949b68620ea9`, theo ba tiêu chí mới của người dùng. Đủ **196 bài, 543 đề mục chính và 645 nhánh**, thêm **543 câu dẫn dắt**, **1.551 ý trọng tâm**, **196 ví dụ** và **757 câu ôn cuối bài** (3–5 câu/bài). Người dùng đã chốt: **chỉ trả lời đúng mới mở nội dung**, theo **mỗi đề mục chính**, không gate riêng nhánh nhỏ. Sai chỉ hiện gợi ý; đổi chế độ đọc không bỏ qua khóa. Các phần tổng hợp/cuối bài mở khi đã mở hết đề mục chính.
+
+**456 kiểm thử, typecheck, build và 784 trạng thái SSR đạt**; ba ngân sách mã đạt. Giữ nguyên toàn bộ dữ liệu cũ trong bảy bank ngoài trường inquiryPath mới, 357 file ứng dụng/tài nguyên khác, ngân hàng đề 340 MCQ/56 cụm, GLB/hiệu chuẩn và baseline. Điểm mở khóa lưu riêng theo phiên bản bài; bài ôn mới dùng khóa phiên bản, giữ kết quả ôn cũ. Xem `SOCRATIC_LESSONS_2026-12-02.md` và `SOCRATIC_LESSONS_REVIEW_2026-12-02.html`.
+
+Bộ phiếu cũ giữ đúng snapshot v73/v74; bản hiện hành dùng `U110_TEACHER_REVIEW_INQUIRY_2026-12-02.csv` cho 21 bài pilot. Chưa có giáo viên duyệt, kiểm thiết bị/browser thật hay bằng chứng hiệu quả học tập mới; 196 bài vẫn in_review, calibration unverified. U109/U110 vẫn **22/24 = 91,7%**, 48 ca thiết bị và bằng chứng giáo viên/học sinh còn chờ; U69 đã nghiệm thu, V1 chưa chốt, mốc 03/12 giữ nguyên. Các mục dưới là lịch sử.
+
+
 ## 01/12 — kiến thức trọng tâm toàn bộ 196 bài, v74
 
 Theo yêu cầu mới, đã rà và biên tập **196/196 mục lớp 6–12**, thành **795 ý cốt lõi**, mỗi bài 3–5 ý. Rà 1188 summary đề mục/nhánh, chỉnh 865; đổi nhãn trong bài và mục lục thành **Kiến thức trọng tâm**. Giữ nội dung chi tiết, đề mục/ID/thứ tự SGK, nguồn, vận dụng, 340 MCQ, 56 cụm và 21 guide/42 câu tự kiểm. Xem `CORE_KNOWLEDGE_2026-12-01.md` và `CORE_KNOWLEDGE_REVIEW_2026-12-01.html`.
