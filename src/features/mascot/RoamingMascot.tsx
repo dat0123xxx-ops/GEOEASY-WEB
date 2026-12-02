@@ -21,8 +21,8 @@ export function RoamingMascot(){
   useEffect(()=>{if(!message)return;const timer=window.setTimeout(()=>setMessage(''),4000);return()=>window.clearTimeout(timer);},[message,wave]);
   return <div ref={stage} className="ge-may-stage" data-mode={mode} data-joy={joy} data-ge-no-feedback>
     <span className="ge-may-ball" aria-hidden="true"><span>✦</span></span>
-    <button ref={actor} type="button" className="ge-may-actor" aria-label="Mây — giữ và kéo để nhấc thú cưng" aria-describedby={`${id}-help`} title="Giữ và kéo Mây; thả ra để Mây rơi xuống"
-      onClick={event=>{if(event.detail!==0&&runtime.current?.suppressClick())return;runtime.current?.action('greet');setWave(n=>n+1);setMessage(joy===2?'Được học cùng bạn, mình vui lắm! Nhớ nghỉ mắt khi cần nhé.':joy===1?'Học cùng bạn làm mình vui hơn mỗi ngày!':'Chào bạn! Giữ và kéo mình lên, rồi thả tay thử nhé.');}}
+    <button ref={actor} type="button" className="ge-may-actor" aria-label="Mây — mèo mướp khó tính, giữ và kéo để nhấc" aria-describedby={`${id}-help`} title="Giữ và kéo mèo Mây; thả ra để Mây rơi xuống"
+      onClick={event=>{if(event.detail!==0&&runtime.current?.suppressClick())return;runtime.current?.action('greet');setWave(n=>n+1);setMessage(joy===2?'Được rồi, mình vui đấy. Nhưng vẫn phải nghỉ mắt khi cần nhé!':joy===1?'Hừm… học chăm đấy. Mình thấy vui hơn một chút rồi.':'Chào bạn. Mình là Mây, mèo mướp hơi khó tính. Nhấc nhẹ thôi nhé!');}}
       onKeyDown={event=>{
         const directions:Record<string,[number,number]>={ArrowLeft:[-32,0],ArrowRight:[32,0],ArrowUp:[0,32],ArrowDown:[0,-32]};
         if(directions[event.key]){event.preventDefault();runtime.current?.nudge(...directions[event.key]);}

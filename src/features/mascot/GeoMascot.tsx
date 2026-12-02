@@ -2,33 +2,51 @@ import React,{useEffect,useId,useRef,useState} from 'react';
 import {useFeedback} from '../../components/ui/InteractionFeedback';
 import {attachMascotPointer} from './mascotPointer';
 
-const greetings=['Chào bạn! Mình là Mây, rồng giấy địa cầu.','Mình đang nhìn theo con trỏ của bạn đấy!','Cùng khám phá một điều mới về Trái Đất nhé.','Chạm thêm một lần, mình chào bạn lần nữa!'];
+const greetings=['Chào bạn! Mình là Mây, mèo mướp hơi khó tính.','Hừm… con trỏ chạy đâu, mắt mình theo đó.','Cứ học đi. Mình ngồi canh Trái Đất cho.','Chạm nữa à? Được rồi, chào thêm lần nữa.'];
 
 export function MascotArtwork({greeting=-1,joy=0}:{greeting?:number;joy?:0|1|2}){
-  return <svg viewBox="0 0 180 190" aria-hidden="true" focusable="false" className="ge-mascot-art">
-    <ellipse cx="91" cy="176" rx="47" ry="6" fill="#1c1c1b" opacity=".12"/>
-    <g stroke="#252824" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
-      <g className="ge-mascot-tail"><path d="M115 151c27 10 43-5 39-26-2-9-9-15-17-13 9 7 7 16 0 18-9 2-13-5-23-4" fill="#8fa99b"/><path d="m138 111 12-5-2 13" fill="#d5bc7b"/></g>
-      <path d="m48 113-18-13 2 22 19 8m78-17 19-13-2 22-20 8" fill="#e9e3d0"/>
-      <path d="M55 107c-9 14-11 43-2 57 15 15 58 15 73 0 10-15 6-43-4-57Z" fill="#8fa99b"/>
-      <path d="M67 119c-7 10-9 30-4 41 12 10 40 10 53 0 3-13 1-30-7-41Z" fill="#eee8d6"/>
-      <path d="M54 158c-10 0-15 10-10 16h26l2-10m49-6c11-1 16 10 11 16h-26l-2-10" fill="#8fa99b"/>
-      <path d="M53 170v4m9-4v4m54-4v4m8-4v4" fill="none"/>
-      <path d="M53 119c-14 0-18 15-9 20 6 3 12-2 15-8" fill="#8fa99b"/>
-      <g key={greeting} className={greeting>=0?'ge-mascot-arm ge-mascot-wave':'ge-mascot-arm'}><path d="M123 119c16-5 22 9 14 16-5 5-12 0-16-6" fill="#8fa99b"/><path d="m137 121 3 3m-8-1 3 3" fill="none"/></g>
-      <g className="ge-mascot-head">
-        <path d="M58 51 47 33l-7 2m81 16 12-18 7 2M48 34l1-10m83 10-1-10" fill="none" stroke="#b39558" strokeWidth="5"/>
-        <path d="M58 65 39 48c-6 15 1 25 13 27m72-10 18-17c7 15-1 25-12 27" fill="#8fa99b"/>
-        <path d="m49 56 7 12m77-12-7 12" stroke="#eee8d6" strokeWidth="4"/>
-        <path d="M49 81c0-29 18-43 42-43s43 15 43 43c0 25-17 38-43 38S49 105 49 81Z" fill="#a6bcb0"/>
-        <path d="M61 78c9-9 21-9 30-3 9-6 22-6 30 3 6 10 2 24-7 30-13 10-33 10-46 0-9-7-13-20-7-30Z" fill="#eee8d6" stroke="none"/>
-        <path d="m91 47 6 8-6 7-6-7Z" fill="#d5bc7b" strokeWidth="1.8"/>
-        <g className="ge-mascot-eyes"><circle cx="74" cy="85" r="4.6" fill="#252824" stroke="none"/><circle cx="108" cy="85" r="4.6" fill="#252824" stroke="none"/><circle cx="72.8" cy="83.7" r="1.35" fill="#fff" stroke="none"/><circle cx="106.8" cy="83.7" r="1.35" fill="#fff" stroke="none"/></g>
-        <ellipse cx="63" cy="97" rx="7" ry="4" fill="#cf9682" opacity=".6" stroke="none"/><ellipse cx="120" cy="97" rx="7" ry="4" fill="#cf9682" opacity=".6" stroke="none"/>
-        <path d="m87 96 4 2 4-2M54 96l-12-2m14 8-11 3m85-9 12-2m-14 8 11 3" fill="none" strokeWidth="2"/>
-        <path d={joy===0?'M82 103q9 9 18 0':joy===1?'M80 102q11 15 22 0q-11 5-22 0Z':'M78 101q13 21 26 0q-13 7-26 0Z'} fill={joy===0?'none':'#cf9682'} strokeWidth="2"/>
+  return <svg viewBox="0 0 180 190" aria-hidden="true" focusable="false" className="ge-mascot-art" data-mascot-species="tabby-cat">
+    <ellipse cx="91" cy="176" rx="48" ry="6" fill="#252824" opacity=".14"/>
+    <g stroke="#302e29" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+      <g className="ge-mascot-tail">
+        <path d="M120 150c26 12 41-2 35-18-3-8-14-10-15-2-1 4 4 7 3 11-2 5-12 3-21-2Z" fill="#a49a8c"/>
+        <path d="M144 125c6-1 10 2 12 7l-12 5c1-5-6-7 0-12Z" fill="#62594e" stroke="none"/>
+        <path d="m142 148 4 8m-15-12 1 10" stroke="#62594e" strokeWidth="5"/>
       </g>
-      <g fill="none" strokeWidth="1.3"><circle cx="90" cy="139" r="13" fill="#d5bc7b"/><ellipse cx="90" cy="139" rx="5" ry="13"/><path d="M77 139h26m-24-6h22m-22 12h22"/></g>
+      <path d="M60 112c-10 12-17 37-9 51 13 15 60 16 76 1 8-13 2-40-11-52Z" fill="#a49a8c"/>
+      <path d="M72 122c-10 8-13 26-7 39 11 9 33 9 45 0 5-12 3-30-7-39Z" fill="#e9e3d5" stroke="none"/>
+      <path d="m52 135 13 4-14 4m75-8-12 4 14 4m-76 5 11 4-10 3m73-7-11 4 10 3" fill="#62594e" stroke="none"/>
+      <path d="M55 158c-12-1-17 9-12 16h28l1-10m48-6c12-1 18 9 12 16h-27l-2-10" fill="#b9af9f"/>
+      <path d="M51 168v6m9-6v6m54-6v6m9-6v6" fill="none" strokeWidth="1.8"/>
+      <path d="M56 120c-13-2-21 11-15 19 5 6 14 2 19-4" fill="#a49a8c"/>
+      <path d="m43 124 9 5m-12 2 8 5" stroke="#62594e" strokeWidth="3"/>
+      <g key={greeting} className={greeting>=0?'ge-mascot-arm ge-mascot-wave':'ge-mascot-arm'}>
+        <path d="M122 120c14-4 24 5 19 15-4 9-14 5-21-1" fill="#a49a8c"/>
+        <path d="m130 121 1 8m5-6 1 6" stroke="#62594e" strokeWidth="3"/>
+        <path d="m133 134 2 3m3-6 2 3" fill="none" strokeWidth="1.5"/>
+      </g>
+      <path d="M66 120q25 13 49 0" fill="none" stroke="#62594e" strokeWidth="5"/>
+      <g className="ge-mascot-head">
+        <path d="M45 72 45 28c1-5 23 8 30 20 11-4 23-4 34 0 9-13 29-26 31-20l-2 45c11 15 7 33-8 44-17 14-60 14-79 0-15-12-18-29-6-45Z" fill="#a49a8c"/>
+        <path d="m51 41 2 23 16-13Z m82 0-2 23-16-13Z" fill="#c79888" stroke="none"/>
+        <path d="m75 50 7 15 9-10 9 10 8-15M57 69l-12 5 13 5m69-10 12 5-13 5M49 88l10 4-11 5m86-9-10 4 11 5" fill="none" stroke="#62594e" strokeWidth="4"/>
+        <path d="M66 99c6-7 17-6 25-1 8-5 20-6 26 1 4 6 0 15-8 18-10 5-25 5-35 0-9-4-12-12-8-18Z" fill="#e9e3d5" stroke="none"/>
+        <ellipse cx="74" cy="88" rx="12" ry="11" fill="#e9e3d5" strokeWidth="1.8"/>
+        <ellipse cx="109" cy="88" rx="12" ry="11" fill="#e9e3d5" strokeWidth="1.8"/>
+        <g className="ge-mascot-eyes" stroke="none">
+          <ellipse cx="74" cy="89" rx="6" ry="8" fill="#aaa96a"/><ellipse cx="109" cy="89" rx="6" ry="8" fill="#aaa96a"/>
+          <ellipse cx="74" cy="89" rx="2" ry="7" fill="#302e29"/><ellipse cx="109" cy="89" rx="2" ry="7" fill="#302e29"/>
+          <circle cx="72" cy="87" r="1.3" fill="#fff"/><circle cx="107" cy="87" r="1.3" fill="#fff"/>
+        </g>
+        <path d="M60 74h27v14L60 81Zm36 0h27v7l-27 7Z" fill="#a49a8c" stroke="none"/>
+        <path d={joy===2?'m61 80 24 6m13 0 24-6':'m60 78 25 8m12 0 25-8'} fill="none" strokeWidth="3.5"/>
+        <path d="m87 99 4 5 5-5Z" fill="#b57e73" strokeWidth="1.8"/>
+        <path d="M91 104v5" fill="none" strokeWidth="1.8"/>
+        <path d={joy===0?'M80 114q11-10 22 0':joy===1?'M81 112q10-5 21 0':'M81 109q10 6 21 0'} fill="none" strokeWidth="2.2"/>
+        <path d="m65 102-26-4m26 10-27 4m78-10 27-4m-27 10 27 4" fill="none" strokeWidth="1.8"/>
+        <path d="m67 106 1 1m5-4 1 1m34 2 1 1m5-4 1 1" stroke="#62594e" strokeWidth="2"/>
+      </g>
+      <g fill="none" strokeWidth="1.2"><circle cx="91" cy="137" r="8" fill="#c9b279"/><ellipse cx="91" cy="137" rx="3" ry="8"/><path d="M83 137h16m-14-4h12m-12 8h12"/></g>
     </g>
   </svg>;
 }
@@ -39,7 +57,7 @@ export function GeoMascot(){
   useEffect(()=>{if(portrait.current&&!reducedMotion)return attachMascotPointer(portrait.current);},[reducedMotion]);
   return <figure className="ge-mascot" aria-labelledby={`${id}-name`} onKeyDown={event=>{if(event.key==='Escape')setGreeting(-1);}}>
     <button ref={portrait} type="button" className="ge-mascot-button" data-ge-no-feedback aria-label="Chào Mây — linh thú đồng hành" aria-describedby={`${id}-help`} onClick={()=>setGreeting(value=>(value+1)%greetings.length)}><MascotArtwork greeting={greeting}/></button>
-    <figcaption id={`${id}-name`} className="ge-mascot-caption"><strong>Mây</strong><span>RỒNG GIẤY ĐỊA CẦU</span></figcaption>
+    <figcaption id={`${id}-name`} className="ge-mascot-caption"><strong>Mây</strong><span>MÈO MƯỚP KHÓ TÍNH</span></figcaption>
     <div className="ge-mascot-speech"><p id={`${id}-help`} hidden={greeting>=0}>Rê chuột để Mây nhìn theo. Bấm hoặc chạm để chào!</p><p role="status" aria-live="polite" aria-atomic="true">{greeting>=0?greetings[greeting]:''}</p></div>
   </figure>;
 }
