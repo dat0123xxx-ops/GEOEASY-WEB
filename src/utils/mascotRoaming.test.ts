@@ -2,13 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
 import {createRequire} from 'node:module';
-import {MemoryRouter} from 'react-router-dom';
+import {MemoryRouter,useNavigate} from 'react-router-dom';
 import {actOnPet,keepPetInBounds,newPet,parsePetCommand,petContext,petLimit,petReply,stepPet} from '../features/mascot/mascotBrain';
 import {attachRoamingPet} from '../features/mascot/mascotRoaming';
 import {RoamingMascot} from '../features/mascot/RoamingMascot';
 import {fallPet,releasePet,clampPetLift} from '../features/mascot/mascotPhysics';
-import {petJoy,trackPetStudy,isPetStudyRoute,MAX_PET_JOY_TIME} from '../features/mascot/mascotStudy';
+import {petJoy,trackPetStudy,isPetStudyRoute,isPetLessonRoute,MAX_PET_JOY_TIME} from '../features/mascot/mascotStudy';
 import {MascotPreferenceProvider,useMascotPreference,MASCOT_ENABLED_KEY} from '../features/mascot/MascotPreference';
+import {catPose,releaseCat,stepCatMotion} from '../features/mascot/catMotion';
 import {MascotDock} from '../features/mascot/MascotDock';
 import {FeedbackContext} from '../components/ui/InteractionFeedback';
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
@@ -36,9 +37,9 @@ test('follow stops beside the cursor, playing has an expiry and rest recovers wi
  const paused=stepPet(newPet(900,0),900,1000,100000,null,.5);assert(paused.x-24<=3.5,'no large clock-jump teleport');
 });
 test('commands understand Vietnamese accents; unknown input never masquerades as a generated AI answer',()=>{
- for(const [text,action] of [['Mây ơi, lại đây!','come'],['đi theo mình','come'],['Chơi bóng nhé','play'],['NGHỈ chút','rest'],['vuốt ve','greet'],['hello','greet']] as const)assert.equal(parsePetCommand(text),action);
+ for(const [text,action] of [['Mèo ơi, lại đây!','come'],['đi theo mình','come'],['Chơi bóng nhé','play'],['NGHỈ chút','rest'],['vuốt ve','greet'],['hello','greet']] as const)assert.equal(parsePetCommand(text),action);
  for(const text of ['', 'giải bài tập này', '<script>alert(1)</script>', 'history'])assert.equal(parsePetCommand(text),null);
- let s=actOnPet(newPet(400,0),'greet',400,0);assert.match(petReply('greet',s),/Mình là Mây/);
+ let s=actOnPet(newPet(400,0),'greet',400,0);assert.match(petReply('greet',s),/Mình là mèo/);
  s=actOnPet(s,'greet',400,1);assert.match(petReply('greet',s),/nhớ bạn vừa chào/);assert.equal(s.greetings,2);
  assert.match(petContext('/lop/6/geo6-b1'),/lớp 6/);assert.match(petContext('/on-tap'),/ôn tập/);assert.match(petContext('/atlat/g01'),/Atlat/);
  assert.equal(newPet(400,0).interactions,0,'new session has no persisted personal profile');
@@ -109,7 +110,7 @@ test('React pet has no control menu; direct greeting, keyboard lift/drop and unm
  try{
   await act(async()=>{tree=create(element,{createNodeMock:(el:any)=>el.props.className==='ge-may-stage'?f.stage:el.props.className==='ge-may-actor'?f.actor:null});});
   const actor=()=>tree.root.findByProps({className:'ge-may-actor'});
-  assert.equal(tree.root.findAllByType('form').length,0);assert.equal(tree.root.findAllByType('input').length,0);assert.equal(tree.root.findAllByType('button').length,1);
+  assert(!JSON.stringify(tree.toJSON()).includes('Mây'),'the visible and accessible UI has no old name');assert.equal(tree.root.findAllByType('form').length,0);assert.equal(tree.root.findAllByType('input').length,0);assert.equal(tree.root.findAllByType('button').length,1);
   await act(async()=>actor().props.onClick({detail:0}));assert.match(tree.root.findByProps({role:'status'}).children.join(''),/Chào bạn/);
   await act(async()=>actor().props.onKeyDown({key:'ArrowUp',preventDefault(){}}));assert(parseFloat(f.styles.get('--may-lift')!)>0);
   await act(async()=>actor().props.onKeyDown({key:'Enter',preventDefault(){},stopPropagation(){}}));assert.equal(f.stage.dataset.carrying,'false');
@@ -138,7 +139,7 @@ test('mouse and touch drag across the viewport, clamp at edges, release capture,
    f.release(2);assert(f.captures.has(1),'another pointer cannot release the grab');
    f.release(1);assert.equal(f.captures.size,0);assert(!pet.isLifted());assert(pet.suppressClick());
    const height=parseFloat(f.styles.get('--may-lift')!);f.advance(240);assert(parseFloat(f.styles.get('--may-lift')!)<height);
-   f.advance(2500);assert.equal(f.styles.get('--may-lift'),'0.00px');assert.equal(f.stage.dataset.airborne,'false');
+   f.advance(5000);assert.equal(f.styles.get('--may-lift'),'0.00px');assert.equal(f.stage.dataset.airborne,'false');
    const late=[...f.frames.values()][0];pet.dispose();late?.(1e9);assert.equal(f.pending(),0);
   }finally{pet.dispose();f.restore();}
  }
@@ -154,7 +155,7 @@ test('hold cancellation, lost capture, missing capture API and reduced motion ne
    else if(scenario==='dispose')pet.dispose();else f.release(1,scenario==='cancel'?'pointercancel':'pointerup');
    assert.equal(f.captures.size,0);
    if(scenario==='reduced')assert.equal(f.styles.get('--may-lift'),'0.00px');
-   if(!['dispose','blur','hidden'].includes(scenario)){f.advance(2200);assert.equal(f.styles.get('--may-lift'),'0.00px');}
+   if(!['dispose','blur','hidden'].includes(scenario)){f.advance(5000);assert.equal(f.styles.get('--may-lift'),'0.00px');}
    pet.dispose();assert.equal(f.pending(),0);
   }finally{pet.dispose();f.restore();}
  }
@@ -202,6 +203,59 @@ test('disabling the actual dock during a drag unmounts the pet and releases ever
   await act(async()=>tree.root.findByProps({'data-toggle-pet':true}).props.onClick());
   assert.equal(tree.root.findAllByProps({className:'ge-may-actor'}).length,0);assert.equal(f.captures.size,0);assert.equal(f.pending(),0);
   await act(async()=>tree.root.findByProps({'data-toggle-pet':true}).props.onClick());assert.equal(tree.root.findByProps({className:'ge-may-stage'}).props['data-joy'],1);
+  await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);
+ }finally{if(tree)await act(async()=>tree.unmount());f.restore();}
+});
+
+test('high release claws first, slides slowly, falls feet first and settles once without bouncing or skipping phases',()=>{
+ let motion=releaseCat(600),last=600;const phases=new Set([motion.phase]);
+ for(let i=0;i<400&&motion.phase!=='ground';i++){
+  motion=stepCatMotion(motion,16);phases.add(motion.phase);assert(motion.height<=last+1e-9);assert(motion.height>=0);last=motion.height;
+  if(motion.phase==='scratch')assert.equal(catPose(motion,false),'scratch');
+  if(motion.phase==='slide')assert(motion.velocity<=55);
+  if(motion.phase==='fall'||motion.phase==='land')assert.equal(catPose(motion,false),'land');
+ }
+ assert.deepEqual([...phases],['scratch','slide','fall','land','ground']);assert.equal(motion.height,0);assert(motion.landed);
+ assert.equal(releaseCat(50).phase,'fall');assert.equal(releaseCat(600,true).phase,'ground');assert.equal(releaseCat(NaN).phase,'ground');
+ assert(stepCatMotion(releaseCat(600),1e8).ageMs<=100.0001,'throttled clocks cannot skip the clawing stage');
+});
+test('desk routing identifies actual lesson pages, keeping grade lists, review, models and foreign routes free to roam',()=>{
+ for(const path of ['/lop/6/geo6-b1','/lop/12/geo12-b31/','/bai-hoc/geo8-b2'])assert(isPetLessonRoute(path),path);
+ for(const path of ['/','/lop/6','/on-tap','/atlat/g01','/mo-hinh-3d/trai-dat','/lop/14/x','/lop/7/x/extra'])assert(!isPetLessonRoute(path),path);
+});
+test('real pointer runtime exposes claw/slide/four-paw landing poses then returns to its current lesson desk',()=>{
+ const f=fixture(),poses:string[]=[],pet=attachRoamingPet(f.stage,f.actor,false,()=>{},pose=>poses.push(pose));
+ try{
+  pet.setLesson(true);assert.equal(f.stage.dataset.pose,'study');assert.equal(f.pending(),0);const start=f.styles.get('--may-x');f.advance(5000);assert.equal(f.styles.get('--may-x'),start);
+  f.press();f.move(180,100);f.advance(80);f.release();assert.equal(f.stage.dataset.descent,'scratch');assert.equal(f.stage.dataset.pose,'scratch');
+  const initial=parseFloat(f.styles.get('--may-lift')!);f.advance(800);assert(initial-parseFloat(f.styles.get('--may-lift')!)<8,'claws briefly hold position');
+  const phases=new Set([f.stage.dataset.descent]);for(let i=0;i<300;i++){f.advance(16);phases.add(f.stage.dataset.descent);}
+  assert(phases.has('slide')&&phases.has('fall')&&phases.has('land'));assert.equal(f.stage.dataset.pose,'study');assert.equal(f.styles.get('--may-lift'),'0.00px');assert.equal(f.pending(),0);assert(poses.includes('land'));
+  pet.action('greet');f.advance(1000);assert.equal(f.stage.dataset.pose,'study');assert.equal(f.pending(),0);
+  const atDesk=f.styles.get('--may-x');pet.setLesson(false);f.advance(800);assert.notEqual(f.styles.get('--may-x'),atDesk);
+ }finally{pet.dispose();f.restore();}
+});
+test('clawing interrupted by modal, blur or disposal never leaves stale frames or a floating cat on return',()=>{
+ for(const reason of ['modal','blur','dispose']){
+  const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+  try{
+   pet.setLesson(true);f.press();f.move(180,150);f.advance(80);f.release();const late=[...f.frames.values()][0];assert.equal(f.stage.dataset.descent,'scratch');
+   if(reason==='modal')f.setModal(true);else if(reason==='blur')f.setFocus(false);else pet.dispose();
+   assert.equal(f.pending(),0);late?.(100000);assert.equal(f.pending(),0);
+   if(reason==='modal')f.setModal(false);else if(reason==='blur')f.setFocus(true);
+   if(reason!=='dispose'){assert.equal(f.stage.dataset.pose,'study');assert.equal(f.styles.get('--may-lift'),'0.00px');assert.equal(f.pending(),0);}
+  }finally{pet.dispose();f.restore();}
+ }
+});
+test('lesson navigation updates the real SVG desk automatically and removes the name badge from every rendered pose',async()=>{
+ const f=fixture();let tree:any,navigate:ReturnType<typeof useNavigate>;
+ function Screen(){navigate=useNavigate();return React.createElement(RoamingMascot);}
+ const element=React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:false}},React.createElement(MemoryRouter,{initialEntries:['/lop/6/geo6-b1']},React.createElement(MascotPreferenceProvider,null,React.createElement(Screen))));
+ try{
+  await act(async()=>{tree=create(element,{createNodeMock:(el:any)=>el.props.className==='ge-may-stage'?f.stage:el.props.className==='ge-may-actor'?f.actor:null});});
+  assert.equal(tree.root.findByProps({'data-mascot-species':'tabby-cat'}).props['data-cat-pose'],'study');assert(!JSON.stringify(tree.toJSON()).includes('Mây'));
+  await act(async()=>{navigate!('/lop/6');});assert.equal(tree.root.findByProps({'data-mascot-species':'tabby-cat'}).props['data-cat-pose'],'idle');
+  await act(async()=>{navigate!('/bai-hoc/geo7-b1');});assert.equal(tree.root.findByProps({'data-mascot-species':'tabby-cat'}).props['data-cat-pose'],'study');
   await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);
  }finally{if(tree)await act(async()=>tree.unmount());f.restore();}
 });

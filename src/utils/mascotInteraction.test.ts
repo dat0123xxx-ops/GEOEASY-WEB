@@ -62,8 +62,8 @@ test('the real mascot responds to native button activation and Escape; device re
  try{
   await act(async()=>{tree=create(element(false),{createNodeMock:(el:any)=>el.type==='button'?f.node:null});});
   const button=()=>tree.root.findByType('button'),speech=()=>tree.root.findByProps({role:'status'}).children.join('');
-  assert.match(button().props['aria-label'],/Chào Mây/);assert.equal(speech(),'');
-  await act(async()=>button().props.onClick());assert.match(speech(),/Mình là Mây/);
+  assert.match(button().props['aria-label'],/Chào mèo/);assert.equal(speech(),'');
+  await act(async()=>button().props.onClick());assert.match(speech(),/Mình là mèo/);
   await act(async()=>button().props.onClick());assert.match(speech(),/con trỏ/);
   f.move();assert.equal(f.frames.size,1);await act(async()=>tree.update(element(true)));assert.equal(f.frames.size,0);assert.equal(f.styles.size,0);
   await act(async()=>button().props.onClick());assert.match(speech(),/Trái Đất/);

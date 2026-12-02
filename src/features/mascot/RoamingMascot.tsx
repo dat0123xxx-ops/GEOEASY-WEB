@@ -2,37 +2,38 @@ import React,{useEffect,useId,useRef,useState} from 'react';
 import {useLocation} from 'react-router-dom';
 import {useFeedback} from '../../components/ui/InteractionFeedback';
 import {MascotArtwork} from './GeoMascot';
-import {petLabels,type PetMode} from './mascotBrain';
+import {type PetMode} from './mascotBrain';
 import {attachRoamingPet,type PetRuntime} from './mascotRoaming';
+import type {CatPose} from './catMotion';
 import {useMascotPreference} from './MascotPreference';
-import {petJoy,trackPetStudy,type PetJoy} from './mascotStudy';
+import {isPetLessonRoute,petJoy,trackPetStudy,type PetJoy} from './mascotStudy';
 
 export function RoamingMascot(){
   const {reducedMotion}=useFeedback(),{pathname}=useLocation(),{studyTime}=useMascotPreference(),id=useId();
-  const [mode,setMode]=useState<PetMode>('roam'),[joy,setJoy]=useState<PetJoy>(()=>petJoy(studyTime.current)),[wave,setWave]=useState(-1),[message,setMessage]=useState('');
+  const [mode,setMode]=useState<PetMode>('roam'),[joy,setJoy]=useState<PetJoy>(()=>petJoy(studyTime.current)),[wave,setWave]=useState(-1),[message,setMessage]=useState(''),[pose,setPose]=useState<CatPose>(()=>isPetLessonRoute(pathname)?'study':'idle');
   const stage=useRef<HTMLDivElement>(null),actor=useRef<HTMLButtonElement>(null),runtime=useRef<PetRuntime|null>(null);
   useEffect(()=>{
     if(!stage.current||!actor.current)return;
-    const pet=attachRoamingPet(stage.current,actor.current,reducedMotion,value=>{setMode(value);if(value==='greet')setWave(n=>n+1);});runtime.current=pet;
+    const pet=attachRoamingPet(stage.current,actor.current,reducedMotion,value=>{setMode(value);if(value==='greet')setWave(n=>n+1);},setPose);runtime.current=pet;
     return()=>{pet.dispose();if(runtime.current===pet)runtime.current=null;};
   },[reducedMotion]);
+  useEffect(()=>{runtime.current?.setLesson(isPetLessonRoute(pathname));},[pathname,reducedMotion]);
   useEffect(()=>{runtime.current?.setJoy(joy);},[joy,reducedMotion]);
   useEffect(()=>trackPetStudy(pathname,studyTime,setJoy),[pathname,studyTime]);
   useEffect(()=>{if(!message)return;const timer=window.setTimeout(()=>setMessage(''),4000);return()=>window.clearTimeout(timer);},[message,wave]);
-  return <div ref={stage} className="ge-may-stage" data-mode={mode} data-joy={joy} data-ge-no-feedback>
+  return <div ref={stage} className="ge-may-stage" data-mode={mode} data-joy={joy} data-pose={pose} data-ge-no-feedback>
     <span className="ge-may-ball" aria-hidden="true"><span>✦</span></span>
-    <button ref={actor} type="button" className="ge-may-actor" aria-label="Mây — mèo mướp khó tính, giữ và kéo để nhấc" aria-describedby={`${id}-help`} title="Giữ và kéo mèo Mây; thả ra để Mây rơi xuống"
-      onClick={event=>{if(event.detail!==0&&runtime.current?.suppressClick())return;runtime.current?.action('greet');setWave(n=>n+1);setMessage(joy===2?'Được rồi, mình vui đấy. Nhưng vẫn phải nghỉ mắt khi cần nhé!':joy===1?'Hừm… học chăm đấy. Mình thấy vui hơn một chút rồi.':'Chào bạn. Mình là Mây, mèo mướp hơi khó tính. Nhấc nhẹ thôi nhé!');}}
+    <button ref={actor} type="button" className="ge-may-actor" aria-label="Mèo mướp khó tính — giữ và kéo để nhấc" aria-describedby={`${id}-help`} title="Giữ và kéo mèo; thả để mèo bám, trượt rồi tiếp đất"
+      onClick={event=>{if(event.detail!==0&&runtime.current?.suppressClick())return;runtime.current?.action('greet');setWave(n=>n+1);setMessage(joy===2?'Được rồi, mình vui đấy. Nhưng vẫn phải nghỉ mắt khi cần nhé!':joy===1?'Hừm… học chăm đấy. Mình thấy vui hơn một chút rồi.':'Chào bạn. Mình là mèo mướp hơi khó tính. Nhấc nhẹ thôi nhé!');}}
       onKeyDown={event=>{
         const directions:Record<string,[number,number]>={ArrowLeft:[-32,0],ArrowRight:[32,0],ArrowUp:[0,32],ArrowDown:[0,-32]};
         if(directions[event.key]){event.preventDefault();runtime.current?.nudge(...directions[event.key]);}
         else if((event.key==='Enter'||event.key===' '||event.key==='Escape')&&runtime.current?.isLifted()){event.preventDefault();event.stopPropagation();runtime.current.drop();}
       }} onBlur={()=>{if(runtime.current?.isLifted())runtime.current.drop();}}>
-      <span className="ge-may-facing"><span className="ge-may-body"><MascotArtwork greeting={wave} joy={joy}/></span></span>
-      <span className="ge-may-name" aria-hidden="true">Mây {joy>0?'♡':''}<span>· {petLabels[mode]}</span></span>
+      <span className="ge-may-facing"><span className="ge-may-body"><MascotArtwork greeting={wave} joy={joy} pose={pose}/></span></span>
     </button>
     {message&&<span className="ge-may-bubble" aria-hidden="true">{message}</span>}
-    <span id={`${id}-help`} className="sr-only">Giữ và kéo bằng chuột hoặc ngón tay để nhấc Mây. Thả ra để rơi xuống. Bàn phím: dùng phím mũi tên để nhấc và di chuyển, Enter hoặc Escape để thả. Ẩn hoặc hiện thú cưng bằng nút hình dấu chân trên đầu trang.</span>
+    <span id={`${id}-help`} className="sr-only">Giữ và kéo bằng chuột hoặc ngón tay để nhấc mèo. Thả từ cao để mèo bám, cào rồi trượt xuống và tiếp đất bằng bốn chân. Bàn phím: dùng phím mũi tên để nhấc và di chuyển, Enter hoặc Escape để thả. Ẩn hoặc hiện thú cưng bằng nút hình dấu chân trên đầu trang.</span>
     <span className="sr-only" role="status" aria-live="polite" aria-atomic="true">{message}</span>
   </div>;
 }

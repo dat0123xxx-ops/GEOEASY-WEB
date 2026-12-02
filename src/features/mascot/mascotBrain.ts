@@ -1,10 +1,10 @@
-export type PetMode = 'roam' | 'curious' | 'follow' | 'play' | 'rest' | 'greet';
+export type PetMode = 'roam' | 'curious' | 'follow' | 'play' | 'rest' | 'greet' | 'study';
 export type PetAction = 'come' | 'play' | 'rest' | 'greet';
 export interface PetState {
   x:number; target:number; direction:1|-1; mode:PetMode; until:number;
   energy:number; interactions:number; greetings:number; plays:number; lastAction:PetAction|null;
 }
-export const petLabels:Record<PetMode,string>={roam:'đi dạo',curious:'tò mò',follow:'theo bạn',play:'chơi bóng',rest:'nghỉ chân',greet:'chào bạn'};
+export const petLabels:Record<PetMode,string>={roam:'đi dạo',curious:'tò mò',follow:'theo bạn',play:'chơi bóng',rest:'nghỉ chân',greet:'chào bạn',study:'cùng học'};
 const bounded=(n:number,min:number,max:number)=>Math.max(min,Math.min(max,Number.isFinite(n)?n:min));
 export const petLimit=(width:number,size=88)=>Math.max(0,(Number.isFinite(width)?width:0)-size);
 export const keepPetInBounds=(state:PetState,width:number):PetState=>({...state,x:bounded(state.x,0,petLimit(width)),target:bounded(state.target,0,petLimit(width))});
@@ -52,7 +52,7 @@ export function petReply(action:PetAction,s:PetState):string {
   if(action==='come')return 'Mình đến đây! Rê chuột ở dải dưới màn hình, mình sẽ đi theo một lúc.';
   if(action==='play')return s.plays>1?'Thêm một lượt bóng địa cầu nhé!':'Cùng đuổi quả bóng địa cầu nào!';
   if(action==='rest')return 'Mình nghỉ chân một chút rồi sẽ tự đi dạo tiếp. Bạn cứ học nhé!';
-  return s.greetings>1?'Mình nhớ bạn vừa chào mình rồi. Rất vui được đồng hành cùng bạn!':'Chào bạn! Mình là Mây, mèo mướp hơi khó tính, thích khám phá Trái Đất.';
+  return s.greetings>1?'Mình nhớ bạn vừa chào mình rồi. Rất vui được đồng hành cùng bạn!':'Chào bạn! Mình là mèo mướp hơi khó tính, thích khám phá Trái Đất.';
 }
 export function petContext(path:string):string {
   const grade=path.match(/^\/lop\/(6|7|8|9|10|11|12)(?:\/|$)/)?.[1];

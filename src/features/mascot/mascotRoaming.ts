@@ -1,20 +1,21 @@
 import {actOnPet,keepPetInBounds,newPet,petLimit,stepPet,type PetAction,type PetMode,type PetState} from './mascotBrain';
 import {mascotGaze} from './mascotPointer';
-import {clampPetLift,fallPet,releasePet,type PetFall} from './mascotPhysics';
+import {clampPetLift} from './mascotPhysics';
+import {catPose,releaseCat,stepCatMotion,type CatMotion,type CatPose} from './catMotion';
 import type {PetJoy} from './mascotStudy';
 
 export interface PetRuntime {
   action:(action:PetAction)=>PetState; engage:(value:boolean)=>void; dispose:()=>void;
   nudge:(x:number,lift:number)=>void; drop:()=>void; isLifted:()=>boolean;
-  suppressClick:()=>boolean; setJoy:(joy:PetJoy)=>void;
+  suppressClick:()=>boolean; setJoy:(joy:PetJoy)=>void;setLesson:(active:boolean)=>void;
 }
 /** Autonomous travel and drag/fall share one frame scheduler; pointer capture starts on the pet only. */
-export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boolean,onMode:(mode:PetMode)=>void):PetRuntime {
+export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boolean,onMode:(mode:PetMode)=>void,onPose:(pose:CatPose)=>void=()=>{}):PetRuntime {
   const hasFrames=typeof window.requestAnimationFrame==='function';reduced=reduced||!hasFrames;
   let disposed=false,engaged=false,frame:number|null=null,timer:number|null=null,generation=0;
   let box=stage.getBoundingClientRect(),state=newPet(box.width,performance.now()),point:{x:number;y:number}|null=null;
   let last=performance.now(),painted=last,reported:PetMode|null=null,inspected=-Infinity,suspended=false,gazeDirty=false,joy:PetJoy=0;
-  let fall:PetFall=releasePet(0),keyboardLift=false,holdTimer:number|null=null,suppressUntil=0;
+  let fall:CatMotion=releaseCat(0),keyboardLift=false,holdTimer:number|null=null,suppressUntil=0,lesson=false,reportedPose:CatPose|null=null;
   type Grab={id:number;startX:number;startY:number;x:number;y:number;offsetX:number;offsetY:number;held:boolean};
   let grab:Grab|null=null;
   let measuredHeight=actor.offsetHeight||116;
@@ -26,6 +27,7 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   const blocked=()=>document.hidden||!document.hasFocus()||!!document.fullscreenElement||!!document.querySelector('dialog[open], [aria-modal="true"]');
   const typing=()=>!!(document.activeElement instanceof Element&&!stage.contains(document.activeElement)&&document.activeElement.closest('input, textarea, select, [contenteditable="true"]'));
   const flying=()=>!fall.landed&&!grab&&!keyboardLift;
+  const sitAtDesk=()=>{if(lesson&&fall.landed&&!grab&&!keyboardLift)state={...state,mode:'study',target:state.x};};
   const inspect=()=>{
     const over=!grab&&[8,44,80].some(x=>[20,56,94].some(y=>{
       const nodes=document.elementsFromPoint?.(box.left+state.x+x,box.bottom-fall.height-y)??[];
@@ -35,13 +37,15 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   };
   const paint=()=>{
     if(disposed)return;
+    sitAtDesk();
     actor.style.setProperty('--may-x',`${state.x.toFixed(2)}px`);
     actor.style.setProperty('--may-lift',`${fall.height.toFixed(2)}px`);
     actor.style.setProperty('--may-facing',String(state.direction));
     stage.style.setProperty('--may-ball-x',`${state.target.toFixed(2)}px`);
-    stage.dataset.mode=state.mode;stage.dataset.airborne=String(!!grab&&(grab.held||fall.height>0)||keyboardLift||flying());
+    const pose=catPose(fall,lesson);stage.dataset.pose=pose;stage.dataset.descent=fall.phase;
+    stage.dataset.mode=state.mode;stage.dataset.airborne=String(!!grab&&(grab.held||fall.height>0)||keyboardLift||flying()&&fall.phase!=='land');
     stage.dataset.carrying=String(!!grab?.held||keyboardLift);
-    stage.dataset.moving=String(!reduced&&!engaged&&!suspended&&!typing()&&!grab&&!keyboardLift&&fall.landed&&Math.abs(state.target-state.x)>1&&state.mode!=='rest'&&state.mode!=='greet');
+    stage.dataset.moving=String(!reduced&&!lesson&&!engaged&&!suspended&&!typing()&&!grab&&!keyboardLift&&fall.landed&&Math.abs(state.target-state.x)>1&&state.mode!=='rest'&&state.mode!=='greet');
     if(!reduced&&point){
       const gaze=mascotGaze(point.x,point.y,{left:box.left+state.x,top:box.bottom-fall.height-actorHeight(),width:88,height:93});
       const values=[gaze.x*state.direction,gaze.y,gaze.headX*state.direction,gaze.headY,gaze.turn*state.direction];
@@ -49,17 +53,19 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
     }
     gazeDirty=false;
     if(reported!==state.mode){reported=state.mode;onMode(state.mode);}
+    if(reportedPose!==pose){reportedPose=pose;onPose(pose);}
   };
   const updateGrab=()=>{
     if(!grab?.held)return;
     state.mode='curious';
     state.x=Math.max(0,Math.min(petLimit(box.width),grab.x-box.left-grab.offsetX));state.target=state.x;
-    fall={height:clampPetLift(box.bottom-actorHeight()-(grab.y-grab.offsetY),maxLift()),velocity:0,bounces:0,landed:false};
+    fall={phase:'held',height:clampPetLift(box.bottom-actorHeight()-(grab.y-grab.offsetY),maxLift()),velocity:0,ageMs:0,landed:false};
     actor.dataset.overControl='false';
   };
   const queue=(delay=0)=>{
     if(disposed||blocked()||!hasFrames)return;
     if(reduced&&!grab?.held)return;
+    if(lesson&&fall.landed&&!grab&&!keyboardLift&&!gazeDirty)return;
     if(engaged&&!gazeDirty&&!grab?.held&&!flying())return;
     if(frame!==null||timer!==null)return;
     const ticket=++generation;
@@ -73,9 +79,9 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
     const elapsed=Math.max(0,Math.min(100,time-last));last=painted=time;
     if(grab?.held)updateGrab();
     else if(flying()){
-      fall=fallPet(fall,elapsed);
+      fall=stepCatMotion(fall,elapsed);
       if(fall.landed){state={...state,mode:'greet',target:state.x,until:time+900};engaged=false;}
-    }else if(!grab&&!keyboardLift&&!engaged&&!typing()){
+    }else if(!lesson&&!grab&&!keyboardLift&&!engaged&&!typing()){
       const near=point&&point.y>box.bottom-180?point.x-box.left:null;
       state=stepPet(state,box.width,time,elapsed,near,Math.random(),joy);
     }
@@ -87,12 +93,12 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   };
   const clearHold=()=>{if(holdTimer!==null)window.clearTimeout(holdTimer);holdTimer=null;};
   const releaseCapture=(id:number)=>{try{if(actor.hasPointerCapture?.(id))actor.releasePointerCapture(id);}catch{/* Window listeners still provide a release fallback. */}};
-  const settle=()=>{clearHold();const previous=grab;grab=null;keyboardLift=false;fall=releasePet(0);if(previous)releaseCapture(previous.id);engaged=false;};
+  const settle=()=>{clearHold();const previous=grab;grab=null;keyboardLift=false;fall=releaseCat(0);if(previous)releaseCapture(previous.id);engaged=false;};
   const drop=()=>{
     if(disposed)return;
     stop();clearHold();if(grab?.held)updateGrab();
     const previous=grab;grab=null;keyboardLift=false;if(previous)releaseCapture(previous.id);
-    fall=releasePet(fall.height,reduced);engaged=false;last=painted=now();inspect();paint();queue();
+    fall=releaseCat(fall.height,reduced);engaged=false;last=painted=now();inspect();paint();queue();
   };
   const resize=()=>{
     if(disposed)return;
@@ -155,7 +161,8 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   return {
     action(action){if(disposed)return {...state};stop();state=actOnPet(state,action,box.width,now(),Math.random());paint();queue();return {...state};},
     engage(value){if(disposed)return;engaged=value;stop();last=painted=now();inspect();paint();if(!value)queue(120);},
-    nudge(x,lift){if(disposed||blocked()||grab)return;stop();keyboardLift=true;state.mode='curious';state.x=Math.max(0,Math.min(petLimit(box.width),state.x+x));state.target=state.x;fall={height:clampPetLift(fall.height+lift,maxLift()),velocity:0,bounces:0,landed:false};actor.dataset.overControl='false';paint();},
+    nudge(x,lift){if(disposed||blocked()||grab)return;stop();keyboardLift=true;state.mode='curious';state.x=Math.max(0,Math.min(petLimit(box.width),state.x+x));state.target=state.x;fall={phase:'held',height:clampPetLift(fall.height+lift,maxLift()),velocity:0,ageMs:0,landed:false};actor.dataset.overControl='false';paint();},
+    setLesson(active){if(disposed||active===lesson)return;lesson=active;stop();if(!active&&state.mode==='study')state={...state,mode:'roam',target:petLimit(box.width)*.65,until:now()+5000};sitAtDesk();paint();queue();},
     drop,isLifted:()=>!!grab?.held||keyboardLift,suppressClick:()=>now()<suppressUntil,setJoy(value){joy=value;},
     dispose(){if(disposed)return;disposed=true;stop();settle();modalObserver?.disconnect();
       actor.removeEventListener('pointerdown',down);actor.removeEventListener('lostpointercapture',up);actor.removeEventListener('dragstart',noNativeDrag);

@@ -1,6 +1,7 @@
 export type PetJoy=0|1|2;
 export const MAX_PET_JOY_TIME=8*60*1000;
 export const petJoy=(milliseconds:number):PetJoy=>milliseconds>=MAX_PET_JOY_TIME?2:milliseconds>=2*60*1000?1:0;
+export function isPetLessonRoute(path:string){return /^\/(?:lop\/(?:6|7|8|9|10|11|12)\/[^/]+|bai-hoc\/[^/]+)\/?$/.test(path);}
 export function isPetStudyRoute(path:string){return /^\/(lop\/(6|7|8|9|10|11|12)(\/|$)|bai-hoc\/|on-tap(?:\/|$)|atlat(?:\/|$)|trai-dat-3d(?:\/|$)|mo-hinh-3d\/|thuc-hanh\/)/.test(path);}
 /** Counts foreground time only, with no assessment, stored profile or penalty for breaks. */
 export function trackPetStudy(path:string,memory:{current:number},onJoy:(joy:PetJoy)=>void):()=>void {
