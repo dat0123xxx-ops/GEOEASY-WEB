@@ -1,17 +1,18 @@
 {
   "date": "2026-12-02",
   "timezone": "Asia/Bangkok",
-  "update": "MAY_MASCOT_PROTOTYPE",
-  "siteVersion": 81,
+  "update": "MAY_AUTONOMOUS_COMPANION",
+  "siteVersion": 82,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_c7f0f62255088191a5727be809adc957",
-  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_9195eba3dc248191aa2128d0f69145bf",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_871a808147c081919e9b05ad2a9d80f0",
+  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_8f04877064e08191920b394a599b60df",
   "status": "pending",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "55fcb32e19b0e7298cea7f3178a1ace498c25236",
-  "archiveSha256": "c75474461fd48549bf7b523d6bcc7abf1917c4daa61023b75a1dbd0d7a354190",
-  "siteArchiveContentHash": "sha256:35964d2f556b4cceb13014c9f71a7f53e8fe83fd4b47a19481a8ae003cead49b",
+  "sourceCommit": "f044d4809981ea512d0b925de1f2effb7a9650f3",
+  "archiveSha256": "3b17f3ca364abb75b2fff7fef385f80b8a9d769f030afcc3e8e292be7525dec4",
+  "siteArchiveContentHash": "sha256:e9921360fea23f8d1237c2312960df4d53abc27141e5e03398ba65d21ca6585a",
   "includes": [
+    "v82: Mây chuyển sang dải đáy viewport trên các trang; tự đi dạo/tò mò/nghỉ, theo chuột/chơi bóng, bốn nút và lệnh ngắn, bộ nhớ phiên và ngữ cảnh route. Bộ hành vi cục bộ, không LLM/network. Pause/nhường control/reduced motion/cleanup;480 tests/typecheck/build và13 checks sau tinh chỉnh đạt. Ba ngân sách tính cả module tự tải đạt;400 file cũ khác và học liệu/dữ liệu giữ nguyên. Chưa thử browser thực tế.",
     "v81: Mây, rồng giấy thử nghiệm trong hero trang chủ; có chỗ riêng trên desktop/mobile. Nhìn theo chuột, bấm/chạm/bàn phím để vẫy tay và chào; Escape đặt lại. Tối đa một RAF, không vòng lặp rỗi; giữ reduced motion. 473 tests/typecheck/build, 10 target checks, ba ngân sách và 102 hash cục bộ đạt. Giữ học liệu/tiến độ/mô hình. Chưa thử trình duyệt thực tế.",
     "v80:animation enabled bydefault withno website opt-out/control/API;former geoeasy_reduce_motion ignored without storage mutations. Deviceaccessibility reduction and3Dplaypause retained,asannounced.468tests/typecheck/build,4provider/headerSSRstates,70productionJS hashes and3budgets pass;3runtimefiles changed,383oldfiles incl7banks/revisions/CSS/gates/studentdata preserved. Not backlogU80 or new acceptance evidence.",
     "v79:finite Mono motion forhomehero,posterzoom/lift/underlines,tool/card hover-focus andlocal correct/hint/finishedtimer feedback.4newkeyframes180–850ms,onlytransform/opacity/clip-path;manual/device reduction preserved.467tests/typecheck/build,12productionCSShashes and3budgets pass.Only2CSSchanged,396oldfiles incl7banks/revisions/Storage/shortpoints/timers/models preserved;noJS/deps or browser/FPS claims.",
@@ -97,68 +98,83 @@
   "verification": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "sourceCommit": "55fcb32e19b0e7298cea7f3178a1ace498c25236",
-    "testsPassed": 473,
+    "sourceCommit": "f044d4809981ea512d0b925de1f2effb7a9650f3",
+    "testsPassed": 480,
     "testsFailed": 0,
-    "newTests": 5,
-    "targetTestsPassed": 10,
+    "newTests": 7,
+    "finalTargetTestsPassed": 13,
+    "finalTargetScope": "mascot brain/runtime/React and fresh production CSS layer guard after final control-hit-test refinements",
     "typecheck": "passed",
-    "productionBuild": "passed from clean exact committed source",
-    "prototypeRoute": "/",
-    "placement": "normal-flow reserved homehero column;mobile row;no fixed overlay",
-    "gazeRange": {
-      "eyeXpx": 3.5,
-      "eyeYpx": 2.5,
-      "headXpx": 2,
-      "headYpx": 1.5,
-      "headTiltDeg": 4
-    },
-    "maxPendingPointerFrames": 1,
-    "idleAnimationLoop": false,
-    "greetingDurationMs": 520,
-    "greetingMessages": 4,
-    "nativeButtonKeyboardTouchSupported": true,
+    "productionBuild": "passed from clean committed source",
+    "placement": "global Layout, fixed bottom lane; original home hero slot removed",
+    "behaviours": [
+      "roam",
+      "curious",
+      "follow",
+      "play",
+      "rest",
+      "greet"
+    ],
+    "shortCommands": true,
+    "generativeAI": false,
+    "networkRequestsForPet": false,
+    "newDependencies": 0,
+    "memory": "counts and last action, in-memory for mounted session only; no stored child profile or transcript",
+    "pointerEventsCaptured": false,
+    "maxPendingFrames": 1,
+    "posePaintIntervalMs": 32,
+    "stationaryLoop": "600ms sleeping timer; no stationary RAF loop",
+    "hiddenBlurModalFullscreen": "suspended with cancelled pending callbacks; CSS animation paused",
+    "typing": "external editable focus freezes travel",
     "deviceReducedMotionPreserved": true,
-    "staticSVGArtworkPreviewInspected": true,
-    "staticPreviewIsNotBrowserScreenshot": true,
-    "protectedUnchangedAppAndAssetFiles": 397,
+    "underlyingControls": "nine-point DOM hit test disables actor pointer interception over detected controls; not actual browser QA",
+    "lateCallbackGenerationGuards": true,
+    "petComponentFailureIsolated": true,
+    "protectedUnchangedAppAndAssetFiles": 400,
     "fullGradeBankFilesByteIdentical": 7,
     "authoredLessonRevisionsPreserved": 196,
-    "studentProgressPreserved": true,
-    "newDependencies": 0,
-    "otherCoreRoutesExcludeHomeCode": true,
-    "browserCasesRun": 0,
-    "academicBaseline": "unchanged;196in_review/0provisional",
-    "calibration": "unverified",
-    "productionCodeBudgets": [
+    "learningStorageAndThreeDUnchanged": true,
+    "budgetsIncludingAutomountedCompanion": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 125271,
+        "staticRouteGzip9Bytes": 125302,
+        "automountedCompanionExtraGzip9Bytes": 5635,
+        "routeWithCompanionGzip9Bytes": 130937,
         "budget": 135000,
-        "withinBudget": true
+        "withinBudget": true,
+        "companionExtraFiles": [
+          "assets/RoamingMascot-CsB35B7T.js"
+        ]
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 171448,
+        "staticRouteGzip9Bytes": 171479,
+        "automountedCompanionExtraGzip9Bytes": 5635,
+        "routeWithCompanionGzip9Bytes": 177114,
         "budget": 200000,
-        "withinBudget": true
+        "withinBudget": true,
+        "companionExtraFiles": [
+          "assets/RoamingMascot-CsB35B7T.js"
+        ]
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 297448,
+        "staticRouteGzip9Bytes": 297478,
+        "automountedCompanionExtraGzip9Bytes": 5635,
+        "routeWithCompanionGzip9Bytes": 303113,
         "budget": 325000,
-        "withinBudget": true
+        "withinBudget": true,
+        "companionExtraFiles": [
+          "assets/RoamingMascot-CsB35B7T.js"
+        ]
       }
     ],
-    "validation": "handoff/evidence/mascot-prototype-2026-12-02/checks.json",
-    "browserQA": "0actual browser/device cases;React/DOM/frame fixtures andstaticSVG raster inspection only",
-    "sourceBuild": {
-      "sourceCommit": "55fcb32e19b0e7298cea7f3178a1ace498c25236",
-      "clean": true,
-      "archiveFiles": 102,
-      "archiveFileHashesVerified": 102
-    },
-    "nativePublication": "pending; source provenance and archive metadata verified; remote file hashes not compared"
+    "localArchiveFiles": 103,
+    "localArchiveHashesVerified": 103,
+    "browserCasesRun": 0,
+    "browserQALimit": "No browser control tools available; CPU clocks/events/React fixtures do not certify actual mobile layout, pointer/touch, focus, screenreader, FPS or memory",
+    "academicAcceptance": "unchanged:196 in_review, calibration unverified, extension22/24,V1pending",
+    "nativePublication": "pending; pushed source and archive metadata verified; remote file hashes not compared"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -187,7 +203,7 @@
     "lessonExamples": 196
   },
   "nextDevelopmentUpdate": "Collect observed U109 device/browser results and reviewer-attributed U110 evidence for the observed version;fix findings,then close24/24only with support.196lesson inquiry editing complete;deadline03Dec unchanged.",
-  "notes": "Mây là bản thử linh thú ở trang chủ, có chỗ riêng và tương tác con trỏ/bấm/chạm/bàn phím. 473 tests/typecheck/build và ba ngân sách đạt; đã xem SVG tĩnh, chưa kiểm trình duyệt/thiết bị thật. Giữ dữ liệu, tiến độ, mô hình, reduced motion và chính sách animation v80. Không phải U81 backlog; giữ 196 in_review, calibration unverified, 22/24, V1 pending và mốc 03/12.",
+  "notes": "Mây có hành vi tự chủ cục bộ, lệnh ngắn và bộ nhớ phiên ở đáy màn hình. 480 tests/typecheck/build,13 checks sau tinh chỉnh và ba ngân sách gồm module thú đạt. Không LLM hoặc dependency/network/storage mới; không suy kiểm CPU thành browser/native QA. Giữ400 file cũ khác/học liệu/tiến độ/3D/reduced motion. Giữ196 in_review, calibration unverified,22/24,V1pending và mốc03/12.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -263,7 +279,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "requested_home_mascot_prototype",
+  "releaseType": "requested_bottom_roaming_companion",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -444,13 +460,13 @@
   "latestRefinement": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "type": "home_pointer_mascot_prototype",
-    "report": "MASCOT_PROTOTYPE_2026-12-02.md",
-    "siteVersion": 81,
-    "sourceCommit": "55fcb32e19b0e7298cea7f3178a1ace498c25236",
+    "type": "bottom_roaming_autonomous_pet",
+    "report": "MAY_AUTONOMOUS_2026-12-02.md",
+    "siteVersion": 82,
+    "sourceCommit": "f044d4809981ea512d0b925de1f2effb7a9650f3",
     "mascotName": "Mây",
-    "route": "/",
-    "artwork": "original_inline_svg_paper_dragon",
+    "scope": "global_layout_bottom_lane",
+    "intelligence": "local_behaviour_state_machine_and_short_commands_not_generative_AI",
     "newUpdateNumberAssigned": false,
     "expansionStepsUnchanged": 22
   },

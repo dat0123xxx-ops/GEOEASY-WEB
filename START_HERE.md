@@ -1,5 +1,11 @@
 # Mở GEOEASY trong Codex
 
+## 02/12 — Mây đi dạo dưới màn hình, v82
+
+Theo yêu cầu, Mây chuyển từ hero sang dải đáy viewport trên các trang; tự đi dạo/tò mò/nghỉ, theo con trỏ và chơi bóng. Bảng có bốn nút, nhận lệnh ngắn, nhớ số lần chào/chơi trong phiên, gợi ý theo route; **bộ hành vi cục bộ, không phải LLM**. Giữ hình rồng giấy Mono, reduced motion và animation mặc định. Source `f044d4809981ea512d0b925de1f2effb7a9650f3`; đọc `handoff/MAY_AUTONOMOUS_2026-12-02.md`.
+
+480 kiểm thử/TypeScript/build đạt; sau tinh chỉnh chạy lại 13 kiểm thử liên quan. Ba ngân sách **tính cả module thú tự tải 5.635 byte gzip9** đều đạt. Gói 103 file hash cục bộ khớp; 400 file cũ khác/bảy bank/196 revision/tiến độ/timer/3D giữ nguyên. Có nhường control, dừng khi nhập liệu hoặc mở dialog/ẩn tab/fullscreen và cleanup chống callback trễ; chưa thử browser/thiết bị thật. Không tăng tiến độ nghiệm thu, giữ22/24/V1pending/196in_review/calibrationunverified/mốc03/12. Các mục dưới là lịch sử.
+
 ## 02/12 — Mây, linh thú rồng giấy thử nghiệm, v81
 
 Theo yêu cầu, thêm Mây tại đầu **trang chủ /**, có chỗ riêng trong bố cục và hàng riêng trên điện thoại. Rồng giấy SVG nhìn theo chuột, nghiêng đầu; bấm/chạm/kích hoạt nút để vẫy tay 520ms và luân phiên bốn lời chào. Escape đặt lại lời chào. Tối đa một frame theo con trỏ đang chờ; ngừng/reset/cleanup khi khuất hoặc rời trang. Giữ giảm chuyển động của thiết bị, không thêm công tắc tắt. Source `55fcb32e19b0e7298cea7f3178a1ace498c25236`; đọc `handoff/MASCOT_PROTOTYPE_2026-12-02.md`.

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "f044d4809981ea512d0b925de1f2effb7a9650f3",
+  "testsPassed": 480,
+  "testsFailed": 0,
+  "newTests": 7,
+  "finalTargetTestsPassed": 13,
+  "finalTargetScope": "mascot brain/runtime/React and fresh production CSS layer guard after final control-hit-test refinements",
+  "typecheck": "passed",
+  "productionBuild": "passed from clean committed source",
+  "placement": "global Layout, fixed bottom lane; original home hero slot removed",
+  "behaviours": [
+    "roam",
+    "curious",
+    "follow",
+    "play",
+    "rest",
+    "greet"
+  ],
+  "shortCommands": true,
+  "generativeAI": false,
+  "networkRequestsForPet": false,
+  "newDependencies": 0,
+  "memory": "counts and last action, in-memory for mounted session only; no stored child profile or transcript",
+  "pointerEventsCaptured": false,
+  "maxPendingFrames": 1,
+  "posePaintIntervalMs": 32,
+  "stationaryLoop": "600ms sleeping timer; no stationary RAF loop",
+  "hiddenBlurModalFullscreen": "suspended with cancelled pending callbacks; CSS animation paused",
+  "typing": "external editable focus freezes travel",
+  "deviceReducedMotionPreserved": true,
+  "underlyingControls": "nine-point DOM hit test disables actor pointer interception over detected controls; not actual browser QA",
+  "lateCallbackGenerationGuards": true,
+  "petComponentFailureIsolated": true,
+  "protectedUnchangedAppAndAssetFiles": 400,
+  "fullGradeBankFilesByteIdentical": 7,
+  "authoredLessonRevisionsPreserved": 196,
+  "learningStorageAndThreeDUnchanged": true,
+  "budgetsIncludingAutomountedCompanion": [
+    {
+      "route": "/lop/6",
+      "staticRouteGzip9Bytes": 125302,
+      "automountedCompanionExtraGzip9Bytes": 5635,
+      "routeWithCompanionGzip9Bytes": 130937,
+      "budget": 135000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-CsB35B7T.js"
+      ]
+    },
+    {
+      "route": "/atlat/g01",
+      "staticRouteGzip9Bytes": 171479,
+      "automountedCompanionExtraGzip9Bytes": 5635,
+      "routeWithCompanionGzip9Bytes": 177114,
+      "budget": 200000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-CsB35B7T.js"
+      ]
+    },
+    {
+      "route": "/trai-dat-3d",
+      "staticRouteGzip9Bytes": 297478,
+      "automountedCompanionExtraGzip9Bytes": 5635,
+      "routeWithCompanionGzip9Bytes": 303113,
+      "budget": 325000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-CsB35B7T.js"
+      ]
+    }
+  ],
+  "localArchiveFiles": 103,
+  "localArchiveHashesVerified": 103,
+  "browserCasesRun": 0,
+  "browserQALimit": "No browser control tools available; CPU clocks/events/React fixtures do not certify actual mobile layout, pointer/touch, focus, screenreader, FPS or memory",
+  "academicAcceptance": "unchanged:196 in_review, calibration unverified, extension22/24,V1pending"
+}
