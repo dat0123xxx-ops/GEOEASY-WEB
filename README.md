@@ -1,5 +1,7 @@
 # GEOEASY
 
+Nguồn cập nhật GitHub duy nhất đã chốt ngày 03/12/2026: **[dat0123xxx-ops/GEOEASY-WEB](https://github.com/dat0123xxx-ops/GEOEASY-WEB), nhánh `main`**. Đọc [quy tắc nguồn chính thức và bước chuyển Cloudflare](SOURCE_OF_TRUTH.md). Bản sao `geoeasy-v01` giữ làm dự phòng trong thời gian chuyển kết nối; các cập nhật tiếp theo chỉ đưa vào kho gốc. Các mốc phát hành bên dưới là lịch sử; trạng thái hiện hành ở `handoff/CURRENT_STATE.md`.
+
 U93–U95 đã phát hành **v67**, source `74689bb70d0a963cfb9fc3862767119d12c78106`: địa hình3D/2D và đồng mức cùng lưới, chọn A–B/lát cắt/hai tuyến, bảng cự li–cao độ–độ dốc và phiếu lập luận có hai dữ kiện/phản biện. Ba mẫu giả định, phóng đại cao có nhãn; không là bản đồ tìm đường thực. **411 tests/typecheck/build đạt**, thêm11test. Thư viện có7mô hình/28bài liên kết. Xem `U93_U95_TERRAIN_MODEL_2026-11-25.md`, `LATEST_RELEASE.json` và checklist T01–T07. Đọc [báo cáo U93–U95](handoff/U93_U95_TERRAIN_MODEL_2026-11-25.md) và [trạng thái](handoff/CURRENT_STATE.md). Lộ trình mở rộng **9/24 bước =37,5% theo số bước**, gồm U87 chuẩn bị và8đợt tính năng; lý thuyết pilot vẫn6/21. Tiếp U96 nước/nguy cơ thiên tai. Giữ toàn bộ196bài/bank/Storage/Mono/GLB/solar65 và baseline duyệt; browser/GPU/touch/giáo viên/V1 chưa nghiệm thu, mốc03/12 không đổi. Các mục dưới giữ lịch sử.
 
 - [Trạng thái và bản phát hành](handoff/LATEST_RELEASE.json)

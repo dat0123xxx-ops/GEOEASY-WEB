@@ -1,5 +1,7 @@
 # Sửa triển khai Cloudflare Workers — 03/12/2026
 
+**Quy tắc hiện hành sau bản sửa:** người dùng đã chốt [GEOEASY-WEB/main làm nguồn GitHub duy nhất](../SOURCE_OF_TRUTH.md). Phần mô tả áp dụng ở hai kho bên dưới ghi việc đã làm trước quyết định đó; từ đây chỉ đưa cập nhật mới vào kho gốc. Chuyển Git connection của Worker Cloudflare sang kho gốc còn chờ thao tác trong tài khoản.
+
 Theo yêu cầu thực hiện bản sửa từ nhật ký: Vite đã build thành công; `wrangler deploy` tự thiết lập Cloudflare Vite plugin rồi dừng ở `ERR_PNPM_IGNORED_BUILDS` do script `workerd` chưa được cho phép.
 
 Bản sửa áp dụng ở cả `GEOEASY-WEB` và kho Cloudflare đã sao chép `geoeasy-v01`:

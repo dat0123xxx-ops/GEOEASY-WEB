@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 03/12 — đã chốt một kho GitHub để cập nhật
+
+Người dùng đã chọn **GEOEASY-WEB/main**. Đọc `SOURCE_OF_TRUTH.md`; mọi cập nhật GitHub tiếp theo chỉ đẩy vào kho gốc. Đối chiếu 412 file ứng dụng/tài nguyên, cấu hình Cloudflare và lockfile khớp; bản sao không có mã riêng cần chuyển về. Bản sao `geoeasy-v01` giữ làm dự phòng trong lúc chuyển Git connection của Worker, dừng cập nhật song song. Worker vẫn tên `geoeasy-v01`; đổi kết nối sang kho gốc chưa được xác nhận vì phiên không có quyền quản trị Cloudflare. Chỉ sửa hồ sơ, giữ web Sitesv85/ứng dụng/học liệu/trạng thái nghiệm thu. Các mục dưới là lịch sử.
+
 ## 03/12 — sửa cấu hình triển khai Cloudflare
 
 Đã thêm `wrangler.jsonc` phục vụ `dist` với fallback SPA cho Worker `geoeasy-v01`, cho phép script `workerd` và bỏ qua trạng thái `.wrangler/`. Áp dụng riêng ở cả kho gốc và kho bản sao Cloudflare, giữ tên package/lịch sử mỗi kho. Build và Wrangler4.170.0 dry-run đạt ở cả hai; 102 file output khớp. Đọc `handoff/CLOUDFLARE_DEPLOY_FIX_2026-12-03.md` và evidence. Chưa suy dry-run thành đã xuất bản Cloudflare. Native Sites vẫn v85; ứng dụng/học liệu, dependencies/lockfile, dữ liệu học và trạng thái nghiệm thu giữ nguyên. Các mục dưới là lịch sử.

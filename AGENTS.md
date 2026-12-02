@@ -2,6 +2,13 @@
 
 Làm việc bằng tiếng Việt. GEOEASY là website học Địa lí trực quan cho học sinh lớp 6–12, theo bộ Kết nối tri thức với cuộc sống. Lớp 6–9 dùng phần Địa lí của môn Lịch sử và Địa lí.
 
+## Nguồn GitHub duy nhất — quyết định ngày 03/12/2026
+
+- Người dùng đã chọn **dat0123xxx-ops/GEOEASY-WEB/main**. Đọc `SOURCE_OF_TRUTH.md` khi bắt đầu và trước thao tác Git/phát hành. Mọi cập nhật GitHub tiếp theo chỉ đẩy tới kho này; dừng cách cập nhật song song hai kho trong ghi chú sửa Cloudflare trước đó.
+- `geoeasy-v01` trên GitHub giữ làm dự phòng trong thời gian chuyển kết nối, không tiếp tục ghi/đẩy các cập nhật mới vào bản sao. Không xóa/lưu trữ/đổi quyền repo trong đợt chốt nguồn này. Đã đối chiếu 412 file ứng dụng/tài nguyên và cấu hình Cloudflare/lockfile giống nhau, không có mã riêng ở bản sao cần hợp nhất.
+- Worker Cloudflare vẫn tên `geoeasy-v01`; repository cần nối là `GEOEASY-WEB`, branch `main`. Đổi kết nối Git của Worker còn chờ thao tác trong tài khoản Cloudflare; không tự ghi đã chuyển hoặc đã live từ kho gốc khi chưa có bằng chứng.
+- Remote `sites` là hạ tầng của Sites, không phải kho GitHub thứ hai. Giữ `.openai/hosting.json`, Site ID và quyền truy cập khi phát hành bằng Sites. Học liệu, dữ liệu học, UI, baseline/tiến độ nghiệm thu không thay trong việc chốt nguồn.
+
 Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `ffc0bb0546a0b3d872c18e8bad323f7624788b83`. Đối chiếu `handoff/SOURCE_SNAPSHOT.json`, `handoff/CURRENT_STATE.md` và mã nguồn trước khi cập nhật.
 
 ## Bắt đầu phiên

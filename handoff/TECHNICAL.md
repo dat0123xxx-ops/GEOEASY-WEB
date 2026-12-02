@@ -1,5 +1,9 @@
 # Hướng dẫn kỹ thuật GEOEASY
 
+## Nguồn GitHub duy nhất — 03/12/2026
+
+Người dùng đã chốt `dat0123xxx-ops/GEOEASY-WEB/main`; đọc [SOURCE_OF_TRUTH.md](../SOURCE_OF_TRUTH.md). Chỉ cập nhật GitHub vào kho gốc; bản sao `geoeasy-v01` giữ dự phòng trong khi chuyển Git connection của Worker Cloudflare. Worker giữ tên `geoeasy-v01`, cấu hình assets/SPA hiện có đã sẵn trong kho gốc. Việc đổi kết nối trong tài khoản Cloudflare chưa được xác nhận. Các mục áp dụng sửa ở cả hai kho bên dưới là lịch sử trước quyết định này.
+
 ## Cloudflare Workers — 03/12/2026
 
 Đã bổ sung cấu hình assets-only `wrangler.jsonc` cho `geoeasy-v01` và cho phép script `workerd` trong pnpm. Đọc `CLOUDFLARE_DEPLOY_FIX_2026-12-03.md`. Build và dry-run Wrangler đạt ở kho gốc/bản sao; không suy dry-run thành xuất bản Cloudflare. Giao diện Sites v85 và học liệu giữ nguyên.
