@@ -29,6 +29,7 @@ import { getEarthModulesForLesson } from '../../../content/earthSystems';
 import { LessonStudyGuide } from './LessonStudyGuide';
 import {getStudyPoints} from '../../../utils/studyPoints';
 import {getInquiryAnswers,saveInquiryAnswer,hasUnsavedInquiryProgress} from '../../../utils/lessonInquiry';
+import {LessonAudioReader} from './LessonAudioReader';
 
 function getOverallStatusBadge(status: LessonReviewStatus) {
   switch (status) {
@@ -175,6 +176,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           <button type="button" aria-pressed={learningMode === 'summary'} onClick={() => setLearningMode('summary')}><Sparkles size={17} aria-hidden="true"/>Ghi nhớ nhanh</button>
         </div>
       </div>
+      <LessonAudioReader key={inquiryIdentity} lesson={lesson} mode={learningMode} answers={inquiryAnswers}/>
       {storageFailed && <p role="status" className="my-4 border border-[var(--color-control-border)] bg-[var(--color-primary-subtle)] p-4 text-base leading-relaxed text-[var(--color-text)]">
         Tiến độ mới đang được giữ tạm trong trang này vì trình duyệt chưa lưu được. Bạn vẫn có thể học tiếp; tải lại hoặc đóng trang có thể làm mất phần mới.
       </p>}

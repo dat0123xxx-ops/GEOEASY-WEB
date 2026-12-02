@@ -1,0 +1,17 @@
+@layer components {
+  .ge-lesson-audio { display: grid; gap: 16px; min-width: 0; margin-block: 20px; padding: clamp(16px, 3vw, 24px); border: 1px solid var(--color-control-border); border-radius: var(--ge-radius-panel); background: var(--color-surface); color: var(--color-text); }
+  .ge-lesson-audio-heading > strong { display: block; color: var(--color-heading); font-size: 1.125rem; line-height: 1.5; }
+  .ge-lesson-audio-heading > p, .ge-lesson-audio-notice { margin-top: 6px; font-size: 1rem; line-height: 1.65; }
+  .ge-lesson-audio-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .ge-lesson-audio-controls .ge-button { min-height: 44px; font-size: .9375rem; }
+  .ge-lesson-audio-controls svg { flex-shrink: 0; }
+  .ge-lesson-audio-controls :disabled { opacity: .6; cursor: not-allowed; }
+  .ge-lesson-audio-rate { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .9375rem; }
+  .ge-lesson-audio-select { position: relative; display: inline-flex; min-width: 0; max-width: 100%; }
+  .ge-lesson-audio-select > svg { position: absolute; inset-inline-end: 10px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+  .ge-lesson-audio-rate select { appearance: none; min-height: 44px; max-width: 100%; padding: 8px 36px 8px 12px; border: 1px solid var(--color-control-border); border-radius: var(--ge-radius-control); background-color: var(--color-surface); color: var(--color-heading); font: inherit; }
+  .ge-lesson-audio-position { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; overflow-wrap: anywhere; font-size: .9375rem; line-height: 1.6; }
+  .ge-lesson-audio-position > span { flex-shrink: 0; color: var(--color-muted); }
+  .ge-lesson-audio-notice { border-inline-start: 3px solid var(--color-control-border); padding-inline-start: 12px; }
+  @media (max-width: 480px) { .ge-lesson-audio-rate { flex-basis: 100%; } }
+}

@@ -340,3 +340,10 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - User giao thực hiện sửa nhật ký deploy lỗi ERR_PNPM_IGNORED_BUILDS/workerd. Đã thêm workerd:true trong allowBuilds và wrangler.jsonc assets-only (name geoeasy-v01, assets.directory ./dist, SPA fallback), ignore .wrangler/. Không dùng autoconfig/Vite adapter cho bản static này; giữ lockfile/package/dependencies/ứng dụng.
 - Kho geoeasy-v01 là bản sao riêng của GEOEASY-WEB, package.name khác và lịch sử Git độc lập. Đã áp dụng sửa riêng ở mỗi kho, không force push/gộp đè; kiểm đúng repo/branch Cloudflare đang theo dõi. Không coi hai kho tự đồng bộ cho các update sau.
 - Frozen install pnpm11.25.0, build và Wrangler4.170.0 deploy --dry-run đạt;102file output khớp giữa hai kho. Dry-run không là xác nhận xuất bản Cloudflare. Đọc handoff/CLOUDFLARE_DEPLOY_FIX_2026-12-03.md và evidence; chỉ ghi production success khi có bằng chứng. Phiên không có kết nối quản trị Cloudflare. Native Sites giữv85, không deploy lại UI chỉ cho cấu hình ngoài Sites. Trạng thái học thuật/22of24/V1 giữ nguyên.
+
+
+## Đọc bài bằng giọng nói — 03/12/2026
+
+- LessonAudioReader dùng chung196bài, Web Speech vi-VN/giọng Việt ưu tiên local. Loa bật/tắt riêng, pause/resume theo ý ngắn, tốc độ0,8/1/1,2. Không tự phát/tự resume; không dùng microphone, APIkey/backend hoặc Storage mới. Nội dung đang khóa chỉ đọc preparation/prompt/options; không đọc kiến thức khóa/hints/đáp án/lời giải. Vận dụng/trọng tâm/ôn tập chỉ sau allUnlocked. Không tự hoàn thành mục hay đổi gate.
+- Đổi mode/mởkhóa/bài/rời trang dừng chuỗi; ẩn tab tạm dừng, cần bấm tiếp. Giữ callback generation guard/strong utterance ref/timeout10s/listener cleanup. Mobile tiếp tục đọc lại ý hiện tại, có thông báo. Giọng/chất lượng/offline phụ thuộc thiết bị; thiếuVI/API có thông báo, không gán Englishvoice.
+- Đọc handoff/LESSON_AUDIO_2026-12-03.md và evidence. 504tests/typecheck/build/ba budgets đạt; chưa browser/native speech/âm thanh/mobile QA. Giữ196revision/bank/tiến độ/3D/mèo/Mono/baseline/22/24 và nghiệmthu. Nguồn GitHub duy nhất GEOEASY-WEB/main, không cậpnhật bảnsaogeoeasy-v01; Cloudflare live chưa xácnhận.

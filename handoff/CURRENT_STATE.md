@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 03/12 — đọc bài bằng giọng nói
+
+Theo yêu cầu mới, bộ điều khiển loa/tắt, tạm dừng/tiếp tục và ba tốc độ dùng chung cho196bài. Đọc theo chế độ đang chọn, tôn trọng gate: mục khóa chỉ đọc thông tin nền/câu hỏi/lựa chọn; không đọc đáp án/gợi ý ẩn/lời giải. Không tự phát; đổi bài/chế độ/mởkhóa/rời trang dừng, ẩn tab tạm dừng. Web Speech ưu tiên tiếng Việt của thiết bị, có hướng dẫn khi không hỗ trợ/thiếu giọng. 504tests/typecheck/build/ba ngân sách mã đạt; chưa thử giọng/thiết bị thật. Đọc `handoff/LESSON_AUDIO_2026-12-03.md`. Giữ196revision/bank/Storage/3D/mèo/Mono/quyền riêng,22/24 và trạng thái nghiệmthu. Chờ biên nhận phát hành; nguồn GitHub duy nhất GEOEASY-WEB/main.
+
 ## 03/12 — đã chốt một kho GitHub để cập nhật
 
 Người dùng đã chọn **GEOEASY-WEB/main**. Đọc `SOURCE_OF_TRUTH.md`; mọi cập nhật GitHub tiếp theo chỉ đẩy vào kho gốc. Đối chiếu 412 file ứng dụng/tài nguyên, cấu hình Cloudflare và lockfile khớp; bản sao không có mã riêng cần chuyển về. Bản sao `geoeasy-v01` giữ làm dự phòng trong lúc chuyển Git connection của Worker, dừng cập nhật song song. Worker vẫn tên `geoeasy-v01`; đổi kết nối sang kho gốc chưa được xác nhận vì phiên không có quyền quản trị Cloudflare. Chỉ sửa hồ sơ, giữ web Sitesv85/ứng dụng/học liệu/trạng thái nghiệm thu. Các mục dưới là lịch sử.
