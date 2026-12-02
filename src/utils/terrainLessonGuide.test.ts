@@ -1,3 +1,4 @@
+import {hasLessonText} from './fixtures/lessonVisibleText';
 import {unlockedInquiryFixture} from './fixtures/unlockedInquiryFixture';
 import test,{after} from 'node:test';
 import assert from 'node:assert/strict';
@@ -18,7 +19,6 @@ const css=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'
 const {LessonEngine}=await import('../features/lessons/engine/LessonEngine');
 after(()=>css.deregister());
 const LESSONS=['geo6-b14','geo7-b05','geo8-b02'];
-const escape=(text:string)=>renderToStaticMarkup(React.createElement('span',null,text)).slice(6,-7);
 
 test('U92 renders all seven knowledge headings and fourteen branches in both modes with complete outline targets',()=>{
  const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');let mode='detailed',states=0,topics=0,branches=0;
@@ -38,8 +38,8 @@ test('U92 renders all seven knowledge headings and fourteen branches in both mod
     }
     for(const section of sections){
      const points=mode==='summary'?section.summaryContent?.summaryPoints:section.detailedContent?.paragraphs;
-     for(const text of points??[])assert(html.includes(escape(text)),`${id}/${mode}: missing topic text`);
-     for(const part of section.subsections??[])for(const text of mode==='summary'?part.summaryPoints:part.paragraphs)assert(html.includes(escape(text)),`${id}/${mode}: missing branch text`);
+     for(const text of points??[])assert(hasLessonText(html,text),`${id}/${mode}: missing topic text`);
+     for(const part of section.subsections??[])for(const text of mode==='summary'?part.summaryPoints:part.paragraphs)assert(hasLessonText(html,text),`${id}/${mode}: missing branch text`);
     }
     assert(html.includes('id="section-self-check"'));assert(html.includes('id="section-visual-learning"'));
    }

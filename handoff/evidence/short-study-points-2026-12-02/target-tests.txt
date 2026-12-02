@@ -1,0 +1,25 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ wrong attempts stay locked in both modes; correct answers unlock only their section, persist and expose review only after all sections (640.648843ms)
+✔ a learner can read the preparation and request a hint before answering; repeated wrong answers guide without emitting an unlock (63.051364ms)
+✔ multiple learning tables have unique accessible names, keyboard hints and real row headers (51.418556ms)
+✔ long section links reach the same labelled subsection in both reading modes without changing content (94.691563ms)
+✔ subsection deep links activate their exact parent while unknown branches cannot change the outline (0.754415ms)
+✔ quick comparison tables have a caption and first-column headers in summary mode (15.588219ms)
+✔ reference disclosure is a heading and external link names announce the new tab (5.628679ms)
+✔ study points preserve abbreviations, numbered headings, dates and numerical values rather than breaking inside them (2.715534ms)
+✔ every knowledge text across 196 lessons retains all its words, scientific scope and numbers in order, with no study point over 35 words (206.335402ms)
+✔ knowledge renders as native short list items, keeps label emphasis and literal text safe, without duplicating authored list markers (7.416241ms)
+✔ U92 renders all seven knowledge headings and fourteen branches in both modes with complete outline targets (340.603593ms)
+✔ terrain guides target existing lesson visuals or the Asia map and retain reading URL context (2.669996ms)
+✔ U100/U104 preserve nineteen headings and thirty-four branches in both reading modes with correct tools/visual returns (752.628011ms)
+✔ U96 retains ten SGK headings and nine branches in both modes; all five water contexts remain reachable with U108 grade12 guide (789.228271ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10369.089293

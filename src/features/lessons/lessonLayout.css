@@ -90,6 +90,10 @@
   .ge-lesson-prose p, p.ge-lesson-prose { max-width: 70ch; }
   .ge-lesson-summary-box { padding: 20px; border: 1px solid var(--color-border); border-radius:var(--ge-radius-control); background: var(--color-action-subtle); color: var(--color-heading); }
   .ge-lesson-summary-points { color: var(--color-heading); font-size: var(--ge-text-body); line-height: 1.85; }
+  .ge-study-points { display: grid; gap: 12px; max-width: 70ch; padding-left: 1.3rem; list-style: disc outside; color: var(--color-text); font-size: var(--ge-text-body); line-height: 1.7; overflow-wrap: anywhere; }
+  .ge-study-points > li { display: list-item; padding-left: .25rem; }
+  .ge-study-points > li::marker { color: var(--color-heading); }
+  .ge-study-points strong { font-weight: 700; color: var(--color-heading); }
   .ge-lesson-page .ge-lesson-subsection { border-left-width: 3px; }
   .ge-lesson-page .ge-lesson-subsection h3 { font-size: var(--ge-text-lead); }
   .ge-lesson-page .ge-lesson-subsummary { font-size: var(--ge-text-body); line-height: 1.85; }

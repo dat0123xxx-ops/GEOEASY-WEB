@@ -17,6 +17,7 @@ import { SourceLink } from '../../../components/learning/SourceLink';
 import { getLessonSubsections } from '../../../utils/lessonOutline';
 import { revealAndFocusSection } from '../../../utils/sectionNavigation';
 import {LessonEntryQuestion} from './LessonEntryQuestion';
+import {LessonStudyPoints} from './LessonStudyPoints';
 
 interface LessonSectionViewProps {
   section: LessonSection;
@@ -171,17 +172,10 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
               <Sparkles size={15} />
               <span>Tóm tắt ý chính cốt lõi</span>
             </div>
-            <ul className="ge-lesson-summary-points space-y-2">
-              {summaryPoints.map((point, idx) => (
-                <li key={idx} className="flex items-start gap-2.5">
-                  <span className="font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)] mt-0.5">▪</span>
-                  <span className="leading-relaxed font-medium">{point}</span>
-                </li>
-              ))}
-            </ul>
+            <LessonStudyPoints items={summaryPoints} className="ge-lesson-summary-points"/>
           </div>
 
-          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><ul className="ge-lesson-subsummary">{part.summaryPoints.map((point,i)=><li key={i}>{point}</li>)}</ul></section>)}
+          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><LessonStudyPoints items={part.summaryPoints} className="ge-lesson-subsummary"/></section>)}
 
           {/* Quick Comparison Table if available */}
           {summary?.quickTable && (
@@ -241,9 +235,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                         </span>
                       )}
                     </div>
-                    <p className="ge-lesson-prose">
-                      {concept.definition}
-                    </p>
+                    <LessonStudyPoints items={[concept.definition]}/>
                   </div>
                 ))}
               </div>
@@ -252,14 +244,10 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
           {/* Paragraphs if present */}
           {activeParagraphs && activeParagraphs.length > 0 && (
-            <div className="ge-lesson-prose space-y-4">
-              {activeParagraphs.map((para, idx) => (
-                <p key={idx}>{para}</p>
-              ))}
-            </div>
+            <LessonStudyPoints items={activeParagraphs}/>
           )}
 
-          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><div className="ge-lesson-prose space-y-4">{part.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</div></section>)}
+          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><LessonStudyPoints items={part.paragraphs}/></section>)}
 
           {/* Key Takeaways */}
           {activeTakeaways && activeTakeaways.length > 0 && (
@@ -268,20 +256,13 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
                 <Sparkles size={14} />
                 <span>Kết luận trọng tâm</span>
               </div>
-              <ul className="ge-lesson-summary-points space-y-2">
-                {activeTakeaways.map((item, idx) => (
-                  <li key={idx} className="flex items-start gap-2">
-                    <span className="font-bold">·</span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
+              <LessonStudyPoints items={activeTakeaways} className="ge-lesson-summary-points"/>
             </div>
           )}
         </div>
       )}
 
-      {section.example&&<aside className="ge-lesson-example"><h3>Ví dụ minh họa</h3><p>{section.example}</p></aside>}
+      {section.example&&<aside className="ge-lesson-example"><h3>Ví dụ minh họa</h3><LessonStudyPoints items={[section.example]}/></aside>}
       {section.sourceReferences && section.sourceReferences.length > 0 && (
         <details className="ge-section-source-details"><summary>Nguồn của mục ({section.sourceReferences.length})<span className="sr-only">: {section.title}</span></summary><div className="ge-section-sources">{section.sourceReferences.map((source,index)=>source.url?<SourceLink key={index} href={source.url}>{source.title}</SourceLink>:<span key={index}>{source.title}</span>)}</div></details>
       )}
