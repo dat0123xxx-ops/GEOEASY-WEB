@@ -1,0 +1,30 @@
+✔ the real feedback provider defaults to motion with no toggle API; the header retains theme and navigation but offers no motion switch (111.364125ms)
+✔ learning cues skip the initial state and unchanged values (1.114698ms)
+✔ rapid learning updates cancel the previous cue and disposal is idempotent (0.724ms)
+✔ reduction stops a running cue, tracks new values silently and does not replay on restoration (0.17637ms)
+✔ the visual cue animates only decorative opacity, once for 200ms, and cancels once (0.570433ms)
+✔ cue playback checks current device/site reduction and document visibility before invoking animation (0.382405ms)
+✔ unavailable animation support, detached elements and API failure preserve a usable fallback (0.334094ms)
+✔ former website opt-out values cannot turn off default animation or change stored learning data (1.009472ms)
+✔ unavailable preference storage does not prevent page initialization (0.139005ms)
+✔ only device accessibility reduction determines initial animation regardless of a former saved choice (0.234657ms)
+✔ device changes are respected by scroll/ripple checks before React updates the dataset (0.147308ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ a focused reveal cannot restart its entrance from an already queued intersection (24.180821ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reducing motion and unmounting invalidate old callbacks without replaying on restoration (49.901668ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ missing or blocked observation preserves visible content and usable links (6.71812ms)
+✔ normal observation reveals once with a bounded delay and leaves semantic content available (2.022299ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2999.109275

@@ -25,7 +25,7 @@ async function fixture(workspace=false){
   function Workspace(){
     const[panel,setPanel]=React.useState<'layers'|'legend'|null>(null);
     const[visibleLayers,setVisibleLayers]=React.useState<any[]>(['relief','rivers_lakes']);
-    return React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:true,systemReduced:false,toggleMotion(){}}},React.createElement(G01MapWorkspace,{
+    return React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:true,}},React.createElement(G01MapWorkspace,{
       mode:'atlat',onChangeMode(){},visibleLayers,onToggleLayer:(id:any)=>setVisibleLayers(list=>list.includes(id)?list.filter(value=>value!==id):[...list,id]),
       activePresetId:'europe-physical',onSelectPreset(){},onSelectPlace:(place:any)=>selected.push(place.id),selectedPlace:null,onClearSelectedPlace(){},
       onZoomIn(){},onZoomOut(){},onResetView(){},panel,onPanelChange:setPanel,isFullscreen:false,onToggleFullscreen(){},children:React.createElement('div',null,'map fixture'),

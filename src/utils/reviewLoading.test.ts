@@ -15,7 +15,7 @@ import type {GradeNumber} from '../types';
 
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as typeof globalThis & {IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
-const feedback={notify:()=>{},reducedMotion:true,systemReduced:true,toggleMotion:()=>{}};
+const feedback={notify:()=>{},reducedMotion:true};
 const deferred=<T,>()=>{let resolve!:(value:T)=>void,reject!:(reason:Error)=>void;const promise=new Promise<T>((yes,no)=>{resolve=yes;reject=no;});return {promise,resolve,reject};};
 const flush=async()=>{await Promise.resolve();await Promise.resolve();};
 

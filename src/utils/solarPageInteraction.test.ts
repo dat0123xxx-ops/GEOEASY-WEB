@@ -25,7 +25,7 @@ async function fixture(reducedMotion=false){
   requestAnimationFrame:{configurable:true,value:(callback:any)=>{frames.set(++frameId,callback);return frameId;}},
   cancelAnimationFrame:{configurable:true,value:(id:number)=>frames.delete(id)},
  });
- const element=(reduced:boolean)=>React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:reduced,systemReduced:reduced,toggleMotion(){}}},React.createElement(MemoryRouter,{initialEntries:['/mo-hinh-3d/trai-dat-mat-troi?from=geo6-b07']},React.createElement(SolarLearningPage)));
+ const element=(reduced:boolean)=>React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:reduced,}},React.createElement(MemoryRouter,{initialEntries:['/mo-hinh-3d/trai-dat-mat-troi?from=geo6-b07']},React.createElement(SolarLearningPage)));
  let tree:any;
  const restore=()=>{for(const [key,value]of original)if(value)Object.defineProperty(globalThis,key,value);else Reflect.deleteProperty(globalThis,key);};
  try{

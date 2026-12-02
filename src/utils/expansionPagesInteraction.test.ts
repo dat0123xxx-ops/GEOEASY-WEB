@@ -12,7 +12,7 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 // UI/state and SSR only; CSS and the WebGL surface are replaced, no browser/GPU result.
 const hook=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:url.endsWith('/OrographicScene.tsx')?{format:'module',shortCircuit:true,source:`import React,{useEffect} from 'react';export function OrographicScene(props){const f=globalThis.__oroUi??{mounts:0,unmounts:0};f.error=props.onError;f.props=props;useEffect(()=>{f.mounts++;return()=>f.unmounts++;},[]);return React.createElement('div',{'data-fixture':'oro-scene'});}`}:next(url,context)});
 const {OrographicLearningPage}=await import('../features/orographicLearning/OrographicLearningPage');const {ReasoningLearningPage}=await import('../features/reasoningLearning/ReasoningLearningPage');after(()=>hook.deregister());
-const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,systemReduced:false,notify(){},toggleMotion(){}}},element);
+const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,notify(){},}},element);
 const textOf=(n:any):string=>typeof n==='string'?n:(n.children??[]).map(textOf).join('');
 async function fixture(kind:'weather'|'reasoning'){
  const original=Object.getOwnPropertyDescriptor(globalThis,'__oroUi'),scene:any={mounts:0,unmounts:0};Object.defineProperty(globalThis,'__oroUi',{configurable:true,value:scene});let tree:any;

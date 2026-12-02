@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Sun, Moon, Menu, X, Compass, ArrowUpRight, Waves, ChevronDown } from 'lucide-react';
+import { Sun, Moon, Menu, X, Compass, ArrowUpRight, ChevronDown } from 'lucide-react';
 import { Logo } from '../ui/Logo';
 import { ClassQuickLinks } from '../ui/ClassQuickLinks';
 import { useTheme } from './ThemeProvider';
@@ -9,7 +9,7 @@ import { getGradeFromStudyPath, getStudyNavigationGroup } from '../../utils/stud
 
 export const Header: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
-  const { notify, reducedMotion, systemReduced, toggleMotion } = useFeedback();
+  const { notify } = useFeedback();
   const [openMenu, setOpenMenu] = useState<'grades' | 'mobile' | null>(null);
   const menuButton = useRef<HTMLButtonElement>(null);
   const gradesButton = useRef<HTMLButtonElement>(null);
@@ -82,9 +82,6 @@ export const Header: React.FC = () => {
           </Link>)}
         </nav>
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <button type="button" onClick={systemReduced ? undefined : toggleMotion} aria-label={systemReduced ? 'Giảm chuyển động theo cài đặt thiết bị' : 'Giảm chuyển động'} aria-disabled={systemReduced || undefined} aria-pressed={reducedMotion} className={`ge-icon-button ge-motion-toggle ${reducedMotion ? 'ge-control-selected' : ''}`} title={systemReduced ? 'Đang giảm chuyển động theo cài đặt thiết bị' : reducedMotion ? 'Đang giảm chuyển động' : 'Giảm chuyển động'}>
-            <Waves size={18} aria-hidden="true" />
-          </button>
           <button type="button" onClick={changeTheme} aria-label={theme === 'light' ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng'} aria-pressed={theme === 'dark'} className="ge-icon-button" title={theme === 'light' ? 'Giao diện tối' : 'Giao diện sáng'}>
             <span key={theme} className="ge-theme-icon">{theme === 'light' ? <Moon size={19} /> : <Sun size={19} />}</span>
           </button>

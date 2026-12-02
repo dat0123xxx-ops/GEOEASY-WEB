@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { initializeMotionPreference, isMotionReduced, MOTION_STORAGE_KEY, readStoredMotion, systemReducesMotion } from './motionPreference';
+import { initializeMotionPreference, isMotionReduced, systemReducesMotion } from './motionPreference';
 
 function withEnvironment(values: Record<string, unknown>, run: () => void) {
   const descriptors = Object.fromEntries(Object.keys(values).map(key => [key, Object.getOwnPropertyDescriptor(globalThis, key)]));
@@ -15,14 +15,18 @@ function withEnvironment(values: Record<string, unknown>, run: () => void) {
   }
 }
 
-test('reads the existing boolean preference without changing its key or treating false as true', () => {
+test('former website opt-out values cannot turn off default animation or change stored learning data', () => {
   for (const value of ['true', 'false', null, 'invalid']) {
-    assert.equal(readStoredMotion({ getItem(key) { assert.equal(key, 'geoeasy_reduce_motion'); return value; } }), value === 'true');
+    const saved=new Map([['geoeasy_reduce_motion',value],['geoeasy_learning_progress_v1','KEEP']]);
+    let reads=0,writes=0;const root={dataset:{geMotion:'reduced'}};
+    withEnvironment({localStorage:{getItem(key:string){reads++;return saved.get(key);},setItem(){writes++;},removeItem(){writes++;}},window:{matchMedia:()=>({matches:false})},document:{documentElement:root}},()=>{
+      assert.equal(initializeMotionPreference(),false);assert.equal(root.dataset.geMotion,'full');assert.equal(isMotionReduced(),false);
+      assert.equal(reads,0);assert.equal(writes,0);assert.equal(saved.get('geoeasy_reduce_motion'),value);assert.equal(saved.get('geoeasy_learning_progress_v1'),'KEEP');
+    });
   }
 });
 
 test('unavailable preference storage does not prevent page initialization', () => {
-  assert.equal(readStoredMotion({ getItem() { throw new Error('storage blocked'); } }), false);
   withEnvironment({ localStorage: undefined, window: undefined, document: undefined }, () => {
     assert.equal(initializeMotionPreference(), false);
     assert.equal(systemReducesMotion(), false);
@@ -30,16 +34,16 @@ test('unavailable preference storage does not prevent page initialization', () =
   });
 });
 
-test('initial render respects saved reduction or device reduction, never overriding either', () => {
+test('only device accessibility reduction determines initial animation regardless of a former saved choice', () => {
   for (const saved of [false, true]) for (const system of [false, true]) {
     const root = { dataset: {} as Record<string, string> };
     withEnvironment({
-      localStorage: { getItem: (key: string) => key === MOTION_STORAGE_KEY ? String(saved) : null },
+      localStorage: { getItem: () => String(saved) },
       window: { matchMedia: () => ({ matches: system }) }, document: { documentElement: root },
     }, () => {
-      assert.equal(initializeMotionPreference(), saved || system);
-      assert.equal(root.dataset.geMotion, saved || system ? 'reduced' : 'full');
-      assert.equal(isMotionReduced(), saved || system);
+      assert.equal(initializeMotionPreference(), system);
+      assert.equal(root.dataset.geMotion, system ? 'reduced' : 'full');
+      assert.equal(isMotionReduced(), system);
     });
   }
 });

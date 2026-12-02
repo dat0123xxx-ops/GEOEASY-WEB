@@ -13,7 +13,7 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 // Real UI/state; only CSS and the WebGL surface are fixtures. No browser/GPU claim.
 const hook=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:url.endsWith('/WaterScene.tsx')?{format:'module',shortCircuit:true,source:`import React,{useEffect} from 'react';export function WaterScene(props){const f=globalThis.__waterUi;f.error=props.onError;f.props=props;useEffect(()=>{f.mounts++;return()=>f.unmounts++;},[]);return React.createElement('div',{'data-fixture':'water-scene'});}`}:next(url,context)});
 const {WaterLearningPage}=await import('../features/waterLearning/WaterLearningPage');after(()=>hook.deregister());
-const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,systemReduced:false,notify(){},toggleMotion(){}}},element);
+const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,notify(){},}},element);
 const textOf=(n:any):string=>typeof n==='string'?n:(n.children??[]).map(textOf).join('');
 async function fixture(){
  const original=Object.getOwnPropertyDescriptor(globalThis,'__waterUi'),scene:any={mounts:0,unmounts:0,error:null,props:null};

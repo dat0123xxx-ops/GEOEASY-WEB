@@ -47,7 +47,7 @@ async function fixture(storage:Pick<Storage,'getItem'|'setItem'>={getItem(){retu
   let tree:any;
   const restore=()=>{for(const[key,descriptor]of previous)if(descriptor)Object.defineProperty(globalThis,key,descriptor);else Reflect.deleteProperty(globalThis,key);};
   try{
-    await act(async()=>{tree=create(React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:true,systemReduced:false,toggleMotion(){}}},React.createElement(EarthViewer)),{
+    await act(async()=>{tree=create(React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:true,}},React.createElement(EarthViewer)),{
       createNodeMock:(element:any)=>{
         if(element.type==='div'&&element.props['aria-busy']!==undefined)return target;
         if(element.props.className==='absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing')return host;

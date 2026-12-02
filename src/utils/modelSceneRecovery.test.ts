@@ -32,7 +32,7 @@ test('all four model pages retain scientific controls and 2D data through scene 
   {Page:OrographicLearningPage,url:'/mo-hinh-3d/gio-vuot-nui?from=geo8-b04',field:'oro-height',value:'2500',expected:2500},
  ];
  try{for(const c of cases){let tree:any;flag.fail=false;
-   const element=()=>React.createElement(MemoryRouter,{initialEntries:[c.url]},React.createElement(FeedbackContext.Provider,{value:{reducedMotion:true,systemReduced:true,notify(){},toggleMotion(){}}},React.createElement(RouteErrorBoundary,null,React.createElement(c.Page))));
+   const element=()=>React.createElement(MemoryRouter,{initialEntries:[c.url]},React.createElement(FeedbackContext.Provider,{value:{reducedMotion:true,notify(){},}},React.createElement(RouteErrorBoundary,null,React.createElement(c.Page))));
    try{
     await act(async()=>{tree=create(element());});
     await act(async()=>tree.root.findByProps({id:c.field}).props.onChange({target:{value:c.value}}));

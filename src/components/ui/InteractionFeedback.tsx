@@ -2,20 +2,17 @@ import React, { createContext, useCallback, useContext, useEffect, useLayoutEffe
 import { createPortal } from 'react-dom';
 import { FeedbackNotice } from './FeedbackNotice';
 import { createPausableTimer } from '../../utils/pausableTimer';
-import { isMotionReduced, MOTION_MEDIA_QUERY, MOTION_STORAGE_KEY, readStoredMotion, systemReducesMotion } from '../../utils/motionPreference';
+import { isMotionReduced, MOTION_MEDIA_QUERY, systemReducesMotion } from '../../utils/motionPreference';
 
 interface FeedbackContextValue {
   notify: (message: string) => void;
   reducedMotion: boolean;
-  systemReduced: boolean;
-  toggleMotion: () => void;
 }
 
 export const FeedbackContext = createContext<FeedbackContextValue | null>(null);
 
 export function InteractionFeedback({ children }: { children: React.ReactNode }) {
-  const [systemReduced, setSystemReduced] = useState(systemReducesMotion);
-  const [manualReduced, setManualReduced] = useState(readStoredMotion);
+  const [reducedMotion, setReducedMotion] = useState(systemReducesMotion);
   const [notice, setNotice] = useState<{ id: number; message: string } | null>(null);
   const [ripples, setRipples] = useState<{ id: number; x: number; y: number }[]>([]);
   const nextId = useRef(0);
@@ -24,7 +21,6 @@ export function InteractionFeedback({ children }: { children: React.ReactNode })
   const returnFocus = useRef<HTMLElement | null>(null);
   const pauses = useRef(new Set<'pointer' | 'focus'>());
   const rippleTimers = useRef(new Set<ReturnType<typeof setTimeout>>());
-  const reducedMotion = systemReduced || manualReduced;
 
   const notify = useCallback((message: string) => {
     const active = document.activeElement;
@@ -35,18 +31,11 @@ export function InteractionFeedback({ children }: { children: React.ReactNode })
 
   useEffect(() => {
     const media = window.matchMedia(MOTION_MEDIA_QUERY);
-    const update = () => setSystemReduced(media.matches);
-    const syncStorage = (event: StorageEvent) => {
-      try {
-        if (event.storageArea === localStorage && (event.key === MOTION_STORAGE_KEY || event.key === null)) setManualReduced(readStoredMotion());
-      } catch { /* Storage may be blocked after initialization. */ }
-    };
+    const update = () => setReducedMotion(media.matches);
     update();
     media.addEventListener('change', update);
-    window.addEventListener('storage', syncStorage);
     return () => {
       media.removeEventListener('change', update);
-      window.removeEventListener('storage', syncStorage);
     };
   }, []);
 
@@ -58,10 +47,6 @@ export function InteractionFeedback({ children }: { children: React.ReactNode })
       setRipples([]);
     }
   }, [reducedMotion]);
-
-  useEffect(() => {
-    try { localStorage.setItem(MOTION_STORAGE_KEY, String(manualReduced)); } catch { /* Optional preference storage. */ }
-  }, [manualReduced]);
 
   useEffect(() => {
     if (!notice) return;
@@ -98,12 +83,6 @@ export function InteractionFeedback({ children }: { children: React.ReactNode })
     }
   };
 
-  const toggleMotion = () => {
-    if (systemReducesMotion()) return;
-    setManualReduced(previous => !previous);
-    notify(manualReduced ? 'Đã bật hiệu ứng chuyển động.' : 'Đã giảm chuyển động.');
-  };
-
   const showRipple = (event: React.MouseEvent<HTMLDivElement>) => {
     if (reducedMotion || isMotionReduced() || event.detail === 0 || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !(event.target instanceof Element)) return;
     const control = event.target.closest('button, a[href]');
@@ -118,7 +97,7 @@ export function InteractionFeedback({ children }: { children: React.ReactNode })
   };
 
   return (
-    <FeedbackContext.Provider value={{ notify, reducedMotion, systemReduced, toggleMotion }}>
+    <FeedbackContext.Provider value={{ notify, reducedMotion }}>
       <div onClickCapture={showRipple}>{children}</div>
       {typeof document !== 'undefined' && createPortal(
         <>

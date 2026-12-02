@@ -28,7 +28,7 @@ test('wrong attempts stay locked in both modes; correct answers unlock only thei
  const storage={getItem:(key:string)=>store.get(key)??null,setItem:(key:string,value:string)=>store.set(key,value)};
  set('localStorage',storage);set('window',{localStorage:storage,matchMedia:()=>({matches:false,addEventListener(){},removeEventListener(){}})});
  let tree:any,focusCount=0;
- const wrap=(lesson:LessonDetailContent)=>React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:true,systemReduced:true,toggleMotion(){}}},React.createElement(MemoryRouter,null,React.createElement(LessonEngine,{lesson})));
+ const wrap=(lesson:LessonDetailContent)=>React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:true,}},React.createElement(MemoryRouter,null,React.createElement(LessonEngine,{lesson})));
  const mount=async(lesson:LessonDetailContent)=>{await act(async()=>{tree=create(wrap(lesson),{createNodeMock:(element:any)=>element.props.className==='ge-lesson-unlocked'?{focus(){focusCount++;}}:null});});};
  const article=(i:number)=>tree.root.findByProps({id:`section-${makeLesson().sections[i].id}`});
  const choose=async(i:number,answer:string)=>{await act(async()=>article(i).findAllByType('input').find((n:any)=>n.props.value===answer).props.onChange());};

@@ -32,7 +32,7 @@ async function mountLesson(){
   setGlobal('localStorage',{getItem:(key:string)=>storage.get(key)??null,setItem:(key:string,value:string)=>storage.set(key,value)});
   const original=getLessonDetailContent('geo6-b02')!;
   const lesson={...original,visualLearning:undefined,activities:[],relatedSimulationIds:[]};
-  const feedback={notify(){},reducedMotion:true,systemReduced:true,toggleMotion(){}};
+  const feedback={notify(){},reducedMotion:true,};
   let tree:any;
   const restore=()=>{for(const[key,descriptor]of previous)if(descriptor)Object.defineProperty(globalThis,key,descriptor);else Reflect.deleteProperty(globalThis,key);};
   try{

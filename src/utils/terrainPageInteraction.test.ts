@@ -12,7 +12,7 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as typeof globalThis&{IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
 const hook=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:url.endsWith('/TerrainScene.tsx')?{format:'module',shortCircuit:true,source:`import React,{useEffect} from 'react';export function TerrainScene(props){const f=globalThis.__terrainUi;f.error=props.onError;f.props=props;useEffect(()=>{f.mounts++;return()=>f.unmounts++;},[]);return React.createElement('div',{'data-fixture':'terrain-scene'});}`}:next(url,context)});
 const {TerrainLearningPage}=await import('../features/terrainLearning/TerrainLearningPage');after(()=>hook.deregister());
-const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,systemReduced:false,notify(){},toggleMotion(){}}},element);
+const withMotion=(element:React.ReactNode)=>React.createElement(FeedbackContext.Provider,{value:{reducedMotion:false,notify(){},}},element);
 const textOf=(n:any):string=>typeof n==='string'?n:(n.children??[]).map(textOf).join('');
 async function fixture(){
  const original=Object.getOwnPropertyDescriptor(globalThis,'__terrainUi'),scene:any={mounts:0,unmounts:0,error:null,props:null};

@@ -25,7 +25,7 @@ async function fixture(failure?:'construct'|'observe'|'missing'){
   }
   Object.defineProperty(globalThis,'window',{configurable:true,value:{innerHeight:800,...(failure==='missing'?{}:{IntersectionObserver:Observer})}});
   Object.defineProperty(globalThis,'IntersectionObserver',{configurable:true,value:Observer});
-  const render=(reducedMotion:boolean)=>React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion,systemReduced:false,toggleMotion(){}}},React.createElement(Reveal,{delay:500,children:React.createElement('a',{href:'/lop/6'},'Lớp 6')}));
+  const render=(reducedMotion:boolean)=>React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion,}},React.createElement(Reveal,{delay:500,children:React.createElement('a',{href:'/lop/6'},'Lớp 6')}));
   let tree:any;
   const restore=()=>{for(const[key,descriptor]of previous)if(descriptor)Object.defineProperty(globalThis,key,descriptor);else Reflect.deleteProperty(globalThis,key);};
   try{
