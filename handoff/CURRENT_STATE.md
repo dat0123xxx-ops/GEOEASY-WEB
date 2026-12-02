@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 03/12 — Mây thành mèo mướp khó tính, v84
+
+Theo yêu cầu, thiết kế SVG mèo mướp xám nâu/vằn chữ M/mắt lim dim/mày cau/đuôi cuộn, ba mức vui vẫn giữ nét cọc cằn. Chỉnh lời chào và nhãn thành mèo. Giữ khối màu/nét mực Mono, cùng nhóm animation/viewBox/hit area; runtime/physics/preference/study/CSS không đổi. Source `babf74ca040f1cf34efa55b54f9bfc89818f882f`; đọc `handoff/GRUMPY_TABBY_2026-12-03.md`.
+
+487 kiểm thử/TypeScript/build,19 ca mục tiêu và ba ngân sách gồm module thú đạt. Đã xem preview SVG tĩnh sáng/tối88px; không là browser QA. Gói103hash cục bộ khớp;408file cũ khác/bảybank/196revision/Storage/3D giữ. Không tăng22/24 hoặc nghiệm thu V1/học thuật/thiết bị. Các mục dưới là lịch sử.
+
 ## 03/12 — Mây kéo/thả và vui khi học, v83
 
 Theo yêu cầu mới, giữ/kéo Mây khắp viewport, thả để rơi/nảy nhẹ rồi đi tiếp; tự chơi/nghỉ/chào, **bỏ menu/form điều khiển**. Header có nút dấu chân ẩn/hiện, nhớ lựa chọn; tắt unmount toàn bộ thú và dọn capture/timer/RAF. Yêu cầu này thay quy tắc không tắt riêng thú trước đây, giữ animation còn lại. Vui tăng sau2/8phút foreground ở route học, không cộng tabẩn hoặc phạt nghỉ; chỉ bộ nhớ phiên. Có thao tác phím tương đương, reduced motion và nhường control. Source `dbf5fa2a9331fde20e6af9c7509ccce1f18a955f`; đọc `handoff/MAY_DRAG_JOY_2026-12-03.md`.
