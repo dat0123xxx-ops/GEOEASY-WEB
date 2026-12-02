@@ -5,6 +5,7 @@
 @import "./styles/motion.css";
 @import "./components/learning/activityUI.css";
 @import "./styles/monoInterface.css";
+@import "./features/mascot/mascot.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 

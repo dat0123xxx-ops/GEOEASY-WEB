@@ -1,0 +1,28 @@
+@layer components {
+  .ge-mascot { margin: 0; min-width: 0; width: 144px; align-self: center; text-align: center; }
+  .ge-mascot-button { display: block; width: 144px; min-height: 152px; padding: 0; border: 0; border-radius: 16px; background: transparent; color: var(--color-heading); }
+  .ge-mascot-art { display: block; width: 100%; height: auto; overflow: visible; }
+  .ge-mascot-head { transform-origin: 91px 93px; transform: translate(var(--mascot-head-x, 0px), var(--mascot-head-y, 0px)) rotate(var(--mascot-turn, 0deg)); transition: transform 90ms ease-out; }
+  .ge-mascot-eyes { transform: translate(var(--mascot-eye-x, 0px), var(--mascot-eye-y, 0px)); transition: transform 70ms ease-out; }
+  .ge-mascot-tail { transform-origin: 121px 139px; transition: transform 240ms ease-out; }
+  .ge-mascot-arm { transform-origin: 123px 120px; }
+  .ge-mascot-wave { animation: ge-mascot-wave 520ms ease-in-out; }
+  .ge-mascot-caption { display: grid; gap: 4px; color: var(--color-heading); }
+  .ge-mascot-caption strong { font-size: 1.125rem; font-weight: 700; }
+  .ge-mascot-caption span { color: var(--color-muted); font: .75rem/1.5 var(--ge-font-mono); }
+  .ge-mascot-speech { min-block-size: 6rem; margin-top: 12px; padding: 12px; border: 1px solid var(--color-border); border-radius: 3px; background: var(--color-surface); color: var(--color-text); font-size: .875rem; line-height: 1.6; }
+  @media (hover: hover) and (pointer: fine) { .ge-mascot-button:hover .ge-mascot-tail { transform: rotate(-8deg); } }
+  @media (min-width: 760px) and (max-width: 1099px) {
+    .ge-mono-home .ge-mono-hero { grid-template-columns: 180px minmax(0, 1fr) 124px; gap: 20px; }
+    .ge-mascot, .ge-mascot-button { width: 124px; }
+  }
+  @media (min-width: 1100px) { .ge-mono-home .ge-mono-hero { grid-template-columns: 260px minmax(0, 1fr) 144px; gap: clamp(24px, 3vw, 40px); } }
+  @media (max-width: 759px) {
+    .ge-mascot { grid-column: 1 / -1; display: grid; grid-template-columns: 84px minmax(0, 1fr); align-items: center; gap: 6px 16px; width: 100%; padding-top: 16px; border-top: 1px solid var(--color-border); text-align: left; }
+    .ge-mascot-button { grid-row: 1 / span 2; width: 84px; min-height: 100px; }
+    .ge-mascot-speech { grid-column: 2; min-block-size: 4.5rem; margin-top: 0; }
+  }
+}
+@keyframes ge-mascot-wave { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-25deg); } 65% { transform: rotate(12deg); } }
+:root[data-ge-motion='reduced'] .ge-mascot-head, :root[data-ge-motion='reduced'] .ge-mascot-eyes, :root[data-ge-motion='reduced'] .ge-mascot-tail { transform: none !important; }
+@media (prefers-reduced-motion: reduce) { .ge-mascot-head, .ge-mascot-eyes, .ge-mascot-tail { transform: none !important; } }
