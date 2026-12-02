@@ -318,3 +318,11 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - User yêu cầu thiết kế thú thành mèo mướp cọc cằn. MascotArtwork SVG là mèo xám nâu/vằn chữ M/đuôi cuộn/tai nhọn/mắt ô liu lim dim/mày cau; cả ba joy giữ mặt khó tính, vui hơn ở miệng/mày. Giữ tên Mây/Mono/huy hiệu địa cầu, nhãn và câu phản hồi đồng bộ mèo, càu nhàu nhẹ không trách học sinh.
 - Chỉ GeoMascot/RoamingMascot/mascotBrain đổi hình/chuỗi; viewBox180×190/nhóm head-eyes-tail-arm/pivot/hit area giữ. Runtime/physics/preference/study/CSS giữ byte: drag/drop/toggle/no-menu/joy v83 không thay. Không thêm dependency/storage/network.408file cũ khác/bảybank/196revision/học–thi/3D/baseline giữ.
 - 487tests/typecheck/build,19targetchecks và ba ngân sách gồm module thú đạt. Đã xem raster SVG ba mức vui trên nền sáng và88px nền tối; không là ảnh browser hoặc xác nhận theme/layout/native. Đọc handoff/GRUMPY_TABBY_2026-12-03.md; không nâng22/24,V1,196in_review/calibrationunverified hoặc bằng chứng thiết bị/giáo viên.
+
+
+## Mèo không nhãn tên, bám/cào/bốn chân và ngồi học — 03/12/2026
+
+- User yêu cầu bỏ tên hiển thị, kéo/thả cao thì cào rồi từ từ rơi, tiếp đất bốn chân, vào bài mèo ngồi bàn cùng học sinh. Gỡ badge và tên cũ khỏi mascot/header tooltip/aria/lời chào/caption. Giữ class/khóa lưu nội bộ cho tương thích. Không tự đưa lại nhãn tên hoặc menu.
+- catMotion: held/ground/scratch/slide/fall/land; cao≥96px bám1,05s rồi trượt≤1,3s, rơi tư thế bốn chân/tiếp đấtêm500ms, không nảy. Bước≤100ms/chia1/120s, không catch-up. Runtime cùng một RAF, callback pose chỉ khi đổi; SVG idle/scratch/land/study dùng lại mặt mèo. Bút/trang sách dùng CSS nhỏ, reduced motion tĩnh. Blur/hidden/modal/fullscreen/disable cleanup trả đất, chọn tư thế theo route khi về.
+- isPetLessonRoute chỉ trang chi tiết/lối tắt bài: mèo ngồi bàn, không RAF đi dạo rỗi. Nhấc/thả vẫn dùng, xong về bàn; danh sách/ôn/Atlat/3D còn đi dạo. setLesson không reset khi đang rơi. Giữ toggle/joy2/8phút/Storage/learning gates, không API/dependency mới.
+- Đọc handoff/CAT_WALL_STUDY_2026-12-03.md. Kiểm thử/TypeScript/build,24targetchecks và ngân sách gồm module thú đạt; đã xem raster bốn tư thế, chưa browser/native/device QA.402file cũ khác/bảybank/196revision/học–thi/3D/baseline giữ. Không nâng22/24,V1 hoặc196in_review/calibrationunverified.

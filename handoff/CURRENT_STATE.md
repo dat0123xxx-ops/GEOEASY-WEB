@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 03/12 — mèo bám tường, bốn chân và bàn học, v85
+
+Theo yêu cầu, bỏ tên hiển thị/tooltip/lời chào; thả cao≥96px thì bám/cào1,05s, trượt chậm≤1,3s rồi rơi, duỗi bốn chân và tiếp đất êm500ms, không nảy. Trang bài học tự có mèo ngồi bàn/sách/bút; nhấc được, thả xong trở lại bàn; rời bài đi dạo. Giữ toggle/no-menu/joy/reduced motion. Source `6b6af1d38e42399376a1de5d35afde9d5e55fc38`; đọc `handoff/CAT_WALL_STUDY_2026-12-03.md`.
+
+492 kiểm thử/TypeScript/build,24ca mục tiêu và ba ngân sách gồm module thú đạt. Đã xem bốn SVG tư thế tĩnh, chưa browser/device QA. Gói103hash cục bộ khớp;402file cũ khác/bảybank/196revision/gate/học–thi/3D giữ. Không tăng22/24 hoặc nghiệm thu V1/học thuật/thiết bị. Các mục dưới là lịch sử.
+
 ## 03/12 — Mây thành mèo mướp khó tính, v84
 
 Theo yêu cầu, thiết kế SVG mèo mướp xám nâu/vằn chữ M/mắt lim dim/mày cau/đuôi cuộn, ba mức vui vẫn giữ nét cọc cằn. Chỉnh lời chào và nhãn thành mèo. Giữ khối màu/nét mực Mono, cùng nhóm animation/viewBox/hit area; runtime/physics/preference/study/CSS không đổi. Source `babf74ca040f1cf34efa55b54f9bfc89818f882f`; đọc `handoff/GRUMPY_TABBY_2026-12-03.md`.

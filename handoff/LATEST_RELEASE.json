@@ -1,17 +1,18 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Bangkok",
-  "update": "GRUMPY_TABBY_MASCOT",
-  "siteVersion": 84,
+  "update": "CAT_WALL_LANDING_STUDY",
+  "siteVersion": 85,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_b75c1a8aaa7c8191bd7ed9f6e9bc4c7d",
-  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_564742a2d96c81919f2c95e6dc3f7111",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_96134bcc094c8191a059875e692ee78d",
+  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_b9bbfef8060481918c54ceb5ef627761",
   "status": "pending",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "babf74ca040f1cf34efa55b54f9bfc89818f882f",
-  "archiveSha256": "c504b9d43d0358cd9b08fc87efb3856fad8c6539617faa9f21058c443acdd42d",
-  "siteArchiveContentHash": "sha256:6b621b3d27b967eb1608498fb53daf8e97556bb90f7cb3af829d6957c27e1374",
+  "sourceCommit": "6b6af1d38e42399376a1de5d35afde9d5e55fc38",
+  "archiveSha256": "9ecd8d8d5ef910b6871c67f3f948139169097a33bb56eb2df8c0052f4ad33758",
+  "siteArchiveContentHash": "sha256:814a2a45d905f98d7433b4688ef5a1cf7fb709ea58a074c9c61073117733c478",
   "includes": [
+    "v85: mèo không nhãn tên;thả cao bám/cào,trượt rồi rơi,bốn chân tiếp đất êm không nảy;vào trang bài ngồi bàn sách/bút,tự về bàn sau thả,rời bài đi dạo. Một scheduler/cleanup/reduced motion;toggle/no-menu/joy/gates giữ. 492tests/typecheck/build,24targetchecks,staticSVGposes và ba ngân sách gồm module thú đạt;402file cũ khác/196revision/Storage/3D giữ;chưa browser QA.",
     "v84: Mây thành mèo mướp xám nâu cọc cằn, vằn chữ M/mắt lim dim/mày cau/đuôi cuộn;ba mức vui và lời chào/nhãn mèo. Chỉ3file hình/chuỗi đổi;runtime/physics/preference/study/CSS và tương tácv83 giữ.487tests/typecheck/build,19targetchecks,staticSVGinspection và ba ngân sách gồm module thú đạt.408file cũ khác/196revision/Storage/3D giữ;chưa browser QA.",
     "v83: Mây giữ/kéo toàn viewport, thả rơi/nảy/đi tiếp, phím tương đương; tự hoạt động, bỏ menu/form. Nút dấu chân ở header bật/tắt riêng và nhớ lựa chọn; tắt dọn capture/RAF/timers/tracker. Niềm vui2/8phút foreground học, ref phiên, không phạt nghỉ hoặc đo mastery. 487tests/typecheck/build,21targetchecks và ba ngân sách gồm module thú đạt;399file cũ khác giữ. Chưa native browser/device QA.",
     "v82: Mây chuyển sang dải đáy viewport trên các trang; tự đi dạo/tò mò/nghỉ, theo chuột/chơi bóng, bốn nút và lệnh ngắn, bộ nhớ phiên và ngữ cảnh route. Bộ hành vi cục bộ, không LLM/network. Pause/nhường control/reduced motion/cleanup;480 tests/typecheck/build và13 checks sau tinh chỉnh đạt. Ba ngân sách tính cả module tự tải đạt;400 file cũ khác và học liệu/dữ liệu giữ nguyên. Chưa thử browser thực tế.",
@@ -100,72 +101,89 @@
   "verification": {
     "date": "2026-12-03",
     "timezone": "Asia/Bangkok",
-    "sourceCommit": "babf74ca040f1cf34efa55b54f9bfc89818f882f",
-    "testsPassed": 487,
+    "sourceCommit": "6b6af1d38e42399376a1de5d35afde9d5e55fc38",
+    "testsPassed": 492,
     "testsFailed": 0,
-    "targetTestsPassed": 19,
-    "newTests": 0,
+    "newTests": 5,
+    "targetTestsPassed": 24,
     "typecheck": "passed",
     "productionBuild": "passed from clean exact committed source",
-    "redesign": "original inline SVG grumpy grey-brown tabby cat",
-    "viewBox": "0 0 180 190",
-    "features": [
-      "M forehead tabby stripes",
-      "pointed ears",
-      "olive slit eyes with heavy grumpy eyelids",
-      "whiskers",
-      "striped curled tail",
-      "three joy expressions retain grumpy brows",
-      "small globe collar tag"
+    "visibleNameAndBadgeRemoved": true,
+    "oldNameAbsentFromCompanionProductionJS": true,
+    "oldBadgeCSSAbsentFromProduction": true,
+    "descentPhases": [
+      "scratch",
+      "slide",
+      "fall",
+      "land",
+      "ground"
     ],
-    "preview": "React SSR SVG raster on light background and88px on dark background; inspected visually",
+    "clawMinimumLiftPx": 96,
+    "clawDurationMs": 1050,
+    "slideMaximumMs": 1300,
+    "softLandingMs": 500,
+    "noCatRebound": true,
+    "landingPose": "four distinct paws, side view, before contact and during soft landing",
+    "automaticDeskRoutes": [
+      "/lop/:grade/:lessonId",
+      "/bai-hoc/:lessonId"
+    ],
+    "otherRoutesRoam": true,
+    "lessonDeskNoIdleRAF": true,
+    "returnsToDeskAfterDrop": true,
+    "navigationDuringDescentPreservesMotion": true,
+    "singleFrameScheduler": true,
+    "poseReactUpdates": "phase changes only, no per-frame React state",
+    "hiddenModalBlurFullscreenCleanup": true,
+    "dragCaptureToggleJoyPreferencePreserved": true,
+    "deviceReducedMotion": "direct drag allowed;release settles immediately;static desk",
+    "staticSVGPosesInspected": 4,
     "staticPreviewIsNotBrowserScreenshot": true,
-    "runtimePhysicsPreferenceStudyAndCSSByteIdentical": true,
-    "protectedUnchangedAppAndAssetFiles": 408,
+    "newDependencies": 0,
+    "newStorageOrNetworkServices": 0,
+    "protectedUnchangedAppAndAssetFiles": 402,
     "fullGradeBankFilesByteIdentical": 7,
     "authoredLessonRevisionsPreserved": 196,
-    "learningStorageAndThreeDUnchanged": true,
-    "newDependencies": 0,
-    "newNetworkServices": 0,
+    "learningGatesStudentStorageTimersThreeDUnchanged": true,
     "budgetsIncludingAutomountedCompanion": [
       {
         "route": "/lop/6",
-        "staticRouteGzip9Bytes": 125748,
-        "automountedCompanionExtraGzip9Bytes": 6484,
-        "routeWithCompanionGzip9Bytes": 132232,
+        "staticRouteGzip9Bytes": 125750,
+        "automountedCompanionExtraGzip9Bytes": 7729,
+        "routeWithCompanionGzip9Bytes": 133479,
         "budget": 135000,
         "withinBudget": true,
         "companionExtraFiles": [
-          "assets/RoamingMascot-BuTuS7pf.js"
+          "assets/RoamingMascot-ClyvUhbT.js"
         ]
       },
       {
         "route": "/atlat/g01",
-        "staticRouteGzip9Bytes": 171929,
-        "automountedCompanionExtraGzip9Bytes": 6484,
-        "routeWithCompanionGzip9Bytes": 178413,
+        "staticRouteGzip9Bytes": 171934,
+        "automountedCompanionExtraGzip9Bytes": 7729,
+        "routeWithCompanionGzip9Bytes": 179663,
         "budget": 200000,
         "withinBudget": true,
         "companionExtraFiles": [
-          "assets/RoamingMascot-BuTuS7pf.js"
+          "assets/RoamingMascot-ClyvUhbT.js"
         ]
       },
       {
         "route": "/trai-dat-3d",
-        "staticRouteGzip9Bytes": 297931,
-        "automountedCompanionExtraGzip9Bytes": 6484,
-        "routeWithCompanionGzip9Bytes": 304415,
+        "staticRouteGzip9Bytes": 297935,
+        "automountedCompanionExtraGzip9Bytes": 7729,
+        "routeWithCompanionGzip9Bytes": 305664,
         "budget": 325000,
         "withinBudget": true,
         "companionExtraFiles": [
-          "assets/RoamingMascot-BuTuS7pf.js"
+          "assets/RoamingMascot-ClyvUhbT.js"
         ]
       }
     ],
     "localArchiveFiles": 103,
     "localArchiveHashesVerified": 103,
     "browserCasesRun": 0,
-    "browserQALimit": "No browser control tools;static SVG/CPU fixtures do not verify actual theme,layout,native interactions,screenreader or device performance",
+    "browserQALimit": "CPU clocks/pointer/capture/React and static SVG artwork;no native browser,touch,layout,CSS playback,reader,FPS or device validation",
     "academicAcceptance": "unchanged:196in_review/calibrationunverified/extension22of24/V1pending",
     "nativePublication": "pending; pushed source and archive metadata verified; remote file hashes not compared"
   },
@@ -196,7 +214,7 @@
     "lessonExamples": 196
   },
   "nextDevelopmentUpdate": "Collect observed U109 device/browser results and reviewer-attributed U110 evidence for the observed version;fix findings,then close24/24only with support.196lesson inquiry editing complete;deadline03Dec unchanged.",
-  "notes": "Mây redesigned as grumpy tabby cat with three joy expressions and mild grumbling greetings. Only artwork/strings changed;runtime/physics/preference/study/CSS preserved.487tests/typecheck/build,19targetchecks and companion-inclusive budgets pass. StaticSVG preview viewed;native browser/device QA remains pending.408oldfiles/196revisions preserved;22/24,V1pending,196in_review/calibrationunverified unchanged.",
+  "notes": "User-requested no-name cat:wall claw/slow slide/feet-first soft landing,automatic lesson desk and route return. One frame scheduler,reduced motion and cleanup preserved;no new storage/API/dependency. Tests/typecheck/build and companion-inclusive budgets pass;staticSVGposes inspected,native browser/device QA pending.402oldfiles/196revisions protected;22/24,V1pending,196in_review/calibrationunverified unchanged.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -272,7 +290,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "requested_grumpy_tabby_redesign",
+  "releaseType": "requested_cat_wall_claw_four_paws_lesson_desk",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -453,13 +471,12 @@
   "latestRefinement": {
     "date": "2026-12-03",
     "timezone": "Asia/Bangkok",
-    "type": "grumpy_tabby_mascot_artwork",
-    "report": "GRUMPY_TABBY_2026-12-03.md",
-    "siteVersion": 84,
-    "sourceCommit": "babf74ca040f1cf34efa55b54f9bfc89818f882f",
-    "mascotName": "Mây",
-    "species": "tabby_cat",
-    "runtimeAndStorageUnchanged": true,
+    "type": "cat_wall_claw_four_paw_landing_and_lesson_desk",
+    "report": "CAT_WALL_STUDY_2026-12-03.md",
+    "siteVersion": 85,
+    "sourceCommit": "6b6af1d38e42399376a1de5d35afde9d5e55fc38",
+    "visibleNameRemoved": true,
+    "automaticLessonDesk": true,
     "newUpdateNumberAssigned": false,
     "expansionStepsUnchanged": 22
   },

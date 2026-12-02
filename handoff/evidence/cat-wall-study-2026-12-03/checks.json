@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "6b6af1d38e42399376a1de5d35afde9d5e55fc38",
+  "testsPassed": 492,
+  "testsFailed": 0,
+  "newTests": 5,
+  "targetTestsPassed": 24,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "visibleNameAndBadgeRemoved": true,
+  "oldNameAbsentFromCompanionProductionJS": true,
+  "oldBadgeCSSAbsentFromProduction": true,
+  "descentPhases": [
+    "scratch",
+    "slide",
+    "fall",
+    "land",
+    "ground"
+  ],
+  "clawMinimumLiftPx": 96,
+  "clawDurationMs": 1050,
+  "slideMaximumMs": 1300,
+  "softLandingMs": 500,
+  "noCatRebound": true,
+  "landingPose": "four distinct paws, side view, before contact and during soft landing",
+  "automaticDeskRoutes": [
+    "/lop/:grade/:lessonId",
+    "/bai-hoc/:lessonId"
+  ],
+  "otherRoutesRoam": true,
+  "lessonDeskNoIdleRAF": true,
+  "returnsToDeskAfterDrop": true,
+  "navigationDuringDescentPreservesMotion": true,
+  "singleFrameScheduler": true,
+  "poseReactUpdates": "phase changes only, no per-frame React state",
+  "hiddenModalBlurFullscreenCleanup": true,
+  "dragCaptureToggleJoyPreferencePreserved": true,
+  "deviceReducedMotion": "direct drag allowed;release settles immediately;static desk",
+  "staticSVGPosesInspected": 4,
+  "staticPreviewIsNotBrowserScreenshot": true,
+  "newDependencies": 0,
+  "newStorageOrNetworkServices": 0,
+  "protectedUnchangedAppAndAssetFiles": 402,
+  "fullGradeBankFilesByteIdentical": 7,
+  "authoredLessonRevisionsPreserved": 196,
+  "learningGatesStudentStorageTimersThreeDUnchanged": true,
+  "budgetsIncludingAutomountedCompanion": [
+    {
+      "route": "/lop/6",
+      "staticRouteGzip9Bytes": 125750,
+      "automountedCompanionExtraGzip9Bytes": 7729,
+      "routeWithCompanionGzip9Bytes": 133479,
+      "budget": 135000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-ClyvUhbT.js"
+      ]
+    },
+    {
+      "route": "/atlat/g01",
+      "staticRouteGzip9Bytes": 171934,
+      "automountedCompanionExtraGzip9Bytes": 7729,
+      "routeWithCompanionGzip9Bytes": 179663,
+      "budget": 200000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-ClyvUhbT.js"
+      ]
+    },
+    {
+      "route": "/trai-dat-3d",
+      "staticRouteGzip9Bytes": 297935,
+      "automountedCompanionExtraGzip9Bytes": 7729,
+      "routeWithCompanionGzip9Bytes": 305664,
+      "budget": 325000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-ClyvUhbT.js"
+      ]
+    }
+  ],
+  "localArchiveFiles": 103,
+  "localArchiveHashesVerified": 103,
+  "browserCasesRun": 0,
+  "browserQALimit": "CPU clocks/pointer/capture/React and static SVG artwork;no native browser,touch,layout,CSS playback,reader,FPS or device validation",
+  "academicAcceptance": "unchanged:196in_review/calibrationunverified/extension22of24/V1pending"
+}
