@@ -1,14 +1,14 @@
 case,device,action,expected,result,evidence,source_commit
-A1-01,Cốc Cốc/Chrome máy tính,"Mở bài6b02, nghe lần đầu",Giọng Việt; chỉ tải model sau khi bấm,pending,,pending_release
-A1-02,Android Chrome,Nghe rồi dừng/mở lại,Không chồng âm; dùng lại model khi cache được phép,pending,,pending_release
-A1-03,Safari iPhone,Nghe/pause/tiếp/rate0.8/1/1.2,Bấm phát được; không dùng voiceAnh,pending,,pending_release
-A1-04,Máy tính và điện thoại,Ẩn tab rồi quay lại/chuyển bài/mở khóa,Dừng/paused đúng; không tự resume/đọc nội dungkhóa,pending,,pending_release
-A2-01,Cloudflare account,Kiểm Git connection và nhật ký,GEOEASY-WEB/main đúng commit,pending,,pending_release
-A2-02,Public Cloudflare URL,Chạy release:verify,Commit/index/SPA/assets/voice MIME đều đạt,pending,,pending_release
-A2-03,GitHub Actions,Kiểm run cho commit phát hành,Type/tests/build/hash/WASM đạt; artifact códist+manifest,pending,,pending_release
-A3-01,Desktop sáng/tối,Nút/disabled/loading/error và quy tắc ghi nhớ,Đọc rõ; cùng Mono/token; không mất focus,pending,,pending_release
-A3-02,Bàn phím,Tab qua menu/bài/câu hỏi/dialog/table,Tên/nút/focus rõ; không bị lớp phủ che,pending,,pending_release
-A4-01,320/375/430CSSpx,Trang chủ/lớp/bài và menu,Không tràn ngang; nút/tên bài không mất,pending,,pending_release
-A4-02,Màn hình có zoom200%,Điều hướng/đọc bài/controls,Đọc và thao tác được; không chồng controls,pending,,pending_release
-A4-03,Điện thoại/iPad bàn phím mềm,Focus ô tìm/textarea rồi đóng phím,Mèo ẩn khi nhập; xuất hiện lại; không đổi lựa chọn bật/tắt,pending,,pending_release
-A4-04,Điện thoại,Bảng dài/TOC/modal3D/timerfullscreen,"Cuộn/đọc/đóng/chuyểnfocus được, cósafearea",pending,,pending_release
+A1-01,Cốc Cốc/Chrome máy tính,"Mở bài6b02, nghe lần đầu",Giọng Việt; chỉ tải model sau khi bấm,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A1-02,Android Chrome,Nghe rồi dừng/mở lại,Không chồng âm; dùng lại model khi cache được phép,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A1-03,Safari iPhone,Nghe/pause/tiếp/rate0.8/1/1.2,Bấm phát được; không dùng voiceAnh,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A1-04,Máy tính và điện thoại,Ẩn tab rồi quay lại/chuyển bài/mở khóa,Dừng/paused đúng; không tự resume/đọc nội dungkhóa,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A2-01,Cloudflare account,Kiểm Git connection và nhật ký,GEOEASY-WEB/main đúng commit,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A2-02,Public Cloudflare URL,Chạy release:verify,Commit/index/SPA/assets/voice MIME đều đạt,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A2-03,GitHub Actions,Kiểm run cho commit phát hành,Type/tests/build/hash/WASM đạt; artifact códist+manifest,passed,https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/46970291287,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A3-01,Desktop sáng/tối,Nút/disabled/loading/error và quy tắc ghi nhớ,Đọc rõ; cùng Mono/token; không mất focus,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A3-02,Bàn phím,Tab qua menu/bài/câu hỏi/dialog/table,Tên/nút/focus rõ; không bị lớp phủ che,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A4-01,320/375/430CSSpx,Trang chủ/lớp/bài và menu,Không tràn ngang; nút/tên bài không mất,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A4-02,Màn hình có zoom200%,Điều hướng/đọc bài/controls,Đọc và thao tác được; không chồng controls,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A4-03,Điện thoại/iPad bàn phím mềm,Focus ô tìm/textarea rồi đóng phím,Mèo ẩn khi nhập; xuất hiện lại; không đổi lựa chọn bật/tắt,pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
+A4-04,Điện thoại,Bảng dài/TOC/modal3D/timerfullscreen,"Cuộn/đọc/đóng/chuyểnfocus được, cósafearea",pending,,7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a
