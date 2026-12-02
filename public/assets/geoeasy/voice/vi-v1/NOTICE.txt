@@ -1,0 +1,34 @@
+GEOEASY — integrated Vietnamese lesson voice
+
+Voice: sanoTTS Vietnamese (VAIS1000), 22,050 Hz.
+Author: Ampixa, 2026.
+Upstream: https://github.com/Ampixa/sanoTTS
+Pinned source revision: aa1deb1e3914cf53e64cd4958d7acc9a4b31ce5a
+The runtime/model files are redistributed without modification; see UPSTREAM.json
+for exact file hashes. GEOEASY adds reader-worker.js and the playback adapter.
+The worker forces Vietnamese phonemization (vi, slot 3) and the Vietnamese
+model; it never uses the system's default English speech voice.
+
+Licensing:
+- sanoTTS, the Vietnamese model distribution, eSpeak NG G2P and reader-worker.js:
+  GPL-3.0-or-later. A copy is provided in LICENSE.
+- Upstream inference source files listed in LICENSE.MIT also have the MIT
+  grant there. That grant does not cover the eSpeak NG phonemizer.
+- The VAIS1000 teacher dataset is attributed under CC BY 4.0:
+  https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+  https://creativecommons.org/licenses/by/4.0/
+  Teacher model: rhasspy/piper-voices vi_VN/vais1000/medium.
+  See VAIS1000_MODEL_CARD.txt. This compact voice is a student model derived
+  from that teacher; it is not an endorsement by the original speakers/authors.
+
+Corresponding source (no purchase or key required):
+https://github.com/dat0123xxx-ops/GEOEASY-WEB/tree/main/third_party/sanotts
+This contains the source archive, source-file hashes and build scripts for
+the distributed WASM modules. The unminified GEOEASY worker is served alongside
+this notice as reader-worker.js. Full upstream source and training/export tools:
+https://github.com/Ampixa/sanoTTS/tree/aa1deb1e3914cf53e64cd4958d7acc9a4b31ce5a
+
+The voice runs on the student's device in a separate worker. Lesson text is
+not sent to a third-party speech API. Runtime/model downloads are from the
+same website. Browser audio permission and WebAssembly/Worker/Web Audio
+support are required. No warranty; see the license texts.

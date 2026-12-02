@@ -1,0 +1,24 @@
+✔ voice choice prefers Vietnamese local speech and never explicitly selects an English fallback (1.032846ms)
+✔ speech starts only on demand, queues one short utterance at a time and finishes without looping (0.965347ms)
+✔ pause, resume, speed changes, stop, content replacement and disposal reject late native callbacks (0.713094ms)
+✔ language, permission, network and thrown engine failures show a recoverable error (0.586617ms)
+✔ a silent engine times out; start, cancel and disposal clean up pending watchdogs (0.928373ms)
+✔ missing or still-loading Vietnamese voices cannot fall back to the English system default (0.30446ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ reader uses integrated Vietnamese without OS voices, shows loading and supports toggle, pause/resume and three speeds (52.400285ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ visibility, mode, unlocking, navigation, pagehide and unmount stop both preparing and playing Vietnamese audio (32.444581ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ unsupported browsers and failed voice downloads show guidance without using a native English voice (29.732472ms)
+✔ the bundled Vietnamese engine loads only on click and unlocks audio before worker loading, without native English speech (1.980527ms)
+✔ cancelling during download, playback or disposal blocks late PCM and releases workers, sources and audio contexts (1.079996ms)
+✔ wrong-language, malformed, stale and failed worker responses cannot produce an English or invalid audio fallback (0.585506ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1530.455985

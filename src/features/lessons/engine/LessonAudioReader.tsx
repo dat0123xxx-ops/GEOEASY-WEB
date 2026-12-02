@@ -2,7 +2,8 @@ import React, {useEffect, useId, useMemo, useRef, useState} from 'react';
 import {ChevronDown, Pause, Play, Volume2, VolumeX} from 'lucide-react';
 import type {LessonDetailContent} from '../../../types/lessonEngine';
 import {buildLessonNarration} from '../../../utils/lessonNarration';
-import {chooseVietnameseVoice, createLessonSpeechPlayer, INITIAL_SPEECH_STATE, LESSON_SPEECH_RATES} from '../../../utils/lessonSpeech';
+import {createLessonSpeechPlayer, INITIAL_SPEECH_STATE, LESSON_SPEECH_RATES} from '../../../utils/lessonSpeech';
+import {createVietnameseSpeech, supportsVietnameseSpeech, VIETNAMESE_VOICE_BASE} from '../../../utils/vietnameseSpeech';
 import './lessonAudio.css';
 
 export function LessonAudioReader({lesson, mode, answers}: {
@@ -13,47 +14,39 @@ export function LessonAudioReader({lesson, mode, answers}: {
   const segments = useMemo(() => buildLessonNarration(lesson, mode, answers), [lesson, mode, answers]);
   const player = useRef<ReturnType<typeof createLessonSpeechPlayer> | null>(null);
   const [capability, setCapability] = useState<'checking' | 'available' | 'unsupported'>('checking');
-  const [hasVietnameseVoice, setHasVietnameseVoice] = useState<boolean | null>(null);
   const [reading, setReading] = useState(INITIAL_SPEECH_STATE);
   const [rate, setRate] = useState(1);
   const id = useId();
 
   useEffect(() => {
-    if (!window.speechSynthesis || typeof window.SpeechSynthesisUtterance !== 'function') {
+    if (!supportsVietnameseSpeech()) {
       setCapability('unsupported');
       return;
     }
-    const synthesis = window.speechSynthesis;
-    const updateVoices = () => {
-      try {
-        const voices = synthesis.getVoices();
-        setHasVietnameseVoice(voices.length ? !!chooseVietnameseVoice(voices) : null);
-      } catch { setHasVietnameseVoice(null); }
-    };
-    const current = createLessonSpeechPlayer(synthesis, text => new window.SpeechSynthesisUtterance(text), setReading);
+    const synthesis = createVietnameseSpeech();
+    const current = createLessonSpeechPlayer(synthesis, text => ({text}) as SpeechSynthesisUtterance, setReading, 90_000);
     player.current = current;
     setCapability('available');
-    updateVoices();
-    synthesis.addEventListener?.('voiceschanged', updateVoices);
     const pauseWhenHidden = () => { if (document.hidden) current.pause(); };
     const stopOnPageHide = () => current.stop();
     document.addEventListener('visibilitychange', pauseWhenHidden);
     window.addEventListener('pagehide', stopOnPageHide);
     return () => {
       current.dispose();
+      synthesis.dispose();
       player.current = null;
-      synthesis.removeEventListener?.('voiceschanged', updateVoices);
       document.removeEventListener('visibilitychange', pauseWhenHidden);
       window.removeEventListener('pagehide', stopOnPageHide);
     };
   }, []);
   useEffect(() => { player.current?.setSegments(segments); }, [segments]);
 
-  const enabled = reading.phase === 'playing' || reading.phase === 'paused';
+  const enabled = reading.phase === 'loading' || reading.phase === 'playing' || reading.phase === 'paused';
   const available = capability === 'available' && segments.length > 0;
   const status = capability === 'unsupported'
     ? 'Trình duyệt này chưa hỗ trợ đọc bài bằng giọng nói. Em vẫn có thể đọc nội dung bên dưới.'
-    : reading.phase === 'playing' ? 'Đang đọc bài.'
+    : reading.phase === 'loading' ? 'Đang chuẩn bị giọng tiếng Việt. Lần đầu có thể cần chờ tải bộ giọng đọc.'
+    : reading.phase === 'playing' ? 'Đang đọc bài bằng tiếng Việt.'
     : reading.phase === 'paused' ? 'Đã tạm dừng. Tiếp tục sẽ đọc lại ý đang nghe.'
     : reading.phase === 'finished' ? 'Đã đọc xong các phần có thể nghe.'
     : 'Bấm biểu tượng loa để nghe bài. Nội dung chưa mở khóa chỉ đọc câu hỏi dẫn dắt.';
@@ -84,6 +77,6 @@ export function LessonAudioReader({lesson, mode, answers}: {
     </div>
     {enabled && <p className="ge-lesson-audio-position" aria-live="off">{segments[reading.index]?.label}<span>Đoạn {Math.min(reading.index + 1, segments.length)}/{segments.length}</span></p>}
     {reading.error && <p className="ge-lesson-audio-notice" role="alert">{reading.error}</p>}
-    {available && hasVietnameseVoice === false && <p className="ge-lesson-audio-notice">Chưa tìm thấy giọng tiếng Việt. Có thể cần thêm tiếng Việt trong cài đặt giọng nói của thiết bị.</p>}
+    {available && <p className="ge-lesson-audio-credit">Giọng tiếng Việt tích hợp · <a href={`${VIETNAMESE_VOICE_BASE}NOTICE.txt`} target="_blank" rel="noopener noreferrer">Thông tin nguồn</a></p>}
   </section>;
 }

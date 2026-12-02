@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 03/12 — sửa giọng Anh bằng bộ giọng Việt tích hợp
+
+Người dùng báo v86 đọc bằng tiếng Anh; nguyên nhân lang=vi-VN vẫn để browser chọn giọng mặc định khi thiếuVI. Đã bỏ đường mặc địnhOS, dùng sanoTTS Vietnamese/VAIS1000 tự host, phonemizer vi/slot3 + Worker/WASM + WebAudio, tải khi bấm nghe. Giữ gate/controls/tốc độ, có trạng thái chuẩn bị và hủy worker/context khi pause/stop/rời bài.508tests/typecheck/build,8mẫu CPU/WASM và3ngân sách mã đạt; chưa browser/nghe/điện thoại thật. Đọc handoff/VIETNAMESE_VOICE_2026-12-03.md; nguồn/giấy phép/169file corresponding-source đã cung cấp. Chờ biên nhận phát hành, giữ196revision/bank/Storage/3D/mèo/Mono/quyền riêng/22of24 và nghiệmthu. GitHub chỉ GEOEASY-WEB/main.
+
 ## 03/12 — đọc bài bằng giọng nói
 
 Theo yêu cầu mới, bộ điều khiển loa/tắt, tạm dừng/tiếp tục và ba tốc độ dùng chung cho196bài. Đọc theo chế độ đang chọn, tôn trọng gate: mục khóa chỉ đọc thông tin nền/câu hỏi/lựa chọn; không đọc đáp án/gợi ý ẩn/lời giải. Không tự phát; đổi bài/chế độ/mởkhóa/rời trang dừng, ẩn tab tạm dừng. Web Speech ưu tiên tiếng Việt của thiết bị, có hướng dẫn khi không hỗ trợ/thiếu giọng. 504tests/typecheck/build/ba ngân sách mã đạt; chưa thử giọng/thiết bị thật. Đọc `handoff/LESSON_AUDIO_2026-12-03.md`. Giữ196revision/bank/Storage/3D/mèo/Mono/quyền riêng,22/24 và trạng thái nghiệmthu. Đã phát hành Sitesv86, source`cd80cf9b367f1b2f926c1f683334a03606396461`, biên nhận pending/publishing; nguồn GitHub duy nhất GEOEASY-WEB/main.

@@ -13,5 +13,7 @@
   .ge-lesson-audio-position { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; overflow-wrap: anywhere; font-size: .9375rem; line-height: 1.6; }
   .ge-lesson-audio-position > span { flex-shrink: 0; color: var(--color-muted); }
   .ge-lesson-audio-notice { border-inline-start: 3px solid var(--color-control-border); padding-inline-start: 12px; }
+  .ge-lesson-audio-credit { font-size: .875rem; line-height: 1.6; color: var(--color-muted); }
+  .ge-lesson-audio-credit > a { text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 480px) { .ge-lesson-audio-rate { flex-basis: 100%; } }
 }

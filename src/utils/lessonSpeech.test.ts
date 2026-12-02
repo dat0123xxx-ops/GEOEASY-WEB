@@ -6,7 +6,7 @@ const voice = (lang: string, localService = false, isDefault = false) => ({lang,
 function fixture() {
   const utterances: SpeechSynthesisUtterance[] = [], states: LessonSpeechState[] = [];
   let cancellations = 0;
-  const synth = {speak: (u: SpeechSynthesisUtterance) => { utterances.push(u); }, cancel: () => { cancellations++; }, getVoices: () => [voice('en-US', true, true), voice('vi-VN', true)]};
+  const synth = {speak: (u: SpeechSynthesisUtterance) => { utterances.push(u); u.onstart?.call(u, {} as SpeechSynthesisEvent); }, cancel: () => { cancellations++; }, getVoices: () => [voice('en-US', true, true), voice('vi-VN', true)]};
   const player = createLessonSpeechPlayer(synth, text => ({text}) as SpeechSynthesisUtterance, state => states.push(state));
   player.setSegments([{label: 'I', text: 'Một'}, {label: 'II', text: 'Hai'}]);
   const current = () => utterances.at(-1)!;
@@ -75,6 +75,7 @@ test('language, permission, network and thrown engine failures show a recoverabl
 test('a silent engine times out; start, cancel and disposal clean up pending watchdogs', t => {
   t.mock.timers.enable({apis: ['setTimeout']});
   const f = fixture();
+  f.synth.speak = u => { f.utterances.push(u); };
   try {
     f.player.start(); t.mock.timers.tick(10_001); assert.equal(f.states.at(-1)?.phase, 'error');
     f.player.start(); f.current().onstart!.call(f.current(), {} as SpeechSynthesisEvent);
@@ -82,4 +83,17 @@ test('a silent engine times out; start, cancel and disposal clean up pending wat
     f.player.pause(); f.player.resume(); f.player.stop();
     t.mock.timers.tick(20_000); assert.equal(f.states.at(-1)?.phase, 'idle');
   } finally { f.player.dispose(); t.mock.timers.reset(); }
+});
+
+test('missing or still-loading Vietnamese voices cannot fall back to the English system default', () => {
+  for (const voices of [[], [voice('en-US', true, true)]]) {
+    const f = fixture();
+    try {
+      f.synth.getVoices = () => voices;
+      f.player.start();
+      assert.equal(f.utterances.length, 0);
+      assert.equal(f.states.at(-1)?.phase, 'error');
+      assert.match(f.states.at(-1)!.error, /tiếng Việt/);
+    } finally { f.player.dispose(); }
+  }
 });
