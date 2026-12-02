@@ -1,0 +1,107 @@
+
+> geoeasy@0.0.0 build
+> vite build
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:11:27). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.3.6 building client environment for production...
+transforming...
+✓ 1918 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   1.69 kB │ gzip:   0.71 kB
+dist/assets/WaterLearningPage-vMUfVNFu.css        0.25 kB │ gzip:   0.17 kB
+dist/assets/LearningUpdate-Blr812Y1.css           0.49 kB │ gzip:   0.29 kB
+dist/assets/ModelPlaybackBar-Bagias3K.css         0.70 kB │ gzip:   0.35 kB
+dist/assets/ReasoningLearningPage-BHSl8Bkh.css    0.94 kB │ gzip:   0.43 kB
+dist/assets/terrainLearning-BAfmnwTQ.css          3.27 kB │ gzip:   1.08 kB
+dist/assets/SolarLearningPage-BLxKH3WX.css        3.32 kB │ gzip:   1.14 kB
+dist/assets/EarthSystemsPanel-surWJXdd.css       13.50 kB │ gzip:   2.31 kB
+dist/assets/EarthLessonFollowup-DvvJTvYy.css     21.47 kB │ gzip:   4.28 kB
+dist/assets/G01MapPage-P8CgwWMr.css              25.22 kB │ gzip:   8.54 kB
+dist/assets/ReviewPage-DyG3Va3b.css              28.84 kB │ gzip:   4.98 kB
+dist/assets/LessonDetailPage-DKw1QeWP.css        53.62 kB │ gzip:   9.08 kB
+dist/assets/index-CzKg0fXo.css                  148.21 kB │ gzip:  26.50 kB
+dist/assets/check-DxrzaMWo.js                     0.12 kB │ gzip:   0.14 kB
+dist/assets/chevron-up-DuT4q4FI.js                0.12 kB │ gzip:   0.14 kB
+dist/assets/mountain-DDaWZT5G.js                  0.13 kB │ gzip:   0.15 kB
+dist/assets/search-ir_MjBkM.js                    0.17 kB │ gzip:   0.17 kB
+dist/assets/play-Bo4apCe_.js                      0.19 kB │ gzip:   0.18 kB
+dist/assets/rotate-ccw-BrpjSOGD.js                0.20 kB │ gzip:   0.18 kB
+dist/assets/info-4Vdi1hTs.js                      0.20 kB │ gzip:   0.18 kB
+dist/assets/pause-IQ7jSFfL.js                     0.21 kB │ gzip:   0.16 kB
+dist/assets/globe-BSscWORi.js                     0.24 kB │ gzip:   0.19 kB
+dist/assets/circle-question-mark-DDGPJ3AO.js      0.24 kB │ gzip:   0.20 kB
+dist/assets/map-pin-1tcnpNaw.js                   0.25 kB │ gzip:   0.22 kB
+dist/assets/orographicNavigation--4frUIly.js      0.26 kB │ gzip:   0.22 kB
+dist/assets/triangle-alert-C8wlVtuu.js            0.26 kB │ gzip:   0.21 kB
+dist/assets/book-open-Bc3k5g-Y.js                 0.27 kB │ gzip:   0.20 kB
+dist/assets/terrainNavigation-Bw13wj85.js         0.29 kB │ gzip:   0.22 kB
+dist/assets/waterNavigation-CclNuFZm.js           0.29 kB │ gzip:   0.23 kB
+dist/assets/solarNavigation-DBojZYFc.js           0.30 kB │ gzip:   0.24 kB
+dist/assets/ModelSceneBoundary-BQpSP8Y0.js        0.31 kB │ gzip:   0.23 kB
+dist/assets/layers-ECRcasFo.js                    0.42 kB │ gzip:   0.24 kB
+dist/assets/minimize-2-B2k-1Ssm.js                0.42 kB │ gzip:   0.24 kB
+dist/assets/timer-7ke5t_no.js                     0.48 kB │ gzip:   0.32 kB
+dist/assets/zoom-out-D8AFClP3.js                  0.56 kB │ gzip:   0.27 kB
+dist/assets/earthLearningFlow-e5ZPc_no.js         0.59 kB │ gzip:   0.36 kB
+dist/assets/gradeContentLoader-CTPnbzNS.js        0.59 kB │ gzip:   0.36 kB
+dist/assets/reasoningNavigation-BsSCFPf_.js       0.69 kB │ gzip:   0.46 kB
+dist/assets/useAnimationClock-CIetASyg.js         0.92 kB │ gzip:   0.52 kB
+dist/assets/ModelPlaybackBar-B0HcS9Dq.js          0.97 kB │ gzip:   0.61 kB
+dist/assets/createLucideIcon-kETPr3HV.js          1.18 kB │ gzip:   0.68 kB
+dist/assets/lessonThreeDLinks-CC3WoIjZ.js         1.19 kB │ gzip:   0.73 kB
+dist/assets/GradeNoticeBanner-C5rIC51Y.js         1.77 kB │ gzip:   0.82 kB
+dist/assets/solarGeometry-C2G2nShm.js             2.00 kB │ gzip:   1.02 kB
+dist/assets/EarthLessonFollowup-oeHDx0JW.js       2.16 kB │ gzip:   1.06 kB
+dist/assets/learningProgress-DLyNpc5S.js          2.41 kB │ gzip:   0.97 kB
+dist/assets/WaterScene-Y5hmFt9h.js                2.80 kB │ gzip:   1.50 kB
+dist/assets/EarthSystemsPage-CTw7yRVb.js          2.88 kB │ gzip:   1.32 kB
+dist/assets/OrographicScene-C8hiNUzl.js           2.91 kB │ gzip:   1.57 kB
+dist/assets/terrainGeometry-orX6hT5z.js           4.23 kB │ gzip:   2.00 kB
+dist/assets/LevelPage-Daq-a5ns.js                 4.78 kB │ gzip:   1.79 kB
+dist/assets/ActivityUI-Bo9B5qr4.js                5.55 kB │ gzip:   2.32 kB
+dist/assets/TerrainScene-BjAFYrxu.js              6.52 kB │ gzip:   3.00 kB
+dist/assets/SolarScene-_U3pX_eZ.js                6.69 kB │ gzip:   2.68 kB
+dist/assets/LearningUpdate-Dl_yW318.js            8.18 kB │ gzip:   2.95 kB
+dist/assets/jsx-runtime-DyZJNswf.js               8.78 kB │ gzip:   3.33 kB
+dist/assets/ThreeDLibraryPage-Cmx5XQE8.js        14.98 kB │ gzip:   5.29 kB
+dist/assets/contentIndex-Du4bQUvu.js             15.80 kB │ gzip:   1.27 kB
+dist/assets/Reveal-uCIajLaT.js                   16.04 kB │ gzip:   5.06 kB
+dist/assets/GradePage-M_0WdJ-_.js                16.60 kB │ gzip:   5.03 kB
+dist/assets/SolarLearningPage-PvB9UokJ.js        20.03 kB │ gzip:   6.60 kB
+dist/assets/TerrainLearningPage-BA15lOQ-.js      21.33 kB │ gzip:   6.95 kB
+dist/assets/OrographicLearningPage-BK-XSQAL.js   21.56 kB │ gzip:   7.38 kB
+dist/assets/HomePage-2OEBOtpG.js                 22.80 kB │ gzip:   7.61 kB
+dist/assets/earthSystems-FP9wGNJh.js             25.84 kB │ gzip:   8.31 kB
+dist/assets/WaterLearningPage-D5LDdKjR.js        36.84 kB │ gzip:  11.71 kB
+dist/assets/ReasoningLearningPage-CeunOoTr.js    39.22 kB │ gzip:  11.83 kB
+dist/assets/ReviewPage-CAe4yGYp.js               43.89 kB │ gzip:  13.14 kB
+dist/assets/EarthExplorePage-Byr6epTW.js        107.98 kB │ gzip:  30.11 kB
+dist/assets/curriculumData-4qrPnT6h.js          149.07 kB │ gzip:  12.86 kB
+dist/assets/LessonDetailPage-CJ5wsaGg.js        198.53 kB │ gzip:  50.71 kB
+dist/assets/G01MapPage-BO1QlhB1.js              205.93 kB │ gzip:  59.46 kB
+dist/assets/grade8-8ZDS7aen.js                  257.72 kB │ gzip:  60.13 kB
+dist/assets/index-B9gmL1Kj.js                   290.58 kB │ gzip:  92.19 kB
+dist/assets/EarthSystemsPanel-B8dmi2A-.js       390.08 kB │ gzip: 122.09 kB
+dist/assets/lessonLoader-BSaO311T.js            390.87 kB │ gzip: 107.10 kB
+dist/assets/grade6-DpexuY3Q.js                  442.54 kB │ gzip: 103.59 kB
+dist/assets/grade7-DF8s7R4N.js                  450.36 kB │ gzip: 109.25 kB
+dist/assets/grade9-BeAdcle_.js                  545.75 kB │ gzip: 125.53 kB
+dist/assets/OrbitControls-DhrzgdVb.js           636.59 kB │ gzip: 158.41 kB
+dist/assets/grade10-BIc86T9_.js                 666.60 kB │ gzip: 152.98 kB
+dist/assets/grade11-nbSdfyh6.js                 731.42 kB │ gzip: 177.56 kB
+dist/assets/grade12-D-AJM1Yf.js                 799.54 kB │ gzip: 177.02 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.70s
+npm notice
+npm notice New major version of npm available! 11.9.0 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

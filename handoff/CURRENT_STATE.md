@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 02/12 — Mây, linh thú rồng giấy thử nghiệm, v81
+
+Theo yêu cầu, thêm Mây tại đầu **trang chủ /**, có chỗ riêng trong bố cục và hàng riêng trên điện thoại. Rồng giấy SVG nhìn theo chuột, nghiêng đầu; bấm/chạm/kích hoạt nút để vẫy tay 520ms và luân phiên bốn lời chào. Escape đặt lại lời chào. Tối đa một frame theo con trỏ đang chờ; ngừng/reset/cleanup khi khuất hoặc rời trang. Giữ giảm chuyển động của thiết bị, không thêm công tắc tắt. Source `55fcb32e19b0e7298cea7f3178a1ace498c25236`; đọc `handoff/MASCOT_PROTOTYPE_2026-12-02.md`.
+
+**473 kiểm thử, TypeScript, build, 10 kiểm thử mục tiêu và ba ngân sách mã đạt**; 102 hash gói build cục bộ khớp. Giữ 397 file cũ khác, bảy bank, 196 bản biên tập, tiến độ và mô hình. Đã xem preview SVG tĩnh; chưa thử trực tiếp trong trình duyệt/thiết bị thật. Giữ nguyên tiến độ nghiệm thu và mốc 03/12. Đây là bản thử riêng, không phải U81 backlog. Các mục dưới là lịch sử.
+
 ## 02/12 — animation mặc định, bỏ nút tắt trên web, v80
 
 Theo yêu cầu mới, animation mặc định bật; header không còn nút Giảm chuyển động, provider bỏ API/lựa chọn thủ công và không đọc/lưu giá trị `geoeasy_reduce_motion` cũ. Giữ ngoại lệ accessibility của thiết bị và nút phát/tạm dừng3D đã thông báo. Source `c58c4e7095e6d3af78eb70eb7a628b2245450267`; đọc `handoff/DEFAULT_ANIMATION_2026-12-02.md`. Không phải U80 trong backlog.

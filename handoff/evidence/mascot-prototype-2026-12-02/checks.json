@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "55fcb32e19b0e7298cea7f3178a1ace498c25236",
+  "testsPassed": 473,
+  "testsFailed": 0,
+  "newTests": 5,
+  "targetTestsPassed": 10,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "prototypeRoute": "/",
+  "placement": "normal-flow reserved homehero column;mobile row;no fixed overlay",
+  "gazeRange": {
+    "eyeXpx": 3.5,
+    "eyeYpx": 2.5,
+    "headXpx": 2,
+    "headYpx": 1.5,
+    "headTiltDeg": 4
+  },
+  "maxPendingPointerFrames": 1,
+  "idleAnimationLoop": false,
+  "greetingDurationMs": 520,
+  "greetingMessages": 4,
+  "nativeButtonKeyboardTouchSupported": true,
+  "deviceReducedMotionPreserved": true,
+  "staticSVGArtworkPreviewInspected": true,
+  "staticPreviewIsNotBrowserScreenshot": true,
+  "protectedUnchangedAppAndAssetFiles": 397,
+  "fullGradeBankFilesByteIdentical": 7,
+  "authoredLessonRevisionsPreserved": 196,
+  "studentProgressPreserved": true,
+  "newDependencies": 0,
+  "otherCoreRoutesExcludeHomeCode": true,
+  "browserCasesRun": 0,
+  "academicBaseline": "unchanged;196in_review/0provisional",
+  "calibration": "unverified",
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 125271,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 171448,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 297448,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "validation": "handoff/evidence/mascot-prototype-2026-12-02/checks.json",
+  "browserQA": "0actual browser/device cases;React/DOM/frame fixtures andstaticSVG raster inspection only",
+  "sourceBuild": {
+    "sourceCommit": "55fcb32e19b0e7298cea7f3178a1ace498c25236",
+    "clean": true,
+    "archiveFiles": 102,
+    "archiveFileHashesVerified": 102
+  }
+}
