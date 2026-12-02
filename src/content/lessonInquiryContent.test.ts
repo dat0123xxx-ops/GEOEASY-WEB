@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {GRADE_LEARNING_CONTENT} from './learningContent';
 import {getLessonDetailContent} from './lessonData';
 import protectedBanks from '../utils/fixtures/inquiryProtectedBanks.json';
+import gentleProtectedBanks from '../utils/fixtures/gentleEntryProtectedBanks.json';
 import type {InquiryQuestion} from '../types/learning';
 
 test('Socratic editing adds only the requested learning path and preserves every v74 source text, heading, bank and study guide',()=>{
@@ -13,6 +14,24 @@ test('Socratic editing adds only the requested learning path and preserves every
     const actual=createHash('sha256').update(JSON.stringify(snapshot)).digest('hex');
     assert.equal(actual,protectedBanks[grade as keyof typeof protectedBanks],grade);
   }
+});
+
+test('guided entry changes preserve the full lesson content and all 757 review questions; all 543 entries provide a short reading before a single short question',()=>{
+  let entries=0;
+  for(const [grade,bank]of Object.entries(GRADE_LEARNING_CONTENT)){
+    const snapshot=structuredClone(bank);
+    for(const lesson of snapshot.lessons)for(const section of lesson.inquiryPath!.sections)delete (section as Partial<typeof section>).question;
+    assert.equal(createHash('sha256').update(JSON.stringify(snapshot)).digest('hex'),gentleProtectedBanks[grade as keyof typeof gentleProtectedBanks],grade);
+    for(const lesson of bank.lessons)for(const section of lesson.inquiryPath!.sections){
+      const q=section.question;entries++;
+      const preparation=q.preparation;assert(preparation,q.id);assert(preparation.trim(),q.id);
+      assert(preparation.trim().split(/\s+/).length<=65,q.id);
+      assert(q.prompt.trim().split(/\s+/).length<=30,q.id);
+      assert.equal((q.prompt.match(/\?/g)??[]).length,1,q.id);
+      assert(!/[×÷]/.test(q.prompt),q.id);
+    }
+  }
+  assert.equal(entries,543);
 });
 
 test('all 196 lessons have a question before every main heading and three to five sourced review questions covering the lesson',()=>{

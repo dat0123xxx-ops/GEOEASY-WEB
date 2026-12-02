@@ -8,6 +8,7 @@ import {getLessonDetailContent} from '../content/lessonData';
 import {INQUIRY_STORAGE_KEY} from './lessonInquiry';
 import type {LessonDetailContent} from '../types/lessonEngine';
 import type {InquiryQuestion} from '../types/learning';
+import {LessonEntryQuestion} from '../features/lessons/engine/LessonEntryQuestion';
 
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as typeof globalThis&{IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
@@ -40,6 +41,8 @@ test('wrong attempts stay locked in both modes; correct answers unlock only thei
   assert.match(textOf(article(0)),/Hãy giữ cùng điều kiện/);assert.doesNotMatch(textOf(article(0)),/Lời giải q0|BÍ MẬT/);
   assert.equal(article(0).findAllByProps({'data-result':'correct'}).length,0);
   await mode('Học chi tiết');assert.doesNotMatch(textOf(article(0)),/CHI TIẾT BÍ MẬT/);
+  await choose(0,'C');await check(0);assert.match(textOf(article(0)),/Mình cùng tìm ý phù hợp/);assert.match(textOf(article(0)),/Lời giải q0/);
+  assert.doesNotMatch(textOf(tree.root),/BÍ MẬT|Ôn tập mới/);assert.equal(article(0).findAllByProps({'data-result':'correct'}).length,0);
   await choose(0,'B');await check(0);assert.match(textOf(article(0)),/CHI TIẾT BÍ MẬT 0/);assert.match(textOf(article(0)),/Lời giải q0/);assert.equal(focusCount,1);
   assert.doesNotMatch(textOf(article(1)),/BÍ MẬT/);assert.doesNotMatch(textOf(tree.root),/Ôn tập mới/);
   await mode('Ghi nhớ nhanh');assert.match(textOf(article(0)),/Ý CHÍNH BÍ MẬT 0/);assert.doesNotMatch(textOf(article(0)),/CHI TIẾT BÍ MẬT/);
@@ -53,4 +56,26 @@ test('wrong attempts stay locked in both modes; correct answers unlock only thei
   await act(async()=>tree.update(wrap(makeLesson('revision-2'))));assert.doesNotMatch(textOf(tree.root),/BÍ MẬT|Ôn tập mới/);
   assert.match(textOf(tree.root),/Đã mở 0\/2/);
  }finally{if(tree)await act(async()=>tree.unmount());for(const [key,d]of previous)if(d)Object.defineProperty(globalThis,key,d);else Reflect.deleteProperty(globalThis,key);}
+});
+
+test('a learner can read the preparation and request a hint before answering; repeated wrong answers guide without emitting an unlock',async()=>{
+ let tree:any;const correctCalls:string[]=[];
+ const question={...q('guided'),preparation:'THÔNG TIN NỀN ĐÃ CHO'};
+ const button=(name:string)=>tree.root.findAllByType('button').find((n:any)=>textOf(n)===name);
+ const choose=async(answer:string)=>act(async()=>tree.root.findAllByType('input').find((n:any)=>n.props.value===answer).props.onChange());
+ try{
+  await act(async()=>{tree=create(React.createElement(LessonEntryQuestion,{question,unlocked:false,onCorrect:answer=>correctCalls.push(answer)}));});
+  assert.match(textOf(tree.root),/THÔNG TIN NỀN ĐÃ CHO/);assert.match(textOf(tree.root),/không tính điểm/);
+  assert.equal(button('Kiểm tra và mở nội dung').props.disabled,true);
+  const hintButton=button('Em cần gợi ý'),hintId=hintButton.props['aria-controls'];
+  assert.equal(tree.root.findByProps({id:hintId}).props.hidden,true);
+  await act(async()=>hintButton.props.onClick());assert.equal(tree.root.findByProps({id:hintId}).props.hidden,false);assert.equal(button('Ẩn gợi ý').props['aria-expanded'],true);
+  assert.deepEqual(correctCalls,[]);assert.doesNotMatch(textOf(tree.root),/Mình cùng tìm ý phù hợp/);
+  await choose('A');await act(async()=>button('Kiểm tra và mở nội dung').props.onClick());assert.deepEqual(correctCalls,[]);
+  await choose('D');await act(async()=>button('Kiểm tra và mở nội dung').props.onClick());
+  assert.match(textOf(tree.root),/Mình cùng tìm ý phù hợp/);assert.deepEqual(correctCalls,[]);
+  assert.equal(tree.root.findAllByProps({'data-result':'correct'}).length,0);
+  await choose('B');assert.deepEqual(correctCalls,[]);
+  await act(async()=>button('Kiểm tra và mở nội dung').props.onClick());assert.deepEqual(correctCalls,['B']);
+ }finally{if(tree)await act(async()=>tree.unmount());}
 });

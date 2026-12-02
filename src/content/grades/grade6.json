@@ -566,31 +566,32 @@
             "sectionId": "geo6-mo-dau-sgk-1",
             "question": {
               "id": "geo6-mo-dau-sgk-1-entry-v1",
-              "prompt": "Hai bản tin giả định ghi lượng mưa cùng một nơi nhưng một bản theo ngày, một bản theo tháng. Trước khi so sánh, em cần làm gì?",
+              "prompt": "Trước khi so hai số liệu lượng mưa, em nên xem gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Kiểm tra thời gian và đơn vị của hai số liệu."
+                  "text": "Nơi đo, thời gian và đơn vị."
                 },
                 {
                   "id": "B",
-                  "text": "So hai con số ngay vì đều ghi cùng địa điểm."
+                  "text": "Chỉ chọn số lượng mưa lớn nhất."
                 },
                 {
                   "id": "C",
-                  "text": "Coi số theo tháng là lượng mưa của mỗi ngày."
+                  "text": "Cộng hai số ngay, bỏ qua thời gian đo."
                 },
                 {
                   "id": "D",
-                  "text": "Chia số theo tháng cho 12 để đổi sang số theo ngày."
+                  "text": "Chỉ xem nơi đo, bỏ qua đơn vị."
                 }
               ],
               "answer": "A",
-              "hint": "Hai số đang mô tả cùng khoảng thời gian chưa?",
-              "explanation": "So sánh cần cùng thời gian, phạm vi và đơn vị; ảnh rõ không thay được thông tin này.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Số liệu lượng mưa cần ghi rõ nơi đo, thời gian và đơn vị. Muốn so hai số liệu, em xem các thông tin này trước.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Số liệu lượng mưa cần ghi rõ nơi đo, thời gian và đơn vị. Muốn so hai số liệu, em xem các thông tin này trước."
             },
             "keyIdeas": [
               "Địa lí tìm hiểu đặc điểm và quan hệ của các sự vật, hiện tượng trên Trái Đất.",
@@ -603,31 +604,32 @@
             "sectionId": "geo6-mo-dau-sgk-2",
             "question": {
               "id": "geo6-mo-dau-sgk-2-entry-v1",
-              "prompt": "Hai sườn núi giả định có lượng mưa khác nhau. Để kiểm tra giả thuyết hướng gió mang ẩm góp phần tạo khác biệt, nên ưu tiên tư liệu nào?",
+              "prompt": "Thông tin nào giúp tìm hiểu mưa khác nhau ở hai sườn núi?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ diện tích hai sườn, không có thông tin hướng gió."
+                  "text": "Chỉ diện tích hai sườn, không biết hướng gió."
                 },
                 {
                   "id": "B",
-                  "text": "Hướng gió và vị trí hai sườn so với luồng khí ẩm."
+                  "text": "Hướng gió tới hai sườn núi."
                 },
                 {
                   "id": "C",
-                  "text": "Chỉ nhiệt độ một buổi ở nơi xa núi."
+                  "text": "Chỉ tên hai sườn, không biết hướng gió."
                 },
                 {
                   "id": "D",
-                  "text": "Chỉ số ngày quan sát, không ghi hướng hay nguồn gió."
+                  "text": "Chỉ số ngày quan sát, không ghi hướng gió."
                 }
               ],
               "answer": "B",
-              "hint": "Tư liệu nào cho phép đối chiếu trực tiếp điều giả thuyết đang nói tới?",
-              "explanation": "Hướng gió, nguồn ẩm và vị trí sườn giúp kiểm tra giả thuyết đã nêu; các tư liệu chỉ có diện tích, thời gian hoặc nhiệt ở xa chưa trực tiếp kiểm tra quan hệ đó.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Môn Địa lí tìm hiểu thiên nhiên và đời sống con người. Khi muốn biết vì sao hai sườn núi có mưa khác nhau, em có thể quan sát hướng gió.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Môn Địa lí tìm hiểu thiên nhiên và đời sống con người. Khi muốn biết vì sao hai sườn núi có mưa khác nhau, em có thể quan sát hướng gió."
             },
             "keyIdeas": [
               "Địa lí bắt đầu từ câu hỏi ở đâu, như thế nào và vì sao.",
@@ -638,31 +640,32 @@
             "sectionId": "geo6-mo-dau-sgk-3",
             "question": {
               "id": "geo6-mo-dau-sgk-3-entry-v1",
-              "prompt": "Lớp dự định tham quan ngoài trời vào ngày mai. Thông tin nào trực tiếp giúp điều chỉnh kế hoạch theo điều kiện tự nhiên?",
+              "prompt": "Đi tham quan ngày mai, em nên xem thông tin nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Ảnh nơi đến vào một ngày nắng nhiều năm trước."
+                  "text": "Thời tiết của năm ngoái."
                 },
                 {
                   "id": "B",
-                  "text": "Lượng mưa trung bình của một địa phương khác."
+                  "text": "Một bức ảnh không ghi ngày."
                 },
                 {
                   "id": "C",
-                  "text": "Dự báo và cảnh báo thời tiết mới cho nơi đến."
+                  "text": "Dự báo thời tiết ngày mai tại nơi đến."
                 },
                 {
                   "id": "D",
-                  "text": "Nhiệt độ trung bình của cả nước năm trước."
+                  "text": "Nhiệt độ ở một nơi rất xa."
                 }
               ],
               "answer": "C",
-              "hint": "Quyết định này cần thông tin cho địa điểm và thời gian nào?",
-              "explanation": "Dự báo đúng nơi, đúng ngày hỗ trợ kế hoạch trước mắt; số trung bình và ảnh cũ không cho thời tiết ngày mai.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Trước một buổi đi chơi ngoài trời, dự báo thời tiết cho đúng nơi và đúng ngày giúp em chuẩn bị.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Trước một buổi đi chơi ngoài trời, dự báo thời tiết cho đúng nơi và đúng ngày giúp em chuẩn bị."
             },
             "keyIdeas": [
               "Kiến thức địa lí hỗ trợ chọn đường đi, mùa vụ và sử dụng tài nguyên.",
@@ -828,7 +831,7 @@
             "sectionId": "geo6-b01-sgk-1",
             "question": {
               "id": "geo6-b01-sgk-1-entry-v1",
-              "prompt": "Trên quả cầu giả định, một đường tròn nằm giữa hai cực, cách đều hai cực. Đường này thuận tiện nhất để làm mốc chia gì?",
+              "prompt": "Xích đạo chia Trái Đất thành hai nửa nào?",
               "options": [
                 {
                   "id": "A",
@@ -848,13 +851,14 @@
                 }
               ],
               "answer": "C",
-              "hint": "Hãy nghĩ đến vị trí hai cực ở hai phía của đường tròn.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Đường tròn giữa hai cực là Xích đạo, mốc chia bán cầu Bắc và Nam.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-noaa-lat",
                 "g6-noaa-lon"
-              ]
+              ],
+              "preparation": "Xích đạo là đường tròn chia Trái Đất thành hai nửa: bán cầu Bắc và bán cầu Nam."
             },
             "keyIdeas": [
               "Kinh tuyến nối hai cực; các vĩ tuyến song song với Xích đạo và nhỏ dần về cực.",
@@ -866,7 +870,7 @@
             "sectionId": "geo6-b01-sgk-2",
             "question": {
               "id": "geo6-b01-sgk-2-entry-v1",
-              "prompt": "Quy ước ghi vĩ độ trước, kinh độ sau; B là Bắc, T là Tây. Điểm giả định P (15°B, 40°T) nằm ở đâu?",
+              "prompt": "Điểm ghi 15°B, 40°T nằm ở phía nào?",
               "options": [
                 {
                   "id": "A",
@@ -886,13 +890,14 @@
                 }
               ],
               "answer": "D",
-              "hint": "Đọc riêng ý nghĩa của từng chữ chỉ hướng.",
+              "hint": "Ghép hai chữ chỉ hướng: B là Bắc và T là Tây.",
               "explanation": "15°B là vĩ độ Bắc, 40°T là kinh độ Tây; ghép hai hướng xác định được vị trí.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-noaa-lat",
                 "g6-noaa-lon"
-              ]
+              ],
+              "preparation": "Quy ước ghi vĩ độ trước, kinh độ sau. B là Bắc, T là Tây: vĩ độ Bắc ở phía bắc Xích đạo, kinh độ Tây ở phía tây kinh tuyến gốc."
             },
             "keyIdeas": [
               "Vĩ độ từ 0° đến 90° Bắc hoặc Nam; kinh độ từ 0° đến 180° Đông hoặc Tây.",
@@ -1073,7 +1078,7 @@
             "sectionId": "geo6-b02-sgk-1",
             "question": {
               "id": "geo6-b02-sgk-1-entry-v1",
-              "prompt": "Em muốn thể hiện toàn bộ mặt cầu trên một tờ giấy phẳng. Khó khăn nào cần tính đến?",
+              "prompt": "Vẽ toàn bộ mặt cầu lên giấy gặp khó khăn gì?",
               "options": [
                 {
                   "id": "A",
@@ -1093,12 +1098,13 @@
                 }
               ],
               "answer": "D",
-              "hint": "So sánh bề mặt quả cầu với tờ giấy.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Bản đồ biểu hiện bề mặt cong trên mặt phẳng bằng cơ sở toán học nên phải chấp nhận biến dạng.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-map-reading-u21"
-              ]
+              ],
+              "preparation": "Quả địa cầu có mặt cong; tờ giấy có mặt phẳng. Chuyển hình trên mặt cong sang giấy sẽ làm một số hình dạng hoặc kích thước thay đổi."
             },
             "keyIdeas": [
               "Bản đồ thể hiện thu nhỏ bề mặt Trái Đất trên mặt phẳng bằng cơ sở toán học và kí hiệu.",
@@ -1110,7 +1116,7 @@
             "sectionId": "geo6-b02-sgk-2",
             "question": {
               "id": "geo6-b02-sgk-2-entry-v1",
-              "prompt": "Hai bản đồ thế giới làm cùng một đảo trông rộng khác nhau. Cách kiểm tra hợp lí là gì?",
+              "prompt": "Muốn so diện tích đảo, em nên kiểm tra gì?",
               "options": [
                 {
                   "id": "A",
@@ -1130,12 +1136,13 @@
                 }
               ],
               "answer": "A",
-              "hint": "Cách trải mặt cầu có thể ảnh hưởng hình dạng trên giấy ra sao?",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Các lưới kinh, vĩ tuyến phản ánh phép chiếu khác nhau; kích thước nhìn thấy có thể bị biến dạng.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-projections-u21"
-              ]
+              ],
+              "preparation": "Phép chiếu là cách đưa bề mặt cong lên bản đồ phẳng. Các cách chiếu có thể làm cùng một đảo trông to nhỏ khác nhau."
             },
             "keyIdeas": [
               "Mẫu hình nón có kinh tuyến hội tụ, vĩ tuyến dạng cung; mẫu hình trụ có lưới thẳng vuông góc.",
@@ -1146,11 +1153,11 @@
             "sectionId": "geo6-b02-sgk-3",
             "question": {
               "id": "geo6-b02-sgk-3-entry-v1",
-              "prompt": "Trên bản đồ đã xoay, mũi tên Bắc chỉ sang phải trang. Từ P đi theo phía dưới trang thì đang đi hướng nào?",
+              "prompt": "Trên bản đồ này, bên phải trang là hướng nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Nam."
+                  "text": "Tây."
                 },
                 {
                   "id": "B",
@@ -1158,20 +1165,21 @@
                 },
                 {
                   "id": "C",
-                  "text": "Tây."
+                  "text": "Bắc."
                 },
                 {
                   "id": "D",
-                  "text": "Bắc."
+                  "text": "Nam."
                 }
               ],
               "answer": "B",
-              "hint": "Dùng một hình chữ thập chỉ hướng rồi xoay theo mũi tên của bản đồ.",
-              "explanation": "Nếu Bắc ở bên phải thì Đông ở phía dưới, Nam bên trái và Tây phía trên trang.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Khi mũi tên Bắc chỉ lên trên trang, Đông ở bên phải, Tây ở bên trái và Nam ở phía dưới.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-map-reading-u21"
-              ]
+              ],
+              "preparation": "Khi mũi tên Bắc chỉ lên trên trang, Đông ở bên phải, Tây ở bên trái và Nam ở phía dưới."
             },
             "keyIdeas": [
               "Xác định điểm xuất phát rồi đọc lưới kinh, vĩ tuyến hoặc mũi tên Bắc.",
@@ -1338,7 +1346,7 @@
             "sectionId": "geo6-b03-sgk-1",
             "question": {
               "id": "geo6-b03-sgk-1-entry-v1",
-              "prompt": "Hai bản đồ giả định in cùng khổ, tỉ lệ 1:10 000 và 1:100 000. Bản đồ nào thường cho phép thể hiện rõ hơn các ngõ nhỏ của một khu phố?",
+              "prompt": "Muốn xem rõ ngõ nhỏ, em nên chọn bản đồ nào?",
               "options": [
                 {
                   "id": "A",
@@ -1358,13 +1366,14 @@
                 }
               ],
               "answer": "B",
-              "hint": "Với 1 cm trên giấy, bản đồ nào bao quát đoạn thực tế ngắn hơn?",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "1 cm ở tỉ lệ 1:10 000 chỉ 100 m, nhỏ hơn 1 km ở 1:100 000 nên thường biểu hiện chi tiết hơn.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-map-reading-u21",
                 "g6-topo"
-              ]
+              ],
+              "preparation": "Với hai bản đồ cùng khổ giấy, bản đồ tỉ lệ 1:10 000 thường thể hiện chi tiết hơn bản đồ 1:100 000."
             },
             "keyIdeas": [
               "Tỉ lệ 1:n cho biết 1 đơn vị trên bản đồ bằng n đơn vị ngoài thực tế.",
@@ -1377,7 +1386,7 @@
             "sectionId": "geo6-b03-sgk-2",
             "question": {
               "id": "geo6-b03-sgk-2-entry-v1",
-              "prompt": "Bản đồ giả định cho biết 1 cm ứng với 100 000 cm ngoài thực tế. Một đoạn thẳng đo được 3 cm trên bản đồ tương ứng khoảng cách thực tế bao nhiêu?",
+              "prompt": "Đoạn 3 cm trong ví dụ tương ứng bao nhiêu ki-lô-mét?",
               "options": [
                 {
                   "id": "A",
@@ -1397,12 +1406,13 @@
                 }
               ],
               "answer": "C",
-              "hint": "Nhân số đo với mẫu số rồi đổi từ cm sang km.",
+              "hint": "Gợi mở đã cho sẵn kết quả của đoạn 3 cm. Em tìm đúng đơn vị km.",
               "explanation": "3 × 100 000 = 300 000 cm = 3 km; đây là khoảng cách của đoạn được đo.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-map-reading-u21"
-              ]
+              ],
+              "preparation": "Ví dụ giả định: trên bản đồ này, 1 cm tương ứng 1 km ngoài thực tế; đoạn dài 3 cm tương ứng 3 km."
             },
             "keyIdeas": [
               "Khoảng cách thực tế bằng độ dài bản đồ nhân mẫu số tỉ lệ, với cùng đơn vị.",
@@ -1621,7 +1631,7 @@
             "sectionId": "geo6-b04-sgk-1",
             "question": {
               "id": "geo6-b04-sgk-1-entry-v1",
-              "prompt": "Hai bản đồ dùng cùng màu xanh nhưng một bản chú giải là rừng, bản kia là vùng thấp. Em nên hiểu vùng xanh ra sao?",
+              "prompt": "Em nên hiểu vùng xanh ra sao?",
               "options": [
                 {
                   "id": "A",
@@ -1646,7 +1656,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-map-reading-u21"
-              ]
+              ],
+              "preparation": "Hai bản đồ dùng cùng màu xanh nhưng một bản chú giải là rừng, bản kia là vùng thấp. Cùng một màu có thể biểu hiện đối tượng khác nhau; chú giải của chính bản đồ quyết định cách đọc."
             },
             "keyIdeas": [
               "Kí hiệu điểm thể hiện địa điểm, đường thể hiện đối tượng kéo dài, diện tích thể hiện phạm vi.",
@@ -1658,7 +1669,7 @@
             "sectionId": "geo6-b04-sgk-2",
             "question": {
               "id": "geo6-b04-sgk-2-entry-v1",
-              "prompt": "Em cần tìm ranh giới các tỉnh trong một năm xác định. Tư liệu nào phù hợp nhất?",
+              "prompt": "Tư liệu nào phù hợp nhất?",
               "options": [
                 {
                   "id": "A",
@@ -1682,7 +1693,8 @@
               "explanation": "Bản đồ hành chính thể hiện đơn vị, ranh giới và trung tâm; mốc năm cần khớp yêu cầu.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Em cần tìm ranh giới các tỉnh trong một năm xác định. Bản đồ hành chính thể hiện đơn vị, ranh giới và trung tâm; mốc năm cần khớp yêu cầu."
             },
             "keyIdeas": [
               "Đọc tên, lãnh thổ, thời gian rồi đến tỉ lệ, chú giải, hướng và đối tượng cần tìm.",
@@ -1694,7 +1706,7 @@
             "sectionId": "geo6-b04-sgk-3",
             "question": {
               "id": "geo6-b04-sgk-3-entry-v1",
-              "prompt": "Từ nhà đến trường có hai tuyến giả định: X dài 1,1 km đang đóng, Y dài 1,6 km đang mở. Nếu cần một tuyến đi được, chọn kết luận nào?",
+              "prompt": "Nếu cần một tuyến đi được, chọn kết luận nào?",
               "options": [
                 {
                   "id": "A",
@@ -1719,7 +1731,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-map-reading-u21"
-              ]
+              ],
+              "preparation": "Từ nhà đến trường có hai tuyến giả định: X dài 1,1 km đang đóng, Y dài 1,6 km đang mở. Điều kiện mở đường là dữ kiện thiết yếu; chưa có tốc độ và giao thông nên chưa kết luận tuyến nhanh nhất."
             },
             "keyIdeas": [
               "Xác định nơi đi, nơi đến và hướng; kiểm tra các tuyến nối cùng điều kiện sử dụng.",
@@ -1931,31 +1944,32 @@
             "sectionId": "geo6-b05-sgk-1",
             "question": {
               "id": "geo6-b05-sgk-1-entry-v1",
-              "prompt": "Hai bạn nhớ đường tới thư viện bằng những mốc khác nhau. Bản vẽ của cả hai đều giúp họ đến đúng nơi. Điều này gợi ra đặc điểm nào?",
+              "prompt": "Vì sao hai bạn có thể vẽ lược đồ trí nhớ khác nhau?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Hai bản vẽ phải đúng cùng một tỉ lệ vì cùng tới thư viện."
+                  "text": "Chỉ một người được phép nhớ đường."
                 },
                 {
                   "id": "B",
-                  "text": "Lược đồ trí nhớ mang dấu ấn trải nghiệm cá nhân."
+                  "text": "Mỗi bạn có trải nghiệm và mốc ghi nhớ riêng."
                 },
                 {
                   "id": "C",
-                  "text": "Hai bản vẽ phải có mọi địa điểm của khu vực mới hữu ích."
+                  "text": "Mọi người phải nhớ cùng một mốc."
                 },
                 {
                   "id": "D",
-                  "text": "Bạn nhớ nhiều mốc hơn luôn có khoảng cách vẽ chính xác hơn."
+                  "text": "Lược đồ trí nhớ luôn giống bản đồ in."
                 }
               ],
               "answer": "B",
-              "hint": "Có thể nhớ cùng một không gian qua các trải nghiệm khác nhau không?",
-              "explanation": "Thông tin không gian trong trí nhớ có tính cá nhân; bản vẽ không mặc nhiên là bản đồ đúng tỉ lệ.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Lược đồ trí nhớ là hình vẽ dựa vào những nơi và đường đi em nhớ. Hai người có thể nhớ các mốc khác nhau.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Lược đồ trí nhớ là hình vẽ dựa vào những nơi và đường đi em nhớ. Hai người có thể nhớ các mốc khác nhau."
             },
             "keyIdeas": [
               "Lược đồ trí nhớ là thông tin không gian được lưu trong trí óc; bản vẽ biểu hiện các mốc, vị trí và đường nối đã nhớ.",
@@ -1967,7 +1981,7 @@
             "sectionId": "geo6-b05-sgk-2",
             "question": {
               "id": "geo6-b05-sgk-2-entry-v1",
-              "prompt": "Bạn cần vẽ đường từ nhà đến sân bóng cho người chưa từng đi. Chi tiết nào nên bổ sung cho chuỗi mốc đã nhớ?",
+              "prompt": "Chi tiết nào nên bổ sung cho chuỗi mốc đã nhớ?",
               "options": [
                 {
                   "id": "A",
@@ -1991,7 +2005,8 @@
               "explanation": "Thứ tự mốc và hướng từng chặng giúp theo tuyến; trái, phải phải gắn với chiều đi.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Bạn cần vẽ đường từ nhà đến sân bóng cho người chưa từng đi. Thứ tự mốc và hướng từng chặng giúp theo tuyến; trái, phải phải gắn với chiều đi."
             },
             "keyIdeas": [
               "Hồi tưởng, chọn mốc, sắp xếp vị trí rồi thêm tên, kí hiệu và hướng.",
@@ -2158,33 +2173,34 @@
             "sectionId": "geo6-b06-sgk-1",
             "question": {
               "id": "geo6-b06-sgk-1-entry-v1",
-              "prompt": "Một sơ đồ ghi các hành tinh theo thứ tự Thuỷ–Kim–Trái Đất–Hoả nhưng vẽ cách đều. Em có thể rút ra điều gì?",
+              "prompt": "Trái Đất đứng thứ mấy trong thứ tự trên?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Các khoảng cách giữa bốn hành tinh đều bằng nhau."
+                  "text": "Thứ nhất từ Mặt Trời."
                 },
                 {
                   "id": "B",
-                  "text": "Trái Đất ở đúng giữa khoảng cách từ Mặt Trời tới Sao Hoả."
+                  "text": "Thứ hai từ Mặt Trời."
                 },
                 {
                   "id": "C",
-                  "text": "Trái Đất đứng thứ ba từ Mặt Trời; chưa đọc được khoảng cách thật."
+                  "text": "Thứ ba từ Mặt Trời."
                 },
                 {
                   "id": "D",
-                  "text": "Có thể đo khoảng cách thật trực tiếp bằng khoảng trống trên sơ đồ."
+                  "text": "Thứ tư từ Mặt Trời."
                 }
               ],
               "answer": "C",
-              "hint": "Sơ đồ đã cho thứ tự hay đã cho thang khoảng cách?",
-              "explanation": "Thứ tự được nêu rõ, còn khoảng cách cách đều chỉ là cách trình bày giản lược.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Từ Mặt Trời ra ngoài, bốn hành tinh đầu là Thủy tinh, Kim tinh, Trái Đất, Hỏa tinh. Sơ đồ thứ tự không nhất thiết vẽ đúng khoảng cách.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-earth",
                 "g6-nasa-planets-u22"
-              ]
+              ],
+              "preparation": "Từ Mặt Trời ra ngoài, bốn hành tinh đầu là Thủy tinh, Kim tinh, Trái Đất, Hỏa tinh. Sơ đồ thứ tự không nhất thiết vẽ đúng khoảng cách."
             },
             "keyIdeas": [
               "Hệ Mặt Trời có Mặt Trời và các thiên thể chuyển động quanh; Trái Đất là hành tinh thứ ba trong tám hành tinh.",
@@ -2198,7 +2214,7 @@
             "sectionId": "geo6-b06-sgk-2",
             "question": {
               "id": "geo6-b06-sgk-2-entry-v1",
-              "prompt": "Một quả cầu có bán kính 6 cm. Nếu muốn so đường kính với bán kính, kết luận nào đúng?",
+              "prompt": "Đường kính quả cầu trong ví dụ dài bao nhiêu?",
               "options": [
                 {
                   "id": "A",
@@ -2218,13 +2234,14 @@
                 }
               ],
               "answer": "D",
-              "hint": "Đường qua tâm nối hai điểm đối diện gồm mấy bán kính?",
+              "hint": "Em chỉ cần đọc số đo đường kính đã cho trong gợi mở.",
               "explanation": "Đường kính bằng hai lần bán kính; phép so này cũng giúp tránh nhầm số bán kính Trái Đất với đường kính.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-earth",
                 "g6-noaa-shape-u22"
-              ]
+              ],
+              "preparation": "Đường kính đi qua tâm, dài bằng hai bán kính. Quả cầu trong ví dụ có bán kính 6 cm, đường kính 12 cm."
             },
             "keyIdeas": [
               "Trái Đất gần hình cầu, hơi dẹt ở cực; ảnh không gian và bóng khi nguyệt thực là bằng chứng.",
@@ -2450,7 +2467,7 @@
             "sectionId": "geo6-b07-sgk-1",
             "question": {
               "id": "geo6-b07-sgk-1-entry-v1",
-              "prompt": "Trong mô hình giản lược, đèn cố định chiếu ngang một quả cầu; chấm P ở Xích đạo, trục cầu đặt thẳng đứng. Khi xoay cầu từ tây sang đông đủ một vòng, P sẽ thay đổi thế nào?",
+              "prompt": "Khi Trái Đất tự quay, một nơi thay đổi thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -2470,12 +2487,13 @@
                 }
               ],
               "answer": "D",
-              "hint": "Theo dõi một chấm gắn trên cầu trong cả vòng quay.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Tự quay làm chấm đi qua hai phần sáng và tối; Trái Đất quay từ tây sang đông.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-earth"
-              ]
+              ],
+              "preparation": "Phần Trái Đất được Mặt Trời chiếu sáng có ban ngày; phần khuất sáng có ban đêm. Trái Đất tự quay làm một nơi lần lượt qua hai phần này."
             },
             "keyIdeas": [
               "Trái Đất tự quay từ tây sang đông; nhìn từ cực Bắc là ngược chiều kim đồng hồ.",
@@ -2488,7 +2506,7 @@
             "sectionId": "geo6-b07-sgk-2",
             "question": {
               "id": "geo6-b07-sgk-2-entry-v1",
-              "prompt": "Hai nơi giả định dùng UTC+2 và UTC+7. Khi nơi UTC+2 là 10 giờ cùng ngày, nơi UTC+7 là mấy giờ?",
+              "prompt": "Trong ví dụ, nơi UTC+7 đang là mấy giờ?",
               "options": [
                 {
                   "id": "A",
@@ -2508,13 +2526,14 @@
                 }
               ],
               "answer": "A",
-              "hint": "So độ lệch của hai múi giờ, không cộng cả hai độ lệch vào nhau.",
+              "hint": "Tìm giờ của đúng nơi UTC+7 trong gợi mở; em không cần tự tính múi giờ.",
               "explanation": "Chênh lệch là 7 − 2 = 5 giờ; nơi UTC+7 đi trước nên là 15 giờ.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-earth",
                 "g6-noaa-coriolis"
-              ]
+              ],
+              "preparation": "Ví dụ giả định: nơi UTC+7 đi trước nơi UTC+2 là 5 giờ. Khi nơi UTC+2 là 10 giờ, nơi UTC+7 là 15 giờ cùng ngày."
             },
             "keyIdeas": [
               "Dạng cầu tạo phần sáng, tối; tự quay làm ngày đêm luân phiên ở phần lớn nơi trên Trái Đất.",
@@ -2734,32 +2753,33 @@
             "sectionId": "geo6-b08-sgk-1",
             "question": {
               "id": "geo6-b08-sgk-1-entry-v1",
-              "prompt": "Hai mô hình cùng cho quả cầu chuyển động quanh đèn. Một mô hình giữ trục nghiêng cùng hướng, mô hình kia để trục luôn thẳng đứng so mặt quỹ đạo. Để tìm hiểu mùa, cần chú ý khác biệt nào?",
+              "prompt": "Đặc điểm nào giúp giải thích sự thay đổi các mùa?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Cách trục nghiêng làm góc chiếu và thời gian sáng thay đổi."
+                  "text": "Trục nghiêng làm cách nhận ánh sáng thay đổi trong năm."
                 },
                 {
                   "id": "B",
-                  "text": "Chỉ xét độ dài quỹ đạo, bỏ qua trục và góc chiếu."
+                  "text": "Trái Đất ngừng tự quay vào mùa đông."
                 },
                 {
                   "id": "C",
-                  "text": "Coi quay quanh đèn tự tạo mùa dù hai bán cầu nhận sáng như nhau."
+                  "text": "Mặt Trời tắt sáng vào mùa đông."
                 },
                 {
                   "id": "D",
-                  "text": "Chỉ xét phần sáng tại một vị trí, bỏ qua thay đổi trong cả vòng."
+                  "text": "Trái Đất đổi hình dạng sau mỗi mùa."
                 }
               ],
               "answer": "A",
-              "hint": "Điều gì quyết định mỗi bán cầu nhận ánh sáng như thế nào?",
-              "explanation": "Trục nghiêng gần giữ hướng khi Trái Đất chuyển động quanh Mặt Trời làm thay đổi sự nhận ánh sáng của hai bán cầu.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Trục Trái Đất nghiêng và giữ hướng nghiêng khi đi quanh Mặt Trời. Điều này làm góc chiếu sáng và thời gian ban ngày thay đổi trong năm.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-nasa-seasons"
-              ]
+              ],
+              "preparation": "Trục Trái Đất nghiêng và giữ hướng nghiêng khi đi quanh Mặt Trời. Điều này làm góc chiếu sáng và thời gian ban ngày thay đổi trong năm."
             },
             "keyIdeas": [
               "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo elip gần tròn, từ tây sang đông.",
@@ -2771,7 +2791,7 @@
             "sectionId": "geo6-b08-sgk-2",
             "question": {
               "id": "geo6-b08-sgk-2-entry-v1",
-              "prompt": "Trong mô hình giả định, bán cầu Bắc nhận ánh sáng xiên hơn và có thời gian chiếu sáng ngắn hơn. Dự đoán hợp lí cho ôn đới Bắc bán cầu là gì?",
+              "prompt": "Ánh sáng xiên hơn và ngày ngắn hơn gợi đến mùa nào?",
               "options": [
                 {
                   "id": "A",
@@ -2791,13 +2811,14 @@
                 }
               ],
               "answer": "B",
-              "hint": "Góc chiếu nhỏ và thời gian nhận nắng ngắn làm lượng năng lượng nhận được đổi ra sao?",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Nhận ít năng lượng hơn do góc chiếu và thời gian sáng là đặc điểm mùa đông ở ôn đới.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-seasons",
                 "g6-nasa-seasons"
-              ]
+              ],
+              "preparation": "Ở ôn đới Bắc bán cầu, mùa đông thường nhận ánh sáng xiên hơn và có ban ngày ngắn hơn mùa hạ."
             },
             "keyIdeas": [
               "Trục nghiêng giữ hướng cùng chuyển động quanh Mặt Trời làm góc chiếu và độ dài ngày thay đổi, tạo mùa.",
@@ -2986,7 +3007,7 @@
             "sectionId": "geo6-b09-sgk-1",
             "question": {
               "id": "geo6-b09-sgk-1-entry-v1",
-              "prompt": "Một bạn đặt la bàn sát hộp nam châm, kim lệch; đưa ra xa thì kim đổi hướng và ổn định. Muốn đọc hướng, nên làm gì?",
+              "prompt": "Muốn đọc hướng, nên làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -3011,7 +3032,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-noaa-declination"
-              ]
+              ],
+              "preparation": "Một bạn đặt la bàn sát hộp nam châm, kim lệch; đưa ra xa thì kim đổi hướng và ổn định. Nam châm gây nhiễu; la bàn cần đặt ngang, tránh nhiễu và đọc khi ổn định."
             },
             "keyIdeas": [
               "La bàn có kim nam châm và vòng chia; Bắc 0°/360°, Đông 90°, Nam 180°, Tây 270°.",
@@ -3023,7 +3045,7 @@
             "sectionId": "geo6-b09-sgk-2",
             "question": {
               "id": "geo6-b09-sgk-2-entry-v1",
-              "prompt": "Em đứng nhìn về phía Mặt Trời đang mọc gần hướng Đông. Phía tay trái em gần hướng nào?",
+              "prompt": "Phía tay trái em gần hướng nào?",
               "options": [
                 {
                   "id": "A",
@@ -3047,7 +3069,8 @@
               "explanation": "Khi nhìn Đông, trái là Bắc và phải là Nam; hướng Mặt Trời mọc chỉ gần đúng.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Em đứng nhìn về phía Mặt Trời đang mọc gần hướng Đông. Khi nhìn Đông, trái là Bắc và phải là Nam; hướng Mặt Trời mọc chỉ gần đúng."
             },
             "keyIdeas": [
               "Có thể dùng Mặt Trời mọc phía Đông, lặn phía Tây để định hướng gần đúng.",
@@ -3213,32 +3236,33 @@
             "sectionId": "geo6-b10-sgk-1",
             "question": {
               "id": "geo6-b10-sgk-1-entry-v1",
-              "prompt": "Bảng giả định để luyện đọc mô hình ghi: man-ti chủ yếu rắn, nhân ngoài lỏng, nhân trong rắn. Một bạn tô toàn bộ dưới vỏ là chất lỏng. Cần sửa thế nào?",
+              "prompt": "Mô hình cần thể hiện các lớp bên trong như thế nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Giữ hình vẽ nhưng ghi toàn bộ phần dưới vỏ là lỏng."
+                  "text": "Tất cả các lớp đều lỏng."
                 },
                 {
                   "id": "B",
-                  "text": "Coi lớp nào sâu hơn thì bắt buộc lỏng hơn lớp bên trên."
+                  "text": "Tất cả các lớp đều là khí."
                 },
                 {
                   "id": "C",
-                  "text": "Thể hiện khác nhau trạng thái man-ti, nhân ngoài và nhân trong."
+                  "text": "Man-ti chủ yếu rắn, nhân ngoài lỏng, nhân trong rắn."
                 },
                 {
                   "id": "D",
-                  "text": "Đổi nhân trong thành lỏng chỉ vì nhiệt độ bên trong cao hơn."
+                  "text": "Chỉ có một lớp giống nhau từ ngoài vào trong."
                 }
               ],
               "answer": "C",
-              "hint": "Đối chiếu từng phần trong bảng với vùng đã được tô cùng một kiểu.",
-              "explanation": "Các phần dưới vỏ không có cùng trạng thái: man-ti chủ yếu rắn, nhân ngoài lỏng, nhân trong rắn; mô hình phải giữ khác biệt này.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Bên trong Trái Đất không phải toàn chất lỏng: man-ti chủ yếu rắn, nhân ngoài lỏng và nhân trong rắn.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-nps-inner-earth"
-              ]
+              ],
+              "preparation": "Bên trong Trái Đất không phải toàn chất lỏng: man-ti chủ yếu rắn, nhân ngoài lỏng và nhân trong rắn."
             },
             "keyIdeas": [
               "Từ ngoài vào trong gồm vỏ, man-ti và nhân; vỏ mỏng, rắn, man-ti dày và chủ yếu rắn nhưng biến dạng chậm.",
@@ -3250,7 +3274,7 @@
             "sectionId": "geo6-b10-sgk-2",
             "question": {
               "id": "geo6-b10-sgk-2-entry-v1",
-              "prompt": "Một mảng trên sơ đồ giả định chứa cả phần lục địa và đáy đại dương, mũi tên chỉ nó đang dịch chuyển. Cách hiểu nào phù hợp?",
+              "prompt": "Cách hiểu nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -3275,7 +3299,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-nps-inner-earth"
-              ]
+              ],
+              "preparation": "Một mảng trên sơ đồ giả định chứa cả phần lục địa và đáy đại dương, mũi tên chỉ nó đang dịch chuyển. Mảng là phần vỏ cùng man-ti trên cứng; có thể bao gồm cả lục địa và đại dương."
             },
             "keyIdeas": [
               "Mảng kiến tạo gồm vỏ và phần man-ti trên cùng cứng, có thể mang lục địa và đại dương.",
@@ -3444,7 +3469,7 @@
             "sectionId": "geo6-b11-sgk-1",
             "question": {
               "id": "geo6-b11-sgk-1-entry-v1",
-              "prompt": "Sau mưa, đất đá trên sườn bị cuốn xuống và lắng ở chân dốc. Nhận xét nào phù hợp nhất?",
+              "prompt": "Nhận xét nào phù hợp nhất?",
               "options": [
                 {
                   "id": "A",
@@ -3470,7 +3495,8 @@
                 "g6-reader-h26",
                 "g6-plates",
                 "g6-nps-surface-u22"
-              ]
+              ],
+              "preparation": "Sau mưa, đất đá trên sườn bị cuốn xuống và lắng ở chân dốc. Bóc mòn, vận chuyển và bồi tụ là các quá trình ngoại sinh; kết quả không chỉ là phá huỷ."
             },
             "keyIdeas": [
               "Nội sinh có nguồn từ bên trong, gây nâng hạ, uốn nếp, đứt gãy, núi lửa và động đất.",
@@ -3483,7 +3509,7 @@
             "sectionId": "geo6-b11-sgk-2",
             "question": {
               "id": "geo6-b11-sgk-2-entry-v1",
-              "prompt": "Một vùng núi giả định đang được nâng lên nhưng cũng bị xói mòn mạnh. Muốn biết độ cao thay đổi ra sao cần xét gì?",
+              "prompt": "Muốn biết độ cao thay đổi ra sao cần xét gì?",
               "options": [
                 {
                   "id": "A",
@@ -3509,7 +3535,8 @@
                 "g6-reader-h26",
                 "g6-plates",
                 "g6-nps-surface-u22"
-              ]
+              ],
+              "preparation": "Một vùng núi giả định đang được nâng lên nhưng cũng bị xói mòn mạnh. Nâng tạo xu hướng tăng cao, xói mòn lấy bớt vật liệu; kết quả phụ thuộc tương quan hai tác động."
             },
             "keyIdeas": [
               "Tạo núi có thể liên quan nén ép, uốn nếp, đứt gãy và nâng, hoặc cơ chế núi lửa.",
@@ -3679,7 +3706,7 @@
             "sectionId": "geo6-b12-sgk-1",
             "question": {
               "id": "geo6-b12-sgk-1-entry-v1",
-              "prompt": "Trong bản tin giả định, vật liệu nóng chảy còn dưới đất được gọi là mác-ma; khi tràn ra mặt đất gọi là dung nham. Khác biệt chính nằm ở đâu?",
+              "prompt": "Khác biệt chính nằm ở đâu?",
               "options": [
                 {
                   "id": "A",
@@ -3704,7 +3731,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-nps-eruptions"
-              ]
+              ],
+              "preparation": "Trong bản tin giả định, vật liệu nóng chảy còn dưới đất được gọi là mác-ma; khi tràn ra mặt đất gọi là dung nham. Tên gọi thay đổi theo vị trí: bên trong là mác-ma, ra bề mặt là dung nham; tro và khí là vật liệu khác."
             },
             "keyIdeas": [
               "Núi lửa đưa vật liệu từ bên trong ra bề mặt; mác-ma ở trong, dung nham là phần nóng chảy ra ngoài.",
@@ -3716,7 +3744,7 @@
             "sectionId": "geo6-b12-sgk-2",
             "question": {
               "id": "geo6-b12-sgk-2-entry-v1",
-              "prompt": "Giả định lớp học đang rung lắc do động đất, giáo viên yêu cầu thực hiện phương án đã học. Hành động nào phù hợp trong lúc đang rung?",
+              "prompt": "Hành động nào phù hợp trong lúc đang rung?",
               "options": [
                 {
                   "id": "A",
@@ -3741,7 +3769,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-cdc-quake"
-              ]
+              ],
+              "preparation": "Giả định lớp học đang rung lắc do động đất, giáo viên yêu cầu thực hiện phương án đã học. Trong lớp khi đang rung, thực hiện hạ thấp–che đầu/cổ–bám giữ; hết rung làm theo giáo viên."
             },
             "keyIdeas": [
               "Động đất là rung lắc vỏ Trái Đất, thường liên quan chuyển động trên đứt gãy, khác phun trào núi lửa.",
@@ -3943,32 +3972,33 @@
             "sectionId": "geo6-b13-sgk-1",
             "question": {
               "id": "geo6-b13-sgk-1-entry-v1",
-              "prompt": "Hai vùng giả định đều khá bằng, nhưng A cao 800 m so mực biển, B cao 80 m. Vì sao chưa nên gọi cả hai là đồng bằng chỉ vì bằng phẳng?",
+              "prompt": "Ngoài bề mặt bằng phẳng, cần xem thêm điều gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ độ phẳng đủ để xếp cả hai vào đồng bằng."
+                  "text": "Chỉ độ bằng phẳng của bề mặt."
                 },
                 {
                   "id": "B",
-                  "text": "Cần xét độ cao cùng dạng bề mặt; A có thể phù hợp cao nguyên."
+                  "text": "Độ cao so với mực nước biển."
                 },
                 {
                   "id": "C",
-                  "text": "Chỉ độ cao đủ để gọi A là đỉnh núi nhọn."
+                  "text": "Chỉ bề rộng của vùng đất."
                 },
                 {
                   "id": "D",
-                  "text": "Chỉ chênh cao giữa A và B đủ để xác định dạng bề mặt từng vùng."
+                  "text": "Chỉ tên gọi địa phương."
                 }
               ],
               "answer": "B",
-              "hint": "Ngoài độ phẳng, dữ kiện nào trong tình huống giúp phân biệt?",
-              "explanation": "Cao nguyên có mặt khá bằng ở cao, đồng bằng phần lớn thấp; cần kết hợp các đặc điểm.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Đồng bằng và cao nguyên đều có nơi khá bằng phẳng. Khi phân biệt, em còn cần xem độ cao so với mực nước biển.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-contours-u23"
-              ]
+              ],
+              "preparation": "Đồng bằng và cao nguyên đều có nơi khá bằng phẳng. Khi phân biệt, em còn cần xem độ cao so với mực nước biển."
             },
             "keyIdeas": [
               "Phân biệt núi, đồi, cao nguyên, đồng bằng bằng độ cao cùng đỉnh, sườn và dạng bề mặt.",
@@ -3981,7 +4011,7 @@
             "sectionId": "geo6-b13-sgk-2",
             "question": {
               "id": "geo6-b13-sgk-2-entry-v1",
-              "prompt": "Than, dầu và khí tự nhiên khác trạng thái nhưng đều được dùng làm nhiên liệu. Nếu phân nhóm theo công dụng, chúng thuộc nhóm nào?",
+              "prompt": "Nếu phân nhóm theo công dụng, chúng thuộc nhóm nào?",
               "options": [
                 {
                   "id": "A",
@@ -4005,7 +4035,8 @@
               "explanation": "Theo công dụng, cả ba cung cấp năng lượng dù khác trạng thái.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Than, dầu và khí tự nhiên khác trạng thái nhưng đều được dùng làm nhiên liệu. Theo công dụng, cả ba cung cấp năng lượng dù khác trạng thái."
             },
             "keyIdeas": [
               "Khoáng sản tự nhiên có thể rắn, lỏng hoặc khí; theo công dụng gồm năng lượng, kim loại và phi kim loại.",
@@ -4200,7 +4231,7 @@
             "sectionId": "geo6-b14-sgk-1",
             "question": {
               "id": "geo6-b14-sgk-1-entry-v1",
-              "prompt": "Trên cùng bản đồ giả định, hai sườn đều tăng 100 m: X trải trên khoảng ngang 200 m, Y trải trên khoảng ngang 500 m; các đường đồng mức ở X sít hơn. Sườn nào dốc hơn?",
+              "prompt": "Sườn X hay Y dốc hơn?",
               "options": [
                 {
                   "id": "A",
@@ -4220,12 +4251,13 @@
                 }
               ],
               "answer": "C",
-              "hint": "Cùng một chênh cao được trải trên khoảng ngang nào ngắn hơn?",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Đường sít nghĩa là cùng mức tăng độ cao trên khoảng ngang ngắn hơn, nên X dốc hơn.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-contours-u23"
-              ]
+              ],
+              "preparation": "Đường đồng mức nối các điểm cùng độ cao. Trên cùng bản đồ, nơi các đường này sát nhau hơn thường có sườn dốc hơn. Giả định X có đường sát nhau hơn Y."
             },
             "keyIdeas": [
               "Đường đồng mức nối các điểm cùng độ cao; khoảng cao đều là chênh giữa hai đường kề.",
@@ -4238,7 +4270,7 @@
             "sectionId": "geo6-b14-sgk-2",
             "question": {
               "id": "geo6-b14-sgk-2-entry-v1",
-              "prompt": "Lát cắt giả định vẽ thang đứng phóng đại hơn thang ngang. Muốn nhận xét độ dốc, em cần chú ý điều gì?",
+              "prompt": "Muốn nhận xét độ dốc, em cần chú ý điều gì?",
               "options": [
                 {
                   "id": "A",
@@ -4263,7 +4295,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-contours-u23"
-              ]
+              ],
+              "preparation": "Lát cắt giả định vẽ thang đứng phóng đại hơn thang ngang. Thang khác nhau làm góc nhìn bị phóng đại; cần số đo và đơn vị ngang, đứng."
             },
             "keyIdeas": [
               "Lát cắt mô tả lên xuống dọc một tuyến, không đại diện toàn khu vực.",
@@ -4466,32 +4499,33 @@
             "sectionId": "geo6-b15-sgk-1",
             "question": {
               "id": "geo6-b15-sgk-1-entry-v1",
-              "prompt": "Một biểu đồ ghi 78% ni-tơ, 21% ô-xy và 1% khí khác của không khí khô. Có thể coi hơi nước luôn chiếm 1% không?",
+              "prompt": "Biểu đồ không khí khô có cho biết tỉ lệ hơi nước không?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Có, vì 1% khí khác được hiểu là toàn bộ hơi nước."
+                  "text": "Có, hơi nước luôn bằng ni-tơ."
                 },
                 {
                   "id": "B",
-                  "text": "Có, vì các tỉ lệ của không khí khô cũng cố định cho mọi không khí ẩm."
+                  "text": "Có, hơi nước luôn chiếm toàn bộ."
                 },
                 {
                   "id": "C",
-                  "text": "Không, nhưng có thể lấy 21% ô-xy làm tỉ lệ hơi nước."
+                  "text": "Có, hơi nước luôn bằng ô-xy."
                 },
                 {
                   "id": "D",
-                  "text": "Không, biểu đồ loại hơi nước ra khỏi mẫu không khí khô."
+                  "text": "Không, hơi nước được xét riêng."
                 }
               ],
               "answer": "D",
-              "hint": "Từ “khô” giới hạn thành phần nào được tính trong biểu đồ?",
-              "explanation": "Tỉ lệ 78/21/1 là số làm tròn theo thể tích của không khí khô; hơi nước biến đổi và được xét riêng.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Không khí khô là không khí được xét sau khi loại hơi nước. Vì vậy biểu đồ thành phần không khí khô không cho tỉ lệ hơi nước.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-noaa-composition-u23"
-              ]
+              ],
+              "preparation": "Không khí khô là không khí được xét sau khi loại hơi nước. Vì vậy biểu đồ thành phần không khí khô không cho tỉ lệ hơi nước."
             },
             "keyIdeas": [
               "Không khí khô gần mặt đất gồm khoảng 78% ni-tơ, 21% ô-xy và 1% khí khác theo thể tích.",
@@ -4503,7 +4537,7 @@
             "sectionId": "geo6-b15-sgk-2",
             "question": {
               "id": "geo6-b15-sgk-2-entry-v1",
-              "prompt": "Mây và mưa cần hơi nước; lớp khí sát mặt đất chứa phần lớn hơi nước của khí quyển. Em dự đoán phần lớn hiện tượng thời tiết xảy ra ở đâu?",
+              "prompt": "Em dự đoán phần lớn hiện tượng thời tiết xảy ra ở đâu?",
               "options": [
                 {
                   "id": "A",
@@ -4528,7 +4562,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-noaa-layers-u23"
-              ]
+              ],
+              "preparation": "Mây và mưa cần hơi nước; lớp khí sát mặt đất chứa phần lớn hơi nước của khí quyển. Tầng đối lưu sát mặt đất có phần lớn hơi nước và các hiện tượng thời tiết."
             },
             "keyIdeas": [
               "Đối lưu sát mặt đất, có phần lớn thời tiết; đỉnh khoảng 8–16 km là khái quát, nhiệt nhìn chung giảm với độ cao, mức 0,6°C/100 m là trung bình SGK.",
@@ -4539,7 +4574,7 @@
             "sectionId": "geo6-b15-sgk-3",
             "question": {
               "id": "geo6-b15-sgk-3-entry-v1",
-              "prompt": "Không khí giả định hình thành trên vùng biển lạnh. Có thể kết hợp hai cách gọi nào?",
+              "prompt": "Có thể kết hợp hai cách gọi nào?",
               "options": [
                 {
                   "id": "A",
@@ -4563,7 +4598,8 @@
               "explanation": "Lạnh mô tả nhiệt, đại dương mô tả nguồn và đặc điểm ẩm; hai tiêu chí kết hợp được.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Không khí giả định hình thành trên vùng biển lạnh. Lạnh mô tả nhiệt, đại dương mô tả nguồn và đặc điểm ẩm; hai tiêu chí kết hợp được."
             },
             "keyIdeas": [
               "Phân theo nhiệt có khối khí nóng, lạnh; theo nguồn có khối khí đại dương tương đối ẩm và lục địa tương đối khô.",
@@ -4574,7 +4610,7 @@
             "sectionId": "geo6-b15-sgk-4",
             "question": {
               "id": "geo6-b15-sgk-4-entry-v1",
-              "prompt": "Hai điểm giả định cùng độ cao đo được 1 018 hPa và 1 002 hPa. Muốn tìm nơi chịu sức ép cột khí lớn hơn, em chọn điểm nào?",
+              "prompt": "Muốn tìm nơi chịu sức ép cột khí lớn hơn, em chọn điểm nào?",
               "options": [
                 {
                   "id": "A",
@@ -4600,7 +4636,8 @@
                 "g6-reader-h26",
                 "g6-noaa-pressure-u23",
                 "g6-noaa-circulation-u23"
-              ]
+              ],
+              "preparation": "Hai điểm giả định cùng độ cao đo được 1 018 hPa và 1 002 hPa. Khí áp lớn hơn biểu hiện sức ép cột khí trên đơn vị diện tích lớn hơn; hai số đã cùng đơn vị và độ cao."
             },
             "keyIdeas": [
               "Khí áp là sức ép của cột không khí trên đơn vị diện tích, đo bằng khí áp kế; 1 mb = 1 hPa.",
@@ -4612,7 +4649,7 @@
             "sectionId": "geo6-b15-sgk-5",
             "question": {
               "id": "geo6-b15-sgk-5-entry-v1",
-              "prompt": "Hai nơi giả định ở cùng độ cao, A có khí áp cao hơn B. Nếu chỉ xét tác động của chênh áp, không khí có xu hướng đi thế nào?",
+              "prompt": "Nếu chỉ xét tác động của chênh áp, không khí có xu hướng đi thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -4638,7 +4675,8 @@
                 "g6-reader-h26",
                 "g6-wind",
                 "g6-noaa-circulation-u23"
-              ]
+              ],
+              "preparation": "Hai nơi giả định ở cùng độ cao, A có khí áp cao hơn B. Chênh áp tạo xu hướng chuyển từ áp cao sang áp thấp; quay Trái Đất và ma sát có thể làm đường đi lệch."
             },
             "keyIdeas": [
               "Chênh áp tạo xu hướng gió từ áp cao tới áp thấp; quay Trái Đất và ma sát làm đổi đường đi.",
@@ -4881,7 +4919,7 @@
             "sectionId": "geo6-b16-sgk-1",
             "question": {
               "id": "geo6-b16-sgk-1-entry-v1",
-              "prompt": "Hai nhiệt kế giả định cùng lúc đặt một chiếc ngoài nắng, một chiếc ở vị trí đo chuẩn tránh nắng trực tiếp. Muốn so nhiệt độ không khí, cần làm gì?",
+              "prompt": "Muốn so nhiệt độ không khí, cần làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -4906,7 +4944,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-weather"
-              ]
+              ],
+              "preparation": "Hai nhiệt kế giả định cùng lúc đặt một chiếc ngoài nắng, một chiếc ở vị trí đo chuẩn tránh nắng trực tiếp. Cách đặt ảnh hưởng số đo; nhiệt độ không khí cần đo theo quy định để so được."
             },
             "keyIdeas": [
               "Nhiệt độ biểu thị mức nóng, lạnh của không khí, thường đo bằng °C; phải nêu nơi, thời điểm và cách đo.",
@@ -4919,7 +4958,7 @@
             "sectionId": "geo6-b16-sgk-2",
             "question": {
               "id": "geo6-b16-sgk-2-entry-v1",
-              "prompt": "Không khí ẩm lạnh dần, xuất hiện các giọt nước nhỏ lơ lửng. Em nên phân biệt giọt nhìn thấy với hơi nước thế nào?",
+              "prompt": "Em nên phân biệt giọt nhìn thấy với hơi nước thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -4945,7 +4984,8 @@
                 "g6-reader-h26",
                 "g6-noaa-clouds",
                 "g6-nws-humidity"
-              ]
+              ],
+              "preparation": "Không khí ẩm lạnh dần, xuất hiện các giọt nước nhỏ lơ lửng. Hơi nước dạng khí không nhìn thấy; ngưng tụ tạo giọt lỏng, mây gồm giọt hoặc tinh thể băng."
             },
             "keyIdeas": [
               "Không khí ẩm lạnh đủ mức có thể ngưng tụ, tạo hạt mây; hạt lớn có thể rơi thành mưa.",
@@ -5145,7 +5185,7 @@
             "sectionId": "geo6-b17-sgk-1",
             "question": {
               "id": "geo6-b17-sgk-1-entry-v1",
-              "prompt": "Một bản tin nói “chiều nay có mưa”, tài liệu khác mô tả đặc điểm mưa qua nhiều thập kỉ. Khác biệt chủ yếu là gì?",
+              "prompt": "Khác biệt chủ yếu là gì?",
               "options": [
                 {
                   "id": "A",
@@ -5170,7 +5210,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-climate"
-              ]
+              ],
+              "preparation": "Một bản tin nói “chiều nay có mưa”, tài liệu khác mô tả đặc điểm mưa qua nhiều thập kỉ. Thời tiết ở thời điểm, nơi cụ thể; khí hậu nói đặc điểm và biến thiên lâu dài."
             },
             "keyIdeas": [
               "Thời tiết là trạng thái khí quyển ngắn hạn tại nơi cụ thể.",
@@ -5183,7 +5224,7 @@
             "sectionId": "geo6-b17-sgk-2",
             "question": {
               "id": "geo6-b17-sgk-2-entry-v1",
-              "prompt": "Hai điểm giả định được xếp cùng đới nóng, nhưng một điểm gần biển, một điểm sau núi. Có thể kết luận gì?",
+              "prompt": "Có thể kết luận gì?",
               "options": [
                 {
                   "id": "A",
@@ -5207,7 +5248,8 @@
               "explanation": "Vĩ độ xác định đới khí hậu khái quát; biển và địa hình vẫn làm địa phương khác nhau.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Hai điểm giả định được xếp cùng đới nóng, nhưng một điểm gần biển, một điểm sau núi. Vĩ độ xác định đới khí hậu khái quát; biển và địa hình vẫn làm địa phương khác nhau."
             },
             "keyIdeas": [
               "Có một đới nóng giữa hai chí tuyến, hai đới ôn hoà từ chí tuyến tới vòng cực, hai đới lạnh từ vòng cực tới cực.",
@@ -5218,7 +5260,7 @@
             "sectionId": "geo6-b17-sgk-3",
             "question": {
               "id": "geo6-b17-sgk-3-entry-v1",
-              "prompt": "Một địa phương giả định có một ngày rét giữa chuỗi nhiều năm nóng lên. Ngày rét đó có đủ bác bỏ xu hướng dài hạn không?",
+              "prompt": "Ngày rét đó có đủ bác bỏ xu hướng dài hạn không?",
               "options": [
                 {
                   "id": "A",
@@ -5244,7 +5286,8 @@
                 "g6-reader-h26",
                 "g6-climate",
                 "g6-climate-evidence"
-              ]
+              ],
+              "preparation": "Một địa phương giả định có một ngày rét giữa chuỗi nhiều năm nóng lên. Xu hướng dài hạn có dao động; một ngày không đủ chứng minh hoặc bác bỏ biến đổi khí hậu."
             },
             "keyIdeas": [
               "Biến đổi khí hậu là thay đổi dài hạn; nóng lên hiện nay chủ yếu do con người làm tăng khí nhà kính.",
@@ -5409,7 +5452,7 @@
             "sectionId": "geo6-b18-sgk-1",
             "question": {
               "id": "geo6-b18-sgk-1-entry-v1",
-              "prompt": "Biểu đồ giả định có đường nhiệt độ và cột mưa; hai trục ghi °C và mm. Trước khi đọc một điểm, em cần xác định gì?",
+              "prompt": "Trước khi đọc một điểm, em cần xác định gì?",
               "options": [
                 {
                   "id": "A",
@@ -5433,7 +5476,8 @@
               "explanation": "Nhiệt độ và mưa có đơn vị, thang riêng; đọc đúng đại lượng mới có số đúng.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Biểu đồ giả định có đường nhiệt độ và cột mưa; hai trục ghi °C và mm. Nhiệt độ và mưa có đơn vị, thang riêng; đọc đúng đại lượng mới có số đúng."
             },
             "keyIdeas": [
               "Đọc tên, trạm, nguồn, thời kì, chú giải và hai trục nhiệt độ °C, lượng mưa mm.",
@@ -5446,7 +5490,7 @@
             "sectionId": "geo6-b18-sgk-2",
             "question": {
               "id": "geo6-b18-sgk-2-entry-v1",
-              "prompt": "Bảng giả định mới có lượng mưa 11 tháng, ô tháng cuối để trống. Muốn tính tổng mưa năm, nên làm gì?",
+              "prompt": "Muốn tính tổng mưa năm, nên làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -5471,7 +5515,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-climate"
-              ]
+              ],
+              "preparation": "Bảng giả định mới có lượng mưa 11 tháng, ô tháng cuối để trống. Thiếu dữ liệu khác giá trị 0; cần đủ tháng hoặc nói rõ chỉ là tổng các tháng hiện có."
             },
             "keyIdeas": [
               "Xác định vị trí trạm, đới khí hậu rồi dùng số liệu để nhận xét nhiệt và mưa.",
@@ -5670,7 +5715,7 @@
             "sectionId": "geo6-b19-sgk-1",
             "question": {
               "id": "geo6-b19-sgk-1-entry-v1",
-              "prompt": "Một sơ đồ chia tổng nước thành nước mặn và nước ngọt, rồi chia riêng nước ngọt thành băng, nước dưới đất và phần khác. Để tránh đọc sai tỉ lệ băng, nên làm gì?",
+              "prompt": "Trước khi đọc tỉ lệ băng, cần xác định điều gì?",
               "options": [
                 {
                   "id": "A",
@@ -5690,12 +5735,13 @@
                 }
               ],
               "answer": "A",
-              "hint": "Một phần trăm luôn cần biết “phần trăm của cái gì”.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Hai cấp chia có mẫu số khác nhau; không được gán tỉ lệ trong nước ngọt cho toàn bộ nước Trái Đất.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-water"
-              ]
+              ],
+              "preparation": "Một tỉ lệ luôn nói về một phần so với một tổng. Với nước trên Trái Đất, tổng nước và riêng nước ngọt là hai tổng khác nhau."
             },
             "keyIdeas": [
               "Thuỷ quyển gồm nước ở ba thể trong biển, sông hồ, băng, nước dưới đất và khí quyển.",
@@ -5708,7 +5754,7 @@
             "sectionId": "geo6-b19-sgk-2",
             "question": {
               "id": "geo6-b19-sgk-2-entry-v1",
-              "prompt": "Một giọt nước giả định bốc hơi từ biển rồi mưa xuống đất liền. Những đường nào có thể đưa nó về biển?",
+              "prompt": "Những đường nào có thể đưa nó về biển?",
               "options": [
                 {
                   "id": "A",
@@ -5734,7 +5780,8 @@
                 "g6-reader-h26",
                 "g6-water",
                 "g6-usgs-groundwater"
-              ]
+              ],
+              "preparation": "Một giọt nước giả định bốc hơi từ biển rồi mưa xuống đất liền. Nước có nhiều nhánh lưu chuyển; dòng mặt và dòng ngầm đều có thể nối lục địa với biển."
             },
             "keyIdeas": [
               "Năng lượng Mặt Trời thúc đẩy bốc hơi, thoát hơi; ngưng tụ, gió, giáng thuỷ và trọng lực nối các kho nước.",
@@ -5936,7 +5983,7 @@
             "sectionId": "geo6-b20-sgk-1",
             "question": {
               "id": "geo6-b20-sgk-1-entry-v1",
-              "prompt": "Một con sông giả định chủ yếu được cấp nước bởi mưa tại lưu vực. Khi mùa mưa đến, nếu các yếu tố khác tương tự, em dự đoán gì?",
+              "prompt": "Khi mùa mưa đến, nếu các yếu tố khác tương tự, em dự đoán gì?",
               "options": [
                 {
                   "id": "A",
@@ -5961,7 +6008,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-streamflow"
-              ]
+              ],
+              "preparation": "Một con sông giả định chủ yếu được cấp nước bởi mưa tại lưu vực. Sông nhận nước mưa thường nhiều nước mùa mưa; mức thực tế còn phụ thuộc thấm, hồ và sử dụng nước."
             },
             "keyIdeas": [
               "Sông chảy trong lòng dẫn; hồ chứa nước ở vùng trũng; lưu vực là vùng cấp nước cho hệ thống.",
@@ -5974,7 +6022,7 @@
             "sectionId": "geo6-b20-sgk-2",
             "question": {
               "id": "geo6-b20-sgk-2-entry-v1",
-              "prompt": "Ở nơi giả định, bơm nước dưới đất kéo dài khiến mực nước hạ. Kết luận nào hợp lí?",
+              "prompt": "Kết luận nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -6000,7 +6048,8 @@
                 "g6-reader-h26",
                 "g6-usgs-groundwater",
                 "g6-usgs-subsidence"
-              ]
+              ],
+              "preparation": "Ở nơi giả định, bơm nước dưới đất kéo dài khiến mực nước hạ. Bơm quá mức có thể hạ mực nước và gây sụt lún trong điều kiện phù hợp; không suy mọi nơi đều như nhau."
             },
             "keyIdeas": [
               "Nước dưới đất nằm trong lỗ rỗng, khe nứt của tầng chứa nước và có thể cấp nước cho sông.",
@@ -6012,7 +6061,7 @@
             "sectionId": "geo6-b20-sgk-3",
             "question": {
               "id": "geo6-b20-sgk-3-entry-v1",
-              "prompt": "Một khối băng giả định do tuyết tích nhiều năm đang tan một phần, nước tan chảy vào sông. Điều này gợi ra vai trò nào của băng?",
+              "prompt": "Điều này gợi ra vai trò nào của băng?",
               "options": [
                 {
                   "id": "A",
@@ -6037,7 +6086,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-usgs-glaciers"
-              ]
+              ],
+              "preparation": "Một khối băng giả định do tuyết tích nhiều năm đang tan một phần, nước tan chảy vào sông. Băng hà lưu trữ nước ngọt và nước tan có thể cấp cho một số sông; vai trò này không làm băng thành nguồn dễ khai thác ở mọi nơi."
             },
             "keyIdeas": [
               "Băng hà là khối băng do tuyết tích tụ, nén và chuyển động chậm ở vùng lạnh.",
@@ -6270,7 +6320,7 @@
             "sectionId": "geo6-b21-sgk-1",
             "question": {
               "id": "geo6-b21-sgk-1-entry-v1",
-              "prompt": "Hai bản đồ thế giới chia tên đại dương khác nhau: một bản có thêm Nam Đại Dương, nhưng các vùng nước vẫn nối nhau. Em nên xử lí thế nào?",
+              "prompt": "Em nên xử lí thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -6295,7 +6345,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-ocean-names"
-              ]
+              ],
+              "preparation": "Hai bản đồ thế giới chia tên đại dương khác nhau: một bản có thêm Nam Đại Dương, nhưng các vùng nước vẫn nối nhau. Cách phân chia đại dương có quy ước khác nhau; Đại dương thế giới vẫn là một hệ nước liên thông."
             },
             "keyIdeas": [
               "Đại dương thế giới liên thông và phủ khoảng 71% bề mặt Trái Đất.",
@@ -6307,7 +6358,7 @@
             "sectionId": "geo6-b21-sgk-2",
             "question": {
               "id": "geo6-b21-sgk-2-entry-v1",
-              "prompt": "Hai bể nước biển giả định ban đầu giống nhau; một bể bốc hơi bớt nước, muối chưa mất đi. Độ muối bể đó có xu hướng thế nào?",
+              "prompt": "Độ muối bể đó có xu hướng thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -6332,7 +6383,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-noaa-salinity"
-              ]
+              ],
+              "preparation": "Hai bể nước biển giả định ban đầu giống nhau; một bể bốc hơi bớt nước, muối chưa mất đi. Bốc hơi làm giảm nước trong khi phần lớn muối còn lại, nên độ muối thường tăng."
             },
             "keyIdeas": [
               "Độ muối đo bằng ‰; trung bình khoảng 35‰, tương đương khoảng 35 g muối trong 1 kg nước biển, không phải 35%.",
@@ -6344,7 +6396,7 @@
             "sectionId": "geo6-b21-sgk-3",
             "question": {
               "id": "geo6-b21-sgk-3-entry-v1",
-              "prompt": "Giả định bến cảng có mực nước lên xuống theo chu kì, ngoài khơi một khối nước chuyển có hướng. Nếu phân biệt vận động biển, cách mô tả nào phù hợp?",
+              "prompt": "Nếu phân biệt vận động biển, cách mô tả nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -6371,7 +6423,8 @@
                 "g6-noaa-waves",
                 "g6-noaa-tides",
                 "g6-noaa-currents"
-              ]
+              ],
+              "preparation": "Giả định bến cảng có mực nước lên xuống theo chu kì, ngoài khơi một khối nước chuyển có hướng. Hai mô tả tương ứng thuỷ triều và dòng biển; chúng có thể cùng xuất hiện, khác với dao động mặt nước do sóng."
             },
             "keyIdeas": [
               "Sóng thường do gió, truyền năng lượng; không đồng nhất với dòng nước đi xa, sóng thần cũng khác thuỷ triều.",
@@ -6596,7 +6649,7 @@
             "sectionId": "geo6-b22-sgk-1",
             "question": {
               "id": "geo6-b22-sgk-1-entry-v1",
-              "prompt": "Hai phẫu diện đất giả định có số tầng và độ dày khác nhau. Cách đọc nào hợp lí?",
+              "prompt": "Cách đọc nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -6621,7 +6674,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-fao-soil-definitions-u24"
-              ]
+              ],
+              "preparation": "Hai phẫu diện đất giả định có số tầng và độ dày khác nhau. Các tầng và đặc tính thay đổi theo loại đất; màu riêng lẻ không xác định đủ độ phì."
             },
             "keyIdeas": [
               "Đất là lớp vật chất tơi xốp có độ phì.",
@@ -6634,7 +6688,7 @@
             "sectionId": "geo6-b22-sgk-2",
             "question": {
               "id": "geo6-b22-sgk-2-entry-v1",
-              "prompt": "Một chậu đất giả định được tưới đến mức nước chiếm thêm các khe rỗng. Nếu thể tích đất gần như không đổi, phần nào thường giảm?",
+              "prompt": "Nếu thể tích đất gần như không đổi, phần nào thường giảm?",
               "options": [
                 {
                   "id": "A",
@@ -6659,7 +6713,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-fao-soil-definitions-u24"
-              ]
+              ],
+              "preparation": "Một chậu đất giả định được tưới đến mức nước chiếm thêm các khe rỗng. Nước lấp khe rỗng thường đẩy bớt không khí; tỉ lệ các thành phần không cố định."
             },
             "keyIdeas": [
               "Đất gồm khoáng, hữu cơ, nước và không khí.",
@@ -6671,7 +6726,7 @@
             "sectionId": "geo6-b22-sgk-3",
             "question": {
               "id": "geo6-b22-sgk-3-entry-v1",
-              "prompt": "Hai sườn giả định cùng đá mẹ nhưng khác lượng mưa, lớp cây và mức xói mòn. Đất có nhất thiết giống nhau không?",
+              "prompt": "Đất có nhất thiết giống nhau không?",
               "options": [
                 {
                   "id": "A",
@@ -6696,7 +6751,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-fao-soil-definitions-u24"
-              ]
+              ],
+              "preparation": "Hai sườn giả định cùng đá mẹ nhưng khác lượng mưa, lớp cây và mức xói mòn. Khí hậu, sinh vật, địa hình, thời gian và con người làm đất khác nhau ngay trên cùng đá mẹ."
             },
             "keyIdeas": [
               "Đá mẹ, khí hậu, sinh vật, địa hình và thời gian cùng tác động hình thành đất.",
@@ -6707,7 +6763,7 @@
             "sectionId": "geo6-b22-sgk-4",
             "question": {
               "id": "geo6-b22-sgk-4-entry-v1",
-              "prompt": "Hai mẫu giả định đều đỏ vàng nhưng chưa có số đo dinh dưỡng và độ chua. Có thể kết luận chắc chúng có độ phì bằng nhau không?",
+              "prompt": "Có thể kết luận chắc chúng có độ phì bằng nhau không?",
               "options": [
                 {
                   "id": "A",
@@ -6731,7 +6787,8 @@
               "explanation": "Đặc điểm nhóm đất là khái quát; muốn đánh giá độ phì cần thêm chỉ tiêu và điều kiện cụ thể.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Hai mẫu giả định đều đỏ vàng nhưng chưa có số đo dinh dưỡng và độ chua. Đặc điểm nhóm đất là khái quát; muốn đánh giá độ phì cần thêm chỉ tiêu và điều kiện cụ thể."
             },
             "keyIdeas": [
               "Đất đen thảo nguyên thường nhiều mùn; đất pốt-dôn thường chua, nghèo dinh dưỡng.",
@@ -6919,7 +6976,7 @@
             "sectionId": "geo6-b23-sgk-1",
             "question": {
               "id": "geo6-b23-sgk-1-entry-v1",
-              "prompt": "Ánh sáng Mặt Trời giảm mạnh theo độ sâu biển. Em dự đoán quá trình nào bị hạn chế trực tiếp ở vùng quá sâu tối?",
+              "prompt": "Em dự đoán quá trình nào bị hạn chế trực tiếp ở vùng quá sâu tối?",
               "options": [
                 {
                   "id": "A",
@@ -6944,7 +7001,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-noaa-ocean-light"
-              ]
+              ],
+              "preparation": "Ánh sáng Mặt Trời giảm mạnh theo độ sâu biển. Quang hợp cần ánh sáng, nhưng thiếu ánh sáng không có nghĩa biển sâu không có sinh vật."
             },
             "keyIdeas": [
               "Biển có nhiều môi trường sống khác nhau theo ánh sáng, nhiệt độ, độ muối, ô-xy và độ sâu.",
@@ -6956,7 +7014,7 @@
             "sectionId": "geo6-b23-sgk-2",
             "question": {
               "id": "geo6-b23-sgk-2-entry-v1",
-              "prompt": "Một loài chim giả định bay xa nhưng cần một khu đất ngập nước để sinh sản. Khi khu đó bị mất, khả năng bay có bảo đảm loài không bị ảnh hưởng không?",
+              "prompt": "Khi khu đó bị mất, khả năng bay có bảo đảm loài không bị ảnh hưởng không?",
               "options": [
                 {
                   "id": "A",
@@ -6981,7 +7039,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-biome"
-              ]
+              ],
+              "preparation": "Một loài chim giả định bay xa nhưng cần một khu đất ngập nước để sinh sản. Tập tính di chuyển không xoá sự phụ thuộc nơi sống, thức ăn và sinh sản."
             },
             "keyIdeas": [
               "Thực vật phân bố theo nhiệt, ẩm, đất, địa hình và tác động con người; cùng đới có thể có nhiều thảm cây.",
@@ -7151,7 +7210,7 @@
             "sectionId": "geo6-b24-sgk-1",
             "question": {
               "id": "geo6-b24-sgk-1-entry-v1",
-              "prompt": "Trong rừng giả định, tán cây cao che bớt ánh sáng, dưới tán vẫn có cây sống tốt. Dự đoán nào hợp lí?",
+              "prompt": "Dự đoán nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -7176,7 +7235,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-nasa-rainforest"
-              ]
+              ],
+              "preparation": "Trong rừng giả định, tán cây cao che bớt ánh sáng, dưới tán vẫn có cây sống tốt. Cấu trúc nhiều tầng tạo điều kiện ánh sáng khác nhau và có cây chịu bóng ở dưới."
             },
             "keyIdeas": [
               "Rừng nhiệt đới phát triển ở nơi nóng và đủ ẩm, thường nhiều loài, nhiều tầng với điều kiện ánh sáng khác nhau.",
@@ -7189,7 +7249,7 @@
             "sectionId": "geo6-b24-sgk-2",
             "question": {
               "id": "geo6-b24-sgk-2-entry-v1",
-              "prompt": "Một sườn giả định mất lớp phủ và thảm mục, nước mưa cuốn đất dễ hơn. Biện pháp nào gắn trực tiếp với quá trình đó?",
+              "prompt": "Biện pháp nào gắn trực tiếp với quá trình đó?",
               "options": [
                 {
                   "id": "A",
@@ -7215,7 +7275,8 @@
                 "g6-reader-h26",
                 "g6-fao-forest-water",
                 "g6-land"
-              ]
+              ],
+              "preparation": "Một sườn giả định mất lớp phủ và thảm mục, nước mưa cuốn đất dễ hơn. Lớp phủ, thảm mục và rễ góp phần giữ đất; phục hồi cần phù hợp và không loại mọi nguy cơ lũ."
             },
             "keyIdeas": [
               "Rừng giữ sinh cảnh, lưu trữ các-bon; lớp phủ, thảm mục và rễ góp phần hạn chế xói mòn.",
@@ -7393,7 +7454,7 @@
             "sectionId": "geo6-b25-sgk-1",
             "question": {
               "id": "geo6-b25-sgk-1-entry-v1",
-              "prompt": "Hai nơi giả định cùng nóng quanh năm, một nơi mưa nhiều có rừng, một nơi khô có hoang mạc. Khác biệt nào giúp giải thích cảnh quan?",
+              "prompt": "Khác biệt nào giúp giải thích cảnh quan?",
               "options": [
                 {
                   "id": "A",
@@ -7417,7 +7478,8 @@
               "explanation": "Đới nóng có nhiều nhiệt nhưng khác ẩm, nên có rừng, xa van và hoang mạc.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Hai nơi giả định cùng nóng quanh năm, một nơi mưa nhiều có rừng, một nơi khô có hoang mạc. Đới nóng có nhiều nhiệt nhưng khác ẩm, nên có rừng, xa van và hoang mạc."
             },
             "keyIdeas": [
               "Đới nóng ở vĩ độ thấp, nhận nhiều nhiệt.",
@@ -7429,7 +7491,7 @@
             "sectionId": "geo6-b25-sgk-2",
             "question": {
               "id": "geo6-b25-sgk-2-entry-v1",
-              "prompt": "Hai khu giả định cùng đới ôn hoà, một gần biển, một sâu trong lục địa. Có nên dự đoán mọi tháng giống nhau về nhiệt, mưa không?",
+              "prompt": "Có nên dự đoán mọi tháng giống nhau về nhiệt, mưa không?",
               "options": [
                 {
                   "id": "A",
@@ -7453,7 +7515,8 @@
               "explanation": "Trong đới ôn hoà vẫn có nhiều kiểu nhiệt, ẩm và cảnh quan do biển, gió, địa hình.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Hai khu giả định cùng đới ôn hoà, một gần biển, một sâu trong lục địa. Trong đới ôn hoà vẫn có nhiều kiểu nhiệt, ẩm và cảnh quan do biển, gió, địa hình."
             },
             "keyIdeas": [
               "Hai đới ôn hoà nằm ở hai bán cầu; nhiều nơi có mùa rõ.",
@@ -7464,7 +7527,7 @@
             "sectionId": "geo6-b25-sgk-3",
             "question": {
               "id": "geo6-b25-sgk-3-entry-v1",
-              "prompt": "Một núi cao giả định ở gần Xích đạo có tuyết. Có thể chỉ dựa vào tuyết để xếp nơi đó vào đới lạnh theo vĩ độ không?",
+              "prompt": "Có thể chỉ dựa vào tuyết để xếp nơi đó vào đới lạnh theo vĩ độ không?",
               "options": [
                 {
                   "id": "A",
@@ -7488,7 +7551,8 @@
               "explanation": "Núi cao có thể lạnh dù ở vĩ độ thấp; đới lạnh theo vĩ độ gắn vùng gần cực.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Một núi cao giả định ở gần Xích đạo có tuyết. Núi cao có thể lạnh dù ở vĩ độ thấp; đới lạnh theo vĩ độ gắn vùng gần cực."
             },
             "keyIdeas": [
               "Đới lạnh ở vĩ độ cao, mùa đông dài, mùa hạ ngắn; có cảnh quan đài nguyên và băng tuyết.",
@@ -7748,7 +7812,7 @@
             "sectionId": "geo6-b26-sgk-1",
             "question": {
               "id": "geo6-b26-sgk-1-entry-v1",
-              "prompt": "Nhóm chọn tìm hiểu khí hậu địa phương nhưng mới đo nhiệt độ một buổi. Cần bổ sung gì để đúng mục tiêu?",
+              "prompt": "Cần bổ sung gì để đúng mục tiêu?",
               "options": [
                 {
                   "id": "A",
@@ -7773,7 +7837,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-epa-field-documentation"
-              ]
+              ],
+              "preparation": "Nhóm chọn tìm hiểu khí hậu địa phương nhưng mới đo nhiệt độ một buổi. Khí hậu cần chuỗi lâu dài; buổi quan sát chỉ cung cấp thời tiết tại lúc khảo sát."
             },
             "keyIdeas": [
               "Chọn một nhóm nội dung địa hình, khí hậu, sông ngòi, đất hoặc sinh vật với câu hỏi nhỏ, địa điểm rõ.",
@@ -7786,7 +7851,7 @@
             "sectionId": "geo6-b26-sgk-2",
             "question": {
               "id": "geo6-b26-sgk-2-entry-v1",
-              "prompt": "Hai bạn ghi cùng một điểm khảo sát bằng tên và đơn vị khác nhau. Trước khi ghép báo cáo nên làm gì?",
+              "prompt": "Trước khi ghép báo cáo nên làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -7811,7 +7876,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-epa-field-documentation"
-              ]
+              ],
+              "preparation": "Hai bạn ghi cùng một điểm khảo sát bằng tên và đơn vị khác nhau. Tên điểm và đơn vị thống nhất giúp nhận đúng đối tượng, tránh ghép nhầm dữ kiện."
             },
             "keyIdeas": [
               "Tiến hành: chọn nội dung, phân công, xác định thời gian–địa điểm, thu thập–xử lí, viết–trình bày.",
@@ -8017,7 +8083,7 @@
             "sectionId": "geo6-b27-sgk-1",
             "question": {
               "id": "geo6-b27-sgk-1-entry-v1",
-              "prompt": "Sách ghi dân số thế giới khoảng 7,6 tỉ người năm 2018. Khi làm báo cáo hôm nay, cách dùng nào đúng?",
+              "prompt": "Khi làm báo cáo hôm nay, cách dùng nào đúng?",
               "options": [
                 {
                   "id": "A",
@@ -8041,7 +8107,8 @@
               "explanation": "Số liệu dân số có thời điểm, phạm vi; ví dụ SGK năm 2018 không tự thành số hiện tại.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Sách ghi dân số thế giới khoảng 7,6 tỉ người năm 2018. Số liệu dân số có thời điểm, phạm vi; ví dụ SGK năm 2018 không tự thành số hiện tại."
             },
             "keyIdeas": [
               "Dân số là số người của lãnh thổ tại thời điểm xác định; địa phương biến đổi do sinh, tử và di cư.",
@@ -8053,7 +8120,7 @@
             "sectionId": "geo6-b27-sgk-2",
             "question": {
               "id": "geo6-b27-sgk-2-entry-v1",
-              "prompt": "Hai khu giả định cùng 1 000 người, A rộng 2 km², B rộng 10 km². Khu nào có mật độ trung bình cao hơn?",
+              "prompt": "Khu nào có mật độ trung bình cao hơn?",
               "options": [
                 {
                   "id": "A",
@@ -8077,7 +8144,8 @@
               "explanation": "A có 500 người/km², B có 100 người/km²; phải dùng cùng thời điểm và phạm vi.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Hai khu giả định cùng 1 000 người, A rộng 2 km², B rộng 10 km². A có 500 người/km², B có 100 người/km²; phải dùng cùng thời điểm và phạm vi."
             },
             "keyIdeas": [
               "Dân cư phân bố không đều, chịu tác động tự nhiên và kinh tế–xã hội.",
@@ -8089,7 +8157,7 @@
             "sectionId": "geo6-b27-sgk-3",
             "question": {
               "id": "geo6-b27-sgk-3-entry-v1",
-              "prompt": "Hai bảng xếp hạng thành phố giả định khác nhau vì một bảng tính nội thành, bảng kia tính cả vùng đô thị. Trước khi so, cần làm gì?",
+              "prompt": "Trước khi so, cần làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -8113,7 +8181,8 @@
               "explanation": "Khác phạm vi đô thị có thể cho số và thứ hạng khác nhau, cần chuẩn hoá trước khi so.",
               "sourceIds": [
                 "g6-reader-h26"
-              ]
+              ],
+              "preparation": "Hai bảng xếp hạng thành phố giả định khác nhau vì một bảng tính nội thành, bảng kia tính cả vùng đô thị. Khác phạm vi đô thị có thể cho số và thứ hạng khác nhau, cần chuẩn hoá trước khi so."
             },
             "keyIdeas": [
               "Theo bài, siêu đô thị từ 10 triệu dân; ví dụ xếp hạng SGK thuộc năm 2018.",
@@ -8302,7 +8371,7 @@
             "sectionId": "geo6-b28-sgk-1",
             "question": {
               "id": "geo6-b28-sgk-1-entry-v1",
-              "prompt": "Hai khu dân cư giả định chịu mưa lớn tương tự nhưng một khu có thoát nước và phương án ứng phó tốt hơn. Thiệt hại có bắt buộc bằng nhau không?",
+              "prompt": "Thiệt hại có bắt buộc bằng nhau không?",
               "options": [
                 {
                   "id": "A",
@@ -8328,7 +8397,8 @@
                 "g6-reader-h26",
                 "g6-land",
                 "g6-undrr-risk"
-              ]
+              ],
+              "preparation": "Hai khu dân cư giả định chịu mưa lớn tương tự nhưng một khu có thoát nước và phương án ứng phó tốt hơn. Thiệt hại còn phụ thuộc mức phơi lộ, hạ tầng và ứng phó; điều kiện tốt giảm rủi ro nhưng không bảo đảm bằng không."
             },
             "keyIdeas": [
               "Thiên nhiên cung cấp điều kiện sống, tài nguyên và môi trường sản xuất, đồng thời có khó khăn, thiên tai.",
@@ -8341,7 +8411,7 @@
             "sectionId": "geo6-b28-sgk-2",
             "question": {
               "id": "geo6-b28-sgk-2-entry-v1",
-              "prompt": "Một sườn giả định được phục hồi lớp cây, đất ít bị nước cuốn hơn trước. Muốn giải thích có căn cứ, cần xét gì?",
+              "prompt": "Muốn giải thích có căn cứ, cần xét gì?",
               "options": [
                 {
                   "id": "A",
@@ -8369,7 +8439,8 @@
                 "g6-fao-forest-water",
                 "g6-usgs-streamflow",
                 "g6-epa-field-documentation"
-              ]
+              ],
+              "preparation": "Một sườn giả định được phục hồi lớp cây, đất ít bị nước cuốn hơn trước. Lớp phủ có thể hạn chế xói mòn nhưng cần kiểm tra các điều kiện khác để đánh giá tác dụng."
             },
             "keyIdeas": [
               "Con người có thể làm suy thoái hoặc bảo vệ, phục hồi tự nhiên; biến đổi tự nhiên lại tác động đời sống.",
@@ -8545,7 +8616,7 @@
             "sectionId": "geo6-b29-sgk-1",
             "question": {
               "id": "geo6-b29-sgk-1-entry-v1",
-              "prompt": "Hai phương án giả định cùng tạo việc làm: X thu lợi nhanh nhưng làm cạn nguồn nước, Y giữ nguồn nước và thu nhập lâu dài. Khi xét phát triển bền vững, cần ưu tiên cách cân nhắc nào?",
+              "prompt": "Cách cân nhắc nào phù hợp phát triển bền vững?",
               "options": [
                 {
                   "id": "A",
@@ -8565,12 +8636,13 @@
                 }
               ],
               "answer": "C",
-              "hint": "Người dùng nguồn nước trong tương lai có bị ảnh hưởng bởi lựa chọn hôm nay không?",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
               "explanation": "Bền vững cần đáp ứng hiện tại mà giữ khả năng cho tương lai, cân nhắc nhiều mặt.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-un-agenda-u24"
-              ]
+              ],
+              "preparation": "Phát triển bền vững là quan tâm đời sống hôm nay và giữ điều kiện sống cho ngày mai, cùng xem kinh tế, xã hội và môi trường."
             },
             "keyIdeas": [
               "Phát triển bền vững đáp ứng nhu cầu hiện tại và giữ khả năng đáp ứng nhu cầu của thế hệ sau.",
@@ -8582,32 +8654,33 @@
             "sectionId": "geo6-b29-sgk-2",
             "question": {
               "id": "geo6-b29-sgk-2-entry-v1",
-              "prompt": "Cơ sở giả định giảm nước từ 10 xuống 8 lít mỗi sản phẩm nhưng tăng sản lượng từ 100 lên 200 sản phẩm. Tổng nước có giảm không?",
+              "prompt": "Tổng nước trong ví dụ tăng hay giảm?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Có, vì mỗi sản phẩm luôn quyết định tổng."
+                  "text": "Giảm xuống 600 lít."
                 },
                 {
                   "id": "B",
-                  "text": "Có, giảm từ 1 000 xuống 800 lít."
+                  "text": "Giữ nguyên 1 000 lít."
                 },
                 {
                   "id": "C",
-                  "text": "Không đổi vì hiệu quả và sản lượng bù đúng nhau."
+                  "text": "Giảm xuống 8 lít."
                 },
                 {
                   "id": "D",
-                  "text": "Không, tăng từ 1 000 lên 1 600 lít."
+                  "text": "Tăng từ 1 000 lên 1 600 lít."
                 }
               ],
               "answer": "D",
-              "hint": "Tính lượng dùng mỗi sản phẩm nhân với số sản phẩm ở từng thời điểm.",
-              "explanation": "10 × 100 = 1 000, còn 8 × 200 = 1 600 lít; hiệu quả mỗi đơn vị chưa bảo đảm giảm tổng.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Ví dụ giả định đã tính sẵn: cơ sở ban đầu dùng tổng 1 000 lít nước; sau khi sản xuất nhiều hơn dùng 1 600 lít, dù mỗi sản phẩm dùng ít nước hơn.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-un-agenda-u24"
-              ]
+              ],
+              "preparation": "Ví dụ giả định đã tính sẵn: cơ sở ban đầu dùng tổng 1 000 lít nước; sau khi sản xuất nhiều hơn dùng 1 600 lít, dù mỗi sản phẩm dùng ít nước hơn."
             },
             "keyIdeas": [
               "Bảo vệ tự nhiên gồm giữ sinh cảnh, đa dạng sinh học, hạn chế ô nhiễm và phục hồi phù hợp.",
@@ -8864,7 +8937,7 @@
             "sectionId": "geo6-b30-sgk-1",
             "question": {
               "id": "geo6-b30-sgk-1-entry-v1",
-              "prompt": "Nhóm thấy nước kênh đục và muốn kết luận ngay một cơ sở gây ô nhiễm. Cần làm gì trước?",
+              "prompt": "Cần làm gì trước?",
               "options": [
                 {
                   "id": "A",
@@ -8889,7 +8962,8 @@
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-epa-field-documentation"
-              ]
+              ],
+              "preparation": "Nhóm thấy nước kênh đục và muốn kết luận ngay một cơ sở gây ô nhiễm. Nước đục có nhiều nguyên nhân; phải tách quan sát với kết luận ô nhiễm, nguồn gây ra."
             },
             "keyIdeas": [
               "Chọn một nhóm nội dung: nguồn lợi tự nhiên, ô nhiễm, thiên tai hoặc bảo vệ thiên nhiên.",
@@ -8902,32 +8976,33 @@
             "sectionId": "geo6-b30-sgk-2",
             "question": {
               "id": "geo6-b30-sgk-2-entry-v1",
-              "prompt": "Hai lần đếm rác giả định: lần đầu ở cả sân trong 30 phút, lần sau ở nửa sân trong 10 phút. Có nên lấy số đếm thấp hơn để kết luận biện pháp hiệu quả không?",
+              "prompt": "Trước khi so số rác của hai lần đếm, cần xem gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chưa, phải xét khác biệt diện tích, thời lượng và điều kiện."
+                  "text": "Diện tích, thời gian và cách đếm."
                 },
                 {
                   "id": "B",
-                  "text": "Có, mọi số thấp hơn đều chứng minh hiệu quả."
+                  "text": "Chỉ chọn lần có số rác nhỏ hơn."
                 },
                 {
                   "id": "C",
-                  "text": "Có, chỉ cần đổi nhãn hai số thành cùng đơn vị."
+                  "text": "Bỏ qua diện tích nếu cùng đếm rác."
                 },
                 {
                   "id": "D",
-                  "text": "Không, vì mọi phép so trước–sau đều vô ích."
+                  "text": "Bỏ qua thời gian nếu cùng một sân."
                 }
               ],
               "answer": "A",
-              "hint": "Phạm vi và cơ hội ghi nhận rác của hai lần có bằng nhau không?",
-              "explanation": "Khác diện tích, thời lượng làm số đếm không trực tiếp tương đương; cần thiết kế phép so phù hợp.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Muốn so hai lần đếm rác, em cần xét cùng diện tích, thời gian và cách đếm. Đếm ở nửa sân trong ít thời gian hơn chưa chứng minh sân sạch hơn.",
               "sourceIds": [
                 "g6-reader-h26",
                 "g6-epa-field-documentation"
-              ]
+              ],
+              "preparation": "Muốn so hai lần đếm rác, em cần xét cùng diện tích, thời gian và cách đếm. Đếm ở nửa sân trong ít thời gian hơn chưa chứng minh sân sạch hơn."
             },
             "keyIdeas": [
               "Quy trình gồm chọn nội dung, phân công, chọn nơi–thời gian, thu thập–xử lí và báo cáo.",

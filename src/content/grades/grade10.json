@@ -590,7 +590,7 @@
             "sectionId": "geo10-b01-sgk-1",
             "question": {
               "id": "geo10-b01-sgk-1-entry-v1",
-              "prompt": "Một xã giả định thường ngập sau mưa; đồng thời dân cư tăng và nhiều ao bị lấp. Muốn giải thích ngập, nên kết hợp thông tin nào?",
+              "prompt": "Muốn giải thích ngập, nên kết hợp thông tin nào?",
               "options": [
                 {
                   "id": "A",
@@ -614,7 +614,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Hãy tìm cả đường đi của nước lẫn hoạt động có thể làm đổi đường đi đó."
+              "hint": "Hãy tìm cả đường đi của nước lẫn hoạt động có thể làm đổi đường đi đó.",
+              "preparation": "Một xã giả định thường ngập sau mưa; đồng thời dân cư tăng và nhiều ao bị lấp. Vấn đề địa lí liên kết tự nhiên và hoạt động con người trong một lãnh thổ; cần bản đồ, số liệu và quan sát để kiểm tra quan hệ."
             },
             "keyIdeas": [
               "Địa lí kết nối kiến thức tự nhiên và xã hội để giải thích sự vật theo lãnh thổ.",
@@ -627,7 +628,7 @@
             "sectionId": "geo10-b01-sgk-2",
             "question": {
               "id": "geo10-b01-sgk-2-entry-v1",
-              "prompt": "Một kho giả định cần chọn tuyến giao hàng và vị trí gần khách. Nhóm kĩ năng địa lí nào hỗ trợ trực tiếp nhất?",
+              "prompt": "Nhóm kĩ năng địa lí nào hỗ trợ trực tiếp nhất?",
               "options": [
                 {
                   "id": "A",
@@ -651,7 +652,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Công việc đang cần giải quyết quan hệ không gian giữa những điểm nào?"
+              "hint": "Công việc đang cần giải quyết quan hệ không gian giữa những điểm nào?",
+              "preparation": "Một kho giả định cần chọn tuyến giao hàng và vị trí gần khách. Logistics dùng vị trí, mạng lưới và thị trường; đây là nền tảng, còn làm nghề cần chuyên môn và đào tạo phù hợp."
             },
             "keyIdeas": [
               "Địa hình, đất, khí hậu và nước hỗ trợ nông nghiệp, quản lí đất đai, môi trường.",
@@ -843,7 +845,7 @@
             "sectionId": "geo10-b02-sgk-1",
             "question": {
               "id": "geo10-b02-sgk-1-entry-v1",
-              "prompt": "Chú giải bản đồ giả định dùng hình vuông chỉ nhà máy và kích thước hình chỉ nhóm công suất. Hai hình cùng loại, một hình lớn hơn. Có thể suy ra gì?",
+              "prompt": "Có thể suy ra gì?",
               "options": [
                 {
                   "id": "A",
@@ -867,7 +869,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Tách đại lượng được chú giải quy định với diện tích hình in trên giấy."
+              "hint": "Tách đại lượng được chú giải quy định với diện tích hình in trên giấy.",
+              "preparation": "Chú giải bản đồ giả định dùng hình vuông chỉ nhà máy và kích thước hình chỉ nhóm công suất. Hai hình cùng loại, một hình lớn hơn. Kích thước kí hiệu biểu hiện công suất theo quy ước, không tự biểu hiện diện tích chiếm đất."
             },
             "keyIdeas": [
               "Kí hiệu đặt tại vị trí xác định biểu hiện đối tượng theo điểm hoặc quá nhỏ để vẽ theo tỉ lệ.",
@@ -880,7 +883,7 @@
             "sectionId": "geo10-b02-sgk-2",
             "question": {
               "id": "geo10-b02-sgk-2-entry-v1",
-              "prompt": "Bản đồ giả định có mũi tên từ cảng P tới Q; chú giải ghi độ rộng tỉ lệ lượng hàng. Mũi tên rộng hơn cho biết gì?",
+              "prompt": "Mũi tên rộng hơn cho biết gì?",
               "options": [
                 {
                   "id": "A",
@@ -904,7 +907,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Đầu và bề rộng mũi tên đang mã hoá hai thông tin khác nhau."
+              "hint": "Đầu và bề rộng mũi tên đang mã hoá hai thông tin khác nhau.",
+              "preparation": "Bản đồ giả định có mũi tên từ cảng P tới Q; chú giải ghi độ rộng tỉ lệ lượng hàng. Đầu mũi tên chỉ hướng; độ rộng ở đây chỉ lượng hàng, không chỉ tốc độ."
             },
             "keyIdeas": [
               "Kí hiệu đường chuyển động thể hiện sự di chuyển của gió, dòng biển, hàng hoá và các đối tượng khác.",
@@ -916,7 +920,7 @@
             "sectionId": "geo10-b02-sgk-3",
             "question": {
               "id": "geo10-b02-sgk-3-entry-v1",
-              "prompt": "Một hình tròn đặt trong tỉnh X được chú giải là cơ cấu sản lượng toàn tỉnh. Hình được đặt gần tỉnh lị. Cách hiểu nào hợp lí?",
+              "prompt": "Cách hiểu nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -940,7 +944,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Hãy đọc đơn vị lãnh thổ thống kê thay vì coi biểu đồ là một điểm sản xuất."
+              "hint": "Hãy đọc đơn vị lãnh thổ thống kê thay vì coi biểu đồ là một điểm sản xuất.",
+              "preparation": "Một hình tròn đặt trong tỉnh X được chú giải là cơ cấu sản lượng toàn tỉnh. Hình được đặt gần tỉnh lị. Bản đồ–biểu đồ gắn giá trị tổng/cơ cấu với lãnh thổ; vị trí biểu đồ không phải nơi phát sinh toàn bộ giá trị."
             },
             "keyIdeas": [
               "Bản đồ–biểu đồ đặt biểu đồ trong từng lãnh thổ để biểu hiện tổng số, cơ cấu hoặc đặc điểm.",
@@ -952,7 +957,7 @@
             "sectionId": "geo10-b02-sgk-4",
             "question": {
               "id": "geo10-b02-sgk-4-entry-v1",
-              "prompt": "Bản đồ chấm giả định quy ước mỗi chấm bằng 200 người. Vùng A có 15 chấm, không có kí hiệu đô thị riêng. Số dân theo quy ước là bao nhiêu?",
+              "prompt": "Vùng A trong ví dụ có bao nhiêu người theo quy ước?",
               "options": [
                 {
                   "id": "A",
@@ -976,7 +981,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Liên hệ số chấm với lượng người mà một chấm đại diện."
+              "hint": "Đọc kết quả đã tính sẵn trong gợi mở; chưa cần làm phép nhân.",
+              "preparation": "Trên bản đồ chấm giả định, mỗi chấm đại diện 200 người. Vùng A có 15 chấm; kết quả đã tính sẵn là 3 000 người."
             },
             "keyIdeas": [
               "Chấm điểm thể hiện đối tượng phân tán; mỗi chấm mang lượng quy ước.",
@@ -988,7 +994,7 @@
             "sectionId": "geo10-b02-sgk-5",
             "question": {
               "id": "geo10-b02-sgk-5-entry-v1",
-              "prompt": "Một bản đồ khoanh vùng rừng bằng nét trải, không ghi diện tích hay mật độ cây. Câu hỏi nào bản đồ trả lời trực tiếp nhất?",
+              "prompt": "Câu hỏi nào bản đồ trả lời trực tiếp nhất?",
               "options": [
                 {
                   "id": "A",
@@ -1012,7 +1018,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Thông tin nào được chính ranh vùng và nét trải mã hoá?"
+              "hint": "Thông tin nào được chính ranh vùng và nét trải mã hoá?",
+              "preparation": "Một bản đồ khoanh vùng rừng bằng nét trải, không ghi diện tích hay mật độ cây. Khoanh vùng giúp nhận phạm vi phân bố; lượng và mật độ cần dữ liệu riêng."
             },
             "keyIdeas": [
               "Khoanh vùng thể hiện đối tượng phân bố trong những phạm vi nhất định.",
@@ -1228,7 +1235,7 @@
             "sectionId": "geo10-b03-sgk-1",
             "question": {
               "id": "geo10-b03-sgk-1-entry-v1",
-              "prompt": "Trên bản đồ giấy gốc tỉ lệ 1:50 000, tuyến đường giả định dài 6 cm và đường thẳng nối hai đầu dài 4 cm. Nếu hỏi độ dài tuyến, kết quả nào đúng?",
+              "prompt": "Nếu hỏi chiều dài tuyến đường, em chọn số nào?",
               "options": [
                 {
                   "id": "A",
@@ -1252,7 +1259,8 @@
               "sourceIds": [
                 "g10-sgk-u38"
               ],
-              "hint": "Chọn đúng nét đo trước khi đổi centimét thành kilômét."
+              "hint": "Tìm số gắn với “tuyến đường”, không chọn số gắn với “đường thẳng”.",
+              "preparation": "Khoảng cách theo đường đi khác khoảng cách thẳng nối hai đầu. Ví dụ giả định đã đổi ra thực tế: tuyến đường dài 3 km; đường thẳng dài 2 km."
             },
             "keyIdeas": [
               "Chọn bản đồ theo câu hỏi; đọc tên, thời gian, phạm vi, hướng, tỉ lệ và chú giải.",
@@ -1265,7 +1273,7 @@
             "sectionId": "geo10-b03-sgk-2",
             "question": {
               "id": "geo10-b03-sgk-2-entry-v1",
-              "prompt": "Điện thoại giả định xác định vị trí đúng ở ngã tư, nhưng bản đồ chưa có đường vừa mở. Khâu nào cần cập nhật trực tiếp?",
+              "prompt": "Khâu nào cần cập nhật trực tiếp?",
               "options": [
                 {
                   "id": "A",
@@ -1291,7 +1299,8 @@
                 "g10-gps",
                 "g10-gps-accuracy-u38"
               ],
-              "hint": "Vị trí thiết bị và thông tin về mạng đường đến từ hai loại dữ liệu nào?"
+              "hint": "Vị trí thiết bị và thông tin về mạng đường đến từ hai loại dữ liệu nào?",
+              "preparation": "Điện thoại giả định xác định vị trí đúng ở ngã tư, nhưng bản đồ chưa có đường vừa mở. GPS ước tính vị trí; bản đồ số lưu mạng đường. Có vị trí đúng không làm dữ liệu đường tự cập nhật."
             },
             "keyIdeas": [
               "GPS dùng tín hiệu vệ tinh để ước tính vị trí; bản đồ số tổ chức, xử lí và hiển thị thông tin không gian.",
@@ -1473,7 +1482,7 @@
             "sectionId": "geo10-b04-sgk-1",
             "question": {
               "id": "geo10-b04-sgk-1-entry-v1",
-              "prompt": "Một sách giới thiệu nhiều giả thuyết về nguồn gốc Trái Đất; nguồn khoa học hiện đại cũng mô tả vật chất nhỏ bồi tụ do hấp dẫn. Cách đọc nào thận trọng?",
+              "prompt": "Cách đọc nào thận trọng?",
               "options": [
                 {
                   "id": "A",
@@ -1498,7 +1507,8 @@
                 "g10-sgk-u38",
                 "g10-earth"
               ],
-              "hint": "Một mô hình giải thích và bằng chứng xác nhận từng chi tiết có giống nhau không?"
+              "hint": "Một mô hình giải thích và bằng chứng xác nhận từng chi tiết có giống nhau không?",
+              "preparation": "Một sách giới thiệu nhiều giả thuyết về nguồn gốc Trái Đất; nguồn khoa học hiện đại cũng mô tả vật chất nhỏ bồi tụ do hấp dẫn. Trái Đất hình thành khoảng 4,5 tỉ năm trước; bồi tụ là ý khoa học chung, còn giả thuyết lịch sử cần được đọc đúng địa vị."
             },
             "keyIdeas": [
               "Trái Đất hình thành khoảng 4,5 tỉ năm trước từ vật chất bồi tụ dưới tác dụng hấp dẫn.",
@@ -1511,7 +1521,7 @@
             "sectionId": "geo10-b04-sgk-2",
             "question": {
               "id": "geo10-b04-sgk-2-entry-v1",
-              "prompt": "Mô hình giả định cho vỏ lục địa dày 40 km và manti rắn cứng bên dưới dày thêm 60 km. Khi gộp hai phần, nhận xét nào đúng?",
+              "prompt": "Khi gộp hai phần, nhận xét nào đúng?",
               "options": [
                 {
                   "id": "A",
@@ -1536,7 +1546,8 @@
                 "g10-sgk-u38",
                 "g10-earth"
               ],
-              "hint": "Hai độ dày được mô tả là nối tiếp hay nằm chồng hoàn toàn trong cùng một phần?"
+              "hint": "Hai độ dày được mô tả là nối tiếp hay nằm chồng hoàn toàn trong cùng một phần?",
+              "preparation": "Mô hình giả định cho vỏ lục địa dày 40 km và manti rắn cứng bên dưới dày thêm 60 km. 40 + 60 = 100 km theo mô hình giả định. Vỏ và manti là các lớp theo thành phần; vỏ cộng phần manti trên rắn cứng thuộc thạch quyển, không phải riêng vỏ."
             },
             "keyIdeas": [
               "Vỏ là lớp rắn ngoài cùng; theo thành phần Trái Đất có vỏ, manti và nhân.",
@@ -1548,7 +1559,7 @@
             "sectionId": "geo10-b04-sgk-3",
             "question": {
               "id": "geo10-b04-sgk-3-entry-v1",
-              "prompt": "Mẫu đá giả định có trước bị nhiệt và áp suất làm đổi cấu trúc nhưng vẫn rắn. Nó khác dung nham đông rắn ở điểm nào?",
+              "prompt": "Nó khác dung nham đông rắn ở điểm nào?",
               "options": [
                 {
                   "id": "A",
@@ -1576,7 +1587,8 @@
                 "g10-sedimentary-u38",
                 "g10-metamorphic-u38"
               ],
-              "hint": "Chú ý trạng thái của vật liệu trong suốt quá trình được mô tả."
+              "hint": "Chú ý trạng thái của vật liệu trong suốt quá trình được mô tả.",
+              "preparation": "Mẫu đá giả định có trước bị nhiệt và áp suất làm đổi cấu trúc nhưng vẫn rắn. Đây là cơ chế biến chất của đá có trước, chủ yếu trong trạng thái rắn. Vật chất nóng chảy rồi nguội đông rắn tạo đá macma."
             },
             "keyIdeas": [
               "Khoáng vật có thành phần, đặc tính xác định; đá là tập hợp một hoặc nhiều khoáng vật và vật chất khoáng.",
@@ -1808,7 +1820,7 @@
             "sectionId": "geo10-b05-sgk-1",
             "question": {
               "id": "geo10-b05-sgk-1-entry-v1",
-              "prompt": "Dữ kiện giả định: lúc UTC là 22 giờ thứ Hai, nơi X dùng UTC+7 cố định. Đồng hồ và ngày ở X là gì?",
+              "prompt": "Đồng hồ và ngày ở X là gì?",
               "options": [
                 {
                   "id": "A",
@@ -1832,7 +1844,8 @@
               "sourceIds": [
                 "g10-sgk-u39"
               ],
-              "hint": "Sau khi cộng độ lệch, hãy kiểm xem tổng đã vượt một ngày hay chưa."
+              "hint": "Sau khi cộng độ lệch, hãy kiểm xem tổng đã vượt một ngày hay chưa.",
+              "preparation": "Dữ kiện giả định: lúc UTC là 22 giờ thứ Hai, nơi X dùng UTC+7 cố định. 22 + 7 = 29 giờ, tức 5 giờ ngày sau. Đây là cộng độ lệch đã cho, không áp thêm quy tắc đường chuyển ngày."
             },
             "keyIdeas": [
               "Trái Đất tự quay tây sang đông; dạng cầu tạo phần sáng–tối, tự quay tạo sự luân phiên ngày đêm ở phần lớn nơi.",
@@ -1846,7 +1859,7 @@
             "sectionId": "geo10-b05-sgk-2",
             "question": {
               "id": "geo10-b05-sgk-2-entry-v1",
-              "prompt": "Trong mô hình, trục nghiêng giữ gần nguyên hướng suốt vòng quỹ đạo. Khi bán cầu Bắc ngả về Mặt Trời, bán cầu Nam ngả xa. Dự đoán nào phù hợp?",
+              "prompt": "Dự đoán nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -1871,7 +1884,8 @@
                 "g10-sgk-u39",
                 "g10-nasa-seasons-u39"
               ],
-              "hint": "So góc nhận ánh sáng và thời gian chiếu sáng ở hai bán cầu."
+              "hint": "So góc nhận ánh sáng và thời gian chiếu sáng ở hai bán cầu.",
+              "preparation": "Trong mô hình, trục nghiêng giữ gần nguyên hướng suốt vòng quỹ đạo. Khi bán cầu Bắc ngả về Mặt Trời, bán cầu Nam ngả xa. Trục nghiêng kết hợp chuyển động quanh Mặt Trời làm hai bán cầu thay phiên nhận năng lượng khác nhau; khoảng cách không phải nguyên nhân chính của mùa."
             },
             "keyIdeas": [
               "Chuyển động quanh Mặt Trời kết hợp trục nghiêng, gần giữ hướng, làm thay đổi góc chiếu và độ dài ngày đêm.",
@@ -2097,7 +2111,7 @@
             "sectionId": "geo10-b06-sgk-1",
             "question": {
               "id": "geo10-b06-sgk-1-entry-v1",
-              "prompt": "Một mô hình ghi lớp ngoài gồm vỏ và manti trên rắn cứng; dưới đó đá chủ yếu rắn nhưng biến dạng dẻo lâu dài. Nhận xét nào phù hợp mô tả?",
+              "prompt": "Nhận xét nào phù hợp mô tả?",
               "options": [
                 {
                   "id": "A",
@@ -2122,7 +2136,8 @@
                 "g10-sgk-u39",
                 "g10-noaa-lithosphere-u39"
               ],
-              "hint": "Trạng thái rắn và mức độ dễ biến dạng có phải cùng một đặc tính không?"
+              "hint": "Trạng thái rắn và mức độ dễ biến dạng có phải cùng một đặc tính không?",
+              "preparation": "Một mô hình ghi lớp ngoài gồm vỏ và manti trên rắn cứng; dưới đó đá chủ yếu rắn nhưng biến dạng dẻo lâu dài. Thạch quyển gồm vỏ và manti trên rắn cứng; quyển mềm bên dưới chủ yếu rắn nhưng biến dạng theo thời gian địa chất."
             },
             "keyIdeas": [
               "Thạch quyển gồm vỏ và phần trên cùng rắn cứng của manti.",
@@ -2135,7 +2150,7 @@
             "sectionId": "geo10-b06-sgk-2",
             "question": {
               "id": "geo10-b06-sgk-2-entry-v1",
-              "prompt": "Hai mảng giả định chuyển động ra xa nhau, vật chất nóng đi lên rồi nguội ở khe giữa. Hệ quả nào phù hợp nhất?",
+              "prompt": "Hệ quả nào phù hợp nhất?",
               "options": [
                 {
                   "id": "A",
@@ -2161,7 +2176,8 @@
                 "g10-nps-boundaries-u39",
                 "g10-noaa-lithosphere-u39"
               ],
-              "hint": "So hướng chuyển động và nơi vật liệu mới được bổ sung."
+              "hint": "So hướng chuyển động và nơi vật liệu mới được bổ sung.",
+              "preparation": "Hai mảng giả định chuyển động ra xa nhau, vật chất nóng đi lên rồi nguội ở khe giữa. Tách giãn tạo điều kiện vật chất nóng đi lên, đông rắn; hội tụ và trượt ngang có cơ chế khác."
             },
             "keyIdeas": [
               "Các mảng thạch quyển chuyển động tương đối; một mảng có thể gồm cả lục địa và đáy đại dương.",
@@ -2366,7 +2382,7 @@
             "sectionId": "geo10-b07-sgk-1",
             "question": {
               "id": "geo10-b07-sgk-1-entry-v1",
-              "prompt": "Tại hai nơi giả định, các lớp đá cùng bị nén; một nơi cong còn liên tục, nơi kia bị cắt và hai bên lệch nhau. Bằng chứng nào phân biệt cơ chế biến dạng rõ nhất?",
+              "prompt": "Bằng chứng nào phân biệt cơ chế biến dạng rõ nhất?",
               "options": [
                 {
                   "id": "A",
@@ -2390,7 +2406,8 @@
               "sourceIds": [
                 "g10-sgk-u39"
               ],
-              "hint": "Một lớp bị cong khác một lớp bị cắt lệch ở dấu hiệu quan sát nào?"
+              "hint": "Một lớp bị cong khác một lớp bị cắt lệch ở dấu hiệu quan sát nào?",
+              "preparation": "Tại hai nơi giả định, các lớp đá cùng bị nén; một nơi cong còn liên tục, nơi kia bị cắt và hai bên lệch nhau. Cong còn liên tục phù hợp uốn nếp; phá vỡ kèm dịch chuyển tương đối phù hợp đứt gãy. Cần quan sát cấu trúc, không chỉ hướng lực hoặc màu đá."
             },
             "keyIdeas": [
               "Nội lực phát sinh trong Trái Đất, gắn năng lượng nội tại và vận động kiến tạo.",
@@ -2403,7 +2420,7 @@
             "sectionId": "geo10-b07-sgk-2",
             "question": {
               "id": "geo10-b07-sgk-2-entry-v1",
-              "prompt": "Sau mưa, vật liệu rời đi theo suối rồi lắng lại ở đoạn dòng chậm. Điều kiện nào giải thích sự tích tụ tại đoạn ấy?",
+              "prompt": "Điều kiện nào giải thích sự tích tụ tại đoạn ấy?",
               "options": [
                 {
                   "id": "A",
@@ -2428,7 +2445,8 @@
                 "g10-sgk-u39",
                 "g10-erosion"
               ],
-              "hint": "So khả năng duy trì vật liệu đang chuyển động trước và sau đoạn dòng chậm."
+              "hint": "So khả năng duy trì vật liệu đang chuyển động trước và sau đoạn dòng chậm.",
+              "preparation": "Sau mưa, vật liệu rời đi theo suối rồi lắng lại ở đoạn dòng chậm. Khi khả năng mang giảm, vật liệu có thể lắng và tích tụ, gọi là bồi tụ. Phong hoá, bóc mòn và vận chuyển là các quá trình khác có liên hệ."
             },
             "keyIdeas": [
               "Ngoại lực diễn ra ở bề mặt, chủ yếu dùng năng lượng Mặt Trời, có trọng lực tham gia.",
@@ -2626,7 +2644,7 @@
             "sectionId": "geo10-b08-sgk-1",
             "question": {
               "id": "geo10-b08-sgk-1-entry-v1",
-              "prompt": "Bản đồ giả định phân biệt chấm động đất và tam giác núi lửa; nhiều kí hiệu tạo dải gần nhau nhưng không trùng từng điểm. Nên nhận xét thế nào?",
+              "prompt": "Nên nhận xét thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -2651,7 +2669,8 @@
                 "g10-practice-sgk-u37",
                 "g10-plate-map"
               ],
-              "hint": "Chú giải đang phân biệt mấy hiện tượng và bản đồ có ghi thời điểm tương lai không?"
+              "hint": "Chú giải đang phân biệt mấy hiện tượng và bản đồ có ghi thời điểm tương lai không?",
+              "preparation": "Bản đồ giả định phân biệt chấm động đất và tam giác núi lửa; nhiều kí hiệu tạo dải gần nhau nhưng không trùng từng điểm. Đọc riêng lớp động đất và núi lửa giúp nhận dải phân bố và giới hạn bản đồ."
             },
             "keyIdeas": [
               "Đọc riêng kí hiệu động đất và núi lửa, tìm các dải tập trung.",
@@ -2664,7 +2683,7 @@
             "sectionId": "geo10-b08-sgk-2",
             "question": {
               "id": "geo10-b08-sgk-2-entry-v1",
-              "prompt": "Ở ranh giới giả định hai mảng trượt ngang, ma sát làm tích luỹ ứng suất rồi trượt đột ngột; không có dữ kiện vật chất nóng đi lên. Bản đồ ghi động đất nhưng không ghi núi lửa. Kết quả có phù hợp cơ chế không?",
+              "prompt": "Kết quả có phù hợp cơ chế không?",
               "options": [
                 {
                   "id": "A",
@@ -2690,7 +2709,8 @@
                 "g10-tectonics",
                 "g10-plate-map"
               ],
-              "hint": "Hãy xét chuyển động có cần đưa vật chất nóng lên bề mặt hay không."
+              "hint": "Hãy xét chuyển động có cần đưa vật chất nóng lên bề mặt hay không.",
+              "preparation": "Ở ranh giới giả định hai mảng trượt ngang, ma sát làm tích luỹ ứng suất rồi trượt đột ngột; không có dữ kiện vật chất nóng đi lên. Bản đồ ghi động đất nhưng không ghi núi lửa. Động đất do ứng suất giải phóng không buộc kèm phun trào; cơ chế và giới hạn mô hình cần đọc riêng."
             },
             "keyIdeas": [
               "Đối chiếu cùng vị trí trên bản đồ hiện tượng và bản đồ mảng để tìm quan hệ.",
@@ -2973,7 +2993,7 @@
             "sectionId": "geo10-b09-sgk-1",
             "question": {
               "id": "geo10-b09-sgk-1-entry-v1",
-              "prompt": "Một mẫu ghi thành phần không khí khô; mẫu khác có hơi nước thay đổi theo thời tiết. Muốn so tỉ lệ khí mà không lẫn hai mẫu, nên làm gì?",
+              "prompt": "Muốn so tỉ lệ khí mà không lẫn hai mẫu, nên làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -2998,7 +3018,8 @@
                 "g10-sgk-u40",
                 "g10-weather"
               ],
-              "hint": "Mẫu số của tỉ lệ có thay đổi khi thêm hơi nước không?"
+              "hint": "Mẫu số của tỉ lệ có thay đổi khi thêm hơi nước không?",
+              "preparation": "Một mẫu ghi thành phần không khí khô; mẫu khác có hơi nước thay đổi theo thời tiết. Tỉ lệ ni-tơ, ô-xy của không khí khô có cơ sở riêng; hơi nước biến đổi, không cộng cố định vào bảng khô."
             },
             "keyIdeas": [
               "Khí quyển là lớp không khí quanh Trái Đất, trao đổi nhiệt và vật chất với bề mặt.",
@@ -3012,7 +3033,7 @@
             "sectionId": "geo10-b09-sgk-2",
             "question": {
               "id": "geo10-b09-sgk-2-entry-v1",
-              "prompt": "Bài toán giả định cho chân núi 28°C, đỉnh cao hơn 1 000 m; dùng mức giảm 0,6°C/100 m của mô hình. Nhiệt độ đỉnh ước tính là bao nhiêu?",
+              "prompt": "Đỉnh núi trong bài toán giả định có nhiệt độ bao nhiêu?",
               "options": [
                 {
                   "id": "A",
@@ -3037,7 +3058,8 @@
                 "g10-sgk-u40",
                 "g10-weather"
               ],
-              "hint": "Tính mức giảm cho toàn bộ chênh cao, rồi xét dấu thay đổi nhiệt độ."
+              "hint": "Gợi mở đã cho nhiệt độ đỉnh núi sau khi giảm. Em chỉ cần đọc số đó.",
+              "preparation": "Trong bài toán giả định này, chân núi 28°C; lên đỉnh giảm 6°C, còn 22°C. Đây là số của mô hình, không phải dự báo thời tiết mọi ngày."
             },
             "keyIdeas": [
               "Nhiệt độ phụ thuộc bức xạ, vĩ độ, vị trí lục địa–biển, dòng biển và địa hình.",
@@ -3050,7 +3072,7 @@
             "sectionId": "geo10-b09-sgk-3",
             "question": {
               "id": "geo10-b09-sgk-3-entry-v1",
-              "prompt": "Mô hình giản lược bỏ qua tự quay và ma sát: tại cùng độ cao, A có áp suất cao hơn B. Chênh lệch này có xu hướng đẩy không khí theo chiều nào?",
+              "prompt": "Chênh lệch này có xu hướng đẩy không khí theo chiều nào?",
               "options": [
                 {
                   "id": "A",
@@ -3075,7 +3097,8 @@
                 "g10-sgk-u40",
                 "g10-pressure"
               ],
-              "hint": "So nơi có lực ép lớn hơn với nơi có lực ép nhỏ hơn trong mô hình đã cho."
+              "hint": "So nơi có lực ép lớn hơn với nơi có lực ép nhỏ hơn trong mô hình đã cho.",
+              "preparation": "Mô hình giản lược bỏ qua tự quay và ma sát: tại cùng độ cao, A có áp suất cao hơn B. Chênh lệch khí áp tạo lực từ áp cao về áp thấp; gió thực tế còn chịu tự quay và ma sát."
             },
             "keyIdeas": [
               "Chênh lệch khí áp tạo lực gây gió; độ cao, nhiệt độ, hơi nước và động lực làm khí áp biến đổi.",
@@ -3088,7 +3111,7 @@
             "sectionId": "geo10-b09-sgk-4",
             "question": {
               "id": "geo10-b09-sgk-4-entry-v1",
-              "prompt": "Không khí ẩm từ biển bị núi nâng lên, lạnh đi; phía bên kia khối khí hạ xuống và nóng lên. Với điều kiện ấy, dự đoán nào hợp lí?",
+              "prompt": "Với điều kiện ấy, dự đoán nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -3113,7 +3136,8 @@
                 "g10-sgk-u40",
                 "g10-weather"
               ],
-              "hint": "Đối chiếu chiều đi lên/xuống với quá trình lạnh đi/nóng lên."
+              "hint": "Đối chiếu chiều đi lên/xuống với quá trình lạnh đi/nóng lên.",
+              "preparation": "Không khí ẩm từ biển bị núi nâng lên, lạnh đi; phía bên kia khối khí hạ xuống và nóng lên. Không khí ẩm được nâng lạnh có thể ngưng tụ; khi hạ nóng lên độ ẩm tương đối giảm. Kết quả còn phụ thuộc nguồn ẩm và hoàn lưu."
             },
             "keyIdeas": [
               "Mưa là giáng thuỷ lỏng; tuyết và mưa đá là dạng rắn. Có ẩm cần thêm điều kiện hình thành, phát triển hạt.",
@@ -3341,7 +3365,7 @@
             "sectionId": "geo10-b10-sgk-1",
             "question": {
               "id": "geo10-b10-sgk-1-entry-v1",
-              "prompt": "Chú giải bản đồ giả định có một màu cho đới ôn đới và các nét riêng cho hải dương, lục địa. Muốn tìm đúng kiểu khí hậu một trạm, cần đọc gì?",
+              "prompt": "Muốn tìm đúng kiểu khí hậu một trạm, cần đọc gì?",
               "options": [
                 {
                   "id": "A",
@@ -3365,7 +3389,8 @@
               "sourceIds": [
                 "g10-sgk-u40"
               ],
-              "hint": "Đới lớn có thể chứa những khác biệt nào được chú giải tách riêng?"
+              "hint": "Đới lớn có thể chứa những khác biệt nào được chú giải tách riêng?",
+              "preparation": "Chú giải bản đồ giả định có một màu cho đới ôn đới và các nét riêng cho hải dương, lục địa. Tên đới không thay tên kiểu bên trong; cần định vị và đọc đúng các lớp kí hiệu."
             },
             "keyIdeas": [
               "Đọc tên, chú giải, vị trí và ranh để xác định đới, rồi kiểu khí hậu.",
@@ -3379,31 +3404,32 @@
             "sectionId": "geo10-b10-sgk-2",
             "question": {
               "id": "geo10-b10-sgk-2-entry-v1",
-              "prompt": "Biểu đồ giả định có nhiệt độ trung bình tháng cao nhất 26°C, thấp nhất 10°C; biên độ là hiệu hai trị số ấy. Cột mưa dùng trục mm riêng. Cách đọc nào đúng?",
+              "prompt": "Lượng mưa trên biểu đồ này dùng đơn vị nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Biên độ nhiệt 36°C do cộng hai trị số; mưa vẫn đọc theo trục mm."
+                  "text": "Độ C (°C)."
                 },
                 {
                   "id": "B",
-                  "text": "Biên độ nhiệt 16°C; lượng mưa đọc theo độ cao đường nhiệt trên trục °C."
+                  "text": "Ki-lô-mét (km)."
                 },
                 {
                   "id": "C",
-                  "text": "Biên độ nhiệt 8°C do lấy nửa chênh lệch; hai đại lượng dùng chung một thang."
+                  "text": "Người trên ki-lô-mét vuông."
                 },
                 {
                   "id": "D",
-                  "text": "Biên độ nhiệt 16°C; lượng mưa phải đọc theo trục mm."
+                  "text": "Mi-li-mét (mm)."
                 }
               ],
               "answer": "D",
-              "explanation": "26 − 10 = 16°C; hai trục khác đơn vị không thể so độ cao như cùng đại lượng.",
+              "explanation": "Biểu đồ khí hậu thường có nhiệt độ dùng °C và lượng mưa dùng mm. Hai đại lượng có đơn vị riêng, cần đọc đúng trục.",
               "sourceIds": [
                 "g10-sgk-u40"
               ],
-              "hint": "Hiệu nhiệt độ và độ cao hình vẽ có phải cùng một phép tính không?"
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Biểu đồ khí hậu thường có nhiệt độ dùng °C và lượng mưa dùng mm. Hai đại lượng có đơn vị riêng, cần đọc đúng trục."
             },
             "keyIdeas": [
               "Đọc tên trạm, vị trí, 12 tháng và hai trục °C, mm.",
@@ -3646,7 +3672,7 @@
             "sectionId": "geo10-b11-sgk-1",
             "question": {
               "id": "geo10-b11-sgk-1-entry-v1",
-              "prompt": "Trong một sơ đồ giả định, nước biển bốc hơi, hơi nước tạo mây rồi tuyết rơi ở núi. Ba dạng nước ấy nên được xét ra sao?",
+              "prompt": "Ba dạng nước ấy nên được xét ra sao?",
               "options": [
                 {
                   "id": "A",
@@ -3671,7 +3697,8 @@
                 "g10-sgk-u40",
                 "g10-water"
               ],
-              "hint": "Theo dõi vật chất nước khi vị trí và trạng thái thay đổi."
+              "hint": "Theo dõi vật chất nước khi vị trí và trạng thái thay đổi.",
+              "preparation": "Trong một sơ đồ giả định, nước biển bốc hơi, hơi nước tạo mây rồi tuyết rơi ở núi. Thuỷ quyển gồm nước lỏng, rắn, khí; các bộ phận trao đổi qua vòng tuần hoàn."
             },
             "keyIdeas": [
               "Thuỷ quyển gồm nước thể lỏng, rắn và khí trên Trái Đất.",
@@ -3684,7 +3711,7 @@
             "sectionId": "geo10-b11-sgk-2",
             "question": {
               "id": "geo10-b11-sgk-2-entry-v1",
-              "prompt": "Hai lưu vực giả định nhận cùng trận mưa; A dốc, ít lớp phủ, B có hồ và lớp phủ giữ lại một phần nước. Dự đoán nào có cơ sở hơn?",
+              "prompt": "Dự đoán nào có cơ sở hơn?",
               "options": [
                 {
                   "id": "A",
@@ -3709,7 +3736,8 @@
                 "g10-sgk-u40",
                 "g10-water"
               ],
-              "hint": "So tốc độ nước tới sông và nơi có thể tạm trữ hoặc tăng thấm."
+              "hint": "So tốc độ nước tới sông và nơi có thể tạm trữ hoặc tăng thấm.",
+              "preparation": "Hai lưu vực giả định nhận cùng trận mưa; A dốc, ít lớp phủ, B có hồ và lớp phủ giữ lại một phần nước. Độ dốc và khả năng giữ nước ảnh hưởng thời gian tập trung; hồ và lớp phủ không ngăn mọi trận lũ."
             },
             "keyIdeas": [
               "Nước lục địa gồm sông, hồ, băng tuyết, nước dưới đất; các bộ phận khác cách trữ và nguồn cấp.",
@@ -3965,7 +3993,7 @@
             "sectionId": "geo10-b12-sgk-1",
             "question": {
               "id": "geo10-b12-sgk-1-entry-v1",
-              "prompt": "Mẫu nước biển giả định 1 kg chứa 35 g muối hoà tan. Nếu chỉ nước bốc hơi, phần lớn muối ở lại, xu hướng nào hợp lí?",
+              "prompt": "Nếu chỉ nước bốc hơi, phần lớn muối ở lại, xu hướng nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -3989,7 +4017,8 @@
               "sourceIds": [
                 "g10-sgk-u40"
               ],
-              "hint": "So phần muối còn lại với tổng khối lượng còn lại."
+              "hint": "So phần muối còn lại với tổng khối lượng còn lại.",
+              "preparation": "Mẫu nước biển giả định 1 kg chứa 35 g muối hoà tan. Bốc hơi loại nước là chính nên thường làm mặn hơn; 35 g/1 000 g tương ứng 35‰ = 3,5%."
             },
             "keyIdeas": [
               "Độ muối khoảng 35‰ là mức trung bình khái quát: gần 35 g muối trong 1 kg nước biển.",
@@ -4002,33 +4031,34 @@
             "sectionId": "geo10-b12-sgk-2",
             "question": {
               "id": "geo10-b12-sgk-2-entry-v1",
-              "prompt": "Hai ngày giả định cùng trạm và mốc cao độ: ngày A nước lớn 3 m, ròng 1 m; B lần lượt 2,5 m và 1,5 m. Biên độ là hiệu nước lớn−nước ròng. Ngày nào có biên độ lớn hơn?",
+              "prompt": "Ngày nào có biên độ thủy triều lớn hơn?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Ngày B: 4 m, so với 2 m ở A."
+                  "text": "Ngày B, có biên độ 1 m."
                 },
                 {
                   "id": "B",
-                  "text": "Ngày A: 2 m, so với 1 m ở B."
+                  "text": "Ngày A, có biên độ 2 m."
                 },
                 {
                   "id": "C",
-                  "text": "Bằng nhau vì tổng hai mực nước đều là 4 m."
+                  "text": "Hai ngày có biên độ bằng nhau."
                 },
                 {
                   "id": "D",
-                  "text": "Không thể so dù cả hai dùng cùng mốc."
+                  "text": "Ngày A có biên độ bằng 0."
                 }
               ],
               "answer": "B",
-              "explanation": "A: 3 − 1 = 2 m; B: 2,5 − 1,5 = 1 m. Cần cùng mốc để lấy hiệu có ý nghĩa.",
+              "explanation": "Biên độ thủy triều là chênh lệch giữa mực nước lớn và nước ròng. Ví dụ giả định đã tính sẵn: ngày A là 2 m, ngày B là 1 m.",
               "sourceIds": [
                 "g10-sgk-u40",
                 "g10-currents",
                 "g10-noaa-tides-u40"
               ],
-              "hint": "Biên độ đo chênh lệch nước lớn–nước ròng, không phải tổng."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Biên độ thủy triều là chênh lệch giữa mực nước lớn và nước ròng. Ví dụ giả định đã tính sẵn: ngày A là 2 m, ngày B là 1 m."
             },
             "keyIdeas": [
               "Sóng thông thường chủ yếu truyền năng lượng do gió; sóng thần gắn dịch chuyển đột ngột khối nước, không phải mọi động đất đều tạo sóng thần.",
@@ -4041,7 +4071,7 @@
             "sectionId": "geo10-b12-sgk-3",
             "question": {
               "id": "geo10-b12-sgk-3-entry-v1",
-              "prompt": "Vịnh giả định cùng được dùng cho nuôi thuỷ sản, du lịch và vận tải. Nếu nước thải tăng, cách đánh giá nào phù hợp nhất?",
+              "prompt": "Nếu nước thải tăng, cách đánh giá nào phù hợp nhất?",
               "options": [
                 {
                   "id": "A",
@@ -4065,7 +4095,8 @@
               "sourceIds": [
                 "g10-sgk-u40"
               ],
-              "hint": "Các ngành đang dùng chung những điều kiện môi trường nào?"
+              "hint": "Các ngành đang dùng chung những điều kiện môi trường nào?",
+              "preparation": "Vịnh giả định cùng được dùng cho nuôi thuỷ sản, du lịch và vận tải. Biển vừa cung cấp tài nguyên vừa là không gian hoạt động; cần phối hợp sử dụng và bảo vệ hệ sinh thái."
             },
             "keyIdeas": [
               "Biển cung cấp sinh vật, khoáng sản, năng lượng và không gian vận tải, thuỷ sản, du lịch.",
@@ -4261,7 +4292,7 @@
             "sectionId": "geo10-b13-sgk-1",
             "question": {
               "id": "geo10-b13-sgk-1-entry-v1",
-              "prompt": "Bảng giả định có 12 lưu lượng tháng, đơn vị m³/s. Muốn thể hiện nhịp thay đổi theo tháng bằng biểu đồ đường, thiết kế nào hợp lí?",
+              "prompt": "Muốn thể hiện nhịp thay đổi theo tháng bằng biểu đồ đường, thiết kế nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -4286,7 +4317,8 @@
                 "g10-practice-sgk-u37",
                 "g10-stream"
               ],
-              "hint": "Cần giữ quan hệ thời gian và đơn vị của số liệu khi nối các điểm."
+              "hint": "Cần giữ quan hệ thời gian và đơn vị của số liệu khi nối các điểm.",
+              "preparation": "Bảng giả định có 12 lưu lượng tháng, đơn vị m³/s. Tháng theo thứ tự và thang đều giúp đọc đúng diễn biến; m³/s là lưu lượng, khác m³."
             },
             "keyIdeas": [
               "Bảng 13 là sông Hồng tại trạm Hà Nội, m³/s, SGK không ghi năm/kỳ thống kê.",
@@ -4299,7 +4331,7 @@
             "sectionId": "geo10-b13-sgk-2",
             "question": {
               "id": "geo10-b13-sgk-2-entry-v1",
-              "prompt": "Dữ kiện giả định: ngưỡng thực hành là 100 m³/s; tháng A 130, B 80, C 100 m³/s. Nếu “mùa lũ” dùng tiêu chí cao hơn ngưỡng, cách xếp nào đúng?",
+              "prompt": "Nếu “mùa lũ” dùng tiêu chí cao hơn ngưỡng, cách xếp nào đúng?",
               "options": [
                 {
                   "id": "A",
@@ -4324,7 +4356,8 @@
                 "g10-practice-sgk-u37",
                 "g10-stream"
               ],
-              "hint": "Phân biệt ba quan hệ lớn hơn, nhỏ hơn và bằng."
+              "hint": "Phân biệt ba quan hệ lớn hơn, nhỏ hơn và bằng.",
+              "preparation": "Dữ kiện giả định: ngưỡng thực hành là 100 m³/s; tháng A 130, B 80, C 100 m³/s. 130 > 100, 80 < 100, 100 = 100; quy ước phân loại không phải ngưỡng cảnh báo."
             },
             "keyIdeas": [
               "Ngưỡng bài tập bằng trung bình cộng 12 trị số lưu lượng tháng, không phải thể tích nước năm.",
@@ -4492,7 +4525,7 @@
             "sectionId": "geo10-b14-sgk-1",
             "question": {
               "id": "geo10-b14-sgk-1-entry-v1",
-              "prompt": "Hai mẫu giả định cùng màu sẫm, nhưng một mẫu đủ nước, dinh dưỡng và thông khí cho cây, mẫu kia bị úng và thiếu dinh dưỡng. Có thể dùng màu để kết luận độ phì ngang nhau không?",
+              "prompt": "Có thể dùng màu để kết luận độ phì ngang nhau không?",
               "options": [
                 {
                   "id": "A",
@@ -4517,7 +4550,8 @@
                 "g10-sgk-u41",
                 "g10-soil"
               ],
-              "hint": "Cây cần những điều kiện sống nào ngoài màu nhìn thấy?"
+              "hint": "Cây cần những điều kiện sống nào ngoài màu nhìn thấy?",
+              "preparation": "Hai mẫu giả định cùng màu sẫm, nhưng một mẫu đủ nước, dinh dưỡng và thông khí cho cây, mẫu kia bị úng và thiếu dinh dưỡng. Độ phì là khả năng cung cấp nước, dinh dưỡng và điều kiện thích hợp; màu riêng chưa đủ."
             },
             "keyIdeas": [
               "Đất gồm phần khoáng, hữu cơ, nước và không khí; đặc trưng là độ phì.",
@@ -4530,7 +4564,7 @@
             "sectionId": "geo10-b14-sgk-2",
             "question": {
               "id": "geo10-b14-sgk-2-entry-v1",
-              "prompt": "Hai sườn giả định cùng đá mẹ và lượng mưa; sườn A giữ lớp phủ, sườn B trống và đất bị dòng chảy cuốn đi nhiều hơn. Điều gì đáng kiểm tra?",
+              "prompt": "Điều gì đáng kiểm tra?",
               "options": [
                 {
                   "id": "A",
@@ -4556,7 +4590,8 @@
                 "g10-soil",
                 "g10-land"
               ],
-              "hint": "Tìm nhân tố thay đổi giữa hai sườn thay vì chọn yếu tố đang giống nhau."
+              "hint": "Tìm nhân tố thay đổi giữa hai sườn thay vì chọn yếu tố đang giống nhau.",
+              "preparation": "Hai sườn giả định cùng đá mẹ và lượng mưa; sườn A giữ lớp phủ, sườn B trống và đất bị dòng chảy cuốn đi nhiều hơn. Sinh vật, địa hình và dòng chảy tương tác; cùng đá mẹ không làm mọi tính chất đất giống nhau."
             },
             "keyIdeas": [
               "Năm nhân tố tự nhiên là đá mẹ, khí hậu, địa hình, sinh vật và thời gian.",
@@ -4737,7 +4772,7 @@
             "sectionId": "geo10-b15-sgk-1",
             "question": {
               "id": "geo10-b15-sgk-1-entry-v1",
-              "prompt": "Sự sống giả định được ghi nhận trong đất, ao và lớp không khí gần mặt đất. Để nghiên cứu phạm vi sự sống, nên gộp theo tiêu chí nào?",
+              "prompt": "Để nghiên cứu phạm vi sự sống, nên gộp theo tiêu chí nào?",
               "options": [
                 {
                   "id": "A",
@@ -4762,7 +4797,8 @@
                 "g10-sgk-u41",
                 "g10-biome"
               ],
-              "hint": "Điểm chung của ba môi trường trong dữ kiện là gì?"
+              "hint": "Điểm chung của ba môi trường trong dữ kiện là gì?",
+              "preparation": "Sự sống giả định được ghi nhận trong đất, ao và lớp không khí gần mặt đất. Sinh quyển được xác định theo sự sống, liên quan khí quyển thấp, thuỷ quyển và thạch quyển trên."
             },
             "keyIdeas": [
               "Sinh quyển là phạm vi có sự sống tồn tại và hoạt động.",
@@ -4775,7 +4811,7 @@
             "sectionId": "geo10-b15-sgk-2",
             "question": {
               "id": "geo10-b15-sgk-2-entry-v1",
-              "prompt": "Trong hệ giả định, cây dùng ánh sáng tạo chất hữu cơ, động vật ăn cây, sinh vật phân giải dùng xác hữu cơ. Quan hệ nào được minh hoạ?",
+              "prompt": "Quan hệ nào được minh hoạ?",
               "options": [
                 {
                   "id": "A",
@@ -4801,7 +4837,8 @@
                 "g10-biome",
                 "g10-water"
               ],
-              "hint": "Theo dõi nguồn năng lượng ban đầu và đường vật chất đi qua các nhóm."
+              "hint": "Theo dõi nguồn năng lượng ban đầu và đường vật chất đi qua các nhóm.",
+              "preparation": "Trong hệ giả định, cây dùng ánh sáng tạo chất hữu cơ, động vật ăn cây, sinh vật phân giải dùng xác hữu cơ. Quang hợp đưa năng lượng vào chất hữu cơ; quan hệ dinh dưỡng, phân giải nối hệ, nhưng năng lượng không truyền nguyên vẹn."
             },
             "keyIdeas": [
               "Vật chất sống có khối lượng nhỏ nhưng ảnh hưởng lớn đến các quyển khác.",
@@ -4813,7 +4850,7 @@
             "sectionId": "geo10-b15-sgk-3",
             "question": {
               "id": "geo10-b15-sgk-3-entry-v1",
-              "prompt": "Một loài cây giả định cần đất ẩm; hai địa điểm cùng nhiệt độ nhưng một nơi thiếu nước kéo dài. Dự đoán nào hợp lí?",
+              "prompt": "Dự đoán nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -4839,7 +4876,8 @@
                 "g10-biome",
                 "g10-land"
               ],
-              "hint": "Một điều kiện thuận lợi có thay được tất cả điều kiện sinh thái khác không?"
+              "hint": "Một điều kiện thuận lợi có thay được tất cả điều kiện sinh thái khác không?",
+              "preparation": "Một loài cây giả định cần đất ẩm; hai địa điểm cùng nhiệt độ nhưng một nơi thiếu nước kéo dài. Mỗi loài có giới hạn nhiều nhân tố; nước có thể là nhân tố hạn chế ngay khi nhiệt phù hợp."
             },
             "keyIdeas": [
               "Nhiệt, ánh sáng và nước chi phối sinh trưởng; mỗi loài có giới hạn thích nghi.",
@@ -5016,7 +5054,7 @@
             "sectionId": "geo10-b16-sgk-1",
             "question": {
               "id": "geo10-b16-sgk-1-entry-v1",
-              "prompt": "Hai bản đồ giả định dùng cùng màu xanh nhưng chú giải một bản ghi đất pốt dôn, bản kia ghi rừng lá kim. Muốn đối chiếu đất–rừng, nên làm gì?",
+              "prompt": "Muốn đối chiếu đất–rừng, nên làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -5041,7 +5079,8 @@
                 "g10-sgk-u41",
                 "g10-soil"
               ],
-              "hint": "Ý nghĩa của màu được quyết định ở đâu trên mỗi bản đồ?"
+              "hint": "Ý nghĩa của màu được quyết định ở đâu trên mỗi bản đồ?",
+              "preparation": "Hai bản đồ giả định dùng cùng màu xanh nhưng chú giải một bản ghi đất pốt dôn, bản kia ghi rừng lá kim. Màu là quy ước riêng từng chú giải; so cùng lãnh thổ mới giúp tìm quan hệ đất–thảm thực vật."
             },
             "keyIdeas": [
               "Đọc riêng chú giải, kinh–vĩ tuyến để nhận phạm vi từng nhóm đất.",
@@ -5055,7 +5094,7 @@
             "sectionId": "geo10-b16-sgk-2",
             "question": {
               "id": "geo10-b16-sgk-2-entry-v1",
-              "prompt": "Một tuyến giả định từ cực về Xích đạo đi qua cả núi cao và vùng khô nội lục. Có nên buộc tuyến ấy đi qua đủ mọi kiểu thực vật theo một chuỗi cố định không?",
+              "prompt": "Có nên buộc tuyến ấy đi qua đủ mọi kiểu thực vật theo một chuỗi cố định không?",
               "options": [
                 {
                   "id": "A",
@@ -5080,7 +5119,8 @@
                 "g10-sgk-u41",
                 "g10-biome"
               ],
-              "hint": "Ngoài vĩ độ, tuyến còn gặp những thay đổi điều kiện nào?"
+              "hint": "Ngoài vĩ độ, tuyến còn gặp những thay đổi điều kiện nào?",
+              "preparation": "Một tuyến giả định từ cực về Xích đạo đi qua cả núi cao và vùng khô nội lục. Phân hoá vĩ độ là khung chung; khô ẩm và núi cao làm các kiểu không xuất hiện đủ trên mọi tuyến."
             },
             "keyIdeas": [
               "Thảm thực vật có phân hoá theo vĩ độ nhưng còn phụ thuộc khô–ẩm, lục địa–biển và núi cao.",
@@ -5093,7 +5133,7 @@
             "sectionId": "geo10-b16-sgk-3",
             "question": {
               "id": "geo10-b16-sgk-3-entry-v1",
-              "prompt": "Sơ đồ giả định một sườn núi ghi rừng lá kim ở 1 200–1 600 m, nhưng không có thang ngang. Kết luận nào chỉ dựa vào sơ đồ là hợp lệ?",
+              "prompt": "Kết luận nào chỉ dựa vào sơ đồ là hợp lệ?",
               "options": [
                 {
                   "id": "A",
@@ -5117,7 +5157,8 @@
               "sourceIds": [
                 "g10-sgk-u41"
               ],
-              "hint": "Tách dữ liệu trên trục đứng với dữ liệu ngang đang thiếu."
+              "hint": "Tách dữ liệu trên trục đứng với dữ liệu ngang đang thiếu.",
+              "preparation": "Sơ đồ giả định một sườn núi ghi rừng lá kim ở 1 200–1 600 m, nhưng không có thang ngang. Độ cao và tên đai thuộc sơ đồ địa phương; thiếu khoảng ngang không thể suy độ dốc, điều kiện nơi khác có thể khác."
             },
             "keyIdeas": [
               "Sườn tây Cáp-ca trong SGK có các đai đất–thực vật thay đổi theo độ cao.",
@@ -5328,7 +5369,7 @@
             "sectionId": "geo10-b17-sgk-1",
             "question": {
               "id": "geo10-b17-sgk-1-entry-v1",
-              "prompt": "Một sơ đồ giả định theo dõi mưa qua không khí, thấm vào đất đá, được cây hút rồi thoát hơi. Muốn nghiên cứu toàn chuỗi, phạm vi nào phù hợp hơn?",
+              "prompt": "Muốn nghiên cứu toàn chuỗi, phạm vi nào phù hợp hơn?",
               "options": [
                 {
                   "id": "A",
@@ -5352,7 +5393,8 @@
               "sourceIds": [
                 "g10-sgk-u41"
               ],
-              "hint": "Theo dõi nước đã đi qua bao nhiêu thành phần khác nhau."
+              "hint": "Theo dõi nước đã đi qua bao nhiêu thành phần khác nhau.",
+              "preparation": "Một sơ đồ giả định theo dõi mưa qua không khí, thấm vào đất đá, được cây hút rồi thoát hơi. Chuỗi nối không khí, nước, đất đá và sinh vật, phù hợp cách nghiên cứu vỏ địa lí như một hệ thống."
             },
             "keyIdeas": [
               "Vỏ địa lí là thể tự nhiên thống nhất do các quyển gần bề mặt xâm nhập và trao đổi vật chất, năng lượng.",
@@ -5365,7 +5407,7 @@
             "sectionId": "geo10-b17-sgk-2",
             "question": {
               "id": "geo10-b17-sgk-2-entry-v1",
-              "prompt": "Sườn dốc giả định mất lớp phủ; sau mưa, đất bị cuốn xuống làm nước sông đục hơn. Trước khi chọn giải pháp, cần xem quan hệ nào?",
+              "prompt": "Trước khi chọn giải pháp, cần xem quan hệ nào?",
               "options": [
                 {
                   "id": "A",
@@ -5389,7 +5431,8 @@
               "sourceIds": [
                 "g10-sgk-u41"
               ],
-              "hint": "Tìm đường vật liệu đi từ nơi bị tác động tới nơi xuất hiện hệ quả."
+              "hint": "Tìm đường vật liệu đi từ nơi bị tác động tới nơi xuất hiện hệ quả.",
+              "preparation": "Sườn dốc giả định mất lớp phủ; sau mưa, đất bị cuốn xuống làm nước sông đục hơn. Thay đổi sinh vật có thể tác động nước, đất và hạ lưu; cần kiểm điều kiện và bằng chứng trước quy nhân quả."
             },
             "keyIdeas": [
               "Các thành phần và lãnh thổ liên hệ, quy định lẫn nhau qua trao đổi vật chất, năng lượng.",
@@ -5602,7 +5645,7 @@
             "sectionId": "geo10-b18-sgk-1",
             "question": {
               "id": "geo10-b18-sgk-1-entry-v1",
-              "prompt": "Giữ các điều kiện khác tương đương trong mô hình: nơi gần Xích đạo nhận tia sáng tập trung trên diện tích nhỏ hơn nơi gần cực. Dự đoán xu thế nhiệt nào có cơ sở?",
+              "prompt": "Dự đoán xu thế nhiệt nào có cơ sở?",
               "options": [
                 {
                   "id": "A",
@@ -5626,7 +5669,8 @@
               "sourceIds": [
                 "g10-sgk-u41"
               ],
-              "hint": "Cùng chùm tia trải rộng hơn thì mỗi phần diện tích nhận năng lượng thế nào?"
+              "hint": "Cùng chùm tia trải rộng hơn thì mỗi phần diện tích nhận năng lượng thế nào?",
+              "preparation": "Giữ các điều kiện khác tương đương trong mô hình: nơi gần Xích đạo nhận tia sáng tập trung trên diện tích nhỏ hơn nơi gần cực. Dạng cầu làm góc chiếu khác theo vĩ độ; đây là cơ sở địa đới, còn nhiệt thực tế chịu nhiều nhân tố."
             },
             "keyIdeas": [
               "Địa đới là phân hoá tự nhiên có quy luật theo vĩ độ, từ Xích đạo về hai cực.",
@@ -5640,7 +5684,7 @@
             "sectionId": "geo10-b18-sgk-2",
             "question": {
               "id": "geo10-b18-sgk-2-entry-v1",
-              "prompt": "Hai nơi giả định cùng vĩ độ: A ven biển, B sâu trong lục địa; B có biên độ nhiệt năm lớn hơn. Điều gì giúp giải thích khác biệt?",
+              "prompt": "Điều gì giúp giải thích khác biệt?",
               "options": [
                 {
                   "id": "A",
@@ -5664,7 +5708,8 @@
               "sourceIds": [
                 "g10-sgk-u41"
               ],
-              "hint": "Yếu tố nào khác nhau dù nền vĩ độ được giữ giống nhau?"
+              "hint": "Yếu tố nào khác nhau dù nền vĩ độ được giữ giống nhau?",
+              "preparation": "Hai nơi giả định cùng vĩ độ: A ven biển, B sâu trong lục địa; B có biên độ nhiệt năm lớn hơn. Biển điều hoà nhiệt và mức tác động giảm khi vào nội lục trong điều kiện phù hợp; đây là phân hoá phi địa đới."
             },
             "keyIdeas": [
               "Phi địa đới gắn phân bố lục địa–đại dương và địa hình, cùng tác động với địa đới.",
@@ -5919,7 +5964,7 @@
             "sectionId": "geo10-b19-sgk-1",
             "question": {
               "id": "geo10-b19-sgk-1-entry-v1",
-              "prompt": "Hai lãnh thổ giả định cùng có 1 triệu người vào đầu năm. Nếu nhìn riêng con số này, chưa có số năm trước, có thể biết trực tiếp điều gì?",
+              "prompt": "Nếu nhìn riêng con số này, chưa có số năm trước, có thể biết trực tiếp điều gì?",
               "options": [
                 {
                   "id": "A",
@@ -5943,7 +5988,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Một con số tại một thời điểm khác chuỗi biến đổi qua thời gian thế nào?"
+              "hint": "Một con số tại một thời điểm khác chuỗi biến đổi qua thời gian thế nào?",
+              "preparation": "Hai lãnh thổ giả định cùng có 1 triệu người vào đầu năm. Quy mô là số người tại thời điểm xác định; tăng trưởng, mật độ, cơ cấu cần dữ liệu khác."
             },
             "keyIdeas": [
               "Quy mô dân số là tổng số người của lãnh thổ tại một thời điểm.",
@@ -5956,7 +6002,7 @@
             "sectionId": "geo10-b19-sgk-2",
             "question": {
               "id": "geo10-b19-sgk-2-entry-v1",
-              "prompt": "Lãnh thổ giả định không đổi địa giới: trong năm có 1 200 trẻ sinh, 500 người chết, 300 người nhập cư, 600 người xuất cư. Dân số thay đổi thế nào?",
+              "prompt": "Dân số thay đổi thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -5980,7 +6026,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Tách hai dòng làm tăng và hai dòng làm giảm dân số."
+              "hint": "Tách hai dòng làm tăng và hai dòng làm giảm dân số.",
+              "preparation": "Lãnh thổ giả định không đổi địa giới: trong năm có 1 200 trẻ sinh, 500 người chết, 300 người nhập cư, 600 người xuất cư. 1 200 − 500 + 300 − 600 = 400 người; tăng tự nhiên 700 bị giảm bởi xuất cư ròng 300."
             },
             "keyIdeas": [
               "Gia tăng tự nhiên = sinh − tử; gia tăng cơ học = nhập cư − xuất cư trong cùng kỳ.",
@@ -5993,31 +6040,32 @@
             "sectionId": "geo10-b19-sgk-3",
             "question": {
               "id": "geo10-b19-sgk-3-entry-v1",
-              "prompt": "Một nhóm giả định có 51 nam, 49 nữ. Muốn biết “tỉ lệ nam trong tổng” và “số nam trên 100 nữ”, có thể dùng cùng mẫu số không?",
+              "prompt": "Khi tính tỉ lệ nam trong tổng dân số, cần so số nam với ai?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Có; cả hai đều luôn bằng 51%."
+                  "text": "Chỉ số nữ."
                 },
                 {
                   "id": "B",
-                  "text": "Không; chỉ tiêu thứ nhất chia tổng 100 người, chỉ tiêu thứ hai chia 49 nữ."
+                  "text": "Tổng dân số gồm cả nam và nữ."
                 },
                 {
                   "id": "C",
-                  "text": "Có; số nữ không ảnh hưởng tỉ số nam trên nữ."
+                  "text": "Chỉ số nam."
                 },
                 {
                   "id": "D",
-                  "text": "Không; vì không thể tính chỉ tiêu nào từ dữ kiện này."
+                  "text": "Diện tích lãnh thổ."
                 }
               ],
               "answer": "B",
-              "explanation": "Tỉ lệ nam là 51%; tỉ số giới tính 51/49 × 100 ≈ 104,1 nam/100 nữ, hai mẫu số khác nhau.",
+              "explanation": "Tỉ lệ nam so số nam với tổng dân số. Tỉ số giới tính so số nam với số nữ. Hai chỉ tiêu dùng nhóm người để so khác nhau.",
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Đọc đúng đối tượng ở sau chữ “trên” của từng chỉ tiêu."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Tỉ lệ nam so số nam với tổng dân số. Tỉ số giới tính so số nam với số nữ. Hai chỉ tiêu dùng nhóm người để so khác nhau."
             },
             "keyIdeas": [
               "Cơ cấu dân số phân chia theo giới, tuổi hoặc tiêu chí xã hội; không cộng tỉ trọng của các tiêu chí khác nhau thành 100%.",
@@ -6283,7 +6331,7 @@
             "sectionId": "geo10-b20-sgk-1",
             "question": {
               "id": "geo10-b20-sgk-1-entry-v1",
-              "prompt": "Dữ kiện giả định cùng thời điểm: A có 100 000 người trên 100 km², B có 1 000 000 người trên 1 000 km². Cách so nào đúng?",
+              "prompt": "Cách so nào đúng?",
               "options": [
                 {
                   "id": "A",
@@ -6307,7 +6355,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Đặt số người trong quan hệ với diện tích tương ứng của mỗi nơi."
+              "hint": "Đặt số người trong quan hệ với diện tích tương ứng của mỗi nơi.",
+              "preparation": "Dữ kiện giả định cùng thời điểm: A có 100 000 người trên 100 km², B có 1 000 000 người trên 1 000 km². Cả hai tỉ số dân/diện tích đều là 1 000; mật độ trung bình vẫn che khác biệt phân bố nội bộ."
             },
             "keyIdeas": [
               "Mật độ = dân số/diện tích cùng phạm vi, thời điểm, thường tính người/km².",
@@ -6320,7 +6369,7 @@
             "sectionId": "geo10-b20-sgk-2",
             "question": {
               "id": "geo10-b20-sgk-2-entry-v1",
-              "prompt": "Tỉ lệ dân thành thị của vùng giả định tăng sau khi một số xã được phân loại thành đô thị, dù chưa biết chất lượng hạ tầng. Kết luận nào thận trọng?",
+              "prompt": "Kết luận nào thận trọng?",
               "options": [
                 {
                   "id": "A",
@@ -6344,7 +6393,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Sự thay đổi số đo có thể đến từ thay đổi cách xếp địa bàn nào?"
+              "hint": "Sự thay đổi số đo có thể đến từ thay đổi cách xếp địa bàn nào?",
+              "preparation": "Tỉ lệ dân thành thị của vùng giả định tăng sau khi một số xã được phân loại thành đô thị, dù chưa biết chất lượng hạ tầng. Tỉ lệ chịu định nghĩa và địa giới; chất lượng sống cần dữ kiện riêng về dịch vụ, hạ tầng và quản lí."
             },
             "keyIdeas": [
               "Đô thị hoá làm tăng vai trò đô thị, quy mô/tập trung dân và lối sống thành thị.",
@@ -6545,7 +6595,7 @@
             "sectionId": "geo10-b21-sgk-1",
             "question": {
               "id": "geo10-b21-sgk-1-entry-v1",
-              "prompt": "Địa phương giả định có nhiều đất phù hợp cây ăn quả nhưng thiếu kho lạnh và đường ra thị trường. Có thể coi tiềm năng đất đã bảo đảm hiệu quả không?",
+              "prompt": "Có thể coi tiềm năng đất đã bảo đảm hiệu quả không?",
               "options": [
                 {
                   "id": "A",
@@ -6569,7 +6619,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Từ khả năng trồng đến sản phẩm bán được còn những khâu nào?"
+              "hint": "Từ khả năng trồng đến sản phẩm bán được còn những khâu nào?",
+              "preparation": "Địa phương giả định có nhiều đất phù hợp cây ăn quả nhưng thiếu kho lạnh và đường ra thị trường. Nguồn lực cần được huy động và kết nối; có tiềm năng chưa đồng nghĩa lợi thế đã khai thác hiệu quả."
             },
             "keyIdeas": [
               "Nguồn lực là điều kiện, tài sản, con người và khả năng có thể huy động phát triển lãnh thổ.",
@@ -6582,31 +6633,32 @@
             "sectionId": "geo10-b21-sgk-2",
             "question": {
               "id": "geo10-b21-sgk-2-entry-v1",
-              "prompt": "Nguồn lực được phân theo nguồn gốc (vị trí, tự nhiên, kinh tế–xã hội) và theo phạm vi lãnh thổ. Dự án tại nước X nhận vốn từ doanh nghiệp ngoài X. Cách xếp khoản vốn nào dùng đúng cả hai tiêu chí?",
+              "prompt": "Vốn đầu tư từ nước ngoài là loại nguồn lực nào theo phạm vi lãnh thổ?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tự nhiên theo nguồn gốc vì tiền dùng mua đất."
+                  "text": "Nội lực của chính lãnh thổ đang xét."
                 },
                 {
                   "id": "B",
-                  "text": "Nội lực đối với X vì dự án đặt trong X."
+                  "text": "Một loại địa hình."
                 },
                 {
                   "id": "C",
-                  "text": "Kinh tế–xã hội theo nguồn gốc, ngoại lực đối với nước X."
+                  "text": "Ngoại lực."
                 },
                 {
                   "id": "D",
-                  "text": "Không thể đồng thời dùng hai tiêu chí."
+                  "text": "Một loại khí hậu."
                 }
               ],
               "answer": "C",
-              "explanation": "Vốn là nguồn lực kinh tế–xã hội; xuất xứ ngoài phạm vi X làm nó là ngoại lực của X.",
+              "explanation": "Nguồn lực là những điều kiện có thể dùng để phát triển kinh tế. Vốn từ bên ngoài lãnh thổ đang xét được gọi là ngoại lực.",
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Một đối tượng có thể được nhìn bằng hai tiêu chí độc lập không?"
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Nguồn lực là những điều kiện có thể dùng để phát triển kinh tế. Vốn từ bên ngoài lãnh thổ đang xét được gọi là ngoại lực."
             },
             "keyIdeas": [
               "Theo nguồn gốc: vị trí địa lí, tự nhiên và kinh tế–xã hội.",
@@ -6618,7 +6670,7 @@
             "sectionId": "geo10-b21-sgk-3",
             "question": {
               "id": "geo10-b21-sgk-3-entry-v1",
-              "prompt": "Hai địa phương giả định cùng nhận công nghệ bên ngoài; A có lao động phù hợp và hạ tầng, B thiếu người vận hành. Điều gì ảnh hưởng khả năng phát huy công nghệ?",
+              "prompt": "Điều gì ảnh hưởng khả năng phát huy công nghệ?",
               "options": [
                 {
                   "id": "A",
@@ -6642,7 +6694,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Nguồn lực đưa vào có tự vận hành nếu thiếu những điều kiện đi kèm không?"
+              "hint": "Nguồn lực đưa vào có tự vận hành nếu thiếu những điều kiện đi kèm không?",
+              "preparation": "Hai địa phương giả định cùng nhận công nghệ bên ngoài; A có lao động phù hợp và hạ tầng, B thiếu người vận hành. Ngoại lực có thể bổ sung cơ hội, nhưng hiệu quả phụ thuộc nội lực, khả năng tiếp nhận và quản lí."
             },
             "keyIdeas": [
               "Nội lực giữ vai trò quyết định; con người và chất lượng lao động có vai trò đặc biệt.",
@@ -6823,7 +6876,7 @@
             "sectionId": "geo10-b22-sgk-1",
             "question": {
               "id": "geo10-b22-sgk-1-entry-v1",
-              "prompt": "Ba bảng giả định chia cùng nền kinh tế theo ngành sản xuất, theo thành phần kinh tế và theo vùng. Vì sao không ghép mọi hàng vào một cơ cấu 100%?",
+              "prompt": "Vì sao không ghép mọi hàng vào một cơ cấu 100%?",
               "options": [
                 {
                   "id": "A",
@@ -6847,7 +6900,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Một nhà máy có thể vừa thuộc một ngành, một thành phần và một vùng không?"
+              "hint": "Một nhà máy có thể vừa thuộc một ngành, một thành phần và một vùng không?",
+              "preparation": "Ba bảng giả định chia cùng nền kinh tế theo ngành sản xuất, theo thành phần kinh tế và theo vùng. Ba cách phân loại trả lời các câu hỏi khác nhau; cộng ngang chúng sẽ trùng đối tượng."
             },
             "keyIdeas": [
               "Cơ cấu kinh tế gồm các bộ phận, tỉ trọng và mối liên hệ giữa chúng.",
@@ -6860,33 +6914,34 @@
             "sectionId": "geo10-b22-sgk-2",
             "question": {
               "id": "geo10-b22-sgk-2-entry-v1",
-              "prompt": "Dữ liệu giả định cùng năm, đơn vị và cơ sở giá: GDP 400 tỉ đồng; thu nhập sơ cấp nhận từ ngoài 20, trả ra ngoài 35. Biết GNI = GDP + nhận − trả, kết quả nào đúng?",
+              "prompt": "Khi đọc một bảng kinh tế, em cần phân biệt điều gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "GNI 455 tỉ đồng vì cộng mọi khoản."
+                  "text": "Tự coi GDP và GNI là cùng một chỉ tiêu."
                 },
                 {
                   "id": "B",
-                  "text": "GNI 415 tỉ đồng vì đảo dấu chênh lệch."
+                  "text": "Chỉ đọc số tiền, bỏ qua tên chỉ tiêu."
                 },
                 {
                   "id": "C",
-                  "text": "GNI 385 tỉ đồng là tiền mỗi người thực nhận."
+                  "text": "Cộng GDP và GNI thành một chỉ tiêu mới."
                 },
                 {
                   "id": "D",
-                  "text": "GNI 385 tỉ đồng, thấp hơn GDP 15 tỉ đồng."
+                  "text": "Bảng đang ghi GDP hay GNI."
                 }
               ],
               "answer": "D",
-              "explanation": "Ròng = 20 − 35 = −15; GNI = 400 − 15 = 385. Bình quân cần dân số, còn số bình quân không là tiền thực nhận.",
+              "explanation": "GDP phản ánh giá trị tạo ra trong lãnh thổ. GNI còn xét thu nhập sơ cấp nhận từ và trả ra nước ngoài. Đây là hai chỉ tiêu khác nhau.",
               "sourceIds": [
                 "g10-sgk-u42",
                 "g10-gdp",
                 "g10-oecd-gni-u42"
               ],
-              "hint": "Tính khoản ròng với đúng chiều nhận và trả trước khi điều chỉnh GDP."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "GDP phản ánh giá trị tạo ra trong lãnh thổ. GNI còn xét thu nhập sơ cấp nhận từ và trả ra nước ngoài. Đây là hai chỉ tiêu khác nhau."
             },
             "keyIdeas": [
               "GDP đo giá trị hàng hoá, dịch vụ cuối cùng tạo trong lãnh thổ kinh tế trong một kỳ.",
@@ -7061,7 +7116,7 @@
             "sectionId": "geo10-b23-sgk-1",
             "question": {
               "id": "geo10-b23-sgk-1-entry-v1",
-              "prompt": "Một chuỗi giả định gồm vùng lúa, xưởng xay xát, cơ sở máy nông nghiệp và xe chở gạo. Vai trò nông nghiệp thể hiện qua quan hệ nào?",
+              "prompt": "Vai trò nông nghiệp thể hiện qua quan hệ nào?",
               "options": [
                 {
                   "id": "A",
@@ -7085,7 +7140,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Xem đầu ra của ruộng lúa và những đầu vào/dịch vụ nó cần."
+              "hint": "Xem đầu ra của ruộng lúa và những đầu vào/dịch vụ nó cần.",
+              "preparation": "Một chuỗi giả định gồm vùng lúa, xưởng xay xát, cơ sở máy nông nghiệp và xe chở gạo. Nông nghiệp cung cấp lương thực, nguyên liệu và việc làm, đồng thời tạo thị trường cho máy móc, chế biến, vận tải."
             },
             "keyIdeas": [
               "Nông–lâm–thuỷ sản cung cấp lương thực, thực phẩm, nguyên liệu, xuất khẩu và sinh kế.",
@@ -7098,7 +7154,7 @@
             "sectionId": "geo10-b23-sgk-2",
             "question": {
               "id": "geo10-b23-sgk-2-entry-v1",
-              "prompt": "Nhà kính giả định điều chỉnh nhiệt và thời vụ cho rau, nhưng cây vẫn thiếu nước và dinh dưỡng. Kết luận nào phù hợp?",
+              "prompt": "Kết luận nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -7122,7 +7178,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Đối tượng sản xuất còn là sinh vật hay đã đổi thành vật vô sinh?"
+              "hint": "Đối tượng sản xuất còn là sinh vật hay đã đổi thành vật vô sinh?",
+              "preparation": "Nhà kính giả định điều chỉnh nhiệt và thời vụ cho rau, nhưng cây vẫn thiếu nước và dinh dưỡng. Công nghệ giảm một số giới hạn, không xoá yêu cầu sinh thái và chu kỳ sinh trưởng."
             },
             "keyIdeas": [
               "Đất trồng, mặt nước là tư liệu sản xuất chủ yếu; đối tượng là sinh vật có quy luật sống.",
@@ -7134,7 +7191,7 @@
             "sectionId": "geo10-b23-sgk-3",
             "question": {
               "id": "geo10-b23-sgk-3-entry-v1",
-              "prompt": "Vùng rau giả định có đất, nước phù hợp nhưng thường hỏng hàng do thiếu kho mát và đường vận chuyển. Khâu nào cần kiểm tra trước khi mở rộng?",
+              "prompt": "Khâu nào cần kiểm tra trước khi mở rộng?",
               "options": [
                 {
                   "id": "A",
@@ -7158,7 +7215,8 @@
               "sourceIds": [
                 "g10-sgk-u42"
               ],
-              "hint": "Điểm nghẽn xảy ra trước hay sau lúc tạo được sản phẩm?"
+              "hint": "Điểm nghẽn xảy ra trước hay sau lúc tạo được sản phẩm?",
+              "preparation": "Vùng rau giả định có đất, nước phù hợp nhưng thường hỏng hàng do thiếu kho mát và đường vận chuyển. Điều kiện tự nhiên tạo khả năng sản xuất; hạ tầng và thị trường quyết định khả năng nối tới người mua."
             },
             "keyIdeas": [
               "Tự nhiên gồm đất, địa hình, khí hậu, nước, sinh vật, tạo khả năng cho từng đối tượng.",
@@ -7370,31 +7428,32 @@
             "sectionId": "geo10-b24-sgk-1",
             "question": {
               "id": "geo10-b24-sgk-1-entry-v1",
-              "prompt": "Dữ kiện giả định cùng cây trồng: vụ A thu hoạch 100 ha, năng suất 5 tấn/ha; vụ B 90 ha, 6 tấn/ha. Sản lượng = diện tích × năng suất. Kết luận nào đúng?",
+              "prompt": "Sản lượng từ vụ A sang vụ B thay đổi thế nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Sản lượng tăng từ 500 lên 540 tấn dù diện tích giảm."
+                  "text": "Tăng từ 500 lên 540 tấn."
                 },
                 {
                   "id": "B",
-                  "text": "Sản lượng giảm 10% vì diện tích giảm 10%."
+                  "text": "Giảm từ 540 xuống 500 tấn."
                 },
                 {
                   "id": "C",
-                  "text": "Sản lượng luôn bằng năng suất, không cần diện tích."
+                  "text": "Giữ nguyên 500 tấn."
                 },
                 {
                   "id": "D",
-                  "text": "Vụ B có lợi nhuận cao hơn chắc chắn dù chưa biết giá, chi phí."
+                  "text": "Chỉ biết diện tích, không có số sản lượng."
                 }
               ],
               "answer": "A",
-              "explanation": "A: 100 × 5 = 500 tấn; B: 90 × 6 = 540 tấn, tăng 8%. Chưa có giá và chi phí để kết luận lợi nhuận.",
+              "explanation": "Sản lượng là tổng lượng thu hoạch. Ví dụ giả định đã tính sẵn: vụ A thu 500 tấn, vụ B thu 540 tấn, dù diện tích vụ B nhỏ hơn.",
               "sourceIds": [
                 "g10-sgk-u43"
               ],
-              "hint": "Tính riêng lượng sản phẩm mỗi vụ trước khi so."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Sản lượng là tổng lượng thu hoạch. Ví dụ giả định đã tính sẵn: vụ A thu 500 tấn, vụ B thu 540 tấn, dù diện tích vụ B nhỏ hơn."
             },
             "keyIdeas": [
               "Trồng trọt cung cấp lương thực, thực phẩm, thức ăn chăn nuôi, nguyên liệu và xuất khẩu.",
@@ -7408,7 +7467,7 @@
             "sectionId": "geo10-b24-sgk-2",
             "question": {
               "id": "geo10-b24-sgk-2-entry-v1",
-              "prompt": "Hai phương án nuôi bò sữa giả định: A có thức ăn phù hợp, thú y và đường lạnh tới nơi tiêu thụ; B chỉ có đất rộng nhưng thiếu ba điều ấy. Vì sao A có cơ sở thuận lợi hơn?",
+              "prompt": "Vì sao A có cơ sở thuận lợi hơn?",
               "options": [
                 {
                   "id": "A",
@@ -7432,7 +7491,8 @@
               "sourceIds": [
                 "g10-sgk-u43"
               ],
-              "hint": "Theo dõi cả con vật sống lẫn sản phẩm sau khi thu nhận."
+              "hint": "Theo dõi cả con vật sống lẫn sản phẩm sau khi thu nhận.",
+              "preparation": "Hai phương án nuôi bò sữa giả định: A có thức ăn phù hợp, thú y và đường lạnh tới nơi tiêu thụ; B chỉ có đất rộng nhưng thiếu ba điều ấy. Chăn nuôi cần thức ăn, giống, nước, thú y; sản phẩm như sữa cần bảo quản và thị trường. Dữ kiện chưa đủ xếp lợi nhuận."
             },
             "keyIdeas": [
               "Chăn nuôi cung cấp thịt, trứng, sữa, nguyên liệu, việc làm và liên kết với trồng trọt, chế biến.",
@@ -7676,7 +7736,7 @@
             "sectionId": "geo10-b25-sgk-1",
             "question": {
               "id": "geo10-b25-sgk-1-entry-v1",
-              "prompt": "Một vùng giả định tăng diện tích rừng trồng một loài nhưng rừng tự nhiên nhiều loài vẫn giảm. Kết luận nào có căn cứ nhất?",
+              "prompt": "Kết luận nào có căn cứ nhất?",
               "options": [
                 {
                   "id": "A",
@@ -7700,7 +7760,8 @@
               "sourceIds": [
                 "g10-sgk-u43"
               ],
-              "hint": "So chỉ tiêu diện tích với thành phần loài và trạng thái rừng."
+              "hint": "So chỉ tiêu diện tích với thành phần loài và trạng thái rừng.",
+              "preparation": "Một vùng giả định tăng diện tích rừng trồng một loài nhưng rừng tự nhiên nhiều loài vẫn giảm. Rừng trồng có vai trò cung cấp nguyên liệu nhưng không thay được mọi cấu trúc, loài và chức năng rừng tự nhiên."
             },
             "keyIdeas": [
               "Lâm nghiệp gồm trồng, chăm sóc, bảo vệ, khai thác và chế biến; cần phối hợp theo chu kỳ dài.",
@@ -7713,7 +7774,7 @@
             "sectionId": "geo10-b25-sgk-2",
             "question": {
               "id": "geo10-b25-sgk-2-entry-v1",
-              "prompt": "Tình huống giả định: A thu cá từ quần thể tự nhiên, B thả giống, cho ăn và quản lí ao. Muốn so tính bền vững, cách nào phù hợp?",
+              "prompt": "Muốn so tính bền vững, cách nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -7737,7 +7798,8 @@
               "sourceIds": [
                 "g10-sgk-u43"
               ],
-              "hint": "Hai hình thức khác nhau ở nguồn sinh vật và mức chăm sóc nhưng còn dùng chung điều kiện nào?"
+              "hint": "Hai hình thức khác nhau ở nguồn sinh vật và mức chăm sóc nhưng còn dùng chung điều kiện nào?",
+              "preparation": "Tình huống giả định: A thu cá từ quần thể tự nhiên, B thả giống, cho ăn và quản lí ao. Khai thác thu từ nguồn lợi tự nhiên, nuôi trồng có tổ chức chăm sóc; cả hai cần quản lí nguồn lợi/môi trường và chuỗi bảo quản."
             },
             "keyIdeas": [
               "Thuỷ sản gồm khai thác, nuôi trồng cùng chế biến, lưu thông trong nước ngọt, lợ, mặn.",
@@ -7965,7 +8027,7 @@
             "sectionId": "geo10-b26-sgk-1",
             "question": {
               "id": "geo10-b26-sgk-1-entry-v1",
-              "prompt": "Trong vùng giả định, nhiều trang trại cùng cung nguyên liệu cho xưởng chế biến và dùng chung khâu tiêu thụ. Liên kết này bổ sung gì so với các cơ sở hoạt động rời rạc?",
+              "prompt": "Liên kết này bổ sung gì so với các cơ sở hoạt động rời rạc?",
               "options": [
                 {
                   "id": "A",
@@ -7989,7 +8051,8 @@
               "sourceIds": [
                 "g10-sgk-u43"
               ],
-              "hint": "Điều mới nằm ở diện tích riêng từng cơ sở hay quan hệ giữa các khâu?"
+              "hint": "Điều mới nằm ở diện tích riêng từng cơ sở hay quan hệ giữa các khâu?",
+              "preparation": "Trong vùng giả định, nhiều trang trại cùng cung nguyên liệu cho xưởng chế biến và dùng chung khâu tiêu thụ. Tổ chức lãnh thổ chú trọng sắp xếp và liên kết để sử dụng nguồn lực hợp lí; hiệu quả còn cần điều kiện cụ thể."
             },
             "keyIdeas": [
               "Tổ chức lãnh thổ nông nghiệp phối hợp hoạt động theo điều kiện tự nhiên, kinh tế và thị trường.",
@@ -8002,31 +8065,32 @@
             "sectionId": "geo10-b26-sgk-2",
             "question": {
               "id": "geo10-b26-sgk-2-entry-v1",
-              "prompt": "Phương án tưới giả định giảm nước mỗi tấn nông sản từ 100 xuống 80 m³ nhưng sản lượng tăng từ 100 lên 150 tấn. Cách đánh giá nào đúng?",
+              "prompt": "Muốn biết cơ sở có giảm tổng nước không, cần xem gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tổng nước giảm 20% vì nước mỗi tấn giảm 20%."
+                  "text": "Chỉ nước cho một tấn, bỏ qua sản lượng."
                 },
                 {
                   "id": "B",
-                  "text": "Tổng nước không đổi vì sản lượng tăng bù đúng mức giảm."
+                  "text": "Chỉ sản lượng, bỏ qua lượng nước sử dụng."
                 },
                 {
                   "id": "C",
-                  "text": "Sản lượng tăng đủ chứng minh mọi mặt nông nghiệp xanh."
+                  "text": "Coi tổng luôn giảm nếu mỗi tấn dùng ít nước hơn."
                 },
                 {
                   "id": "D",
-                  "text": "Hiệu quả nước mỗi tấn cải thiện, nhưng tổng nước tăng từ 10 000 lên 12 000 m³."
+                  "text": "Tổng lượng nước sử dụng."
                 }
               ],
               "answer": "D",
-              "explanation": "100 × 100 = 10 000; 80 × 150 = 12 000. Hiệu quả đơn vị khác tổng sử dụng và chưa đo đủ chi phí, tác động.",
+              "explanation": "Dùng ít nước cho mỗi tấn nông sản chưa chắc làm tổng nước giảm. Nếu sản xuất nhiều hơn, cần xem thêm tổng lượng nước đã dùng.",
               "sourceIds": [
                 "g10-sgk-u43"
               ],
-              "hint": "Nhân định mức với quy mô tương ứng ở mỗi phương án."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Dùng ít nước cho mỗi tấn nông sản chưa chắc làm tổng nước giảm. Nếu sản xuất nhiều hơn, cần xem thêm tổng lượng nước đã dùng."
             },
             "keyIdeas": [
               "Nông nghiệp hiện đại ứng dụng công nghệ, liên kết sản xuất–chế biến–tiêu thụ và quản lí dữ liệu.",
@@ -8197,7 +8261,7 @@
             "sectionId": "geo10-b27-sgk-1",
             "question": {
               "id": "geo10-b27-sgk-1-entry-v1",
-              "prompt": "Bảng giả định cùng năm có bốn nhóm lương thực: 30, 25, 35 và 10 triệu tấn. Muốn tính tỉ trọng nhóm đầu trong toàn bảng, mẫu số nào đúng?",
+              "prompt": "Muốn tính tỉ trọng nhóm đầu trong toàn bảng, mẫu số nào đúng?",
               "options": [
                 {
                   "id": "A",
@@ -8221,7 +8285,8 @@
               "sourceIds": [
                 "g10-practice-sgk-u37"
               ],
-              "hint": "Đối tượng của chữ “toàn bảng” có gồm hàng thứ tư không?"
+              "hint": "Đối tượng của chữ “toàn bảng” có gồm hàng thứ tư không?",
+              "preparation": "Bảng giả định cùng năm có bốn nhóm lương thực: 30, 25, 35 và 10 triệu tấn. 30 + 25 + 35 + 10 = 100; tỉ trọng nhóm đầu = 30/100 × 100 = 30%."
             },
             "keyIdeas": [
               "Bảng 27 gồm đủ lúa gạo, lúa mì, ngô và cây lương thực khác, thế giới 2000/2019, triệu tấn.",
@@ -8234,31 +8299,32 @@
             "sectionId": "geo10-b27-sgk-2",
             "question": {
               "id": "geo10-b27-sgk-2-entry-v1",
-              "prompt": "Muốn diện tích hai hình tròn tỉ lệ với tổng sản lượng giả định 100 và 144. Vì diện tích tỉ lệ bình phương bán kính, tỉ số bán kính sau/trước là gì?",
+              "prompt": "Biểu đồ tròn có diện tích lớn hơn biểu hiện điều gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "1,2 lần."
+                  "text": "Tổng quy mô lớn hơn theo quy ước."
                 },
                 {
                   "id": "B",
-                  "text": "1,44 lần."
+                  "text": "Tổng quy mô nhỏ hơn theo quy ước."
                 },
                 {
                   "id": "C",
-                  "text": "0,694 lần."
+                  "text": "Mọi thành phần đều có tỉ trọng lớn hơn."
                 },
                 {
                   "id": "D",
-                  "text": "2,0736 lần."
+                  "text": "Tất cả các tỉ trọng đều bằng nhau."
                 }
               ],
               "answer": "A",
-              "explanation": "Tỉ số diện tích = 144/100 = 1,44 nên tỉ số bán kính = √1,44 = 1,2.",
+              "explanation": "Khi vẽ hai biểu đồ tròn cùng quy ước, hình có diện tích lớn hơn thể hiện tổng quy mô lớn hơn. Không cần tính bán kính ở câu khởi động.",
               "sourceIds": [
                 "g10-practice-sgk-u37"
               ],
-              "hint": "Tìm số mà khi bình phương sẽ bằng tỉ số hai tổng."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Khi vẽ hai biểu đồ tròn cùng quy ước, hình có diện tích lớn hơn thể hiện tổng quy mô lớn hơn. Không cần tính bán kính ở câu khởi động."
             },
             "keyIdeas": [
               "Biểu đồ tròn thể hiện cả quy mô và cơ cấu khi diện tích tỉ lệ tổng từng năm.",
@@ -8271,31 +8337,32 @@
             "sectionId": "geo10-b27-sgk-3",
             "question": {
               "id": "geo10-b27-sgk-3-entry-v1",
-              "prompt": "Nhóm cây giả định tăng sản lượng từ 20 lên 25 triệu tấn, tổng lương thực tăng từ 100 lên 150 triệu tấn. Nhận xét nào đúng?",
+              "prompt": "Sản lượng nhóm trong ví dụ tăng hay giảm?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tỉ trọng giảm chứng minh sản lượng nhóm giảm."
+                  "text": "Giảm từ 25 xuống 20 triệu tấn."
                 },
                 {
                   "id": "B",
-                  "text": "Sản lượng nhóm tăng nhưng tỉ trọng giảm từ 20% xuống khoảng 16,7%."
+                  "text": "Tăng từ 20 lên 25 triệu tấn."
                 },
                 {
                   "id": "C",
-                  "text": "Sản lượng tăng nên tỉ trọng nhất thiết tăng."
+                  "text": "Giữ nguyên 20 triệu tấn."
                 },
                 {
                   "id": "D",
-                  "text": "Hai mốc chứng minh sản lượng tăng đều trong mọi năm giữa."
+                  "text": "Giảm về 0 triệu tấn."
                 }
               ],
               "answer": "B",
-              "explanation": "Nhóm tăng 25%, tổng tăng 50%; 25/150 nhỏ hơn 20/100 nên tỉ trọng giảm dù số tuyệt đối tăng.",
+              "explanation": "Tỉ trọng là phần của một nhóm trong tổng. Ví dụ giả định đã tính sẵn: sản lượng nhóm từ 20 lên 25 triệu tấn, nhưng phần trong tổng giảm.",
               "sourceIds": [
                 "g10-practice-sgk-u37"
               ],
-              "hint": "So tốc độ tăng của thành phần với tổng thay vì chỉ nhìn một số."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Tỉ trọng là phần của một nhóm trong tổng. Ví dụ giả định đã tính sẵn: sản lượng nhóm từ 20 lên 25 triệu tấn, nhưng phần trong tổng giảm."
             },
             "keyIdeas": [
               "So riêng quy mô tổng, sản lượng từng nhóm và cơ cấu.",
@@ -8499,7 +8566,7 @@
             "sectionId": "geo10-b28-sgk-1",
             "question": {
               "id": "geo10-b28-sgk-1-entry-v1",
-              "prompt": "Chuỗi giả định gồm mỏ lấy quặng, nhà máy chế tạo máy và cơ sở may. Nếu phân theo khai thác/chế biến, cách xếp nào hợp lí?",
+              "prompt": "Nếu phân theo khai thác/chế biến, cách xếp nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -8523,7 +8590,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Tách khâu lấy tài nguyên tự nhiên với khâu biến vật liệu thành sản phẩm."
+              "hint": "Tách khâu lấy tài nguyên tự nhiên với khâu biến vật liệu thành sản phẩm.",
+              "preparation": "Chuỗi giả định gồm mỏ lấy quặng, nhà máy chế tạo máy và cơ sở may. Tiêu chí là tính chất tác động tới đối tượng lao động, không phải chỉ có máy hoặc dùng tài nguyên."
             },
             "keyIdeas": [
               "Công nghiệp cung cấp nguyên liệu, năng lượng, tư liệu sản xuất, hàng tiêu dùng, việc làm và xuất khẩu.",
@@ -8536,7 +8604,7 @@
             "sectionId": "geo10-b28-sgk-2",
             "question": {
               "id": "geo10-b28-sgk-2-entry-v1",
-              "prompt": "Hai ngành giả định: mỏ cần nơi có quặng; thiết kế vi mạch cần nhân lực và hạ tầng kĩ thuật. Có nên áp cùng một nhân tố quyết định vị trí cho cả hai?",
+              "prompt": "Có nên áp cùng một nhân tố quyết định vị trí cho cả hai?",
               "options": [
                 {
                   "id": "A",
@@ -8560,7 +8628,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Đầu vào nào khó di chuyển và đầu vào nào cần năng lực chuyên môn đặc thù?"
+              "hint": "Đầu vào nào khó di chuyển và đầu vào nào cần năng lực chuyên môn đặc thù?",
+              "preparation": "Hai ngành giả định: mỏ cần nơi có quặng; thiết kế vi mạch cần nhân lực và hạ tầng kĩ thuật. Mỏ bị ràng buộc tài nguyên; điện tử chú trọng nhân lực, công nghệ và liên kết. Các nhân tố vẫn phối hợp."
             },
             "keyIdeas": [
               "Nhân tố bên trong gồm vị trí, tự nhiên và kinh tế–xã hội; nhóm kinh tế–xã hội giữ vai trò quyết định.",
@@ -8778,7 +8847,7 @@
             "sectionId": "geo10-b29-sgk-1",
             "question": {
               "id": "geo10-b29-sgk-1-entry-v1",
-              "prompt": "Hai số liệu giả định của cùng mỏ ghi “trữ lượng 50 triệu tấn” và “khai thác năm N 2 triệu tấn”. Cách hiểu nào đúng?",
+              "prompt": "Cách hiểu nào đúng?",
               "options": [
                 {
                   "id": "A",
@@ -8802,7 +8871,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Đọc sự khác nhau giữa kho tài nguyên và dòng khai thác theo thời gian."
+              "hint": "Đọc sự khác nhau giữa kho tài nguyên và dòng khai thác theo thời gian.",
+              "preparation": "Hai số liệu giả định của cùng mỏ ghi “trữ lượng 50 triệu tấn” và “khai thác năm N 2 triệu tấn”. Trữ lượng khác sản lượng; tính khả thi còn phụ thuộc hàm lượng, công nghệ, chi phí và quản lí."
             },
             "keyIdeas": [
               "Khai thác than, dầu khí, quặng cung cấp nhiên liệu và nguyên liệu, phân bố bị ràng buộc nơi có mỏ.",
@@ -8815,32 +8885,33 @@
             "sectionId": "geo10-b29-sgk-2",
             "question": {
               "id": "geo10-b29-sgk-2-entry-v1",
-              "prompt": "Hai nhà máy giả định phát ổn định: A công suất 5 MW trong 4 giờ, B 8 MW trong 2 giờ. Điện năng = công suất × thời gian. Cách so nào đúng?",
+              "prompt": "Nhà máy nào tạo nhiều điện năng hơn trong ví dụ?",
               "options": [
                 {
                   "id": "A",
-                  "text": "A tạo 9 MWh, B tạo 10 MWh vì cộng giờ với MW."
+                  "text": "B, với 16 MWh."
                 },
                 {
                   "id": "B",
-                  "text": "B tạo nhiều điện năng hơn chỉ vì 8 lớn hơn 5."
+                  "text": "Hai nhà máy tạo điện năng bằng nhau."
                 },
                 {
                   "id": "C",
-                  "text": "A tạo 20 MWh, B tạo 16 MWh; công suất lớn hơn chưa chắc điện năng lớn hơn."
+                  "text": "A, với 20 MWh."
                 },
                 {
                   "id": "D",
-                  "text": "5 MW và 20 MWh là cùng một chỉ tiêu."
+                  "text": "Chỉ nhìn tên nhà máy là biết."
                 }
               ],
               "answer": "C",
-              "explanation": "A: 5 × 4 = 20; B: 8 × 2 = 16 MWh. Giả định ổn định cho phép nhân trực tiếp.",
+              "explanation": "Công suất và điện năng không phải một chỉ tiêu. Ví dụ giả định đã tính sẵn: nhà máy A tạo 20 MWh, B tạo 16 MWh trong thời gian được xét.",
               "sourceIds": [
                 "g10-sgk-u44",
                 "g10-eia-storage-u44"
               ],
-              "hint": "Giữ riêng mức phát tức thời với lượng tích luỹ qua thời gian."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Công suất và điện năng không phải một chỉ tiêu. Ví dụ giả định đã tính sẵn: nhà máy A tạo 20 MWh, B tạo 16 MWh trong thời gian được xét."
             },
             "keyIdeas": [
               "Điện lực gồm phát, truyền tải và phân phối, cần cân đối cung–cầu và hạ tầng.",
@@ -8852,7 +8923,7 @@
             "sectionId": "geo10-b29-sgk-3",
             "question": {
               "id": "geo10-b29-sgk-3-entry-v1",
-              "prompt": "Hai địa điểm giả định cùng lương nhân công; A có nhân lực thiết kế, nghiên cứu và nhà cung ứng linh kiện, B thiếu các khâu ấy. Khi chọn nơi làm vi mạch, thông tin nào có ý nghĩa?",
+              "prompt": "Khi chọn nơi làm vi mạch, thông tin nào có ý nghĩa?",
               "options": [
                 {
                   "id": "A",
@@ -8876,7 +8947,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Tách nhu cầu chuyên môn của các khâu trong cùng ngành."
+              "hint": "Tách nhu cầu chuyên môn của các khâu trong cùng ngành.",
+              "preparation": "Hai địa điểm giả định cùng lương nhân công; A có nhân lực thiết kế, nghiên cứu và nhà cung ứng linh kiện, B thiếu các khâu ấy. Điện tử–tin học cần nhân lực, nghiên cứu, cung ứng; thiết kế khác lắp ráp, môi trường còn phải xét vòng đời."
             },
             "keyIdeas": [
               "Điện tử–tin học cung thiết bị, phần mềm và ứng dụng cho sản xuất, đời sống.",
@@ -8888,7 +8960,7 @@
             "sectionId": "geo10-b29-sgk-4",
             "question": {
               "id": "geo10-b29-sgk-4-entry-v1",
-              "prompt": "Một cơ sở may giả định có lao động phù hợp nhưng thiếu nguyên liệu, đường giao hàng và đơn hàng ổn định. Nhận xét nào thận trọng?",
+              "prompt": "Nhận xét nào thận trọng?",
               "options": [
                 {
                   "id": "A",
@@ -8912,7 +8984,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Từ công đoạn may tới người mua còn những điều kiện nào?"
+              "hint": "Từ công đoạn may tới người mua còn những điều kiện nào?",
+              "preparation": "Một cơ sở may giả định có lao động phù hợp nhưng thiếu nguyên liệu, đường giao hàng và đơn hàng ổn định. Hàng tiêu dùng gắn lao động, nguyên liệu, thị trường và vận tải; các đặc điểm tương đối không xoá điều kiện vận hành."
             },
             "keyIdeas": [
               "Hàng tiêu dùng đáp ứng nhu cầu, xuất khẩu và việc làm, phân bố rộng ở nhiều nhóm nước.",
@@ -8924,7 +8997,7 @@
             "sectionId": "geo10-b29-sgk-5",
             "question": {
               "id": "geo10-b29-sgk-5-entry-v1",
-              "prompt": "Một nhà máy giả định chế biến cá dễ hỏng. Hai nơi cùng chi phí đất, nhưng A có nguyên liệu ổn định và chuỗi lạnh, B thiếu bảo quản. Điểm nào cần ưu tiên xem?",
+              "prompt": "Điểm nào cần ưu tiên xem?",
               "options": [
                 {
                   "id": "A",
@@ -8948,7 +9021,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Sản phẩm dễ hỏng khiến thời gian và điều kiện bảo quản quan trọng thế nào?"
+              "hint": "Sản phẩm dễ hỏng khiến thời gian và điều kiện bảo quản quan trọng thế nào?",
+              "preparation": "Một nhà máy giả định chế biến cá dễ hỏng. Hai nơi cùng chi phí đất, nhưng A có nguyên liệu ổn định và chuỗi lạnh, B thiếu bảo quản. Thực phẩm cần nguồn nguyên liệu, lạnh, nước, vận tải và kiểm soát chất lượng; vị trí phù hợp tuỳ sản phẩm."
             },
             "keyIdeas": [
               "Công nghiệp thực phẩm tăng giá trị, chất lượng, thời gian bảo quản và liên kết vùng nguyên liệu.",
@@ -9170,7 +9244,7 @@
             "sectionId": "geo10-b30-sgk-1",
             "question": {
               "id": "geo10-b30-sgk-1-entry-v1",
-              "prompt": "Cụm cơ sở giả định ở gần nhau nhưng đường nối, nhà cung ứng và xử lí thải không phối hợp. Vì sao chỉ tập trung số nhà máy chưa đủ bảo đảm hiệu quả?",
+              "prompt": "Vì sao chỉ tập trung số nhà máy chưa đủ bảo đảm hiệu quả?",
               "options": [
                 {
                   "id": "A",
@@ -9194,7 +9268,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Khoảng cách gần có tự tạo các hệ thống vận hành chung không?"
+              "hint": "Khoảng cách gần có tự tạo các hệ thống vận hành chung không?",
+              "preparation": "Cụm cơ sở giả định ở gần nhau nhưng đường nối, nhà cung ứng và xử lí thải không phối hợp. Tổ chức lãnh thổ là sắp xếp và phối hợp nguồn lực, không chỉ cộng số cơ sở trên một vùng đất."
             },
             "keyIdeas": [
               "Tổ chức lãnh thổ công nghiệp bố trí các hình thức không gian ở nhiều cấp.",
@@ -9207,7 +9282,7 @@
             "sectionId": "geo10-b30-sgk-2",
             "question": {
               "id": "geo10-b30-sgk-2-entry-v1",
-              "prompt": "Theo mô tả dùng trong câu: điểm công nghiệp có ít liên kết; khu có ranh giới và hạ tầng chung; trung tâm gắn đô thị và nhiều cơ sở liên kết. Cụm giả định có ranh rõ, quản lí chung và hạ tầng sản xuất chung phù hợp nhất với hình thức nào?",
+              "prompt": "Khu có ranh giới và hạ tầng sản xuất chung được gọi là gì?",
               "options": [
                 {
                   "id": "A",
@@ -9232,7 +9307,8 @@
                 "g10-sgk-u44",
                 "g10-industry"
               ],
-              "hint": "Dùng đồng thời ranh giới, quản lí và hạ tầng, không chỉ đếm nhà máy."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Khu công nghiệp có ranh giới xác định, tập trung cơ sở công nghiệp và dùng hạ tầng chung. Hạ tầng gồm những công trình như đường, điện, nước."
             },
             "keyIdeas": [
               "Điểm công nghiệp gồm một hoặc vài xí nghiệp, liên hệ còn ít, thường gần đầu vào.",
@@ -9406,7 +9482,7 @@
             "sectionId": "geo10-b31-sgk-1",
             "question": {
               "id": "geo10-b31-sgk-1-entry-v1",
-              "prompt": "Xưởng giả định giảm điện mỗi sản phẩm từ 10 xuống 8 kWh nhưng số sản phẩm tăng từ 100 lên 150. Tổng điện thay đổi thế nào?",
+              "prompt": "Tổng điện thay đổi thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -9430,7 +9506,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Tính hai tích quy mô × định mức trước khi nhận xét tổng."
+              "hint": "Tính hai tích quy mô × định mức trước khi nhận xét tổng.",
+              "preparation": "Xưởng giả định giảm điện mỗi sản phẩm từ 10 xuống 8 kWh nhưng số sản phẩm tăng từ 100 lên 150. 100 × 10 = 1 000; 150 × 8 = 1 200 kWh. Cường độ giảm 20%, tổng tăng 20%."
             },
             "keyIdeas": [
               "Công nghiệp cung cấp thiết bị cải thiện môi trường nhưng khai thác và thải có thể gây ô nhiễm, mất sinh cảnh.",
@@ -9443,7 +9520,7 @@
             "sectionId": "geo10-b31-sgk-2",
             "question": {
               "id": "geo10-b31-sgk-2-entry-v1",
-              "prompt": "Hệ điện giả định tăng nguồn gió có mức phát biến đổi theo thời tiết. Nhu cầu vẫn cần điện ổn định. Cách chuẩn bị nào hợp lí?",
+              "prompt": "Cách chuẩn bị nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -9468,7 +9545,8 @@
                 "g10-sgk-u44",
                 "g10-eia-storage-u44"
               ],
-              "hint": "So thời điểm nguồn có thể phát với thời điểm người dùng cần điện."
+              "hint": "So thời điểm nguồn có thể phát với thời điểm người dùng cần điện.",
+              "preparation": "Hệ điện giả định tăng nguồn gió có mức phát biến đổi theo thời tiết. Nhu cầu vẫn cần điện ổn định. Gió biến đổi nên cần cân đối hệ thống; lưu trữ có dung lượng, tổn thất và chi phí, không tạo năng lượng miễn phí."
             },
             "keyIdeas": [
               "Nguồn tái tạo được bổ sung như nước, gió, Mặt Trời, địa nhiệt, sinh khối.",
@@ -9480,7 +9558,7 @@
             "sectionId": "geo10-b31-sgk-3",
             "question": {
               "id": "geo10-b31-sgk-3-entry-v1",
-              "prompt": "Hai phương án giả định cùng giảm phế liệu tại xưởng; A còn có thiết kế dễ sửa và thu hồi sản phẩm, B chuyển chất thải khó xử lí sang nơi khác. Cách đánh giá nào đầy đủ hơn?",
+              "prompt": "Cách đánh giá nào đầy đủ hơn?",
               "options": [
                 {
                   "id": "A",
@@ -9504,7 +9582,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Tác động có thể rời ranh nhà máy mà vẫn tồn tại không?"
+              "hint": "Tác động có thể rời ranh nhà máy mà vẫn tồn tại không?",
+              "preparation": "Hai phương án giả định cùng giảm phế liệu tại xưởng; A còn có thiết kế dễ sửa và thu hồi sản phẩm, B chuyển chất thải khó xử lí sang nơi khác. Định hướng xanh cần thiết kế, sử dụng, thu hồi, xử lí và hợp tác; chuyển vị trí tác động chưa phải giảm tác động."
             },
             "keyIdeas": [
               "Hướng tương lai tăng nghiên cứu, công nghệ và tối ưu quy trình.",
@@ -9691,7 +9770,7 @@
             "sectionId": "geo10-b32-sgk-1",
             "question": {
               "id": "geo10-b32-sgk-1-entry-v1",
-              "prompt": "Nhóm giả định có một tuần và hai báo cáo về nước thải của khu công nghiệp X năm N. Đề tài nào vừa sức và hợp tư liệu nhất?",
+              "prompt": "Đề tài nào vừa sức và hợp tư liệu nhất?",
               "options": [
                 {
                   "id": "A",
@@ -9715,7 +9794,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Đối chiếu phạm vi câu hỏi với thời gian và loại dữ liệu đang có."
+              "hint": "Đối chiếu phạm vi câu hỏi với thời gian và loại dữ liệu đang có.",
+              "preparation": "Nhóm giả định có một tuần và hai báo cáo về nước thải của khu công nghiệp X năm N. Đề tài hẹp, đúng địa điểm, thời kỳ và chỉ tiêu giúp tạo báo cáo có chứng cứ; không suy khía cạnh ngoài dữ liệu."
             },
             "keyIdeas": [
               "Có thể chọn thành tựu ngành, khu/trung tâm, tác động môi trường hoặc lĩnh vực tương lai.",
@@ -9728,7 +9808,7 @@
             "sectionId": "geo10-b32-sgk-2",
             "question": {
               "id": "geo10-b32-sgk-2-entry-v1",
-              "prompt": "Hai nguồn giả định ghi sản lượng cùng ngành nhưng một nguồn năm 2019 đơn vị nghìn tấn, nguồn kia năm 2020 đơn vị tấn. Trước khi so cần làm gì?",
+              "prompt": "Trước khi so cần làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -9752,7 +9832,8 @@
               "sourceIds": [
                 "g10-sgk-u44"
               ],
-              "hint": "Cùng tên chỉ tiêu đã chắc cùng cơ sở đo chưa?"
+              "hint": "Cùng tên chỉ tiêu đã chắc cùng cơ sở đo chưa?",
+              "preparation": "Hai nguồn giả định ghi sản lượng cùng ngành nhưng một nguồn năm 2019 đơn vị nghìn tấn, nguồn kia năm 2020 đơn vị tấn. Đơn vị và thời kỳ khác dễ gây so sai; còn phải kiểm phạm vi, định nghĩa, nguồn và cách tính."
             },
             "keyIdeas": [
               "Quy trình gồm chọn đề tài, lập đề cương, thu thập/xử lí rồi viết báo cáo.",
@@ -9934,7 +10015,7 @@
             "sectionId": "geo10-b33-sgk-1",
             "question": {
               "id": "geo10-b33-sgk-1-entry-v1",
-              "prompt": "Giả định một công ty vận tải chở linh kiện cho nhà máy và chở khách du lịch. Khi phân dịch vụ theo mục đích phục vụ, cách nào hợp lí?",
+              "prompt": "Khi phân dịch vụ theo mục đích phục vụ, cách nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -9958,7 +10039,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Một đơn vị có thể phục vụ nhiều nhóm nhu cầu không?"
+              "hint": "Một đơn vị có thể phục vụ nhiều nhóm nhu cầu không?",
+              "preparation": "Giả định một công ty vận tải chở linh kiện cho nhà máy và chở khách du lịch. Phân loại theo mục đích có tính tương đối; hoạt động vận tải có thể phục vụ doanh nghiệp và khách tiêu dùng."
             },
             "keyIdeas": [
               "Dịch vụ đáp ứng nhu cầu sản xuất, đời sống; cơ cấu đa dạng và thay đổi theo kinh tế, công nghệ.",
@@ -9971,7 +10053,7 @@
             "sectionId": "geo10-b33-sgk-2",
             "question": {
               "id": "geo10-b33-sgk-2-entry-v1",
-              "prompt": "Xưởng giả định làm đủ hàng nhưng giao chậm và thanh toán gián đoạn khiến nguyên liệu về muộn. Nhóm hoạt động nào cần được xem như một phần của chuỗi sản xuất?",
+              "prompt": "Nhóm hoạt động nào cần được xem như một phần của chuỗi sản xuất?",
               "options": [
                 {
                   "id": "A",
@@ -9995,7 +10077,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Điểm nghẽn hiện ở tạo sản phẩm hay ở các dòng hàng, tiền, thông tin?"
+              "hint": "Điểm nghẽn hiện ở tạo sản phẩm hay ở các dòng hàng, tiền, thông tin?",
+              "preparation": "Xưởng giả định làm đủ hàng nhưng giao chậm và thanh toán gián đoạn khiến nguyên liệu về muộn. Dịch vụ nối đầu vào, sản xuất và người dùng; chuỗi có thể gián đoạn dù máy vẫn làm được hàng."
             },
             "keyIdeas": [
               "Dịch vụ nối sản xuất với thị trường, hỗ trợ phân công lao động, quản lí rủi ro và tạo thu nhập.",
@@ -10007,7 +10090,7 @@
             "sectionId": "geo10-b33-sgk-3",
             "question": {
               "id": "geo10-b33-sgk-3-entry-v1",
-              "prompt": "Một chuyến xe giả định khởi hành còn ghế trống; ngày sau có khách muốn mua lại đúng chỗ của chuyến đã chạy. Điều gì khác hàng hoá để kho?",
+              "prompt": "Điều gì khác hàng hoá để kho?",
               "options": [
                 {
                   "id": "A",
@@ -10031,7 +10114,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Thời điểm cung ứng có gắn với thời điểm sử dụng trong ví dụ này không?"
+              "hint": "Thời điểm cung ứng có gắn với thời điểm sử dụng trong ví dụ này không?",
+              "preparation": "Một chuyến xe giả định khởi hành còn ghế trống; ngày sau có khách muốn mua lại đúng chỗ của chuyến đã chạy. Chuyến đi có cung ứng và sử dụng gắn thời gian; nhiều dịch vụ khó tích trữ, nhưng nội dung số có ngoại lệ."
             },
             "keyIdeas": [
               "Sản phẩm dịch vụ phần lớn phi vật chất; nhiều hoạt động cung ứng và dùng đồng thời.",
@@ -10043,7 +10127,7 @@
             "sectionId": "geo10-b33-sgk-4",
             "question": {
               "id": "geo10-b33-sgk-4-entry-v1",
-              "prompt": "Hai nơi giả định cùng số dân; A có thu nhập, kết nối và nhân lực phù hợp dịch vụ trực tuyến, B còn thiếu. Có thể dự báo nhu cầu sử dụng thực tế bằng số dân riêng không?",
+              "prompt": "Có thể dự báo nhu cầu sử dụng thực tế bằng số dân riêng không?",
               "options": [
                 {
                   "id": "A",
@@ -10067,7 +10151,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Nhu cầu tiềm năng có tự trở thành khả năng sử dụng không?"
+              "hint": "Nhu cầu tiềm năng có tự trở thành khả năng sử dụng không?",
+              "preparation": "Hai nơi giả định cùng số dân; A có thu nhập, kết nối và nhân lực phù hợp dịch vụ trực tuyến, B còn thiếu. Dân số là một nhân tố, nhưng kinh tế, mức sống, công nghệ, tiếp cận và thị trường phối hợp quyết định kết quả."
             },
             "keyIdeas": [
               "Vị trí và tự nhiên ảnh hưởng khác nhau tới từng ngành dịch vụ.",
@@ -10299,31 +10384,32 @@
             "sectionId": "geo10-b34-sgk-1",
             "question": {
               "id": "geo10-b34-sgk-1-entry-v1",
-              "prompt": "Hai lô hàng giả định: 10 tấn đi 100 km và 30 tấn đi 200 km. Luân chuyển = tấn × km từng lô. Tổng luân chuyển là bao nhiêu?",
+              "prompt": "Đơn vị nào dùng cho lượng luân chuyển hàng hóa?",
               "options": [
                 {
                   "id": "A",
-                  "text": "6 000 tấn.km vì lấy tổng tấn nhân trung bình giản đơn cự li."
+                  "text": "Chỉ tấn."
                 },
                 {
                   "id": "B",
-                  "text": "300 tấn.km vì cộng hai cự li."
+                  "text": "Chỉ ki-lô-mét."
                 },
                 {
                   "id": "C",
-                  "text": "7 000 tấn.km."
+                  "text": "Tấn.km."
                 },
                 {
                   "id": "D",
-                  "text": "40 tấn.km vì chỉ cộng khối lượng."
+                  "text": "Chỉ số hành khách."
                 }
               ],
               "answer": "C",
-              "explanation": "10 × 100 + 30 × 200 = 7 000 tấn.km, khác 40 tấn khối lượng vận chuyển.",
+              "explanation": "Khối lượng vận chuyển cho biết hàng nặng bao nhiêu; lượng luân chuyển còn tính cả quãng đường. Lượng luân chuyển thường dùng đơn vị tấn.km.",
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Tính đóng góp từng chuyến rồi cộng; lô nặng hơn có trọng số lớn hơn."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Khối lượng vận chuyển cho biết hàng nặng bao nhiêu; lượng luân chuyển còn tính cả quãng đường. Lượng luân chuyển thường dùng đơn vị tấn.km."
             },
             "keyIdeas": [
               "Vận tải tạo sự chuyên chở, nối ngành và lãnh thổ, phục vụ đi lại và giao lưu.",
@@ -10337,7 +10423,7 @@
             "sectionId": "geo10-b34-sgk-2",
             "question": {
               "id": "geo10-b34-sgk-2-entry-v1",
-              "prompt": "Một tuyến sông giả định đi gần vùng hàng hoá nhưng có đoạn cạn vào mùa khô. Trước khi chọn vận tải quanh năm, cần kiểm điều gì?",
+              "prompt": "Trước khi chọn vận tải quanh năm, cần kiểm điều gì?",
               "options": [
                 {
                   "id": "A",
@@ -10361,7 +10447,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Nhu cầu vận chuyển và khả năng chạy tàu có phải cùng một điều kiện không?"
+              "hint": "Nhu cầu vận chuyển và khả năng chạy tàu có phải cùng một điều kiện không?",
+              "preparation": "Một tuyến sông giả định đi gần vùng hàng hoá nhưng có đoạn cạn vào mùa khô. Tự nhiên và hạ tầng giới hạn vận hành; nhu cầu lớn vẫn cần kiểm tuyến, mùa và kết nối."
             },
             "keyIdeas": [
               "Vị trí, địa hình, sông hồ, bờ biển và khí hậu tạo cơ hội hoặc chi phí vận tải.",
@@ -10373,7 +10460,7 @@
             "sectionId": "geo10-b34-sgk-3",
             "question": {
               "id": "geo10-b34-sgk-3-entry-v1",
-              "prompt": "Doanh nghiệp giả định cần chở hàng rời rất nặng qua đại dương, thời gian không quá gấp; sau cảng cần giao tới nhiều kho nội địa. Tổ chức nào phù hợp hơn với dữ kiện?",
+              "prompt": "Tổ chức nào phù hợp hơn với dữ kiện?",
               "options": [
                 {
                   "id": "A",
@@ -10397,7 +10484,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "So khối lượng, thời gian và các phần đường đi khác nhau."
+              "hint": "So khối lượng, thời gian và các phần đường đi khác nhau.",
+              "preparation": "Doanh nghiệp giả định cần chở hàng rời rất nặng qua đại dương, thời gian không quá gấp; sau cảng cần giao tới nhiều kho nội địa. Đường biển phù hợp hàng lớn tuyến quốc tế dài; vận tải thường phối hợp để nối cửa đến cửa."
             },
             "keyIdeas": [
               "Đường ô tô cơ động, đường sắt phù hợp lượng lớn trên tuyến cố định, hàng không mạnh khi xa và cần nhanh.",
@@ -10618,7 +10706,7 @@
             "sectionId": "geo10-b35-sgk-1",
             "question": {
               "id": "geo10-b35-sgk-1-entry-v1",
-              "prompt": "Một đơn vị giả định chuyển bưu kiện tới nhà; đơn vị khác truyền dữ liệu cuộc gọi từ xa. Muốn so chất lượng, cách nào phù hợp?",
+              "prompt": "Muốn so chất lượng, cách nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -10642,7 +10730,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Hai dịch vụ có tạo cùng một loại kết quả để dùng chung mọi đơn vị đo không?"
+              "hint": "Hai dịch vụ có tạo cùng một loại kết quả để dùng chung mọi đơn vị đo không?",
+              "preparation": "Một đơn vị giả định chuyển bưu kiện tới nhà; đơn vị khác truyền dữ liệu cuộc gọi từ xa. Bưu chính chuyển bưu gửi, viễn thông truyền thông tin; chỉ tiêu sản phẩm khác nhưng đều cần chất lượng và tiếp cận."
             },
             "keyIdeas": [
               "Bưu chính chuyển thư, bưu phẩm, bưu kiện; viễn thông truyền, nhận, xử lí thông tin.",
@@ -10655,7 +10744,7 @@
             "sectionId": "geo10-b35-sgk-2",
             "question": {
               "id": "geo10-b35-sgk-2-entry-v1",
-              "prompt": "Vùng giả định đã có phủ sóng nhưng nhiều người thiếu thiết bị, kĩ năng và tiền trả dịch vụ. Chỉ bản đồ phủ sóng đã chứng minh tiếp cận hiệu quả chưa?",
+              "prompt": "Chỉ bản đồ phủ sóng đã chứng minh tiếp cận hiệu quả chưa?",
               "options": [
                 {
                   "id": "A",
@@ -10679,7 +10768,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Hạ tầng sẵn có khác những điều kiện nào ở phía người dùng?"
+              "hint": "Hạ tầng sẵn có khác những điều kiện nào ở phía người dùng?",
+              "preparation": "Vùng giả định đã có phủ sóng nhưng nhiều người thiếu thiết bị, kĩ năng và tiền trả dịch vụ. Tiếp cận còn cần thiết bị, kĩ năng, khả năng chi trả, chất lượng và an toàn; phủ sóng là một điều kiện."
             },
             "keyIdeas": [
               "Kinh tế, mức sống, sản xuất, dân cư ảnh hưởng đầu tư và mạng dịch vụ.",
@@ -10691,7 +10781,7 @@
             "sectionId": "geo10-b35-sgk-3",
             "question": {
               "id": "geo10-b35-sgk-3-entry-v1",
-              "prompt": "Lãnh thổ giả định có 100 người và 130 thuê bao di động; một người có thể dùng nhiều thuê bao. Cách đọc nào đúng?",
+              "prompt": "Cách đọc nào đúng?",
               "options": [
                 {
                   "id": "A",
@@ -10716,7 +10806,8 @@
                 "g10-sgk-u45",
                 "g10-cern-web-u45"
               ],
-              "hint": "Một đơn vị đếm có tương ứng duy nhất với một người trong dữ kiện không?"
+              "hint": "Một đơn vị đếm có tương ứng duy nhất với một người trong dữ kiện không?",
+              "preparation": "Lãnh thổ giả định có 100 người và 130 thuê bao di động; một người có thể dùng nhiều thuê bao. Nhiều thuê bao có thể thuộc cùng người; chưa biết số người sử dụng và mức dùng Internet."
             },
             "keyIdeas": [
               "Bưu chính nâng cấp mạng, chuyển phát và dịch vụ; viễn thông phát triển điện thoại, Internet, dữ liệu.",
@@ -10906,7 +10997,7 @@
             "sectionId": "geo10-b36-sgk-1",
             "question": {
               "id": "geo10-b36-sgk-1-entry-v1",
-              "prompt": "Điểm du lịch giả định tăng thu nhập nhưng mùa cao điểm phát sinh nhiều rác và làm hỏng cảnh quan. Cách đánh giá nào đầy đủ hơn?",
+              "prompt": "Cách đánh giá nào đầy đủ hơn?",
               "options": [
                 {
                   "id": "A",
@@ -10930,7 +11021,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Các kết quả kinh tế và tác động tại điểm đến có thể khác chiều không?"
+              "hint": "Các kết quả kinh tế và tác động tại điểm đến có thể khác chiều không?",
+              "preparation": "Điểm du lịch giả định tăng thu nhập nhưng mùa cao điểm phát sinh nhiều rác và làm hỏng cảnh quan. Du lịch tạo thu, việc làm và giao lưu nhưng cần quản lí sức ép môi trường và văn hoá; sản phẩm gồm nhiều dịch vụ."
             },
             "keyIdeas": [
               "Du lịch tạo nguồn thu, việc làm, thị trường cho nhiều ngành và đáp ứng nhu cầu tinh thần.",
@@ -10943,7 +11035,7 @@
             "sectionId": "geo10-b36-sgk-2",
             "question": {
               "id": "geo10-b36-sgk-2-entry-v1",
-              "prompt": "Một thắng cảnh giả định đẹp nhưng đường khó đến, thiếu nước sạch và người phục vụ. Điều gì còn cần trước khi mở rộng đón khách?",
+              "prompt": "Điều gì còn cần trước khi mở rộng đón khách?",
               "options": [
                 {
                   "id": "A",
@@ -10967,7 +11059,8 @@
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Sức hấp dẫn có tự cung cấp điều kiện đi lại và lưu trú không?"
+              "hint": "Sức hấp dẫn có tự cung cấp điều kiện đi lại và lưu trú không?",
+              "preparation": "Một thắng cảnh giả định đẹp nhưng đường khó đến, thiếu nước sạch và người phục vụ. Tài nguyên tạo sức hút; điểm đến hoạt động còn cần kết nối, dịch vụ, người vận hành, an toàn và giới hạn tiếp nhận."
             },
             "keyIdeas": [
               "Tài nguyên tự nhiên, nhân văn tạo sức hấp dẫn, còn thị trường tạo nhu cầu.",
@@ -10979,31 +11072,32 @@
             "sectionId": "geo10-b36-sgk-3",
             "question": {
               "id": "geo10-b36-sgk-3-entry-v1",
-              "prompt": "Khu du lịch giả định có lượt khách tăng 50%, nước mỗi lượt giảm 10%. Nếu tính tổng nước bằng lượt × định mức, tổng thay đổi thế nào?",
+              "prompt": "Tổng nước trong ví dụ thay đổi thế nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Giảm 10% vì định mức giảm 10%."
+                  "text": "Giảm từ 135 xuống 100 đơn vị."
                 },
                 {
                   "id": "B",
-                  "text": "Tăng 40% do chỉ trừ hai tỉ lệ."
+                  "text": "Giữ nguyên 100 đơn vị."
                 },
                 {
                   "id": "C",
-                  "text": "Tăng 35% vì 1,5 × 0,9 = 1,35."
+                  "text": "Tăng từ 100 lên 135 đơn vị."
                 },
                 {
                   "id": "D",
-                  "text": "Không đổi vì tiết kiệm mỗi lượt luôn bù tăng khách."
+                  "text": "Giảm về 0 đơn vị."
                 }
               ],
               "answer": "C",
-              "explanation": "Tổng bằng 135% mức cũ, tăng 35%; cường độ giảm chưa bảo đảm tổng áp lực giảm.",
+              "explanation": "Ví dụ giả định đã tính sẵn: tổng nước phục vụ khách từ 100 lên 135 đơn vị. Mỗi lượt khách dùng ít hơn nhưng số lượt tăng nhiều.",
               "sourceIds": [
                 "g10-sgk-u45"
               ],
-              "hint": "Tỉ lệ của hai yếu tố nhân với nhau tạo tỉ lệ tổng."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Ví dụ giả định đã tính sẵn: tổng nước phục vụ khách từ 100 lên 135 đơn vị. Mỗi lượt khách dùng ít hơn nhưng số lượt tăng nhiều."
             },
             "keyIdeas": [
               "Du lịch quốc tế mở rộng nhưng dữ liệu 2019 trong SGK là lịch sử.",
@@ -11218,31 +11312,32 @@
             "sectionId": "geo10-b37-sgk-1",
             "question": {
               "id": "geo10-b37-sgk-1-entry-v1",
-              "prompt": "Dữ kiện giả định cùng kỳ, cùng phạm vi hàng hoá và tỉ USD: xuất khẩu 180, nhập khẩu 140. Biết tổng = xuất + nhập, cán cân = xuất − nhập. Kết quả nào đúng?",
+              "prompt": "Khi giá trị xuất khẩu lớn hơn nhập khẩu, gọi là gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tổng 40, cán cân +320."
+                  "text": "Nhập siêu."
                 },
                 {
                   "id": "B",
-                  "text": "Tổng 320, cán cân +40, xuất siêu."
+                  "text": "Xuất siêu."
                 },
                 {
                   "id": "C",
-                  "text": "Tổng 320, cán cân −40, nhập siêu."
+                  "text": "Không có hoạt động thương mại."
                 },
                 {
                   "id": "D",
-                  "text": "Xuất siêu 40 chứng minh mọi mặt kinh tế đều hiệu quả."
+                  "text": "Hai giá trị luôn bằng nhau."
                 }
               ],
               "answer": "B",
-              "explanation": "180 + 140 = 320; 180 − 140 = +40. Cán cân riêng không đánh giá toàn bộ nền kinh tế.",
+              "explanation": "Xuất khẩu là bán hàng ra nước ngoài; nhập khẩu là mua hàng từ nước ngoài. Trong cùng phạm vi, giá trị xuất lớn hơn nhập gọi là xuất siêu.",
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Tách phép cộng quy mô với phép trừ thể hiện chiều chênh lệch."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Xuất khẩu là bán hàng ra nước ngoài; nhập khẩu là mua hàng từ nước ngoài. Trong cùng phạm vi, giá trị xuất lớn hơn nhập gọi là xuất siêu."
             },
             "keyIdeas": [
               "Thương mại nối sản xuất và tiêu dùng; nội thương khác ngoại thương, cung–cầu và công nghệ ảnh hưởng trao đổi.",
@@ -11256,7 +11351,7 @@
             "sectionId": "geo10-b37-sgk-2",
             "question": {
               "id": "geo10-b37-sgk-2-entry-v1",
-              "prompt": "Vùng giả định đã có ứng dụng ngân hàng nhưng người dùng thiếu kết nối và kĩ năng, thường gặp gián đoạn thanh toán. Cách đánh giá nào phù hợp?",
+              "prompt": "Cách đánh giá nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -11280,7 +11375,8 @@
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Công cụ sẵn có khác kết quả sử dụng thực tế ra sao?"
+              "hint": "Công cụ sẵn có khác kết quả sử dụng thực tế ra sao?",
+              "preparation": "Vùng giả định đã có ứng dụng ngân hàng nhưng người dùng thiếu kết nối và kĩ năng, thường gặp gián đoạn thanh toán. Tài chính–ngân hàng kết nối vốn, thanh toán, quản lí rủi ro; công nghệ cần điều kiện người dùng và quản lí an toàn."
             },
             "keyIdeas": [
               "Tài chính–ngân hàng cung dịch vụ vốn, thanh toán, quản lí rủi ro cho sản xuất và đời sống.",
@@ -11498,7 +11594,7 @@
             "sectionId": "geo10-b38-sgk-1",
             "question": {
               "id": "geo10-b38-sgk-1-entry-v1",
-              "prompt": "Nhóm giả định có số lượt hành khách xe buýt của một thành phố trong ba năm. Đề tài nào phù hợp dữ liệu hiện có nhất?",
+              "prompt": "Đề tài nào phù hợp dữ liệu hiện có nhất?",
               "options": [
                 {
                   "id": "A",
@@ -11522,7 +11618,8 @@
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Câu hỏi nào giữ đúng loại chỉ tiêu, lãnh thổ và thời kỳ?"
+              "hint": "Câu hỏi nào giữ đúng loại chỉ tiêu, lãnh thổ và thời kỳ?",
+              "preparation": "Nhóm giả định có số lượt hành khách xe buýt của một thành phố trong ba năm. Chọn phạm vi tương ứng dữ liệu tạo sản phẩm có thể kiểm chứng; lượt khách không tự đo lợi nhuận, người duy nhất hoặc mọi tác động."
             },
             "keyIdeas": [
               "Chọn một ngành dịch vụ và câu hỏi cụ thể về lãnh thổ, thời kỳ.",
@@ -11535,7 +11632,7 @@
             "sectionId": "geo10-b38-sgk-2",
             "question": {
               "id": "geo10-b38-sgk-2-entry-v1",
-              "prompt": "Hai bảng giả định: bảng A ghi lượt khách du lịch, bảng B ghi số người lưu trú duy nhất. Trước khi ghép thành một chuỗi năm, cần làm gì?",
+              "prompt": "Trước khi ghép thành một chuỗi năm, cần làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -11559,7 +11656,8 @@
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Một người có thể tạo nhiều lượt nhưng chỉ được tính một lần trong bảng nào?"
+              "hint": "Một người có thể tạo nhiều lượt nhưng chỉ được tính một lần trong bảng nào?",
+              "preparation": "Hai bảng giả định: bảng A ghi lượt khách du lịch, bảng B ghi số người lưu trú duy nhất. Lượt khác người duy nhất; chuẩn hoá tên cột không làm hai mẫu số giống nhau."
             },
             "keyIdeas": [
               "Quy trình: chọn đề tài, thu thập/xử lí, viết và trình bày, có thể điều chỉnh khi thiếu tư liệu.",
@@ -11757,7 +11855,7 @@
             "sectionId": "geo10-b39-sgk-1",
             "question": {
               "id": "geo10-b39-sgk-1-entry-v1",
-              "prompt": "Một con sông giả định cung nước sinh hoạt, nhận nước thải và lưu dấu lịch sử cư trú ven bờ. Nếu ô nhiễm tăng, cách nhìn nào hợp lí?",
+              "prompt": "Nếu ô nhiễm tăng, cách nhìn nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -11781,7 +11879,8 @@
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Cùng một dòng nước đang phục vụ mấy chức năng có liên hệ?"
+              "hint": "Cùng một dòng nước đang phục vụ mấy chức năng có liên hệ?",
+              "preparation": "Một con sông giả định cung nước sinh hoạt, nhận nước thải và lưu dấu lịch sử cư trú ven bờ. Môi trường cung điều kiện sống, tài nguyên, tiếp nhận thải, thông tin; các chức năng liên hệ và có giới hạn."
             },
             "keyIdeas": [
               "Môi trường tự nhiên, xã hội và nhân tạo liên hệ với con người, không phải các phần tách biệt tuyệt đối.",
@@ -11794,31 +11893,32 @@
             "sectionId": "geo10-b39-sgk-2",
             "question": {
               "id": "geo10-b39-sgk-2-entry-v1",
-              "prompt": "Kho sinh vật giả định đầu kỳ 1 000 đơn vị, bổ sung 80, khai thác 100 trong cùng kỳ; không có dòng khác. Nếu cuối kỳ = đầu + bổ sung − khai thác, kết quả nói gì?",
+              "prompt": "Nguồn rừng trong ví dụ có nguy cơ thế nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Còn 980 đơn vị; khả năng tái tạo không ngăn suy giảm khi lấy vượt bổ sung."
+                  "text": "Suy giảm vì khai thác vượt phần bổ sung."
                 },
                 {
                   "id": "B",
-                  "text": "Còn 1 180 vì khai thác cũng là phần bổ sung."
+                  "text": "Luôn tăng dù khai thác bao nhiêu."
                 },
                 {
                   "id": "C",
-                  "text": "Còn 1 000 vì tài nguyên tái tạo luôn giữ nguyên."
+                  "text": "Không thay đổi trong mọi trường hợp."
                 },
                 {
                   "id": "D",
-                  "text": "Còn 20 vì chỉ lấy hiệu bổ sung và khai thác, bỏ đầu kỳ."
+                  "text": "Không cần theo dõi lượng khai thác."
                 }
               ],
               "answer": "A",
-              "explanation": "1 000 + 80 − 100 = 980; tái tạo có điều kiện và thời gian, không nghĩa vô hạn.",
+              "explanation": "Tài nguyên có thể tái tạo vẫn suy giảm nếu lấy đi nhiều hơn phần được bổ sung. Ví dụ giả định: rừng mọc thêm ít hơn lượng gỗ bị khai thác.",
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Theo dõi kho ban đầu và dấu của hai dòng vào–ra."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Tài nguyên có thể tái tạo vẫn suy giảm nếu lấy đi nhiều hơn phần được bổ sung. Ví dụ giả định: rừng mọc thêm ít hơn lượng gỗ bị khai thác."
             },
             "keyIdeas": [
               "Tài nguyên là yếu tố, giá trị tự nhiên có khả năng khai thác sử dụng, phân bố không đều.",
@@ -12019,7 +12119,7 @@
             "sectionId": "geo10-b40-sgk-1",
             "question": {
               "id": "geo10-b40-sgk-1-entry-v1",
-              "prompt": "Hai phương án giả định cùng tạo thu nhập: A giữ nguồn nước, chia sẻ việc làm lâu dài; B tạo thu ngay nhưng làm suy giảm nước cho thế hệ sau. Khi xét nhu cầu hiện tại và tương lai, nên kiểm điều gì?",
+              "prompt": "Khi xét nhu cầu hiện tại và tương lai, nên kiểm điều gì?",
               "options": [
                 {
                   "id": "A",
@@ -12043,7 +12143,8 @@
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Lợi ích hiện tại có thể làm mất điều kiện đáp ứng nhu cầu về sau không?"
+              "hint": "Lợi ích hiện tại có thể làm mất điều kiện đáp ứng nhu cầu về sau không?",
+              "preparation": "Hai phương án giả định cùng tạo thu nhập: A giữ nguồn nước, chia sẻ việc làm lâu dài; B tạo thu ngay nhưng làm suy giảm nước cho thế hệ sau. Phát triển bền vững phối hợp ba mặt và công bằng qua thời gian; chưa thể quyết định bằng một số thu nhập."
             },
             "keyIdeas": [
               "Phát triển bền vững đáp ứng nhu cầu hiện tại, giữ điều kiện để thế hệ sau đáp ứng nhu cầu của họ.",
@@ -12057,31 +12158,32 @@
             "sectionId": "geo10-b40-sgk-2",
             "question": {
               "id": "geo10-b40-sgk-2-entry-v1",
-              "prompt": "Dữ kiện giả định: sản lượng tăng 20%, điện mỗi sản phẩm giảm 25%; tổng điện bằng sản lượng × định mức. Nếu các điều kiện đo thống nhất, tổng điện đổi thế nào?",
+              "prompt": "Tổng điện trong ví dụ tăng hay giảm?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Giảm 25% giống hệt định mức."
+                  "text": "Tăng từ 90 lên 100 đơn vị."
                 },
                 {
                   "id": "B",
-                  "text": "Giảm 10% vì 1,2 × 0,75 = 0,9."
+                  "text": "Giảm từ 100 xuống 90 đơn vị."
                 },
                 {
                   "id": "C",
-                  "text": "Giảm 5% do lấy 25 trừ 20."
+                  "text": "Giữ nguyên 100 đơn vị."
                 },
                 {
                   "id": "D",
-                  "text": "Tăng 20% vì chỉ theo sản lượng."
+                  "text": "Tăng lên 190 đơn vị."
                 }
               ],
               "answer": "B",
-              "explanation": "Tổng còn 90% mức đầu, giảm 10%. Chưa đủ suy phát thải nếu chưa biết nguồn điện/hệ số phát thải, hoặc mọi tác động xã hội.",
+              "explanation": "Ví dụ giả định đã tính sẵn: tổng điện từ 100 xuống 90 đơn vị. Cần xem tổng điện bên cạnh điện cho mỗi sản phẩm để đánh giá tiết kiệm.",
               "sourceIds": [
                 "g10-sgk-u46"
               ],
-              "hint": "Dùng hệ số của từng thay đổi và nhân chúng để xét tổng."
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "preparation": "Ví dụ giả định đã tính sẵn: tổng điện từ 100 xuống 90 đơn vị. Cần xem tổng điện bên cạnh điện cho mỗi sản phẩm để đánh giá tiết kiệm."
             },
             "keyIdeas": [
               "Tăng trưởng xanh tạo giá trị trong khi duy trì tài nguyên và chức năng môi trường, phục vụ phát triển bền vững.",

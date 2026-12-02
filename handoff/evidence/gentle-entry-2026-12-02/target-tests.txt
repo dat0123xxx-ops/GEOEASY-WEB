@@ -1,0 +1,21 @@
+✔ Socratic editing adds only the requested learning path and preserves every v74 source text, heading, bank and study guide (33.694988ms)
+✔ guided entry changes preserve the full lesson content and all 757 review questions; all 543 entries provide a short reading before a single short question (48.766691ms)
+✔ all 196 lessons have a question before every main heading and three to five sourced review questions covering the lesson (84.08303ms)
+✔ each lazy grade bank matches the existing content and concurrent requests reuse one promise (3.196174ms)
+✔ all 196 async lesson models match the authorized inquiry revision while retaining historical fixtures (79.061103ms)
+✔ bootstrap loads only the selected grade plus a different saved attempt grade and closes expired attempts at their original deadline (1.631621ms)
+✔ invalid saved grade hints do not request arbitrary modules and a failed load is surfaced for retry (0.873491ms)
+✔ only correct answers for the current lesson revision restore an unlock; malformed storage and old completion marks do not (1.572294ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ wrong attempts stay locked in both modes; correct answers unlock only their section, persist and expose review only after all sections (239.158595ms)
+✔ a learner can read the preparation and request a hint before answering; repeated wrong answers guide without emitting an unlock (8.537408ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2155.07374

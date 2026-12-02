@@ -664,33 +664,34 @@
             "sectionId": "geo11-b01-sgk2-t1",
             "question": {
               "id": "geo11-b01-sgk2-t1-entry-v1",
-              "prompt": "Giả định hai nước có GNI/người bằng nhau nhưng tuổi thọ và học vấn khác nhau. Vì sao cần thêm chỉ tiêu tổng hợp ba chiều này?",
+              "prompt": "Nhóm nào gồm đúng ba mặt của HDI?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Để thay số liệu tuổi thọ bằng quy mô dân số."
+                  "text": "Chỉ diện tích và đường bờ biển."
                 },
                 {
                   "id": "B",
-                  "text": "Để chứng minh thu nhập phân phối đều trong mỗi nước."
+                  "text": "Chỉ số nhà máy."
                 },
                 {
                   "id": "C",
-                  "text": "Để nhận ra khác biệt phát triển con người ngoài thu nhập."
+                  "text": "Sức khỏe, giáo dục và thu nhập."
                 },
                 {
                   "id": "D",
-                  "text": "Để xác định nước nào có tổng GDP lớn hơn."
+                  "text": "Chỉ tiền, bỏ qua sức khỏe và giáo dục."
                 }
               ],
               "answer": "C",
-              "hint": "Hãy xét thông tin nào bị bỏ sót khi chỉ nhìn vào tiền thu nhập.",
-              "explanation": "Thu nhập bằng nhau chưa cho sức khoẻ và học vấn bằng nhau; HDI bổ sung các chiều này nhưng vẫn là bình quân.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Chỉ số phát triển con người (HDI) xem ba mặt: sức khỏe, giáo dục và thu nhập. Nhờ vậy, ta không chỉ nhìn vào tiền.",
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-income",
                 "g11-hdi"
-              ]
+              ],
+              "preparation": "Chỉ số phát triển con người (HDI) xem ba mặt: sức khỏe, giáo dục và thu nhập. Nhờ vậy, ta không chỉ nhìn vào tiền."
             },
             "keyIdeas": [
               "Phân nhóm phát triển dùng thu nhập quốc gia bình quân đầu người (GNI/người), cơ cấu kinh tế và chỉ số phát triển con người (HDI); khác bốn nhóm thu nhập Ngân hàng Thế giới (WB) theo phương pháp Atlas.",
@@ -704,31 +705,32 @@
             "sectionId": "geo11-b01-sgk2-t2",
             "question": {
               "id": "geo11-b01-sgk2-t2-entry-v1",
-              "prompt": "Giả định nước M có tổng sản phẩm trong nước (GDP) gấp đôi N nhưng dân số gấp bốn. Có thể suy ngay mức sống bình quân ở M cao hơn không?",
+              "prompt": "Chỉ nhìn tổng giá trị kinh tế đã biết mức sống mỗi người chưa?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Có; tổng GDP đã phản ánh đầy đủ mức sống."
+                  "text": "Rồi, tổng lớn luôn làm mọi người giàu như nhau."
                 },
                 {
                   "id": "B",
-                  "text": "Có; dân đông luôn làm thu nhập mỗi người cao hơn."
+                  "text": "Rồi, không cần biết dân số."
                 },
                 {
                   "id": "C",
-                  "text": "Không; dân đông luôn đồng nghĩa mọi người nghèo hơn."
+                  "text": "Rồi, không cần xem y tế hay giáo dục."
                 },
                 {
                   "id": "D",
-                  "text": "Chưa; quy mô lớn chưa cho kết quả bình quân và điều kiện xã hội."
+                  "text": "Chưa, còn cần dân số và các điều kiện sống."
                 }
               ],
               "answer": "D",
-              "hint": "Thử chia quy mô kinh tế cho số dân, rồi xét điều phép chia còn chưa cho biết.",
-              "explanation": "Quy mô GDP chịu ảnh hưởng số dân. Cần thêm chỉ tiêu bình quân, phân phối, sức khoẻ và học vấn để so phát triển.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Quy mô kinh tế là tổng giá trị; bình quân đầu người còn xét dân số. Tổng lớn hơn chưa có nghĩa mỗi người đều có mức sống cao hơn.",
               "sourceIds": [
                 "g11-sgk-u47"
-              ]
+              ],
+              "preparation": "Quy mô kinh tế là tổng giá trị; bình quân đầu người còn xét dân số. Tổng lớn hơn chưa có nghĩa mỗi người đều có mức sống cao hơn."
             },
             "keyIdeas": [
               "Nhóm phát triển thường có năng suất, dịch vụ, công nghệ và chất lượng y tế–giáo dục cao hơn.",
@@ -1009,7 +1011,7 @@
             "sectionId": "geo11-b02-sgk2-t1",
             "question": {
               "id": "geo11-b02-sgk2-t1-entry-v1",
-              "prompt": "Giả định nhà máy chỉ dùng một loại linh kiện nhập từ một nước. Khi nơi cung cấp dừng sản xuất, điều gì dễ xảy ra trước?",
+              "prompt": "Khi nơi cung cấp dừng sản xuất, điều gì dễ xảy ra trước?",
               "options": [
                 {
                   "id": "A",
@@ -1034,7 +1036,8 @@
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-gvc"
-              ]
+              ],
+              "preparation": "Giả định nhà máy chỉ dùng một loại linh kiện nhập từ một nước. Liên kết đầu vào khiến gián đoạn ở một công đoạn có thể lan sang nơi khác; mở thị trường cũng tạo phụ thuộc."
             },
             "keyIdeas": [
               "Toàn cầu hoá kinh tế tăng kết nối thị trường, sản xuất và dòng hàng, vốn, lao động, tri thức.",
@@ -1047,7 +1050,7 @@
             "sectionId": "geo11-b02-sgk2-t2",
             "question": {
               "id": "geo11-b02-sgk2-t2-entry-v1",
-              "prompt": "Giả định một hiệp định giảm thuế cho hàng đáp ứng xuất xứ và tiêu chuẩn chất lượng. Doanh nghiệp muốn hưởng ưu đãi cần làm gì trước?",
+              "prompt": "Doanh nghiệp muốn hưởng ưu đãi cần làm gì trước?",
               "options": [
                 {
                   "id": "A",
@@ -1071,7 +1074,8 @@
               "explanation": "Ưu đãi khu vực có điều kiện; xuất xứ, tiêu chuẩn và năng lực doanh nghiệp ảnh hưởng việc tiếp cận lợi ích.",
               "sourceIds": [
                 "g11-sgk-u47"
-              ]
+              ],
+              "preparation": "Giả định một hiệp định giảm thuế cho hàng đáp ứng xuất xứ và tiêu chuẩn chất lượng. Ưu đãi khu vực có điều kiện; xuất xứ, tiêu chuẩn và năng lực doanh nghiệp ảnh hưởng việc tiếp cận lợi ích."
             },
             "keyIdeas": [
               "Khu vực hoá tăng hợp tác giữa các nền kinh tế có lợi ích chung; EU, ASEAN, MERCOSUR, APEC khác cơ chế.",
@@ -1308,7 +1312,7 @@
             "sectionId": "geo11-b03-sgk2-t1",
             "question": {
               "id": "geo11-b03-sgk2-t1-entry-v1",
-              "prompt": "Giả định thuế xuất khẩu giảm nhưng doanh nghiệp chưa đáp ứng chuẩn chất lượng của khách hàng. Báo cáo nên đặt câu hỏi nào?",
+              "prompt": "Báo cáo nên đặt câu hỏi nào?",
               "options": [
                 {
                   "id": "A",
@@ -1333,7 +1337,8 @@
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-gvc"
-              ]
+              ],
+              "preparation": "Giả định thuế xuất khẩu giảm nhưng doanh nghiệp chưa đáp ứng chuẩn chất lượng của khách hàng. Thuế thuận lợi mới mở cơ hội; tiêu chuẩn, năng lực sản xuất và khách hàng quyết định khả năng biến cơ hội thành kết quả."
             },
             "keyIdeas": [
               "Báo cáo xem cả cơ hội và thách thức của toàn cầu hoá, khu vực hoá với nước đang phát triển.",
@@ -1345,7 +1350,7 @@
             "sectionId": "geo11-b03-sgk2-t2",
             "question": {
               "id": "geo11-b03-sgk2-t2-entry-v1",
-              "prompt": "Giả định hai bài viết cùng dẫn một bảng thống kê gốc. Muốn kiểm tra nhận xét xuất khẩu tăng, bước nào hữu ích nhất?",
+              "prompt": "Muốn kiểm tra nhận xét xuất khẩu tăng, bước nào hữu ích nhất?",
               "options": [
                 {
                   "id": "A",
@@ -1371,7 +1376,8 @@
                 "g11-sgk-u47",
                 "g11-wto",
                 "g11-gvc"
-              ]
+              ],
+              "preparation": "Giả định hai bài viết cùng dẫn một bảng thống kê gốc. Cần truy nguồn, kiểm định nghĩa và đối chiếu bằng chứng; số bài đăng không đồng nghĩa số nguồn độc lập."
             },
             "keyIdeas": [
               "Phiếu nguồn ghi cơ quan, tên, ngày công bố, năm dữ liệu, chỉ tiêu, đơn vị và phạm vi.",
@@ -1382,7 +1388,7 @@
             "sectionId": "geo11-b03-sgk2-t3",
             "question": {
               "id": "geo11-b03-sgk2-t3-entry-v1",
-              "prompt": "Giả định một bản nháp chỉ liệt kê thị trường, vốn, công nghệ, cạnh tranh. Cách chỉnh nào làm lập luận rõ hơn?",
+              "prompt": "Cách chỉnh nào làm lập luận rõ hơn?",
               "options": [
                 {
                   "id": "A",
@@ -1406,7 +1412,8 @@
               "explanation": "Báo cáo cần lập luận có bằng chứng và điều kiện, thay vì chỉ liệt kê cơ hội hoặc thách thức.",
               "sourceIds": [
                 "g11-sgk-u47"
-              ]
+              ],
+              "preparation": "Giả định một bản nháp chỉ liệt kê thị trường, vốn, công nghệ, cạnh tranh. Báo cáo cần lập luận có bằng chứng và điều kiện, thay vì chỉ liệt kê cơ hội hoặc thách thức."
             },
             "keyIdeas": [
               "Báo cáo có hai phần chính: toàn cầu hoá và khu vực hoá, mỗi phần đủ cơ hội–thách thức.",
@@ -1630,7 +1637,7 @@
             "sectionId": "geo11-b04-sgk2-t1",
             "question": {
               "id": "geo11-b04-sgk2-t1-entry-v1",
-              "prompt": "Giả định một nhóm nước cần thảo luận quy tắc thương mại, nhóm khác cần tư vấn ổn định tiền tệ. Vì sao không chọn tổ chức chỉ theo số thành viên?",
+              "prompt": "Vì sao không chọn tổ chức chỉ theo số thành viên?",
               "options": [
                 {
                   "id": "A",
@@ -1656,7 +1663,8 @@
                 "g11-sgk-u47",
                 "g11-wto",
                 "g11-imf"
-              ]
+              ],
+              "preparation": "Giả định một nhóm nước cần thảo luận quy tắc thương mại, nhóm khác cần tư vấn ổn định tiền tệ. WTO, IMF, UN và APEC có chức năng, cơ chế khác nhau; số thành viên chưa quyết định tổ chức phù hợp."
             },
             "keyIdeas": [
               "Liên hợp quốc (UN) phối hợp hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) về quy tắc thương mại; Quỹ Tiền tệ Quốc tế (IMF) về tiền tệ–tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương.",
@@ -1668,7 +1676,7 @@
             "sectionId": "geo11-b04-sgk2-t2",
             "question": {
               "id": "geo11-b04-sgk2-t2-entry-v1",
-              "prompt": "Giả định hai nước chung một lưu vực; ô nhiễm thượng nguồn làm nước hạ nguồn khó dùng. Giải pháp nào xử lí đúng phạm vi nguyên nhân?",
+              "prompt": "Giải pháp nào xử lí đúng phạm vi nguyên nhân?",
               "options": [
                 {
                   "id": "A",
@@ -1693,7 +1701,8 @@
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-un"
-              ]
+              ],
+              "preparation": "Giả định hai nước chung một lưu vực; ô nhiễm thượng nguồn làm nước hạ nguồn khó dùng. Nước và tác động ô nhiễm vượt biên giới nên cần phối hợp lưu vực, đồng thời bảo đảm chất lượng và khả năng tiếp cận."
             },
             "keyIdeas": [
               "An ninh gồm rủi ro truyền thống và phi truyền thống về lương thực, năng lượng, nước, mạng.",
@@ -1945,7 +1954,7 @@
             "sectionId": "geo11-b05-sgk2-t1",
             "question": {
               "id": "geo11-b05-sgk2-t1-entry-v1",
-              "prompt": "Giả định hai nông trại cùng có cảm biến; chỉ một nơi dùng dữ liệu để đổi lịch tưới. Bằng chứng nào phân biệt việc ứng dụng tri thức?",
+              "prompt": "Bằng chứng nào phân biệt việc ứng dụng tri thức?",
               "options": [
                 {
                   "id": "A",
@@ -1970,7 +1979,8 @@
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-knowledge"
-              ]
+              ],
+              "preparation": "Giả định hai nông trại cùng có cảm biến; chỉ một nơi dùng dữ liệu để đổi lịch tưới. Ứng dụng tri thức thể hiện qua vận dụng hiểu biết vào quyết định, không chỉ sở hữu thiết bị."
             },
             "keyIdeas": [
               "Kinh tế tri thức dựa nhiều vào tạo ra, lan truyền và ứng dụng hiểu biết để đổi mới, nâng hiệu quả.",
@@ -1981,7 +1991,7 @@
             "sectionId": "geo11-b05-sgk2-t2",
             "question": {
               "id": "geo11-b05-sgk2-t2-entry-v1",
-              "prompt": "Giả định một quảng cáo nêu năng suất tăng nhưng không ghi cách đo; một báo cáo ghi mẫu, thời kì và quy trình. Nên ưu tiên tài liệu nào để kiểm chứng?",
+              "prompt": "Nên ưu tiên tài liệu nào để kiểm chứng?",
               "options": [
                 {
                   "id": "A",
@@ -2005,7 +2015,8 @@
               "explanation": "Phương pháp, phạm vi và thời kì giúp đánh giá bằng chứng; vẫn cần xem tính phù hợp thay vì tin chỉ vì hình thức báo cáo.",
               "sourceIds": [
                 "g11-sgk-u47"
-              ]
+              ],
+              "preparation": "Giả định một quảng cáo nêu năng suất tăng nhưng không ghi cách đo; một báo cáo ghi mẫu, thời kì và quy trình. Phương pháp, phạm vi và thời kì giúp đánh giá bằng chứng; vẫn cần xem tính phù hợp thay vì tin chỉ vì hình thức báo cáo."
             },
             "keyIdeas": [
               "Tìm bản gốc có tác giả/cơ quan, thời điểm, phương pháp và phạm vi rõ.",
@@ -2016,7 +2027,7 @@
             "sectionId": "geo11-b05-sgk2-t3",
             "question": {
               "id": "geo11-b05-sgk2-t3-entry-v1",
-              "prompt": "Giả định doanh nghiệp mua máy mới nhưng công nhân chưa được hướng dẫn. Báo cáo nên bổ sung mối liên hệ nào?",
+              "prompt": "Báo cáo nên bổ sung mối liên hệ nào?",
               "options": [
                 {
                   "id": "A",
@@ -2041,7 +2052,8 @@
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-knowledge"
-              ]
+              ],
+              "preparation": "Giả định doanh nghiệp mua máy mới nhưng công nhân chưa được hướng dẫn. Kinh tế tri thức cần nhân lực, học hỏi và tổ chức vận dụng; mua công nghệ chưa bảo đảm kết quả."
             },
             "keyIdeas": [
               "Báo cáo làm rõ khái niệm và các đặc điểm: giá trị từ tri thức, công nghệ, học tập, sở hữu trí tuệ, mạng toàn cầu.",
@@ -2052,7 +2064,7 @@
             "sectionId": "geo11-b05-sgk2-t4",
             "question": {
               "id": "geo11-b05-sgk2-t4-entry-v1",
-              "prompt": "Giả định công nhân phát hiện lỗi và điều chỉnh quy trình để giảm phế phẩm. Nhận xét nào hợp lí?",
+              "prompt": "Nhận xét nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -2077,7 +2089,8 @@
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-knowledge"
-              ]
+              ],
+              "preparation": "Giả định công nhân phát hiện lỗi và điều chỉnh quy trình để giảm phế phẩm. Kinh nghiệm phân tích lỗi và đổi quy trình là vận dụng hiểu biết; kinh tế tri thức không có nghĩa lao động trực tiếp biến mất."
             },
             "keyIdeas": [
               "Tri thức có thể nâng giá trị và giảm lãng phí khi nghiên cứu được chuyển thành khả năng áp dụng.",
@@ -2328,7 +2341,7 @@
             "sectionId": "geo11-b06-sgk2-t1",
             "question": {
               "id": "geo11-b06-sgk2-t1-entry-v1",
-              "prompt": "Giả định tàu có thể đi qua kênh nối Đại Tây Dương và Thái Bình Dương thay vì vòng xa. Lợi ích trực tiếp nhất của vị trí này là gì?",
+              "prompt": "Lợi ích trực tiếp nhất của vị trí này là gì?",
               "options": [
                 {
                   "id": "A",
@@ -2352,7 +2365,8 @@
               "explanation": "Kênh Pa-na-ma là đầu mối nối hai đại dương, hỗ trợ giao lưu nhưng không xoá mọi khoảng cách, chi phí hoặc rủi ro.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định tàu có thể đi qua kênh nối Đại Tây Dương và Thái Bình Dương thay vì vòng xa. Kênh Pa-na-ma là đầu mối nối hai đại dương, hỗ trợ giao lưu nhưng không xoá mọi khoảng cách, chi phí hoặc rủi ro."
             },
             "keyIdeas": [
               "Mỹ La tinh gồm Mê-hi-cô, Trung Mỹ, các đảo Ca-ri-bê và Nam Mỹ theo phạm vi bài.",
@@ -2363,7 +2377,7 @@
             "sectionId": "geo11-b06-sgk2-t2",
             "question": {
               "id": "geo11-b06-sgk2-t2-entry-v1",
-              "prompt": "Giả định hai sườn núi gần nhau, một sườn đón gió ẩm, sườn kia khuất gió. Có nên chọn cùng một cây chỉ vì chúng gần nhau?",
+              "prompt": "Có nên chọn cùng một cây chỉ vì chúng gần nhau?",
               "options": [
                 {
                   "id": "A",
@@ -2387,7 +2401,8 @@
               "explanation": "Khí hậu, địa hình và đất cùng tạo điều kiện canh tác; gần nhau chưa có nghĩa cùng nhiệt–ẩm.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định hai sườn núi gần nhau, một sườn đón gió ẩm, sườn kia khuất gió. Khí hậu, địa hình và đất cùng tạo điều kiện canh tác; gần nhau chưa có nghĩa cùng nhiệt–ẩm."
             },
             "keyIdeas": [
               "Tự nhiên phân hoá tây–đông, theo vĩ độ và độ cao, tạo thế mạnh nông nghiệp, rừng, khoáng sản, biển.",
@@ -2399,7 +2414,7 @@
             "sectionId": "geo11-b06-sgk2-t3",
             "question": {
               "id": "geo11-b06-sgk2-t3-entry-v1",
-              "prompt": "Giả định một đô thị thu hút dân rất nhanh nhưng nhà ở và việc làm tăng chậm. Điều gì cần ưu tiên xem xét?",
+              "prompt": "Điều gì cần ưu tiên xem xét?",
               "options": [
                 {
                   "id": "A",
@@ -2423,7 +2438,8 @@
               "explanation": "Đô thị hoá tạo cơ hội nhưng hạ tầng, việc làm phát triển không kịp có thể làm tăng sức ép và bất bình đẳng.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định một đô thị thu hút dân rất nhanh nhưng nhà ở và việc làm tăng chậm. Đô thị hoá tạo cơ hội nhưng hạ tầng, việc làm phát triển không kịp có thể làm tăng sức ép và bất bình đẳng."
             },
             "keyIdeas": [
               "Dân đông, đa dạng văn hoá tạo lao động, thị trường và nguồn lực giao lưu.",
@@ -2688,7 +2704,7 @@
             "sectionId": "geo11-b07-sgk2-t1",
             "question": {
               "id": "geo11-b07-sgk2-t1-entry-v1",
-              "prompt": "Giả định một nước chủ yếu bán nguyên liệu ra ngoài; giá quốc tế giảm trong khi khối lượng bán giữ nguyên. Khoản nào dễ giảm trực tiếp?",
+              "prompt": "Khoản nào dễ giảm trực tiếp?",
               "options": [
                 {
                   "id": "A",
@@ -2712,7 +2728,8 @@
               "explanation": "Khi khối lượng không đổi, giá giảm làm giá trị xuất khẩu giảm; đây là một rủi ro phụ thuộc thị trường nguyên liệu.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định một nước chủ yếu bán nguyên liệu ra ngoài; giá quốc tế giảm trong khi khối lượng bán giữ nguyên. Khi khối lượng không đổi, giá giảm làm giá trị xuất khẩu giảm; đây là một rủi ro phụ thuộc thị trường nguyên liệu."
             },
             "keyIdeas": [
               "Kinh tế Mỹ La tinh khác nhau về quy mô, tăng trưởng và cơ cấu; dịch vụ tăng vai trò.",
@@ -2724,7 +2741,7 @@
             "sectionId": "geo11-b07-sgk2-t2",
             "question": {
               "id": "geo11-b07-sgk2-t2-entry-v1",
-              "prompt": "Giả định vùng cà phê bán hạt thô, muốn thêm công đoạn tại chỗ. Hướng nào tạo cơ hội tăng giá trị trong chuỗi?",
+              "prompt": "Hướng nào tạo cơ hội tăng giá trị trong chuỗi?",
               "options": [
                 {
                   "id": "A",
@@ -2748,7 +2765,8 @@
               "explanation": "Chế biến, chất lượng và thị trường có thể tăng giá trị giữ lại; kết quả còn phụ thuộc chi phí và năng lực thực hiện.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định vùng cà phê bán hạt thô, muốn thêm công đoạn tại chỗ. Chế biến, chất lượng và thị trường có thể tăng giá trị giữ lại; kết quả còn phụ thuộc chi phí và năng lực thực hiện."
             },
             "keyIdeas": [
               "Nông nghiệp, khai khoáng, chế biến và dịch vụ liên kết qua nguyên liệu, vận tải, tài chính và thị trường.",
@@ -2959,7 +2977,7 @@
             "sectionId": "geo11-b08-sgk2-t1",
             "question": {
               "id": "geo11-b08-sgk2-t1-entry-v1",
-              "prompt": "Giả định một báo cáo chỉ nêu GDP tăng và kết luận đời sống mọi người tốt hơn. Cần thêm nhóm dữ liệu nào?",
+              "prompt": "Cần thêm nhóm dữ liệu nào?",
               "options": [
                 {
                   "id": "A",
@@ -2983,7 +3001,8 @@
               "explanation": "Phát triển kinh tế và vấn đề xã hội cần bằng chứng riêng; GDP tổng chưa mô tả phân phối và điều kiện từng nhóm.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định một báo cáo chỉ nêu GDP tăng và kết luận đời sống mọi người tốt hơn. Phát triển kinh tế và vấn đề xã hội cần bằng chứng riêng; GDP tổng chưa mô tả phân phối và điều kiện từng nhóm."
             },
             "keyIdeas": [
               "Báo cáo Bra-xin xem quy mô, tăng trưởng, cơ cấu, phân bố ngành cùng các vấn đề xã hội.",
@@ -2994,7 +3013,7 @@
             "sectionId": "geo11-b08-sgk2-t2",
             "question": {
               "id": "geo11-b08-sgk2-t2-entry-v1",
-              "prompt": "Giả định hai bảng Bra-xin cùng ghi GDP nhưng một bảng giá hiện hành, bảng kia giá cố định. Bước nào cần trước khi so tốc độ?",
+              "prompt": "Bước nào cần trước khi so tốc độ?",
               "options": [
                 {
                   "id": "A",
@@ -3018,7 +3037,8 @@
               "explanation": "Hai hệ giá phản ánh khác nhau; so tăng trưởng cần giữ phương pháp và không dùng chênh danh nghĩa thay tăng thực.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định hai bảng Bra-xin cùng ghi GDP nhưng một bảng giá hiện hành, bảng kia giá cố định. Hai hệ giá phản ánh khác nhau; so tăng trưởng cần giữ phương pháp và không dùng chênh danh nghĩa thay tăng thực."
             },
             "keyIdeas": [
               "Nguồn báo cáo cần rõ năm, đơn vị, phạm vi và cơ sở giá, lưu đủ trích dẫn.",
@@ -3029,7 +3049,7 @@
             "sectionId": "geo11-b08-sgk2-t3",
             "question": {
               "id": "geo11-b08-sgk2-t3-entry-v1",
-              "prompt": "Giả định biểu đồ chỉ có các cột mà thiếu tên chỉ tiêu, đơn vị và năm. Vì sao chưa dùng làm dẫn chứng chắc chắn?",
+              "prompt": "Vì sao chưa dùng làm dẫn chứng chắc chắn?",
               "options": [
                 {
                   "id": "A",
@@ -3053,7 +3073,8 @@
               "explanation": "Tên chỉ tiêu, đơn vị, năm và nguồn xác định ý nghĩa dữ liệu; hình vẽ đơn thuần chưa đủ làm bằng chứng.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định biểu đồ chỉ có các cột mà thiếu tên chỉ tiêu, đơn vị và năm. Tên chỉ tiêu, đơn vị, năm và nguồn xác định ý nghĩa dữ liệu; hình vẽ đơn thuần chưa đủ làm bằng chứng."
             },
             "keyIdeas": [
               "Báo cáo đi từ khái quát có mốc năm, nguồn tới ngành, phân bố và vấn đề xã hội.",
@@ -3064,7 +3085,7 @@
             "sectionId": "geo11-b08-sgk2-t4",
             "question": {
               "id": "geo11-b08-sgk2-t4-entry-v1",
-              "prompt": "Giả định GDP giá hiện hành ở mốc cuối cao hơn mốc đầu nhưng năm cuối có tăng trưởng âm. Hai nhận xét có mâu thuẫn không?",
+              "prompt": "Hai nhận xét có mâu thuẫn không?",
               "options": [
                 {
                   "id": "A",
@@ -3088,7 +3109,8 @@
               "explanation": "Một giai đoạn có thể tăng tổng thể nhưng giảm ở năm cuối; GDP danh nghĩa và tăng trưởng thực cũng cần phân biệt.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định GDP giá hiện hành ở mốc cuối cao hơn mốc đầu nhưng năm cuối có tăng trưởng âm. Một giai đoạn có thể tăng tổng thể nhưng giảm ở năm cuối; GDP danh nghĩa và tăng trưởng thực cũng cần phân biệt."
             },
             "keyIdeas": [
               "SGK cho GDP Bra-xin giá hiện hành tăng giữa 2000 và 2020, khác tốc độ tăng riêng năm 2020.",
@@ -3342,7 +3364,7 @@
             "sectionId": "geo11-b09-sgk2-t1",
             "question": {
               "id": "geo11-b09-sgk2-t1-entry-v1",
-              "prompt": "Giả định tài liệu cũ vẽ ba trụ cột của hiệp ước năm 1993, tài liệu sau nêu đã điều chỉnh thể chế. Nên dùng sơ đồ cũ thế nào?",
+              "prompt": "Nên dùng sơ đồ cũ thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -3366,7 +3388,8 @@
               "explanation": "Ba trụ cột gắn Ma-xtrích 1993; nhận xét hiện tại cần xem điều chỉnh thể chế và vai trò cơ quan.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định tài liệu cũ vẽ ba trụ cột của hiệp ước năm 1993, tài liệu sau nêu đã điều chỉnh thể chế. Ba trụ cột gắn Ma-xtrích 1993; nhận xét hiện tại cần xem điều chỉnh thể chế và vai trò cơ quan."
             },
             "keyIdeas": [
               "EU hình thành từ liên kết châu Âu, hướng tới hoà bình, thị trường chung và phát triển bền vững.",
@@ -3378,7 +3401,7 @@
             "sectionId": "geo11-b09-sgk2-t2",
             "question": {
               "id": "geo11-b09-sgk2-t2-entry-v1",
-              "prompt": "Giả định một bảng tính cả giao dịch giữa các thành viên EU, bảng khác chỉ tính giao dịch EU với bên ngoài. Có thể so trực tiếp hai tổng không?",
+              "prompt": "Có thể so trực tiếp hai tổng không?",
               "options": [
                 {
                   "id": "A",
@@ -3402,7 +3425,8 @@
               "explanation": "Tổng có giao dịch nội khối khác tổng chỉ ngoại khối; giữ phạm vi thống nhất mới so được vị thế thương mại.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định một bảng tính cả giao dịch giữa các thành viên EU, bảng khác chỉ tính giao dịch EU với bên ngoài. Tổng có giao dịch nội khối khác tổng chỉ ngoại khối; giữ phạm vi thống nhất mới so được vị thế thương mại."
             },
             "keyIdeas": [
               "EU là trung tâm kinh tế lớn với sản xuất, dịch vụ, thương mại, đầu tư và công nghệ phát triển.",
@@ -3414,7 +3438,7 @@
             "sectionId": "geo11-b09-sgk2-t3",
             "question": {
               "id": "geo11-b09-sgk2-t3-entry-v1",
-              "prompt": "Giả định hai nước cùng dùng một đồng tiền nhưng vẫn có chuẩn hàng hoá phải tuân thủ. Kết luận nào phù hợp?",
+              "prompt": "Kết luận nào phù hợp?",
               "options": [
                 {
                   "id": "A",
@@ -3438,7 +3462,8 @@
               "explanation": "Liên kết tiền tệ có lợi ích riêng; nó không xoá mọi tiêu chuẩn hay làm phạm vi euro, EU, Schengen trùng nhau.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định hai nước cùng dùng một đồng tiền nhưng vẫn có chuẩn hàng hoá phải tuân thủ. Liên kết tiền tệ có lợi ích riêng; nó không xoá mọi tiêu chuẩn hay làm phạm vi euro, EU, Schengen trùng nhau."
             },
             "keyIdeas": [
               "EU hợp tác qua bốn lưu chuyển, kinh tế–tiền tệ, an ninh–tư pháp, số và bền vững.",
@@ -3707,7 +3732,8 @@
               "explanation": "Báo cáo cần cả thực trạng và điều kiện phát triển; lao động, nghiên cứu, doanh nghiệp, hạ tầng và thị trường hỗ trợ giải thích.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Báo cáo cần cả thực trạng và điều kiện phát triển; lao động, nghiên cứu, doanh nghiệp, hạ tầng và thị trường hỗ trợ giải thích."
             },
             "keyIdeas": [
               "Báo cáo công nghiệp Đức xem vai trò, điều kiện, cơ cấu, phân bố và hướng phát triển.",
@@ -3718,7 +3744,7 @@
             "sectionId": "geo11-b10-sgk2-t2",
             "question": {
               "id": "geo11-b10-sgk2-t2-entry-v1",
-              "prompt": "Giả định giá sản phẩm tăng nhưng lượng sản phẩm giữ nguyên. Vì sao doanh thu tăng chưa chứng minh sản lượng thực tăng?",
+              "prompt": "Vì sao doanh thu tăng chưa chứng minh sản lượng thực tăng?",
               "options": [
                 {
                   "id": "A",
@@ -3744,7 +3770,8 @@
                 "g11-sgk-u48",
                 "g11-germany",
                 "g11-germany-industry"
-              ]
+              ],
+              "preparation": "Giả định giá sản phẩm tăng nhưng lượng sản phẩm giữ nguyên. Giá tăng có thể làm doanh thu danh nghĩa tăng trong khi lượng không đổi; cần thước đo đã điều chỉnh giá khi xét sản xuất thực."
             },
             "keyIdeas": [
               "Nguồn công nghiệp cần năm, đơn vị, cơ sở giá và phạm vi ngành rõ.",
@@ -3755,7 +3782,7 @@
             "sectionId": "geo11-b10-sgk2-t3",
             "question": {
               "id": "geo11-b10-sgk2-t3-entry-v1",
-              "prompt": "Giả định nhóm có bảng giá trị toàn quốc và bản đồ trung tâm công nghiệp. Tư liệu nào phù hợp nhất để nói về phân bố?",
+              "prompt": "Tư liệu nào phù hợp nhất để nói về phân bố?",
               "options": [
                 {
                   "id": "A",
@@ -3779,7 +3806,8 @@
               "explanation": "Bản đồ trung tâm có chú giải cung cấp bằng chứng không gian; bảng tổng toàn quốc không xác định nơi phân bố.",
               "sourceIds": [
                 "g11-sgk-u48"
-              ]
+              ],
+              "preparation": "Giả định nhóm có bảng giá trị toàn quốc và bản đồ trung tâm công nghiệp. Bản đồ trung tâm có chú giải cung cấp bằng chứng không gian; bảng tổng toàn quốc không xác định nơi phân bố."
             },
             "keyIdeas": [
               "Báo cáo theo vai trò → điều kiện → quy mô, tăng trưởng, cơ cấu, phân bố → hướng đổi mới.",
@@ -3790,7 +3818,7 @@
             "sectionId": "geo11-b10-sgk2-t4",
             "question": {
               "id": "geo11-b10-sgk2-t4-entry-v1",
-              "prompt": "Giả định sản lượng của một nơi tăng từ 20 lên 30, tổng khu vực tăng từ 100 lên 200 cùng đơn vị. Vì sao tỉ trọng nơi đó vẫn giảm?",
+              "prompt": "Vì sao tỉ trọng nơi đó vẫn giảm?",
               "options": [
                 {
                   "id": "A",
@@ -3815,7 +3843,8 @@
               "sourceIds": [
                 "g11-sgk-u48",
                 "g11-germany-industry"
-              ]
+              ],
+              "preparation": "Giả định sản lượng của một nơi tăng từ 20 lên 30, tổng khu vực tăng từ 100 lên 200 cùng đơn vị. Tỉ trọng từ 20% xuống 15% dù giá trị tăng; phải xét cả tử số và mẫu số cùng năm."
             },
             "keyIdeas": [
               "SGK 2000→2021 cho giá trị công nghiệp Đức tăng nhưng tỉ trọng trong EU giảm.",
@@ -4061,7 +4090,7 @@
             "sectionId": "geo11-b11-sgk2-t1",
             "question": {
               "id": "geo11-b11-sgk2-t1-entry-v1",
-              "prompt": "Giả định tàu đi từ Ấn Độ Dương sang Thái Bình Dương qua một eo biển hẹp. Vì sao eo biển có thể quan trọng hơn diện tích của nó gợi ra?",
+              "prompt": "Vì sao eo biển có thể quan trọng hơn diện tích của nó gợi ra?",
               "options": [
                 {
                   "id": "A",
@@ -4085,7 +4114,8 @@
               "explanation": "Eo Ma-lắc-ca có ý nghĩa kết nối hai đại dương; tập trung tuyến vận tải tạo cơ hội và yêu cầu bảo đảm an toàn.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định tàu đi từ Ấn Độ Dương sang Thái Bình Dương qua một eo biển hẹp. Eo Ma-lắc-ca có ý nghĩa kết nối hai đại dương; tập trung tuyến vận tải tạo cơ hội và yêu cầu bảo đảm an toàn."
             },
             "keyIdeas": [
               "Đông Nam Á địa lí gồm lục địa và hải đảo, ở giữa Ấn Độ Dương và Thái Bình Dương.",
@@ -4096,7 +4126,7 @@
             "sectionId": "geo11-b11-sgk2-t2",
             "question": {
               "id": "geo11-b11-sgk2-t2-entry-v1",
-              "prompt": "Giả định một nơi mưa dồn mùa hạ, ít mưa mùa khô. Muốn trồng thêm vụ mùa khô cần kiểm tra điều gì trước?",
+              "prompt": "Muốn trồng thêm vụ mùa khô cần kiểm tra điều gì trước?",
               "options": [
                 {
                   "id": "A",
@@ -4120,7 +4150,8 @@
               "explanation": "Khí hậu gió mùa làm cấp nước và nhu cầu tưới đổi theo mùa; thêm vụ cần cân đối nguồn cấp, sử dụng và giới hạn môi trường.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định một nơi mưa dồn mùa hạ, ít mưa mùa khô. Khí hậu gió mùa làm cấp nước và nhu cầu tưới đổi theo mùa; thêm vụ cần cân đối nguồn cấp, sử dụng và giới hạn môi trường."
             },
             "keyIdeas": [
               "Lục địa có núi, đồng bằng châu thổ; hải đảo nhiều núi trẻ, núi lửa và đồng bằng thường hẹp.",
@@ -4133,7 +4164,7 @@
             "sectionId": "geo11-b11-sgk2-t3",
             "question": {
               "id": "geo11-b11-sgk2-t3-entry-v1",
-              "prompt": "Giả định hai địa phương có cùng tỉ lệ người trong tuổi lao động nhưng một nơi thiếu đào tạo và việc làm. Vì sao kết quả phát triển có thể khác?",
+              "prompt": "Vì sao kết quả phát triển có thể khác?",
               "options": [
                 {
                   "id": "A",
@@ -4157,7 +4188,8 @@
               "explanation": "Cơ cấu tuổi tạo tiềm năng; kĩ năng, sức khoẻ và việc làm quyết định khả năng sử dụng nguồn lực đó.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định hai địa phương có cùng tỉ lệ người trong tuổi lao động nhưng một nơi thiếu đào tạo và việc làm. Cơ cấu tuổi tạo tiềm năng; kĩ năng, sức khoẻ và việc làm quyết định khả năng sử dụng nguồn lực đó."
             },
             "keyIdeas": [
               "Dân đông, đa dân tộc, tập trung ở đồng bằng, ven biển, đô thị tạo lao động và thị trường.",
@@ -4404,7 +4436,7 @@
             "sectionId": "geo11-b12-sgk2-t1",
             "question": {
               "id": "geo11-b12-sgk2-t1-entry-v1",
-              "prompt": "Giả định GDP tính theo giá hiện hành tăng trong khi giá cả cũng tăng. Muốn biết sản lượng thực thay đổi thế nào, cần thêm gì?",
+              "prompt": "Muốn biết sản lượng thực thay đổi thế nào, cần thêm gì?",
               "options": [
                 {
                   "id": "A",
@@ -4428,7 +4460,8 @@
               "explanation": "Quy mô tiền tệ chịu tác động giá và quy đổi; tăng trưởng thực cần chỉ tiêu có phương pháp điều chỉnh giá.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định GDP tính theo giá hiện hành tăng trong khi giá cả cũng tăng. Quy mô tiền tệ chịu tác động giá và quy đổi; tăng trưởng thực cần chỉ tiêu có phương pháp điều chỉnh giá."
             },
             "keyIdeas": [
               "Quy mô GDP Đông Nam Á tăng giữa các mốc SGK, kinh tế nhiều nước chuyển sang công nghiệp và dịch vụ.",
@@ -4440,7 +4473,7 @@
             "sectionId": "geo11-b12-sgk2-t2",
             "question": {
               "id": "geo11-b12-sgk2-t2-entry-v1",
-              "prompt": "Giả định nông sản bán xa thường hỏng trước khi đến chợ. Đầu tư nào tác động trực tiếp vào nút thắt này?",
+              "prompt": "Đầu tư nào tác động trực tiếp vào nút thắt này?",
               "options": [
                 {
                   "id": "A",
@@ -4464,7 +4497,8 @@
               "explanation": "Bảo quản và vận tải giảm hao hụt, giữ chất lượng; đó là liên kết dịch vụ với sản xuất nông nghiệp.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định nông sản bán xa thường hỏng trước khi đến chợ. Bảo quản và vận tải giảm hao hụt, giữ chất lượng; đó là liên kết dịch vụ với sản xuất nông nghiệp."
             },
             "keyIdeas": [
               "Nông nghiệp nhiệt đới, công nghiệp và dịch vụ liên kết nhờ chế biến, vận tải, tài chính, thị trường.",
@@ -4732,7 +4766,7 @@
             "sectionId": "geo11-b13-sgk2-t1",
             "question": {
               "id": "geo11-b13-sgk2-t1-entry-v1",
-              "prompt": "Giả định nhóm nước chỉ thông qua quyết định khi các thành viên cùng đồng ý. Khi còn khác biệt quan điểm, bước nào hợp cơ chế ấy?",
+              "prompt": "Khi còn khác biệt quan điểm, bước nào hợp cơ chế ấy?",
               "options": [
                 {
                   "id": "A",
@@ -4757,7 +4791,8 @@
               "sourceIds": [
                 "g11-sgk-u49",
                 "g11-timorleste-admission-u49"
-              ]
+              ],
+              "preparation": "Giả định nhóm nước chỉ thông qua quyết định khi các thành viên cùng đồng ý. Đồng thuận đòi hỏi tham vấn và tìm điểm chung; ASEAN tôn trọng chủ quyền và khác biệt của các thành viên."
             },
             "keyIdeas": [
               "Hiệp hội các quốc gia Đông Nam Á (ASEAN) hướng tới hoà bình, phát triển và thu hẹp khoảng cách; hợp tác dựa trên chủ quyền, tham vấn, đồng thuận.",
@@ -4769,7 +4804,7 @@
             "sectionId": "geo11-b13-sgk2-t2",
             "question": {
               "id": "geo11-b13-sgk2-t2-entry-v1",
-              "prompt": "Giả định các nước tổ chức kho vật tư chung để ứng phó dịch bệnh. Hoạt động này cho thấy điều gì về hợp tác khu vực?",
+              "prompt": "Hoạt động này cho thấy điều gì về hợp tác khu vực?",
               "options": [
                 {
                   "id": "A",
@@ -4793,7 +4828,8 @@
               "explanation": "ASEAN hợp tác cả y tế và đời sống cộng đồng; chương trình chung không chỉ giới hạn ở kinh tế và kết quả vẫn cần kiểm chứng.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định các nước tổ chức kho vật tư chung để ứng phó dịch bệnh. ASEAN hợp tác cả y tế và đời sống cộng đồng; chương trình chung không chỉ giới hạn ở kinh tế và kết quả vẫn cần kiểm chứng."
             },
             "keyIdeas": [
               "Hợp tác ASEAN gồm kinh tế và văn hoá, giáo dục, y tế; mỗi hoạt động có mục tiêu chính.",
@@ -4805,7 +4841,7 @@
             "sectionId": "geo11-b13-sgk2-t3",
             "question": {
               "id": "geo11-b13-sgk2-t3-entry-v1",
-              "prompt": "Giả định thương mại nội khối tăng nhưng năng suất giữa các nước vẫn chênh lệch. Kết luận nào hợp lí?",
+              "prompt": "Kết luận nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -4829,7 +4865,8 @@
               "explanation": "Mở rộng trao đổi không tự xoá chênh lệch năng suất và cơ hội; cần đánh giá thành tựu và khó khăn theo lĩnh vực.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định thương mại nội khối tăng nhưng năng suất giữa các nước vẫn chênh lệch. Mở rộng trao đổi không tự xoá chênh lệch năng suất và cơ hội; cần đánh giá thành tựu và khó khăn theo lĩnh vực."
             },
             "keyIdeas": [
               "Liên kết ASEAN mở rộng thị trường, hạ tầng, giao lưu và góp phần tạo môi trường phát triển.",
@@ -4841,7 +4878,7 @@
             "sectionId": "geo11-b13-sgk2-t4",
             "question": {
               "id": "geo11-b13-sgk2-t4-entry-v1",
-              "prompt": "Giả định một nước vừa thực hiện cam kết vừa đề xuất và điều phối chương trình chung. Điểm nào cho thấy rõ vai trò chủ động?",
+              "prompt": "Điểm nào cho thấy rõ vai trò chủ động?",
               "options": [
                 {
                   "id": "A",
@@ -4865,7 +4902,8 @@
               "explanation": "Đề xuất, điều phối và đăng cai thể hiện đóng góp chủ động; ví dụ của Việt Nam phải gắn đúng năm, nhiệm vụ.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định một nước vừa thực hiện cam kết vừa đề xuất và điều phối chương trình chung. Đề xuất, điều phối và đăng cai thể hiện đóng góp chủ động; ví dụ của Việt Nam phải gắn đúng năm, nhiệm vụ."
             },
             "keyIdeas": [
               "Việt Nam gia nhập ASEAN ngày 28/7/1995, thực hiện cam kết và tham gia nhiều lĩnh vực.",
@@ -5110,7 +5148,7 @@
             "sectionId": "geo11-b14-sgk2-t1",
             "question": {
               "id": "geo11-b14-sgk2-t1-entry-v1",
-              "prompt": "Giả định nhóm có bảng lượt khách du lịch và bảng xuất–nhập khẩu. Có nên dùng doanh thu du lịch thay tổng xuất khẩu không?",
+              "prompt": "Có nên dùng doanh thu du lịch thay tổng xuất khẩu không?",
               "options": [
                 {
                   "id": "A",
@@ -5134,7 +5172,8 @@
               "explanation": "Du lịch và tổng xuất khẩu liên quan nhưng phạm vi khác; hai sản phẩm cần dùng đúng chỉ tiêu riêng.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định nhóm có bảng lượt khách du lịch và bảng xuất–nhập khẩu. Du lịch và tổng xuất khẩu liên quan nhưng phạm vi khác; hai sản phẩm cần dùng đúng chỉ tiêu riêng."
             },
             "keyIdeas": [
               "Thực hành có hai sản phẩm: giới thiệu du lịch và biểu đồ xuất–nhập khẩu hàng hoá cùng dịch vụ 2010–2020.",
@@ -5145,7 +5184,7 @@
             "sectionId": "geo11-b14-sgk2-t2",
             "question": {
               "id": "geo11-b14-sgk2-t2-entry-v1",
-              "prompt": "Giả định báo cáo xuất bản 2022 chứa bảng ghi số liệu 2020. Khi chú thích một cột từ bảng, nên ghi năm nào?",
+              "prompt": "Khi chú thích một cột từ bảng, nên ghi năm nào?",
               "options": [
                 {
                   "id": "A",
@@ -5169,7 +5208,8 @@
               "explanation": "Năm dữ liệu xác định hiện tượng được đo; năm công bố là thông tin nguồn, không thay cho năm quan sát.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định báo cáo xuất bản 2022 chứa bảng ghi số liệu 2020. Năm dữ liệu xác định hiện tượng được đo; năm công bố là thông tin nguồn, không thay cho năm quan sát."
             },
             "keyIdeas": [
               "Bảng thương mại dùng 2010/2015/2020, tỉ USD, gồm hàng hoá và dịch vụ.",
@@ -5181,7 +5221,7 @@
             "sectionId": "geo11-b14-sgk2-t3",
             "question": {
               "id": "geo11-b14-sgk2-t3-entry-v1",
-              "prompt": "Giả định xuất khẩu là 120, nhập khẩu 90 cùng đơn vị và phạm vi. Đại lượng nào thể hiện chênh lệch hai dòng?",
+              "prompt": "Đại lượng nào thể hiện chênh lệch hai dòng?",
               "options": [
                 {
                   "id": "A",
@@ -5205,7 +5245,8 @@
               "explanation": "Cán cân lấy xuất trừ nhập, ở tình huống này bằng +30; tổng kim ngạch là phép cộng và bằng 210.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định xuất khẩu là 120, nhập khẩu 90 cùng đơn vị và phạm vi. Cán cân lấy xuất trừ nhập, ở tình huống này bằng +30; tổng kim ngạch là phép cộng và bằng 210."
             },
             "keyIdeas": [
               "Phần du lịch nêu tiềm năng rồi tình hình có dữ kiện; giải thích bằng điều kiện phù hợp.",
@@ -5218,7 +5259,7 @@
             "sectionId": "geo11-b14-sgk2-t4",
             "question": {
               "id": "geo11-b14-sgk2-t4-entry-v1",
-              "prompt": "Giả định khách đến tăng giữa hai mốc cách xa nhau. Muốn kết luận tăng liên tục mọi năm cần thêm gì?",
+              "prompt": "Muốn kết luận tăng liên tục mọi năm cần thêm gì?",
               "options": [
                 {
                   "id": "A",
@@ -5242,7 +5283,8 @@
               "explanation": "Hai mốc cho xu hướng đầu–cuối, không xác định đường đi từng năm; nhận xét liên tục cần dữ liệu trung gian.",
               "sourceIds": [
                 "g11-sgk-u49"
-              ]
+              ],
+              "preparation": "Giả định khách đến tăng giữa hai mốc cách xa nhau. Hai mốc cho xu hướng đầu–cuối, không xác định đường đi từng năm; nhận xét liên tục cần dữ liệu trung gian."
             },
             "keyIdeas": [
               "Lượt khách khác số người riêng biệt; doanh thu chưa trừ chi phí nên khác lợi nhuận.",
@@ -5484,7 +5526,7 @@
             "sectionId": "geo11-b15-sgk2-t1",
             "question": {
               "id": "geo11-b15-sgk2-t1-entry-v1",
-              "prompt": "Giả định nhiều tàu dầu phải qua một eo hẹp, trong khi đường thay thế dài hơn. Eo bị gián đoạn có thể gây hệ quả nào?",
+              "prompt": "Eo bị gián đoạn có thể gây hệ quả nào?",
               "options": [
                 {
                   "id": "A",
@@ -5509,7 +5551,8 @@
               "sourceIds": [
                 "g11-sgk-u50",
                 "g11-eia-hormuz-u50"
-              ]
+              ],
+              "preparation": "Giả định nhiều tàu dầu phải qua một eo hẹp, trong khi đường thay thế dài hơn. Tập trung luồng vận tải qua tuyến hẹp tạo tính chiến lược và rủi ro; kết quả cụ thể còn phụ thuộc khả năng thay tuyến."
             },
             "keyIdeas": [
               "Tây Nam Á là cầu nối Á–Âu–Phi theo phạm vi SGK, tiếp giáp nhiều biển và vịnh.",
@@ -5521,7 +5564,7 @@
             "sectionId": "geo11-b15-sgk2-t2",
             "question": {
               "id": "geo11-b15-sgk2-t2-entry-v1",
-              "prompt": "Giả định vùng có đất rộng nhưng ít nước bổ cập. Kế hoạch tăng mạnh diện tích tưới cần xem xét điều gì?",
+              "prompt": "Kế hoạch tăng mạnh diện tích tưới cần xem xét điều gì?",
               "options": [
                 {
                   "id": "A",
@@ -5545,7 +5588,8 @@
               "explanation": "Khô hạn là giới hạn lớn; mở tưới phải gắn nước có thể tiếp cận, bổ cập và nhu cầu chứ không chỉ diện tích lãnh thổ.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định vùng có đất rộng nhưng ít nước bổ cập. Khô hạn là giới hạn lớn; mở tưới phải gắn nước có thể tiếp cận, bổ cập và nhu cầu chứ không chỉ diện tích lãnh thổ."
             },
             "keyIdeas": [
               "Núi, sơn nguyên, hoang mạc rộng; đồng bằng, thung lũng, ven biển thuận cư trú và sản xuất hơn ở nơi phù hợp.",
@@ -5558,7 +5602,7 @@
             "sectionId": "geo11-b15-sgk2-t3",
             "question": {
               "id": "geo11-b15-sgk2-t3-entry-v1",
-              "prompt": "Giả định bản đồ cho dân cư tập trung ở thung lũng có nước và đô thị có việc làm. Cách giải thích nào có cơ sở hơn?",
+              "prompt": "Cách giải thích nào có cơ sở hơn?",
               "options": [
                 {
                   "id": "A",
@@ -5582,7 +5626,8 @@
               "explanation": "Nước, việc làm, hạ tầng và lịch sử cùng ảnh hưởng cư trú; không thể quy mọi khác biệt cho một đặc tính văn hoá.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định bản đồ cho dân cư tập trung ở thung lũng có nước và đô thị có việc làm. Nước, việc làm, hạ tầng và lịch sử cùng ảnh hưởng cư trú; không thể quy mọi khác biệt cho một đặc tính văn hoá."
             },
             "keyIdeas": [
               "Dân tập trung nơi có nước, việc làm, ven biển và đô thị; mức bình quân khu vực che khác biệt địa phương.",
@@ -5849,7 +5894,7 @@
             "sectionId": "geo11-b16-sgk2-t1",
             "question": {
               "id": "geo11-b16-sgk2-t1-entry-v1",
-              "prompt": "Giả định hai nước đều có dầu nhưng khác hạ tầng, kĩ năng và ngành ngoài dầu. Vì sao thu nhập có thể phản ứng khác khi giá dầu giảm?",
+              "prompt": "Vì sao thu nhập có thể phản ứng khác khi giá dầu giảm?",
               "options": [
                 {
                   "id": "A",
@@ -5873,7 +5918,8 @@
               "explanation": "Tài nguyên không là nguyên nhân duy nhất; đa dạng ngành, nhân lực, công nghệ và hạ tầng ảnh hưởng khả năng thích ứng.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định hai nước đều có dầu nhưng khác hạ tầng, kĩ năng và ngành ngoài dầu. Tài nguyên không là nguyên nhân duy nhất; đa dạng ngành, nhân lực, công nghệ và hạ tầng ảnh hưởng khả năng thích ứng."
             },
             "keyIdeas": [
               "Kinh tế Tây Nam Á biến động, các nước khác nhau về quy mô, cơ cấu và trình độ.",
@@ -5885,7 +5931,7 @@
             "sectionId": "geo11-b16-sgk2-t2",
             "question": {
               "id": "geo11-b16-sgk2-t2-entry-v1",
-              "prompt": "Giả định một cơ sở lọc dầu muốn mở rộng gần mỏ. Ngoài nguyên liệu, nhóm điều kiện nào cần đánh giá?",
+              "prompt": "Ngoài nguyên liệu, nhóm điều kiện nào cần đánh giá?",
               "options": [
                 {
                   "id": "A",
@@ -5909,7 +5955,8 @@
               "explanation": "Lọc–hoá dầu tạo thêm công đoạn nhưng cần đồng bộ hạ tầng, lao động, thị trường và kiểm soát tác động.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định một cơ sở lọc dầu muốn mở rộng gần mỏ. Lọc–hoá dầu tạo thêm công đoạn nhưng cần đồng bộ hạ tầng, lao động, thị trường và kiểm soát tác động."
             },
             "keyIdeas": [
               "Nông nghiệp gắn nơi có nước, đất, tưới; công nghệ cao vẫn cần nước, năng lượng và kĩ năng.",
@@ -6127,7 +6174,7 @@
             "sectionId": "geo11-b17-sgk2-t1",
             "question": {
               "id": "geo11-b17-sgk2-t1-entry-v1",
-              "prompt": "Giả định nước M có trữ lượng dầu lớn hơn N nhưng ít cơ sở khai thác và vận tải hơn. Có đủ cơ sở nói M xuất khẩu nhiều hơn không?",
+              "prompt": "Có đủ cơ sở nói M xuất khẩu nhiều hơn không?",
               "options": [
                 {
                   "id": "A",
@@ -6151,7 +6198,8 @@
               "explanation": "Trữ lượng là nguồn tài nguyên tại thời điểm, còn xuất khẩu là dòng hàng trong năm, phụ thuộc khai thác, nhu cầu và hạ tầng.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định nước M có trữ lượng dầu lớn hơn N nhưng ít cơ sở khai thác và vận tải hơn. Trữ lượng là nguồn tài nguyên tại thời điểm, còn xuất khẩu là dòng hàng trong năm, phụ thuộc khai thác, nhu cầu và hạ tầng."
             },
             "keyIdeas": [
               "Báo cáo có phần tài nguyên với trữ lượng, phân bố và phần khai thác với sản lượng, phân bố, xuất khẩu.",
@@ -6162,7 +6210,7 @@
             "sectionId": "geo11-b17-sgk2-t2",
             "question": {
               "id": "geo11-b17-sgk2-t2-entry-v1",
-              "prompt": "Giả định một bảng ghi trữ lượng dầu bằng tỉ tấn, bảng khác ghi sản lượng năm bằng triệu tấn. Có thể cộng hai số sau khi đổi đơn vị không?",
+              "prompt": "Có thể cộng hai số sau khi đổi đơn vị không?",
               "options": [
                 {
                   "id": "A",
@@ -6188,7 +6236,8 @@
                 "g11-sgk-u50",
                 "g11-eia-hormuz-u50",
                 "g11-opec-history-u50"
-              ]
+              ],
+              "preparation": "Giả định một bảng ghi trữ lượng dầu bằng tỉ tấn, bảng khác ghi sản lượng năm bằng triệu tấn. Đổi đơn vị không xoá khác biệt trữ lượng và sản lượng; phải giữ riêng định nghĩa và thời kì."
             },
             "keyIdeas": [
               "Phiếu nguồn ghi cơ quan, chỉ tiêu, đơn vị, phạm vi, năm dữ liệu và thông tin trích dẫn.",
@@ -6199,7 +6248,7 @@
             "sectionId": "geo11-b17-sgk2-t3",
             "question": {
               "id": "geo11-b17-sgk2-t3-entry-v1",
-              "prompt": "Giả định nhóm có bảng dầu bằng tấn và khí bằng m³. Muốn so mức tăng hai sản phẩm, cách nào phù hợp hơn cộng chúng?",
+              "prompt": "Muốn so mức tăng hai sản phẩm, cách nào phù hợp hơn cộng chúng?",
               "options": [
                 {
                   "id": "A",
@@ -6223,7 +6272,8 @@
               "explanation": "Chỉ số riêng giúp so tốc độ tương đối; không cộng khối lượng dầu và thể tích khí thành một sản lượng chung.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định nhóm có bảng dầu bằng tấn và khí bằng m³. Chỉ số riêng giúp so tốc độ tương đối; không cộng khối lượng dầu và thể tích khí thành một sản lượng chung."
             },
             "keyIdeas": [
               "Báo cáo theo câu hỏi, phạm vi → tài nguyên → khai thác, phân bố, xuất khẩu → kết luận và nguồn.",
@@ -6234,33 +6284,34 @@
             "sectionId": "geo11-b17-sgk2-t4",
             "question": {
               "id": "geo11-b17-sgk2-t4-entry-v1",
-              "prompt": "Giả định xuất khẩu dầu là 60 và khai thác là 100 triệu tấn cùng năm. Tỉ số 60% nói lên điều gì trực tiếp?",
+              "prompt": "Con số 60 triệu tấn trong ví dụ chỉ điều gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "60% lượng dầu toàn thế giới thuộc quốc gia đó."
+                  "text": "Khối lượng dầu còn dưới đất."
                 },
                 {
                   "id": "B",
-                  "text": "Khối lượng xuất khẩu bằng 60% khối lượng khai thác trong phạm vi đó."
+                  "text": "Khối lượng dầu xuất khẩu."
                 },
                 {
                   "id": "C",
-                  "text": "60% trữ lượng dầu đã cạn trong năm."
+                  "text": "Doanh thu bằng tiền."
                 },
                 {
                   "id": "D",
-                  "text": "Lợi nhuận ngành dầu bằng 60% doanh thu."
+                  "text": "Số lao động trong ngành dầu."
                 }
               ],
               "answer": "B",
-              "hint": "Xem tử số và mẫu số của phép chia, không thay chúng bằng đại lượng khác.",
-              "explanation": "60/100×100=60%; đây là quan hệ hai dòng khối lượng trong năm, không phải trữ lượng, doanh thu hay lợi nhuận.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Xuất khẩu dầu là lượng bán ra nước ngoài; khai thác dầu là lượng lấy từ mỏ. Ví dụ giả định ghi riêng 60 triệu tấn xuất khẩu và 100 triệu tấn khai thác.",
               "sourceIds": [
                 "g11-sgk-u50",
                 "g11-eia-hormuz-u50",
                 "g11-opec-history-u50"
-              ]
+              ],
+              "preparation": "Xuất khẩu dầu là lượng bán ra nước ngoài; khai thác dầu là lượng lấy từ mỏ. Ví dụ giả định ghi riêng 60 triệu tấn xuất khẩu và 100 triệu tấn khai thác."
             },
             "keyIdeas": [
               "Bảng 2020 tách dầu và khí theo trữ lượng, khai thác, xuất khẩu và đơn vị tương ứng.",
@@ -6515,7 +6566,7 @@
             "sectionId": "geo11-b18-sgk2-t1",
             "question": {
               "id": "geo11-b18-sgk2-t1-entry-v1",
-              "prompt": "Giả định bản mô tả chỉ nghiên cứu 48 bang liền kề rồi ghi là đặc điểm toàn Hoa Kỳ. Cần chỉnh gì?",
+              "prompt": "Cần chỉnh gì?",
               "options": [
                 {
                   "id": "A",
@@ -6539,7 +6590,8 @@
               "explanation": "Hoa Kỳ gồm ba bộ phận có vị trí, tự nhiên khác nhau; cần tránh suy toàn quốc từ riêng lãnh thổ liền kề.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định bản mô tả chỉ nghiên cứu 48 bang liền kề rồi ghi là đặc điểm toàn Hoa Kỳ. Hoa Kỳ gồm ba bộ phận có vị trí, tự nhiên khác nhau; cần tránh suy toàn quốc từ riêng lãnh thổ liền kề."
             },
             "keyIdeas": [
               "Hoa Kỳ có phần lãnh thổ liền kề Bắc Mỹ, A-la-xca và Ha-oai.",
@@ -6551,7 +6603,7 @@
             "sectionId": "geo11-b18-sgk2-t2",
             "question": {
               "id": "geo11-b18-sgk2-t2-entry-v1",
-              "prompt": "Giả định một vùng là đồng bằng rộng có đất màu, vùng khác núi dốc. Vì sao cách tổ chức nông nghiệp khó giống hệt nhau?",
+              "prompt": "Vì sao cách tổ chức nông nghiệp khó giống hệt nhau?",
               "options": [
                 {
                   "id": "A",
@@ -6575,7 +6627,8 @@
               "explanation": "Địa hình, đất, nước tạo điều kiện và giới hạn khác nhau; sản xuất cần phù hợp từng vùng thay vì áp một công thức.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định một vùng là đồng bằng rộng có đất màu, vùng khác núi dốc. Địa hình, đất, nước tạo điều kiện và giới hạn khác nhau; sản xuất cần phù hợp từng vùng thay vì áp một công thức."
             },
             "keyIdeas": [
               "Phần liền kề có núi cao phía tây, đồng bằng giữa, núi già phía đông; khí hậu, đất, nước và tài nguyên đa dạng.",
@@ -6587,7 +6640,7 @@
             "sectionId": "geo11-b18-sgk2-t3",
             "question": {
               "id": "geo11-b18-sgk2-t3-entry-v1",
-              "prompt": "Giả định toàn quốc tăng dân nhưng một thành phố có nhiều người chuyển đi. Hai thông tin có thể cùng đúng không?",
+              "prompt": "Hai thông tin có thể cùng đúng không?",
               "options": [
                 {
                   "id": "A",
@@ -6611,7 +6664,8 @@
               "explanation": "Tổng dân số tăng vẫn có thể gồm các địa bàn tăng và giảm; kết luận địa phương cần dữ liệu cùng kì, ranh giới phù hợp.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định toàn quốc tăng dân nhưng một thành phố có nhiều người chuyển đi. Tổng dân số tăng vẫn có thể gồm các địa bàn tăng và giảm; kết luận địa phương cần dữ liệu cùng kì, ranh giới phù hợp."
             },
             "keyIdeas": [
               "Dân đông và nhập cư bổ sung lao động, kĩ năng, thị trường và đa dạng văn hoá.",
@@ -6889,7 +6943,7 @@
             "sectionId": "geo11-b19-sgk2-t1",
             "question": {
               "id": "geo11-b19-sgk2-t1-entry-v1",
-              "prompt": "Giả định hai vùng có tài nguyên gần giống nhau nhưng khác nghiên cứu, kĩ năng và hạ tầng. Vì sao không nên chỉ dùng tài nguyên giải thích sản xuất?",
+              "prompt": "Vì sao không nên chỉ dùng tài nguyên giải thích sản xuất?",
               "options": [
                 {
                   "id": "A",
@@ -6913,7 +6967,8 @@
               "explanation": "Nguồn lực tự nhiên là một phần; đào tạo, công nghệ, hạ tầng và tổ chức doanh nghiệp cùng quyết định kết quả.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định hai vùng có tài nguyên gần giống nhau nhưng khác nghiên cứu, kĩ năng và hạ tầng. Nguồn lực tự nhiên là một phần; đào tạo, công nghệ, hạ tầng và tổ chức doanh nghiệp cùng quyết định kết quả."
             },
             "keyIdeas": [
               "Hoa Kỳ có quy mô kinh tế lớn, ngành đa dạng; dịch vụ và công nghệ cao quan trọng.",
@@ -6925,7 +6980,7 @@
             "sectionId": "geo11-b19-sgk2-t2",
             "question": {
               "id": "geo11-b19-sgk2-t2-entry-v1",
-              "prompt": "Giả định ngô được bán cho trại chăn nuôi rồi sản phẩm chăn nuôi được chế biến. Nếu cộng toàn bộ doanh thu các khâu làm GDP, nguy cơ nào xuất hiện?",
+              "prompt": "Nếu cộng toàn bộ doanh thu các khâu làm GDP, nguy cơ nào xuất hiện?",
               "options": [
                 {
                   "id": "A",
@@ -6950,7 +7005,8 @@
               "sourceIds": [
                 "g11-sgk-u50",
                 "g11-bea-gdp-u50"
-              ]
+              ],
+              "preparation": "Giả định ngô được bán cho trại chăn nuôi rồi sản phẩm chăn nuôi được chế biến. Cộng doanh thu các công đoạn có thể đếm lặp đầu vào; GDP dùng nguyên tắc giá trị gia tăng hoặc sản phẩm cuối cùng."
             },
             "keyIdeas": [
               "Nông nghiệp hàng hoá, công nghiệp đa dạng và dịch vụ liên kết qua đầu vào, đầu ra và thị trường.",
@@ -6963,7 +7019,7 @@
             "sectionId": "geo11-b19-sgk2-t3",
             "question": {
               "id": "geo11-b19-sgk2-t3-entry-v1",
-              "prompt": "Giả định bản đồ một vùng có cả trung tâm công nghệ, nông nghiệp và du lịch. Cách gọi vùng chỉ là vùng công nghệ có giới hạn gì?",
+              "prompt": "Cách gọi vùng chỉ là vùng công nghệ có giới hạn gì?",
               "options": [
                 {
                   "id": "A",
@@ -6987,7 +7043,8 @@
               "explanation": "Phân hoá lãnh thổ nhận diện thế mạnh nhưng vẫn cần xét đa dạng ngành và quan hệ giữa các vùng.",
               "sourceIds": [
                 "g11-sgk-u50"
-              ]
+              ],
+              "preparation": "Giả định bản đồ một vùng có cả trung tâm công nghệ, nông nghiệp và du lịch. Phân hoá lãnh thổ nhận diện thế mạnh nhưng vẫn cần xét đa dạng ngành và quan hệ giữa các vùng."
             },
             "keyIdeas": [
               "Bốn vùng SGK là Đông Bắc, Trung Tây, Phía Nam, Phía Tây, mỗi vùng có ngành và điều kiện riêng.",
@@ -7291,7 +7348,7 @@
             "sectionId": "geo11-b20-sgk2-t1",
             "question": {
               "id": "geo11-b20-sgk2-t1-entry-v1",
-              "prompt": "Giả định một mỏ ở rất xa nơi tiêu thụ và chỉ nối được bằng tuyến dài qua miền lạnh. Vì sao diện tích rộng vừa là lợi thế vừa gây khó khăn?",
+              "prompt": "Vì sao diện tích rộng vừa là lợi thế vừa gây khó khăn?",
               "options": [
                 {
                   "id": "A",
@@ -7315,7 +7372,8 @@
               "explanation": "Lãnh thổ rộng tạo nguồn lực và hướng giao lưu nhưng khoảng cách, khí hậu và hạ tầng chi phối khả năng sử dụng.",
               "sourceIds": [
                 "g11-sgk-u51"
-              ]
+              ],
+              "preparation": "Giả định một mỏ ở rất xa nơi tiêu thụ và chỉ nối được bằng tuyến dài qua miền lạnh. Lãnh thổ rộng tạo nguồn lực và hướng giao lưu nhưng khoảng cách, khí hậu và hạ tầng chi phối khả năng sử dụng."
             },
             "keyIdeas": [
               "Nga trải châu Âu và Bắc Á, có Ca-li-nin-grát tách biệt; lãnh thổ rộng mở nhiều hướng giao lưu.",
@@ -7327,7 +7385,7 @@
             "sectionId": "geo11-b20-sgk2-t2",
             "question": {
               "id": "geo11-b20-sgk2-t2-entry-v1",
-              "prompt": "Giả định sông vận tải bị đóng băng nhiều tháng. Kế hoạch chở hàng nên dự tính điều gì?",
+              "prompt": "Kế hoạch chở hàng nên dự tính điều gì?",
               "options": [
                 {
                   "id": "A",
@@ -7351,7 +7409,8 @@
               "explanation": "Nhiều sông ở Nga đóng băng mùa đông; nguồn lực nước cần được đánh giá cùng giới hạn mùa và hạ tầng thay thế.",
               "sourceIds": [
                 "g11-sgk-u51"
-              ]
+              ],
+              "preparation": "Giả định sông vận tải bị đóng băng nhiều tháng. Nhiều sông ở Nga đóng băng mùa đông; nguồn lực nước cần được đánh giá cùng giới hạn mùa và hạ tầng thay thế."
             },
             "keyIdeas": [
               "I-ê-nít-xây phân chia phía tây nhiều đồng bằng với phía đông nhiều núi, cao nguyên; khác mốc U-ran.",
@@ -7364,7 +7423,7 @@
             "sectionId": "geo11-b20-sgk2-t3",
             "question": {
               "id": "geo11-b20-sgk2-t3-entry-v1",
-              "prompt": "Giả định tiêu đề bảng ghi hai năm khác nhãn ở cột. Bước nào hợp lí trước khi tính mức đổi theo năm?",
+              "prompt": "Bước nào hợp lí trước khi tính mức đổi theo năm?",
               "options": [
                 {
                   "id": "A",
@@ -7388,7 +7447,8 @@
               "explanation": "Mốc thời gian không rõ khiến tốc độ thiếu căn cứ; giữ nhận xét định tính và ghi giới hạn nhãn năm của bảng.",
               "sourceIds": [
                 "g11-sgk-u51"
-              ]
+              ],
+              "preparation": "Giả định tiêu đề bảng ghi hai năm khác nhãn ở cột. Mốc thời gian không rõ khiến tốc độ thiếu căn cứ; giữ nhận xét định tính và ghi giới hạn nhãn năm của bảng."
             },
             "keyIdeas": [
               "Dân Nga tập trung nhiều phía tây U-ran; già hoá làm tăng nhu cầu lao động, chăm sóc và an sinh.",
@@ -7638,7 +7698,7 @@
             "sectionId": "geo11-b21-sgk2-t1",
             "question": {
               "id": "geo11-b21-sgk2-t1-entry-v1",
-              "prompt": "Giả định mỏ dầu cách xa nhà máy lọc và cảng xuất. Vì sao nâng sản lượng mỏ chưa đủ bảo đảm giao hàng tăng tương ứng?",
+              "prompt": "Vì sao nâng sản lượng mỏ chưa đủ bảo đảm giao hàng tăng tương ứng?",
               "options": [
                 {
                   "id": "A",
@@ -7663,7 +7723,8 @@
               "sourceIds": [
                 "g11-sgk-u51",
                 "g11-wb-gdp-u51"
-              ]
+              ],
+              "preparation": "Giả định mỏ dầu cách xa nhà máy lọc và cảng xuất. Ngành khai thác cần kết nối chế biến, vận tải và thị trường; một khâu tăng chưa chứng minh toàn chuỗi tăng cùng mức."
             },
             "keyIdeas": [
               "Nông–lâm–thuỷ sản, công nghiệp và dịch vụ Nga gắn tài nguyên, nhân lực, công nghệ, thị trường.",
@@ -7675,7 +7736,7 @@
             "sectionId": "geo11-b21-sgk2-t2",
             "question": {
               "id": "geo11-b21-sgk2-t2-entry-v1",
-              "prompt": "Giả định vùng có nhiều quặng, cơ sở luyện kim và chế tạo máy. Quan hệ nào hợp lí để giải thích sự kết hợp ấy?",
+              "prompt": "Quan hệ nào hợp lí để giải thích sự kết hợp ấy?",
               "options": [
                 {
                   "id": "A",
@@ -7699,7 +7760,8 @@
               "explanation": "Nguồn khoáng sản hỗ trợ luyện kim, cơ khí khi có công nghệ, điện, lao động, vận tải và thị trường; đây là thế mạnh của U-ran trong bài.",
               "sourceIds": [
                 "g11-sgk-u51"
-              ]
+              ],
+              "preparation": "Giả định vùng có nhiều quặng, cơ sở luyện kim và chế tạo máy. Nguồn khoáng sản hỗ trợ luyện kim, cơ khí khi có công nghệ, điện, lao động, vận tải và thị trường; đây là thế mạnh của U-ran trong bài."
             },
             "keyIdeas": [
               "Bốn vùng được SGK lựa chọn: Trung ương, Trung tâm đất đen, U-ran và Viễn Đông.",
@@ -7935,7 +7997,7 @@
             "sectionId": "geo11-b22-sgk2-t1",
             "question": {
               "id": "geo11-b22-sgk2-t1-entry-v1",
-              "prompt": "Giả định biểu đồ đường có các mốc 2000, 2010, 2015, 2020. Cách đặt trục thời gian nào tránh làm sai tốc độ nhìn thấy?",
+              "prompt": "Cách đặt trục thời gian nào tránh làm sai tốc độ nhìn thấy?",
               "options": [
                 {
                   "id": "A",
@@ -7959,7 +8021,8 @@
               "explanation": "Khoảng cách trên trục cần phản ánh thời gian; các khoảng 10 năm và 5 năm vẽ bằng nhau có thể gây hiểu sai độ dốc.",
               "sourceIds": [
                 "g11-sgk-u51"
-              ]
+              ],
+              "preparation": "Giả định biểu đồ đường có các mốc 2000, 2010, 2015, 2020. Khoảng cách trên trục cần phản ánh thời gian; các khoảng 10 năm và 5 năm vẽ bằng nhau có thể gây hiểu sai độ dốc."
             },
             "keyIdeas": [
               "Vẽ và nhận xét dầu, khí Nga tại các mốc 2000/2010/2015/2020, đủ tên, đơn vị, nguồn, chú giải.",
@@ -7972,7 +8035,7 @@
             "sectionId": "geo11-b22-sgk2-t2",
             "question": {
               "id": "geo11-b22-sgk2-t2-entry-v1",
-              "prompt": "Giả định hai nguồn đều ghi khí tự nhiên, một nguồn là trữ lượng, một nguồn là khai thác năm. Có thể dùng chúng thay nhau để vẽ một chuỗi sản lượng không?",
+              "prompt": "Có thể dùng chúng thay nhau để vẽ một chuỗi sản lượng không?",
               "options": [
                 {
                   "id": "A",
@@ -7996,7 +8059,8 @@
               "explanation": "Cùng sản phẩm chưa đủ; chuỗi sản lượng cần cùng định nghĩa, đơn vị và thời kì, không thay bằng trữ lượng.",
               "sourceIds": [
                 "g11-sgk-u51"
-              ]
+              ],
+              "preparation": "Giả định hai nguồn đều ghi khí tự nhiên, một nguồn là trữ lượng, một nguồn là khai thác năm. Cùng sản phẩm chưa đủ; chuỗi sản lượng cần cùng định nghĩa, đơn vị và thời kì, không thay bằng trữ lượng."
             },
             "keyIdeas": [
               "Nguồn dầu khí cần rõ tổ chức, định nghĩa, phạm vi, thời điểm, đơn vị.",
@@ -8007,7 +8071,7 @@
             "sectionId": "geo11-b22-sgk2-t3",
             "question": {
               "id": "geo11-b22-sgk2-t3-entry-v1",
-              "prompt": "Giả định chuỗi sản lượng có ba mốc 100, 130, 120 cùng đơn vị. Nhận xét nào đúng với dữ kiện?",
+              "prompt": "Nhận xét nào đúng với dữ kiện?",
               "options": [
                 {
                   "id": "A",
@@ -8031,7 +8095,8 @@
               "explanation": "120 lớn hơn 100 nhưng nhỏ hơn 130; xu hướng cả giai đoạn khác diễn biến từng chặng.",
               "sourceIds": [
                 "g11-sgk-u51"
-              ]
+              ],
+              "preparation": "Giả định chuỗi sản lượng có ba mốc 100, 130, 120 cùng đơn vị. 120 lớn hơn 100 nhưng nhỏ hơn 130; xu hướng cả giai đoạn khác diễn biến từng chặng."
             },
             "keyIdeas": [
               "Dầu và khí khai thác đều tăng giữa 2000 và 2020 theo SGK nhưng không tăng liên tục.",
@@ -8303,7 +8368,7 @@
             "sectionId": "geo11-b23-sgk2-t1",
             "question": {
               "id": "geo11-b23-sgk2-t1-entry-v1",
-              "prompt": "Giả định một quần đảo có nhiều cảng nhưng nằm nơi các mảng tương tác. Chọn cách đánh giá vị trí nào đầy đủ hơn?",
+              "prompt": "Chọn cách đánh giá vị trí nào đầy đủ hơn?",
               "options": [
                 {
                   "id": "A",
@@ -8328,7 +8393,8 @@
               "sourceIds": [
                 "g11-sgk-u52",
                 "g11-japan-quake"
-              ]
+              ],
+              "preparation": "Giả định một quần đảo có nhiều cảng nhưng nằm nơi các mảng tương tác. Nhật Bản có lợi thế cảng, biển đồng thời cần thích ứng động đất, núi lửa, sóng thần; không phải mọi động đất gây sóng thần."
             },
             "keyIdeas": [
               "Nhật Bản ở Đông Á, là quần đảo với bốn đảo lớn và nhiều vũng vịnh thuận cảng, kinh tế biển.",
@@ -8339,7 +8405,7 @@
             "sectionId": "geo11-b23-sgk2-t2",
             "question": {
               "id": "geo11-b23-sgk2-t2-entry-v1",
-              "prompt": "Giả định sông ngắn, dốc, dòng chảy mạnh. Vì sao cần cân nhắc khác nhau giữa giao thông sông và thuỷ điện?",
+              "prompt": "Vì sao cần cân nhắc khác nhau giữa giao thông sông và thuỷ điện?",
               "options": [
                 {
                   "id": "A",
@@ -8363,7 +8429,8 @@
               "explanation": "Sông Nhật thường ngắn, dốc, có giá trị thuỷ năng nhưng hạn chế giao thông; còn phải xét nguồn nước, công nghệ và môi trường.",
               "sourceIds": [
                 "g11-sgk-u52"
-              ]
+              ],
+              "preparation": "Giả định sông ngắn, dốc, dòng chảy mạnh. Sông Nhật thường ngắn, dốc, có giá trị thuỷ năng nhưng hạn chế giao thông; còn phải xét nguồn nước, công nghệ và môi trường."
             },
             "keyIdeas": [
               "Núi nhiều, ít đất bằng, nguồn khoáng sản công nghiệp hạn chế tạo khó khăn mặt bằng, nguyên liệu.",
@@ -8376,7 +8443,7 @@
             "sectionId": "geo11-b23-sgk2-t3",
             "question": {
               "id": "geo11-b23-sgk2-t3-entry-v1",
-              "prompt": "Giả định tỉ trọng người cao tuổi tăng, số người bước vào tuổi lao động giảm. Hai nhu cầu nào có thể tăng đồng thời?",
+              "prompt": "Hai nhu cầu nào có thể tăng đồng thời?",
               "options": [
                 {
                   "id": "A",
@@ -8400,7 +8467,8 @@
               "explanation": "Già hoá tăng nhu cầu y tế, an sinh đồng thời tạo sức ép nhân lực; đào tạo, công nghệ và tổ chức lao động là các hướng thích ứng.",
               "sourceIds": [
                 "g11-sgk-u52"
-              ]
+              ],
+              "preparation": "Giả định tỉ trọng người cao tuổi tăng, số người bước vào tuổi lao động giảm. Già hoá tăng nhu cầu y tế, an sinh đồng thời tạo sức ép nhân lực; đào tạo, công nghệ và tổ chức lao động là các hướng thích ứng."
             },
             "keyIdeas": [
               "Dân đông, tập trung đồng bằng ven biển, đô thị, đặc biệt Hôn-su; giáo dục, y tế, nghiên cứu hỗ trợ nguồn nhân lực.",
@@ -8663,7 +8731,7 @@
             "sectionId": "geo11-b24-sgk2-t1",
             "question": {
               "id": "geo11-b24-sgk2-t1-entry-v1",
-              "prompt": "Giả định đồ thị kinh tế có chặng tăng nhanh rồi chặng chậm lại. Nhận xét nào cần tránh?",
+              "prompt": "Nhận xét nào cần tránh?",
               "options": [
                 {
                   "id": "A",
@@ -8687,7 +8755,8 @@
               "explanation": "Tốc độ phát triển thay đổi theo giai đoạn; Nhật Bản có thời kì tăng nhanh và các giai đoạn điều chỉnh sau đó.",
               "sourceIds": [
                 "g11-sgk-u52"
-              ]
+              ],
+              "preparation": "Giả định đồ thị kinh tế có chặng tăng nhanh rồi chặng chậm lại. Tốc độ phát triển thay đổi theo giai đoạn; Nhật Bản có thời kì tăng nhanh và các giai đoạn điều chỉnh sau đó."
             },
             "keyIdeas": [
               "Nhật Bản tăng nhanh 1955–1972 rồi có các giai đoạn điều chỉnh, khó khăn kinh tế.",
@@ -8699,7 +8768,7 @@
             "sectionId": "geo11-b24-sgk2-t2",
             "question": {
               "id": "geo11-b24-sgk2-t2-entry-v1",
-              "prompt": "Giả định nhà máy nhập kim loại rồi làm máy xuất khẩu. Vì sao vừa nhập vừa xuất không mâu thuẫn?",
+              "prompt": "Vì sao vừa nhập vừa xuất không mâu thuẫn?",
               "options": [
                 {
                   "id": "A",
@@ -8724,7 +8793,8 @@
               "sourceIds": [
                 "g11-sgk-u52",
                 "g11-gvc"
-              ]
+              ],
+              "preparation": "Giả định nhà máy nhập kim loại rồi làm máy xuất khẩu. Phân công công đoạn cho phép nhập đầu vào để chế tạo hàng xuất; cần phân biệt giá trị xuất gộp, giá trị gia tăng và lợi nhuận."
             },
             "keyIdeas": [
               "Nông–lâm–thuỷ sản, chế tạo và dịch vụ hỗ trợ nhau qua đầu vào, công nghệ và thị trường.",
@@ -8737,7 +8807,7 @@
             "sectionId": "geo11-b24-sgk2-t3",
             "question": {
               "id": "geo11-b24-sgk2-t3-entry-v1",
-              "prompt": "Giả định đảo A cung thực phẩm, đảo B có đông dân và cơ sở chế biến; có vận tải nối hai đảo. Quan hệ nào có thể hình thành?",
+              "prompt": "Quan hệ nào có thể hình thành?",
               "options": [
                 {
                   "id": "A",
@@ -8761,7 +8831,8 @@
               "explanation": "Khác biệt thế mạnh tạo khả năng bổ sung qua thị trường, vận tải; các vùng Nhật Bản liên kết thay vì hoàn toàn tách biệt.",
               "sourceIds": [
                 "g11-sgk-u52"
-              ]
+              ],
+              "preparation": "Giả định đảo A cung thực phẩm, đảo B có đông dân và cơ sở chế biến; có vận tải nối hai đảo. Khác biệt thế mạnh tạo khả năng bổ sung qua thị trường, vận tải; các vùng Nhật Bản liên kết thay vì hoàn toàn tách biệt."
             },
             "keyIdeas": [
               "Hô-cai-đô mạnh nông–lâm–thuỷ sản, chế biến, du lịch; Hôn-su tập trung dân, công nghiệp, dịch vụ.",
@@ -9018,33 +9089,34 @@
             "sectionId": "geo11-b25-sgk2-t1",
             "question": {
               "id": "geo11-b25-sgk2-t1-entry-v1",
-              "prompt": "Giả định một doanh nghiệp đầu tư sở hữu cơ sở ở nước ngoài, còn một chương trình chính phủ hỗ trợ phát triển. Vì sao nên tách trong báo cáo?",
+              "prompt": "Vì sao cần ghi riêng hai loại vốn này?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Vì đầu tư doanh nghiệp và hỗ trợ chính phủ luôn có cùng điều kiện."
+                  "text": "Vì cứ cùng đơn vị tiền là cùng loại vốn."
                 },
                 {
                   "id": "B",
-                  "text": "Vì chỉ cần cộng tiền là đã đánh giá được hiệu quả phát triển."
+                  "text": "Vì mọi khoản đầu tư đều là hỗ trợ phát triển."
                 },
                 {
                   "id": "C",
-                  "text": "Hai hoạt động khác bản chất, mục tiêu và thước đo cần kiểm."
+                  "text": "Vì khác hình thức và mục đích, không gộp thành một khái niệm."
                 },
                 {
                   "id": "D",
-                  "text": "Vì mọi khoản chuyển tiền ra ngoài đều là ODA."
+                  "text": "Vì không cần phân biệt mục đích sử dụng vốn."
                 }
               ],
               "answer": "C",
-              "hint": "Xem chủ thể, mục tiêu và hình thức của mỗi dòng vốn.",
-              "explanation": "FDI và ODA là các hình thức khác nhau; báo cáo phải phân biệt thay vì dùng chung một khái niệm vốn.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Đầu tư trực tiếp nước ngoài (FDI) và hỗ trợ phát triển chính thức (ODA) là hai hình thức khác nhau. Khi báo cáo, cần ghi rõ loại vốn đang nói đến.",
               "sourceIds": [
                 "g11-sgk-u52",
                 "g11-oecd-fdi-u52",
                 "g11-oecd-oda-u52"
-              ]
+              ],
+              "preparation": "Đầu tư trực tiếp nước ngoài (FDI) và hỗ trợ phát triển chính thức (ODA) là hai hình thức khác nhau. Khi báo cáo, cần ghi rõ loại vốn đang nói đến."
             },
             "keyIdeas": [
               "Kinh tế đối ngoại Nhật Bản gồm thương mại, đầu tư trực tiếp nước ngoài (FDI), hỗ trợ phát triển chính thức (ODA) và chuyển giao công nghệ; các hình thức khác bản chất, cách đo.",
@@ -9056,34 +9128,35 @@
             "sectionId": "geo11-b25-sgk2-t2",
             "question": {
               "id": "geo11-b25-sgk2-t2-entry-v1",
-              "prompt": "Giả định bảng chỉ ghi đầu tư trực tiếp nước ngoài (FDI) và số tỉ USD, không chú giải dòng một năm hay tích luỹ. Có thể tự coi là vốn vào trong năm không?",
+              "prompt": "Trước khi đọc số vốn, em nên xem điều gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Có; mọi bảng FDI đều là dòng vốn vào cùng năm."
+                  "text": "Chỉ xem số tiền lớn hay nhỏ."
                 },
                 {
                   "id": "B",
-                  "text": "Có; đơn vị USD xác định được cả hướng và kì vốn."
+                  "text": "Coi cùng đơn vị tiền là cùng thời gian tính."
                 },
                 {
                   "id": "C",
-                  "text": "Chỉ cần chia cho số đối tác để suy ra vốn một năm."
+                  "text": "Tự coi mọi số vốn là vốn của một năm."
                 },
                 {
                   "id": "D",
-                  "text": "Chưa; cần kiểm định nghĩa và ghi giới hạn nếu thiếu căn cứ."
+                  "text": "Số vốn tính trong một năm hay cộng dồn nhiều năm."
                 }
               ],
               "answer": "D",
-              "hint": "Đơn vị tiền có trả lời vốn đi hướng nào và được cộng trong bao lâu không?",
-              "explanation": "Cần phân biệt FDI vào/ra, dòng/tích luỹ; nhãn chưa đầy đủ không cho phép tự xác định thước đo.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Số vốn có thể ghi cho một năm hoặc cộng dồn nhiều năm. Cùng đơn vị tiền không có nghĩa cùng thời gian tính.",
               "sourceIds": [
                 "g11-sgk-u52",
                 "g11-japan-trade",
                 "g11-oecd-fdi-u52",
                 "g11-oecd-oda-u52"
-              ]
+              ],
+              "preparation": "Số vốn có thể ghi cho một năm hoặc cộng dồn nhiều năm. Cùng đơn vị tiền không có nghĩa cùng thời gian tính."
             },
             "keyIdeas": [
               "Nguồn kinh tế đối ngoại cần thống nhất kì lịch/tài chính, hàng hoá/dịch vụ, tiền tệ, FDI vào/ra và dòng/tích luỹ.",
@@ -9096,7 +9169,7 @@
             "sectionId": "geo11-b25-sgk2-t3",
             "question": {
               "id": "geo11-b25-sgk2-t3-entry-v1",
-              "prompt": "Giả định xuất khẩu lớn hơn nhập khẩu. Báo cáo có thể kết luận ngay mọi doanh nghiệp có lãi không?",
+              "prompt": "Báo cáo có thể kết luận ngay mọi doanh nghiệp có lãi không?",
               "options": [
                 {
                   "id": "A",
@@ -9122,7 +9195,8 @@
                 "g11-sgk-u52",
                 "g11-oecd-fdi-u52",
                 "g11-oecd-oda-u52"
-              ]
+              ],
+              "preparation": "Giả định xuất khẩu lớn hơn nhập khẩu. Cán cân đo chênh lệch xuất–nhập cùng phạm vi; lợi nhuận cần doanh thu và chi phí, không thể suy trực tiếp."
             },
             "keyIdeas": [
               "Báo cáo gồm khái quát, xuất–nhập khẩu, FDI và ODA, chuyển giao công nghệ, nhận xét và nguồn.",
@@ -9134,7 +9208,7 @@
             "sectionId": "geo11-b25-sgk2-t4",
             "question": {
               "id": "geo11-b25-sgk2-t4-entry-v1",
-              "prompt": "Giả định bảng liệt kê mười đối tác, không có hàng toàn thế giới. Khi cộng mười hàng, nên gọi kết quả là gì?",
+              "prompt": "Khi cộng mười hàng, nên gọi kết quả là gì?",
               "options": [
                 {
                   "id": "A",
@@ -9158,7 +9232,8 @@
               "explanation": "Tổng các hàng chỉ bao phủ phạm vi bảng; không tự mở rộng mười đối tác thành toàn thế giới hay đổi thước đo vốn.",
               "sourceIds": [
                 "g11-sgk-u52"
-              ]
+              ],
+              "preparation": "Giả định bảng liệt kê mười đối tác, không có hàng toàn thế giới. Tổng các hàng chỉ bao phủ phạm vi bảng; không tự mở rộng mười đối tác thành toàn thế giới hay đổi thước đo vốn."
             },
             "keyIdeas": [
               "Các bảng SGK cho biến động FDI, ODA và đối tác theo thời kì, song chú giải thước đo vốn chưa đầy đủ.",
@@ -9468,7 +9543,7 @@
             "sectionId": "geo11-b26-sgk2-t1",
             "question": {
               "id": "geo11-b26-sgk2-t1-entry-v1",
-              "prompt": "Giả định hai nơi đều gần biển, một nơi có cảng và đường nối nội địa, nơi kia chưa có. Vì sao lợi thế vị trí được phát huy khác nhau?",
+              "prompt": "Vì sao lợi thế vị trí được phát huy khác nhau?",
               "options": [
                 {
                   "id": "A",
@@ -9492,7 +9567,8 @@
               "explanation": "Vị trí tạo cơ hội nhưng hạ tầng, lao động, vốn, tổ chức và thị trường quyết định khả năng khai thác lợi thế.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định hai nơi đều gần biển, một nơi có cảng và đường nối nội địa, nơi kia chưa có. Vị trí tạo cơ hội nhưng hạ tầng, lao động, vốn, tổ chức và thị trường quyết định khả năng khai thác lợi thế."
             },
             "keyIdeas": [
               "Trung Quốc ở Đông Á, phía đông mở ra Thái Bình Dương; lãnh thổ rộng tạo nguồn lực đa dạng.",
@@ -9503,7 +9579,7 @@
             "sectionId": "geo11-b26-sgk2-t2",
             "question": {
               "id": "geo11-b26-sgk2-t2-entry-v1",
-              "prompt": "Giả định bản đồ cho phía tây cao, phía đông thấp và nhiều sông chảy từ tây sang đông. Quan hệ nào hợp lí?",
+              "prompt": "Quan hệ nào hợp lí?",
               "options": [
                 {
                   "id": "A",
@@ -9527,7 +9603,8 @@
               "explanation": "Địa hình cao tây, thấp đông góp phần tạo hướng chảy các sông lớn; lưu lượng còn phụ thuộc nguồn cấp và khí hậu.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định bản đồ cho phía tây cao, phía đông thấp và nhiều sông chảy từ tây sang đông. Địa hình cao tây, thấp đông góp phần tạo hướng chảy các sông lớn; lưu lượng còn phụ thuộc nguồn cấp và khí hậu."
             },
             "keyIdeas": [
               "Mốc 105°Đ dùng so miền Đông nhiều đồng bằng, gió mùa với miền Tây núi, cao nguyên, bồn địa, khô và lạnh ở núi cao.",
@@ -9540,7 +9617,7 @@
             "sectionId": "geo11-b26-sgk2-t3",
             "question": {
               "id": "geo11-b26-sgk2-t3-entry-v1",
-              "prompt": "Giả định dân cư tập trung ở một miền và thưa ở miền khác. Dùng mật độ trung bình cả nước để lập trường học từng nơi có hạn chế gì?",
+              "prompt": "Dùng mật độ trung bình cả nước để lập trường học từng nơi có hạn chế gì?",
               "options": [
                 {
                   "id": "A",
@@ -9564,7 +9641,8 @@
               "explanation": "Mật độ bình quân không thể thay dữ liệu phân bố; dịch vụ công cần xét dân số, cơ cấu tuổi và khả năng tiếp cận tại địa bàn.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định dân cư tập trung ở một miền và thưa ở miền khác. Mật độ bình quân không thể thay dữ liệu phân bố; dịch vụ công cần xét dân số, cơ cấu tuổi và khả năng tiếp cận tại địa bàn."
             },
             "keyIdeas": [
               "Dân đông tạo lao động, thị trường; dân tập trung ở miền Đông, tăng chậm lại và già hoá theo dữ kiện đến 2020.",
@@ -9833,31 +9911,32 @@
             "sectionId": "geo11-b27-sgk2-t1",
             "question": {
               "id": "geo11-b27-sgk2-t1-entry-v1",
-              "prompt": "Giả định một ngành tăng giá trị từ 20 lên 30, còn GDP tăng từ 100 lên 200 cùng hệ giá. Kết luận nào đúng?",
+              "prompt": "Quy mô tăng có luôn làm tỉ trọng tăng không?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Giá trị ngành tăng nhưng tỉ trọng trong GDP giảm."
+                  "text": "Không, tổng nền kinh tế có thể tăng nhanh hơn."
                 },
                 {
                   "id": "B",
-                  "text": "Giá trị ngành giảm vì tỉ trọng giảm."
+                  "text": "Có, hai chỉ tiêu luôn giống nhau."
                 },
                 {
                   "id": "C",
-                  "text": "Giá trị tăng bảo đảm tỉ trọng cũng tăng."
+                  "text": "Có, không cần xét tổng nền kinh tế."
                 },
                 {
                   "id": "D",
-                  "text": "Tỉ trọng giảm chứng minh số lao động ngành giảm cùng mức."
+                  "text": "Có, chỉ cần đổi đơn vị tiền."
                 }
               ],
               "answer": "A",
-              "hint": "Tính phần của ngành trong tổng tương ứng ở từng mốc.",
-              "explanation": "Tỉ trọng từ 20% xuống 15% dù giá trị tăng 10; phải tách quy mô khỏi cơ cấu và giữ hệ giá khi so.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Quy mô ngành là giá trị của ngành; tỉ trọng là phần trong toàn nền kinh tế. Ví dụ giả định đã tính sẵn: giá trị ngành tăng nhưng tỉ trọng giảm.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Quy mô ngành là giá trị của ngành; tỉ trọng là phần trong toàn nền kinh tế. Ví dụ giả định đã tính sẵn: giá trị ngành tăng nhưng tỉ trọng giảm."
             },
             "keyIdeas": [
               "Cải cách–mở cửa từ 1978 gắn bước chuyển kinh tế Trung Quốc cùng nguồn lực, hạ tầng, nhân lực, công nghệ và thị trường.",
@@ -9870,7 +9949,7 @@
             "sectionId": "geo11-b27-sgk2-t2",
             "question": {
               "id": "geo11-b27-sgk2-t2-entry-v1",
-              "prompt": "Giả định vùng duyên hải có cảng, đường, lao động và chính sách mở cửa. Cách giải thích phát triển công nghiệp nào hợp dữ kiện nhất?",
+              "prompt": "Cách giải thích phát triển công nghiệp nào hợp dữ kiện nhất?",
               "options": [
                 {
                   "id": "A",
@@ -9894,7 +9973,8 @@
               "explanation": "Cảng, hạ tầng, lao động, chính sách và thị trường phối hợp; một nhân tố riêng không giải thích toàn bộ phát triển.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định vùng duyên hải có cảng, đường, lao động và chính sách mở cửa. Cảng, hạ tầng, lao động, chính sách và thị trường phối hợp; một nhân tố riêng không giải thích toàn bộ phát triển."
             },
             "keyIdeas": [
               "Nông–lâm–thuỷ sản, công nghiệp, dịch vụ Trung Quốc hỗ trợ lẫn nhau; phân bố gắn tài nguyên, lao động, hạ tầng, thị trường.",
@@ -10138,7 +10218,7 @@
             "sectionId": "geo11-b28-sgk2-t1",
             "question": {
               "id": "geo11-b28-sgk2-t1-entry-v1",
-              "prompt": "Giả định tổng năm đầu gồm 11 địa phương, năm sau thêm một địa phương. Muốn biết cùng vùng thay đổi ra sao, cần làm gì?",
+              "prompt": "Muốn biết cùng vùng thay đổi ra sao, cần làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -10162,7 +10242,8 @@
               "explanation": "So thay đổi cần cố định phạm vi; thêm địa phương có thể làm tổng tăng mà không phản ánh biến động của cùng vùng.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định tổng năm đầu gồm 11 địa phương, năm sau thêm một địa phương. So thay đổi cần cố định phạm vi; thêm địa phương có thể làm tổng tăng mà không phản ánh biến động của cùng vùng."
             },
             "keyIdeas": [
               "Thực hành xác định đúng 11 tỉnh/thành theo SGK, so thay đổi kinh tế 2011 với 2021 và vai trò vùng.",
@@ -10173,7 +10254,7 @@
             "sectionId": "geo11-b28-sgk2-t2",
             "question": {
               "id": "geo11-b28-sgk2-t2-entry-v1",
-              "prompt": "Giả định một bài phân tích xuất bản 2020 và bảng SGK có cột GDP 2021. Nên dùng bài phân tích thế nào?",
+              "prompt": "Nên dùng bài phân tích thế nào?",
               "options": [
                 {
                   "id": "A",
@@ -10198,7 +10279,8 @@
               "sourceIds": [
                 "g11-sgk-u53",
                 "g11-china-coast"
-              ]
+              ],
+              "preparation": "Giả định một bài phân tích xuất bản 2020 và bảng SGK có cột GDP 2021. Tư liệu giải thích lịch sử có vai trò riêng; số liệu so phải đúng năm, phạm vi và hệ giá yêu cầu."
             },
             "keyIdeas": [
               "Bảng 28 là GDP giá hiện hành, tỉ USD của 11 địa phương, năm 2011/2021, nguồn 2022.",
@@ -10209,31 +10291,32 @@
             "sectionId": "geo11-b28-sgk2-t3",
             "question": {
               "id": "geo11-b28-sgk2-t3-entry-v1",
-              "prompt": "Giả định GDP địa phương từ 50 lên 75 cùng hệ giá và đơn vị. Muốn trả lời tăng bao nhiêu phần trăm so với đầu kì, dùng phép tính nào?",
+              "prompt": "Trong ví dụ, giá trị tăng thêm bao nhiêu đơn vị?",
               "options": [
                 {
                   "id": "A",
-                  "text": "75/50×100 rồi gọi toàn bộ kết quả là phần trăm tăng."
+                  "text": "50 đơn vị."
                 },
                 {
                   "id": "B",
-                  "text": "(75−50)/75×100."
+                  "text": "75 đơn vị."
                 },
                 {
                   "id": "C",
-                  "text": "75−50 rồi thêm kí hiệu phần trăm."
+                  "text": "125 đơn vị."
                 },
                 {
                   "id": "D",
-                  "text": "(75−50)/50×100."
+                  "text": "25 đơn vị."
                 }
               ],
               "answer": "D",
-              "hint": "Phần tăng cần so với mốc được chọn làm gốc ban đầu.",
-              "explanation": "Chênh lệch 25 chia mức đầu 50 cho tăng 50%; chỉ số 150% khác mức tăng 50%.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Ví dụ giả định đã tính sẵn: một giá trị tăng từ 50 lên 75, tức tăng thêm 25 đơn vị. Tăng thêm là phần chênh so với ban đầu.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Ví dụ giả định đã tính sẵn: một giá trị tăng từ 50 lên 75, tức tăng thêm 25 đơn vị. Tăng thêm là phần chênh so với ban đầu."
             },
             "keyIdeas": [
               "Báo cáo theo phạm vi → thay đổi GDP toàn vùng, từng nơi → vai trò cả nước → kết luận và nguồn.",
@@ -10246,31 +10329,32 @@
             "sectionId": "geo11-b28-sgk2-t4",
             "question": {
               "id": "geo11-b28-sgk2-t4-entry-v1",
-              "prompt": "Giả định vùng A tăng 100 lên 150, vùng B tăng 10 lên 20 cùng đơn vị. Vì sao hai nơi có thể đứng đầu theo hai cách xếp khác nhau?",
+              "prompt": "Khi so hai vùng tăng trưởng, cần đọc rõ điều gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "A tăng tuyệt đối nhiều hơn, B tăng theo tỉ lệ cao hơn."
+                  "text": "Đang so phần tăng bằng đơn vị hay phần tăng theo tỉ lệ."
                 },
                 {
                   "id": "B",
-                  "text": "A tăng cả tuyệt đối lẫn tỉ lệ cao hơn."
+                  "text": "Chỉ chọn vùng có giá trị ban đầu lớn hơn."
                 },
                 {
                   "id": "C",
-                  "text": "B tăng tuyệt đối nhiều hơn nhưng tỉ lệ thấp hơn."
+                  "text": "Coi mọi cách tính mức tăng là giống nhau."
                 },
                 {
                   "id": "D",
-                  "text": "Hai nơi có cùng mức tăng tuyệt đối và tỉ lệ."
+                  "text": "Chỉ chọn vùng có giá trị cuối kì lớn hơn."
                 }
               ],
               "answer": "A",
-              "hint": "Tách hiệu hai số với hiệu chia mức đầu.",
-              "explanation": "A tăng 50, tức 50%; B tăng 10, tức 100%. Thứ hạng phụ thuộc chỉ tiêu đang xét.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Mức tăng tuyệt đối là phần thêm bằng số đơn vị; mức tăng theo tỉ lệ so phần thêm với ban đầu. Hai cách so có thể cho thứ hạng khác nhau.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Mức tăng tuyệt đối là phần thêm bằng số đơn vị; mức tăng theo tỉ lệ so phần thêm với ban đầu. Hai cách so có thể cho thứ hạng khác nhau."
             },
             "keyIdeas": [
               "Theo SGK, GDP hiện hành của 11 địa phương tăng 4410→9500 tỉ USD từ 2011 tới 2021.",
@@ -10491,7 +10575,7 @@
             "sectionId": "geo11-b29-sgk2-t1",
             "question": {
               "id": "geo11-b29-sgk2-t1-entry-v1",
-              "prompt": "Giả định bản đồ in năm dữ liệu 2020 có kí hiệu một ngành tại một đô thị. Có thể dùng riêng kí hiệu để khẳng định cơ sở đó đang hoạt động hiện nay không?",
+              "prompt": "Có thể dùng riêng kí hiệu để khẳng định cơ sở đó đang hoạt động hiện nay không?",
               "options": [
                 {
                   "id": "A",
@@ -10515,7 +10599,8 @@
               "explanation": "Bản đồ 2020 là căn cứ cho phân bố lịch sử, không tự chứng minh trạng thái cơ sở hiện tại.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định bản đồ in năm dữ liệu 2020 có kí hiệu một ngành tại một đô thị. Bản đồ 2020 là căn cứ cho phân bố lịch sử, không tự chứng minh trạng thái cơ sở hiện tại."
             },
             "keyIdeas": [
               "Thực hành đọc phân bố trên bản đồ 29.1 năm 2020 và báo cáo GDP, tốc độ, cơ cấu từ tư liệu SGK.",
@@ -10526,7 +10611,7 @@
             "sectionId": "geo11-b29-sgk2-t2",
             "question": {
               "id": "geo11-b29-sgk2-t2-entry-v1",
-              "prompt": "Giả định một nguồn ghi năm tài chính, nguồn kia năm lịch. Muốn giải thích chênh lệch số cùng tên chỉ tiêu, cần kiểm gì trước?",
+              "prompt": "Muốn giải thích chênh lệch số cùng tên chỉ tiêu, cần kiểm gì trước?",
               "options": [
                 {
                   "id": "A",
@@ -10554,7 +10639,8 @@
                 "g11-australia-industry",
                 "g11-australia-farm",
                 "g11-australia-trade"
-              ]
+              ],
+              "preparation": "Giả định một nguồn ghi năm tài chính, nguồn kia năm lịch. Khác kì thống kê có thể tạo chênh lệch; cần thống nhất hoặc nêu giới hạn trước khi so sánh."
             },
             "keyIdeas": [
               "Dùng bảng 29, bản đồ 2020, hình cơ cấu và chuỗi SGK 2000–2020; nguồn dẫn 2022 khác năm quan sát.",
@@ -10566,7 +10652,7 @@
             "sectionId": "geo11-b29-sgk2-t3",
             "question": {
               "id": "geo11-b29-sgk2-t3-entry-v1",
-              "prompt": "Giả định cơ cấu gồm ba nhóm ngành và một phần thuế sản phẩm trừ trợ cấp. Khi vẽ hình tròn, cách nào giữ đúng dữ liệu?",
+              "prompt": "Khi vẽ hình tròn, cách nào giữ đúng dữ liệu?",
               "options": [
                 {
                   "id": "A",
@@ -10590,7 +10676,8 @@
               "explanation": "GDP có thể gồm phần thuế sản phẩm trừ trợ cấp; cơ cấu bài Australia cần đủ bốn thành phần theo SGK.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định cơ cấu gồm ba nhóm ngành và một phần thuế sản phẩm trừ trợ cấp. GDP có thể gồm phần thuế sản phẩm trừ trợ cấp; cơ cấu bài Australia cần đủ bốn thành phần theo SGK."
             },
             "keyIdeas": [
               "Báo cáo gồm phát triển chung: GDP, tốc độ, cơ cấu đủ bốn thành phần; sau đó ngành và phân bố.",
@@ -10602,7 +10689,7 @@
             "sectionId": "geo11-b29-sgk2-t4",
             "question": {
               "id": "geo11-b29-sgk2-t4-entry-v1",
-              "prompt": "Giả định hai hàng GDP hiện hành giảm nhưng hàng tốc độ đã điều chỉnh giá ghi không đổi. Vì sao không tự sửa hàng tốc độ theo tỉ số GDP USD?",
+              "prompt": "Vì sao không tự sửa hàng tốc độ theo tỉ số GDP USD?",
               "options": [
                 {
                   "id": "A",
@@ -10626,7 +10713,8 @@
               "explanation": "GDP hiện hành và tăng trưởng có thể khác hệ giá, quy đổi; giữ số và giới hạn SGK, không suy tốc độ thực từ hai mức USD.",
               "sourceIds": [
                 "g11-sgk-u53"
-              ]
+              ],
+              "preparation": "Giả định hai hàng GDP hiện hành giảm nhưng hàng tốc độ đã điều chỉnh giá ghi không đổi. GDP hiện hành và tăng trưởng có thể khác hệ giá, quy đổi; giữ số và giới hạn SGK, không suy tốc độ thực từ hai mức USD."
             },
             "keyIdeas": [
               "SGK cho GDP hiện hành Australia tăng giữa 2000–2020 nhưng 2020 thấp hơn 2019; tốc độ in riêng là 0,0%.",
@@ -10936,7 +11024,7 @@
             "sectionId": "geo11-b30-sgk2-t1",
             "question": {
               "id": "geo11-b30-sgk2-t1-entry-v1",
-              "prompt": "Giả định cảng nằm gần tuyến hàng hải nhưng đường nối mỏ nội địa còn yếu. Vì sao lợi thế biển chưa được tận dụng đủ?",
+              "prompt": "Vì sao lợi thế biển chưa được tận dụng đủ?",
               "options": [
                 {
                   "id": "A",
@@ -10961,7 +11049,8 @@
               "sourceIds": [
                 "g11-sgk-u54",
                 "g11-sa-relief"
-              ]
+              ],
+              "preparation": "Giả định cảng nằm gần tuyến hàng hải nhưng đường nối mỏ nội địa còn yếu. Kinh tế biển cần kết nối hậu phương, cảng, vận tải và dịch vụ; vị trí thuận là điều kiện chứ chưa bảo đảm kết quả."
             },
             "keyIdeas": [
               "Nam Phi ở cực nam châu Phi, giáp Đại Tây Dương và Ấn Độ Dương; Lê-xô-thô nằm trong lãnh thổ bao quanh.",
@@ -10972,7 +11061,7 @@
             "sectionId": "geo11-b30-sgk2-t2",
             "question": {
               "id": "geo11-b30-sgk2-t2-entry-v1",
-              "prompt": "Giả định hai vùng Nam Phi có mùa mưa khác nhau. Khi chuyển lịch gieo trồng từ vùng này sang vùng kia, cần làm gì?",
+              "prompt": "Khi chuyển lịch gieo trồng từ vùng này sang vùng kia, cần làm gì?",
               "options": [
                 {
                   "id": "A",
@@ -10996,7 +11085,8 @@
               "explanation": "Mùa mưa phân hoá; phần lớn mưa mùa hạ nhưng Western Cape nổi bật mưa mùa đông, nên mùa vụ cần phù hợp địa phương.",
               "sourceIds": [
                 "g11-sgk-u54"
-              ]
+              ],
+              "preparation": "Giả định hai vùng Nam Phi có mùa mưa khác nhau. Mùa mưa phân hoá; phần lớn mưa mùa hạ nhưng Western Cape nổi bật mưa mùa đông, nên mùa vụ cần phù hợp địa phương."
             },
             "keyIdeas": [
               "Nam Phi có cao nguyên nội địa, núi phía đông, đồng bằng ven biển; đông ẩm hơn tây, tây nam có khí hậu Địa Trung Hải.",
@@ -11008,31 +11098,32 @@
             "sectionId": "geo11-b30-sgk2-t3",
             "question": {
               "id": "geo11-b30-sgk2-t3-entry-v1",
-              "prompt": "Giả định dân số tăng từ 10 lên 20 triệu, tỉ trọng trẻ em giảm từ 30% xuống 20%. Số trẻ em có nhất thiết giảm không?",
+              "prompt": "Số trẻ em trong ví dụ tăng hay giảm?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Không; vì tỉ trọng và số người luôn tăng cùng nhau."
+                  "text": "Giảm từ 4 xuống 3 triệu."
                 },
                 {
                   "id": "B",
-                  "text": "Không; số trẻ em tăng từ 3 lên 4 triệu trong tình huống này."
+                  "text": "Tăng từ 3 lên 4 triệu."
                 },
                 {
                   "id": "C",
-                  "text": "Có; tỉ trọng giảm bao nhiêu thì số người giảm bấy nhiêu."
+                  "text": "Giữ nguyên 3 triệu."
                 },
                 {
                   "id": "D",
-                  "text": "Có; dân số tổng không ảnh hưởng số người từng nhóm."
+                  "text": "Giảm về 0 triệu."
                 }
               ],
               "answer": "B",
-              "hint": "Nhân dân số tổng của mỗi mốc với tỉ trọng tương ứng.",
-              "explanation": "30% của 10 là 3, 20% của 20 là 4 triệu; tỉ trọng giảm không đủ kết luận số người giảm.",
+              "hint": "Đọc lại gợi mở và tìm lựa chọn diễn đạt cùng ý. Em chưa cần nhớ kiến thức ở ngoài câu hỏi.",
+              "explanation": "Ví dụ giả định đã tính sẵn: số trẻ em từ 3 lên 4 triệu, dù tỉ lệ trẻ em giảm vì tổng dân số tăng. Tỉ lệ và số người là hai chỉ tiêu khác nhau.",
               "sourceIds": [
                 "g11-sgk-u54"
-              ]
+              ],
+              "preparation": "Ví dụ giả định đã tính sẵn: số trẻ em từ 3 lên 4 triệu, dù tỉ lệ trẻ em giảm vì tổng dân số tăng. Tỉ lệ và số người là hai chỉ tiêu khác nhau."
             },
             "keyIdeas": [
               "Dân số, lao động, thị trường và đô thị tăng nhu cầu việc làm, nước, hạ tầng, dịch vụ.",
@@ -11285,7 +11376,7 @@
             "sectionId": "geo11-b31-sgk2-t1",
             "question": {
               "id": "geo11-b31-sgk2-t1-entry-v1",
-              "prompt": "Giả định một ngành dịch vụ tăng trong quý đầu, các ngành và quý khác chưa có dữ liệu. Có đủ kết luận GDP cả năm tăng cùng tốc độ không?",
+              "prompt": "Có đủ kết luận GDP cả năm tăng cùng tốc độ không?",
               "options": [
                 {
                   "id": "A",
@@ -11310,7 +11401,8 @@
               "sourceIds": [
                 "g11-sgk-u54",
                 "g11-sa-gdp-u54"
-              ]
+              ],
+              "preparation": "Giả định một ngành dịch vụ tăng trong quý đầu, các ngành và quý khác chưa có dữ liệu. Tăng trưởng cả năm tổng hợp nhiều ngành và kì; chưa thể suy từ riêng một ngành trong một quý."
             },
             "keyIdeas": [
               "Kinh tế Nam Phi đa dạng, dịch vụ lớn nhất trong ba nhóm ngành; quy mô và tăng trưởng có diễn biến riêng.",
@@ -11322,7 +11414,7 @@
             "sectionId": "geo11-b31-sgk2-t2",
             "question": {
               "id": "geo11-b31-sgk2-t2-entry-v1",
-              "prompt": "Giả định có mỏ và đường ra cảng nhưng cơ sở chế biến thiếu điện ổn định. Khâu nào cần được đánh giá trước khi hứa tăng chế biến tại chỗ?",
+              "prompt": "Khâu nào cần được đánh giá trước khi hứa tăng chế biến tại chỗ?",
               "options": [
                 {
                   "id": "A",
@@ -11346,7 +11438,8 @@
               "explanation": "Chế biến cần phối hợp nhiều điều kiện, trong đó điện, nước và kĩ năng quan trọng; tài nguyên và cảng chưa đủ bảo đảm hiệu quả.",
               "sourceIds": [
                 "g11-sgk-u54"
-              ]
+              ],
+              "preparation": "Giả định có mỏ và đường ra cảng nhưng cơ sở chế biến thiếu điện ổn định. Chế biến cần phối hợp nhiều điều kiện, trong đó điện, nước và kĩ năng quan trọng; tài nguyên và cảng chưa đủ bảo đảm hiệu quả."
             },
             "keyIdeas": [
               "Nông sản, khoáng sản nối chế biến, vận tải, thương mại, tài chính, du lịch; điện, nước, kĩ năng, thị trường chi phối phân bố.",
