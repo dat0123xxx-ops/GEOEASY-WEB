@@ -5,6 +5,7 @@ import { Reveal } from '../../components/ui/Reveal';
 import { GeographyArtwork, MonoGlobeArtwork } from '../../components/ui/GeographyArtwork';
 import { GRADE_POSTER_THEMES } from '../../components/ui/gradePosterThemes';
 import { ContinueLearning } from './ContinueLearning';
+import {ClassroomTimer} from './ClassroomTimer';
 import { GRADES_DATA } from '../../content/curriculumData';
 import { getAllContentStats } from '../../content/contentIndex';
 
@@ -42,10 +43,7 @@ export const HomePage: React.FC = () => <div className="ge-home ge-mono-home">
       </div>
       <p className="ge-mono-catalog-note"><BookOpen size={15} aria-hidden="true"/>Mỗi bài có nguồn đối chiếu và trạng thái biên soạn. Hình trên thẻ gợi chủ đề học tập; bản đồ và số liệu nằm trong từng bài.</p>
     </section>
-    <section className="ge-mono-section ge-mono-feature" aria-labelledby="mono-explore-title">
-      <Reveal className="ge-mono-feature-art"><GeographyArtwork topic="atlas"/><span>QUAN SÁT / KHÔNG GIAN / KẾT NỐI</span></Reveal>
-      <Reveal className="ge-mono-feature-copy"><h2 id="mono-explore-title" className="ge-chip-label">Đi xa hơn trang sách</h2><h3>Thế giới có nhiều<br/>góc nhìn.</h3><p>Tìm một địa điểm trên Atlat. Mở một mô hình để nhìn bên trong Trái Đất. Rồi trở lại bài học và thử giải thích điều vừa thấy.</p><Link to="/atlat" className="ge-mono-text-link">Khám phá Atlat<ArrowUpRight size={19} aria-hidden="true"/></Link><Link to="/thu-vien-3d" className="ge-mono-text-link">Mở thư viện 3D<ArrowUpRight size={19} aria-hidden="true"/></Link></Reveal>
-    </section>
+    <ClassroomTimer/>
     <section className="ge-mono-section" aria-labelledby="mono-method-title">
       <Reveal><span className="ge-mono-kicker">02 / HỌC THEO NHỊP RIÊNG</span><h2 id="mono-method-title" className="ge-chip-label">Ba bước, một điều mới</h2></Reveal>
       <div className="ge-mono-method-rows">{[

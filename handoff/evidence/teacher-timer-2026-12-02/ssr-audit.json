@@ -1,0 +1,41 @@
+{
+  "scope": "ReactSSR structure/content only;not browser layout or fullscreen",
+  "states": 6,
+  "cases": [
+    {
+      "id": "minimum",
+      "expectedDisplay": "00:05:00",
+      "rangeAndAccessibleNamePresent": true,
+      "duplicateIds": 0
+    },
+    {
+      "id": "maximum",
+      "expectedDisplay": "03:00:00",
+      "rangeAndAccessibleNamePresent": true,
+      "duplicateIds": 0
+    },
+    {
+      "id": "running",
+      "expectedDisplay": "00:28:20",
+      "rangeAndAccessibleNamePresent": true,
+      "duplicateIds": 0
+    },
+    {
+      "id": "paused",
+      "expectedDisplay": "00:44:30",
+      "rangeAndAccessibleNamePresent": true,
+      "duplicateIds": 0
+    },
+    {
+      "id": "expired",
+      "expectedDisplay": "00:00:00",
+      "rangeAndAccessibleNamePresent": true,
+      "duplicateIds": 0
+    },
+    {
+      "id": "corrupted-storage",
+      "expectedDisplay": "00:45:00",
+      "safeFallback": true
+    }
+  ]
+}

@@ -26,6 +26,8 @@ test('Mono home keeps seven real grade destinations, review and the class anchor
   assert.ok(html.includes('href="/lop/6/geo6-b18"'));
   assert.equal((html.match(/<h1\b/g) ?? []).length, 1);
   assert.match(html, /aria-label="GEOEASY"/);
+  assert.ok(html.includes('id="dong-ho-kiem-tra"'));
+  assert.ok(!html.includes('Đi xa hơn trang sách'));
 });
 
 test('all decorative poster and globe references resolve to unique SVG definitions', () => {
@@ -52,7 +54,7 @@ test('each grade keeps the same curriculum artwork and live subtitle on home and
   const html = home();
   const expectedTopics = ['earth', 'continents', 'vietnam-nature', 'vietnam-economy', 'geography-systems', 'world-connections', 'vietnam-regions'];
   const homeScenes = [...html.matchAll(/data-poster-scene="([^"]+)"/g)].map(match => match[1]);
-  assert.deepEqual(homeScenes, [...expectedTopics, 'review', 'atlas']);
+  assert.deepEqual(homeScenes, [...expectedTopics, 'review']);
   for (const [index, grade] of ([6, 7, 8, 9, 10, 11, 12] as const).entries()) {
     const card = renderToStaticMarkup(createElement(MemoryRouter, null, createElement(GradeCard, { curriculum: GRADES_DATA[grade] })));
     assert.ok(card.includes(`data-poster-scene="${expectedTopics[index]}"`));
