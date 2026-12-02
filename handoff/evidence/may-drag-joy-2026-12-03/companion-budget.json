@@ -1,0 +1,47 @@
+{
+  "method": "Static import graph plus automatically mounted lazy companion closure; gzip9 code bytes, not browser timing",
+  "sourceCommit": "dbf5fa2a9331fde20e6af9c7509ccce1f18a955f",
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "staticRouteGzip9Bytes": 125740,
+      "automountedCompanionExtraGzip9Bytes": 6223,
+      "routeWithCompanionGzip9Bytes": 131963,
+      "budget": 135000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-DC_TRiCx.js"
+      ]
+    },
+    {
+      "route": "/atlat/g01",
+      "staticRouteGzip9Bytes": 171927,
+      "automountedCompanionExtraGzip9Bytes": 6223,
+      "routeWithCompanionGzip9Bytes": 178150,
+      "budget": 200000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-DC_TRiCx.js"
+      ]
+    },
+    {
+      "route": "/trai-dat-3d",
+      "staticRouteGzip9Bytes": 297927,
+      "automountedCompanionExtraGzip9Bytes": 6223,
+      "routeWithCompanionGzip9Bytes": 304150,
+      "budget": 325000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-DC_TRiCx.js"
+      ]
+    }
+  ],
+  "companionChunk": "assets/RoamingMascot-DC_TRiCx.js",
+  "companionFiles": [
+    "assets/RoamingMascot-DC_TRiCx.js",
+    "assets/createLucideIcon-kETPr3HV.js",
+    "assets/curriculumData-4qrPnT6h.js",
+    "assets/index-DHbY4Did.js",
+    "assets/jsx-runtime-DyZJNswf.js"
+  ]
+}

@@ -1,0 +1,1406 @@
+{
+  "method": "Rolldown1.2.16 AST static-import closure;gzip9 summed per emitted file. Build code requirement only,not observed network/browser/device timings.",
+  "parser": "existing Vite/Rolldown dependency;no new package",
+  "verifiedSource": "dbf5fa2a9331fde20e6af9c7509ccce1f18a955f",
+  "fileCount": 102,
+  "models": [
+    {
+      "id": "solar",
+      "page": "assets/SolarLearningPage-C1w1Xv4z.js",
+      "scene": "assets/SolarScene-_U3pX_eZ.js",
+      "cold2DCodeGzip9Bytes": 116613,
+      "cold3DCodeGzip9Bytes": 275905,
+      "deferredRendererCodeGzip9Bytes": 159292,
+      "fallbackExcludesRenderer": true,
+      "jsFiles2D": [
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/SolarLearningPage-C1w1Xv4z.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/solarGeometry-C2G2nShm.js",
+        "assets/solarNavigation-DBojZYFc.js"
+      ],
+      "jsFiles3D": [
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/SolarLearningPage-C1w1Xv4z.js",
+        "assets/SolarScene-_U3pX_eZ.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/solarGeometry-C2G2nShm.js",
+        "assets/solarNavigation-DBojZYFc.js"
+      ]
+    },
+    {
+      "id": "terrain",
+      "page": "assets/TerrainLearningPage-D93BF8uj.js",
+      "scene": "assets/TerrainScene-BjAFYrxu.js",
+      "cold2DCodeGzip9Bytes": 119049,
+      "cold3DCodeGzip9Bytes": 278663,
+      "deferredRendererCodeGzip9Bytes": 159614,
+      "fallbackExcludesRenderer": true,
+      "jsFiles2D": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/TerrainLearningPage-D93BF8uj.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/terrainGeometry-orX6hT5z.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/useAnimationClock-CIetASyg.js"
+      ],
+      "jsFiles3D": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/TerrainLearningPage-D93BF8uj.js",
+        "assets/TerrainScene-BjAFYrxu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/terrainGeometry-orX6hT5z.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/useAnimationClock-CIetASyg.js"
+      ]
+    },
+    {
+      "id": "water",
+      "page": "assets/WaterLearningPage-DTwSh5Df.js",
+      "scene": "assets/WaterScene-D-jIHO79.js",
+      "cold2DCodeGzip9Bytes": 132048,
+      "cold3DCodeGzip9Bytes": 293165,
+      "deferredRendererCodeGzip9Bytes": 161117,
+      "fallbackExcludesRenderer": true,
+      "jsFiles2D": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/WaterLearningPage-DTwSh5Df.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/terrainGeometry-orX6hT5z.js",
+        "assets/useAnimationClock-CIetASyg.js",
+        "assets/waterNavigation-CclNuFZm.js"
+      ],
+      "jsFiles3D": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/TerrainScene-BjAFYrxu.js",
+        "assets/WaterLearningPage-DTwSh5Df.js",
+        "assets/WaterScene-D-jIHO79.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/terrainGeometry-orX6hT5z.js",
+        "assets/useAnimationClock-CIetASyg.js",
+        "assets/waterNavigation-CclNuFZm.js"
+      ]
+    },
+    {
+      "id": "orographic",
+      "page": "assets/OrographicLearningPage-C3dnf-_V.js",
+      "scene": "assets/OrographicScene-B6NU-Vfk.js",
+      "cold2DCodeGzip9Bytes": 125758,
+      "cold3DCodeGzip9Bytes": 288940,
+      "deferredRendererCodeGzip9Bytes": 163182,
+      "fallbackExcludesRenderer": true,
+      "jsFiles2D": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/OrographicLearningPage-C3dnf-_V.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/useAnimationClock-CIetASyg.js"
+      ],
+      "jsFiles3D": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/OrographicLearningPage-C3dnf-_V.js",
+        "assets/OrographicScene-B6NU-Vfk.js",
+        "assets/TerrainScene-BjAFYrxu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/terrainGeometry-orX6hT5z.js",
+        "assets/useAnimationClock-CIetASyg.js"
+      ]
+    }
+  ],
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 125740,
+      "budget": 135000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/GradeNoticeBanner-C5rIC51Y.js",
+        "assets/GradePage-IZjofEtb.js",
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/globe-BSscWORi.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/lessonThreeDLinks-F9teMAhM.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/search-ir_MjBkM.js",
+        "assets/solarNavigation-DBojZYFc.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/triangle-alert-C8wlVtuu.js",
+        "assets/waterNavigation-CclNuFZm.js"
+      ]
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 171927,
+      "budget": 200000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/G01MapPage-61mz1Ax1.js",
+        "assets/LearningUpdate-NG9X2QQK.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/check-DxrzaMWo.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/index-DHbY4Did.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/mountain-DDaWZT5G.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/search-ir_MjBkM.js"
+      ]
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 297927,
+      "budget": 325000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/EarthExplorePage-rmvidFjE.js",
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/chevron-up-DuT4q4FI.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/globe-BSscWORi.js",
+        "assets/index-DHbY4Did.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/triangle-alert-C8wlVtuu.js",
+        "assets/zoom-out-D8AFClP3.js"
+      ]
+    }
+  ],
+  "gradeListLoadsNoLessonBanks": true,
+  "rendererFiles": [
+    "assets/OrbitControls-DhrzgdVb.js"
+  ],
+  "files": {
+    "assets/ActivityUI-BgWTbWgV.js": {
+      "bytes": 5550,
+      "gzip9Bytes": 2321,
+      "sha256": "bb735e61920b08e2bea08c426dbb040b6810ee39394e32fdcec59ca50ab916f7"
+    },
+    "assets/EarthExplorePage-rmvidFjE.js": {
+      "bytes": 107990,
+      "gzip9Bytes": 29842,
+      "sha256": "015d9d040e10b66f81e28d2f47eb2e2b22d9980761233e2bc85b661046298c27"
+    },
+    "assets/EarthLessonFollowup-CpuNX8uR.js": {
+      "bytes": 2166,
+      "gzip9Bytes": 1069,
+      "sha256": "31c59e4eadfa9210338676e6f95f5e525e16a03ae3bf3ae361a5aa09837022c4"
+    },
+    "assets/EarthLessonFollowup-DvvJTvYy.css": {
+      "bytes": 21477,
+      "gzip9Bytes": 4237,
+      "sha256": "766aff9a8e423625c81b468fd4849279c7924821f2fff13a79bb67119fa4f140"
+    },
+    "assets/EarthSystemsPage-CB3RMJnS.js": {
+      "bytes": 2883,
+      "gzip9Bytes": 1315,
+      "sha256": "f12a39537e6465c48032d41ef4698dd7daa6b59578675d824e6f8f2f81cfafa3"
+    },
+    "assets/EarthSystemsPanel-BxLYlQox.js": {
+      "bytes": 390088,
+      "gzip9Bytes": 119103,
+      "sha256": "2e4d2728b4de223fcbecfea4605f410895f954bcbe32d8cbc5ee59099907ce6a"
+    },
+    "assets/EarthSystemsPanel-surWJXdd.css": {
+      "bytes": 13501,
+      "gzip9Bytes": 2290,
+      "sha256": "8493cc5d445b8098ef852fefa20b371a39fd96aba8d62680942df9961aa08ec3"
+    },
+    "assets/G01MapPage-61mz1Ax1.js": {
+      "bytes": 205933,
+      "gzip9Bytes": 58830,
+      "sha256": "e5b345e94cfc0b3ad3468fb236bdc3e4068e6da0d013384c6ee7846803b23447"
+    },
+    "assets/G01MapPage-P8CgwWMr.css": {
+      "bytes": 25220,
+      "gzip9Bytes": 8507,
+      "sha256": "6952eda310c2a7d160cef85cda5e2b513cdaf7d2b05b4b8b3c4ac1d8587437e0"
+    },
+    "assets/GradeNoticeBanner-C5rIC51Y.js": {
+      "bytes": 1773,
+      "gzip9Bytes": 822,
+      "sha256": "31cbf5744eeeea56d78c0a63440ca04e63a3aef1b1c5f24fd456b7b24aadbce7"
+    },
+    "assets/GradePage-IZjofEtb.js": {
+      "bytes": 16595,
+      "gzip9Bytes": 5017,
+      "sha256": "40c0710cbdc8e06e39fb938b1c04590094de57a4f731558bf9b0fe7138bb00cc"
+    },
+    "assets/HomePage-D34CuE3V.js": {
+      "bytes": 16774,
+      "gzip9Bytes": 5279,
+      "sha256": "87e72d15cb3565c73941a787aea57087c5369ef9ef4ec8c7f96022df40d33736"
+    },
+    "assets/LearningUpdate-Blr812Y1.css": {
+      "bytes": 491,
+      "gzip9Bytes": 294,
+      "sha256": "f466ba3dd9863367e4b4ce289eea4c48ad5335f398d11ba119bf110b174eea7d"
+    },
+    "assets/LearningUpdate-NG9X2QQK.js": {
+      "bytes": 8186,
+      "gzip9Bytes": 2952,
+      "sha256": "c90693c2ab0d9bdf7a916e50a306d60d4daaa91df145958cca3774bc7387fca8"
+    },
+    "assets/LessonDetailPage-B11WZcVS.js": {
+      "bytes": 198526,
+      "gzip9Bytes": 50327,
+      "sha256": "a4c5819cb4ca126a8549d66a645db92cb1437c2cc77c38cfe73fed93f1a6b67c"
+    },
+    "assets/LessonDetailPage-DKw1QeWP.css": {
+      "bytes": 53629,
+      "gzip9Bytes": 9003,
+      "sha256": "a3ea23a11ef69c0a5d437c26d4d6ee12891624782b5c948ad9440b003ebb5cdc"
+    },
+    "assets/LevelPage-DIXhm9TS.js": {
+      "bytes": 4787,
+      "gzip9Bytes": 1786,
+      "sha256": "bb325c1cb35f91d5d3f567f4c862711b6c0d5ef1c2a6126061ac5375d9a0ad52"
+    },
+    "assets/ModelPlaybackBar-B0HcS9Dq.js": {
+      "bytes": 979,
+      "gzip9Bytes": 611,
+      "sha256": "4007ebeea11e7f7f810c2921380c148f2260ad6c73d3c561ea254f0c04b11f8a"
+    },
+    "assets/ModelPlaybackBar-Bagias3K.css": {
+      "bytes": 700,
+      "gzip9Bytes": 348,
+      "sha256": "157f392ddf7f18b3b9b88bcf620118def443b6b729cd2cc78bcaf296899a55c1"
+    },
+    "assets/ModelSceneBoundary-BQpSP8Y0.js": {
+      "bytes": 318,
+      "gzip9Bytes": 235,
+      "sha256": "9804cbd473dab441faa1b990593b91068b32f9321a0e48d8121c7677d095e580"
+    },
+    "assets/OrbitControls-DhrzgdVb.js": {
+      "bytes": 636590,
+      "gzip9Bytes": 156615,
+      "sha256": "18d09f1b4d021af090380587e15bb5f38c2242a60b34d47a93733dc3b367293c"
+    },
+    "assets/OrographicLearningPage-C3dnf-_V.js": {
+      "bytes": 21569,
+      "gzip9Bytes": 7355,
+      "sha256": "9d988470148186b18a9c6b5b75188b148a642c8b5a8fc6a2d0f5ee4e82963424"
+    },
+    "assets/OrographicScene-B6NU-Vfk.js": {
+      "bytes": 2916,
+      "gzip9Bytes": 1568,
+      "sha256": "d30294cfc4a67c0851d669de5d7b963978510553affa1adfbf84af28d0fa3960"
+    },
+    "assets/ReasoningLearningPage-BHSl8Bkh.css": {
+      "bytes": 941,
+      "gzip9Bytes": 428,
+      "sha256": "46fca980e75a4011e8ad4b9bc2544fb0d006af10182358ca1487862795c3a5bd"
+    },
+    "assets/ReasoningLearningPage-Ci6Jx4XD.js": {
+      "bytes": 39221,
+      "gzip9Bytes": 11733,
+      "sha256": "e07aa4e2240314d028ba0a7cbc7baae52765e985bd7924ad6cc60494bc953bd8"
+    },
+    "assets/Reveal-Bi_Gb-sf.js": {
+      "bytes": 16044,
+      "gzip9Bytes": 5029,
+      "sha256": "22881d63da7c2b02edc8b2e85e2876190631f03f79af817637841bbae68f4eec"
+    },
+    "assets/ReviewPage-C_uTt399.js": {
+      "bytes": 43894,
+      "gzip9Bytes": 13049,
+      "sha256": "5e4b4cbf5ea1e7ed1bcad5d36b6d7c695211a70c539c970fe461d107ecceecd9"
+    },
+    "assets/ReviewPage-DyG3Va3b.css": {
+      "bytes": 28840,
+      "gzip9Bytes": 4921,
+      "sha256": "cca2a2ebdd508f82e390404aa77072a9f5841d52a4d65baadff07eeb9b7aa1e0"
+    },
+    "assets/RoamingMascot-DC_TRiCx.js": {
+      "bytes": 15975,
+      "gzip9Bytes": 6223,
+      "sha256": "7dbaf9c275b365e04259f895e540f7792a5f51f83531ca0b4d23513e53dd1e77"
+    },
+    "assets/SolarLearningPage-BLxKH3WX.css": {
+      "bytes": 3324,
+      "gzip9Bytes": 1135,
+      "sha256": "3e41d54e928a4ed22b708b6ca8924c7cf56431bcac4b192ea7a8dfd01561c6b6"
+    },
+    "assets/SolarLearningPage-C1w1Xv4z.js": {
+      "bytes": 20038,
+      "gzip9Bytes": 6570,
+      "sha256": "35efd59f10b5446efb39565e8d2e1b6a834dc9c9455559ab8d9ffe4369d9546a"
+    },
+    "assets/SolarScene-_U3pX_eZ.js": {
+      "bytes": 6690,
+      "gzip9Bytes": 2677,
+      "sha256": "6c548e26e651a5f9d218d0a734bf44ec6bb6c825c2658c9d46db82b23f3aea38"
+    },
+    "assets/TerrainLearningPage-D93BF8uj.js": {
+      "bytes": 21339,
+      "gzip9Bytes": 6914,
+      "sha256": "6140b6841eee543f01fac451ec1eef31a014673ce38d54505ef2c4befcf41f29"
+    },
+    "assets/TerrainScene-BjAFYrxu.js": {
+      "bytes": 6520,
+      "gzip9Bytes": 2999,
+      "sha256": "00618c43d689705981fd43e26b95bf6f92f0951d3cfef73569157f91f0e4507c"
+    },
+    "assets/ThreeDLibraryPage-CA6GVrGd.js": {
+      "bytes": 14982,
+      "gzip9Bytes": 5264,
+      "sha256": "263a67c20e9ff8b2df5838ee1e7dffd7dd7496690d39f942efd28a5c3d2b0c2d"
+    },
+    "assets/WaterLearningPage-DTwSh5Df.js": {
+      "bytes": 36848,
+      "gzip9Bytes": 11640,
+      "sha256": "ae8b1804a9c8a8e5bd23396e05458542988e4cdb9bf57db5ba6559dc33f87c24"
+    },
+    "assets/WaterLearningPage-vMUfVNFu.css": {
+      "bytes": 254,
+      "gzip9Bytes": 179,
+      "sha256": "355ae6325e0c3ed8d07392e91685536d5bd1787c7c51a26fc294b581bb7c9e2d"
+    },
+    "assets/WaterScene-D-jIHO79.js": {
+      "bytes": 2802,
+      "gzip9Bytes": 1503,
+      "sha256": "55b8dfba8221428e3121d62bd4cae23e9641b45d303a11673e0457b1784b2bc5"
+    },
+    "assets/book-open-Bc3k5g-Y.js": {
+      "bytes": 279,
+      "gzip9Bytes": 207,
+      "sha256": "da0d0b18c0abfa7a6e615a50aee9c269eb92a32ba00e4bab5a7f67436d315e64"
+    },
+    "assets/check-DxrzaMWo.js": {
+      "bytes": 124,
+      "gzip9Bytes": 140,
+      "sha256": "31d424f905fc12fd6b7032231bf9922dcd414807e9b88b6f582b831ba14d7b27"
+    },
+    "assets/chevron-up-DuT4q4FI.js": {
+      "bytes": 128,
+      "gzip9Bytes": 141,
+      "sha256": "8c9fbec5b16ea60daf4a2374caad755d511054c2e0a308d925431dc8cf04c889"
+    },
+    "assets/circle-question-mark-DDGPJ3AO.js": {
+      "bytes": 248,
+      "gzip9Bytes": 207,
+      "sha256": "87b8e295b3fc0c76a361b73d07208ae1e20e105397a77e582ad3dbe15521cddb"
+    },
+    "assets/contentIndex-Du4bQUvu.js": {
+      "bytes": 15802,
+      "gzip9Bytes": 1206,
+      "sha256": "cb3786d328c5caa5c0a7adf9c6f79e027ba300e68962a0a6e7328a7748475c49"
+    },
+    "assets/createLucideIcon-kETPr3HV.js": {
+      "bytes": 1186,
+      "gzip9Bytes": 689,
+      "sha256": "fca314eaf33547fd84ec6f7877cd2ec42afff2d7d01247b71a0de7c086ea655b"
+    },
+    "assets/curriculumData-4qrPnT6h.js": {
+      "bytes": 149072,
+      "gzip9Bytes": 12636,
+      "sha256": "63891d3bd02967544f1e2829b2db3aa9e8109affd1e61a5c80b9b62a1a36cb34"
+    },
+    "assets/earthLearningFlow-BkYkkaHZ.js": {
+      "bytes": 594,
+      "gzip9Bytes": 364,
+      "sha256": "00cc1b86ae7f69ee374d821d11b7e2160bd7b8d8a6a3fca3129af24d1abfe375"
+    },
+    "assets/earthSystems-FP9wGNJh.js": {
+      "bytes": 25846,
+      "gzip9Bytes": 8267,
+      "sha256": "d881ad56837c1ebb7c84ce84f164208eb8e1d394a092866ea7ed25fc1faa83c5"
+    },
+    "assets/geoeasy/earth.glb": {
+      "bytes": 22669004,
+      "gzip9Bytes": 22534678,
+      "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa"
+    },
+    "assets/geoeasy/geoeasy-logo.png": {
+      "bytes": 286550,
+      "gzip9Bytes": 253548,
+      "sha256": "8ffa601cec4aa61a4b8d1d7f05f5d96c65654ecc398618784345879cd255451c"
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-OFL.txt": {
+      "bytes": 4397,
+      "gzip9Bytes": 1981,
+      "sha256": "6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85"
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-400-normal.woff2": {
+      "bytes": 21168,
+      "gzip9Bytes": 21174,
+      "sha256": "03d1b589cff172e1a670b3573e731d3380bc326f80cf83b0d3504e3188e2e074"
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-600-normal.woff2": {
+      "bytes": 22032,
+      "gzip9Bytes": 22060,
+      "sha256": "9503dec2a7c532c8331e9600bcafea287a4fd208573b8668d85ab8d8de1863c7"
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-latin-800-normal.woff2": {
+      "bytes": 22320,
+      "gzip9Bytes": 22340,
+      "sha256": "7c5d0871188c09339a6eb46948420ed9b11f3d06ea3ff1c5d1cf41b06a3504e7"
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-400-normal.woff2": {
+      "bytes": 11532,
+      "gzip9Bytes": 11555,
+      "sha256": "dc085e2fba3414e5c5bf1e6172f921a9f81c5859946a4ed3d63c1e470d96a9e2"
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-600-normal.woff2": {
+      "bytes": 12176,
+      "gzip9Bytes": 12199,
+      "sha256": "97658c6f9a384f29a3005c3d96e2a0d1c810192cf68979071c290f5a377a9f99"
+    },
+    "assets/geoeasy/mono/fonts/be-vietnam-pro-vietnamese-800-normal.woff2": {
+      "bytes": 12404,
+      "gzip9Bytes": 12427,
+      "sha256": "26b241d1d5f489c8a65c1a3c4cdcdb48dd114a9ed7e0c0180182191f087cbe96"
+    },
+    "assets/geoeasy/mono/fonts/geist-OFL.txt": {
+      "bytes": 4387,
+      "gzip9Bytes": 1969,
+      "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f"
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-latin-ext-wght-normal.woff2": {
+      "bytes": 14696,
+      "gzip9Bytes": 14719,
+      "sha256": "1a189eb997c3e2ece68373e387afaec9e8617424186c4b1ab3cff7c54ba6223b"
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-latin-wght-normal.woff2": {
+      "bytes": 23128,
+      "gzip9Bytes": 23156,
+      "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc"
+    },
+    "assets/geoeasy/mono/fonts/geist-mono-vietnamese-wght-normal.woff2": {
+      "bytes": 7696,
+      "gzip9Bytes": 7719,
+      "sha256": "d39b60889a94a527a7f73c7988a2d6efb6c081614aef683b0b386c02d74c2175"
+    },
+    "assets/geoeasy/mono/fonts/schibsted-OFL.txt": {
+      "bytes": 4406,
+      "gzip9Bytes": 1975,
+      "sha256": "3b4f3063b6ac7c1e403e2c4a5e8ef3a58190ff83ed7b15af66511858699139ce"
+    },
+    "assets/geoeasy/mono/fonts/schibsted-grotesk-latin-wght-normal.woff2": {
+      "bytes": 46752,
+      "gzip9Bytes": 46785,
+      "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05"
+    },
+    "assets/geoeasy/mono/grid-paper-dark.svg": {
+      "bytes": 606,
+      "gzip9Bytes": 296,
+      "sha256": "74f09b0acb52cd64d0e33c04e10d4b2adc0782db85b87e5d611c343a3a38b740"
+    },
+    "assets/geoeasy/mono/grid-paper.svg": {
+      "bytes": 606,
+      "gzip9Bytes": 298,
+      "sha256": "f38af635b808235b8c3a62e8535a3f49fc1a2efd0704de8fcf7a2ae166b9ee18"
+    },
+    "assets/geoeasy/terrain-detail-normal.png": {
+      "bytes": 59282,
+      "gzip9Bytes": 59320,
+      "sha256": "a8cf9dc8d404c02470d002f258c6b1f7a45d171add0931d41d1706eeff8e4c4d"
+    },
+    "assets/globe-BSscWORi.js": {
+      "bytes": 242,
+      "gzip9Bytes": 191,
+      "sha256": "fbf01485d1e67666b4cc02643a10ef0ae165c2fd97afe4685af41b09f42dc35a"
+    },
+    "assets/grade10-BIc86T9_.js": {
+      "bytes": 666602,
+      "gzip9Bytes": 151792,
+      "sha256": "36292271fbd9b54361a74277ea4b1f776d54138a9f39e3f50c73c8c994fa513f"
+    },
+    "assets/grade11-nbSdfyh6.js": {
+      "bytes": 731427,
+      "gzip9Bytes": 176383,
+      "sha256": "800e27466cbda812bb0ad60f42ba5ffed5d548be9fb9f371c3df6a8256dde430"
+    },
+    "assets/grade12-D-AJM1Yf.js": {
+      "bytes": 799548,
+      "gzip9Bytes": 175792,
+      "sha256": "ab8183156cdc5543307793888316925bdd27759a3b0d839163c1b668dc33f03f"
+    },
+    "assets/grade6-DpexuY3Q.js": {
+      "bytes": 442544,
+      "gzip9Bytes": 102793,
+      "sha256": "cc44c23315c340849b8fe5d98ca846a6729d7c9a250bad2a11e1b42c05fcc7a5"
+    },
+    "assets/grade7-DF8s7R4N.js": {
+      "bytes": 450368,
+      "gzip9Bytes": 108380,
+      "sha256": "5bc978a77abde69816216a8a029bdf50840a4b7fd112c7e8bbf3330a69d2ad2c"
+    },
+    "assets/grade8-8ZDS7aen.js": {
+      "bytes": 257720,
+      "gzip9Bytes": 59791,
+      "sha256": "26ece324d1931cd808b6b5fe64313c573b8ce328fabe4cbd4754b52dbb6de8e5"
+    },
+    "assets/grade9-BeAdcle_.js": {
+      "bytes": 545754,
+      "gzip9Bytes": 124300,
+      "sha256": "c797235d0e4daf4ed843a83b9f228904028a42316b2cc8f53dedf69102c885a5"
+    },
+    "assets/gradeContentLoader-B7_8J_1i.js": {
+      "bytes": 595,
+      "gzip9Bytes": 364,
+      "sha256": "8fa7cc935e42026d91f632236db67853e1ef2c3521fe42ac6d388ec1af5e1a80"
+    },
+    "assets/index-DHbY4Did.js": {
+      "bytes": 292454,
+      "gzip9Bytes": 91538,
+      "sha256": "5b5a9ce30df748516d7caa909fb3b4d0d97e24139616154ab3755314c15f0190"
+    },
+    "assets/index-DOOOJGY_.css": {
+      "bytes": 150277,
+      "gzip9Bytes": 26672,
+      "sha256": "6b5c27801594a9579a3dc0f654bf753642bf676d7ba0da71bea86a58b5f2925b"
+    },
+    "assets/info-4Vdi1hTs.js": {
+      "bytes": 204,
+      "gzip9Bytes": 180,
+      "sha256": "dc6aec534e08137621971ada05813579a2405e6b81fed69794f5fbb41697fbf9"
+    },
+    "assets/jsx-runtime-DyZJNswf.js": {
+      "bytes": 8784,
+      "gzip9Bytes": 3329,
+      "sha256": "006c8c36904a2f42ac8e86d3e56badc6473450e8a3988d87f12c632a6487218b"
+    },
+    "assets/layers-ECRcasFo.js": {
+      "bytes": 421,
+      "gzip9Bytes": 243,
+      "sha256": "e552259c0ff39292dad76768653548617432522f89f21ccaca894ce6bf47bab8"
+    },
+    "assets/learningProgress-DLyNpc5S.js": {
+      "bytes": 2419,
+      "gzip9Bytes": 974,
+      "sha256": "1f29ea32bfbebea05662ec536877a063cf5696e2ba8a5d27b548006aa4db062d"
+    },
+    "assets/lessonLoader-D2u-WqjU.js": {
+      "bytes": 390879,
+      "gzip9Bytes": 106513,
+      "sha256": "5bbfd4748de56754f6e29399619559aaa7a8b48c275c01ef35bd0ff12a123033"
+    },
+    "assets/lessonThreeDLinks-F9teMAhM.js": {
+      "bytes": 1190,
+      "gzip9Bytes": 730,
+      "sha256": "b3db95509068960046da80ebda5703c7f1683c871dce5ccca3c24964eea68650"
+    },
+    "assets/map-pin-1tcnpNaw.js": {
+      "bytes": 259,
+      "gzip9Bytes": 227,
+      "sha256": "3aa47cacd77d7556c07e5b90f33b7e7c3f131e6c30a6bb597b6a25a7c466d469"
+    },
+    "assets/minimize-2-B2k-1Ssm.js": {
+      "bytes": 425,
+      "gzip9Bytes": 248,
+      "sha256": "772c331ae331fbc9c79a985d3ad11213fbfb91c518ad90b111f41dc059a5d319"
+    },
+    "assets/mountain-DDaWZT5G.js": {
+      "bytes": 136,
+      "gzip9Bytes": 150,
+      "sha256": "f461a4c07954fc405d81fe919884c6da756c6d1eab67722d25d121284d11126f"
+    },
+    "assets/orographicNavigation--4frUIly.js": {
+      "bytes": 264,
+      "gzip9Bytes": 227,
+      "sha256": "a95c2531da85d8bbb8319f31e7abc526d1a28e1b52c7e5daf7b8a2da30e4ddb6"
+    },
+    "assets/pause-IQ7jSFfL.js": {
+      "bytes": 211,
+      "gzip9Bytes": 168,
+      "sha256": "77cd12564f94324111be7934068f48a3de5e6cd97b32df1f2fe062bb6ca8f344"
+    },
+    "assets/play-Bo4apCe_.js": {
+      "bytes": 190,
+      "gzip9Bytes": 181,
+      "sha256": "f6f9d91aad09dad58f3c298a23423b20dd761b0d7a281de9f4428c00dcbcb682"
+    },
+    "assets/reasoningNavigation-BsSCFPf_.js": {
+      "bytes": 691,
+      "gzip9Bytes": 463,
+      "sha256": "383aaca1ee67e1abf702a0eb825999e97f4847aff563f2e4f1dadda1fcbcc19d"
+    },
+    "assets/rotate-ccw-BrpjSOGD.js": {
+      "bytes": 200,
+      "gzip9Bytes": 183,
+      "sha256": "eb6e2503b3db8b810c1b365057a41564d440345fe749fb6865ac052b149a5ae4"
+    },
+    "assets/search-ir_MjBkM.js": {
+      "bytes": 174,
+      "gzip9Bytes": 168,
+      "sha256": "ac250bf8dd455fd52ab44eaeb2b984b79770d54266192bec6b9c3ee92078e375"
+    },
+    "assets/solarGeometry-C2G2nShm.js": {
+      "bytes": 2003,
+      "gzip9Bytes": 1022,
+      "sha256": "d5063cb7fbb621952335c0312ecde1653e812099944b77400062df5654e9c90c"
+    },
+    "assets/solarNavigation-DBojZYFc.js": {
+      "bytes": 305,
+      "gzip9Bytes": 245,
+      "sha256": "96538b9e691a7860abd738c715cbfff8819b2b1fccf8079b54a5710899a7e743"
+    },
+    "assets/terrainGeometry-orX6hT5z.js": {
+      "bytes": 4234,
+      "gzip9Bytes": 2000,
+      "sha256": "1817dcc12ad0f66b50dcf00c96a7bc8a43dc5d2e5970d681c439e76a9ee052a8"
+    },
+    "assets/terrainLearning-BAfmnwTQ.css": {
+      "bytes": 3279,
+      "gzip9Bytes": 1077,
+      "sha256": "179f9b0da76a62002ffcc13dad27891964c53f3f92633667fded85b89b28b938"
+    },
+    "assets/terrainNavigation-Bw13wj85.js": {
+      "bytes": 293,
+      "gzip9Bytes": 226,
+      "sha256": "0383409f03af014cce76d85bce88c555a9e39b4d7e8b79d831b10a2d5bdbd418"
+    },
+    "assets/timer-7ke5t_no.js": {
+      "bytes": 489,
+      "gzip9Bytes": 319,
+      "sha256": "c15ec26149e7cea8864a53f4186b17bcabc0ddc0e741fc864225a938cd300c27"
+    },
+    "assets/triangle-alert-C8wlVtuu.js": {
+      "bytes": 265,
+      "gzip9Bytes": 217,
+      "sha256": "084f87041044dcf44cc6f5b1a89e18f01799b158252191337e152b3dfc7bacf9"
+    },
+    "assets/useAnimationClock-CIetASyg.js": {
+      "bytes": 928,
+      "gzip9Bytes": 522,
+      "sha256": "30d5b94ad4f06a997615c2ba89bad07c9a868d941731a497b5a38b8ef9a940ca"
+    },
+    "assets/waterNavigation-CclNuFZm.js": {
+      "bytes": 293,
+      "gzip9Bytes": 232,
+      "sha256": "aaa21e2fc6fa1610c8d43f52fe61dd8f8852e2afb2fa4fab466b7113979247b8"
+    },
+    "assets/zoom-out-D8AFClP3.js": {
+      "bytes": 564,
+      "gzip9Bytes": 274,
+      "sha256": "01a1962009b97dbe2acf3cc607d69efa8655980b974b026899d0312cc3d20cc2"
+    },
+    "index.html": {
+      "bytes": 1695,
+      "gzip9Bytes": 700,
+      "sha256": "d9c56a0a606a99d5d79615dce7b57506a74a6c22de74c8e22a3e3ac7d6dfc910"
+    }
+  },
+  "graph": {
+    "assets/ActivityUI-BgWTbWgV.js": {
+      "staticImports": [
+        "assets/check-DxrzaMWo.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/index-DHbY4Did.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/EarthExplorePage-rmvidFjE.js": {
+      "staticImports": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/chevron-up-DuT4q4FI.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/globe-BSscWORi.js",
+        "assets/index-DHbY4Did.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/triangle-alert-C8wlVtuu.js",
+        "assets/zoom-out-D8AFClP3.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/EarthLessonFollowup-CpuNX8uR.js": {
+      "staticImports": [
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/earthLearningFlow-BkYkkaHZ.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 1
+    },
+    "assets/EarthSystemsPage-CB3RMJnS.js": {
+      "staticImports": [
+        "assets/EarthLessonFollowup-CpuNX8uR.js",
+        "assets/EarthSystemsPanel-BxLYlQox.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/earthLearningFlow-BkYkkaHZ.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/EarthSystemsPanel-BxLYlQox.js": {
+      "staticImports": [
+        "assets/EarthLessonFollowup-CpuNX8uR.js",
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/mountain-DDaWZT5G.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/useAnimationClock-CIetASyg.js",
+        "assets/zoom-out-D8AFClP3.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/G01MapPage-61mz1Ax1.js": {
+      "staticImports": [
+        "assets/LearningUpdate-NG9X2QQK.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/check-DxrzaMWo.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/index-DHbY4Did.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/mountain-DDaWZT5G.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/search-ir_MjBkM.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/GradeNoticeBanner-C5rIC51Y.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/triangle-alert-C8wlVtuu.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/GradePage-IZjofEtb.js": {
+      "staticImports": [
+        "assets/GradeNoticeBanner-C5rIC51Y.js",
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/globe-BSscWORi.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/lessonThreeDLinks-F9teMAhM.js",
+        "assets/search-ir_MjBkM.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/HomePage-D34CuE3V.js": {
+      "staticImports": [
+        "assets/Reveal-Bi_Gb-sf.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/globe-BSscWORi.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/learningProgress-DLyNpc5S.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/timer-7ke5t_no.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/LearningUpdate-NG9X2QQK.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/LessonDetailPage-B11WZcVS.js": {
+      "staticImports": [
+        "assets/ActivityUI-BgWTbWgV.js",
+        "assets/EarthLessonFollowup-CpuNX8uR.js",
+        "assets/GradeNoticeBanner-C5rIC51Y.js",
+        "assets/LearningUpdate-NG9X2QQK.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/chevron-up-DuT4q4FI.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/earthLearningFlow-BkYkkaHZ.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/globe-BSscWORi.js",
+        "assets/index-DHbY4Did.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/learningProgress-DLyNpc5S.js",
+        "assets/lessonLoader-D2u-WqjU.js",
+        "assets/mountain-DDaWZT5G.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/reasoningNavigation-BsSCFPf_.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/solarGeometry-C2G2nShm.js",
+        "assets/solarNavigation-DBojZYFc.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/waterNavigation-CclNuFZm.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 1
+    },
+    "assets/LevelPage-DIXhm9TS.js": {
+      "staticImports": [
+        "assets/Reveal-Bi_Gb-sf.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/ModelPlaybackBar-B0HcS9Dq.js": {
+      "staticImports": [
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/ModelSceneBoundary-BQpSP8Y0.js": {
+      "staticImports": [
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/OrbitControls-DhrzgdVb.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/OrographicLearningPage-C3dnf-_V.js": {
+      "staticImports": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/useAnimationClock-CIetASyg.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 1
+    },
+    "assets/OrographicScene-B6NU-Vfk.js": {
+      "staticImports": [
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/OrographicLearningPage-C3dnf-_V.js",
+        "assets/TerrainScene-BjAFYrxu.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/ReasoningLearningPage-Ci6Jx4XD.js": {
+      "staticImports": [
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/reasoningNavigation-BsSCFPf_.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/Reveal-Bi_Gb-sf.js": {
+      "staticImports": [
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/ReviewPage-C_uTt399.js": {
+      "staticImports": [
+        "assets/ActivityUI-BgWTbWgV.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/check-DxrzaMWo.js",
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/gradeContentLoader-B7_8J_1i.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/timer-7ke5t_no.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/RoamingMascot-DC_TRiCx.js": {
+      "staticImports": [
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/SolarLearningPage-C1w1Xv4z.js": {
+      "staticImports": [
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/solarGeometry-C2G2nShm.js",
+        "assets/solarNavigation-DBojZYFc.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 1
+    },
+    "assets/SolarScene-_U3pX_eZ.js": {
+      "staticImports": [
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/solarGeometry-C2G2nShm.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/TerrainLearningPage-D93BF8uj.js": {
+      "staticImports": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/terrainGeometry-orX6hT5z.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/useAnimationClock-CIetASyg.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 1
+    },
+    "assets/TerrainScene-BjAFYrxu.js": {
+      "staticImports": [
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/terrainGeometry-orX6hT5z.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/ThreeDLibraryPage-CA6GVrGd.js": {
+      "staticImports": [
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/earthLearningFlow-BkYkkaHZ.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/lessonThreeDLinks-F9teMAhM.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/solarNavigation-DBojZYFc.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/waterNavigation-CclNuFZm.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/WaterLearningPage-DTwSh5Df.js": {
+      "staticImports": [
+        "assets/ModelPlaybackBar-B0HcS9Dq.js",
+        "assets/ModelSceneBoundary-BQpSP8Y0.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/terrainGeometry-orX6hT5z.js",
+        "assets/useAnimationClock-CIetASyg.js",
+        "assets/waterNavigation-CclNuFZm.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 1
+    },
+    "assets/WaterScene-D-jIHO79.js": {
+      "staticImports": [
+        "assets/OrbitControls-DhrzgdVb.js",
+        "assets/TerrainScene-BjAFYrxu.js",
+        "assets/WaterLearningPage-DTwSh5Df.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/terrainGeometry-orX6hT5z.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/book-open-Bc3k5g-Y.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/check-DxrzaMWo.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/chevron-up-DuT4q4FI.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/circle-question-mark-DDGPJ3AO.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/contentIndex-Du4bQUvu.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/createLucideIcon-kETPr3HV.js": {
+      "staticImports": [
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/curriculumData-4qrPnT6h.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/earthLearningFlow-BkYkkaHZ.js": {
+      "staticImports": [
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/earthSystems-FP9wGNJh.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/globe-BSscWORi.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/grade10-BIc86T9_.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/grade11-nbSdfyh6.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/grade12-D-AJM1Yf.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/grade6-DpexuY3Q.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/grade7-DF8s7R4N.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/grade8-8ZDS7aen.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/grade9-BeAdcle_.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/gradeContentLoader-B7_8J_1i.js": {
+      "staticImports": [
+        "assets/index-DHbY4Did.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 7
+    },
+    "assets/index-DHbY4Did.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/curriculumData-4qrPnT6h.js",
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 16
+    },
+    "assets/info-4Vdi1hTs.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/jsx-runtime-DyZJNswf.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/layers-ECRcasFo.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/learningProgress-DLyNpc5S.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/lessonLoader-D2u-WqjU.js": {
+      "staticImports": [
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/gradeContentLoader-B7_8J_1i.js",
+        "assets/index-DHbY4Did.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/lessonThreeDLinks-F9teMAhM.js": {
+      "staticImports": [
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/index-DHbY4Did.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/solarNavigation-DBojZYFc.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/waterNavigation-CclNuFZm.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/map-pin-1tcnpNaw.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/minimize-2-B2k-1Ssm.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/mountain-DDaWZT5G.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/orographicNavigation--4frUIly.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/pause-IQ7jSFfL.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/play-Bo4apCe_.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/reasoningNavigation-BsSCFPf_.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/rotate-ccw-BrpjSOGD.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/search-ir_MjBkM.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/solarGeometry-C2G2nShm.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/solarNavigation-DBojZYFc.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/terrainGeometry-orX6hT5z.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/terrainNavigation-Bw13wj85.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/timer-7ke5t_no.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/triangle-alert-C8wlVtuu.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/useAnimationClock-CIetASyg.js": {
+      "staticImports": [
+        "assets/jsx-runtime-DyZJNswf.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/waterNavigation-CclNuFZm.js": {
+      "staticImports": [],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    },
+    "assets/zoom-out-D8AFClP3.js": {
+      "staticImports": [
+        "assets/createLucideIcon-kETPr3HV.js"
+      ],
+      "dynamicImports": [],
+      "nonLiteralDynamicImports": 0
+    }
+  },
+  "deviceMeasurements": "pending;no cold/warm request timing,decode,GPU,FPS or memory result"
+}

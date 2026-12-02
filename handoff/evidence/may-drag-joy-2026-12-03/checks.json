@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "dbf5fa2a9331fde20e6af9c7509ccce1f18a955f",
+  "testsPassed": 487,
+  "testsFailed": 0,
+  "newTests": 7,
+  "targetTestsPassed": 21,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "drag": "primary pointer from actor;160ms hold or6px displacement;mouse/touch;viewport x/lift bounds",
+  "capture": "pet only;release/cancel/lost/disable cleanup;missing API fallback",
+  "physics": "decorative pixel gravity1800px/s2;max1300px/s;substeps120Hz;elapsed cap100ms;bounce0.24/max2;reduced motion snaps to floor",
+  "keyboard": "arrows32px;Enter/Space/Escape/blur drop",
+  "menuRemoved": true,
+  "oldMenuProductionStringsAbsent": 3,
+  "autonomousBehaviour": true,
+  "happinessMinutes": [
+    2,
+    8
+  ],
+  "happinessQualification": "foreground focused study routes;session memory;no penalty for breaks;not assessment",
+  "happinessTimerMs": 15000,
+  "visibilityControl": "header PawPrint;unmount on disable;restore from same button",
+  "preferenceKey": "geoeasy_mascot_enabled_v1",
+  "storedData": "enabled0/1only;no study time or profile",
+  "crossTabAndBlockedStorageTested": true,
+  "toggleDuringDragCleanupTested": true,
+  "singleFrameScheduler": true,
+  "poseIntervalMs": 32,
+  "noReactStatePerPointerFrame": true,
+  "pendingHoldIdentityGuard": true,
+  "lateFrameGenerationGuard": true,
+  "newDependencies": 0,
+  "newAIOrNetworkServices": 0,
+  "protectedUnchangedAppAndAssetFiles": 399,
+  "fullGradeBankFilesByteIdentical": 7,
+  "authoredLessonRevisionsPreserved": 196,
+  "allLearningStorageAndThreeDUnchanged": true,
+  "budgetsIncludingAutomountedCompanion": [
+    {
+      "route": "/lop/6",
+      "staticRouteGzip9Bytes": 125740,
+      "automountedCompanionExtraGzip9Bytes": 6223,
+      "routeWithCompanionGzip9Bytes": 131963,
+      "budget": 135000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-DC_TRiCx.js"
+      ]
+    },
+    {
+      "route": "/atlat/g01",
+      "staticRouteGzip9Bytes": 171927,
+      "automountedCompanionExtraGzip9Bytes": 6223,
+      "routeWithCompanionGzip9Bytes": 178150,
+      "budget": 200000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-DC_TRiCx.js"
+      ]
+    },
+    {
+      "route": "/trai-dat-3d",
+      "staticRouteGzip9Bytes": 297927,
+      "automountedCompanionExtraGzip9Bytes": 6223,
+      "routeWithCompanionGzip9Bytes": 304150,
+      "budget": 325000,
+      "withinBudget": true,
+      "companionExtraFiles": [
+        "assets/RoamingMascot-DC_TRiCx.js"
+      ]
+    }
+  ],
+  "localArchiveFiles": 103,
+  "localArchiveHashesVerified": 103,
+  "browserCasesRun": 0,
+  "browserQALimit": "DOM/React/pointer/capture/clock fixtures;no actual native mouse,touch,layout,screenreader,FPS or mobile device validation",
+  "academicAcceptance": "unchanged:196in_review/calibrationunverified/extension22of24/V1pending"
+}

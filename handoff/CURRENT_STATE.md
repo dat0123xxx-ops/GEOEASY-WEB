@@ -1,5 +1,11 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 03/12 — Mây kéo/thả và vui khi học, v83
+
+Theo yêu cầu mới, giữ/kéo Mây khắp viewport, thả để rơi/nảy nhẹ rồi đi tiếp; tự chơi/nghỉ/chào, **bỏ menu/form điều khiển**. Header có nút dấu chân ẩn/hiện, nhớ lựa chọn; tắt unmount toàn bộ thú và dọn capture/timer/RAF. Yêu cầu này thay quy tắc không tắt riêng thú trước đây, giữ animation còn lại. Vui tăng sau2/8phút foreground ở route học, không cộng tabẩn hoặc phạt nghỉ; chỉ bộ nhớ phiên. Có thao tác phím tương đương, reduced motion và nhường control. Source `dbf5fa2a9331fde20e6af9c7509ccce1f18a955f`; đọc `handoff/MAY_DRAG_JOY_2026-12-03.md`.
+
+487 kiểm thử/TypeScript/build và21ca mục tiêu đạt; ngân sách gồm module thú tự tải đều đạt. Gói103hash cục bộ khớp;399file cũ khác/bảybank/196revision/học–thi/3D giữ. Chưa thử browser/thiết bị thật. Giữ22/24/V1pending/196in_review/calibrationunverified/mốc03/12. Các mục dưới là lịch sử.
+
 ## 02/12 — Mây đi dạo dưới màn hình, v82
 
 Theo yêu cầu, Mây chuyển từ hero sang dải đáy viewport trên các trang; tự đi dạo/tò mò/nghỉ, theo con trỏ và chơi bóng. Bảng có bốn nút, nhận lệnh ngắn, nhớ số lần chào/chơi trong phiên, gợi ý theo route; **bộ hành vi cục bộ, không phải LLM**. Giữ hình rồng giấy Mono, reduced motion và animation mặc định. Source `f044d4809981ea512d0b925de1f2effb7a9650f3`; đọc `handoff/MAY_AUTONOMOUS_2026-12-02.md`.
