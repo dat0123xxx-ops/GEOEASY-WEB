@@ -8,7 +8,6 @@ import { ContinueLearning } from './ContinueLearning';
 import {ClassroomTimer} from './ClassroomTimer';
 import { GRADES_DATA } from '../../content/curriculumData';
 import { getAllContentStats } from '../../content/contentIndex';
-import {GeoMascot} from '../mascot/GeoMascot';
 
 const contentStats = getAllContentStats();
 const tools = [
@@ -28,7 +27,6 @@ export const HomePage: React.FC = () => <div className="ge-home ge-mono-home">
         <div className="ge-mono-meta-chips"><span>ĐỊA LÍ · LỚP 6–12</span><span>KẾT NỐI TRI THỨC</span></div>
         <div className="ge-mono-hero-actions"><Link to="/#chon-lop" className="ge-button ge-button-primary">Chọn lớp học<ArrowUpRight size={17} aria-hidden="true"/></Link><Link to="/on-tap" className="ge-button ge-button-quiet">Ôn tập<ArrowUpRight size={17} aria-hidden="true"/></Link></div>
       </div>
-      <GeoMascot/>
     </section>
     <section className="ge-mono-about ge-mono-section" aria-labelledby="mono-about-title">
       <Reveal><h2 id="mono-about-title" className="ge-chip-label">Một cách học gần gũi</h2><p className="ge-mono-about-copy">Bắt đầu từ một câu hỏi.<br/><strong>Đọc. Quan sát. Tự giải thích.</strong></p><p>Chọn lớp, đọc bài rồi thử với bản đồ, biểu đồ và mô hình. Mỗi bài học mở thêm một cách nhìn về thế giới.</p><div className="ge-mono-stats"><span><strong>{contentStats.lessons}</strong> mục học</span><span><strong>07</strong> khối lớp</span></div></Reveal>

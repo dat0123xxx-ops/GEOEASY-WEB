@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { RouteErrorBoundary } from './RouteErrorBoundary';
+import { MascotDock } from '../../features/mascot/MascotDock';
 
 export const Layout: React.FC = () => {
   const { pathname } = useLocation();
@@ -17,6 +18,7 @@ export const Layout: React.FC = () => {
         </div>
       </main>
       <Footer />
+      <MascotDock />
     </div>
   );
 };

@@ -1,0 +1,23 @@
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ mascot gaze is bounded around its own portrait and invalid geometry returns neutral (2.343573ms)
+✔ pointer bursts share one frame, never intercept clicks and leave no idle animation loop (1.615297ms)
+✔ offscreen, blur, hidden state and disposal invalidate pending gaze callbacks and release all listeners (0.596231ms)
+✔ missing or blocked observer uses visible bounds; missing frame support keeps a static usable fallback (0.709208ms)
+✔ the real mascot responds to native button activation and Escape; device reduction stops gaze without hiding the companion (66.336165ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ autonomous walk starts immediately; all poses stay finite inside resized and narrow viewports (94.887622ms)
+✔ follow stops beside the cursor, playing has an expiry and rest recovers without changing study state (0.522662ms)
+✔ commands understand Vietnamese accents; unknown input never masquerades as a generated AI answer (4.261146ms)
+✔ roaming runtime auto walks, batches pointer bursts, sleeps while engaged and never accumulates frames (3.177675ms)
+✔ blur, hidden tabs, modals, fullscreen and unmount invalidate late callbacks and restart without catch-up (2.380728ms)
+✔ underlying controls remain clickable, external typing freezes travel and reduced motion has no animation loop (0.762466ms)
+✔ React pet offers accessible controls, short-command feedback, contextual hints and Escape focus return (81.505369ms)
+✔ production entry registers reset, component and utility CSS layers in the intended order (2584.053096ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6640.922913
