@@ -2,7 +2,7 @@
 
 ## 03/12 — đọc bài bằng giọng nói
 
-Theo yêu cầu mới, bộ điều khiển loa/tắt, tạm dừng/tiếp tục và ba tốc độ dùng chung cho196bài. Đọc theo chế độ đang chọn, tôn trọng gate: mục khóa chỉ đọc thông tin nền/câu hỏi/lựa chọn; không đọc đáp án/gợi ý ẩn/lời giải. Không tự phát; đổi bài/chế độ/mởkhóa/rời trang dừng, ẩn tab tạm dừng. Web Speech ưu tiên tiếng Việt của thiết bị, có hướng dẫn khi không hỗ trợ/thiếu giọng. 504tests/typecheck/build/ba ngân sách mã đạt; chưa thử giọng/thiết bị thật. Đọc `handoff/LESSON_AUDIO_2026-12-03.md`. Giữ196revision/bank/Storage/3D/mèo/Mono/quyền riêng,22/24 và trạng thái nghiệmthu. Chờ biên nhận phát hành; nguồn GitHub duy nhất GEOEASY-WEB/main.
+Theo yêu cầu mới, bộ điều khiển loa/tắt, tạm dừng/tiếp tục và ba tốc độ dùng chung cho196bài. Đọc theo chế độ đang chọn, tôn trọng gate: mục khóa chỉ đọc thông tin nền/câu hỏi/lựa chọn; không đọc đáp án/gợi ý ẩn/lời giải. Không tự phát; đổi bài/chế độ/mởkhóa/rời trang dừng, ẩn tab tạm dừng. Web Speech ưu tiên tiếng Việt của thiết bị, có hướng dẫn khi không hỗ trợ/thiếu giọng. 504tests/typecheck/build/ba ngân sách mã đạt; chưa thử giọng/thiết bị thật. Đọc `handoff/LESSON_AUDIO_2026-12-03.md`. Giữ196revision/bank/Storage/3D/mèo/Mono/quyền riêng,22/24 và trạng thái nghiệmthu. Đã phát hành Sitesv86, source`cd80cf9b367f1b2f926c1f683334a03606396461`, biên nhận pending/publishing; nguồn GitHub duy nhất GEOEASY-WEB/main.
 
 ## 03/12 — đã chốt một kho GitHub để cập nhật
 

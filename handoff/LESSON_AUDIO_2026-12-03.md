@@ -30,4 +30,4 @@ Không thêm dependency, backend, API trả phí hoặc khóa API. Kiến thức
 
 ## Phát hành
 
-Đã kiểm tra cục bộ; thông tin source/version và biên nhận phát hành sẽ ghi sau khi công cụ trả kết quả. Cloudflare Git connection còn chưa xác nhận, không suy việc đẩy GitHub hay bản Sites là Cloudflare đã live.
+Đã phát hành **v86**, source `cd80cf9b367f1b2f926c1f683334a03606396461`, tại https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site với cùng quyền riêng cho chủ sở hữu. Biên nhận `pending` / `publishing`; không thăm dò trạng thái triển khai sau xuất bản. Source được xác nhận đồng nhất với GitHub main và nhánh nguồn Sites lúc lưu; archive103file đối chiếu đủ hash. Công cụ helper của Sites không có trên filesystem phiên này, nên đã push bằng credential tạm qua stdin/biến môi trường tiến trình và đóng gói dist + manifest, kiểm nguồn/hash thủ công; không lưu credential. Cloudflare Git connection còn chưa xác nhận, không suy việc đẩy GitHub hay bản Sites là Cloudflare đã live.
