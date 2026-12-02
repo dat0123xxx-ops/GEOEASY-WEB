@@ -1,3 +1,4 @@
+import {unlockedInquiryFixture} from './fixtures/unlockedInquiryFixture';
 import test,{after} from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
@@ -15,7 +16,7 @@ const {LessonEngine}=await import('../features/lessons/engine/LessonEngine');aft
 const escape=(text:string)=>renderToStaticMarkup(React.createElement('span',null,text)).slice(6,-7);
 test('U96 retains ten SGK headings and nine branches in both modes; all five water contexts remain reachable with U108 grade12 guide',()=>{
  const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');let mode='detailed',topics=0,branches=0;
- Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>key==='geoeasy_learning_mode_pref'?mode:null,setItem(){}}});
+ Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>(key==='geoeasy_learning_mode_pref'||key==='geoeasy_inquiry_mode_pref_v1')?mode:unlockedInquiryFixture(key),setItem(){}}});
  try{
   for(const id of WATER_LESSONS){const lesson=getLessonDetailContent(id)!,theory=WATER_THEORY_LESSONS.includes(id as typeof WATER_THEORY_LESSONS[number]);
    assert(lesson.studyGuide);assert.equal(lesson.reviewStatus,'in_review');

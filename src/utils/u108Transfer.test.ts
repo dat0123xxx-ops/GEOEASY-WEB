@@ -1,3 +1,4 @@
+import {unlockedInquiryFixture} from './fixtures/unlockedInquiryFixture';
 import test,{after} from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
@@ -32,7 +33,7 @@ test('U108 pairs keep the same arithmetic demand with new numbers and contexts; 
 });
 test('U108 keeps every heading/branch in both lesson modes and returns all three contexts to real self-check/visual anchors',()=>{
  let topics=0,branches=0;const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');let mode='detailed';
- Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>key==='geoeasy_learning_mode_pref'?mode:null,setItem(){}}});
+ Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>(key==='geoeasy_learning_mode_pref'||key==='geoeasy_inquiry_mode_pref_v1')?mode:unlockedInquiryFixture(key),setItem(){}}});
  try{for(const id of TRANSFER_LESSONS){const lesson=getLessonDetailContent(id)!;assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.studyGuide?.selfChecks.length,2);
    const sections=lesson.sections.filter(s=>!s.isApplication);topics+=sections.length;branches+=sections.reduce((n,s)=>n+(s.subsections?.length??0),0);
    assert(reasoningHref(id).includes('hoat-dong=chuyen-giao'));assert(reasoningLessonHref(id)?.endsWith('#section-self-check'));

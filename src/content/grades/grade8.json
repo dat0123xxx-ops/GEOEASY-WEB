@@ -224,6 +224,216 @@
         ],
         "note": "Đã đọc ảnh SGK học sinh, tr. 95–98, đối chiếu thứ tự các mục và nhánh ngày 15/11/2026. Nội dung diễn đạt lại; chờ giáo viên đối chiếu bản in và duyệt chuyên môn.",
         "checkedAt": "2026-11-15"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b01-sgk-1",
+            "question": {
+              "id": "geo8-b01-sgk-1-entry-v1",
+              "prompt": "Một lãnh thổ giả định ở đới nóng, cạnh biển và trong khu vực gió đổi theo mùa. Dự đoán nào nên được kiểm tra trước?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Thiên nhiên chịu tác động kết hợp vị trí đới nóng, biển và gió mùa."
+                },
+                {
+                  "id": "B",
+                  "text": "Cạnh biển thì gió lục địa không thể ảnh hưởng."
+                },
+                {
+                  "id": "C",
+                  "text": "Ở đới nóng thì địa hình không thể làm nhiệt độ khác nhau."
+                },
+                {
+                  "id": "D",
+                  "text": "Chỉ ranh giới tỉnh quyết định lượng nhiệt nhận được."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Vị trí tạo điều kiện nền; biển, luồng khí và địa hình cùng làm tự nhiên phân hoá, không do địa giới hành chính.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "vn-geography"
+              ],
+              "hint": "Tách vị trí trên Trái Đất khỏi cách chia đơn vị quản lí."
+            },
+            "keyIdeas": [
+              "Việt Nam ở rìa đông bán đảo Đông Dương, thuộc Đông Nam Á; đất liền giáp Trung Quốc, Lào, Cam-pu-chia, phía biển gắn Biển Đông.",
+              "Vị trí trong đới nóng bán cầu Bắc và khu vực gió mùa làm nước ta chịu cả tác động lục địa lẫn đại dương.",
+              "Giao lưu luồng sinh vật và gần tuyến hàng hải, hàng không tạo đa dạng tự nhiên, thuận trao đổi; địa giới hành chính không tạo tính nhiệt đới."
+            ],
+            "example": "Tìm Việt Nam trên bản đồ khu vực, đối chiếu đất liền phía tây với Biển Đông phía đông để thấy hai nguồn tác động lục địa–đại dương."
+          },
+          {
+            "sectionId": "geo8-b01-sgk-2",
+            "question": {
+              "id": "geo8-b01-sgk-2-entry-v1",
+              "prompt": "Phiếu pháp lí A ghi “chủ quyền”, B ghi “quyền chủ quyền về tài nguyên và quyền tài phán theo quy định”. Vì sao không đổi cả hai thành “chủ quyền đầy đủ”?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Hai phiếu chỉ khác cách viết, mọi quyền đều giống nhau."
+                },
+                {
+                  "id": "B",
+                  "text": "Một màu bản đồ đủ thay nội dung pháp luật của hai phiếu."
+                },
+                {
+                  "id": "C",
+                  "text": "Hai cách ghi mô tả các chế độ quyền khác nhau."
+                },
+                {
+                  "id": "D",
+                  "text": "Cứ có tài nguyên là tự mở rộng mọi quyền trên vùng nước."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Chủ quyền khác quyền chủ quyền, tài phán; các vùng biển phải được đọc theo chế độ riêng.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "sea-law"
+              ],
+              "hint": "So phạm vi hoạt động và điều kiện đi kèm mỗi loại quyền."
+            },
+            "keyIdeas": [
+              "Lãnh thổ gồm vùng đất, vùng biển và vùng trời; vùng đất có đất liền, đảo, quần đảo, phần đất liền kéo dài bắc–nam, hẹp ngang.",
+              "Bảng SGK đang đối chiếu ghi 34 tỉnh, thành phố năm 2025; số hành chính phải giữ năm, không tự coi là cập nhật hằng năm.",
+              "Nội thuỷ, lãnh hải gắn chủ quyền; vùng đặc quyền kinh tế, thềm lục địa có quyền chủ quyền, tài phán theo quy định; vùng trời không bao trùm toàn vùng đặc quyền kinh tế.",
+              "Không suy ranh giới pháp lí hay phân định từ màu nền, sơ đồ hoặc khoảng cách đơn thuần."
+            ]
+          },
+          {
+            "sectionId": "geo8-b01-sgk-3",
+            "question": {
+              "id": "geo8-b01-sgk-3-entry-v1",
+              "prompt": "Hai nơi giả định cùng vĩ độ nhưng khác độ cao, một nơi đón gió biển ẩm, nơi kia khuất núi. Nên dự đoán điều gì?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Khí hậu có thể khác vì nhiều yếu tố ngoài vĩ độ cùng tác động."
+                },
+                {
+                  "id": "B",
+                  "text": "Cùng vĩ độ thì nhiệt và mưa nhất thiết giống hệt."
+                },
+                {
+                  "id": "C",
+                  "text": "Độ cao không có vai trò khi hai nơi cùng vĩ độ."
+                },
+                {
+                  "id": "D",
+                  "text": "Chỉ hướng bắc–nam của đường hành chính tạo mưa."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Vĩ độ là điều kiện nền; độ cao, biển và sườn đón–khuất gió làm khác nhiệt–ẩm.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Các điều kiện nào chưa được giữ giống nhau ở hai điểm?"
+            },
+            "keyIdeas": [
+              "Đới nóng tạo nền nhiệt cao; gió mùa và ẩm từ Biển Đông góp phần tính nhiệt đới ẩm gió mùa, đồng thời có bão, mưa lớn.",
+              "Đất liền hẹp giúp ảnh hưởng biển vào sâu nhưng còn tuỳ hướng gió, địa hình.",
+              "Kéo dài bắc–nam, địa hình và biển tạo phân hoá theo bắc–nam, đông–tây, độ cao; cùng vĩ độ chưa chắc cùng khí hậu."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b01-review-v1-01",
+            "prompt": "Phát biểu nào xác định đúng vị trí Việt Nam?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Ở rìa đông bán đảo Đông Dương, thuộc Đông Nam Á và gắn với Biển Đông."
+              },
+              {
+                "id": "B",
+                "text": "Ở bán cầu Nam nên nhận ít nhiệt quanh năm."
+              },
+              {
+                "id": "C",
+                "text": "Ở phía tây bán đảo Đông Dương, không tiếp giáp biển."
+              },
+              {
+                "id": "D",
+                "text": "Tiếp giáp đất liền với mọi nước Đông Nam Á."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Đọc vị trí theo khu vực, hướng và quan hệ đất liền–biển; Việt Nam giáp đất liền Trung Quốc, Lào, Cam-pu-chia.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b01-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b01-review-v1-02",
+            "prompt": "Bảng SGK ghi 34 tỉnh, thành phố năm 2025. Cách dùng số và phạm vi lãnh thổ nào đúng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Coi toàn vùng đặc quyền kinh tế là vùng trời có chủ quyền đầy đủ."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ tính đất liền, loại tất cả đảo khỏi vùng đất."
+              },
+              {
+                "id": "C",
+                "text": "Bỏ năm và dùng 34 như số tự cập nhật mãi mãi."
+              },
+              {
+                "id": "D",
+                "text": "Giữ mốc 2025; phân biệt vùng đất, biển, trời và chế độ quyền trên từng vùng biển."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Số hành chính gắn thời điểm; vùng đất gồm đảo và quyền ở biển không đồng nhất, vùng trời không phủ toàn vùng đặc quyền kinh tế.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "sea-law"
+            ],
+            "sectionIds": [
+              "geo8-b01-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b01-review-v1-03",
+            "prompt": "Vì sao đất liền hẹp ngang chưa đủ kết luận mọi điểm đều nhận ảnh hưởng biển như nhau?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Còn phụ thuộc hướng gió, địa hình và vị trí từng nơi."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ số tỉnh quyết định hơi ẩm từ biển vào sâu bao nhiêu."
+              },
+              {
+                "id": "C",
+                "text": "Hẹp ngang làm mọi nơi có cùng độ cao."
+              },
+              {
+                "id": "D",
+                "text": "Biển hoàn toàn không ảnh hưởng thiên nhiên Việt Nam."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Bề ngang tạo điều kiện, còn gió và rào cản địa hình điều chỉnh mức ảnh hưởng biển.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b01-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -390,6 +600,247 @@
             ]
           }
         ]
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b02-sgk-1",
+            "question": {
+              "id": "geo8-b02-sgk-1-entry-v1",
+              "prompt": "Bản đồ giả định cho phần lớn diện tích là đồi thấp và núi thấp, chỉ ít đỉnh rất cao. Kết luận nào phù hợp?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Một đỉnh cao nhất cho biết độ cao của toàn lãnh thổ."
+                },
+                {
+                  "id": "B",
+                  "text": "Đồi núi có thể chiếm ưu thế diện tích dù phần lớn địa hình không cao."
+                },
+                {
+                  "id": "C",
+                  "text": "Có nhiều diện tích đồi núi nghĩa là hầu hết đều núi cao."
+                },
+                {
+                  "id": "D",
+                  "text": "Tỉ lệ diện tích đồi núi là tỉ lệ số đỉnh trên bản đồ."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Ưu thế diện tích và độ cao là hai khía cạnh khác nhau; Việt Nam nhiều đồi núi nhưng chủ yếu thấp.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Phân biệt diện tích mỗi dạng địa hình với độ cao của nó."
+            },
+            "keyIdeas": [
+              "Đồi núi khoảng 3/4 diện tích đất liền nhưng chủ yếu thấp; đồng bằng khoảng 1/4, không phải tỉ lệ số đỉnh hay độ cao.",
+              "Hai hướng nổi bật là tây bắc–đông nam và vòng cung; phân bậc núi–đồi–đồng bằng–bờ biển, vẫn có hướng và bậc khác.",
+              "Nóng ẩm, mưa và dòng chảy thúc đẩy phong hoá, xâm thực, bồi tụ; nước hoà tan đá vôi tạo các-xtơ.",
+              "Đê, đập, mỏ, san gạt cũng đổi bề mặt; xu hướng thấp dần ra biển không có nghĩa mọi đoạn đều xuống liên tục."
+            ],
+            "example": "Hoàng Liên Sơn nổi bật hướng tây bắc–đông nam, các cánh cung ở Đông Bắc là hướng khác; cần lần theo dãy núi trên bản đồ thay vì lấy hướng chảy một sông."
+          },
+          {
+            "sectionId": "geo8-b02-sgk-2",
+            "question": {
+              "id": "geo8-b02-sgk-2-entry-v1",
+              "prompt": "Hai đồng bằng giả định: P trong đê ít nhận phù sa trực tiếp; Q có vùng trũng thường ngập theo mùa. Khi chọn cách sử dụng đất, nên làm gì?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Cùng tên đồng bằng thì có thể dùng một lịch canh tác cho mọi nơi."
+                },
+                {
+                  "id": "B",
+                  "text": "Mặt đồng bằng luôn phẳng nên bỏ qua chỗ trũng."
+                },
+                {
+                  "id": "C",
+                  "text": "Xét riêng nước, đất và khả năng thoát ngập từng nơi."
+                },
+                {
+                  "id": "D",
+                  "text": "Trong đê nghĩa là đất luôn được bồi nhiều hơn ngoài bãi."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Cấu trúc đê, địa hình và chế độ nước tạo điều kiện khác nhau, không thể áp một phương án cho mọi đồng bằng.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "sea-law"
+              ],
+              "hint": "Theo dõi đường nước và phù sa có thể tới từng khu đất."
+            },
+            "keyIdeas": [
+              "Bốn vùng núi: Đông Bắc có cánh cung, Tây Bắc cao chia cắt; Trường Sơn Bắc hướng tây bắc–đông nam, Trường Sơn Nam có khối núi, cao nguyên xếp tầng.",
+              "Đồng bằng sông Hồng có đê, ô trũng; Cửu Long thấp rộng, sông rạch; duyên hải miền Trung thường nhỏ hẹp, vật liệu sông–biển.",
+              "Bờ biển có nơi bồi tụ, nơi mài mòn; thềm địa hình thường rộng nông hơn ở Bắc, Nam và hẹp sâu hơn ở miền Trung.",
+              "Thềm lục địa địa hình không tự xác định thềm lục địa pháp lí hoặc ranh giới quyền."
+            ]
+          },
+          {
+            "sectionId": "geo8-b02-sgk-3",
+            "question": {
+              "id": "geo8-b02-sgk-3-entry-v1",
+              "prompt": "Một địa điểm giả định có sông và độ dốc lớn. Để kết luận phù hợp xây thuỷ điện, còn cần gì?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Chỉ độ cao là suy được địa chất và mọi chi phí xây dựng."
+                },
+                {
+                  "id": "B",
+                  "text": "Chỉ độ dốc là đủ, không cần lượng nước."
+                },
+                {
+                  "id": "C",
+                  "text": "Độ cao tự cho biết trữ lượng khoáng sản và hiệu quả công trình."
+                },
+                {
+                  "id": "D",
+                  "text": "Dữ liệu dòng chảy, địa chất, tác động tới người dân và môi trường."
+                }
+              ],
+              "answer": "D",
+              "explanation": "Thuỷ điện còn phụ thuộc nguồn nước, địa chất, kinh tế và tác động; một đặc điểm địa hình chưa đủ.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Một công trình cần hoạt động bằng nguồn gì và ảnh hưởng tới ai?"
+            },
+            "keyIdeas": [
+              "Độ cao làm nhiệt nhìn chung giảm; núi kết hợp mùa và hướng gió tạo khác biệt giữa sườn, miền.",
+              "Đồi núi có lâm nghiệp, cây lâu năm, thuỷ điện, du lịch ở nơi phù hợp nhưng khó giao thông, có lũ quét, sạt lở.",
+              "Đồng bằng, biển và thềm có cơ hội riêng nhưng cần quản lí đất–nước, ô nhiễm, sinh cảnh, bão và xói lở.",
+              "Địa hình tạo điều kiện, chưa bảo đảm hiệu quả: độ cao không cho trữ lượng mỏ; có dốc chưa đủ chọn nơi làm thuỷ điện."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b02-review-v1-01",
+            "prompt": "Cách hiểu nào đúng với con số đồi núi khoảng 3/4 phần đất liền?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Đó là phần diện tích đồng bằng cao."
+              },
+              {
+                "id": "B",
+                "text": "Đó là tỉ lệ số đỉnh núi cao trên 2 000 m."
+              },
+              {
+                "id": "C",
+                "text": "Đó là độ cao trung bình của đất liền so với biển."
+              },
+              {
+                "id": "D",
+                "text": "Đó là tỉ lệ diện tích, trong đó phần lớn là đồi núi thấp."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Cần giữ mẫu số là diện tích đất liền và phân biệt ưu thế diện tích với độ cao.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b02-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b02-review-v1-02",
+            "prompt": "Cặp mô tả nào đúng với hai hướng núi nổi bật?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Hoàng Liên Sơn vòng cung; Đông Bắc chỉ tây–đông."
+              },
+              {
+                "id": "B",
+                "text": "Trường Sơn Bắc chỉ bắc–nam; mọi cánh cung nằm ở Nam Bộ."
+              },
+              {
+                "id": "C",
+                "text": "Hoàng Liên Sơn theo tây bắc–đông nam; Đông Bắc rõ hướng vòng cung."
+              },
+              {
+                "id": "D",
+                "text": "Hướng một dòng sông luôn quyết định hướng tất cả núi trong vùng."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Hướng đọc theo trục dãy núi và đặc trưng vùng, không từ một sông hay một đoạn tuyến.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b02-sgk-1",
+              "geo8-b02-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b02-review-v1-03",
+            "prompt": "Cặp mô tả nào phân biệt đúng đồng bằng lớn và duyên hải miền Trung?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Mọi đồng bằng đều do chỉ biển bồi, không có vật liệu sông."
+              },
+              {
+                "id": "B",
+                "text": "Hai châu thổ không có ô trũng hoặc nguy cơ ngập."
+              },
+              {
+                "id": "C",
+                "text": "Đồng bằng miền Trung luôn rộng hơn hai châu thổ lớn."
+              },
+              {
+                "id": "D",
+                "text": "Đồng bằng Hồng, Cửu Long gắn hệ sông lớn; duyên hải miền Trung thường hẹp, bị nhánh núi chia cắt."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Quá trình bồi tụ, nhánh núi và cấu trúc bề mặt làm các đồng bằng khác nhau.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b02-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b02-review-v1-04",
+            "prompt": "Hai sườn núi đổi vai trò đón–khuất khi gió mùa đổi hướng. Điều này cho thấy gì?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Cần nêu mùa và luồng khí, không gắn một sườn luôn mưa hay luôn khô."
+              },
+              {
+                "id": "B",
+                "text": "Mọi sườn đông luôn ẩm hơn tây bất kể gió."
+              },
+              {
+                "id": "C",
+                "text": "Độ cao của núi tự thay đổi theo hướng gió."
+              },
+              {
+                "id": "D",
+                "text": "Địa hình không liên quan phân hoá tự nhiên."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Tác động địa hình phụ thuộc luồng khí và điều kiện ẩm; hướng sườn riêng lẻ chưa đủ giải thích.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b02-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -454,6 +905,214 @@
         ],
         "note": "Đã đọc ảnh SGK học sinh, tr. 111–114, đối chiếu thứ tự các mục và nhánh ngày 15/11/2026. Nội dung diễn đạt lại; chờ giáo viên đối chiếu bản in và duyệt chuyên môn.",
         "checkedAt": "2026-11-15"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b03-sgk-1",
+            "question": {
+              "id": "geo8-b03-sgk-1-entry-v1",
+              "prompt": "Một vùng giả định có nhiều loại khoáng sản nhưng mỗi mỏ nhỏ và chất lượng chưa rõ. Nhận xét nào phù hợp?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Số loại mỏ chính là sản lượng năm hiện tại."
+                },
+                {
+                  "id": "B",
+                  "text": "Nhìn địa hình đủ xác định chất lượng mọi mỏ."
+                },
+                {
+                  "id": "C",
+                  "text": "Có nhiều loại nghĩa là mỗi loại đều vô hạn."
+                },
+                {
+                  "id": "D",
+                  "text": "Đa dạng loại chưa chứng minh nguồn cung lớn hay khai thác có hiệu quả."
+                }
+              ],
+              "answer": "D",
+              "explanation": "Cần tách số loại, trữ lượng, chất lượng và sản lượng; mỗi đại lượng cần bằng chứng riêng.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Đếm loại khoáng sản có đo được lượng quặng dùng được không?"
+            },
+            "keyIdeas": [
+              "Lịch sử địa chất dài, phức tạp tạo khoáng sản năng lượng, kim loại, phi kim; phần lớn mỏ quy mô trung bình, nhỏ.",
+              "Đa dạng loại không có nghĩa mọi loại đều nhiều hoặc dễ khai thác; khoáng sản phân bố không đều.",
+              "Cần điều tra địa chất để xác định chất lượng, trữ lượng và khả năng khai thác; bề mặt địa hình chưa đủ."
+            ],
+            "example": "Một kí hiệu mỏ sắt trên bản đồ giúp nhận loại và nơi phân bố, chưa cho trữ lượng quặng hoặc giấy phép khai thác hiện tại."
+          },
+          {
+            "sectionId": "geo8-b03-sgk-2",
+            "question": {
+              "id": "geo8-b03-sgk-2-entry-v1",
+              "prompt": "Trên bản đồ giả định, chú giải ghi tam giác là mỏ than; kí hiệu đặt tại P. Có thể suy điều gì trực tiếp?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Bản đồ thể hiện khoáng sản than tại P theo nguồn đó."
+                },
+                {
+                  "id": "B",
+                  "text": "P có trữ lượng lớn nhất cả nước."
+                },
+                {
+                  "id": "C",
+                  "text": "P đang khai thác với doanh thu cao nhất hiện tại."
+                },
+                {
+                  "id": "D",
+                  "text": "Toàn tỉnh quanh P chỉ có than và không có loại khác."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Kí hiệu cho loại và vị trí theo nguồn, không tự cung cấp quy mô hoặc tình trạng khai thác.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Đọc chính xác điều được chú giải, không thêm đại lượng chưa ghi."
+            },
+            "keyIdeas": [
+              "Ví dụ SGK: than ở Quảng Ninh, dầu khí thềm phía nam, bô-xít Tây Nguyên, a-pa-tít Lào Cai.",
+              "Sắt ở Đông Bắc, Bắc Trung Bộ; ti-tan ven biển, đá vôi nhiều miền núi Bắc và Bắc Trung Bộ, đất hiếm vùng núi Bắc theo khái quát sách.",
+              "Đọc kí hiệu, địa danh và thời điểm; bản đồ phân bố không là danh sách sản lượng, chất lượng hay giấy phép mỏ hiện tại."
+            ]
+          },
+          {
+            "sectionId": "geo8-b03-sgk-3",
+            "question": {
+              "id": "geo8-b03-sgk-3-entry-v1",
+              "prompt": "Hai phương án giả định cùng tạo 100 đơn vị kim loại dùng được: P dùng 100 mới; Q dùng 70 mới và 30 thu hồi đã dùng được, các khoản không trùng. Điều gì được hỗ trợ?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Q chắc chắn không phát sinh chất thải hoặc cần năng lượng."
+                },
+                {
+                  "id": "B",
+                  "text": "Q dùng ít hơn P 30 đơn vị kim loại mới; chưa tính được số quặng tiết kiệm."
+                },
+                {
+                  "id": "C",
+                  "text": "Q đã tiết kiệm đúng 30 đơn vị quặng bất kể hàm lượng."
+                },
+                {
+                  "id": "D",
+                  "text": "Q khiến mỏ tự tái tạo lại 30 đơn vị ngay."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Cùng lượng sản phẩm, vật liệu thu hồi thay một phần kim loại mới; đổi sang quặng cần hàm lượng và hiệu suất.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "minerals"
+              ],
+              "hint": "Phân biệt kim loại thành phẩm với quặng chưa chế biến."
+            },
+            "keyIdeas": [
+              "Khoáng sản hình thành rất chậm so với khai thác; cần thăm dò, bảo vệ nguồn chưa khai thác, giảm thất thoát, dùng tiết kiệm và tái chế phù hợp.",
+              "Kiểm soát chất thải, bảo vệ lao động và phục hồi môi trường đi cùng khai thác, chế biến.",
+              "Chiến lược Quyết định 334/QĐ-TTg năm 2023 là định hướng; tái chế không làm mỏ tự tái tạo hoặc thay mọi biện pháp bảo vệ."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b03-review-v1-01",
+            "prompt": "Vì sao cần thăm dò địa chất trước kết luận khả năng khai thác một vùng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Khoáng sản đa dạng nghĩa là không cần đánh giá môi trường."
+              },
+              {
+                "id": "B",
+                "text": "Số loại mỏ và hình dạng bề mặt chưa cho chất lượng, trữ lượng và điều kiện khai thác."
+              },
+              {
+                "id": "C",
+                "text": "Địa hình cao luôn đồng nghĩa quặng giàu."
+              },
+              {
+                "id": "D",
+                "text": "Mọi mỏ có cùng trữ lượng vì cùng ở Việt Nam."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Khả năng khai thác cần dữ liệu địa chất và điều kiện thực tế, không suy từ một dấu hiệu bề mặt.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b03-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b03-review-v1-02",
+            "prompt": "Cặp khoáng sản–nơi phân bố nào phù hợp ví dụ SGK?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Dầu khí–các cánh cung Đông Bắc; than đá–toàn bộ Tây Nguyên."
+              },
+              {
+                "id": "B",
+                "text": "Than đá–Lào Cai; a-pa-tít–Tây Nguyên."
+              },
+              {
+                "id": "C",
+                "text": "Bô-xít–thềm lục địa phía nam; a-pa-tít–Quảng Ninh."
+              },
+              {
+                "id": "D",
+                "text": "Bô-xít–Tây Nguyên; a-pa-tít–Lào Cai."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Theo khái quát sách, bô-xít tập trung Tây Nguyên và a-pa-tít ở Lào Cai; đọc theo bản đồ đúng thời điểm.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b03-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b03-review-v1-03",
+            "prompt": "Một báo cáo lấy mục tiêu chiến lược 2023 làm bằng chứng mọi mỏ đã phục hồi môi trường. Cần sửa thế nào?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Gọi mọi mục tiêu đến năm 2030 là thành quả đã đạt hiện nay."
+              },
+              {
+                "id": "B",
+                "text": "Bỏ yêu cầu kiểm soát chất thải nếu có tái chế."
+              },
+              {
+                "id": "C",
+                "text": "Phân biệt định hướng với kết quả, bổ sung bằng chứng thực hiện ở từng mỏ."
+              },
+              {
+                "id": "D",
+                "text": "Giữ nguyên vì mục tiêu luôn là kết quả đã đạt."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Chính sách định hướng hành động; mức thực hiện cần dữ liệu kiểm chứng, không tự suy từ văn bản mục tiêu.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "minerals"
+            ],
+            "sectionIds": [
+              "geo8-b03-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -588,6 +1247,208 @@
             ]
           }
         ]
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b04-sgk-1",
+            "question": {
+              "id": "geo8-b04-sgk-1-entry-v1",
+              "prompt": "Bảng giả định ghi nhiệt độ trung bình năm 24°C. Nhận xét nào có thể rút ra mà không vượt dữ kiện?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Mọi ngày trong năm đều đúng 24°C."
+                },
+                {
+                  "id": "B",
+                  "text": "Tháng lạnh nhất chắc chắn trên 24°C."
+                },
+                {
+                  "id": "C",
+                  "text": "Biết mức trung bình năm, chưa biết nhiệt từng ngày hoặc biên độ."
+                },
+                {
+                  "id": "D",
+                  "text": "Biên độ nhiệt năm bằng 24°C."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Trung bình năm tóm tắt cả năm, không thay mọi ngày hoặc biên độ tháng cao nhất–thấp nhất.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Một giá trị trung bình có buộc mọi giá trị thành phần bằng nhau không?"
+            },
+            "keyIdeas": [
+              "Nhiệt đới: trung bình năm thường trên 20°C trừ núi cao, xu hướng tăng từ bắc vào nam; không có nghĩa mọi ngày trên 20°C.",
+              "Ẩm: SGK khái quát mưa khoảng 1 500–2 000 mm/năm, độ ẩm tương đối trên 80%; mm khác %, không áp cùng trị số mọi nơi.",
+              "Đông: gió mùa Đông Bắc hoạt động từng đợt ở Bắc, đầu mùa lạnh khô, cuối có thể lạnh ẩm; phía nam Bạch Mã nổi bật Tín phong đông bắc, khác khối khí.",
+              "Hạ: gió tây nam mang ẩm cho Nam Bộ, Tây Nguyên; vượt núi có thể phơn; ven biển miền Trung thường mưa thu–đông, không cùng lịch mưa toàn quốc."
+            ],
+            "example": "Cùng hướng đông bắc, gió mùa lạnh ở miền Bắc và Tín phong phía nam Bạch Mã có thể gây tác động khác; cần xét nguồn gốc luồng khí, không chỉ tên hướng."
+          },
+          {
+            "sectionId": "geo8-b04-sgk-2",
+            "question": {
+              "id": "geo8-b04-sgk-2-entry-v1",
+              "prompt": "Hai trạm giả định khác vĩ độ, độ cao và khoảng cách biển có nhiệt độ khác nhau. Muốn giải thích, cách nào hợp lí?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Xét phối hợp các yếu tố, chưa quy toàn bộ chênh lệch cho độ cao."
+                },
+                {
+                  "id": "B",
+                  "text": "Chỉ cần biết trạm đông hơn là chắc chắn ẩm hơn."
+                },
+                {
+                  "id": "C",
+                  "text": "Một năm của hai trạm đủ xác định xu thế khí hậu dài hạn."
+                },
+                {
+                  "id": "D",
+                  "text": "Chỉ cần biết độ cao là bỏ được mọi khác biệt còn lại."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Nhiều chiều phân hoá tác động đồng thời; muốn tách một yếu tố cần phép so phù hợp.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Những yếu tố nào đã cùng thay đổi trong phép so này?"
+            },
+            "keyIdeas": [
+              "Khí hậu phân hoá bắc–nam, đông–tây và độ cao; so hai nơi cần cùng chỉ tiêu, đơn vị và thời kì.",
+              "Bạch Mã là mốc khái quát: Bắc có đông lạnh, biên độ thường lớn hơn; vùng thấp phía Nam nóng quanh năm, mưa–khô rõ.",
+              "Đông–tây chịu biển, hướng núi và gió theo mùa; không có quy tắc sườn đông luôn ẩm hơn tây.",
+              "Ba đai nhiệt đới, cận nhiệt trên núi, ôn đới trên núi: giới hạn đai thấp Bắc khoảng 600–700 m, Nam 900–1 000 m, ôn đới từ khoảng 2 600 m, không cố định mọi sườn."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b04-review-v1-01",
+            "prompt": "Dữ liệu giả định: nhiệt độ trung bình tháng cao nhất 29°C, thấp nhất 17°C. Biên độ nhiệt năm là bao nhiêu?",
+            "options": [
+              {
+                "id": "A",
+                "text": "46°C, vì cộng hai cực trị."
+              },
+              {
+                "id": "B",
+                "text": "12%, vì mọi chênh lệch đều là tỉ lệ."
+              },
+              {
+                "id": "C",
+                "text": "12°C, là hiệu hai nhiệt độ trung bình tháng cực trị."
+              },
+              {
+                "id": "D",
+                "text": "23°C, vì lấy trung bình hai cực trị."
+              }
+            ],
+            "answer": "C",
+            "explanation": "29−17 = 12°C; biên độ khác nhiệt độ trung bình năm và giữ đơn vị nhiệt.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b04-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b04-review-v1-02",
+            "prompt": "Nhận định nào giữ đúng điều kiện gió mùa ở Việt Nam?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Mọi miền đều mưa nhiều tháng 5–10 vì có gió mùa hạ."
+              },
+              {
+                "id": "B",
+                "text": "Mọi gió hướng đông bắc đều là cùng khối khí lạnh."
+              },
+              {
+                "id": "C",
+                "text": "Gió mùa Đông Bắc lạnh ở Bắc khác Tín phong cùng hướng ở phía nam Bạch Mã."
+              },
+              {
+                "id": "D",
+                "text": "Sườn khuất gió ẩm không bao giờ có thể khô nóng."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Cùng hướng chưa cùng nguồn gốc; mưa mùa và phơn phụ thuộc nơi, luồng khí và địa hình.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b04-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b04-review-v1-03",
+            "prompt": "Cặp đặc trưng nào phù hợp phân hoá bắc–nam theo mốc Bạch Mã trong bài?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Bạch Mã là ranh giới cố định cho tất cả loài và mọi ngày thời tiết."
+              },
+              {
+                "id": "B",
+                "text": "Hai miền luôn có cùng biên độ và lịch mưa ở mọi nơi."
+              },
+              {
+                "id": "C",
+                "text": "Bắc không có mùa lạnh; mọi núi cao phía Nam đều nóng như đồng bằng."
+              },
+              {
+                "id": "D",
+                "text": "Bắc có mùa đông lạnh; vùng thấp phía Nam nóng quanh năm và mùa mưa–khô rõ hơn."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Đây là mốc khái quát khí hậu, cần xét riêng núi cao và địa phương.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b04-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b04-review-v1-04",
+            "prompt": "Vì sao không dùng một mốc độ cao duy nhất để chia đai thấp trên mọi sườn Bắc và Nam?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Độ cao không ảnh hưởng nhiệt độ hay cảnh quan."
+              },
+              {
+                "id": "B",
+                "text": "Mọi nơi từ 1 600 m đều nhất thiết bắt đầu đai ôn đới."
+              },
+              {
+                "id": "C",
+                "text": "Đai khí hậu được chia theo tỉnh, không theo tự nhiên."
+              },
+              {
+                "id": "D",
+                "text": "Giới hạn khái quát khác theo miền và còn phụ thuộc điều kiện địa phương."
+              }
+            ],
+            "answer": "D",
+            "explanation": "SGK nêu đai thấp Bắc khoảng 600–700 m, Nam 900–1 000 m; ôn đới từ khoảng 2 600 m, các mốc không là vạch cố định mọi sườn.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b04-sgk-2"
+            ]
+          }
+        ]
       }
     },
     {
@@ -631,6 +1492,143 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.120 ngày 16/11/2026; giữ mục chính và nhánh đúng trang sách. Bài 5 là một hoạt động không có mục đánh số, bản đồ/biểu đồ SGK không là dữ liệu thời sự. Nội dung diễn đạt lại, chờ giáo viên đối chiếu bản in và duyệt chuyên môn.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b05-sgk-1",
+            "question": {
+              "id": "geo8-b05-sgk-1-entry-v1",
+              "prompt": "Hai biểu đồ giả định có trục bắt đầu từ 0, cột cùng cao ba vạch; trục P mỗi vạch 20 mm, Q mỗi vạch 40 mm. Cách so nào đúng?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Hai cột cho 60% và 120% độ ẩm tương đối."
+                },
+                {
+                  "id": "B",
+                  "text": "P là 120 mm, Q là 60 mm vì đảo hai thang."
+                },
+                {
+                  "id": "C",
+                  "text": "Hai cột đều 60 mm vì cùng chiều cao trên trang."
+                },
+                {
+                  "id": "D",
+                  "text": "P là 60 mm, Q là 120 mm; cùng chiều cao chưa cùng lượng mưa."
+                }
+              ],
+              "answer": "D",
+              "explanation": "Nhân số vạch với giá trị mỗi vạch trên đúng trục; kích thước hình không thay nhãn đại lượng.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "climate-method"
+              ],
+              "hint": "Tính riêng giá trị một cột theo trục của chính biểu đồ đó."
+            },
+            "keyIdeas": [
+              "Đọc tên trạm, chú giải, tháng và hai trục: hình SGK dùng đường nhiệt độ °C, cột mưa mm; thang trục giữa trạm có thể khác.",
+              "T là nhiệt độ trung bình năm, P là tổng mưa năm; biên độ là nhiệt độ tháng cao nhất trừ thấp nhất, cộng đủ 12 tháng mưa mới có tổng năm.",
+              "Hình tr.120 có Láng, Tân Sơn Hoà, Móng Cái, Điện Biên; số đọc trên hình là gần đúng, nguồn hình chưa ghi rõ thời kì nên không tự gán năm.",
+              "So cùng chỉ tiêu, trục và đơn vị; bộ tương tác GEOEASY là số giả định riêng, không phải số trạm SGK hoặc dự báo hiện tại."
+            ],
+            "example": "Ví dụ giả định hai trục bắt đầu từ 0: P mỗi vạch 50 mm, Q mỗi vạch 100 mm. Hai cột cùng cao hai vạch lần lượt là 100 và 200 mm; phải đọc thang trước khi so."
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b05-review-v1-01",
+            "prompt": "Có đủ 12 số mưa tháng và 12 nhiệt độ trung bình tháng. Phép tính nào đúng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Cộng nhiệt độ thành tổng mưa và dùng đơn vị mm."
+              },
+              {
+                "id": "B",
+                "text": "Cộng 12 lượng mưa để được tổng mưa năm; hiệu nhiệt tháng cao nhất–thấp nhất là biên độ."
+              },
+              {
+                "id": "C",
+                "text": "Trung bình hai nhiệt độ cực trị luôn là nhiệt độ trung bình năm."
+              },
+              {
+                "id": "D",
+                "text": "Lấy hai tháng mưa cực trị cộng là đủ tổng năm."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Tổng mưa dùng toàn bộ 12 tháng; biên độ dùng hai cực trị nhiệt, còn trung bình năm không lấy riêng hai cực trị.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b05-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b05-review-v1-02",
+            "prompt": "Một học sinh ước đọc cột mưa giữa hai vạch trên hình SGK. Cách ghi nào phù hợp?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Lấy chiều cao cột bằng cm gọi là mm mưa."
+              },
+              {
+                "id": "B",
+                "text": "Ghi gần đúng theo thang chia và không tự nhận là số đo chính xác."
+              },
+              {
+                "id": "C",
+                "text": "Ghi nhiều chữ số thập phân để biến ước đọc thành chính xác."
+              },
+              {
+                "id": "D",
+                "text": "Dùng giá trị từ bộ giả định GEOEASY thay cột SGK mà không chú thích."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Độ chính xác bị giới hạn bởi biểu đồ; nguồn SGK và bộ giả định là hai dữ liệu riêng.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b05-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b05-review-v1-03",
+            "prompt": "Hình SGK chưa ghi rõ thời kì lấy trung bình. Nên giới thiệu thế nào?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Coi đó là dự báo thời tiết hôm nay."
+              },
+              {
+                "id": "B",
+                "text": "Tự gắn mốc 2025 vì sách đang dùng có bản cập nhật."
+              },
+              {
+                "id": "C",
+                "text": "Kết luận biến đổi khí hậu từ riêng hình một trạm không rõ kì."
+              },
+              {
+                "id": "D",
+                "text": "Nêu đặc điểm của bộ dữ liệu trong sách và ghi thiếu thông tin thời kì, không tự gán năm."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Cần giữ giới hạn nguồn; thời kì không được tự bổ sung bằng năm xuất bản hoặc hiện tại.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "climate-method"
+            ],
+            "sectionIds": [
+              "geo8-b05-sgk-1"
+            ]
+          }
+        ]
       }
     },
     {
@@ -737,6 +1735,243 @@
             ]
           }
         ]
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b06-sgk-1",
+            "question": {
+              "id": "geo8-b06-sgk-1-entry-v1",
+              "prompt": "Mưa rơi trên sườn đồi rồi chảy qua suối vào sông chính ở tỉnh khác. Khu đồi có thuộc lưu vực sông ấy không?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Chỉ thuộc lưu vực nếu nước đi thẳng vào dòng chính, không qua phụ lưu."
+                },
+                {
+                  "id": "B",
+                  "text": "Có, nếu nước từ đó được cung cấp vào hệ thống sông."
+                },
+                {
+                  "id": "C",
+                  "text": "Không, vì lưu vực chỉ gồm phần lòng sông có nước."
+                },
+                {
+                  "id": "D",
+                  "text": "Không, vì lưu vực phải dừng ở biên giới tỉnh."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Lưu vực là diện tích cấp nước, có thể vượt ranh giới hành chính; hệ thống sông là mạng dòng chảy trong đó.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Theo đường nước đi tới đâu thay vì chỉ nhìn đường quản lí."
+            },
+            "keyIdeas": [
+              "Hệ thống sông có dòng chính, phụ lưu, chi lưu; lưu vực là diện tích cấp nước, không nhất thiết trùng tỉnh hay chỉ lòng sông.",
+              "Mạng sông khá dày, nhiều sông nhỏ; hướng nổi bật tây bắc–đông nam, vòng cung, vẫn có hướng khác; nước và phù sa không đều.",
+              "Lũ–cạn liên hệ mưa, lớp phủ, hồ và khai thác; SGK khái quát lũ Hồng 6–10, Thu Bồn 9–12, Cửu Long 7–11.",
+              "Sông Hồng có Đà, Lô và mạng nan quạt; Thu Bồn ngắn dốc; Mê Công quốc tế, Tiền–Hậu ở hạ lưu, hồ Tôn-lê Sáp góp điều tiết; lịch tháng không thay dự báo từng năm."
+            ],
+            "example": "Mùa lũ Thu Bồn theo khái quát SGK thường tháng 9–12, khác sông Hồng tháng 6–10; không lấy lịch một hệ thống áp cho cả nước hay làm dự báo lũ hôm nay."
+          },
+          {
+            "sectionId": "geo8-b06-sgk-2",
+            "question": {
+              "id": "geo8-b06-sgk-2-entry-v1",
+              "prompt": "Một hồ giả định nhận 50 đơn vị nước trong mùa nhưng chưa biết trữ đầu và nước ra. Có tính được trữ cuối không?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Chỉ cần công suất phát điện thiết kế là xác định được trữ cuối mùa."
+                },
+                {
+                  "id": "B",
+                  "text": "Chưa; thiếu trữ ban đầu và tổng lượng ra, dùng hoặc mất."
+                },
+                {
+                  "id": "C",
+                  "text": "Có, trữ cuối luôn đúng 50 đơn vị."
+                },
+                {
+                  "id": "D",
+                  "text": "Có, mọi nước tới hồ đều ở lại vĩnh viễn."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Trữ cuối bằng trữ đầu cộng dòng vào trừ dòng ra theo điều kiện; một dòng vào không phải tổng lượng trữ.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Tưởng tượng một bể vừa nhận nước vừa có van xả."
+            },
+            "keyIdeas": [
+              "Hồ, đầm có tự nhiên, nhân tạo và nước ngọt, lợ, mặn; giá trị cấp nước, thuỷ sản, du lịch, giao thông tuỳ điều kiện.",
+              "Hồ chứa có thể kết hợp nhiều mục tiêu theo thiết kế, nguồn cấp và vận hành.",
+              "Nước tới khác nước đang trữ: trữ cuối cần trữ đầu cùng mọi dòng vào–ra; lượng nhiều chưa bảo đảm sạch hoặc đủ mọi nhu cầu."
+            ]
+          },
+          {
+            "sectionId": "geo8-b06-sgk-3",
+            "question": {
+              "id": "geo8-b06-sgk-3-entry-v1",
+              "prompt": "Một giếng giả định cho nước trong mắt nhìn nhưng chưa kiểm chất lượng, mức bổ sung. Kết luận nào phù hợp?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Nước nhìn trong chứng minh trữ lượng vô hạn."
+                },
+                {
+                  "id": "B",
+                  "text": "Nước dưới đất luôn sạch nên bỏ mọi phép kiểm."
+                },
+                {
+                  "id": "C",
+                  "text": "Chưa thể coi nước luôn an toàn và khai thác không giới hạn."
+                },
+                {
+                  "id": "D",
+                  "text": "Nguồn nước ngầm hoàn toàn không liên hệ nước mặt."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Hình thức nhìn thấy không thay đo chất lượng; khả năng khai thác phụ thuộc nguồn và điều kiện liên hệ.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Hình ảnh có đo được chất hoà tan và lượng nước bổ sung không?"
+            },
+            "keyIdeas": [
+              "Nước ngầm hỗ trợ sinh hoạt, nông nghiệp, công nghiệp, nhất là nơi thiếu nước mặt; một số nguồn khoáng, nóng có giá trị dịch vụ.",
+              "Khả năng dùng tuỳ nơi và chất lượng theo mục đích; nước dưới đất không luôn sạch hoặc vô hạn.",
+              "Bảo vệ khỏi ô nhiễm, dùng tiết kiệm và phối hợp nước mặt–nước ngầm trong lưu vực."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b06-review-v1-01",
+            "prompt": "Điểm nào phân biệt đúng hệ thống sông với lưu vực?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Lưu vực luôn bằng diện tích một tỉnh."
+              },
+              {
+                "id": "B",
+                "text": "Phụ lưu chỉ là mọi hồ nhân tạo trong tỉnh."
+              },
+              {
+                "id": "C",
+                "text": "Hệ thống là mạng dòng chính–phụ lưu–chi lưu; lưu vực là phần diện tích cấp nước."
+              },
+              {
+                "id": "D",
+                "text": "Cả hai chỉ là chiều dài dòng chính."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Mạng dòng chảy và vùng cung cấp nước khác nhau nhưng liên quan chặt chẽ.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b06-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b06-review-v1-02",
+            "prompt": "Cặp lịch lũ nào đúng theo khái quát SGK, không phải dự báo năm hiện tại?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Sông Hồng thường 6–10, Thu Bồn thường 9–12."
+              },
+              {
+                "id": "B",
+                "text": "Mọi hệ thống đều đúng 6–10 hằng năm."
+              },
+              {
+                "id": "C",
+                "text": "Thu Bồn thường 1–8, sông Hồng thường 11–5."
+              },
+              {
+                "id": "D",
+                "text": "Cửu Long không có phân mùa vì có hồ Tôn-lê Sáp."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Lịch mưa và điều kiện lưu vực khác nhau tạo mùa lũ khác; vẫn biến đổi theo năm và vận hành.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b06-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b06-review-v1-03",
+            "prompt": "Cân bằng hồ giả định cùng kì, mọi lượng tính nghìn m³: trữ đầu 20, dòng vào 50, toàn bộ dòng ra và mất cộng 35, không trùng hay khoản khác. Trữ cuối bao nhiêu?",
+            "options": [
+              {
+                "id": "A",
+                "text": "35 nghìn m³."
+              },
+              {
+                "id": "B",
+                "text": "15 nghìn m³ vì lấy nước tới trừ ra mà bỏ trữ đầu."
+              },
+              {
+                "id": "C",
+                "text": "50 nghìn m³ vì đó là nước tới."
+              },
+              {
+                "id": "D",
+                "text": "70 nghìn m³ vì bỏ mọi dòng ra."
+              }
+            ],
+            "answer": "A",
+            "explanation": "20+50−35 = 35 nghìn m³; các khoản không trùng và phải cùng thời kì, đơn vị.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b06-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b06-review-v1-04",
+            "prompt": "Khi dùng nước ngầm cho sinh hoạt và tưới, yêu cầu nào có căn cứ?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Chỉ tăng số giếng là giải quyết được mọi thiếu nước."
+              },
+              {
+                "id": "B",
+                "text": "Kiểm chất lượng theo mục đích, theo dõi nguồn và phối hợp nước mặt–nước ngầm."
+              },
+              {
+                "id": "C",
+                "text": "Cùng một hình thức nước trong bảo đảm đạt mọi mục đích."
+              },
+              {
+                "id": "D",
+                "text": "Quản lí giếng độc lập hoàn toàn với ô nhiễm trong lưu vực."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Chất lượng, khả năng duy trì và liên hệ nguồn nước đều cần xét, không chỉ lượng lấy được tức thời.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b06-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -798,6 +2033,212 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.128–131 ngày 16/11/2026; ba mục chính không có nhánh đánh chữ cái. Nội dung diễn đạt lại, chờ giáo viên đối chiếu bản in và duyệt chuyên môn.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b07-sgk-1",
+            "question": {
+              "id": "geo8-b07-sgk-1-entry-v1",
+              "prompt": "Hai ruộng giả định cùng khí hậu nhưng khác đất, nước và kĩ thuật chăm sóc. Có thể dự đoán chắc năng suất bằng nhau không?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Không; các điều kiện sản xuất khác cũng tác động kết quả."
+                },
+                {
+                  "id": "B",
+                  "text": "Có, ở đới nóng mọi cây đều cho cùng sản lượng."
+                },
+                {
+                  "id": "C",
+                  "text": "Có, khí hậu quyết định duy nhất năng suất."
+                },
+                {
+                  "id": "D",
+                  "text": "Chỉ cần biết mùa là suy được lợi nhuận từng ruộng."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Khí hậu là điều kiện quan trọng, không thay đất, nước, giống, kĩ thuật và chi phí.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Phân biệt một điều kiện thuận lợi với toàn bộ điều kiện tạo kết quả."
+            },
+            "keyIdeas": [
+              "Nhiệt–ẩm tạo điều kiện nông nghiệp nhiệt đới, tăng vụ và đa dạng sản phẩm; đông lạnh phía Bắc, núi mát có thêm sản phẩm cận nhiệt, ôn đới phù hợp.",
+              "Bão, lũ, hạn, rét và sâu bệnh gây rủi ro; chọn giống, lịch vụ, chăm sóc phải kết hợp đất, nước, vốn và kĩ thuật.",
+              "Khí hậu thuận chưa bảo đảm mọi cây trồng tốt hoặc có năng suất, lợi nhuận cao."
+            ],
+            "example": "Một vùng núi mát có thể phù hợp một số cây khác vùng thấp nóng; trước khi chọn giống vẫn cần xét đất, nguồn nước và điều kiện chăm sóc tại nơi trồng."
+          },
+          {
+            "sectionId": "geo8-b07-sgk-2",
+            "question": {
+              "id": "geo8-b07-sgk-2-entry-v1",
+              "prompt": "Một điểm biển thường ít mưa trong mùa định đi, nhưng dự báo ngày đó có bão. Khi lập kế hoạch, nên dựa vào đâu?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Bỏ cảnh báo vì trung bình mùa ít mưa."
+                },
+                {
+                  "id": "B",
+                  "text": "Coi số trung bình khí hậu là dự báo đúng từng ngày."
+                },
+                {
+                  "id": "C",
+                  "text": "Chỉ dùng lượng khách của năm cũ để quyết định điều kiện đi."
+                },
+                {
+                  "id": "D",
+                  "text": "Ưu tiên dự báo, cảnh báo và hướng dẫn có hiệu lực cho thời điểm đó."
+                }
+              ],
+              "answer": "D",
+              "explanation": "Khí hậu mô tả điều kiện thường gặp, còn quyết định ngày cụ thể phải cập nhật dự báo và cảnh báo.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Số trung bình theo mùa có thay được thông tin về một ngày riêng lẻ không?"
+            },
+            "keyIdeas": [
+              "Khí hậu theo mùa, độ cao tạo nhiều loại du lịch; vùng núi mát và biển thuận hoạt động ở thời gian phù hợp.",
+              "Mưa lớn, bão, rét, nóng có thể cản trở; đặc điểm thường gặp không bảo đảm đúng thời tiết ngày đi.",
+              "Chọn hành trình phải xem dự báo, cảnh báo và hướng dẫn đang có hiệu lực, không dùng ví dụ SGK làm khuyến nghị hiện tại."
+            ]
+          },
+          {
+            "sectionId": "geo8-b07-sgk-3",
+            "question": {
+              "id": "geo8-b07-sgk-3-entry-v1",
+              "prompt": "Trong mô hình giả định, nước xả qua tua-bin vẫn chảy tới ruộng hạ lưu. Vì sao không cộng cả lượng phát điện và lượng ấy tưới ruộng như hai khoản lấy mất độc lập?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Mọi nước qua tua-bin đều biến mất hoàn toàn."
+                },
+                {
+                  "id": "B",
+                  "text": "Nước phát điện luôn bị ô nhiễm nên không cần theo dõi tiếp."
+                },
+                {
+                  "id": "C",
+                  "text": "Chỉ tính mỗi thượng lưu, bỏ mọi nhu cầu hạ lưu."
+                },
+                {
+                  "id": "D",
+                  "text": "Đó có thể là cùng nước được dùng nối tiếp; cộng như mất hai lần sẽ trùng."
+                }
+              ],
+              "answer": "D",
+              "explanation": "Sử dụng tổng hợp cần theo đường đi và lượng thật sự rời nguồn, không cộng trùng các mục đích dùng nối tiếp.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Theo một lượng nước từ đầu qua từng hoạt động rồi tới đâu."
+            },
+            "keyIdeas": [
+              "Một lưu vực phục vụ nhiều ngành và hệ sinh thái; lấy, trữ, xả thượng lưu có thể đổi lượng, chất lượng nước hạ lưu.",
+              "Sử dụng tổng hợp là phối hợp ngành, nơi và mùa: phân bổ, giảm thất thoát, xử lí thải, giữ nguồn và nhu cầu sinh thái.",
+              "Phải phân biệt nước bị lấy mất với nước xả phát điện còn chảy xuống hạ lưu, tránh cộng trùng trong cân đối."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b07-review-v1-01",
+            "prompt": "Mùa đông lạnh phía Bắc và núi cao mát tạo cơ hội gì cho nông nghiệp?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Khí hậu tự bảo đảm lợi nhuận nên không cần xét vốn."
+              },
+              {
+                "id": "B",
+                "text": "Thêm một số sản phẩm cận nhiệt, ôn đới tại nơi phù hợp nhưng vẫn phải xét đất–nước, kĩ thuật."
+              },
+              {
+                "id": "C",
+                "text": "Có mùa lạnh thì không còn rủi ro sâu bệnh hoặc rét."
+              },
+              {
+                "id": "D",
+                "text": "Mọi cây ôn đới đều thích hợp toàn bộ vùng thấp phía Nam."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Phân hoá khí hậu mở cơ hội đa dạng, không xoá các điều kiện và rủi ro sản xuất.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b07-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b07-review-v1-02",
+            "prompt": "Khi nói vùng núi mát thuận nghỉ dưỡng, nhận xét nào cần đi kèm?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Thuận lợi khí hậu vẫn có thể bị gián đoạn bởi mưa, rét hay thời tiết bất lợi cụ thể."
+              },
+              {
+                "id": "B",
+                "text": "Một ngày mưa chứng minh vùng đó không có lợi thế khí hậu."
+              },
+              {
+                "id": "C",
+                "text": "Đặc điểm khí hậu thay thế được mọi hướng dẫn hiện hành."
+              },
+              {
+                "id": "D",
+                "text": "Mát nghĩa là mọi ngày đều an toàn cho mọi hoạt động."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Lợi thế thường gặp và điều kiện thực tế từng ngày cần được phân biệt.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b07-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b07-review-v1-03",
+            "prompt": "Giả định cùng mùa, mọi lượng tính nghìn m³: có 80 dùng được; nhu cầu độc lập, không nối tiếp là sinh hoạt 30, tưới 35, hệ sinh thái 25. Đánh giá nào đúng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Tổng 90, thiếu 10 nghìn m³; cần phối hợp phân bổ và giảm nhu cầu, thất thoát."
+              },
+              {
+                "id": "B",
+                "text": "Tổng 65 vì bỏ nước cho hệ sinh thái."
+              },
+              {
+                "id": "C",
+                "text": "Thiếu 90 vì coi toàn bộ nhu cầu đều chưa có nguồn."
+              },
+              {
+                "id": "D",
+                "text": "Đủ vì chỉ cần đáp ứng ngành dùng nhiều nhất."
+              }
+            ],
+            "answer": "A",
+            "explanation": "30+35+25 = 90 nghìn m³, nhiều hơn nguồn 10 nghìn m³; điều kiện không trùng cho phép cộng và phải giữ nhu cầu hệ sinh thái.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b07-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -888,6 +2329,218 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.132–135 ngày 16/11/2026, đối chiếu mục chính và nhánh a/b/c hiện có; nội dung diễn đạt lại, số liệu hoặc mùa nước trong SGK là khái quát theo nguồn, chờ giáo viên đối chiếu bản in và duyệt chuyên môn.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b08-sgk-1",
+            "question": {
+              "id": "geo8-b08-sgk-1-entry-v1",
+              "prompt": "Một năm giả định mát hơn năm trước trong chuỗi nhiều thập kỉ có xu thế tăng. Điều này có phủ định xu thế ngay không?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Không cần đọc thời kì hay phương pháp nếu biết hai năm gần nhất."
+                },
+                {
+                  "id": "B",
+                  "text": "Không; dao động một năm có thể tồn tại trong xu thế dài hạn."
+                },
+                {
+                  "id": "C",
+                  "text": "Có, chỉ một năm đủ thay thế cả chuỗi quan trắc."
+                },
+                {
+                  "id": "D",
+                  "text": "Có, xu thế tăng đòi mọi năm đều cao hơn năm trước."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Khí hậu có biến động ngắn; kết luận dài hạn phải theo chuỗi phù hợp, không chỉ một cặp năm.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "climate-method"
+              ],
+              "hint": "So một bước biến động với hướng chung của cả dãy."
+            },
+            "keyIdeas": [
+              "Biến đổi khí hậu là thay đổi dài hạn; cần chuỗi cùng trạm, thời kì, phương pháp, không kết luận từ một ngày hoặc năm khác thường.",
+              "SGK dùng ví dụ Việt Nam 1958–2018 và bảng trạm qua các giai đoạn, là dữ liệu lịch sử không tự kéo đến hiện tại.",
+              "Xu thế tăng không buộc từng năm đều tăng; các kì dài ngắn khác nhau không được lấy trung bình giản đơn các trung bình kì để ra toàn kì."
+            ],
+            "example": "Hai giai đoạn giả định dài khác nhau có trung bình nhiệt riêng: không lấy hai trung bình cộng rồi chia 2 để đại diện toàn thời gian; phải biết số năm và cách tính nhất quán."
+          },
+          {
+            "sectionId": "geo8-b08-sgk-2",
+            "question": {
+              "id": "geo8-b08-sgk-2-entry-v1",
+              "prompt": "Hai sườn giả định cùng mưa lớn: P giữ lớp phủ, Q vừa mất phủ, bị cuốn đất nhiều hơn. Nên giải thích thế nào?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Chỉ biến đổi khí hậu giải thích toàn bộ khác biệt dù hai nơi cùng mưa."
+                },
+                {
+                  "id": "B",
+                  "text": "Mưa kết hợp tình trạng lớp phủ và địa hình, chưa quy riêng cho một nguyên nhân."
+                },
+                {
+                  "id": "C",
+                  "text": "Một lần đất bị cuốn đủ chứng minh mọi đất trong vùng giảm độ phì như nhau."
+                },
+                {
+                  "id": "D",
+                  "text": "Lớp phủ không thể ảnh hưởng vì cùng một trận mưa."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Tác động của khí hậu tương tác với bề mặt và quản lí; cần tách bằng chứng quan sát với kết luận rộng.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Yếu tố nào khác nhau giữa hai sườn ngoài lượng mưa?"
+            },
+            "keyIdeas": [
+              "Thay đổi nhiệt, mưa, bốc hơi, mực biển tác động liên kết lên nước, đất và sinh vật; mức độ còn tuỳ lưu vực, địa hình, sử dụng đất, công trình.",
+              "Mưa lớn tăng rủi ro lũ, thiếu mưa tăng thiếu nước; đất dốc mất phủ dễ xói, nóng hạn làm khô đất, mặn còn liên quan nước ngọt và điều kiện ven biển.",
+              "Loài, sinh cảnh đáp ứng khác nhau; bảo vệ nơi sống, giảm ô nhiễm và khai thác quá mức hỗ trợ thích ứng.",
+              "Không quy mọi trận lũ, đất mặn hay suy giảm loài cho riêng khí hậu; cần bằng chứng tại địa điểm."
+            ]
+          },
+          {
+            "sectionId": "geo8-b08-sgk-3",
+            "question": {
+              "id": "geo8-b08-sgk-3-entry-v1",
+              "prompt": "Giả định phương án P trực tiếp giảm khí nhà kính, Q đổi mùa vụ để tránh thiếu nước. Quan hệ nào hợp lí?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Mọi giải pháp có nước đều tự chứng minh giảm khí nhà kính."
+                },
+                {
+                  "id": "B",
+                  "text": "Q tự thay hết nhu cầu giảm phát thải."
+                },
+                {
+                  "id": "C",
+                  "text": "P bảo đảm mọi rủi ro mùa vụ chấm dứt ngay."
+                },
+                {
+                  "id": "D",
+                  "text": "P tác động nguyên nhân, Q giảm rủi ro; hai hướng bổ sung nhau."
+                }
+              ],
+              "answer": "D",
+              "explanation": "Giảm nhẹ và thích ứng khác mục tiêu trực tiếp nhưng cần phối hợp; lợi ích kèm theo phải có bằng chứng.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "g8-nasa-response-u26"
+              ],
+              "hint": "Tách điều làm khí hậu thay đổi khỏi điều giảm thiệt hại khi nó thay đổi."
+            },
+            "keyIdeas": [
+              "Giảm nhẹ là giảm phát thải khí nhà kính hoặc tăng hấp thụ; thích ứng là điều chỉnh để giảm rủi ro khí hậu.",
+              "Phân loại theo mục đích trực tiếp: tiết kiệm năng lượng hỗ trợ giảm nhẹ, lịch vụ và trữ nước phù hợp hỗ trợ thích ứng.",
+              "Một biện pháp có thể có nhiều lợi ích; bảo vệ rừng giữ các-bon và đất, nhưng tưới tiết kiệm chưa tự chứng minh giảm phát thải."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b08-review-v1-01",
+            "prompt": "Khi giới thiệu dữ liệu khí hậu SGK giai đoạn 1958–2018, cách nào đúng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Chỉ chọn năm nóng nhất để thay toàn bộ chuỗi."
+              },
+              {
+                "id": "B",
+                "text": "Lấy trung bình giản đơn các kì dài ngắn khác nhau mà không xét số năm."
+              },
+              {
+                "id": "C",
+                "text": "Giữ giai đoạn lịch sử và đọc xu thế cả chuỗi, không tự coi là kéo tới hiện tại."
+              },
+              {
+                "id": "D",
+                "text": "Bỏ hai đầu giai đoạn vì sách đang dùng là bản mới."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Nhãn thời kì và phương pháp quyết định ý nghĩa; xu thế không có nghĩa mỗi mốc đều tăng.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "climate-method"
+            ],
+            "sectionIds": [
+              "geo8-b08-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b08-review-v1-02",
+            "prompt": "Báo cáo quy mọi trận lũ, đất mặn và suy giảm loài cho riêng khí hậu. Cách sửa nào có căn cứ?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Chỉ dùng một ảnh ngập rồi kết luận chung cho mọi loại đất và loài."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ xét công trình, bỏ hoàn toàn nhiệt, mưa và bốc hơi."
+              },
+              {
+                "id": "C",
+                "text": "Dùng một nguyên nhân duy nhất cho mọi nơi vì cùng ở Việt Nam."
+              },
+              {
+                "id": "D",
+                "text": "Xét khí hậu cùng lưu vực, đất–nước, sinh cảnh và cách sử dụng ở từng địa điểm."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Khí hậu tác động liên kết lên thuỷ văn, đất và sinh vật, nhưng địa hình, lớp phủ, công trình, ô nhiễm và khai thác còn làm mức tác động khác nhau.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "climate-risk"
+            ],
+            "sectionIds": [
+              "geo8-b08-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b08-review-v1-03",
+            "prompt": "Một hệ thống tưới giảm nước dùng trên ruộng. Muốn nói nó còn giảm phát thải, cần gì?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Không cần đo vì thích ứng luôn đồng nghĩa giảm nhẹ."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ số cây trồng nhiều hơn tự chứng minh mọi phát thải giảm."
+              },
+              {
+                "id": "C",
+                "text": "Bằng chứng về năng lượng hoặc khí nhà kính liên quan, ngoài kết quả tiết kiệm nước."
+              },
+              {
+                "id": "D",
+                "text": "Chỉ có nhãn “tiết kiệm” là đủ cho mọi mục tiêu."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Giảm nhu cầu nước chủ yếu hỗ trợ thích ứng; tác động khí nhà kính nếu có cần kiểm chứng theo điều kiện.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "g8-nasa-response-u26"
+            ],
+            "sectionIds": [
+              "geo8-b08-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -978,6 +2631,248 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.136–142 ngày 16/11/2026; đối chiếu đủ mục lớn và nhánh thể hiện trong bài, diễn đạt lại cả chi tiết và ghi nhớ. Các dữ kiện, hình/sơ đồ có phạm vi nguồn riêng; verified_outline chỉ xác nhận cấu trúc, nội dung chờ giáo viên duyệt.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b09-sgk-1",
+            "question": {
+              "id": "geo8-b09-sgk-1-entry-v1",
+              "prompt": "Hai nơi giả định cùng khí hậu nhưng khác đá mẹ, độ dốc và lớp phủ. Vì sao không nên dự đoán đất giống hệt nhau?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Màu đất quyết định duy nhất độ dày và mọi chất dinh dưỡng."
+                },
+                {
+                  "id": "B",
+                  "text": "Đá mẹ và lớp phủ không tham gia quá trình tạo đất."
+                },
+                {
+                  "id": "C",
+                  "text": "Đất hình thành dưới tác động nhiều nhân tố ngoài khí hậu."
+                },
+                {
+                  "id": "D",
+                  "text": "Cùng nóng ẩm thì tất cả đất đều cùng độ phì."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Khí hậu là một nhân tố; vật liệu, địa hình, sinh vật và thời gian cùng làm tính đất khác nhau.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "g8-fao-soil-u27"
+              ],
+              "hint": "Tìm những điều kiện tạo đất chưa được giữ giống nhau."
+            },
+            "keyIdeas": [
+              "Nóng ẩm thúc đẩy phong hoá; mưa rửa trôi chất dễ tan, tích luỹ tương đối ôxit sắt, nhôm góp màu đỏ vàng feralit.",
+              "Mưa trên dốc dễ gây xói, vật liệu có thể bồi ở vùng thấp; lớp phủ và sử dụng đất làm mức tác động khác nhau.",
+              "Đá mẹ, địa hình, sinh vật, thời gian, con người cùng tạo đất; không phải mọi đất Việt Nam đều feralit hoặc dày như nhau."
+            ],
+            "example": "Hai nơi cùng khí hậu nóng ẩm nhưng khác đá mẹ và địa hình có thể có đất khác tính chất; chỉ nhìn màu đỏ chưa đủ chọn cây hay đánh giá độ phì."
+          },
+          {
+            "sectionId": "geo8-b09-sgk-2",
+            "question": {
+              "id": "geo8-b09-sgk-2-entry-v1",
+              "prompt": "Phiếu giả định ghi P là phù sa ngọt, Q là phù sa mặn và khó thoát nước. Chọn cách sử dụng thế nào?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Xét nhu cầu cây hoặc thuỷ sản cùng nước, thoát nước riêng từng nơi."
+                },
+                {
+                  "id": "B",
+                  "text": "Chỉ đổi cây mà không cần xét nguồn nước hoặc sinh cảnh."
+                },
+                {
+                  "id": "C",
+                  "text": "Q có tên phù sa nên chắc chắn không cần kiểm mặn."
+                },
+                {
+                  "id": "D",
+                  "text": "Cùng tên phù sa nên dùng đúng một giống và lịch tưới cho cả hai."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Đặc tính thực tế và nước quyết định khả năng dùng; một tên nhóm không thay đánh giá địa điểm.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Hai khu đất cùng nhóm nhưng những tính chất nào đang khác?"
+            },
+            "keyIdeas": [
+              "Feralit phổ biến trung du, núi thấp, thường đỏ vàng, chua, ít mùn; cây lâu năm, rừng, cây ăn quả phù hợp còn tuỳ khí hậu, nước, kĩ thuật.",
+              "Phù sa ở đồng bằng, thung lũng có giá trị nông nghiệp nhưng khác ngọt–phèn–mặn, bồi và thoát nước; không đồng nhất mọi nơi.",
+              "Mùn trên núi cao tích hữu cơ do phân giải chậm hơn, có thể mỏng dễ xói trên dốc; cần giữ rừng, đầu nguồn.",
+              "Mốc feralit/mùn khoảng 1 600–1 700 m là khái quát của đất, không phải ranh giới đai khí hậu; tên đất chưa đủ quyết định năng suất."
+            ]
+          },
+          {
+            "sectionId": "geo8-b09-sgk-3",
+            "question": {
+              "id": "geo8-b09-sgk-3-entry-v1",
+              "prompt": "P giả định mất đất mặt trên dốc, Q tích muối do điều kiện nước. Vì sao không áp cùng một biện pháp duy nhất?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Hai biểu hiện và nguyên nhân khác, cần giữ đất ở P và đánh giá, quản lí đất–nước ở Q."
+                },
+                {
+                  "id": "B",
+                  "text": "Một loại phân bất kì luôn chữa cả xói mòn và mặn."
+                },
+                {
+                  "id": "C",
+                  "text": "Trồng cùng một cây ở mọi đất sẽ xoá mọi nguyên nhân."
+                },
+                {
+                  "id": "D",
+                  "text": "Chỉ màu ảnh cho biết chính xác mức ô nhiễm cả hai."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Chống thoái hoá cần nối biểu hiện với nguyên nhân; giữ đất và xử lí điều kiện mặn không đồng nhất.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "g8-fao-soil-u27"
+              ],
+              "hint": "Biện pháp có tác động vào đúng quá trình gây hại ở mỗi nơi không?"
+            },
+            "keyIdeas": [
+              "Thoái hoá là giảm độ phì hoặc khả năng chức năng; có xói mòn, bạc màu, khô, mặn/phèn, úng, ô nhiễm với nguyên nhân khác nhau.",
+              "Giữ rừng, lớp phủ, canh tác theo địa hình, bổ sung hữu cơ–dinh dưỡng, kiểm soát thải và tưới–tiêu phải phù hợp dạng suy thoái.",
+              "Không có một cách chữa mọi loại; ảnh hoặc màu sắc chưa đủ kết luận ô nhiễm, cần căn cứ đất và nước."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b09-review-v1-01",
+            "prompt": "Cơ chế nào góp phần màu đỏ vàng của đất feralit trong điều kiện nóng ẩm?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Nhiệt độ một ngày tự biến mọi đất thành cùng loại."
+              },
+              {
+                "id": "B",
+                "text": "Rửa trôi chất dễ tan và tích luỹ tương đối ôxit sắt, nhôm."
+              },
+              {
+                "id": "C",
+                "text": "Mọi đất đỏ đều do phù sa sông bồi mới mỗi năm."
+              },
+              {
+                "id": "D",
+                "text": "Chỉ san gạt bề mặt là nguyên nhân tạo mọi đất feralit."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Phong hoá và rửa trôi trong nóng ẩm góp phần feralit, nhưng đất còn nhiều nhân tố khác.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "g8-fao-soil-u27"
+            ],
+            "sectionIds": [
+              "geo8-b09-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b09-review-v1-02",
+            "prompt": "Cách so ba nhóm đất nào phù hợp bài học?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Mọi đất đỏ đều tốt cho mọi cây và không cần giữ phủ."
+              },
+              {
+                "id": "B",
+                "text": "Mùn trên núi bắt đầu đúng cùng ranh giới mọi đai khí hậu."
+              },
+              {
+                "id": "C",
+                "text": "Feralit thường ở trung du, núi thấp; phù sa đồng bằng, thung lũng; mùn ở núi cao, có khác biệt trong từng nhóm."
+              },
+              {
+                "id": "D",
+                "text": "Mọi phù sa đều ngọt và cùng độ phì."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Nhóm đất có vị trí, tính chất và điều kiện dùng khác; mốc đất không đồng nhất đai khí hậu.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b09-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b09-review-v1-03",
+            "prompt": "Vì sao dùng đất mùn núi cao phải chú ý giữ rừng và đầu nguồn?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Địa hình dốc có thể làm tầng đất mỏng, dễ mất đất khi phá lớp phủ."
+              },
+              {
+                "id": "B",
+                "text": "Núi cao không có dòng chảy nên không thể xói mòn."
+              },
+              {
+                "id": "C",
+                "text": "Có nhiều mùn nghĩa là có thể bỏ mọi biện pháp bảo vệ."
+              },
+              {
+                "id": "D",
+                "text": "Đất mùn luôn dày và bằng phẳng như mọi đồng bằng."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Phân giải chậm góp tích mùn nhưng không xoá rủi ro mất đất trên dốc; giữ lớp phủ bảo vệ đất và nước.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b09-sgk-2",
+              "geo8-b09-sgk-3"
+            ]
+          },
+          {
+            "id": "geo8-b09-review-v1-04",
+            "prompt": "Để kết luận một khu đất bị ô nhiễm, bằng chứng nào thích hợp hơn chỉ ảnh màu?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Chỉ thấy úng là quy hết cho một nguyên nhân."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ gọi mọi đất vàng là nhiễm hoá chất."
+              },
+              {
+                "id": "C",
+                "text": "Chỉ biết diện tích cả tỉnh thay chất lượng đất khu khảo sát."
+              },
+              {
+                "id": "D",
+                "text": "Thông tin lấy mẫu, chỉ tiêu chất lượng và nguồn tác động phù hợp địa điểm."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Màu hoặc hình thức là dấu hiệu giới hạn; kết luận ô nhiễm cần dữ liệu chất lượng và bối cảnh.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "g8-fao-soil-u27"
+            ],
+            "sectionIds": [
+              "geo8-b09-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -1033,6 +2928,183 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.143–146 ngày 16/11/2026; đối chiếu đủ mục lớn và nhánh thể hiện trong bài, diễn đạt lại cả chi tiết và ghi nhớ. Các dữ kiện, hình/sơ đồ có phạm vi nguồn riêng; verified_outline chỉ xác nhận cấu trúc, nội dung chờ giáo viên duyệt.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b10-sgk-1",
+            "question": {
+              "id": "geo8-b10-sgk-1-entry-v1",
+              "prompt": "Khảo sát giả định cùng cách đếm cho P có 18 loài, Q có 12 loài, không đo gen. Kết luận nào đúng?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Số loài lớn hơn tự cho nguyên nhân vì sao hai nơi khác nhau."
+                },
+                {
+                  "id": "B",
+                  "text": "P hơn 6 cá thể nên số loài chưa biết."
+                },
+                {
+                  "id": "C",
+                  "text": "P hơn 6 loài trong khảo sát; chưa đủ so toàn bộ đa dạng gen."
+                },
+                {
+                  "id": "D",
+                  "text": "P có chính xác gấp 1,5 lần số gen của Q."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Đếm loài đo một khía cạnh đa dạng; không tự cho số cá thể, gen hoặc quan hệ nhân quả.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "g8-cbd-terms-u27"
+              ],
+              "hint": "Xem cuộc khảo sát thật sự đếm đối tượng gì."
+            },
+            "keyIdeas": [
+              "Đa dạng sinh học có trong loài/nguồn gen, giữa loài và hệ sinh thái; số loài khác số cá thể, đếm loài chưa đo đủ gen.",
+              "Nhiệt đới ẩm, phân hoá tự nhiên và giao lưu sinh vật góp sự phong phú Việt Nam.",
+              "Có rừng, sông hồ, đất ngập nước, ngập mặn, cỏ biển, san hô và hệ do người tạo/quản lí như ruộng, vườn, ao, rừng trồng; rừng trồng không mặc nhiên thay đủ rừng tự nhiên."
+            ],
+            "example": "Ví dụ giả định cùng cách khảo sát: nơi P ghi 20 loài, Q ghi 15 loài, P nhiều hơn 5 loài; chưa biết P có bao nhiêu biến dị di truyền trong từng loài."
+          },
+          {
+            "sectionId": "geo8-b10-sgk-2",
+            "question": {
+              "id": "geo8-b10-sgk-2-entry-v1",
+              "prompt": "Một loài giả định cần đi giữa hai mảng rừng kiếm ăn, nhưng đường mới chia cắt lối. Biện pháp nào trực tiếp xử lí sức ép ấy?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Chỉ cấm săn bắt nhưng giữ nguyên đoạn đường cắt lối qua rừng."
+                },
+                {
+                  "id": "B",
+                  "text": "Tự thả loài lạ vào hai mảng rừng để bù số loài."
+                },
+                {
+                  "id": "C",
+                  "text": "Giữ và kết nối sinh cảnh phù hợp với nhu cầu di chuyển của loài."
+                },
+                {
+                  "id": "D",
+                  "text": "Chỉ tăng số cá thể nuôi nhốt rồi bỏ nơi sống tự nhiên."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Bảo tồn cần xử lí nguyên nhân mất liên hệ sinh cảnh; nuôi nhốt hay tự thả loài không thay được chức năng đó.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "g8-cbd-insitu-u27"
+              ],
+              "hint": "Theo dõi hoạt động nào của loài đang bị rào cản ngăn lại."
+            },
+            "keyIdeas": [
+              "Mất loài, cá thể và sinh cảnh có thể mất gen, đứt quan hệ sinh thái, giảm lợi ích; sức ép gồm khai thác, ô nhiễm, chia cắt, loài xâm hại, khí hậu.",
+              "Bảo tồn cần giữ, phục hồi, kết nối nơi sống tự nhiên, quản lí khu bảo tồn và vùng xung quanh, giảm thải, săn bắt, khai thác trái phép.",
+              "Không coi mọi loài ngoại lai đều xâm hại; học sinh không tiêu thụ sản phẩm hoang dã trái phép, không tự thả loài lạ và tham gia theo hướng dẫn."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b10-review-v1-01",
+            "prompt": "Hai vườn có cùng số loài nhưng chưa khảo sát gen và hệ sinh thái. Kết luận nào đúng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Số loài là cùng đại lượng với tổng số cá thể."
+              },
+              {
+                "id": "B",
+                "text": "Một bảng đếm cho biết đầy đủ mọi chức năng hệ sinh thái."
+              },
+              {
+                "id": "C",
+                "text": "Số loài bằng nhau luôn đồng nghĩa mọi gen giống nhau."
+              },
+              {
+                "id": "D",
+                "text": "Chỉ biết bằng nhau về chỉ tiêu số loài được đếm, chưa đủ nói mọi mặt đa dạng bằng nhau."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Đa dạng có nhiều cấp; một chỉ tiêu không đo thay tất cả.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "g8-cbd-terms-u27"
+            ],
+            "sectionIds": [
+              "geo8-b10-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b10-review-v1-02",
+            "prompt": "Trồng nhiều cây một loài sau mất rừng tự nhiên có chứng minh đã thay đủ đa dạng sinh học chưa?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Đã đủ, mọi rừng trồng có thành phần giống rừng tự nhiên."
+              },
+              {
+                "id": "B",
+                "text": "Chưa; cần xem loài, nguồn gen, cấu trúc sinh cảnh và quan hệ sinh thái."
+              },
+              {
+                "id": "C",
+                "text": "Đã đủ, chỉ cần tổng số cây bằng cũ."
+              },
+              {
+                "id": "D",
+                "text": "Không cần phục hồi nơi sống nếu đã có một vườn cây."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Rừng trồng có giá trị nhưng không mặc nhiên thay đầy đủ rừng tự nhiên; bảo tồn cần xem nhiều cấp và chức năng.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "g8-cbd-terms-u27",
+              "g8-cbd-insitu-u27"
+            ],
+            "sectionIds": [
+              "geo8-b10-sgk-1",
+              "geo8-b10-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b10-review-v1-03",
+            "prompt": "Hành động nào phù hợp bảo tồn ở mức học sinh?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Coi mọi loài ngoại lai đều gây hại như nhau rồi tự loại bỏ."
+              },
+              {
+                "id": "B",
+                "text": "Thả mọi loài mua ngoài chợ vào khu bảo tồn để tăng số loài."
+              },
+              {
+                "id": "C",
+                "text": "Không mua sản phẩm hoang dã trái phép, không tự thả loài lạ và tham gia hoạt động được hướng dẫn."
+              },
+              {
+                "id": "D",
+                "text": "Chỉ giữ cá thể mà bỏ chất lượng nơi sống xung quanh."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Cần quản lí phù hợp sinh cảnh và loài; tự thả loài hoặc suy tác động chỉ từ nhãn ngoại lai đều thiếu căn cứ.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "g8-cbd-insitu-u27"
+            ],
+            "sectionIds": [
+              "geo8-b10-sgk-2"
+            ]
+          }
+        ]
       }
     },
     {
@@ -1124,6 +3196,252 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.147–151 ngày 16/11/2026; đối chiếu đủ mục lớn và nhánh thể hiện trong bài, diễn đạt lại cả chi tiết và ghi nhớ. Các dữ kiện, hình/sơ đồ có phạm vi nguồn riêng; verified_outline chỉ xác nhận cấu trúc, nội dung chờ giáo viên duyệt.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b11-sgk-1",
+            "question": {
+              "id": "geo8-b11-sgk-1-entry-v1",
+              "prompt": "Một bản đồ học tập tô cùng màu nước cho biển có nhiều quốc gia ven bờ. Từ màu ấy có thể suy toàn bộ biển thuộc một nước không?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Không; màu có thể biểu thị tự nhiên, quyền cần căn cứ pháp lí riêng."
+                },
+                {
+                  "id": "B",
+                  "text": "Chỉ tên biển đủ thay mọi đường và căn cứ pháp luật."
+                },
+                {
+                  "id": "C",
+                  "text": "Có, nước có bờ biển dài nhất tự có toàn bộ vùng nước."
+                },
+                {
+                  "id": "D",
+                  "text": "Có, màu liền nhau nghĩa là một chủ thể có mọi quyền."
+                }
+              ],
+              "answer": "A",
+              "explanation": "Biển Đông là không gian biển nhiều nước ven bờ; bản đồ tự nhiên không xác lập quyền bằng màu nền.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Chú giải đang mô tả mặt nước hay một loại ranh giới pháp lí?"
+            },
+            "keyIdeas": [
+              "Biển Đông là biển nửa kín thuộc Thái Bình Dương, giữa Đông Nam Á lục địa và hải đảo, thông các vùng nước qua eo biển.",
+              "Có nhiều nước ven biển theo SGK, cùng các vịnh, đảo, quần đảo và tuyến giao thông; toàn Biển Đông không là vùng biển riêng một nước.",
+              "Vùng biển Việt Nam có phạm vi và chế độ pháp lí riêng; màu nền bản đồ không tự xác định quyền."
+            ],
+            "example": "Một bản đồ có nền xanh chung cho Biển Đông chỉ thể hiện vùng nước; muốn đọc vùng biển Việt Nam phải xem chú giải, đường cơ sở, phân định và nguồn pháp luật liên quan."
+          },
+          {
+            "sectionId": "geo8-b11-sgk-2",
+            "question": {
+              "id": "geo8-b11-sgk-2-entry-v1",
+              "prompt": "Sơ đồ khái niệm giả định không chồng lấn ghi lãnh hải 12 hải lí từ đường cơ sở. P cách cơ sở 8, Q cách 40 hải lí theo cùng hướng ra biển. Kết luận nào đúng?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "P trong giới hạn lãnh hải, Q ngoài lãnh hải; chưa phải kết luận phân định thực tế."
+                },
+                {
+                  "id": "B",
+                  "text": "Cả P và Q trong lãnh hải vì đều dưới 200."
+                },
+                {
+                  "id": "C",
+                  "text": "Khoảng cách ấy tự tạo đường phân định với nước khác."
+                },
+                {
+                  "id": "D",
+                  "text": "P ngoài lãnh hải còn Q trong vì 40 lớn hơn 12."
+                }
+              ],
+              "answer": "A",
+              "explanation": "8<12, còn 40>12; giới hạn khái niệm lãnh hải khác vùng đặc quyền kinh tế và đường phân định, phải giữ giả thiết.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "sea-law",
+                "unclos-2",
+                "unclos-5"
+              ],
+              "hint": "So từng khoảng cách với giới hạn được nêu, rồi giữ đúng phạm vi sơ đồ."
+            },
+            "keyIdeas": [
+              "Nội thuỷ trong đường cơ sở; lãnh hải Việt Nam rộng 12 hải lí từ đường cơ sở; tiếp giáp rộng 12 hải lí từ ranh giới ngoài lãnh hải.",
+              "Vùng đặc quyền kinh tế ngoài lãnh hải, cùng lãnh hải tới giới hạn 200 hải lí từ đường cơ sở trong khái niệm bài; không cộng thành 212 hải lí.",
+              "Nội thuỷ, lãnh hải gắn chủ quyền; vùng đặc quyền kinh tế có quyền chủ quyền, tài phán và nghĩa vụ riêng; thềm lục địa pháp lí xét đáy và lòng đất, không đồng nhất khối nước.",
+              "Sơ đồ khoảng cách chỉ luyện khi giả định không chồng lấn; không tự xác lập đường phân định thực tế."
+            ]
+          },
+          {
+            "sectionId": "geo8-b11-sgk-3",
+            "question": {
+              "id": "geo8-b11-sgk-3-entry-v1",
+              "prompt": "Chú giải giả định gọi gió theo nơi xuất phát, còn dòng chảy theo đầu mũi tên. Cả hai đi từ đông bắc về tây nam. Nên đọc thế nào?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Cả hai luôn phải gọi theo nơi xuất phát là đông bắc."
+                },
+                {
+                  "id": "B",
+                  "text": "Gió đông bắc, dòng nước chảy về tây nam."
+                },
+                {
+                  "id": "C",
+                  "text": "Gió tây nam và dòng chảy về đông bắc."
+                },
+                {
+                  "id": "D",
+                  "text": "Cả hai tên đều phải gọi theo nơi tới là tây nam."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Tên gió và hướng đi của dòng nước có quy ước đọc khác; phải theo chú giải và mũi tên.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Với mỗi đại lượng, điểm đầu hay điểm tới đang được dùng đặt hướng?"
+            },
+            "keyIdeas": [
+              "Bờ biển có bãi bồi, cửa sông, bờ mài mòn, cồn cát, đầm phá, vũng vịnh; thềm địa hình thường rộng nông ở Bắc–Nam, hẹp sâu hơn ở miền Trung.",
+              "Khí hậu biển nhiệt đới gió mùa, biển điều hoà nhiệt nhưng khác bắc–nam, mùa; không thay dự báo hay hướng dẫn đi biển.",
+              "Độ muối SGK khái quát 32–33‰, không phải % hay mọi cửa sông; nhiệt, dòng biển, triều thay đổi theo nơi, mùa.",
+              "Đọc dòng nước theo đầu mũi tên, khác tên hướng gió theo nơi xuất phát; nước trồi đưa nước, dinh dưỡng từ sâu lên, triều không cùng giờ, số lần mọi nơi."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b11-review-v1-01",
+            "prompt": "Phát biểu nào phân biệt đúng Biển Đông với vùng biển Việt Nam?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Biển Đông là biển nửa kín có nhiều nước ven bờ; vùng biển Việt Nam có phạm vi, chế độ quyền riêng."
+              },
+              {
+                "id": "B",
+                "text": "Có bờ biển là tự sở hữu toàn mặt biển tới bờ đối diện."
+              },
+              {
+                "id": "C",
+                "text": "Toàn bộ Biển Đông chỉ gồm nội thuỷ của Việt Nam."
+              },
+              {
+                "id": "D",
+                "text": "Mọi vùng nước cùng màu đều có cùng một chế độ chủ quyền."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Không đồng nhất một biển tự nhiên với phạm vi quyền của một quốc gia.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b11-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b11-review-v1-02",
+            "prompt": "Cách đo nào đúng trong khái niệm pháp lí bài học?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Tiếp giáp 12 hải lí từ đường cơ sở nên trùng hoàn toàn lãnh hải."
+              },
+              {
+                "id": "B",
+                "text": "Lãnh hải 12 hải lí từ đường cơ sở; tiếp giáp 12 hải lí tiếp ngoài lãnh hải."
+              },
+              {
+                "id": "C",
+                "text": "vùng đặc quyền kinh tế rộng thêm 200 hải lí ngoài ranh lãnh hải thành 212 từ cơ sở."
+              },
+              {
+                "id": "D",
+                "text": "Thềm lục địa pháp lí chỉ là khối nước nông trên bản đồ độ sâu."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Cần giữ điểm bắt đầu đo; giới hạn vùng đặc quyền kinh tế tính từ đường cơ sở, thềm pháp lí xét đáy và lòng đất.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "sea-law",
+              "unclos-2",
+              "unclos-5"
+            ],
+            "sectionIds": [
+              "geo8-b11-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b11-review-v1-03",
+            "prompt": "Cặp chế độ nào đúng khi học vùng biển?",
+            "options": [
+              {
+                "id": "A",
+                "text": "vùng đặc quyền kinh tế có mọi quyền giống hệt nội thuỷ, kể cả vùng trời."
+              },
+              {
+                "id": "B",
+                "text": "Vẽ vòng 200 hải lí luôn tự giải quyết mọi chồng lấn."
+              },
+              {
+                "id": "C",
+                "text": "Nội thuỷ, lãnh hải gắn chủ quyền; vùng đặc quyền kinh tế có quyền chủ quyền, tài phán theo quy định."
+              },
+              {
+                "id": "D",
+                "text": "Thềm lục địa và toàn khối nước bên trên luôn là một phạm vi có cùng quyền."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Các bộ phận có chế độ riêng; không suy chủ quyền đầy đủ hay phân định thực tế từ một cự li.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "sea-law",
+              "unclos-5"
+            ],
+            "sectionIds": [
+              "geo8-b11-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b11-review-v1-04",
+            "prompt": "Cách ghi nào giữ đúng đặc điểm hải văn khái quát của SGK?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Độ muối khoảng 32–33‰; triều và dòng biển thay đổi theo nơi, mùa."
+              },
+              {
+                "id": "B",
+                "text": "Một mũi tên mùa đông là dự báo dòng chảy mọi ngày cả năm."
+              },
+              {
+                "id": "C",
+                "text": "Mọi đoạn bờ đều cùng giờ nước lớn, nước ròng."
+              },
+              {
+                "id": "D",
+                "text": "Độ muối 32–33% và mọi cửa sông giống hệt."
+              }
+            ],
+            "answer": "A",
+            "explanation": "‰ là phần nghìn; các trị số, hướng dòng và triều khái quát không thay quan trắc hoặc dự báo cụ thể.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b11-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -1193,6 +3511,178 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.152–154 ngày 16/11/2026; đối chiếu đủ mục lớn và nhánh thể hiện trong bài, diễn đạt lại cả chi tiết và ghi nhớ. Các dữ kiện, hình/sơ đồ có phạm vi nguồn riêng; verified_outline chỉ xác nhận cấu trúc, nội dung chờ giáo viên duyệt.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-b12-sgk-1",
+            "question": {
+              "id": "geo8-b12-sgk-1-entry-v1",
+              "prompt": "Giả định hai lần cùng cách cân, rác thu gom giảm từ 80 xuống 60 kg, nhưng chưa biết lượng khách, rác trôi tới hay hiệu quả thu gom. Kết luận nào đúng?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Không cần biết nguồn rác nếu lượng cân được giảm."
+                },
+                {
+                  "id": "B",
+                  "text": "Rác phát sinh chắc chắn giảm đúng 25%."
+                },
+                {
+                  "id": "C",
+                  "text": "Đã chứng minh mọi chất lượng nước biển cải thiện."
+                },
+                {
+                  "id": "D",
+                  "text": "Thu gom ít hơn 20 kg, tức 25%; chưa đủ kết luận rác phát sinh giảm."
+                }
+              ],
+              "answer": "D",
+              "explanation": "(80−60)÷80×100 = 25%; chỉ tiêu thu gom khác phát sinh và chất lượng môi trường tổng thể.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Số cân được đo phần đã nhặt, hay toàn bộ phần được thải ra?"
+            },
+            "keyIdeas": [
+              "Môi trường biển đảo liên hệ đất liền; chất thải có thể lan theo nước, dòng chảy; nước trong mắt nhìn chưa bảo đảm chất lượng.",
+              "Đảo thường hạn chế không gian, nước ngọt, nhạy cảm khi khai thác quá mức nhưng giới hạn khác từng đảo.",
+              "Cần giảm thải tại nguồn, thu gom–xử lí, giữ và phục hồi sinh cảnh, phối hợp ngành, theo dõi chất lượng.",
+              "Rác thu gom ít hơn chưa chắc rác phát sinh giảm, còn tuỳ khách, rác trôi tới và hiệu quả thu gom."
+            ],
+            "example": "Ví dụ giả định hai đợt cùng cách cân: thu gom từ 100 xuống 70 kg, giảm 30 kg = 30%; chưa biết lượng rác thực sự phát sinh vì khách và rác trôi tới có thể khác."
+          },
+          {
+            "sectionId": "geo8-b12-sgk-2",
+            "question": {
+              "id": "geo8-b12-sgk-2-entry-v1",
+              "prompt": "Một vịnh giả định có cùng lúc nhu cầu cảng, nuôi trồng và bảo tồn sinh cảnh. Cách lựa chọn nào có cơ sở?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Chỉ ngành thu lợi ngắn hạn cao nhất quyết định toàn không gian."
+                },
+                {
+                  "id": "B",
+                  "text": "Thay mọi sinh cảnh mất bằng số cây bằng nhau ở nơi khác là đủ."
+                },
+                {
+                  "id": "C",
+                  "text": "Đánh giá tương tác, bố trí không gian và giới hạn môi trường trước khi quyết định."
+                },
+                {
+                  "id": "D",
+                  "text": "Cho mọi ngành tăng tối đa cùng chỗ vì có tiềm năng."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Các ngành chia sẻ nước, bờ, sinh cảnh nên cần phối hợp và giới hạn, không chỉ cộng các mục tiêu riêng.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Hoạt động của một ngành có đổi điều kiện mà ngành khác cần không?"
+            },
+            "keyIdeas": [
+              "Biển có sinh vật, dầu khí, muối, vật liệu, cảnh quan và vị trí, vũng vịnh hỗ trợ thuỷ sản, cảng, vận tải, du lịch.",
+              "Tài nguyên khác khả năng phục hồi và tác động; tiềm năng không bằng sản lượng, dự án đã làm hoặc nguồn vô hạn.",
+              "Phối hợp dùng không gian bờ, kiểm soát thải, giữ sinh cảnh, khai thác trong khả năng tái tạo; trồng cây nơi khác chưa thay đủ rừng ngập mặn."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-b12-review-v1-01",
+            "prompt": "Đảo có ít nước ngọt và lượng khách tăng theo mùa. Ưu tiên nào phù hợp bảo vệ môi trường?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Cân đối nước, giảm và xử lí thải theo khả năng đảo, đồng thời theo dõi tác động."
+              },
+              {
+                "id": "B",
+                "text": "Nước biển nhiều nên luôn thay được mọi nhu cầu nước ngọt."
+              },
+              {
+                "id": "C",
+                "text": "Chỉ nhìn nước trong là bỏ mọi kiểm chất lượng."
+              },
+              {
+                "id": "D",
+                "text": "Tăng khách tự bảo đảm khả năng xử lí tăng cùng lúc."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Nguồn lực và sức chịu tải khác nhau theo đảo; cần quản lí nguồn và chất lượng theo nhu cầu thực tế.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b12-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-b12-review-v1-02",
+            "prompt": "Nước thải từ đất liền tác động một khu nuôi biển. Biện pháp nào nối đúng nguyên nhân với quản lí tài nguyên?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Tăng nuôi ở mọi nơi bất kể nguồn nước."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ dời điểm đo xa nguồn thải rồi coi đã xử lí."
+              },
+              {
+                "id": "C",
+                "text": "Chỉ bảo vệ ranh ao nuôi, bỏ qua nước thải còn vào vùng nước chung."
+              },
+              {
+                "id": "D",
+                "text": "Kiểm soát nguồn thải trên đất liền, phối hợp vùng nước và bảo vệ sinh cảnh nuôi phù hợp."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Biển liên hệ đất liền qua dòng nước; giảm ô nhiễm phải xử lí nguồn và phối hợp sử dụng không gian.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b12-sgk-1",
+              "geo8-b12-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-b12-review-v1-03",
+            "prompt": "Một vùng có dầu khí và cảnh quan đẹp. Cách hiểu nào đúng về nguồn lực?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Có cơ hội kinh tế nhưng cần đánh giá khả năng khai thác, môi trường và các ngành cùng dùng không gian."
+              },
+              {
+                "id": "B",
+                "text": "Có tiềm năng nghĩa là dự án đã hoàn tất và có sản lượng."
+              },
+              {
+                "id": "C",
+                "text": "Cảnh quan đẹp chứng minh mọi hình thức nuôi trồng đều phù hợp."
+              },
+              {
+                "id": "D",
+                "text": "Dầu khí tái tạo ngay như nguồn vô hạn."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Tiềm năng khác kết quả khai thác; tài nguyên, ngành và sinh cảnh có điều kiện, giới hạn riêng.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-b12-sgk-2"
+            ]
+          }
+        ]
       }
     },
     {
@@ -1309,6 +3799,245 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.155–161 ngày 16/11/2026; đối chiếu đủ mục lớn và nhánh thể hiện trong bài, diễn đạt lại cả chi tiết và ghi nhớ. Các dữ kiện, hình/sơ đồ có phạm vi nguồn riêng; verified_outline chỉ xác nhận cấu trúc, nội dung chờ giáo viên duyệt.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-chude-64-sgk-1",
+            "question": {
+              "id": "geo8-chude-64-sgk-1-entry-v1",
+              "prompt": "Sơ đồ giả định cho đê ngăn nước lũ vào ruộng P, còn bãi Q ngoài đê nhận nước mang phù sa. Dự đoán nào có cơ sở?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Có đê thì P chắc chắn nhận nhiều phù sa hơn Q mỗi lần lũ."
+                },
+                {
+                  "id": "B",
+                  "text": "P được giảm ngập nhưng có thể ít được bồi trực tiếp hơn Q."
+                },
+                {
+                  "id": "C",
+                  "text": "Đê làm toàn bộ lưu vực không còn mưa và lũ."
+                },
+                {
+                  "id": "D",
+                  "text": "Ngoài đê luôn không thể có bồi tụ dù nước mang vật liệu tới."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Đê thay đường nước và vật liệu; lợi ích bảo vệ đi cùng thay đổi bồi tụ cần quản lí.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Theo cùng dòng nước mang phù sa: nó đi được vào ô nào?"
+            },
+            "keyIdeas": [
+              "Châu thổ Hồng hình thành từ phù sa sông tương tác sóng–triều; hình dạng, độ cao còn biến đổi, không phải mọi bờ luôn bồi.",
+              "Đê bảo vệ nơi ở, ruộng nhưng trong đê ít nhận bồi trực tiếp thường xuyên hơn ngoài bãi.",
+              "SGK khái quát lũ 6–10, cạn 11–5; mưa mùa và mạng phụ lưu nan quạt góp lũ nhanh, hồ điều tiết không loại hết rủi ro."
+            ],
+            "example": "Một ô đất trong đê sông Hồng có thể ít được bồi phù sa trực tiếp hơn bãi ngoài đê; cùng một công trình vừa bảo vệ nơi ở vừa thay đổi đường nước, phù sa."
+          },
+          {
+            "sectionId": "geo8-chude-64-sgk-2",
+            "question": {
+              "id": "geo8-chude-64-sgk-2-entry-v1",
+              "prompt": "Một đoạn bờ giả định ở châu thổ được bồi, đoạn gần đó bị sạt cùng thời kì. Có nên coi hai quan sát mâu thuẫn không?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Có, toàn châu thổ buộc chỉ bồi hoặc chỉ xói cùng lúc."
+                },
+                {
+                  "id": "B",
+                  "text": "Không; dòng chảy và phân bố vật liệu có thể gây bồi, xói ở các nơi khác nhau."
+                },
+                {
+                  "id": "C",
+                  "text": "Không cần xét nơi vì một trạm đủ đại diện toàn lưu vực."
+                },
+                {
+                  "id": "D",
+                  "text": "Có, mỗi châu thổ phải có bờ và độ cao cố định."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Vật liệu được vận chuyển, lắng hay cuốn đi không đều; kết luận cần đúng vị trí, phạm vi.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Hai quan sát ở cùng khoảnh đất hay các đoạn bờ khác nhau?"
+            },
+            "keyIdeas": [
+              "Châu thổ Cửu Long gắn Mê Công, Tiền–Hậu, kênh rạch; phù sa, biển, triều và con người cùng đổi bề mặt.",
+              "Bồi và sạt có thể ở những đoạn khác nhau; không coi châu thổ chỉ lớn lên mãi, cần xét dòng chảy, phù sa và khai thác.",
+              "SGK khái quát lũ 7–11, cạn 12–6; lũ thường lên, rút chậm hơn Hồng do lưu vực, mạng sông và Tôn-lê Sáp, không nghĩa luôn ít thiệt hại.",
+              "Hạ lưu chịu triều, ít nước có thể mặn; một trạm hay một năm không đại diện toàn lưu vực hoặc mọi thời điểm."
+            ]
+          },
+          {
+            "sectionId": "geo8-chude-64-sgk-3",
+            "question": {
+              "id": "geo8-chude-64-sgk-3-entry-v1",
+              "prompt": "Hai vùng giả định có nhịp lũ, triều và lịch sử công trình khác nhau. Muốn so cách cư dân thích ứng, cách nào phù hợp?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Chỉ so chiều dài kênh để suy mọi mặt đời sống cư dân."
+                },
+                {
+                  "id": "B",
+                  "text": "Chọn một công trình cũ rồi áp nguyên mẫu cho mọi vùng hiện tại."
+                },
+                {
+                  "id": "C",
+                  "text": "Đối chiếu tự nhiên, nhu cầu, kĩ thuật và tổ chức đúng từng nơi–thời kì."
+                },
+                {
+                  "id": "D",
+                  "text": "Dùng địa danh hiện tại làm bằng chứng mọi thời kì có cùng phạm vi."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Thích ứng gắn điều kiện và lịch sử cụ thể; tư liệu công trình cần giữ bối cảnh.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Một cách làm có thể đáp ứng điều kiện nào và điều kiện ấy có giống nhau không?"
+            },
+            "keyIdeas": [
+              "Cư dân khai thác, cải tạo và thích ứng theo tự nhiên, kĩ thuật, tổ chức từng thời kì; không có một lịch sử hay giải pháp chung cho hai châu thổ.",
+              "Sông Hồng: dấu tích sông nước, kênh và đê; Lý chú trọng đê, có mốc 1108, Trần đặt Hà đê sứ, Lê–Nguyễn tiếp tục khai khẩn, có Nguyễn Công Trứ thế kỉ XIX.",
+              "Cửu Long: dấu ấn Phù Nam–Óc Eo, khai hoang và đào kênh đẩy mạnh từ khoảng thế kỉ XVII; kênh Vĩnh Tế đầu XIX là ví dụ lịch sử.",
+              "Kênh rạch, chợ nổi, nhà nổi, mùa vụ theo nước thể hiện thích ứng; hiện tại vẫn phải xem ngọt–mặn, thoát lũ, sinh thái, không dùng quy mô công trình cũ như số hiện hành."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-chude-64-review-v1-01",
+            "prompt": "Đặc điểm nào đúng với châu thổ và mùa nước sông Hồng theo SGK?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Có hồ và đê nghĩa là không còn mọi rủi ro lũ."
+              },
+              {
+                "id": "B",
+                "text": "Toàn bờ luôn tiến ra biển, không có nơi xói."
+              },
+              {
+                "id": "C",
+                "text": "Mùa lũ 12–6 là lịch cố định từng năm."
+              },
+              {
+                "id": "D",
+                "text": "Có bồi tụ sông–biển; lũ thường 6–10, đê đổi điều kiện nhận phù sa trong và ngoài bãi."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Phải đọc cả bồi tụ, đê và chế độ nước khái quát; thực tế biến đổi theo địa điểm, năm, vận hành.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-chude-64-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-chude-64-review-v1-02",
+            "prompt": "Cách hiểu nào đúng về lũ Cửu Long thường lên, rút chậm hơn sông Hồng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Chậm nghĩa là hoàn toàn không có ngập hoặc rủi ro."
+              },
+              {
+                "id": "B",
+                "text": "Đặc điểm đó chứng minh phù sa luôn tăng và bờ chỉ bồi."
+              },
+              {
+                "id": "C",
+                "text": "Có điều tiết của lưu vực, mạng sông và Tôn-lê Sáp, nhưng không bảo đảm thiệt hại luôn nhỏ."
+              },
+              {
+                "id": "D",
+                "text": "Mọi trạm đều có cùng mực nước và lịch triều."
+              }
+            ],
+            "answer": "C",
+            "explanation": "Nhịp nước liên quan điều tiết, còn tác động phụ thuộc địa hình, sử dụng đất, công trình và dân cư.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-chude-64-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-chude-64-review-v1-03",
+            "prompt": "Muốn so chế độ nước hai châu thổ để rút nhận xét, cần dữ liệu nào?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Một trạm một ngày của mỗi sông, khác mùa nhưng gọi là quy luật toàn lưu vực."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ lưu lượng cao nhất một ngày để thay chuỗi mùa nước."
+              },
+              {
+                "id": "C",
+                "text": "Cộng mọi lượng nước các trạm nối tiếp như các nguồn độc lập."
+              },
+              {
+                "id": "D",
+                "text": "Mực hoặc lưu lượng theo cùng chỉ tiêu, mùa, thời kì, kèm vị trí và ảnh hưởng điều tiết."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Cần phép so cùng thước đo và phạm vi; dữ liệu nối tiếp hoặc khác mùa không được cộng, ghép máy móc.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-chude-64-sgk-1",
+              "geo8-chude-64-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-chude-64-review-v1-04",
+            "prompt": "Cặp tư liệu nào phù hợp lịch sử cải tạo, thích ứng của hai châu thổ trong bài?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Cửu Long chỉ bắt đầu có cư dân từ thế kỉ XVII, không có dấu ấn Phù Nam."
+              },
+              {
+                "id": "B",
+                "text": "Sông Hồng có quản lí đê thời Lý–Trần; Cửu Long có khai hoang, kênh rạch và Vĩnh Tế đầu thế kỉ XIX."
+              },
+              {
+                "id": "C",
+                "text": "Vĩnh Tế xây từ thời Lý còn Hà đê sứ chỉ quản lí Cửu Long."
+              },
+              {
+                "id": "D",
+                "text": "Công trình lịch sử chứng minh hiện nay hai châu thổ có cùng giải pháp nước."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Cần giữ đúng nơi và thời kì; khai khẩn về sau không xoá cư trú sớm, công trình cũ không thay đánh giá hiện nay.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-chude-64-sgk-3"
+            ]
+          }
+        ]
       }
     },
     {
@@ -1426,6 +4155,247 @@
         ],
         "note": "Đã đọc trực tiếp ảnh SGK học sinh tr.162–171 ngày 16/11/2026; đối chiếu đủ mục lớn và nhánh thể hiện trong bài, diễn đạt lại cả chi tiết và ghi nhớ. Các dữ kiện, hình/sơ đồ có phạm vi nguồn riêng; verified_outline chỉ xác nhận cấu trúc, nội dung chờ giáo viên duyệt. Đã bổ sung hai nhánh mục 2 và bốn giai đoạn lịch sử mục 3, kể cả đoạn nối tiếp 1884–1945/từ 1945. Không còn chỉ tóm tắt phần Địa lí; không coi tư liệu lịch sử hoặc sơ đồ SGK là kết luận phân định hiện tại.",
         "checkedAt": "2026-11-16"
+      },
+      "inquiryPath": {
+        "updatedAt": "2026-12-02",
+        "sections": [
+          {
+            "sectionId": "geo8-chude-65-sgk-1",
+            "question": {
+              "id": "geo8-chude-65-sgk-1-entry-v1",
+              "prompt": "Một bản đồ ghi đường cơ sở để tính chiều rộng lãnh hải và đường phân định theo hiệp định. Vì sao không thay hai đường bằng một đường bất kì?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Mọi đường nằm trên biển đều là đường biên giới giống nhau."
+                },
+                {
+                  "id": "B",
+                  "text": "Cả hai chỉ là đường độ sâu nên có thể đổi tự do."
+                },
+                {
+                  "id": "C",
+                  "text": "Chúng có chức năng và căn cứ pháp lí khác nhau."
+                },
+                {
+                  "id": "D",
+                  "text": "Có mũi đất nhô ra là tự thay mọi đường phân định đã thoả thuận."
+                }
+              ],
+              "answer": "C",
+              "explanation": "Đường cơ sở và phân định khác mục đích, nguồn căn cứ; bản đồ học tập không tạo ranh giới mới.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "sea-law"
+              ],
+              "hint": "Hãy nối mỗi đường với việc nó dùng để xác định và nguồn quy định nó."
+            },
+            "keyIdeas": [
+              "Vùng biển đảo có nhiều bộ phận, chế độ quyền; chủ quyền khác quyền chủ quyền, tài phán theo pháp luật.",
+              "Đường cơ sở dùng tính chiều rộng lãnh hải, khác đường phân định giữa quốc gia; bản SGK có đường phân định vịnh Bắc Bộ theo Hiệp định kí 25/12/2000.",
+              "Đọc đúng chú giải, văn bản và thời điểm; không tự nối điểm, vẽ cự li hoặc coi toàn Biển Đông là vùng biển một nước."
+            ],
+            "example": "Đường cơ sở và đường phân định vịnh Bắc Bộ trong SGK phục vụ hai việc khác nhau; đường phân định gắn Hiệp định Việt Nam–Trung Quốc kí 25/12/2000, không tự vẽ từ một vòng cự li."
+          },
+          {
+            "sectionId": "geo8-chude-65-sgk-2",
+            "question": {
+              "id": "geo8-chude-65-sgk-2-entry-v1",
+              "prompt": "Một hồ sơ giả định chứng minh vịnh thuận làm cảng nhưng chưa có thông tin pháp lí ranh giới. Nhận xét nào đúng phạm vi bằng chứng?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Lợi thế tự nhiên bảo đảm mọi dự án thành công và không cần quản lí môi trường."
+                },
+                {
+                  "id": "B",
+                  "text": "Có thể bàn lợi thế kinh tế; chưa lấy lợi thế ấy làm bằng chứng đủ về mọi quyền trên biển."
+                },
+                {
+                  "id": "C",
+                  "text": "Có cảng thuận lợi là tự có chủ quyền đầy đủ mọi vùng nước gần đó."
+                },
+                {
+                  "id": "D",
+                  "text": "Tài nguyên phong phú thay được điều ước và pháp luật."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Nguồn lực kinh tế và căn cứ quyền là hai mảng khác nhau; cần pháp luật, điều ước và tư liệu phù hợp khi bàn quyền.",
+              "sourceIds": [
+                "g8-sgk-student",
+                "sea-law"
+              ],
+              "hint": "Bằng chứng đang trả lời câu hỏi kinh tế hay câu hỏi pháp lí?"
+            },
+            "keyIdeas": [
+              "Sinh vật, khoáng sản, vị trí, vũng vịnh, cảnh quan hỗ trợ thuỷ sản, cảng, vận tải, du lịch nhưng có bão, xói lở, ô nhiễm, hạ tầng chưa đồng bộ.",
+              "Phát triển cần phối hợp ngành và không gian, bảo vệ sinh cảnh; tiềm năng không nghĩa khai thác ngay hoặc mọi ngành đều tăng cùng lúc.",
+              "Bảo vệ quyền, lợi ích cần UNCLOS 1982, pháp luật, điều ước và tư liệu liên quan; sách nêu ví dụ Luật Biên giới 2003, Luật Biển 2012.",
+              "Chồng lấn, tranh chấp cần nguồn tin cậy và biện pháp hoà bình theo luật quốc tế; tài nguyên hay một bản đồ không tự là phán quyết phạm vi quyền."
+            ]
+          },
+          {
+            "sectionId": "geo8-chude-65-sgk-3",
+            "question": {
+              "id": "geo8-chude-65-sgk-3-entry-v1",
+              "prompt": "Tư liệu A là vỏ hải sản, công cụ ở di chỉ; B là văn bản nhà nước tổ chức khảo sát biển. Cách dùng nào đúng?",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "Có văn bản B thì không cần kiểm thời điểm và ai ban hành."
+                },
+                {
+                  "id": "B",
+                  "text": "A hỗ trợ tìm hiểu cư trú, khai thác; B hỗ trợ hoạt động quản lí, cần giữ niên đại và chủ thể riêng."
+                },
+                {
+                  "id": "C",
+                  "text": "Chỉ cần một dấu đánh bắt là đủ thay mọi điều ước hiện nay."
+                },
+                {
+                  "id": "D",
+                  "text": "Hai loại tự động chứng minh cùng một ranh giới pháp lí hiện tại."
+                }
+              ],
+              "answer": "B",
+              "explanation": "Khảo cổ và văn bản quản lí trả lời các câu hỏi khác nhau; phải đối chiếu thời kì, chủ thể và phạm vi.",
+              "sourceIds": [
+                "g8-sgk-student"
+              ],
+              "hint": "Loại bằng chứng nào ghi hoạt động đời sống, loại nào ghi quyết định tổ chức?"
+            },
+            "keyIdeas": [
+              "Thời tiền sử có dấu tích cư trú, công cụ, vỏ hải sản; từ khoảng VII TCN–X có hoạt động biển của nhiều cộng đồng, nhà nước sớm theo bối cảnh riêng.",
+              "Thế kỉ X–XV: cư dân Đại Việt khai thác, bảo vệ, giao thương; Vân Đồn nổi bật thời Lý–Trần, thương cảng Chăm-pa có bối cảnh riêng.",
+              "Thế kỉ XVI–XIX: cảng thị, khai phá; chúa Nguyễn tổ chức Hoàng Sa, Bắc Hải, có tư liệu Tây Sơn 1786; Nguyễn 1802–1884 khảo sát, đo đạc, quản lí Hoàng Sa theo sách.",
+              "Giai đoạn 1884–1945 gắn Pháp đại diện đối ngoại thời thuộc địa; từ 1945 các nhà nước Việt Nam tiếp tục bảo vệ. Phân biệt lịch sử xác lập, hiện trạng kiểm soát và giải quyết tranh chấp."
+            ]
+          }
+        ],
+        "reviewQuestions": [
+          {
+            "id": "geo8-chude-65-review-v1-01",
+            "prompt": "Khi đọc bản đồ đường cơ sở và phân định vịnh Bắc Bộ, thao tác nào đúng?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Giữ hai chức năng riêng, đối chiếu chú giải và Hiệp định kí 25/12/2000 cho đường phân định."
+              },
+              {
+                "id": "B",
+                "text": "Tự nối mọi đảo để xác lập ranh giới mới."
+              },
+              {
+                "id": "C",
+                "text": "Từ bản đồ học tập kết luận toàn Biển Đông có cùng một chế độ quyền."
+              },
+              {
+                "id": "D",
+                "text": "Đổi đường cơ sở thành đường phân định vì cùng nét trên biển."
+              }
+            ],
+            "answer": "A",
+            "explanation": "Mỗi đường có nguồn, mục đích và thời điểm; không tự tạo phân định từ hình vẽ.",
+            "sourceIds": [
+              "g8-sgk-student",
+              "sea-law"
+            ],
+            "sectionIds": [
+              "geo8-chude-65-sgk-1"
+            ]
+          },
+          {
+            "id": "geo8-chude-65-review-v1-02",
+            "prompt": "Đánh giá phát triển, bảo vệ biển đảo cần kết hợp điều gì?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Một dự án du lịch tự giải quyết mọi chồng lấn pháp lí."
+              },
+              {
+                "id": "B",
+                "text": "Nguồn lực, thiên tai, môi trường và hạ tầng với căn cứ pháp luật, điều ước, giải pháp hoà bình."
+              },
+              {
+                "id": "C",
+                "text": "Chỉ lợi thế tài nguyên là đủ thay mọi căn cứ quyền."
+              },
+              {
+                "id": "D",
+                "text": "Mọi nguồn trên mạng có cùng độ tin cậy nếu có bản đồ."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Cơ hội kinh tế và bảo vệ quyền cần bằng chứng đúng mảng, nguồn tin cậy, quản lí và luật quốc tế.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-chude-65-sgk-2"
+            ]
+          },
+          {
+            "id": "geo8-chude-65-review-v1-03",
+            "prompt": "Vì sao không gộp dấu tích Óc Eo, thương cảng Vân Đồn và văn bản đội Hoàng Sa thành một sự kiện?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Một thương cảng đại diện toàn bộ lịch sử mọi vùng biển."
+              },
+              {
+                "id": "B",
+                "text": "Chỉ có tư liệu thế kỉ XIX mới có giá trị nghiên cứu lịch sử biển."
+              },
+              {
+                "id": "C",
+                "text": "Mọi dấu tích ven biển đều cùng niên đại và cùng chức năng."
+              },
+              {
+                "id": "D",
+                "text": "Chúng thuộc các loại bằng chứng, chủ thể và thời kì khác nhau."
+              }
+            ],
+            "answer": "D",
+            "explanation": "Bài trình bày nhiều giai đoạn từ cư trú, giao thương tới tổ chức quản lí; phải đọc bối cảnh riêng, không gộp lịch sử các cộng đồng.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-chude-65-sgk-3"
+            ]
+          },
+          {
+            "id": "geo8-chude-65-review-v1-04",
+            "prompt": "Cách trình bày nào giữ đủ mạch lịch sử cuối bài và giới hạn kết luận?",
+            "options": [
+              {
+                "id": "A",
+                "text": "Đồng nhất các chính thể, giai đoạn thuộc địa và hiện tại thành một chủ thể không đổi."
+              },
+              {
+                "id": "B",
+                "text": "Nêu Nguyễn 1802–1884, tiếp giai đoạn 1884–1945 và từ 1945; tách lịch sử xác lập với kiểm soát, tranh chấp hiện nay."
+              },
+              {
+                "id": "C",
+                "text": "Dừng toàn bộ quá trình ở 1884 và coi không có hoạt động sau đó."
+              },
+              {
+                "id": "D",
+                "text": "Gọi mọi tài liệu lịch sử là phán quyết cuối cho mọi tranh chấp hiện tại."
+              }
+            ],
+            "answer": "B",
+            "explanation": "Nhánh lịch sử còn nối tiếp sau thế kỉ XIX; nguồn, chủ thể, thời điểm và quan hệ với hiện trạng phải được phân biệt.",
+            "sourceIds": [
+              "g8-sgk-student"
+            ],
+            "sectionIds": [
+              "geo8-chude-65-sgk-3"
+            ]
+          }
+        ]
       }
     }
   ],

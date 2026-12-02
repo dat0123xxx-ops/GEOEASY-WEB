@@ -1,5 +1,5 @@
 import { GradeNumber } from './index';
-import { TextbookAlignment, StudyGuide } from './learning';
+import { TextbookAlignment, StudyGuide, InquiryQuestion } from './learning';
 import { VisualLessonSpec } from './visualLearning';
 
 export type ContentReviewStatus = 'draft' | 'needs_source' | 'in_review' | 'published';
@@ -53,6 +53,8 @@ export interface LessonSection {
   summaryContent?: SummarySectionContent;
   subsections?: { title: string; paragraphs: string[]; summaryPoints: string[] }[];
   isApplication?: boolean;
+  entryQuestion?: InquiryQuestion;
+  example?: string;
 }
 
 export type ActivityType = 'multiple_choice' | 'true_false' | 'geo_identification';
@@ -109,6 +111,7 @@ export interface LessonDetailContent {
   textbookLinks?: {title: string; url: string}[];
   visualLearning?: VisualLessonSpec;
   studyGuide?:StudyGuide;
+  inquiryRevision?:string;
 }
 
 export interface StoredLearningProgress {

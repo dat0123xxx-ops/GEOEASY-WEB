@@ -13,6 +13,7 @@ import u96Fingerprints from './fixtures/u96LessonFingerprints.json';
 import u100u104Fingerprints from './fixtures/u100u104LessonFingerprints.json';
 import u108Fingerprints from './fixtures/u108LessonFingerprints.json';
 import coreKnowledgeFingerprints from './fixtures/coreKnowledgeLessonFingerprints.json';
+import inquiryFingerprints from './fixtures/inquiryLessonFingerprints.json';
 import type {GradeNumber} from '../types';
 
 test('each lazy grade bank matches the existing content and concurrent requests reuse one promise',async()=>{
@@ -23,7 +24,7 @@ test('each lazy grade bank matches the existing content and concurrent requests 
   }
 });
 
-test('all 196 async lesson models match the authorized core-knowledge revision while retaining historical fixtures',async()=>{
+test('all 196 async lesson models match the authorized inquiry revision while retaining historical fixtures',async()=>{
   assert.equal(Object.keys(fingerprints).length,196);
   assert.deepEqual(Object.keys(u88Fingerprints).sort(),['geo10-b05','geo6-b07','geo6-b08']);
   assert.deepEqual(Object.keys(u92Fingerprints).sort(),['geo6-b14','geo7-b05','geo8-b02']);
@@ -31,9 +32,10 @@ test('all 196 async lesson models match the authorized core-knowledge revision w
   assert.deepEqual(Object.keys(u100u104Fingerprints).sort(),['geo10-b09','geo11-b01','geo11-b02','geo12-b03','geo12-b11','geo7-b01','geo8-b04','geo9-b02']);
   assert.deepEqual(Object.keys(u108Fingerprints).sort(),['geo11-b03','geo12-b31','geo7-b17']);
   assert.deepEqual(Object.keys(coreKnowledgeFingerprints).sort(),Object.keys(fingerprints).sort());
+  assert.deepEqual(Object.keys(inquiryFingerprints).sort(),Object.keys(fingerprints).sort());
   for(const [id,expected]of Object.entries(fingerprints)){
     const lesson=await loadLessonDetailContent(id);
-    const updated=coreKnowledgeFingerprints[id as keyof typeof coreKnowledgeFingerprints]??u108Fingerprints[id as keyof typeof u108Fingerprints]??u100u104Fingerprints[id as keyof typeof u100u104Fingerprints]??u96Fingerprints[id as keyof typeof u96Fingerprints]??u92Fingerprints[id as keyof typeof u92Fingerprints]??u88Fingerprints[id as keyof typeof u88Fingerprints];
+    const updated=inquiryFingerprints[id as keyof typeof inquiryFingerprints]??coreKnowledgeFingerprints[id as keyof typeof coreKnowledgeFingerprints]??u108Fingerprints[id as keyof typeof u108Fingerprints]??u100u104Fingerprints[id as keyof typeof u100u104Fingerprints]??u96Fingerprints[id as keyof typeof u96Fingerprints]??u92Fingerprints[id as keyof typeof u92Fingerprints]??u88Fingerprints[id as keyof typeof u88Fingerprints];
     assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),updated??expected,id);
   }
   assert.equal(await loadLessonDetailContent('missing-lesson'),null);

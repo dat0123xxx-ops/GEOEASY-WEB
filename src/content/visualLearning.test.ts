@@ -53,7 +53,7 @@ test('grade 6 coordinate practice matches the textbook notation and has one answ
   const section = lesson.sections.find(item => item.id === 'geo6-b01-sgk-2')!;
   assert.match(section.detailedContent!.paragraphs!.join(' '), /\(20°B, 105°Đ\)/);
   assert.match(section.summaryContent!.summaryPoints!.join(' '), /vĩ độ trước, kinh độ sau/);
-  assert.equal(lesson.activities.length, 2);
+  assert.equal(lesson.activities.length, 3);
   assert.equal(COORDINATE_PRACTICE.length, 6);
   assert.equal(new Set(COORDINATE_PRACTICE.map(task => task.id)).size, 6);
   assert.deepEqual(COORDINATE_PRACTICE.map(task => task.kind), ['read', 'read', 'read', 'place', 'place', 'place']);

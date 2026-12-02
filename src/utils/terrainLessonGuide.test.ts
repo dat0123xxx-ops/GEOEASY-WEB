@@ -1,3 +1,4 @@
+import {unlockedInquiryFixture} from './fixtures/unlockedInquiryFixture';
 import test,{after} from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
@@ -21,11 +22,11 @@ const escape=(text:string)=>renderToStaticMarkup(React.createElement('span',null
 
 test('U92 renders all seven knowledge headings and fourteen branches in both modes with complete outline targets',()=>{
  const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');let mode='detailed',states=0,topics=0,branches=0;
- Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>key==='geoeasy_learning_mode_pref'?mode:null,setItem(){}}});
+ Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>(key==='geoeasy_learning_mode_pref'||key==='geoeasy_inquiry_mode_pref_v1')?mode:unlockedInquiryFixture(key),setItem(){}}});
  try{
   for(const id of LESSONS){
    const lesson=getLessonDetailContent(id)!;
-   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-12-01');
+   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-12-02');
    assert.equal(lesson.studyGuide?.selfChecks.length,2);
    const sections=lesson.sections.filter(s=>!s.isApplication);topics+=sections.length;branches+=sections.reduce((n,s)=>n+(s.subsections?.length??0),0);
    for(mode of ['detailed','summary']){

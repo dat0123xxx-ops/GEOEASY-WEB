@@ -3,7 +3,7 @@ import { getLessonById, getGradeCurriculum } from '../utils/curriculum';
 import type { GradeLearningContent } from '../types/learning';
 import { CONTENT_UPDATED_AT } from './contentIndex';
 import { getVisualLesson } from './visualLearning';
-import { getLessonReviewStatus } from './lessonApproval';
+import { getLessonReviewStatus, lessonRevision } from './lessonApproval';
 
 const cache = new Map<string, LessonDetailContent>();
 const paragraphs = (text: string) => text.split(/\n\s*\n|\n/).map(part => part.trim()).filter(Boolean);
@@ -26,10 +26,13 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
   const reviewStatus = getLessonReviewStatus(lesson);
   const visualLearning = getVisualLesson(id);
   const questions = bank.mcq.filter(question => question.lessonIds.length === 1 && question.lessonIds[0] === id);
+  const inquiry=lesson.inquiryPath;
+  const activityQuestions=inquiry?.reviewQuestions.map(q=>({...q,question:q.prompt}))??questions;
   const used = new Set([
     ...lesson.topics.flatMap(topic=>[...topic.sourceIds,...(topic.subtopics??[]).flatMap(part=>part.sourceIds)]),
     ...lesson.application.sourceIds,...questions.flatMap(question=>question.sourceIds),...(lesson.textbookAlignment?.sourceIds??[]),
     ...(lesson.studyGuide?.sourceIds??[]),...(lesson.studyGuide?.selfChecks.flatMap(check=>check.sourceIds)??[]),
+    ...(inquiry?.sections.flatMap(s=>s.question.sourceIds)??[]),...(inquiry?.reviewQuestions.flatMap(q=>q.sourceIds)??[]),
   ]);
   const refs = bank.sources.filter(source=>used.has(source.id));
   const references: LessonReference[] = refs.map(source=>({title:source.title,authorOrPublisher:source.publisher,type:source.kind,url:source.url,note:source.note}));
@@ -38,20 +41,24 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
     objectives:lesson.objectives,reviewStatus,contentUpdatedAt:visualLearning?.updatedAt && visualLearning.updatedAt > CONTENT_UPDATED_AT ? visualLearning.updatedAt : CONTENT_UPDATED_AT,keyTakeaways:lesson.takeaways,
     textbookAlignment:lesson.textbookAlignment,
     studyGuide:lesson.studyGuide,
+    inquiryRevision:inquiry?lessonRevision(lesson):undefined,
     visualLearning,
     textbookLinks:refs.filter(source=>source.kind==='textbook'&&source.url&&lesson.textbookAlignment?.sourceIds.includes(source.id)).map(source=>({title:source.title,url:source.url!})),
     sources:[item.source],references,relatedSimulationIds:item.simulationId?[item.simulationId]:[],
     relatedAtlasIds:['geo7-b01','geo7-b05','geo7-b09'].includes(id)?['G01']:[],
     sections:[...lesson.topics.map((topic,index)=>({id:topic.id,order:index+1,title:topic.headingLabel||topic.title,contentType:'text' as const,reviewStatus,
       sourceReferences:bank.sources.filter(source=>[...topic.sourceIds,...(topic.subtopics??[]).flatMap(part=>part.sourceIds)].includes(source.id)).map(source=>({title:source.title,url:source.url})),
-      detailedContent:{paragraphs:paragraphs(topic.body)},summaryContent:{summaryPoints:[topic.summary]},
+      entryQuestion:inquiry?.sections.find(s=>s.sectionId===topic.id)?.question,
+      example:inquiry?.sections.find(s=>s.sectionId===topic.id)?.example,
+      detailedContent:{paragraphs:paragraphs(topic.body)},summaryContent:{summaryPoints:inquiry?.sections.find(s=>s.sectionId===topic.id)?.keyIdeas??[topic.summary]},
       subsections:topic.subtopics?.map(part=>({title:part.title,paragraphs:paragraphs(part.body),summaryPoints:[part.summary]})),
     })),
       {id:`${id}-application-sgk2`,order:lesson.topics.length+1,title:lesson.application.title,contentType:'text',reviewStatus,isApplication:true,
         detailedContent:{paragraphs:paragraphs(lesson.application.text)},summaryContent:{summaryPoints:[lesson.application.text]}}],
-    activities:questions.map(question=>({id:question.id,type:'multiple_choice',question:question.question,options:question.options.map(option=>({...option,label:option.id})),correctAnswer:question.answer,explanation:question.explanation,reviewStatus:'in_review',verificationSource:bank.sources.filter(source=>question.sourceIds.includes(source.id)).map(source=>source.publisher).join(' · ')})),
+    activities:activityQuestions.map(question=>({id:question.id,type:'multiple_choice',question:question.question,options:question.options.map(option=>({...option,label:option.id})),correctAnswer:question.answer,explanation:question.explanation,reviewStatus:'in_review',verificationSource:bank.sources.filter(source=>question.sourceIds.includes(source.id)).map(source=>source.publisher).join(' · ')})),
   };
   if(lesson.studyGuide && lesson.studyGuide.updatedAt>(result.contentUpdatedAt??''))result.contentUpdatedAt=lesson.studyGuide.updatedAt;
+  if(inquiry && inquiry.updatedAt>(result.contentUpdatedAt??''))result.contentUpdatedAt=inquiry.updatedAt;
   cache.set(id,result);
   return result;
 }

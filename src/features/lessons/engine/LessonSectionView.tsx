@@ -1,4 +1,4 @@
-import React from 'react';
+import React,{useEffect,useRef} from 'react';
 import {
   CheckCircle2,
   Circle,
@@ -16,12 +16,15 @@ import { LearningTable } from '../../../components/learning/LearningTable';
 import { SourceLink } from '../../../components/learning/SourceLink';
 import { getLessonSubsections } from '../../../utils/lessonOutline';
 import { revealAndFocusSection } from '../../../utils/sectionNavigation';
+import {LessonEntryQuestion} from './LessonEntryQuestion';
 
 interface LessonSectionViewProps {
   section: LessonSection;
   isCompleted: boolean;
   onToggleCompleted: (sectionId: string) => void;
   learningMode: 'detailed' | 'summary';
+  isUnlocked?:boolean;
+  onAnswerCorrect?:(answer:string)=>void;
 }
 
 function getStatusBadge(status: LessonReviewStatus) {
@@ -54,7 +57,9 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
   section,
   isCompleted,
   onToggleCompleted,
-  learningMode
+  learningMode,
+  isUnlocked,
+  onAnswerCorrect
 }) => {
   const statusBadge = getStatusBadge(section.reviewStatus);
 
@@ -76,13 +81,20 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
 
   const summaryPoints = summary?.summaryPoints || section.keyTakeaways || [];
   const parts = getLessonSubsections(section);
+  const unlocked=!section.entryQuestion||isUnlocked===true;
+  const content=useRef<HTMLDivElement>(null),wasUnlocked=useRef(unlocked);
+  useEffect(()=>{
+    if(unlocked&&!wasUnlocked.current)content.current?.focus({preventScroll:true});
+    wasUnlocked.current=unlocked;
+  },[unlocked]);
 
   return (
     <article
       id={`section-${section.id}`}
       aria-labelledby={`heading-${section.id}`}
       className="ge-lesson-section"
-      data-completed={isCompleted}
+      data-completed={isCompleted&&unlocked}
+      data-locked={!unlocked||undefined}
     >
       {/* Header Row */}
       <div className="ge-lesson-section-heading">
@@ -134,6 +146,9 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         </div>
       )}
 
+      {section.entryQuestion&&<LessonEntryQuestion key={section.entryQuestion.id} question={section.entryQuestion} unlocked={unlocked} onCorrect={answer=>onAnswerCorrect?.(answer)}/>}
+      {!unlocked&&<div className="ge-lesson-locked-outline"><p>{parts.length?'Nội dung đang khóa. Các nhánh trong đề mục:':'Trả lời đúng câu hỏi ở trên để mở kiến thức và ví dụ.'}</p>{parts.map(part=><h3 key={part.id} id={part.id}>{part.title}</h3>)}{parts.length>0&&<a href={`#section-${section.id}`}>Trở về câu hỏi mở đề mục</a>}</div>}
+      {unlocked&&<div className="ge-lesson-unlocked" ref={content} tabIndex={-1} aria-label={`Nội dung ${section.title}`}>
       {parts.length > 1 && <details className="ge-lesson-part-navigation">
         <summary>Trong mục này ({parts.length} phần)</summary>
         <nav aria-label={`Các phần trong ${section.title}`}><ol>{parts.map(part => <li key={part.id}>
@@ -266,6 +281,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         </div>
       )}
 
+      {section.example&&<aside className="ge-lesson-example"><h3>Ví dụ minh họa</h3><p>{section.example}</p></aside>}
       {section.sourceReferences && section.sourceReferences.length > 0 && (
         <details className="ge-section-source-details"><summary>Nguồn của mục ({section.sourceReferences.length})<span className="sr-only">: {section.title}</span></summary><div className="ge-section-sources">{section.sourceReferences.map((source,index)=>source.url?<SourceLink key={index} href={source.url}>{source.title}</SourceLink>:<span key={index}>{source.title}</span>)}</div></details>
       )}
@@ -293,6 +309,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
           )}
         </button>
       </div>
+      </div>}
     </article>
   );
 };

@@ -8,6 +8,7 @@ test('core-knowledge editing preserves all detailed text, SGK structure, sources
   for(const [grade,bank] of Object.entries(GRADE_LEARNING_CONTENT)){
     const protectedContent=structuredClone(bank);
     for(const lesson of protectedContent.lessons){
+      Reflect.deleteProperty(lesson,'inquiryPath');
       Reflect.deleteProperty(lesson,'takeaways');
       for(const topic of lesson.topics){
         Reflect.deleteProperty(topic,'summary');

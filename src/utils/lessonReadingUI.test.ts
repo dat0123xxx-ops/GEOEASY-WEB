@@ -32,7 +32,7 @@ test('long section links reach the same labelled subsection in both reading mode
   const section = lesson.sections.find(section => (section.subsections?.length ?? 0) > 1)!;
   const before = JSON.stringify(section), targets = getLessonSubsections(section);
   for (const learningMode of ['detailed', 'summary'] as const) {
-    const html = renderToStaticMarkup(React.createElement(LessonSectionView, { section, isCompleted: false, learningMode, onToggleCompleted: () => {} }));
+    const html = renderToStaticMarkup(React.createElement(LessonSectionView, { section, isUnlocked: true, isCompleted: false, learningMode, onToggleCompleted: () => {} }));
     for (const target of targets) {
       assert.ok(html.includes(`href="#${target.id}"`));
       assert.ok(html.includes(`id="${target.id}" aria-labelledby="heading-${target.id}"`));
@@ -57,7 +57,7 @@ test('subsection deep links activate their exact parent while unknown branches c
 test('quick comparison tables have a caption and first-column headers in summary mode', () => {
   const original = getLessonDetailContent('geo11-b20')!.sections[0];
   const section = { ...original, summaryContent: { summaryPoints: ['Ghi nhớ.'], quickTable: { headers: ['Tiêu chí', 'A', 'B'], rows: [['Đặc điểm', 'Cao', 'Thấp']] } } };
-  const html = renderToStaticMarkup(React.createElement(LessonSectionView, { section, isCompleted: false, learningMode: 'summary', onToggleCompleted: () => {} }));
+  const html = renderToStaticMarkup(React.createElement(LessonSectionView, { section, isUnlocked: true, isCompleted: false, learningMode: 'summary', onToggleCompleted: () => {} }));
   assert.match(html, /<caption[^>]*>Bảng so sánh nhanh — /);
   assert.ok(html.includes('<th scope="row">Đặc điểm</th>'));
   assert.match(html, /aria-describedby=/);
