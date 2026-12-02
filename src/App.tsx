@@ -12,7 +12,7 @@ import { ScrollToTop } from './components/layout/ScrollToTop';
 import { InteractionFeedback } from './components/ui/InteractionFeedback';
 import { ThreeDRouteBoundary } from './features/simulations/ThreeDRouteBoundary';
 
-import { HomePage } from './features/home/HomePage';
+const HomePage = lazy(() => import('./features/home/HomePage').then(module => ({ default: module.HomePage })));
 const LevelPage = lazy(() => import('./features/curriculum/LevelPage').then(module => ({ default: module.LevelPage })));
 const GradePage = lazy(() => import('./features/lessons/GradePage').then(module => ({ default: module.GradePage })));
 const LessonDetailPage = lazy(() => import('./features/lessons/LessonDetailPage').then(module => ({ default: module.LessonDetailPage })));
