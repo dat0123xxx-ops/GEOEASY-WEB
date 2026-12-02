@@ -1,17 +1,18 @@
 {
   "date": "2026-12-02",
   "timezone": "Asia/Bangkok",
-  "update": "TEACHER_CLASSROOM_TIMER",
-  "siteVersion": 76,
+  "update": "GUIDED_ENTRY_DIFFICULTY_REFINEMENT",
+  "siteVersion": 77,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d1bf86c77cd48191b44f61d19b30b3b5",
-  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_c9d7643812f88191a73dc31eab088d2d",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_7ea06603ca6c8191b3fb671fbe3b9baf",
+  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_f05af86ac7d881918bb3543f8faac368",
   "status": "pending",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
-  "archiveSha256": "c79228a4478dda0c83abb07aa531fc35466220c95e7e3b9dec2311dff8592529",
-  "siteArchiveContentHash": "sha256:e1275f9dd0d9961eda85582ae5ac142747bf0b90d2519aeccff513fd0c2c5a12",
+  "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+  "archiveSha256": "660a1bb286dcd64d9268d70586244adb7ef5fd9dbc3374991627993313b0fe15",
+  "siteArchiveContentHash": "sha256:f5b5fbf6c4f4e974b00ef62b684e2ea7a59e975b611f0d5989c29a3cdff9b735",
   "includes": [
+    "v77:543entry preparations across196lessons,539shortened prompts,77manual rewrites/59option sets;max28prompt words/63preparation. Hint before firstanswer,explanation/answer guidance after2wrong attempts;stillcorrect-only submitted unlock,no score/mastery.464tests/typecheck/build/784SSR,3budgets,102archivehashes;378oldfiles andall757review questions preserved. No device/learner calibration added.",
     "v76:home independent teacher countdown5–180minutes/presets15,45,60,90;start,pause,resume,reset,fullscreen andexpiry. Deadline/restoration/storagefailure support;home lazy preserves route budgets.462tests/typecheck/build,6SSRstates,102archivehashes;383oldfiles unchanged. No content or acceptance update.",
     "v75:196question-led lessons;543correct-only entry questions,1551key ideas/196examples,757sourced local review questions(3–5each).543headings/645branches and all legacy content/bank preserved;revision-scoped progress,wrong hints,no mode bypass.456tests/typecheck/build/784SSRstates pass;teacher/device acceptance pending,22/24unchanged.",
     "v74:196lessons/795core points;3–5each,865of1188summaries revised. Existing detail/SGK/source/bank/guide/Storage/models preserved. 452tests/typecheck/build and392SSRstates pass;teacher/browser acceptance pending,22/24unchanged.",
@@ -92,48 +93,58 @@
   "verification": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
-    "testsPassed": 462,
+    "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+    "testsPassed": 464,
     "testsFailed": 0,
-    "newTests": 6,
+    "newTests": 2,
     "typecheck": "passed",
     "productionBuild": "passed from clean exact committed source",
-    "SSRStates": 6,
-    "protectedUnchangedAppAndAssetFiles": 383,
-    "lessonContentAndReviewExamTimerUnchanged": true,
-    "archiveFiles": 102,
-    "archiveFileHashesVerified": 102,
-    "sourceBuild": {
-      "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
-      "clean": true,
-      "archiveFiles": 102,
-      "archiveFileHashesVerified": 102
-    },
+    "SSRStates": 784,
+    "lessons": 196,
+    "entryQuestions": 543,
+    "preparations": 543,
+    "manuallyRewrittenQuestions": 77,
+    "shortenedPrompts": 539,
+    "maxPromptWords": 28,
+    "maxPreparationWords": 63,
+    "protectedUnchangedAppAndAssetFiles": 378,
+    "legacyGradeBanksPreservedApartFromEntryQuestions": 7,
+    "reviewQuestionsPreserved": 757,
+    "entryQuestionIdsAnswerLettersSourcesPreserved": 543,
+    "browserCasesRun": 0,
+    "teacherApprovals": 0,
+    "difficultyCalibration": "not measured on learners;editorial reduction and guided access only",
+    "academicBaseline": "unchanged;196in_review/0provisional",
+    "calibration": "unverified",
     "productionCodeBudgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 125671,
+        "gzip9Bytes": 125657,
         "budget": 135000,
         "withinBudget": true
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 171709,
+        "gzip9Bytes": 171696,
         "budget": 200000,
         "withinBudget": true
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 297853,
+        "gzip9Bytes": 297841,
         "budget": 325000,
         "withinBudget": true
       }
     ],
-    "browserCasesRun": 0,
-    "browserQA": "0actual browser/device cases;React clock/storage/fullscreen fixtures and6SSR states only",
-    "academicBaseline": "unchanged;196in_review/0provisional",
-    "calibration": "unverified",
-    "validation": "handoff/evidence/teacher-timer-2026-12-02/checks.json",
+    "validation": "handoff/evidence/gentle-entry-2026-12-02/checks.json",
+    "browserQA": "0 actual browser/device cases;React state/ref and784SSR checks only",
+    "sourceBuild": {
+      "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+      "clean": true,
+      "archiveFiles": 102,
+      "archiveFileHashesVerified": 102
+    },
+    "regressionNotes": "Initial typecheck caught optional-preparation narrowing in new test;fixed,final464tests/typecheck/build pass.",
     "nativePublication": "pending;source/archive provenance verified"
   },
   "contentTotals": {
@@ -163,7 +174,7 @@
     "lessonExamples": 196
   },
   "nextDevelopmentUpdate": "Collect observed U109 device/browser results and reviewer-attributed U110 evidence for the observed version;fix findings,then close24/24only with support.196lesson inquiry editing complete;deadline03Dec unchanged.",
-  "notes": "Teacher countdown replaces requested homepage block. Lesson inquiry content/review sheets fromv75 remain current;196in_review/calibrationunverified,U109/U11022/24,V1pending and03Dec unchanged. Actual browser/fullscreen device checks pending.",
+  "notes": "Guided recognition before main sections supports weaker/uneven prior knowledge. Correct submission still required;old revisions remain separate.757review questions and all lesson knowledge/timers/models preserved.464automatedtests and784SSR passed;no empirical learner-difficulty or browser acceptance claim.196in_review/calibrationunverified,22/24,V1pending,03Dec unchanged.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -239,7 +250,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "requested_teacher_timer_refinement",
+  "releaseType": "requested_guided_entry_question_refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -420,22 +431,19 @@
   "latestRefinement": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "type": "independent_teacher_classroom_timer",
-    "report": "TEACHER_TIMER_2026-12-02.md",
-    "siteVersion": 76,
-    "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
-    "minutesRange": [
-      5,
-      180
-    ],
-    "presets": [
-      15,
-      45,
-      60,
-      90
-    ],
+    "type": "guided_entry_difficulty_reduction",
+    "report": "GENTLE_ENTRY_2026-12-02.md",
+    "siteVersion": 77,
+    "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+    "lessons": 196,
+    "entryPreparations": 543,
+    "shortenedPrompts": 539,
+    "manualRewrites": 77,
+    "optionSetsChanged": 59,
+    "reviewQuestionsPreserved": 757,
     "newUpdateNumberAssigned": false,
-    "expansionStepsUnchanged": 22
+    "expansionStepsUnchanged": 22,
+    "teacherApprovals": 0
   },
   "skillLibrary": {
     "registry": "skills/REGISTRY_2026-11-25.json",
@@ -513,8 +521,9 @@
       "New question requests lessonids/reviewerrole/decisions after reviewing concrete21lessonkit;no reply received."
     ],
     "historicalSnapshotRetained": true,
-    "summaryTextSupersededByVersion": 75,
-    "currentSummaryReviewBook": "SOCRATIC_LESSONS_REVIEW_2026-12-02.html",
-    "currentTeacherReview": "U110_TEACHER_REVIEW_INQUIRY_2026-12-02.csv"
+    "summaryTextSupersededByVersion": 77,
+    "currentSummaryReviewBook": "GENTLE_ENTRY_REVIEW_2026-12-02.html",
+    "currentTeacherReview": "U110_TEACHER_REVIEW_GENTLE_ENTRY_2026-12-02.csv",
+    "currentEntryQuestionReviewBook": "GENTLE_ENTRY_REVIEW_2026-12-02.html"
   }
 }

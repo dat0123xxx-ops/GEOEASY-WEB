@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+  "testsPassed": 464,
+  "testsFailed": 0,
+  "newTests": 2,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "SSRStates": 784,
+  "lessons": 196,
+  "entryQuestions": 543,
+  "preparations": 543,
+  "manuallyRewrittenQuestions": 77,
+  "shortenedPrompts": 539,
+  "maxPromptWords": 28,
+  "maxPreparationWords": 63,
+  "protectedUnchangedAppAndAssetFiles": 378,
+  "legacyGradeBanksPreservedApartFromEntryQuestions": 7,
+  "reviewQuestionsPreserved": 757,
+  "entryQuestionIdsAnswerLettersSourcesPreserved": 543,
+  "browserCasesRun": 0,
+  "teacherApprovals": 0,
+  "difficultyCalibration": "not measured on learners;editorial reduction and guided access only",
+  "academicBaseline": "unchanged;196in_review/0provisional",
+  "calibration": "unverified",
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 125657,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 171696,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 297841,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "validation": "handoff/evidence/gentle-entry-2026-12-02/checks.json",
+  "browserQA": "0 actual browser/device cases;React state/ref and784SSR checks only",
+  "sourceBuild": {
+    "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+    "clean": true,
+    "archiveFiles": 102,
+    "archiveFileHashesVerified": 102
+  },
+  "regressionNotes": "Initial typecheck caught optional-preparation narrowing in new test;fixed,final464tests/typecheck/build pass."
+}
