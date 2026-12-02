@@ -1,5 +1,11 @@
 # Mở GEOEASY trong Codex
 
+## 02/12 — đồng hồ kiểm tra độc lập, v76
+
+Theo yêu cầu, thay khối “Đi xa hơn trang sách” trên trang chủ bằng đồng hồ **5–180 phút**, chọn nhanh 15/45/60/90, bắt đầu/tạm dừng/tiếp tục/đặt lại và toàn màn hình. Chạy theo deadline, tiếp tục tính khi chuyển tab, khôi phục qua khóa riêng khi tải lại. Giữ Mono/sáng–tối; HomePage tải theo route để bảo vệ dung lượng trang lớp. Source `a68157206a97cf88a945292564254292e100cb97`; đọc `handoff/TEACHER_TIMER_2026-12-02.md` và biên nhận phát hành.
+
+**462 tests, typecheck, build và 6 trạng thái SSR đạt**, ba ngân sách mã đạt; archive 102 hash/file đã kiểm. 383 file ứng dụng/tài nguyên cũ khác giữ nguyên, gồm nội dung và đồng hồ làm đề cũ. Chưa kiểm browser/thiết bị thật hoặc fullscreen native. Giữ phiếu duyệt inquiry v75 vì không đổi nội dung; U69 accepted, U109/U110 22/24=91,7% và bằng chứng còn chờ; V1/196in_review/calibrationunverified/mốc03Dec giữ nguyên. Các mục dưới là lịch sử.
+
 ## 02/12 — học qua câu hỏi, v75
 
 Đã phát hành **v75**, source `4f8fde0cd2eb09ac26bcb138cbb2949b68620ea9`, theo ba tiêu chí mới của người dùng. Đủ **196 bài, 543 đề mục chính và 645 nhánh**, thêm **543 câu dẫn dắt**, **1.551 ý trọng tâm**, **196 ví dụ** và **757 câu ôn cuối bài** (3–5 câu/bài). Người dùng đã chốt: **chỉ trả lời đúng mới mở nội dung**, theo **mỗi đề mục chính**, không gate riêng nhánh nhỏ. Sai chỉ hiện gợi ý; đổi chế độ đọc không bỏ qua khóa. Các phần tổng hợp/cuối bài mở khi đã mở hết đề mục chính.

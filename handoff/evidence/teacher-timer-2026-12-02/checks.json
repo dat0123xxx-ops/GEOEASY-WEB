@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
+  "testsPassed": 462,
+  "testsFailed": 0,
+  "newTests": 6,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "SSRStates": 6,
+  "protectedUnchangedAppAndAssetFiles": 383,
+  "lessonContentAndReviewExamTimerUnchanged": true,
+  "archiveFiles": 102,
+  "archiveFileHashesVerified": 102,
+  "sourceBuild": {
+    "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
+    "clean": true,
+    "archiveFiles": 102,
+    "archiveFileHashesVerified": 102
+  },
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 125671,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 171709,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 297853,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "browserCasesRun": 0,
+  "browserQA": "0actual browser/device cases;React clock/storage/fullscreen fixtures and6SSR states only",
+  "academicBaseline": "unchanged;196in_review/0provisional",
+  "calibration": "unverified",
+  "validation": "handoff/evidence/teacher-timer-2026-12-02/checks.json"
+}

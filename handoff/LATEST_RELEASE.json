@@ -1,17 +1,18 @@
 {
   "date": "2026-12-02",
-  "timezone": "Asia/Saigon",
-  "update": "SOCRATIC_LESSON_REFINEMENT",
-  "siteVersion": 75,
+  "timezone": "Asia/Bangkok",
+  "update": "TEACHER_CLASSROOM_TIMER",
+  "siteVersion": 76,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_808dd0c36a48819199faef5752dece02",
-  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_9ead01461c348191ac4b81d86e9483fe",
-  "status": "succeeded",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_d1bf86c77cd48191b44f61d19b30b3b5",
+  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_c9d7643812f88191a73dc31eab088d2d",
+  "status": "pending",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "4f8fde0cd2eb09ac26bcb138cbb2949b68620ea9",
-  "archiveSha256": "0affc04f0fd81594b3056ccc2e9885c792cce40d3a934f45c956b622adb69e94",
-  "siteArchiveContentHash": "sha256:58be44a861e040e3d371d21ca0609302676af9965fa2d1b9232390c26bc21168",
+  "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
+  "archiveSha256": "c79228a4478dda0c83abb07aa531fc35466220c95e7e3b9dec2311dff8592529",
+  "siteArchiveContentHash": "sha256:e1275f9dd0d9961eda85582ae5ac142747bf0b90d2519aeccff513fd0c2c5a12",
   "includes": [
+    "v76:home independent teacher countdown5–180minutes/presets15,45,60,90;start,pause,resume,reset,fullscreen andexpiry. Deadline/restoration/storagefailure support;home lazy preserves route budgets.462tests/typecheck/build,6SSRstates,102archivehashes;383oldfiles unchanged. No content or acceptance update.",
     "v75:196question-led lessons;543correct-only entry questions,1551key ideas/196examples,757sourced local review questions(3–5each).543headings/645branches and all legacy content/bank preserved;revision-scoped progress,wrong hints,no mode bypass.456tests/typecheck/build/784SSRstates pass;teacher/device acceptance pending,22/24unchanged.",
     "v74:196lessons/795core points;3–5each,865of1188summaries revised. Existing detail/SGK/source/bank/guide/Storage/models preserved. 452tests/typecheck/build and392SSRstates pass;teacher/browser acceptance pending,22/24unchanged.",
     "v73 U109technical phase:scene import/render failures locally retain parent controls/drafts/2D across4primary models;fresh Reactlazy retry,late failure guard. Lightweight lesson3D/Solar navigation restores grade route137158to134307gzip9bytes under135000budget;all42links retained.450tests/typecheck/exactbuild,8SSRsemantic states/184control occurrences and3artifact budgets pass;371protected oldfiles/196authored lessons unchanged.0/48real-device cases;U109not completed,22/24progress unchanged.",
@@ -90,59 +91,50 @@
   "access": "owner_only_unchanged",
   "verification": {
     "date": "2026-12-02",
-    "timezone": "Asia/Saigon",
-    "testsPassed": 456,
+    "timezone": "Asia/Bangkok",
+    "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
+    "testsPassed": 462,
     "testsFailed": 0,
-    "newTests": 4,
+    "newTests": 6,
     "typecheck": "passed",
-    "productionBuild": "passed from clean exact source",
-    "sourceCommit": "4f8fde0cd2eb09ac26bcb138cbb2949b68620ea9",
-    "archiveFiles": 94,
-    "archiveFileHashesVerified": 94,
-    "SSRStates": 784,
-    "lessons": 196,
-    "topics": 543,
-    "branches": 645,
-    "entryQuestions": 543,
-    "reviewQuestions": 757,
-    "keyIdeas": 1551,
-    "examples": 196,
-    "protectedUnchangedAppAndAssetFiles": 357,
-    "legacyGradeBanksPreserved": 7,
-    "browserCasesRun": 0,
-    "teacherApprovals": 0,
-    "academicBaseline": "unchanged;196in_review/0provisional",
-    "calibration": "unverified",
+    "productionBuild": "passed from clean exact committed source",
+    "SSRStates": 6,
+    "protectedUnchangedAppAndAssetFiles": 383,
+    "lessonContentAndReviewExamTimerUnchanged": true,
+    "archiveFiles": 102,
+    "archiveFileHashesVerified": 102,
+    "sourceBuild": {
+      "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
+      "clean": true,
+      "archiveFiles": 102,
+      "archiveFileHashesVerified": 102
+    },
     "productionCodeBudgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 134310,
+        "gzip9Bytes": 125671,
         "budget": 135000,
         "withinBudget": true
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 181424,
+        "gzip9Bytes": 171709,
         "budget": 200000,
         "withinBudget": true
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 307355,
+        "gzip9Bytes": 297853,
         "budget": 325000,
         "withinBudget": true
       }
     ],
-    "initialRegression": "455pass/1failure:restored latitude-before-longitude clause in new compact content;updated obsolete2-question count to requested3;final456pass",
-    "validation": "handoff/evidence/socratic-lessons-2026-12-02/checks.json",
-    "nativePublication": "succeeded;source/archive provenance verified",
-    "browserQA": "0actual browser/device cases;React/ref and SSR checks only",
-    "sourceBuild": {
-      "sourceCommit": "4f8fde0cd2eb09ac26bcb138cbb2949b68620ea9",
-      "clean": true,
-      "archiveFiles": 94,
-      "archiveFileHashesVerified": 94
-    }
+    "browserCasesRun": 0,
+    "browserQA": "0actual browser/device cases;React clock/storage/fullscreen fixtures and6SSR states only",
+    "academicBaseline": "unchanged;196in_review/0provisional",
+    "calibration": "unverified",
+    "validation": "handoff/evidence/teacher-timer-2026-12-02/checks.json",
+    "nativePublication": "pending;source/archive provenance verified"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -171,7 +163,7 @@
     "lessonExamples": 196
   },
   "nextDevelopmentUpdate": "Collect observed U109 device/browser results and reviewer-attributed U110 evidence for the observed version;fix findings,then close24/24only with support.196lesson inquiry editing complete;deadline03Dec unchanged.",
-  "notes": "v75fulfills requested correct-only main-section unlocking and concise knowledge/examples/3–5local MCQ review across196existing lessons. No teacher/device/V1 acceptance added. Old records retained with source revisions;196in_review/calibrationunverified,22/24and03Dec unchanged.",
+  "notes": "Teacher countdown replaces requested homepage block. Lesson inquiry content/review sheets fromv75 remain current;196in_review/calibrationunverified,U109/U11022/24,V1pending and03Dec unchanged. Actual browser/fullscreen device checks pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -247,7 +239,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "requested_learning_flow_and_content_refinement",
+  "releaseType": "requested_teacher_timer_refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -427,24 +419,23 @@
   },
   "latestRefinement": {
     "date": "2026-12-02",
-    "timezone": "Asia/Saigon",
-    "type": "socratic_correct_only_section_unlocking",
-    "report": "SOCRATIC_LESSONS_2026-12-02.md",
-    "siteVersion": 75,
-    "sourceCommit": "4f8fde0cd2eb09ac26bcb138cbb2949b68620ea9",
-    "lessons": 196,
-    "topics": 543,
-    "branches": 645,
-    "entryQuestions": 543,
-    "reviewQuestions": 757,
-    "keyIdeas": 1551,
-    "examples": 196,
-    "threeQuestions": 83,
-    "fourQuestions": 57,
-    "fiveQuestions": 56,
+    "timezone": "Asia/Bangkok",
+    "type": "independent_teacher_classroom_timer",
+    "report": "TEACHER_TIMER_2026-12-02.md",
+    "siteVersion": 76,
+    "sourceCommit": "a68157206a97cf88a945292564254292e100cb97",
+    "minutesRange": [
+      5,
+      180
+    ],
+    "presets": [
+      15,
+      45,
+      60,
+      90
+    ],
     "newUpdateNumberAssigned": false,
-    "expansionStepsUnchanged": 22,
-    "teacherApprovals": 0
+    "expansionStepsUnchanged": 22
   },
   "skillLibrary": {
     "registry": "skills/REGISTRY_2026-11-25.json",
