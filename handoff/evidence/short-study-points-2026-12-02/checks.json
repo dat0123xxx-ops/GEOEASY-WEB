@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Bangkok",
+  "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
+  "testsPassed": 467,
+  "testsFailed": 0,
+  "newTests": 3,
+  "finalTargetTestsPassed": 14,
+  "typecheck": "passed",
+  "productionBuild": "passed from clean exact committed source",
+  "SSRStates": 784,
+  "lessons": 196,
+  "mainHeadings": 543,
+  "branches": 645,
+  "curatedLongPointBoundaries": 152,
+  "maxStudyPointWords": 35,
+  "pointStats": {
+    "summary": {
+      "points": 5488,
+      "words": 80000,
+      "maxWords": 35
+    },
+    "detailed": {
+      "points": 10396,
+      "words": 180067,
+      "maxWords": 35
+    }
+  },
+  "pointStatisticsScope": "Occurrences of knowledge list items in unlocked SSR for196lessons per reading mode,including example/application lists;not a new authored knowledge count.",
+  "protectedUnchangedAppAndAssetFiles": 386,
+  "fullGradeBankFilesByteIdentical": 7,
+  "authoredLessonRevisionsPreserved": 196,
+  "asyncLessonModelsUnchanged": 196,
+  "existingStudentProgressCompatible": true,
+  "entryQuestionAndQuizDataUnchanged": true,
+  "browserCasesRun": 0,
+  "teacherApprovals": 0,
+  "academicBaseline": "unchanged;196in_review/0provisional",
+  "calibration": "unverified",
+  "productionCodeBudgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 125662,
+      "budget": 135000,
+      "withinBudget": true
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 171701,
+      "budget": 200000,
+      "withinBudget": true
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 297846,
+      "budget": 325000,
+      "withinBudget": true
+    }
+  ],
+  "validation": "handoff/evidence/short-study-points-2026-12-02/checks.json",
+  "browserQA": "0actual browser/device cases;all-corpus token-preservation and React/SSR checks only",
+  "sourceBuild": {
+    "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
+    "clean": true,
+    "archiveFiles": 102,
+    "archiveFileHashesVerified": 102
+  },
+  "verificationNotes": "Initial new fixture counted6instead of5listitems;corrected.467full tests pass.Whole-site SSR verifier then normalized authored dash markers replaced by native bullets;final14target tests and784SSR pass. No knowledge text removed."
+}

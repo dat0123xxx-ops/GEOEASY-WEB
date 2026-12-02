@@ -1,17 +1,18 @@
 {
   "date": "2026-12-02",
   "timezone": "Asia/Bangkok",
-  "update": "GUIDED_ENTRY_DIFFICULTY_REFINEMENT",
-  "siteVersion": 77,
+  "update": "SHORT_STUDY_POINTS_PRESENTATION",
+  "siteVersion": 78,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_7ea06603ca6c8191b3fb671fbe3b9baf",
-  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_f05af86ac7d881918bb3543f8faac368",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_5c9363d1ef688191be9804fa1c86c349",
+  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_1ffbe917ce8081919ec4169d2935ab8c",
   "status": "pending",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
-  "archiveSha256": "660a1bb286dcd64d9268d70586244adb7ef5fd9dbc3374991627993313b0fe15",
-  "siteArchiveContentHash": "sha256:f5b5fbf6c4f4e974b00ef62b684e2ea7a59e975b611f0d5989c29a3cdff9b735",
+  "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
+  "archiveSha256": "a1a61ade4decc97cd6f6f924b3e45dfcf5c8119fb73a11a465b1e39d080e6f3f",
+  "siteArchiveContentHash": "sha256:c7caba0aca8809e0c7e35f2c6366571a79202e30196324877c0ccb280851319c",
   "includes": [
+    "v78:196lessons/543headings/645branches use short native study lists inbothmodes;max35words,152curated long-point boundaries,keywords emphasized.5488summary/10396detailed rendered occurrences;allsourcewords/numbers/order preserved.467tests/typecheck/build/784SSR/3budgets and102archivehashes passed.7bankfiles byteidentical,196models/revisions/studentprogress andquizzes preserved;386oldfiles unchanged. No browser/learner acceptance added.",
     "v77:543entry preparations across196lessons,539shortened prompts,77manual rewrites/59option sets;max28prompt words/63preparation. Hint before firstanswer,explanation/answer guidance after2wrong attempts;stillcorrect-only submitted unlock,no score/mastery.464tests/typecheck/build/784SSR,3budgets,102archivehashes;378oldfiles andall757review questions preserved. No device/learner calibration added.",
     "v76:home independent teacher countdown5–180minutes/presets15,45,60,90;start,pause,resume,reset,fullscreen andexpiry. Deadline/restoration/storagefailure support;home lazy preserves route budgets.462tests/typecheck/build,6SSRstates,102archivehashes;383oldfiles unchanged. No content or acceptance update.",
     "v75:196question-led lessons;543correct-only entry questions,1551key ideas/196examples,757sourced local review questions(3–5each).543headings/645branches and all legacy content/bank preserved;revision-scoped progress,wrong hints,no mode bypass.456tests/typecheck/build/784SSRstates pass;teacher/device acceptance pending,22/24unchanged.",
@@ -93,58 +94,71 @@
   "verification": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
-    "testsPassed": 464,
+    "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
+    "testsPassed": 467,
     "testsFailed": 0,
-    "newTests": 2,
+    "newTests": 3,
+    "finalTargetTestsPassed": 14,
     "typecheck": "passed",
     "productionBuild": "passed from clean exact committed source",
     "SSRStates": 784,
     "lessons": 196,
-    "entryQuestions": 543,
-    "preparations": 543,
-    "manuallyRewrittenQuestions": 77,
-    "shortenedPrompts": 539,
-    "maxPromptWords": 28,
-    "maxPreparationWords": 63,
-    "protectedUnchangedAppAndAssetFiles": 378,
-    "legacyGradeBanksPreservedApartFromEntryQuestions": 7,
-    "reviewQuestionsPreserved": 757,
-    "entryQuestionIdsAnswerLettersSourcesPreserved": 543,
+    "mainHeadings": 543,
+    "branches": 645,
+    "curatedLongPointBoundaries": 152,
+    "maxStudyPointWords": 35,
+    "pointStats": {
+      "summary": {
+        "points": 5488,
+        "words": 80000,
+        "maxWords": 35
+      },
+      "detailed": {
+        "points": 10396,
+        "words": 180067,
+        "maxWords": 35
+      }
+    },
+    "pointStatisticsScope": "Occurrences of knowledge list items in unlocked SSR for196lessons per reading mode,including example/application lists;not a new authored knowledge count.",
+    "protectedUnchangedAppAndAssetFiles": 386,
+    "fullGradeBankFilesByteIdentical": 7,
+    "authoredLessonRevisionsPreserved": 196,
+    "asyncLessonModelsUnchanged": 196,
+    "existingStudentProgressCompatible": true,
+    "entryQuestionAndQuizDataUnchanged": true,
     "browserCasesRun": 0,
     "teacherApprovals": 0,
-    "difficultyCalibration": "not measured on learners;editorial reduction and guided access only",
     "academicBaseline": "unchanged;196in_review/0provisional",
     "calibration": "unverified",
     "productionCodeBudgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 125657,
+        "gzip9Bytes": 125662,
         "budget": 135000,
         "withinBudget": true
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 171696,
+        "gzip9Bytes": 171701,
         "budget": 200000,
         "withinBudget": true
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 297841,
+        "gzip9Bytes": 297846,
         "budget": 325000,
         "withinBudget": true
       }
     ],
-    "validation": "handoff/evidence/gentle-entry-2026-12-02/checks.json",
-    "browserQA": "0 actual browser/device cases;React state/ref and784SSR checks only",
+    "validation": "handoff/evidence/short-study-points-2026-12-02/checks.json",
+    "browserQA": "0actual browser/device cases;all-corpus token-preservation and React/SSR checks only",
     "sourceBuild": {
-      "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+      "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
       "clean": true,
       "archiveFiles": 102,
       "archiveFileHashesVerified": 102
     },
-    "regressionNotes": "Initial typecheck caught optional-preparation narrowing in new test;fixed,final464tests/typecheck/build pass.",
+    "verificationNotes": "Initial new fixture counted6instead of5listitems;corrected.467full tests pass.Whole-site SSR verifier then normalized authored dash markers replaced by native bullets;final14target tests and784SSR pass. No knowledge text removed.",
     "nativePublication": "pending;source/archive provenance verified"
   },
   "contentTotals": {
@@ -174,7 +188,7 @@
     "lessonExamples": 196
   },
   "nextDevelopmentUpdate": "Collect observed U109 device/browser results and reviewer-attributed U110 evidence for the observed version;fix findings,then close24/24only with support.196lesson inquiry editing complete;deadline03Dec unchanged.",
-  "notes": "Guided recognition before main sections supports weaker/uneven prior knowledge. Correct submission still required;old revisions remain separate.757review questions and all lesson knowledge/timers/models preserved.464automatedtests and784SSR passed;no empirical learner-difficulty or browser acceptance claim.196in_review/calibrationunverified,22/24,V1pending,03Dec unchanged.",
+  "notes": "Both reading modes now use short study points, preserving complete knowledge text.7bankfiles andall196authored/model revisions remain identical tov77;no student unlock reset. Existing content review sheets retained.467tests/14finaltargetchecks/784SSR and3budgets passed;no real-browser/learner or academic acceptance added.196in_review/calibrationunverified,22/24,V1pending,03Dec unchanged.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -250,7 +264,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "requested_guided_entry_question_refinement",
+  "releaseType": "requested_short_study_point_presentation",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -431,16 +445,14 @@
   "latestRefinement": {
     "date": "2026-12-02",
     "timezone": "Asia/Bangkok",
-    "type": "guided_entry_difficulty_reduction",
-    "report": "GENTLE_ENTRY_2026-12-02.md",
-    "siteVersion": 77,
-    "sourceCommit": "5c7b8658e5199cb658ede16da58e4418e55a77a7",
+    "type": "short_study_point_presentation",
+    "report": "SHORT_STUDY_POINTS_2026-12-02.md",
+    "siteVersion": 78,
+    "sourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
     "lessons": 196,
-    "entryPreparations": 543,
-    "shortenedPrompts": 539,
-    "manualRewrites": 77,
-    "optionSetsChanged": 59,
-    "reviewQuestionsPreserved": 757,
+    "maxPointWords": 35,
+    "curatedLongPointBoundaries": 152,
+    "authoredRevisionsPreserved": 196,
     "newUpdateNumberAssigned": false,
     "expansionStepsUnchanged": 22,
     "teacherApprovals": 0
@@ -524,6 +536,27 @@
     "summaryTextSupersededByVersion": 77,
     "currentSummaryReviewBook": "GENTLE_ENTRY_REVIEW_2026-12-02.html",
     "currentTeacherReview": "U110_TEACHER_REVIEW_GENTLE_ENTRY_2026-12-02.csv",
-    "currentEntryQuestionReviewBook": "GENTLE_ENTRY_REVIEW_2026-12-02.html"
+    "currentEntryQuestionReviewBook": "GENTLE_ENTRY_REVIEW_2026-12-02.html",
+    "presentationReviewBook": "SHORT_STUDY_POINTS_REVIEW_2026-12-02.html",
+    "presentationSourceCommit": "a47edf65ff65dd376e49bc9d9e8905d31e20a592",
+    "presentationSiteVersion": 78
+  },
+  "studyPointPresentation": {
+    "reviewBook": "SHORT_STUDY_POINTS_REVIEW_2026-12-02.html",
+    "pointStats": {
+      "summary": {
+        "points": 5488,
+        "words": 80000,
+        "maxWords": 35
+      },
+      "detailed": {
+        "points": 10396,
+        "words": 180067,
+        "maxWords": 35
+      }
+    },
+    "scope": "Occurrences of knowledge list items in unlocked SSR for196lessons per reading mode,including example/application lists;not a new authored knowledge count.",
+    "authoredKnowledgeCountUnchanged": 1551,
+    "studentProgressPreserved": true
   }
 }

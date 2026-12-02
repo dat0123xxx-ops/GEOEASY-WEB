@@ -1,5 +1,11 @@
 # Mở GEOEASY trong Codex
 
+## 02/12 — kiến thức theo từng ý ngắn, v78
+
+Theo yêu cầu, **196bài/543đề mục/645nhánh** chuyển sang các ý ngắn ở cả Học chi tiết/Ghi nhớ nhanh, cả mục tiêu/trọng tâm/ví dụ/vận dụng. Mỗiý tối đa35từ;152câu dài có ranh giới chia riêng, giữ liền tên/số/đơn vị và điều kiện. SSR mở đủ đề mục ghi nhận5.488lượt ý nhanh/10.396lượt ý chi tiết (không thay số1.551keyIdeas biên soạn). Source `a47edf65ff65dd376e49bc9d9e8905d31e20a592`; đọc `handoff/SHORT_STUDY_POINTS_2026-12-02.md` và bộ đối chiếu `SHORT_STUDY_POINTS_REVIEW_2026-12-02.html`.
+
+**467tests/typecheck/build/784SSRstates/3ngân sách đạt**,102hash archive khớp;386file cũ khác/bảybank giữ nguyênbyte. Mô hình bài/revision/câu hỏi/gate/757review/Storage/timer/mô hình không đổi: học sinh không phải mở khóa lại do thay cách trình bày. Giữ phiếu nội dung v77, chưa có browser/học sinh/thiết bị mới; U69accepted/U109U11022/24=91,7%/V1pending/196in_review/calibrationunverified/03Dec giữ nguyên. Các mục dưới là lịch sử.
+
 ## 02/12 — câu khởi động có gợi mở, v77
 
 Theo phản hồi học sinh nền tảng yếu/không đồng đều, **543 câu ở 196 bài** có thông tin nền trước câu hỏi; 539 phần hỏi được tách ngắn, 77 câu viết lại sâu (59 bộ lựa chọn đổi), phần hỏi tối đa28từ/gợi mở63từ. Có gợi ý trước lần đầu; sau hai lần chưa đúng, hướng dẫn tìm ý phù hợp, vẫn phải tự chọn/kiểm tra đúng mới mở đề mục. Không tính điểm khởi động; không phân loại/mastery. Giữ toàn bộ kiến thức và757câu ôn/340MCQ/56cụm, timer v76 và mô hình. Source `5c7b8658e5199cb658ede16da58e4418e55a77a7`; đọc `handoff/GENTLE_ENTRY_2026-12-02.md`.
