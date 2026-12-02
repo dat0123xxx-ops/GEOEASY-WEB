@@ -25,4 +25,4 @@ Giữ196bài/revision/543câu dẫn dắt/757câu ôn, gate/tiến độ/nguồn
 
 ## Phát hành
 
-Đã kiểm tra; chờ biên nhận phát hành cùng Site hiện có, giữ quyền riêng cho chủ sở hữu.
+Đã phát hành **v87**, source `4525c35f8020610e4fd9bcb3fa7c7c43ba3f6ac9`, cùng Site https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site và quyền riêng cho chủ sở hữu. Biên nhận `pending` / `publishing`; không thăm dò trạng thái triển khai. Archive117file/32.184.574byte đối chiếu đủ hash, source được push đồng nhất tới GitHub main và nhánh nguồn Sites lúc lưu. Giữ nguyên archive cho đến biên nhận lưu thành công; commit hồ sơ sau phát hành chỉ cập nhật GitHub chính thức.
