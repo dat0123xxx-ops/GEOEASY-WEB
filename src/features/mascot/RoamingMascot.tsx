@@ -2,51 +2,37 @@ import React,{useEffect,useId,useRef,useState} from 'react';
 import {useLocation} from 'react-router-dom';
 import {useFeedback} from '../../components/ui/InteractionFeedback';
 import {MascotArtwork} from './GeoMascot';
-import {parsePetCommand,petContext,petLabels,petReply,type PetAction,type PetMode} from './mascotBrain';
+import {petLabels,type PetMode} from './mascotBrain';
 import {attachRoamingPet,type PetRuntime} from './mascotRoaming';
+import {useMascotPreference} from './MascotPreference';
+import {petJoy,trackPetStudy,type PetJoy} from './mascotStudy';
 
 export function RoamingMascot(){
-  const {reducedMotion}=useFeedback(),{pathname}=useLocation(),id=useId();
-  const [open,setOpen]=useState(false),[mode,setMode]=useState<PetMode>('roam'),[message,setMessage]=useState(''),[command,setCommand]=useState(''),[wave,setWave]=useState(-1);
-  const stage=useRef<HTMLDivElement>(null),actor=useRef<HTMLButtonElement>(null),runtime=useRef<PetRuntime|null>(null),panel=useRef<HTMLElement>(null),openRef=useRef(open);
-  openRef.current=open;
+  const {reducedMotion}=useFeedback(),{pathname}=useLocation(),{studyTime}=useMascotPreference(),id=useId();
+  const [mode,setMode]=useState<PetMode>('roam'),[joy,setJoy]=useState<PetJoy>(()=>petJoy(studyTime.current)),[wave,setWave]=useState(-1),[message,setMessage]=useState('');
+  const stage=useRef<HTMLDivElement>(null),actor=useRef<HTMLButtonElement>(null),runtime=useRef<PetRuntime|null>(null);
   useEffect(()=>{
     if(!stage.current||!actor.current)return;
-    const pet=attachRoamingPet(stage.current,actor.current,reducedMotion,setMode);runtime.current=pet;pet.engage(openRef.current);
+    const pet=attachRoamingPet(stage.current,actor.current,reducedMotion,value=>{setMode(value);if(value==='greet')setWave(n=>n+1);});runtime.current=pet;
     return()=>{pet.dispose();if(runtime.current===pet)runtime.current=null;};
   },[reducedMotion]);
-  useEffect(()=>{runtime.current?.engage(open||document.activeElement===actor.current);},[open]);
-  useEffect(()=>{setOpen(false);setCommand('');setMessage('');},[pathname]);
-  const act=(action:PetAction)=>{
-    const next=runtime.current?.action(action);if(next)setMessage(petReply(action,next));
-    if(action!=='greet')runtime.current?.engage(false);
-    if(action==='greet')setWave(value=>value+1);
-  };
-  const close=()=>{setOpen(false);actor.current?.focus({preventScroll:true});};
-  const toggle=()=>{if(open){close();return;}act('greet');setOpen(true);};
-  return <div ref={stage} className="ge-may-stage" data-mode={mode} data-ge-no-feedback onKeyDown={event=>{if(event.key==='Escape'&&open){event.stopPropagation();close();}}}>
+  useEffect(()=>{runtime.current?.setJoy(joy);},[joy,reducedMotion]);
+  useEffect(()=>trackPetStudy(pathname,studyTime,setJoy),[pathname,studyTime]);
+  useEffect(()=>{if(!message)return;const timer=window.setTimeout(()=>setMessage(''),4000);return()=>window.clearTimeout(timer);},[message,wave]);
+  return <div ref={stage} className="ge-may-stage" data-mode={mode} data-joy={joy} data-ge-no-feedback>
     <span className="ge-may-ball" aria-hidden="true"><span>✦</span></span>
-    <button ref={actor} type="button" className="ge-may-actor" aria-label="Mây — mở tương tác với thú cưng" aria-expanded={open} aria-controls={`${id}-panel`}
-      onClick={toggle} onPointerEnter={()=>runtime.current?.engage(true)} onPointerLeave={()=>{if(!open&&!actor.current?.matches(':focus'))runtime.current?.engage(false);}}
-      onFocus={()=>runtime.current?.engage(true)} onBlur={event=>{if(!open&&!stage.current?.contains(event.relatedTarget))runtime.current?.engage(false);}}>
-      <span className="ge-may-facing"><span className="ge-may-body"><MascotArtwork greeting={wave}/></span></span>
-      <span className="ge-may-name" aria-hidden="true">Mây <span>· {petLabels[mode]}</span></span>
+    <button ref={actor} type="button" className="ge-may-actor" aria-label="Mây — giữ và kéo để nhấc thú cưng" aria-describedby={`${id}-help`} title="Giữ và kéo Mây; thả ra để Mây rơi xuống"
+      onClick={event=>{if(event.detail!==0&&runtime.current?.suppressClick())return;runtime.current?.action('greet');setWave(n=>n+1);setMessage(joy===2?'Được học cùng bạn, mình vui lắm! Nhớ nghỉ mắt khi cần nhé.':joy===1?'Học cùng bạn làm mình vui hơn mỗi ngày!':'Chào bạn! Giữ và kéo mình lên, rồi thả tay thử nhé.');}}
+      onKeyDown={event=>{
+        const directions:Record<string,[number,number]>={ArrowLeft:[-32,0],ArrowRight:[32,0],ArrowUp:[0,32],ArrowDown:[0,-32]};
+        if(directions[event.key]){event.preventDefault();runtime.current?.nudge(...directions[event.key]);}
+        else if((event.key==='Enter'||event.key===' '||event.key==='Escape')&&runtime.current?.isLifted()){event.preventDefault();event.stopPropagation();runtime.current.drop();}
+      }} onBlur={()=>{if(runtime.current?.isLifted())runtime.current.drop();}}>
+      <span className="ge-may-facing"><span className="ge-may-body"><MascotArtwork greeting={wave} joy={joy}/></span></span>
+      <span className="ge-may-name" aria-hidden="true">Mây {joy>0?'♡':''}<span>· {petLabels[mode]}</span></span>
     </button>
-    {open&&<section ref={panel} id={`${id}-panel`} className="ge-may-panel" aria-labelledby={`${id}-title`}>
-      <div className="ge-may-panel-heading"><h2 id={`${id}-title`}>Một chút cùng Mây</h2><button type="button" onClick={close} aria-label="Đóng bảng tương tác với Mây">×</button></div>
-      <p className="ge-may-context">{petContext(pathname)}</p>
-      <p className="ge-may-reply" role="status" aria-live="polite" aria-atomic="true">{message}</p>
-      <div className="ge-may-actions">
-        <button type="button" onClick={()=>act('come')}>Lại đây</button>
-        <button type="button" onClick={()=>act('play')}>Chơi bóng</button>
-        <button type="button" onClick={()=>act('rest')}>Nghỉ chút</button>
-        <button type="button" onClick={()=>act('greet')}>Vuốt ve</button>
-      </div>
-      <form onSubmit={event=>{event.preventDefault();const action=parsePetCommand(command);if(action)act(action);else setMessage('Mình hiểu vài lệnh ngắn: “lại đây”, “chơi bóng”, “nghỉ chút”, “chào Mây”. Bạn thử một lệnh nhé!');setCommand('');}}>
-        <label htmlFor={`${id}-command`}>Nói với Mây</label>
-        <div className="ge-may-command"><input id={`${id}-command`} value={command} maxLength={160} autoComplete="off" placeholder="Ví dụ: chào Mây" onChange={event=>setCommand(event.target.value)}/><button type="submit" disabled={!command.trim()}>Gửi</button></div>
-      </form>
-      <p className="ge-may-note">Hành vi tự động, hiểu lệnh ngắn. Ghi nhớ trong phiên, không phải AI hội thoại.</p>
-    </section>}
+    {message&&<span className="ge-may-bubble" aria-hidden="true">{message}</span>}
+    <span id={`${id}-help`} className="sr-only">Giữ và kéo bằng chuột hoặc ngón tay để nhấc Mây. Thả ra để rơi xuống. Bàn phím: dùng phím mũi tên để nhấc và di chuyển, Enter hoặc Escape để thả. Ẩn hoặc hiện thú cưng bằng nút hình dấu chân trên đầu trang.</span>
+    <span className="sr-only" role="status" aria-live="polite" aria-atomic="true">{message}</span>
   </div>;
 }

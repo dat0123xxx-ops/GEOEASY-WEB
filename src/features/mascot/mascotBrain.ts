@@ -21,13 +21,14 @@ export function actOnPet(state:PetState,action:PetAction,width:number,now:number
   if(action==='come')return {...base,mode:'follow',until:now+14000};
   return {...base,mode:'play',target:limit*bounded(random,.1,.9),until:now+8500,plays:s.plays+1};
 }
-export function stepPet(state:PetState,width:number,now:number,elapsed:number,pointerX:number|null,random:number):PetState {
+export function stepPet(state:PetState,width:number,now:number,elapsed:number,pointerX:number|null,random:number,joy:0|1|2=0):PetState {
   let s=keepPetInBounds(state,width);const limit=petLimit(width),dt=bounded(elapsed,0,100)/1000,r=bounded(random,0,1);
   s={...s,energy:bounded(s.energy+(s.mode==='rest'?5:-.45)*dt,0,100)};
   if(now>=s.until){
     const rest=s.energy<30||r<.18;
-    const curious=!rest&&pointerX!==null&&r>.7;
-    s={...s,mode:rest?'rest':curious?'curious':'roam',target:rest?s.x:limit*(.08+.84*r),until:now+(rest?9000:curious?3500:7000)};
+    const play=!rest&&r>(joy>0?.75:.92),greet=!rest&&!play&&joy===2&&r>.6;
+    const curious=!rest&&!play&&!greet&&pointerX!==null&&r>.7;
+    s={...s,mode:rest?'rest':play?'play':greet?'greet':curious?'curious':'roam',target:rest||greet?s.x:limit*(.08+.84*r),until:now+(rest?9000:play?6500:greet?1800:curious?3500:7000)};
   }
   if((s.mode==='follow'||s.mode==='curious')&&pointerX!==null){
     // Stop to one side of the cursor; never sit on the user's click target.

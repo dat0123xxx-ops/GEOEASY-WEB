@@ -6,6 +6,10 @@ import {MemoryRouter} from 'react-router-dom';
 import {actOnPet,keepPetInBounds,newPet,parsePetCommand,petContext,petLimit,petReply,stepPet} from '../features/mascot/mascotBrain';
 import {attachRoamingPet} from '../features/mascot/mascotRoaming';
 import {RoamingMascot} from '../features/mascot/RoamingMascot';
+import {fallPet,releasePet,clampPetLift} from '../features/mascot/mascotPhysics';
+import {petJoy,trackPetStudy,isPetStudyRoute,MAX_PET_JOY_TIME} from '../features/mascot/mascotStudy';
+import {MascotPreferenceProvider,useMascotPreference,MASCOT_ENABLED_KEY} from '../features/mascot/MascotPreference';
+import {MascotDock} from '../features/mascot/MascotDock';
 import {FeedbackContext} from '../components/ui/InteractionFeedback';
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT=true;
@@ -44,21 +48,24 @@ function fixture(){
  const keys=['window','document','performance','MutationObserver','Element'];const originals=new Map(keys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]));
  const events=()=>({listeners:new Map<string,Set<(event:any)=>void>>(),addEventListener(type:string,fn:(event:any)=>void){if(!this.listeners.has(type))this.listeners.set(type,new Set());this.listeners.get(type)!.add(fn);},removeEventListener(type:string,fn:(event:any)=>void){this.listeners.get(type)?.delete(fn);},emit(type:string,e:any={}){this.listeners.get(type)?.forEach(fn=>fn(e));}});
  let clock=0,counter=0,focus=true,modal=false,width=351,obstruction=false;
- const frames=new Map<number,FrameRequestCallback>(),timers=new Map<number,{at:number;fn:()=>void}>(),observers:any[]=[],styles=new Map<string,string>();
+ const intervals=new Map<number,{at:number;ms:number;fn:()=>void}>(),frames=new Map<number,FrameRequestCallback>(),timers=new Map<number,{at:number;fn:()=>void}>(),observers:any[]=[],styles=new Map<string,string>();
  class Node {editable=false;inStage=false;closest(){return this.editable?this:null;}}
- const actor=Object.assign(new Node(),{inStage:true,dataset:{} as Record<string,string>,style:{setProperty:(k:string,v:string)=>styles.set(k,v),removeProperty:(k:string)=>styles.delete(k)},focus(){doc.activeElement=actor;},blur(){doc.activeElement=null;},matches:()=>doc.activeElement===actor});
+ const captures=new Set<number>(),captureOps:string[]=[];const stored=new Map<string,string>();let storageBlocked=false,captureBlocked=false;
+ const actor=Object.assign(new Node(),{...events(),offsetHeight:116,setPointerCapture(id:number){if(captureBlocked)throw Error('unavailable');captures.add(id);captureOps.push('capture:'+id);},hasPointerCapture:(id:number)=>captures.has(id),releasePointerCapture(id:number){captures.delete(id);captureOps.push('release:'+id);},inStage:true,dataset:{} as Record<string,string>,style:{setProperty:(k:string,v:string)=>styles.set(k,v),removeProperty:(k:string)=>styles.delete(k)},focus(){doc.activeElement=actor;},blur(){doc.activeElement=null;},matches:()=>doc.activeElement===actor});
  const stage=Object.assign(new Node(),{dataset:{} as Record<string,string>,style:{setProperty:(k:string,v:string)=>styles.set(k,v)},contains:(node:any)=>!!node?.inStage,getBoundingClientRect:()=>({left:12,top:690,bottom:800,width,height:110,right:12+width})});
  const control=new Node();control.editable=true;
- const win={...events(),visualViewport:events(),requestAnimationFrame:(fn:FrameRequestCallback)=>{frames.set(++counter,fn);return counter;},cancelAnimationFrame:(id:number)=>frames.delete(id),setTimeout:(fn:()=>void,ms:number)=>{timers.set(++counter,{at:clock+ms,fn});return counter;},clearTimeout:(id:number)=>timers.delete(id)};
+ const win={...events(),innerHeight:800,visualViewport:{...events(),height:800,offsetTop:0},localStorage:{getItem:(key:string)=>{if(storageBlocked)throw Error('blocked');return stored.get(key)??null;},setItem:(key:string,value:string)=>{if(storageBlocked)throw Error('blocked');stored.set(key,value);}},setInterval:(fn:()=>void,ms:number)=>{intervals.set(++counter,{at:clock+ms,ms,fn});return counter;},clearInterval:(id:number)=>intervals.delete(id),requestAnimationFrame:(fn:FrameRequestCallback)=>{frames.set(++counter,fn);return counter;},cancelAnimationFrame:(id:number)=>frames.delete(id),setTimeout:(fn:()=>void,ms:number)=>{timers.set(++counter,{at:clock+ms,fn});return counter;},clearTimeout:(id:number)=>timers.delete(id)};
  const doc={...events(),body:{},hidden:false,fullscreenElement:null as any,activeElement:null as any,hasFocus:()=>focus,querySelector:()=>modal?{}:null,elementsFromPoint:()=>obstruction?[actor,control]:[actor]};
  class Observer {disconnected=false;constructor(readonly fn:()=>void){observers.push(this);}observe(){}disconnect(){this.disconnected=true;}}
  const values={window:win,document:doc,performance:{now:()=>clock,measure(){},clearMeasures(){}},MutationObserver:Observer,Element:Node};
  for(const [k,v]of Object.entries(values))Object.defineProperty(globalThis,k,{configurable:true,value:v});
- return {stage:stage as unknown as HTMLElement,actor:actor as unknown as HTMLElement,win,doc,frames,timers,styles,observers,control,
+ return {stage:stage as unknown as HTMLElement,actor:actor as unknown as HTMLElement,win,doc,frames,timers,intervals,styles,observers,control,captures,captureOps,stored,blockStorage:(value:boolean)=>{storageBlocked=value;},blockCapture:(value:boolean)=>{captureBlocked=value;},
+  press:(id=1,x=80,y=740,pointerType='mouse')=>actor.emit('pointerdown',{pointerId:id,clientX:x,clientY:y,pointerType,button:0,isPrimary:true}),
+  release:(id=1,type='pointerup')=>win.emit(type,{pointerId:id,type}),lost:(id=1)=>actor.emit('lostpointercapture',{pointerId:id,type:'lostpointercapture'}),
   setWidth:(n:number)=>{width=n;win.emit('resize');},setFocus:(v:boolean)=>{focus=v;win.emit(v?'focus':'blur');},setModal:(v:boolean)=>{modal=v;observers.forEach(o=>o.fn());},setObstruction:(v:boolean)=>{obstruction=v;},
-  move:(x=200,y=780,pointerType='mouse')=>win.emit('pointermove',{clientX:x,clientY:y,pointerType,preventDefault(){throw Error('must not intercept');}}),
-  advance(ms:number){for(let end=clock+ms;clock<end;){clock=Math.min(end,clock+16);const fs=[...frames];frames.clear();fs.forEach(([,fn])=>fn(clock));for(const[id,t]of [...timers])if(t.at<=clock){timers.delete(id);t.fn();}}},
-  pending:()=>frames.size+timers.size,restore(){for(const[k,v]of originals)if(v)Object.defineProperty(globalThis,k,v);else Reflect.deleteProperty(globalThis,k);}
+  move:(x=200,y=780,pointerType='mouse',pointerId=1)=>win.emit('pointermove',{clientX:x,clientY:y,pointerType,pointerId,preventDefault(){throw Error('must not intercept');}}),
+  advance(ms:number){for(let end=clock+ms;clock<end;){clock=Math.min(end,clock+16);const fs=[...frames];frames.clear();fs.forEach(([,fn])=>fn(clock));for(const[id,t]of [...timers])if(t.at<=clock){timers.delete(id);t.fn();}for(const t of intervals.values())if(t.at<=clock){t.at+=t.ms;t.fn();}}},
+  pending:()=>frames.size+timers.size+intervals.size,restore(){for(const[k,v]of originals)if(v)Object.defineProperty(globalThis,k,v);else Reflect.deleteProperty(globalThis,k);}
  };
 }
 
@@ -96,17 +103,105 @@ test('underlying controls remain clickable, external typing freezes travel and r
   }finally{pet.dispose();f.restore();}
  }
 });
-test('React pet offers accessible controls, short-command feedback, contextual hints and Escape focus return',async()=>{
+test('React pet has no control menu; direct greeting, keyboard lift/drop and unmount remain accessible',async()=>{
  const f=fixture();let tree:any;
- const element=React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:false}},React.createElement(MemoryRouter,{initialEntries:['/lop/7']},React.createElement(RoamingMascot)));
+ const element=React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:false}},React.createElement(MemoryRouter,{initialEntries:['/lop/7']},React.createElement(MascotPreferenceProvider,null,React.createElement(RoamingMascot))));
  try{
   await act(async()=>{tree=create(element,{createNodeMock:(el:any)=>el.props.className==='ge-may-stage'?f.stage:el.props.className==='ge-may-actor'?f.actor:null});});
   const actor=()=>tree.root.findByProps({className:'ge-may-actor'});
-  await act(async()=>actor().props.onClick());assert.equal(actor().props['aria-expanded'],true);assert.match(tree.root.findByProps({className:'ge-may-context'}).children.join(''),/lớp 7/);
-  await act(async()=>tree.root.findAllByType('button').find((b:any)=>b.children.join('')==='Chơi bóng').props.onClick());assert.match(tree.root.findByProps({role:'status'}).children.join(''),/bóng/);
-  await act(async()=>tree.root.findByType('input').props.onChange({target:{value:'Giải bài này'}}));
-  await act(async()=>tree.root.findByType('form').props.onSubmit({preventDefault(){}}));assert.match(tree.root.findByProps({role:'status'}).children.join(''),/lệnh ngắn/);
-  await act(async()=>tree.root.findByProps({className:'ge-may-stage'}).props.onKeyDown({key:'Escape',stopPropagation(){}}));assert.equal(actor().props['aria-expanded'],false);assert.equal(f.doc.activeElement,f.actor);
+  assert.equal(tree.root.findAllByType('form').length,0);assert.equal(tree.root.findAllByType('input').length,0);assert.equal(tree.root.findAllByType('button').length,1);
+  await act(async()=>actor().props.onClick({detail:0}));assert.match(tree.root.findByProps({role:'status'}).children.join(''),/Chào bạn/);
+  await act(async()=>actor().props.onKeyDown({key:'ArrowUp',preventDefault(){}}));assert(parseFloat(f.styles.get('--may-lift')!)>0);
+  await act(async()=>actor().props.onKeyDown({key:'Enter',preventDefault(){},stopPropagation(){}}));assert.equal(f.stage.dataset.carrying,'false');
+  await act(async()=>{f.advance(2500);});assert.equal(f.styles.get('--may-lift'),'0.00px');
+  await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);assert.equal(f.captures.size,0);
+ }finally{if(tree)await act(async()=>tree.unmount());f.restore();}
+});
+
+test('decorative fall accelerates downward, bounces softly and settles; bad clocks cannot teleport the pet',()=>{
+ let fall=releasePet(600);const first=fallPet(fall,32);assert(first.height<600&&first.velocity>0);
+ const later=fallPet(first,32);assert(first.height-later.height>600-first.height);
+ let bounced=false;
+ for(let i=0;i<200&&!fall.landed;i++){fall=fallPet(fall,16);bounced ||= fall.velocity<0;assert(fall.height>=0&&Number.isFinite(fall.height));}
+ assert(bounced);assert(fall.landed);assert.equal(fall.height,0);assert.equal(fall.velocity,0);
+ assert.deepEqual(releasePet(600,true),{height:0,velocity:0,bounces:0,landed:true});
+ assert.equal(releasePet(NaN).height,0);assert.equal(clampPetLift(Infinity,600),0);
+ assert(fallPet(releasePet(600),1e8).height>500,'large elapsed is capped');
+});
+test('mouse and touch drag across the viewport, clamp at edges, release capture, fall and resume without a menu',()=>{
+ for(const type of ['mouse','touch']){
+  const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+  try{
+   f.press(1,80,740,type);assert(f.captures.has(1));f.advance(180);assert(pet.isLifted());
+   f.move(180,100,type);f.advance(80);assert(parseFloat(f.styles.get('--may-lift')!)>500);assert.equal(f.stage.dataset.carrying,'true');
+   f.move(10000,-1000,type);f.advance(80);assert.equal(parseFloat(f.styles.get('--may-x')!),263);assert(parseFloat(f.styles.get('--may-lift')!)<=676);
+   f.release(2);assert(f.captures.has(1),'another pointer cannot release the grab');
+   f.release(1);assert.equal(f.captures.size,0);assert(!pet.isLifted());assert(pet.suppressClick());
+   const height=parseFloat(f.styles.get('--may-lift')!);f.advance(240);assert(parseFloat(f.styles.get('--may-lift')!)<height);
+   f.advance(2500);assert.equal(f.styles.get('--may-lift'),'0.00px');assert.equal(f.stage.dataset.airborne,'false');
+   const late=[...f.frames.values()][0];pet.dispose();late?.(1e9);assert.equal(f.pending(),0);
+  }finally{pet.dispose();f.restore();}
+ }
+});
+test('hold cancellation, lost capture, missing capture API and reduced motion never strand the pet above the page',()=>{
+ for(const scenario of ['cancel','lost','blur','hidden','dispose','noCapture','reduced'] as const){
+  const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,scenario==='reduced',()=>{});
+  try{
+   if(scenario==='noCapture')f.blockCapture(true);
+   f.press();f.move(180,200,'touch');f.advance(80);assert(parseFloat(f.styles.get('--may-lift')!)>0);
+   if(scenario==='lost')f.lost();else if(scenario==='blur')f.setFocus(false);
+   else if(scenario==='hidden'){f.doc.hidden=true;f.doc.emit('visibilitychange');}
+   else if(scenario==='dispose')pet.dispose();else f.release(1,scenario==='cancel'?'pointercancel':'pointerup');
+   assert.equal(f.captures.size,0);
+   if(scenario==='reduced')assert.equal(f.styles.get('--may-lift'),'0.00px');
+   if(!['dispose','blur','hidden'].includes(scenario)){f.advance(2200);assert.equal(f.styles.get('--may-lift'),'0.00px');}
+   pet.dispose();assert.equal(f.pending(),0);
+  }finally{pet.dispose();f.restore();}
+ }
+});
+test('a short click does not become a drag and late hold callbacks cannot revive a released or disabled pet',()=>{
+ const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+ try{
+  f.press();const hold=[...f.timers.values()].find(t=>t.at===160)?.fn;
+  f.release();assert.equal(pet.suppressClick(),false);hold?.();assert.equal(pet.isLifted(),false);
+  f.press();hold?.();assert.equal(pet.isLifted(),false,'an old hold cannot grab a new pointer session reusing the same ID');pet.dispose();hold?.();assert.equal(f.pending(),0);assert.equal(f.captures.size,0);
+ }finally{pet.dispose();f.restore();}
+});
+test('foreground study grows joy, excludes hidden/non-study time, survives route cleanup and never punishes a break',()=>{
+ const f=fixture(),memory={current:0},joys:number[]=[];
+ let stop=trackPetStudy('/lop/6/geo6-b1',memory,n=>joys.push(n));
+ try{
+  f.advance(120000);assert.equal(petJoy(memory.current),1);
+  f.doc.hidden=true;f.doc.emit('visibilitychange');const saved=memory.current;f.advance(120000);assert.equal(memory.current,saved);
+  f.doc.hidden=false;f.doc.emit('visibilitychange');f.setFocus(false);f.advance(60000);assert.equal(memory.current,saved);
+  f.setFocus(true);f.advance(360000);assert.equal(petJoy(memory.current),2);assert.equal(memory.current,MAX_PET_JOY_TIME);
+  stop();stop();const kept=memory.current;stop=trackPetStudy('/',memory,()=>{});f.advance(60000);assert.equal(memory.current,kept);
+  assert(isPetStudyRoute('/atlat/g01'));assert(!isPetStudyRoute('/404'));assert.deepEqual(joys,[0,1,2]);
+ }finally{stop();assert.equal(f.intervals.size,0);f.restore();}
+});
+test('pet visibility can be disabled, remembered and restored even with blocked storage; study mood stays in memory',async()=>{
+ const f=fixture();let tree:any,pref:ReturnType<typeof useMascotPreference>;
+ function Probe(){pref=useMascotPreference();return React.createElement('button',{onClick:pref.toggle},String(pref.enabled));}
+ try{
+  await act(async()=>{tree=create(React.createElement(MascotPreferenceProvider,null,React.createElement(Probe)));});
+  pref!.studyTime.current=120000;await act(async()=>pref!.toggle());assert.equal(pref!.enabled,false);assert.equal(f.stored.get(MASCOT_ENABLED_KEY),'0');assert.equal(pref!.studyTime.current,120000);
+  await act(async()=>tree.unmount());await act(async()=>{tree=create(React.createElement(MascotPreferenceProvider,null,React.createElement(Probe)));});assert.equal(pref!.enabled,false);
+  f.blockStorage(true);await act(async()=>pref!.toggle());assert.equal(pref!.enabled,true);await act(async()=>pref!.toggle());assert.equal(pref!.enabled,false);
+  await act(async()=>tree.unmount());tree=null;assert.equal(f.win.listeners.get('storage')?.size,0);
+ }finally{if(tree)await act(async()=>tree.unmount());f.restore();}
+});
+
+test('disabling the actual dock during a drag unmounts the pet and releases every capture/frame/interval; enabling restores its session joy',async()=>{
+ const f=fixture();let tree:any;
+ function Controls(){const p=useMascotPreference();return React.createElement(React.Fragment,null,React.createElement('button',{'data-toggle-pet':true,onClick:()=>{p.studyTime.current=120000;p.toggle();}},'toggle'),React.createElement(MascotDock));}
+ const element=React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:false}},React.createElement(MemoryRouter,{initialEntries:['/lop/6']},React.createElement(MascotPreferenceProvider,null,React.createElement(Controls))));
+ try{
+  await act(async()=>{tree=create(element,{createNodeMock:(el:any)=>el.props.className==='ge-may-stage'?f.stage:el.props.className==='ge-may-actor'?f.actor:null});});
+  assert.equal(tree.root.findAllByProps({className:'ge-may-actor'}).length,1);
+  await act(async()=>{f.press();f.move(180,180);f.advance(80);});assert.equal(f.captures.size,1);
+  await act(async()=>tree.root.findByProps({'data-toggle-pet':true}).props.onClick());
+  assert.equal(tree.root.findAllByProps({className:'ge-may-actor'}).length,0);assert.equal(f.captures.size,0);assert.equal(f.pending(),0);
+  await act(async()=>tree.root.findByProps({'data-toggle-pet':true}).props.onClick());assert.equal(tree.root.findByProps({className:'ge-may-stage'}).props['data-joy'],1);
   await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);
  }finally{if(tree)await act(async()=>tree.unmount());f.restore();}
 });

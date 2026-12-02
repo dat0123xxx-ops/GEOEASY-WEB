@@ -1,15 +1,17 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Sun, Moon, Menu, X, Compass, ArrowUpRight, ChevronDown } from 'lucide-react';
+import { Sun, Moon, Menu, X, Compass, ArrowUpRight, ChevronDown, PawPrint } from 'lucide-react';
 import { Logo } from '../ui/Logo';
 import { ClassQuickLinks } from '../ui/ClassQuickLinks';
 import { useTheme } from './ThemeProvider';
 import { useFeedback } from '../ui/InteractionFeedback';
 import { getGradeFromStudyPath, getStudyNavigationGroup } from '../../utils/studyNavigation';
+import { useMascotPreference } from '../../features/mascot/MascotPreference';
 
 export const Header: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
   const { notify } = useFeedback();
+  const mascot=useMascotPreference();
   const [openMenu, setOpenMenu] = useState<'grades' | 'mobile' | null>(null);
   const menuButton = useRef<HTMLButtonElement>(null);
   const gradesButton = useRef<HTMLButtonElement>(null);
@@ -82,6 +84,7 @@ export const Header: React.FC = () => {
           </Link>)}
         </nav>
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button type="button" onClick={mascot.toggle} aria-label={mascot.enabled?'Ẩn thú cưng Mây':'Hiện thú cưng Mây'} aria-pressed={mascot.enabled} className="ge-icon-button" title={mascot.enabled?'Ẩn thú cưng Mây':'Hiện thú cưng Mây'}><PawPrint size={19} aria-hidden="true"/></button>
           <button type="button" onClick={changeTheme} aria-label={theme === 'light' ? 'Chuyển sang giao diện tối' : 'Chuyển sang giao diện sáng'} aria-pressed={theme === 'dark'} className="ge-icon-button" title={theme === 'light' ? 'Giao diện tối' : 'Giao diện sáng'}>
             <span key={theme} className="ge-theme-icon">{theme === 'light' ? <Moon size={19} /> : <Sun size={19} />}</span>
           </button>

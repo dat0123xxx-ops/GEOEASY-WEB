@@ -1,0 +1,34 @@
+✔ the real feedback provider defaults to motion with no toggle API; the header retains theme and navigation but offers no motion switch (60.515972ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ mascot gaze is bounded around its own portrait and invalid geometry returns neutral (1.275706ms)
+✔ pointer bursts share one frame, never intercept clicks and leave no idle animation loop (1.036222ms)
+✔ offscreen, blur, hidden state and disposal invalidate pending gaze callbacks and release all listeners (0.422865ms)
+✔ missing or blocked observer uses visible bounds; missing frame support keeps a static usable fallback (0.353332ms)
+✔ the real mascot responds to native button activation and Escape; device reduction stops gaze without hiding the companion (22.876512ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ autonomous walk starts immediately; all poses stay finite inside resized and narrow viewports (16.565399ms)
+✔ follow stops beside the cursor, playing has an expiry and rest recovers without changing study state (0.496594ms)
+✔ commands understand Vietnamese accents; unknown input never masquerades as a generated AI answer (1.315004ms)
+✔ roaming runtime auto walks, batches pointer bursts, sleeps while engaged and never accumulates frames (2.906206ms)
+✔ blur, hidden tabs, modals, fullscreen and unmount invalidate late callbacks and restart without catch-up (1.206754ms)
+✔ underlying controls remain clickable, external typing freezes travel and reduced motion has no animation loop (0.982012ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ React pet has no control menu; direct greeting, keyboard lift/drop and unmount remain accessible (28.867094ms)
+✔ decorative fall accelerates downward, bounces softly and settles; bad clocks cannot teleport the pet (0.998045ms)
+✔ mouse and touch drag across the viewport, clamp at edges, release capture, fall and resume without a menu (1.709557ms)
+✔ hold cancellation, lost capture, missing capture API and reduced motion never strand the pet above the page (2.762124ms)
+✔ a short click does not become a drag and late hold callbacks cannot revive a released or disabled pet (0.288457ms)
+✔ foreground study grows joy, excludes hidden/non-study time, survives route cleanup and never punishes a break (57.750113ms)
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+react-test-renderer is deprecated. See https://react.dev/warnings/react-test-renderer
+✔ pet visibility can be disabled, remembered and restored even with blocked storage; study mood stays in memory (5.663463ms)
+✔ disabling the actual dock during a drag unmounts the pet and releases every capture/frame/interval; enabling restores its session joy (10.853835ms)
+✔ production entry registers reset, component and utility CSS layers in the intended order (1810.101629ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4083.509508

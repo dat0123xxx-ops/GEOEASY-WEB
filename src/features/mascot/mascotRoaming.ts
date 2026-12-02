@@ -1,42 +1,66 @@
-import {actOnPet,keepPetInBounds,newPet,stepPet,type PetAction,type PetMode,type PetState} from './mascotBrain';
+import {actOnPet,keepPetInBounds,newPet,petLimit,stepPet,type PetAction,type PetMode,type PetState} from './mascotBrain';
 import {mascotGaze} from './mascotPointer';
+import {clampPetLift,fallPet,releasePet,type PetFall} from './mascotPhysics';
+import type {PetJoy} from './mascotStudy';
 
-export interface PetRuntime { action:(action:PetAction)=>PetState; engage:(value:boolean)=>void; dispose:()=>void; }
-/** One 30fps movement loop, sleeping timer while stationary, and complete lifecycle cleanup. */
+export interface PetRuntime {
+  action:(action:PetAction)=>PetState; engage:(value:boolean)=>void; dispose:()=>void;
+  nudge:(x:number,lift:number)=>void; drop:()=>void; isLifted:()=>boolean;
+  suppressClick:()=>boolean; setJoy:(joy:PetJoy)=>void;
+}
+/** Autonomous travel and drag/fall share one frame scheduler; pointer capture starts on the pet only. */
 export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boolean,onMode:(mode:PetMode)=>void):PetRuntime {
-  reduced=reduced||typeof window.requestAnimationFrame!=='function';
+  const hasFrames=typeof window.requestAnimationFrame==='function';reduced=reduced||!hasFrames;
   let disposed=false,engaged=false,frame:number|null=null,timer:number|null=null,generation=0;
   let box=stage.getBoundingClientRect(),state=newPet(box.width,performance.now()),point:{x:number;y:number}|null=null;
-  let last=performance.now(),painted=last,reported:PetMode|null=null,inspected=-Infinity,suspended=false,gazeDirty=false;
+  let last=performance.now(),painted=last,reported:PetMode|null=null,inspected=-Infinity,suspended=false,gazeDirty=false,joy:PetJoy=0;
+  let fall:PetFall=releasePet(0),keyboardLift=false,holdTimer:number|null=null,suppressUntil=0;
+  type Grab={id:number;startX:number;startY:number;x:number;y:number;offsetX:number;offsetY:number;held:boolean};
+  let grab:Grab|null=null;
+  let measuredHeight=actor.offsetHeight||116;
   const now=()=>performance.now();
+  const actorHeight=()=>measuredHeight;
+  const maxLift=()=>Math.max(0,box.bottom-actorHeight()-(window.visualViewport?.offsetTop||0)-8);
   const clearGaze=()=>{point=null;['--mascot-eye-x','--mascot-eye-y','--mascot-head-x','--mascot-head-y','--mascot-turn'].forEach(key=>actor.style.removeProperty(key));};
   const stop=()=>{generation++;if(frame!==null)window.cancelAnimationFrame(frame);if(timer!==null)window.clearTimeout(timer);frame=timer=null;};
   const blocked=()=>document.hidden||!document.hasFocus()||!!document.fullscreenElement||!!document.querySelector('dialog[open], [aria-modal="true"]');
   const typing=()=>!!(document.activeElement instanceof Element&&!stage.contains(document.activeElement)&&document.activeElement.closest('input, textarea, select, [contenteditable="true"]'));
+  const flying=()=>!fall.landed&&!grab&&!keyboardLift;
   const inspect=()=>{
-    const over=[8,44,80].some(x=>[20,56,94].some(y=>{
-      const nodes=document.elementsFromPoint?.(box.left+state.x+x,box.bottom-y)??[];
+    const over=!grab&&[8,44,80].some(x=>[20,56,94].some(y=>{
+      const nodes=document.elementsFromPoint?.(box.left+state.x+x,box.bottom-fall.height-y)??[];
       return nodes.some(node=>!stage.contains(node)&&!!node.closest('a[href],button,input,textarea,select,canvas,iframe,[role="button"],[contenteditable="true"]'));
     }));
-    actor.dataset.overControl=String(over);
+    actor.dataset.overControl=String(!!over);
   };
   const paint=()=>{
     if(disposed)return;
     actor.style.setProperty('--may-x',`${state.x.toFixed(2)}px`);
+    actor.style.setProperty('--may-lift',`${fall.height.toFixed(2)}px`);
     actor.style.setProperty('--may-facing',String(state.direction));
     stage.style.setProperty('--may-ball-x',`${state.target.toFixed(2)}px`);
-    stage.dataset.mode=state.mode;
-    stage.dataset.moving=String(!reduced&&!engaged&&!suspended&&!typing()&&Math.abs(state.target-state.x)>1&&state.mode!=='rest'&&state.mode!=='greet');
+    stage.dataset.mode=state.mode;stage.dataset.airborne=String(!!grab&&(grab.held||fall.height>0)||keyboardLift||flying());
+    stage.dataset.carrying=String(!!grab?.held||keyboardLift);
+    stage.dataset.moving=String(!reduced&&!engaged&&!suspended&&!typing()&&!grab&&!keyboardLift&&fall.landed&&Math.abs(state.target-state.x)>1&&state.mode!=='rest'&&state.mode!=='greet');
     if(!reduced&&point){
-      const gaze=mascotGaze(point.x,point.y,{left:box.left+state.x,top:box.bottom-104,width:88,height:93});
+      const gaze=mascotGaze(point.x,point.y,{left:box.left+state.x,top:box.bottom-fall.height-actorHeight(),width:88,height:93});
       const values=[gaze.x*state.direction,gaze.y,gaze.headX*state.direction,gaze.headY,gaze.turn*state.direction];
       ['--mascot-eye-x','--mascot-eye-y','--mascot-head-x','--mascot-head-y','--mascot-turn'].forEach((key,i)=>actor.style.setProperty(key,`${values[i].toFixed(2)}${i===4?'deg':'px'}`));
     }
     gazeDirty=false;
     if(reported!==state.mode){reported=state.mode;onMode(state.mode);}
   };
+  const updateGrab=()=>{
+    if(!grab?.held)return;
+    state.mode='curious';
+    state.x=Math.max(0,Math.min(petLimit(box.width),grab.x-box.left-grab.offsetX));state.target=state.x;
+    fall={height:clampPetLift(box.bottom-actorHeight()-(grab.y-grab.offsetY),maxLift()),velocity:0,bounces:0,landed:false};
+    actor.dataset.overControl='false';
+  };
   const queue=(delay=0)=>{
-    if(disposed||reduced||(engaged&&!gazeDirty)||blocked())return;
+    if(disposed||blocked()||!hasFrames)return;
+    if(reduced&&!grab?.held)return;
+    if(engaged&&!gazeDirty&&!grab?.held&&!flying())return;
     if(frame!==null||timer!==null)return;
     const ticket=++generation;
     if(delay)timer=window.setTimeout(()=>{if(ticket!==generation||disposed)return;timer=null;tick(now());},delay);
@@ -44,39 +68,85 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   };
   const tick=(time:number)=>{
     if(disposed)return;
-    if(blocked()){stop();stage.dataset.moving='false';return;}
+    if(blocked()){activity();return;}
     if(time-painted<32){queue();return;}
     const elapsed=Math.max(0,Math.min(100,time-last));last=painted=time;
-    const near=point&&point.y>box.bottom-180?point.x-box.left:null;
-    if(!engaged&&!typing())state=stepPet(state,box.width,time,elapsed,near,Math.random());
+    if(grab?.held)updateGrab();
+    else if(flying()){
+      fall=fallPet(fall,elapsed);
+      if(fall.landed){state={...state,mode:'greet',target:state.x,until:time+900};engaged=false;}
+    }else if(!grab&&!keyboardLift&&!engaged&&!typing()){
+      const near=point&&point.y>box.bottom-180?point.x-box.left:null;
+      state=stepPet(state,box.width,time,elapsed,near,Math.random(),joy);
+    }
     if(time-inspected>350){inspect();inspected=time;}
     paint();
-    const moving=Math.abs(state.target-state.x)>1&&state.mode!=='rest'&&state.mode!=='greet'&&!typing();
-    if(!engaged)queue(moving?0:600);
+    if(grab?.held||keyboardLift)return;
+    const moving=flying()||fall.landed&&Math.abs(state.target-state.x)>1&&state.mode!=='rest'&&state.mode!=='greet'&&!typing();
+    if(!engaged||flying())queue(moving?0:600);
   };
-  const resize=()=>{if(disposed)return;box=stage.getBoundingClientRect();state=keepPetInBounds(state,box.width);paint();};
-  const activity=()=>{
+  const clearHold=()=>{if(holdTimer!==null)window.clearTimeout(holdTimer);holdTimer=null;};
+  const releaseCapture=(id:number)=>{try{if(actor.hasPointerCapture?.(id))actor.releasePointerCapture(id);}catch{/* Window listeners still provide a release fallback. */}};
+  const settle=()=>{clearHold();const previous=grab;grab=null;keyboardLift=false;fall=releasePet(0);if(previous)releaseCapture(previous.id);engaged=false;};
+  const drop=()=>{
+    if(disposed)return;
+    stop();clearHold();if(grab?.held)updateGrab();
+    const previous=grab;grab=null;keyboardLift=false;if(previous)releaseCapture(previous.id);
+    fall=releasePet(fall.height,reduced);engaged=false;last=painted=now();inspect();paint();queue();
+  };
+  const resize=()=>{
+    if(disposed)return;
+    measuredHeight=actor.offsetHeight||116;
+    const viewport=window.visualViewport;
+    const inset=viewport?.height?Math.max(0,window.innerHeight-viewport.height-viewport.offsetTop):0;
+    stage.style.setProperty('--may-viewport-inset',`${inset}px`);
+    box=stage.getBoundingClientRect();state=keepPetInBounds(state,box.width);
+    fall.height=clampPetLift(fall.height,maxLift());paint();
+  };
+  function activity(){
     if(disposed)return;
     stop();suspended=blocked();stage.dataset.suspended=String(suspended);stage.dataset.moving='false';
-    if(suspended)clearGaze();
+    if(suspended){if(grab||keyboardLift||flying())suppressUntil=now()+500;settle();clearGaze();}
     last=painted=now();
-    if(!suspended){state={...state,until:last+4000};resize();inspect();queue(100);}
-  };
+    if(!suspended){state={...state,until:last+4000};resize();inspect();queue(100);}else paint();
+  }
   const move=(event:PointerEvent)=>{
-    if(disposed||reduced||event.pointerType==='touch')return;
+    if(disposed)return;
+    if(grab&&event.pointerId===grab.id){
+      grab.x=event.clientX;grab.y=event.clientY;
+      if(!grab.held&&Math.hypot(grab.x-grab.startX,grab.y-grab.startY)>=6){grab.held=true;clearHold();}
+      if(grab.held){if(timer!==null){window.clearTimeout(timer);timer=null;generation++;}if(hasFrames)queue();else{updateGrab();paint();}}
+      return;
+    }
+    if(reduced||event.pointerType==='touch')return;
     point={x:event.clientX,y:event.clientY};gazeDirty=true;
     if(timer!==null){window.clearTimeout(timer);timer=null;generation++;}
     queue();
   };
+  const down=(event:PointerEvent)=>{
+    if(disposed||blocked()||grab||event.isPrimary===false||event.button!==0)return;
+    stop();clearHold();keyboardLift=false;engaged=true;
+    grab={id:event.pointerId,startX:event.clientX,startY:event.clientY,x:event.clientX,y:event.clientY,offsetX:event.clientX-box.left-state.x,offsetY:event.clientY-(box.bottom-actorHeight()-fall.height),held:false};
+    try{actor.setPointerCapture?.(event.pointerId);}catch{/* Continue with window pointer listeners. */}
+    const heldGrab=grab;
+    holdTimer=window.setTimeout(()=>{if(disposed||grab!==heldGrab||blocked())return;holdTimer=null;grab.held=true;updateGrab();paint();},160);
+    paint();
+  };
+  const up=(event:PointerEvent)=>{
+    if(!grab||event.pointerId!==grab.id)return;
+    if(grab.held||event.type==='pointercancel'||event.type==='lostpointercapture')suppressUntil=now()+500;
+    drop();
+  };
   const leave=(event:PointerEvent)=>{if(event.relatedTarget===null)clearGaze();};
+  const noNativeDrag=(event:DragEvent)=>event.preventDefault();
   let modalOpen=!!document.querySelector('dialog[open], [aria-modal="true"]');
   const modalObserver=typeof MutationObserver==='undefined'?null:new MutationObserver(()=>{
-    const next=!!document.querySelector('dialog[open], [aria-modal="true"]');
-    if(next!==modalOpen){modalOpen=next;activity();}
+    const next=!!document.querySelector('dialog[open], [aria-modal="true"]');if(next!==modalOpen){modalOpen=next;activity();}
   });
-  // Child insertion catches portals/native dialogs; attributes are filtered to avoid observing our own styles.
   modalObserver?.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open','aria-modal']});
-  window.addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);
+  actor.addEventListener('pointerdown',down);actor.addEventListener('lostpointercapture',up);actor.addEventListener('dragstart',noNativeDrag);
+  window.addEventListener('pointerup',up);window.addEventListener('pointercancel',up);
+  window.addEventListener('resize',resize);window.visualViewport?.addEventListener('resize',resize);window.visualViewport?.addEventListener('scroll',resize);
   window.addEventListener('pointermove',move,{passive:true});window.addEventListener('pointerout',leave);
   window.addEventListener('blur',activity);window.addEventListener('focus',activity);
   document.addEventListener('visibilitychange',activity);document.addEventListener('fullscreenchange',activity);
@@ -85,8 +155,12 @@ export function attachRoamingPet(stage:HTMLElement,actor:HTMLElement,reduced:boo
   return {
     action(action){if(disposed)return {...state};stop();state=actOnPet(state,action,box.width,now(),Math.random());paint();queue();return {...state};},
     engage(value){if(disposed)return;engaged=value;stop();last=painted=now();inspect();paint();if(!value)queue(120);},
-    dispose(){if(disposed)return;disposed=true;stop();modalObserver?.disconnect();
-      window.removeEventListener('resize',resize);window.visualViewport?.removeEventListener('resize',resize);
+    nudge(x,lift){if(disposed||blocked()||grab)return;stop();keyboardLift=true;state.mode='curious';state.x=Math.max(0,Math.min(petLimit(box.width),state.x+x));state.target=state.x;fall={height:clampPetLift(fall.height+lift,maxLift()),velocity:0,bounces:0,landed:false};actor.dataset.overControl='false';paint();},
+    drop,isLifted:()=>!!grab?.held||keyboardLift,suppressClick:()=>now()<suppressUntil,setJoy(value){joy=value;},
+    dispose(){if(disposed)return;disposed=true;stop();settle();modalObserver?.disconnect();
+      actor.removeEventListener('pointerdown',down);actor.removeEventListener('lostpointercapture',up);actor.removeEventListener('dragstart',noNativeDrag);
+      window.removeEventListener('pointerup',up);window.removeEventListener('pointercancel',up);
+      window.removeEventListener('resize',resize);window.visualViewport?.removeEventListener('resize',resize);window.visualViewport?.removeEventListener('scroll',resize);
       window.removeEventListener('pointermove',move);window.removeEventListener('pointerout',leave);
       window.removeEventListener('blur',activity);window.removeEventListener('focus',activity);
       document.removeEventListener('visibilitychange',activity);document.removeEventListener('fullscreenchange',activity);
