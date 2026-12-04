@@ -21,9 +21,11 @@ Cả196 revisionnội dung thay đổi; cơ chế sẵn có yêu cầu đáp án
 - `evidence/lesson-editorial-2026-12-04/content-audit.json`: thống kê cuối và ranh giới35 từ; `opening-audit.json`,catalog/gáncâu;35 mẫu có tên/hash, không đưa fileWord gốc vào Git/web.
 - `teacher-review.csv`:196 dòng chờ giáo viên và thử đọc hiểu; chưa tự ghi duyệt.
 - Bảo toàn cấu trúc/nguồn/exambank được so với snapshot **trước** biên tập. Các fixture lịch sử được giữ; thêm fingerprint cho bản được giao sửa. Kiểm thử kiến thức chuyển sang văn bản chính/nhánh người học đọc, không dùng câu hỏi, đáp án hoặc summary cũ để làm bằng chứng.
-- Có SSR đủ196 bài/543 mục/645 nhánh, React fixtures cho gate/Storage, kiểm giọng đọc/khóa, typecheck và full suite. 516/516 kiểm thử, typecheck đạt; xem tests.log/typecheck.log/validation.json. Browser và thiết bị thật chưa được kiểm tra.
+- Có SSR đủ196 bài/543 mục/645 nhánh, React fixtures cho gate/Storage, kiểm giọng đọc/khóa, typecheck và full suite. 516/516 kiểm thử, typecheck đạt; xem final-tests.txt/typecheck.txt/validation.json. Browser và thiết bị thật chưa được kiểm tra.
 - Chưa thử browser/âm thanh/thiết bị thật hoặc khảo sát học sinh; không biến kiểm CPU/SSR thành bằng chứng đó. Không tuyên bố vừa đối chiếu lại toàn bộ SGK,196 bài được giáo viên duyệt hayV1/22of24đã hoàn tất. Giữin_review,calibration unverified,U109/U110 và nghiệm thu cũ.
 
 ## Phát hành
 
 Dùng duy nhất GEOEASY-WEB/main. Sites giữproject_id/audience/URL hiện có; xem LATEST_RELEASE.json choSHA,version và biên nhận cuối. CloudflareGitconnection/live chưa được xác nhận; không tự coi bản Sites là bằng chứng cho Worker Cloudflare.
+
+Đã phát hành Sites **v89**, source `23bc24b71a8a09bf83a51c1650d21b558a69ae72`. Biên nhận pending/publishing, không thăm dò triển khai. Native Sites xác nhận source SHA và lưu archive. GitHub CI thật đạt [run47365342661](https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47365342661), gồm frozen install/typecheck/test/build/release check/WASM voice. Bản build sạch xác minh116file;118file trong gói31924379byte, hash từngfile đạt, ba ngân sách mã đạt. Các kiểm tra này không là thử học sinh/giáo viên/browser hoặc xác nhận CloudflareWorker.
