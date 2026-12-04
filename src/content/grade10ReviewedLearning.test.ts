@@ -40,7 +40,7 @@ test('fixed UTC offsets preserve the day rollover without applying the date-line
   const origin = Date.UTC(2026, 5, 30, 23, 30);
   assert.deepEqual(offsets.map(h => new Date(origin + h * 3600000).toISOString().slice(0, 16)), ['2026-07-01T06:30', '2026-06-30T19:30']);
   assert.match(q.options[q.answer], /06:30 ngày 1\/7.*19:30 ngày 30\/6/);
-  assert.match(raw('geo10-b05').topics[0].subtopics![1].summary, /tây→đông lùi 1 ngày.*đông→tây thêm 1 ngày/);
+  assert.match(raw('geo10-b05').topics[0].subtopics![1].body.replace(/\s+/g,' '), /tây sang đông lùi một ngày.*chiều ngược lại thêm một ngày/);
 });
 
 test('independent climate and runoff tables retain temperature, rainfall, depth and discharge units', () => {

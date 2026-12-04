@@ -15,13 +15,15 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 const css=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',source:'',shortCircuit:true}:next(url,context)});
 const {LessonEngine}=await import('../features/lessons/engine/LessonEngine');after(()=>css.deregister());
 const textOf=(node:any):string=>typeof node==='string'?node:(node.children??[]).map(textOf).join('');
-const q=(id:string):InquiryQuestion=>({id,prompt:`Dự đoán ${id}`,options:[{id:'A',text:'Cách thứ nhất'},{id:'B',text:'Cách thứ hai'},{id:'C',text:'Cách thứ ba'},{id:'D',text:'Cách thứ tư'}],answer:'B',hint:'Hãy giữ cùng điều kiện so sánh.',explanation:`Lời giải ${id} chỉ hiện sau khi đúng.`,sourceIds:[]});
+const q=(id:string):InquiryQuestion=>({id,prompt:`Dự đoán ${id}`,options:[{id:'A',text:'Cách thứ nhất'},{id:'B',text:'Cách thứ hai'}],answer:'B',hint:'Hãy giữ cùng điều kiện so sánh.',explanation:`Lời giải ${id} chỉ hiện sau khi đúng.`,sourceIds:[]});
 const original=getLessonDetailContent('geo6-b03')!;
 const makeLesson=(revision='revision-1'):LessonDetailContent=>({...original,inquiryRevision:revision,visualLearning:undefined,studyGuide:undefined,relatedSimulationIds:[],keyTakeaways:['GHI NHỚ ĐƯỢC KHÓA'],sections:original.sections.filter(s=>!s.isApplication).slice(0,2).map((s,i)=>({...s,entryQuestion:q(`q${i}`),detailedContent:{paragraphs:[`CHI TIẾT BÍ MẬT ${i}`]},summaryContent:{summaryPoints:[`Ý CHÍNH BÍ MẬT ${i}`]},subsections:[{title:`Nhánh ${i}`,paragraphs:[`NHÁNH BÍ MẬT ${i}`],summaryPoints:[`TÓM TẮT NHÁNH ${i}`]}],example:`VÍ DỤ BÍ MẬT ${i}`})),activities:[0,1,2].map(i=>({id:`review-${i}`,type:'multiple_choice',question:`Ôn tập mới ${i}`,options:q('x').options.map(o=>({...o,label:o.id})),correctAnswer:'B',explanation:'Lời giải ôn tập.',reviewStatus:'in_review'}))});
 
 // Real React state/handlers and ref fixtures; not native browser focus, layout or screenreader testing.
-test('wrong attempts stay locked in both modes; correct answers unlock only their section, persist and expose review only after all sections',async()=>{
+test('wrong attempts stay locked with one main reading view; correct answers unlock only their section, persist and expose review only after all sections',async()=>{
  const previous=new Map<string,PropertyDescriptor|undefined>(),store=new Map<string,string>();
+ store.set('geoeasy_inquiry_mode_pref_v1','summary');
+ store.set('geoeasy_learning_mode_pref','summary');
  const legacy={answeredAt:1,score:1,total:1,answers:{old:'A'},checkedIds:['old']};
  store.set('geoeasy_learning_progress_v1',JSON.stringify({version:1,openedLessons:{},completedSections:{},quizResults:{[original.lessonId]:legacy}}));
  const set=(key:string,value:unknown)=>{previous.set(key,Object.getOwnPropertyDescriptor(globalThis,key));Object.defineProperty(globalThis,key,{configurable:true,writable:true,value});};
@@ -33,26 +35,26 @@ test('wrong attempts stay locked in both modes; correct answers unlock only thei
  const article=(i:number)=>tree.root.findByProps({id:`section-${makeLesson().sections[i].id}`});
  const choose=async(i:number,answer:string)=>{await act(async()=>article(i).findAllByType('input').find((n:any)=>n.props.value===answer).props.onChange());};
  const check=async(i:number)=>{await act(async()=>article(i).findAllByType('button').find((n:any)=>textOf(n)==='Kiểm tra và mở nội dung').props.onClick());};
- const mode=async(label:string)=>{await act(async()=>tree.root.findAllByType('button').find((n:any)=>textOf(n)===label).props.onClick());};
  try{
   await mount(makeLesson());
   assert.doesNotMatch(textOf(tree.root),/Ý CHÍNH BÍ MẬT|CHI TIẾT BÍ MẬT|VÍ DỤ BÍ MẬT|GHI NHỚ ĐƯỢC KHÓA|Ôn tập mới/);
   await choose(0,'A');await check(0);
   assert.match(textOf(article(0)),/Hãy giữ cùng điều kiện/);assert.doesNotMatch(textOf(article(0)),/Lời giải q0|BÍ MẬT/);
   assert.equal(article(0).findAllByProps({'data-result':'correct'}).length,0);
-  await mode('Học chi tiết');assert.doesNotMatch(textOf(article(0)),/CHI TIẾT BÍ MẬT/);
-  await choose(0,'C');await check(0);assert.match(textOf(article(0)),/Mình cùng tìm ý phù hợp/);assert.match(textOf(article(0)),/Lời giải q0/);
+  assert.doesNotMatch(textOf(tree.root),/Học chi tiết|Ghi nhớ nhanh|Chế độ hiển thị bài học/);
+  await choose(0,'A');await check(0);assert.match(textOf(article(0)),/Mình cùng tìm ý phù hợp/);assert.match(textOf(article(0)),/Lời giải q0/);
   assert.doesNotMatch(textOf(tree.root),/BÍ MẬT|Ôn tập mới/);assert.equal(article(0).findAllByProps({'data-result':'correct'}).length,0);
   await choose(0,'B');await check(0);assert.match(textOf(article(0)),/CHI TIẾT BÍ MẬT 0/);assert.match(textOf(article(0)),/Lời giải q0/);assert.equal(focusCount,1);
   assert.doesNotMatch(textOf(article(1)),/BÍ MẬT/);assert.doesNotMatch(textOf(tree.root),/Ôn tập mới/);
-  await mode('Ghi nhớ nhanh');assert.match(textOf(article(0)),/Ý CHÍNH BÍ MẬT 0/);assert.doesNotMatch(textOf(article(0)),/CHI TIẾT BÍ MẬT/);
+  assert.match(textOf(article(0)),/NHÁNH BÍ MẬT 0/);assert.doesNotMatch(textOf(article(0)),/Ý CHÍNH BÍ MẬT|TÓM TẮT NHÁNH/);
   await choose(1,'B');await check(1);assert.match(textOf(tree.root),/Ôn tập mới 0/);assert.match(textOf(tree.root),/GHI NHỚ ĐƯỢC KHÓA/);
   const review=tree.root.findByProps({'aria-label':'Câu 1'});
   await act(async()=>review.findAllByType('input').find((n:any)=>n.props.value==='B').props.onChange());
   const saved=JSON.parse(store.get('geoeasy_learning_progress_v1')!);
   assert.deepEqual(saved.quizResults[original.lessonId],legacy);
   assert.equal(saved.quizResults[`${original.lessonId}:review:revision-1`].answers['review-0'],'B');
-  assert(store.get(INQUIRY_STORAGE_KEY));await act(async()=>tree.unmount());await mount(makeLesson());assert.match(textOf(tree.root),/Ý CHÍNH BÍ MẬT 0/);
+  assert.equal(store.get('geoeasy_inquiry_mode_pref_v1'),'summary');assert.equal(store.get('geoeasy_learning_mode_pref'),'summary');
+  assert(store.get(INQUIRY_STORAGE_KEY));await act(async()=>tree.unmount());await mount(makeLesson());assert.match(textOf(tree.root),/CHI TIẾT BÍ MẬT 0/);
   await act(async()=>tree.update(wrap(makeLesson('revision-2'))));assert.doesNotMatch(textOf(tree.root),/BÍ MẬT|Ôn tập mới/);
   assert.match(textOf(tree.root),/Đã mở 0\/2/);
  }finally{if(tree)await act(async()=>tree.unmount());for(const [key,d]of previous)if(d)Object.defineProperty(globalThis,key,d);else Reflect.deleteProperty(globalThis,key);}
@@ -72,7 +74,7 @@ test('a learner can read the preparation and request a hint before answering; re
   await act(async()=>hintButton.props.onClick());assert.equal(tree.root.findByProps({id:hintId}).props.hidden,false);assert.equal(button('Ẩn gợi ý').props['aria-expanded'],true);
   assert.deepEqual(correctCalls,[]);assert.doesNotMatch(textOf(tree.root),/Mình cùng tìm ý phù hợp/);
   await choose('A');await act(async()=>button('Kiểm tra và mở nội dung').props.onClick());assert.deepEqual(correctCalls,[]);
-  await choose('D');await act(async()=>button('Kiểm tra và mở nội dung').props.onClick());
+  await choose('A');await act(async()=>button('Kiểm tra và mở nội dung').props.onClick());
   assert.match(textOf(tree.root),/Mình cùng tìm ý phù hợp/);assert.deepEqual(correctCalls,[]);
   assert.equal(tree.root.findAllByProps({'data-result':'correct'}).length,0);
   await choose('B');assert.deepEqual(correctCalls,[]);

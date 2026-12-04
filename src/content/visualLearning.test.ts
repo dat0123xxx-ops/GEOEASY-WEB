@@ -51,8 +51,8 @@ test('grade 6 practice has distinct choices, valid evidence and notebook tasks f
 test('grade 6 coordinate practice matches the textbook notation and has one answer for each reading task', () => {
   const lesson = getLessonDetailContent('geo6-b01')!;
   const section = lesson.sections.find(item => item.id === 'geo6-b01-sgk-2')!;
-  assert.match(section.detailedContent!.paragraphs!.join(' '), /\(20°B, 105°Đ\)/);
-  assert.match(section.summaryContent!.summaryPoints!.join(' '), /vĩ độ trước, kinh độ sau/);
+  assert.match(section.detailedContent!.paragraphs!.join(' '), /\(20°\s*B,\s*105°\s*Đ\)/);
+  assert.match(section.detailedContent!.paragraphs!.join(' '), /ghi vĩ độ trước/i);
   assert.equal(lesson.activities.length, 3);
   assert.equal(COORDINATE_PRACTICE.length, 6);
   assert.equal(new Set(COORDINATE_PRACTICE.map(task => task.id)).size, 6);

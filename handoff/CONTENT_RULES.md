@@ -11,11 +11,14 @@ Chuẩn này tổng hợp yêu cầu phục vụ giáo dục đã được ngư�
 - Dữ liệu về diện tích, dân số, kinh tế, địa giới cần thời điểm và phạm vi. Ví dụ lịch sử trong SGK được ghi theo năm của ví dụ.
 - Nội dung khoa học dùng kiến thức đã được công bố và nguồn tin cậy. Giới hạn của mô hình giản lược được trình bày trong hoạt động.
 
-## Học chi tiết và Ghi nhớ nhanh
+## Phần học chính thống nhất — yêu cầu ngày 04/12/2026
 
-Mỗi topic và subtopic có phần nội dung cùng tóm tắt trong `src/content/grades/grade*.json`. Hai chế độ lấy dữ liệu từ cùng bài. Khi thêm nhánh, bổ sung cả hai phần và kiểm tra giao diện của cả hai.
-
-Nội dung chi tiết dùng ngôn ngữ cho học sinh tự đọc. Phần nhanh giữ được điều kiện, xu hướng, nguyên nhân và đơn vị cần thiết. Vận dụng được ghi riêng với kiến thức chính.
+- Bỏ bộ chọn Học chi tiết/Ghi nhớ nhanh. Ý trọng tâm được biên tập trực tiếp vào phần học chính, giọng đọc dùng đúng phần đang hiển thị.
+- Học cách hành văn từ 35 bài Word người dùng cung cấp: giữ đề mục, câu ngắn, một ý mỗi dòng, nêu khái niệm/đặc điểm/nguyên nhân–hệ quả và ví dụ vừa sức. Mẫu là tham khảo cách viết, không thay nguồn kiểm chứng khoa học.
+- Giữ tên, thứ tự các đề mục và nhánh đã đối chiếu. Không rút gọn bằng cách bỏ điều kiện, đơn vị hoặc mốc của số liệu.
+- `topic.body` và `inquiryPath.sections.keyIdeas` chứa cùng các ý chính. Nhánh giữ chi tiết thiết yếu theo đúng đề mục. Các trường summary còn lại phục vụ tương thích dữ liệu, không là chế độ học riêng.
+- Câu gợi mở cung cấp tình huống ngắn, đủ dữ kiện, hai lựa chọn và một bước suy luận; không yêu cầu nhớ thuật ngữ chưa học. Không tính điểm; trả lời đúng mới mở đề mục, sai được gợi ý/thử lại.
+- Câu ôn tập sau bài giữ 3–5 câu, bốn lựa chọn, một đáp án và giải thích. Độ bao phủ kiến thức được giữ khi rút câu chữ, không giảm câu chỉ vì văn bản đã ngắn đi.
 
 ## Bốn lựa chọn và đúng–sai
 

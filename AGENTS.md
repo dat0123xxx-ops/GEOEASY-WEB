@@ -363,3 +363,11 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - A2: build nay scripts/build-geoeasy.mjs tạo dist/release.json (commit/dirty/hash); phảicommit sạch trước bản build cuối rồi pnpm run release:check. Không dùng --allow-dirty để nghiệmthu. CI/DEPLOYMENT_RUNBOOK và livecheck có; CloudflareGitconnection chưaxácnhận, không tựghi đãlive. GiữGitHubGEOEASY-WEB/main duy nhất, Workername/audience/projectID.
 - A3/A4: theme token lànguồn chuẩn; interfaceFoundation.css componentslayer thốngnhấtcontrol/phonefields, giữMono/màudữliệu. Breadcrumbkhôngcắttênbài,corerule16px, headerco chữnhưng giữaria. Mascotruntimehiệncó tạmẩn/dừng khi textfocus mànnhỏ hoặcsoftkeyboard; radio/range khôngkíchhoạt.
 - Đọc handoff/UPDATE_A_2026-12-03.md vàevidence.514tests/typecheck/cold-warm-blockedWASM đạt, chưabrowser/nativeaudio/device/CFaccount. PhiếuA_DEVICE_REVIEWpending, khôngghi giảđãtest thật hoặc tăngV1/196in_review/calibrationunverified/22of24.
+
+
+## Học liệu một phần đọc — 04/12/2026
+
+- User yêu cầu học hành văn từ35Word và bỏ chế độ nhanh:196bài nay dùng phần chính có ýngắn/đúngcấu trúc. topic.body==keyIdeas.join('\n\n'); nhánh giữ chi tiết thiết yếu. Không đưa lại toggle2modes. Trườngsummarycòn cho tương thích, không là nguồnUIriêng; preferencecũ không đọc/ghi/xoá.
+- Câu đầu543mục dùng tìnhhuốngđủ dữkiện,2choices,mộtbướcsuy luận, không đòi nhớ thuật ngữ mới; đúng mới mở, sai gợi ý/thử lại, khôngtínhđiểm. Review757/3–5bài/4choices; không giảmreviewtheowordcount saukhirút văn bản.
+- Audio đọc cùngmainbody/subbody/bảng/quytắc, không đọc nội dungkhóa/đápán. readingPoints dùngcùngfallback mảngkhôngrỗng UI/audio. getStudyPoints giữ ranhgiới đoạn soạn sẵn để sốđầuđoạnkhôngdínhcâutrước.
+- Đọc handoff/LESSON_EDITORIAL_2026-12-04.md vàevidence. Baseline họcthuật giữ;196revisionđổinhưngkhôngxoá lịch sửStorage. Cácmẫu làstyle, không nguồnacademicverifiedmới. Snapshot trước bảo toàn headings/IDs/sources/exambank; fixturecũgiữlịch sử. Giáoviên/HS/thiếtbị/calibration/V1/22of24 chưa tự chốt. GitHub duy nhấtGEOEASY-WEB/main.

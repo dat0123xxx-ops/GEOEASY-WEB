@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
 
@@ -12,9 +12,9 @@ test('lower positive population growth still increases the population and is not
   assert.equal(next - previous, 505);
   assert.equal((next - previous) / previous * 100, .5);
   assert.match(q.options[q.answer], /1%.*0,5%.*tăng 505/);
-  const text = bank.lessons.find(l => l.lessonId === 'geo9-b01')!.topics[1].subtopics![1].summary;
+  const text = bank.lessons.find(l => l.lessonId === 'geo9-b01')!.topics[1].subtopics![1].readingText;
   assert.match(text, /96,4.*1999.*99,6.*2024/);
-  assert.match(text, /khác tỉ số khi sinh/);
+  assert.match(text, /khác.*tỉ số giới tính khi sinh/);
 });
 
 test('unemployment exercise excludes outside-labour-force respondents from the denominator', () => {
@@ -34,6 +34,6 @@ test('income practice separates difference, ratio, per-person mean and purchasin
   assert.match(q.options[q.answer], /2 triệu.*1,5 lần.*chưa biết thu nhập từng người/);
   assert.match(q.explanation, /sức mua.*giá/);
   assert.equal(q.notebook!.fields.length, 4);
-  assert.match(bank.lessons.find(l => l.lessonId === 'geo9-b04')!.topics[1].summary, /địa giới khác.*chưa quy đổi/);
+  assert.match(bank.lessons.find(l => l.lessonId === 'geo9-b04')!.topics[1].readingText, /2024 theo địa giới.*không tự ghép.*địa giới mới/);
   assert.equal(getLessonDetailContent('geo9-b04')!.sections[2].subsections!.length, 2);
 });

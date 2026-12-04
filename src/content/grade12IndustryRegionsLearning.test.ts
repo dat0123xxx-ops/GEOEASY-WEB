@@ -9,7 +9,7 @@ const id = (n:number) => `geo12-b${String(n).padStart(2,'0')}`;
 const lesson = (n:number) => bank.lessons.find(l=>l.lessonId===id(n))!;
 const activity = (n:number) => getVisualLesson(id(n))!;
 const numeric = (s:string) => Number(s.replace(/\s/g,'').replace(',','.'));
-const text = (n:number) => JSON.stringify(lesson(n));
+const text = (n:number) => lesson(n).topics.flatMap(t => [t.body, ...(t.subtopics ?? []).map(s => s.body)]).join(' ').replace(/\s+/g,' ');
 
 test('industry and regional lessons preserve topic IDs and restore only printed numbered branches', () => {
   for(let n=16;n<=28;n++) {
@@ -37,7 +37,7 @@ test('industrial shares and electricity evidence distinguish absolute value, den
   assert.match(power.columns[1],/MW/);assert.match(power.columns[2],/MWh/);
   assert.equal(power.rows[0][1],power.rows[1][1]);
   assert.notEqual(power.rows[0][2],power.rows[1][2]);
-  assert.match(text(16),/không phải cơ cấu GDP/);
+  assert.match(text(16),/giá trị sản xuất công nghiệp.*Khác cơ cấu GDP/);
   assert.match(text(17),/không phải cơ cấu công suất/);
 });
 

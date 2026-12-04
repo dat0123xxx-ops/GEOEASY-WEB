@@ -20,13 +20,13 @@ const fixture = (): LessonDetailContent => ({...original,
     detailedContent: {paragraphs: ['VẬN DỤNG BÍ MẬT']}, summaryContent: {summaryPoints: ['VẬN DỤNG BÍ MẬT']}, subsections: undefined, example: undefined}]),
   activities: [{...original.activities[0], question: 'CÂU ÔN TẬP BÍ MẬT', explanation: 'LỜI GIẢI ÔN TẬP KHÔNG ĐỌC'}],
 });
-const spoken = (lesson: LessonDetailContent, mode: 'detailed' | 'summary', answers: Record<string, string>) => buildLessonNarration(lesson, mode, answers).map(s => s.text).join(' ');
+const spoken = (lesson: LessonDetailContent, answers: Record<string, string>) => buildLessonNarration(lesson, answers).map(s => s.text).join(' ');
 
 test('locked and wrong answers read only the introduction and entry prompts, never hidden theory, hints or solutions', () => {
   const lesson = fixture(), before = structuredClone(lesson);
   const attempts: Record<string, string>[] = [{}, {'entry-0': 'A'}];
-  for (const mode of ['detailed', 'summary'] as const) for (const answers of attempts) {
-    const text = spoken(lesson, mode, answers);
+  for (const answers of attempts) {
+    const text = spoken(lesson, answers);
     assert.match(text, /MỤC TIÊU CÔNG KHAI/);
     assert.match(text, /Thông tin nền 0.*Câu hỏi dẫn dắt 0.*Lựa chọn A.*Lựa chọn B/);
     assert.doesNotMatch(text, /BÍ MẬT|GỢI Ý ẨN|NHÁNH CHI TIẾT|NHÁNH TÓM TẮT|KHÔNG ĐỌC/);
@@ -34,35 +34,33 @@ test('locked and wrong answers read only the introduction and entry prompts, nev
   assert.deepEqual(lesson, before);
 });
 
-test('partial unlock respects the selected view; application and review appear only after every gate is correct', () => {
+test('partial unlock reads the main view with its integrated comparison table; application and review appear only after every gate is correct', () => {
   const lesson = fixture();
-  const partial = spoken(lesson, 'summary', {'entry-0': 'B'});
-  assert.match(partial, /Ý CHÍNH BÍ MẬT 0.*NHÁNH TÓM TẮT 0.*Ô BẢNG BÍ MẬT 0.*QUY TẮC BÍ MẬT 0.*VÍ DỤ BÍ MẬT 0/);
-  assert.doesNotMatch(partial, /CHI TIẾT BÍ MẬT|Ý CHÍNH BÍ MẬT 1|VẬN DỤNG BÍ MẬT|TỔNG KẾT BÍ MẬT|CÂU ÔN TẬP BÍ MẬT/);
-  const full = spoken(lesson, 'detailed', {'entry-0': 'B', 'entry-1': 'B'});
+  const partial = spoken(lesson, {'entry-0': 'B'});
+  assert.match(partial, /CHI TIẾT BÍ MẬT 0.*NHÁNH CHI TIẾT 0.*Ô BẢNG BÍ MẬT 0.*QUY TẮC BÍ MẬT 0.*VÍ DỤ BÍ MẬT 0/);
+  assert.doesNotMatch(partial, /Ý CHÍNH BÍ MẬT|NHÁNH TÓM TẮT|CHI TIẾT BÍ MẬT 1|VẬN DỤNG BÍ MẬT|TỔNG KẾT BÍ MẬT|CÂU ÔN TẬP BÍ MẬT/);
+  const full = spoken(lesson, {'entry-0': 'B', 'entry-1': 'B'});
   assert.match(full, /CHI TIẾT BÍ MẬT 0.*NHÁNH CHI TIẾT 0.*VÍ DỤ BÍ MẬT 0.*CHI TIẾT BÍ MẬT 1/);
   assert.match(full, /VẬN DỤNG BÍ MẬT.*TỔNG KẾT BÍ MẬT.*CÂU ÔN TẬP BÍ MẬT/);
-  assert.doesNotMatch(full, /Ý CHÍNH BÍ MẬT|Ô BẢNG BÍ MẬT|LỜI GIẢI ÔN TẬP KHÔNG ĐỌC|ĐÁP ÁN BÍ MẬT/);
+  assert.doesNotMatch(full, /Ý CHÍNH BÍ MẬT|NHÁNH TÓM TẮT|LỜI GIẢI ÔN TẬP KHÔNG ĐỌC|ĐÁP ÁN BÍ MẬT/);
 });
 
-test('all 196 lessons have readable main sections, subheadings, examples and review prompts in both views', () => {
+test('all 196 lessons have readable main sections, subheadings, examples and review prompts in the main view', () => {
   let count = 0;
   for (const bank of Object.values(GRADE_LEARNING_CONTENT)) for (const item of bank.lessons) {
     const lesson = getLessonDetailContent(item.lessonId)!;
     const answers = Object.fromEntries(lesson.sections.flatMap(s => s.entryQuestion ? [[s.entryQuestion.id, s.entryQuestion.answer]] : []));
-    for (const mode of ['detailed', 'summary'] as const) {
-      const text = spoken(lesson, mode, answers);
-      const has = (value: string) => assert(text.includes(withoutListMarker(value).replace(/\s+/gu, ' ').trim()), `${item.lessonId}/${mode}: ${value}`);
+    {
+      const text = spoken(lesson, answers);
+      const has = (value: string) => assert(text.includes(withoutListMarker(value).replace(/\s+/gu, ' ').trim()), `${item.lessonId}: ${value}`);
       has(lesson.title);
       for (const section of lesson.sections) {
         has(section.title);
-        const ideas = mode === 'summary'
-          ? section.summaryContent?.summaryPoints ?? section.keyTakeaways ?? []
-          : section.detailedContent?.paragraphs ?? section.paragraphs ?? [];
+        const ideas = section.detailedContent?.paragraphs ?? section.paragraphs ?? [];
         for (const point of ideas.flatMap(getStudyPoints)) has(point);
         for (const part of section.subsections ?? []) {
           has(part.title);
-          for (const point of (mode === 'summary' ? part.summaryPoints : part.paragraphs).flatMap(getStudyPoints)) has(point);
+          for (const point of part.paragraphs.flatMap(getStudyPoints)) has(point);
         }
         for (const point of (section.example ? getStudyPoints(section.example) : [])) has(point);
       }

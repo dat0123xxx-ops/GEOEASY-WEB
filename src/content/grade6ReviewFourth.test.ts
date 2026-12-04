@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
 
@@ -21,14 +21,14 @@ test('local fieldwork restores the five textbook method branches in order withou
       ...shared, id === 'geo6-b26' ? 'đ) Viết báo cáo' : 'đ) Viết báo cáo và trình bày',
     ]);
     const collection = lesson.sections[1].subsections![3];
-    assert.match(collection.summaryPoints.join(' '), /thiếu khác 0/);
-    assert.match(lesson.sections[1].subsections![4].summaryPoints.join(' '), /Chưa khảo sát.*kế hoạch/);
+    assert.match(collection.paragraphs.join(' '), /thiếu.*(?:khác 0|không tự thay bằng 0)/i);
+    assert.match(lesson.sections[1].subsections![4].paragraphs.join(' '), /chưa.*khảo sát.*kế hoạch|kế hoạch.*chưa.*khảo sát/i);
   }
   assert.equal(getLessonDetailContent('geo6-b26')!.sections[0].subsections!.length, 5);
   assert.equal(getLessonDetailContent('geo6-b30')!.sections[0].subsections!.length, 4);
   const climate = bank.lessons.find(item => item.lessonId === 'geo6-b26')!.topics[0].subtopics![1];
-  assert.match(climate.summary, /nhiều năm/);
-  assert.match(climate.summary, /Một buổi hoặc vài ngày.*thời tiết/);
+  assert.match(climate.readingText, /nhiều năm/i);
+  assert.match(climate.readingText, /một buổi.*thời tiết|vài ngày.*thời tiết/i);
 });
 
 test('school water case distinguishes the remaining percentage, reduction and totals from meter readings', () => {
@@ -47,9 +47,9 @@ test('school water case distinguishes the remaining percentage, reduction and to
   assert.equal(example.statements[0].answer, true);
   assert.equal(example.statements[1].answer, true);
   assert.equal(example.statements[2].answer, false);
-  assert.match(example.passage, /không phải số chỉ đồng hồ ở một thời điểm/);
-  assert.match(example.statements[2].explanation, /không tách riêng.*từng biện pháp/);
-  assert.match(example.statements[3].explanation, /chưa bảo đảm mọi điều kiện giống nhau/);
+  assert.match(example.passage, /không phải số chỉ đồng hồ ở một thời điểm/i);
+  assert.match(example.statements[2].explanation, /không tách riêng.*từng biện pháp/i);
+  assert.match(example.statements[3].explanation, /chưa bảo đảm mọi điều kiện giống nhau/i);
 });
 
 test('litter exercise correct option follows every table row without inferring culprit or cause', () => {
@@ -58,11 +58,11 @@ test('litter exercise correct option follows every table row without inferring c
   const rows = exercise.table!.rows;
   assert.equal(rows.length, 3);
   assert.ok(rows.every(row => Number(row[1]) > Number(row[2])));
-  assert.match(exercise.options[exercise.answer], /Trong ba lần đếm.*gần cổng.*nhiều.*gần vườn/);
-  assert.match(exercise.explanation, /không gán nguyên nhân/);
-  assert.match(visual.syntheticLabel!, /giả định/);
+  assert.match(exercise.options[exercise.answer], /Trong ba lần đếm.*gần cổng.*nhiều.*gần vườn/i);
+  assert.match(exercise.explanation, /không gán nguyên nhân/i);
+  assert.match(visual.syntheticLabel!, /giả định/i);
   const notebook = exercise.notebook!;
   assert.equal(notebook.fields.length, 4);
-  assert.match(notebook.fields[1].hint, /giả định không là kết quả/);
-  assert.match(notebook.fields[2].hint, /tách.*nguyên nhân/);
+  assert.match(notebook.fields[1].hint, /giả định không là kết quả/i);
+  assert.match(notebook.fields[2].hint, /tách.*nguyên nhân/i);
 });

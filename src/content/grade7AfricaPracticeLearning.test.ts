@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { GRADE_7_AFRICA_PRACTICE_VISUALS } from './grade7AfricaPracticeLearning';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
@@ -27,12 +27,12 @@ test('Africa practice revisions keep textbook section IDs and restore full prepa
   ]);
 });
 
-test('quick mode retains production conditions, grazing recovery and water constraints on planting', () => {
+test('the main lesson retains production conditions, grazing recovery and water constraints on planting', () => {
   const topics = authored('geo7-b11').topics;
-  assert.match(topics[0].summary, /gối vụ\/xen canh.*cọ dầu, ca cao.*Mất lớp phủ.*rửa trôi/);
-  assert.match(topics[1].summary, /nơi khô.*nơi ẩm.*điều chỉnh chăn thả theo đồng cỏ\/nguồn nước/);
-  assert.match(topics[2].summary, /Nước ngầm có giới hạn.*theo dõi.*vành đai xanh.*cân bằng nước/);
-  assert.match(topics[3].summary, /mùa hạ khô.*cân đối nước.*kiểm soát ô nhiễm/);
+  assert.match(topics[0].readingText, /gối vụ.*xen canh.*cọ dầu, ca cao.*Mất lớp phủ.*rửa trôi/i);
+  assert.match(topics[1].readingText, /xa van khô.*nơi ẩm.*nguồn nước.*phục hồi đồng cỏ/i);
+  assert.match(topics[2].readingText, /Nước ngầm có giới hạn.*mực nước.*khả năng bổ sung.*vành đai xanh.*nguồn nước/i);
+  assert.match(topics[3].readingText, /mùa hạ khô.*nguồn cấp.*kiểm soát ô nhiễm/i);
 });
 
 test('South Africa timeline separates the1961 republic, April election and May1994 inauguration', () => {
@@ -50,13 +50,13 @@ test('South Africa timeline separates the1961 republic, April election and May19
   };
   const dates = rows.map(row => date(row[0]));
   assert.ok(dates[0] < dates[1] && dates[1] < dates[2]);
-  assert.match(rows[0][2], /phân biệt chủng tộc vẫn tồn tại/);
-  assert.match(rows[2][1], /Mandela nhậm chức/);
-  assert.match(exercise.options[exercise.answer], /1961.*khác.*1994.*10\/5.*sau bầu cử tháng 4/);
-  assert.match(spec.syntheticLabel!, /mốc lịch sử đã đối chiếu.*không phải dữ liệu giả định/);
-  const processing = authored('geo7-b12').topics[0].subtopics![2].summary;
-  assert.match(processing, /31\/5\/1961.*tháng 4\/1994.*10\/5\/1994/);
-  assert.match(processing, /27\/4.*khác 10\/5.*1961 chưa chấm dứt/);
+  assert.match(rows[0][2], /phân biệt chủng tộc vẫn tồn tại/i);
+  assert.match(rows[2][1], /Mandela nhậm chức/i);
+  assert.match(exercise.options[exercise.answer], /1961.*khác.*1994.*10\/5.*sau bầu cử tháng 4/i);
+  assert.match(spec.syntheticLabel!, /mốc lịch sử đã đối chiếu.*không phải dữ liệu giả định/i);
+  const processing = authored('geo7-b12').topics[0].subtopics![2].readingText;
+  assert.match(processing, /31\/5\/1961.*tháng 4\/1994.*10\/5\/1994/i);
+  assert.match(processing, /1961.*phân biệt chủng tộc vẫn tồn tại.*27\/4.*10\/5\/1994.*sau cuộc bầu cử/i);
 });
 
 test('practice evidence spans all four environments and historical notebook separates event and document dates', () => {
@@ -68,14 +68,14 @@ test('practice evidence spans all four environments and historical notebook sepa
     assert.equal(getVisualLesson(spec.lessonId)?.reviewStatus, 'in_review');
   }
   const land = getVisualLesson('geo7-b11')!;
-  assert.match(land.syntheticLabel!, /tình huống giả định/);
+  assert.match(land.syntheticLabel!, /tình huống giả định/i);
   assert.deepEqual(land.exercise!.table!.rows.map(row => row[0]), ['Xích đạo', 'Nhiệt đới', 'Hoang mạc', 'Cận nhiệt']);
-  assert.match(land.exercise!.options[land.exercise!.answer], /Giữ lớp phủ.*điều chỉnh chăn thả.*theo dõi nguồn nước/);
-  assert.match(land.exercise!.explanation, /cân bằng nước.*cộng đồng/);
+  assert.match(land.exercise!.options[land.exercise!.answer], /Giữ lớp phủ.*điều chỉnh chăn thả.*theo dõi nguồn nước/i);
+  assert.match(land.exercise!.explanation, /cân bằng nước.*cộng đồng/i);
   const history = getVisualLesson('geo7-b12')!.exercise!;
   assert.equal(history.notebook!.fields.length, 4);
-  assert.match(history.notebook!.fields[1].hint, /tách ngày sự kiện với ngày viết\/đăng/);
+  assert.match(history.notebook!.fields[1].hint, /tách ngày sự kiện với ngày viết\/đăng/i);
   const collection = authored('geo7-b12').topics[0].subtopics![1];
-  assert.match(collection.summary, /tách ngày sự kiện với ngày viết\/đăng.*chưa tự chứng minh mọi mục tiêu đã đạt/);
-  assert.match(authored('geo7-b12').topics[1].summary, /không có nghĩa mọi bất bình đẳng biến mất ngay/);
+  assert.match(collection.readingText, /ngày sự kiện và ngày viết.*tư liệu cùng thời.*hồi cứu/i);
+  assert.match(authored('geo7-b12').topics[1].readingText, /không xoá ngay mọi bất bình đẳng/i);
 });

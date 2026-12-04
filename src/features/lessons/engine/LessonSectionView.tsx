@@ -2,13 +2,9 @@ import React,{useEffect,useRef} from 'react';
 import {
   CheckCircle2,
   Circle,
-  FileText,
   Info,
   Layers,
   Sparkles,
-  ShieldCheck,
-  AlertCircle,
-  Clock,
   Table as TableIcon
 } from 'lucide-react';
 import { LessonSection, LessonReviewStatus } from '../../../types/lessonEngine';
@@ -18,12 +14,12 @@ import { getLessonSubsections } from '../../../utils/lessonOutline';
 import { revealAndFocusSection } from '../../../utils/sectionNavigation';
 import {LessonEntryQuestion} from './LessonEntryQuestion';
 import {LessonStudyPoints} from './LessonStudyPoints';
+import {readingPoints} from '../../../utils/lessonReadingContent';
 
 interface LessonSectionViewProps {
   section: LessonSection;
   isCompleted: boolean;
   onToggleCompleted: (sectionId: string) => void;
-  learningMode: 'detailed' | 'summary';
   isUnlocked?:boolean;
   onAnswerCorrect?:(answer:string)=>void;
 }
@@ -58,29 +54,16 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
   section,
   isCompleted,
   onToggleCompleted,
-  learningMode,
   isUnlocked,
   onAnswerCorrect
 }) => {
   const statusBadge = getStatusBadge(section.reviewStatus);
 
-  // Active content based on mode
   const detailed = section.detailedContent;
   const summary = section.summaryContent;
-
-  const activeParagraphs = learningMode === 'detailed'
-    ? (detailed?.paragraphs || section.paragraphs)
-    : undefined;
-
-  const activeConcepts = learningMode === 'detailed'
-    ? (detailed?.concepts || section.concepts)
-    : undefined;
-
-  const activeTakeaways = learningMode === 'detailed'
-    ? (detailed?.keyTakeaways || section.keyTakeaways)
-    : undefined;
-
-  const summaryPoints = summary?.summaryPoints || section.keyTakeaways || [];
+  const activeParagraphs = readingPoints(detailed?.paragraphs, section.paragraphs, summary?.summaryPoints);
+  const activeConcepts = detailed?.concepts ?? section.concepts;
+  const activeTakeaways = detailed?.keyTakeaways ?? section.keyTakeaways;
   const parts = getLessonSubsections(section);
   const unlocked=!section.entryQuestion||isUnlocked===true;
   const content=useRef<HTMLDivElement>(null),wasUnlocked=useRef(unlocked);
@@ -101,7 +84,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       <div className="ge-lesson-section-heading">
         <div className="ge-lesson-heading-copy space-y-1">
           <div className="flex items-center gap-2">
-            <span aria-hidden="true" className={`w-2.5 h-2.5 rounded-[var(--ge-radius-control)] shrink-0 ${learningMode === 'summary' ? 'bg-[var(--color-primary-subtle)]' : 'bg-[var(--color-primary-subtle)] dark:bg-[var(--color-primary-subtle)]'}`} />
+            <span aria-hidden="true" className="w-2.5 h-2.5 rounded-[var(--ge-radius-control)] shrink-0 bg-[var(--color-primary-subtle)]" />
             <h2
               id={`heading-${section.id}`}
               className="ge-lesson-section-title ge-chip-label ge-chip-small"
@@ -120,12 +103,8 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
           {(section.reviewStatus==='draft'||section.reviewStatus==='needs_source')&&<span className={`px-2.5 py-1 rounded-[var(--ge-radius-control)] text-xs font-semibold border ${statusBadge.bg}`}>
             {statusBadge.label}
           </span>}
-          <span className={`px-2.5 py-1 rounded-[var(--ge-radius-control)] text-xs font-bold ${
-            learningMode === 'summary'
-              ? 'bg-[var(--color-primary-subtle)]/10 text-[var(--color-heading)] dark:text-[var(--color-heading)]'
-              : 'bg-[var(--color-primary-subtle)]/10 text-[var(--color-heading)] dark:text-[var(--color-heading)]'
-          }`}>
-            {section.isApplication?'Em thử vận dụng':learningMode === 'summary' ? 'Ghi nhớ nhanh' : 'Kiến thức'}
+          <span className="px-2.5 py-1 rounded-[var(--ge-radius-control)] text-sm font-bold text-[var(--color-heading)]">
+            {section.isApplication?'Em thử vận dụng':'Kiến thức'}
           </span>
         </div>
       </div>
@@ -163,55 +142,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
         </li>)}</ol></nav>
       </details>}
 
-      {/* ================= CHẾ ĐỘ 2: GHI NHỚ NHANH ================= */}
-      {learningMode === 'summary' && (
-        <div key="summary" className="ge-content-switch space-y-6">
-          {/* Summary Box */}
-          <div className="ge-lesson-summary-box space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
-              <Sparkles size={15} />
-              <span>Tóm tắt ý chính cốt lõi</span>
-            </div>
-            <LessonStudyPoints items={summaryPoints} className="ge-lesson-summary-points"/>
-          </div>
-
-          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><LessonStudyPoints items={part.summaryPoints} className="ge-lesson-subsummary"/></section>)}
-
-          {/* Quick Comparison Table if available */}
-          {summary?.quickTable && (
-            <div className="space-y-3">
-              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
-                <TableIcon size={14} />
-                <span>Bảng so sánh nhanh</span>
-              </div>
-              <LearningTable title={`Bảng so sánh nhanh — ${section.title}`}
-                columns={summary.quickTable.headers} rows={summary.quickTable.rows}
-                scrollClassName="ge-lesson-table-scroll"/>
-            </div>
-          )}
-
-          {/* Core Rule Callout */}
-          {summary?.coreRule && (
-            <div className="p-4 rounded-[var(--ge-radius-panel)] bg-[var(--color-primary-subtle)] dark:bg-[var(--color-primary-subtle)] border border-[var(--color-border)]/40 dark:border-[var(--color-border)] flex items-center gap-3">
-              <div className="w-8 h-8 rounded-[var(--ge-radius-control)] bg-[var(--color-primary-subtle)]/10 dark:bg-[var(--color-primary-subtle)]/20 text-[var(--color-heading)] dark:text-[var(--color-heading)] flex items-center justify-center shrink-0 font-black text-sm">
-                !
-              </div>
-              <div>
-                <div className="text-sm font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
-                  Quy tắc ghi nhớ
-                </div>
-                <div className="text-base font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)]">
-                  {summary.coreRule}
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* ================= CHẾ ĐỘ 1: HỌC CHI TIẾT ================= */}
-      {learningMode === 'detailed' && (
-        <div key="detailed" className="ge-content-switch space-y-6">
+      <div className="ge-content-switch space-y-6">
           {/* Concepts definition list if present */}
           {activeConcepts && activeConcepts.length > 0 && (
             <div className="space-y-3 pt-1">
@@ -247,7 +178,7 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
             <LessonStudyPoints items={activeParagraphs}/>
           )}
 
-          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><LessonStudyPoints items={part.paragraphs}/></section>)}
+          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><LessonStudyPoints items={readingPoints(part.paragraphs, part.summaryPoints)}/></section>)}
 
           {/* Key Takeaways */}
           {activeTakeaways && activeTakeaways.length > 0 && (
@@ -259,8 +190,36 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
               <LessonStudyPoints items={activeTakeaways} className="ge-lesson-summary-points"/>
             </div>
           )}
-        </div>
-      )}
+          {/* Quick Comparison Table if available */}
+          {summary?.quickTable && (
+            <div className="space-y-3">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
+                <TableIcon size={14} />
+                <span>Bảng so sánh</span>
+              </div>
+              <LearningTable title={`Bảng so sánh — ${section.title}`}
+                columns={summary.quickTable.headers} rows={summary.quickTable.rows}
+                scrollClassName="ge-lesson-table-scroll"/>
+            </div>
+          )}
+
+          {/* Core Rule Callout */}
+          {summary?.coreRule && (
+            <div className="p-4 rounded-[var(--ge-radius-panel)] bg-[var(--color-primary-subtle)] dark:bg-[var(--color-primary-subtle)] border border-[var(--color-border)]/40 dark:border-[var(--color-border)] flex items-center gap-3">
+              <div className="w-8 h-8 rounded-[var(--ge-radius-control)] bg-[var(--color-primary-subtle)]/10 dark:bg-[var(--color-primary-subtle)]/20 text-[var(--color-heading)] dark:text-[var(--color-heading)] flex items-center justify-center shrink-0 font-black text-sm">
+                !
+              </div>
+              <div>
+                <div className="text-sm font-bold uppercase tracking-wider text-[var(--color-heading)] dark:text-[var(--color-heading)]">
+                  Quy tắc ghi nhớ
+                </div>
+                <div className="text-base font-bold text-[var(--color-heading)] dark:text-[var(--color-heading)]">
+                  {summary.coreRule}
+                </div>
+              </div>
+            </div>
+          )}
+      </div>
 
       {section.example&&<aside className="ge-lesson-example"><h3>Ví dụ minh họa</h3><LessonStudyPoints items={[section.example]}/></aside>}
       {section.sourceReferences && section.sourceReferences.length > 0 && (

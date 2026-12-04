@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { GRADE_7_OCEANIA_ANTARCTICA_VISUALS } from './grade7OceaniaAntarcticaLearning';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
@@ -31,9 +31,9 @@ test('water budget reserves all fixed needs before irrigation and keeps units', 
   assert.equal(remaining, 40);
   assert.equal(plan - remaining, 10);
   assert.equal(homes + environment + plan, 110);
-  assert.match(e.options[e.answer], /40 nghìn m³.*50 vượt 10 nghìn m³/);
-  assert.match(spec.syntheticLabel!, /Cùng một mùa.*không chồng lặp.*gộp tổn thất.*không có nguồn bổ sung/);
-  assert.match(e.explanation, /không tự chứng minh đủ nước.*nếu diện tích tăng/);
+  assert.match(e.options[e.answer], /40 nghìn m³.*50 vượt 10 nghìn m³/i);
+  assert.match(spec.syntheticLabel!, /Cùng một mùa.*không chồng lặp.*gộp tổn thất.*không có nguồn bổ sung/i);
+  assert.match(e.explanation, /không tự chứng minh đủ nước.*nếu diện tích tăng/i);
 });
 
 test('sea-ice comparison matches months and never infers volume or a climate trend from two years', () => {
@@ -43,37 +43,37 @@ test('sea-ice comparison matches months and never infers volume or a climate tre
   assert.equal(Number(a[2]) - Number(b[2]), 1);
   assert.equal(Number(a[2]) - Number(a[1]), 12);
   assert.equal(Number(b[2]) - Number(b[1]), 12);
-  assert.match(e.options[e.answer], /Tháng 9.*cùng tháng.*1 triệu km².*chưa xác định xu thế khí hậu dài hạn/);
-  assert.match(spec.syntheticLabel!, /trung bình tháng.*cùng vùng và phương pháp.*không phải phạm vi có băng.*thể tích hay băng lục địa/);
-  assert.match(e.explanation, /không đo độ dày, thể tích, băng lục địa hoặc mực nước biển/);
+  assert.match(e.options[e.answer], /Tháng 9.*cùng tháng.*1 triệu km².*chưa xác định xu thế khí hậu dài hạn/i);
+  assert.match(spec.syntheticLabel!, /trung bình tháng.*cùng vùng và phương pháp.*không phải phạm vi có băng.*thể tích hay băng lục địa/i);
+  assert.match(e.explanation, /không đo độ dày, thể tích, băng lục địa hoặc mực nước biển/i);
 });
 
 test('existing cases keep density and seasonal area calculations distinct from causal claims', () => {
   const density = bank.caseStudies.find(q => q.id === 'g7-case-07')!;
   assert.deepEqual(density.statements.map(s => s.answer), [true, false, true, false]);
-  assert.match(density.statements[0].explanation, /600 000 ÷ 10 000 = 60 người\/km²/);
-  assert.match(density.statements[1].explanation, /50 000 ÷ 10 000 = 5 người\/km²/);
-  assert.match(density.statements[3].explanation, /không chứng minh lượng mưa là nguyên nhân duy nhất/);
+  assert.match(density.statements[0].explanation, /600 000 ÷ 10 000 = 60 người\/km²/i);
+  assert.match(density.statements[1].explanation, /50 000 ÷ 10 000 = 5 người\/km²/i);
+  assert.match(density.statements[3].explanation, /không chứng minh lượng mưa là nguyên nhân duy nhất/i);
   const ice = bank.caseStudies.find(q => q.id === 'g7-case-08')!;
   const [feb, sep] = ice.table!.rows.map(row => Number(row[1]));
   assert.equal(sep / feb, 5);
   assert.equal(sep - feb, 12);
   assert.deepEqual(ice.statements.map(s => s.answer), [true, false, true, false]);
-  assert.match(ice.statements[1].explanation, /không đo băng lục địa hoặc độ dày/);
-  assert.match(ice.statements[3].explanation, /chu kì mùa.*chưa xác định xu thế khí hậu dài hạn/);
+  assert.match(ice.statements[1].explanation, /không đo băng lục địa hoặc độ dày/i);
+  assert.match(ice.statements[3].explanation, /chu kì mùa.*chưa xác định xu thế khí hậu dài hạn/i);
 });
 
-test('quick modes preserve geographic scope, dated population, ice origins and conditional scenarios', () => {
+test('the main lessons preserve geographic scope, dated population, ice origins and conditional scenarios', () => {
   const oceania = authored('geo7-b18');
-  assert.match(oceania.topics[0].summary, /hai bộ phận.*lục địa.*vùng đảo.*Không khái quát/);
-  assert.match(oceania.topics[2].subtopics![0].summary, /2020.*25,5 triệu.*3 người\/km².*86%.*Can-bê-ra ở nội địa/);
-  assert.match(oceania.topics[2].subtopics![1].summary, /có trước châu Âu.*nhiều cộng đồng/);
-  assert.match(oceania.topics[3].summary, /Cân đối nước cùng kì.*chưa tự bảo đảm tổng lượng lấy nước giảm/);
+  assert.match(oceania.topics[0].readingText, /gồm lục địa.*vùng đảo.*không đại diện/i);
+  assert.match(oceania.topics[2].subtopics![0].readingText, /Can-bê-ra.*nội địa.*2020.*25,5 triệu.*3 người\/km².*86%/i);
+  assert.match(oceania.topics[2].subtopics![1].readingText, /các cộng đồng.*trước khi người châu Âu đến.*đa văn hoá/i);
+  assert.match(oceania.topics[3].readingText, /Cân đối nguồn nước cùng kì.*chưa bảo đảm tổng nước lấy.*giảm/i);
   const antarctica = authored('geo7-b19');
-  assert.match(antarctica.topics[0].summary, /kí 1\/12\/1959, hiệu lực 1961/);
-  assert.match(antarctica.topics[2].subtopics![0].summary, /tuyết nén.*khác băng biển do nước biển đóng băng/);
-  assert.match(antarctica.topics[2].subtopics![1].summary, /Điều 7.*cấm.*trừ nghiên cứu khoa học/);
-  assert.match(antarctica.topics[3].summary, /điều kiện.*bất định.*theo vùng.*hai mốc chưa cho xu thế dài hạn/);
+  assert.match(antarctica.topics[0].readingText, /kí ngày 1\/12\/1959.*hiệu lực năm 1961/i);
+  assert.match(antarctica.topics[2].subtopics![0].readingText, /tuyết nén.*băng biển hình thành do nước biển đóng băng/i);
+  assert.match(antarctica.topics[2].subtopics![1].readingText, /Điều 7.*cấm.*trừ nghiên cứu khoa học/i);
+  assert.match(antarctica.topics[3].readingText, /khả năng thay đổi theo điều kiện.*các vùng.*khác nhau.*xu thế.*dữ liệu nhiều năm/i);
   assert.ok(!antarctica.topics.some(t => t.sourceIds.includes('g7-asia-climate')));
   for (const spec of GRADE_7_OCEANIA_ANTARCTICA_VISUALS) {
     const e = spec.exercise!;

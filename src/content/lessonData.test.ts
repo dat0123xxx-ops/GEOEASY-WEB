@@ -69,8 +69,8 @@ test('pilot keeps geographic reference lines and textbook coordinate notation', 
   assert.match(text, /Greenwich|Grin-uých/);
   assert.match(text, /180°/);
   assert.match(text, /90°/);
-  assert.match(text, /\(20°B, 105°Đ\)/);
-  assert.match(text, /\(15°N, 30°T\)/);
+  assert.match(text, /\(20°\s*B,\s*105°\s*Đ\)/);
+  assert.match(text, /\(15°\s*N,\s*30°\s*T\)/);
   assert.deepEqual(lesson.relatedSimulationIds, ['trai-dat-3d']);
 });
 test('student lessons retain missing textbook branches and do not force a three-part template',()=>{

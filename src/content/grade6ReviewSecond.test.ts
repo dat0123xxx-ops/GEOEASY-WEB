@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
 
@@ -39,11 +39,12 @@ test('thermometer averages, three-day rainfall and the negative-temperature exam
   assert.equal(correct, 35);
 
   const lesson = authored('geo6-b18');
-  const highest = Number(lesson.application.text.match(/cao nhất trong năm là (\d+) °C/)![1]);
-  const lowest = -Number(lesson.application.text.match(/thấp nhất là −(\d+) °C/)![1]);
-  const worked = lesson.topics[0].body.match(/14 − \(−8\) = (\d+) °C/)!;
-  assert.equal(highest - lowest, Number(worked[1]));
-  assert.equal(highest - lowest, 22);
+  const worked = lesson.topics[0].body.match(/(\d+)−\(−(\d+)\)=(\d+)°\s*C/)!;
+  assert(worked,'Keep the worked example with a negative minimum');
+  const highest=Number(worked[1]),lowest=-Number(worked[2]);
+  assert.equal(highest-lowest,Number(worked[3]));
+  assert.equal(highest-lowest,22);
+
 });
 
 test('partial-year case distinguishes confirmed annual temperature extremes from incomplete rainfall and climate trends', () => {
@@ -55,26 +56,26 @@ test('partial-year case distinguishes confirmed annual temperature extremes from
   assert.equal(amplitude, Number(scenario.statements[0].text.match(/(\d+)°C/)![1]));
   assert.equal(rain, Number(scenario.statements[1].text.match(/(\d+) mm/)![1]));
   assert.equal(rows.length, 4);
-  assert.match(scenario.passage, /xác nhận.*đủ mười hai tháng/);
-  assert.match(scenario.passage, /Chưa có lượng mưa của tám tháng/);
+  assert.match(scenario.passage, /xác nhận.*đủ mười hai tháng/i);
+  assert.match(scenario.passage, /Chưa có lượng mưa của tám tháng/i);
   assert.deepEqual(scenario.statements.map(statement => statement.answer), [true, true, false, false]);
-  assert.match(scenario.statements[2].explanation, /không được tự thay số liệu thiếu bằng 0/);
-  assert.match(scenario.statements[3].explanation, /Dữ liệu một năm không đủ/);
+  assert.match(scenario.statements[2].explanation, /không được tự thay số liệu thiếu bằng 0/i);
+  assert.match(scenario.statements[3].explanation, /Dữ liệu một năm không đủ/i);
 });
 
-test('quick mode retains indoor shaking conditions, humidity limits and distinct climate responses', () => {
+test('the main lesson retains indoor shaking conditions, humidity limits and distinct climate responses', () => {
   const earthquake = authored('geo6-b12').topics[1];
   assert.ok(earthquake.sourceIds.includes('g6-cdc-quake'));
-  assert.match(earthquake.summary, /Trong lớp khi đang rung/);
-  assert.match(earthquake.summary, /che đầu\/cổ.*bám giữ/);
-  assert.match(earthquake.summary, /không chạy ra ngoài, không dùng thang máy/);
-  const humidity = authored('geo6-b16').topics[1].subtopics![0].summary;
-  assert.match(humidity, /độ ẩm tương đối \(%\).*phụ thuộc nhiệt độ/);
-  assert.match(humidity, /100% không bảo đảm có mưa/);
+  assert.match(earthquake.readingText, /lớp học rung lắc/i);
+  assert.match(earthquake.readingText, /che đầu và cổ.*bám giữ/i);
+  assert.match(earthquake.readingText, /không chạy ra ngoài.*không dùng thang máy/i);
+  const humidity = authored('geo6-b16').topics[1].subtopics![0].readingText;
+  assert.match(humidity, /độ ẩm tương đối.*%.*nhiệt độ/i);
+  assert.match(humidity, /100%.*không.*bảo đảm.*mưa/i);
   const climate = authored('geo6-b17');
-  assert.match(climate.topics[0].summary, /Một ngày hay một năm không đủ/);
-  assert.match(climate.topics[2].subtopics![1].summary, /Giảm nhẹ: giảm phát thải\/tăng hấp thụ/);
-  assert.match(climate.topics[2].subtopics![1].summary, /Thích ứng: điều chỉnh để giảm rủi ro/);
-  assert.match(getVisualLesson('geo6-b18')!.syntheticLabel!, /giả định trong một năm/);
-  assert.match(getVisualLesson('geo6-b18')!.syntheticLabel!, /không phải số liệu quan trắc/);
+  assert.match(climate.topics[0].readingText, /chuỗi nhiều thập kỉ.*một ngày.*chưa đủ/i);
+  assert.match(climate.topics[2].subtopics![1].readingText, /Giảm nhẹ.*giảm phát thải.*tăng hấp thụ/i);
+  assert.match(climate.topics[2].subtopics![1].readingText, /Thích ứng.*điều chỉnh.*giảm rủi ro/i);
+  assert.match(getVisualLesson('geo6-b18')!.syntheticLabel!, /giả định trong một năm/i);
+  assert.match(getVisualLesson('geo6-b18')!.syntheticLabel!, /không phải số liệu quan trắc/i);
 });

@@ -23,7 +23,7 @@ test('twenty-one pilot lesson guides resolve forty-two sourced checks with colla
   assert.equal(getLessonOutline(lesson,false).some(x=>x.id==='section-self-check'),hasGuide);
   if(!lesson.studyGuide)continue;
   const guide=lesson.studyGuide;
-  assert.equal(guide.selfChecks.length,2);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-12-02');
+  assert.equal(guide.selfChecks.length,2);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-12-04');
   for(const check of guide.selfChecks){ids.push(check.id);assert(check.answer.trim());assert(check.sourceIds.every(id=>GRADE_LEARNING_CONTENT[item.grade].sources.some(s=>s.id===id)));}
   const html=renderToStaticMarkup(React.createElement(MemoryRouter,null,React.createElement(LessonStudyGuide,{guide,lessonId:item.id})));
   assert.equal((html.match(/<details /g)??[]).length,2);assert(!html.includes('<details open'));
@@ -37,14 +37,14 @@ test('twenty-one pilot lesson guides resolve forty-two sourced checks with colla
  }
  assert.equal(ids.length,42);assert.equal(new Set(ids).size,42);
 });
-test('U88 preserves all six topic and nine subsection targets in both reading modes',()=>{
+test('U88 preserves all six topic and nine subsection targets in the unified lesson view',()=>{
  let topics=0,subtopics=0;
  for(const id of SOLAR_LESSONS){
   const lesson=getLessonDetailContent(id)!;
   for(const section of lesson.sections.filter(x=>!x.isApplication)){
    topics++;subtopics+=section.subsections?.length??0;
-   for(const learningMode of ['detailed','summary'] as const){
-    const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,learningMode,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
+   {
+    const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
     assert(html.includes(`id="section-${section.id}"`));
     for(const p of getLessonSubsections(section))assert(html.includes(`id="${p.id}"`));
    }

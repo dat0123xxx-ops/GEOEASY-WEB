@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { GRADE_7_SOUTH_AMERICA_VISUALS } from './grade7SouthAmericaLearning';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
@@ -30,11 +30,11 @@ test('Andes evidence compares height and temperature without inventing universal
   assert.equal(Number(r[1]) - Number(p[1]), 3000);
   assert.equal(Number(p[2]) - Number(r[2]), 18);
   assert.ok(e.table!.rows.every((row, i, rows) => i === 0 || Number(row[1]) > Number(rows[i - 1][1]) && Number(row[2]) < Number(rows[i - 1][2])));
-  assert.match(e.options[e.answer], /tăng 3 000 m.*giảm 18°C.*chưa đủ.*đai thực vật/);
-  assert.match(spec.syntheticLabel!, /giả định.*Không phải.*hình sườn đông Pê-ru.*không phải quy tắc/);
-  const quick = authored('geo7-b16').topics[2].summary;
-  assert.match(quick, /Riêng hình sườn đông Pê-ru.*rừng nhiệt đới → lá rộng → lá kim → đồng cỏ → đồng cỏ núi cao → băng tuyết/);
-  assert.match(quick, /Không áp.*toàn An-đét/);
+  assert.match(e.options[e.answer], /tăng 3 000 m.*giảm 18°C.*chưa đủ.*đai thực vật/i);
+  assert.match(spec.syntheticLabel!, /giả định.*Không phải.*hình sườn đông Pê-ru.*không phải quy tắc/i);
+  const quick = authored('geo7-b16').topics[2].readingText;
+  assert.match(quick, /sườn đông.*Pê-ru.*rừng nhiệt đới.*rừng lá rộng.*rừng lá kim.*đồng cỏ.*đồng cỏ núi cao.*băng tuyết/i);
+  assert.match(quick, /không đại diện toàn An-đét/i);
 });
 
 test('paired land-cover evidence conserves area and distinguishes gross transitions from net change', () => {
@@ -49,9 +49,9 @@ test('paired land-cover evidence conserves area and distinguishes gross transiti
   assert.equal(cells[0][1], 100);
   assert.equal(cells[1][0], 50);
   assert.equal(beforeForest - afterForest, cells[0][1] - cells[1][0]);
-  assert.match(e.options[e.answer], /100 ha.*50 ha.*giảm chung 50 ha.*chưa biết nguyên nhân hay chất lượng/);
-  assert.match(spec.syntheticLabel!, /mỗi khoảnh được theo dõi.*không phải định nghĩa kiểm kê chính thức.*chưa có nguyên nhân/);
-  assert.match(e.explanation, /chưa cho tác nhân.*không thể.*phục hồi đủ chất lượng/);
+  assert.match(e.options[e.answer], /100 ha.*50 ha.*giảm chung 50 ha.*chưa biết nguyên nhân hay chất lượng/i);
+  assert.match(spec.syntheticLabel!, /mỗi khoảnh được theo dõi.*không phải định nghĩa kiểm kê chính thức.*chưa có nguyên nhân/i);
+  assert.match(e.explanation, /chưa cho tác nhân.*không thể.*phục hồi đủ chất lượng/i);
 });
 
 test('forest case separates regional share, percentage points and relative loss without an annual rate', () => {
@@ -66,21 +66,21 @@ test('forest case separates regional share, percentage points and relative loss 
   assert.equal(loss / before * 100, 6);
   assert.equal(loss / Number(rows[0][1]) * 100, 7.5);
   assert.deepEqual(item.statements.map(s => s.answer), [true, true, false, false]);
-  assert.match(item.statements[2].explanation, /6 điểm phần trăm.*7,5%.*không cho số năm/);
-  assert.match(item.statements[3].explanation, /chưa xác định đường chuyển đổi từng khoảnh hay tác nhân/);
+  assert.match(item.statements[2].explanation, /6 điểm phần trăm.*7,5%.*không cho số năm/i);
+  assert.match(item.statements[3].explanation, /chưa xác định đường chuyển đổi từng khoảnh hay tác nhân/i);
 });
 
-test('quick mode retains dated textbook scope and original culture, water and restoration limits', () => {
+test('the main lesson retains dated textbook scope and original culture, water and restoration limits', () => {
   const l = authored('geo7-b17');
-  assert.match(l.topics[0].subtopics![0].summary, /cưỡng bức di chuyển.*khác nhập cư tự nguyện/);
-  assert.match(l.topics[0].subtopics![1].summary, /2020.*80%.*Trung và Nam Mỹ.*Màu nền.*điểm.*chưa cho tốc độ/);
-  assert.match(l.topics[0].subtopics![2].summary, /ngôn ngữ bản địa.*Bahia.*không đại diện mọi cộng đồng/);
+  assert.match(l.topics[0].subtopics![0].readingText, /cưỡng bức.*làm nô lệ/i);
+  assert.match(l.topics[0].subtopics![1].readingText, /2020.*80%.*Trung và Nam Mỹ.*màu nền.*điểm.*chưa cho biết tốc độ/i);
+  assert.match(l.topics[0].subtopics![2].readingText, /ngôn ngữ bản địa.*nhiều ngôn ngữ khác.*Bahia/i);
   const forest = l.topics[1].subtopics!;
-  assert.match(forest[0].summary, /thoát hơi nước.*không ngăn mọi hạn hán hay tạo toàn bộ mưa/);
-  assert.match(forest[1].summary, /Bra-xin.*1970→2019.*610 000 km².*không phải số hiện tại\/toàn A-ma-dôn/);
+  assert.match(forest[0].readingText, /thoát hơi nước.*tuần hoàn nước.*lượng mưa.*hoàn lưu, biển và địa hình/i);
+  assert.match(forest[1].readingText, /Bra-xin.*1970.*2019.*610 000 km².*không phải lượng giảm mỗi năm hay diện tích toàn A-ma-dôn/i);
   assert.equal(Math.round((4 - 3.39) * 1000000), 610000);
-  assert.match(forest[1].summary, /Chênh lệch chưa cho nguyên nhân hay mọi chuyển đổi.*cộng đồng.*chưa chứng minh chất lượng/);
-  assert.match(authored('geo7-b16').topics[0].subtopics![2].summary, /cả núi và dòng biển lạnh.*không bao giờ/);
+  assert.match(forest[1].readingText, /tái sinh.*trồng loài phù hợp.*theo dõi đất, nước, loài.*người bản địa, cộng đồng/i);
+  assert.match(authored('geo7-b16').topics[0].subtopics![2].readingText, /An-đét cản ẩm và dòng biển lạnh/i);
   for (const spec of GRADE_7_SOUTH_AMERICA_VISUALS) {
     const e = spec.exercise!;
     assert.equal(new Set(e.options).size, 4);

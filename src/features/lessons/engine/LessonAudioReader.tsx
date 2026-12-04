@@ -6,12 +6,11 @@ import {createLessonSpeechPlayer, INITIAL_SPEECH_STATE, LESSON_SPEECH_RATES} fro
 import {createVietnameseSpeech, supportsVietnameseSpeech, VIETNAMESE_VOICE_BASE} from '../../../utils/vietnameseSpeech';
 import './lessonAudio.css';
 
-export function LessonAudioReader({lesson, mode, answers}: {
+export function LessonAudioReader({lesson, answers}: {
   lesson: LessonDetailContent;
-  mode: 'detailed' | 'summary';
   answers: Readonly<Record<string, string>>;
 }) {
-  const segments = useMemo(() => buildLessonNarration(lesson, mode, answers), [lesson, mode, answers]);
+  const segments = useMemo(() => buildLessonNarration(lesson, answers), [lesson, answers]);
   const player = useRef<ReturnType<typeof createLessonSpeechPlayer> | null>(null);
   const [capability, setCapability] = useState<'checking' | 'available' | 'unsupported'>('checking');
   const [reading, setReading] = useState(INITIAL_SPEECH_STATE);

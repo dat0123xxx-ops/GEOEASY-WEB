@@ -1,5 +1,6 @@
 import type {LessonDetailContent, LessonSection} from '../types/lessonEngine';
 import {getStudyPoints, withoutListMarker} from './studyPoints';
+import {readingPoints} from './lessonReadingContent';
 
 export interface NarrationSegment {
   text: string;
@@ -22,10 +23,9 @@ export function splitNarrationText(text: string, limit = 220): string[] {
   return chunks;
 }
 
-/** Read the selected view, never locked theory, answers, hidden hints or feedback. */
+/** Read the unified lesson, never locked theory, answers, hidden hints or feedback. */
 export function buildLessonNarration(
   lesson: LessonDetailContent,
-  mode: 'detailed' | 'summary',
   answers: Readonly<Record<string, string>>,
 ): NarrationSegment[] {
   const result: NarrationSegment[] = [];
@@ -50,32 +50,22 @@ export function buildLessonNarration(
       add(label, 'Trả lời đúng câu dẫn dắt để mở nội dung của đề mục này.');
       return;
     }
-    if (mode === 'summary') {
-      points(label, section.summaryContent?.summaryPoints ?? section.keyTakeaways);
-      for (const part of section.subsections ?? []) {
-        add(label, part.title);
-        points(label, part.summaryPoints);
-      }
-      const table = section.summaryContent?.quickTable;
-      if (table) {
-        add(label, 'Bảng so sánh nhanh.');
-        for (const row of table.rows) {
-          row.forEach((cell, i) => add(label, `${table.headers[i] ?? ''}: ${cell}`));
-        }
-      }
-      add(label, section.summaryContent?.coreRule);
-    } else {
-      for (const concept of section.detailedContent?.concepts ?? section.concepts ?? []) {
-        add(label, concept.term, concept.keyCharacteristic);
-        points(label, [concept.definition]);
-      }
-      points(label, section.detailedContent?.paragraphs ?? section.paragraphs);
-      for (const part of section.subsections ?? []) {
-        add(label, part.title);
-        points(label, part.paragraphs);
-      }
-      points(label, section.detailedContent?.keyTakeaways ?? section.keyTakeaways);
+    for (const concept of section.detailedContent?.concepts ?? section.concepts ?? []) {
+      add(label, concept.term, concept.keyCharacteristic);
+      points(label, [concept.definition]);
     }
+    points(label, readingPoints(section.detailedContent?.paragraphs, section.paragraphs, section.summaryContent?.summaryPoints));
+    for (const part of section.subsections ?? []) {
+      add(label, part.title);
+      points(label, readingPoints(part.paragraphs, part.summaryPoints));
+    }
+    points(label, section.detailedContent?.keyTakeaways ?? section.keyTakeaways);
+    const table = section.summaryContent?.quickTable;
+    if (table) {
+      add(label, 'Bảng so sánh.');
+      for (const row of table.rows) row.forEach((cell, i) => add(label, `${table.headers[i] ?? ''}: ${cell}`));
+    }
+    add(label, section.summaryContent?.coreRule);
     if (section.example) {
       add(label, 'Ví dụ minh họa.');
       points(label, [section.example]);

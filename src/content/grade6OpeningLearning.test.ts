@@ -28,27 +28,27 @@ test('opening evidence supports a limited observation and a sourced four-field n
   const spec = getVisualLesson('geo6-mo-dau')!;
   const e = spec.exercise!;
   assert.equal(e.table!.rows.length, 2);
-  assert.match(e.options[e.answer], /07:00.*ngày thứ hai.*cần thêm dữ kiện/);
-  assert.match(e.explanation, /chưa biết nguyên nhân.*kiểm chứng/);
-  assert.match(spec.syntheticLabel!, /giả định.*không phải báo cáo ngập/);
+  assert.match(e.options[e.answer], /07:00.*ngày thứ hai.*cần thêm dữ kiện/i);
+  assert.match(e.explanation, /chưa biết nguyên nhân.*kiểm chứng/i);
+  assert.match(spec.syntheticLabel!, /giả định.*không phải báo cáo ngập/i);
   assert.deepEqual(e.notebook!.fields.map(f => f.label), [
     'Nơi, thời điểm và nguồn', 'Dấu hiệu đã quan sát', 'Câu hỏi muốn giải thích', 'Bằng chứng cần tìm thêm',
   ]);
-  assert.match(e.notebook!.fields[0].hint, /an toàn.*nguồn.*ngày chụp/);
+  assert.match(e.notebook!.fields[0].hint, /an toàn.*nguồn.*ngày chụp/i);
 });
 
 test('textbook coordinate notation and rotated-map explanation agree with existing practice functions', () => {
   assert.equal(coordinateLabel(105, 20), '(20°B, 105°Đ)');
   assert.equal(coordinateLabel(-30, -15), '(15°N, 30°T)');
-  for (const text of [authored('geo6-b01').topics[1].body, authored('geo6-b01').topics[1].summary]) {
-    assert.match(text, /vĩ độ.*kinh độ/);
-    assert.match(text, /180°Đ.*T/);
-    assert.match(text, /cực.*kinh độ.*duy nhất/);
+  for (const text of [authored('geo6-b01').topics[1].body.replace(/\s+/g,' ')]) {
+    assert.match(text, /vĩ độ.*kinh độ/i);
+    assert.match(text, /180°\s*Đ.*T/i);
+    assert.match(text, /cực.*kinh độ.*duy nhất/i);
   }
-  assert.match(getVisualLesson('geo6-b01')!.syntheticLabel!, /không biểu diễn khoảng cách km/);
+  assert.match(getVisualLesson('geo6-b01')!.syntheticLabel!, /không biểu diễn khoảng cách km/i);
   assert.equal(mapDirection([0, 1], [0, 0], 90), 'Tây');
   assert.equal(mapDirection([0, 0], [0, 1], 90), 'Đông');
-  assert.match(authored('geo6-b02').application.text, /phía Tây.*hướng Đông/);
+  assert.match(authored('geo6-b02').application.text, /phía Tây.*hướng Đông/i);
 });
 
 test('shared route case keeps centimetre conversion, distance difference and limits on travel time', () => {
@@ -58,12 +58,12 @@ test('shared route case keeps centimetre conversion, distance difference and lim
   assert.deepEqual(lengths, [3, 4]);
   assert.equal(lengths[1] - lengths[0], 1);
   assert.deepEqual(c.statements.map(s => s.answer), [true, true, false, false]);
-  assert.match(c.statements[1].explanation, /300 000 cm = 3 km/);
-  assert.match(c.statements[2].explanation, /4 − 3 = 1 km/);
-  assert.match(c.statements[3].explanation, /không cho tốc độ.*thời gian chờ/);
-  for (const text of [authored('geo6-b03').topics[0].body, authored('geo6-b03').topics[0].summary]) {
-    assert.match(text, /kích thước/);
-    assert.match(text, /số đo.*đã cho/);
+  assert.match(c.statements[1].explanation, /300 000 cm = 3 km/i);
+  assert.match(c.statements[2].explanation, /4 − 3 = 1 km/i);
+  assert.match(c.statements[3].explanation, /không cho tốc độ.*thời gian chờ/i);
+  for (const text of [authored('geo6-b03').topics[0].body.replace(/\s+/g,' ')]) {
+    assert.match(text, /kích thước/i);
+    assert.match(text, /tỉ lệ số cũ không còn dùng để đo trực tiếp bằng cm/i);
   }
-  assert.match(getVisualLesson('geo6-b03')!.syntheticLabel!, /không đo cm trực tiếp/);
+  assert.match(getVisualLesson('geo6-b03')!.syntheticLabel!, /không đo cm trực tiếp/i);
 });

@@ -1,23 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
 import {GRADE_LEARNING_CONTENT} from './learningContent';
-import protectedBanks from '../utils/fixtures/coreKnowledgeProtectedBanks.json';
 
-test('core-knowledge editing preserves all detailed text, SGK structure, sources, questions and study guides',()=>{
-  for(const [grade,bank] of Object.entries(GRADE_LEARNING_CONTENT)){
-    const protectedContent=structuredClone(bank);
-    for(const lesson of protectedContent.lessons){
-      Reflect.deleteProperty(lesson,'inquiryPath');
-      Reflect.deleteProperty(lesson,'takeaways');
-      for(const topic of lesson.topics){
-        Reflect.deleteProperty(topic,'summary');
-        for(const part of topic.subtopics??[])Reflect.deleteProperty(part,'summary');
-      }
+test('concise knowledge is integrated into the main body with every existing main heading and branch retained',()=>{
+  let topics=0,branches=0;
+  for(const bank of Object.values(GRADE_LEARNING_CONTENT))for(const lesson of bank.lessons){
+    for(const topic of lesson.topics){
+      topics++;
+      const ideas=lesson.inquiryPath!.sections.find(section=>section.sectionId===topic.id)!.keyIdeas;
+      assert.deepEqual(topic.body.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean),ideas,topic.id);
+      for(const part of topic.subtopics??[]){branches++;assert(part.body.trim(),topic.id+':'+part.title);}
     }
-    const hash=createHash('sha256').update(JSON.stringify(protectedContent)).digest('hex');
-    assert.equal(hash,protectedBanks[grade as keyof typeof protectedBanks],`grade ${grade}`);
   }
+  assert.equal(topics,543);assert.equal(branches,645);
 });
 
 test('every existing lesson has three to five distinct core points',()=>{

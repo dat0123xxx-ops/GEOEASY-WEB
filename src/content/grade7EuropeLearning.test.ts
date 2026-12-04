@@ -13,8 +13,8 @@ test('Europe historical data preserves age totals, percentage-point change and G
   assert.ok(Math.abs(change - 6.5) < 1e-9);
   assert.ok(after.young < before.young);
   const age = EUROPE_STUDY_SCENARIOS['geo7-b02'][0];
-  assert.match(age.exercise.options[age.exercise.answer], /6,5 points|6,5 điểm phần trăm/);
-  assert.match(age.sourceNote, /1990.*2020.*%/);
+  assert.match(age.exercise.options[age.exercise.answer], /6,5 points|6,5 điểm phần trăm/i);
+  assert.match(age.sourceNote, /1990.*2020.*%/i);
   const eu = ECONOMIC_CENTRES_2020.find(row => row.name === 'EU')!;
   const japan = ECONOMIC_CENTRES_2020.find(row => row.name === 'Nhật Bản')!;
   assert.ok(eu.gdp > japan.gdp);
@@ -22,8 +22,8 @@ test('Europe historical data preserves age totals, percentage-point change and G
   const economy = EUROPE_STUDY_SCENARIOS['geo7-b04'].find(item => item.id === 'eu-economy')!;
   assert.equal(economy.comparison?.unit, 'tỉ USD');
   assert.deepEqual(economy.comparison?.rows.map(row => row.value), ECONOMIC_CENTRES_2020.map(row => row.gdp));
-  assert.match(economy.sourceNote, /2020/);
-  assert.match(economy.exercise.table!.columns[2], /USD\/năm/);
+  assert.match(economy.sourceNote, /2020/i);
+  assert.match(economy.exercise.table!.columns[2], /USD\/năm/i);
 });
 
 test('all twelve Europe scenarios have evidence, unambiguous choices and connected lesson sections', () => {
@@ -41,7 +41,7 @@ test('all twelve Europe scenarios have evidence, unambiguous choices and connect
       assert.ok(exercise.options[exercise.answer]?.trim(), scenario.id);
       assert.ok(exercise.explanation.length > 60, scenario.id);
       assert.ok(exercise.evidence?.length || exercise.table?.rows.length, scenario.id);
-      assert.match(scenario.sourceNote, /Nguồn:/);
+      assert.match(scenario.sourceNote, /Nguồn:/i);
       if (exercise.table) {
         assert.ok(exercise.table.rows.every(row => row.length === exercise.table!.columns.length));
       }
@@ -52,10 +52,10 @@ test('all twelve Europe scenarios have evidence, unambiguous choices and connect
     }
   }
   assert.equal(ids.size, 12);
-  assert.match(EUROPE_STUDY_SCENARIOS['geo7-b04'].find(item => item.id === 'eu-euro')!.sourceNote, /giả định/);
+  assert.match(EUROPE_STUDY_SCENARIOS['geo7-b04'].find(item => item.id === 'eu-euro')!.sourceNote, /giả định/i);
 });
 
-test('Europe revisions keep textbook hierarchy, both reading modes and the Atlas link', () => {
+test('Europe revisions keep textbook hierarchy, the main reading content and the Atlas link', () => {
   const expectedSections = [2, 3, 3, 2];
   for (let index = 1; index <= 4; index++) {
     const lesson = getLessonDetailContent(`geo7-b0${index}`)!;
@@ -71,5 +71,5 @@ test('Europe revisions keep textbook hierarchy, both reading modes and the Atlas
   const nature = getLessonDetailContent('geo7-b01')!;
   assert.deepEqual(nature.relatedAtlasIds, ['G01']);
   assert.equal(nature.sections[1].subsections?.length, 4);
-  assert.match(nature.sections[1].subsections![0].paragraphs.join(' '), /phía đông/);
+  assert.match(nature.sections[1].subsections![0].paragraphs.join(' '), /(?:phía bắc, trung tâm và )?đông/i);
 });

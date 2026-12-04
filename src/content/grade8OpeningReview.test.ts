@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
 
@@ -21,11 +21,11 @@ test('terrain evidence cannot turn a height difference into slope or mineral res
   const rows = q.table!.rows;
   const difference = Number(rows[0][1]) - Number(rows[1][1]);
   assert.match(q.options[q.answer], new RegExp(`${difference} m`));
-  assert.match(q.options[q.answer], /thiếu khoảng cách ngang/);
-  assert.match(q.explanation, /bằng chứng địa chất/);
+  assert.match(q.options[q.answer], /thiếu khoảng cách ngang/i);
+  assert.match(q.explanation, /bằng chứng địa chất/i);
   const bankCase = GRADE_LEARNING_CONTENT[8].caseStudies.find(q => q.id === 'g8-case-mid1-1')!;
   assert.equal(bankCase.statements[3].answer, false);
-  assert.match(bankCase.statements[3].explanation, /thăm dò địa chất/);
+  assert.match(bankCase.statements[3].explanation, /thăm dò địa chất/i);
 });
 
 test('recycling comparison conserves finished metal and does not equate it to ore', () => {
@@ -35,8 +35,8 @@ test('recycling comparison conserves finished metal and does not equate it to or
   assert.equal(Number(a[3]), Number(b[3]));
   const saved = Number(a[1]) - Number(b[1]);
   assert.match(q.options[q.answer], new RegExp(`${saved} đơn vị kim loại mới`));
-  assert.match(q.explanation, /hàm lượng và hiệu suất/);
-  assert.match(getVisualLesson('geo8-b03')!.syntheticLabel!, /thu hồi đã dùng được/);
+  assert.match(q.explanation, /hàm lượng và hiệu suất/i);
+  assert.match(getVisualLesson('geo8-b03')!.syntheticLabel!, /thu hồi đã dùng được/i);
 });
 
 test('climate case derives extrema and total from all months without treating synthetic data as a trend', () => {
@@ -49,28 +49,28 @@ test('climate case derives extrema and total from all months without treating sy
   assert.equal(rain.reduce((a, b) => a + b, 0), 1430);
   assert.equal(Number(rows[rain.indexOf(Math.max(...rain))][0]), 7);
   assert.deepEqual(q.statements.map(s => s.answer), [true, false, false, true]);
-  assert.match(q.statements[3].explanation, /giả định.*chưa xác định.*xu thế/);
+  assert.match(q.statements[3].explanation, /giả định.*chưa xác định.*xu thế/i);
   const climate = GRADE_LEARNING_CONTENT[8].lessons.find(l => l.lessonId === 'geo8-b04')!;
-  assert.match(climate.topics[0].subtopics![2].summary, /Tín phong.*khác khối khí/);
-  assert.match(climate.topics[1].subtopics![1].summary, /không cố định đông luôn ẩm hơn tây/);
+  assert.match(climate.topics[0].subtopics![2].readingText, /Tín phong.*khác khối khí/i);
+  assert.match(climate.topics[1].subtopics![1].readingText, /sườn đông không phải lúc nào cũng ẩm hơn sườn tây/i);
 });
 
-test('grade6 closing lessons keep averages, historical years and natural-zone limits in quick mode', () => {
+test('grade6 closing lessons keep averages, historical years and natural-zone limits in the main lesson', () => {
   const bank = GRADE_LEARNING_CONTENT[6];
-  const summaries = (id: string) => bank.lessons.find(l => l.lessonId === id)!.topics.map(t => t.summary).join(' ');
-  assert.match(summaries('geo6-b22'), /theo thể tích.*không cố định/);
-  assert.match(summaries('geo6-b25'), /không trùng mọi vĩ tuyến/);
-  assert.match(summaries('geo6-b27'), /2018.*không phải hiện tại/);
-  assert.match(summaries('geo6-b27'), /trung bình không mô tả từng ô/);
-  assert.match(summaries('geo6-b29'), /mỗi đơn vị chưa chắc giảm tổng khai thác/);
-  assert.match(getVisualLesson('geo6-b27')!.syntheticLabel!, /không đổi theo A\/B/);
+  const summaries = (id: string) => bank.lessons.find(l => l.lessonId === id)!.topics.map(t => t.readingText).join(' ');
+  assert.match(summaries('geo6-b22'), /theo thể tích.*không cố định/i);
+  assert.match(summaries('geo6-b25'), /không luôn trùng chí tuyến hay vòng cực/i);
+  assert.match(summaries('geo6-b27'), /2018.*không phải dân số hiện nay/i);
+  assert.match(summaries('geo6-b27'), /trung bình.*không phải mỗi ô/i);
+  assert.match(summaries('geo6-b29'), /mỗi sản phẩm.*giảm nước tưới mỗi luống.*tăng tổng nước lấy/i);
+  assert.match(getVisualLesson('geo6-b27')!.syntheticLabel!, /không đổi theo A\/B/i);
 });
 
-test('territory quick mode distinguishes legal rights and keeps a dated administrative example', () => {
+test('territory the main lesson distinguishes legal rights and keeps a dated administrative example', () => {
   const lesson = GRADE_LEARNING_CONTENT[8].lessons.find(l => l.lessonId === 'geo8-b01')!;
   const topic = lesson.topics[1];
-  assert.match(topic.summary, /34 tỉnh\/thành.*2025/);
-  assert.match(topic.summary, /Nội thuỷ\/lãnh hải: chủ quyền/);
-  assert.match(topic.summary, /đặc quyền kinh tế\/thềm lục địa: quyền chủ quyền, tài phán/);
+  assert.match(topic.readingText, /34 tỉnh, thành phố.*2025/i);
+  assert.match(topic.readingText, /nội thuỷ và lãnh hải thuộc chủ quyền/i);
+  assert.match(topic.readingText, /đặc quyền kinh tế và thềm lục địa.*quyền chủ quyền, quyền tài phán/i);
   assert.ok(topic.sourceIds.includes('sea-law'));
 });

@@ -19,6 +19,9 @@ function splitClauses(sentence:string):string[]{
 
 /** Keep dates, numbers, formulas and scope words; only add reading boundaries. */
 export function getStudyPoints(text:string):string[]{
+  // A paragraph boundary is authored meaning: ICU may otherwise join a new
+  // numbered example to the previous sentence (e.g. a population of 101,3…).
+  if(/\n\s*\n/.test(text))return text.split(/\n\s*\n/).flatMap(getStudyPoints);
   const sentences:string[]=[];
   for(const part of sentenceReader.segment(text)){
     const value=normalize(part.segment);

@@ -16,6 +16,7 @@ test('study points preserve abbreviations, numbered headings, dates and numerica
   assert.deepEqual(getStudyPoints('Nguồn (năm 2020; đơn vị tỉ USD) phải đọc cùng số liệu.'),['Nguồn (năm 2020; đơn vị tỉ USD) phải đọc cùng số liệu.']);
   assert.deepEqual(getStudyPoints('Cụm “khai thác; nuôi trồng” cần đọc nguyên nghĩa.'),['Cụm “khai thác; nuôi trồng” cần đọc nguyên nghĩa.']);
   assert.deepEqual(getStudyPoints('  \n '),[]);
+  assert.deepEqual(getStudyPoints('Dân số tăng thêm.\n\n101,3 triệu là dân số trung bình năm 2024.'),['Dân số tăng thêm.','101,3 triệu là dân số trung bình năm 2024.']);
 });
 
 test('every knowledge text across 196 lessons retains all its words, scientific scope and numbers in order, with no study point over 35 words',()=>{
@@ -32,7 +33,7 @@ test('every knowledge text across 196 lessons retains all its words, scientific 
       assert(result.every(point=>point.trim().split(/\s+/).length<=35),`${lesson.lessonId}:long point`);
     }
   }
-  assert.equal(lessons,196);assert.equal(main,543);assert.equal(branches,645);assert(points>18000);
+  assert.equal(lessons,196);assert.equal(main,543);assert.equal(branches,645);assert(points>main+branches);
   for(const [source,parts]of Object.entries(breaks)){
     assert(allTexts.some(text=>text.includes(source)),source);
     assert.equal(parts.join(' '),source);

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpen, Calendar, CheckCircle2, ChevronDown, Clock, FileCheck2, Globe, Layers, ListOrdered, Map, Sparkles } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Calendar, CheckCircle2, ChevronDown, Clock, FileCheck2, Globe, Layers, ListOrdered, Map } from 'lucide-react';
 import { Breadcrumb } from '../../../components/ui/Breadcrumb';
 import { GradeNoticeBanner } from '../../../components/ui/GradeNoticeBanner';
 import type { LessonDetailContent, LessonReviewStatus } from '../../../types/lessonEngine';
@@ -72,16 +72,6 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
   };
   const firstReadingId = knowledgeSections[0] ? `section-${knowledgeSections[0].id}` : 'section-objectives';
 
-  const [learningMode, setLearningMode] = useState<'detailed' | 'summary'>(() => {
-    try {
-      const saved = localStorage.getItem(lesson.inquiryRevision?'geoeasy_inquiry_mode_pref_v1':'geoeasy_learning_mode_pref');
-      if (saved === 'detailed' || saved === 'summary') return saved;
-    } catch {}
-    return lesson.inquiryRevision?'summary':'detailed';
-  });
-  useEffect(() => {
-    try { localStorage.setItem(lesson.inquiryRevision?'geoeasy_inquiry_mode_pref_v1':'geoeasy_learning_mode_pref', learningMode); } catch {}
-  }, [learningMode,lesson.inquiryRevision]);
   useEffect(() => {
     markLessonOpened(lesson.lessonId);
     setCompletedSectionIds(getCompletedSectionsForLesson(lesson.lessonId).filter(id => lesson.sections.some(section => section.id === id)));
@@ -169,14 +159,10 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
         </nav>}
       </header>
 
-      <div className="ge-lesson-mode-bar">
-        <div><span className="ge-lesson-mode-label">Cách đọc bài</span><p>{lesson.inquiryRevision?`Đã mở ${entryQuestions.filter(q=>inquiryAnswers[q.id]===q.answer).length}/${entryQuestions.length} đề mục. Trả lời đúng câu dẫn dắt để mở từng phần.`:'Cùng kiến thức, chọn cách trình bày phù hợp.'}</p></div>
-        <div role="group" aria-label="Chế độ hiển thị bài học" className="ge-lesson-mode-options">
-          <button type="button" aria-pressed={learningMode === 'detailed'} onClick={() => setLearningMode('detailed')}><BookOpen size={17} aria-hidden="true"/>Học chi tiết</button>
-          <button type="button" aria-pressed={learningMode === 'summary'} onClick={() => setLearningMode('summary')}><Sparkles size={17} aria-hidden="true"/>Ghi nhớ nhanh</button>
-        </div>
-      </div>
-      <LessonAudioReader key={inquiryIdentity} lesson={lesson} mode={learningMode} answers={inquiryAnswers}/>
+      {lesson.inquiryRevision&&<div className="ge-lesson-mode-bar">
+        <div><span className="ge-lesson-mode-label">Học theo từng đề mục</span><p>Đã mở {entryQuestions.filter(q=>inquiryAnswers[q.id]===q.answer).length}/{entryQuestions.length} đề mục. Đọc tình huống rồi trả lời câu gợi mở để bắt đầu.</p></div>
+      </div>}
+      <LessonAudioReader key={inquiryIdentity} lesson={lesson} answers={inquiryAnswers}/>
       {storageFailed && <p role="status" className="my-4 border border-[var(--color-control-border)] bg-[var(--color-primary-subtle)] p-4 text-base leading-relaxed text-[var(--color-text)]">
         Tiến độ mới đang được giữ tạm trong trang này vì trình duyệt chưa lưu được. Bạn vẫn có thể học tiếp; tải lại hoặc đóng trang có thể làm mất phần mới.
       </p>}
@@ -203,12 +189,12 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
       <div className="ge-lesson-reading-layout">
         <div className="ge-lesson-reading-column">
           <LessonObjectives objectives={lesson.objectives}/>
-          {knowledgeSections.map(section => <LessonSectionView key={`${inquiryIdentity}:${section.id}`} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted} learningMode={learningMode} isUnlocked={!section.entryQuestion||inquiryAnswers[section.entryQuestion.id]===section.entryQuestion.answer} onAnswerCorrect={answer=>answerEntry(section,answer)}/>)}
+          {knowledgeSections.map(section => <LessonSectionView key={`${inquiryIdentity}:${section.id}`} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted} isUnlocked={!section.entryQuestion||inquiryAnswers[section.entryQuestion.id]===section.entryQuestion.answer} onAnswerCorrect={answer=>answerEntry(section,answer)}/>)}
           {!allUnlocked&&outline.filter(entry=>!['objectives','knowledge','references'].includes(entry.kind)).map(entry=><section className="ge-lesson-tail-locked" key={entry.id} id={entry.id} aria-labelledby={`locked-${entry.id}`}><h2 id={`locked-${entry.id}`}>{entry.title}</h2><p>Trả lời đúng câu dẫn dắt ở các đề mục chính để mở phần này.</p></section>)}
           {allUnlocked&&<>
           {lesson.visualLearning && <LessonVisualLearning key={lesson.lessonId} lesson={lesson} onNavigateTo={handleNavigateTo}/>}
           {hasEarthSystems && <LessonEarthModules key={`earth-${lesson.lessonId}`} lesson={lesson} onNavigateTo={handleNavigateTo}/>}
-          {lesson.sections.filter(section => section.isApplication).map(section => <LessonSectionView key={section.id} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted} learningMode={learningMode}/>)}
+          {lesson.sections.filter(section => section.isApplication).map(section => <LessonSectionView key={section.id} section={section} isCompleted={completedSectionIds.includes(section.id)} onToggleCompleted={handleToggleSectionCompleted}/>)}
           {!!lesson.keyTakeaways?.length && <section id="section-takeaways" className="ge-lesson-takeaways" aria-labelledby="heading-takeaways"><h2 id="heading-takeaways">Kiến thức trọng tâm</h2><ul>{lesson.keyTakeaways.flatMap(getStudyPoints).map((point, index) => <li key={index}><CheckCircle2 size={16} aria-hidden="true"/><span>{point}</span></li>)}</ul></section>}
           {hasSimulation && <LessonSimulationCard lessonId={lesson.lessonId} simulationId="trai-dat-3d"/>}
           {lesson.studyGuide && <LessonStudyGuide key={lesson.lessonId} lessonId={lesson.lessonId} guide={lesson.studyGuide}/>}

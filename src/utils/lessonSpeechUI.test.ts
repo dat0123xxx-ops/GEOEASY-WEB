@@ -20,17 +20,17 @@ async function fixture(supported = true) {
   Object.assign(voice.host, {addEventListener: documentMock.addEventListener, removeEventListener: documentMock.removeEventListener});
   if (!supported) Object.assign(voice.host, {Worker: undefined});
   set('window', voice.host); set('document', documentMock);
-  let tree: any, closed = false, lesson = getLessonDetailContent('geo6-b03')!, mode: 'summary' | 'detailed' = 'summary';
+  let tree: any, closed = false, lesson = getLessonDetailContent('geo6-b03')!;
   let answers: Record<string, string> = {};
-  const element = () => React.createElement(LessonAudioReader, {lesson, mode, answers});
+  const element = () => React.createElement(LessonAudioReader, {lesson, answers});
   await act(async () => { tree = create(element()); });
   const button = (name: string) => tree.root.findAllByType('button').find((node: any) => textOf(node) === name);
   return {tree, voice, listeners, documentMock, button,
     async click(name: string) { const node = button(name); assert(node && !node.props.disabled, name); await act(async () => node.props.onClick()); },
     async ready() { await act(async () => voice.workers.at(-1).reply()); },
     async event(name: string) { await act(async () => listeners.get(name)?.()); },
-    async change(kind: 'mode' | 'unlock' | 'lesson') {
-      if (kind === 'mode') mode = 'detailed';
+    async change(kind: 'content' | 'unlock' | 'lesson') {
+      if (kind === 'content') lesson = {...lesson, subtitle: 'Nội dung bài vừa cập nhật.'};
       if (kind === 'unlock') answers = Object.fromEntries(lesson.sections.flatMap(s => s.entryQuestion ? [[s.entryQuestion.id, s.entryQuestion.answer]] : []));
       if (kind === 'lesson') lesson = getLessonDetailContent('geo7-b01')!;
       await act(async () => tree.update(element()));
@@ -53,13 +53,13 @@ test('reader uses integrated Vietnamese without OS voices, shows loading and sup
   } finally { await f.close(); }
 });
 
-test('visibility, mode, unlocking, navigation, pagehide and unmount stop both preparing and playing Vietnamese audio', async () => {
+test('visibility, content changes, unlocking, navigation, pagehide and unmount stop both preparing and playing Vietnamese audio', async () => {
   const f = await fixture();
   try {
     await f.click('Nghe bài'); f.documentMock.hidden = true; await f.event('visibilitychange'); assert(f.button('Tiếp tục đọc'));
     const count = f.voice.requests.length; f.documentMock.hidden = false; await f.event('visibilitychange'); assert.equal(f.voice.requests.length, count);
     await f.click('Tiếp tục đọc'); await f.ready();
-    for (const kind of ['mode', 'unlock', 'lesson'] as const) {
+    for (const kind of ['content', 'unlock', 'lesson'] as const) {
       await f.change(kind); assert(f.button('Nghe bài')); await f.click('Nghe bài');
     }
     await f.event('pagehide'); assert(f.button('Nghe bài'));

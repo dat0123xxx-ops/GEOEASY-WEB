@@ -20,13 +20,13 @@ const {LessonEngine}=await import('../features/lessons/engine/LessonEngine');
 after(()=>css.deregister());
 const LESSONS=['geo6-b14','geo7-b05','geo8-b02'];
 
-test('U92 renders all seven knowledge headings and fourteen branches in both modes with complete outline targets',()=>{
+test('U92 renders all seven knowledge headings and fourteen branches with either legacy preference ignored with complete outline targets',()=>{
  const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');let mode='detailed',states=0,topics=0,branches=0;
  Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(key:string)=>(key==='geoeasy_learning_mode_pref'||key==='geoeasy_inquiry_mode_pref_v1')?mode:unlockedInquiryFixture(key),setItem(){}}});
  try{
   for(const id of LESSONS){
    const lesson=getLessonDetailContent(id)!;
-   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-12-02');
+   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,'2026-12-04');
    assert.equal(lesson.studyGuide?.selfChecks.length,2);
    const sections=lesson.sections.filter(s=>!s.isApplication);topics+=sections.length;branches+=sections.reduce((n,s)=>n+(s.subsections?.length??0),0);
    for(mode of ['detailed','summary']){
@@ -37,9 +37,9 @@ test('U92 renders all seven knowledge headings and fourteen branches in both mod
      for(const target of [entry.id,...entry.subsectionIds??[]])assert(ids.includes(target),`${id}/${mode}/${target}`);
     }
     for(const section of sections){
-     const points=mode==='summary'?section.summaryContent?.summaryPoints:section.detailedContent?.paragraphs;
+     const points=section.detailedContent?.paragraphs;
      for(const text of points??[])assert(hasLessonText(html,text),`${id}/${mode}: missing topic text`);
-     for(const part of section.subsections??[])for(const text of mode==='summary'?part.summaryPoints:part.paragraphs)assert(hasLessonText(html,text),`${id}/${mode}: missing branch text`);
+     for(const part of section.subsections??[])for(const text of part.paragraphs)assert(hasLessonText(html,text),`${id}/${mode}: missing branch text`);
     }
     assert(html.includes('id="section-self-check"'));assert(html.includes('id="section-visual-learning"'));
    }

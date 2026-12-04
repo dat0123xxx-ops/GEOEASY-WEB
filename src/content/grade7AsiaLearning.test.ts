@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { GRADE_LEARNING_CONTENT } from './learningContent';
+import {MAIN_READING_CONTENT as GRADE_LEARNING_CONTENT} from '../utils/fixtures/mainReadingContent';
 import { GRADE_7_ASIA_VISUALS } from './grade7AsiaLearning';
 import { getLessonDetailContent } from './lessonData';
 import { getVisualLesson } from './visualLearning';
@@ -44,9 +44,9 @@ test('Asia climate case computes annual mean-month ranges including negative tem
   assert.equal(rangeB, 32);
   assert.equal(example.statements[1].answer, rangeB < rangeA);
   assert.deepEqual(example.statements.map(statement => statement.answer), [true, false, true, false]);
-  assert.match(example.passage, /trung bình tháng.*đủ 12 tháng/);
-  assert.match(example.statements[3].explanation, /không có dân số/);
-  assert.match(example.statements[3].explanation, /diện tích cùng phạm vi và năm/);
+  assert.match(example.passage, /trung bình tháng.*đủ 12 tháng/i);
+  assert.match(example.statements[3].explanation, /không có dân số/i);
+  assert.match(example.statements[3].explanation, /diện tích cùng phạm vi và năm/i);
 });
 
 test('new Asia exercises choose table-derived climate ranges and density rather than population size', () => {
@@ -55,7 +55,7 @@ test('new Asia exercises choose table-derived climate ranges and density rather 
     const exercise = visual.exercise!;
     assert.equal(new Set(exercise.options).size, 4);
     assert.ok(exercise.table!.rows.every(row => row.length === exercise.table!.columns.length));
-    assert.match(visual.syntheticLabel!, /giả định/);
+    assert.match(visual.syntheticLabel!, /giả định/i);
     assert.equal(getVisualLesson(visual.lessonId)?.reviewStatus, 'in_review');
   }
   const climate = getVisualLesson('geo7-b05')!.exercise!;
@@ -70,20 +70,20 @@ test('new Asia exercises choose table-derived climate ranges and density rather 
   const densityQ = numeric(second[1]) / numeric(second[2]);
   assert.ok(numeric(first[1]) > numeric(second[1]) && densityP < densityQ);
   assert.equal(densityP, 600); assert.equal(densityQ, 2000);
-  assert.match(population.options[population.answer], /Q có mật độ 2 000 người\/km².*600 người\/km² của P/);
-  assert.match(population.explanation, /P đông người hơn nhưng Q có mật độ cao hơn/);
+  assert.match(population.options[population.answer], /Q có mật độ 2 000 người\/km².*600 người\/km² của P/i);
+  assert.match(population.explanation, /P đông người hơn nhưng Q có mật độ cao hơn/i);
 });
 
-test('quick mode preserves the year and Russian Federation exclusions instead of combining incompatible totals', () => {
+test('the main lesson preserves the year and Russian Federation exclusions instead of combining incompatible totals', () => {
   const lesson = authored('geo7-b06');
   const population = lesson.topics[0].subtopics![0];
-  assert.match(population.body, /năm 2020.*4 641,1 triệu người.*7 794,8 triệu người/);
-  assert.match(population.body, /không tính dân số Liên bang Nga/);
-  assert.match(population.summary, /năm 2020.*không tính dân số Liên bang Nga.*không phải hiện tại/);
+  assert.match(population.body, /năm 2020.*4 641,1 triệu người.*7 794,8 triệu người/i);
+  assert.match(population.body, /không tính dân số Liên bang Nga/i);
+  assert.match(population.readingText, /năm 2020.*không tính dân số Liên bang Nga/i);
   const density = lesson.topics[1];
-  assert.match(density.summary, /150 người\/km².*năm 2020.*không tính cả dân\/diện tích Liên bang Nga/);
-  assert.match(density.summary, /không ghép với 44,4 triệu km²/);
-  assert.match(density.summary, /cùng năm, phạm vi và định nghĩa/);
-  assert.match(authored('geo7-b05').topics[1].subtopics![2].summary, /không giống nhau mọi nơi/);
-  assert.match(lesson.topics[0].subtopics![1].summary, /không gán.*mọi người trong một nước/);
+  assert.match(density.readingText, /Năm 2020.*150 người\/km².*không tính cả dân số và diện tích Liên bang Nga/i);
+  assert.match(density.readingText, /không ghép.*44,4 triệu km²/i);
+  assert.match(density.readingText, /cùng phạm vi, năm, định nghĩa/i);
+  assert.match(authored('geo7-b05').topics[1].subtopics![2].readingText, /Mưa còn tuỳ đường đi của gió và địa hình/i);
+  assert.match(lesson.topics[0].subtopics![1].readingText, /đa dạng cả trong mỗi nước.*cộng đồng và cá nhân/i);
 });

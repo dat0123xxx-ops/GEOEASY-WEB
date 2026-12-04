@@ -8,7 +8,8 @@ const bank = GRADE_LEARNING_CONTENT[12];
 const ids = Array.from({length:15}, (_, i) => `geo12-b${String(i+1).padStart(2,'0')}`);
 const lesson = (n:number) => bank.lessons.find(l => l.lessonId === ids[n-1])!;
 const activity = (n:number) => getVisualLesson(ids[n-1])!;
-const text = (n:number) => JSON.stringify(lesson(n));
+// Check the knowledge the student reads, independently of questions/answers.
+const text = (n:number) => lesson(n).topics.flatMap(t => [t.body, ...(t.subtopics ?? []).map(s => s.body)]).join(' ').replace(/\s+/g,' ');
 const number = (s:string) => Number(s.replace(/\s/g,'').replace(',','.'));
 
 test('grade12 opening keeps textbook topic IDs, restores printed branches and separates the three urbanisation bullet points', () => {
@@ -22,18 +23,24 @@ test('grade12 opening keeps textbook topic IDs, restores printed branches and se
   assert.deepEqual(lesson(7).topics.map(t=>t.subtopics?.length??0),[3,2,2]);
   assert.deepEqual(lesson(8).topics.map(t=>t.subtopics?.length??0),[3,2,2]);
   assert.equal(lesson(9).topics[0].subtopics?.length??0,0);
-  assert.match(lesson(9).topics[0].body,/không gian và chức năng/);
-  assert.match(lesson(9).topics[0].body,/vùng, các tỉnh, thành phố/);
+  assert.match(text(9),/không gian và chức năng/i);
+  assert.match(text(9),/mức độ khác nhau giữa các địa bàn/);
+  assert.match(text(9),/Đông Nam Bộ.*cao nhất.*Trung du và miền núi phía Bắc.*thấp nhất/);
 });
 
 test('marine and monsoon explanations retain their distinct regimes and physical conditions', () => {
   const territory=lesson(1).topics[0].subtopics![1];
-  assert.match(territory.body,/200 hải lí từ đường cơ sở, không phải 200 cộng thêm 12/);
-  assert.match(territory.summary,/thềm lục địa là đáy và lòng đất dưới đáy biển/);
-  assert.match(territory.body,/không tự suy mọi nơi đều tới 350/);
-  assert.match(text(2),/Không gọi mọi gió đông bắc là gió mùa Đông Bắc/);
+  const marine=territory.body.replace(/\s+/g,' ');
+  assert.match(marine,/Vùng đặc quyền kinh tế:.*giới hạn ngoài tối đa 200 hải lí tính từ đường cơ sở/);
+  assert.match(marine,/Lãnh hải: rộng 12 hải lí tính từ đường cơ sở/);
+  assert.match(marine,/Thềm lục địa: đáy biển và lòng đất dưới đáy biển ngoài lãnh hải.*không gồm khối nước phía trên/);
+  assert.match(marine,/thềm lục địa vượt 200 hải lí phải đáp ứng điều kiện pháp lí riêng/);
+  assert.match(marine,/350 hải lí hoặc 100 hải lí từ đường đẳng sâu 2500 m.*điều kiện pháp lí tương ứng/);
+  assert.match(marine,/quyền chủ quyền và quyền tài phán.*quốc gia khác vẫn có các quyền hợp pháp/);
+  assert.match(text(2),/Phía nam Bạch Mã, gió đông bắc mùa đông chủ yếu là Tín phong/);
+  assert.match(text(2),/miền Bắc chịu từng đợt khí lạnh từ áp cao Xi-bia/);
   assert.match(text(3),/600–700 m.*900–1000 m/);
-  assert.match(text(3),/không áp cứng mọi sườn/);
+  assert.match(text(3),/Giới hạn đai thay đổi theo vị trí, hướng sườn và điều kiện cụ thể.*không phải núi nào cũng có đủ ba đai/);
 });
 
 test('population, employment and urbanisation activities preserve distinct denominators and dated textbook evidence', () => {

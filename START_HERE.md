@@ -1,5 +1,10 @@
 # Mở GEOEASY trong Codex
 
+## 04/12 — C3: biên tập học liệu và hợp nhất phần đọc
+
+Theo yêu cầu mới, học cách hành văn từ35mẫu Word, sửa196bài/543đề mục/645nhánh thành ý ngắn trong phần học chính. Bỏ bộ chọn Học chi tiết/Ghi nhớ nhanh; audio đọc cùng phần chính. 543câu gợi mở có tình huống đủ dữ kiện,2lựa chọn,đúng mới mở; giữ757review(3–5bài/4choices),chỉnh74câu. Thân bài gọn49,9%; cấu trúc/nguồn/exambank/Storage/3D/mèo/Mono giữ. Đọc handoff/LESSON_EDITORIAL_2026-12-04.md vàevidence/lesson-editorial-2026-12-04. Nghiệm thu giáo viên/học sinh/thiết bị chưa chốt; giữ196in_review/calibrationunverified/22of24. Mốc hai chế độ ở các ghi chú dưới là lịch sử.
+
+
 ## 03/12 — đợt A1–A4 đã phát hành, chờ nghiệm thu Cloudflare/thiết bị
 
 Theo yêu cầu triển khai toàn bộA: A1chuẩn bị một ý đọc kế/cached model/VI-only; A2CI+release manifest/hash/kiểmSPA/voiceMIME+runbook; A3token/controls/readability; A4mobilewrap/form16px/header/breadcrumb/safearea/mèo nhường ô nhập.514tests/typecheck đạt; cache cold/warm/blocked sinh cùngPCM. Đọc handoff/UPDATE_A_2026-12-03.md, DEPLOYMENT_RUNBOOK.md và phiếu A_DEVICE_REVIEW. CI thật đã đạt run46970291287; Cloudflare connection và browser/thiết bị thật còn cần xác nhận. Từ đây dùng đợtA/B/C và bảnA1/A2…, không tiếp tục mãU mới; B/C còn là đề xuất. Giữ nguồn GitHub duy nhất,196revision/bank/Storage/3D/Mono/audience và22/24/V1/nghiệmthu. Đã phát hành Sitesv88, source`7c4f3c69d0bcff1482fc8c0430edf106a1a3a46a`, biên nhận pending/publishing; không thăm dò triển khai.

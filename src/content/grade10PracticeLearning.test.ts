@@ -17,8 +17,9 @@ test('three textbook practice task sets retain section IDs and the Vietnam resea
     assert.equal(getLessonDetailContent(id)!.reviewStatus, 'in_review');
     assert.equal(getVisualLesson(id)!.exercise!.notebook!.fields.length, 4);
   }
-  assert.match(raw('geo10-b08').application.text, /Việt Nam.*28\/07\/2024.*Kon Plông.*M=5,0.*Hòn Tro.*1923/s);
-  assert.match(raw('geo10-b08').application.text, /chưa đủ.*nguyên nhân/s);
+  const application=raw('geo10-b08').application.text;
+  for(const pattern of [/Việt Nam/,/28\/0?7\/2024/,/Kon Plông/,/M=5,0/,/Hòn Tro.*1923/])assert.match(application,pattern);
+  assert.match(raw('geo10-b08').topics.map(t=>t.body).join(' '), /trùng vị trí.*nguyên nhân.*cơ chế/s);
 });
 
 test('Hanoi monthly flow yields the textbook threshold and the cross-year low-water season', () => {

@@ -45,45 +45,45 @@ test('fixed UTC exercises and the shared true-false case retain numerically corr
   const start = scenario.passage.match(/(\d+) giờ ngày (\d+)/)!;
   const other = convertHour(Number(start[1]), utcOffset(String(a[2])), utcOffset(String(b[2])));
   assert.deepEqual(other, { hour: 11, dayShift: 0 });
-  assert.match(scenario.statements[1].text, /11 giờ cùng ngày/);
+  assert.match(scenario.statements[1].text, /11 giờ cùng ngày/i);
   assert.equal(scenario.statements[1].answer, true);
-  assert.match(scenario.passage, /đới ôn hoà/);
+  assert.match(scenario.passage, /đới ôn hoà/i);
 });
 
-test('quick mode retains scientific reference angles, season scope, magnetic north and physical layer states', () => {
+test('the integrated main lesson retains scientific reference angles, season scope, magnetic north and physical layer states', () => {
+  const text = (part:{body:string})=>part.body.replace(/\s+/g,' ');
   const rotation = authored('geo6-b07');
   const angles = [...rotation.topics[0].body.matchAll(/(\d+)°(\d+)′/g)].map(match => Number(match[1]) + Number(match[2]) / 60);
   assert.equal(angles[0] + angles[1], 90, 'The tilt to the orbital plane and its normal must be complementary.');
-  assert.match(rotation.topics[0].summary, /mặt phẳng quỹ đạo/);
-  assert.match(rotation.topics[1].subtopics![1].summary, /từ 24 giờ trở lên sang ngày sau, giờ âm lùi ngày/);
-  assert.match(rotation.topics[1].subtopics![2].summary, /Bắc bán cầu lệch phải, Nam bán cầu lệch trái theo hướng chuyển động/);
-
+  assert.match(text(rotation.topics[0]), /mặt phẳng quỹ đạo/i);
+  assert.match(text(rotation.topics[1].subtopics![1]), /từ 24 giờ trở lên.*sang ngày sau.*âm.*về ngày trước/i);
+  assert.match(text(rotation.topics[1].subtopics![2]), /lệch phải ở bán cầu Bắc.*lệch trái ở bán cầu Nam/i);
+  assert.match(text(rotation.topics[1].subtopics![2]), /theo chiều vật đang chuyển động/i);
   const seasons = authored('geo6-b08').topics[1].subtopics!;
-  assert.match(seasons[0].summary, /Ở ôn đới/);
-  assert.match(seasons[0].summary, /không phải gần\/xa Mặt Trời/);
-  assert.match(seasons[1].summary, /Xích đạo gần 12 giờ/);
-  assert.match(seasons[1].summary, /vùng cực/);
-
-  assert.match(authored('geo6-b09').topics[0].subtopics![0].summary, /Bắc từ.*lệch Bắc địa lí/);
+  assert.match(text(seasons[0]), /Bốn mùa rõ nhất ở ôn đới/i);
+  assert.match(text(seasons[0]), /không do cả Trái Đất gần hoặc xa Mặt Trời/i);
+  assert.match(text(seasons[1]), /Xích đạo.*gần 12 giờ/i);
+  assert.match(text(seasons[1]), /[Vv]ùng cực/i);
+  assert.match(text(authored('geo6-b09').topics[0].subtopics![0]), /Bắc từ.*lệch.*Bắc địa lí/i);
   const structure = authored('geo6-b10');
-  assert.match(structure.topics[0].summary, /chủ yếu rắn/);
-  assert.match(structure.topics[0].summary, /ngoài lỏng – trong rắn/);
-  assert.match(structure.topics[0].summary, /áp suất/);
-  assert.match(structure.topics[1].summary, /vỏ và phần man-ti trên cùng cứng/);
+  assert.match(text(structure.topics[0]), /chủ yếu.*rắn/i);
+  assert.match(text(structure.topics[0]), /Nhân ngoài lỏng, nhân trong rắn/i);
+  assert.match(text(structure.topics[0]), /áp suất/i);
+  assert.match(text(structure.topics[1]), /vỏ và phần trên cùng cứng của man-ti/i);
 });
 
 test('grade 6 visual tasks disclose their limits and separate solar-model time from fixed UTC clocks', () => {
   const rotation = getVisualLesson('geo6-b07')!;
-  assert.match(rotation.syntheticLabel!, /giờ Mặt Trời lí tưởng hoá/);
-  assert.match(rotation.lead, /không thay đổi theo thanh mô phỏng/);
+  assert.match(rotation.syntheticLabel!, /giờ Mặt Trời lí tưởng hoá/i);
+  assert.match(rotation.lead, /không thay đổi theo thanh mô phỏng/i);
   assert.equal(rotation.exercise!.table!.columns[2], 'Giờ khu vực');
   assert.equal(rotation.exercise!.table!.rows[0][0], 'Địa điểm P');
-  assert.match(getVisualLesson('geo6-b08')!.syntheticLabel!, /không theo tỉ lệ/);
-  assert.match(getVisualLesson('geo6-b08')!.syntheticLabel!, /đới ôn hoà/);
-  assert.match(getVisualLesson('geo6-b09')!.syntheticLabel!, /Bắc từ.*Bắc địa lí/);
-  assert.match(getVisualLesson('geo6-b09')!.syntheticLabel!, /bỏ qua độ từ thiên/);
+  assert.match(getVisualLesson('geo6-b08')!.syntheticLabel!, /không theo tỉ lệ/i);
+  assert.match(getVisualLesson('geo6-b08')!.syntheticLabel!, /đới ôn hoà/i);
+  assert.match(getVisualLesson('geo6-b09')!.syntheticLabel!, /Bắc từ.*Bắc địa lí/i);
+  assert.match(getVisualLesson('geo6-b09')!.syntheticLabel!, /bỏ qua độ từ thiên/i);
   const interior = getVisualLesson('geo6-b10')!;
-  assert.match(interior.syntheticLabel!, /không biểu diễn đúng tỉ lệ/);
-  assert.match(interior.exercise!.table!.rows[1][1], /chủ yếu rắn/);
+  assert.match(interior.syntheticLabel!, /không biểu diễn đúng tỉ lệ/i);
+  assert.match(interior.exercise!.table!.rows[1][1], /chủ yếu rắn/i);
   assert.equal(interior.exercise!.options[interior.exercise!.answer], 'Man-ti');
 });

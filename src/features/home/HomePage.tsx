@@ -48,7 +48,7 @@ export const HomePage: React.FC = () => <div className="ge-home ge-mono-home">
       <Reveal><span className="ge-mono-kicker">02 / HỌC THEO NHỊP RIÊNG</span><h2 id="mono-method-title" className="ge-chip-label">Ba bước, một điều mới</h2></Reveal>
       <div className="ge-mono-method-rows">{[
         ['01', 'Chọn điểm bắt đầu', 'Tìm lớp và chủ đề bạn đang muốn hiểu.'],
-        ['02', 'Đọc và quan sát', 'Đổi giữa Học chi tiết và Ghi nhớ nhanh; kết hợp bản đồ, biểu đồ hoặc mô hình.'],
+        ['02', 'Đọc và quan sát', 'Đọc các ý ngắn theo từng đề mục; kết hợp bản đồ, biểu đồ hoặc mô hình.'],
         ['03', 'Thử tự giải thích', 'Làm câu hỏi, đối chiếu lời giải rồi trở lại ý cần học thêm.'],
       ].map(([number, title, description]) => <Reveal key={number}><div className="ge-mono-method-row"><span>{number}</span><h3>{title}</h3><p>{description}</p><ArrowUpRight size={21} aria-hidden="true"/></div></Reveal>)}</div>
       <div className="ge-mono-level-links"><Link to="/cap-hoc/thcs">Chương trình THCS · Lớp 6–9<ArrowUpRight size={17} aria-hidden="true"/></Link><Link to="/cap-hoc/thpt">Chương trình THPT · Lớp 10–12<ArrowUpRight size={17} aria-hidden="true"/></Link></div>
