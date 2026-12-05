@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "siteVersion": 90,
+  "sourceCommit": "1c92d0c4f90615312b61e742a1fd52b2813ebd98",
+  "sourceCommitVerified": true,
+  "siteArchiveContentHash": "sha256:7c6b5122fd8d7f59872b3fb4b126f2e2289fec237e64d62227279918e332a1c3",
+  "siteArchiveFileCount": 118,
+  "publish": {
+    "id": "appgdep_6b13c0c0b4448191897400e18e905376",
+    "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_2fe35a37933c8191b349426a0da8fc77",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "updatedAt": "2026-12-05T07:44:13.929020+00:00"
+  },
+  "githubCI": {
+    "sourceCommit": "1c92d0c4f90615312b61e742a1fd52b2813ebd98",
+    "runId": 47495339644,
+    "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47495339644",
+    "jobs": [
+      {
+        "name": "quality",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm run typecheck",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm test",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm run build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run pnpm run release:check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run node scripts/validate-vietnamese-voice.cjs",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ]
+  }
+}

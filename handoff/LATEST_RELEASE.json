@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "Asia/Bangkok",
-  "update": "C3 — học liệu tinh gọn, câu gợi mở vừa sức và một phần đọc chính",
-  "siteVersion": 89,
+  "update": "C3.1 — lý thuyết mạch lạc, phân cấp nhóm ý và đồng bộ giọng đọc",
+  "siteVersion": 90,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_6c6b05775a94819199db074a2eafab24",
-  "deploymentId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgdep_df5b1e9fe80c8191a35602f0fcc6d7de",
-  "status": "pending",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_2fe35a37933c8191b349426a0da8fc77",
+  "deploymentId": "appgdep_6b13c0c0b4448191897400e18e905376",
+  "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "23bc24b71a8a09bf83a51c1650d21b558a69ae72",
-  "archiveSha256": "f71b7c3d80115e614a558465f626d01bd44ae873ae7c0119edfad74e6a583fff",
-  "siteArchiveContentHash": "sha256:df52a4afbfa7bd3dac9453b22f2d84fe90dac5e78ce45a094d82fcc1835d5c10",
+  "sourceCommit": "1c92d0c4f90615312b61e742a1fd52b2813ebd98",
+  "archiveSha256": "d3dfb77deaa6e1c0756d822068dafb10f622f3a647d5756543ff0abd64277f64",
+  "siteArchiveContentHash": "sha256:7c6b5122fd8d7f59872b3fb4b126f2e2289fec237e64d62227279918e332a1c3",
   "includes": [
     "v85: mèo không nhãn tên;thả cao bám/cào,trượt rồi rơi,bốn chân tiếp đất êm không nảy;vào trang bài ngồi bàn sách/bút,tự về bàn sau thả,rời bài đi dạo. Một scheduler/cleanup/reduced motion;toggle/no-menu/joy/gates giữ. 492tests/typecheck/build,24targetchecks,staticSVGposes và ba ngân sách gồm module thú đạt;402file cũ khác/196revision/Storage/3D giữ;chưa browser QA.",
     "v84: Mây thành mèo mướp xám nâu cọc cằn, vằn chữ M/mắt lim dim/mày cau/đuôi cuộn;ba mức vui và lời chào/nhãn mèo. Chỉ3file hình/chuỗi đổi;runtime/physics/preference/study/CSS và tương tácv83 giữ.487tests/typecheck/build,19targetchecks,staticSVGinspection và ba ngân sách gồm module thú đạt.408file cũ khác/196revision/Storage/3D giữ;chưa browser QA.",
@@ -96,7 +96,8 @@
     "U03 homepage and class navigation",
     "U02 UI foundation",
     "grade 7 lessons 1–4 and twelve learning scenarios",
-    "v89: C3 —196bài/543mục/645nhánh;thân bài gọn49,9%;hợp nhất phần đọc,khôngtogglechếđộ;543câugợimở2choices;757review/3–5bài/4choices,chỉnh74câu;giọngViệtđọccùngmain/gates;516tests/typecheck/build/budgets/CIđạt;teacher/student/devicepending."
+    "v89: C3 —196bài/543mục/645nhánh;thân bài gọn49,9%;hợp nhất phần đọc,khôngtogglechếđộ;543câugợimở2choices;757review/3–5bài/4choices,chỉnh74câu;giọngViệtđọccùngmain/gates;516tests/typecheck/build/budgets/CIđạt;teacher/student/devicepending.",
+    "v90: C3.1 — rà196bài/1188phần,903bodyvà196lời dẫn viếtlại;995nhómýh3/h4tại471phần;giữýnguyênvẹnvàđồngbộgiọngViệt;mọicâuhỏi/nguồn/SGKoutline/exambank/Storage/3D/mèo/Mono giữ.523tests/typecheck/build/budgets/CIđạt;Sitesnative xácnhậnsucceeded vàsourceSHA/archive. Teacher/student/devicepending."
   ],
   "access": "owner_only_unchanged",
   "verification": {
@@ -920,13 +921,13 @@
       ],
       "status": "C3 implemented; other proposals unchanged",
       "C3": {
-        "implementation": "published v89",
+        "implementation": "published v90; C3.1 semantic reading refinement",
         "acceptance": "teacher/student/device review pending",
-        "report": "handoff/LESSON_EDITORIAL_2026-12-04.md"
+        "report": "handoff/TEACHER_READING_2026-12-05.md"
       }
     }
   },
-  "publicationStage": "publishing",
+  "publicationStage": null,
   "editorial": {
     "statistics": {
       "lessons": 196,
@@ -1132,6 +1133,213 @@
     "storageFormatAndOldHistory": "preserved; updated inquiry revision requires new entry answers",
     "approvalBaseline": "unchanged",
     "examBank": "unchanged",
+    "expansionAcceptance": "22/24 unchanged"
+  },
+  "teacherReading": {
+    "statistics": {
+      "lessons": 196,
+      "main": 543,
+      "branches": 645,
+      "nodes": 1188,
+      "bodyChanged": 903,
+      "organizedNodes": 471,
+      "groups": 995,
+      "ideas": 4273,
+      "beforeWords": 80747,
+      "afterWords": 93940,
+      "overviewsChanged": 196
+    },
+    "maxAuthoredIdeaWords": 40,
+    "tests": {
+      "passed": 523,
+      "failed": 0
+    },
+    "typecheck": "pass",
+    "build": "clean source;116 files verified",
+    "archive": {
+      "bytes": 31974089,
+      "files": 118,
+      "allFileHashesVerified": true
+    },
+    "budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 133620,
+        "budget": 135000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Ho6x_9bH.js",
+          "assets/index-DG19hxot.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-4qrPnT6h.js",
+          "assets/GradePage-Bgvn4DDk.js",
+          "assets/lessonThreeDLinks-KCbfwpPc.js",
+          "assets/orographicNavigation--4frUIly.js",
+          "assets/waterNavigation-CclNuFZm.js",
+          "assets/terrainNavigation-Bw13wj85.js",
+          "assets/solarNavigation-DBojZYFc.js",
+          "assets/earthSystems-FP9wGNJh.js",
+          "assets/contentIndex-Du4bQUvu.js",
+          "assets/globe-BSscWORi.js",
+          "assets/GradeNoticeBanner-C5rIC51Y.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/search-ir_MjBkM.js"
+        ]
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 179806,
+        "budget": 200000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Ho6x_9bH.js",
+          "assets/index-DG19hxot.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-4qrPnT6h.js",
+          "assets/G01MapPage-BPgKkk1g.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/check-DxrzaMWo.js",
+          "assets/search-ir_MjBkM.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/mountain-DDaWZT5G.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/LearningUpdate-BDZq0BWh.js",
+          "assets/book-open-Bc3k5g-Y.js"
+        ]
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 305807,
+        "budget": 325000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Ho6x_9bH.js",
+          "assets/index-DG19hxot.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-4qrPnT6h.js",
+          "assets/EarthExplorePage-CCpB1VPv.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/book-open-Bc3k5g-Y.js",
+          "assets/globe-BSscWORi.js",
+          "assets/ModelPlaybackBar-B0HcS9Dq.js",
+          "assets/play-Bo4apCe_.js",
+          "assets/pause-IQ7jSFfL.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/chevron-up-DuT4q4FI.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/zoom-out-D8AFClP3.js",
+          "assets/OrbitControls-DhrzgdVb.js"
+        ]
+      }
+    ],
+    "sourceCommitVerifiedBySites": true,
+    "publicationVerified": true,
+    "githubCI": {
+      "sourceCommit": "1c92d0c4f90615312b61e742a1fd52b2813ebd98",
+      "runId": 47495339644,
+      "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47495339644",
+      "jobs": [
+        {
+          "name": "quality",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm run typecheck",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm run build",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run pnpm run release:check",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run node scripts/validate-vietnamese-voice.cjs",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    "questionsSourcesAndSGKStructureFrozen": true,
+    "teacherApproval": "pending",
+    "studentReadabilityTrial": "pending",
+    "browserAndRealDevice": "not performed",
+    "learningHistory": "old completion/score history retained; opening answers use new content revision",
+    "approvalBaseline": "unchanged",
+    "calibration": "unverified",
     "expansionAcceptance": "22/24 unchanged"
   }
 }

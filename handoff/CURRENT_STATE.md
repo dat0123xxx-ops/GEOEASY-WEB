@@ -2,7 +2,7 @@
 
 ## 05/12 — C3.1: lý thuyết mạch lạc và phân cấp đọc
 
-Đã rà196bài/1188phần,viếtlại903thân phần và196lời dẫn;995nhóm tại471phần. Câu cóchủthể,giảithíchthuậtngữ/quan hệ thaychuỗitừkhóa;giữýsoạnsẵn ởmain/sub/mụctiêu/trọngtâm/vídụ. readingGroupsđồngbộ UI/audio,h3/h4vàfallbackchốngmấtnộidungnếunhómlệch. Giữtoànbộcâuhỏi/nguồn/SGKoutline/exambank/Storage/3D/mèo/Mono.523tests/typecheckđạt. Đọc handoff/TEACHER_READING_2026-12-05.md vàevidence/teacher-reading-2026-12-05. Giáoviên/HS/thiếtbịchưanghiệmthu;baseline/calibration/22of24khôngtựđổi. Cácmốc35từvàcácthốngkêbiêntập04/12bêndướilàlịchsử.
+Đã rà196bài/1188phần,viếtlại903thân phần và196lời dẫn;995nhóm tại471phần. Câu cóchủthể,giảithíchthuậtngữ/quan hệ thaychuỗitừkhóa;giữýsoạnsẵn ởmain/sub/mụctiêu/trọngtâm/vídụ. readingGroupsđồngbộ UI/audio,h3/h4vàfallbackchốngmấtnộidungnếunhómlệch. Giữtoànbộcâuhỏi/nguồn/SGKoutline/exambank/Storage/3D/mèo/Mono.523tests/typecheck/build/budgets và GitHubCIrun47495339644 đạt. Sitesv90/source1c92d0c đãsucceeded, nativeSHA/archiveđãđốichiếu. Đọc handoff/TEACHER_READING_2026-12-05.md vàevidence/teacher-reading-2026-12-05. Giáoviên/HS/thiếtbịchưanghiệmthu;baseline/calibration/22of24khôngtựđổi. Cácmốc35từvàcácthốngkêbiêntập04/12bêndướilàlịchsử.
 
 
 ## 04/12 — C3: biên tập học liệu và hợp nhất phần đọc
