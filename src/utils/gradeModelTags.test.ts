@@ -23,7 +23,8 @@ test('all196 grade cards show exactly the42 related 3D tags/actions, preserving 
     assert.equal(card.props['data-has-model'],models.length>0||undefined);
     assert.deepEqual(badges.map(textOf),models.map(m=>m.tagLabel));assert.deepEqual(links.map((n:any)=>n.props.href),models.map(m=>m.href));
     assert.equal(detail.findAllByType('a').length,1);
-    for(const [index,link] of links.entries()){assert(link.props['aria-label'].includes(models[index].title));assert(link.props['aria-label'].includes(textOf(card.findByType('h4'))));assert.equal(textOf(link),models.length===1?'Mở 3D':`Mở ${models[index].tagLabel}`);}
+    const lessonHeading=card.find((node:{type:unknown})=>node.type==='h4'||node.type==='h5');
+    for(const [index,link] of links.entries()){assert(link.props['aria-label'].includes(models[index].title));assert(link.props['aria-label'].includes(textOf(lessonHeading)));assert.equal(textOf(link),models.length===1?'Mở 3D':`Mở ${models[index].tagLabel}`);}
     if(models.length)tagged++;tags+=badges.length;actions+=links.length;
    }
   }finally{if(tree)await act(async()=>tree.unmount());}

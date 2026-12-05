@@ -1,6 +1,14 @@
 import type { LessonDetailContent } from '../types/lessonEngine';
+import { readingPoints } from './lessonReadingContent';
+import { resolveTextbookParts } from './textbookHierarchy';
 
 export type LessonOutlineKind = 'objectives' | 'knowledge' | 'visual' | 'earth' | 'application' | 'takeaways' | 'simulation' | 'self-check' | 'activities' | 'references';
+export interface LessonOutlineChild {
+  id: string;
+  title: string;
+  children?: LessonOutlineChild[];
+}
+
 export interface LessonOutlineEntry {
   id: string;
   title: string;
@@ -8,21 +16,35 @@ export interface LessonOutlineEntry {
   sectionId?: string;
   activityCount?: number;
   subsectionIds?: string[];
+  children?: LessonOutlineChild[];
 }
 
-export function getLessonSubsections(section: LessonDetailContent['sections'][number]) {
-  return (section.subsections ?? []).map((part, index) => ({ id: `section-${section.id}-part-${index + 1}`, title: part.title }));
+export function getLessonSubsections(section: LessonDetailContent['sections'][number]): LessonOutlineChild[] {
+  return (section.subsections ?? []).map((part, index) => {
+    const id = `section-${section.id}-part-${index + 1}`;
+    const organized = resolveTextbookParts(readingPoints(part.paragraphs, part.summaryPoints), part.textbookHierarchy);
+    return {
+      id, title: part.title,
+      ...(organized ? { children: organized.parts.map((detail, detailIndex) => ({ id: `${id}-detail-${detailIndex + 1}`, title: detail.title })) } : {}),
+    };
+  });
 }
+
+const subsectionIds = (parts: LessonOutlineChild[]): string[] => parts.flatMap(part => [part.id, ...subsectionIds(part.children ?? [])]);
 
 /** Follow the rendered reading order, including tools even when no application exists. */
 export function getLessonOutline(lesson: LessonDetailContent, hasEarthSystems: boolean): LessonOutlineEntry[] {
-  const sectionEntry = (section: LessonDetailContent['sections'][number]): LessonOutlineEntry => ({
-    id: `section-${section.id}`,
-    title: section.isApplication ? `Vận dụng: ${section.title}` : section.title,
-    kind: section.isApplication ? 'application' : 'knowledge',
-    sectionId: section.id,
-    ...(section.subsections?.length ? { subsectionIds: getLessonSubsections(section).map(part => part.id) } : {}),
-  });
+  const sectionEntry = (section: LessonDetailContent['sections'][number]): LessonOutlineEntry => {
+    const parts = getLessonSubsections(section);
+    const children = parts.filter((_, index) => section.subsections?.[index].outlineRole !== 'editorial');
+    return {
+      id: `section-${section.id}`,
+      title: section.isApplication ? `Vận dụng: ${section.title}` : section.title,
+      kind: section.isApplication ? 'application' : 'knowledge',
+      sectionId: section.id,
+      ...(parts.length ? { subsectionIds: subsectionIds(parts), children } : {}),
+    };
+  };
   return [
     { id: 'section-objectives', title: 'Bài này giúp em hiểu gì?', kind: 'objectives' },
     ...lesson.sections.filter(section => !section.isApplication).map(sectionEntry),
@@ -50,4 +72,10 @@ export function getActiveReadingSection(positions: { id: string; top: number }[]
 export function getOutlineSectionId(id: string, entries: LessonOutlineEntry[]): string | null {
   const candidate = id === 'section-earth-model' ? 'section-earth-systems' : id;
   return entries.find(entry => entry.id === candidate || entry.subsectionIds?.includes(candidate))?.id ?? null;
+}
+
+/** Reading position includes visible nested headings; gates still resolve through the parent ID. */
+export function getLessonReadingTargets(entries:LessonOutlineEntry[]):{id:string;title:string}[]{
+  const flatten=(children:LessonOutlineChild[]):{id:string;title:string}[]=>children.flatMap(child=>[{id:child.id,title:child.title},...flatten(child.children??[])]);
+  return entries.flatMap(entry=>[{id:entry.id,title:entry.title},...flatten(entry.children??[])]);
 }

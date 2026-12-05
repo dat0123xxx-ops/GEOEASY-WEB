@@ -16,11 +16,13 @@ const fixture=()=>{
   return {lesson:{...lesson,sections:[section],activities:[],keyTakeaways:[]},section};
 };
 
-test('main and branch groups use real heading levels, unique IDs and intact authored ideas instead of fragmenting semicolons',()=>{
+test('editorial groups stay labelled but do not impersonate SGK headings, and preserve intact authored ideas',()=>{
   const {section}=fixture();
   const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
-  assert.match(html,/<h3[^>]*>Giải thích cơ chế<\/h3>/);
-  assert.match(html,/<h4[^>]*>Ý nghĩa của kết quả<\/h4>/);
+  assert.match(html,/<p[^>]*><strong>Giải thích cơ chế<\/strong><\/p>/);
+  assert.match(html,/<p[^>]*><strong>Ý nghĩa của kết quả<\/strong><\/p>/);
+  assert.doesNotMatch(html,/<h[2-6][^>]*>(?:Giải thích cơ chế|Ý nghĩa của kết quả)<\/h[2-6]>/);
+  assert.match(html,/<h3[^>]*>Nhánh có cấu trúc<\/h3>/);
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(match=>match[1]);assert.equal(ids.length,new Set(ids).size);
   assert.match(html,/<li>LUẬN ĐIỂM MỘT; vì có điều kiện nên có hệ quả\.<\/li>/);
   assert.equal((html.match(/LUẬN ĐIỂM MỘT/g)??[]).length,1);

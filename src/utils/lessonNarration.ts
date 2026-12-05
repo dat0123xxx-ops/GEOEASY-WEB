@@ -1,7 +1,8 @@
-import type {LessonDetailContent, LessonSection} from '../types/lessonEngine';
+import type {LessonDetailContent, LessonSection, ReportOutlineItem} from '../types/lessonEngine';
 import {getStudyPoints, withoutListMarker} from './studyPoints';
 import {readingPoints, readingGroups} from './lessonReadingContent';
 import type {ReadingGroup} from '../types/learning';
+import {resolveTextbookParts} from './textbookHierarchy';
 
 export interface NarrationSegment {
   text: string;
@@ -63,9 +64,20 @@ export function buildLessonNarration(
     const paragraphs=readingPoints(section.detailedContent?.paragraphs, section.paragraphs, section.summaryContent?.summaryPoints);
     if(section.isApplication)points(label,paragraphs);
     else theory(label,paragraphs,section.detailedContent?.readingGroups);
+    if(section.reportOutline){
+      add(label,'Khung báo cáo gợi ý trong sách giáo khoa.',section.reportOutline.title);
+      const readItems=(items:ReportOutlineItem[])=>{for(const item of items){add(label,item.title);if(item.children)readItems(item.children);}};
+      readItems(section.reportOutline.items);
+    }
     for (const part of section.subsections ?? []) {
       add(label, part.title);
-      theory(label, readingPoints(part.paragraphs, part.summaryPoints),part.readingGroups);
+      const body=readingPoints(part.paragraphs,part.summaryPoints);
+      const organized=resolveTextbookParts(body,part.textbookHierarchy);
+      if(organized){
+        theory(label,organized.introduction);
+        for(const detail of organized.parts){add(label,detail.title);theory(label,detail.points);}
+        theory(label,organized.conclusion);
+      }else theory(label,body,part.readingGroups);
     }
     for(const takeaway of section.detailedContent?.keyTakeaways ?? section.keyTakeaways ?? [])add(label,takeaway);
     const table = section.summaryContent?.quickTable;
@@ -80,7 +92,7 @@ export function buildLessonNarration(
     }
   };
 
-  add(lesson.title, `Địa lí lớp ${lesson.grade}. ${lesson.title}`, lesson.subtitle);
+  add(lesson.title, `Địa lí lớp ${lesson.grade}. ${typeof lesson.lessonNumber==='number'?`Bài ${lesson.lessonNumber}. `:''}${lesson.title}`, lesson.subtitle);
   if (lesson.objectives.length) {
     add('Mục tiêu bài học', 'Bài này giúp em hiểu gì?');
     for(const objective of lesson.objectives)add('Mục tiêu bài học',objective);

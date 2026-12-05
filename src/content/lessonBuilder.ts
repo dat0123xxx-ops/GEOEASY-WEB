@@ -4,6 +4,9 @@ import type { GradeLearningContent } from '../types/learning';
 import { CONTENT_UPDATED_AT } from './contentIndex';
 import { getVisualLesson } from './visualLearning';
 import { getLessonReviewStatus, lessonRevision } from './lessonApproval';
+import textbookHierarchy from './textbookHierarchy.json';
+import {JAPAN_REPORT_OUTLINE} from './textbookReportOutline';
+import {getTextbookCurriculumPath} from '../utils/textbookCurriculumPath';
 
 const cache = new Map<string, LessonDetailContent>();
 const paragraphs = (text: string) => text.split(/\n\s*\n|\n/).map(part => part.trim()).filter(Boolean);
@@ -18,7 +21,7 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
   const authoredLesson = gradeBank.lessons.find(lesson => lesson.lessonId === id);
   const authored = authoredLesson ? {lesson:authoredLesson,bank:gradeBank} : null;
   if (!authored) return {
-    lessonId:id,grade:item.grade,chapterId:group?.id || '',chapterTitle:item.group,title:item.title,
+    lessonId:id,grade:item.grade,chapterId:group?.id || '',chapterTitle:item.group,curriculumPath:getTextbookCurriculumPath(item.grade,item.group,item.lessonNumber),lessonNumber:item.lessonNumber??undefined,title:item.title,
     subtitle:'Nội dung chi tiết đang được chuẩn bị.',reviewStatus:'needs_source',objectives:[],sources:[item.source],references:[],activities:[],
     sections:[{id:`${id}-pending`,order:1,title:'Nội dung đang biên soạn',contentType:'text',reviewStatus:'needs_source',unverifiedNotice:'Chưa có nội dung đủ căn cứ để hiển thị bài học chi tiết.',paragraphs:['Giáo viên đang chuẩn bị và đối chiếu nội dung.']}],
   };
@@ -37,7 +40,7 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
   const refs = bank.sources.filter(source=>used.has(source.id));
   const references: LessonReference[] = refs.map(source=>({title:source.title,authorOrPublisher:source.publisher,type:source.kind,url:source.url,note:source.note}));
   const result: LessonDetailContent = {
-    lessonId:id,grade:item.grade,chapterId:group?.id || '',chapterTitle:item.group,title:item.title,subtitle:lesson.overview,
+    lessonId:id,grade:item.grade,chapterId:group?.id || '',chapterTitle:item.group,curriculumPath:getTextbookCurriculumPath(item.grade,item.group,item.lessonNumber),lessonNumber:item.lessonNumber??undefined,title:item.title,subtitle:lesson.overview,
     objectives:lesson.objectives,reviewStatus,contentUpdatedAt:visualLearning?.updatedAt && visualLearning.updatedAt > CONTENT_UPDATED_AT ? visualLearning.updatedAt : CONTENT_UPDATED_AT,keyTakeaways:lesson.takeaways,
     textbookAlignment:lesson.textbookAlignment,
     studyGuide:lesson.studyGuide,
@@ -50,8 +53,15 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
       sourceReferences:bank.sources.filter(source=>[...topic.sourceIds,...(topic.subtopics??[]).flatMap(part=>part.sourceIds)].includes(source.id)).map(source=>({title:source.title,url:source.url})),
       entryQuestion:inquiry?.sections.find(s=>s.sectionId===topic.id)?.question,
       example:inquiry?.sections.find(s=>s.sectionId===topic.id)?.example,
+      ...(id==='geo11-b25'&&index===2?{reportOutline:JAPAN_REPORT_OUTLINE}:{}),
       detailedContent:{paragraphs:paragraphs(topic.body),readingGroups:topic.readingGroups},summaryContent:{summaryPoints:inquiry?.sections.find(s=>s.sectionId===topic.id)?.keyIdeas??[topic.summary]},
-      subsections:topic.subtopics?.map(part=>({title:part.title,paragraphs:paragraphs(part.body),summaryPoints:[part.summary],readingGroups:part.readingGroups})),
+      subsections:topic.subtopics?.map((part,partIndex)=>{
+        const entry=textbookHierarchy.find(entry=>entry.lessonId===id&&entry.topicIndex===index&&entry.subtopicIndex===partIndex);
+        return {title:part.title,paragraphs:paragraphs(part.body),summaryPoints:[part.summary],readingGroups:part.readingGroups,
+          ...(entry?{textbookHierarchy:{bodySignature:entry.bodySignature,sourceIds:entry.sourceIds,pages:entry.pages,parts:entry.parts}}:{}),
+          ...(id==='geo10-b06'&&index===1?{outlineRole:'editorial' as const}:{}),
+        };
+      }),
     })),
       {id:`${id}-application-sgk2`,order:lesson.topics.length+1,title:lesson.application.title,contentType:'text',reviewStatus,isApplication:true,
         detailedContent:{paragraphs:paragraphs(lesson.application.text)},summaryContent:{summaryPoints:[lesson.application.text]}}],

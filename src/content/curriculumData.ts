@@ -3199,14 +3199,14 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
     {
       "id": "g12-grp-4",
       "order": 4,
-      "title": "Phần 4. Địa lí các vùng kinh tế",
+      "title": "Phần 4. Địa lí các vùng kinh tế – xã hội",
       "isNeutralGroup": false,
       "isGeneralTopic": false,
       "lessons": [
         {
           "id": "geo12-b24",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 24,
           "title": "Khai thác thế mạnh ở Trung du và miền núi phía Bắc",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3220,7 +3220,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b25",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 25,
           "title": "Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3234,7 +3234,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b26",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 26,
           "title": "Thực hành: Tìm hiểu vấn đề phát triển kinh tế biển ở Đồng bằng sông Hồng",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3248,7 +3248,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b27",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 27,
           "title": "Phát triển kinh tế – xã hội ở Bắc Trung Bộ",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3262,7 +3262,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b28",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 28,
           "title": "Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3276,7 +3276,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b29",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 29,
           "title": "Thực hành: Phân tích ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3290,7 +3290,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b30",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 30,
           "title": "Phát triển kinh tế – xã hội ở Đông Nam Bộ",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3304,7 +3304,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b31",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 31,
           "title": "Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3318,7 +3318,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b32",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 32,
           "title": "Thực hành: Viết báo cáo về biến đổi khí hậu ở Đồng bằng sông Cửu Long",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3332,7 +3332,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b33",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 33,
           "title": "Phát triển kinh tế và đảm bảo quốc phòng an ninh ở Biển Đông và các đảo, quần đảo",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",
@@ -3346,7 +3346,7 @@ export const CURRICULUM_GROUPS: Record<GradeNumber, ChapterGroup[]> = {
         {
           "id": "geo12-b34",
           "grade": 12,
-          "group": "Phần 4. Địa lí các vùng kinh tế",
+          "group": "Phần 4. Địa lí các vùng kinh tế – xã hội",
           "lessonNumber": 34,
           "title": "Thực hành: Viết báo cáo tuyên truyền về bảo vệ chủ quyền biển, đảo của Việt Nam",
           "source": "Địa lí 12, bản đọc điện tử cập nhật 2026",

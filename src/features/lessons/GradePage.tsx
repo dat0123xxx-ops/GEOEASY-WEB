@@ -26,6 +26,7 @@ import { ContentType } from '../../types';
 import { isLessonAuthored, getGradeContentStats, getLessonOutlineStatus } from '../../content/contentIndex';
 import { hasVisualLesson } from '../../content/visualLearningIndex';
 import { getLessonThreeDLinks } from '../../content/lessonThreeDLinks';
+import { getTextbookCurriculumPath } from '../../utils/textbookCurriculumPath';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
   const isPractice = title?.toLowerCase().includes('thực hành');
@@ -195,9 +196,9 @@ export const GradePage: React.FC = () => {
 
         </div>
 
-        <div className="ge-review-promo ge-grade-review-promo"><div><div className="ge-eyebrow">NỘI DUNG & ÔN TẬP LỚP {curriculum.grade}</div><h2>Học từng mục, nắm ý chính, rồi tự kiểm tra.</h2><p>{contentStats.lessons} bài đọc · {contentStats.mcq} câu 4 lựa chọn · {contentStats.cases} cụm dữ kiện đúng–sai. Có chế độ học chi tiết và ghi nhớ nhanh.</p><p>{contentStats.verifiedOutlines??0} dàn ý bài đã đối chiếu SGK điện tử. Mở từng bài để xem nguồn và trạng thái nội dung.</p></div><Link to={`/on-tap?lop=${curriculum.grade}`} className="ge-button ge-button-primary">Ôn giữa kỳ / cuối kỳ<ArrowRight size={16} /></Link></div>
+        <div className="ge-review-promo ge-grade-review-promo"><div><div className="ge-eyebrow">NỘI DUNG & ÔN TẬP LỚP {curriculum.grade}</div><h2>Học từng mục, nắm ý chính, rồi tự kiểm tra.</h2><p>{contentStats.lessons} bài đọc · {contentStats.mcq} câu 4 lựa chọn · {contentStats.cases} cụm dữ kiện đúng–sai. Kiến thức theo đề mục SGK, kèm câu hỏi gợi mở và ôn tập.</p><p>{contentStats.verifiedOutlines??0} dàn ý bài đã đối chiếu SGK điện tử. Mở từng bài để xem nguồn và trạng thái nội dung.</p></div><Link to={`/on-tap?lop=${curriculum.grade}`} className="ge-button ge-button-primary">Ôn giữa kỳ / cuối kỳ<ArrowRight size={16} /></Link></div>
         {/* Curriculum Chapters and Lessons Section */}
-        <div className="space-y-8">
+        <div className="ge-grade-catalogue space-y-8">
           
           {/* Header & Search Bar */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-[var(--color-border)]">
@@ -286,21 +287,30 @@ export const GradePage: React.FC = () => {
           )}
 
           {/* List of Chapter Groups */}
-          {filteredGroups.map((group) => {
+          {filteredGroups.map((group, groupIndex) => {
+            const path = getTextbookCurriculumPath(curriculum.grade, group.title, group.lessons[0]?.lessonNumber);
+            const hasBookPart = curriculum.grade === 10 || curriculum.grade === 11;
+            const partTitle = hasBookPart ? path[0] : undefined;
+            const previousGroup = filteredGroups[groupIndex - 1];
+            const previousPart = previousGroup && getTextbookCurriculumPath(curriculum.grade, previousGroup.title, previousGroup.lessons[0]?.lessonNumber)[0];
+            const groupTitle = hasBookPart ? path[1] : path[0];
+            const GroupHeading = hasBookPart ? 'h4' : 'h3';
+            const LessonHeading = hasBookPart && groupTitle ? 'h5' : 'h4';
             return (
+              <React.Fragment key={group.id}>
+                {partTitle && partTitle !== previousPart && <h3 className="ge-grade-part-heading">{partTitle}</h3>}
               <div
-                key={group.id}
                 className="ge-grade-chapter"
               >
                 {/* Group Header */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[var(--color-border)]/70">
                   <div className="space-y-1">
-                    <div className="flex items-center gap-2">
+                    {groupTitle && <div className="flex items-center gap-2">
                       <span className="w-2 h-2 rounded-[var(--ge-radius-control)] bg-[var(--color-primary)]" />
-                      <h3 className="ge-chip-label ge-chip-small">
-                        {group.title}
-                      </h3>
-                    </div>
+                      <GroupHeading className="ge-chip-label ge-chip-small">
+                        {groupTitle}
+                      </GroupHeading>
+                    </div>}
                     {group.isNeutralGroup && (
                       <p className="text-xs text-[var(--color-muted)] italic pl-4">
                         * Tên chương SGK chưa được đối chiếu chính thức, hiển thị trung lập theo danh sách bài học
@@ -353,9 +363,9 @@ export const GradePage: React.FC = () => {
                           </div>
 
                           {/* Lesson Title */}
-                          <h4 className="text-base font-bold text-[var(--color-heading)] leading-snug group-hover:text-[var(--color-primary)] transition-colors">
+                          <LessonHeading className="text-base font-bold text-[var(--color-heading)] leading-snug group-hover:text-[var(--color-primary)] transition-colors">
                             {lesson.title}
-                          </h4>
+                          </LessonHeading>
 
                           {/* Lesson Source Footnote */}
                           {hasVisualLesson(lesson.id)&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-mist)] px-2 py-1 text-[10px] font-semibold text-[var(--color-heading)] dark:bg-[var(--color-primary-subtle)] dark:text-[var(--color-heading)]">Minh họa tương tác</span>}
@@ -397,6 +407,7 @@ export const GradePage: React.FC = () => {
                 </div>
 
               </div>
+              </React.Fragment>
             );
           })}
 

@@ -16,6 +16,7 @@
   .ge-inner-title { max-width: 18ch; color: var(--color-heading); font-size: clamp(34px, 4.7vw, 64px); line-height: 1.25; font-weight: 800; letter-spacing: -.05em; }
   .ge-mono-grade-description { margin-top: 14px; color: var(--color-muted); font-size: .875rem; line-height: 1.8; }
   .ge-grade-chapter { display: grid; gap: 24px; padding-block: 18px; }
+  .ge-grade-page .ge-grade-part-heading { padding: 14px 16px; border-left: 4px solid var(--color-heading); background: var(--color-primary-subtle); color: var(--color-heading); font-size: clamp(20px, 2vw, 26px); font-weight: 800; line-height: 1.5; overflow-wrap: anywhere; }
   .ge-grade-lesson-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; padding: 22px; border: 1px solid var(--color-border); background: var(--color-surface); transition: transform 200ms var(--ge-ease), border-color 180ms, box-shadow 180ms; }
   .ge-grade-lesson-card:hover, .ge-grade-lesson-card:focus-within { border-color: var(--color-heading); box-shadow: 0 10px 20px -18px #00000055; }
   .ge-grade-model-tags, .ge-grade-model-actions { display: flex; min-width: 0; max-width: 100%; flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-inline-start: auto; }

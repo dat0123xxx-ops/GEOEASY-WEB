@@ -1,0 +1,25 @@
+{
+  "targetedNodeTests": {
+    "tests": 17,
+    "pass": 17,
+    "fail": 0,
+    "command": "node --import tsx --test src/content/grade12OpeningLearning.test.ts src/content/grade12IndustryRegionsLearning.test.ts src/content/grade12ClosingLearning.test.ts"
+  },
+  "inventory": {
+    "parents": 20,
+    "children": 43,
+    "parentPoints": 68,
+    "assignedPoints": 63,
+    "sharedPointsRetainedAtParent": 5,
+    "nonemptyChildren": true,
+    "indicesUniqueInEachParent": true,
+    "sourceIdsExist": true,
+    "pointsWithin45Words": true
+  },
+  "protection": {
+    "onlyThreeAuthoredSubtopicFieldsChanged": true,
+    "questionIDsMainHeadingsSourcesUnchanged": true,
+    "readingGroupsFlattenExactAcrossGrade12": true
+  },
+  "limits": "Kiểm tra dữ liệu và Node, chưa nghiệm thu giáo viên hoặc trình duyệt. Không chạy full suite, typecheck/build hoặc publish trong tác vụ con."
+}

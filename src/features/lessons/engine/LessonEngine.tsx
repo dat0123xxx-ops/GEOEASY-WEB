@@ -22,7 +22,7 @@ import {isReasoningLesson,reasoningHref} from '../../reasoningLearning/reasoning
 import { useFeedback } from '../../../components/ui/InteractionFeedback';
 import { LessonLearningPath, LessonVisualLearning } from '../visuals/LessonVisualLearning';
 import { revealAndFocusSection } from '../../../utils/sectionNavigation';
-import { getLessonOutline, getOutlineSectionId } from '../../../utils/lessonOutline';
+import { getLessonOutline, getOutlineSectionId, getLessonReadingTargets } from '../../../utils/lessonOutline';
 import { useActiveLessonSection } from './useActiveLessonSection';
 import { LessonEarthModules } from '../../earthSystems3d/LessonEarthModules';
 import { getEarthModulesForLesson } from '../../../content/earthSystems';
@@ -54,7 +54,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
   const hasEarthSystems = getEarthModulesForLesson(lesson.lessonId).length > 0;
   const outline = useMemo(() => getLessonOutline(lesson, hasEarthSystems), [lesson, hasEarthSystems]);
   const [activeSectionId, setActiveSectionId] = useActiveLessonSection(root, outline);
-  const activeEntry = outline.find(entry => entry.id === activeSectionId) ?? outline[0];
+  const activeEntry = getLessonReadingTargets(outline).find(entry => entry.id === activeSectionId) ?? outline[0];
   const knowledgeSections = lesson.sections.filter(section => !section.isApplication);
   const entryQuestions=knowledgeSections.flatMap(s=>s.entryQuestion?[s.entryQuestion]:[]);
   const inquiryIdentity=`${lesson.lessonId}:${lesson.inquiryRevision??''}`;
@@ -93,7 +93,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
     const element = document.getElementById(targetId);
     if (!element) return;
     if (mobileToc.current) mobileToc.current.open = false;
-    if (id) setActiveSectionId(id);
+    if (id) setActiveSectionId(targetId);
     if(targetId!==elementId)notify('Trả lời câu dẫn dắt ở đầu đề mục để mở nhánh này.');
     revealAndFocusSection(element);
   };
@@ -132,9 +132,9 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
       <header className="ge-lesson-hero">
         <div className="ge-lesson-meta">
           <span className="ge-lesson-grade">Địa lí Lớp {lesson.grade}</span>
-          <span className="ge-lesson-chapter"><Layers size={14} aria-hidden="true"/>{lesson.chapterTitle}</span>
+          {(lesson.curriculumPath??[lesson.chapterTitle]).map(unit=><span key={unit} className="ge-lesson-chapter"><Layers size={14} aria-hidden="true"/>{unit}</span>)}
         </div>
-        <h1>{lesson.title}</h1>
+        <h1>{typeof lesson.lessonNumber==='number'&&<>Bài {lesson.lessonNumber}. </>}{lesson.title}</h1>
         {lesson.subtitle && <p className="ge-lesson-lead">{lesson.subtitle}</p>}
         <p className="ge-lesson-status" data-status={lesson.reviewStatus}>{getOverallStatusBadge(lesson.reviewStatus)}</p>
         <div className="ge-lesson-entry-actions">

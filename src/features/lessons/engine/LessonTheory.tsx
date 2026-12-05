@@ -3,15 +3,15 @@ import type {ReadingGroup} from '../../../types/learning';
 import {readingGroups} from '../../../utils/lessonReadingContent';
 import {LessonStudyPoints} from './LessonStudyPoints';
 
-export function LessonTheory({points,groups,id,headingLevel=3}:{points:string[];groups?:ReadingGroup[];id:string;headingLevel?:3|4}){
+/** Reading groups explain a textbook section; they are not additional SGK headings. */
+export function LessonTheory({points,groups,id}:{points:string[];groups?:ReadingGroup[];id:string}){
   const organized=readingGroups(points,groups);
   if(!organized)return <LessonStudyPoints items={points} preserveIdeas/>;
-  const Heading=headingLevel===3?'h3':'h4';
   return <div className="ge-lesson-theory">{organized.map((group,index)=>{
     const headingId=`${id}-idea-${index+1}`;
-    return <section key={headingId} className="ge-lesson-theory-group" aria-labelledby={headingId}>
-      <Heading id={headingId}>{group.title}</Heading>
+    return <div key={headingId} role="group" className="ge-lesson-theory-group" aria-labelledby={headingId}>
+      <p className="ge-lesson-idea-label" id={headingId}><strong>{group.title}</strong></p>
       <LessonStudyPoints items={group.points} preserveIdeas/>
-    </section>;
+    </div>;
   })}</div>;
 }

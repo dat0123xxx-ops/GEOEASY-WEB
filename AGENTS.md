@@ -380,3 +380,12 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - LessonTheory/LessonStudyPoints.preserveIdeas giữýsoạnsẵn;mụctiêu/trọngtâm/kháiniệm/vídụcũnggiữý. Nộidungvậndụngcònchiathao tác. Khôngcắt35từcứngnhắc;ýlýthuyếtkiểm≤45từ,đợtnàymax40. Giữclausesnguyênnhân/điềukiệnvàsốliệu/units/nguồn.
 - C3.1giữnguyênmọicâu hỏi/choices/answer/explanation/hint/preparationvàselfChecks.prompt;teacherProtectedBanksso với snapshotv89/c740499(trừproseđượcgiao vàdatecậpnhật). Fixturelịch sửgiữ,thêmteacherLessonFingerprints;khôngtựghiđãduyệt. Lịch sử hoànthành/điểmcũgiữ;gateanswersgắnrevisionmới. U109/U110/V1/22of24/calibrationvàteacher/student/deviceQAkhôngtựchốt.
 - QuytrìnhSiteshiệnhànhđọctừskill: sau publish, chỉpollget_deployment_statuskhi pending/building/publishing,dừngkhi terminal. Ghi kếtquảthật,khôngbrowsescreenshotkhikhôngcótoolđượchỗtrợ. Cácghi chúkhôngpollởmốccũlàlịchsử. GitHub chỉGEOEASY-WEB/main;CloudflareGitconnection/livecònchưaxácnhận.
+
+
+## Phân cấp đúng SGK — 05/12/2026
+
+- Đọc handoff/TEXTBOOK_HIERARCHY_2026-12-05.md. Giữ543mục/645nhánh cũ; metadata textbookHierarchy phục hồi89nhánh sâu có nguồn ở34cha/17bài. Khung báo cáo B25lớp11 riêng; không làm thêm gate. Giữ tên/nhãn đã đối chiếu, không tự sinh a/b/c từ vị trí, không gán Chương cho sách dùng Phần.
+- getTextbookCurriculumPath dùng chung danh mục/đầu bài. Lớp10 baPhần→13Chương, lớp11 haiPhần→khu vực/quốcgia; lớp12Phần4 đủ“kinh tế – xã hội”. Giữ IDs/route/Storage/source bank.
+- readingGroups nay là pstrong trong role=group, không h3/h4 SGK (thay cách hiển thị C3.1). Ba nhánh kiến tạo10B6 là editorial, tách khỏi TOC; phần kiến thức sâu thật dùng h4+targetID duy nhất cảkhóa/mở.
+- textbookHierarchy.json cóbodySignature/chỉsốý/trang/sourceIds. Sửa body phải đồng bộ metadata theo nguồn. Helper từ chối stale/indexsai/trùng/rỗng/ýgiữalưngchừng; dẫn đầu/kếtcuối không đảo. UI/narration chung helper; gatevẫn ởmain. Testnguồn phải bắt fallbackstale trước phát hành.
+-537tests/typecheck đạt; fixture textbookHierarchyLessonFingerprints mới, fixture lịch sử/teacherProtectedBanks giữ. Rà196bài không đồng nghĩa nghiệmthu giáo viên; không tự nâng baseline/U109/U110/V1/22of24/calibration/thiếtbị/Cloudflare.

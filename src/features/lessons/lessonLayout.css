@@ -67,6 +67,8 @@
   .ge-lesson-toc a:hover { color: var(--color-heading); background: var(--color-surface-hover); }
   .ge-lesson-toc a[aria-current] { color: var(--color-primary); border-color: var(--color-border); background: var(--color-primary-subtle); font-weight: 600; }
   .ge-lesson-toc a.is-complete > svg:first-child { color: var(--color-success); }
+  .ge-lesson-toc .ge-lesson-toc-children { gap: 2px; margin: 0 0 8px 16px; padding-left: 16px; border-left: 1px solid var(--color-border); list-style: none; }
+  .ge-lesson-toc .ge-lesson-toc-children a { padding-block: 8px; font-size: var(--ge-text-small); }
   .ge-lesson-section { min-width: 0; padding: clamp(20px, 3vw, 32px); border-radius: var(--ge-radius-card); border: 1px solid var(--color-border); background: var(--color-surface); box-shadow: var(--ge-glass-shadow); }
   .ge-lesson-section[data-completed="true"] { border-color: var(--color-success); }
   .ge-lesson-section > * + * { margin-top: 24px; }
@@ -96,8 +98,7 @@
   .ge-study-points strong { font-weight: 700; color: var(--color-heading); }
   .ge-lesson-theory { display: grid; gap: 24px; }
   .ge-lesson-theory-group { min-width: 0; }
-  .ge-lesson-page .ge-lesson-theory-group > h3,
-  .ge-lesson-page .ge-lesson-theory-group > h4 {
+  .ge-lesson-page .ge-lesson-theory-group > .ge-lesson-idea-label {
     margin: 0 0 10px; color: var(--color-heading); font-size: 1rem;
     font-weight: 700; line-height: 1.5; text-transform: none; letter-spacing: normal;
   }
@@ -107,6 +108,15 @@
   .ge-lesson-theory-group .ge-study-points { gap: 8px; }
   .ge-lesson-page .ge-lesson-subsection { border-left-width: 3px; }
   .ge-lesson-page .ge-lesson-subsection h3 { font-size: var(--ge-text-lead); }
+  .ge-lesson-textbook-detail { margin-top: 24px; }
+  .ge-lesson-branch-conclusion { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--color-border); }
+  .ge-lesson-page .ge-lesson-textbook-detail > h4 { margin: 0 0 12px; font-size: var(--ge-text-body); font-weight: 700; line-height: 1.6; }
+  .ge-lesson-editorial-branch { display: grid; gap: 6px; margin-bottom: 12px; }
+  .ge-lesson-editorial-branch > span { color: var(--color-muted); font-size: var(--ge-text-small); }
+  .ge-lesson-report-outline { padding: 20px; border: 1px solid var(--color-border); background: var(--color-surface); font-size: var(--ge-text-body); line-height: 1.7; overflow-wrap: anywhere; }
+  .ge-lesson-report-outline .ge-lesson-report-caption { margin-bottom: 8px; font-size: var(--ge-text-small); color: var(--color-muted); }
+  .ge-lesson-report-outline ol { display: grid; gap: 10px; margin-top: 12px; list-style: none; }
+  .ge-lesson-report-outline ol ol { padding-left: 1.25rem; }
   .ge-lesson-page .ge-lesson-subsummary { font-size: var(--ge-text-body); line-height: 1.85; }
   .ge-lesson-completion { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 20px; border-top: 1px solid var(--color-border); }
   .ge-lesson-completion > span { font-size: var(--ge-text-caption); line-height: 1.75; color: var(--color-muted); }

@@ -52,10 +52,29 @@ export interface LessonSection {
   simulationId?: string;
   detailedContent?: DetailedSectionContent;
   summaryContent?: SummarySectionContent;
-  subsections?: { title: string; paragraphs: string[]; summaryPoints: string[]; readingGroups?: ReadingGroup[] }[];
+  subsections?: LessonSubsection[];
   isApplication?: boolean;
   entryQuestion?: InquiryQuestion;
   example?: string;
+  reportOutline?: {title:string;sourceIds:string[];pages:string;items:ReportOutlineItem[]};
+}
+
+export interface ReportOutlineItem {title:string;children?:ReportOutlineItem[];}
+
+export interface TextbookBranchHierarchy {
+  bodySignature: string;
+  sourceIds: string[];
+  pages: string;
+  parts: {title: string; pointIndices: number[]}[];
+}
+
+export interface LessonSubsection {
+  title: string;
+  paragraphs: string[];
+  summaryPoints: string[];
+  readingGroups?: ReadingGroup[];
+  textbookHierarchy?: TextbookBranchHierarchy;
+  outlineRole?: 'editorial';
 }
 
 export type ActivityType = 'multiple_choice' | 'true_false' | 'geo_identification';
@@ -93,6 +112,8 @@ export interface LessonDetailContent {
   grade: GradeNumber;
   chapterId: string;
   chapterTitle: string;
+  curriculumPath?: string[];
+  lessonNumber?: number;
   title: string;
   subtitle?: string;
   objectives: string[];

@@ -15,6 +15,8 @@ import { revealAndFocusSection } from '../../../utils/sectionNavigation';
 import {LessonEntryQuestion} from './LessonEntryQuestion';
 import {LessonStudyPoints} from './LessonStudyPoints';
 import {LessonTheory} from './LessonTheory';
+import {LessonSubsectionContent} from './LessonSubsectionContent';
+import {LessonReportOutline} from './LessonReportOutline';
 import {readingPoints} from '../../../utils/lessonReadingContent';
 
 interface LessonSectionViewProps {
@@ -128,7 +130,15 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
       )}
 
       {section.entryQuestion&&<LessonEntryQuestion key={section.entryQuestion.id} question={section.entryQuestion} unlocked={unlocked} onCorrect={answer=>onAnswerCorrect?.(answer)}/>}
-      {!unlocked&&<div className="ge-lesson-locked-outline"><p>{parts.length?'Nội dung đang khóa. Các nhánh trong đề mục:':'Trả lời đúng câu hỏi ở trên để mở kiến thức và ví dụ.'}</p>{parts.map(part=><h3 key={part.id} id={part.id}>{part.title}</h3>)}{parts.length>0&&<a href={`#section-${section.id}`}>Trở về câu hỏi mở đề mục</a>}</div>}
+      {!unlocked&&<div className="ge-lesson-locked-outline">
+        <p>{parts.length?'Nội dung đang khóa. Các nhánh trong đề mục:':'Trả lời đúng câu hỏi ở trên để mở kiến thức và ví dụ.'}</p>
+        {parts.map((part,index)=><React.Fragment key={part.id}>
+          {section.subsections?.[index].outlineRole==='editorial'
+            ?<p id={part.id}>{part.title} <span>(Mở rộng)</span></p>
+            :<><h3 id={part.id}>{part.title}</h3>{part.children?.map(detail=><h4 key={detail.id} id={detail.id}>{detail.title}</h4>)}</>}
+        </React.Fragment>)}
+        {parts.length>0&&<a href={`#section-${section.id}`}>Trở về câu hỏi mở đề mục</a>}
+      </div>}
       {unlocked&&<div className="ge-lesson-unlocked" ref={content} tabIndex={-1} aria-label={`Nội dung ${section.title}`}>
       {parts.length > 1 && <details className="ge-lesson-part-navigation">
         <summary>Trong mục này ({parts.length} phần)</summary>
@@ -179,7 +189,11 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
             section.isApplication?<LessonStudyPoints items={activeParagraphs}/>:<LessonTheory points={activeParagraphs} groups={detailed?.readingGroups} id={section.id}/>
           )}
 
-          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection"><h3 id={`heading-${parts[index].id}`}>{part.title}</h3><LessonTheory points={readingPoints(part.paragraphs, part.summaryPoints)} groups={part.readingGroups} id={parts[index].id} headingLevel={4}/></section>)}
+          {section.reportOutline&&<LessonReportOutline outline={section.reportOutline}/>}
+          {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection">
+            {part.outlineRole==='editorial'?<p id={`heading-${parts[index].id}`} className="ge-lesson-editorial-branch"><span>So sánh mở rộng</span><strong>{part.title}</strong></p>:<h3 id={`heading-${parts[index].id}`}>{part.title}</h3>}
+            <LessonSubsectionContent part={part} id={parts[index].id}/>
+          </section>)}
 
           {/* Key Takeaways */}
           {activeTakeaways && activeTakeaways.length > 0 && (

@@ -1,0 +1,146 @@
+{
+  "baseline": "HEAD before hierarchy integration; grade11 original at 5ec505f",
+  "editedSubtopicBodies": 8,
+  "protectedProjectionIdentical": true,
+  "unchanged": [
+    "sources",
+    "all questions/choices/answers/hints/preparation/selfChecks",
+    "main topic body/inquiry keyIdeas",
+    "lesson/topic/subtopic IDs/titles/order",
+    "mcq/caseStudies/examScopes",
+    "summaries"
+  ],
+  "officialParentEntries": 12,
+  "officialChildHeadings": 42,
+  "allPartsNonempty": true,
+  "noPointDuplicated": true,
+  "unassignedPointsPreservedAtParent": true,
+  "readingGroupsFlattenCurrentBody": true,
+  "maximumEditedTheoryPointWords": 28,
+  "targetedTests": {
+    "command": "node --import tsx --test src/content/grade11OpeningLearning.test.ts src/content/grade11RegionsLearning.test.ts src/content/grade11SouthAfricaLearning.test.ts",
+    "passed": 14,
+    "failed": 0
+  },
+  "coverage": [
+    {
+      "lessonId": "geo11-b04",
+      "topicIndex": 1,
+      "subtopicIndex": 0,
+      "points": 6,
+      "assigned": 4,
+      "parentPointIndices": [
+        0,
+        5
+      ]
+    },
+    {
+      "lessonId": "geo11-b12",
+      "topicIndex": 1,
+      "subtopicIndex": 0,
+      "points": 4,
+      "assigned": 3,
+      "parentPointIndices": [
+        3
+      ]
+    },
+    {
+      "lessonId": "geo11-b12",
+      "topicIndex": 1,
+      "subtopicIndex": 2,
+      "points": 5,
+      "assigned": 4,
+      "parentPointIndices": [
+        0
+      ]
+    },
+    {
+      "lessonId": "geo11-b19",
+      "topicIndex": 1,
+      "subtopicIndex": 0,
+      "points": 5,
+      "assigned": 4,
+      "parentPointIndices": [
+        4
+      ]
+    },
+    {
+      "lessonId": "geo11-b19",
+      "topicIndex": 1,
+      "subtopicIndex": 2,
+      "points": 5,
+      "assigned": 4,
+      "parentPointIndices": [
+        0
+      ]
+    },
+    {
+      "lessonId": "geo11-b21",
+      "topicIndex": 0,
+      "subtopicIndex": 0,
+      "points": 4,
+      "assigned": 3,
+      "parentPointIndices": [
+        3
+      ]
+    },
+    {
+      "lessonId": "geo11-b21",
+      "topicIndex": 0,
+      "subtopicIndex": 2,
+      "points": 6,
+      "assigned": 5,
+      "parentPointIndices": [
+        0
+      ]
+    },
+    {
+      "lessonId": "geo11-b24",
+      "topicIndex": 1,
+      "subtopicIndex": 0,
+      "points": 4,
+      "assigned": 3,
+      "parentPointIndices": [
+        3
+      ]
+    },
+    {
+      "lessonId": "geo11-b24",
+      "topicIndex": 1,
+      "subtopicIndex": 2,
+      "points": 5,
+      "assigned": 4,
+      "parentPointIndices": [
+        0
+      ]
+    },
+    {
+      "lessonId": "geo11-b27",
+      "topicIndex": 1,
+      "subtopicIndex": 0,
+      "points": 4,
+      "assigned": 3,
+      "parentPointIndices": [
+        3
+      ]
+    },
+    {
+      "lessonId": "geo11-b27",
+      "topicIndex": 1,
+      "subtopicIndex": 2,
+      "points": 6,
+      "assigned": 5,
+      "parentPointIndices": [
+        5
+      ]
+    },
+    {
+      "lessonId": "geo11-b31",
+      "topicIndex": 1,
+      "subtopicIndex": 0,
+      "points": 4,
+      "assigned": 4,
+      "parentPointIndices": []
+    }
+  ]
+}
