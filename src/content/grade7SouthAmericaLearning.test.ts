@@ -34,7 +34,7 @@ test('Andes evidence compares height and temperature without inventing universal
   assert.match(spec.syntheticLabel!, /giả định.*Không phải.*hình sườn đông Pê-ru.*không phải quy tắc/i);
   const quick = authored('geo7-b16').topics[2].readingText;
   assert.match(quick, /sườn đông.*Pê-ru.*rừng nhiệt đới.*rừng lá rộng.*rừng lá kim.*đồng cỏ.*đồng cỏ núi cao.*băng tuyết/i);
-  assert.match(quick, /không đại diện toàn An-đét/i);
+  assert.match(quick, /không đại diện.*toàn.*An-đét/i);
 });
 
 test('paired land-cover evidence conserves area and distinguishes gross transitions from net change', () => {
@@ -76,10 +76,13 @@ test('the main lesson retains dated textbook scope and original culture, water a
   assert.match(l.topics[0].subtopics![1].readingText, /2020.*80%.*Trung và Nam Mỹ.*màu nền.*điểm.*chưa cho biết tốc độ/i);
   assert.match(l.topics[0].subtopics![2].readingText, /ngôn ngữ bản địa.*nhiều ngôn ngữ khác.*Bahia/i);
   const forest = l.topics[1].subtopics!;
-  assert.match(forest[0].readingText, /thoát hơi nước.*tuần hoàn nước.*lượng mưa.*hoàn lưu, biển và địa hình/i);
-  assert.match(forest[1].readingText, /Bra-xin.*1970.*2019.*610 000 km².*không phải lượng giảm mỗi năm hay diện tích toàn A-ma-dôn/i);
+  assert.match(forest[0].readingText, /thoát hơi nước.*tuần hoàn nước/i);
+  assert.match(forest[0].readingText, /lượng mưa.*hoàn lưu(?: khí quyển)?, biển và địa hình/i);
+  assert.match(forest[1].readingText, /Bra-xin.*1970.*2019.*610 000 km²/i);
+  assert.match(forest[1].readingText, /(?:số liệu này chỉ phần ở Bra-xin|không phải.*diện tích toàn A-ma-dôn)/i);
+  assert.match(forest[1].readingText, /không phải.*giảm mỗi năm/i);
   assert.equal(Math.round((4 - 3.39) * 1000000), 610000);
-  assert.match(forest[1].readingText, /tái sinh.*trồng loài phù hợp.*theo dõi đất, nước, loài.*người bản địa, cộng đồng/i);
+  assert.match(forest[1].readingText, /tái sinh.*trồng loài phù hợp.*theo dõi đất, nước, (?:các )?loài.*người bản địa.*cộng đồng/i);
   assert.match(authored('geo7-b16').topics[0].subtopics![2].readingText, /An-đét cản ẩm và dòng biển lạnh/i);
   for (const spec of GRADE_7_SOUTH_AMERICA_VISUALS) {
     const e = spec.exercise!;

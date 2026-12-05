@@ -58,13 +58,17 @@ test('urban evidence connects location with activity without claiming a shared d
 
 test('the main lessons retain indigenous presence, economic causes, both urban roles and limits of historical comparison', () => {
   const voyages = authored('geo7-chude-51');
-  assert.match(voyages.topics[0].readingText, /nhu cầu.*Điều kiện.*vì sao muốn đi.*có thể thực hiện/i);
-  assert.match(voyages.topics[1].subtopics![0].readingText, /1492.*Ca-ri-bê.*đã có cư dân bản địa.*không phải Ấn Độ.*nhiều chuyến/i);
+  const causes = voyages.topics[0].readingText;
+  assert.match(causes, /nhu cầu.*nguyên liệu.*vàng bạc.*thị trường/i);
+  assert.match(causes, /bản đồ.*la bàn.*tàu.*bảo trợ/i);
+  assert.match(causes, /nhu cầu.*(?:lí do|vì sao).*muốn.*đi/i);
+  assert.match(causes, /(?:tri thức|điều kiện).*phương tiện.*tổ chức.*có thể thực hiện/i);
+  assert.match(voyages.topics[1].subtopics![0].readingText, /1492.*Ca-ri-bê.*đã có cư dân bản địa.*(?:không phải|thay vì đến) Ấn Độ.*nhiều chuyến/i);
   assert.match(voyages.topics[1].subtopics![1].readingText, /1521.*Ê-ca-nô.*Ấn Độ Dương.*1522.*Ma-gien-lăng không tự đi hết vòng/i);
   assert.match(voyages.topics[2].readingText, /xâm chiếm.*cưỡng bức.*dịch bệnh.*lợi ích và thiệt hại khác nhau/i);
   const urban = authored('geo7-chude-do-thi');
   assert.match(urban.topics[0].subtopics![0].readingText, /nông nghiệp.*tưới tiêu.*quản lí.*văn hoá/i);
-  assert.match(urban.topics[0].subtopics![1].readingText, /nông nghiệp vẫn cung cấp.*Mạng cảng.*khác nhau theo nơi và thời kì/i);
+  assert.match(urban.topics[0].subtopics![1].readingText, /nông nghiệp vẫn cung cấp.*Mạng cảng.*khác nhau theo.*nơi.*thời kì/i);
   assert.match(urban.topics[1].subtopics![0].readingText, /lãnh chúa hoặc Giáo hội.*phục hồi từ đô thị cổ/i);
   assert.match(urban.topics[1].subtopics![1].readingText, /thương hội.*thanh toán.*một bộ phận thương nhân.*góp phần.*Phục hưng/i);
 });

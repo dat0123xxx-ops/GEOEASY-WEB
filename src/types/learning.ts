@@ -8,7 +8,8 @@ export interface TextbookAlignment {
   note: string;
   checkedAt: string;
 }
-export interface AuthoredSubtopic { title: string; body: string; summary: string; sourceIds: string[]; }
+export interface ReadingGroup { title: string; points: string[]; }
+export interface AuthoredSubtopic { title: string; body: string; summary: string; sourceIds: string[]; readingGroups?: ReadingGroup[]; }
 export interface AuthoredTopic extends AuthoredSubtopic { id: string; headingLabel?: string; subtopics?: AuthoredSubtopic[]; }
 export interface StudyGuide { updatedAt:string; misconception:string; sourceIds:string[]; selfChecks:{id:string;prompt:string;answer:string;sourceIds:string[]}[]; }
 export interface InquiryQuestion { id:string; prompt:string; options:{id:ChoiceId;text:string}[]; answer:ChoiceId; explanation:string; sourceIds:string[]; preparation?:string; hint?:string; sectionIds?:string[]; }

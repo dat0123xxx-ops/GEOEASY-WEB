@@ -31,9 +31,9 @@ test('grade12 opening keeps textbook topic IDs, restores printed branches and se
 test('marine and monsoon explanations retain their distinct regimes and physical conditions', () => {
   const territory=lesson(1).topics[0].subtopics![1];
   const marine=territory.body.replace(/\s+/g,' ');
-  assert.match(marine,/Vùng đặc quyền kinh tế:.*giới hạn ngoài tối đa 200 hải lí tính từ đường cơ sở/);
-  assert.match(marine,/Lãnh hải: rộng 12 hải lí tính từ đường cơ sở/);
-  assert.match(marine,/Thềm lục địa: đáy biển và lòng đất dưới đáy biển ngoài lãnh hải.*không gồm khối nước phía trên/);
+  assert.match(marine,/Vùng đặc quyền kinh tế[^.]*giới hạn ngoài tối đa 200 hải lí tính từ đường cơ sở/);
+  assert.match(marine,/Lãnh hải(?::)? rộng 12 hải lí (?:tính )?từ đường cơ sở/);
+  assert.match(marine,/Thềm lục địa(?::| gồm) đáy biển và lòng đất dưới đáy biển ngoài lãnh hải[^.]*không gồm khối nước phía trên/);
   assert.match(marine,/thềm lục địa vượt 200 hải lí phải đáp ứng điều kiện pháp lí riêng/);
   assert.match(marine,/350 hải lí hoặc 100 hải lí từ đường đẳng sâu 2500 m.*điều kiện pháp lí tương ứng/);
   assert.match(marine,/quyền chủ quyền và quyền tài phán.*quốc gia khác vẫn có các quyền hợp pháp/);

@@ -13,10 +13,10 @@ test('reviewed grade10 lessons keep printed task hierarchy separate from editori
   const ids = [...Array.from({ length: 23 }, (_, i) => `geo10-b${String(i + 1).padStart(2, '0')}`), 'geo10-b27'];
   for (const id of ids) assert.equal(getLessonDetailContent(id)!.reviewStatus, 'in_review');
   assert.match(raw('geo10-b06').textbookAlignment!.note, /không in ba nhánh/);
-  assert.match(raw('geo10-b06').topics[1].subtopics![2].summary, /mở rộng/);
+  assert.match(raw('geo10-b06').topics[1].subtopics![2].body, /mở rộng/);
   assert.equal(raw('geo10-b07').topics[1].subtopics![1].title, 'b) Tác động');
-  assert.match(raw('geo10-b04').topics[0].summary, /giả thuyết/);
-  assert.match(raw('geo10-b22').topics[1].summary, /thường trú/);
+  assert.match(raw('geo10-b04').topics[0].body, /giả thuyết/);
+  assert.match(raw('geo10-b22').topics[1].body, /thường trú/);
 });
 
 test('map-method practice has its own dot value and route times use the stated map scale', () => {
@@ -40,7 +40,8 @@ test('fixed UTC offsets preserve the day rollover without applying the date-line
   const origin = Date.UTC(2026, 5, 30, 23, 30);
   assert.deepEqual(offsets.map(h => new Date(origin + h * 3600000).toISOString().slice(0, 16)), ['2026-07-01T06:30', '2026-06-30T19:30']);
   assert.match(q.options[q.answer], /06:30 ngày 1\/7.*19:30 ngày 30\/6/);
-  assert.match(raw('geo10-b05').topics[0].subtopics![1].body.replace(/\s+/g,' '), /tây sang đông lùi một ngày.*chiều ngược lại thêm một ngày/);
+  const time = raw('geo10-b05').topics[0].subtopics![1].body.replace(/\s+/g,' ');
+  assert.match(time, /Đường chuyển ngày quốc tế[^.]*180°[^.]*tây sang đông[^.]*lùi một ngày[^.]*chiều ngược lại thêm một ngày/);
 });
 
 test('independent climate and runoff tables retain temperature, rainfall, depth and discharge units', () => {

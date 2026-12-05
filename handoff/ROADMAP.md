@@ -1,5 +1,10 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 05/12 — C3.1: lý thuyết mạch lạc và phân cấp đọc
+
+Đã rà196bài/1188phần,viếtlại903thân phần và196lời dẫn;995nhóm tại471phần. Câu cóchủthể,giảithíchthuậtngữ/quan hệ thaychuỗitừkhóa;giữýsoạnsẵn ởmain/sub/mụctiêu/trọngtâm/vídụ. readingGroupsđồngbộ UI/audio,h3/h4vàfallbackchốngmấtnộidungnếunhómlệch. Giữtoànbộcâuhỏi/nguồn/SGKoutline/exambank/Storage/3D/mèo/Mono.523tests/typecheckđạt. Đọc handoff/TEACHER_READING_2026-12-05.md vàevidence/teacher-reading-2026-12-05. Giáoviên/HS/thiếtbịchưanghiệmthu;baseline/calibration/22of24khôngtựđổi. Cácmốc35từvàcácthốngkêbiêntập04/12bêndướilàlịchsử.
+
+
 ## 04/12 — C3: biên tập học liệu và hợp nhất phần đọc
 
 Theo yêu cầu mới, học cách hành văn từ35mẫu Word, sửa196bài/543đề mục/645nhánh thành ý ngắn trong phần học chính. Bỏ bộ chọn Học chi tiết/Ghi nhớ nhanh; audio đọc cùng phần chính. 543câu gợi mở có tình huống đủ dữ kiện,2lựa chọn,đúng mới mở; giữ757review(3–5bài/4choices),chỉnh74câu. Thân bài gọn49,9%; cấu trúc/nguồn/exambank/Storage/3D/mèo/Mono giữ. Đọc handoff/LESSON_EDITORIAL_2026-12-04.md vàevidence/lesson-editorial-2026-12-04. Nghiệm thu giáo viên/học sinh/thiết bị chưa chốt; giữ196in_review/calibrationunverified/22of24. 516tests/typecheck/build và GitHubCIrun47365342661 đạt. Sitesv89/source23bc24b, biên nhận pending/publishing. Mốc hai chế độ ở các ghi chú dưới là lịch sử.

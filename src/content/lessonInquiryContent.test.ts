@@ -32,7 +32,7 @@ test('all 543 opening questions give a short self-contained situation and two di
 test('all 196 lessons have a question before every main heading and three to five sourced review questions covering the lesson',()=>{
   const ids=new Set<string>();let lessons=0,gates=0,review=0,examples=0;
   for(const bank of Object.values(GRADE_LEARNING_CONTENT))for(const lesson of bank.lessons){
-    lessons++;const path=lesson.inquiryPath;assert(path,lesson.lessonId);assert.equal(path.updatedAt,'2026-12-04');
+    lessons++;const path=lesson.inquiryPath;assert(path,lesson.lessonId);assert.equal(path.updatedAt,'2026-12-05');
     const sourceIds=new Set(bank.sources.map(s=>s.id));
     const prompts=new Set<string>();
     const check=(question:InquiryQuestion,opening=false)=>{
@@ -58,7 +58,7 @@ test('all 196 lessons have a question before every main heading and three to fiv
     for(const q of path.reviewQuestions){review++;check(q);assert(q.sectionIds?.length,q.id);for(const id of q.sectionIds){assert(topics.has(id),q.id);covered.add(id);}}
     assert.deepEqual([...covered].sort(),[...topics].sort(),`${lesson.lessonId}:review coverage`);
     const built=getLessonDetailContent(lesson.lessonId)!;
-    assert.equal(built.activities.length,path.reviewQuestions.length);assert.equal(built.contentUpdatedAt,'2026-12-04');
+    assert.equal(built.activities.length,path.reviewQuestions.length);assert.equal(built.contentUpdatedAt,'2026-12-05');
     assert.equal(built.reviewStatus,'in_review');assert(built.inquiryRevision);
     for(let i=0;i<lesson.topics.length;i++){
       assert.equal(built.sections[i].title,lesson.topics[i].headingLabel??lesson.topics[i].title);

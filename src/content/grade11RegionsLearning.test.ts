@@ -9,7 +9,7 @@ const number = (value: string | number) => Number(String(value).replaceAll(' ', 
 
 test('Russia uses the four textbook economic regions and subtracts imports to compare trade balances', () => {
   const regions = bank.lessons.find(l => l.lessonId === 'geo11-b21')!.topics[1];
-  assert.match(regions.summary, /Trung ương, Trung tâm đất đen, U-ran, Viễn Đông/);
+  assert.match(regions.body, /12 vùng kinh tế[^.]*2020[^.]*bốn vùng: Trung ương, Trung tâm đất đen, U-ran(?:,| và) Viễn Đông/);
   const q = exercise('geo11-b21');
   const balances = q.table!.rows.map(row => number(row[1]) - number(row[2]));
   assert.deepEqual(balances.map(value => value.toFixed(1)), ['52.0', '76.4']);

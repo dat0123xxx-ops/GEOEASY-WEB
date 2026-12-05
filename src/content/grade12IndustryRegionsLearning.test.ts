@@ -37,7 +37,7 @@ test('industrial shares and electricity evidence distinguish absolute value, den
   assert.match(power.columns[1],/MW/);assert.match(power.columns[2],/MWh/);
   assert.equal(power.rows[0][1],power.rows[1][1]);
   assert.notEqual(power.rows[0][2],power.rows[1][2]);
-  assert.match(text(16),/giá trị sản xuất công nghiệp.*Khác cơ cấu GDP/);
+  assert.match(text(16),/giá trị sản xuất công nghiệp[^.]*khác cơ cấu GDP/i);
   assert.match(text(17),/không phải cơ cấu công suất/);
 });
 

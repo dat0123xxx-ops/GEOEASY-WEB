@@ -32,9 +32,11 @@ test('regional the main lesson retains scope and physical differences instead of
   assert.match(map.readingText, /Xi-bia của Liên bang Nga.*I-ran thuộc Nam Á/i);
   const parts = regions.subtopics!;
   assert.match(parts[0].readingText, /đồng bằng.*cao nguyên.*núi.*sông/i);
-  assert.match(parts[1].body, /lưu vực hồ A-ran.*Khai thác nước.*lượng nước thực tới hồ/i);
-  assert.match(parts[2].readingText, /Sông ngòi thưa.*quản lí nguồn nước.*Dầu mỏ, khí tự nhiên.*phân bố không đều/i);
-  assert.match(parts[3].readingText, /SGK.*I-ran.*Mưa khác.*núi cao nhiệt độ giảm/i);
+  assert.match(parts[1].body, /lưu vực hồ A-ran.*khai thác nước.*lượng nước.*tới hồ A-ran/i);
+  assert.match(parts[2].readingText, /Sông ngòi.*thưa.*quản lí nguồn nước.*Dầu mỏ.*khí tự nhiên.*phân bố không đều/i);
+  assert.match(parts[3].readingText, /SGK.*I-ran/i);
+  assert.match(parts[3].readingText, /mưa khác.*vị trí.*hướng sườn/i);
+  assert.match(parts[3].readingText, /núi cao.*nhiệt độ giảm.*độ cao/i);
   assert.match(parts[4].readingText, /phía tây có núi.*phía đông.*gió mùa.*Phía tây.*khô/i);
   assert.match(parts[5].readingText, /lượng mưa.*bão khác nhau theo vị trí/i);
 });
@@ -71,6 +73,6 @@ test('GDP case converts billions per million correctly while separating total si
   assert.match(example.passage, /giá hiện hành.*cùng một năm.*dân số thuộc cùng năm, cùng phạm vi/i);
   assert.match(example.statements[3].explanation, /không phải thu nhập từng người thực nhận/i);
   const sources = authored('geo7-b08').topics[0].subtopics![1];
-  assert.match(sources.readingText, /chỉ tiêu, năm, phạm vi, đơn vị, cơ sở giá/i);
-  assert.match(sources.readingText, /không ghép GDP theo tỉ giá.*PPP/i);
+  assert.match(sources.readingText, /số liệu.*chỉ tiêu.*năm.*phạm vi.*đơn vị.*cơ sở giá/i);
+  assert.match(sources.readingText, /(?:không ghép GDP theo tỉ giá.*PPP|GDP theo tỉ giá.*GDP theo PPP.*phân biệt)/i);
 });

@@ -68,12 +68,15 @@ test('the main lessons preserve geographic scope, dated population, ice origins 
   assert.match(oceania.topics[0].readingText, /gồm lục địa.*vùng đảo.*không đại diện/i);
   assert.match(oceania.topics[2].subtopics![0].readingText, /Can-bê-ra.*nội địa.*2020.*25,5 triệu.*3 người\/km².*86%/i);
   assert.match(oceania.topics[2].subtopics![1].readingText, /các cộng đồng.*trước khi người châu Âu đến.*đa văn hoá/i);
-  assert.match(oceania.topics[3].readingText, /Cân đối nguồn nước cùng kì.*chưa bảo đảm tổng nước lấy.*giảm/i);
+  assert.match(oceania.topics[3].readingText, /cân đối nguồn nước cùng kì.*sinh hoạt.*hệ sinh thái.*sản xuất/i);
+  assert.match(oceania.topics[3].readingText, /tiết kiệm nước.*một ruộng.*chưa bảo đảm tổng (?:lượng )?nước lấy.*giảm.*nếu diện tích.*tăng/i);
   const antarctica = authored('geo7-b19');
   assert.match(antarctica.topics[0].readingText, /kí ngày 1\/12\/1959.*hiệu lực năm 1961/i);
-  assert.match(antarctica.topics[2].subtopics![0].readingText, /tuyết nén.*băng biển hình thành do nước biển đóng băng/i);
+  assert.match(antarctica.topics[2].subtopics![0].readingText, /băng lục địa.*tuyết.*nén/i);
+  assert.match(antarctica.topics[2].subtopics![0].readingText, /băng biển hình thành.*nước biển đóng băng/i);
   assert.match(antarctica.topics[2].subtopics![1].readingText, /Điều 7.*cấm.*trừ nghiên cứu khoa học/i);
-  assert.match(antarctica.topics[3].readingText, /khả năng thay đổi theo điều kiện.*các vùng.*khác nhau.*xu thế.*dữ liệu nhiều năm/i);
+  assert.match(antarctica.topics[3].readingText, /kịch bản.*khả năng thay đổi.*điều kiện.*thời hạn.*các vùng.*khác nhau/i);
+  assert.match(antarctica.topics[3].readingText, /xu thế.*dữ liệu nhiều năm.*cùng mùa, vùng, đại lượng và phương pháp/i);
   assert.ok(!antarctica.topics.some(t => t.sourceIds.includes('g7-asia-climate')));
   for (const spec of GRADE_7_OCEANIA_ANTARCTICA_VISUALS) {
     const e = spec.exercise!;

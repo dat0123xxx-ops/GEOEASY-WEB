@@ -94,6 +94,17 @@
   .ge-study-points > li { display: list-item; padding-left: .25rem; }
   .ge-study-points > li::marker { color: var(--color-heading); }
   .ge-study-points strong { font-weight: 700; color: var(--color-heading); }
+  .ge-lesson-theory { display: grid; gap: 24px; }
+  .ge-lesson-theory-group { min-width: 0; }
+  .ge-lesson-page .ge-lesson-theory-group > h3,
+  .ge-lesson-page .ge-lesson-theory-group > h4 {
+    margin: 0 0 10px; color: var(--color-heading); font-size: 1rem;
+    font-weight: 700; line-height: 1.5; text-transform: none; letter-spacing: normal;
+  }
+  .ge-lesson-theory-group + .ge-lesson-theory-group {
+    border-top: 1px solid var(--color-border); padding-top: 20px;
+  }
+  .ge-lesson-theory-group .ge-study-points { gap: 8px; }
   .ge-lesson-page .ge-lesson-subsection { border-left-width: 3px; }
   .ge-lesson-page .ge-lesson-subsection h3 { font-size: var(--ge-text-lead); }
   .ge-lesson-page .ge-lesson-subsummary { font-size: var(--ge-text-body); line-height: 1.85; }

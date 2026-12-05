@@ -61,5 +61,5 @@ test('legal sea exercise keeps baseline, overlap assumption and sovereignty dist
   assert.match(spec.syntheticLabel!, /không có chồng lấn.*đường cơ sở/i);
   assert.match(q.explanation, /8 < 12.*40 > 12/i);
   assert.match(q.explanation, /chủ quyền.*quyền chủ quyền.*tài phán/i);
-  assert.match(raw('geo8-b11').topics[2].subtopics![2].readingText, /32–33‰.*phần nghìn.*khác phần trăm/i);
+  assert.match(raw('geo8-b11').topics[2].subtopics![2].readingText, /32–33‰.*‰ là phần nghìn.*khác với % là phần trăm/i);
 });

@@ -70,9 +70,9 @@ test('the main lesson retains tropical climate, tundra distinction, dated urban 
   assert.match(population[1].readingText, /2020.*82,6%.*Tỉ lệ.*tổng dân số/i);
   const resources = authored('geo7-b15').topics[2].subtopics!;
   assert.match(resources[0].readingText, /phù hợp.*lợi nhuận.*giá bán và chi phí/i);
-  assert.match(resources[1].readingText, /hệ sinh thái.*Ngũ Hồ.*theo dõi chất lượng nước/i);
+  assert.match(resources[1].readingText, /hệ sinh thái.*Ngũ Hồ.*theo dõi.*chất lượng/i);
   assert.match(resources[2].readingText, /rừng non cần thời gian.*chức năng và đa dạng sinh học/i);
-  assert.match(resources[3].readingText, /có thể tác động đất, nước.*cả vòng đời.*xử lí chất thải/i);
+  assert.match(resources[3].readingText, /có thể tác động (?:tới )?đất, nước.*cả vòng đời.*xử lí chất thải/i);
 });
 
 test('existing farm evidence compares reductions against B without inventing profit data', () => {

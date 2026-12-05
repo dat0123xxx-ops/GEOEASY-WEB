@@ -20,6 +20,12 @@ Chuẩn này tổng hợp yêu cầu phục vụ giáo dục đã được ngư�
 - Câu gợi mở cung cấp tình huống ngắn, đủ dữ kiện, hai lựa chọn và một bước suy luận; không yêu cầu nhớ thuật ngữ chưa học. Không tính điểm; trả lời đúng mới mở đề mục, sai được gợi ý/thử lại.
 - Câu ôn tập sau bài giữ 3–5 câu, bốn lựa chọn, một đáp án và giải thích. Độ bao phủ kiến thức được giữ khi rút câu chữ, không giảm câu chỉ vì văn bản đã ngắn đi.
 
+## Mạch lý thuyết và phân cấp — 05/12/2026
+
+Viết câu đủ chủ thể và quan hệ; giải thích thuật ngữ trước khi dùng sâu. Giữ từng ý do người biên soạn xác định, không tự chặt ở dấu chấm phẩy hoặc ép35từ; kiểm tra tối đa45từ cho ý lý thuyết để vẫn dễ đọc. Chia nhóm theo nội dung thực sự khi phần đủ dày; phần ngắn không thêm nhãn hình thức.
+
+`readingGroups` ởtopic/subtopic phải flatten đúng body theo thứ tự. Mainbody vẫn đồng nhất keyIdeas; sửa một nguồn phải đồng bộ cả ba. UI vàaudio dùng chung nhóm; nhóm lệch dùng prose hiện tại làm fallback, còn kiểm thử phải báo lỗi. Mục tiêu,trọng tâm,vídụ giữ ý nguyên vẹn; các bước vận dụng có thể chia theo thao tác. Giữ toàn bộ câu hỏi vàcác nguồn/đơnvị/mốc thời gian; thay cách diễn đạt trong kiểm thử khi cần nhưng giữ điều kiện khoa học được kiểm định.
+
 ## Bốn lựa chọn và đúng–sai
 
 Mỗi câu bốn lựa chọn có bốn phương án phân biệt, một đáp án đúng và lời giải theo đúng dữ kiện. Phương án nhiễu cần có ý nghĩa học tập.

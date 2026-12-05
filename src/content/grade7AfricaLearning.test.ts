@@ -36,13 +36,14 @@ test('Africa revisions keep student outline IDs and the referring lesson on the 
 test('the main lesson retains climate versus environment, dryland limits and historical population scope', () => {
   const nine = authored('geo7-b09');
   assert.match(nine.topics[1].subtopics![1].readingText, /xích đạo.*cận xích đạo.*nhiệt đới.*cận nhiệt/i);
-  assert.match(nine.topics[1].subtopics![3].readingText, /Nhiệt đới.*mùa mưa–khô.*xa van/i);
-  assert.match(nine.topics[2].readingText, /vùng đất khô.*Hoang mạc tự nhiên khác hoang mạc hoá.*hạn hán.*chưa đủ/i);
+  assert.match(nine.topics[1].subtopics![3].readingText, /Nhiệt đới.*mùa mưa.*mùa khô.*xa van/i);
+  assert.match(nine.topics[2].readingText, /vùng đất khô.*Hoang mạc tự nhiên khác (?:với )?hoang mạc hoá.*hạn hán.*chưa đủ/i);
   assert.match(nine.topics[2].readingText, /một đợt hạn hán chưa đủ/i);
   const population = authored('geo7-b10').topics[0].subtopics![0];
   assert.match(population.readingText, /2020.*1 340 triệu.*2015–2020.*2,54%.*1,09%/i);
   assert.match(population.readingText, /2015–2020.*2,54%.*1,09%/i);
-  assert.match(population.readingText, /sinh trừ số chết.*chưa tính di cư.*‰.*chia 10.*%/i);
+  assert.match(population.readingText, /(?:số sinh trừ số chết|chênh lệch giữa số sinh và số chết).*chưa tính.*di cư/i);
+  assert.match(population.readingText, /tỉ suất sinh.*tỉ suất tử.*cùng.*‰\/năm.*(?:lấy hiệu|trừ).*chia (?:cho )?10.*%/i);
   assert.match(authored('geo7-b10').topics[1].readingText, /Ai Cập.*mở rộng.*Mê-rô-ê/i);
 });
 

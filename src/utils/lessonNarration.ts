@@ -1,6 +1,7 @@
 import type {LessonDetailContent, LessonSection} from '../types/lessonEngine';
 import {getStudyPoints, withoutListMarker} from './studyPoints';
-import {readingPoints} from './lessonReadingContent';
+import {readingPoints, readingGroups} from './lessonReadingContent';
+import type {ReadingGroup} from '../types/learning';
 
 export interface NarrationSegment {
   text: string;
@@ -37,6 +38,11 @@ export function buildLessonNarration(
   const points = (label: string, items: readonly string[] = []) => {
     for (const point of items.flatMap(getStudyPoints)) add(label, point);
   };
+  const theory=(label:string,items:string[],groups?:ReadingGroup[])=>{
+    const organized=readingGroups(items,groups);
+    if(!organized){for(const item of items)add(label,item);return;}
+    for(const group of organized){add(label,group.title);for(const item of group.points)add(label,item);}
+  };
   const knowledge = lesson.sections.filter(section => !section.isApplication);
   const unlocked = (section: LessonSection) => !section.entryQuestion || answers[section.entryQuestion.id] === section.entryQuestion.answer;
   const allUnlocked = knowledge.every(unlocked);
@@ -52,14 +58,16 @@ export function buildLessonNarration(
     }
     for (const concept of section.detailedContent?.concepts ?? section.concepts ?? []) {
       add(label, concept.term, concept.keyCharacteristic);
-      points(label, [concept.definition]);
+      add(label,concept.definition);
     }
-    points(label, readingPoints(section.detailedContent?.paragraphs, section.paragraphs, section.summaryContent?.summaryPoints));
+    const paragraphs=readingPoints(section.detailedContent?.paragraphs, section.paragraphs, section.summaryContent?.summaryPoints);
+    if(section.isApplication)points(label,paragraphs);
+    else theory(label,paragraphs,section.detailedContent?.readingGroups);
     for (const part of section.subsections ?? []) {
       add(label, part.title);
-      points(label, readingPoints(part.paragraphs, part.summaryPoints));
+      theory(label, readingPoints(part.paragraphs, part.summaryPoints),part.readingGroups);
     }
-    points(label, section.detailedContent?.keyTakeaways ?? section.keyTakeaways);
+    for(const takeaway of section.detailedContent?.keyTakeaways ?? section.keyTakeaways ?? [])add(label,takeaway);
     const table = section.summaryContent?.quickTable;
     if (table) {
       add(label, 'Bảng so sánh.');
@@ -68,21 +76,21 @@ export function buildLessonNarration(
     add(label, section.summaryContent?.coreRule);
     if (section.example) {
       add(label, 'Ví dụ minh họa.');
-      points(label, [section.example]);
+      for(const example of section.example.split(/\n\s*\n/))add(label,example);
     }
   };
 
   add(lesson.title, `Địa lí lớp ${lesson.grade}. ${lesson.title}`, lesson.subtitle);
   if (lesson.objectives.length) {
     add('Mục tiêu bài học', 'Bài này giúp em hiểu gì?');
-    points('Mục tiêu bài học', lesson.objectives);
+    for(const objective of lesson.objectives)add('Mục tiêu bài học',objective);
   }
   for (const section of knowledge) readSection(section);
   if (allUnlocked) {
     for (const section of lesson.sections.filter(section => section.isApplication)) readSection(section);
     if (lesson.keyTakeaways?.length) {
       add('Kiến thức trọng tâm', 'Kiến thức trọng tâm.');
-      points('Kiến thức trọng tâm', lesson.keyTakeaways);
+      for(const takeaway of lesson.keyTakeaways)add('Kiến thức trọng tâm',takeaway);
     }
     if (lesson.activities.length) {
       add('Ôn tập bài này', 'Ôn tập bài này. Em tự chọn đáp án trong bài học.');

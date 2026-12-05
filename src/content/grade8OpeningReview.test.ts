@@ -52,7 +52,7 @@ test('climate case derives extrema and total from all months without treating sy
   assert.match(q.statements[3].explanation, /giả định.*chưa xác định.*xu thế/i);
   const climate = GRADE_LEARNING_CONTENT[8].lessons.find(l => l.lessonId === 'geo8-b04')!;
   assert.match(climate.topics[0].subtopics![2].readingText, /Tín phong.*khác khối khí/i);
-  assert.match(climate.topics[1].subtopics![1].readingText, /sườn đông không phải lúc nào cũng ẩm hơn sườn tây/i);
+  assert.match(climate.topics[1].subtopics![1].readingText, /Sườn đón gió.*thay đổi theo mùa.*sườn đông có thể ẩm hơn hoặc khô hơn.*tuỳ điều kiện/i);
 });
 
 test('grade6 closing lessons keep averages, historical years and natural-zone limits in the main lesson', () => {
@@ -70,7 +70,7 @@ test('territory the main lesson distinguishes legal rights and keeps a dated adm
   const lesson = GRADE_LEARNING_CONTENT[8].lessons.find(l => l.lessonId === 'geo8-b01')!;
   const topic = lesson.topics[1];
   assert.match(topic.readingText, /34 tỉnh, thành phố.*2025/i);
-  assert.match(topic.readingText, /nội thuỷ và lãnh hải thuộc chủ quyền/i);
-  assert.match(topic.readingText, /đặc quyền kinh tế và thềm lục địa.*quyền chủ quyền, quyền tài phán/i);
+  assert.match(topic.readingText, /có chủ quyền đối với nội thuỷ và lãnh hải/i);
+  assert.match(topic.readingText, /quyền chủ quyền, quyền tài phán đối với vùng đặc quyền kinh tế và thềm lục địa theo quy định/i);
   assert.ok(topic.sourceIds.includes('sea-law'));
 });

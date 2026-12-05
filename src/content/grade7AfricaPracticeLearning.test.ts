@@ -29,8 +29,8 @@ test('Africa practice revisions keep textbook section IDs and restore full prepa
 
 test('the main lesson retains production conditions, grazing recovery and water constraints on planting', () => {
   const topics = authored('geo7-b11').topics;
-  assert.match(topics[0].readingText, /gối vụ.*xen canh.*cọ dầu, ca cao.*Mất lớp phủ.*rửa trôi/i);
-  assert.match(topics[1].readingText, /xa van khô.*nơi ẩm.*nguồn nước.*phục hồi đồng cỏ/i);
+  assert.match(topics[0].readingText, /gối vụ.*xen canh.*cọ dầu.*ca cao.*mất lớp phủ.*rửa trôi/i);
+  assert.match(topics[1].readingText, /xa van khô.*nơi ẩm.*nguồn nước.*phục hồi (?:của )?đồng cỏ/i);
   assert.match(topics[2].readingText, /Nước ngầm có giới hạn.*mực nước.*khả năng bổ sung.*vành đai xanh.*nguồn nước/i);
   assert.match(topics[3].readingText, /mùa hạ khô.*nguồn cấp.*kiểm soát ô nhiễm/i);
 });
@@ -76,6 +76,7 @@ test('practice evidence spans all four environments and historical notebook sepa
   assert.equal(history.notebook!.fields.length, 4);
   assert.match(history.notebook!.fields[1].hint, /tách ngày sự kiện với ngày viết\/đăng/i);
   const collection = authored('geo7-b12').topics[0].subtopics![1];
-  assert.match(collection.readingText, /ngày sự kiện và ngày viết.*tư liệu cùng thời.*hồi cứu/i);
-  assert.match(authored('geo7-b12').topics[1].readingText, /không xoá ngay mọi bất bình đẳng/i);
+  assert.match(collection.readingText, /ngày (?:xảy ra )?sự kiện.*ngày.*viết/i);
+  assert.match(collection.readingText, /phân biệt tư liệu cùng thời.*hồi cứu/i);
+  assert.match(authored('geo7-b12').topics[1].readingText, /không xoá (?:bỏ )?ngay mọi bất bình đẳng/i);
 });

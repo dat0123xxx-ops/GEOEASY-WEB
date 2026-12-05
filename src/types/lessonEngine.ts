@@ -1,5 +1,5 @@
 import { GradeNumber } from './index';
-import { TextbookAlignment, StudyGuide, InquiryQuestion } from './learning';
+import { TextbookAlignment, StudyGuide, InquiryQuestion, ReadingGroup } from './learning';
 import { VisualLessonSpec } from './visualLearning';
 
 export type ContentReviewStatus = 'draft' | 'needs_source' | 'in_review' | 'published';
@@ -23,6 +23,7 @@ export interface ConceptItem {
 
 export interface DetailedSectionContent {
   paragraphs?: string[];
+  readingGroups?: ReadingGroup[];
   concepts?: ConceptItem[];
   keyTakeaways?: string[];
 }
@@ -51,7 +52,7 @@ export interface LessonSection {
   simulationId?: string;
   detailedContent?: DetailedSectionContent;
   summaryContent?: SummarySectionContent;
-  subsections?: { title: string; paragraphs: string[]; summaryPoints: string[] }[];
+  subsections?: { title: string; paragraphs: string[]; summaryPoints: string[]; readingGroups?: ReadingGroup[] }[];
   isApplication?: boolean;
   entryQuestion?: InquiryQuestion;
   example?: string;

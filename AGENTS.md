@@ -371,3 +371,12 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Câu đầu543mục dùng tìnhhuốngđủ dữkiện,2choices,mộtbướcsuy luận, không đòi nhớ thuật ngữ mới; đúng mới mở, sai gợi ý/thử lại, khôngtínhđiểm. Review757/3–5bài/4choices; không giảmreviewtheowordcount saukhirút văn bản.
 - Audio đọc cùngmainbody/subbody/bảng/quytắc, không đọc nội dungkhóa/đápán. readingPoints dùngcùngfallback mảngkhôngrỗng UI/audio. getStudyPoints giữ ranhgiới đoạn soạn sẵn để sốđầuđoạnkhôngdínhcâutrước.
 - Đọc handoff/LESSON_EDITORIAL_2026-12-04.md vàevidence. Baseline họcthuật giữ;196revisionđổinhưngkhôngxoá lịch sửStorage. Cácmẫu làstyle, không nguồnacademicverifiedmới. Snapshot trước bảo toàn headings/IDs/sources/exambank; fixturecũgiữlịch sử. Giáoviên/HS/thiếtbị/calibration/V1/22of24 chưa tự chốt. GitHub duy nhấtGEOEASY-WEB/main.
+
+
+## Lý thuyết mạch lạc/phân cấp — 05/12/2026
+
+- User yêu cầu biên tập như bài giảng của giáo viên giàu kinh nghiệm; không tự nhận có25năm nghề hoặc coi agentbiên tập là nghiệmthu họcthuật. Rà196bài/1188phần,903bodyvà196overviewviếtlại,995nhómtại471node. Đọc handoff/TEACHER_READING_2026-12-05.md/evidence.
+- AuthoredSubtopic/topic córeadingGroups?:{title,points}[];flatten đúngbodyparagraphs/order,maintopicbody==keyIdeas.join('\n\n'). Nhómmeaningfulh3(main)/h4(sub),khôngđổitên/ID/thứtựSGK hayápnhãnchungchomọibài. Sửa prosephảiđồngbộgroups;readingGroupshelperfallback prose khi stale nhưngtestnguồnphảibắtlỗi. Builder truyềnnhómđếnUI/audio;khôngđưalạihọc nhanh.
+- LessonTheory/LessonStudyPoints.preserveIdeas giữýsoạnsẵn;mụctiêu/trọngtâm/kháiniệm/vídụcũnggiữý. Nộidungvậndụngcònchiathao tác. Khôngcắt35từcứngnhắc;ýlýthuyếtkiểm≤45từ,đợtnàymax40. Giữclausesnguyênnhân/điềukiệnvàsốliệu/units/nguồn.
+- C3.1giữnguyênmọicâu hỏi/choices/answer/explanation/hint/preparationvàselfChecks.prompt;teacherProtectedBanksso với snapshotv89/c740499(trừproseđượcgiao vàdatecậpnhật). Fixturelịch sửgiữ,thêmteacherLessonFingerprints;khôngtựghiđãduyệt. Lịch sử hoànthành/điểmcũgiữ;gateanswersgắnrevisionmới. U109/U110/V1/22of24/calibrationvàteacher/student/deviceQAkhôngtựchốt.
+- QuytrìnhSiteshiệnhànhđọctừskill: sau publish, chỉpollget_deployment_statuskhi pending/building/publishing,dừngkhi terminal. Ghi kếtquảthật,khôngbrowsescreenshotkhikhôngcótoolđượchỗtrợ. Cácghi chúkhôngpollởmốccũlàlịchsử. GitHub chỉGEOEASY-WEB/main;CloudflareGitconnection/livecònchưaxácnhận.
