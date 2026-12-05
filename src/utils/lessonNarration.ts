@@ -3,6 +3,7 @@ import {getStudyPoints, withoutListMarker} from './studyPoints';
 import {readingPoints, readingGroups} from './lessonReadingContent';
 import type {ReadingGroup} from '../types/learning';
 import {resolveTextbookParts} from './textbookHierarchy';
+import type {LessonIllustration} from '../types/lessonIllustration';
 
 export interface NarrationSegment {
   text: string;
@@ -44,6 +45,9 @@ export function buildLessonNarration(
     if(!organized){for(const item of items)add(label,item);return;}
     for(const group of organized){add(label,group.title);for(const item of group.points)add(label,item);}
   };
+  const illustrations=(label:string,figures:LessonIllustration[]=[])=>{
+    for(const figure of figures)add(label,`Hình minh họa. ${figure.title}`,figure.caption,figure.observation?`Quan sát. ${figure.observation}`:undefined,figure.scientificNote);
+  };
   const knowledge = lesson.sections.filter(section => !section.isApplication);
   const unlocked = (section: LessonSection) => !section.entryQuestion || answers[section.entryQuestion.id] === section.entryQuestion.answer;
   const allUnlocked = knowledge.every(unlocked);
@@ -64,6 +68,7 @@ export function buildLessonNarration(
     const paragraphs=readingPoints(section.detailedContent?.paragraphs, section.paragraphs, section.summaryContent?.summaryPoints);
     if(section.isApplication)points(label,paragraphs);
     else theory(label,paragraphs,section.detailedContent?.readingGroups);
+    illustrations(label,section.illustrations);
     if(section.reportOutline){
       add(label,'Khung báo cáo gợi ý trong sách giáo khoa.',section.reportOutline.title);
       const readItems=(items:ReportOutlineItem[])=>{for(const item of items){add(label,item.title);if(item.children)readItems(item.children);}};
@@ -78,6 +83,7 @@ export function buildLessonNarration(
         for(const detail of organized.parts){add(label,detail.title);theory(label,detail.points);}
         theory(label,organized.conclusion);
       }else theory(label,body,part.readingGroups);
+      illustrations(label,part.illustrations);
     }
     for(const takeaway of section.detailedContent?.keyTakeaways ?? section.keyTakeaways ?? [])add(label,takeaway);
     const table = section.summaryContent?.quickTable;

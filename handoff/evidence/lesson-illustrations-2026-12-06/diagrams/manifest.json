@@ -1,0 +1,329 @@
+[
+  {
+    "id": "diagram-soil-profile",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-soil-profile.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Ba tầng đất trong một mặt cắt giản lược",
+    "alt": "Mặt cắt có cây và rễ ở tầng chứa mùn A, tầng tích tụ B ở giữa, đá mẹ đang phong hoá C ở dưới; không ghi bề dày thực.",
+    "caption": "Mô hình ba tầng chứa mùn, tích tụ và đá mẹ giúp đọc mặt cắt từ trên xuống. A/B/C là kí hiệu quy ước; sự phân tầng thực tế thay đổi theo điều kiện hình thành đất.",
+    "observation": "Tầng nào có nhiều rễ cây trong hình? Vì sao đất không chỉ là đá vỡ vụn?",
+    "scientificNote": "Đây là mô hình khái quát; độ dày và màu các tầng đất thay đổi theo nơi. Không dựa vào màu trong hình để kết luận độ phì của đất.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo6-b22",
+        "topicId": "geo6-b22-sgk-1",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-fao-soil-definitions-u24"
+        ]
+      },
+      {
+        "lessonId": "geo10-b14",
+        "topicId": "geo10-b14-sgk-1",
+        "sourceIds": [
+          "g10-sgk-u41",
+          "g10-soil"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diagram-river-system",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-river-system.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Dòng chính, phụ lưu, chi lưu và lưu vực",
+    "alt": "Trong lưu vực giả định có đường phân thuỷ nét đứt, hai phụ lưu nhập dòng chính và một chi lưu tách ở hạ lưu; mũi tên đều hướng về các cửa sông.",
+    "caption": "Phụ lưu đưa nước vào dòng chính; chi lưu dẫn nước tách khỏi dòng chính. Đường phân thuỷ giới hạn lưu vực cung cấp nước cho hệ thống sông.",
+    "observation": "Lần theo một phụ lưu đến cửa sông. Nơi nào là nhập dòng, nơi nào là tách dòng?",
+    "scientificNote": "Đây là mạng giả định, không phải bản đồ sông có thật. Lưu vực không đồng nhất với địa giới hành chính; không biểu diễn địa hình, lưu lượng hoặc thời gian lũ.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo6-b20",
+        "topicId": "geo6-b20-sgk-1",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-usgs-streamflow"
+        ],
+        "subtopicIndex": 0
+      },
+      {
+        "lessonId": "geo8-b06",
+        "topicId": "geo8-b06-sgk-1",
+        "sourceIds": [
+          "g8-sgk-student"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diagram-groundwater",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-groundwater.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Nước dưới đất nằm trong lỗ rỗng",
+    "alt": "Mặt cắt có hạt đất đá ở cả vùng chưa bão hoà và vùng bão hoà. Nét đứt chỉ mực nước dưới đất; giếng chạm vùng bão hoà và mũi tên cho thấy nước có thể cấp cho sông.",
+    "caption": "Nước dưới đất nằm trong lỗ rỗng và khe nứt của đất đá. Phía dưới mực nước dưới đất là vùng bão hoà; trong cấu hình này, nước có thể bổ sung cho sông.",
+    "observation": "Ở vùng bão hoà, nước nằm ở đâu so với các hạt đất đá?",
+    "scientificNote": "Mô tả tầng chứa nước lỗ hổng giản lược, không bao quát mọi loại tầng chứa nước hoặc dùng để thiết kế giếng. Mực nước thay đổi theo nơi, thời gian và khai thác; nước trong vẫn cần kiểm tra chất lượng.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo6-b20",
+        "topicId": "geo6-b20-sgk-2",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-usgs-groundwater",
+          "g6-usgs-subsidence"
+        ]
+      },
+      {
+        "lessonId": "geo8-b06",
+        "topicId": "geo8-b06-sgk-3",
+        "sourceIds": [
+          "g8-sgk-student"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diagram-forest-structure",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-forest-structure.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Hai ví dụ về cấu trúc rừng",
+    "alt": "Hai ô minh hoạ: một rừng tự nhiên có các cây cao thấp và cây dưới tán, một rừng trồng có cây theo hàng. Đây là hai ví dụ, không phải cấu trúc bắt buộc của mỗi loại rừng.",
+    "caption": "Hai ví dụ cho thấy cấu trúc rừng có thể khác nhau. Rừng trồng cung cấp sản phẩm nhưng không thay thế toàn bộ giá trị sinh thái của rừng tự nhiên.",
+    "observation": "Mô tả khác biệt về chiều cao và cách bố trí cây trong hai mẫu. Vì sao chưa thể kết luận đa dạng loài chỉ từ hình?",
+    "scientificNote": "Không khẳng định mọi rừng tự nhiên có nhiều tầng hoặc mọi rừng trồng đồng tuổi, một loài. Hình không đo đa dạng sinh học, các-bon hay chất lượng rừng thực tế.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo10-b25",
+        "topicId": "geo10-b25-sgk-1",
+        "sourceIds": [
+          "g10-sgk-u43"
+        ],
+        "subtopicIndex": 2
+      },
+      {
+        "lessonId": "geo11-b11",
+        "topicId": "geo11-b11-sgk2-t2",
+        "sourceIds": [
+          "g11-sgk-u49"
+        ],
+        "subtopicIndex": 3
+      },
+      {
+        "lessonId": "geo12-b05",
+        "topicId": "geo12-b05-sgk2-t1",
+        "sourceIds": [
+          "g12-sgk-u56"
+        ],
+        "subtopicIndex": 1
+      },
+      {
+        "lessonId": "geo12-b13",
+        "topicId": "geo12-b13-sgk2-t1",
+        "sourceIds": [
+          "g12-sgk",
+          "g12-sgk-u58"
+        ],
+        "subtopicIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "diagram-circular-livestock",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-circular-livestock.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Tái sử dụng một phần vật chất chăn nuôi",
+    "alt": "Thức ăn vào vật nuôi rồi tạo sản phẩm. Nhánh phụ phẩm và chất thải qua thu gom, xử lí; ví dụ ủ phân đạt yêu cầu để trở lại đất hoặc xử lí kị khí tạo khí sinh học. Bã và nước thải vẫn phải được quản lí.",
+    "caption": "Chăn nuôi tuần hoàn thu gom, xử lí và sử dụng lại một phần vật chất. Ví dụ, phân hữu cơ đạt yêu cầu có thể trở lại đất; khí sinh học có thể cung cấp năng lượng. Bã và nước thải vẫn cần tiếp tục xử lí, quản lí.",
+    "observation": "Chỉ ra khâu bắt buộc trước khi một phần vật chất được đưa trở lại đất.",
+    "scientificNote": "Phụ phẩm, phân và nước thải cần xử lí phù hợp trước khi tái sử dụng. Sơ đồ không phải quy trình vận hành và không chứng minh chất thải bằng không.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo9-b07",
+        "topicId": "geo9-b07-sgk-1",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "subtopicIndex": 1
+      },
+      {
+        "lessonId": "geo9-b05",
+        "topicId": "geo9-b05-sgk-2",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "subtopicIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "diagram-seafood-chain",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-seafood-chain.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Từ hai nguồn thuỷ sản đến thị trường",
+    "alt": "Khai thác từ nguồn tự nhiên và nuôi trồng có thả giống, quản lí là hai ô riêng. Hai nguồn có thể đi qua bảo quản và vận tải lạnh phù hợp, chế biến rồi đến thị trường.",
+    "caption": "Khai thác và nuôi trồng là hai cách tạo sản phẩm khác nhau. Trong chuỗi có chế biến này, thuỷ sản qua bảo quản, vận tải lạnh phù hợp rồi được chế biến và đưa tới thị trường.",
+    "observation": "Hai nguồn nguyên liệu khác nhau ở hoạt động nào? Khâu bảo quản giúp nối sản xuất với chế biến ra sao?",
+    "scientificNote": "Hình là một phương án khái quát, không nói mọi sản phẩm đều qua cùng quy trình hoặc đều xuất khẩu. Không thay thế tiêu chuẩn vệ sinh hay quy trình nhiệt độ–thời gian bảo quản.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo9-b08",
+        "topicId": "geo9-b08-sgk-2",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "subtopicIndex": 2
+      },
+      {
+        "lessonId": "geo9-b06",
+        "topicId": "geo9-b06-sgk-2",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "subtopicIndex": 0
+      },
+      {
+        "lessonId": "geo9-b21",
+        "topicId": "geo9-b21-sgk-2",
+        "sourceIds": [
+          "g9-kntt"
+        ],
+        "subtopicIndex": 3
+      },
+      {
+        "lessonId": "geo12-b13",
+        "topicId": "geo12-b13-sgk2-t2",
+        "sourceIds": [
+          "g12-sgk",
+          "g12-sgk-u58"
+        ],
+        "subtopicIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "diagram-cloud-rain",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-cloud-rain.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Hơi nước, mây và mưa",
+    "alt": "Ba bước minh hoạ: không khí ẩm đi lên và lạnh đi; hơi nước ngưng tụ thành giọt nhỏ hoặc tinh thể trong mây; một phần hạt lớn có thể rơi thành mưa. Hơi nước dạng khí được ghi là không nhìn thấy.",
+    "caption": "Khi không khí ẩm lạnh đi tới điều kiện thích hợp, hơi nước ngưng tụ thành giọt nhỏ hoặc tinh thể băng. Một phần hạt lớn có thể rơi xuống; không phải mây nào cũng gây mưa tới mặt đất.",
+    "observation": "Phân biệt hơi nước dạng khí với các giọt nhỏ tạo nên mây. Điều gì còn phải xảy ra để có mưa?",
+    "scientificNote": "Mũi tên mô tả một tình huống không khí ẩm đi lên, không phải nguyên nhân duy nhất làm không khí lạnh đi. Không đặt độ cao ngưng tụ cố định, tốc độ hay ngưỡng độ ẩm bảo đảm có mưa.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo6-b16",
+        "topicId": "geo6-b16-sgk-2",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-noaa-clouds",
+          "g6-nws-humidity"
+        ],
+        "subtopicIndex": 0
+      },
+      {
+        "lessonId": "geo6-b19",
+        "topicId": "geo6-b19-sgk-2",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-water",
+          "g6-usgs-groundwater"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diagram-ocean-motions",
+    "file": "/assets/geoeasy/lessons/diagrams/diagram-ocean-motions.svg",
+    "width": 840,
+    "height": 500,
+    "title": "Ba vận động của nước biển",
+    "alt": "Ba ô: sóng truyền năng lượng trong khi phao dao động; thuỷ triều có hai mực nước A và B tại hai thời điểm trên cùng mặt cắt bờ; dòng biển vận chuyển một khối nước theo mũi tên.",
+    "caption": "Sóng truyền năng lượng, thuỷ triều làm mực biển dâng hạ có quy luật, còn dòng biển vận chuyển khối nước. Các mũi tên được ghi nghĩa riêng trong từng ô.",
+    "observation": "Ở ô nào mũi tên biểu diễn dao động, ở ô nào biểu diễn khối nước dịch chuyển?",
+    "scientificNote": "Phao lên xuống là giản lược dao động sóng, không mô phỏng đầy đủ quỹ đạo hạt nước hoặc sóng vỡ. A/B là hai thời điểm, không là hai lớp nước cùng tồn tại. Không quy định mọi nơi có hai lần triều/ngày hoặc đặt chu kì, tốc độ thực.",
+    "credit": {
+      "author": "GEOEASY",
+      "label": "Sơ đồ tự biên soạn",
+      "url": "",
+      "license": "GEOEASY tự biên soạn",
+      "licenseUrl": ""
+    },
+    "placements": [
+      {
+        "lessonId": "geo6-b21",
+        "topicId": "geo6-b21-sgk-3",
+        "sourceIds": [
+          "g6-reader-h26",
+          "g6-noaa-waves",
+          "g6-noaa-tides",
+          "g6-noaa-currents"
+        ]
+      },
+      {
+        "lessonId": "geo8-b11",
+        "topicId": "geo8-b11-sgk-3",
+        "sourceIds": [
+          "g8-sgk-student"
+        ],
+        "subtopicIndex": 2
+      }
+    ]
+  }
+]

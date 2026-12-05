@@ -1,0 +1,3127 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Bangkok",
+  "baseCommit": "ab0f73b",
+  "lessonsReviewed": 196,
+  "lessonsWithAddedFigures": 68,
+  "uniquePhotos": 21,
+  "uniqueOriginalDiagrams": 8,
+  "positions": 85,
+  "photoBytes": 1108434,
+  "diagramBytes": 40700,
+  "sourceProtection": {
+    "allRawLessonsQuestionsSourcesAndTextbookStructureUnchanged": true,
+    "files": [
+      "src/content/grades/grade6.json",
+      "src/content/grades/grade7.json",
+      "src/content/grades/grade8.json",
+      "src/content/grades/grade9.json",
+      "src/content/grades/grade10.json",
+      "src/content/grades/grade11.json",
+      "src/content/grades/grade12.json",
+      "src/content/curriculumData.ts",
+      "src/content/textbookHierarchy.json",
+      "src/content/lessonApprovalBaseline.json",
+      "pnpm-lock.yaml"
+    ]
+  },
+  "perGrade": [
+    {
+      "grade": 6,
+      "lessonsReviewed": 31,
+      "lessonsWithAddedFigures": 13,
+      "photoPlacements": 12,
+      "diagramPlacements": 6
+    },
+    {
+      "grade": 7,
+      "lessonsReviewed": 21,
+      "lessonsWithAddedFigures": 10,
+      "photoPlacements": 11,
+      "diagramPlacements": 0
+    },
+    {
+      "grade": 8,
+      "lessonsReviewed": 14,
+      "lessonsWithAddedFigures": 7,
+      "photoPlacements": 7,
+      "diagramPlacements": 3
+    },
+    {
+      "grade": 9,
+      "lessonsReviewed": 24,
+      "lessonsWithAddedFigures": 9,
+      "photoPlacements": 7,
+      "diagramPlacements": 5
+    },
+    {
+      "grade": 10,
+      "lessonsReviewed": 40,
+      "lessonsWithAddedFigures": 13,
+      "photoPlacements": 13,
+      "diagramPlacements": 2
+    },
+    {
+      "grade": 11,
+      "lessonsReviewed": 31,
+      "lessonsWithAddedFigures": 8,
+      "photoPlacements": 9,
+      "diagramPlacements": 1
+    },
+    {
+      "grade": 12,
+      "lessonsReviewed": 35,
+      "lessonsWithAddedFigures": 8,
+      "photoPlacements": 6,
+      "diagramPlacements": 3
+    }
+  ],
+  "inventory": [
+    {
+      "grade": 6,
+      "lessonId": "geo6-mo-dau",
+      "title": "Bài mở đầu",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b01",
+      "title": "Hệ thống kinh, vĩ tuyến. Tọa độ địa lí",
+      "existingVisual": "coordinates",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b02",
+      "title": "Bản đồ. Một số lưới kinh, vĩ tuyến. Phương hướng trên bản đồ",
+      "existingVisual": "map_orientation",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b03",
+      "title": "Tỉ lệ bản đồ. Tính khoảng cách thực tế dựa vào tỉ lệ bản đồ",
+      "existingVisual": "map_scale",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b04",
+      "title": "Kí hiệu và bảng chú giải bản đồ. Tìm đường đi trên bản đồ",
+      "existingVisual": "map_legend",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b05",
+      "title": "Lược đồ trí nhớ",
+      "existingVisual": "memory_map",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b06",
+      "title": "Trái Đất trong hệ Mặt Trời",
+      "existingVisual": "solar_system",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b07",
+      "title": "Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
+      "existingVisual": "earth_rotation",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b08",
+      "title": "Chuyển động của Trái Đất quanh Mặt Trời và hệ quả",
+      "existingVisual": "earth_orbit",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b09",
+      "title": "Xác định phương hướng ngoài thực tế",
+      "existingVisual": "field_compass",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b10",
+      "title": "Cấu tạo của Trái Đất. Các mảng kiến tạo",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 2,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b11",
+      "title": "Quá trình nội sinh và quá trình ngoại sinh. Hiện tượng tạo núi",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b11-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "nature-folded-rock"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b12",
+      "title": "Núi lửa và động đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b12-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "root-kilauea-lava"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b13",
+      "title": "Các dạng địa hình chính trên Trái Đất. Khoáng sản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b13-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "human-mine"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b14",
+      "title": "Thực hành: Đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản",
+      "existingVisual": "relief_profile",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b15",
+      "title": "Lớp vỏ khí của Trái Đất. Khí áp và gió",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 2,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b16",
+      "title": "Nhiệt độ không khí. Mây và mưa",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo6-b16-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "diagram-cloud-rain"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b17",
+      "title": "Thời tiết và khí hậu. Biến đổi khí hậu",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b18",
+      "title": "Thực hành: Phân tích biểu đồ nhiệt độ, lượng mưa",
+      "existingVisual": "climate",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b19",
+      "title": "Thủy quyển và vòng tuần hoàn lớn của nước",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 2,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo6-b19-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "diagram-cloud-rain"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b20",
+      "title": "Sông và hồ. Nước ngầm và băng hà",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 2,
+      "newDiagrams": 2,
+      "positions": [
+        {
+          "sectionId": "geo6-b20-sgk-1",
+          "subtopicIndex": 0,
+          "figureId": "nature-river-meander"
+        },
+        {
+          "sectionId": "geo6-b20-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "nature-antarctic-glacier"
+        },
+        {
+          "sectionId": "geo6-b20-sgk-1",
+          "subtopicIndex": 0,
+          "figureId": "diagram-river-system"
+        },
+        {
+          "sectionId": "geo6-b20-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "diagram-groundwater"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b21",
+      "title": "Biển và đại dương",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo6-b21-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "diagram-ocean-motions"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b22",
+      "title": "Lớp đất trên Trái Đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo6-b22-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "diagram-soil-profile"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b23",
+      "title": "Sự sống trên Trái Đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 2,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b23-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "nature-coral-reef"
+        },
+        {
+          "sectionId": "geo6-b23-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "nature-savanna"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b24",
+      "title": "Rừng nhiệt đới",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b24-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "nature-equatorial-rainforest"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b25",
+      "title": "Sự phân bố các đới thiên nhiên trên Trái Đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 2,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b25-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "nature-sahara-dunes"
+        },
+        {
+          "sectionId": "geo6-b25-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "nature-antarctic-glacier"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b26",
+      "title": "Thực hành: Tìm hiểu môi trường tự nhiên địa phương",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b27",
+      "title": "Dân số và sự phân bố dân cư trên thế giới",
+      "existingVisual": "density",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b27-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "human-city"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b28",
+      "title": "Mối quan hệ giữa con người và thiên nhiên",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo6-b28-sgk-1",
+          "subtopicIndex": 1,
+          "figureId": "nature-vietnam-terraces"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b29",
+      "title": "Bảo vệ tự nhiên và khai thác thông minh các tài nguyên thiên nhiên vì sự phát triển bền vững",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b30",
+      "title": "Thực hành: Tìm hiểu mối quan hệ giữa con người và thiên nhiên địa phương",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b01",
+      "title": "Vị trí địa lí, đặc điểm tự nhiên châu Âu",
+      "existingVisual": "europe",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b01-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "nature-norway-fjord"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b02",
+      "title": "Đặc điểm dân cư xã hội Châu Âu",
+      "existingVisual": "europe_study",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b03",
+      "title": "Khai thác sử dụng và bảo vệ thiên nhiên ở Châu Âu",
+      "existingVisual": "europe_study",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b04",
+      "title": "Liên Minh Châu Âu",
+      "existingVisual": "europe_study",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b05",
+      "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 2,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b06",
+      "title": "Đặc điểm dân cư, xã hội châu Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b06-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "human-city"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b07",
+      "title": "Bản đồ chính trị Châu Á, các khu vực của Châu Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 2,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b07-sgk-2",
+          "subtopicIndex": 2,
+          "figureId": "human-irrigation"
+        },
+        {
+          "sectionId": "geo7-b07-sgk-2",
+          "subtopicIndex": 5,
+          "figureId": "root-mekong-delta"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b08",
+      "title": "Thực hành: Tìm hiểu về các nền kinh tế lớn và kinh tế mới nổi của châu Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b08-sgk-1",
+          "subtopicIndex": 0,
+          "figureId": "human-port"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b09",
+      "title": "Vị trí địa lí, đặc điểm tự nhiên Châu Phi",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b09-sgk-2",
+          "subtopicIndex": 3,
+          "figureId": "nature-sahara-dunes"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b10",
+      "title": "Đặc điểm dân cư xã hội Châu Phi",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b11",
+      "title": "Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở châu Phi",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b11-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "nature-savanna"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b12",
+      "title": "Thực hành: Tìm hiểu khái quát Cộng hòa Nam Phi",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b13",
+      "title": "Vị trí địa lí, phạm vi châu Mĩ. Sự phát kiến ra châu Mĩ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b14",
+      "title": "Đặc điểm tự nhiên Bắc Mĩ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b14-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "nature-river-meander"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b15",
+      "title": "Đặc điểm dân cư, xã hội, phương thức khai thác tự nhiên bền vững ở Bắc Mĩ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b16",
+      "title": "Đặc điểm tự nhiên Trung và Nam Mĩ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b17",
+      "title": "Đặc điểm dân cư, xã hội Trung và Nam Mĩ, khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b17-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "nature-equatorial-rainforest"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b18",
+      "title": "Châu Đại Dương",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b18-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "human-coal"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b19",
+      "title": "Châu Nam Cực",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo7-b19-sgk-3",
+          "subtopicIndex": 0,
+          "figureId": "nature-antarctic-glacier"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-chude-51",
+      "title": "Chủ đề chung 1: Các cuộc đại phát kiến địa lý",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-chude-do-thi",
+      "title": "Chủ đề 2. Đô thị: Lịch sử và hiện tại",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b01",
+      "title": "Vị trí địa lí và phạm vi lãnh thổ Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b02",
+      "title": "Địa hình Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo8-b02-sgk-1",
+          "subtopicIndex": 3,
+          "figureId": "nature-halong-karst"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b03",
+      "title": "Khoáng sản Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b04",
+      "title": "Khí hậu Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 2,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b05",
+      "title": "Thực hành: Đọc biểu đồ khí hậu",
+      "existingVisual": "climate",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b06",
+      "title": "Thủy văn Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 2,
+      "positions": [
+        {
+          "sectionId": "geo8-b06-sgk-1",
+          "subtopicIndex": 1,
+          "figureId": "root-mekong-delta"
+        },
+        {
+          "sectionId": "geo8-b06-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "diagram-river-system"
+        },
+        {
+          "sectionId": "geo8-b06-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "diagram-groundwater"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b07",
+      "title": "Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế-xã hội của nước ta",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo8-b07-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "human-rice"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b08",
+      "title": "Tác động của biến đổi khí hậu đối với tự nhiên Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b09",
+      "title": "Thổ nhưỡng Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo8-b09-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "nature-vietnam-terraces"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b10",
+      "title": "Sinh vật Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo8-b10-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "human-rice"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b11",
+      "title": "Phạm vi Biển Đông. Vùng biển đảo và đặc điểm tự nhiên vùng biển đảo Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo8-b11-sgk-3",
+          "subtopicIndex": 0,
+          "figureId": "nature-halong-karst"
+        },
+        {
+          "sectionId": "geo8-b11-sgk-3",
+          "subtopicIndex": 2,
+          "figureId": "diagram-ocean-motions"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b12",
+      "title": "Môi trường và tài nguyên biển đảo Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-chude-64",
+      "title": "Chủ đề chung 1. Văn minh châu thổ sông Hồng và sông Cửu Long",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo8-chude-64-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "root-mekong-delta"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-chude-65",
+      "title": "Chủ đề chung 2: Bảo vệ chủ quyền. Các quyền và lợi ích hợp pháp của Việt Nam ở biển đông",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b01",
+      "title": "Dân tộc và dân số",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b02",
+      "title": "Phân bố dân cư và các loại hình quần cư",
+      "existingVisual": "density",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b03",
+      "title": "Lao động và việc làm",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b04",
+      "title": "Thực hành: Tìm hiểu vấn đề việc làm ở địa phương và phân hóa thu nhập theo vùng",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b05",
+      "title": "Nông nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo9-b05-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "human-rice"
+        },
+        {
+          "sectionId": "geo9-b05-sgk-2",
+          "subtopicIndex": 1,
+          "figureId": "diagram-circular-livestock"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b06",
+      "title": "Lâm nghiệp và thủy sản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo9-b06-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "diagram-seafood-chain"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b07",
+      "title": "Thực hành: viết báo cáo về một mô hình sản xuất nông nghiệp có hiệu quả",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo9-b07-sgk-1",
+          "subtopicIndex": 1,
+          "figureId": "diagram-circular-livestock"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b08",
+      "title": "Công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo9-b08-sgk-2",
+          "subtopicIndex": 1,
+          "figureId": "human-wind"
+        },
+        {
+          "sectionId": "geo9-b08-sgk-2",
+          "subtopicIndex": 2,
+          "figureId": "diagram-seafood-chain"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b09",
+      "title": "Thực hành: Xác định một số hình thức tổ chức lãnh thổ công nghiệp ở nước ta",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b10",
+      "title": "Dịch vụ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b11",
+      "title": "Thực hành: Tìm hiểu xu hướng phát triển ngành thương mại, du lịch",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b12",
+      "title": "Vùng Trung du và miền núi Phía Bắc",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo9-b12-sgk-2",
+          "subtopicIndex": 1,
+          "figureId": "nature-vietnam-terraces"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b13",
+      "title": "Vùng Đồng bằng sông Hồng",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo9-b13-sgk-2",
+          "subtopicIndex": 1,
+          "figureId": "nature-halong-karst"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b14",
+      "title": "Vùng Bắc Trung Bộ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b15",
+      "title": "Thực hành: Tìm hiểu vấn đề phòng chống thiên tai và ứng phó với biến đổi khí hậu ở vùng Bắc Trung Bộ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b16",
+      "title": "Vùng Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo9-b16-sgk-4",
+          "subtopicIndex": 0,
+          "figureId": "human-coffee"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b17",
+      "title": "Vùng Đông Nam Bộ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b18",
+      "title": "Thực hành: Phân tích ý nghĩa của việc tăng cường kết nối liên vùng đối với sự phát triển của vùng Đông Nam Bộ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b19",
+      "title": "Vùng Đồng bằng sông Cửu Long",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo9-b19-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "root-mekong-delta"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b20",
+      "title": "Thực hành: Tìm hiểu về tác động của biến đổi khí hậu đối với vùng Đồng bằng sông Cửu Long",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-b21",
+      "title": "Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi trường biển đảo",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo9-b21-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "nature-halong-karst"
+        },
+        {
+          "sectionId": "geo9-b21-sgk-2",
+          "subtopicIndex": 3,
+          "figureId": "diagram-seafood-chain"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-chude-do-thi",
+      "title": "Chủ đề 1. Đô thị: Lịch sử và hiện tại (2)",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-chude-87",
+      "title": "Chủ đề 2. Văn minh châu thổ sông Hồng và sông Cửu Long(2)",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 9,
+      "lessonId": "geo9-chude-88",
+      "title": "Bài bổ trợ: Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b01",
+      "title": "Môn Địa lí với định hướng nghề nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b02",
+      "title": "Phương pháp biểu hiện các đối tượng địa lí trên bản đồ",
+      "existingVisual": "map_methods",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b03",
+      "title": "Sử dụng bản đồ trong học tập và đời sống, một số ứng dụng của GPS và bản đồ số trong đời sống",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b04",
+      "title": "Sự hình thành Trái Đất, vỏ Trái Đất và vật liệu cấu tạo vỏ Trái đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b04-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "root-kilauea-lava"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b05",
+      "title": "Hệ quả địa lí các chuyển động của Trái Đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b06",
+      "title": "Thạch quyển, thuyết kiến tạo mảng",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 2,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b07",
+      "title": "Nội lực và ngoại lực",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 2,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b07-sgk-1",
+          "subtopicIndex": 1,
+          "figureId": "nature-folded-rock"
+        },
+        {
+          "sectionId": "geo10-b07-sgk-2",
+          "subtopicIndex": 1,
+          "figureId": "nature-river-meander"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b08",
+      "title": "Thực hành: Sự phân bố các vành đai động đất, núi lửa",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b09",
+      "title": "Khí quyển, các yếu tố khí hậu",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 3,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b10",
+      "title": "Thực hành: Đọc bản đồ các đới và các kiểu khí hậu trên Trái Đất, phân tích biểu đồ một số kiểu khí hậu",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b11",
+      "title": "Thủy quyển, nước trên lục địa",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 2,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b11-sgk-2",
+          "subtopicIndex": 2,
+          "figureId": "nature-antarctic-glacier"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b12",
+      "title": "Nước biển và đại dương",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b13",
+      "title": "Thực hành: Phân tích chế độ nước của sông Hồng",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b14",
+      "title": "Đất trên Trái Đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo10-b14-sgk-1",
+          "subtopicIndex": null,
+          "figureId": "diagram-soil-profile"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b15",
+      "title": "Sinh quyển",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b16",
+      "title": "Thực hành: Tìm hiểu về sự phân bố đất và sinh vật trên Trái Đất",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b16-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "nature-equatorial-rainforest"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b17",
+      "title": "Vỏ địa lí, quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b18",
+      "title": "Quy luật địa đới và quy luật phi địa đới",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b19",
+      "title": "Quy mô dân số, gia tăng dân số và cơ cấu dân số thế giới",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b20",
+      "title": "Phân bố dân cư và đô thị hóa trên thế giới",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b20-sgk-2",
+          "subtopicIndex": 0,
+          "figureId": "human-city"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b21",
+      "title": "Các nguồn lực phát triển kinh tế",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b22",
+      "title": "Cơ cấu kinh tế, tổng sản phẩm trong nước và tổng thu nhập quốc gia",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b23",
+      "title": "Vai trò, đặc điểm, các nhân tố ảnh hưởng đến sự phát triển và phân bố nông nghiệp, lâm nghiệp, thủy sản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b23-sgk-3",
+          "subtopicIndex": null,
+          "figureId": "human-irrigation"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b24",
+      "title": "Địa lí ngành nông nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b24-sgk-1",
+          "subtopicIndex": 2,
+          "figureId": "human-rice"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b25",
+      "title": "Địa lí ngành lâm nghiệp và ngành thủy sản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo10-b25-sgk-1",
+          "subtopicIndex": 2,
+          "figureId": "diagram-forest-structure"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b26",
+      "title": "Tổ chức lãnh thổ nông nghiệp, một số vấn đề phát triển nông nghiệp hiện đại trên thế giới và định hướng phát triển nông nghiệp trong tương lai",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b27",
+      "title": "Thực hành: Vẽ và nhận xét biểu đồ về sản lượng lương thực của thế giới",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b28",
+      "title": "Vai trò, đặc điểm, cơ cấu ngành công nghiệp và các nhân tố ảnh hưởng đến sự phát triển và phân bố công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b29",
+      "title": "Địa lí một số ngành công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 2,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b29-sgk-1",
+          "subtopicIndex": 0,
+          "figureId": "human-coal"
+        },
+        {
+          "sectionId": "geo10-b29-sgk-1",
+          "subtopicIndex": 2,
+          "figureId": "human-mine"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b30",
+      "title": "Tổ chức lãnh thổ công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b31",
+      "title": "Tác động của công nghiệp đối với môi trường, phát triển năng lượng tái tạo, định hướng phát triển công nghiệp trong tương lai",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b31-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "human-wind"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b32",
+      "title": "Thực hành: Viết báo cáo tìm hiểu một vấn đề về công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b33",
+      "title": "Cơ cấu, vai trò, đặc điểm các nhân tố ảnh hưởng đến sự phát triển và phân bố dịch vụ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b34",
+      "title": "Địa lí ngành giao thông vận tải",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b34-sgk-3",
+          "subtopicIndex": 3,
+          "figureId": "human-port"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b35",
+      "title": "Địa lí ngành bưu chính viễn thông",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b36",
+      "title": "Địa lí ngành du lịch",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo10-b36-sgk-2",
+          "subtopicIndex": null,
+          "figureId": "nature-halong-karst"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b37",
+      "title": "Địa lí ngành thương mại và ngành tài chính ngân hàng",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b38",
+      "title": "Thực hành: Viết báo cáo tìm hiểu về một ngành dịch vụ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b39",
+      "title": "Môi trường và tài nguyên thiên nhiên",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b40",
+      "title": "Phát triển bền vững và tăng trưởng xanh",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b01",
+      "title": "Sự khác biệt về trình độ phát triển kinh tế – xã hội của các nhóm nước",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b02",
+      "title": "Toàn cầu hoá và khu vực hoá kinh tế",
+      "existingVisual": "production_chain",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b03",
+      "title": "Thực hành: Tìm hiểu về cơ hội và thách thức của toàn cầu hoá và khu vực hoá kinh tế",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b04",
+      "title": "Một số tổ chức quốc tế và khu vực, an ninh toàn cầu",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b05",
+      "title": "Thực hành: Viết báo cáo về đặc điểm và biểu hiện của nền kinh tế tri thức",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b06",
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Mỹ La-tinh",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 2,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo11-b06-sgk2-t2",
+          "subtopicIndex": 3,
+          "figureId": "nature-equatorial-rainforest"
+        },
+        {
+          "sectionId": "geo11-b06-sgk2-t2",
+          "subtopicIndex": 4,
+          "figureId": "human-mine"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b07",
+      "title": "Kinh tế khu vực Mỹ La-tinh",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b08",
+      "title": "Thực hành: Viết báo cáo về tình hình phát triển kinh tế – xã hội ở Cộng hoà Liên bang Bra-xin",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b09",
+      "title": "Liên minh châu Âu – Một liên kết kinh tế khu vực lớn",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b10",
+      "title": "Thực hành: Viết báo cáo về sự phát triển công nghiệp của Cộng hoà Liên bang Đức",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b11",
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Đông Nam Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo11-b11-sgk2-t2",
+          "subtopicIndex": 3,
+          "figureId": "diagram-forest-structure"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b12",
+      "title": "Kinh tế khu vực Đông Nam Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 2,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo11-b12-sgk2-t2",
+          "subtopicIndex": 0,
+          "figureId": "human-rice"
+        },
+        {
+          "sectionId": "geo11-b12-sgk2-t2",
+          "subtopicIndex": 2,
+          "figureId": "human-port"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b13",
+      "title": "Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b14",
+      "title": "Thực hành: Tìm hiểu hoạt động kinh tế đối ngoại của khu vực Đông Nam Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b15",
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội khu vực Tây Nam Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo11-b15-sgk2-t2",
+          "subtopicIndex": 2,
+          "figureId": "human-irrigation"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b16",
+      "title": "Kinh tế khu vực Tây Nam Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo11-b16-sgk2-t2",
+          "subtopicIndex": 0,
+          "figureId": "human-irrigation"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b17",
+      "title": "Thực hành: Viết báo cáo về vấn đề dầu khí của khu vực Tây Nam Á",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b18",
+      "title": "Vị trí địa lí, điều kiện tự nhiên và dân cư Hoa Kỳ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b19",
+      "title": "Kinh tế Hoa Kỳ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b20",
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Liên bang Nga",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b21",
+      "title": "Kinh tế Liên bang Nga",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b22",
+      "title": "Thực hành: Tìm hiểu về công nghiệp khai thác dầu khí của Liên bang Nga",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b23",
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Nhật Bản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo11-b23-sgk2-t3",
+          "subtopicIndex": 0,
+          "figureId": "human-city"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b24",
+      "title": "Kinh tế Nhật Bản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo11-b24-sgk2-t2",
+          "subtopicIndex": 1,
+          "figureId": "human-steel"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b25",
+      "title": "Thực hành: Viết báo cáo về hoạt động kinh tế đối ngoại của Nhật Bản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b26",
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Trung Quốc",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b27",
+      "title": "Kinh tế Trung Quốc",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b28",
+      "title": "Thực hành: Viết báo cáo về sự thay đổi của kinh tế vùng duyên hải Trung Quốc",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b29",
+      "title": "Thực hành: Tìm hiểu về kinh tế của Ô-xtrây-li-a",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo11-b29-sgk2-t4",
+          "subtopicIndex": null,
+          "figureId": "human-coal"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b30",
+      "title": "Vị trí địa lí, điều kiện tự nhiên, dân cư và xã hội Cộng hoà Nam Phi",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b31",
+      "title": "Kinh tế Cộng hoà Nam Phi",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b01",
+      "title": "Vị trí địa lí và phạm vi lãnh thổ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b02",
+      "title": "Thiên nhiên nhiệt đới ẩm gió mùa",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo12-b02-sgk2-t1",
+          "subtopicIndex": 1,
+          "figureId": "nature-halong-karst"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b03",
+      "title": "Sự phân hoá đa dạng của thiên nhiên",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b04",
+      "title": "Thực hành: Viết báo cáo về sự phân hoá tự nhiên Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b05",
+      "title": "Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 1,
+      "positions": [
+        {
+          "sectionId": "geo12-b05-sgk2-t1",
+          "subtopicIndex": 1,
+          "figureId": "diagram-forest-structure"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b06",
+      "title": "Thực hành: Tuyên truyền sử dụng hợp lí tài nguyên thiên nhiên hoặc bảo vệ môi trường ở địa phương",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b07",
+      "title": "Dân số Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b08",
+      "title": "Lao động và việc làm",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b09",
+      "title": "Đô thị hoá",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b10",
+      "title": "Thực hành: Viết báo cáo về một chủ đề dân cư ở Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b11",
+      "title": "Chuyển dịch cơ cấu kinh tế",
+      "existingVisual": "sector_shares",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b12",
+      "title": "Vấn đề phát triển ngành nông nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo12-b12-sgk2-t3",
+          "subtopicIndex": 0,
+          "figureId": "human-rice"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b13",
+      "title": "Vấn đề phát triển ngành lâm nghiệp và thuỷ sản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 2,
+      "positions": [
+        {
+          "sectionId": "geo12-b13-sgk2-t1",
+          "subtopicIndex": 0,
+          "figureId": "diagram-forest-structure"
+        },
+        {
+          "sectionId": "geo12-b13-sgk2-t2",
+          "subtopicIndex": 1,
+          "figureId": "diagram-seafood-chain"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b14",
+      "title": "Tổ chức lãnh thổ nông nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b15",
+      "title": "Thực hành: Tìm hiểu vai trò, tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thủy sản",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b16",
+      "title": "Chuyển dịch cơ cấu ngành công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b17",
+      "title": "Một số ngành công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo12-b17-sgk2-t2",
+          "subtopicIndex": null,
+          "figureId": "human-wind"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b18",
+      "title": "Một số hình thức tổ chức lãnh thổ công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b19",
+      "title": "Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b20",
+      "title": "Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b21",
+      "title": "Giao thông vận tải và bưu chính viễn thông",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b22",
+      "title": "Thương mại và du lịch",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo12-b22-sgk2-t2",
+          "subtopicIndex": null,
+          "figureId": "nature-halong-karst"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b23",
+      "title": "Thực hành: Tìm hiểu sự phát triển một số ngành dịch vụ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b24",
+      "title": "Khai thác thế mạnh ở Trung du và miền núi phía Bắc",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b25",
+      "title": "Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b26",
+      "title": "Thực hành: Tìm hiểu vấn đề phát triển kinh tế biển ở Đồng bằng sông Hồng",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b27",
+      "title": "Phát triển kinh tế – xã hội ở Bắc Trung Bộ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b28",
+      "title": "Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo12-b28-sgk2-t3",
+          "subtopicIndex": 5,
+          "figureId": "human-coffee"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b29",
+      "title": "Thực hành: Phân tích ý nghĩa của phát triển kinh tế – xã hội đối với quốc phòng, an ninh ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b30",
+      "title": "Phát triển kinh tế – xã hội ở Đông Nam Bộ",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b31",
+      "title": "Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 1,
+      "newPhotographs": 1,
+      "newDiagrams": 0,
+      "positions": [
+        {
+          "sectionId": "geo12-b31-sgk2-t1",
+          "subtopicIndex": null,
+          "figureId": "root-mekong-delta"
+        }
+      ],
+      "contentUpdatedAt": "2026-12-06",
+      "reviewStatus": "in_review",
+      "disposition": "added_curated_illustrations"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b32",
+      "title": "Thực hành: Viết báo cáo về biến đổi khí hậu ở Đồng bằng sông Cửu Long",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b33",
+      "title": "Phát triển kinh tế và đảm bảo quốc phòng an ninh ở Biển Đông và các đảo, quần đảo",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b34",
+      "title": "Thực hành: Viết báo cáo tuyên truyền về bảo vệ chủ quyền biển, đảo của Việt Nam",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    },
+    {
+      "grade": 12,
+      "lessonId": "geo12-b35",
+      "title": "Thực hành: Tìm hiểu địa lí địa phương",
+      "existingVisual": "evidence",
+      "existingThreeDLinks": 0,
+      "newPhotographs": 0,
+      "newDiagrams": 0,
+      "positions": [],
+      "contentUpdatedAt": "2026-12-05",
+      "reviewStatus": "in_review",
+      "disposition": "existing_visual_learning_preserved_no_decorative_image_added"
+    }
+  ],
+  "limits": [
+    "Academic acceptance of illustrations/captions remains in_review.",
+    "No supported browser/CUA tool; static/SSR/render checks do not substitute for real-device QA.",
+    "Not every lesson benefits from another photo; existing map/3D/data interactions are retained without generic image filler."
+  ]
+}

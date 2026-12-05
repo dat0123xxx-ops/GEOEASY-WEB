@@ -389,3 +389,12 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - readingGroups nay là pstrong trong role=group, không h3/h4 SGK (thay cách hiển thị C3.1). Ba nhánh kiến tạo10B6 là editorial, tách khỏi TOC; phần kiến thức sâu thật dùng h4+targetID duy nhất cảkhóa/mở.
 - textbookHierarchy.json cóbodySignature/chỉsốý/trang/sourceIds. Sửa body phải đồng bộ metadata theo nguồn. Helper từ chối stale/indexsai/trùng/rỗng/ýgiữalưngchừng; dẫn đầu/kếtcuối không đảo. UI/narration chung helper; gatevẫn ởmain. Testnguồn phải bắt fallbackstale trước phát hành.
 -537tests/typecheck đạt; fixture textbookHierarchyLessonFingerprints mới, fixture lịch sử/teacherProtectedBanks giữ. Rà196bài không đồng nghĩa nghiệmthu giáo viên; không tự nâng baseline/U109/U110/V1/22of24/calibration/thiếtbị/Cloudflare.
+
+
+## Ảnh minh họa học liệu — 06/12/2026
+
+- Đọc handoff/LESSON_ILLUSTRATIONS_2026-12-06.md. Registry lessonIllustrations.json chứa29hình/85vị trí/68bài, placement theo lessonId+sectionId+subtopicIndex, sourceIds của node thực. Không tự gắn ảnh bằng từ khóa hoặc sai địa điểm. Hình là in_review, không đồng nghĩa duyệt học thuật.
+- LessonIllustrations chỉ mount trong phần unlocked của SectionView; không tải/đọc chú thích khóa. Audio đọc caption/observation/giới hạn đúng vị trí; credit không đọc như kiến thức. Không tạo heading SGK từ tiêu đề hình. Giữ ảnh đầy đủ khung, alt, lazy/async/dimensions, lỗi có mô tả, bigview và ghi công/giấy phép/thay đổi.
+-21ảnh WebP/1.108.434byte,8SVG/40.700byte. Giữ ATTRIBUTION.json/NOTICE và giấy phép từng ảnh; không cấp lại bằng license ứng dụng. Bản gốc/HTML nguồn/PNG QA nằm ngoài dist. SVG gốc có title/desc/giới hạn, không nhúng script/nguồn ngoài.
+-544tests/typecheck/11postreview đạt; illustrationProtectedInputs đóng băng bank/curriculum/hierarchy/baseline/lockfile ởab0f73b. Chỉ68model mới có illustrationLessonFingerprints;128model giữ fingerprint v91. Ngày nội dung mới06/12 không đổi inquiry.updatedAt05/12/revision/gateanswers hoặc lịch sử Storage.
+- Chưa browser/device/teacher acceptance; không tự chốt U109/U110/V1/22of24/calibration/Cloudflare. Chỉ GitHub GEOEASY-WEB/main, giữ Site/audience hiện có.

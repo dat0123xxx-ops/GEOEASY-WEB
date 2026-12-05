@@ -1,0 +1,326 @@
+{
+  "status": "complete_in_review",
+  "originalSvgCount": 8,
+  "totalSvgBytes": 40700,
+  "maxAllowedBytes": 85000,
+  "placementCount": 20,
+  "uniqueLessons": 17,
+  "maxFiguresPerLesson": 2,
+  "sourceIdsVerifiedAgainstActualNodes": true,
+  "allXmlAndRasterRendersPassed": true,
+  "visualReview": "All eight rendered and inspected. Independent review checked flow physics and sources; corrected groundwater hydraulic gradient, water-table/river contact and well level before final render.",
+  "limitations": [
+    "Static SVG/raster review is not browser or real mobile testing.",
+    "Academic acceptance remains in_review.",
+    "Biogas/compost are labelled generic treatment examples, not specific operating instructions or claims of SGK technology coverage."
+  ],
+  "files": [
+    {
+      "id": "diagram-soil-profile",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-soil-profile.svg",
+      "bytes": 6016,
+      "sha256": "aa503ccf8f155e4347554f3eebb449e69d743e64c50b6b5933351f780bed1d87",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-soil-profile.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 20.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo6-b22",
+          "topicId": "geo6-b22-sgk-1",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-fao-soil-definitions-u24"
+          ],
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo10-b14",
+          "topicId": "geo10-b14-sgk-1",
+          "sourceIds": [
+            "g10-sgk-u41",
+            "g10-soil"
+          ],
+          "exactSourceIdsMatch": true
+        }
+      ]
+    },
+    {
+      "id": "diagram-river-system",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-river-system.svg",
+      "bytes": 5049,
+      "sha256": "ff0c8838a95e7559c77653fba671bfe29011ea8e92bb170913e5f805ad2c6be5",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-river-system.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 20.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo6-b20",
+          "topicId": "geo6-b20-sgk-1",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-usgs-streamflow"
+          ],
+          "subtopicIndex": 0,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo8-b06",
+          "topicId": "geo8-b06-sgk-1",
+          "sourceIds": [
+            "g8-sgk-student"
+          ],
+          "exactSourceIdsMatch": true
+        }
+      ]
+    },
+    {
+      "id": "diagram-groundwater",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-groundwater.svg",
+      "bytes": 5762,
+      "sha256": "f03951ec3d459f553ef15adc1daf850d5fcbd915fd1d305c5f3cc16d14d5dd25",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-groundwater.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 19.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo6-b20",
+          "topicId": "geo6-b20-sgk-2",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-usgs-groundwater",
+            "g6-usgs-subsidence"
+          ],
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo8-b06",
+          "topicId": "geo8-b06-sgk-3",
+          "sourceIds": [
+            "g8-sgk-student"
+          ],
+          "exactSourceIdsMatch": true
+        }
+      ]
+    },
+    {
+      "id": "diagram-forest-structure",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-forest-structure.svg",
+      "bytes": 5386,
+      "sha256": "80639617e2dd4b3a541bd67607f6b500f439d30636c84815d2c12707a69ca9d9",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-forest-structure.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 20.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo10-b25",
+          "topicId": "geo10-b25-sgk-1",
+          "sourceIds": [
+            "g10-sgk-u43"
+          ],
+          "subtopicIndex": 2,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo11-b11",
+          "topicId": "geo11-b11-sgk2-t2",
+          "sourceIds": [
+            "g11-sgk-u49"
+          ],
+          "subtopicIndex": 3,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo12-b05",
+          "topicId": "geo12-b05-sgk2-t1",
+          "sourceIds": [
+            "g12-sgk-u56"
+          ],
+          "subtopicIndex": 1,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo12-b13",
+          "topicId": "geo12-b13-sgk2-t1",
+          "sourceIds": [
+            "g12-sgk",
+            "g12-sgk-u58"
+          ],
+          "subtopicIndex": 0,
+          "exactSourceIdsMatch": true
+        }
+      ]
+    },
+    {
+      "id": "diagram-circular-livestock",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-circular-livestock.svg",
+      "bytes": 4822,
+      "sha256": "ba5bcd1f146e2c936215460e92d8e8d1800183bf6df4b5a1a69669162bb48559",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-circular-livestock.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 19.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo9-b07",
+          "topicId": "geo9-b07-sgk-1",
+          "sourceIds": [
+            "g9-kntt"
+          ],
+          "subtopicIndex": 1,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo9-b05",
+          "topicId": "geo9-b05-sgk-2",
+          "sourceIds": [
+            "g9-kntt"
+          ],
+          "subtopicIndex": 1,
+          "exactSourceIdsMatch": true
+        }
+      ]
+    },
+    {
+      "id": "diagram-seafood-chain",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-seafood-chain.svg",
+      "bytes": 3855,
+      "sha256": "325d688f47d78476a2fdc99bbe00ff237fd09cb95a5fd768d10c9a74ca77e2c4",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-seafood-chain.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 20.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo9-b08",
+          "topicId": "geo9-b08-sgk-2",
+          "sourceIds": [
+            "g9-kntt"
+          ],
+          "subtopicIndex": 2,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo9-b06",
+          "topicId": "geo9-b06-sgk-2",
+          "sourceIds": [
+            "g9-kntt"
+          ],
+          "subtopicIndex": 0,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo9-b21",
+          "topicId": "geo9-b21-sgk-2",
+          "sourceIds": [
+            "g9-kntt"
+          ],
+          "subtopicIndex": 3,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo12-b13",
+          "topicId": "geo12-b13-sgk2-t2",
+          "sourceIds": [
+            "g12-sgk",
+            "g12-sgk-u58"
+          ],
+          "subtopicIndex": 1,
+          "exactSourceIdsMatch": true
+        }
+      ]
+    },
+    {
+      "id": "diagram-cloud-rain",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-cloud-rain.svg",
+      "bytes": 4722,
+      "sha256": "600e2d605717ac831ff180c07d49140adc0ace96d7091706aeb84fc1b86d097b",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-cloud-rain.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 20.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo6-b16",
+          "topicId": "geo6-b16-sgk-2",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-noaa-clouds",
+            "g6-nws-humidity"
+          ],
+          "subtopicIndex": 0,
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo6-b19",
+          "topicId": "geo6-b19-sgk-2",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-water",
+            "g6-usgs-groundwater"
+          ],
+          "exactSourceIdsMatch": true
+        }
+      ]
+    },
+    {
+      "id": "diagram-ocean-motions",
+      "file": "/assets/geoeasy/lessons/diagrams/diagram-ocean-motions.svg",
+      "bytes": 5088,
+      "sha256": "595a844dacb35a6d00b995ad1230dd7ce22270d998bdc78de47ff936c66d4358",
+      "xmlValid": true,
+      "renderedBy": "installed librsvg-2 and cairo via ctypes",
+      "preview": "/workspace/work/illustrations-20261206/diagrams/diagram-ocean-motions.png",
+      "width": 840,
+      "height": 500,
+      "minLabelFontPx": 19.0,
+      "noExternalAssetsScriptsFontsOrForeignObject": true,
+      "placements": [
+        {
+          "lessonId": "geo6-b21",
+          "topicId": "geo6-b21-sgk-3",
+          "sourceIds": [
+            "g6-reader-h26",
+            "g6-noaa-waves",
+            "g6-noaa-tides",
+            "g6-noaa-currents"
+          ],
+          "exactSourceIdsMatch": true
+        },
+        {
+          "lessonId": "geo8-b11",
+          "topicId": "geo8-b11-sgk-3",
+          "sourceIds": [
+            "g8-sgk-student"
+          ],
+          "subtopicIndex": 2,
+          "exactSourceIdsMatch": true
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import { getLessonReviewStatus, lessonRevision } from './lessonApproval';
 import textbookHierarchy from './textbookHierarchy.json';
 import {JAPAN_REPORT_OUTLINE} from './textbookReportOutline';
 import {getTextbookCurriculumPath} from '../utils/textbookCurriculumPath';
+import {getLessonIllustrations,LESSON_ILLUSTRATIONS_UPDATED_AT} from './lessonIllustrations';
 
 const cache = new Map<string, LessonDetailContent>();
 const paragraphs = (text: string) => text.split(/\n\s*\n|\n/).map(part => part.trim()).filter(Boolean);
@@ -54,12 +55,14 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
       entryQuestion:inquiry?.sections.find(s=>s.sectionId===topic.id)?.question,
       example:inquiry?.sections.find(s=>s.sectionId===topic.id)?.example,
       ...(id==='geo11-b25'&&index===2?{reportOutline:JAPAN_REPORT_OUTLINE}:{}),
+      ...(getLessonIllustrations(id,topic.id)?{illustrations:getLessonIllustrations(id,topic.id)}:{}),
       detailedContent:{paragraphs:paragraphs(topic.body),readingGroups:topic.readingGroups},summaryContent:{summaryPoints:inquiry?.sections.find(s=>s.sectionId===topic.id)?.keyIdeas??[topic.summary]},
       subsections:topic.subtopics?.map((part,partIndex)=>{
         const entry=textbookHierarchy.find(entry=>entry.lessonId===id&&entry.topicIndex===index&&entry.subtopicIndex===partIndex);
         return {title:part.title,paragraphs:paragraphs(part.body),summaryPoints:[part.summary],readingGroups:part.readingGroups,
           ...(entry?{textbookHierarchy:{bodySignature:entry.bodySignature,sourceIds:entry.sourceIds,pages:entry.pages,parts:entry.parts}}:{}),
           ...(id==='geo10-b06'&&index===1?{outlineRole:'editorial' as const}:{}),
+          ...(getLessonIllustrations(id,topic.id,partIndex)?{illustrations:getLessonIllustrations(id,topic.id,partIndex)}:{}),
         };
       }),
     })),
@@ -69,6 +72,7 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
   };
   if(lesson.studyGuide && lesson.studyGuide.updatedAt>(result.contentUpdatedAt??''))result.contentUpdatedAt=lesson.studyGuide.updatedAt;
   if(inquiry && inquiry.updatedAt>(result.contentUpdatedAt??''))result.contentUpdatedAt=inquiry.updatedAt;
+  if(result.sections.some(section=>section.illustrations?.length||section.subsections?.some(part=>part.illustrations?.length))&&LESSON_ILLUSTRATIONS_UPDATED_AT>(result.contentUpdatedAt??''))result.contentUpdatedAt=LESSON_ILLUSTRATIONS_UPDATED_AT;
   cache.set(id,result);
   return result;
 }

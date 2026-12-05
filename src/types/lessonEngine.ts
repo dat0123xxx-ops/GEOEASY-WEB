@@ -1,6 +1,7 @@
 import { GradeNumber } from './index';
 import { TextbookAlignment, StudyGuide, InquiryQuestion, ReadingGroup } from './learning';
 import { VisualLessonSpec } from './visualLearning';
+import type {LessonIllustration} from './lessonIllustration';
 
 export type ContentReviewStatus = 'draft' | 'needs_source' | 'in_review' | 'published';
 export type LessonReviewStatus = ContentReviewStatus | 'provisional';
@@ -57,6 +58,7 @@ export interface LessonSection {
   entryQuestion?: InquiryQuestion;
   example?: string;
   reportOutline?: {title:string;sourceIds:string[];pages:string;items:ReportOutlineItem[]};
+  illustrations?: LessonIllustration[];
 }
 
 export interface ReportOutlineItem {title:string;children?:ReportOutlineItem[];}
@@ -75,6 +77,7 @@ export interface LessonSubsection {
   readingGroups?: ReadingGroup[];
   textbookHierarchy?: TextbookBranchHierarchy;
   outlineRole?: 'editorial';
+  illustrations?: LessonIllustration[];
 }
 
 export type ActivityType = 'multiple_choice' | 'true_false' | 'geo_identification';

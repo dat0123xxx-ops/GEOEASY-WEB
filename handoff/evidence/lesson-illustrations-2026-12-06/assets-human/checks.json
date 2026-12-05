@@ -1,0 +1,143 @@
+{
+  "assetCount": 9,
+  "totalBytes": 409726,
+  "maxAssetBytes": 52860,
+  "sourceReceipts": "*-source.html and *-source-text.txt in this folder; additional NASA article and policy saved",
+  "checks": [
+    {
+      "id": "human-coal",
+      "sourceDimensions": [
+        960,
+        638
+      ],
+      "outputDimensions": [
+        560,
+        372
+      ],
+      "aspectRoundingErrorPixels": 0.16667,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-rice",
+      "sourceDimensions": [
+        3264,
+        2400
+      ],
+      "outputDimensions": [
+        560,
+        412
+      ],
+      "aspectRoundingErrorPixels": 0.23529,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-coffee",
+      "sourceDimensions": [
+        4288,
+        2848
+      ],
+      "outputDimensions": [
+        520,
+        345
+      ],
+      "aspectRoundingErrorPixels": 0.37313,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-port",
+      "sourceDimensions": [
+        4032,
+        3024
+      ],
+      "outputDimensions": [
+        640,
+        480
+      ],
+      "aspectRoundingErrorPixels": 0.0,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-wind",
+      "sourceDimensions": [
+        2352,
+        1323
+      ],
+      "outputDimensions": [
+        960,
+        540
+      ],
+      "aspectRoundingErrorPixels": 0.0,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-mine",
+      "sourceDimensions": [
+        5792,
+        8688
+      ],
+      "outputDimensions": [
+        373,
+        560
+      ],
+      "aspectRoundingErrorPixels": 0.5,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-steel",
+      "sourceDimensions": [
+        2560,
+        640
+      ],
+      "outputDimensions": [
+        960,
+        240
+      ],
+      "aspectRoundingErrorPixels": 0.0,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-city",
+      "sourceDimensions": [
+        960,
+        640
+      ],
+      "outputDimensions": [
+        560,
+        373
+      ],
+      "aspectRoundingErrorPixels": 0.33333,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    },
+    {
+      "id": "human-irrigation",
+      "sourceDimensions": [
+        4288,
+        2848
+      ],
+      "outputDimensions": [
+        960,
+        638
+      ],
+      "aspectRoundingErrorPixels": 0.38806,
+      "visualInspection": "Viewed each final output with view_image; relevant subject recognizable",
+      "processing": "ImageMagick auto-orient, proportional resize, strip metadata, WebP quality 75; no crop or color adjustment",
+      "outputHashMatches": true
+    }
+  ]
+}

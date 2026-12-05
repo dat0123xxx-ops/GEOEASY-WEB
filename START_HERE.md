@@ -1,5 +1,9 @@
 # Mở GEOEASY trong Codex
 
+## 06/12 — ảnh và sơ đồ trong phần học chính
+
+Đã rà 196 bài, thêm 21 ảnh thật và 8 SVG gốc tại 85 vị trí trong 68 bài; có alt, chú thích, quan sát, nguồn/giấy phép, xem ảnh lớn, lazy loading và fallback. Hình/audio nằm sau gate, giữ cấu trúc SGK và mọi kiến thức/câu hỏi/tiến độ. 544 tests/typecheck và 11 kiểm tra sau rà cuối đạt; đọc `handoff/LESSON_ILLUSTRATIONS_2026-12-06.md` cùng evidence. Bản dựng/phát hành được ghi sau khi hoàn tất. Giữ trạng thái chờ duyệt học thuật/thiết bị/Cloudflare và các mốc nghiệm thu.
+
 ## 05/12 — phân cấp bài theo SGK
 
 Rà196bài/543đề mục/645nhánh; phục hồi89nhánh sâu ở17bài THPT, mẫu báo cáo lớp11B25 và cấp Phần→Chương/khu vực. Nhóm ý biên tập không còn giả đề mục SGK. Mục lục, trạng thái nhánh đang đọc và audio dùng cùng cây; giữ câu hỏi/nguồn/ID/ngân hàng thi.537tests/typecheck đạt; đọc `handoff/TEXTBOOK_HIERARCHY_2026-12-05.md` và evidence. Đã phát hành Sitesv91/sourcec2c5677, native succeeded; GitHubCI47519952100 đạt, build sạch117file/119filegói và ngân sách đạt. Nghiệmthu giáo viên/thiếtbị/Cloudflare/V1/22of24/hiệuchuẩn giữ trạng thái thực tế, không tự chốt.
