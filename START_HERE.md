@@ -2,7 +2,7 @@
 
 ## 06/12 — ảnh và sơ đồ trong phần học chính
 
-Đã rà 196 bài, thêm 21 ảnh thật và 8 SVG gốc tại 85 vị trí trong 68 bài; có alt, chú thích, quan sát, nguồn/giấy phép, xem ảnh lớn, lazy loading và fallback. Hình/audio nằm sau gate, giữ cấu trúc SGK và mọi kiến thức/câu hỏi/tiến độ. 544 tests/typecheck và 11 kiểm tra sau rà cuối đạt; đọc `handoff/LESSON_ILLUSTRATIONS_2026-12-06.md` cùng evidence. Bản dựng/phát hành được ghi sau khi hoàn tất. Giữ trạng thái chờ duyệt học thuật/thiết bị/Cloudflare và các mốc nghiệm thu.
+Đã rà 196 bài, thêm 21 ảnh thật và 8 SVG gốc tại 85 vị trí trong 68 bài; có alt, chú thích, quan sát, nguồn/giấy phép, xem ảnh lớn, lazy loading và fallback. Hình/audio nằm sau gate, giữ cấu trúc SGK và mọi kiến thức/câu hỏi/tiến độ. 544 tests/typecheck và 11 kiểm tra sau rà cuối đạt; đọc `handoff/LESSON_ILLUSTRATIONS_2026-12-06.md` cùng evidence. Đã phát hành Sites v92/source a2b1c36, native succeeded; CI47548759693 thành công. Build sạch149file/151filegói, gói33.122.073byte và cả ba ngân sách đạt. Giữ trạng thái chờ duyệt học thuật/thiết bị/Cloudflare và các mốc nghiệm thu.
 
 ## 05/12 — phân cấp bài theo SGK
 

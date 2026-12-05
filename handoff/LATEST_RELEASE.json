@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "timezone": "Asia/Bangkok",
-  "update": "C3.2 — phân cấp đúng đề mục SGK, mục lục và giọng đọc",
-  "siteVersion": 91,
+  "update": "Minh họa học liệu — ảnh thật và sơ đồ trong phần học chính",
+  "siteVersion": 92,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_a166d0bd43548191903161e90a4c20b7",
-  "deploymentId": "appgdep_6b14040bb3a48191b34b353c6f35a763",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_e83ffc55789081919a7743ed7982e39e",
+  "deploymentId": "appgdep_6b144bd271c88191b428cb6999e1c6d7",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "c2c56770dc440a5d33371e04877cbe9f4b62e700",
-  "archiveSha256": "a66d8826c12fdf64a79f0f5f9403c2e1c42b0cec21362041f2a2497caede9ce4",
-  "siteArchiveContentHash": "sha256:ef510e2db5a3bd3dda453541b4f38dff5db36b8095c56f889c671348530189d3",
+  "sourceCommit": "a2b1c362f95a4c231585980d2391c0944d1171d5",
+  "archiveSha256": "5a0d41d9b4e00ef1076e6e57b77f93262a4681686c8f8cd51c83e0fb43ce34fd",
+  "siteArchiveContentHash": "sha256:a836228a5b3f971d53e335dd20510813b4117c911f5c38e7935e6cafd09ca312",
   "includes": [
+    "v92: rà 196 bài; thêm 21 ảnh thật có giấy phép và 8 SVG gốc tại 85 vị trí trong 68 bài. Hình, chú thích/quan sát và audio sau gate, giữ đúng địa điểm và heading SGK; có alt/lazy/kích thước/fallback/xem lớn/ghi công. 544 tests/typecheck/build/budgets/CI đạt; native succeeded. Giữ mọi bank/câu hỏi/nguồn/revision/tiến độ/3D/mèo; chưa nghiệm thu giáo viên/thiết bị/Cloudflare.",
     "v91 / C3.2: rà196bài, giữ543mục/645nhánh; khôi phục89nhánh sâu có nguồn ở17bài, khung báo cáo11B25; Phần→Chương/khu vực ởTHPT, đầy đủ tênPhần4lớp12; nhóm ý không giảđề mục SGK. Mục lục/nhánh đangđọc/gate/audio đồngbộ, dẫn–kết đúngvịtrí.537tests/typecheck/build/budgets/CI đạt, native succeeded; nghiệmthuGV/HS/thiếtbị/Cloudflare cònchờ.",
     "v85: mèo không nhãn tên;thả cao bám/cào,trượt rồi rơi,bốn chân tiếp đất êm không nảy;vào trang bài ngồi bàn sách/bút,tự về bàn sau thả,rời bài đi dạo. Một scheduler/cleanup/reduced motion;toggle/no-menu/joy/gates giữ. 492tests/typecheck/build,24targetchecks,staticSVGposes và ba ngân sách gồm module thú đạt;402file cũ khác/196revision/Storage/3D giữ;chưa browser QA.",
     "v84: Mây thành mèo mướp xám nâu cọc cằn, vằn chữ M/mắt lim dim/mày cau/đuôi cuộn;ba mức vui và lời chào/nhãn mèo. Chỉ3file hình/chuỗi đổi;runtime/physics/preference/study/CSS và tương tácv83 giữ.487tests/typecheck/build,19targetchecks,staticSVGinspection và ba ngân sách gồm module thú đạt.408file cũ khác/196revision/Storage/3D giữ;chưa browser QA.",
@@ -102,22 +103,22 @@
   ],
   "access": "owner_only_unchanged",
   "verification": {
-    "date": "2026-12-05",
-    "sourceCommit": "c2c56770dc440a5d33371e04877cbe9f4b62e700",
-    "testsPassed": 537,
+    "date": "2026-12-06",
+    "sourceCommit": "a2b1c362f95a4c231585980d2391c0944d1171d5",
+    "testsPassed": 544,
     "testsFailed": 0,
-    "newTests": 14,
-    "postReviewTestsPassed": 7,
+    "newTests": 7,
+    "postReviewTestsPassed": 11,
     "typecheck": "passed",
     "productionBuild": "clean committed source; release.json verified",
-    "releaseManifestFilesVerified": 117,
-    "archiveFileHashesVerified": 119,
+    "releaseManifestFilesVerified": 149,
+    "archiveFileHashesVerified": 151,
     "githubCi": {
-      "runId": 47519952100,
-      "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47519952100",
+      "runId": 47548759693,
+      "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47548759693",
       "jobs": [
         {
-          "id": 145673831406,
+          "id": 145763326691,
           "name": "quality",
           "status": "completed",
           "conclusion": "success",
@@ -219,18 +220,18 @@
     "budgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 134095,
+        "gzip9Bytes": 134092,
         "budget": 135000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-Ca-Jqobn.js",
-          "assets/index-7TFVr-YA.js",
+          "assets/RoamingMascot-5YWPHj37.js",
+          "assets/index-slf6SuWk.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/GradePage-DJ66zSro.js",
+          "assets/GradePage-DCL6WIL3.js",
           "assets/textbookCurriculumPath-efGxVllO.js",
-          "assets/lessonThreeDLinks-B8VUafDD.js",
+          "assets/lessonThreeDLinks-ChduE3C-.js",
           "assets/orographicNavigation--4frUIly.js",
           "assets/waterNavigation-CclNuFZm.js",
           "assets/terrainNavigation-Bw13wj85.js",
@@ -245,16 +246,16 @@
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 179835,
+        "gzip9Bytes": 179831,
         "budget": 200000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-Ca-Jqobn.js",
-          "assets/index-7TFVr-YA.js",
+          "assets/RoamingMascot-5YWPHj37.js",
+          "assets/index-slf6SuWk.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/G01MapPage-BSYDSbU9.js",
+          "assets/G01MapPage-BDENProi.js",
           "assets/info-4Vdi1hTs.js",
           "assets/check-DxrzaMWo.js",
           "assets/search-ir_MjBkM.js",
@@ -264,22 +265,22 @@
           "assets/rotate-ccw-BrpjSOGD.js",
           "assets/mountain-DDaWZT5G.js",
           "assets/map-pin-1tcnpNaw.js",
-          "assets/LearningUpdate-BeB3b_FG.js",
+          "assets/LearningUpdate-CQugAuDw.js",
           "assets/book-open-Bc3k5g-Y.js"
         ]
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 305838,
+        "gzip9Bytes": 305835,
         "budget": 325000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-Ca-Jqobn.js",
-          "assets/index-7TFVr-YA.js",
+          "assets/RoamingMascot-5YWPHj37.js",
+          "assets/index-slf6SuWk.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/EarthExplorePage-DqZnBKSv.js",
+          "assets/EarthExplorePage-DNzgKu3n.js",
           "assets/layers-ECRcasFo.js",
           "assets/book-open-Bc3k5g-Y.js",
           "assets/globe-BSscWORi.js",
@@ -330,10 +331,14 @@
     "mainKnowledgeTopics": 543,
     "existingTextbookBranches": 645,
     "restoredDeepTextbookBranches": 89,
-    "editorialReadingGroups": 981
+    "editorialReadingGroups": 981,
+    "inlinePhotographs": 21,
+    "inlineOriginalDiagrams": 8,
+    "inlineIllustrationPlacements": 85,
+    "lessonsWithInlineIllustrations": 68
   },
   "nextDevelopmentUpdate": "Nghiệm thu nội dung và cấu trúc với SGK đang dùng; kiểm thiết bị và kết nối Cloudflare theo kế hoạch đã chốt.",
-  "notes": "User-requested no-name cat:wall claw/slow slide/feet-first soft landing,automatic lesson desk and route return. One frame scheduler,reduced motion and cleanup preserved;no new storage/API/dependency. Tests/typecheck/build and companion-inclusive budgets pass;staticSVGposes inspected,native browser/device QA pending.402oldfiles/196revisions protected;22/24,V1pending,196in_review/calibrationunverified unchanged.",
+  "notes": "29 inline teaching figures in 68 lessons, licensed photographs and original diagrams; gated reading and narration; exact source and geographic context; all raw academic/question/storage inputs preserved. Browser/device/academic approval pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -920,9 +925,9 @@
       ],
       "status": "C3 implemented; other proposals unchanged",
       "C3": {
-        "implementation": "published v91; C3.2 textbook hierarchy refinement",
+        "implementation": "published v92; curated inline photos and original diagrams",
         "acceptance": "teacher/student/device review pending",
-        "report": "handoff/TEXTBOOK_HIERARCHY_2026-12-05.md"
+        "report": "handoff/LESSON_ILLUSTRATIONS_2026-12-06.md"
       }
     }
   },
@@ -1581,6 +1586,292 @@
       "sizeBytes": 31978882,
       "fileCount": 119,
       "archiveSha256": "a66d8826c12fdf64a79f0f5f9403c2e1c42b0cec21362041f2a2497caede9ce4"
+    }
+  },
+  "previousTextbookHierarchyVerification": {
+    "date": "2026-12-05",
+    "sourceCommit": "c2c56770dc440a5d33371e04877cbe9f4b62e700",
+    "testsPassed": 537,
+    "testsFailed": 0,
+    "newTests": 14,
+    "postReviewTestsPassed": 7,
+    "typecheck": "passed",
+    "productionBuild": "clean committed source; release.json verified",
+    "releaseManifestFilesVerified": 117,
+    "archiveFileHashesVerified": 119,
+    "githubCi": {
+      "runId": 47519952100,
+      "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47519952100",
+      "jobs": [
+        {
+          "id": 145673831406,
+          "name": "quality",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Run pnpm run typecheck",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Run pnpm run build",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Run pnpm run release:check",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "Run node scripts/validate-vietnamese-voice.cjs",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 20
+            },
+            {
+              "name": "Post Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23
+            }
+          ]
+        }
+      ]
+    },
+    "budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 134095,
+        "budget": 135000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Ca-Jqobn.js",
+          "assets/index-7TFVr-YA.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/GradePage-DJ66zSro.js",
+          "assets/textbookCurriculumPath-efGxVllO.js",
+          "assets/lessonThreeDLinks-B8VUafDD.js",
+          "assets/orographicNavigation--4frUIly.js",
+          "assets/waterNavigation-CclNuFZm.js",
+          "assets/terrainNavigation-Bw13wj85.js",
+          "assets/solarNavigation-DBojZYFc.js",
+          "assets/earthSystems-FP9wGNJh.js",
+          "assets/contentIndex-Du4bQUvu.js",
+          "assets/globe-BSscWORi.js",
+          "assets/GradeNoticeBanner-C5rIC51Y.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/search-ir_MjBkM.js"
+        ]
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 179835,
+        "budget": 200000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Ca-Jqobn.js",
+          "assets/index-7TFVr-YA.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/G01MapPage-BSYDSbU9.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/check-DxrzaMWo.js",
+          "assets/search-ir_MjBkM.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/mountain-DDaWZT5G.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/LearningUpdate-BeB3b_FG.js",
+          "assets/book-open-Bc3k5g-Y.js"
+        ]
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 305838,
+        "budget": 325000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Ca-Jqobn.js",
+          "assets/index-7TFVr-YA.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/EarthExplorePage-DqZnBKSv.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/book-open-Bc3k5g-Y.js",
+          "assets/globe-BSscWORi.js",
+          "assets/ModelPlaybackBar-B0HcS9Dq.js",
+          "assets/play-Bo4apCe_.js",
+          "assets/pause-IQ7jSFfL.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/chevron-up-DuT4q4FI.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/zoom-out-D8AFClP3.js",
+          "assets/OrbitControls-DhrzgdVb.js"
+        ]
+      }
+    ],
+    "nativeDeploymentStatus": "succeeded",
+    "browserDeviceReview": "pending",
+    "cloudflareLive": "unconfirmed"
+  },
+  "lessonIllustrations": {
+    "lessonsReviewed": 196,
+    "lessonsWithAddedFigures": 68,
+    "uniquePhotos": 21,
+    "uniqueOriginalDiagrams": 8,
+    "positions": 85,
+    "photoBytes": 1108434,
+    "diagramBytes": 40700,
+    "perGrade": [
+      {
+        "grade": 6,
+        "lessonsReviewed": 31,
+        "lessonsWithAddedFigures": 13,
+        "photoPlacements": 12,
+        "diagramPlacements": 6
+      },
+      {
+        "grade": 7,
+        "lessonsReviewed": 21,
+        "lessonsWithAddedFigures": 10,
+        "photoPlacements": 11,
+        "diagramPlacements": 0
+      },
+      {
+        "grade": 8,
+        "lessonsReviewed": 14,
+        "lessonsWithAddedFigures": 7,
+        "photoPlacements": 7,
+        "diagramPlacements": 3
+      },
+      {
+        "grade": 9,
+        "lessonsReviewed": 24,
+        "lessonsWithAddedFigures": 9,
+        "photoPlacements": 7,
+        "diagramPlacements": 5
+      },
+      {
+        "grade": 10,
+        "lessonsReviewed": 40,
+        "lessonsWithAddedFigures": 13,
+        "photoPlacements": 13,
+        "diagramPlacements": 2
+      },
+      {
+        "grade": 11,
+        "lessonsReviewed": 31,
+        "lessonsWithAddedFigures": 8,
+        "photoPlacements": 9,
+        "diagramPlacements": 1
+      },
+      {
+        "grade": 12,
+        "lessonsReviewed": 35,
+        "lessonsWithAddedFigures": 8,
+        "photoPlacements": 6,
+        "diagramPlacements": 3
+      }
+    ],
+    "sourceProtection": {
+      "allRawLessonsQuestionsSourcesAndTextbookStructureUnchanged": true,
+      "files": [
+        "src/content/grades/grade6.json",
+        "src/content/grades/grade7.json",
+        "src/content/grades/grade8.json",
+        "src/content/grades/grade9.json",
+        "src/content/grades/grade10.json",
+        "src/content/grades/grade11.json",
+        "src/content/grades/grade12.json",
+        "src/content/curriculumData.ts",
+        "src/content/textbookHierarchy.json",
+        "src/content/lessonApprovalBaseline.json",
+        "pnpm-lock.yaml"
+      ]
+    },
+    "report": "handoff/LESSON_ILLUSTRATIONS_2026-12-06.md",
+    "evidence": "handoff/evidence/lesson-illustrations-2026-12-06",
+    "imageReviewStatus": "in_review",
+    "geographicCaptionsAndAttribution": "source-verified; original locations retained",
+    "archive": {
+      "sizeBytes": 33122073,
+      "fileCount": 151,
+      "archiveSha256": "5a0d41d9b4e00ef1076e6e57b77f93262a4681686c8f8cd51c83e0fb43ce34fd"
     }
   }
 }

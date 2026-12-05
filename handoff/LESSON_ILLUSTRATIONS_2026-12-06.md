@@ -31,3 +31,7 @@ Tổng ảnh21 file **1.108.434byte**, SVG8 file **40.700byte**. Bản gốc, �
 Chưa thay kiểm thử bằng trình duyệt/thiết bị thật hoặc nghiệm thu của giáo viên bằng kết quả Node/SSR. Trạng thái hình là `in_review`; không tự chốt học thuật/U109/U110/V1/22of24/hiệu chuẩn. Kết nối Cloudflare chưa được xác nhận; GitHub duy nhất vẫn GEOEASY-WEB/main và Site hiện tại giữ riêng cho chủ sở hữu.
 
 Chi tiết: `handoff/evidence/lesson-illustrations-2026-12-06/content-audit.json`, inventory196 dòng, nguồn/giấy phép và báo cáo QA trong cùng thư mục. Bản dựng, ngân sách và biên nhận triển khai được ghi sau khi phát hành thành công.
+
+## Biên nhận phát hành
+
+Sites v92 đã succeeded tại https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site, giữ quyền riêng cho chủ sở hữu. Source a2b1c362f95a4c231585980d2391c0944d1171d5 khớp bản dựng sạch và phiên bản đã lưu. GitHub CI47548759693 thành công đầy đủ, gồm kiểm giọng Việt WASM thật. Build149file, gói151file/33.122.073byte (dưới32MiB), mọi hash đã kiểm và ba ngân sách mã đạt. Biên nhận source/archive/native và CI nằm trong thư mục evidence. Sau phát hành chỉ ghi thêm hồ sơ, không phát hành lại vì commit tài liệu.
