@@ -2,7 +2,7 @@
 
 ## 05/12 — phân cấp bài theo SGK
 
-Rà196bài/543đề mục/645nhánh; phục hồi89nhánh sâu ở17bài THPT, mẫu báo cáo lớp11B25 và cấp Phần→Chương/khu vực. Nhóm ý biên tập không còn giả đề mục SGK. Mục lục, trạng thái nhánh đang đọc và audio dùng cùng cây; giữ câu hỏi/nguồn/ID/ngân hàng thi.537tests/typecheck đạt; đọc `handoff/TEXTBOOK_HIERARCHY_2026-12-05.md` và evidence. Bản build/phát hành được ghi trong biên nhận sau khi hoàn tất. Nghiệmthu giáo viên/thiếtbị/Cloudflare/V1/22of24/hiệuchuẩn giữ trạng thái thực tế, không tự chốt.
+Rà196bài/543đề mục/645nhánh; phục hồi89nhánh sâu ở17bài THPT, mẫu báo cáo lớp11B25 và cấp Phần→Chương/khu vực. Nhóm ý biên tập không còn giả đề mục SGK. Mục lục, trạng thái nhánh đang đọc và audio dùng cùng cây; giữ câu hỏi/nguồn/ID/ngân hàng thi.537tests/typecheck đạt; đọc `handoff/TEXTBOOK_HIERARCHY_2026-12-05.md` và evidence. Đã phát hành Sitesv91/sourcec2c5677, native succeeded; GitHubCI47519952100 đạt, build sạch117file/119filegói và ngân sách đạt. Nghiệmthu giáo viên/thiếtbị/Cloudflare/V1/22of24/hiệuchuẩn giữ trạng thái thực tế, không tự chốt.
 
 ## 05/12 — C3.1: lý thuyết mạch lạc và phân cấp đọc
 

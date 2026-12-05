@@ -28,3 +28,7 @@ Lớp6–9 dùng hồ sơ ảnh SGK đã đối chiếu từ các đợt trướ
 Chưa có nghiệm thu chuyên môn của giáo viên với bản in đang dùng, kiểm thử trình duyệt/thiết bị thật hoặc xác nhận kết nối Cloudflare. Không tự chốt U109/U110/V1/22of24/hiệu chuẩn. Nguồn GitHub duy nhất vẫn GEOEASY-WEB/main; giữ Site ID và quyền riêng cho chủ sở hữu.
 
 Chi tiết: `handoff/evidence/textbook-hierarchy-2026-12-05/content-audit.json`, hai audit theo lớp, bảng thay đổi prose và QA độc lập trong cùng thư mục.
+
+## Biên nhận phát hành
+
+Sites v91 đã succeeded tại https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site, giữ quyền riêng cho chủ sở hữu. Source c2c56770dc440a5d33371e04877cbe9f4b62e700 khớp phiên bản đã lưu và bản build sạch. GitHub CI47519952100 thành công đầy đủ, kể cả kiểm giọng Việt WASM thật. Build117file, gói119file/31.978.882byte được kiểm hash; cả ba ngân sách mã đạt. Biên nhận và artifact ở thư mục evidence. Sau phát hành chỉ ghi thêm hồ sơ, không phát hành lại vì commit tài liệu.
