@@ -20,7 +20,9 @@ export function createSolarObjects(){
  const axis=line([new THREE.Vector3(0,-1.03,0),new THREE.Vector3(0,1.03,0)],0x579c86);earth.add(axis);
  const observer=new THREE.Mesh(new THREE.SphereGeometry(.045,12,8),new THREE.MeshBasicMaterial({color:0x31aca9}));surface.add(observer);
  group.add(line(Array.from({length:128},(_,i)=>{const a=i/128*Math.PI*2;return new THREE.Vector3(-4*Math.cos(a),0,4*Math.sin(a));}),0x999b91,true));
- const light=new THREE.DirectionalLight(0xfff5d8,2.6);light.target=earth;group.add(light,new THREE.AmbientLight(0xb6c6c0,.3));
+ const light=new THREE.DirectionalLight(0xfff5d8,2.6);
+ // Three's default directional-light position is (0, 1, 0); the teaching Sun is at the origin.
+ light.position.copy(sun.position);light.target=earth;group.add(light,new THREE.AmbientLight(0xb6c6c0,.3));
  function update(config:SolarConfig){
   const state=solarState(config),a=state.config.orbitDeg*Math.PI/180;
   earth.position.set(-4*Math.cos(a),0,4*Math.sin(a));

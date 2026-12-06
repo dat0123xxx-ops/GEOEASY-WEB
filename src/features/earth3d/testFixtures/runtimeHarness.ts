@@ -40,7 +40,7 @@ let model:THREE.Group,geometry:THREE.SphereGeometry,material:THREE.MeshBasicMate
 let report!:(percent:number)=>void,resolve!:(value:THREE.Group)=>void,reject!:(error:Error)=>void;
 let shared!:(callback?:(percent:number)=>void)=>Promise<THREE.Group>;
 export function install(){
-  const names=['window','document','ResizeObserver','IntersectionObserver','requestAnimationFrame','cancelAnimationFrame'];
+  const names=['window','document','performance','ResizeObserver','IntersectionObserver','requestAnimationFrame','cancelAnimationFrame'];
   const descriptors=new Map(names.map(name=>[name,Object.getOwnPropertyDescriptor(globalThis,name)]));
   state.document=new DocumentTarget();state.window=new Target();state.canvases.clear();state.renderers=[];state.observers=[];state.frames.clear();state.frameId=state.time=state.loadCalls=state.modelDisposals=0;
   geometry=new THREE.SphereGeometry(2.5,16,8);material=new THREE.MeshBasicMaterial();model=new THREE.Group();model.add(new THREE.Mesh(geometry,material));
@@ -48,6 +48,7 @@ export function install(){
   shared=createSharedResource<THREE.Group>(progress=>{state.loadCalls++;report=progress;return new Promise((yes,no)=>{resolve=yes;reject=no;});});
   Object.defineProperties(globalThis,{
     window:{configurable:true,value:Object.assign(state.window,{devicePixelRatio:2})},document:{configurable:true,value:state.document},
+    performance:{configurable:true,value:{now:()=>state.time}},
     ResizeObserver:{configurable:true,value:Observer},IntersectionObserver:{configurable:true,value:Observer},
     requestAnimationFrame:{configurable:true,value:(callback:(time:number)=>void)=>{state.frames.set(++state.frameId,callback);return state.frameId;}},
     cancelAnimationFrame:{configurable:true,value:(id:number)=>state.frames.delete(id)},
@@ -59,7 +60,7 @@ export const progress=(percent:number)=>report(percent);
 export const complete=()=>resolve(model);
 export const fail=()=>reject(new Error('Expected transfer error'));
 export const flush=async()=>{for(let i=0;i<8;i++)await Promise.resolve();};
-export function tick(){const frames=[...state.frames.values()];state.frames.clear();state.time+=16;frames.forEach(callback=>callback(state.time));}
+export function tick(milliseconds=16){const frames=[...state.frames.values()];state.frames.clear();state.time+=milliseconds;frames.forEach(callback=>callback(state.time));}
 export function intersection(visible:boolean){state.observers.forEach(observer=>{if(observer.connected)observer.callback([{isIntersecting:visible}]);});}
 export async function loadEarthModel(onProgress?:(percent:number)=>void):Promise<any>{
   const asset=await shared(onProgress);

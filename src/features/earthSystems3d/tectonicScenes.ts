@@ -26,6 +26,30 @@ function updateLayered(geometry:THREE.BufferGeometry,width:number,depth:number,t
 }
 function base(root:THREE.Group,width=4.7,depth=2.25){const mantle=block(width,.32,depth,'#536974',0,-1.36);mantle.name='solid-mantle-context';root.add(mantle);}
 function highlight(root:THREE.Object3D,id:string){root.traverse(object=>{const mesh=object as THREE.Mesh;if(!mesh.material)return;let parent:THREE.Object3D|null=mesh;while(parent&&!parent.userData.selection)parent=parent.parent;if(parent?.userData.selection===id)for(const m of Array.isArray(mesh.material)?mesh.material:[mesh.material]){const standard=m as THREE.MeshStandardMaterial;if(standard.emissive){standard.emissive.set('#6b552f');standard.emissiveIntensity=.35;}}});}
+function slabShape(reach:number,depth:number){
+  const shape=new THREE.Shape();shape.moveTo(-.125,.14);shape.quadraticCurveTo(.28,.02,reach,-depth);shape.lineTo(reach,-depth-.18);shape.quadraticCurveTo(.28,-.16,-.125,-.11);shape.closePath();return shape;
+}
+/** Refill the untextured extrusion without replacing its GPU attributes. */
+function updateSlabGeometry(geometry:THREE.BufferGeometry,reach:number,depth:number,segments:number){
+  const contour=slabShape(reach,depth).extractPoints(segments).shape;
+  if(!THREE.ShapeUtils.isClockWise(contour))contour.reverse();
+  // Match ExtrudeGeometry's removal of the repeated closing point, including
+  // its choice of starting vertex for the contour and lid triangulation.
+  if(contour[0].equals(contour[contour.length-1]))contour.shift();
+  // Earcut can change the lid triangulation near the initial shallow pose.
+  // Re-triangulate its small outline rather than morphing a fixed triangle list.
+  const faces=THREE.ShapeUtils.triangulateShape(contour,[]),positions=geometry.getAttribute('position') as THREE.BufferAttribute;
+  let vertex=0;
+  const put=(index:number,z:number)=>{const point=contour[index];positions.setXYZ(vertex++,point.x,point.y,z);};
+  for(const face of faces){put(face[2],0);put(face[1],0);put(face[0],0);}
+  for(const face of faces){put(face[0],2.05);put(face[1],2.05);put(face[2],2.05);}
+  for(let j=contour.length-1;j>=0;j--){const k=(j+contour.length-1)%contour.length;put(j,0);put(k,0);put(j,2.05);put(k,0);put(k,2.05);put(j,2.05);}
+  geometry.setDrawRange(0,vertex);
+  // A collinear outline point can omit a lid triangle in the shallow pose.
+  // Keep fixed capacity; zero-area padding also stays invisible in SVGRenderer.
+  for(let i=vertex;i<positions.count;i++)positions.setXYZ(i,0,0,0);
+  positions.needsUpdate=true;geometry.computeVertexNormals();geometry.computeBoundingSphere();
+}
 function collision(state:EarthSceneState,software:boolean):BuiltScene{
   const root=new THREE.Group(),labels:SceneLabel[]=[],f=tectonicFrame('collision',state.progress),colors=['#778e83','#b29a78','#d1b58a','#9aa67b','#b7c693'];
   const layers:THREE.BufferGeometry[]=[];
@@ -48,8 +72,12 @@ function collision(state:EarthSceneState,software:boolean):BuiltScene{
 function subduction(state:EarthSceneState,software:boolean):BuiltScene{
   const root=new THREE.Group(),labels:SceneLabel[]=[],f=tectonicFrame('subduction',state.progress);base(root);
   root.add(feature(block(1.95,.25,2.05,'#639eb6',-1.1,.015),'subducting-slab'));
-  const shape=new THREE.Shape();shape.moveTo(-.125,.14);shape.quadraticCurveTo(.28,.02,f.slabReach,-f.slabDepth);shape.lineTo(f.slabReach,-f.slabDepth-.18);shape.quadraticCurveTo(.28,-.16,-.125,-.11);shape.closePath();
-  const slab=feature(new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:2.05,bevelEnabled:false,curveSegments:software?12:24}),mat('#639eb6')),'subducting-slab','descending-slab');slab.position.z=-1.025;root.add(slab);
+  const curveSegments=software?12:24;
+  const slabGeometry=new THREE.BufferGeometry(),capacity=curveSegments*24+12;
+  slabGeometry.setAttribute('position',new THREE.BufferAttribute(new Float32Array(capacity*3),3).setUsage(THREE.DynamicDrawUsage));
+  slabGeometry.setAttribute('normal',new THREE.BufferAttribute(new Float32Array(capacity*3),3).setUsage(THREE.DynamicDrawUsage));
+  updateSlabGeometry(slabGeometry,f.slabReach,f.slabDepth,curveSegments);
+  const slab=feature(new THREE.Mesh(slabGeometry,mat('#639eb6')),'subducting-slab','descending-slab');slab.position.z=-1.025;root.add(slab);
   root.add(block(1.96,.35,2.05,'#92aa7d',1.12,.13));
   // The open cut face exposes only a local melt zone ABOVE the descending slab.
   if(f.volcano>0){
@@ -63,8 +91,7 @@ function subduction(state:EarthSceneState,software:boolean):BuiltScene{
     {id:'trench',name:'Rãnh sâu',number:2,point:new THREE.Vector3(-.04,.16,1.04)});
   if(f.volcano>0)labels.push({id:'volcanic-arc',name:'Dãy núi lửa',number:3,point:new THREE.Vector3(.75,.47+f.volcano*.66,.68)});
   highlight(root,state.tectonicFeature);return {root,labels,wideLines:[],advance:next=>{
-   const f=tectonicFrame('subduction',next.progress),shape=new THREE.Shape();shape.moveTo(-.125,.14);shape.quadraticCurveTo(.28,.02,f.slabReach,-f.slabDepth);shape.lineTo(f.slabReach,-f.slabDepth-.18);shape.quadraticCurveTo(.28,-.16,-.125,-.11);shape.closePath();
-   const geometry=new THREE.ExtrudeGeometry(shape,{depth:2.05,bevelEnabled:false,curveSegments:software?12:24});slab.geometry.dispose();slab.geometry=geometry;
+   const f=tectonicFrame('subduction',next.progress);updateSlabGeometry(slab.geometry,f.slabReach,f.slabDepth,curveSegments);
    root.traverse(o=>{if(o.name==='volcanic-mountain'){const cone=o.children[0] as THREE.Mesh<THREE.CylinderGeometry>,crater=o.children[1],h=.08+f.volcano*.66;cone.scale.y=h/cone.geometry.parameters.height;cone.position.y=.305+h/2;crater.position.y=.31+h;}});
    labels[0].point.set(f.slabReach*.72,-f.slabDepth*.66,1.055);if(labels[2])labels[2].point.y=.47+f.volcano*.66;
   }};

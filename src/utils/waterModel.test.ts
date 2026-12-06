@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import * as THREE from 'three';
 import {FLOW_CELLS,OUTLETS,WATERSHED_TERRAIN,basinArea,DEFAULT_WATER,simulateWater,normalizeWater,captureWaterTrial,compareWaterTrials,waterTrialPreset,councilOptions,type WaterConfig} from '../features/waterLearning/waterModel';
 import {terrainHeight} from '../features/terrainLearning/terrainGeometry';
 import {createWaterObjects} from '../features/waterLearning/WaterScene';
@@ -47,4 +48,26 @@ test('water scene owns all added flow, divide and rain resources and disposal re
  const objects=createWaterObjects(WATERSHED_TERRAIN,'west',true),resources=new Map<any,number>();
  objects.group.traverse(o=>{const m=o as any;for(const r of [m.geometry,...(Array.isArray(m.material)?m.material:[m.material])].filter(Boolean))if(!resources.has(r)){resources.set(r,0);r.addEventListener('dispose',()=>resources.set(r,resources.get(r)!+1));}});
  assert(resources.size>10);objects.dispose();for(const count of resources.values())assert.equal(count,1);
+});
+test('water animation follows the exact source triangles with stable buffers and skips hidden symbol uploads',()=>{
+ for(const basin of ['west','east'] as const){
+  const objects=createWaterObjects(WATERSHED_TERRAIN,basin,true),cells=FLOW_CELLS.filter(c=>c.outlet===OUTLETS[basin==='west'?0:1]);
+  try{
+   const rain=objects.group.getObjectByName('symbolic-rain') as THREE.LineSegments,flow=objects.group.getObjectByName('symbolic-downhill-flow') as THREE.Points;
+   const rainPositions=rain.geometry.getAttribute('position') as THREE.BufferAttribute,flowPositions=flow.geometry.getAttribute('position') as THREE.BufferAttribute;
+   assert.equal(rain.frustumCulled,false);assert.equal(flow.frustumCulled,false);
+   for(let frame=1;frame<=90;frame++){
+    objects.updateMotion(true,true,1/30);
+    for(let i=0;i<cells.length;i++){
+     const cell=cells[i],next=cell.next===null?{x:cell.x,y:0}:FLOW_CELLS[cell.next],t=(frame/30*.35+i*.17)%1,x=cell.x+(next.x-cell.x)*t,y=cell.y+(next.y-cell.y)*t;
+     assert(Math.abs(flowPositions.getX(i)-(x-300)/100)<1e-5);assert(Math.abs(flowPositions.getZ(i)+(y-300)/100)<1e-5);
+     assert(Math.abs(flowPositions.getY(i)-(terrainHeight(WATERSHED_TERRAIN,{x,y})+8)/100)<1e-5,'cached profile must keep every original planar break');
+    }
+   }
+   assert.equal(rain.geometry.getAttribute('position'),rainPositions);assert.equal(flow.geometry.getAttribute('position'),flowPositions);
+   const rainVersion=rainPositions.version,flowVersion=flowPositions.version;
+   objects.updateMotion(false,false,.1);assert.equal(rain.visible,false);assert.equal(flow.visible,false);assert.equal(rainPositions.version,rainVersion);assert.equal(flowPositions.version,flowVersion);
+   objects.updateMotion(false,true,.1);assert.equal(rainPositions.version,rainVersion);assert.equal(flowPositions.version,flowVersion+1);
+  }finally{objects.dispose();}
+ }
 });

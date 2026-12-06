@@ -14,11 +14,11 @@ import './terrainLearning.css';
 const loadTerrainScene=()=>import('./TerrainScene').then(m=>({default:m.TerrainScene}));
 export function TerrainLearningPage(){
  const [TerrainScene,setTerrainScene]=useState(()=>lazy(loadTerrainScene));
- const {reducedMotion}=useFeedback(),[playing,setPlaying]=useState(()=>!reducedMotion),viewport=useRef<HTMLElement>(null),frame=useRef<(seconds:number)=>void>(()=>{});
+ const {reducedMotion}=useFeedback(),[playing,setPlaying]=useState(()=>!reducedMotion),[sceneReady,setSceneReady]=useState(false),viewport=useRef<HTMLElement>(null),frame=useRef<(seconds:number)=>void>(()=>{});
  const [params]=useSearchParams(),back=terrainLessonHref(params.get('from')??'');
  const [dataId,setDataId]=useState('hill'),[interval,setInterval]=useState(100),[exaggeration,setExaggeration]=useState(1),[showContours,setShowContours]=useState(true);
  const [aIndex,setAIndex]=useState(21),[bIndex,setBIndex]=useState(27),[view,setView]=useState<'3d'|'map'>('3d'),[error,setError]=useState(false);
- const clock=useAnimationClock({playing,reducedMotion,target:viewport,enabled:view==='3d'&&!error,onFrame:seconds=>frame.current(seconds)});
+ const clock=useAnimationClock({playing,reducedMotion,target:viewport,enabled:sceneReady&&view==='3d'&&!error,onFrame:seconds=>frame.current(seconds)});
  useEffect(()=>{if(reducedMotion)setPlaying(false);},[reducedMotion]);
  const data=terrainById(dataId),bounds=terrainBounds(data),nodes=useMemo(()=>terrainNodes(data),[data]);
  const a=terrainNode(data,aIndex),b=terrainNode(data,bIndex),different=aIndex!==bIndex;
@@ -27,7 +27,7 @@ export function TerrainLearningPage(){
  const pick=(slot:'A'|'B',value:string)=>{const index=Number(value),safe=Number.isInteger(index)&&index>=0&&index<nodes.length?index:0;(slot==='A'?setAIndex:setBIndex)(safe);};
  const selectData=(id:string)=>{const next=terrainById(id);setDataId(next.id);setAIndex(Math.floor(next.heights.length/2)*next.heights[0].length);setBIndex(Math.floor(next.heights.length/2)*next.heights[0].length+next.heights[0].length-1);};
  const reset=()=>{selectData('hill');setInterval(100);setExaggeration(1);setShowContours(true);};
- const failScene=()=>{setPlaying(false);setError(true);setView('map');};
+ const failScene=()=>{setSceneReady(false);setPlaying(false);setError(true);setView('map');};
  return <div className="ge-terrain-page">
   <Breadcrumb items={[{label:'Thư viện 3D',to:'/thu-vien-3d'},{label:'Địa hình, đồng mức và lát cắt'}]}/>
   <header className="ge-terrain-header"><span className="ge-eyebrow">GEOEASY · ĐỌC ĐỊA HÌNH BẰNG DỮ KIỆN</span><h1>Một địa hình.<br/>Nhiều cách để hiểu.</h1><p>Xoay bề mặt, nhìn đường đồng mức, rồi đọc lát cắt. So hai tuyến cùng điểm đầu–cuối và giải thích lựa chọn bằng số liệu.</p><div className="ge-terrain-actions">{back&&<Link className="ge-button ge-button-primary" to={back}>← Trở lại bài đang học</Link>}<Link className="ge-button ge-button-quiet" to="/thu-vien-3d">Thư viện 3D</Link></div></header>
@@ -43,9 +43,9 @@ export function TerrainLearningPage(){
     <p className="ge-terrain-note">Các mốc nằm trên lưới cách nhau {data.spacing} m. X hướng đông, Y hướng bắc theo quy ước của mẫu; không là tọa độ địa lí thực.</p>
    </section>
    <section ref={viewport} className="ge-terrain-card" aria-labelledby="terrain-view-heading"><h2 id="terrain-view-heading">Bề mặt và đường đồng mức</h2>
-    <ModelPlaybackBar playing={playing} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} reducedMotion={reducedMotion} running={clock.running} label="Xoay chậm địa hình · Số liệu giữ nguyên"/>
-    <div className="ge-terrain-actions" role="group" aria-label="Cách xem địa hình"><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='3d'} onClick={()=>{if(error)setTerrainScene(()=>lazy(loadTerrainScene));setError(false);setView('3d');}}>Không gian 3D</button><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='map'} onClick={()=>setView('map')}>Bản đồ 2D</button></div>
-    {view==='3d'?<ModelSceneBoundary onError={failScene}><Suspense fallback={<p role="status">Đang mở địa hình…</p>}><TerrainScene data={data} contours={contours} routes={routes} exaggeration={exaggeration} showContours={showContours} frameRef={frame} orbit onPause={()=>setPlaying(false)} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} onError={failScene}/></Suspense></ModelSceneBoundary>:<div className="ge-terrain-scroll" role="region" tabIndex={0} aria-label="Bản đồ địa hình 2D"><TerrainMap data={data} contours={contours} routes={routes} a={a} b={b} showContours={showContours}/></div>}
+    <ModelPlaybackBar playing={playing} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} reducedMotion={reducedMotion} running={clock.running} available={sceneReady&&view==='3d'&&!error} unavailableMessage={view!=='3d'&&!error?'Chế độ 2D · Dùng sơ đồ và các nút điều khiển để quan sát.':undefined} label="Xoay chậm địa hình · Số liệu giữ nguyên"/>
+    <div className="ge-terrain-actions" role="group" aria-label="Cách xem địa hình"><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='3d'} onClick={()=>{if(view!=='3d'||error)setSceneReady(false);if(error)setTerrainScene(()=>lazy(loadTerrainScene));setError(false);setView('3d');}}>Không gian 3D</button><button type="button" className="ge-button ge-button-quiet" aria-pressed={view==='map'} onClick={()=>{setSceneReady(false);setView('map');}}>Bản đồ 2D</button></div>
+    {view==='3d'?<ModelSceneBoundary onError={failScene}><Suspense fallback={<p role="status">Đang mở địa hình…</p>}><TerrainScene data={data} contours={contours} routes={routes} exaggeration={exaggeration} showContours={showContours} frameRef={frame} orbit onPause={()=>setPlaying(false)} onToggle={()=>{if(!reducedMotion)setPlaying(v=>!v);}} onError={failScene} onReady={setSceneReady}/></Suspense></ModelSceneBoundary>:<div className="ge-terrain-scroll" role="region" tabIndex={0} aria-label="Bản đồ địa hình 2D"><TerrainMap data={data} contours={contours} routes={routes} a={a} b={b} showContours={showContours}/></div>}
     {error&&<p role="status">Chưa mở được 3D. Bản đồ, lát cắt và bảng vẫn dùng được; chọn Không gian 3D để thử lại.</p>}
     <p className="ge-terrain-note">Nét liền: tuyến thẳng · nét đứt: tuyến qua rìa phía nam · chấm đen: A, chấm nâu: B. Đồng mức được cắt từ cùng các tam giác tạo bề mặt.</p>
     <div className="ge-terrain-legend" aria-label="Màu cao độ">{[100,200,300,400,500,600].map(h=><span key={h}><i style={{background:terrainColor(h)}} aria-hidden="true"/>{h} m</span>)}</div>

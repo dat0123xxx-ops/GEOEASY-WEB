@@ -53,7 +53,7 @@ const PLAY_NOTES: Record<WeatherView, string> = {
   monsoon: 'Các chấm sáng di chuyển theo gió trong sơ đồ đang chọn. Dùng thanh mùa để so sánh hai trạng thái.',
 };
 
-export function WeatherPlayback({ state, onChange, reducedMotion,playing:controlled,onPlayingChange,viewport }: { state: EarthSceneState; onChange: Change; reducedMotion: boolean;playing?:boolean;onPlayingChange?:(value:boolean)=>void;viewport?:React.RefObject<HTMLElement|null> }) {
+export function WeatherPlayback({ state, onChange, reducedMotion,playing:controlled,onPlayingChange,viewport,enabled=true,onRunningChange }: { state: EarthSceneState; onChange: Change; reducedMotion: boolean;playing?:boolean;onPlayingChange?:(value:boolean)=>void;viewport?:React.RefObject<HTMLElement|null>;enabled?:boolean;onRunningChange?:(value:boolean)=>void }) {
   const weather = state.weather;
   const [localPlaying,setLocalPlaying]=useState(()=>!reducedMotion),playing=controlled??localPlaying,setPlaying=onPlayingChange??setLocalPlaying,elapsed=useRef(0);
   const settings=JSON.stringify([weather.view,weather.pressure,weather.hemisphere,weather.region,weather.thermal]),previousSettings=useRef(settings);
@@ -70,9 +70,11 @@ export function WeatherPlayback({ state, onChange, reducedMotion,playing:control
   useEffect(()=>{if(previousSettings.current!==settings){setPlaying(false);previousSettings.current=settings;}},[settings]);
   useEffect(()=>{if(reducedMotion)setPlaying(false);},[reducedMotion]);
   useEffect(()=>{if(phase<1)resumeAtEnd.current=false;else if(!loop){if(resumeAtEnd.current&&playing&&!reducedMotion)onChange(previous=>weather.view==='belts'?{...previous,weather:{...previous.weather,season:0}}:{...previous,progress:0});else setPlaying(false);}},[loop,phase]);
-  useAnimationClock({playing,reducedMotion,target:viewport??root,onFrame:seconds=>{elapsed.current+=seconds;if(elapsed.current<.1)return;const delta=elapsed.current;elapsed.current=0;onChange(previous=>{if(previous.weather.view==='belts')return {...previous,weather:{...previous.weather,season:Math.min(1,previous.weather.season+delta*.1)}};const next=previous.progress+delta*(loop?.13:.1);return {...previous,progress:loop?next%1:Math.min(1,next)};});}});
+  const {running}=useAnimationClock({playing,reducedMotion,enabled,target:viewport??root,onFrame:seconds=>{elapsed.current+=seconds;if(elapsed.current<.1)return;const delta=elapsed.current;elapsed.current=0;onChange(previous=>{if(previous.weather.view==='belts')return {...previous,weather:{...previous.weather,season:Math.min(1,previous.weather.season+delta*.1)}};const next=previous.progress+delta*(loop?.13:.1);return {...previous,progress:loop?next%1:Math.min(1,next)};});}});
+  useEffect(()=>{onRunningChange?.(running);},[running,onRunningChange]);
 
   const play = () => {
+    if(!enabled)return;
     if (playing) {
       setPlaying(false);
       return;
@@ -103,7 +105,7 @@ export function WeatherPlayback({ state, onChange, reducedMotion,playing:control
 
   return <section ref={root} className="ge-weather-playback" aria-label="Điều khiển khí áp và gió">
     <div className="ge-weather-playbar">
-      <button type="button" className="ge-button ge-button-primary" disabled={reducedMotion} aria-pressed={playing} onClick={play}>
+      <button type="button" className="ge-button ge-button-primary" disabled={reducedMotion||!enabled} aria-pressed={playing&&enabled&&!reducedMotion} onClick={play}>
         {playing ? <Pause size={15}/> : <Play size={15}/>}<span>{playing ? 'Tạm dừng' : 'Phát tiếp'}</span>
       </button>
       <button type="button" aria-label="Đặt lại diễn biến khí áp" onClick={reset}><RotateCcw size={16}/></button>

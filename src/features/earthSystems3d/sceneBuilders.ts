@@ -63,8 +63,10 @@ function buildSpheres(state:EarthSceneState,software:boolean):BuiltScene{
   const ocean=box(1.56,.225,2.05,'#3c96b9',.9,-.065);(ocean.material as THREE.MeshStandardMaterial).transparent=true;(ocean.material as THREE.MeshStandardMaterial).opacity=.84;water.add(ocean);
   for(let i=0;i<4;i++){const ripple=new THREE.Mesh(new THREE.TorusGeometry(.11+i*.065,.007,5,40),material('#9edbe2'));ripple.rotation.x=-Math.PI/2;ripple.scale.z=.6;ripple.position.set(.9,.054,-.15);water.add(ripple);}
   air.add(cloud(-.65,1.5,-.25,software),cloud(.8,1.17,-.7,software));
-  const airVolume=new THREE.Mesh(new THREE.BoxGeometry(3.4,1.8,2.05),new THREE.MeshBasicMaterial({color:'#80c0de',transparent:true,opacity:.035,depthWrite:false,side:THREE.BackSide}));airVolume.position.y=.95;if(!software)air.add(airVolume);
-  const edges=new THREE.LineSegments(new THREE.EdgesGeometry(airVolume.geometry),new THREE.LineBasicMaterial({color:'#80b4cf',transparent:true,opacity:.2}));edges.position.copy(airVolume.position);air.add(edges);
+  const airGeometry=new THREE.BoxGeometry(3.4,1.8,2.05);
+  if(!software){const airVolume=new THREE.Mesh(airGeometry,new THREE.MeshBasicMaterial({color:'#80c0de',transparent:true,opacity:.035,depthWrite:false,side:THREE.BackSide}));airVolume.position.y=.95;air.add(airVolume);}
+  const edges=new THREE.LineSegments(new THREE.EdgesGeometry(airGeometry),new THREE.LineBasicMaterial({color:'#80b4cf',transparent:true,opacity:.2}));edges.position.y=.95;air.add(edges);
+  if(software)airGeometry.dispose();
   for(const [x,z,scale] of [[-1.25,.45,1],[-.75,-.5,.85],[-.45,.5,.72],[-1.28,-.55,.68]]){
     const tree=new THREE.Group();tree.add(box(.055,.35,.055,'#785a3c',0,.23));const canopy=new THREE.Mesh(new THREE.ConeGeometry(.21,.55,10),material('#68a87c'));canopy.position.y=.65;tree.add(canopy);tree.scale.setScalar(scale);tree.position.set(x,.07,z);life.add(tree);
   }

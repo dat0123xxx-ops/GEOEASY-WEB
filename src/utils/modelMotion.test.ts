@@ -12,6 +12,35 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as typeof globalThis&{IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
 const save=(keys:string[])=>new Map(keys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]));
 const restore=(originals:Map<string,PropertyDescriptor|undefined>)=>{for(const [k,v]of originals)if(v)Object.defineProperty(globalThis,k,v);else Reflect.deleteProperty(globalThis,k);};
+
+test('the motion clock ignores a queued frame immediately after hide or leaving view, before React commits the pause',async()=>{
+ const originals=save(['document','IntersectionObserver','requestAnimationFrame','cancelAnimationFrame']);
+ const listeners=new Map<string,()=>void>(),frames=new Map<number,(time:number)=>void>(),observers:any[]=[],deltas:number[]=[];let nextId=0,tree:any;
+ const doc={hidden:false,addEventListener:(key:string,callback:()=>void)=>listeners.set(key,callback),removeEventListener:(key:string)=>listeners.delete(key)};
+ Object.defineProperties(globalThis,{
+  document:{configurable:true,value:doc},
+  IntersectionObserver:{configurable:true,value:class{callback:any;constructor(callback:any){this.callback=callback;observers.push(this);}observe(){}disconnect(){}}},
+  requestAnimationFrame:{configurable:true,value:(callback:(time:number)=>void)=>{frames.set(++nextId,callback);return nextId;}},
+  cancelAnimationFrame:{configurable:true,value:(id:number)=>frames.delete(id)},
+ });
+ function Harness(){const target=useRef<HTMLElement>(null);useAnimationClock({playing:true,reducedMotion:false,target,onFrame:dt=>deltas.push(dt)});return React.createElement('section',{ref:target});}
+ const fire=(time:number)=>{const pending=[...frames.values()];frames.clear();pending.forEach(callback=>callback(time));};
+ try{
+  await act(async()=>{tree=create(React.createElement(Harness),{createNodeMock:()=>({})});});
+  await act(async()=>fire(0));await act(async()=>fire(40));assert.equal(deltas.length,1);
+  // Both events share one task: the old RAF runs before the React effect can cancel it.
+  await act(async()=>{doc.hidden=true;listeners.get('visibilitychange')!();fire(80);});
+  assert.equal(deltas.length,1,'hidden time must not advance even one queued simulation step');assert.equal(frames.size,0);
+  await act(async()=>{doc.hidden=false;listeners.get('visibilitychange')!();});
+  await act(async()=>fire(100000));await act(async()=>fire(100040));assert.equal(deltas.length,2);assert.equal(deltas[1],.04);
+  await act(async()=>{observers[0].callback([{isIntersecting:false}]);fire(100080);});
+  assert.equal(deltas.length,2,'leaving view must suppress the already queued frame');assert.equal(frames.size,0);
+  await act(async()=>observers[0].callback([{isIntersecting:true}]));
+  await act(async()=>fire(200000));await act(async()=>fire(200040));assert.equal(deltas.length,3);assert.equal(deltas[2],.04);
+  await act(async()=>tree.unmount());tree=null;
+  observers[0].callback([{isIntersecting:true}]);assert.equal(frames.size,0);
+ }finally{if(tree)await act(async()=>tree.unmount());restore(originals);}
+});
 test('completed restored processes restart once on entry, while a manual seek to the end stays paused',async()=>{
  for(const module of ['plates','atmosphere'] as const){let latest:any,tree:any;
   function Harness(){const [state,setState]=useState(()=>({...createEarthState(module,module==='plates'?'collision':'formation'),progress:1}));latest=state;return React.createElement(module==='plates'?TectonicPlayback:WeatherPlayback,{state,onChange:setState,reducedMotion:false});}

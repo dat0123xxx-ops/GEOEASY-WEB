@@ -7,17 +7,17 @@ import {FeedbackContext} from '../components/ui/InteractionFeedback';
 const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 (globalThis as typeof globalThis&{IS_REACT_ACT_ENVIRONMENT:boolean}).IS_REACT_ACT_ENVIRONMENT=true;
 const hook=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:url.endsWith('/SolarScene.tsx')?{
- format:'module',shortCircuit:true,source:`import React,{useEffect} from 'react';export function SolarScene(props){const f=globalThis.__solarUi;f.error=props.onError;useEffect(()=>{f.mounted++;return()=>f.unmounted++;},[]);return React.createElement('div',{'data-fixture':'scene'});}`,
+ format:'module',shortCircuit:true,source:`import React,{useEffect} from 'react';export function SolarScene(props){const f=globalThis.__solarUi;f.error=props.onError;f.ready=props.onReady;useEffect(()=>{f.mounted++;if(f.autoReady)props.onReady?.();return()=>f.unmounted++;},[]);return React.createElement('div',{'data-fixture':'scene'});}`,
 }:next(url,context)});
 const {SolarLearningPage}=await import('../features/solarLearning/SolarLearningPage');
 after(()=>hook.deregister());
 const textOf=(n:any):string=>typeof n==='string'?n:(n.children??[]).map(textOf).join('');
 
-async function fixture(reducedMotion=false){
+async function fixture(reducedMotion=false,autoReady=true){
  const keys=['document','IntersectionObserver','requestAnimationFrame','cancelAnimationFrame','__solarUi'];
  const original=new Map(keys.map(key=>[key,Object.getOwnPropertyDescriptor(globalThis,key)]));
  const listeners=new Map<string,()=>void>(),frames=new Map<number,(time:number)=>void>();let frameId=0;
- const scene={mounted:0,unmounted:0,error:null as null|(()=>void)},observer={callback:null as any,disconnects:0};
+ const scene={mounted:0,unmounted:0,autoReady,error:null as null|(()=>void),ready:null as null|(()=>void)},observer={callback:null as any,disconnects:0};
  const doc={hidden:false,addEventListener:(key:string,callback:()=>void)=>listeners.set(key,callback),removeEventListener:(key:string)=>listeners.delete(key)};
  Object.defineProperties(globalThis,{
   document:{configurable:true,value:doc},__solarUi:{configurable:true,value:scene},
@@ -52,6 +52,25 @@ test('solar playback pauses offscreen and on hidden tabs and cleans timers/liste
   await f.visible(true);await f.tick(50000);
   assert(f.tree.root.findByProps({id:'solar-hour'}).props.value<13,'resume must not jump by time spent offscreen');
   await f.hide();assert.equal(f.frames.size,0);assert(f.button('Phát tiếp'));
+ }finally{await f.close();}
+});
+test('Solar waits for the first usable 3D frame and keeps playback stopped after a failed scene until an explicit view choice',async()=>{
+ const f=await fixture(false,false);
+ const value=(id:string)=>f.tree.root.findByProps({id}).props.value;
+ try{
+  assert.equal(f.frames.size,0);assert(f.button('Tạm dừng').props.disabled);
+  await f.tick(10000);assert.equal(value('solar-hour'),12);assert.equal(value('solar-orbit'),0);
+  await act(async()=>f.scene.ready!());assert.equal(f.frames.size,1);
+  await f.tick(20000);await f.tick(20100);assert(value('solar-orbit')>0);
+  await act(async()=>f.scene.error!());const failedHour=value('solar-hour');
+  assert.equal(f.frames.size,0);assert(f.button('Phát tiếp').props.disabled);
+  await f.tick(60000);assert.equal(value('solar-hour'),failedHour);
+  await f.click('Không gian 3D');assert(f.button('Phát tiếp').props.disabled);assert.equal(f.frames.size,0);
+  await act(async()=>f.scene.ready!());assert.equal(f.frames.size,0,'Retry must retain the paused state');
+  await f.click('Phát tiếp');await f.tick(70000);await f.tick(70100);assert(value('solar-hour')>failedHour);
+  await act(async()=>f.scene.error!());assert(f.button('Phát tiếp').props.disabled);
+  await f.click('Sơ đồ 2D');await f.click('Phát tiếp');await f.tick(80000);await f.tick(80100);
+  assert(value('solar-hour')>failedHour,'Choosing the visible 2D diagram explicitly permits its animation');
  }finally{await f.close();}
 });
 test('reduced motion stops playback and leaves step controls and the same data usable',async()=>{

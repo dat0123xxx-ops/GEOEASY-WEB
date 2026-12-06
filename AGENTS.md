@@ -398,3 +398,12 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 -21ảnh WebP/1.108.434byte,8SVG/40.700byte. Giữ ATTRIBUTION.json/NOTICE và giấy phép từng ảnh; không cấp lại bằng license ứng dụng. Bản gốc/HTML nguồn/PNG QA nằm ngoài dist. SVG gốc có title/desc/giới hạn, không nhúng script/nguồn ngoài.
 -544tests/typecheck/11postreview đạt; illustrationProtectedInputs đóng băng bank/curriculum/hierarchy/baseline/lockfile ởab0f73b. Chỉ68model mới có illustrationLessonFingerprints;128model giữ fingerprint v91. Ngày nội dung mới06/12 không đổi inquiry.updatedAt05/12/revision/gateanswers hoặc lịch sử Storage.
 - Chưa browser/device/teacher acceptance; không tự chốt U109/U110/V1/22of24/calibration/Cloudflare. Chỉ GitHub GEOEASY-WEB/main, giữ Site/audience hiện có.
+
+
+## Rà 9 mô hình 3D — 06/12/2026
+
+- Đọc handoff/MODEL_3D_REVIEW_2026-12-06.md/evidence. Sửa runtime/camera/ánh sáng/picking/readiness/disposal; giữ public/assets, science/math/data/routes/Storage và9model/33bài/42links. GLB nguyên bản/calibration unverified, không tự chốt device/academic/U109U110/V1/22of24.
+- Mọi scene báo ready chỉ sau kích thước dương + render đầu thành công, hạ ready trên lỗi/cleanup/host0; parent clock/bar/globalSpace phải guard availability. Đọc2D/bước thủ công không phụ thuộc WebGL; retry giữ giá trị và ý định dừng. ModelPlaybackBar available/unavailableMessage/running phản ánh đúng thực tế.
+- Solar nguồn sáng ở tâm Sun, skipfit0; globe tap dùng gesture move/cancel/lostcapture+holdguard, tween active dt; cảnh ẩn không cộng thời gian. Sharedclock visibleNow guards queuedRAF trước React commit.
+- Terrain resize giữ hướng/tâm/zoom, pendingFit khi đổi exaggeration lúc host0; tránh render trùng/no-op. Cache nước không đổi D8/cân bằng/bề mặt, dynamicrain/flow không cull theo bounds cũ. Subduction giữ geometry/attributes/mảng, cập nhật drawRange/normal/bounds tương đương extrusion cũ; dispose đúng ownership.
+-574tests/typecheck đạt; 298protectedfiles giữ. Scene inventory CPU/GLB không là screenshot/GPU/FPS. Dùng Blender animation/asset-optimization/qa-review phù hợp, không đưa lại asset-export hay “ship visual” khi chưa có evidence ảnh/device. Browser/CUA hiện thiếu, không cài/điều khiển vòng ngoài.

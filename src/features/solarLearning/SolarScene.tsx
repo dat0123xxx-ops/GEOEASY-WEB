@@ -4,26 +4,28 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createSolarObjects} from './solarSceneObjects';
 import type {SolarConfig} from './solarGeometry';
 
-export function SolarScene({config,onError,onInteract,onToggle}:{config:SolarConfig;onError:()=>void;onInteract?:()=>void;onToggle?:()=>void}){
+export function SolarScene({config,onError,onInteract,onToggle,onReady}:{config:SolarConfig;onError:()=>void;onInteract?:()=>void;onToggle?:()=>void;onReady?:()=>void}){
  const host=useRef<HTMLDivElement>(null),update=useRef<(c:SolarConfig)=>void>(()=>{}),latest=useRef(config),error=useRef(onError);
  const viewpoint=useRef<(view:'whole'|'earth'|'left'|'right'|'in'|'out')=>void>(()=>{});
  latest.current=config;error.current=onError;
- const motion=useRef({onInteract,onToggle});motion.current={onInteract,onToggle};
+ const motion=useRef({onInteract,onToggle,onReady});motion.current={onInteract,onToggle,onReady};
  useEffect(()=>{
   const target=host.current!;
-  let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,resize:ResizeObserver|undefined,closed=false,focusEarth=false;
+  let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,resize:ResizeObserver|undefined,closed=false,focusEarth=false,ready=false,lastWidth=0,lastHeight=0;
   const objects=createSolarObjects(),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,80);
   camera.position.set(1.4,6.4,10.5);scene.add(objects.group);
   const render=()=>{if(!closed)renderer?.render(scene,camera);};
   const fit=()=>{
    if(closed)return;
-   const w=Math.max(1,target.clientWidth),h=Math.max(1,target.clientHeight);
+   const w=target.clientWidth,h=target.clientHeight;if(w<=0||h<=0)return;
    camera.aspect=w/h;camera.updateProjectionMatrix();
-   if(controls){const offset=camera.position.clone().sub(controls.target),needed=(focusEarth ? .82 : 5)/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1));if(offset.length()<needed){camera.position.copy(controls.target).add(offset.setLength(needed));controls.update();}}
+   if(controls&&(w!==lastWidth||h!==lastHeight)){const offset=camera.position.clone().sub(controls.target),needed=(focusEarth ? .82 : 5)/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1));if(offset.length()<needed){camera.position.copy(controls.target).add(offset.setLength(needed));controls.update();}}
+   lastWidth=w;lastHeight=h;
    const dpr=Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(1800000/(w*h)));
    renderer?.setPixelRatio(dpr);renderer?.setSize(w,h,false);render();
+   if(renderer&&!ready){ready=true;motion.current.onReady?.();}
   };
-  const whole=()=>{focusEarth=false;controls?.target.set(0,0,0);if(controls){controls.minDistance=2;controls.maxDistance=48;}camera.position.set(1.4,6.4,10.5).normalize().multiplyScalar(Math.max(13,5/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1))));controls?.update();render();};
+  const whole=()=>{focusEarth=false;controls?.target.set(0,0,0);if(controls){controls.minDistance=2;controls.maxDistance=48;}if(target.clientWidth<=0||target.clientHeight<=0)return;camera.position.set(1.4,6.4,10.5).normalize().multiplyScalar(Math.max(13,5/(Math.tan(Math.PI/9)*Math.min(camera.aspect,1))));controls?.update();render();};
   const zoom=(scale:number)=>{if(!controls)return;const offset=camera.position.clone().sub(controls.target).multiplyScalar(scale).clampLength(controls.minDistance,controls.maxDistance);camera.position.copy(controls.target).add(offset);controls.update();render();};
   const key=(event:KeyboardEvent)=>{
    if(event.altKey||event.ctrlKey||event.metaKey)return;

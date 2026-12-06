@@ -38,23 +38,29 @@ const near=(a:number,b:number)=>assert(Math.abs(a-b)<1e-8,`${a} != ${b}`);
 test('zoom buttons and keys reach the expanded bounds and follow the orbit relative to Earth',async()=>{
  const globals=['window','ResizeObserver','__solarCamera'],original=new Map(globals.map(key=>[key,Object.getOwnPropertyDescriptor(globalThis,key)]));
  const keys=new Map<string,(event:any)=>void>(),windowListeners=new Map(),state:any={controls:null,renderer:null,resize:null};
- const host={clientWidth:800,clientHeight:440,append(){}};
+ const host={clientWidth:0,clientHeight:440,append(){}};
  state.canvas={setAttribute(){},addEventListener:(key:string,handler:any)=>keys.set(key,handler),removeEventListener:(key:string)=>keys.delete(key),remove(){}};
  Object.defineProperties(globalThis,{
   __solarCamera:{configurable:true,value:state},
   window:{configurable:true,value:{devicePixelRatio:1,addEventListener:(key:string,handler:any)=>windowListeners.set(key,handler),removeEventListener:(key:string)=>windowListeners.delete(key)}},
   ResizeObserver:{configurable:true,value:class{constructor(callback:any){state.resize=callback;}observe(){}disconnect(){state.disconnected=true;}}},
  });
- let tree:any,failures=0,toggles=0,interactions=0;
+ let tree:any,failures=0,toggles=0,interactions=0,ready=0;
  const distance=()=>state.controls.camera.position.distanceTo(state.controls.target);
  const click=async(label:string,count=1)=>{const b=tree.root.findAllByType('button').find((n:any)=>textOf(n)===label);assert(b);await act(async()=>{for(let i=0;i<count;i++)b.props.onClick();});};
  try{
-  await act(async()=>{tree=create(React.createElement(SolarScene,{config:DEFAULT_SOLAR_CONFIG,onError(){failures++;},onToggle(){toggles++;},onInteract(){interactions++;}}),{createNodeMock:()=>host});});
+  await act(async()=>{tree=create(React.createElement(SolarScene,{config:DEFAULT_SOLAR_CONFIG,onReady(){ready++;},onError(){failures++;},onToggle(){toggles++;},onInteract(){interactions++;}}),{createNodeMock:()=>host});});
+  assert.equal(ready,0,'A zero-width host must wait for a measurable frame');
+  assert(distance()<24,'A hidden host must not push the camera to its far zoom bound');
+  host.clientWidth=800;state.resize();assert.equal(ready,1);
+  near(distance(),5/Math.tan(Math.PI/9));
   keys.get('keydown')!({key:' ',preventDefault(){}});keys.get('keydown')!({key:' ',repeat:true,preventDefault(){}});assert.equal(toggles,1);
   assert.equal(failures,0);assert.equal(state.controls.minDistance,2);assert.equal(state.controls.maxDistance,48);
   await click('Phóng to',30);assert(interactions>0);near(distance(),2);await click('Thu nhỏ',30);near(distance(),48);
   await click('Xem Trái Đất');near(distance(),2.3);assert.equal(state.controls.minDistance,.95);
   await click('Phóng to',30);near(distance(),.95);assert(distance()>.7+.1,'camera stays beyond the Earth surface and near plane');
+  host.clientWidth=0;state.resize();near(distance(),.95);
+  host.clientWidth=800;state.resize();near(distance(),.95);assert.equal(ready,1,'Hiding and revealing the same viewport preserves user zoom');
   const offset=state.controls.camera.position.clone().sub(state.controls.target);
   await act(async()=>tree.update(React.createElement(SolarScene,{config:{...DEFAULT_SOLAR_CONFIG,orbitDeg:90},onError(){failures++;}})));
   near(state.controls.target.x,0);near(state.controls.target.z,4);

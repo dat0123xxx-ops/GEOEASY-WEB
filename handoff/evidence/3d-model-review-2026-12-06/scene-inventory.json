@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-06",
+  "base": "d74eba5",
+  "method": "Static CPU factory inventory and GLB JSON accessors. Deduplicated by object identity within each scene. No renderer/GPU created. Not draw calls, FPS, visual QA, peak mode bounds, or exact GPU memory.",
+  "library": {
+    "ids": [
+      "orographic",
+      "watershed",
+      "terrain",
+      "sun-earth",
+      "structure",
+      "spheres",
+      "plates",
+      "atmosphere",
+      "globe"
+    ],
+    "modelCount": 9,
+    "linkedLessonCount": 33,
+    "associations": 42,
+    "expectedPreserved": true,
+    "allModelsInventoried": true
+  },
+  "models": [
+    {
+      "id": "structure",
+      "configuration": {
+        "state": {
+          "module": "structure",
+          "selected": "crust",
+          "cutaway": true,
+          "peel": 0,
+          "spheres": [
+            "lithosphere",
+            "atmosphere",
+            "hydrosphere",
+            "soil",
+            "biosphere"
+          ],
+          "interaction": "",
+          "plateView": "globe",
+          "boundary": "all",
+          "progress": 0.45,
+          "tectonicScenario": "collision",
+          "tectonicFeature": "",
+          "weather": {
+            "view": "formation",
+            "pressure": "low",
+            "hemisphere": "north",
+            "thermal": "warm",
+            "season": 0,
+            "region": "southeast-asia",
+            "centerShift": 0,
+            "feature": ""
+          }
+        },
+        "software": false
+      },
+      "status": "computed_cpu",
+      "objects": 17,
+      "meshObjects": 12,
+      "lineObjects": 0,
+      "pointObjects": 0,
+      "wideLineObjects": 0,
+      "uniqueGeometries": 12,
+      "uniqueMaterials": 8,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 37888,
+      "meshTrianglesInstances": 37888,
+      "meshTrianglesVisible": 37888,
+      "lineSegments": 0,
+      "pointVertices": 0,
+      "geometryAttributeBytes": 860672,
+      "textureCaveat": "Canvas context absent: full geometry counted, runtime 2048×1024 land texture not created/measured"
+    },
+    {
+      "id": "spheres",
+      "configuration": {
+        "state": {
+          "module": "spheres",
+          "selected": "atmosphere",
+          "cutaway": true,
+          "peel": 0,
+          "spheres": [
+            "lithosphere",
+            "atmosphere",
+            "hydrosphere",
+            "soil",
+            "biosphere"
+          ],
+          "interaction": "",
+          "plateView": "globe",
+          "boundary": "all",
+          "progress": 0.45,
+          "tectonicScenario": "collision",
+          "tectonicFeature": "",
+          "weather": {
+            "view": "formation",
+            "pressure": "low",
+            "hemisphere": "north",
+            "thermal": "warm",
+            "season": 0,
+            "region": "southeast-asia",
+            "centerShift": 0,
+            "feature": ""
+          }
+        },
+        "software": false
+      },
+      "status": "computed_cpu",
+      "objects": 43,
+      "meshObjects": 30,
+      "lineObjects": 1,
+      "pointObjects": 0,
+      "wideLineObjects": 0,
+      "uniqueGeometries": 31,
+      "uniqueMaterials": 31,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 7016,
+      "meshTrianglesInstances": 7016,
+      "meshTrianglesVisible": 7016,
+      "lineSegments": 12,
+      "pointVertices": 0,
+      "geometryAttributeBytes": 197584
+    },
+    {
+      "id": "plates",
+      "configuration": {
+        "state": {
+          "module": "plates",
+          "selected": "",
+          "cutaway": true,
+          "peel": 0,
+          "spheres": [
+            "lithosphere",
+            "atmosphere",
+            "hydrosphere",
+            "soil",
+            "biosphere"
+          ],
+          "interaction": "",
+          "plateView": "globe",
+          "boundary": "all",
+          "progress": 0.45,
+          "tectonicScenario": "collision",
+          "tectonicFeature": "",
+          "weather": {
+            "view": "formation",
+            "pressure": "low",
+            "hemisphere": "north",
+            "thermal": "warm",
+            "season": 0,
+            "region": "southeast-asia",
+            "centerShift": 0,
+            "feature": ""
+          }
+        },
+        "software": false
+      },
+      "status": "computed_cpu",
+      "objects": 6,
+      "meshObjects": 1,
+      "lineObjects": 0,
+      "pointObjects": 0,
+      "wideLineObjects": 4,
+      "uniqueGeometries": 5,
+      "uniqueMaterials": 5,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 9216,
+      "meshTrianglesInstances": 9216,
+      "meshTrianglesVisible": 9216,
+      "lineSegments": 4548,
+      "pointVertices": 0,
+      "geometryAttributeBytes": 353712,
+      "textureCaveat": "Canvas context absent: full geometry counted, runtime 2048×1024 land texture not created/measured"
+    },
+    {
+      "id": "atmosphere",
+      "configuration": {
+        "state": {
+          "module": "atmosphere",
+          "selected": "",
+          "cutaway": true,
+          "peel": 0,
+          "spheres": [
+            "lithosphere",
+            "atmosphere",
+            "hydrosphere",
+            "soil",
+            "biosphere"
+          ],
+          "interaction": "",
+          "plateView": "globe",
+          "boundary": "all",
+          "progress": 0,
+          "tectonicScenario": "collision",
+          "tectonicFeature": "",
+          "weather": {
+            "view": "formation",
+            "pressure": "low",
+            "hemisphere": "north",
+            "thermal": "warm",
+            "season": 0,
+            "region": "southeast-asia",
+            "centerShift": 0,
+            "feature": ""
+          }
+        },
+        "software": false
+      },
+      "status": "computed_cpu",
+      "objects": 47,
+      "meshObjects": 42,
+      "lineObjects": 2,
+      "pointObjects": 0,
+      "wideLineObjects": 0,
+      "uniqueGeometries": 5,
+      "uniqueMaterials": 6,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 192,
+      "meshTrianglesInstances": 6744,
+      "meshTrianglesVisible": 5400,
+      "lineSegments": 24,
+      "pointVertices": 0,
+      "geometryAttributeBytes": 7008
+    },
+    {
+      "id": "sun-earth",
+      "configuration": {
+        "orbitDeg": 0,
+        "tiltDeg": 23.5,
+        "latitudeDeg": 35,
+        "solarHour": 12
+      },
+      "status": "computed_cpu",
+      "objects": 21,
+      "meshObjects": 3,
+      "lineObjects": 13,
+      "pointObjects": 0,
+      "wideLineObjects": 0,
+      "uniqueGeometries": 16,
+      "uniqueMaterials": 16,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 3224,
+      "meshTrianglesInstances": 3224,
+      "meshTrianglesVisible": 3224,
+      "lineSegments": 1185,
+      "pointVertices": 0,
+      "geometryAttributeBytes": 92440
+    },
+    {
+      "id": "terrain",
+      "configuration": {
+        "dataset": "hill",
+        "interval": 100,
+        "aIndex": 21,
+        "bIndex": 27
+      },
+      "status": "computed_cpu",
+      "objects": 8,
+      "meshObjects": 3,
+      "lineObjects": 4,
+      "pointObjects": 0,
+      "wideLineObjects": 0,
+      "uniqueGeometries": 7,
+      "uniqueMaterials": 7,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 408,
+      "meshTrianglesInstances": 408,
+      "meshTrianglesVisible": 408,
+      "lineSegments": 68,
+      "pointVertices": 0,
+      "geometryAttributeBytes": 20492
+    },
+    {
+      "id": "watershed",
+      "configuration": {
+        "basin": "west",
+        "raining": true
+      },
+      "status": "computed_cpu",
+      "objects": 10,
+      "meshObjects": 1,
+      "lineObjects": 7,
+      "pointObjects": 1,
+      "wideLineObjects": 0,
+      "uniqueGeometries": 9,
+      "uniqueMaterials": 9,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 288,
+      "meshTrianglesInstances": 288,
+      "meshTrianglesVisible": 288,
+      "lineSegments": 112,
+      "pointVertices": 18,
+      "geometryAttributeBytes": 40540
+    },
+    {
+      "id": "orographic",
+      "configuration": {
+        "wind": "west-east",
+        "moisture": "rich",
+        "height": 1500,
+        "precipitation": true,
+        "step": 0
+      },
+      "status": "computed_cpu",
+      "objects": 13,
+      "meshObjects": 6,
+      "lineObjects": 5,
+      "pointObjects": 0,
+      "wideLineObjects": 0,
+      "uniqueGeometries": 8,
+      "uniqueMaterials": 6,
+      "uniqueTextures": 0,
+      "meshTrianglesUnique": 568,
+      "meshTrianglesInstances": 1072,
+      "meshTrianglesVisible": 400,
+      "lineSegments": 31,
+      "pointVertices": 0,
+      "geometryAttributeBytes": 20896
+    },
+    {
+      "id": "globe",
+      "status": "computed_glb_json",
+      "scope": "GLB asset only; runtime grid and landmark overlays excluded",
+      "file": "public/assets/geoeasy/earth.glb",
+      "bytes": 22669004,
+      "sha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+      "baselineSha256": "d16a9e05c6d8b8d66cf66edc560bd8f012e6480b2873a30f06086d0e13b689fa",
+      "baselineMatches": true,
+      "meshDefinitions": 1,
+      "meshNodes": 1,
+      "primitiveDefinitions": 1,
+      "trianglesMeshDefinitions": 5888,
+      "trianglesMeshNodes": 5888,
+      "materials": 1,
+      "textures": 1,
+      "images": 1,
+      "accessors": 4
+    }
+  ],
+  "budgetConclusion": "GLB geometry/textures/file bytes unchanged from baseline SHA. Procedural defaults inventoried without increasing assets or changing source. This inventory establishes a measured static baseline, not a universal quality preset."
+}

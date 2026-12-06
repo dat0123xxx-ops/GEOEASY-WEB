@@ -12,14 +12,15 @@ import {getMonsoonRegion} from '../../content/atmosphere';
 import {thermalColumns} from '../../utils/atmosphere';
 import {tectonicFrame} from '../../utils/tectonicProcesses';
 import {clearSceneMomentum,createSceneTapGesture} from '../../utils/earthSceneInteractions';
+import {visibleSceneTarget} from './sceneSelection';
 
 export interface EarthSceneHandle {zoom:(inward:boolean)=>void;rotate:(horizontal:number,vertical?:number)=>void;reset:()=>void;}
-interface Props {state:EarthSceneState;autoRotate:boolean;reducedMotion:boolean;onSelect:(id:string)=>void;onBoundary:(id:string)=>void;onPause:()=>void;onTogglePlayback?:()=>void;}
-interface Runtime {scene:THREE.Scene;camera:THREE.PerspectiveCamera;renderer:THREE.WebGLRenderer|SVGRenderer;software:boolean;controls:OrbitControls;built:BuiltScene|null;stateKey?:string;requestDraw:()=>void;reset:()=>void;}
+interface Props {state:EarthSceneState;autoRotate:boolean;reducedMotion:boolean;onSelect:(id:string)=>void;onBoundary:(id:string)=>void;onPause:()=>void;onTogglePlayback?:()=>void;onAvailabilityChange?:(value:boolean)=>void;onRunningChange?:(value:boolean)=>void;}
+interface Runtime {scene:THREE.Scene;camera:THREE.PerspectiveCamera;renderer:THREE.WebGLRenderer|SVGRenderer;software:boolean;controls:OrbitControls;built:BuiltScene|null;stateKey?:string;available:boolean;failed:boolean;setAvailable:(value:boolean)=>void;syncActivity:()=>void;requestDraw:()=>void;reset:()=>void;}
 
-export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause,onTogglePlayback},ref){
-  const host=useRef<HTMLDivElement>(null),runtime=useRef<Runtime|null>(null),current=useRef({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause,onTogglePlayback});
-  current.current={state,autoRotate,reducedMotion,onSelect,onBoundary,onPause,onTogglePlayback};
+export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause,onTogglePlayback,onAvailabilityChange,onRunningChange},ref){
+  const host=useRef<HTMLDivElement>(null),runtime=useRef<Runtime|null>(null),current=useRef({state,autoRotate,reducedMotion,onSelect,onBoundary,onPause,onTogglePlayback,onAvailabilityChange,onRunningChange});
+  current.current={state,autoRotate,reducedMotion,onSelect,onBoundary,onPause,onTogglePlayback,onAvailabilityChange,onRunningChange};
   const labelNodes=useRef<Record<string,HTMLElement|null>>({}),[labels,setLabels]=useState<SceneLabel[]>([]),[error,setError]=useState(''),[attempt,setAttempt]=useState(0),[ready,setReady]=useState(false);
   const [backend,setBackend]=useState<'webgl'|'vector'>('webgl');
   useImperativeHandle(ref,()=>({
@@ -31,22 +32,24 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
   useEffect(()=>{
     const container=host.current;if(!container)return;
     let renderer:THREE.WebGLRenderer|SVGRenderer,software=false;
-    setError('');setReady(false);
+    setError('');setReady(false);current.current.onAvailabilityChange?.(false);current.current.onRunningChange?.(false);
     try{const candidate=document.createElement('canvas'),context=candidate.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power'});if(!context)throw new Error('WebGL unavailable');renderer=new THREE.WebGLRenderer({canvas:candidate,context,alpha:true,antialias:true,powerPreference:'low-power'});}catch{try{renderer=new SVGRenderer();renderer.setQuality('high');renderer.setPrecision(2);renderer.setClearColor(new THREE.Color('#102b40'),1);software=true;}catch{setError('Trình duyệt chưa mở được mô hình 3D. Em vẫn có thể đọc chú giải và tự kiểm tra ở phần bên cạnh.');current.current.onPause();return;}}
     setBackend(software?'vector':'webgl');renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.7));renderer.outputColorSpace=THREE.SRGBColorSpace;if(renderer instanceof THREE.WebGLRenderer){renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;}
     const canvas=renderer.domElement;canvas.setAttribute('aria-label','Mô hình 3D tương tác. Kéo để xoay, chụm hoặc dùng các nút để phóng to. Khi vùng này có tiêu điểm, dùng phím mũi tên, dấu cộng, dấu trừ và Home.');canvas.setAttribute('role','img');canvas.tabIndex=0;container.appendChild(canvas);
     const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,80),controls=new OrbitControls(camera,canvas as unknown as HTMLElement);
     controls.enablePan=false;controls.enableDamping=!current.current.reducedMotion;controls.dampingFactor=.09;controls.minDistance=3;controls.maxDistance=18;controls.autoRotateSpeed=.65;controls.target.set(0,0,0);
     scene.add(new THREE.AmbientLight('#d9eaf2',software?.65:1.65));const light=new THREE.DirectionalLight('#fff0dd',software?.8:2.1);light.position.set(4,6,8);scene.add(light);const fill=new THREE.DirectionalLight('#8bb8e0',software?.25:.9);fill.position.set(-5,2,-4);scene.add(fill);
-    let frame:number|null=null,disposed=false,visible=true,lastDraw=0,lastMotion:number|null=null;
+    let frame:number|null=null,disposed=false,visible=true,available=false,sized=false,lastDraw=0,lastMotion:number|null=null;
+    const syncActivity=()=>{if(!disposed)current.current.onRunningChange?.(available&&controls.autoRotate&&!current.current.reducedMotion&&visible&&!document.hidden);};
+    const setAvailable=(value:boolean)=>{value=value&&sized;available=value;if(runtime.current)runtime.current.available=value;controls.autoRotate=value&&current.current.autoRotate&&!current.current.reducedMotion;if(!value){if(frame!==null)cancelAnimationFrame(frame);frame=null;lastMotion=null;}current.current.onAvailabilityChange?.(value);syncActivity();if(value)requestDraw();};
     const positionLabels=()=>{
       const built=runtime.current?.built;if(!built)return;
       for(const label of built.labels){const node=labelNodes.current[label.id];if(!node)continue;const world=label.point.clone().applyMatrix4(built.root.matrixWorld),point=world.clone().project(camera),facing=(!label.onGlobe||world.clone().normalize().dot(camera.position.clone().normalize())>.17)&&(!label.normal||label.normal.dot(camera.position.clone().sub(world).normalize())>.04);
         node.style.visibility=facing&&point.z>-1&&point.z<1&&Math.abs(point.x)<.94&&Math.abs(point.y)<.9?'visible':'hidden';node.style.left=`${(point.x+1)/2*100}%`;node.style.top=`${(1-point.y)/2*100}%`;
       }
     };
-    const draw=(now:number)=>{frame=null;if(disposed||!visible||document.hidden){lastMotion=null;return;}if(controls.autoRotate&&now-lastDraw<(software?60:1000/30)){requestDraw();return;}lastDraw=now;const delta=lastMotion===null?0:Math.min((now-lastMotion)/1000,.1);lastMotion=now;controls.update(delta);renderer.render(scene,camera);positionLabels();if(controls.autoRotate)requestDraw();};
-    const requestDraw=()=>{if(frame===null&&!disposed&&visible&&!document.hidden)frame=requestAnimationFrame(draw);};
+    const draw=(now:number)=>{frame=null;if(disposed||!available||!visible||document.hidden){lastMotion=null;return;}if(controls.autoRotate&&now-lastDraw<(software?60:1000/30)){requestDraw();return;}lastDraw=now;const delta=lastMotion===null?0:Math.min((now-lastMotion)/1000,.1);lastMotion=now;controls.update(delta);renderer.render(scene,camera);positionLabels();if(controls.autoRotate)requestDraw();};
+    const requestDraw=()=>{if(frame===null&&!disposed&&available&&visible&&!document.hidden)frame=requestAnimationFrame(draw);};
     const reset=()=>{
       clearSceneMomentum(controls);
       const s = current.current.state;
@@ -70,28 +73,29 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
       const distance = fit / Math.min(1, camera.aspect);
       camera.position.copy(direction.normalize().multiplyScalar(Math.min(distance,16)));controls.target.set(0,0,0);controls.update();requestDraw();
     };
-    runtime.current={scene,camera,renderer,software,controls,built:null,requestDraw,reset};
+    runtime.current={scene,camera,renderer,software,controls,built:null,available:false,failed:false,setAvailable,syncActivity,requestDraw,reset};
     let previousFit=0;
-    const resize=()=>{const width=container.clientWidth,height=container.clientHeight;if(!width||!height)return;camera.aspect=width/height;const nextFit=Math.min(6.55/Math.min(1,camera.aspect),16);if(previousFit&&camera.position.length())camera.position.setLength(THREE.MathUtils.clamp(camera.position.length()*nextFit/previousFit,controls.minDistance,controls.maxDistance));previousFit=nextFit;camera.updateProjectionMatrix();controls.update();renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(1800000/(width*height))));renderer.setSize(width,height);runtime.current?.built?.wideLines.forEach(material=>material.resolution.set(width,height));requestDraw();};
+    const resize=()=>{const width=container.clientWidth,height=container.clientHeight;sized=width>0&&height>0;if(!sized){setAvailable(false);return;}camera.aspect=width/height;const nextFit=Math.min(6.55/Math.min(1,camera.aspect),16);if(previousFit&&camera.position.length())camera.position.setLength(THREE.MathUtils.clamp(camera.position.length()*nextFit/previousFit,controls.minDistance,controls.maxDistance));previousFit=nextFit;camera.updateProjectionMatrix();controls.update();renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(1800000/(width*height))));renderer.setSize(width,height);runtime.current?.built?.wideLines.forEach(material=>material.resolution.set(width,height));if(runtime.current?.built&&!runtime.current.failed)setAvailable(true);requestDraw();};
     const observer=new ResizeObserver(resize);observer.observe(container);resize();reset();
-    const intersectObserver=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;lastMotion=null;if(visible)requestDraw();},{rootMargin:'80px'});intersectObserver.observe(container);
-    const visibility=()=>{lastMotion=null;requestDraw();};document.addEventListener('visibilitychange',visibility);
-    controls.addEventListener('change',requestDraw);const pause=()=>{controls.autoRotate=false;current.current.onPause();};controls.addEventListener('start',pause);
+    const syncVisibility=()=>{lastMotion=null;if(!visible||document.hidden){if(frame!==null)cancelAnimationFrame(frame);frame=null;}syncActivity();requestDraw();};
+    const intersectObserver=new IntersectionObserver(entries=>{visible=entries[0]?.isIntersecting??true;syncVisibility();},{rootMargin:'80px'});intersectObserver.observe(container);
+    const visibility=()=>syncVisibility();document.addEventListener('visibilitychange',visibility);
+    controls.addEventListener('change',requestDraw);const pause=()=>{controls.autoRotate=false;syncActivity();current.current.onPause();};controls.addEventListener('start',pause);
     const tap=createSceneTapGesture();
     const pointerDown=(event:PointerEvent)=>tap.pointerDown(event);
     const pointerMove=(event:PointerEvent)=>tap.pointerMove(event);
     const pointerCancel=(event:PointerEvent)=>tap.pointerCancel(event);
-    const pointerUp=(event:PointerEvent)=>{if(!tap.pointerUp(event)||!runtime.current?.built)return;const rect=canvas.getBoundingClientRect();if(!rect.width||!rect.height)return;camera.updateMatrixWorld(true);runtime.current.built.root.updateMatrixWorld(true);const pointer=new THREE.Vector2((event.clientX-rect.left)/rect.width*2-1,-(event.clientY-rect.top)/rect.height*2+1),raycaster=new THREE.Raycaster();raycaster.params.Line.threshold=.025;raycaster.setFromCamera(pointer,camera);for(const hit of raycaster.intersectObject(runtime.current.built.root,true)){let object:THREE.Object3D|null=hit.object;while(object){if(object.userData.occluder)return;if(object.userData.selection){current.current.onSelect(object.userData.selection);return;}if(object.userData.boundary){current.current.onBoundary(object.userData.boundary);return;}object=object.parent;}}};
+    const pointerUp=(event:PointerEvent)=>{if(!tap.pointerUp(event)||!runtime.current?.built)return;const rect=canvas.getBoundingClientRect();if(!rect.width||!rect.height)return;camera.updateMatrixWorld(true);runtime.current.built.root.updateMatrixWorld(true);const pointer=new THREE.Vector2((event.clientX-rect.left)/rect.width*2-1,-(event.clientY-rect.top)/rect.height*2+1),raycaster=new THREE.Raycaster();raycaster.params.Line.threshold=.025;raycaster.setFromCamera(pointer,camera);const target=visibleSceneTarget(raycaster.intersectObject(runtime.current.built.root,true));if(target?.kind==='selection')current.current.onSelect(target.id);else if(target?.kind==='boundary')current.current.onBoundary(target.id);};
     const keyDown=(event:KeyboardEvent)=>{if(event.altKey||event.ctrlKey||event.metaKey)return;if(event.key===' '||event.code==='Space'){event.preventDefault();if(!event.repeat)current.current.onTogglePlayback?.();return;}const delta:Record<string,[number,number]>={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(!delta[event.key]&&!['+','=','-','_','Home'].includes(event.key))return;event.preventDefault();pause();clearSceneMomentum(controls);if(delta[event.key]){const p=new THREE.Spherical().setFromVector3(camera.position);p.theta+=delta[event.key][0]*Math.PI/12;p.phi=THREE.MathUtils.clamp(p.phi+delta[event.key][1]*Math.PI/12,.12,Math.PI-.12);camera.position.setFromSpherical(p);}else if(event.key==='Home')reset();else camera.position.setLength(THREE.MathUtils.clamp(camera.position.length()*(['+','='].includes(event.key)?.85:1.18),controls.minDistance,controls.maxDistance));controls.update();requestDraw();};
-    const contextLost=(event:Event)=>{event.preventDefault();pause();setError('Kết nối đồ họa 3D đã tạm dừng. Nhấn Thử mở lại 3D để khởi động lại mô hình.');};
+    const contextLost=(event:Event)=>{event.preventDefault();if(runtime.current)runtime.current.failed=true;setAvailable(false);pause();setError('Kết nối đồ họa 3D đã tạm dừng. Nhấn Thử mở lại 3D để khởi động lại mô hình.');};
     canvas.addEventListener('pointerdown',pointerDown as EventListener);canvas.addEventListener('pointermove',pointerMove as EventListener);canvas.addEventListener('pointerup',pointerUp as EventListener);canvas.addEventListener('pointercancel',pointerCancel as EventListener);canvas.addEventListener('lostpointercapture',pointerCancel as EventListener);canvas.addEventListener('keydown',keyDown as EventListener);canvas.addEventListener('webglcontextlost',contextLost);
     setReady(true);
-    return ()=>{disposed=true;if(frame!==null)cancelAnimationFrame(frame);observer.disconnect();intersectObserver.disconnect();document.removeEventListener('visibilitychange',visibility);canvas.removeEventListener('pointerdown',pointerDown as EventListener);canvas.removeEventListener('pointermove',pointerMove as EventListener);canvas.removeEventListener('pointerup',pointerUp as EventListener);canvas.removeEventListener('pointercancel',pointerCancel as EventListener);canvas.removeEventListener('lostpointercapture',pointerCancel as EventListener);canvas.removeEventListener('keydown',keyDown as EventListener);canvas.removeEventListener('webglcontextlost',contextLost);controls.removeEventListener('change',requestDraw);controls.removeEventListener('start',pause);controls.dispose();if(runtime.current?.built){disposeObject(runtime.current.built.root);scene.remove(runtime.current.built.root);}if(renderer instanceof THREE.WebGLRenderer)renderer.dispose();canvas.remove();runtime.current=null;};
+    return ()=>{setAvailable(false);disposed=true;if(frame!==null)cancelAnimationFrame(frame);observer.disconnect();intersectObserver.disconnect();document.removeEventListener('visibilitychange',visibility);canvas.removeEventListener('pointerdown',pointerDown as EventListener);canvas.removeEventListener('pointermove',pointerMove as EventListener);canvas.removeEventListener('pointerup',pointerUp as EventListener);canvas.removeEventListener('pointercancel',pointerCancel as EventListener);canvas.removeEventListener('lostpointercapture',pointerCancel as EventListener);canvas.removeEventListener('keydown',keyDown as EventListener);canvas.removeEventListener('webglcontextlost',contextLost);controls.removeEventListener('change',requestDraw);controls.removeEventListener('start',pause);controls.dispose();if(runtime.current?.built){disposeObject(runtime.current.built.root);scene.remove(runtime.current.built.root);}if(renderer instanceof THREE.WebGLRenderer)renderer.dispose();canvas.remove();runtime.current=null;};
   },[attempt]);
 
   useEffect(() => {
     const r = runtime.current;
-    if (!r || !ready) return;
+    if (!r || !ready || r.failed) return;
     try {
       let key: string | undefined;
       if(state.module==='plates'&&state.plateView==='contact'){const f=tectonicFrame(state.tectonicScenario,state.progress);key=JSON.stringify({...state,progress:0,release:f.release,volcanoActive:f.volcano>0});}
@@ -116,13 +120,15 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
       r.scene.add(next.root);
       next.wideLines.forEach(mat => mat.resolution.set(host.current!.clientWidth, host.current!.clientHeight));
       setLabels(next.labels);
+      r.setAvailable(true);
       r.requestDraw();
     } catch {
+      r.failed=true;r.setAvailable(false);
       setError('Chưa dựng được mô hình. Em có thể thử mở lại và tiếp tục đọc phần chú giải.');
       current.current.onPause();
     }
   }, [state, ready, attempt]);
-  useEffect(()=>{const r=runtime.current;if(!r)return;r.controls.enableDamping=!reducedMotion;r.controls.autoRotate=autoRotate&&!reducedMotion;r.requestDraw();},[autoRotate,reducedMotion,ready,attempt]);
+  useEffect(()=>{const r=runtime.current;if(!r)return;r.controls.enableDamping=!reducedMotion;r.controls.autoRotate=r.available&&autoRotate&&!reducedMotion;r.syncActivity();r.requestDraw();},[autoRotate,reducedMotion,ready,attempt]);
   useEffect(()=>{runtime.current?.reset();},[state.module,state.plateView,state.weather.view,state.weather.region,ready]);
   useEffect(()=>{const r=runtime.current;if(!r||state.module!=='plates'||state.plateView!=='globe')return;const plate=PLATE_LABELS.find(p=>p.id===state.selected);if(plate){clearSceneMomentum(r.controls);r.camera.position.set(...globePoint(plate.longitude,plate.latitude,r.camera.position.length()));r.controls.update();r.requestDraw();}},[state.selected,state.module,state.plateView,ready]);
   useEffect(()=>{runtime.current?.requestDraw();},[labels]);

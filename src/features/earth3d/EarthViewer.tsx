@@ -21,6 +21,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
   const [showLegend,setShowLegend]=useState(false),[showGuideBox,setShowGuideBox]=useState(false);
   const [modelStats,setModelStats]=useState<LoadedEarthData|null>(null);
   const [isAutoRotating,setIsAutoRotating]=useState(!reducedMotion);
+  const [runtimeActive,setRuntimeActive]=useState(false);
   const [calibration,setCalibration]=useState<CalibrationConfig>(readGlobeCalibration);
   const [showGrid,setShowGrid]=useState(true),[showMarkers,setShowMarkers]=useState(true),[showCalibration,setShowCalibration]=useState(false),[showPolarAxis,setShowPolarAxis]=useState(false);
   const [selectedLandmark,setSelectedLandmark]=useState<LandmarkPoint|null>(null),[clickedCoord,setClickedCoord]=useState<{lat:number;lon:number}|null>(null),[toastNotice,setToastNotice]=useState<{message:string;tone:ToastTone}|null>(null);
@@ -33,13 +34,14 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
   const initViewer=useCallback(async()=>{
     if(!canvasHostRef.current)return;
     runtimeRef.current?.dispose();const token=++generation.current;
-    setLoading(true);setLoadProgress(0);setErrorMessage(null);setModelStats(null);
+    setLoading(true);setLoadProgress(0);setErrorMessage(null);setModelStats(null);setRuntimeActive(false);
     try {
       const current=()=>generation.current===token;
       const runtime=new EarthRuntime(canvasHostRef.current,optionsRef.current,{
         onProgress:percent=>{if(current())setLoadProgress(percent);},
         onSelect:(landmark,coord)=>{if(current()){setSelectedLandmark(landmark);setClickedCoord(coord);}},
-        onError:message=>{if(current()){setErrorMessage(message);setLoading(false);}},
+        onError:message=>{if(current()){setErrorMessage(message);setLoading(false);setRuntimeActive(false);}},
+        onActivityChange:active=>{if(current())setRuntimeActive(active);},
         onKeyboardInteraction:()=>{if(current())setIsAutoRotating(false);},
         onTogglePlayback:()=>{if(current()&&!optionsRef.current.reducedMotion)setIsAutoRotating(v=>!v);},
       });
@@ -70,7 +72,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
   const handleSaveCalibration=()=>{const saved=writeGlobeCalibration(calibration);setShowCalibration(false);toast(saved?'Đã lưu căn chỉnh trên trình duyệt này; trạng thái nghiệm thu không thay đổi.':'Chưa lưu được căn chỉnh. Thông số vẫn giữ trong trang đang mở.',saved?'success':'warning');};
 
   return (
-    <>{!loading&&!errorMessage&&<ModelPlaybackBar playing={isAutoRotating} onToggle={handleToggleAutoRotate} reducedMotion={reducedMotion} label="Địa cầu · Xoay chậm để quan sát"/>}<div
+    <>{!loading&&!errorMessage&&<ModelPlaybackBar playing={isAutoRotating} running={runtimeActive&&isAutoRotating&&!showCalibration&&!reducedMotion} onToggle={handleToggleAutoRotate} reducedMotion={reducedMotion} label="Địa cầu · Xoay chậm để quan sát"/>}<div
       ref={containerRef}
       aria-busy={loading}
       className={`relative w-full rounded-[28px] overflow-hidden bg-gradient-to-b from-[#F2F7F9] to-[#E5EFF4] dark:from-[#081524] dark:to-[#0D2236] border border-[#DDE6EA] dark:border-[#315066] shadow-[0_12px_40px_rgba(59,83,116,0.08)] select-none ${className}`}

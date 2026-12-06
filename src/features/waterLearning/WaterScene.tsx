@@ -2,7 +2,7 @@ import React,{useEffect,useMemo,useRef} from 'react';
 import * as THREE from 'three';
 import {TerrainScene,type SceneFrame} from '../terrainLearning/TerrainScene';
 import {createTerrainObjects} from '../terrainLearning/terrainSceneObjects';
-import {terrainBounds,terrainHeight,type TerrainData,type ContourSegment,type TerrainRoute} from '../terrainLearning/terrainGeometry';
+import {terrainBounds,terrainHeight,terrainProfile,type TerrainData,type ContourSegment,type TerrainRoute} from '../terrainLearning/terrainGeometry';
 import {FLOW_CELLS,OUTLETS,WATERSHED_TERRAIN,type BasinId} from './waterModel';
 
 const contours:ContourSegment[]=[],routes:TerrainRoute[]=[];
@@ -23,21 +23,33 @@ export function createWaterObjects(data:TerrainData,basin:BasinId,raining:boolea
  rainPositions.setUsage(THREE.DynamicDrawUsage);flowPositions.setUsage(THREE.DynamicDrawUsage);
  const rain=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',rainPositions),new THREE.LineBasicMaterial({color:0x2476a3,transparent:true,opacity:.75}));rain.name='symbolic-rain';
  const flow=new THREE.Points(new THREE.BufferGeometry().setAttribute('position',flowPositions),new THREE.PointsMaterial({color:0x0a5688,size:.1,sizeAttenuation:true}));flow.name='symbolic-downhill-flow';objects.group.add(rain,flow);
+ // These tiny moving buffers cannot reuse the bounding sphere from their first frame.
+ rain.frustumCulled=false;flow.frustumCulled=false;
+ // Cache the exact planar breaks once; each frame only interpolates the same surface.
+ const paths=cells.map(cell=>{const next=cell.next===null?{x:cell.x,y:0}:FLOW_CELLS[cell.next],length=Math.hypot(next.x-cell.x,next.y-cell.y);return{
+  x:(cell.x-b.width/2)/100,z:-(cell.y-b.depth/2)/100,dx:(next.x-cell.x)/100,dz:-(next.y-cell.y)/100,ground:terrainHeight(data,cell)/100,
+  profile:terrainProfile(data,[cell,next]).map(p=>({t:p.distance/length,height:p.height/100})),
+ };});
  let elapsed=0;
  const updateMotion=(isRaining:boolean,isFlowing:boolean,seconds:number)=>{
   elapsed+=seconds;rain.visible=isRaining;flow.visible=isFlowing;
-  cells.forEach((cell,i)=>{
-   const fall=(elapsed*.8+i*.37)%1,lift=30+(1-fall)*160,a=point(cell.x,cell.y,lift),b=point(cell.x,cell.y,lift+32);
-   rainPositions.setXYZ(i*2,a.x,a.y,a.z);rainPositions.setXYZ(i*2+1,b.x,b.y,b.z);
-   const next=cell.next===null?{x:cell.x,y:0}:FLOW_CELLS[cell.next],t=(elapsed*.35+i*.17)%1,p=point(cell.x+(next.x-cell.x)*t,cell.y+(next.y-cell.y)*t,8);flowPositions.setXYZ(i,p.x,p.y,p.z);
-  });rainPositions.needsUpdate=true;flowPositions.needsUpdate=true;
+  for(let i=0;i<paths.length;i++){
+   const path=paths[i];
+   if(isRaining){const fall=(elapsed*.8+i*.37)%1,height=path.ground+.3+(1-fall)*1.6;rainPositions.setXYZ(i*2,path.x,height,path.z);rainPositions.setXYZ(i*2+1,path.x,height+.32,path.z);}
+   if(isFlowing){
+    const t=(elapsed*.35+i*.17)%1;let upper=1;while(upper<path.profile.length-1&&path.profile[upper].t<t)upper++;
+    const a=path.profile[upper-1],b=path.profile[upper],u=(t-a.t)/(b.t-a.t),height=a.height+(b.height-a.height)*u;
+    flowPositions.setXYZ(i,path.x+path.dx*t,height+.08,path.z+path.dz*t);
+   }
+  }
+  if(isRaining)rainPositions.needsUpdate=true;if(isFlowing)flowPositions.needsUpdate=true;
  };
  updateMotion(raining,raining,0);
  return {...objects,updateMotion};
 }
-export function WaterScene({basin,raining,flowing=raining,exaggeration,onError,frameRef,onPause,onToggle}:{basin:BasinId;raining:boolean;flowing?:boolean;exaggeration:number;onError:()=>void;frameRef?:SceneFrame;onPause?:()=>void;onToggle?:()=>void}){
+export function WaterScene({basin,raining,flowing=raining,exaggeration,onError,onReady,frameRef,onPause,onToggle}:{basin:BasinId;raining:boolean;flowing?:boolean;exaggeration:number;onError:()=>void;onReady?:(ready:boolean)=>void;frameRef?:SceneFrame;onPause?:()=>void;onToggle?:()=>void}){
  const current=useRef({raining,flowing}),objects=useRef<ReturnType<typeof createWaterObjects>|null>(null);current.current={raining,flowing};
  const factory=useMemo(()=>(data:TerrainData)=>{const built=createWaterObjects(data,basin,current.current.raining);objects.current=built;return{...built,advance:(seconds:number)=>built.updateMotion(current.current.raining,current.current.flowing,seconds)};},[basin]);
  useEffect(()=>{objects.current?.updateMotion(raining,flowing,0);frameRef?.current(0);},[raining,flowing,frameRef]);
- return <TerrainScene data={WATERSHED_TERRAIN} contours={contours} routes={routes} showContours={false} exaggeration={exaggeration} createObjects={factory} frameRef={frameRef} onPause={onPause} onToggle={onToggle} onError={onError} canvasLabel="Lưu vực 3D. Nét đứt phân thủy, mũi tên xanh chỉ hướng xuống thấp. Space phát/tạm dừng; mũi tên, cộng trừ đổi góc nhìn. Có bản đồ2D và bảng thay thế."/>;
+ return <TerrainScene data={WATERSHED_TERRAIN} contours={contours} routes={routes} showContours={false} exaggeration={exaggeration} createObjects={factory} frameRef={frameRef} onPause={onPause} onToggle={onToggle} onError={onError} onReady={onReady} canvasLabel="Lưu vực 3D. Nét đứt phân thủy, mũi tên xanh chỉ hướng xuống thấp. Space phát/tạm dừng; mũi tên, cộng trừ đổi góc nhìn. Có bản đồ2D và bảng thay thế."/>;
 }

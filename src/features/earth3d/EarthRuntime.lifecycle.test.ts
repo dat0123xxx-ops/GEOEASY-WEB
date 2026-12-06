@@ -80,6 +80,72 @@ test('hidden or offscreen viewers stop frames and resume one frame when visible'
   }finally{runtime.dispose();cleaned();restore();}
 });
 
+test('playback availability follows the loaded scene, visibility and disposal',async()=>{
+  const restore=harness.install(),activity:boolean[]=[];
+  const runtime=new harness.EarthRuntime(harness.host(),options(),{...callbacks(),onActivityChange(value:boolean){activity.push(value);}});
+  try{
+    const opening=runtime.start();await harness.flush();assert.deepEqual(activity,[]);
+    harness.complete();await opening;assert.deepEqual(activity,[true]);
+    harness.intersection(false);harness.intersection(false);assert.deepEqual(activity,[true,false]);
+    harness.intersection(true);assert.deepEqual(activity,[true,false,true]);
+    harness.state.document.hidden=true;harness.state.document.emit('visibilitychange');
+    harness.state.document.hidden=false;harness.state.document.emit('visibilitychange');
+    assert.deepEqual(activity,[true,false,true,false,true]);
+    runtime.dispose();runtime.dispose();assert.deepEqual(activity,[true,false,true,false,true,false]);
+    harness.intersection(true);assert.deepEqual(activity,[true,false,true,false,true,false]);
+    cleaned();
+  }finally{runtime.dispose();restore();}
+});
+
+test('landmark navigation resumes from its visible position without counting hidden or offscreen time',async()=>{
+  for(const hidden of [true,false]){
+    const restore=harness.install(),runtime=new harness.EarthRuntime(harness.host(),{...options(),reducedMotion:false},callbacks());
+    const visibility=(visible:boolean)=>{
+      if(hidden){harness.state.document.hidden=!visible;harness.state.document.emit('visibilitychange');}
+      else harness.intersection(visible);
+    };
+    try{
+      const opening=runtime.start();await harness.flush();harness.complete();await opening;harness.tick();
+      runtime.navigate(21.0285,105.8542);harness.tick();harness.tick(100);
+      const before=runtime.root.quaternion.clone(),destination=runtime.navigation.to.clone();
+      assert(before.angleTo(destination)>.1,'The flight must still be in progress');
+      visibility(false);harness.tick(60000);assert.equal(harness.state.frames.size,0);
+      assert(before.angleTo(runtime.root.quaternion)<1e-7);
+      visibility(true);harness.tick(60000);
+      assert(before.angleTo(runtime.root.quaternion)<1e-7,'The first resumed frame must preserve the visible position');
+      harness.tick(50);assert(runtime.root.quaternion.angleTo(before)>1e-4);
+      assert(runtime.root.quaternion.angleTo(destination)>.1,'Returning must not jump to the final orientation');
+      for(let frame=0;frame<40;frame++)harness.tick(16);
+      assert(runtime.root.quaternion.angleTo(destination)<1e-7);assert.equal(runtime.navigation,null);
+    }finally{runtime.dispose();cleaned();restore();}
+  }
+});
+
+test('globe selection rejects return drags, multiple pointers and capture loss while later taps remain usable',async()=>{
+  const restore=harness.install();let selections=0;
+  const runtime=new harness.EarthRuntime(harness.host(),{...options(),showMarkers:false},{...callbacks(),onSelect(){selections++;}});
+  try{
+    const opening=runtime.start();await harness.flush();harness.complete();await opening;harness.tick();
+    const canvas=harness.state.renderers[0].domElement;
+    const pointer=(pointerId:number,clientX=600,button=0)=>({pointerId,pointerType:'touch',clientX,clientY:300,pageX:clientX,pageY:300,button});
+    const down=(id:number)=>canvas.emit('pointerdown',pointer(id));
+    // Canvas selection precedes the document listener used by OrbitControls when the event bubbles.
+    const up=(id:number)=>{canvas.emit('pointerup',pointer(id));harness.state.document.emit('pointerup',pointer(id));};
+    down(1);up(1);assert.equal(selections,1,'The centre must be a selectable globe point');
+    down(2);canvas.emit('pointermove',pointer(2,640));canvas.emit('pointermove',pointer(2));up(2);
+    assert.equal(selections,1,'Returning to the drag origin must not select');
+    for(const event of ['lostpointercapture','pointercancel']){
+      down(3);canvas.emit(event,pointer(3));up(3);assert.equal(selections,1);
+      down(3);up(3);assert.equal(selections,2,'A new tap can reuse the cancelled pointer ID');
+      selections=1;
+    }
+    down(4);down(5);up(5);up(4);assert.equal(selections,1);
+    down(4);up(4);assert.equal(selections,2);
+    down(6);harness.tick(501);up(6);assert.equal(selections,2,'A long press must not select');
+    down(6);up(6);assert.equal(selections,3,'A later short tap remains selectable');
+  }finally{runtime.dispose();cleaned();restore();}
+});
+
 test('a failed transfer can be retried in a new viewer without stale canvas or listeners',async()=>{
   const restore=harness.install();let current=new harness.EarthRuntime(harness.host(),options(),callbacks());
   try{
