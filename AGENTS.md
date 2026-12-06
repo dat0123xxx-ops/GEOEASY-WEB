@@ -407,3 +407,12 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Solar nguồn sáng ở tâm Sun, skipfit0; globe tap dùng gesture move/cancel/lostcapture+holdguard, tween active dt; cảnh ẩn không cộng thời gian. Sharedclock visibleNow guards queuedRAF trước React commit.
 - Terrain resize giữ hướng/tâm/zoom, pendingFit khi đổi exaggeration lúc host0; tránh render trùng/no-op. Cache nước không đổi D8/cân bằng/bề mặt, dynamicrain/flow không cull theo bounds cũ. Subduction giữ geometry/attributes/mảng, cập nhật drawRange/normal/bounds tương đương extrusion cũ; dispose đúng ownership.
 -574tests/typecheck đạt; 298protectedfiles giữ. Scene inventory CPU/GLB không là screenshot/GPU/FPS. Dùng Blender animation/asset-optimization/qa-review phù hợp, không đưa lại asset-export hay “ship visual” khi chưa có evidence ảnh/device. Browser/CUA hiện thiếu, không cài/điều khiển vòng ngoài.
+
+
+## Hành chính, mạch nội dung và bản đồ — 06/12/2026
+
+- Đọc handoff/ADMIN_CONTENT_MAPS_2026-12-06.md. Rà196bài, sửa92bài/148câu dẫn; giữ543đề mục/645nhánh/ID/đápán đúng. Câu đầu phải gắn đúng chủđề và đủ dữkiện, khôngđòi thuậtngữ chưa học. body/keyIdeas/readingGroups đồngbộ,45từ/ý giữ. Ngày inquiry06Dec chỉ92bài thực sựđổi; không thay Storage/baseline hoặc nghiệmthu.
+- Danh mục hiện hành src/content/vietnamAdministrativeUnits.json đốichiếu06Dec2026:34=25tỉnh9TP; ĐồngNai/QuảngNinh/BắcNinh chuyểnloại2026 và giữtoàn bộ diện tích. Giữ rõ mốc2024/2025 của sốliệu/địa giới cũ. NQ62 HàNội–PhúThọ chỉ hiệu lực01Jan2027, cầnràgeometrykhiđếnmốc; khôngápdụngsớm/khôngsuynộibiêngiớitừdiệntích.
+- Registry nay44hình/113vị trí, thêm15map/28vịtrí/25bài. kindmap cóprojection/date/source/scope; bảng34tên hiệnhành/địabàncũ trongdisclosure của bản toànquốc. Lưuý bài học phải bổsung, khôngghiđègiớihạn toànmap. Chỉmount/audio saugateđúng; khôngsinhheading SGK từ hình.
+- Bản ViệtNam lấy licensedGSO/OCHACODAB34unit, CC BYIGO3, giữ2703mảnh/3lỗ; HoàngSa18/TrườngSa310mảnhđịagiới nguồn, khôngcoilàdiệntíchđấtnổi/đườngphânđịnhbiển. NaturalEarth PDcho8mapđịnhvị, Bắc/NamMỹ làhai phầnchâuMỹ, NamCực chiếucực đúnghướng. GiữNOTICE/nguồn/giấyphép/mốc/giớihạn. PDFquốcgiaOct2026 chỉđốichiếu, khôngcopyvàoasset.
+- administrativeContentReview.json/ts lưu chínhxácdiffđượcgiao vàđảovềbanktrướcđợtđểgiữcácguardlịchsử. Khôngghiđèfixturecũ;99model cófingerprintmới.581tests/typecheck/build/budgets/CI/nativev94 đạt;493file ngoài phạmvi giữ. SVG rasterQA khônglàbrowser/device/cartographic/teacher acceptance. GiữU109U110/V1/22of24/calibration/Cloudflare.

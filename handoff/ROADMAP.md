@@ -1,5 +1,9 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 06/12 — đợt rà nội dung và bản đồ đã phát hành v94
+
+Đã rà196bài, sửa92bài/148câu dẫn và bổsung15bản đồ cónguồn tại28vị trí; xem [báo cáo](ADMIN_CONTENT_MAPS_2026-12-06.md).581tests/typecheck/build/CI/native succeeded. Tiếp nghiệmthu nội dung/thiếtbị theo phiếu cũ; không cộng thêm mốc nghiệmthu từ kiểm tựđộng. Phải rà cậpnhật HàNội–PhúThọ khi NQ62 cóhiệulực01/01/2027, đốichiếu geometry/source trước khi đổi. GitHubchỉGEOEASY-WEB/main, Cloudflarelivechưaxácnhận.
+
 ## 06/12 — rà và sửa 9 mô hình 3D
 
 Đã rà đủ 9 mô hình, giữ 33 bài/42 liên kết. Sửa ánh sáng Solar, gesture/tween địa cầu, readiness và lỗi WebGL, giữ camera khi resize, visible picking, tái dùng geometry hút chìm và buffer hạt nước. Clock/bar dùng chung phản ánh trạng thái thật. 574 tests/typecheck đạt; 298 tệp học liệu/tài nguyên/toán học/Storage được bảo vệ giữ nguyên. Đọc `handoff/MODEL_3D_REVIEW_2026-12-06.md` cùng evidence. Đã phát hành Sites v93/source24b586e, native succeeded; CI47597976348 thành công. Build sạch149file, gói151file/33.123.404byte, ba ngân sách đạt. Kiểm thị giác/GPU/thiết bị và hiệu chuẩn địa cầu vẫn chưa nghiệm thu.

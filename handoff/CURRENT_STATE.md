@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 06/12 — hành chính hiện hành, mạch kiến thức và bản đồ học tập
+
+Đã phát hành **Sites v94**, source `fb763764a682d63d6e8260bd796a1a253c820e55`, native succeeded; GitHub CI47661007594 thành công. Rà196bài/543đề mục/645nhánh; sửa92bài,148câu dẫn,6câu ôn,26nhiễuMCQ vàlời giải6case; giữID/đápán đúng/SGK. Tên vàloạihình hànhchính đối chiếu06/12/2026:34=25tỉnh9thànhphố, phânbiệt sốliệu2024/địagiới2025; chưaápdụngNQ62hiệulực01/01/2027. Thêm15SVG/28vịtrí/25bài, bảngđốichiếu34tên; nguồn/giấyphép/giới hạn, gate/audio vàfallback.581tests/typecheck/build/releasecheck/3ngân sách đạt;493tệp nguồn/tàinguyên ngoài phạmvi giữ. Build sạch165file, gói167file/33.436.828byte. Đọc `handoff/ADMIN_CONTENT_MAPS_2026-12-06.md` vàevidence. Giáoviên/HS/thiếtbị/hiệuchuẩn/Cloudflare/V1/U109U110/22of24 giữtrạngthái thực tế, không tựchốt.
+
 ## 06/12 — rà và sửa 9 mô hình 3D
 
 Đã rà đủ 9 mô hình, giữ 33 bài/42 liên kết. Sửa ánh sáng Solar, gesture/tween địa cầu, readiness và lỗi WebGL, giữ camera khi resize, visible picking, tái dùng geometry hút chìm và buffer hạt nước. Clock/bar dùng chung phản ánh trạng thái thật. 574 tests/typecheck đạt; 298 tệp học liệu/tài nguyên/toán học/Storage được bảo vệ giữ nguyên. Đọc `handoff/MODEL_3D_REVIEW_2026-12-06.md` cùng evidence. Đã phát hành Sites v93/source24b586e, native succeeded; CI47597976348 thành công. Build sạch149file, gói151file/33.123.404byte, ba ngân sách đạt. Kiểm thị giác/GPU/thiết bị và hiệu chuẩn địa cầu vẫn chưa nghiệm thu.

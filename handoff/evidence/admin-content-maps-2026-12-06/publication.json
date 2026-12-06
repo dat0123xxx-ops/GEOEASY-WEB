@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Bangkok",
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "siteVersion": 94,
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_6511a3cd35508191864ddbb5df628a03",
+  "deploymentId": "appgdep_6b15713ddbd8819183af106417eb2f26",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "sourceCommit": "fb763764a682d63d6e8260bd796a1a253c820e55",
+  "sourceOfTruth": "dat0123xxx-ops/GEOEASY-WEB/main",
+  "access": "owner_only_unchanged",
+  "nativeArchive": {
+    "contentHash": "sha256:13a4e7ceafd32b88a640bf99afc48569c4609eaea85fc00835960d313fd344ab",
+    "sizeBytes": 42516480,
+    "fileCount": 167
+  },
+  "githubCi": {
+    "runId": 47661007594,
+    "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47661007594",
+    "jobs": [
+      {
+        "id": 146118299362,
+        "name": "quality",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 47661007594,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run pnpm run typecheck",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run pnpm test",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run pnpm run build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run pnpm run release:check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run node scripts/validate-vietnamese-voice.cjs",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 22
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 23
+          }
+        ]
+      }
+    ]
+  },
+  "testsPassed": 581,
+  "typecheck": "passed",
+  "releaseCheck": "passed clean source",
+  "browserDeviceAcceptance": "pending",
+  "teacherAcceptance": "in_review",
+  "cloudflareLive": "unconfirmed",
+  "uploadedArchive": {
+    "archiveSha256": "8bff076e0a7c60be368b677ac863d53bc9140b4ba9cae5954114249ac1c51feb",
+    "sizeBytes": 33436828,
+    "fileCount": 167
+  },
+  "releaseManifestFilesVerified": 165,
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 134097,
+      "budget": 135000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/RoamingMascot-Bi-D-BgS.js",
+        "assets/index-B8tNRhQu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/curriculumData-ConksIC2.js",
+        "assets/GradePage-BfFrzk1x.js",
+        "assets/textbookCurriculumPath-efGxVllO.js",
+        "assets/lessonThreeDLinks-hdXqPZC9.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/waterNavigation-CclNuFZm.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/solarNavigation-DBojZYFc.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/globe-BSscWORi.js",
+        "assets/GradeNoticeBanner-C5rIC51Y.js",
+        "assets/triangle-alert-C8wlVtuu.js",
+        "assets/search-ir_MjBkM.js"
+      ]
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 179841,
+      "budget": 200000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/RoamingMascot-Bi-D-BgS.js",
+        "assets/index-B8tNRhQu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/curriculumData-ConksIC2.js",
+        "assets/G01MapPage-CkuW6bH5.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/check-DxrzaMWo.js",
+        "assets/search-ir_MjBkM.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/mountain-DDaWZT5G.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/LearningUpdate-DKIb9p0c.js",
+        "assets/book-open-Bc3k5g-Y.js"
+      ]
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 304601,
+      "budget": 325000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/RoamingMascot-Bi-D-BgS.js",
+        "assets/index-B8tNRhQu.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/curriculumData-ConksIC2.js",
+        "assets/EarthExplorePage-bEMPD9qn.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/globe-BSscWORi.js",
+        "assets/ModelPlaybackBar-DfH209rx.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/chevron-up-DuT4q4FI.js",
+        "assets/triangle-alert-C8wlVtuu.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/earthSceneInteractions-D8aOlfV4.js",
+        "assets/OrbitControls-B6guj3dB.js"
+      ]
+    }
+  ]
+}

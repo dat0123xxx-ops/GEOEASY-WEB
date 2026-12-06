@@ -45,3 +45,9 @@ Hình, chú thích và âm thanh chỉ xuất hiện sau khi trả lời đúng 
 Kiểm JSON/nguồn, câu hỏi, cấu trúc, nhóm đọc, mở khóa, narration, SVG, hình học và bảng đối chiếu được thực hiện. Raster 15 SVG bằng librsvg/cairo và đã xem hình; đây không phải kiểm trình duyệt/điện thoại thật. 493 tệp nguồn/tài nguyên ngoài phạm vi giữ nguyên, gồm các mô hình, toán học, Storage, ảnh cũ, baseline và fixture lịch sử. Không thêm dependency.
 
 581/581 kiểm thử và typecheck đạt sau chỉnh cuối; audit ngân hàng đề có 0 lỗi cấu trúc và 197 cảnh báo đã có từ trước về độ phủ. Các cảnh báo không được coi là đã nghiệm thu chuyên môn. Kết quả build/đóng gói và biên nhận xuất bản được bổ sung trong evidence sau khi chạy. Nghiệm thu giáo viên/học sinh, thiết bị thật, hiệu chuẩn địa cầu, U109/U110, V1, 22/24 và kết nối/live Cloudflare giữ trạng thái thực tế trước đợt này. GitHub chỉ cập nhật `dat0123xxx-ops/GEOEASY-WEB/main`; giữ Site/audience hiện có.
+
+## Phát hành đã xác nhận
+
+Sites **v94**, nguồn `fb763764a682d63d6e8260bd796a1a253c820e55`, deployment `appgdep_6b15713ddbd8819183af106417eb2f26`: **succeeded**. Giữ chủ sở hữu riêng và cùng URL. GitHub CI [47661007594](https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47661007594) thành công, gồm frozen install,581tests,typecheck,build,releasecheck và kiểm giọng Việt WASM.
+
+Bản dựng sạch165file; gói167file/33.436.828byte; từng hash đã kiểm. Ba ngân sách JS gzip9 gồm thú cưng: lớp6 134.097/135.000; Atlat179.841/200.000; địa cầu304.601/325.000byte. Đây là kiểm artifact, không phải số đo trình duyệt/thiết bị. Biên nhận [publication.json](evidence/admin-content-maps-2026-12-06/publication.json) tách hashgzip cục bộ với hash/size tar do dịch vụ chuẩn hóa.
