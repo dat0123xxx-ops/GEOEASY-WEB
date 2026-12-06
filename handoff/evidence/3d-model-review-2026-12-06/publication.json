@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Bangkok",
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "siteVersion": 93,
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8cab2f7d866c8191a0245c192ba47627",
+  "deploymentId": "appgdep_6b14c7935a8481919e7e0c4b26178530",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "sourceCommit": "24b586edd72dfea01ca96b9b4e27eec2df76bd69",
+  "archiveStorage": {
+    "archive_format": "tar",
+    "sediment_file_id": "file_000000004fc48206a59272f2dd88b160",
+    "content_hash": "sha256:c5003b737b7d51740f3c321df142a70277917ee53ed08feac2830e24dd1a5a99",
+    "size_bytes": 41512960,
+    "file_count": 151
+  },
+  "publicationStage": null,
+  "verification": "Native succeeded with URL verifies publication. Saved source and archive checked; no status polling after terminal success.",
+  "audience": "owner_private_unchanged",
+  "githubCI": {
+    "runId": 47597976348,
+    "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47597976348",
+    "jobs": [
+      {
+        "id": 145919346411,
+        "name": "quality",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run pnpm run typecheck",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run pnpm test",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run pnpm run build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run pnpm run release:check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run node scripts/validate-vietnamese-voice.cjs",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 22
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 23
+          }
+        ]
+      }
+    ]
+  },
+  "browserGPUDeviceAndAcademicAcceptance": "pending",
+  "globeCalibration": "unverified",
+  "cloudflareConnectionAndLive": "unconfirmed"
+}

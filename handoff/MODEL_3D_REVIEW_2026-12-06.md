@@ -29,3 +29,7 @@ Dùng phần phù hợp của `animation`, `asset-optimization`, `qa-review` tro
 Không có browser/CUA tool trong phiên; không cài browser, dựng server hoặc mở đường điều khiển khác. Kết quả React/SSR/Three/math với renderer stub không thay đo FPS, GPU/memory, pointer capture hay dark/375px trên thiết bị thật. Giữ U69 đã nghiệm thu trước; U109/U110/V1/22of24,196in_review và calibration unverified không tự chốt. GLB gốc còn lớn; chưa có phép đo tải thiết bị hoặc thử LOD/texture mới trong đợt này.
 
 Nguồn GitHub duy nhất vẫn GEOEASY-WEB/main; Site ID/quyền riêng chủ sở hữu giữ nguyên. Cloudflare live/kết nối chưa được xác nhận. Hồ sơ chi tiết ở `handoff/evidence/3d-model-review-2026-12-06/`; bản dựng và biên nhận native/CI được ghi khi triển khai hoàn tất.
+
+## Biên nhận phát hành
+
+Sites v93 đã succeeded tại https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site, giữ riêng cho chủ sở hữu. Source24b586edd72dfea01ca96b9b4e27eec2df76bd69 khớp bản build sạch và phiên bản đã lưu. GitHubCI47597976348 thành công toàn bộ, gồm kiểm giọng Việt WASM thật. Build149file, gói151file/33.123.404byte dưới32MiB, mọi hash và cả ba ngân sách mã đạt. Đây là phát hành bản sửa kỹ thuật để chủ sở hữu xem, không phải chứng nhận QA thị giác/GPU/thiết bị hoặc hiệu chuẩn địa cầu. Receipt ở evidence; commit sau chỉ ghi hồ sơ, không phát hành lại vì tài liệu.
