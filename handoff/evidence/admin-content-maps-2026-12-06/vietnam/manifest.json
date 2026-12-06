@@ -1,0 +1,459 @@
+[
+  {
+    "id": "map-vn-admin34",
+    "file": "vn-admin34.svg",
+    "src": "/assets/geoeasy/lessons/maps/vn-admin34.svg",
+    "width": 1600,
+    "height": 1450,
+    "title": "Các đơn vị hành chính cấp tỉnh Việt Nam",
+    "alt": "Lược đồ Toàn quốc sau sáp nhập với 34 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+    "caption": "Các đơn vị hành chính cấp tỉnh Việt Nam: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+    "observation": "Tìm mã và tên đơn vị nơi em sống; nhận xét vị trí so với biển và các đơn vị kế cận.",
+    "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này.  Các ô đảo thể hiện mảnh địa giới của dữ liệu nguồn, không biểu thị diện tích đất nổi; không cùng tỉ lệ với khung chính. Chưa áp dụng điều chỉnh Hà Nội–Phú Thọ có hiệu lực ngày 01/01/2027.",
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "credit": {
+      "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+      "label": "Viet Nam COD-AB v02",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY-IGO 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+    },
+    "mapMeta": {
+      "projection": "Equirectangular, standard parallel 16°N; north up",
+      "dataAsOf": "2026-12-06",
+      "scope": "Toàn quốc",
+      "adminLevel": "province",
+      "sources": [
+        {
+          "title": "Viet Nam - Subnational Administrative Boundaries",
+          "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+          "license": "CC BY-IGO 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+        },
+        {
+          "title": "Nghị quyết 202/2025/QH15 và các thay đổi có hiệu lực đến 06/12/2026",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+        }
+      ],
+      "unitCodes": [
+        "01",
+        "04",
+        "08",
+        "11",
+        "12",
+        "14",
+        "15",
+        "19",
+        "20",
+        "22",
+        "24",
+        "25",
+        "31",
+        "33",
+        "37",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48",
+        "51",
+        "52",
+        "56",
+        "66",
+        "68",
+        "75",
+        "79",
+        "80",
+        "82",
+        "86",
+        "91",
+        "92",
+        "96"
+      ],
+      "geometryDate": "2025-09-25",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+      "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+      "islandInsets": [
+        {
+          "parentCode": "48",
+          "components": 18
+        },
+        {
+          "parentCode": "56",
+          "components": 310
+        }
+      ],
+      "futureBoundaryEffectiveDate": "2027-01-01"
+    }
+  },
+  {
+    "id": "map-vn-region-trung-du-mien-nui-phia-bac",
+    "file": "vn-region-trung-du-mien-nui-phia-bac.svg",
+    "src": "/assets/geoeasy/lessons/maps/vn-region-trung-du-mien-nui-phia-bac.svg",
+    "width": 1200,
+    "height": 1000,
+    "title": "Trung du và miền núi phía Bắc",
+    "alt": "Lược đồ Trung du và miền núi phía Bắc sau sáp nhập với 9 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+    "caption": "Trung du và miền núi phía Bắc: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+    "observation": "Tìm vùng ở phía bắc, các phía giáp Trung Quốc, Lào và hai vùng kế cận; nhận ra vùng không giáp biển.",
+    "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này.  Chưa áp dụng điều chỉnh Hà Nội–Phú Thọ có hiệu lực ngày 01/01/2027.",
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "credit": {
+      "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+      "label": "Viet Nam COD-AB v02",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY-IGO 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+    },
+    "mapMeta": {
+      "projection": "Equirectangular, standard parallel 16°N; north up",
+      "dataAsOf": "2026-12-06",
+      "scope": "Trung du và miền núi phía Bắc",
+      "adminLevel": "province",
+      "sources": [
+        {
+          "title": "Viet Nam - Subnational Administrative Boundaries",
+          "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+          "license": "CC BY-IGO 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+        },
+        {
+          "title": "Nghị quyết 202/2025/QH15 và các thay đổi có hiệu lực đến 06/12/2026",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+        }
+      ],
+      "unitCodes": [
+        "04",
+        "08",
+        "11",
+        "12",
+        "14",
+        "15",
+        "19",
+        "20",
+        "25"
+      ],
+      "geometryDate": "2025-09-25",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+      "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+      "islandInsets": [],
+      "futureBoundaryEffectiveDate": "2027-01-01"
+    }
+  },
+  {
+    "id": "map-vn-region-dong-bang-song-hong",
+    "file": "vn-region-dong-bang-song-hong.svg",
+    "src": "/assets/geoeasy/lessons/maps/vn-region-dong-bang-song-hong.svg",
+    "width": 1200,
+    "height": 1000,
+    "title": "Đồng bằng sông Hồng",
+    "alt": "Lược đồ Đồng bằng sông Hồng sau sáp nhập với 6 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+    "caption": "Đồng bằng sông Hồng: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+    "observation": "Tìm vị trí Hà Nội, phía giáp Trung Quốc và vịnh Bắc Bộ; nhận ra phạm vi vùng có cả đồi núi, biển và đảo.",
+    "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này.  Chưa áp dụng điều chỉnh Hà Nội–Phú Thọ có hiệu lực ngày 01/01/2027.",
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "credit": {
+      "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+      "label": "Viet Nam COD-AB v02",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY-IGO 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+    },
+    "mapMeta": {
+      "projection": "Equirectangular, standard parallel 16°N; north up",
+      "dataAsOf": "2026-12-06",
+      "scope": "Đồng bằng sông Hồng",
+      "adminLevel": "province",
+      "sources": [
+        {
+          "title": "Viet Nam - Subnational Administrative Boundaries",
+          "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+          "license": "CC BY-IGO 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+        },
+        {
+          "title": "Nghị quyết 202/2025/QH15 và các thay đổi có hiệu lực đến 06/12/2026",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+        }
+      ],
+      "unitCodes": [
+        "01",
+        "22",
+        "24",
+        "31",
+        "33",
+        "37"
+      ],
+      "geometryDate": "2025-09-25",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+      "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+      "islandInsets": [],
+      "futureBoundaryEffectiveDate": "2027-01-01"
+    }
+  },
+  {
+    "id": "map-vn-region-bac-trung-bo",
+    "file": "vn-region-bac-trung-bo.svg",
+    "src": "/assets/geoeasy/lessons/maps/vn-region-bac-trung-bo.svg",
+    "width": 1200,
+    "height": 1000,
+    "title": "Bắc Trung Bộ",
+    "alt": "Lược đồ Bắc Trung Bộ sau sáp nhập với 5 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+    "caption": "Bắc Trung Bộ: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+    "observation": "Tìm dải lãnh thổ giữa Lào và biển; xác định các vùng tiếp giáp ở phía bắc và phía nam.",
+    "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. ",
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "credit": {
+      "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+      "label": "Viet Nam COD-AB v02",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY-IGO 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+    },
+    "mapMeta": {
+      "projection": "Equirectangular, standard parallel 16°N; north up",
+      "dataAsOf": "2026-12-06",
+      "scope": "Bắc Trung Bộ",
+      "adminLevel": "province",
+      "sources": [
+        {
+          "title": "Viet Nam - Subnational Administrative Boundaries",
+          "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+          "license": "CC BY-IGO 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+        },
+        {
+          "title": "Nghị quyết 202/2025/QH15 và các thay đổi có hiệu lực đến 06/12/2026",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+        }
+      ],
+      "unitCodes": [
+        "38",
+        "40",
+        "42",
+        "44",
+        "46"
+      ],
+      "geometryDate": "2025-09-25",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+      "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+      "islandInsets": [],
+      "futureBoundaryEffectiveDate": "2027-01-01"
+    }
+  },
+  {
+    "id": "map-vn-region-duyen-hai-nam-trung-bo-tay-nguyen",
+    "file": "vn-region-duyen-hai-nam-trung-bo-tay-nguyen.svg",
+    "src": "/assets/geoeasy/lessons/maps/vn-region-duyen-hai-nam-trung-bo-tay-nguyen.svg",
+    "width": 1600,
+    "height": 1350,
+    "title": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+    "alt": "Lược đồ Duyên hải Nam Trung Bộ và Tây Nguyên sau sáp nhập với 6 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+    "caption": "Duyên hải Nam Trung Bộ và Tây Nguyên: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+    "observation": "Quan sát toàn vùng gồm cả không gian phía tây và duyên hải phía đông; tìm các hướng nối Lào, Cam-pu-chia với biển.",
+    "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này.  Các ô đảo thể hiện mảnh địa giới của dữ liệu nguồn, không biểu thị diện tích đất nổi; không cùng tỉ lệ với khung chính.",
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "credit": {
+      "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+      "label": "Viet Nam COD-AB v02",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY-IGO 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+    },
+    "mapMeta": {
+      "projection": "Equirectangular, standard parallel 16°N; north up",
+      "dataAsOf": "2026-12-06",
+      "scope": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "adminLevel": "province",
+      "sources": [
+        {
+          "title": "Viet Nam - Subnational Administrative Boundaries",
+          "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+          "license": "CC BY-IGO 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+        },
+        {
+          "title": "Nghị quyết 202/2025/QH15 và các thay đổi có hiệu lực đến 06/12/2026",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+        }
+      ],
+      "unitCodes": [
+        "48",
+        "51",
+        "52",
+        "56",
+        "66",
+        "68"
+      ],
+      "geometryDate": "2025-09-25",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+      "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+      "islandInsets": [
+        {
+          "parentCode": "48",
+          "components": 18
+        },
+        {
+          "parentCode": "56",
+          "components": 310
+        }
+      ],
+      "futureBoundaryEffectiveDate": "2027-01-01"
+    }
+  },
+  {
+    "id": "map-vn-region-dong-nam-bo",
+    "file": "vn-region-dong-nam-bo.svg",
+    "src": "/assets/geoeasy/lessons/maps/vn-region-dong-nam-bo.svg",
+    "width": 1200,
+    "height": 1000,
+    "title": "Đông Nam Bộ",
+    "alt": "Lược đồ Đông Nam Bộ sau sáp nhập với 3 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+    "caption": "Đông Nam Bộ: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+    "observation": "Tìm ba đơn vị trong phạm vi bài học; xác định phía giáp Cam-pu-chia, hai vùng kế cận và biển phía đông nam.",
+    "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. ",
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "credit": {
+      "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+      "label": "Viet Nam COD-AB v02",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY-IGO 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+    },
+    "mapMeta": {
+      "projection": "Equirectangular, standard parallel 16°N; north up",
+      "dataAsOf": "2026-12-06",
+      "scope": "Đông Nam Bộ",
+      "adminLevel": "province",
+      "sources": [
+        {
+          "title": "Viet Nam - Subnational Administrative Boundaries",
+          "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+          "license": "CC BY-IGO 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+        },
+        {
+          "title": "Nghị quyết 202/2025/QH15 và các thay đổi có hiệu lực đến 06/12/2026",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+        }
+      ],
+      "unitCodes": [
+        "75",
+        "79",
+        "80"
+      ],
+      "geometryDate": "2025-09-25",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+      "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+      "islandInsets": [],
+      "futureBoundaryEffectiveDate": "2027-01-01"
+    }
+  },
+  {
+    "id": "map-vn-region-dong-bang-song-cuu-long",
+    "file": "vn-region-dong-bang-song-cuu-long.svg",
+    "src": "/assets/geoeasy/lessons/maps/vn-region-dong-bang-song-cuu-long.svg",
+    "width": 1200,
+    "height": 1000,
+    "title": "Đồng bằng sông Cửu Long",
+    "alt": "Lược đồ Đồng bằng sông Cửu Long sau sáp nhập với 5 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+    "caption": "Đồng bằng sông Cửu Long: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+    "observation": "Tìm vị trí tây nam của vùng, phía giáp Cam-pu-chia và Đông Nam Bộ, cùng các phía hướng ra biển.",
+    "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. ",
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "credit": {
+      "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+      "label": "Viet Nam COD-AB v02",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "license": "CC BY-IGO 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+      "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+    },
+    "mapMeta": {
+      "projection": "Equirectangular, standard parallel 16°N; north up",
+      "dataAsOf": "2026-12-06",
+      "scope": "Đồng bằng sông Cửu Long",
+      "adminLevel": "province",
+      "sources": [
+        {
+          "title": "Viet Nam - Subnational Administrative Boundaries",
+          "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+          "license": "CC BY-IGO 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+          "retrievedAt": "2026-12-06"
+        },
+        {
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+        },
+        {
+          "title": "Nghị quyết 202/2025/QH15 và các thay đổi có hiệu lực đến 06/12/2026",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+        }
+      ],
+      "unitCodes": [
+        "82",
+        "86",
+        "91",
+        "92",
+        "96"
+      ],
+      "geometryDate": "2025-09-25",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+      "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+      "islandInsets": [],
+      "futureBoundaryEffectiveDate": "2027-01-01"
+    }
+  }
+]

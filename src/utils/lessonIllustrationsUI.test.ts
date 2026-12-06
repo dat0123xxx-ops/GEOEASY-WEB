@@ -47,6 +47,21 @@ test('generated images and simplified diagrams identify their nature and state s
   assert.doesNotMatch(html, /href=""/);
 });
 
+test('administrative maps expose the dated current-name comparison as an accessible disclosure without adding SGK headings',()=>{
+  const map:LessonIllustration={...figure,kind:'map',mapMeta:{
+    projection:'Trụ cách đều',dataAsOf:'2026-12-06',scope:'Việt Nam',adminLevel:'province',
+    sources:[{title:'Văn bản đối chiếu',url:'https://chinhphu.vn/'}],
+    administrativeReference:{asOf:'2026-12-06',unitCount:34,provinceCount:25,cityCount:9,
+      units:[{code:'75',name:'Thành phố Đồng Nai',previousNames:['Bình Phước','Đồng Nai']}]},
+  }};
+  const html=renderToStaticMarkup(React.createElement(LessonIllustrations,{figures:[map]}));
+  assert.match(html,/<details class="ge-lesson-map-reference"><summary>/);
+  assert.match(html,/06\/12\/2026/);assert.match(html,/25 tỉnh và 9 thành phố trực thuộc trung ương/);
+  assert.match(html,/<th scope="col">Tên hiện hành/);assert.match(html,/<th scope="row">Thành phố Đồng Nai/);
+  assert.match(html,/Bình Phước, Đồng Nai/);assert.match(html,/tabindex="0"/);
+  assert.doesNotMatch(html,/<h[1-6]\b|role="heading"/);
+});
+
 // React mount/error events, not a browser download, responsive layout or screenreader test.
 test('an unmounted figure has no image source; an image error retains its description, observation and readable credit', async () => {
   let tree: any;

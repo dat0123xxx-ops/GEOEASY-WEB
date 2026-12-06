@@ -1,0 +1,1047 @@
+{
+  "reviewed": {
+    "lessons": 40,
+    "openingQuestions": 102,
+    "mcq": 72,
+    "cases": 8
+  },
+  "changes": [
+    {
+      "lessonId": "geo10-b01",
+      "sectionId": "geo10-b01-sgk-2",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b01-sgk-2-entry-v1",
+        "prompt": "Người đó có thêm khả năng gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tham gia công việc phù hợp với nghề."
+          },
+          {
+            "id": "B",
+            "text": "Biết ngay mọi công việc chưa từng học."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Kĩ năng và trình độ ảnh hưởng khả năng tham gia lao động.",
+        "sourceIds": [
+          "g10-sgk-u38"
+        ],
+        "preparation": "Một người đã học nghề và biết vận hành máy.",
+        "hint": "Học một nghề giúp làm tốt công việc thuộc nghề đó."
+      },
+      "after": {
+        "id": "geo10-b01-sgk-2-entry-v1",
+        "prompt": "Kiến thức nào trực tiếp hỗ trợ nhiệm vụ này?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Kiến thức địa lí về địa phương và kĩ năng đọc bản đồ."
+          },
+          {
+            "id": "B",
+            "text": "Chỉ kĩ năng vận hành máy trong nhà xưởng."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Hiểu địa phương và xác định tuyến đi giúp hướng dẫn viên chuẩn bị nội dung, hành trình.",
+        "sourceIds": [
+          "g10-sgk-u38"
+        ],
+        "preparation": "Một hướng dẫn viên cần giới thiệu cảnh quan, đời sống và tuyến đi tại địa phương.",
+        "hint": "Hãy chọn kiến thức gắn với địa điểm và hoạt động tham quan."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b08",
+      "sectionId": "geo10-b08-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b08-sgk-1-entry-v1",
+        "prompt": "Muốn tìm tên tỉnh, em chọn bản đồ nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Bản đồ chỉ thể hiện sông núi."
+          },
+          {
+            "id": "B",
+            "text": "Bản đồ về các tỉnh."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Tên và nội dung bản đồ giúp chọn đúng công cụ cho câu hỏi.",
+        "sourceIds": [
+          "g10-practice-sgk-u37",
+          "g10-plate-map"
+        ],
+        "preparation": "Em có hai bản đồ: một về sông núi, một về các tỉnh.",
+        "hint": "Em đang cần tìm tỉnh, không phải độ cao của núi."
+      },
+      "after": {
+        "id": "geo10-b08-sgk-1-entry-v1",
+        "prompt": "Muốn tìm các nơi thường có động đất, em chọn bản đồ nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Bản đồ chỉ thể hiện phân bố dân cư."
+          },
+          {
+            "id": "B",
+            "text": "Bản đồ đánh dấu nơi thường xảy ra động đất."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Nội dung bản đồ phải phù hợp với hiện tượng cần tìm; bài sẽ giúp em nhận xét các nơi này.",
+        "sourceIds": [
+          "g10-practice-sgk-u37",
+          "g10-plate-map"
+        ],
+        "preparation": "Giả sử em có một bản đồ đánh dấu nơi thường xảy ra động đất và một bản đồ phân bố dân cư.",
+        "hint": "Em đang tìm động đất, chưa cần tìm số dân."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b09",
+      "sectionId": "geo10-b09-sgk-4",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b09-sgk-4-entry-v1",
+        "prompt": "Nước trong suối có thể thế nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chắc chắn giảm đi."
+          },
+          {
+            "id": "B",
+            "text": "Tăng lên."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Mưa là một nguồn bổ sung nước cho sông, suối.",
+        "sourceIds": [
+          "g10-sgk-u40",
+          "g10-weather"
+        ],
+        "preparation": "Sau nhiều ngày mưa, nước chảy từ sườn đồi xuống suối.",
+        "hint": "Hãy xét lượng nước mới đang chảy vào suối."
+      },
+      "after": {
+        "id": "geo10-b09-sgk-4-entry-v1",
+        "prompt": "Trong tình huống này, nước mưa đến từ đâu?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Từ đất tự bay lên thành giọt mưa."
+          },
+          {
+            "id": "B",
+            "text": "Từ các giọt nước trong mây."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Tình huống đã cho biết giọt nước hình thành, lớn dần trong mây rồi rơi xuống.",
+        "sourceIds": [
+          "g10-sgk-u40",
+          "g10-weather"
+        ],
+        "preparation": "Hơi nước gặp lạnh có thể ngưng tụ thành giọt; trong mây, các giọt nước lớn dần rồi rơi xuống.",
+        "hint": "Theo dõi nơi các giọt nước hình thành trước khi rơi."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b10",
+      "sectionId": "geo10-b10-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b10-sgk-1-entry-v1",
+        "prompt": "Muốn tìm tên tỉnh, em chọn bản đồ nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Bản đồ chỉ thể hiện sông núi."
+          },
+          {
+            "id": "B",
+            "text": "Bản đồ về các tỉnh."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Tên và nội dung bản đồ giúp chọn đúng công cụ cho câu hỏi.",
+        "sourceIds": [
+          "g10-sgk-u40"
+        ],
+        "preparation": "Em có hai bản đồ: một về sông núi, một về các tỉnh.",
+        "hint": "Em đang cần tìm tỉnh, không phải độ cao của núi."
+      },
+      "after": {
+        "id": "geo10-b10-sgk-1-entry-v1",
+        "prompt": "Muốn tìm nơi khô hạn, em tìm màu nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Màu xanh theo chú giải."
+          },
+          {
+            "id": "B",
+            "text": "Màu vàng theo chú giải."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Chú giải nối màu trên bản đồ với đặc điểm khí hậu của nơi được thể hiện.",
+        "sourceIds": [
+          "g10-sgk-u40"
+        ],
+        "preparation": "Chú giải một bản đồ dùng màu vàng cho nơi khô hạn và màu xanh cho nơi mưa nhiều.",
+        "hint": "Đọc ý nghĩa màu vàng đã được cung cấp."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b13",
+      "sectionId": "geo10-b13-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b13-sgk-1-entry-v1",
+        "prompt": "Trước khi đọc số, em cần xem gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Đoán ý nghĩa chỉ theo màu mình thích."
+          },
+          {
+            "id": "B",
+            "text": "Ý nghĩa của cột và đường."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Chú giải và trục cho biết số liệu đang biểu thị điều gì.",
+        "sourceIds": [
+          "g10-practice-sgk-u37",
+          "g10-stream"
+        ],
+        "preparation": "Biểu đồ có cột xanh và đường đỏ; chú giải ghi ý nghĩa từng loại.",
+        "hint": "Màu sắc tự nó chưa cho biết tên đại lượng."
+      },
+      "after": {
+        "id": "geo10-b13-sgk-1-entry-v1",
+        "prompt": "Biểu đồ cần giữ thông tin nào để thấy biến đổi trong năm?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chỉ tên con sông, bỏ các số đo."
+          },
+          {
+            "id": "B",
+            "text": "Thứ tự các tháng và số đo tương ứng."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Giữ thời gian và số đo tương ứng giúp thể hiện sự thay đổi theo tháng.",
+        "sourceIds": [
+          "g10-practice-sgk-u37",
+          "g10-stream"
+        ],
+        "preparation": "Bảng ghi lượng nước chảy qua một vị trí trên sông theo từng tháng, với cùng một đơn vị đo.",
+        "hint": "Muốn theo dõi cả năm, em cần biết tháng nào ứng với số đo nào."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b17",
+      "sectionId": "geo10-b17-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b17-sgk-1-entry-v1",
+        "prompt": "Muốn tìm hiểu cấu tạo bên trong, em cần xét gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chỉ màu của lớp vỏ ngoài."
+          },
+          {
+            "id": "B",
+            "text": "Các lớp từ ngoài vào trong."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Quan sát theo từng lớp giúp hình dung cấu tạo bên trong một vật.",
+        "sourceIds": [
+          "g10-sgk-u41"
+        ],
+        "preparation": "Một quả trứng có vỏ, lòng trắng và lòng đỏ ở các vị trí khác nhau.",
+        "hint": "Lớp ngoài không cho biết hết những gì ở bên trong."
+      },
+      "after": {
+        "id": "geo10-b17-sgk-1-entry-v1",
+        "prompt": "Các thành phần trong tình huống này có liên hệ với nhau không?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Không, nước, đất và cây hoàn toàn tách rời."
+          },
+          {
+            "id": "B",
+            "text": "Có, nước chuyển giữa không khí, đất và sinh vật."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Tình huống cho thấy nước, đất, không khí và sinh vật trao đổi vật chất với nhau.",
+        "sourceIds": [
+          "g10-sgk-u41"
+        ],
+        "preparation": "Sau mưa, nước thấm vào đất, cây hút nước; một phần nước từ đất và lá trở lại không khí.",
+        "hint": "Theo dõi đường đi của nước qua từng thành phần."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b26",
+      "sectionId": "geo10-b26-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b26-sgk-1-entry-v1",
+        "prompt": "Cách bố trí đó có thể tạo thuận lợi gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chia sẻ một số điều kiện phục vụ sản xuất."
+          },
+          {
+            "id": "B",
+            "text": "Làm mọi xưởng tự có cùng sản phẩm."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Tổ chức không gian có thể hỗ trợ liên kết và hạ tầng.",
+        "sourceIds": [
+          "g10-sgk-u43"
+        ],
+        "preparation": "Giả sử hai xưởng ở gần nhau có thể dùng chung đường và dịch vụ.",
+        "hint": "Hãy chú ý những điều hai xưởng có thể dùng chung."
+      },
+      "after": {
+        "id": "geo10-b26-sgk-1-entry-v1",
+        "prompt": "Cách bố trí này có thể thuận lợi ở điểm nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Giúp các khâu trồng, sơ chế và vận chuyển kết nối với nhau."
+          },
+          {
+            "id": "B",
+            "text": "Làm cho rau không cần chăm sóc hoặc bảo quản."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Bố trí các khâu có liên hệ giúp đưa sản phẩm từ nơi trồng tới nơi tiêu thụ thuận tiện hơn.",
+        "sourceIds": [
+          "g10-sgk-u43"
+        ],
+        "preparation": "Một trang trại đặt khu trồng rau gần nơi sơ chế và đường vận chuyển để đưa rau tới chợ.",
+        "hint": "Hãy xét mối nối giữa nơi trồng, sơ chế và đường đi."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b27",
+      "sectionId": "geo10-b27-sgk-2",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b27-sgk-2-entry-v1",
+        "prompt": "Trước khi đọc số, em cần xem gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ý nghĩa của cột và đường."
+          },
+          {
+            "id": "B",
+            "text": "Đoán ý nghĩa chỉ theo màu mình thích."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Chú giải và trục cho biết số liệu đang biểu thị điều gì.",
+        "sourceIds": [
+          "g10-practice-sgk-u37"
+        ],
+        "preparation": "Biểu đồ có cột xanh và đường đỏ; chú giải ghi ý nghĩa từng loại.",
+        "hint": "Màu sắc tự nó chưa cho biết tên đại lượng."
+      },
+      "after": {
+        "id": "geo10-b27-sgk-2-entry-v1",
+        "prompt": "Chỉ biết tỉ lệ một nửa đã phản ánh đủ sự thay đổi chưa?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chưa, cần biết thêm tổng sản lượng của từng năm."
+          },
+          {
+            "id": "B",
+            "text": "Đã đủ, cùng tỉ lệ nghĩa là sản lượng lúa không đổi."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Tỉ lệ cho biết phần trong tổng; tổng thay đổi thì lượng của phần đó cũng có thể thay đổi.",
+        "sourceIds": [
+          "g10-practice-sgk-u37"
+        ],
+        "preparation": "Hai năm đều có lúa chiếm một nửa sản lượng lương thực, nhưng tổng sản lượng năm sau lớn hơn.",
+        "hint": "Một nửa của hai tổng khác nhau có bằng nhau không?"
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b32",
+      "sectionId": "geo10-b32-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b32-sgk-1-entry-v1",
+        "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Một câu hỏi nhỏ, rõ địa điểm."
+          },
+          {
+            "id": "B",
+            "text": "Mọi vấn đề của tất cả sông trên thế giới."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+        "sourceIds": [
+          "g10-sgk-u44"
+        ],
+        "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
+        "hint": "Thời gian của nhóm chỉ có một buổi."
+      },
+      "after": {
+        "id": "geo10-b32-sgk-1-entry-v1",
+        "prompt": "Đề tài nào vừa sức hơn?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Cách thu gom chất thải tại khu công nghiệp đã chọn."
+          },
+          {
+            "id": "B",
+            "text": "Mọi hoạt động công nghiệp ở tất cả các nước."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Đề tài có địa điểm và vấn đề cụ thể giúp nhóm tìm được tư liệu trong thời gian cho phép.",
+        "sourceIds": [
+          "g10-sgk-u44"
+        ],
+        "preparation": "Nhóm em có một buổi để tìm hiểu việc thu gom chất thải ở một khu công nghiệp qua tư liệu.",
+        "hint": "So sánh phạm vi một khu công nghiệp với toàn thế giới."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b32",
+      "sectionId": "geo10-b32-sgk-2",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b32-sgk-2-entry-v1",
+        "prompt": "Nên làm gì trước khi đi ghi chép?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Viết sẵn kết quả khi chưa quan sát."
+          },
+          {
+            "id": "B",
+            "text": "Chọn điều cần tìm hiểu và chia việc."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Kế hoạch cần có trước khi thu thập và trình bày kết quả.",
+        "sourceIds": [
+          "g10-sgk-u44"
+        ],
+        "preparation": "Nhóm em muốn tìm hiểu cây trong sân trường.",
+        "hint": "Em chưa quan sát, nên chưa thể có kết quả thực tế."
+      },
+      "after": {
+        "id": "geo10-b32-sgk-2-entry-v1",
+        "prompt": "Nhóm nên làm gì trước khi thu thập số liệu?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chép số liệu bất kì rồi tìm đề tài phù hợp sau."
+          },
+          {
+            "id": "B",
+            "text": "Chọn câu hỏi, địa điểm và thời gian nghiên cứu."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Xác định câu hỏi và phạm vi trước giúp chọn đúng số liệu cho báo cáo công nghiệp.",
+        "sourceIds": [
+          "g10-sgk-u44"
+        ],
+        "preparation": "Nhóm em muốn viết báo cáo về một ngành công nghiệp nhưng chưa thống nhất nơi và thời gian nghiên cứu.",
+        "hint": "Cần biết mình tìm hiểu điều gì, ở đâu và khi nào."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b33",
+      "sectionId": "geo10-b33-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b33-sgk-1-entry-v1",
+        "prompt": "Các hoạt động kinh tế có giữ nguyên không?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Không, đã có sự thay đổi."
+          },
+          {
+            "id": "B",
+            "text": "Có, không có hoạt động mới nào."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Tỉ trọng và vai trò các hoạt động có thể thay đổi theo thời gian.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Giả sử một nơi trước đây chủ yếu trồng trọt, nay có thêm nhiều xưởng và cửa hàng.",
+        "hint": "Hãy chú ý những hoạt động mới xuất hiện."
+      },
+      "after": {
+        "id": "geo10-b33-sgk-1-entry-v1",
+        "prompt": "Các công việc này đáp ứng nhu cầu như thế nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Bằng những loại dịch vụ khác nhau."
+          },
+          {
+            "id": "B",
+            "text": "Đều bằng cách khai thác quặng trong mỏ."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Vận tải, thương mại và du lịch đáp ứng những nhu cầu khác nhau, giúp gợi ra cơ cấu dịch vụ.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Một người chở khách, một người bán hàng, một người hướng dẫn tham quan.",
+        "hint": "Hãy xét việc mỗi người cung cấp cho khách hàng."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b33",
+      "sectionId": "geo10-b33-sgk-3",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b33-sgk-3-entry-v1",
+        "prompt": "Nhà máy cần điều gì để duy trì các hoạt động này?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tách khỏi mọi nơi cung cấp và tiêu thụ."
+          },
+          {
+            "id": "B",
+            "text": "Liên hệ với nơi cung cấp và nơi tiêu thụ."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Các hoạt động kinh tế liên kết qua nguyên liệu, vận chuyển và thị trường.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Một nhà máy nhận nguyên liệu từ nơi khác và bán sản phẩm tới nhiều nơi.",
+        "hint": "Hãy theo dõi nơi nguyên liệu đến và sản phẩm đi."
+      },
+      "after": {
+        "id": "geo10-b33-sgk-3-entry-v1",
+        "prompt": "Việc cung cấp và sử dụng dịch vụ diễn ra thế nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Phải cất dịch vụ vào kho trước nhiều tháng."
+          },
+          {
+            "id": "B",
+            "text": "Diễn ra đồng thời trong tình huống này."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Ví dụ cắt tóc cho thấy việc cung cấp và sử dụng nhiều dịch vụ có thể diễn ra đồng thời.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Khi thợ cắt tóc làm việc, khách hàng đồng thời nhận dịch vụ ngay tại chỗ.",
+        "hint": "Khách nhận dịch vụ lúc người thợ đang làm hay sau khi cất vào kho?"
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b33",
+      "sectionId": "geo10-b33-sgk-4",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b33-sgk-4-entry-v1",
+        "prompt": "Sản xuất chỉ phụ thuộc vào một yếu tố phải không?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Đúng, mọi điều kiện khác đều không cần."
+          },
+          {
+            "id": "B",
+            "text": "Không, cần nhiều điều kiện phối hợp."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Nhiều nguồn lực và nhu cầu thị trường cùng ảnh hưởng sản xuất.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Một người làm bánh cần nguyên liệu, dụng cụ và người mua.",
+        "hint": "Hãy xét các điều kiện đã được nêu trong tình huống."
+      },
+      "after": {
+        "id": "geo10-b33-sgk-4-entry-v1",
+        "prompt": "Hoạt động cửa hàng liên quan đến những điều kiện nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chỉ tên gọi của cửa hàng, không cần khách mua."
+          },
+          {
+            "id": "B",
+            "text": "Nhu cầu khách hàng, giao thông và người lao động."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Dịch vụ cần khách hàng, khả năng tiếp cận và người cung cấp phù hợp.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Một cửa hàng được mở gần khu đông dân, có đường đi thuận tiện và người bán có kĩ năng.",
+        "hint": "Tìm những điều kiện đã có ngay trong tình huống."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b34",
+      "sectionId": "geo10-b34-sgk-3",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b34-sgk-3-entry-v1",
+        "prompt": "Hoạt động nào đáp ứng đúng nhu cầu?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chỉ chở một bao gạo đi xa."
+          },
+          {
+            "id": "B",
+            "text": "Truyền thông tin qua mạng liên lạc."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Thông tin và hàng hóa là những đối tượng phục vụ khác nhau.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Em cần gửi một thông tin tới người ở xa trong thời gian ngắn.",
+        "hint": "Em cần chuyển thông tin, không phải một vật nặng."
+      },
+      "after": {
+        "id": "geo10-b34-sgk-3-entry-v1",
+        "prompt": "Dữ kiện này cho phép nhận xét điều gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Toàn bộ lượng hàng qua cảng dù chưa có số liệu."
+          },
+          {
+            "id": "B",
+            "text": "Số tuyến vận tải biển được thể hiện ở từng cảng."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Các tuyến trên bản đồ cho biết mạng kết nối được thể hiện; lượng hàng cần số liệu riêng.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Bản đồ giả định ghi cảng A nối với ba tuyến vận tải biển, còn cảng B nối với một tuyến.",
+        "hint": "Phân biệt số tuyến nhìn thấy với khối lượng hàng chưa được cung cấp."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b35",
+      "sectionId": "geo10-b35-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b35-sgk-1-entry-v1",
+        "prompt": "Hoạt động nào nối hai nơi đó?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Vận chuyển."
+          },
+          {
+            "id": "B",
+            "text": "Chỉ tăng sản lượng, chưa đưa hàng tới chợ."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Giao thông vận tải kết nối nơi sản xuất với nơi tiêu thụ.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Giả sử nông sản cần được đưa từ ruộng đến chợ.",
+        "hint": "Nông sản cần được chuyển tới đâu?"
+      },
+      "after": {
+        "id": "geo10-b35-sgk-1-entry-v1",
+        "prompt": "Hai hoạt động này đáp ứng nhu cầu nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chuyển bưu kiện và trao đổi thông tin."
+          },
+          {
+            "id": "B",
+            "text": "Chỉ đưa khách du lịch đến điểm tham quan."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Bưu chính hỗ trợ chuyển bưu gửi; viễn thông hỗ trợ trao đổi thông tin từ xa.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Em gửi một bưu kiện qua bưu điện; bạn em gọi điện cho người thân ở xa.",
+        "hint": "Phân biệt thứ được gửi qua bưu điện với thông tin trong cuộc gọi."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b35",
+      "sectionId": "geo10-b35-sgk-2",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b35-sgk-2-entry-v1",
+        "prompt": "Vị trí đó có thể thuận lợi cho việc gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tự tạo ra mọi loại tài nguyên."
+          },
+          {
+            "id": "B",
+            "text": "Đi lại và kết nối với nơi khác."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Vị trí ảnh hưởng khả năng kết nối, nhưng không tạo ra mọi điều kiện tự nhiên.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Giả sử trường nằm gần một con đường lớn nối tới nhiều nơi.",
+        "hint": "Hãy liên hệ con đường với việc di chuyển."
+      },
+      "after": {
+        "id": "geo10-b35-sgk-2-entry-v1",
+        "prompt": "Điều kiện nào đang làm khả năng gọi điện khác nhau?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Màu của phong bì thư ở hai nơi."
+          },
+          {
+            "id": "B",
+            "text": "Hạ tầng phủ sóng di động."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Cùng có nhu cầu nhưng hạ tầng khác nhau thì khả năng sử dụng dịch vụ viễn thông khác nhau.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Hai nơi có nhu cầu gọi điện như nhau, nhưng nơi A có sóng di động còn nơi B chưa có sóng.",
+        "hint": "Tìm điểm khác nhau đã được nêu trong tình huống."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b35",
+      "sectionId": "geo10-b35-sgk-3",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b35-sgk-3-entry-v1",
+        "prompt": "Việc đưa hàng qua cảng có thể thế nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chắc chắn không còn liên hệ với đất liền."
+          },
+          {
+            "id": "B",
+            "text": "Thuận lợi hơn."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Cảng cần kết nối với nơi sản xuất và thị trường.",
+        "sourceIds": [
+          "g10-sgk-u45",
+          "g10-cern-web-u45"
+        ],
+        "preparation": "Giả sử một cảng có đường nối thuận tiện tới nơi sản xuất trong đất liền.",
+        "hint": "Hàng cần được chuyển giữa cảng và nơi nào?"
+      },
+      "after": {
+        "id": "geo10-b35-sgk-3-entry-v1",
+        "prompt": "Có thể nhận xét gì từ dữ kiện này?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Mọi người ở nơi đó đều đã dùng Internet."
+          },
+          {
+            "id": "B",
+            "text": "Số người dùng Internet tại nơi đó đã tăng."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Biến động số người dùng phản ánh một mặt phát triển; chưa đủ kết luận tất cả dân cư đã sử dụng.",
+        "sourceIds": [
+          "g10-sgk-u45",
+          "g10-cern-web-u45"
+        ],
+        "preparation": "Theo một bảng giả định, số người dùng Internet của cùng một nơi tăng từ năm trước đến năm sau.",
+        "hint": "Bảng cho biết tăng số người hay cho biết toàn bộ dân cư đều sử dụng?"
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b36",
+      "sectionId": "geo10-b36-sgk-2",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b36-sgk-2-entry-v1",
+        "prompt": "Em nên tìm hiểu thiên nhiên vùng đó như thế nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Xem đặc điểm của từng khu vực."
+          },
+          {
+            "id": "B",
+            "text": "Xem một nơi rồi coi toàn vùng đều như vậy."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Điều kiện tự nhiên có thể phân hóa ngay trong một vùng.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Giả sử một vùng có cả núi cao, đồng bằng và bờ biển.",
+        "hint": "Hãy so sánh ba dạng địa hình đã nêu."
+      },
+      "after": {
+        "id": "geo10-b36-sgk-2-entry-v1",
+        "prompt": "Muốn đón khách, chỉ có cảnh đẹp đã đủ chưa?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chưa, còn cần điều kiện đi lại và phục vụ khách."
+          },
+          {
+            "id": "B",
+            "text": "Đã đủ, đường đi và dịch vụ không liên quan."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Tài nguyên thu hút khách cần đi cùng khả năng tiếp cận và phục vụ.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Một điểm tham quan có cảnh đẹp nhưng đường đi khó khăn; một điểm khác có đường tốt và dịch vụ thuận tiện.",
+        "hint": "Du khách cần đến được điểm tham quan và sử dụng dịch vụ."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b36",
+      "sectionId": "geo10-b36-sgk-3",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b36-sgk-3-entry-v1",
+        "prompt": "Có thể tìm hiểu kinh tế bằng cách nào?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chỉ xem một hoạt động rồi thay cho tất cả."
+          },
+          {
+            "id": "B",
+            "text": "Xem từng hoạt động và mối liên hệ giữa chúng."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Nền kinh tế gồm nhiều hoạt động có liên hệ với nhau.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Một địa phương có trồng lúa, làm đồ gỗ và bán hàng.",
+        "hint": "Ba hoạt động đã nêu có hoàn toàn giống nhau không?"
+      },
+      "after": {
+        "id": "geo10-b36-sgk-3-entry-v1",
+        "prompt": "Bảng này cho phép kết luận điều gì?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Điểm A chắc chắn có lợi nhuận cao hơn dù chưa biết chi phí."
+          },
+          {
+            "id": "B",
+            "text": "Điểm A có nhiều lượt khách hơn trong năm được ghi."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Lượt khách cho biết một chỉ tiêu; kết luận về lợi nhuận cần thêm doanh thu và chi phí.",
+        "sourceIds": [
+          "g10-sgk-u45"
+        ],
+        "preparation": "Theo bảng giả định, điểm A đón nhiều lượt khách hơn điểm B trong cùng một năm.",
+        "hint": "Chỉ chọn nhận xét dựa trực tiếp vào dữ kiện đã cho."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b38",
+      "sectionId": "geo10-b38-sgk-1",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b38-sgk-1-entry-v1",
+        "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Mọi vấn đề của tất cả sông trên thế giới."
+          },
+          {
+            "id": "B",
+            "text": "Một câu hỏi nhỏ, rõ địa điểm."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+        "sourceIds": [
+          "g10-sgk-u46"
+        ],
+        "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
+        "hint": "Thời gian của nhóm chỉ có một buổi."
+      },
+      "after": {
+        "id": "geo10-b38-sgk-1-entry-v1",
+        "prompt": "Đề tài nào có phạm vi phù hợp hơn?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Toàn bộ hoạt động dịch vụ của mọi nước trên thế giới."
+          },
+          {
+            "id": "B",
+            "text": "Cách dịch vụ giao hàng phục vụ khu vực quanh trường."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đề tài cụ thể và gần gũi giúp nhóm thu thập tư liệu, giải thích trong thời gian cho phép.",
+        "sourceIds": [
+          "g10-sgk-u46"
+        ],
+        "preparation": "Nhóm em có một buổi để tìm hiểu dịch vụ giao hàng quanh trường.",
+        "hint": "So sánh một dịch vụ ở khu vực nhỏ với tất cả dịch vụ trên thế giới."
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b38",
+      "sectionId": "geo10-b38-sgk-2",
+      "kind": "opening_context",
+      "before": {
+        "id": "geo10-b38-sgk-2-entry-v1",
+        "prompt": "Nên làm gì trước khi đi ghi chép?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Chọn điều cần tìm hiểu và chia việc."
+          },
+          {
+            "id": "B",
+            "text": "Viết sẵn kết quả khi chưa quan sát."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Kế hoạch cần có trước khi thu thập và trình bày kết quả.",
+        "sourceIds": [
+          "g10-sgk-u46"
+        ],
+        "preparation": "Nhóm em muốn tìm hiểu cây trong sân trường.",
+        "hint": "Em chưa quan sát, nên chưa thể có kết quả thực tế."
+      },
+      "after": {
+        "id": "geo10-b38-sgk-2-entry-v1",
+        "prompt": "Nhóm cần làm gì trước khi so sánh?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Thống nhất câu hỏi, chỉ tiêu, thời gian và nguồn."
+          },
+          {
+            "id": "B",
+            "text": "Ghép các số khác chỉ tiêu, khác năm để kết luận ngay."
+          }
+        ],
+        "answer": "A",
+        "explanation": "So sánh dịch vụ cần những thông tin tương ứng và có nguồn để tránh kết luận lệch.",
+        "sourceIds": [
+          "g10-sgk-u46"
+        ],
+        "preparation": "Nhóm em đã chọn tìm hiểu một dịch vụ, nhưng các bạn chưa thống nhất chỉ tiêu và năm số liệu.",
+        "hint": "Các số có cần cùng nội dung và cùng thời gian phù hợp không?"
+      },
+      "reason": "Tình huống có dữ kiện và gắn trực tiếp với nội dung đề mục."
+    },
+    {
+      "lessonId": "geo10-b19",
+      "kind": "theory",
+      "before": "Tỉ trọng lao động khác tỉ trọng tổng sản phẩm trong nước (GDP), chỉ tiêu giá trị sản xuất của nền kinh tế, vì năng suất, tức giá trị tạo ra trên mỗi lao động, khác nhau.",
+      "after": "Tỉ trọng lao động khác tỉ trọng GDP (tổng sản phẩm trong nước) vì năng suất các ngành khác nhau; GDP tính giá trị hàng hoá, dịch vụ cuối cùng trong lãnh thổ kinh tế.",
+      "reason": "GDP không phải tổng giá trị sản xuất; tránh tính trùng hàng hoá trung gian."
+    },
+    {
+      "lessonId": "geo10-b34",
+      "kind": "review_scope",
+      "before": "Một nước có 4,4 tỉ lượt hành khách hàng không trong số liệu SGK 2019. Cách hiểu nào đúng?",
+      "after": "Bảng SGK ghi 4,4 tỉ lượt hành khách hàng không trên thế giới năm 2019. Cách hiểu nào đúng?",
+      "reason": "Số liệu Bảng34 thuộc phạm vi thế giới, không phải một nước."
+    },
+    {
+      "lessonId": "geo10-b34",
+      "kind": "application_scope",
+      "before": "Dùng bảng 34 vẽ lượt khách hàng không: năm 2000 là 1,9; 2010 là 2,6; 2019 là 4,4 tỉ lượt.\n\nGhi đúng năm, đơn vị lượt và nguồn.\n\nTìm một tuyến thực có nguồn, giải thích vì sao cần kết hợp hai phương thức vận tải.",
+      "after": "Dùng bảng 34 SGK vẽ số lượt hành khách hàng không trên thế giới: năm 2000 là 1,9; 2010 là 2,6; 2019 là 4,4 tỉ lượt.\n\nGhi đúng năm, đơn vị lượt và nguồn.\n\nTìm một tuyến thực có nguồn, giải thích vì sao cần kết hợp hai phương thức vận tải.",
+      "reason": "Giữ cùng phạm vi thế giới, năm và đơn vị với bảng SGK."
+    }
+  ]
+}

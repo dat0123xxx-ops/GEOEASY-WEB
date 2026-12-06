@@ -1,0 +1,115 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-12-06",
+  "method": "XML inspection, geometric graticule/projection review, librsvg/cairo rasterization, view_image review of eight native 1000x800 PNGs",
+  "browserOrDeviceQA": false,
+  "teacherAcceptance": false,
+  "assets": [
+    {
+      "file": "global-africa-locator.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 23,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    },
+    {
+      "file": "global-antarctica-locator.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 32,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    },
+    {
+      "file": "global-asia-locator.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 29,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    },
+    {
+      "file": "global-europe-locator.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 28,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    },
+    {
+      "file": "global-north-america-locator.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 27,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    },
+    {
+      "file": "global-oceania-locator.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 23,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    },
+    {
+      "file": "global-south-america-locator.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 22,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    },
+    {
+      "file": "global-world-continents.svg",
+      "xml": "pass",
+      "dimensions": "1000x800",
+      "nativeTextMinPx": 18,
+      "nativeTextElements": 40,
+      "svgSecurity": "pass",
+      "nativeRasterRender": "pass",
+      "visualReview": "view_image; individual PNGs inspected, labels checked; no browser claim"
+    }
+  ],
+  "bytes": 266317,
+  "gzipBytes": 76285,
+  "sourceFile": "src/content/data/earth-geography.json",
+  "sourceFileSha256": "d103ab16c9a349e521f773dfff936c377058901d685a451a3e39ce37bdced476",
+  "sourceLandSha256": "f80b69c4a00b8f41f8acdc3afcd176f0660f586b29102c8445c7dfb9136c7779",
+  "sourceLandRings": 127,
+  "sourceLandPoints": 5091,
+  "usedLayer": "land only; no boundaries layer; no country, province or claim borders",
+  "simplification": "Douglas–Peucker maximum distance 0.45 output pixel before 0.1 px coordinate rounding",
+  "projectionChecks": [
+    "Plate carrée: x and y use the same pixels-per-degree; standard parallel 0°; aspect ratio retained",
+    "Polar: radial distance is proportional to latitude offset from 90°S; central meridian 0° points upward",
+    "Date-line: replicate rings by 360°, clip viewport, suppress source artificial ±180° and pole closure coastline strokes",
+    "Polar: no uniform north arrow; north is radially away from the South Pole"
+  ],
+  "labelScopeNotes": [
+    "Continent locator dots are naming anchors, not boundaries or polygon classification",
+    "Vietnam is one location point at 108°E,14°N, not an administrative map",
+    "Oceania viewport 105°E to 140°W does not cover every Pacific island",
+    "Antarctica coastline is generalized land silhouette, not seasonal sea-ice edge"
+  ],
+  "limits": [
+    "Natural Earth 1:110m is deliberately generalized; no fine coastal or island detail",
+    "No quantitative population/area, fixed scale bar, river geometry, relief or administrative data",
+    "Data retrieved 2026-11-08; retrieval date is not a territorial change reference date"
+  ]
+}

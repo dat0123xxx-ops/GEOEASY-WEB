@@ -169,6 +169,13 @@
   .ge-lesson-illustration-full { width: fit-content; min-height: var(--ge-touch-target); display: inline-flex; align-items: center; color: var(--color-heading); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
   .ge-lesson-illustration-full:focus-visible { outline: 2px solid var(--color-action); outline-offset: 3px; }
   .ge-lesson-illustration-fallback { display: grid; align-content: center; gap: 8px; width: 100%; min-height: 160px; padding: 20px; color: var(--color-text); font-size: max(14px, var(--ge-text-small)); line-height: 1.75; }
+  .ge-lesson-map-reference { min-width: 0; }
+  .ge-lesson-map-reference summary { display: list-item; min-height: var(--ge-touch-target); padding-block: 8px; color: var(--color-heading); cursor: pointer; font-weight: 650; }
+  .ge-lesson-map-reference summary:focus-visible, .ge-lesson-map-table-scroll:focus-visible { outline: 2px solid var(--color-action); outline-offset: 3px; }
+  .ge-lesson-map-reference[open] > * + * { margin-top: 10px; }
+  .ge-lesson-map-table-scroll { min-width: 0; max-width: 100%; overflow-x: auto; }
+  .ge-lesson-map-table-scroll table { width: 100%; min-width: 420px; border-collapse: collapse; }
+  .ge-lesson-map-table-scroll th, .ge-lesson-map-table-scroll td { padding: 8px; border: 1px solid var(--color-border); text-align: left; vertical-align: top; }
 
   @media (min-width: 768px) {
     .ge-lesson-illustrations[data-multiple="true"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -600,6 +600,1177 @@
       "src": "/assets/geoeasy/lessons/diagrams/diagram-ocean-motions.svg",
       "kind": "diagram",
       "reviewStatus": "in_review"
+    },
+    {
+      "id": "map-world-continents",
+      "src": "/assets/geoeasy/lessons/maps/global-world-continents.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí các châu lục trên thế giới",
+      "alt": "Bản đồ định vị các châu lục; Bắc Mỹ và Nam Mỹ là hai phần của châu Mỹ, với điểm Việt Nam trên nền đường bờ thế giới.",
+      "caption": "Bản đồ định vị các châu lục và đại dương. Châu Mỹ được ghi hai phần Bắc Mỹ và Nam Mỹ để đối chiếu với bài học.",
+      "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+      "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+        "dataAsOf": "2026-11-08",
+        "scope": "Vị trí các châu lục trên thế giới",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "bounds": [
+          -180,
+          180,
+          -90,
+          90
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+      }
+    },
+    {
+      "id": "map-europe-location",
+      "src": "/assets/geoeasy/lessons/maps/global-europe-locator.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí châu Âu",
+      "alt": "Khung nhìn châu Âu và phần kề cận của châu Á, châu Phi; Đại Tây Dương ở phía tây.",
+      "caption": "Vị trí châu Âu qua đường bờ khái quát và lưới tọa độ.",
+      "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+      "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+        "dataAsOf": "2026-11-08",
+        "scope": "Vị trí châu Âu",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "bounds": [
+          -25,
+          55,
+          30,
+          75
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+      }
+    },
+    {
+      "id": "map-asia-location",
+      "src": "/assets/geoeasy/lessons/maps/global-asia-locator.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí châu Á",
+      "alt": "Khung nhìn châu Á kéo qua kinh tuyến 180 độ, có điểm Việt Nam ở 108 độ Đông, 14 độ Bắc.",
+      "caption": "Vị trí châu Á qua đường bờ khái quát và lưới tọa độ.",
+      "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+      "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+        "dataAsOf": "2026-11-08",
+        "scope": "Vị trí châu Á",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "bounds": [
+          25,
+          190,
+          -15,
+          80
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+      }
+    },
+    {
+      "id": "map-africa-location",
+      "src": "/assets/geoeasy/lessons/maps/global-africa-locator.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí châu Phi",
+      "alt": "Châu Phi nằm hai phía Xích đạo, giữa Đại Tây Dương và Ấn Độ Dương.",
+      "caption": "Vị trí châu Phi qua đường bờ khái quát và lưới tọa độ.",
+      "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+      "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+        "dataAsOf": "2026-11-08",
+        "scope": "Vị trí châu Phi",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "bounds": [
+          -25,
+          60,
+          -40,
+          40
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+      }
+    },
+    {
+      "id": "map-north-america-location",
+      "src": "/assets/geoeasy/lessons/maps/global-north-america-locator.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí Bắc Mỹ",
+      "alt": "Bắc Mỹ và các đảo lân cận trên nền đường bờ, giữa Thái Bình Dương và Đại Tây Dương.",
+      "caption": "Vị trí Bắc Mỹ qua đường bờ khái quát và lưới tọa độ.",
+      "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+      "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+        "dataAsOf": "2026-11-08",
+        "scope": "Vị trí Bắc Mỹ",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "bounds": [
+          -170,
+          -20,
+          5,
+          85
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+      }
+    },
+    {
+      "id": "map-south-america-location",
+      "src": "/assets/geoeasy/lessons/maps/global-south-america-locator.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí Nam Mỹ",
+      "alt": "Nam Mỹ kéo dài về phía nam từ gần Xích đạo, giữa Thái Bình Dương và Đại Tây Dương.",
+      "caption": "Vị trí Nam Mỹ qua đường bờ khái quát và lưới tọa độ.",
+      "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+      "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+        "dataAsOf": "2026-11-08",
+        "scope": "Vị trí Nam Mỹ",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "bounds": [
+          -88,
+          -30,
+          -60,
+          15
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+      }
+    },
+    {
+      "id": "map-oceania-location",
+      "src": "/assets/geoeasy/lessons/maps/global-oceania-locator.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí châu Đại Dương",
+      "alt": "Khung nhìn châu Đại Dương có lục địa Ô-xtrây-li-a và các đảo ở tây, nam Thái Bình Dương; lưới đi qua kinh tuyến 180 độ.",
+      "caption": "Vị trí châu Đại Dương qua đường bờ khái quát và lưới tọa độ.",
+      "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+      "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026. Khung nhìn chỉ thể hiện phần châu Đại Dương nằm trong 105°Đ–140°T, không bao trùm mọi đảo ở Thái Bình Dương.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+        "dataAsOf": "2026-11-08",
+        "scope": "Vị trí châu Đại Dương",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "bounds": [
+          105,
+          220,
+          -55,
+          30
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+      }
+    },
+    {
+      "id": "map-antarctica-location",
+      "src": "/assets/geoeasy/lessons/maps/global-antarctica-locator.svg",
+      "width": 1000,
+      "height": 800,
+      "title": "Vị trí châu Nam Cực",
+      "alt": "Châu Nam Cực nhìn từ cực Nam bằng phép chiếu phương vị cách đều. Vòng ngoài là vĩ tuyến 50 độ Nam, các vòng trong cách nhau 10 độ. Kinh tuyến 0 độ hướng lên trên. Hướng Bắc đi từ cực Nam ra ngoài theo từng kinh tuyến; không có một hướng Bắc duy nhất trên mặt hình. Bờ đất được khái quát, không là rìa băng biển theo mùa.",
+      "caption": "Châu Nam Cực nhìn từ cực Nam với vòng vĩ tuyến và các kinh tuyến.",
+      "observation": "Tìm cực Nam ở tâm hình và vĩ tuyến 60°N. Hướng Bắc đi ra ngoài từ tâm theo mỗi kinh tuyến.",
+      "scientificNote": "Phép chiếu phương vị cách đều cực Nam bảo toàn khoảng cách tính từ tâm cực Nam; hình dạng và diện tích biến dạng khi xa tâm. Vòng ngoài là 50°N. Đường bờ đất liền Natural Earth 1:110m không biểu thị rìa băng biển theo mùa hoặc yêu sách lãnh thổ; không có ranh giới hành chính. Dữ liệu lấy ngày 08/11/2026.",
+      "credit": {
+        "author": "GEOEASY · Natural Earth",
+        "label": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+        "license": "Public Domain; sơ đồ GEOEASY",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "changes": "Chiếu phương vị cách đều cực Nam, giản lược bờ đất, thêm lưới độ và nhãn tiếng Việt; không có ranh giới hành chính."
+      },
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "mapMeta": {
+        "projection": "South polar azimuthal equidistant, center 90°S, central meridian 0°, outer parallel 50°S",
+        "dataAsOf": "2026-11-08",
+        "scope": "Châu Nam Cực; khung phía nam 50°N",
+        "adminLevel": "none",
+        "sources": [
+          {
+            "title": "Natural Earth · ne_110m_land",
+            "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+            "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+            "license": "Public Domain",
+            "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+            "retrievedAt": "2026-11-08"
+          }
+        ],
+        "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+        "north": "Radially away from the South Pole along each meridian",
+        "scaleNote": "Graticule in degrees; distances from center are equidistant, no fixed map-wide scale bar"
+      }
+    },
+    {
+      "id": "map-vn-admin34",
+      "src": "/assets/geoeasy/lessons/maps/vn-admin34.svg",
+      "width": 1600,
+      "height": 1450,
+      "title": "Các đơn vị hành chính cấp tỉnh Việt Nam",
+      "alt": "Lược đồ Toàn quốc sau sáp nhập với 34 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+      "caption": "Các đơn vị hành chính cấp tỉnh Việt Nam: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+      "observation": "Tìm mã và tên đơn vị nơi em sống; nhận xét vị trí so với biển và các đơn vị kế cận.",
+      "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. Các ô đảo thể hiện mảnh địa giới của dữ liệu nguồn, không biểu thị diện tích đất nổi; không cùng tỉ lệ với khung chính. Chưa áp dụng điều chỉnh Hà Nội–Phú Thọ có hiệu lực ngày 01/01/2027. Lưới độ dùng định vị; không dùng một tỉ lệ khoảng cách cố định cho toàn hình.",
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "credit": {
+        "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+        "label": "Viet Nam COD-AB v02",
+        "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+        "license": "CC BY-IGO 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+      },
+      "mapMeta": {
+        "projection": "Equirectangular, standard parallel 16°N; north up",
+        "dataAsOf": "2026-12-06",
+        "scope": "Toàn quốc",
+        "adminLevel": "province",
+        "sources": [
+          {
+            "title": "Viet Nam - Subnational Administrative Boundaries",
+            "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+            "license": "CC BY-IGO 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+            "retrievedAt": "2026-12-06"
+          },
+          {
+            "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+            "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+          },
+          {
+            "title": "Nghị quyết 202/2025/QH15: sắp xếp cấp tỉnh năm 2025",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+          },
+          {
+            "title": "Nghị quyết 36/2026/QH16: Thành phố Quảng Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+          },
+          {
+            "title": "Nghị quyết 39/2026/QH16: Thành phố Bắc Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+          },
+          {
+            "title": "Nghị quyết 30/2026/QH16: Thành phố Đồng Nai",
+            "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+          }
+        ],
+        "unitCodes": [
+          "01",
+          "04",
+          "08",
+          "11",
+          "12",
+          "14",
+          "15",
+          "19",
+          "20",
+          "22",
+          "24",
+          "25",
+          "31",
+          "33",
+          "37",
+          "38",
+          "40",
+          "42",
+          "44",
+          "46",
+          "48",
+          "51",
+          "52",
+          "56",
+          "66",
+          "68",
+          "75",
+          "79",
+          "80",
+          "82",
+          "86",
+          "91",
+          "92",
+          "96"
+        ],
+        "geometryDate": "2025-09-25",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+        "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+        "islandInsets": [
+          {
+            "parentCode": "48",
+            "components": 18
+          },
+          {
+            "parentCode": "56",
+            "components": 310
+          }
+        ],
+        "futureBoundaryEffectiveDate": "2027-01-01",
+        "administrativeReference": {
+          "asOf": "2026-12-06",
+          "unitCount": 34,
+          "provinceCount": 25,
+          "cityCount": 9,
+          "units": [
+            {
+              "code": "01",
+              "name": "Thành phố Hà Nội",
+              "previousNames": [
+                "Hà Nội"
+              ]
+            },
+            {
+              "code": "04",
+              "name": "Tỉnh Cao Bằng",
+              "previousNames": [
+                "Cao Bằng"
+              ]
+            },
+            {
+              "code": "08",
+              "name": "Tỉnh Tuyên Quang",
+              "previousNames": [
+                "Hà Giang",
+                "Tuyên Quang"
+              ]
+            },
+            {
+              "code": "11",
+              "name": "Tỉnh Điện Biên",
+              "previousNames": [
+                "Điện Biên"
+              ]
+            },
+            {
+              "code": "12",
+              "name": "Tỉnh Lai Châu",
+              "previousNames": [
+                "Lai Châu"
+              ]
+            },
+            {
+              "code": "14",
+              "name": "Tỉnh Sơn La",
+              "previousNames": [
+                "Sơn La"
+              ]
+            },
+            {
+              "code": "15",
+              "name": "Tỉnh Lào Cai",
+              "previousNames": [
+                "Yên Bái",
+                "Lào Cai"
+              ]
+            },
+            {
+              "code": "19",
+              "name": "Tỉnh Thái Nguyên",
+              "previousNames": [
+                "Bắc Kạn",
+                "Thái Nguyên"
+              ]
+            },
+            {
+              "code": "20",
+              "name": "Tỉnh Lạng Sơn",
+              "previousNames": [
+                "Lạng Sơn"
+              ]
+            },
+            {
+              "code": "22",
+              "name": "Thành phố Quảng Ninh",
+              "previousNames": [
+                "Quảng Ninh"
+              ]
+            },
+            {
+              "code": "24",
+              "name": "Thành phố Bắc Ninh",
+              "previousNames": [
+                "Bắc Giang",
+                "Bắc Ninh"
+              ]
+            },
+            {
+              "code": "25",
+              "name": "Tỉnh Phú Thọ",
+              "previousNames": [
+                "Vĩnh Phúc",
+                "Hòa Bình",
+                "Phú Thọ"
+              ]
+            },
+            {
+              "code": "31",
+              "name": "Thành phố Hải Phòng",
+              "previousNames": [
+                "Hải Dương",
+                "Hải Phòng"
+              ]
+            },
+            {
+              "code": "33",
+              "name": "Tỉnh Hưng Yên",
+              "previousNames": [
+                "Thái Bình",
+                "Hưng Yên"
+              ]
+            },
+            {
+              "code": "37",
+              "name": "Tỉnh Ninh Bình",
+              "previousNames": [
+                "Hà Nam",
+                "Nam Định",
+                "Ninh Bình"
+              ]
+            },
+            {
+              "code": "38",
+              "name": "Tỉnh Thanh Hóa",
+              "previousNames": [
+                "Thanh Hóa"
+              ]
+            },
+            {
+              "code": "40",
+              "name": "Tỉnh Nghệ An",
+              "previousNames": [
+                "Nghệ An"
+              ]
+            },
+            {
+              "code": "42",
+              "name": "Tỉnh Hà Tĩnh",
+              "previousNames": [
+                "Hà Tĩnh"
+              ]
+            },
+            {
+              "code": "44",
+              "name": "Tỉnh Quảng Trị",
+              "previousNames": [
+                "Quảng Bình",
+                "Quảng Trị"
+              ]
+            },
+            {
+              "code": "46",
+              "name": "Thành phố Huế",
+              "previousNames": [
+                "Huế"
+              ]
+            },
+            {
+              "code": "48",
+              "name": "Thành phố Đà Nẵng",
+              "previousNames": [
+                "Quảng Nam",
+                "Đà Nẵng"
+              ]
+            },
+            {
+              "code": "51",
+              "name": "Tỉnh Quảng Ngãi",
+              "previousNames": [
+                "Kon Tum",
+                "Quảng Ngãi"
+              ]
+            },
+            {
+              "code": "52",
+              "name": "Tỉnh Gia Lai",
+              "previousNames": [
+                "Bình Định",
+                "Gia Lai"
+              ]
+            },
+            {
+              "code": "56",
+              "name": "Tỉnh Khánh Hòa",
+              "previousNames": [
+                "Ninh Thuận",
+                "Khánh Hòa"
+              ]
+            },
+            {
+              "code": "66",
+              "name": "Tỉnh Đắk Lắk",
+              "previousNames": [
+                "Phú Yên",
+                "Đắk Lắk"
+              ]
+            },
+            {
+              "code": "68",
+              "name": "Tỉnh Lâm Đồng",
+              "previousNames": [
+                "Đắk Nông",
+                "Bình Thuận",
+                "Lâm Đồng"
+              ]
+            },
+            {
+              "code": "75",
+              "name": "Thành phố Đồng Nai",
+              "previousNames": [
+                "Bình Phước",
+                "Đồng Nai"
+              ]
+            },
+            {
+              "code": "79",
+              "name": "Thành phố Hồ Chí Minh",
+              "previousNames": [
+                "Bình Dương",
+                "Bà Rịa - Vũng Tàu",
+                "Hồ Chí Minh"
+              ]
+            },
+            {
+              "code": "80",
+              "name": "Tỉnh Tây Ninh",
+              "previousNames": [
+                "Long An",
+                "Tây Ninh"
+              ]
+            },
+            {
+              "code": "82",
+              "name": "Tỉnh Đồng Tháp",
+              "previousNames": [
+                "Tiền Giang",
+                "Đồng Tháp"
+              ]
+            },
+            {
+              "code": "86",
+              "name": "Tỉnh Vĩnh Long",
+              "previousNames": [
+                "Bến Tre",
+                "Trà Vinh",
+                "Vĩnh Long"
+              ]
+            },
+            {
+              "code": "91",
+              "name": "Tỉnh An Giang",
+              "previousNames": [
+                "Kiên Giang",
+                "An Giang"
+              ]
+            },
+            {
+              "code": "92",
+              "name": "Thành phố Cần Thơ",
+              "previousNames": [
+                "Sóc Trăng",
+                "Hậu Giang",
+                "Cần Thơ"
+              ]
+            },
+            {
+              "code": "96",
+              "name": "Tỉnh Cà Mau",
+              "previousNames": [
+                "Bạc Liêu",
+                "Cà Mau"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "map-vn-region-trung-du-mien-nui-phia-bac",
+      "src": "/assets/geoeasy/lessons/maps/vn-region-trung-du-mien-nui-phia-bac.svg",
+      "width": 1200,
+      "height": 1000,
+      "title": "Trung du và miền núi phía Bắc",
+      "alt": "Lược đồ Trung du và miền núi phía Bắc sau sáp nhập với 9 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+      "caption": "Trung du và miền núi phía Bắc: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+      "observation": "Tìm vùng ở phía bắc, các phía giáp Trung Quốc, Lào và hai vùng kế cận; nhận ra vùng không giáp biển.",
+      "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. Chưa áp dụng điều chỉnh Hà Nội–Phú Thọ có hiệu lực ngày 01/01/2027. Lưới độ dùng định vị; không dùng một tỉ lệ khoảng cách cố định cho toàn hình.",
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "credit": {
+        "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+        "label": "Viet Nam COD-AB v02",
+        "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+        "license": "CC BY-IGO 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+      },
+      "mapMeta": {
+        "projection": "Equirectangular, standard parallel 16°N; north up",
+        "dataAsOf": "2026-12-06",
+        "scope": "Trung du và miền núi phía Bắc",
+        "adminLevel": "province",
+        "sources": [
+          {
+            "title": "Viet Nam - Subnational Administrative Boundaries",
+            "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+            "license": "CC BY-IGO 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+            "retrievedAt": "2026-12-06"
+          },
+          {
+            "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+            "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+          },
+          {
+            "title": "Nghị quyết 202/2025/QH15: sắp xếp cấp tỉnh năm 2025",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+          },
+          {
+            "title": "Nghị quyết 36/2026/QH16: Thành phố Quảng Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+          },
+          {
+            "title": "Nghị quyết 39/2026/QH16: Thành phố Bắc Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+          },
+          {
+            "title": "Nghị quyết 30/2026/QH16: Thành phố Đồng Nai",
+            "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+          }
+        ],
+        "unitCodes": [
+          "04",
+          "08",
+          "11",
+          "12",
+          "14",
+          "15",
+          "19",
+          "20",
+          "25"
+        ],
+        "geometryDate": "2025-09-25",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+        "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+        "islandInsets": [],
+        "futureBoundaryEffectiveDate": "2027-01-01"
+      }
+    },
+    {
+      "id": "map-vn-region-dong-bang-song-hong",
+      "src": "/assets/geoeasy/lessons/maps/vn-region-dong-bang-song-hong.svg",
+      "width": 1200,
+      "height": 1000,
+      "title": "Đồng bằng sông Hồng",
+      "alt": "Lược đồ Đồng bằng sông Hồng sau sáp nhập với 6 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+      "caption": "Đồng bằng sông Hồng: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+      "observation": "Tìm vị trí Hà Nội, phía giáp Trung Quốc và vịnh Bắc Bộ; nhận ra phạm vi vùng có cả đồi núi, biển và đảo.",
+      "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. Chưa áp dụng điều chỉnh Hà Nội–Phú Thọ có hiệu lực ngày 01/01/2027. Lưới độ dùng định vị; không dùng một tỉ lệ khoảng cách cố định cho toàn hình.",
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "credit": {
+        "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+        "label": "Viet Nam COD-AB v02",
+        "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+        "license": "CC BY-IGO 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+      },
+      "mapMeta": {
+        "projection": "Equirectangular, standard parallel 16°N; north up",
+        "dataAsOf": "2026-12-06",
+        "scope": "Đồng bằng sông Hồng",
+        "adminLevel": "province",
+        "sources": [
+          {
+            "title": "Viet Nam - Subnational Administrative Boundaries",
+            "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+            "license": "CC BY-IGO 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+            "retrievedAt": "2026-12-06"
+          },
+          {
+            "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+            "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+          },
+          {
+            "title": "Nghị quyết 202/2025/QH15: sắp xếp cấp tỉnh năm 2025",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+          },
+          {
+            "title": "Nghị quyết 36/2026/QH16: Thành phố Quảng Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+          },
+          {
+            "title": "Nghị quyết 39/2026/QH16: Thành phố Bắc Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+          },
+          {
+            "title": "Nghị quyết 30/2026/QH16: Thành phố Đồng Nai",
+            "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+          }
+        ],
+        "unitCodes": [
+          "01",
+          "22",
+          "24",
+          "31",
+          "33",
+          "37"
+        ],
+        "geometryDate": "2025-09-25",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+        "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+        "islandInsets": [],
+        "futureBoundaryEffectiveDate": "2027-01-01"
+      }
+    },
+    {
+      "id": "map-vn-region-bac-trung-bo",
+      "src": "/assets/geoeasy/lessons/maps/vn-region-bac-trung-bo.svg",
+      "width": 1200,
+      "height": 1000,
+      "title": "Bắc Trung Bộ",
+      "alt": "Lược đồ Bắc Trung Bộ sau sáp nhập với 5 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+      "caption": "Bắc Trung Bộ: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+      "observation": "Tìm dải lãnh thổ giữa Lào và biển; xác định các vùng tiếp giáp ở phía bắc và phía nam.",
+      "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. Lưới độ dùng định vị; không dùng một tỉ lệ khoảng cách cố định cho toàn hình.",
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "credit": {
+        "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+        "label": "Viet Nam COD-AB v02",
+        "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+        "license": "CC BY-IGO 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+      },
+      "mapMeta": {
+        "projection": "Equirectangular, standard parallel 16°N; north up",
+        "dataAsOf": "2026-12-06",
+        "scope": "Bắc Trung Bộ",
+        "adminLevel": "province",
+        "sources": [
+          {
+            "title": "Viet Nam - Subnational Administrative Boundaries",
+            "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+            "license": "CC BY-IGO 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+            "retrievedAt": "2026-12-06"
+          },
+          {
+            "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+            "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+          },
+          {
+            "title": "Nghị quyết 202/2025/QH15: sắp xếp cấp tỉnh năm 2025",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+          },
+          {
+            "title": "Nghị quyết 36/2026/QH16: Thành phố Quảng Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+          },
+          {
+            "title": "Nghị quyết 39/2026/QH16: Thành phố Bắc Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+          },
+          {
+            "title": "Nghị quyết 30/2026/QH16: Thành phố Đồng Nai",
+            "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+          }
+        ],
+        "unitCodes": [
+          "38",
+          "40",
+          "42",
+          "44",
+          "46"
+        ],
+        "geometryDate": "2025-09-25",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+        "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+        "islandInsets": [],
+        "futureBoundaryEffectiveDate": "2027-01-01"
+      }
+    },
+    {
+      "id": "map-vn-region-duyen-hai-nam-trung-bo-tay-nguyen",
+      "src": "/assets/geoeasy/lessons/maps/vn-region-duyen-hai-nam-trung-bo-tay-nguyen.svg",
+      "width": 1600,
+      "height": 1350,
+      "title": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "alt": "Lược đồ Duyên hải Nam Trung Bộ và Tây Nguyên sau sáp nhập với 6 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+      "caption": "Duyên hải Nam Trung Bộ và Tây Nguyên: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+      "observation": "Quan sát toàn vùng gồm cả không gian phía tây và duyên hải phía đông; tìm các hướng nối Lào, Cam-pu-chia với biển.",
+      "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. Các ô đảo thể hiện mảnh địa giới của dữ liệu nguồn, không biểu thị diện tích đất nổi; không cùng tỉ lệ với khung chính. Lưới độ dùng định vị; không dùng một tỉ lệ khoảng cách cố định cho toàn hình.",
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "credit": {
+        "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+        "label": "Viet Nam COD-AB v02",
+        "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+        "license": "CC BY-IGO 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+      },
+      "mapMeta": {
+        "projection": "Equirectangular, standard parallel 16°N; north up",
+        "dataAsOf": "2026-12-06",
+        "scope": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+        "adminLevel": "province",
+        "sources": [
+          {
+            "title": "Viet Nam - Subnational Administrative Boundaries",
+            "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+            "license": "CC BY-IGO 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+            "retrievedAt": "2026-12-06"
+          },
+          {
+            "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+            "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+          },
+          {
+            "title": "Nghị quyết 202/2025/QH15: sắp xếp cấp tỉnh năm 2025",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+          },
+          {
+            "title": "Nghị quyết 36/2026/QH16: Thành phố Quảng Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+          },
+          {
+            "title": "Nghị quyết 39/2026/QH16: Thành phố Bắc Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+          },
+          {
+            "title": "Nghị quyết 30/2026/QH16: Thành phố Đồng Nai",
+            "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+          }
+        ],
+        "unitCodes": [
+          "48",
+          "51",
+          "52",
+          "56",
+          "66",
+          "68"
+        ],
+        "geometryDate": "2025-09-25",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+        "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+        "islandInsets": [
+          {
+            "parentCode": "48",
+            "components": 18
+          },
+          {
+            "parentCode": "56",
+            "components": 310
+          }
+        ],
+        "futureBoundaryEffectiveDate": "2027-01-01"
+      }
+    },
+    {
+      "id": "map-vn-region-dong-nam-bo",
+      "src": "/assets/geoeasy/lessons/maps/vn-region-dong-nam-bo.svg",
+      "width": 1200,
+      "height": 1000,
+      "title": "Đông Nam Bộ",
+      "alt": "Lược đồ Đông Nam Bộ sau sáp nhập với 3 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+      "caption": "Đông Nam Bộ: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+      "observation": "Tìm ba đơn vị trong phạm vi bài học; xác định phía giáp Cam-pu-chia, hai vùng kế cận và biển phía đông nam.",
+      "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. Lưới độ dùng định vị; không dùng một tỉ lệ khoảng cách cố định cho toàn hình.",
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "credit": {
+        "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+        "label": "Viet Nam COD-AB v02",
+        "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+        "license": "CC BY-IGO 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+      },
+      "mapMeta": {
+        "projection": "Equirectangular, standard parallel 16°N; north up",
+        "dataAsOf": "2026-12-06",
+        "scope": "Đông Nam Bộ",
+        "adminLevel": "province",
+        "sources": [
+          {
+            "title": "Viet Nam - Subnational Administrative Boundaries",
+            "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+            "license": "CC BY-IGO 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+            "retrievedAt": "2026-12-06"
+          },
+          {
+            "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+            "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+          },
+          {
+            "title": "Nghị quyết 202/2025/QH15: sắp xếp cấp tỉnh năm 2025",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+          },
+          {
+            "title": "Nghị quyết 36/2026/QH16: Thành phố Quảng Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+          },
+          {
+            "title": "Nghị quyết 39/2026/QH16: Thành phố Bắc Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+          },
+          {
+            "title": "Nghị quyết 30/2026/QH16: Thành phố Đồng Nai",
+            "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+          }
+        ],
+        "unitCodes": [
+          "75",
+          "79",
+          "80"
+        ],
+        "geometryDate": "2025-09-25",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+        "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+        "islandInsets": [],
+        "futureBoundaryEffectiveDate": "2027-01-01"
+      }
+    },
+    {
+      "id": "map-vn-region-dong-bang-song-cuu-long",
+      "src": "/assets/geoeasy/lessons/maps/vn-region-dong-bang-song-cuu-long.svg",
+      "width": 1200,
+      "height": 1000,
+      "title": "Đồng bằng sông Cửu Long",
+      "alt": "Lược đồ Đồng bằng sông Cửu Long sau sáp nhập với 5 đơn vị cấp tỉnh có mã và tên, lưới kinh vĩ tuyến, chú giải và hướng Bắc.",
+      "caption": "Đồng bằng sông Cửu Long: địa giới sau sắp xếp 2025, tên đơn vị đối chiếu đến ngày 06/12/2026.",
+      "observation": "Tìm vị trí tây nam của vùng, phía giáp Cam-pu-chia và Đông Nam Bộ, cùng các phía hướng ra biển.",
+      "scientificNote": "Lược đồ học tập giản lược từ dữ liệu GSO/OCHA, không xác nhận độ chính xác pháp lí của địa giới. Màu vùng theo phạm vi bài học SGK 2026, không biểu thị mức phát triển. Nền trống nằm ngoài phạm vi biểu diễn; không phân biệt đất và biển ở phần này. Lưới độ dùng định vị; không dùng một tỉ lệ khoảng cách cố định cho toàn hình.",
+      "kind": "map",
+      "reviewStatus": "in_review",
+      "credit": {
+        "author": "GEOEASY · GSO / OCHA ROAP / OCHA FIS / HDX",
+        "label": "Viet Nam COD-AB v02",
+        "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+        "license": "CC BY-IGO 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "changes": "Giản lược đường nét đồng bộ giữa các tỉnh, đổi phép chiếu và màu, thêm mã/tên hiện hành, lưới tọa độ và ô đảo. Không hàm ý các tổ chức nguồn thẩm định GEOEASY."
+      },
+      "mapMeta": {
+        "projection": "Equirectangular, standard parallel 16°N; north up",
+        "dataAsOf": "2026-12-06",
+        "scope": "Đồng bằng sông Cửu Long",
+        "adminLevel": "province",
+        "sources": [
+          {
+            "title": "Viet Nam - Subnational Administrative Boundaries",
+            "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+            "license": "CC BY-IGO 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+            "retrievedAt": "2026-12-06"
+          },
+          {
+            "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026 (nguồn đối chiếu)",
+            "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+          },
+          {
+            "title": "Nghị quyết 202/2025/QH15: sắp xếp cấp tỉnh năm 2025",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm"
+          },
+          {
+            "title": "Nghị quyết 36/2026/QH16: Thành phố Quảng Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+          },
+          {
+            "title": "Nghị quyết 39/2026/QH16: Thành phố Bắc Ninh",
+            "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+          },
+          {
+            "title": "Nghị quyết 30/2026/QH16: Thành phố Đồng Nai",
+            "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+          }
+        ],
+        "unitCodes": [
+          "82",
+          "86",
+          "91",
+          "92",
+          "96"
+        ],
+        "geometryDate": "2025-09-25",
+        "north": "Up; latitude increases upward",
+        "scaleNote": "Graticule in degrees; no fixed distance or area scale; inset scales differ",
+        "simplification": "GEOS coverage simplification 0.006 degrees, shared edges; retain all source polygon components and holes; projected coordinates rounded to 0.1 SVG pixel; rings below 1 px² use 0.001 SVG pixel",
+        "islandInsets": [],
+        "futureBoundaryEffectiveDate": "2027-01-01"
+      }
     }
   ],
   "placements": [
@@ -1518,6 +2689,324 @@
         "g8-sgk-student"
       ],
       "subtopicIndex": 2
+    },
+    {
+      "lessonId": "geo6-b02",
+      "sectionId": "geo6-b02-sgk-1",
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21"
+      ],
+      "observation": "Đọc tên, chú giải và các đường kinh, vĩ tuyến; tìm vị trí các châu lục trên bản đồ phẳng.",
+      "scientificNote": "Lược đồ định vị giản lược; hình dạng và diện tích chịu biến dạng của phép chiếu. Không dùng hình để đo khoảng cách hoặc xác lập biên giới.",
+      "figureId": "map-world-continents"
+    },
+    {
+      "lessonId": "geo6-b04",
+      "sectionId": "geo6-b04-sgk-2",
+      "sourceIds": [
+        "g6-reader-h26"
+      ],
+      "observation": "Đối chiếu tên bản đồ, mốc địa giới và chú giải; phân biệt đường ranh giới với màu của các đơn vị cấp tỉnh.",
+      "subtopicIndex": 1,
+      "scientificNote": "Địa giới và tên đơn vị dùng mốc đối chiếu ghi trên hình. Mốc hành chính của hình được đọc riêng với mốc 2025 của SGK; bản đồ cấp tỉnh không phân định các vùng biển.",
+      "figureId": "map-vn-admin34"
+    },
+    {
+      "lessonId": "geo6-b21",
+      "sectionId": "geo6-b21-sgk-1",
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-ocean-names"
+      ],
+      "observation": "Tìm Thái Bình Dương, Đại Tây Dương, Ấn Độ Dương và Bắc Băng Dương; quan sát sự nối liền giữa các vùng nước.",
+      "scientificNote": "Phần chính SGK nêu bốn đại dương; ô đọc thêm và nhiều bản đồ hiện dùng thêm Nam Đại Dương. Tên và ranh giới trên hình phải ghi rõ cách chia đang dùng, không coi các đại dương là những khối nước tách biệt.",
+      "figureId": "map-world-continents"
+    },
+    {
+      "lessonId": "geo7-b01",
+      "sectionId": "geo7-b01-sgk-1",
+      "sourceIds": [
+        "g7-reader-h26"
+      ],
+      "observation": "Tìm châu Âu ở phía tây lục địa Á–Âu, rồi xác định Bắc Băng Dương, Đại Tây Dương và Địa Trung Hải.",
+      "scientificNote": "Lược đồ định vị giản lược; hình dạng và diện tích chịu biến dạng của phép chiếu. Không dùng hình để đo khoảng cách hoặc xác lập biên giới.",
+      "figureId": "map-europe-location"
+    },
+    {
+      "lessonId": "geo7-b05",
+      "sectionId": "geo7-b05-sgk-1",
+      "sourceIds": [
+        "g7-reader-h26"
+      ],
+      "observation": "Tìm Xích đạo, phần lớn lãnh thổ châu Á ở bán cầu Bắc và ba đại dương tiếp giáp châu Á.",
+      "scientificNote": "Lược đồ định vị giản lược; hình dạng và diện tích chịu biến dạng của phép chiếu. Không dùng hình để đo khoảng cách hoặc xác lập biên giới.",
+      "figureId": "map-asia-location"
+    },
+    {
+      "lessonId": "geo7-b09",
+      "sectionId": "geo7-b09-sgk-1",
+      "sourceIds": [
+        "g7-reader-h26"
+      ],
+      "observation": "Theo dõi Xích đạo và hai chí tuyến qua châu Phi; xác định hai đại dương ở phía tây và phía đông.",
+      "scientificNote": "Lược đồ định vị giản lược; hình dạng và diện tích chịu biến dạng của phép chiếu. Không dùng hình để đo khoảng cách hoặc xác lập biên giới.",
+      "figureId": "map-africa-location"
+    },
+    {
+      "lessonId": "geo7-b13",
+      "sectionId": "geo7-b13-sgk-1",
+      "sourceIds": [
+        "g7-reader-h26"
+      ],
+      "observation": "Xác định Bắc Mỹ ở bán cầu Tây, các đại dương tiếp giáp và phía nối với eo đất Trung Mỹ.",
+      "scientificNote": "Lược đồ định vị giản lược; hình dạng và diện tích chịu biến dạng của phép chiếu. Không dùng hình để đo khoảng cách hoặc xác lập biên giới.",
+      "figureId": "map-north-america-location"
+    },
+    {
+      "lessonId": "geo7-b13",
+      "sectionId": "geo7-b13-sgk-1",
+      "sourceIds": [
+        "g7-reader-h26"
+      ],
+      "observation": "Tìm Nam Mỹ ở phía nam eo đất Trung Mỹ; đối chiếu phần lãnh thổ ở hai phía Xích đạo.",
+      "scientificNote": "Hai bản đồ Bắc Mỹ và Nam Mỹ có khung và tỉ lệ riêng. Không so sánh diện tích hai phần châu Mỹ bằng kích thước hình hiển thị.",
+      "figureId": "map-south-america-location"
+    },
+    {
+      "lessonId": "geo7-b16",
+      "sectionId": "geo7-b16-sgk-1",
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-biome"
+      ],
+      "observation": "Theo dõi chiều bắc–nam của Nam Mỹ và các đường vĩ tuyến; liên hệ độ trải vĩ độ với nội dung phân hoá thiên nhiên.",
+      "scientificNote": "Đây là lược đồ vị trí, không tô các đới khí hậu. Phạm vi bài còn có Trung Mỹ và Ca-ri-bê; không coi khung Nam Mỹ là toàn bộ phạm vi bài.",
+      "figureId": "map-south-america-location"
+    },
+    {
+      "lessonId": "geo7-b18",
+      "sectionId": "geo7-b18-sgk-1",
+      "sourceIds": [
+        "g7-reader-h26"
+      ],
+      "observation": "Xác định lục địa Ô-xtrây-li-a, Niu Di-len và các nhóm đảo ở Thái Bình Dương; phân biệt lục địa với toàn châu Đại Dương.",
+      "scientificNote": "Phạm vi châu Đại Dương đọc theo cách chia của SGK. Các đảo nhỏ có thể được phóng kí hiệu; kích thước kí hiệu không phải diện tích thật.",
+      "figureId": "map-oceania-location"
+    },
+    {
+      "lessonId": "geo7-b19",
+      "sectionId": "geo7-b19-sgk-2",
+      "sourceIds": [
+        "g7-reader-h26",
+        "g7-antarctica-geo",
+        "g7-sea-ice-facts"
+      ],
+      "observation": "Tìm cực Nam và vòng cực Nam; dùng các vĩ tuyến để xác định vị trí lục địa Nam Cực và đại dương bao quanh.",
+      "scientificNote": "Khung nhìn từ cực có quy ước hướng riêng. Đường bờ trong dữ liệu nền không biểu thị phạm vi băng biển của một mùa hoặc một năm cụ thể.",
+      "figureId": "map-antarctica-location"
+    },
+    {
+      "lessonId": "geo8-b01",
+      "sectionId": "geo8-b01-sgk-1",
+      "sourceIds": [
+        "g8-sgk-student",
+        "vn-geography"
+      ],
+      "observation": "Tìm Việt Nam ở Đông Nam Á, rìa đông bán đảo Đông Dương và hướng ra Thái Bình Dương.",
+      "scientificNote": "Lược đồ châu lục hỗ trợ định vị Việt Nam; không dùng để xác định các điểm cực hoặc phạm vi các vùng biển.",
+      "figureId": "map-asia-location"
+    },
+    {
+      "lessonId": "geo8-b01",
+      "sectionId": "geo8-b01-sgk-2",
+      "sourceIds": [
+        "g8-sgk-student",
+        "sea-law"
+      ],
+      "observation": "Quan sát các đơn vị cấp tỉnh và hình dạng lãnh thổ; đọc cùng mốc địa giới trên hình và mốc 2025 của bảng SGK.",
+      "scientificNote": "Địa giới và tên đơn vị dùng mốc đối chiếu ghi trên hình. Mốc hành chính của hình được đọc riêng với mốc 2025 của SGK; bản đồ cấp tỉnh không phân định các vùng biển.",
+      "figureId": "map-vn-admin34"
+    },
+    {
+      "lessonId": "geo9-b12",
+      "sectionId": "geo9-b12-sgk-1",
+      "sourceIds": [
+        "g9-kntt"
+      ],
+      "observation": "Tìm vùng ở phía bắc, các phía giáp Trung Quốc, Lào và hai vùng kế cận; nhận ra vùng không giáp biển.",
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Trung du và miền núi phía Bắc — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-trung-du-mien-nui-phia-bac"
+    },
+    {
+      "lessonId": "geo9-b13",
+      "sectionId": "geo9-b13-sgk-1",
+      "sourceIds": [
+        "g9-kntt"
+      ],
+      "observation": "Tìm vị trí Hà Nội, phía giáp Trung Quốc và vịnh Bắc Bộ; nhận ra phạm vi vùng có cả đồi núi, biển và đảo.",
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Đồng bằng sông Hồng — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-dong-bang-song-hong"
+    },
+    {
+      "lessonId": "geo9-b14",
+      "sectionId": "geo9-b14-sgk-1",
+      "sourceIds": [
+        "g9-kntt"
+      ],
+      "observation": "Tìm dải lãnh thổ giữa Lào và biển; xác định các vùng tiếp giáp ở phía bắc và phía nam.",
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Bắc Trung Bộ — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-bac-trung-bo"
+    },
+    {
+      "lessonId": "geo9-b16",
+      "sectionId": "geo9-b16-sgk-1",
+      "sourceIds": [
+        "g9-kntt"
+      ],
+      "observation": "Quan sát toàn vùng gồm cả không gian phía tây và duyên hải phía đông; tìm các hướng nối Lào, Cam-pu-chia với biển.",
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Duyên hải Nam Trung Bộ và Tây Nguyên — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-duyen-hai-nam-trung-bo-tay-nguyen"
+    },
+    {
+      "lessonId": "geo9-b17",
+      "sectionId": "geo9-b17-sgk-1",
+      "sourceIds": [
+        "g9-kntt"
+      ],
+      "observation": "Tìm ba đơn vị trong phạm vi bài học; xác định phía giáp Cam-pu-chia, hai vùng kế cận và biển phía đông nam.",
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Đông Nam Bộ — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-dong-nam-bo"
+    },
+    {
+      "lessonId": "geo9-b19",
+      "sectionId": "geo9-b19-sgk-1",
+      "sourceIds": [
+        "g9-kntt"
+      ],
+      "observation": "Tìm vị trí tây nam của vùng, phía giáp Cam-pu-chia và Đông Nam Bộ, cùng các phía hướng ra biển.",
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Đồng bằng sông Cửu Long — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-dong-bang-song-cuu-long"
+    },
+    {
+      "lessonId": "geo10-b03",
+      "sectionId": "geo10-b03-sgk-1",
+      "sourceIds": [
+        "g10-sgk-u38"
+      ],
+      "observation": "Đọc tên, chú giải và phạm vi bản đồ; xác định vị trí một châu lục so với các đại dương xung quanh.",
+      "scientificNote": "Lược đồ định vị giản lược; hình dạng và diện tích chịu biến dạng của phép chiếu. Không dùng hình để đo khoảng cách hoặc xác lập biên giới.",
+      "figureId": "map-world-continents"
+    },
+    {
+      "lessonId": "geo12-b01",
+      "sectionId": "geo12-b01-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk-u56"
+      ],
+      "observation": "Tìm Việt Nam trong Đông Nam Á và vị trí tương đối giữa phần đất liền với Thái Bình Dương.",
+      "subtopicIndex": 0,
+      "scientificNote": "Lược đồ châu Á chỉ dùng định vị tương đối, không dùng để đọc chính xác các toạ độ điểm cực hoặc phân định biển.",
+      "figureId": "map-asia-location"
+    },
+    {
+      "lessonId": "geo12-b01",
+      "sectionId": "geo12-b01-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk-u56"
+      ],
+      "observation": "Đọc mốc hành chính của hình rồi đối chiếu với mốc 2025 của SGK; phân biệt đơn vị cấp tỉnh với phạm vi các vùng biển.",
+      "subtopicIndex": 1,
+      "scientificNote": "Địa giới và tên đơn vị dùng mốc đối chiếu ghi trên hình. Mốc hành chính của hình được đọc riêng với mốc 2025 của SGK; bản đồ cấp tỉnh không phân định các vùng biển.",
+      "figureId": "map-vn-admin34"
+    },
+    {
+      "lessonId": "geo12-b24",
+      "sectionId": "geo12-b24-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61a",
+        "g12-regions-u58"
+      ],
+      "observation": "Tìm vùng ở phía bắc, các phía giáp Trung Quốc, Lào và hai vùng kế cận; nhận ra vùng không giáp biển.",
+      "subtopicIndex": 0,
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Trung du và miền núi phía Bắc — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-trung-du-mien-nui-phia-bac"
+    },
+    {
+      "lessonId": "geo12-b25",
+      "sectionId": "geo12-b25-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61a",
+        "g12-regions-u58"
+      ],
+      "observation": "Tìm vị trí Hà Nội, phía giáp Trung Quốc và vịnh Bắc Bộ; nhận ra phạm vi vùng có cả đồi núi, biển và đảo.",
+      "subtopicIndex": 0,
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Đồng bằng sông Hồng — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-dong-bang-song-hong"
+    },
+    {
+      "lessonId": "geo12-b27",
+      "sectionId": "geo12-b27-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61b",
+        "g12-regions-u58"
+      ],
+      "observation": "Tìm dải lãnh thổ giữa Lào và biển; xác định các vùng tiếp giáp ở phía bắc và phía nam.",
+      "subtopicIndex": 0,
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Bắc Trung Bộ — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-bac-trung-bo"
+    },
+    {
+      "lessonId": "geo12-b28",
+      "sectionId": "geo12-b28-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61b",
+        "g12-regions-u58"
+      ],
+      "observation": "Quan sát toàn vùng gồm cả không gian phía tây và duyên hải phía đông; tìm các hướng nối Lào, Cam-pu-chia với biển.",
+      "subtopicIndex": 0,
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Duyên hải Nam Trung Bộ và Tây Nguyên — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-duyen-hai-nam-trung-bo-tay-nguyen"
+    },
+    {
+      "lessonId": "geo12-b30",
+      "sectionId": "geo12-b30-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk-u62",
+        "g12-regions-u58"
+      ],
+      "observation": "Tìm ba đơn vị trong phạm vi bài học; xác định phía giáp Cam-pu-chia, hai vùng kế cận và biển phía đông nam.",
+      "subtopicIndex": 0,
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Đông Nam Bộ — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-dong-nam-bo"
+    },
+    {
+      "lessonId": "geo12-b31",
+      "sectionId": "geo12-b31-sgk2-t1",
+      "sourceIds": [
+        "g12-sgk-u62",
+        "g12-regions-u58"
+      ],
+      "observation": "Tìm vị trí tây nam của vùng, phía giáp Cam-pu-chia và Đông Nam Bộ, cùng các phía hướng ra biển.",
+      "subtopicIndex": 0,
+      "scientificNote": "Sơ đồ định vị vùng theo phạm vi bài học SGK 2026. Các bảng có số liệu tham chiếu năm 2024; màu vùng không biểu thị số liệu năm 2024 hay kết quả kinh tế hiện nay. Mốc ranh giới nền cần đọc riêng trong chú thích.",
+      "caption": "Đồng bằng sông Cửu Long — sơ đồ định vị theo phạm vi bài học SGK 2026.",
+      "figureId": "map-vn-region-dong-bang-song-cuu-long"
     }
   ]
 }

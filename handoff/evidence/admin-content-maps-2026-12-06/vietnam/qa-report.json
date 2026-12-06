@@ -1,0 +1,295 @@
+{
+  "asOf": "2026-12-06",
+  "sourceFeatures": 34,
+  "sourceComponentsPreserved": 2703,
+  "sourceHolesPreserved": 3,
+  "currentTypes": {
+    "province": 25,
+    "city": 9
+  },
+  "futureBoundaryNotApplied": "62/2026/QH16, effective2027-01-01",
+  "offshoreInsetComponents": {
+    "48": 18,
+    "56": 310
+  },
+  "khanhHoaPiecesNotWhollyEastOf110E": [
+    [
+      109.860735,
+      109.87824,
+      7.404116,
+      7.419467
+    ],
+    [
+      109.623315,
+      109.711031,
+      7.513782,
+      7.5855
+    ],
+    [
+      109.892301,
+      109.933463,
+      7.538348,
+      7.558277
+    ],
+    [
+      109.733962,
+      109.869375,
+      7.551295,
+      7.604154
+    ],
+    [
+      109.903861,
+      110.071633,
+      7.808694,
+      8.024789
+    ],
+    [
+      109.861943,
+      109.880467,
+      8.350738,
+      8.369073
+    ]
+  ],
+  "limits": [
+    "Administrative polygon pieces in island insets are not land-cover silhouettes.",
+    "Source has a pre-existing weak-ring self-intersection in An Giang; shared coverage simplification introduces no new invalid feature per source audit.",
+    "No native browser/mobile/GPU/teacher cartographic acceptance claimed."
+  ],
+  "files": [
+    {
+      "file": "vn-admin34.svg",
+      "svgXML": "pass",
+      "security": "pass",
+      "textFontMinPx": 18,
+      "componentCounts": {
+        "01": 1,
+        "04": 1,
+        "08": 1,
+        "11": 1,
+        "12": 1,
+        "14": 1,
+        "15": 1,
+        "19": 1,
+        "20": 1,
+        "22": 1774,
+        "24": 1,
+        "25": 1,
+        "31": 173,
+        "33": 8,
+        "37": 14,
+        "38": 18,
+        "40": 6,
+        "42": 10,
+        "44": 6,
+        "46": 2,
+        "48": 32,
+        "51": 14,
+        "52": 25,
+        "56": 393,
+        "66": 24,
+        "68": 11,
+        "75": 1,
+        "79": 40,
+        "80": 1,
+        "82": 1,
+        "86": 2,
+        "91": 113,
+        "92": 1,
+        "96": 23
+      },
+      "ringCounts": {
+        "01": 1,
+        "04": 1,
+        "08": 1,
+        "11": 1,
+        "12": 1,
+        "14": 1,
+        "15": 1,
+        "19": 1,
+        "20": 1,
+        "22": 1776,
+        "24": 1,
+        "25": 1,
+        "31": 174,
+        "33": 8,
+        "37": 14,
+        "38": 18,
+        "40": 6,
+        "42": 10,
+        "44": 6,
+        "46": 2,
+        "48": 32,
+        "51": 14,
+        "52": 25,
+        "56": 393,
+        "66": 24,
+        "68": 11,
+        "75": 1,
+        "79": 40,
+        "80": 1,
+        "82": 1,
+        "86": 2,
+        "91": 113,
+        "92": 1,
+        "96": 23
+      },
+      "zeroAreaRings": 0,
+      "pngNativeRender": "pass",
+      "visualReview": "CPU librsvg/cairo raster viewed; not browser/device or teacher acceptance",
+      "gzipBytes": 105925
+    },
+    {
+      "file": "vn-region-trung-du-mien-nui-phia-bac.svg",
+      "svgXML": "pass",
+      "security": "pass",
+      "textFontMinPx": 18,
+      "componentCounts": {
+        "04": 1,
+        "08": 1,
+        "11": 1,
+        "12": 1,
+        "14": 1,
+        "15": 1,
+        "19": 1,
+        "20": 1,
+        "25": 1
+      },
+      "ringCounts": {
+        "04": 1,
+        "08": 1,
+        "11": 1,
+        "12": 1,
+        "14": 1,
+        "15": 1,
+        "19": 1,
+        "20": 1,
+        "25": 1
+      },
+      "zeroAreaRings": 0,
+      "pngNativeRender": "pass",
+      "visualReview": "CPU librsvg/cairo raster viewed; not browser/device or teacher acceptance",
+      "gzipBytes": 16145
+    },
+    {
+      "file": "vn-region-dong-bang-song-hong.svg",
+      "svgXML": "pass",
+      "security": "pass",
+      "textFontMinPx": 18,
+      "componentCounts": {
+        "01": 1,
+        "22": 1774,
+        "24": 1,
+        "31": 173,
+        "33": 8,
+        "37": 14
+      },
+      "ringCounts": {
+        "01": 1,
+        "22": 1776,
+        "24": 1,
+        "31": 174,
+        "33": 8,
+        "37": 14
+      },
+      "zeroAreaRings": 0,
+      "pngNativeRender": "pass",
+      "visualReview": "CPU librsvg/cairo raster viewed; not browser/device or teacher acceptance",
+      "gzipBytes": 50989
+    },
+    {
+      "file": "vn-region-bac-trung-bo.svg",
+      "svgXML": "pass",
+      "security": "pass",
+      "textFontMinPx": 18,
+      "componentCounts": {
+        "38": 18,
+        "40": 6,
+        "42": 10,
+        "44": 6,
+        "46": 2
+      },
+      "ringCounts": {
+        "38": 18,
+        "40": 6,
+        "42": 10,
+        "44": 6,
+        "46": 2
+      },
+      "zeroAreaRings": 0,
+      "pngNativeRender": "pass",
+      "visualReview": "CPU librsvg/cairo raster viewed; not browser/device or teacher acceptance",
+      "gzipBytes": 8886
+    },
+    {
+      "file": "vn-region-duyen-hai-nam-trung-bo-tay-nguyen.svg",
+      "svgXML": "pass",
+      "security": "pass",
+      "textFontMinPx": 18,
+      "componentCounts": {
+        "48": 32,
+        "51": 14,
+        "52": 25,
+        "56": 393,
+        "66": 24,
+        "68": 11
+      },
+      "ringCounts": {
+        "48": 32,
+        "51": 14,
+        "52": 25,
+        "56": 393,
+        "66": 24,
+        "68": 11
+      },
+      "zeroAreaRings": 0,
+      "pngNativeRender": "pass",
+      "visualReview": "CPU librsvg/cairo raster viewed; not browser/device or teacher acceptance",
+      "gzipBytes": 29157
+    },
+    {
+      "file": "vn-region-dong-nam-bo.svg",
+      "svgXML": "pass",
+      "security": "pass",
+      "textFontMinPx": 18,
+      "componentCounts": {
+        "75": 1,
+        "79": 40,
+        "80": 1
+      },
+      "ringCounts": {
+        "75": 1,
+        "79": 40,
+        "80": 1
+      },
+      "zeroAreaRings": 0,
+      "pngNativeRender": "pass",
+      "visualReview": "CPU librsvg/cairo raster viewed; not browser/device or teacher acceptance",
+      "gzipBytes": 6868
+    },
+    {
+      "file": "vn-region-dong-bang-song-cuu-long.svg",
+      "svgXML": "pass",
+      "security": "pass",
+      "textFontMinPx": 18,
+      "componentCounts": {
+        "82": 1,
+        "86": 2,
+        "91": 113,
+        "92": 1,
+        "96": 23
+      },
+      "ringCounts": {
+        "82": 1,
+        "86": 2,
+        "91": 113,
+        "92": 1,
+        "96": 23
+      },
+      "zeroAreaRings": 0,
+      "pngNativeRender": "pass",
+      "visualReview": "CPU librsvg/cairo raster viewed; not browser/device or teacher acceptance",
+      "gzipBytes": 8949
+    }
+  ],
+  "totalGzipBytes": 226919
+}

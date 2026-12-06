@@ -22,7 +22,10 @@ export function getLessonIllustrations(lessonId:string,sectionId:string,subtopic
   const result=placements.filter(item=>item.lessonId===lessonId&&item.sectionId===sectionId&&item.subtopicIndex===subtopicIndex).flatMap(item=>{
     const figure=figures.find(figure=>figure.id===item.figureId);
     if(!figure)return [];
-    return [{...figure,...(item.caption?{caption:item.caption}:{}),...(item.observation?{observation:item.observation}:{}),...(item.scientificNote?{scientificNote:item.scientificNote}:{})}];
+    const scientificNote=item.scientificNote
+      ? figure.kind==='map'?[figure.scientificNote,item.scientificNote].filter(Boolean).join(' '):item.scientificNote
+      : figure.scientificNote;
+    return [{...figure,...(item.caption?{caption:item.caption}:{}),...(item.observation?{observation:item.observation}:{}),...(scientificNote?{scientificNote}:{})}];
   });
   return result.length?result:undefined;
 }

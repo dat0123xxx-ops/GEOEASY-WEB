@@ -1,0 +1,1285 @@
+{
+  "grade": 8,
+  "asOf": "2026-12-06",
+  "lessonsReviewed": [
+    "geo8-b01",
+    "geo8-b02",
+    "geo8-b03",
+    "geo8-b04",
+    "geo8-b05",
+    "geo8-b06",
+    "geo8-b07",
+    "geo8-b08",
+    "geo8-b09",
+    "geo8-b10",
+    "geo8-b11",
+    "geo8-b12",
+    "geo8-chude-64",
+    "geo8-chude-65"
+  ],
+  "topicsRead": 37,
+  "subtopicsRead": 40,
+  "entryQuestionsRead": 37,
+  "reviewQuestionsRead": 49,
+  "examMcqRead": 25,
+  "caseStudiesRead": 8,
+  "caseStatementsRead": 32,
+  "reasons": [
+    {
+      "grade": 8,
+      "lessonId": "geo8-b01",
+      "reason": "Câu kết cũ nhắc ranh giới pháp lí ngoài biển, không liên kết với nhiệm vụ giải thích khác biệt lượng mưa."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b02",
+      "reason": "Ba điểm đo chưa mô tả mọi vị trí trên toàn tuyến; sửa kết luận để thống nhất với lời giải case g8-case-mid1-1."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b01",
+      "reason": "Đề mục giải thích ảnh hưởng vị trí tới tự nhiên; tình huống cũ về lựa chọn sản xuất nông nghiệp không dẫn trực tiếp tới nội dung đó."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b04",
+      "reason": "Câu cũ hỏi lượng nước theo mùa, lệch đề mục phân hoá khí hậu theo không gian."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b07",
+      "reason": "Câu cũ chỉ hỏi đường đi khó và dịch vụ, chưa nối với ảnh hưởng khí hậu tới du lịch."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b08",
+      "reason": "Câu cũ yêu cầu thích ứng trong sản xuất lúa, trong khi đề mục đang giải thích tác động tới các thành phần tự nhiên."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b11",
+      "reason": "Câu cũ về hai vùng nước liên thông gần với vị trí Biển Đông, chưa dẫn vào địa hình–khí hậu–hải văn của đề mục3."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b12",
+      "reason": "Câu cũ dùng tiết kiệm giấy, chỉ có liên hệ tài nguyên rất chung, chưa giúp hình dung khai thác tổng hợp tài nguyên biển."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-chude-64",
+      "reason": "Câu cũ về ruộng và dân cư cùng dùng hồ lặp nội dung quản lí tổng hợp nước, không trực tiếp dẫn vào quá trình cư dân cải tạo/thích ứng trong lịch sử."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-chude-65",
+      "reason": "Câu cũ ghép thời Lê sơ với các thương cảng thành cùng chủ thể tiếp tục hoạt động; sửa câu đủ chủ thể, giữ phân biệt bối cảnh lịch sử."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-chude-65",
+      "reason": "Cụm tiếp tục bảo vệ bị thiếu đối tượng; bổ sung rõ nội dung bảo vệ trong mạch lịch sử biển đảo."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b01",
+      "reason": "Giữ mốc SGK2025, bổ sung dữ kiện hiện hành ngày06/12/2026 và phân biệt chuyển loại hình với tăng số đơn vị."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b01",
+      "reason": "Câu ôn số2 chỉ hỏi hành chính theo mốc, bỏ việc ghép lẫn địa giới với chế độ pháp lí vùng biển trong cùng đáp án."
+    }
+  ],
+  "changes": [
+    {
+      "path": [
+        "lessons",
+        0,
+        "application",
+        "text"
+      ],
+      "before": "Hai nơi giả định cùng vĩ độ: A đón luồng khí ẩm từ biển, B ở sau dãy núi. Nêu vì sao lượng mưa có thể khác, cần thêm gì về hướng gió và mùa để kiểm tra.\n\nVí dụ không xác lập lượng mưa thực hoặc ranh giới pháp lí ngoài biển.",
+      "after": "Hai nơi giả định cùng vĩ độ: A đón luồng khí ẩm từ biển, B ở sau dãy núi. Nêu vì sao lượng mưa có thể khác, cần thêm gì về hướng gió và mùa để kiểm tra.\n\nĐây là tình huống giả định, không dùng để suy ra lượng mưa thực tế."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "reviewQuestions",
+        1,
+        "explanation"
+      ],
+      "before": "Số hành chính gắn thời điểm; vùng đất gồm đảo và quyền ở biển không đồng nhất, vùng trời không phủ toàn vùng đặc quyền kinh tế.",
+      "after": "Đồng Nai, Quảng Ninh và Bắc Ninh chuyển từ tỉnh thành thành phố trong năm 2026, giữ toàn bộ diện tích trước đó. Tổng số vẫn là 34; cơ cấu chuyển thành 25 tỉnh và 9 thành phố."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "reviewQuestions",
+        1,
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Coi toàn vùng đặc quyền kinh tế là vùng trời có chủ quyền đầy đủ.",
+      "after": "Giữ nguyên 28 tỉnh và 6 thành phố của năm 2025 làm hiện trạng 2026."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "reviewQuestions",
+        1,
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Chỉ tính đất liền, loại tất cả đảo khỏi vùng đất.",
+      "after": "Cộng thêm ba thành phố vào 34, thành 37 đơn vị cấp tỉnh."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "reviewQuestions",
+        1,
+        "options",
+        2,
+        "text"
+      ],
+      "before": "Bỏ năm và dùng 34 như số tự cập nhật mãi mãi.",
+      "after": "Bỏ mốc năm vì số đơn vị và loại hình luôn không đổi."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "reviewQuestions",
+        1,
+        "options",
+        3,
+        "text"
+      ],
+      "before": "Giữ mốc 2025; phân biệt vùng đất, biển, trời và chế độ quyền trên từng vùng biển.",
+      "after": "Đối chiếu nguồn cập nhật: 34 đơn vị, gồm 25 tỉnh và 9 thành phố trực thuộc trung ương."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "reviewQuestions",
+        1,
+        "prompt"
+      ],
+      "before": "Bảng SGK ghi 34 tỉnh, thành phố năm 2025. Cách dùng số và phạm vi lãnh thổ nào đúng?",
+      "after": "Bảng SGK ghi 34 đơn vị cấp tỉnh năm 2025. Muốn giới thiệu tình hình hành chính đến ngày 06/12/2026, em dùng thông tin nào?"
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "reviewQuestions",
+        1,
+        "sourceIds"
+      ],
+      "before": [
+        "g8-sgk-student",
+        "sea-law"
+      ],
+      "after": [
+        "g8-sgk-student",
+        "vn-admin-map-2026",
+        "vn-admin-city-75-2026",
+        "vn-admin-city-22-2026",
+        "vn-admin-city-24-2026"
+      ]
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "sections",
+        1,
+        "keyIdeas"
+      ],
+      "before": [
+        "Lãnh thổ gồm vùng đất, vùng biển và vùng trời.",
+        "Vùng đất gồm đất liền, đảo và quần đảo; đất liền kéo dài bắc–nam, hẹp ngang.",
+        "Theo bảng SGK, Việt Nam có 34 tỉnh, thành phố vào năm 2025.",
+        "Theo Luật Biển Việt Nam 2012, Việt Nam có chủ quyền đối với nội thuỷ và lãnh hải.",
+        "Việt Nam có quyền chủ quyền, quyền tài phán đối với vùng đặc quyền kinh tế và thềm lục địa theo quy định.",
+        "Thềm lục địa pháp lí gồm đáy biển và lòng đất dưới đáy; vùng trời không bao trùm toàn vùng đặc quyền kinh tế."
+      ],
+      "after": [
+        "Lãnh thổ gồm vùng đất, vùng biển và vùng trời.",
+        "Vùng đất gồm đất liền, đảo và quần đảo; đất liền kéo dài bắc–nam, hẹp ngang.",
+        "Theo bảng SGK năm 2025, Việt Nam có 34 đơn vị hành chính cấp tỉnh.",
+        "Đối chiếu đến ngày 06/12/2026, cả nước vẫn có 34 đơn vị cấp tỉnh, gồm 25 tỉnh và 9 thành phố trực thuộc trung ương.",
+        "Trong năm 2026, Đồng Nai, Quảng Ninh và Bắc Ninh chuyển từ tỉnh thành thành phố trực thuộc trung ương, giữ toàn bộ diện tích trước đó.",
+        "Theo Luật Biển Việt Nam 2012, Việt Nam có chủ quyền đối với nội thuỷ và lãnh hải.",
+        "Việt Nam có quyền chủ quyền, quyền tài phán đối với vùng đặc quyền kinh tế và thềm lục địa theo quy định.",
+        "Thềm lục địa pháp lí gồm đáy biển và lòng đất dưới đáy; vùng trời không bao trùm toàn vùng đặc quyền kinh tế."
+      ]
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "explanation"
+      ],
+      "before": "Điều kiện tự nhiên ảnh hưởng lựa chọn và tổ chức sản xuất.",
+      "after": "Gió mang hơi nước từ biển có thể làm tăng độ ẩm và mưa ở nơi đón gió. Địa hình làm ảnh hưởng của biển khác nhau giữa các nơi."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "hint"
+      ],
+      "before": "Cây trồng cần điều kiện nào đang bị thiếu?",
+      "after": "Hãy tìm phía đón luồng gió mang hơi nước đã được mô tả."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Chỉ tăng diện tích, bỏ qua nguồn nước.",
+      "after": "Phía B khuất gió."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Nguồn nước tưới.",
+      "after": "Phía A đón gió."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "preparation"
+      ],
+      "before": "Một vùng thường thiếu nước trong mùa khô.",
+      "after": "Cùng một ngọn núi, phía A đón gió từ biển mang nhiều hơi nước, phía B khuất gió."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "prompt"
+      ],
+      "before": "Sản xuất nông nghiệp cần chú ý điều gì?",
+      "after": "Phía nào có điều kiện nhận thêm hơi ẩm từ biển?"
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "topics",
+        1,
+        "body"
+      ],
+      "before": "Lãnh thổ gồm vùng đất, vùng biển và vùng trời.\n\nVùng đất gồm đất liền, đảo và quần đảo; đất liền kéo dài bắc–nam, hẹp ngang.\n\nTheo bảng SGK, Việt Nam có 34 tỉnh, thành phố vào năm 2025.\n\nTheo Luật Biển Việt Nam 2012, Việt Nam có chủ quyền đối với nội thuỷ và lãnh hải.\n\nViệt Nam có quyền chủ quyền, quyền tài phán đối với vùng đặc quyền kinh tế và thềm lục địa theo quy định.\n\nThềm lục địa pháp lí gồm đáy biển và lòng đất dưới đáy; vùng trời không bao trùm toàn vùng đặc quyền kinh tế.",
+      "after": "Lãnh thổ gồm vùng đất, vùng biển và vùng trời.\n\nVùng đất gồm đất liền, đảo và quần đảo; đất liền kéo dài bắc–nam, hẹp ngang.\n\nTheo bảng SGK năm 2025, Việt Nam có 34 đơn vị hành chính cấp tỉnh.\n\nĐối chiếu đến ngày 06/12/2026, cả nước vẫn có 34 đơn vị cấp tỉnh, gồm 25 tỉnh và 9 thành phố trực thuộc trung ương.\n\nTrong năm 2026, Đồng Nai, Quảng Ninh và Bắc Ninh chuyển từ tỉnh thành thành phố trực thuộc trung ương, giữ toàn bộ diện tích trước đó.\n\nTheo Luật Biển Việt Nam 2012, Việt Nam có chủ quyền đối với nội thuỷ và lãnh hải.\n\nViệt Nam có quyền chủ quyền, quyền tài phán đối với vùng đặc quyền kinh tế và thềm lục địa theo quy định.\n\nThềm lục địa pháp lí gồm đáy biển và lòng đất dưới đáy; vùng trời không bao trùm toàn vùng đặc quyền kinh tế."
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "topics",
+        1,
+        "readingGroups",
+        0,
+        "points"
+      ],
+      "before": [
+        "Lãnh thổ gồm vùng đất, vùng biển và vùng trời.",
+        "Vùng đất gồm đất liền, đảo và quần đảo; đất liền kéo dài bắc–nam, hẹp ngang.",
+        "Theo bảng SGK, Việt Nam có 34 tỉnh, thành phố vào năm 2025."
+      ],
+      "after": [
+        "Lãnh thổ gồm vùng đất, vùng biển và vùng trời.",
+        "Vùng đất gồm đất liền, đảo và quần đảo; đất liền kéo dài bắc–nam, hẹp ngang.",
+        "Theo bảng SGK năm 2025, Việt Nam có 34 đơn vị hành chính cấp tỉnh.",
+        "Đối chiếu đến ngày 06/12/2026, cả nước vẫn có 34 đơn vị cấp tỉnh, gồm 25 tỉnh và 9 thành phố trực thuộc trung ương.",
+        "Trong năm 2026, Đồng Nai, Quảng Ninh và Bắc Ninh chuyển từ tỉnh thành thành phố trực thuộc trung ương, giữ toàn bộ diện tích trước đó."
+      ]
+    },
+    {
+      "path": [
+        "lessons",
+        0,
+        "topics",
+        1,
+        "sourceIds"
+      ],
+      "before": [
+        "g8-sgk-student",
+        "sea-law"
+      ],
+      "after": [
+        "g8-sgk-student",
+        "sea-law",
+        "vn-admin-map-2026",
+        "vn-admin-city-75-2026",
+        "vn-admin-city-22-2026",
+        "vn-admin-city-24-2026"
+      ]
+    },
+    {
+      "path": [
+        "lessons",
+        1,
+        "application",
+        "text"
+      ],
+      "before": "Tuyến giả định X–Y–Z có độ cao 1 200, 500, 20 m theo cùng mốc: X cao hơn Y 700 m và toàn tuyến giảm về Z.\n\nGiữ lớp phủ trên sườn X có thể hạn chế xói mòn; bảng độ cao chưa có độ dốc, mưa hay địa chất để xác định an toàn, loại cây hoặc trữ lượng khoáng sản.",
+      "after": "Tuyến giả định X–Y–Z có độ cao 1 200, 500, 20 m theo cùng mốc: X cao hơn Y 700 m; độ cao ba điểm giảm từ X qua Y đến Z.\n\nGiữ lớp phủ trên sườn X có thể hạn chế xói mòn; bảng độ cao chưa có độ dốc, mưa hay địa chất để xác định an toàn, loại cây hoặc trữ lượng khoáng sản."
+    },
+    {
+      "path": [
+        "lessons",
+        3,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "explanation"
+      ],
+      "before": "Nguồn cung thay đổi theo mùa có thể làm chế độ nước thay đổi.",
+      "after": "Các địa điểm có thể khác nhau về nhiệt độ, kể cả khi cùng vĩ độ. Phần này tìm hiểu khí hậu phân hoá theo bắc–nam, đông–tây và độ cao."
+    },
+    {
+      "path": [
+        "lessons",
+        3,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "hint"
+      ],
+      "before": "Hai mùa đang có lượng nước bổ sung khác nhau.",
+      "after": "So sánh từ ấm ở chân núi với mát hơn ở đỉnh núi."
+    },
+    {
+      "path": [
+        "lessons",
+        3,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Không, có thể thay đổi theo mùa.",
+      "after": "Không, hai nơi có điều kiện nhiệt khác nhau."
+    },
+    {
+      "path": [
+        "lessons",
+        3,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Có, mọi tháng luôn bằng nhau.",
+      "after": "Có, cùng vĩ độ nên luôn giống nhau."
+    },
+    {
+      "path": [
+        "lessons",
+        3,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "preparation"
+      ],
+      "before": "Giả sử cùng một con sông, mùa mưa nhận nhiều nước hơn mùa khô.",
+      "after": "Hai địa điểm cùng vĩ độ: một ở chân núi ấm, một ở đỉnh núi mát hơn."
+    },
+    {
+      "path": [
+        "lessons",
+        3,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "prompt"
+      ],
+      "before": "Lượng nước có nhất thiết giống nhau quanh năm không?",
+      "after": "Nhiệt độ trong tình huống này giống nhau ở mọi nơi không?"
+    },
+    {
+      "path": [
+        "lessons",
+        6,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "explanation"
+      ],
+      "before": "Du lịch cần cả tài nguyên hấp dẫn và điều kiện phục vụ.",
+      "after": "Thời tiết có thể làm hoạt động du lịch không an toàn. Đặc điểm khí hậu giúp chọn mùa, còn dự báo giúp cân nhắc chuyến đi cụ thể."
+    },
+    {
+      "path": [
+        "lessons",
+        6,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "hint"
+      ],
+      "before": "Khó khăn đã nêu nằm ở đường đi.",
+      "after": "Hãy chú ý thông tin về bão và sóng lớn đúng ngày định đi."
+    },
+    {
+      "path": [
+        "lessons",
+        6,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Điều kiện tiếp cận và phục vụ khách.",
+      "after": "Dự báo và cảnh báo thời tiết ngày đi."
+    },
+    {
+      "path": [
+        "lessons",
+        6,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Chỉ đổi tên cảnh đẹp.",
+      "after": "Chỉ ảnh bãi biển chụp hôm nắng."
+    },
+    {
+      "path": [
+        "lessons",
+        6,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "preparation"
+      ],
+      "before": "Một nơi có cảnh đẹp nhưng đường tới đó rất khó đi.",
+      "after": "Giả sử em dự định tắm biển, nhưng dự báo ngày đi có bão và sóng lớn."
+    },
+    {
+      "path": [
+        "lessons",
+        6,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "prompt"
+      ],
+      "before": "Muốn đón khách thuận tiện hơn, cần chú ý gì?",
+      "after": "Thông tin nào cần ưu tiên để quyết định chuyến đi?"
+    },
+    {
+      "path": [
+        "lessons",
+        7,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "explanation"
+      ],
+      "before": "Thay đổi khí hậu có thể làm tăng khó khăn trong sản xuất.",
+      "after": "Ít mưa kéo dài có thể làm nguồn nước giảm và đất khô hơn. Phần này nối tác động của khí hậu với nước, đất và sinh vật."
+    },
+    {
+      "path": [
+        "lessons",
+        7,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "hint"
+      ],
+      "before": "Hãy xét cây trồng đang gặp khó khăn về điều gì.",
+      "after": "Tìm hai thành phần được mô tả là khô dần."
+    },
+    {
+      "path": [
+        "lessons",
+        7,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Nước tưới và cách thích ứng.",
+      "after": "Nguồn nước và đất."
+    },
+    {
+      "path": [
+        "lessons",
+        7,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Chỉ tăng diện tích, bỏ qua nguồn nước.",
+      "after": "Chỉ tên gọi địa phương."
+    },
+    {
+      "path": [
+        "lessons",
+        7,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "preparation"
+      ],
+      "before": "Giả sử nhiệt độ tăng và đợt khô hạn kéo dài hơn ở nơi trồng lúa.",
+      "after": "Giả sử một nơi trải qua nhiều tháng ít mưa hơn trước, đất và ao hồ khô dần."
+    },
+    {
+      "path": [
+        "lessons",
+        7,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "prompt"
+      ],
+      "before": "Nhu cầu nào cần được chú ý hơn?",
+      "after": "Thành phần tự nhiên nào đang chịu ảnh hưởng trong tình huống?"
+    },
+    {
+      "path": [
+        "lessons",
+        10,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "explanation"
+      ],
+      "before": "Các biển và đại dương có sự liên thông.",
+      "after": "Quan sát gió, sóng và nước là điểm khởi đầu tìm hiểu khí hậu và hải văn. Phần học còn xem xét địa hình biển, đảo."
+    },
+    {
+      "path": [
+        "lessons",
+        10,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "hint"
+      ],
+      "before": "Hãy chú ý hai vùng nước được mô tả là thông nhau.",
+      "after": "Hãy chọn các hiện tượng mà em vừa quan sát."
+    },
+    {
+      "path": [
+        "lessons",
+        10,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Hoàn toàn bị tách biệt.",
+      "after": "Chỉ tên gọi của bãi biển."
+    },
+    {
+      "path": [
+        "lessons",
+        10,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Có thể.",
+      "after": "Các đặc điểm của gió, sóng và nước biển."
+    },
+    {
+      "path": [
+        "lessons",
+        10,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "preparation"
+      ],
+      "before": "Hai vùng nước biển thông với nhau qua một khoảng nước rộng.",
+      "after": "Trong một chuyến ra biển, em thấy gió mạnh, sóng cao và nước dâng lên rồi hạ xuống."
+    },
+    {
+      "path": [
+        "lessons",
+        10,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "prompt"
+      ],
+      "before": "Chúng có thể trao đổi nước với nhau không?",
+      "after": "Những điều quan sát được giúp em bắt đầu tìm hiểu gì?"
+    },
+    {
+      "path": [
+        "lessons",
+        11,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "explanation"
+      ],
+      "before": "Tiết kiệm và tái sử dụng giúp giảm nhu cầu tài nguyên.",
+      "after": "Các ngành cùng sử dụng không gian và nguồn nước nên cần phối hợp khai thác, đồng thời bảo vệ môi trường."
+    },
+    {
+      "path": [
+        "lessons",
+        11,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "hint"
+      ],
+      "before": "Một phần giấy vẫn còn sử dụng được.",
+      "after": "Cả hai hoạt động đều cần sử dụng vùng nước chung."
+    },
+    {
+      "path": [
+        "lessons",
+        11,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Bỏ tất cả dù vẫn còn dùng được.",
+      "after": "Mỗi bên dùng tuỳ ý, không quan tâm bên kia."
+    },
+    {
+      "path": [
+        "lessons",
+        11,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Dùng phần giấy còn phù hợp.",
+      "after": "Bố trí vị trí phù hợp và cùng giữ nước sạch."
+    },
+    {
+      "path": [
+        "lessons",
+        11,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "preparation"
+      ],
+      "before": "Giả sử lớp học có thể dùng lại giấy còn một mặt trắng.",
+      "after": "Một bãi biển có khu nuôi cá và khách tắm biển; hai hoạt động cùng dùng một vùng nước."
+    },
+    {
+      "path": [
+        "lessons",
+        11,
+        "inquiryPath",
+        "sections",
+        1,
+        "question",
+        "prompt"
+      ],
+      "before": "Cách nào tiết kiệm giấy hơn?",
+      "after": "Cần tổ chức hai hoạt động thế nào?"
+    },
+    {
+      "path": [
+        "lessons",
+        12,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "explanation"
+      ],
+      "before": "Nhiều nhu cầu cùng dùng một nguồn cần được phối hợp.",
+      "after": "Cư dân vừa cải tạo dòng nước vừa thích ứng với nhịp nước. Muốn tìm hiểu các cách làm, cần xem điều kiện và bối cảnh từng thời kì."
+    },
+    {
+      "path": [
+        "lessons",
+        12,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "hint"
+      ],
+      "before": "Nguồn nước đó được nhiều nơi cùng sử dụng.",
+      "after": "So sánh cách đắp đê với cách bố trí mùa vụ theo nước."
+    },
+    {
+      "path": [
+        "lessons",
+        12,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "options",
+        0,
+        "text"
+      ],
+      "before": "Để mỗi nơi lấy bao nhiêu cũng được.",
+      "after": "Không, sống ven sông thì mọi cách làm phải giống nhau."
+    },
+    {
+      "path": [
+        "lessons",
+        12,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "options",
+        1,
+        "text"
+      ],
+      "before": "Phối hợp nhu cầu và tránh lãng phí.",
+      "after": "Có, cách làm cần phù hợp điều kiện của từng nơi."
+    },
+    {
+      "path": [
+        "lessons",
+        12,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "preparation"
+      ],
+      "before": "Giả sử ruộng lúa và khu dân cư cùng dùng nước từ một hồ.",
+      "after": "Hai cộng đồng ven sông: nơi A đắp đê để hạn chế nước tràn vào ruộng, nơi B bố trí mùa vụ theo mùa nước lên."
+    },
+    {
+      "path": [
+        "lessons",
+        12,
+        "inquiryPath",
+        "sections",
+        2,
+        "question",
+        "prompt"
+      ],
+      "before": "Muốn dùng nước lâu dài, nên làm gì?",
+      "after": "Hai cộng đồng có thể ứng xử với nước khác nhau không?"
+    },
+    {
+      "path": [
+        "lessons",
+        13,
+        "topics",
+        2,
+        "subtopics",
+        2,
+        "body"
+      ],
+      "before": "Biển nối Đại Việt với khu vực qua giao thông, giao thương, khai thác và bảo vệ đất nước.\n\nVân Đồn là thương cảng quan trọng thời Lý–Trần.\n\nThời Lê sơ và các thương cảng Chăm-pa tiếp tục hoạt động theo bối cảnh riêng.",
+      "after": "Biển nối Đại Việt với khu vực qua giao thông, giao thương, khai thác và bảo vệ đất nước.\n\nVân Đồn là thương cảng quan trọng thời Lý–Trần.\n\nThời Lê sơ có hoạt động giao thương biển; các thương cảng Chăm-pa được tìm hiểu theo bối cảnh lịch sử riêng."
+    },
+    {
+      "path": [
+        "lessons",
+        13,
+        "topics",
+        2,
+        "subtopics",
+        3,
+        "body"
+      ],
+      "before": "Trong thế kỉ XVI–XIX, cư dân phát triển cảng thị, giao thương và khai phá các vùng đất.\n\nChúa Nguyễn tổ chức đội Hoàng Sa, Bắc Hải; tư liệu thời Tây Sơn có mốc năm 1786.\n\nTheo SGK, trong thời Nguyễn 1802–1884, nhà nước có các hoạt động khảo sát, đo đạc, vẽ bản đồ và quản lí Hoàng Sa.\n\nGiai đoạn 1884–1945 gắn với vai trò đại diện đối ngoại của Pháp thời thuộc địa; từ năm 1945, các nhà nước Việt Nam tiếp tục bảo vệ.\n\nCác hoạt động trên thuộc mạch lịch sử; hiện trạng kiểm soát và kết luận pháp lí ngày nay cần được xem xét riêng.",
+      "after": "Trong thế kỉ XVI–XIX, cư dân phát triển cảng thị, giao thương và khai phá các vùng đất.\n\nChúa Nguyễn tổ chức đội Hoàng Sa, Bắc Hải; tư liệu thời Tây Sơn có mốc năm 1786.\n\nTheo SGK, trong thời Nguyễn 1802–1884, nhà nước có các hoạt động khảo sát, đo đạc, vẽ bản đồ và quản lí Hoàng Sa.\n\nGiai đoạn 1884–1945 gắn với vai trò đại diện đối ngoại của Pháp thời thuộc địa; từ năm 1945, các nhà nước Việt Nam tiếp tục bảo vệ chủ quyền và các quyền, lợi ích hợp pháp trên biển.\n\nCác hoạt động trên thuộc mạch lịch sử; hiện trạng kiểm soát và kết luận pháp lí ngày nay cần được xem xét riêng."
+    },
+    {
+      "path": [
+        "lessons",
+        13,
+        "topics",
+        2,
+        "subtopics",
+        3,
+        "readingGroups",
+        1,
+        "points",
+        0
+      ],
+      "before": "Giai đoạn 1884–1945 gắn với vai trò đại diện đối ngoại của Pháp thời thuộc địa; từ năm 1945, các nhà nước Việt Nam tiếp tục bảo vệ.",
+      "after": "Giai đoạn 1884–1945 gắn với vai trò đại diện đối ngoại của Pháp thời thuộc địa; từ năm 1945, các nhà nước Việt Nam tiếp tục bảo vệ chủ quyền và các quyền, lợi ích hợp pháp trên biển."
+    },
+    {
+      "path": [
+        "sources"
+      ],
+      "before": [
+        {
+          "id": "nxbgd-2026",
+          "title": "Thông báo về việc sử dụng sách giáo khoa năm học 2026–2027",
+          "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+          "kind": "official_standard",
+          "note": "Đã tra cứu ngày 07/11/2026. Xác nhận Lịch sử và Địa lí 6–9 được chỉnh sửa, phê duyệt năm 2026; không dùng địa giới cũ như dữ kiện hiện hành.",
+          "url": "https://www.nxbgd.vn/bai-viet/nha-xuat-ban-giao-duc-viet-nam-thong-bao-ve-viec-su-dung-sach-giao-khoa-nam-hoc-2026-2027"
+        },
+        {
+          "id": "vn-geography",
+          "title": "Một số thông tin về địa lý Việt Nam",
+          "publisher": "Bộ Ngoại giao Việt Nam – Phái đoàn tại Geneva",
+          "kind": "official_standard",
+          "note": "Đối chiếu vị trí và các cơ chế tự nhiên ổn định; không sử dụng số liệu hành chính, tọa độ cực điểm hoặc cách phân miền khí hậu của trang để xác lập ranh giới mới.",
+          "url": "https://vnmission-geneva.mofa.gov.vn/%C4%91%E1%BB%8Ba-l%C3%BD"
+        },
+        {
+          "id": "climate-risk",
+          "title": "Vietnam Country Climate and Development Report, July 2022",
+          "publisher": "World Bank Group",
+          "kind": "official_standard",
+          "note": "Báo cáo năm 2022; sử dụng cơ chế rủi ro và thích ứng, không coi kịch bản là dự báo chắc chắn hoặc số liệu hiện tại.",
+          "url": "https://documents1.worldbank.org/curated/en/099355507062229876/pdf/P17724103036ee07909701028a237b6d18b.pdf"
+        },
+        {
+          "id": "sea-law",
+          "title": "Luật Biển Việt Nam, số 18/2012/QH13",
+          "publisher": "Quốc hội – Cổng thông tin điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Đối chiếu khái niệm vùng biển và sự khác nhau giữa chủ quyền, quyền chủ quyền, quyền tài phán. Không suy ra đường phân định biển từ khoảng cách đơn thuần.",
+          "url": "https://vanban.chinhphu.vn/?docid=163056&pageid=27160"
+        },
+        {
+          "id": "unclos-2",
+          "title": "UNCLOS 1982, Part II: Territorial Sea and Contiguous Zone",
+          "publisher": "Liên hợp quốc",
+          "kind": "official_standard",
+          "note": "Đối chiếu Điều 2–3; lãnh hải có chiều rộng không quá 12 hải lí từ đường cơ sở theo Công ước.",
+          "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part2.htm"
+        },
+        {
+          "id": "unclos-5",
+          "title": "UNCLOS 1982, Part V: Exclusive Economic Zone",
+          "publisher": "Liên hợp quốc",
+          "kind": "official_standard",
+          "note": "Đối chiếu Điều 56–58; giới hạn ngoài không quá 200 hải lí từ đường cơ sở, có các quyền và nghĩa vụ khác nhau; không phải bản đồ phân định.",
+          "url": "https://static.un.org/Depts/los/convention_agreements/texts/unclos/part5.htm"
+        },
+        {
+          "id": "delta-policy",
+          "title": "Hội nghị lần thứ ba về phát triển bền vững Đồng bằng sông Cửu Long",
+          "publisher": "Báo Điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Bài ngày 13/3/2021, đối chiếu nguyên tắc thuận thiên và quản lí nước. Danh sách đơn vị hành chính trong bài thuộc thời điểm 2021, không dùng như hiện hành.",
+          "url": "https://baochinhphu.vn/tong-thuat-thu-tuong-nguyen-xuan-phuc-chu-tri-hoi-nghi-lan-thu-3-ve-phat-trien-ben-vung-dbscl-102289018.htm"
+        },
+        {
+          "id": "marine-policy",
+          "title": "Major contents of Resolution on building Viet Nam into a strong maritime nation",
+          "publisher": "Báo Điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Bài ngày 18/8/2026; đối chiếu quản lí tổng hợp, bảo tồn và sinh kế biển; các mục tiêu chính sách không phải kết quả đã đạt.",
+          "url": "https://en.baochinhphu.vn/major-contents-of-the-cpv-central-committees-resolution-on-building-and-developing-viet-nam-into-strong-maritime-nation-111260817161926576.htm"
+        },
+        {
+          "id": "g8-plan",
+          "title": "Kế hoạch giáo dục giáo viên: Địa lí 8 KNTT, năm học 2026–2027",
+          "publisher": "Tài liệu giáo viên do người dùng cung cấp",
+          "kind": "curriculum_doc",
+          "note": "Đã đọc đủ 4 trang: PHỤ LỤC 3 ĐỊA 8 (KNTT), NLS, TT 17, 26-27.docx; Library ID libfile_74dbc634b86481919b0fad721f761032. Phạm vi kiểm tra suy ra từ tiết PPCT, không phải ma trận đề đã phê duyệt."
+        },
+        {
+          "id": "g8-kntt",
+          "title": "Lịch sử và Địa lí 8 – tài liệu tập huấn, sách giáo viên Kết nối tri thức với cuộc sống",
+          "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+          "kind": "curriculum_doc",
+          "note": "Sách giáo viên chỉ dùng tham khảo bổ sung, không được dùng thay SGK học sinh để xác nhận đề mục.",
+          "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/sgv-lich-su-va-dia-li.4495336266"
+        },
+        {
+          "id": "minerals",
+          "title": "Chiến lược địa chất, khoáng sản và công nghiệp khai khoáng đến năm 2030",
+          "publisher": "Báo Điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Mục về Quyết định 334/QĐ-TTg ngày 1/4/2023; đối chiếu tài nguyên hữu hạn, chế biến sâu và bảo vệ môi trường.",
+          "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-1-4-102230402082134319.htm"
+        },
+        {
+          "id": "climate-method",
+          "title": "Climate vs. Weather",
+          "publisher": "NOAA – JetStream",
+          "kind": "official_standard",
+          "note": "Đối chiếu khí hậu khác thời tiết và ý nghĩa chuỗi quan trắc nhiều năm; bài tập tính trung bình tháng/năm là thực hành phổ thông.",
+          "url": "https://www.noaa.gov/jetstream/global/climate-vs-weather"
+        },
+        {
+          "id": "water-cycle",
+          "title": "Surface Runoff and the Water Cycle",
+          "publisher": "US Geological Survey",
+          "kind": "official_standard",
+          "note": "Đối chiếu quan hệ mưa, thấm và dòng chảy mặt; không dùng làm số liệu sông Việt Nam.",
+          "url": "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle?page=0"
+        },
+        {
+          "id": "soil",
+          "title": "Improving plant nutrient management for better farmer livelihoods, food security and environmental sustainability",
+          "publisher": "FAO",
+          "kind": "official_standard",
+          "note": "Tài liệu chuyên môn có dữ liệu lịch sử; chỉ dùng cơ chế dinh dưỡng, đất phù sa, đất đỏ và suy thoái đất, không dùng các diện tích/tỉ lệ cũ.",
+          "url": "https://www.fao.org/4/ag120e/AG120E19.htm"
+        },
+        {
+          "id": "biodiversity",
+          "title": "Thực hiện Chiến lược quốc gia về đa dạng sinh học đến năm 2030, tầm nhìn 2050",
+          "publisher": "Cơ quan bảo tồn thiên nhiên và đa dạng sinh học Việt Nam",
+          "kind": "official_standard",
+          "note": "Đối chiếu bảo vệ loài, nguồn gen, sinh cảnh và dịch vụ hệ sinh thái; không diễn giải chỉ tiêu chiến lược thành hiện trạng.",
+          "url": "https://nbca.gov.vn/thuc-hien-chien-luoc-quoc-gia-ve-da-dang-sinh-hoc-den-nam-2030-tam-nhin-den-nam-2050-huong-toi-tam-nhin-cua-cong-uoc-ve-da-dang-sinh-hoc-ve-song-hai-hoa-voi-thien-nhien-vao-nam-2050/"
+        },
+        {
+          "id": "g8-sgk-student",
+          "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "publisher": "Nhà xuất bản Giáo dục Việt Nam – thư viện điện tử OLM",
+          "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297",
+          "kind": "textbook",
+          "note": "Đã đọc phần Địa lí và kiểm tra ảnh trang sách tại những phần OCR/mục lục còn cũ hoặc thiếu: Bài 5 tr.120, Bài 8 tr.132–135, các chủ đề chung tr.155–172. Phần kiến thức được diễn đạt lại, không chép nguyên văn sách."
+        },
+        {
+          "id": "g8-nasa-response-u26",
+          "title": "Mitigation and Adaptation",
+          "publisher": "NASA Science",
+          "kind": "official_standard",
+          "url": "https://science.nasa.gov/climate-change/adaptation-mitigation/",
+          "note": "Đọc mục Mitigation and Adaptation ngày16/11/2026: giảm phát thải/tăng hấp thụ khác điều chỉnh giảm rủi ro. Ví dụ cơ chế diễn đạt lại; không đưa số liệu khí nhà kính lịch sử của trang làm hiện tại, không sao chép hình."
+        },
+        {
+          "id": "g8-fao-soil-u27",
+          "title": "Key definitions — Soils Portal",
+          "publisher": "FAO",
+          "kind": "official_standard",
+          "url": "https://www.fao.org/soils-portal/about/all-definitions/en/",
+          "note": "Đọc ngày16/11/2026 phần soil, soil assessment, degradation/improvement: đất do nhiều nhân tố, đánh giá sử dụng cần đối chiếu đặc tính và yêu cầu; suy thoái là giảm khả năng chức năng. Không lấy diện tích hay mô hình của nơi khác làm dữ liệu Việt Nam; không sao chép hình."
+        },
+        {
+          "id": "g8-cbd-terms-u27",
+          "title": "Convention on Biological Diversity — Article 2, Use of Terms",
+          "publisher": "Secretariat of the Convention on Biological Diversity",
+          "kind": "official_standard",
+          "url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "note": "Đọc ngày16/11/2026 các định nghĩa biological diversity, ecosystem, habitat, in-situ conservation, sustainable use: trong loài/giữa loài/hệ sinh thái khác nhau; bảng số loài không tự đo đủ gen. Diễn đạt lại ở mức lớp8, không sao chép hình."
+        },
+        {
+          "id": "g8-cbd-insitu-u27",
+          "title": "Convention on Biological Diversity — Article 8, In-situ Conservation",
+          "publisher": "Secretariat of the Convention on Biological Diversity",
+          "kind": "official_standard",
+          "url": "https://www.cbd.int/convention/articles?a=cbd-08",
+          "note": "Đọc ngày16/11/2026 khoản a–f,h,i: khu bảo vệ, quản lí nơi sống/quần thể, vùng xung quanh, phục hồi hệ sinh thái, loài ngoại lai đe doạ và sử dụng phù hợp bảo tồn. Không coi mọi loài ngoại lai đều xâm hại hoặc khu nuôi nhốt thay đủ sinh cảnh; không sao chép hình."
+        }
+      ],
+      "after": [
+        {
+          "id": "nxbgd-2026",
+          "title": "Thông báo về việc sử dụng sách giáo khoa năm học 2026–2027",
+          "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+          "kind": "official_standard",
+          "note": "Đã tra cứu ngày 07/11/2026. Xác nhận Lịch sử và Địa lí 6–9 được chỉnh sửa, phê duyệt năm 2026; không dùng địa giới cũ như dữ kiện hiện hành.",
+          "url": "https://www.nxbgd.vn/bai-viet/nha-xuat-ban-giao-duc-viet-nam-thong-bao-ve-viec-su-dung-sach-giao-khoa-nam-hoc-2026-2027"
+        },
+        {
+          "id": "vn-geography",
+          "title": "Một số thông tin về địa lý Việt Nam",
+          "publisher": "Bộ Ngoại giao Việt Nam – Phái đoàn tại Geneva",
+          "kind": "official_standard",
+          "note": "Đối chiếu vị trí và các cơ chế tự nhiên ổn định; không sử dụng số liệu hành chính, tọa độ cực điểm hoặc cách phân miền khí hậu của trang để xác lập ranh giới mới.",
+          "url": "https://vnmission-geneva.mofa.gov.vn/%C4%91%E1%BB%8Ba-l%C3%BD"
+        },
+        {
+          "id": "climate-risk",
+          "title": "Vietnam Country Climate and Development Report, July 2022",
+          "publisher": "World Bank Group",
+          "kind": "official_standard",
+          "note": "Báo cáo năm 2022; sử dụng cơ chế rủi ro và thích ứng, không coi kịch bản là dự báo chắc chắn hoặc số liệu hiện tại.",
+          "url": "https://documents1.worldbank.org/curated/en/099355507062229876/pdf/P17724103036ee07909701028a237b6d18b.pdf"
+        },
+        {
+          "id": "sea-law",
+          "title": "Luật Biển Việt Nam, số 18/2012/QH13",
+          "publisher": "Quốc hội – Cổng thông tin điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Đối chiếu khái niệm vùng biển và sự khác nhau giữa chủ quyền, quyền chủ quyền, quyền tài phán. Không suy ra đường phân định biển từ khoảng cách đơn thuần.",
+          "url": "https://vanban.chinhphu.vn/?docid=163056&pageid=27160"
+        },
+        {
+          "id": "unclos-2",
+          "title": "UNCLOS 1982, Part II: Territorial Sea and Contiguous Zone",
+          "publisher": "Liên hợp quốc",
+          "kind": "official_standard",
+          "note": "Đối chiếu Điều 2–3; lãnh hải có chiều rộng không quá 12 hải lí từ đường cơ sở theo Công ước.",
+          "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part2.htm"
+        },
+        {
+          "id": "unclos-5",
+          "title": "UNCLOS 1982, Part V: Exclusive Economic Zone",
+          "publisher": "Liên hợp quốc",
+          "kind": "official_standard",
+          "note": "Đối chiếu Điều 56–58; giới hạn ngoài không quá 200 hải lí từ đường cơ sở, có các quyền và nghĩa vụ khác nhau; không phải bản đồ phân định.",
+          "url": "https://static.un.org/Depts/los/convention_agreements/texts/unclos/part5.htm"
+        },
+        {
+          "id": "delta-policy",
+          "title": "Hội nghị lần thứ ba về phát triển bền vững Đồng bằng sông Cửu Long",
+          "publisher": "Báo Điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Bài ngày 13/3/2021, đối chiếu nguyên tắc thuận thiên và quản lí nước. Danh sách đơn vị hành chính trong bài thuộc thời điểm 2021, không dùng như hiện hành.",
+          "url": "https://baochinhphu.vn/tong-thuat-thu-tuong-nguyen-xuan-phuc-chu-tri-hoi-nghi-lan-thu-3-ve-phat-trien-ben-vung-dbscl-102289018.htm"
+        },
+        {
+          "id": "marine-policy",
+          "title": "Major contents of Resolution on building Viet Nam into a strong maritime nation",
+          "publisher": "Báo Điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Bài ngày 18/8/2026; đối chiếu quản lí tổng hợp, bảo tồn và sinh kế biển; các mục tiêu chính sách không phải kết quả đã đạt.",
+          "url": "https://en.baochinhphu.vn/major-contents-of-the-cpv-central-committees-resolution-on-building-and-developing-viet-nam-into-strong-maritime-nation-111260817161926576.htm"
+        },
+        {
+          "id": "g8-plan",
+          "title": "Kế hoạch giáo dục giáo viên: Địa lí 8 KNTT, năm học 2026–2027",
+          "publisher": "Tài liệu giáo viên do người dùng cung cấp",
+          "kind": "curriculum_doc",
+          "note": "Đã đọc đủ 4 trang: PHỤ LỤC 3 ĐỊA 8 (KNTT), NLS, TT 17, 26-27.docx; Library ID libfile_74dbc634b86481919b0fad721f761032. Phạm vi kiểm tra suy ra từ tiết PPCT, không phải ma trận đề đã phê duyệt."
+        },
+        {
+          "id": "g8-kntt",
+          "title": "Lịch sử và Địa lí 8 – tài liệu tập huấn, sách giáo viên Kết nối tri thức với cuộc sống",
+          "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+          "kind": "curriculum_doc",
+          "note": "Sách giáo viên chỉ dùng tham khảo bổ sung, không được dùng thay SGK học sinh để xác nhận đề mục.",
+          "url": "https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/sgv-lich-su-va-dia-li.4495336266"
+        },
+        {
+          "id": "minerals",
+          "title": "Chiến lược địa chất, khoáng sản và công nghiệp khai khoáng đến năm 2030",
+          "publisher": "Báo Điện tử Chính phủ",
+          "kind": "official_standard",
+          "note": "Mục về Quyết định 334/QĐ-TTg ngày 1/4/2023; đối chiếu tài nguyên hữu hạn, chế biến sâu và bảo vệ môi trường.",
+          "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-1-4-102230402082134319.htm"
+        },
+        {
+          "id": "climate-method",
+          "title": "Climate vs. Weather",
+          "publisher": "NOAA – JetStream",
+          "kind": "official_standard",
+          "note": "Đối chiếu khí hậu khác thời tiết và ý nghĩa chuỗi quan trắc nhiều năm; bài tập tính trung bình tháng/năm là thực hành phổ thông.",
+          "url": "https://www.noaa.gov/jetstream/global/climate-vs-weather"
+        },
+        {
+          "id": "water-cycle",
+          "title": "Surface Runoff and the Water Cycle",
+          "publisher": "US Geological Survey",
+          "kind": "official_standard",
+          "note": "Đối chiếu quan hệ mưa, thấm và dòng chảy mặt; không dùng làm số liệu sông Việt Nam.",
+          "url": "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle?page=0"
+        },
+        {
+          "id": "soil",
+          "title": "Improving plant nutrient management for better farmer livelihoods, food security and environmental sustainability",
+          "publisher": "FAO",
+          "kind": "official_standard",
+          "note": "Tài liệu chuyên môn có dữ liệu lịch sử; chỉ dùng cơ chế dinh dưỡng, đất phù sa, đất đỏ và suy thoái đất, không dùng các diện tích/tỉ lệ cũ.",
+          "url": "https://www.fao.org/4/ag120e/AG120E19.htm"
+        },
+        {
+          "id": "biodiversity",
+          "title": "Thực hiện Chiến lược quốc gia về đa dạng sinh học đến năm 2030, tầm nhìn 2050",
+          "publisher": "Cơ quan bảo tồn thiên nhiên và đa dạng sinh học Việt Nam",
+          "kind": "official_standard",
+          "note": "Đối chiếu bảo vệ loài, nguồn gen, sinh cảnh và dịch vụ hệ sinh thái; không diễn giải chỉ tiêu chiến lược thành hiện trạng.",
+          "url": "https://nbca.gov.vn/thuc-hien-chien-luoc-quoc-gia-ve-da-dang-sinh-hoc-den-nam-2030-tam-nhin-den-nam-2050-huong-toi-tam-nhin-cua-cong-uoc-ve-da-dang-sinh-hoc-ve-song-hai-hoa-voi-thien-nhien-vao-nam-2050/"
+        },
+        {
+          "id": "g8-sgk-student",
+          "title": "SGK Lịch sử và Địa lí 8 – Kết nối tri thức với cuộc sống, bản điện tử cập nhật 2026",
+          "publisher": "Nhà xuất bản Giáo dục Việt Nam – thư viện điện tử OLM",
+          "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-ly.4495351297",
+          "kind": "textbook",
+          "note": "Đã đọc phần Địa lí và kiểm tra ảnh trang sách tại những phần OCR/mục lục còn cũ hoặc thiếu: Bài 5 tr.120, Bài 8 tr.132–135, các chủ đề chung tr.155–172. Phần kiến thức được diễn đạt lại, không chép nguyên văn sách."
+        },
+        {
+          "id": "g8-nasa-response-u26",
+          "title": "Mitigation and Adaptation",
+          "publisher": "NASA Science",
+          "kind": "official_standard",
+          "url": "https://science.nasa.gov/climate-change/adaptation-mitigation/",
+          "note": "Đọc mục Mitigation and Adaptation ngày16/11/2026: giảm phát thải/tăng hấp thụ khác điều chỉnh giảm rủi ro. Ví dụ cơ chế diễn đạt lại; không đưa số liệu khí nhà kính lịch sử của trang làm hiện tại, không sao chép hình."
+        },
+        {
+          "id": "g8-fao-soil-u27",
+          "title": "Key definitions — Soils Portal",
+          "publisher": "FAO",
+          "kind": "official_standard",
+          "url": "https://www.fao.org/soils-portal/about/all-definitions/en/",
+          "note": "Đọc ngày16/11/2026 phần soil, soil assessment, degradation/improvement: đất do nhiều nhân tố, đánh giá sử dụng cần đối chiếu đặc tính và yêu cầu; suy thoái là giảm khả năng chức năng. Không lấy diện tích hay mô hình của nơi khác làm dữ liệu Việt Nam; không sao chép hình."
+        },
+        {
+          "id": "g8-cbd-terms-u27",
+          "title": "Convention on Biological Diversity — Article 2, Use of Terms",
+          "publisher": "Secretariat of the Convention on Biological Diversity",
+          "kind": "official_standard",
+          "url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "note": "Đọc ngày16/11/2026 các định nghĩa biological diversity, ecosystem, habitat, in-situ conservation, sustainable use: trong loài/giữa loài/hệ sinh thái khác nhau; bảng số loài không tự đo đủ gen. Diễn đạt lại ở mức lớp8, không sao chép hình."
+        },
+        {
+          "id": "g8-cbd-insitu-u27",
+          "title": "Convention on Biological Diversity — Article 8, In-situ Conservation",
+          "publisher": "Secretariat of the Convention on Biological Diversity",
+          "kind": "official_standard",
+          "url": "https://www.cbd.int/convention/articles?a=cbd-08",
+          "note": "Đọc ngày16/11/2026 khoản a–f,h,i: khu bảo vệ, quản lí nơi sống/quần thể, vùng xung quanh, phục hồi hệ sinh thái, loài ngoại lai đe doạ và sử dụng phù hợp bảo tồn. Không coi mọi loài ngoại lai đều xâm hại hoặc khu nuôi nhốt thay đủ sinh cảnh; không sao chép hình."
+        },
+        {
+          "id": "vn-admin-map-2026",
+          "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026",
+          "publisher": "Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam – Bộ Nông nghiệp và Môi trường",
+          "kind": "official_standard",
+          "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf",
+          "note": "Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam – Bộ Nông nghiệp và Môi trường. Đối chiếu tên và đơn vị cấp tỉnh đến ngày 06/12/2026; không dùng để thay số liệu lịch sử hoặc xác lập phạm vi thống kê vùng trong SGK."
+        },
+        {
+          "id": "vn-admin-city-22-2026",
+          "title": "Nghị quyết 36/2026/QH16 thành lập Thành phố Quảng Ninh",
+          "publisher": "Cổng thông tin điện tử Chính phủ",
+          "kind": "official_standard",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm",
+          "note": "Hiệu lực 2026-09-01. Thành lập thành phố trên cơ sở toàn bộ diện tích và dân số của tỉnh cùng tên; không tăng tổng số đơn vị cấp tỉnh. Đối chiếu ngày 06/12/2026."
+        },
+        {
+          "id": "vn-admin-city-24-2026",
+          "title": "Nghị quyết 39/2026/QH16 thành lập Thành phố Bắc Ninh",
+          "publisher": "Cổng thông tin điện tử Chính phủ",
+          "kind": "official_standard",
+          "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm",
+          "note": "Hiệu lực 2026-09-20. Thành lập thành phố trên cơ sở toàn bộ diện tích và dân số của tỉnh cùng tên; không tăng tổng số đơn vị cấp tỉnh. Đối chiếu ngày 06/12/2026."
+        },
+        {
+          "id": "vn-admin-city-75-2026",
+          "title": "Nghị quyết 30/2026/QH16 thành lập Thành phố Đồng Nai",
+          "publisher": "Cổng thông tin điện tử Chính phủ",
+          "kind": "official_standard",
+          "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm",
+          "note": "Hiệu lực 2026-04-30. Thành lập thành phố trên cơ sở toàn bộ diện tích và dân số của tỉnh cùng tên; không tăng tổng số đơn vị cấp tỉnh. Đối chiếu ngày 06/12/2026."
+        }
+      ]
+    }
+  ],
+  "unchangedDecisions": [
+    "Giữ dữ kiện SGK2024,1999–2024 và tên trạm lịch sử; không gán lại số liệu cũ cho địa giới mới.",
+    "Giữ địa danh tự nhiên, tên nhà máy, thương cảng, văn hoá; tên địa điểm không tự đồng nghĩa đơn vị hành chính cấp tỉnh.",
+    "Không sửa đáp án MCQ/đúng–sai khi dữ kiện và phép tính đã thống nhất; điều chỉnh câu dẫn bị lạc đề.",
+    "Giữ mọi ID, tên và thứ tự đề mục SGK, baseline và nghiệp vụ mở khoá."
+  ],
+  "verificationLimits": [
+    "Rà soát biên tập và đối chiếu nguồn hành chính không thay nghiệm thu chuyên môn của giáo viên.",
+    "Không thực hiện browser/device QA."
+  ]
+}

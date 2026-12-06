@@ -239,6 +239,38 @@
       "kind": "official_standard",
       "url": "https://www.noaa.gov/education/resource-collections/climate/climate-change-impacts",
       "note": "Đã đọc phần tác động đến nước, nông nghiệp, hệ sinh thái và hạ tầng ngày 16/11/2026. Dùng cơ chế khái niệm và nhu cầu thích ứng; không lấy thống kê Hoa Kỳ/toàn cầu làm số liệu Đồng bằng sông Cửu Long, không dùng một sự kiện để quy kết khí hậu."
+    },
+    {
+      "id": "vn-admin-map-2026",
+      "title": "Bản đồ hành chính Việt Nam, cập nhật tháng 10/2026",
+      "publisher": "Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam – Bộ Nông nghiệp và Môi trường",
+      "kind": "official_standard",
+      "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf",
+      "note": "Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam – Bộ Nông nghiệp và Môi trường. Đối chiếu tên và đơn vị cấp tỉnh đến ngày 06/12/2026; không dùng để thay số liệu lịch sử hoặc xác lập phạm vi thống kê vùng trong SGK."
+    },
+    {
+      "id": "vn-admin-city-22-2026",
+      "title": "Nghị quyết 36/2026/QH16 thành lập Thành phố Quảng Ninh",
+      "publisher": "Cổng thông tin điện tử Chính phủ",
+      "kind": "official_standard",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm",
+      "note": "Hiệu lực 2026-09-01. Thành lập thành phố trên cơ sở toàn bộ diện tích và dân số của tỉnh cùng tên; không tăng tổng số đơn vị cấp tỉnh. Đối chiếu ngày 06/12/2026."
+    },
+    {
+      "id": "vn-admin-city-24-2026",
+      "title": "Nghị quyết 39/2026/QH16 thành lập Thành phố Bắc Ninh",
+      "publisher": "Cổng thông tin điện tử Chính phủ",
+      "kind": "official_standard",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm",
+      "note": "Hiệu lực 2026-09-20. Thành lập thành phố trên cơ sở toàn bộ diện tích và dân số của tỉnh cùng tên; không tăng tổng số đơn vị cấp tỉnh. Đối chiếu ngày 06/12/2026."
+    },
+    {
+      "id": "vn-admin-city-75-2026",
+      "title": "Nghị quyết 30/2026/QH16 thành lập Thành phố Đồng Nai",
+      "publisher": "Cổng thông tin điện tử Chính phủ",
+      "kind": "official_standard",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm",
+      "note": "Hiệu lực 2026-04-30. Thành lập thành phố trên cơ sở toàn bộ diện tích và dân số của tỉnh cùng tên; không tăng tổng số đơn vị cấp tỉnh. Đối chiếu ngày 06/12/2026."
     }
   ],
   "lessons": [
@@ -1304,30 +1336,30 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b04-sgk-1",
             "question": {
               "id": "geo9-b04-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Cách chọn nội dung nào vừa sức hơn?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Tìm hiểu mọi nghề ở tất cả địa phương trong một buổi."
                 },
                 {
                   "id": "B",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Tìm hiểu một nghề tại một xã, ghi rõ thời điểm."
                 }
               ],
               "answer": "B",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Một vấn đề nhỏ, rõ địa bàn và thời gian giúp nhóm tìm được thông tin cụ thể.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Nhóm em có một buổi để tìm hiểu việc làm tại địa phương.",
+              "hint": "So phạm vi cần tìm hiểu với thời gian một buổi của nhóm."
             },
             "keyIdeas": [
               "Thực hành gồm báo cáo việc làm ở địa bàn cấp tỉnh hoặc xã và nhận xét thu nhập theo vùng.",
@@ -1339,25 +1371,25 @@
             "sectionId": "geo9-b04-sgk-2",
             "question": {
               "id": "geo9-b04-sgk-2-entry-v1",
-              "prompt": "Trước khi so sánh, em cần xem gì?",
+              "prompt": "Trước khi nhận xét thu nhập thay đổi, em cần đọc gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Năm và phạm vi của từng số."
+                  "text": "Năm, đơn vị và địa bàn của từng bảng."
                 },
                 {
                   "id": "B",
-                  "text": "Chỉ so độ lớn, không xét năm."
+                  "text": "Chỉ số tiền lớn hơn, bỏ qua năm và địa bàn."
                 }
               ],
               "answer": "A",
-              "explanation": "Thời điểm và phạm vi giúp hiểu đúng số liệu.",
+              "explanation": "Đọc đúng thời gian, đơn vị và phạm vi giúp biết hai mức thu nhập có thể đối chiếu hay chưa.",
               "sourceIds": [
                 "g9-kntt",
                 "living-2024"
               ],
-              "preparation": "Hai con số dân số được ghi cho hai năm khác nhau.",
-              "hint": "Hai con số được ghi ở những năm nào?"
+              "preparation": "Hai bảng đều ghi thu nhập bình quân đầu người/tháng, nhưng một bảng năm 2010 và một bảng năm 2024.",
+              "hint": "Hai bảng đã ghi những năm nào, cho cùng địa bàn hay khác địa bàn?"
             },
             "keyIdeas": [
               "Em ưu tiên thống kê, niên giám, báo cáo và cổng thông tin chính thức; ghi rõ chỉ tiêu, đối tượng, thời điểm, đơn vị, địa bàn và nguồn.",
@@ -1369,24 +1401,24 @@
             "sectionId": "geo9-b04-sgk-3",
             "question": {
               "id": "geo9-b04-sgk-3-entry-v1",
-              "prompt": "Nên làm gì trước khi đi ghi chép?",
+              "prompt": "Nên làm gì trước?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Viết sẵn kết quả khi chưa quan sát."
+                  "text": "Viết sẵn số người thất nghiệp khi chưa có dữ liệu."
                 },
                 {
                   "id": "B",
-                  "text": "Chọn điều cần tìm hiểu và chia việc."
+                  "text": "Chọn vấn đề cần hỏi, nguồn tư liệu và phân công."
                 }
               ],
               "answer": "B",
-              "explanation": "Kế hoạch cần có trước khi thu thập và trình bày kết quả.",
+              "explanation": "Xác định vấn đề và cách tìm bằng chứng là bước đầu của báo cáo việc làm.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em muốn tìm hiểu cây trong sân trường.",
-              "hint": "Em chưa quan sát, nên chưa thể có kết quả thực tế."
+              "preparation": "Nhóm chuẩn bị tìm hiểu việc làm của người dân ở một xã nhưng chưa thu thập tư liệu.",
+              "hint": "Nhóm chưa có dữ liệu, nên cần kế hoạch tìm hiểu trước."
             },
             "keyIdeas": [
               "Báo cáo việc làm trình bày thực trạng, giải pháp rồi ý nghĩa, với bằng chứng đúng địa bàn và thời kì.",
@@ -2451,30 +2483,30 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b07-sgk-1",
             "question": {
               "id": "geo9-b07-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Phạm vi nào phù hợp để bắt đầu?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Một mô hình tại trang trại đó, với địa điểm và vụ sản xuất rõ."
                 },
                 {
                   "id": "B",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Mọi mô hình nông nghiệp của cả nước trong cùng buổi."
                 }
               ],
               "answer": "A",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Mô hình cụ thể giúp nhóm quan sát cách làm và tìm kết quả có thể kiểm tra.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Nhóm em có thời gian tìm hiểu một trang trại trồng rau.",
+              "hint": "Hãy gắn nhiệm vụ với trang trại mà nhóm có thể tìm hiểu."
             },
             "keyIdeas": [
               "Em chọn một mô hình cụ thể về trồng trọt hữu cơ, chăn nuôi tuần hoàn, nông nghiệp thông minh hoặc nuôi thuỷ sản công nghệ cao.",
@@ -2486,24 +2518,24 @@
             "sectionId": "geo9-b07-sgk-2",
             "question": {
               "id": "geo9-b07-sgk-2-entry-v1",
-              "prompt": "Trước khi so sánh, em cần xem gì?",
+              "prompt": "Thông tin nào là kết quả đã thực hiện?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ so độ lớn, không xét năm."
+                  "text": "Sản lượng hứa cho vụ chưa diễn ra."
                 },
                 {
                   "id": "B",
-                  "text": "Năm và phạm vi của từng số."
+                  "text": "Sản lượng vụ đã thu hoạch được báo cáo."
                 }
               ],
               "answer": "B",
-              "explanation": "Thời điểm và phạm vi giúp hiểu đúng số liệu.",
+              "explanation": "Kết quả thực hiện khác dự kiến hoặc lời quảng cáo về tương lai.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Hai con số dân số được ghi cho hai năm khác nhau.",
-              "hint": "Hai con số được ghi ở những năm nào?"
+              "preparation": "Một bài quảng cáo hứa sản lượng vụ tới; một báo cáo ghi sản lượng vụ đã thu hoạch.",
+              "hint": "Hãy tìm vụ sản xuất đã diễn ra và có kết quả ghi lại."
             },
             "keyIdeas": [
               "Em dùng nguồn có tác giả hoặc cơ quan, ngày, địa bàn, quy mô và cách đo; phân biệt mục tiêu, quảng cáo với kết quả thực hiện.",
@@ -2515,24 +2547,24 @@
             "sectionId": "geo9-b07-sgk-3",
             "question": {
               "id": "geo9-b07-sgk-3-entry-v1",
-              "prompt": "Báo cáo nên dựa vào đâu?",
+              "prompt": "Báo cáo về mô hình nên dựa vào đâu?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Những quan sát và nguồn đã thu thập."
+                  "text": "Những ghi chép và nguồn đã kiểm tra."
                 },
                 {
                   "id": "B",
-                  "text": "Các kết quả tự nghĩ ra cho đủ bài."
+                  "text": "Các kết quả tự nghĩ ra để mô hình có vẻ tốt hơn."
                 }
               ],
               "answer": "A",
-              "explanation": "Báo cáo trình bày điều có căn cứ thay vì tạo kết quả.",
+              "explanation": "Báo cáo nối cách làm với kết quả có bằng chứng; thông tin còn thiếu cần được ghi rõ.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm đã ghi chép được các quan sát về địa phương.",
-              "hint": "Hãy phân biệt điều đã ghi nhận với điều chỉ tưởng tượng."
+              "preparation": "Nhóm đã ghi chép sản phẩm, cách trồng và kết quả một trang trại.",
+              "hint": "Phân biệt điều đã ghi nhận với điều chỉ tưởng tượng."
             },
             "keyIdeas": [
               "Phần mở đầu giới thiệu tên mô hình, địa điểm, thời gian, quy mô và lí do chọn.",
@@ -3232,30 +3264,30 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b09-sgk-1",
             "question": {
               "id": "geo9-b09-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Muốn biết mỗi kí hiệu chỉ loại khu nào, em đọc gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Chú giải bản đồ."
                 },
                 {
                   "id": "B",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Chỉ đo độ dài tên địa phương."
                 }
               ],
               "answer": "A",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Chú giải giải thích kí hiệu, giúp xác định đúng hai loại khu trong bài thực hành.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Trên bản đồ, một kí hiệu chỉ khu công nghiệp, kí hiệu khác chỉ khu công nghệ cao.",
+              "hint": "Thông tin về ý nghĩa kí hiệu nằm ở phần nào của bản đồ?"
             },
             "keyIdeas": [
               "Thực hành xác định khu công nghiệp và khu công nghệ cao trên bản đồ công nghiệp Việt Nam 2024 và bản đồ hành chính.",
@@ -3267,24 +3299,24 @@
             "sectionId": "geo9-b09-sgk-2",
             "question": {
               "id": "geo9-b09-sgk-2-entry-v1",
-              "prompt": "Nên làm gì trước khi đi ghi chép?",
+              "prompt": "Bước tiếp theo phù hợp là gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chọn điều cần tìm hiểu và chia việc."
+                  "text": "Đối chiếu vị trí khu với ranh giới và tên địa phương cùng mốc bản đồ."
                 },
                 {
                   "id": "B",
-                  "text": "Viết sẵn kết quả khi chưa quan sát."
+                  "text": "Đoán địa phương chỉ từ màu của kí hiệu khu."
                 }
               ],
               "answer": "A",
-              "explanation": "Kế hoạch cần có trước khi thu thập và trình bày kết quả.",
+              "explanation": "Bảng thực hành cần nối loại khu, tên khu với đúng địa phương tại thời điểm của bản đồ.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em muốn tìm hiểu cây trong sân trường.",
-              "hint": "Em chưa quan sát, nên chưa thể có kết quả thực tế."
+              "preparation": "Em đã tìm thấy tên một khu trên bản đồ nhưng chưa biết khu đó thuộc tỉnh hoặc thành phố nào.",
+              "hint": "Em đã có tên khu; thông tin còn thiếu là địa phương chứa khu đó."
             },
             "keyIdeas": [
               "Em đọc tên, năm và chú giải bản đồ; tìm kí hiệu, đọc tên khu, đối chiếu địa phương rồi lập bảng theo mẫu SGK.",
@@ -3920,30 +3952,30 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b11-sgk-1",
             "question": {
               "id": "geo9-b11-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Thay đổi nào có thể chọn để tìm hiểu?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Cách cửa hàng nhận và bán hàng qua mạng."
                 },
                 {
                   "id": "B",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Mọi hoạt động du lịch trên thế giới trong một buổi."
                 }
               ],
               "answer": "A",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Một thay đổi cụ thể là điểm bắt đầu để tìm bằng chứng về xu hướng thương mại.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Một cửa hàng gần trường bắt đầu nhận đơn trên mạng ngoài bán trực tiếp.",
+              "hint": "Hãy chọn đúng hoạt động mới xuất hiện ở cửa hàng."
             },
             "keyIdeas": [
               "Em chọn một xu hướng thương mại hoặc du lịch, nêu thay đổi, biểu hiện, nguyên nhân và tác động.",
@@ -3954,24 +3986,24 @@
             "sectionId": "geo9-b11-sgk-2",
             "question": {
               "id": "geo9-b11-sgk-2-entry-v1",
-              "prompt": "Trước khi so sánh, em cần xem gì?",
+              "prompt": "Nguồn nào cho biết kết quả đã thực hiện?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ so độ lớn, không xét năm."
+                  "text": "Mục tiêu tăng khách cho năm chưa diễn ra."
                 },
                 {
                   "id": "B",
-                  "text": "Năm và phạm vi của từng số."
+                  "text": "Báo cáo lượt khách của năm đã qua."
                 }
               ],
               "answer": "B",
-              "explanation": "Thời điểm và phạm vi giúp hiểu đúng số liệu.",
+              "explanation": "Báo cáo thực hiện cung cấp kết quả; kế hoạch nêu điều muốn đạt trong tương lai.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Hai con số dân số được ghi cho hai năm khác nhau.",
-              "hint": "Hai con số được ghi ở những năm nào?"
+              "preparation": "Một kế hoạch đặt mục tiêu tăng khách năm tới; một báo cáo ghi lượt khách năm đã qua.",
+              "hint": "Phân biệt điều đã xảy ra với điều đang dự kiến."
             },
             "keyIdeas": [
               "Em tìm văn bản chiến lược và báo cáo, thống kê thực hiện; ghi cơ quan, ngày, thời gian, địa bàn và cách đo.",
@@ -3982,24 +4014,24 @@
             "sectionId": "geo9-b11-sgk-3",
             "question": {
               "id": "geo9-b11-sgk-3-entry-v1",
-              "prompt": "Báo cáo nên dựa vào đâu?",
+              "prompt": "Bài trình bày nên nối những thông tin nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Những quan sát và nguồn đã thu thập."
+                  "text": "Cách bán mới, bằng chứng và tác động tới người mua, người bán."
                 },
                 {
                   "id": "B",
-                  "text": "Các kết quả tự nghĩ ra cho đủ bài."
+                  "text": "Chỉ khẩu hiệu khen cửa hàng, không cần dẫn chứng."
                 }
               ],
               "answer": "A",
-              "explanation": "Báo cáo trình bày điều có căn cứ thay vì tạo kết quả.",
+              "explanation": "Giải thích một xu hướng cần nêu thay đổi gì, bằng chứng nào và thay đổi đó có tác dụng ra sao.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm đã ghi chép được các quan sát về địa phương.",
-              "hint": "Hãy phân biệt điều đã ghi nhận với điều chỉ tưởng tượng."
+              "preparation": "Nhóm đã tìm được thông tin về cửa hàng bán trực tuyến và cách giao hàng.",
+              "hint": "Người nghe cần biết cách bán đã thay đổi thế nào và dựa vào đâu."
             },
             "keyIdeas": [
               "Thương mại đổi mới qua thương mại điện tử, đa dạng loại hình kinh doanh, phát triển hàng thế mạnh và thương hiệu Việt, đa dạng thị trường.",
@@ -4146,10 +4178,11 @@
           "id": "geo9-b12-sgk-1",
           "title": "Vị trí địa lí và phạm vi lãnh thổ",
           "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
-          "body": "Theo phạm vi SGK 2026, vùng gồm chín tỉnh: Cao Bằng, Tuyên Quang, Lào Cai, Thái Nguyên, Lạng Sơn, Phú Thọ, Điện Biên, Lai Châu, Sơn La.\n\nVùng giáp Trung Quốc, Lào, Đồng bằng sông Hồng, Bắc Trung Bộ; cửa khẩu tạo điều kiện giao lưu, gắn quốc phòng, an ninh.\n\nDanh sách tỉnh dùng phạm vi SGK 2026, còn nhiều bảng và bản đồ dùng số liệu 2024. Khi so sánh, em cần xác định đúng phạm vi từng nguồn.",
-          "summary": "Theo phạm vi SGK 2026, vùng gồm chín tỉnh: Cao Bằng, Tuyên Quang, Lào Cai, Thái Nguyên, Lạng Sơn, Phú Thọ, Điện Biên, Lai Châu, Sơn La.\n\nVùng giáp Trung Quốc, Lào, Đồng bằng sông Hồng, Bắc Trung Bộ; cửa khẩu tạo điều kiện giao lưu, gắn quốc phòng, an ninh.\n\nDanh sách tỉnh dùng phạm vi SGK 2026, còn nhiều bảng và bản đồ dùng số liệu 2024. Khi so sánh, em cần xác định đúng phạm vi từng nguồn.",
+          "body": "Theo phạm vi SGK 2026, vùng gồm chín tỉnh: Cao Bằng, Tuyên Quang, Lào Cai, Thái Nguyên, Lạng Sơn, Phú Thọ, Điện Biên, Lai Châu, Sơn La.\n\nVùng giáp Trung Quốc, Lào, Đồng bằng sông Hồng, Bắc Trung Bộ; cửa khẩu tạo điều kiện giao lưu, gắn quốc phòng, an ninh.\n\nDanh sách chín tỉnh trên đã đối chiếu tên hành chính đến ngày 06/12/2026; phạm vi vùng được giữ theo SGK.\n\nNhiều bảng và bản đồ dùng số liệu 2024. Khi so sánh, em cần xác định đúng phạm vi và thời điểm từng nguồn.",
+          "summary": "Theo phạm vi SGK 2026, vùng gồm chín tỉnh: Cao Bằng, Tuyên Quang, Lào Cai, Thái Nguyên, Lạng Sơn, Phú Thọ, Điện Biên, Lai Châu, Sơn La.\n\nVùng giáp Trung Quốc, Lào, Đồng bằng sông Hồng, Bắc Trung Bộ; cửa khẩu tạo điều kiện giao lưu, gắn quốc phòng, an ninh.\n\nDanh sách chín tỉnh trên đã đối chiếu tên hành chính đến ngày 06/12/2026; phạm vi vùng được giữ theo SGK.\n\nNhiều bảng và bản đồ dùng số liệu 2024. Khi so sánh, em cần xác định đúng phạm vi và thời điểm từng nguồn.",
           "sourceIds": [
-            "g9-kntt"
+            "g9-kntt",
+            "vn-admin-map-2026"
           ]
         },
         {
@@ -4434,7 +4467,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b12-sgk-1",
@@ -4462,7 +4495,8 @@
             "keyIdeas": [
               "Theo phạm vi SGK 2026, vùng gồm chín tỉnh: Cao Bằng, Tuyên Quang, Lào Cai, Thái Nguyên, Lạng Sơn, Phú Thọ, Điện Biên, Lai Châu, Sơn La.",
               "Vùng giáp Trung Quốc, Lào, Đồng bằng sông Hồng, Bắc Trung Bộ; cửa khẩu tạo điều kiện giao lưu, gắn quốc phòng, an ninh.",
-              "Danh sách tỉnh dùng phạm vi SGK 2026, còn nhiều bảng và bản đồ dùng số liệu 2024. Khi so sánh, em cần xác định đúng phạm vi từng nguồn."
+              "Danh sách chín tỉnh trên đã đối chiếu tên hành chính đến ngày 06/12/2026; phạm vi vùng được giữ theo SGK.",
+              "Nhiều bảng và bản đồ dùng số liệu 2024. Khi so sánh, em cần xác định đúng phạm vi và thời điểm từng nguồn."
             ]
           },
           {
@@ -4723,10 +4757,13 @@
           "id": "geo9-b13-sgk-1",
           "title": "Vị trí địa lí và phạm vi lãnh thổ",
           "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
-          "body": "Đồng bằng sông Hồng giáp Trung du và miền núi phía Bắc, Bắc Trung Bộ, Trung Quốc và có biển thuộc vịnh Bắc Bộ.\n\nVị trí giúp vùng kết nối nội vùng, liên vùng và quốc tế qua đường bộ, đường biển, hàng không; biển đảo gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi vùng theo SGK gồm cả đồi núi, biển và đảo. Khi so sánh số liệu, em cần kiểm tra phạm vi thống kê.",
-          "summary": "Đồng bằng sông Hồng giáp Trung du và miền núi phía Bắc, Bắc Trung Bộ, Trung Quốc và có biển thuộc vịnh Bắc Bộ.\n\nVị trí giúp vùng kết nối nội vùng, liên vùng và quốc tế qua đường bộ, đường biển, hàng không; biển đảo gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi vùng theo SGK gồm cả đồi núi, biển và đảo. Khi so sánh số liệu, em cần kiểm tra phạm vi thống kê.",
+          "body": "Đồng bằng sông Hồng giáp Trung du và miền núi phía Bắc, Bắc Trung Bộ, Trung Quốc và có biển thuộc vịnh Bắc Bộ.\n\nVị trí giúp vùng kết nối nội vùng, liên vùng và quốc tế qua đường bộ, đường biển, hàng không; biển đảo gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi vùng theo SGK gồm cả đồi núi, biển và đảo. Khi so sánh số liệu, em cần kiểm tra phạm vi thống kê.\n\nTrong phạm vi vùng của SGK, tên đơn vị đối chiếu ngày 06/12/2026 gồm bốn thành phố: Hà Nội, Hải Phòng, Quảng Ninh, Bắc Ninh; hai tỉnh: Hưng Yên, Ninh Bình.",
+          "summary": "Đồng bằng sông Hồng giáp Trung du và miền núi phía Bắc, Bắc Trung Bộ, Trung Quốc và có biển thuộc vịnh Bắc Bộ.\n\nVị trí giúp vùng kết nối nội vùng, liên vùng và quốc tế qua đường bộ, đường biển, hàng không; biển đảo gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi vùng theo SGK gồm cả đồi núi, biển và đảo. Khi so sánh số liệu, em cần kiểm tra phạm vi thống kê.\n\nTrong phạm vi vùng của SGK, tên đơn vị đối chiếu ngày 06/12/2026 gồm bốn thành phố: Hà Nội, Hải Phòng, Quảng Ninh, Bắc Ninh; hai tỉnh: Hưng Yên, Ninh Bình.",
           "sourceIds": [
-            "g9-kntt"
+            "g9-kntt",
+            "vn-admin-map-2026",
+            "vn-admin-city-22-2026",
+            "vn-admin-city-24-2026"
           ]
         },
         {
@@ -4998,7 +5035,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b13-sgk-1",
@@ -5026,7 +5063,8 @@
             "keyIdeas": [
               "Đồng bằng sông Hồng giáp Trung du và miền núi phía Bắc, Bắc Trung Bộ, Trung Quốc và có biển thuộc vịnh Bắc Bộ.",
               "Vị trí giúp vùng kết nối nội vùng, liên vùng và quốc tế qua đường bộ, đường biển, hàng không; biển đảo gắn kinh tế với quốc phòng, an ninh.",
-              "Phạm vi vùng theo SGK gồm cả đồi núi, biển và đảo. Khi so sánh số liệu, em cần kiểm tra phạm vi thống kê."
+              "Phạm vi vùng theo SGK gồm cả đồi núi, biển và đảo. Khi so sánh số liệu, em cần kiểm tra phạm vi thống kê.",
+              "Trong phạm vi vùng của SGK, tên đơn vị đối chiếu ngày 06/12/2026 gồm bốn thành phố: Hà Nội, Hải Phòng, Quảng Ninh, Bắc Ninh; hai tỉnh: Hưng Yên, Ninh Bình."
             ]
           },
           {
@@ -5092,24 +5130,24 @@
             "sectionId": "geo9-b13-sgk-4",
             "question": {
               "id": "geo9-b13-sgk-4-entry-v1",
-              "prompt": "Có thể xuất hiện thay đổi nào?",
+              "prompt": "Chức năng được mô tả có phạm vi nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Mọi hoạt động vẫn chỉ là trồng trọt."
+                  "text": "Chỉ một phố quanh trụ sở."
                 },
                 {
                   "id": "B",
-                  "text": "Không gian đô thị phát triển hơn."
+                  "text": "Cả nước."
                 }
               ],
               "answer": "B",
-              "explanation": "Đô thị phát triển gắn với tập trung dân cư và hoạt động phi nông nghiệp.",
+              "explanation": "Phạm vi phục vụ giúp nhận ra vai trò trung tâm chính trị–hành chính, khác chỉ quy mô khu dân cư.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Một khu dân cư có thêm nhà ở, đường phố và nhiều hoạt động buôn bán.",
-              "hint": "Hãy chú ý nhà ở, đường phố và buôn bán."
+              "preparation": "Một nơi đặt các cơ quan điều hành chung của cả nước, phục vụ công việc trên phạm vi cả nước.",
+              "hint": "Tình huống đã nêu các cơ quan điều hành chung của phạm vi nào?"
             },
             "keyIdeas": [
               "Hà Nội là trung tâm đầu não chính trị–hành chính quốc gia, trung tâm lớn về kinh tế, văn hoá, khoa học, giáo dục và giao dịch quốc tế.",
@@ -5313,10 +5351,11 @@
           "id": "geo9-b14-sgk-1",
           "title": "Vị trí địa lí và phạm vi lãnh thổ",
           "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
-          "body": "Bắc Trung Bộ nằm giữa các vùng phía bắc với Duyên hải Nam Trung Bộ và Tây Nguyên; phía tây giáp Lào, phía đông giáp biển.\n\nTrục bắc–nam, tuyến đông–tây và cảng tạo cơ hội giao lưu, gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi theo hình SGK gồm núi, gò đồi, đồng bằng, biển đảo; các dải không gian có thế mạnh bổ sung.",
-          "summary": "Bắc Trung Bộ nằm giữa các vùng phía bắc với Duyên hải Nam Trung Bộ và Tây Nguyên; phía tây giáp Lào, phía đông giáp biển.\n\nTrục bắc–nam, tuyến đông–tây và cảng tạo cơ hội giao lưu, gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi theo hình SGK gồm núi, gò đồi, đồng bằng, biển đảo; các dải không gian có thế mạnh bổ sung.",
+          "body": "Bắc Trung Bộ nằm giữa các vùng phía bắc với Duyên hải Nam Trung Bộ và Tây Nguyên; phía tây giáp Lào, phía đông giáp biển.\n\nTrục bắc–nam, tuyến đông–tây và cảng tạo cơ hội giao lưu, gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi theo hình SGK gồm núi, gò đồi, đồng bằng, biển đảo; các dải không gian có thế mạnh bổ sung.\n\nTheo phạm vi vùng của SGK, tên đơn vị đối chiếu ngày 06/12/2026 gồm bốn tỉnh: Thanh Hoá, Nghệ An, Hà Tĩnh, Quảng Trị; thành phố Huế.",
+          "summary": "Bắc Trung Bộ nằm giữa các vùng phía bắc với Duyên hải Nam Trung Bộ và Tây Nguyên; phía tây giáp Lào, phía đông giáp biển.\n\nTrục bắc–nam, tuyến đông–tây và cảng tạo cơ hội giao lưu, gắn kinh tế với quốc phòng, an ninh.\n\nPhạm vi theo hình SGK gồm núi, gò đồi, đồng bằng, biển đảo; các dải không gian có thế mạnh bổ sung.\n\nTheo phạm vi vùng của SGK, tên đơn vị đối chiếu ngày 06/12/2026 gồm bốn tỉnh: Thanh Hoá, Nghệ An, Hà Tĩnh, Quảng Trị; thành phố Huế.",
           "sourceIds": [
-            "g9-kntt"
+            "g9-kntt",
+            "vn-admin-map-2026"
           ]
         },
         {
@@ -5526,7 +5565,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b14-sgk-1",
@@ -5554,7 +5593,8 @@
             "keyIdeas": [
               "Bắc Trung Bộ nằm giữa các vùng phía bắc với Duyên hải Nam Trung Bộ và Tây Nguyên; phía tây giáp Lào, phía đông giáp biển.",
               "Trục bắc–nam, tuyến đông–tây và cảng tạo cơ hội giao lưu, gắn kinh tế với quốc phòng, an ninh.",
-              "Phạm vi theo hình SGK gồm núi, gò đồi, đồng bằng, biển đảo; các dải không gian có thế mạnh bổ sung."
+              "Phạm vi theo hình SGK gồm núi, gò đồi, đồng bằng, biển đảo; các dải không gian có thế mạnh bổ sung.",
+              "Theo phạm vi vùng của SGK, tên đơn vị đối chiếu ngày 06/12/2026 gồm bốn tỉnh: Thanh Hoá, Nghệ An, Hà Tĩnh, Quảng Trị; thành phố Huế."
             ]
           },
           {
@@ -5970,30 +6010,30 @@
         ]
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b15-sgk-1",
             "question": {
               "id": "geo9-b15-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Cách chọn nội dung nào dễ tìm bằng chứng hơn?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Tất cả thiên tai của mọi nơi trên thế giới."
                 },
                 {
                   "id": "B",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Đợt ngập tại xã đó, với thời gian và tác động rõ."
                 }
               ],
               "answer": "B",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Phạm vi rõ giúp nối sự kiện, nơi chịu tác động với biện pháp phòng chống phù hợp.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Nhóm có thời gian tìm tư liệu về một đợt ngập đã xảy ra tại một xã ở Bắc Trung Bộ.",
+              "hint": "Hãy chọn sự kiện mà nhóm đã có địa điểm và thời gian để tra cứu."
             },
             "keyIdeas": [
               "Em chuẩn bị bài trình bày về phòng chống thiên tai và ứng phó biến đổi khí hậu ở Bắc Trung Bộ, xác định rõ địa bàn, thời gian và vấn đề.",
@@ -6005,24 +6045,24 @@
             "sectionId": "geo9-b15-sgk-2",
             "question": {
               "id": "geo9-b15-sgk-2-entry-v1",
-              "prompt": "Trước khi so sánh, em cần xem gì?",
+              "prompt": "Trước khi dùng như cảnh báo hiện tại, em cần kiểm tra gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ so độ lớn, không xét năm."
+                  "text": "Chỉ tiêu đề, bỏ qua ngày và địa bàn."
                 },
                 {
                   "id": "B",
-                  "text": "Năm và phạm vi của từng số."
+                  "text": "Ngày, địa bàn và bản tin mới của cơ quan có thẩm quyền."
                 }
               ],
               "answer": "B",
-              "explanation": "Thời điểm và phạm vi giúp hiểu đúng số liệu.",
+              "explanation": "Bản tin cũ dùng nghiên cứu sự kiện trước đây; cảnh báo hiện tại phải đúng thời gian và địa điểm.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Hai con số dân số được ghi cho hai năm khác nhau.",
-              "hint": "Hai con số được ghi ở những năm nào?"
+              "preparation": "Em thấy một bản tin mưa lớn từ năm trước được chia sẻ lại hôm nay.",
+              "hint": "Bản tin gốc được công bố khi nào?"
             },
             "keyIdeas": [
               "Em dùng nguồn chuyên môn, chính quyền và tư liệu có thể kiểm tra; ghi ngày, địa điểm và thời gian của số liệu.",
@@ -6063,11 +6103,11 @@
         "reviewQuestions": [
           {
             "id": "geo9-b15-review-v1-01",
-            "prompt": "Bài trình bày về ngập ở một huyện cần chọn phạm vi bằng chứng thế nào?",
+            "prompt": "Bài trình bày về ngập ở một xã cần chọn phạm vi bằng chứng thế nào?",
             "options": [
               {
                 "id": "A",
-                "text": "Gộp mọi thiệt hại của cả nước thành của huyện."
+                "text": "Gộp mọi thiệt hại của cả nước thành của xã."
               },
               {
                 "id": "B",
@@ -6167,10 +6207,11 @@
           "id": "geo9-b16-sgk-1",
           "title": "Vị trí địa lí và phạm vi lãnh thổ",
           "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
-          "body": "Phạm vi bài gồm Duyên hải Nam Trung Bộ và Tây Nguyên, nối cao nguyên phía tây với đồng bằng, biển đảo phía đông.\n\nVùng là cầu nối bắc–nam, cửa ngõ ra biển cho nội địa, giúp kết nối nguyên liệu với chế biến, cảng và thị trường.\n\nSố liệu trong bài dùng phạm vi gồm cả duyên hải và Tây Nguyên. Khi so sánh, em cần giữ đúng toàn vùng hoặc từng bộ phận tương ứng.",
-          "summary": "Phạm vi bài gồm Duyên hải Nam Trung Bộ và Tây Nguyên, nối cao nguyên phía tây với đồng bằng, biển đảo phía đông.\n\nVùng là cầu nối bắc–nam, cửa ngõ ra biển cho nội địa, giúp kết nối nguyên liệu với chế biến, cảng và thị trường.\n\nSố liệu trong bài dùng phạm vi gồm cả duyên hải và Tây Nguyên. Khi so sánh, em cần giữ đúng toàn vùng hoặc từng bộ phận tương ứng.",
+          "body": "Phạm vi bài gồm Duyên hải Nam Trung Bộ và Tây Nguyên, nối cao nguyên phía tây với đồng bằng, biển đảo phía đông.\n\nVùng là cầu nối bắc–nam, cửa ngõ ra biển cho nội địa, giúp kết nối nguyên liệu với chế biến, cảng và thị trường.\n\nTheo phạm vi SGK, vùng gồm thành phố Đà Nẵng và năm tỉnh: Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hoà, Lâm Đồng; tên đơn vị đối chiếu ngày 06/12/2026.\n\nSố liệu trong bài dùng phạm vi gồm cả duyên hải và Tây Nguyên. Khi so sánh, em cần giữ đúng toàn vùng hoặc từng bộ phận tương ứng.",
+          "summary": "Phạm vi bài gồm Duyên hải Nam Trung Bộ và Tây Nguyên, nối cao nguyên phía tây với đồng bằng, biển đảo phía đông.\n\nVùng là cầu nối bắc–nam, cửa ngõ ra biển cho nội địa, giúp kết nối nguyên liệu với chế biến, cảng và thị trường.\n\nTheo phạm vi SGK, vùng gồm thành phố Đà Nẵng và năm tỉnh: Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hoà, Lâm Đồng; tên đơn vị đối chiếu ngày 06/12/2026.\n\nSố liệu trong bài dùng phạm vi gồm cả duyên hải và Tây Nguyên. Khi so sánh, em cần giữ đúng toàn vùng hoặc từng bộ phận tương ứng.",
           "sourceIds": [
-            "g9-kntt"
+            "g9-kntt",
+            "vn-admin-map-2026"
           ]
         },
         {
@@ -6436,7 +6477,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b16-sgk-1",
@@ -6464,6 +6505,7 @@
             "keyIdeas": [
               "Phạm vi bài gồm Duyên hải Nam Trung Bộ và Tây Nguyên, nối cao nguyên phía tây với đồng bằng, biển đảo phía đông.",
               "Vùng là cầu nối bắc–nam, cửa ngõ ra biển cho nội địa, giúp kết nối nguyên liệu với chế biến, cảng và thị trường.",
+              "Theo phạm vi SGK, vùng gồm thành phố Đà Nẵng và năm tỉnh: Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hoà, Lâm Đồng; tên đơn vị đối chiếu ngày 06/12/2026.",
               "Số liệu trong bài dùng phạm vi gồm cả duyên hải và Tây Nguyên. Khi so sánh, em cần giữ đúng toàn vùng hoặc từng bộ phận tương ứng."
             ]
           },
@@ -6754,10 +6796,12 @@
           "id": "geo9-b17-sgk-1",
           "title": "Vị trí địa lí và phạm vi lãnh thổ",
           "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
-          "body": "Theo phạm vi SGK trang 195, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, Đồng Nai và Tây Ninh. Số liệu diện tích cần giữ đúng mốc, phạm vi sách.\n\nVùng giáp Đồng bằng sông Cửu Long, Duyên hải Nam Trung Bộ và Tây Nguyên, Cam-pu-chia; có biển, quần đảo Côn Sơn.\n\nVị trí cầu nối giúp trao đổi nguyên liệu, lao động, thị trường và kết nối quốc tế; lợi thế này cần hạ tầng, dịch vụ và sự phối hợp.",
-          "summary": "Theo phạm vi SGK trang 195, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, Đồng Nai và Tây Ninh. Số liệu diện tích cần giữ đúng mốc, phạm vi sách.\n\nVùng giáp Đồng bằng sông Cửu Long, Duyên hải Nam Trung Bộ và Tây Nguyên, Cam-pu-chia; có biển, quần đảo Côn Sơn.\n\nVị trí cầu nối giúp trao đổi nguyên liệu, lao động, thị trường và kết nối quốc tế; lợi thế này cần hạ tầng, dịch vụ và sự phối hợp.",
+          "body": "Theo phạm vi SGK, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, thành phố Đồng Nai và tỉnh Tây Ninh; tên đơn vị đối chiếu ngày 06/12/2026.\n\nSố liệu diện tích, dân số, kinh tế giữ đúng thời điểm và phạm vi thống kê của sách.\n\nVùng giáp Đồng bằng sông Cửu Long, Duyên hải Nam Trung Bộ và Tây Nguyên, Cam-pu-chia; có biển, quần đảo Côn Sơn.\n\nVị trí cầu nối giúp trao đổi nguyên liệu, lao động, thị trường và kết nối quốc tế; lợi thế này cần hạ tầng, dịch vụ và sự phối hợp.",
+          "summary": "Theo phạm vi SGK, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, thành phố Đồng Nai và tỉnh Tây Ninh; tên đơn vị đối chiếu ngày 06/12/2026.\n\nSố liệu diện tích, dân số, kinh tế giữ đúng thời điểm và phạm vi thống kê của sách.\n\nVùng giáp Đồng bằng sông Cửu Long, Duyên hải Nam Trung Bộ và Tây Nguyên, Cam-pu-chia; có biển, quần đảo Côn Sơn.\n\nVị trí cầu nối giúp trao đổi nguyên liệu, lao động, thị trường và kết nối quốc tế; lợi thế này cần hạ tầng, dịch vụ và sự phối hợp.",
           "sourceIds": [
-            "g9-kntt"
+            "g9-kntt",
+            "vn-admin-map-2026",
+            "vn-admin-city-75-2026"
           ]
         },
         {
@@ -7005,7 +7049,7 @@
         }
       ],
       "takeaways": [
-        "Theo phạm vi SGK, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, Đồng Nai và Tây Ninh; vị trí kết nối các vùng, Cam-pu-chia với biển.",
+        "Theo phạm vi SGK, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, thành phố Đồng Nai và tỉnh Tây Ninh; tên hành chính đối chiếu ngày 06/12/2026. Vùng kết nối các vùng, Cam-pu-chia với biển.",
         "Đất, khí hậu, nước và biển tạo điều kiện phát triển cây lâu năm, cây ăn quả, công nghiệp, cảng, năng lượng, thuỷ sản và du lịch.",
         "Theo SGK 2024, vùng đông dân, có nhập cư và đô thị hoá gắn với công nghiệp; phát triển cần kĩ năng, nhà ở, giao thông, dịch vụ phù hợp.",
         "Công nghiệp, dịch vụ liên kết với vùng nguyên liệu; Thành phố Hồ Chí Minh lan toả vốn, thị trường, công nghệ. Lợi ích lan toả cần sự phối hợp giữa các vùng."
@@ -7026,7 +7070,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b17-sgk-1",
@@ -7052,7 +7096,8 @@
               "hint": "Hãy liên hệ con đường với việc di chuyển."
             },
             "keyIdeas": [
-              "Theo phạm vi SGK trang 195, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, Đồng Nai và Tây Ninh. Số liệu diện tích cần giữ đúng mốc, phạm vi sách.",
+              "Theo phạm vi SGK, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, thành phố Đồng Nai và tỉnh Tây Ninh; tên đơn vị đối chiếu ngày 06/12/2026.",
+              "Số liệu diện tích, dân số, kinh tế giữ đúng thời điểm và phạm vi thống kê của sách.",
               "Vùng giáp Đồng bằng sông Cửu Long, Duyên hải Nam Trung Bộ và Tây Nguyên, Cam-pu-chia; có biển, quần đảo Côn Sơn.",
               "Vị trí cầu nối giúp trao đổi nguyên liệu, lao động, thị trường và kết nối quốc tế; lợi thế này cần hạ tầng, dịch vụ và sự phối hợp."
             ]
@@ -7476,30 +7521,30 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b18-sgk-1",
             "question": {
               "id": "geo9-b18-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Muốn tìm hiểu kết nối giữa các vùng, em cần theo dõi gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Chỉ màu bao bì, bỏ nơi cung cấp và nơi nhận hàng."
                 },
                 {
                   "id": "B",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Trái cây, sản phẩm đi từ đâu đến đâu và qua những khâu nào."
                 }
               ],
               "answer": "B",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Theo dõi dòng hàng giúp nhận ra quan hệ giữa vùng nguyên liệu, chế biến và thị trường.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Một nhà máy nhận trái cây từ vùng khác rồi chuyển sản phẩm chế biến tới cảng.",
+              "hint": "Hãy lần theo đường đi của trái cây từ nơi trồng tới cảng."
             },
             "keyIdeas": [
               "Nhiệm vụ là tìm và phân tích ý nghĩa tăng cường kết nối liên vùng đối với Đông Nam Bộ.",
@@ -7510,24 +7555,24 @@
             "sectionId": "geo9-b18-sgk-2",
             "question": {
               "id": "geo9-b18-sgk-2-entry-v1",
-              "prompt": "Trước khi so sánh, em cần xem gì?",
+              "prompt": "Muốn so sánh hai thời gian, cần kiểm tra gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ so độ lớn, không xét năm."
+                  "text": "Chỉ lấy số nhỏ hơn, bỏ qua quãng đường và các khâu."
                 },
                 {
                   "id": "B",
-                  "text": "Năm và phạm vi của từng số."
+                  "text": "Cùng điểm nhận, điểm giao và các khâu được tính."
                 }
               ],
               "answer": "B",
-              "explanation": "Thời điểm và phạm vi giúp hiểu đúng số liệu.",
+              "explanation": "Cùng phạm vi hành trình và cách tính giúp việc so sánh thời gian có ý nghĩa.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Hai con số dân số được ghi cho hai năm khác nhau.",
-              "hint": "Hai con số được ghi ở những năm nào?"
+              "preparation": "Hai báo cáo đều ghi thời gian đưa cùng loại hàng từ nhà máy đến cảng.",
+              "hint": "Một báo cáo có tính cả thời gian chờ ở kho, báo cáo kia có tính không?"
             },
             "keyIdeas": [
               "Em ghi tác giả hoặc cơ quan, ngày, thời gian, địa bàn, chỉ tiêu và đơn vị; sơ đồ cần chú giải, số tự đặt cần ghi giả định.",
@@ -7538,24 +7583,24 @@
             "sectionId": "geo9-b18-sgk-3",
             "question": {
               "id": "geo9-b18-sgk-3-entry-v1",
-              "prompt": "Điều kiện đó giúp việc so sánh thế nào?",
+              "prompt": "Kết nối hai nơi có thể giúp gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Phù hợp và rõ nghĩa hơn."
+                  "text": "Đưa nguyên liệu tới nhà máy và tạo đầu ra cho nơi trồng."
                 },
                 {
                   "id": "B",
-                  "text": "Không còn cần đọc các con số."
+                  "text": "Làm hai nơi không còn cần trao đổi với nhau."
                 }
               ],
               "answer": "A",
-              "explanation": "Thống nhất điều kiện là cơ sở để so sánh dữ kiện.",
+              "explanation": "Hai nơi bổ sung nhu cầu và thế mạnh cho nhau; đó là cơ sở để tìm hiểu lợi ích kết nối liên vùng.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Giả sử em so hai bảng cùng chỉ tiêu, đơn vị và phạm vi.",
-              "hint": "Hai bảng đang thống nhất những thông tin nào?"
+              "preparation": "Vùng trồng trái cây cần nơi chế biến; nhà máy ở vùng khác cần trái cây làm nguyên liệu.",
+              "hint": "Một bên có nguyên liệu, bên kia cần nguyên liệu để sản xuất."
             },
             "keyIdeas": [
               "Kết nối liên vùng làm tăng quan hệ, phối hợp để bổ sung nguồn lực và thị trường; việc kết nối cần hạ tầng, tổ chức và thể chế.",
@@ -7568,24 +7613,24 @@
             "sectionId": "geo9-b18-sgk-4",
             "question": {
               "id": "geo9-b18-sgk-4-entry-v1",
-              "prompt": "Trước khi nhận xét, em nên làm gì?",
+              "prompt": "Muốn biết cả chuyến có tiết kiệm thời gian không, cần xem gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ chọn số lớn nhất mà bỏ qua tên cột."
+                  "text": "Chỉ thời gian chạy xe, bỏ phần chờ ở cảng."
                 },
                 {
                   "id": "B",
-                  "text": "Đọc ý nghĩa các cột."
+                  "text": "Cả thời gian chạy xe và thời gian chờ."
                 }
               ],
               "answer": "B",
-              "explanation": "Hiểu chỉ tiêu và đơn vị là bước đầu để đọc đúng số liệu.",
+              "explanation": "Một khâu nhanh hơn chưa cho biết kết quả toàn hành trình; các khâu cần được xem cùng nhau.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Giả sử bảng ghi rõ tên chỉ tiêu, năm và đơn vị của từng cột.",
-              "hint": "Một con số chỉ có ý nghĩa khi biết nó chỉ điều gì."
+              "preparation": "Xe chở hàng đến cảng nhanh hơn trước nhưng vẫn phải chờ lâu để dỡ hàng.",
+              "hint": "Hàng đã tới cảng nhưng chuyến giao hàng đã hoàn tất chưa?"
             },
             "keyIdeas": [
               "Các vùng có thế mạnh, hạn chế khác nhau; kết nối mở đầu ra, tiếp cận nguồn lực và dịch vụ bổ sung.",
@@ -7731,10 +7776,11 @@
           "id": "geo9-b19-sgk-1",
           "title": "Vị trí địa lí và phạm vi lãnh thổ",
           "headingLabel": "1. Vị trí địa lí và phạm vi lãnh thổ",
-          "body": "Theo phạm vi SGK trang 205, vùng gồm Cần Thơ, Vĩnh Long, Đồng Tháp, An Giang và Cà Mau. Số liệu diện tích cần giữ đúng mốc, phạm vi này.\n\nVùng ở tây nam, hạ lưu Mê Công, giáp Đông Nam Bộ, Cam-pu-chia, Biển Đông, vịnh Thái Lan; có biển đảo.\n\nVị trí thuận lợi cho giao thông sông, biển và liên kết Đông Nam Bộ; nguồn nước, phù sa của vùng gắn với toàn lưu vực.",
-          "summary": "Theo phạm vi SGK trang 205, vùng gồm Cần Thơ, Vĩnh Long, Đồng Tháp, An Giang và Cà Mau. Số liệu diện tích cần giữ đúng mốc, phạm vi này.\n\nVùng ở tây nam, hạ lưu Mê Công, giáp Đông Nam Bộ, Cam-pu-chia, Biển Đông, vịnh Thái Lan; có biển đảo.\n\nVị trí thuận lợi cho giao thông sông, biển và liên kết Đông Nam Bộ; nguồn nước, phù sa của vùng gắn với toàn lưu vực.",
+          "body": "Theo phạm vi SGK, vùng gồm thành phố Cần Thơ và bốn tỉnh: Vĩnh Long, Đồng Tháp, An Giang, Cà Mau; tên đơn vị đối chiếu ngày 06/12/2026.\n\nSố liệu diện tích, dân số, kinh tế giữ đúng thời điểm và phạm vi thống kê của sách.\n\nVùng ở tây nam, hạ lưu Mê Công, giáp Đông Nam Bộ, Cam-pu-chia, Biển Đông, vịnh Thái Lan; có biển đảo.\n\nVị trí thuận lợi cho giao thông sông, biển và liên kết Đông Nam Bộ; nguồn nước, phù sa của vùng gắn với toàn lưu vực.",
+          "summary": "Theo phạm vi SGK, vùng gồm thành phố Cần Thơ và bốn tỉnh: Vĩnh Long, Đồng Tháp, An Giang, Cà Mau; tên đơn vị đối chiếu ngày 06/12/2026.\n\nSố liệu diện tích, dân số, kinh tế giữ đúng thời điểm và phạm vi thống kê của sách.\n\nVùng ở tây nam, hạ lưu Mê Công, giáp Đông Nam Bộ, Cam-pu-chia, Biển Đông, vịnh Thái Lan; có biển đảo.\n\nVị trí thuận lợi cho giao thông sông, biển và liên kết Đông Nam Bộ; nguồn nước, phù sa của vùng gắn với toàn lưu vực.",
           "sourceIds": [
-            "g9-kntt"
+            "g9-kntt",
+            "vn-admin-map-2026"
           ]
         },
         {
@@ -8007,7 +8053,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b19-sgk-1",
@@ -8033,7 +8079,8 @@
               "hint": "Hãy liên hệ con đường với việc di chuyển."
             },
             "keyIdeas": [
-              "Theo phạm vi SGK trang 205, vùng gồm Cần Thơ, Vĩnh Long, Đồng Tháp, An Giang và Cà Mau. Số liệu diện tích cần giữ đúng mốc, phạm vi này.",
+              "Theo phạm vi SGK, vùng gồm thành phố Cần Thơ và bốn tỉnh: Vĩnh Long, Đồng Tháp, An Giang, Cà Mau; tên đơn vị đối chiếu ngày 06/12/2026.",
+              "Số liệu diện tích, dân số, kinh tế giữ đúng thời điểm và phạm vi thống kê của sách.",
               "Vùng ở tây nam, hạ lưu Mê Công, giáp Đông Nam Bộ, Cam-pu-chia, Biển Đông, vịnh Thái Lan; có biển đảo.",
               "Vị trí thuận lợi cho giao thông sông, biển và liên kết Đông Nam Bộ; nguồn nước, phù sa của vùng gắn với toàn lưu vực."
             ]
@@ -8042,24 +8089,24 @@
             "sectionId": "geo9-b19-sgk-2",
             "question": {
               "id": "geo9-b19-sgk-2-entry-v1",
-              "prompt": "Em nên tìm hiểu thiên nhiên vùng đó như thế nào?",
+              "prompt": "Khi tìm hiểu điều kiện sản xuất, nên xem gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Xem đặc điểm của từng khu vực."
+                  "text": "Nguồn nước của từng nơi và từng mùa."
                 },
                 {
                   "id": "B",
-                  "text": "Xem một nơi rồi coi toàn vùng đều như vậy."
+                  "text": "Xem nước ở một nơi rồi coi toàn đồng bằng đều giống nhau."
                 }
               ],
               "answer": "A",
-              "explanation": "Điều kiện tự nhiên có thể phân hóa ngay trong một vùng.",
+              "explanation": "Ngay trong một đồng bằng, nguồn nước có thể khác theo nơi và mùa, nên cách sản xuất cần phù hợp.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Giả sử một vùng có cả núi cao, đồng bằng và bờ biển.",
-              "hint": "Hãy so sánh ba dạng địa hình đã nêu."
+              "preparation": "Hai nơi trong một đồng bằng: nơi A có nước ngọt quanh năm, nơi B có mùa nước bị mặn.",
+              "hint": "Hai nơi trong tình huống khác nhau ở đặc điểm nước nào?"
             },
             "keyIdeas": [
               "Đất phù sa, đất phèn, đất mặn, khí hậu nóng, sông rạch, đất ngập nước, biển và đảo tạo nguồn lực đa dạng.",
@@ -8072,24 +8119,24 @@
             "sectionId": "geo9-b19-sgk-3",
             "question": {
               "id": "geo9-b19-sgk-3-entry-v1",
-              "prompt": "Số người ở đó thay đổi thế nào?",
+              "prompt": "Số dân tại nơi đó thay đổi thế nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tăng lên."
+                  "text": "Giảm xuống."
                 },
                 {
                   "id": "B",
-                  "text": "Giảm xuống."
+                  "text": "Tăng lên."
                 }
               ],
               "answer": "A",
-              "explanation": "Số dân có thể thay đổi do người đến hoặc rời đi.",
+              "explanation": "Người chuyển đi làm số dân nơi xuất cư giảm nếu các yếu tố khác không đổi.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Giả sử số dân của một nơi chỉ thay đổi do có thêm người đến ở.",
-              "hint": "Hãy xét việc có thêm người đến ở."
+              "preparation": "Giả sử số dân của một nơi chỉ thay đổi do có người chuyển đi nơi khác.",
+              "hint": "Người rời đi không còn được tính là cư dân ở nơi ban đầu."
             },
             "keyIdeas": [
               "Theo SGK 2024, dân tăng chậm do tăng tự nhiên thấp và xuất cư; nhóm tuổi lao động lớn, dân số già hoá, cư trú gắn với sông và đô thị.",
@@ -8387,30 +8434,30 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b20-sgk-1",
             "question": {
               "id": "geo9-b20-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Cách chọn nội dung nào rõ hơn?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Một vườn, những mùa khô xác định và dữ liệu về nước, cây trồng."
                 },
                 {
                   "id": "B",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Mọi tác động khí hậu trên thế giới mà không chọn thời gian, địa điểm."
                 }
               ],
               "answer": "A",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Vấn đề cụ thể giúp nhóm tìm bằng chứng và theo dõi tác động tới sản xuất, đời sống.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Nhóm em muốn tìm hiểu vườn cây thiếu nước trong những mùa khô gần đây.",
+              "hint": "Nhóm đang bắt đầu từ vườn cây nào và những mùa khô nào?"
             },
             "keyIdeas": [
               "Em chọn vấn đề cụ thể tại Đồng bằng sông Cửu Long, nêu địa điểm, thời gian, nhóm người hoặc hoạt động chịu tác động.",
@@ -8421,24 +8468,24 @@
             "sectionId": "geo9-b20-sgk-2",
             "question": {
               "id": "geo9-b20-sgk-2-entry-v1",
-              "prompt": "Trước khi so sánh, em cần xem gì?",
+              "prompt": "Nguồn nào phù hợp hơn để bắt đầu tìm hiểu thay đổi lâu dài?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Năm và phạm vi của từng số."
+                  "text": "Chuỗi nhiệt độ trung bình năm tại cùng trạm."
                 },
                 {
                   "id": "B",
-                  "text": "Chỉ so độ lớn, không xét năm."
+                  "text": "Chỉ số đo của một buổi trưa."
                 }
               ],
               "answer": "A",
-              "explanation": "Thời điểm và phạm vi giúp hiểu đúng số liệu.",
+              "explanation": "Thay đổi lâu dài cần chuỗi nhiều năm có thể đối chiếu; một buổi nóng chỉ mô tả thời tiết lúc đó.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Hai con số dân số được ghi cho hai năm khác nhau.",
-              "hint": "Hai con số được ghi ở những năm nào?"
+              "preparation": "Em có nhiệt độ trung bình năm tại một trạm trong nhiều năm và số đo một buổi trưa nóng.",
+              "hint": "So thời gian mà hai nguồn thông tin bao quát."
             },
             "keyIdeas": [
               "Em ghi cơ quan, ngày, thời gian quan trắc hoặc mốc kịch bản, địa bàn, chỉ tiêu và đơn vị; kiểm tra đúng tài liệu, phiên bản.",
@@ -8449,24 +8496,24 @@
             "sectionId": "geo9-b20-sgk-3",
             "question": {
               "id": "geo9-b20-sgk-3-entry-v1",
-              "prompt": "Giá trị nào lớn hơn?",
+              "prompt": "Cách trình bày nào nối rõ tác động?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Giá trị A."
+                  "text": "Khô kéo dài → nước ao giảm → cá nuôi gặp khó khăn."
                 },
                 {
                   "id": "B",
-                  "text": "Giá trị B."
+                  "text": "Kể tên ao và cá nhưng bỏ quan hệ giữa thời tiết với nguồn nước."
                 }
               ],
               "answer": "A",
-              "explanation": "Khi dùng cùng thang đo, cột cao hơn biểu thị giá trị lớn hơn.",
+              "explanation": "Chuỗi nguyên nhân–tác động giúp xác định vấn đề cần ứng phó; khi nghiên cứu thật vẫn cần kiểm tra các yếu tố khác.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Giả sử cột A cao hơn cột B trên cùng một thang đo.",
-              "hint": "Hai cột đang dùng cùng một thang đo."
+              "preparation": "Giả sử mùa khô kéo dài làm ao ít nước, khiến cá nuôi thiếu nước phù hợp.",
+              "hint": "Hãy lần theo thay đổi từ mùa khô tới ao, rồi tới cá."
             },
             "keyIdeas": [
               "Thay đổi nhiệt, mưa, nước biển và môi trường có thể ảnh hưởng đất, nước, hệ sinh thái, sản xuất, hạ tầng, sức khoẻ, sinh kế.",
@@ -8583,24 +8630,26 @@
           "id": "geo9-b21-sgk-1",
           "title": "Biển và đảo Việt Nam",
           "headingLabel": "1. Biển và đảo Việt Nam",
-          "body": "Nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa có chế độ pháp lí khác nhau; đường cơ sở khác đường bờ.\n\nLãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Vùng đặc quyền kinh tế cùng lãnh hải rộng 200 hải lí từ đường cơ sở.\n\nChủ quyền tại nội thuỷ, lãnh hải khác quyền chủ quyền, quyền tài phán ở các vùng khác; thềm lục địa gồm đáy biển, lòng đất dưới đáy, khác vùng nước phía trên.\n\nTên đảo, địa phương được đọc theo mốc SGK; mặt cắt giúp học khái niệm, còn phân định cần bản đồ và căn cứ pháp lí. Một hải lí bằng 1852 m.",
-          "summary": "Nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa có chế độ pháp lí khác nhau; đường cơ sở khác đường bờ.\n\nLãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Vùng đặc quyền kinh tế cùng lãnh hải rộng 200 hải lí từ đường cơ sở.\n\nChủ quyền tại nội thuỷ, lãnh hải khác quyền chủ quyền, quyền tài phán ở các vùng khác; thềm lục địa gồm đáy biển, lòng đất dưới đáy, khác vùng nước phía trên.\n\nTên đảo, địa phương được đọc theo mốc SGK; mặt cắt giúp học khái niệm, còn phân định cần bản đồ và căn cứ pháp lí. Một hải lí bằng 1852 m.",
+          "body": "Nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa có chế độ pháp lí khác nhau; đường cơ sở khác đường bờ.\n\nLãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Giới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; vùng chồng lấn cần phân định theo luật.\n\nViệt Nam có chủ quyền tại nội thuỷ, lãnh hải; có quyền chủ quyền, quyền tài phán tại vùng đặc quyền kinh tế và thềm lục địa theo quy định.\n\nThềm lục địa gồm đáy biển và lòng đất dưới đáy, khác vùng nước phía trên.\n\nTên đảo, địa phương được đọc theo mốc SGK; mặt cắt giúp học khái niệm, còn phân định cần bản đồ và căn cứ pháp lí. Một hải lí bằng 1852 m.",
+          "summary": "Nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa có chế độ pháp lí khác nhau; đường cơ sở khác đường bờ.\n\nLãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Giới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; vùng chồng lấn cần phân định theo luật.\n\nViệt Nam có chủ quyền tại nội thuỷ, lãnh hải; có quyền chủ quyền, quyền tài phán tại vùng đặc quyền kinh tế và thềm lục địa theo quy định.\n\nThềm lục địa gồm đáy biển và lòng đất dưới đáy, khác vùng nước phía trên.\n\nTên đảo, địa phương được đọc theo mốc SGK; mặt cắt giúp học khái niệm, còn phân định cần bản đồ và căn cứ pháp lí. Một hải lí bằng 1852 m.",
           "sourceIds": [
             "g9-kntt",
-            "sea-law"
+            "sea-law",
+            "unclos-5"
           ],
           "readingGroups": [
             {
               "title": "Các vùng biển và chiều rộng",
               "points": [
                 "Nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa có chế độ pháp lí khác nhau; đường cơ sở khác đường bờ.",
-                "Lãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Vùng đặc quyền kinh tế cùng lãnh hải rộng 200 hải lí từ đường cơ sở."
+                "Lãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Giới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; vùng chồng lấn cần phân định theo luật."
               ]
             },
             {
               "title": "Chế độ quyền và cách đọc sơ đồ",
               "points": [
-                "Chủ quyền tại nội thuỷ, lãnh hải khác quyền chủ quyền, quyền tài phán ở các vùng khác; thềm lục địa gồm đáy biển, lòng đất dưới đáy, khác vùng nước phía trên.",
+                "Việt Nam có chủ quyền tại nội thuỷ, lãnh hải; có quyền chủ quyền, quyền tài phán tại vùng đặc quyền kinh tế và thềm lục địa theo quy định.",
+                "Thềm lục địa gồm đáy biển và lòng đất dưới đáy, khác vùng nước phía trên.",
                 "Tên đảo, địa phương được đọc theo mốc SGK; mặt cắt giúp học khái niệm, còn phân định cần bản đồ và căn cứ pháp lí. Một hải lí bằng 1852 m."
               ]
             }
@@ -8803,7 +8852,7 @@
       ],
       "takeaways": [
         "Chủ quyền ở nội thuỷ, lãnh hải khác quyền chủ quyền, quyền tài phán ở vùng đặc quyền kinh tế; thềm lục địa gồm đáy biển và lòng đất dưới đáy.",
-        "Theo sơ đồ SGK, lãnh hải rộng 12 hải lí; tiếp giáp rộng 12 hải lí ngoài lãnh hải. Đặc quyền kinh tế cùng lãnh hải tạo phạm vi 200 hải lí từ đường cơ sở.",
+        "Theo sơ đồ SGK, lãnh hải rộng 12 hải lí; tiếp giáp rộng 12 hải lí ngoài lãnh hải. Giới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; vùng chồng lấn cần phân định.",
         "Phát triển tổng hợp phối hợp du lịch, vận tải biển, khoáng sản, khai thác và nuôi hải sản để hỗ trợ nhau, hạn chế xung đột, ô nhiễm.",
         "Kinh tế, cư trú, hạ tầng hỗ trợ sinh kế, quốc phòng, quyền hợp pháp. Các ngành cần khai thác hợp lí, giảm chất thải, giữ hệ sinh thái và hợp tác."
       ],
@@ -8823,7 +8872,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-b21-sgk-1",
@@ -8851,8 +8900,9 @@
             },
             "keyIdeas": [
               "Nội thuỷ, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa có chế độ pháp lí khác nhau; đường cơ sở khác đường bờ.",
-              "Lãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Vùng đặc quyền kinh tế cùng lãnh hải rộng 200 hải lí từ đường cơ sở.",
-              "Chủ quyền tại nội thuỷ, lãnh hải khác quyền chủ quyền, quyền tài phán ở các vùng khác; thềm lục địa gồm đáy biển, lòng đất dưới đáy, khác vùng nước phía trên.",
+              "Lãnh hải rộng 12 hải lí; vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí. Giới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; vùng chồng lấn cần phân định theo luật.",
+              "Việt Nam có chủ quyền tại nội thuỷ, lãnh hải; có quyền chủ quyền, quyền tài phán tại vùng đặc quyền kinh tế và thềm lục địa theo quy định.",
+              "Thềm lục địa gồm đáy biển và lòng đất dưới đáy, khác vùng nước phía trên.",
               "Tên đảo, địa phương được đọc theo mốc SGK; mặt cắt giúp học khái niệm, còn phân định cần bản đồ và căn cứ pháp lí. Một hải lí bằng 1852 m."
             ],
             "example": "Ví dụ SGK: Côn Đảo gắn Thành phố Hồ Chí Minh, Phú Quý gắn Lâm Đồng trên bản đồ sách; giữ mốc khi đối chiếu nguồn khác."
@@ -8890,24 +8940,24 @@
             "sectionId": "geo9-b21-sgk-3",
             "question": {
               "id": "geo9-b21-sgk-3-entry-v1",
-              "prompt": "Nhà máy cần điều gì để duy trì các hoạt động này?",
+              "prompt": "Giữ nước biển sạch có thể đem lại lợi ích nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tách khỏi mọi nơi cung cấp và tiêu thụ."
+                  "text": "Chỉ có lợi cho một ngành, ngành còn lại không liên quan."
                 },
                 {
                   "id": "B",
-                  "text": "Liên hệ với nơi cung cấp và nơi tiêu thụ."
+                  "text": "Hỗ trợ cả nuôi cá và du lịch."
                 }
               ],
               "answer": "B",
-              "explanation": "Các hoạt động kinh tế liên kết qua nguyên liệu, vận chuyển và thị trường.",
+              "explanation": "Bảo vệ nguồn lực chung giúp nhiều ngành cùng duy trì sinh kế; đây là một ý nghĩa của phát triển tổng hợp.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Một nhà máy nhận nguyên liệu từ nơi khác và bán sản phẩm tới nhiều nơi.",
-              "hint": "Hãy theo dõi nơi nguyên liệu đến và sản phẩm đi."
+              "preparation": "Người nuôi cá và người làm du lịch cùng cần vùng biển sạch để duy trì công việc.",
+              "hint": "Hai hoạt động đang cùng phụ thuộc điều kiện nào?"
             },
             "keyIdeas": [
               "Phối hợp các ngành giúp sử dụng hiệu quả tài nguyên, bảo vệ môi trường và duy trì nền tảng sinh kế lâu dài.",
@@ -9252,30 +9302,30 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-chude-do-thi-sgk-1",
             "question": {
               "id": "geo9-chude-do-thi-sgk-1-entry-v1",
-              "prompt": "Người đó đang đáp ứng nhu cầu nào?",
+              "prompt": "Đô thị đang có vai trò nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Trực tiếp sản xuất ra hàng đang chở."
+                  "text": "Chỉ phục vụ người ở ngay cạnh từng công trình."
                 },
                 {
                   "id": "B",
-                  "text": "Vận chuyển hàng hóa."
+                  "text": "Cung cấp các dịch vụ cho dân trong và ngoài đô thị."
                 }
               ],
               "answer": "B",
-              "explanation": "Dịch vụ hỗ trợ nhu cầu sản xuất và đời sống.",
+              "explanation": "Đô thị tập trung hoạt động và cung cấp dịch vụ cho phạm vi rộng hơn nơi đặt công trình.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Một người giúp chở hàng từ nơi sản xuất tới nơi bán.",
-              "hint": "Công việc được mô tả là chở hàng."
+              "preparation": "Một đô thị tập trung trường học, bệnh viện và chợ, phục vụ cả người ở vùng xung quanh.",
+              "hint": "Tình huống đã nêu người ở vùng nào cùng sử dụng dịch vụ?"
             },
             "keyIdeas": [
               "Đô thị là nơi tập trung các hoạt động quản lí, kinh tế và văn hoá; chức năng từng đô thị phụ thuộc quy mô, lịch sử và mạng liên kết.",
@@ -9318,24 +9368,24 @@
             "sectionId": "geo9-chude-do-thi-sgk-3",
             "question": {
               "id": "geo9-chude-do-thi-sgk-3-entry-v1",
-              "prompt": "Môi trường suối có thể thế nào?",
+              "prompt": "Vấn đề nào cần được chú ý cùng với tạo việc làm?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Bị ô nhiễm hơn."
+                  "text": "Nhà ở và phương tiện đi lại cho dân cư."
                 },
                 {
                   "id": "B",
-                  "text": "Tự sạch hơn trong mọi trường hợp."
+                  "text": "Chỉ tăng dân số, không cần cải thiện dịch vụ."
                 }
               ],
               "answer": "A",
-              "explanation": "Hoạt động của con người có thể làm thay đổi môi trường tự nhiên.",
+              "explanation": "Đô thị hoá tạo cơ hội việc làm nhưng hạ tầng, nhà ở và dịch vụ cần theo kịp nhu cầu.",
               "sourceIds": [
                 "g9-kntt"
               ],
-              "preparation": "Giả sử rác từ khu dân cư bị đổ xuống một dòng suối.",
-              "hint": "Hãy xét chất thải đang đi vào dòng nước."
+              "preparation": "Một đô thị có thêm nhiều người đến làm việc, trong khi xe buýt và nhà ở chưa đáp ứng đủ.",
+              "hint": "Người đến làm việc còn cần ở đâu và đi lại bằng gì?"
             },
             "keyIdeas": [
               "Đô thị hoá ở Việt Nam gắn với công nghiệp hoá, hiện đại hoá, giúp thu hút vốn, công nghệ, tạo việc làm, phát triển dịch vụ và liên kết đô thị với nông thôn.",
@@ -9996,10 +10046,11 @@
           "id": "geo9-chude-88-sgk-1",
           "title": "Phân biệt các vùng biển và các quyền",
           "headingLabel": "1. Phân biệt các vùng biển và các quyền",
-          "body": "Phần này là học liệu bổ trợ về Luật Biển, nằm ngoài Chủ đề chung 3 của SGK đang đối chiếu.\n\nNội thuỷ nằm phía trong đường cơ sở; lãnh hải rộng 12 hải lí. Việt Nam có chủ quyền tại hai vùng; tàu nước ngoài có quyền đi qua không gây hại trong lãnh hải theo luật.\n\nVùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí; Nhà nước thực hiện các quyền kiểm soát theo luật.\n\nVùng đặc quyền kinh tế cùng lãnh hải tạo phạm vi 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định.\n\nThềm lục địa gồm đáy biển và lòng đất dưới đáy theo tiêu chuẩn pháp lí; vùng nước phía trên có chế độ riêng.\n\nChủ quyền khác quyền chủ quyền, quyền tài phán. Các quyền hàng hải, hàng không hợp pháp được thực hiện theo luật và điều ước liên quan.",
-          "summary": "Phần này là học liệu bổ trợ về Luật Biển, nằm ngoài Chủ đề chung 3 của SGK đang đối chiếu.\n\nNội thuỷ nằm phía trong đường cơ sở; lãnh hải rộng 12 hải lí. Việt Nam có chủ quyền tại hai vùng; tàu nước ngoài có quyền đi qua không gây hại trong lãnh hải theo luật.\n\nVùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí; Nhà nước thực hiện các quyền kiểm soát theo luật.\n\nVùng đặc quyền kinh tế cùng lãnh hải tạo phạm vi 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định.\n\nThềm lục địa gồm đáy biển và lòng đất dưới đáy theo tiêu chuẩn pháp lí; vùng nước phía trên có chế độ riêng.\n\nChủ quyền khác quyền chủ quyền, quyền tài phán. Các quyền hàng hải, hàng không hợp pháp được thực hiện theo luật và điều ước liên quan.",
+          "body": "Phần này là học liệu bổ trợ về Luật Biển, nằm ngoài Chủ đề chung 3 của SGK đang đối chiếu.\n\nNội thuỷ nằm phía trong đường cơ sở; lãnh hải rộng 12 hải lí. Việt Nam có chủ quyền tại hai vùng; tàu nước ngoài có quyền đi qua không gây hại trong lãnh hải theo luật.\n\nVùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí; Nhà nước thực hiện các quyền kiểm soát theo luật.\n\nGiới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định.\n\nThềm lục địa gồm đáy biển và lòng đất dưới đáy theo tiêu chuẩn pháp lí; vùng nước phía trên có chế độ riêng.\n\nChủ quyền khác quyền chủ quyền, quyền tài phán. Các quyền hàng hải, hàng không hợp pháp được thực hiện theo luật và điều ước liên quan.",
+          "summary": "Phần này là học liệu bổ trợ về Luật Biển, nằm ngoài Chủ đề chung 3 của SGK đang đối chiếu.\n\nNội thuỷ nằm phía trong đường cơ sở; lãnh hải rộng 12 hải lí. Việt Nam có chủ quyền tại hai vùng; tàu nước ngoài có quyền đi qua không gây hại trong lãnh hải theo luật.\n\nVùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí; Nhà nước thực hiện các quyền kiểm soát theo luật.\n\nGiới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định.\n\nThềm lục địa gồm đáy biển và lòng đất dưới đáy theo tiêu chuẩn pháp lí; vùng nước phía trên có chế độ riêng.\n\nChủ quyền khác quyền chủ quyền, quyền tài phán. Các quyền hàng hải, hàng không hợp pháp được thực hiện theo luật và điều ước liên quan.",
           "sourceIds": [
-            "sea-law"
+            "sea-law",
+            "unclos-5"
           ],
           "readingGroups": [
             {
@@ -10013,7 +10064,7 @@
               "title": "Tiếp giáp và đặc quyền kinh tế",
               "points": [
                 "Vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí; Nhà nước thực hiện các quyền kiểm soát theo luật.",
-                "Vùng đặc quyền kinh tế cùng lãnh hải tạo phạm vi 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định."
+                "Giới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định."
               ]
             },
             {
@@ -10071,7 +10122,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo9-chude-88-sgk-1",
@@ -10100,7 +10151,7 @@
               "Phần này là học liệu bổ trợ về Luật Biển, nằm ngoài Chủ đề chung 3 của SGK đang đối chiếu.",
               "Nội thuỷ nằm phía trong đường cơ sở; lãnh hải rộng 12 hải lí. Việt Nam có chủ quyền tại hai vùng; tàu nước ngoài có quyền đi qua không gây hại trong lãnh hải theo luật.",
               "Vùng tiếp giáp nằm ngoài lãnh hải, rộng 12 hải lí; Nhà nước thực hiện các quyền kiểm soát theo luật.",
-              "Vùng đặc quyền kinh tế cùng lãnh hải tạo phạm vi 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định.",
+              "Giới hạn ngoài vùng đặc quyền kinh tế không quá 200 hải lí từ đường cơ sở; Việt Nam có quyền chủ quyền, quyền tài phán theo quy định.",
               "Thềm lục địa gồm đáy biển và lòng đất dưới đáy theo tiêu chuẩn pháp lí; vùng nước phía trên có chế độ riêng.",
               "Chủ quyền khác quyền chủ quyền, quyền tài phán. Các quyền hàng hải, hàng không hợp pháp được thực hiện theo luật và điều ước liên quan."
             ]
@@ -11860,7 +11911,7 @@
         "geo9-b10",
         "geo9-b11"
       ],
-      "note": "Gợi ý ôn Bài 1–11, gồm thực hành xác định các trung tâm công nghiệp chính. Chọn theo đề cương giáo viên.",
+      "note": "Gợi ý ôn Bài 1–11, gồm thực hành xác định khu công nghiệp và khu công nghệ cao trên bản đồ. Chọn theo đề cương giáo viên.",
       "sourceIds": [
         "g9-plan"
       ]

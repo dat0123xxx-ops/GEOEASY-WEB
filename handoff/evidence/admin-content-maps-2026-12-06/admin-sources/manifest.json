@@ -1,0 +1,985 @@
+{
+  "asOf": "2026-12-06",
+  "scope": "Source audit and downloaded working references only. No repository edits, commit or publication.",
+  "provincialUnitCount": 34,
+  "provinceCount": 25,
+  "centrallyGovernedCityCount": 9,
+  "findings": "Use genuine 34-unit post-merger GSO/OCHA COD-AB geometry, not renamed old 63-unit outlines. Current display names require three verified 2026 city promotions, all preserving whole prior provincial areas. The official national reference map itself reports an October 2026 update.",
+  "sources": {
+    "resolution202": {
+      "title": "Nghị quyết số 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh",
+      "metadataUrl": "https://chinhphu.vn/?classid=1&docid=213930&orggroupid=1&pageid=27160",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm",
+      "pdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+      "effectiveDate": "2025-06-12",
+      "governmentOperationDate": "2025-07-01",
+      "localPdf": "resolution202.signed.pdf"
+    },
+    "decision19": {
+      "title": "Quyết định số 19/2025/QĐ-TTg ban hành Bảng danh mục và mã số các đơn vị hành chính Việt Nam",
+      "url": "https://chinhphu.vn/?classid=0&docid=214409&pageid=27160",
+      "tableUrl": "https://xaydungchinhsach.chinhphu.vn/bang-danh-muc-va-ma-so-cua-34-tinh-thanh-moi-cac-don-vi-hanh-chinh-cap-xa-moi-11925070418263625.htm",
+      "pdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/19ttg.signed.pdf",
+      "issuedDate": "2025-06-30",
+      "effectiveDate": "2025-07-01",
+      "localPdf": "decision19.signed.pdf",
+      "nameTypeChangeCodeRule": "Đơn vị hành chính các cấp đổi tên, điều chỉnh từ khu vực nông thôn sang thành thị hoặc ngược lại thì mã số không thay đổi."
+    },
+    "officialMap": {
+      "title": "Bản đồ hành chính Việt Nam tỷ lệ 1:9.000.000",
+      "publisher": "Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam - Bộ Nông nghiệp và Môi trường",
+      "compiler": "Trung tâm Biên giới và Địa giới",
+      "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf",
+      "portalUrl": "https://vnsdi.mae.gov.vn/home",
+      "discoveryUrl": "https://vnsdi.mae.gov.vn/assets/config-dosm.json",
+      "announcingGovernmentUrl": "https://xaydungchinhsach.chinhphu.vn/chi-tiet-34-don-vi-hanh-chinh-cap-tinh-tu-12-6-2025-119250612141845533.htm",
+      "localPdf": "official-hcvn-9tr-2025.pdf",
+      "localRender": "official-hcvn-9tr-2025.png",
+      "observedFooter": "Thành lập tháng 7 năm 2025, cập nhật tháng 10 năm 2026",
+      "observedLabels": [
+        "TP. ĐỒNG NAI",
+        "TP. QUẢNG NINH",
+        "TP. BẮC NINH",
+        "ĐẶC KHU HOÀNG SA (THÀNH PHỐ ĐÀ NẴNG)",
+        "ĐẶC KHU TRƯỜNG SA (TỈNH KHÁNH HÒA)"
+      ],
+      "license": "No explicit open adaptation license identified. Public free download; retained as authoritative verification/reference only, not licensed app artwork."
+    },
+    "hdx": {
+      "title": "Viet Nam - Subnational Administrative Boundaries",
+      "datasetVersion": "02",
+      "source": "General Statistics Office of Vietnam (GSO)",
+      "contributor": "OCHA Regional Office for Asia and the Pacific (ROAP)",
+      "publisher": "OCHA Field Information Services (FIS) and HDX",
+      "url": "https://data.humdata.org/dataset/cod-ab-vnm",
+      "apiUrl": "https://data.humdata.org/api/3/action/package_show?id=cod-ab-vnm",
+      "downloadUrl": "https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/048a6012-a8c2-4fa9-be87-cb6c01e9afbf/download/vnm_admin_boundaries.geojson.zip",
+      "boundariesCreated": "2025-07-01",
+      "lastGeometryEdit": "2025-09-25",
+      "validForHumanitarianUse": "2025-09-25",
+      "accuracyCompletenessReview": "2026-09-30",
+      "catalogMetadataModified": "2026-11-30T20:32:25.877685",
+      "featureCount": 34,
+      "geometryIdField": "adm1_pcode",
+      "nationalCodeMapping": "VN prefix + two-digit Decision19 code",
+      "localMetadata": "osm-candidates/hdx-package.json",
+      "localGeojson": "osm-candidates/hdx-geojson/vnm_admin1.geojson",
+      "license": {
+        "id": "CC-BY-IGO-3.0",
+        "title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO) 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/legalcode",
+        "attributionSuggested": "General Statistics Office of Vietnam (GSO); OCHA ROAP, OCHA FIS and HDX, Viet Nam - Subnational Administrative Boundaries, version 02, CC BY-IGO 3.0. Simplified and restyled for GEOEASY; labels checked against Vietnamese legal instruments through 6 December 2026.",
+        "changesMustBeStated": true,
+        "endorsementClaimAllowed": false
+      },
+      "limits": "Educational generalized derivative of COD-AB; does not certify legal boundary precision. Administrative type attributes in source remain at the 2025 date and require the three verified 2026 display updates. Individual island names are not encoded in this provincial dataset."
+    }
+  },
+  "units": [
+    {
+      "code": "01",
+      "name": "Hà Nội",
+      "legalName": "Thành phố Hà Nội",
+      "type": "city",
+      "oldProvinces": [
+        "Hà Nội"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN01"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "04",
+      "name": "Cao Bằng",
+      "legalName": "Tỉnh Cao Bằng",
+      "type": "province",
+      "oldProvinces": [
+        "Cao Bằng"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN04"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "08",
+      "name": "Tuyên Quang",
+      "legalName": "Tỉnh Tuyên Quang",
+      "type": "province",
+      "oldProvinces": [
+        "Hà Giang",
+        "Tuyên Quang"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN08"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "11",
+      "name": "Điện Biên",
+      "legalName": "Tỉnh Điện Biên",
+      "type": "province",
+      "oldProvinces": [
+        "Điện Biên"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN11"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "12",
+      "name": "Lai Châu",
+      "legalName": "Tỉnh Lai Châu",
+      "type": "province",
+      "oldProvinces": [
+        "Lai Châu"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN12"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "14",
+      "name": "Sơn La",
+      "legalName": "Tỉnh Sơn La",
+      "type": "province",
+      "oldProvinces": [
+        "Sơn La"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN14"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "15",
+      "name": "Lào Cai",
+      "legalName": "Tỉnh Lào Cai",
+      "type": "province",
+      "oldProvinces": [
+        "Yên Bái",
+        "Lào Cai"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN15"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "19",
+      "name": "Thái Nguyên",
+      "legalName": "Tỉnh Thái Nguyên",
+      "type": "province",
+      "oldProvinces": [
+        "Bắc Kạn",
+        "Thái Nguyên"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN19"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "20",
+      "name": "Lạng Sơn",
+      "legalName": "Tỉnh Lạng Sơn",
+      "type": "province",
+      "oldProvinces": [
+        "Lạng Sơn"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN20"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "22",
+      "name": "Quảng Ninh",
+      "legalName": "Thành phố Quảng Ninh",
+      "type": "city",
+      "oldProvinces": [
+        "Quảng Ninh"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN22"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ],
+      "currentTypeNameChange": {
+        "code": "22",
+        "name": "Quảng Ninh",
+        "legalNameBefore": "Tỉnh Quảng Ninh",
+        "legalNameAsOf": "Thành phố Quảng Ninh",
+        "instrument": "36/2026/QH16",
+        "issuedDate": "2026-08-24",
+        "effectiveDate": "2026-09-01",
+        "preservesEntireExistingArea": true,
+        "metadataUrl": "https://chinhphu.vn/?docid=219325&pageid=27160",
+        "textUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm",
+        "pdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq36.nqtl_tpqn_0001_1.signed.pdf",
+        "evidenceQuote": "Thành lập thành phố Quảng Ninh trên cơ sở toàn bộ diện tích tự nhiên và quy mô dân số của tỉnh Quảng Ninh.",
+        "effectiveQuote": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 9 năm 2026.",
+        "localPdf": "nq36-quang-ninh.pdf",
+        "verification": "Official metadata and official full-text article."
+      }
+    },
+    {
+      "code": "24",
+      "name": "Bắc Ninh",
+      "legalName": "Thành phố Bắc Ninh",
+      "type": "city",
+      "oldProvinces": [
+        "Bắc Giang",
+        "Bắc Ninh"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN24"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ],
+      "currentTypeNameChange": {
+        "code": "24",
+        "name": "Bắc Ninh",
+        "legalNameBefore": "Tỉnh Bắc Ninh",
+        "legalNameAsOf": "Thành phố Bắc Ninh",
+        "instrument": "39/2026/QH16",
+        "issuedDate": "2026-08-24",
+        "effectiveDate": "2026-09-20",
+        "preservesEntireExistingArea": true,
+        "metadataUrl": "https://chinhphu.vn/?classid=1&docid=219328&orggroupid=1&pageid=27160",
+        "textUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm",
+        "pdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/nq39.nqtl_tpbn_0001.signed.pdf",
+        "evidenceQuote": "Thành lập thành phố Bắc Ninh trên cơ sở toàn bộ diện tích tự nhiên và quy mô dân số của tỉnh Bắc Ninh.",
+        "effectiveQuote": "Nghị quyết này có hiệu lực thi hành từ ngày 20 tháng 9 năm 2026.",
+        "localPdf": "nq39-bac-ninh.pdf",
+        "verification": "Official metadata and official full-text article."
+      }
+    },
+    {
+      "code": "25",
+      "name": "Phú Thọ",
+      "legalName": "Tỉnh Phú Thọ",
+      "type": "province",
+      "oldProvinces": [
+        "Vĩnh Phúc",
+        "Hòa Bình",
+        "Phú Thọ"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN25"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "31",
+      "name": "Hải Phòng",
+      "legalName": "Thành phố Hải Phòng",
+      "type": "city",
+      "oldProvinces": [
+        "Hải Dương",
+        "Hải Phòng"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN31"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "33",
+      "name": "Hưng Yên",
+      "legalName": "Tỉnh Hưng Yên",
+      "type": "province",
+      "oldProvinces": [
+        "Thái Bình",
+        "Hưng Yên"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN33"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "37",
+      "name": "Ninh Bình",
+      "legalName": "Tỉnh Ninh Bình",
+      "type": "province",
+      "oldProvinces": [
+        "Hà Nam",
+        "Nam Định",
+        "Ninh Bình"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN37"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "38",
+      "name": "Thanh Hóa",
+      "legalName": "Tỉnh Thanh Hóa",
+      "type": "province",
+      "oldProvinces": [
+        "Thanh Hóa"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN38"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "40",
+      "name": "Nghệ An",
+      "legalName": "Tỉnh Nghệ An",
+      "type": "province",
+      "oldProvinces": [
+        "Nghệ An"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN40"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "42",
+      "name": "Hà Tĩnh",
+      "legalName": "Tỉnh Hà Tĩnh",
+      "type": "province",
+      "oldProvinces": [
+        "Hà Tĩnh"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN42"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "44",
+      "name": "Quảng Trị",
+      "legalName": "Tỉnh Quảng Trị",
+      "type": "province",
+      "oldProvinces": [
+        "Quảng Bình",
+        "Quảng Trị"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN44"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "46",
+      "name": "Huế",
+      "legalName": "Thành phố Huế",
+      "type": "city",
+      "oldProvinces": [
+        "Huế"
+      ],
+      "mergerEffectiveDate": null,
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN46"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "48",
+      "name": "Đà Nẵng",
+      "legalName": "Thành phố Đà Nẵng",
+      "type": "city",
+      "oldProvinces": [
+        "Quảng Nam",
+        "Đà Nẵng"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN48"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "51",
+      "name": "Quảng Ngãi",
+      "legalName": "Tỉnh Quảng Ngãi",
+      "type": "province",
+      "oldProvinces": [
+        "Kon Tum",
+        "Quảng Ngãi"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN51"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "52",
+      "name": "Gia Lai",
+      "legalName": "Tỉnh Gia Lai",
+      "type": "province",
+      "oldProvinces": [
+        "Bình Định",
+        "Gia Lai"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN52"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "56",
+      "name": "Khánh Hòa",
+      "legalName": "Tỉnh Khánh Hòa",
+      "type": "province",
+      "oldProvinces": [
+        "Ninh Thuận",
+        "Khánh Hòa"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN56"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "66",
+      "name": "Đắk Lắk",
+      "legalName": "Tỉnh Đắk Lắk",
+      "type": "province",
+      "oldProvinces": [
+        "Phú Yên",
+        "Đắk Lắk"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN66"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "68",
+      "name": "Lâm Đồng",
+      "legalName": "Tỉnh Lâm Đồng",
+      "type": "province",
+      "oldProvinces": [
+        "Đắk Nông",
+        "Bình Thuận",
+        "Lâm Đồng"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN68"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "75",
+      "name": "Đồng Nai",
+      "legalName": "Thành phố Đồng Nai",
+      "type": "city",
+      "oldProvinces": [
+        "Bình Phước",
+        "Đồng Nai"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN75"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ],
+      "currentTypeNameChange": {
+        "code": "75",
+        "name": "Đồng Nai",
+        "legalNameBefore": "Tỉnh Đồng Nai",
+        "legalNameAsOf": "Thành phố Đồng Nai",
+        "instrument": "30/2026/QH16",
+        "issuedDate": "2026-04-24",
+        "effectiveDate": "2026-04-30",
+        "preservesEntireExistingArea": true,
+        "metadataUrl": "https://chinhphu.vn/?classid=1&docid=218009&pageid=27160",
+        "textUrl": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm",
+        "pdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/nq30_nqthanhlaptpdongnai.pdf",
+        "evidenceQuote": "Thành lập thành phố Đồng Nai trên cơ sở toàn bộ diện tích tự nhiên và quy mô dân số của tỉnh Đồng Nai.",
+        "effectiveQuote": "Nghị quyết này có hiệu lực thi hành từ ngày 30 tháng 4 năm 2026.",
+        "localPdf": "nq30-dong-nai.pdf",
+        "verification": "Official metadata and full-text article; first page of downloaded official PDF visually inspected, matching name, unchanged entire area and effective date."
+      }
+    },
+    {
+      "code": "79",
+      "name": "Hồ Chí Minh",
+      "legalName": "Thành phố Hồ Chí Minh",
+      "type": "city",
+      "oldProvinces": [
+        "Bình Dương",
+        "Bà Rịa - Vũng Tàu",
+        "Hồ Chí Minh"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN79"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "80",
+      "name": "Tây Ninh",
+      "legalName": "Tỉnh Tây Ninh",
+      "type": "province",
+      "oldProvinces": [
+        "Long An",
+        "Tây Ninh"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN80"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "82",
+      "name": "Đồng Tháp",
+      "legalName": "Tỉnh Đồng Tháp",
+      "type": "province",
+      "oldProvinces": [
+        "Tiền Giang",
+        "Đồng Tháp"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN82"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "86",
+      "name": "Vĩnh Long",
+      "legalName": "Tỉnh Vĩnh Long",
+      "type": "province",
+      "oldProvinces": [
+        "Bến Tre",
+        "Trà Vinh",
+        "Vĩnh Long"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN86"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "91",
+      "name": "An Giang",
+      "legalName": "Tỉnh An Giang",
+      "type": "province",
+      "oldProvinces": [
+        "Kiên Giang",
+        "An Giang"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN91"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "92",
+      "name": "Cần Thơ",
+      "legalName": "Thành phố Cần Thơ",
+      "type": "city",
+      "oldProvinces": [
+        "Sóc Trăng",
+        "Hậu Giang",
+        "Cần Thơ"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN92"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    },
+    {
+      "code": "96",
+      "name": "Cà Mau",
+      "legalName": "Tỉnh Cà Mau",
+      "type": "province",
+      "oldProvinces": [
+        "Bạc Liêu",
+        "Cà Mau"
+      ],
+      "mergerEffectiveDate": "2025-06-12",
+      "nationalCodeEffectiveDate": "2025-07-01",
+      "geometryRef": {
+        "sourceId": "hdx",
+        "id": "VN96"
+      },
+      "sourceIds": [
+        "resolution202",
+        "decision19",
+        "officialMap",
+        "hdx"
+      ]
+    }
+  ],
+  "specialZones": [
+    {
+      "name": "Đặc khu Hoàng Sa",
+      "parentCode": "48",
+      "parentLegalName": "Thành phố Đà Nẵng",
+      "instrument": "1659/NQ-UBTVQH15",
+      "article": "1.92",
+      "effectiveDate": "2025-06-16",
+      "operationDate": "2025-07-01",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1659-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-da-nang-nam-2025-119250616202714604.htm",
+      "localHtml": "islands-hoang-sa.html",
+      "sourceOffshoreGeometry": {
+        "featureId": "VN48",
+        "componentsEastOf110E": 18,
+        "approximateExtent": [
+          111.56,
+          16.01,
+          112.78,
+          17.12
+        ]
+      }
+    },
+    {
+      "name": "Đặc khu Trường Sa",
+      "parentCode": "56",
+      "parentLegalName": "Tỉnh Khánh Hòa",
+      "instrument": "1667/NQ-UBTVQH15",
+      "article": "1.65",
+      "effectiveDate": "2025-06-16",
+      "operationDate": "2025-07-01",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1667-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-khanh-hoa-nam-2025-119250616200424907.htm",
+      "localHtml": "islands-truong-sa.html",
+      "sourceOffshoreGeometry": {
+        "featureId": "VN56",
+        "componentsEastOf110E": 304,
+        "approximateExtent": [
+          110.46,
+          6.93,
+          117.39,
+          12.1
+        ]
+      }
+    }
+  ],
+  "islandCoverageLimits": "Offshore pieces are present in the original licensed source and assigned to VN48/VN56; the provincial attributes do not name each island. Names and parent-unit labels are checked separately against the official legal text and October 2026 national map. No invented polygon, border, missing-island filler or maritime sovereignty line is authorized by this audit.",
+  "futureBoundaryChanges": [
+    {
+      "instrument": "62/2026/QH16",
+      "issuedDate": "2026-11-21",
+      "effectiveDate": "2027-01-01",
+      "statusAsOf": "not_yet_effective",
+      "sourceCodes": [
+        "25"
+      ],
+      "destinationCode": "01",
+      "transferredAreaKm2": 40.06,
+      "population": 1057,
+      "affectedOriginUnits": [
+        "xã Thịnh Minh",
+        "xã Lương Sơn",
+        "phường Kỳ Sơn"
+      ],
+      "metadataUrl": "https://chinhphu.vn/?classid=1&docid=220405&orggroupid=1&pageid=27160",
+      "textUrl": "https://xaydungchinhsach.chinhphu.vn/dieu-chinh-dia-gioi-don-vi-hanh-chinh-cap-tinh-cap-xa-119261126224954866.htm",
+      "pdfUrl": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/nq62.signed.pdf",
+      "localPdf": "nq62-hanoi-phutho.pdf",
+      "effectiveQuote": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.",
+      "verification": "Downloaded official PDF is text-extractable. Article2 directly confirms01Jan2027. Do not apply to map asof06Dec2026. No coordinate geometry supplied in this two-pagePDF."
+    }
+  ],
+  "nextMandatoryReviewDate": "2027-01-01",
+  "futureBoundaryAction": "Obtain verified updated geometry for Hà Nội (01) and Phú Thọ (25) before describing a map dated on/after 1 January 2027 as current. Do not infer transfer polygons from area totals.",
+  "verificationLimits": "Search of official government legislative catalog and official full-text articles; this is a source audit, not cadastral boundary certification. No assertion about geometric accuracy of third-party datasets.",
+  "downloadedReferenceFiles": [
+    {
+      "path": "resolution202.signed.pdf",
+      "bytes": 328681,
+      "sha256": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c"
+    },
+    {
+      "path": "decision19.signed.pdf",
+      "bytes": 2631808,
+      "sha256": "2fd391335947affbfb86fa2b9438f0fdca90694e80887e205266542c3236aea1"
+    },
+    {
+      "path": "official-hcvn-9tr-2025.pdf",
+      "bytes": 548586,
+      "sha256": "b6fdc91566943f0e966c2a5605d396bd4600a450f67c16895cf5b0b1e45b3c28"
+    },
+    {
+      "path": "osm-candidates/hdx-package.json",
+      "bytes": 34237,
+      "sha256": "90bc68d270705b7183950355159203073b034ae05237aaee6f54511419130b59"
+    },
+    {
+      "path": "osm-candidates/hdx-geojson/vnm_admin1.geojson",
+      "bytes": 48313077,
+      "sha256": "d606ad96b97bf1686709738b4ab7b228442f8e5666e05c7c0e9693329ab44fad"
+    },
+    {
+      "path": "current-changes/current-changes-manifest.json",
+      "bytes": 9570,
+      "sha256": "87c4c32dd07422508295445b4f1770467d62773b0de586cb755598c2fb4d98ef"
+    }
+  ],
+  "retrievedDate": "2026-12-06",
+  "sourceRoles": {
+    "legalNamesCodes": "Official Vietnamese instruments, legal texts and updated official national reference map",
+    "geometry": "Licensed GSO/OCHA COD-AB v02 with genuinely merged34features",
+    "reviewStatus": "Reference audit only; no claim of educational or cadastral acceptance"
+  }
+}

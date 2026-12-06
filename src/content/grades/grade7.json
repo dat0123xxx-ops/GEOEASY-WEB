@@ -841,30 +841,30 @@
         ]
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b01-sgk-1",
             "question": {
               "id": "geo7-b01-sgk-1-entry-v1",
-              "prompt": "Vị trí đó có thể thuận lợi cho việc gì?",
+              "prompt": "Thông tin nào giúp mô tả vị trí châu Âu?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tự tạo ra mọi loại tài nguyên."
+                  "text": "Chỉ màu chữ ghi tên châu Âu."
                 },
                 {
                   "id": "B",
-                  "text": "Đi lại và kết nối với nơi khác."
+                  "text": "Châu lục và đại dương ở xung quanh."
                 }
               ],
               "answer": "B",
-              "explanation": "Vị trí ảnh hưởng khả năng kết nối, nhưng không tạo ra mọi điều kiện tự nhiên.",
+              "explanation": "Vị trí được mô tả bằng quan hệ với các khu vực xung quanh; màu chữ không cho biết châu Âu nằm ở đâu.",
               "sourceIds": [
                 "g7-reader-h26"
               ],
-              "preparation": "Giả sử trường nằm gần một con đường lớn nối tới nhiều nơi.",
-              "hint": "Hãy liên hệ con đường với việc di chuyển."
+              "preparation": "Bản đồ ghi châu Âu ở phía tây châu Á; phía tây châu Âu là Đại Tây Dương.",
+              "hint": "Hãy tìm những nơi ở phía đông và phía tây châu Âu trong tình huống."
             },
             "keyIdeas": [
               "Châu Âu nằm ở phía tây lục địa Á–Âu; dãy U-ran là một mốc phân chia với châu Á.",
@@ -2455,7 +2455,7 @@
         "note": "U10: đọc trực tiếp ảnh SGK điện tử h26, tr. 115–117; giữ đề mục, nhánh và ID. Nội dung GEOEASY viết lại, bổ sung kiểm chứng khoa học; dữ liệu dân số/đô thị năm 2020 phải đọc cùng phạm vi và chú thích của SGK. Chờ giáo viên đối chiếu bản in và duyệt, không tự nâng baseline."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b06-sgk-1",
@@ -2486,8 +2486,7 @@
               "Châu Á đông dân nhất trong các châu lục, có lịch sử cư trú lâu đời và đời sống văn hoá đa dạng.",
               "Quy mô dân số lớn tạo nguồn lao động, thị trường, đồng thời làm tăng nhu cầu việc làm và dịch vụ.",
               "Dân số, cơ cấu tuổi, ngôn ngữ và tín ngưỡng khác nhau giữa các nước, cộng đồng."
-            ],
-            "example": "Ví dụ giả định cùng năm, cùng phạm vi: 600 người trên 2 km² có mật độ 600 ÷ 2 = 300 người/km²."
+            ]
           },
           {
             "sectionId": "geo7-b06-sgk-2",
@@ -2522,7 +2521,8 @@
               "Khi tính mật độ, cần dùng dân số và diện tích cùng phạm vi, năm, định nghĩa; dân số loại trừ Liên bang Nga không ghép với 44,4 triệu km² của cả châu Á.",
               "Châu Á có nhiều đô thị lớn như Tô-ky-ô, Đê-li và Thượng Hải, là những nơi tập trung việc làm và dịch vụ.",
               "Sự phát triển đô thị cần đi cùng việc đáp ứng nhu cầu nhà ở, hạ tầng và quản lí môi trường."
-            ]
+            ],
+            "example": "Ví dụ giả định cùng năm, cùng phạm vi: 600 người trên 2 km² có mật độ 600 ÷ 2 = 300 người/km²."
           }
         ],
         "reviewQuestions": [
@@ -2858,17 +2858,17 @@
         "note": "U11 đã xem đủ ảnh trang 118–125 của bản điện tử mã h26: giữ hai mục chính, sáu nhánh a/b/c/d/e/g và các ID. Bản học dùng cách nhóm của sách (Bắc Á là Xi-bia của Nga; I-ran ở Nam Á); không nhập một hệ thống thống kê thay cho bản đồ SGK. Nội dung viết lại, giáo viên cần đối chiếu bản in khi duyệt."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b07-sgk-1",
             "question": {
               "id": "geo7-b07-sgk-1-entry-v1",
-              "prompt": "Muốn tìm tên tỉnh, em chọn bản đồ nào?",
+              "prompt": "Muốn tìm tên một quốc gia, em chọn bản đồ nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Bản đồ về các tỉnh."
+                  "text": "Bản đồ ghi tên và ranh giới các quốc gia."
                 },
                 {
                   "id": "B",
@@ -2876,13 +2876,13 @@
                 }
               ],
               "answer": "A",
-              "explanation": "Tên và nội dung bản đồ giúp chọn đúng công cụ cho câu hỏi.",
+              "explanation": "Nội dung bản đồ phải phù hợp với câu hỏi. Bản đồ chính trị giúp tìm quốc gia và ranh giới; đơn vị tỉnh là một cấp khác.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-region-method"
               ],
-              "preparation": "Em có hai bản đồ: một về sông núi, một về các tỉnh.",
-              "hint": "Em đang cần tìm tỉnh, không phải độ cao của núi."
+              "preparation": "Em có hai bản đồ châu Á: một chỉ thể hiện sông núi, một ghi tên và ranh giới các quốc gia.",
+              "hint": "Em đang tìm một quốc gia, không phải độ cao của núi."
             },
             "keyIdeas": [
               "Bản đồ chính trị thể hiện quốc gia, vùng lãnh thổ, biên giới và một số đô thị; người đọc dùng chú giải để phân biệt các kí hiệu.",
@@ -3209,33 +3209,33 @@
         "note": "U11 đã xem ảnh trang 126 của bản điện tử mã h26. Giữ ba mục Chuẩn bị / Viết báo cáo / Trình bày báo cáo, ba nhánh chuẩn bị và ID; mở đầy đủ tên nhánh b) theo SGK. Khung phiếu nguồn và ví dụ giả định là phần hướng dẫn biên soạn thêm, không phải số liệu quốc gia hoặc xác nhận thứ hạng hiện tại. Giáo viên đối chiếu bản in khi duyệt."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b08-sgk-1",
             "question": {
               "id": "geo7-b08-sgk-1-entry-v1",
-              "prompt": "Cách chọn nội dung nào dễ thực hiện hơn?",
+              "prompt": "Câu hỏi nào phù hợp hơn với thời gian của nhóm?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Mọi vấn đề của tất cả sông trên thế giới."
+                  "text": "Toàn bộ kinh tế của mọi nước châu Á qua mọi thời kì thay đổi thế nào?"
                 },
                 {
                   "id": "B",
-                  "text": "Một câu hỏi nhỏ, rõ địa điểm."
+                  "text": "Một số ngành kinh tế nổi bật của Nhật Bản trong một năm đã chọn là gì?"
                 }
               ],
               "answer": "B",
-              "explanation": "Phạm vi vừa sức giúp quan sát và tìm thông tin có ích.",
+              "explanation": "Chọn một nền kinh tế, một thời điểm và vài nội dung cụ thể giúp nhóm tìm được tư liệu phù hợp.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-gdp",
                 "g7-gdp-basics",
                 "g7-gdp-growth"
               ],
-              "preparation": "Nhóm em chỉ có một buổi để tìm hiểu con suối gần trường.",
-              "hint": "Thời gian của nhóm chỉ có một buổi."
+              "preparation": "Nhóm có một buổi chuẩn bị báo cáo về kinh tế Nhật Bản và cần chọn nội dung vừa sức.",
+              "hint": "Hãy chọn câu hỏi có phạm vi nhỏ và mốc thời gian rõ."
             },
             "keyIdeas": [
               "Em chọn một nền kinh tế châu Á theo gợi ý SGK: Trung Quốc, Nhật Bản, Hàn Quốc hoặc Xin-ga-po.",
@@ -3248,25 +3248,25 @@
             "sectionId": "geo7-b08-sgk-2",
             "question": {
               "id": "geo7-b08-sgk-2-entry-v1",
-              "prompt": "Báo cáo nên dựa vào đâu?",
+              "prompt": "Phần nhận xét trong báo cáo nên dựa vào đâu?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Các kết quả tự nghĩ ra cho đủ bài."
+                  "text": "Những con số tự nghĩ ra để bài trông đầy đủ."
                 },
                 {
                   "id": "B",
-                  "text": "Những quan sát và nguồn đã thu thập."
+                  "text": "Số liệu và thông tin đã đối chiếu nguồn."
                 }
               ],
               "answer": "B",
-              "explanation": "Báo cáo trình bày điều có căn cứ thay vì tạo kết quả.",
+              "explanation": "Nhận xét phải trả lời câu hỏi bằng tư liệu có nguồn; phần chưa đủ thông tin cần ghi rõ để bổ sung.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-gdp-basics"
               ],
-              "preparation": "Nhóm đã ghi chép được các quan sát về địa phương.",
-              "hint": "Hãy phân biệt điều đã ghi nhận với điều chỉ tưởng tượng."
+              "preparation": "Nhóm đã tìm được bảng số liệu và bài viết có nguồn về nền kinh tế đã chọn.",
+              "hint": "Hãy phân biệt tư liệu đã tìm được với con số tự đặt."
             },
             "keyIdeas": [
               "Ở phần mở đầu, em nêu tên nền kinh tế, vị trí, câu hỏi và thời gian tìm hiểu.",
@@ -4021,33 +4021,33 @@
         "note": "U13 đã xem ảnh SGK h26 trang 133–134; giữ hai mục chính, ba nhánh a/b/c, ID và thứ tự. Giữ năm 2020 và giai đoạn 2015–2020 cho số liệu lịch sử; không nhập thống kê thời sự. Mê-rô-ê là ví dụ tìm hiểu mở rộng có hồ sơ UNESCO, tách với ví dụ Ai Cập của SGK. Nội dung viết lại, cần giáo viên đối chiếu bản in và duyệt."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b10-sgk-1",
             "question": {
               "id": "geo7-b10-sgk-1-entry-v1",
-              "prompt": "Số người ở đó thay đổi thế nào?",
+              "prompt": "Nếu chỉ xét sinh và tử, số dân thay đổi thế nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tăng lên."
+                  "text": "Tăng thêm 20 người."
                 },
                 {
                   "id": "B",
-                  "text": "Giảm xuống."
+                  "text": "Giảm đi 20 người."
                 }
               ],
               "answer": "A",
-              "explanation": "Số dân có thể thay đổi do người đến hoặc rời đi.",
+              "explanation": "Số sinh lớn hơn số chết 20 người nên dân số tăng thêm 20 người. Bài học sẽ tìm hiểu phần tăng tự nhiên này.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-conflict-food",
                 "g7-birth-rate",
                 "g7-death-rate"
               ],
-              "preparation": "Giả sử số dân của một nơi chỉ thay đổi do có thêm người đến ở.",
-              "hint": "Hãy xét việc có thêm người đến ở."
+              "preparation": "Giả sử trong một năm, một địa bàn có 30 trẻ sinh ra và 10 người qua đời; không có người chuyển đến hay rời đi.",
+              "hint": "So số người sinh ra với số người qua đời."
             },
             "keyIdeas": [
               "Một số nơi ở châu Phi gặp sức ép từ dân số tăng nhanh, thiếu lương thực và xung đột.",
@@ -4773,25 +4773,25 @@
         "note": "U14 đã xem ảnh trang 138 SGK h26. Giữ ba mục Chuẩn bị/Viết báo cáo/Trình bày báo cáo, ba nhánh a/b/c và ID; phục hồi đầy đủ tên nhánh a, b theo trang sách. Báo cáo tập trung sự kiện lịch sử theo gợi ý SGK. Bảng mốc và phiếu nguồn là hướng dẫn biên soạn thêm, được đối chiếu tư liệu lịch sử; cần giáo viên đối chiếu bản in khi duyệt."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b12-sgk-1",
             "question": {
               "id": "geo7-b12-sgk-1-entry-v1",
-              "prompt": "Trước khi so sánh, em cần xem gì?",
+              "prompt": "Khi tìm hiểu lịch sử, em cần ghi điều gì cạnh mỗi năm?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ so độ lớn, không xét năm."
+                  "text": "Coi hai năm đều chỉ cùng một sự kiện."
                 },
                 {
                   "id": "B",
-                  "text": "Năm và phạm vi của từng số."
+                  "text": "Sự kiện đã xảy ra trong năm đó."
                 }
               ],
               "answer": "B",
-              "explanation": "Thời điểm và phạm vi giúp hiểu đúng số liệu.",
+              "explanation": "Hai năm gắn với hai sự kiện khác nhau. Ghi ngày cùng sự kiện giúp lập dòng thời gian đúng.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-southafrica",
@@ -4799,8 +4799,8 @@
                 "g7-sa-inauguration",
                 "g7-sa-mandela-life"
               ],
-              "preparation": "Hai con số dân số được ghi cho hai năm khác nhau.",
-              "hint": "Hai con số được ghi ở những năm nào?"
+              "preparation": "Một tài liệu ghi “1961: Nam Phi trở thành nước cộng hoà”; tài liệu khác ghi “1994: tổ chức bầu cử dân chủ đầu tiên không phân biệt chủng tộc”.",
+              "hint": "Hãy đọc phần chữ đi kèm mỗi mốc, chưa cần nhớ trước các năm."
             },
             "keyIdeas": [
               "Em chọn một nội dung tìm hiểu: sự thành lập Cộng hoà Nam Phi, chế độ A-pác-thai hoặc tổng thống da màu đầu tiên.",
@@ -4813,26 +4813,26 @@
             "sectionId": "geo7-b12-sgk-2",
             "question": {
               "id": "geo7-b12-sgk-2-entry-v1",
-              "prompt": "Báo cáo nên dựa vào đâu?",
+              "prompt": "Cách nào giúp người đọc theo dõi diễn biến?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Các kết quả tự nghĩ ra cho đủ bài."
+                  "text": "Trộn các sự kiện theo thứ tự bất kì rồi bỏ nguồn."
                 },
                 {
                   "id": "B",
-                  "text": "Những quan sát và nguồn đã thu thập."
+                  "text": "Sắp xếp sự kiện theo thời gian và ghi nguồn."
                 }
               ],
               "answer": "B",
-              "explanation": "Báo cáo trình bày điều có căn cứ thay vì tạo kết quả.",
+              "explanation": "Trình tự thời gian giúp làm rõ diễn biến; nguồn giúp kiểm tra từng mốc và phân biệt sự kiện với nhận xét.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-sa-inauguration",
                 "g7-southafrica"
               ],
-              "preparation": "Nhóm đã ghi chép được các quan sát về địa phương.",
-              "hint": "Hãy phân biệt điều đã ghi nhận với điều chỉ tưởng tượng."
+              "preparation": "Nhóm có các tư liệu ghi ngày, sự kiện và nhân vật của lịch sử Cộng hoà Nam Phi.",
+              "hint": "Người đọc cần biết việc nào xảy ra trước, việc nào sau."
             },
             "keyIdeas": [
               "Ở phần mở đầu, em nêu nội dung, câu hỏi và khoảng thời gian tìm hiểu.",
@@ -5829,7 +5829,7 @@
         "note": "U15 đã đọc trực tiếp ảnh trang 145–148 SGK học sinh điện tử h26. Giữ ID, mục chính, thứ tự và số nhánh; Bài 15 phục hồi tên đầy đủ bốn nhánh tài nguyên. Lời giải thích do GEOEASY biên soạn, nguồn bổ sung kiểm chứng nội dung tách với nguồn đề mục; chưa thay giáo viên duyệt bản in của lớp."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b15-sgk-1",
@@ -5868,24 +5868,24 @@
             "sectionId": "geo7-b15-sgk-2",
             "question": {
               "id": "geo7-b15-sgk-2-entry-v1",
-              "prompt": "Có thể tìm hiểu kinh tế bằng cách nào?",
+              "prompt": "Muốn biết thành phố có hoạt động kinh tế nào, em cần làm gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ xem một hoạt động rồi thay cho tất cả."
+                  "text": "Chỉ nhìn màu của tên thành phố rồi đoán."
                 },
                 {
                   "id": "B",
-                  "text": "Xem từng hoạt động và mối liên hệ giữa chúng."
+                  "text": "Đối chiếu các kí hiệu tại thành phố với chú giải."
                 }
               ],
               "answer": "B",
-              "explanation": "Nền kinh tế gồm nhiều hoạt động có liên hệ với nhau.",
+              "explanation": "Kí hiệu và chú giải cho biết hoạt động được thể hiện tại trung tâm kinh tế; không cần đoán từ màu chữ.",
               "sourceIds": [
                 "g7-reader-h26"
               ],
-              "preparation": "Một địa phương có trồng lúa, làm đồ gỗ và bán hàng.",
-              "hint": "Ba hoạt động đã nêu có hoàn toàn giống nhau không?"
+              "preparation": "Trên bản đồ kinh tế, một thành phố có kí hiệu nhà máy và cảng; chú giải ghi ý nghĩa của từng kí hiệu.",
+              "hint": "Hãy tìm phần giải thích kí hiệu nhà máy và cảng."
             },
             "keyIdeas": [
               "Bản đồ kinh tế SGK năm 2020 thể hiện Niu Oóc ở phía Đại Tây Dương, Lốt An-giơ-lét ở phía Thái Bình Dương và Tô-rôn-tô gần Ngũ Hồ.",
@@ -6706,25 +6706,25 @@
         ]
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b17-sgk-1",
             "question": {
               "id": "geo7-b17-sgk-1-entry-v1",
-              "prompt": "Nhu cầu nào có thể tăng?",
+              "prompt": "Khi các cộng đồng cùng sinh sống, văn hoá có thể thế nào?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chăm sóc người cao tuổi."
+                  "text": "Có nhiều phong tục và sự giao lưu giữa các cộng đồng."
                 },
                 {
                   "id": "B",
-                  "text": "Chỉ đồ dùng dành cho trẻ sơ sinh."
+                  "text": "Mọi gia đình lập tức có phong tục giống hệt nhau."
                 }
               ],
               "answer": "A",
-              "explanation": "Đặc điểm tuổi của dân cư ảnh hưởng nhu cầu xã hội.",
+              "explanation": "Nhiều nguồn gốc dân cư có thể tạo đời sống văn hoá đa dạng; giao lưu không có nghĩa mọi bản sắc biến mất.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-voyages",
@@ -6733,8 +6733,8 @@
                 "g7-urban-services",
                 "g7-samba-roda"
               ],
-              "preparation": "Giả sử một khu dân cư có nhiều người cao tuổi hơn trước.",
-              "hint": "Hãy liên hệ nhóm người tăng lên với nhu cầu của họ."
+              "preparation": "Trong một khu dân cư giả định, có gia đình giữ phong tục bản địa, có gia đình mang phong tục từ nơi khác đến.",
+              "hint": "Hãy chú ý các gia đình có phong tục khác nhau trong tình huống."
             },
             "keyIdeas": [
               "Dân cư, đô thị và văn hoá Trung, Nam Mỹ hình thành qua lịch sử bản địa lâu dài cùng nhiều cuộc di chuyển, giao lưu.",
@@ -7162,7 +7162,7 @@
         "note": "U18 đã đọc trực tiếp ảnh trang 156–161 SGK học sinh điện tử h26. Giữ ID, đề mục chính/nhánh và thứ tự. Kiến thức do GEOEASY viết lại, nguồn kiểm chứng tách với nguồn đề mục. Số dân Ô-xtrây-li-a giữ mốc SGK năm 2020; làm rõ Canberra ở nội địa, cư dân bản địa có trước châu Âu, phân biệt ngày kí/hiệu lực, loại băng và kịch bản có điều kiện; không lặp các khẳng định tuyệt đối hoặc số dự báo thiếu kịch bản. Chưa thay giáo viên duyệt bản in của lớp."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b18-sgk-1",
@@ -7261,24 +7261,24 @@
             "sectionId": "geo7-b18-sgk-4",
             "question": {
               "id": "geo7-b18-sgk-4-entry-v1",
-              "prompt": "Cách nào tiết kiệm giấy hơn?",
+              "prompt": "Trước khi tăng diện tích trồng, nông trại cần xét gì?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Bỏ tất cả dù vẫn còn dùng được."
+                  "text": "Chỉ xét diện tích đất trống, bỏ qua nguồn nước."
                 },
                 {
                   "id": "B",
-                  "text": "Dùng phần giấy còn phù hợp."
+                  "text": "Nguồn nước có đủ cho diện tích dự định hay không."
                 }
               ],
               "answer": "B",
-              "explanation": "Tiết kiệm và tái sử dụng giúp giảm nhu cầu tài nguyên.",
+              "explanation": "Sản xuất ở vùng khô phải phù hợp lượng nước có thể sử dụng, đồng thời giữ phần nước cho các nhu cầu khác.",
               "sourceIds": [
                 "g7-reader-h26"
               ],
-              "preparation": "Giả sử lớp học có thể dùng lại giấy còn một mặt trắng.",
-              "hint": "Một phần giấy vẫn còn sử dụng được."
+              "preparation": "Giả sử một nông trại ở vùng khô hạn của Ô-xtrây-li-a chỉ được cấp một lượng nước tưới có hạn.",
+              "hint": "Lượng nước có hạn có tăng theo diện tích trồng không?"
             },
             "keyIdeas": [
               "Ở những nơi phù hợp, người dân chăn thả, nhất là nuôi cừu, trồng cây chịu hạn, trồng trọt có thuỷ lợi và chế biến nông sản.",
@@ -7623,7 +7623,7 @@
         "note": "U18 đã đọc trực tiếp ảnh trang 162–165 SGK học sinh điện tử h26. Giữ ID, đề mục chính/nhánh và thứ tự. Kiến thức do GEOEASY viết lại, nguồn kiểm chứng tách với nguồn đề mục. Số dân Ô-xtrây-li-a giữ mốc SGK năm 2020; làm rõ Canberra ở nội địa, cư dân bản địa có trước châu Âu, phân biệt ngày kí/hiệu lực, loại băng và kịch bản có điều kiện; không lặp các khẳng định tuyệt đối hoặc số dự báo thiếu kịch bản. Chưa thay giáo viên duyệt bản in của lớp."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-b19-sgk-1",
@@ -7661,26 +7661,26 @@
             "sectionId": "geo7-b19-sgk-2",
             "question": {
               "id": "geo7-b19-sgk-2-entry-v1",
-              "prompt": "Vị trí đó có thể thuận lợi cho việc gì?",
+              "prompt": "Thông tin nào giúp em định vị châu Nam Cực?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Tự tạo ra mọi loại tài nguyên."
+                  "text": "Vị trí con đường gần trường em."
                 },
                 {
                   "id": "B",
-                  "text": "Đi lại và kết nối với nơi khác."
+                  "text": "Vị trí của cực Nam và Xích đạo."
                 }
               ],
               "answer": "B",
-              "explanation": "Vị trí ảnh hưởng khả năng kết nối, nhưng không tạo ra mọi điều kiện tự nhiên.",
+              "explanation": "Cực Nam và Xích đạo là các mốc trên quả Địa Cầu, giúp xác định châu lục ở vùng vĩ độ cao phía nam.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-antarctica-geo",
                 "g7-sea-ice-facts"
               ],
-              "preparation": "Giả sử trường nằm gần một con đường lớn nối tới nhiều nơi.",
-              "hint": "Hãy liên hệ con đường với việc di chuyển."
+              "preparation": "Trên quả Địa Cầu, châu Nam Cực nằm quanh cực Nam, xa vùng Xích đạo.",
+              "hint": "Hãy dùng những mốc có trên quả Địa Cầu."
             },
             "keyIdeas": [
               "Theo SGK, châu Nam Cực gồm lục địa và các đảo ven lục địa, với diện tích hơn 14 triệu km².",
@@ -8025,31 +8025,31 @@
         "note": "U19 đã xem trực tiếp ảnh SGK học sinh h26 trang166–169: ba mục chính, hai nhánh hành trình; giữ nguyên ID/tên/thứ tự. Lược đồ167 và văn bản168–169 được đọc cùng nguồn kiểm chứng: Phi-líp-pin/Ma-gien-lăng mất năm 1521, không lặp mốc đến Phi-líp-pin cuối1520 của ảnh168; 1492–1502 là các mốc chuyến được giới thiệu, không một chuyến mười năm. Lời văn riêng, phân biệt hiểu biết châu Âu với lịch sử bản địa. Chủ đề chung liên môn, không thay giáo viên duyệt bản in hoặc toàn bộ phần Lịch sử."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-chude-51-sgk-1",
             "question": {
               "id": "geo7-chude-51-sgk-1-entry-v1",
-              "prompt": "Câu hỏi nào giúp em tìm nguyên nhân?",
+              "prompt": "Điều gì có thể thúc đẩy họ tìm đường mới?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Hai bồn cây được tưới như thế nào?"
+                  "text": "Muốn đến nơi mua hàng thuận tiện hơn."
                 },
                 {
                   "id": "B",
-                  "text": "Hai bồn cây có tên gọi gì?"
+                  "text": "Chỉ muốn đổi tên hàng hoá, không cần đi tới nơi bán."
                 }
               ],
               "answer": "A",
-              "explanation": "Cách tưới có thể giải thích sự khác nhau về độ ẩm.",
+              "explanation": "Nhu cầu trao đổi và khó khăn của tuyến cũ có thể thúc đẩy tìm tuyến mới; muốn đi còn cần tàu, bản đồ và nguồn lực.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-navigation-nautics"
               ],
-              "preparation": "Hai bồn cây ở sân trường có độ ẩm khác nhau.",
-              "hint": "Em cần hỏi về điều có thể làm đất ẩm hơn."
+              "preparation": "Giả sử thương nhân muốn mua hàng ở một nơi xa, nhưng đường cũ phải qua nhiều trung gian và tốn kém.",
+              "hint": "Hãy nghĩ cách giảm khó khăn khi đi mua hàng ở xa."
             },
             "keyIdeas": [
               "Từ thế kỉ XV, nhu cầu nguyên liệu, vàng bạc, thị trường và hàng hoá phương Đông thúc đẩy người châu Âu tìm đường biển mới.",
@@ -8413,7 +8413,7 @@
         "note": "U19 đã xem trực tiếp ảnh SGK học sinh h26 trang170–174. Trang170 xác nhận tên “Đô thị: Lịch sử và hiện tại”; giữ ID, tên mục chính/nhánh, thứ tự và hai nhánh a/b mỗi mục. Viết đủ hai ý điều kiện địa lí–lịch sử và mối quan hệ với văn minh trong từng nhánh cổ đại; không quy mọi nơi cùng niên đại/chế độ. Chủ đề tích hợp lấy ví dụ cổ–trung đại theo SGK; liên hệ hiện nay tách bằng chứng, chưa thay giáo viên duyệt bản in."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-05",
+        "updatedAt": "2026-12-06",
         "sections": [
           {
             "sectionId": "geo7-chude-do-thi-sgk-1",
@@ -8450,25 +8450,25 @@
             "sectionId": "geo7-chude-do-thi-sgk-2",
             "question": {
               "id": "geo7-chude-do-thi-sgk-2-entry-v1",
-              "prompt": "Trao đổi giúp họ có thể làm gì?",
+              "prompt": "Hoạt động của họ giúp kết nối những ai?",
               "options": [
                 {
                   "id": "A",
-                  "text": "Chỉ giữ nguyên những gì đã có."
+                  "text": "Chỉ những người chưa từng tham gia trao đổi hàng hoá."
                 },
                 {
                   "id": "B",
-                  "text": "Có thêm đồ dùng mình cần."
+                  "text": "Người mua và người bán ở nhiều vùng."
                 }
               ],
               "answer": "B",
-              "explanation": "Trao đổi giúp đáp ứng nhu cầu của các bên.",
+              "explanation": "Thương nhân tổ chức giao thương, nối các vùng cung cấp hàng với nơi tiêu thụ; đây là một vai trò của họ trong đô thị trung đại.",
               "sourceIds": [
                 "g7-reader-h26",
                 "g7-hanseatic-lubeck"
               ],
-              "preparation": "Hai bạn đều muốn có hai loại đồ dùng và đồng ý trao đổi phần mình có.",
-              "hint": "Hai bạn đang nhận thêm loại đồ dùng mình muốn."
+              "preparation": "Trong một đô thị trung đại giả định, thương nhân đưa hàng từ nhiều vùng tới hội chợ để bán và trao đổi.",
+              "hint": "Hàng được đưa từ nhiều vùng tới nơi có người mua."
             },
             "keyIdeas": [
               "Từ thế kỉ XI theo phạm vi SGK, phát triển sản xuất và trao đổi góp phần hình thành, mở rộng nhiều đô thị châu Âu.",
@@ -10116,7 +10116,7 @@
           "id": "d",
           "text": "Bảng chứng minh mọi người ở N đều nhận đúng 30 000 USD thu nhập mỗi năm.",
           "answer": false,
-          "explanation": "GDP/người là giá trị sản xuất bình quân, không phải thu nhập từng người thực nhận. Bảng không cho phân phối thu nhập nên không chứng minh mọi người ở N đều nhận đúng 30 000 USD mỗi năm."
+          "explanation": "GDP/người được tính bằng GDP chia dân số, không phải thu nhập từng người thực nhận. Bảng không cho phân phối thu nhập nên không chứng minh mọi người ở N đều nhận đúng 30 000 USD mỗi năm."
         }
       ],
       "sourceIds": [

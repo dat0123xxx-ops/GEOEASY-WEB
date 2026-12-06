@@ -1,0 +1,372 @@
+[
+  {
+    "id": "global-world-continents",
+    "file": "global-world-continents.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-world-continents.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí các châu lục trên thế giới",
+    "alt": "Bản đồ định vị các châu lục; Bắc Mỹ và Nam Mỹ là hai phần của châu Mỹ, với điểm Việt Nam trên nền đường bờ thế giới.",
+    "caption": "Bản đồ định vị các châu lục và đại dương. Châu Mỹ được ghi hai phần Bắc Mỹ và Nam Mỹ để đối chiếu với bài học.",
+    "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+    "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+      "dataAsOf": "2026-11-08",
+      "scope": "Vị trí các châu lục trên thế giới",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "bounds": [
+        -180,
+        180,
+        -90,
+        90
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+    }
+  },
+  {
+    "id": "global-europe-locator",
+    "file": "global-europe-locator.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-europe-locator.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí châu Âu",
+    "alt": "Khung nhìn châu Âu và phần kề cận của châu Á, châu Phi; Đại Tây Dương ở phía tây.",
+    "caption": "Vị trí châu Âu qua đường bờ khái quát và lưới tọa độ.",
+    "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+    "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+      "dataAsOf": "2026-11-08",
+      "scope": "Vị trí châu Âu",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "bounds": [
+        -25,
+        55,
+        30,
+        75
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+    }
+  },
+  {
+    "id": "global-asia-locator",
+    "file": "global-asia-locator.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-asia-locator.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí châu Á",
+    "alt": "Khung nhìn châu Á kéo qua kinh tuyến 180 độ, có điểm Việt Nam ở 108 độ Đông, 14 độ Bắc.",
+    "caption": "Vị trí châu Á qua đường bờ khái quát và lưới tọa độ.",
+    "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+    "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+      "dataAsOf": "2026-11-08",
+      "scope": "Vị trí châu Á",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "bounds": [
+        25,
+        190,
+        -15,
+        80
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+    }
+  },
+  {
+    "id": "global-africa-locator",
+    "file": "global-africa-locator.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-africa-locator.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí châu Phi",
+    "alt": "Châu Phi nằm hai phía Xích đạo, giữa Đại Tây Dương và Ấn Độ Dương.",
+    "caption": "Vị trí châu Phi qua đường bờ khái quát và lưới tọa độ.",
+    "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+    "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+      "dataAsOf": "2026-11-08",
+      "scope": "Vị trí châu Phi",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "bounds": [
+        -25,
+        60,
+        -40,
+        40
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+    }
+  },
+  {
+    "id": "global-north-america-locator",
+    "file": "global-north-america-locator.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-north-america-locator.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí Bắc Mỹ",
+    "alt": "Bắc Mỹ và các đảo lân cận trên nền đường bờ, giữa Thái Bình Dương và Đại Tây Dương.",
+    "caption": "Vị trí Bắc Mỹ qua đường bờ khái quát và lưới tọa độ.",
+    "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+    "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+      "dataAsOf": "2026-11-08",
+      "scope": "Vị trí Bắc Mỹ",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "bounds": [
+        -170,
+        -20,
+        5,
+        85
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+    }
+  },
+  {
+    "id": "global-south-america-locator",
+    "file": "global-south-america-locator.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-south-america-locator.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí Nam Mỹ",
+    "alt": "Nam Mỹ kéo dài về phía nam từ gần Xích đạo, giữa Thái Bình Dương và Đại Tây Dương.",
+    "caption": "Vị trí Nam Mỹ qua đường bờ khái quát và lưới tọa độ.",
+    "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+    "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+      "dataAsOf": "2026-11-08",
+      "scope": "Vị trí Nam Mỹ",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "bounds": [
+        -88,
+        -30,
+        -60,
+        15
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+    }
+  },
+  {
+    "id": "global-oceania-locator",
+    "file": "global-oceania-locator.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-oceania-locator.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí châu Đại Dương",
+    "alt": "Khung nhìn châu Đại Dương có lục địa Ô-xtrây-li-a và các đảo ở tây, nam Thái Bình Dương; lưới đi qua kinh tuyến 180 độ.",
+    "caption": "Vị trí châu Đại Dương qua đường bờ khái quát và lưới tọa độ.",
+    "observation": "Tìm các đường kinh tuyến, vĩ tuyến rồi nhận xét vị trí của châu lục so với các đại dương.",
+    "scientificNote": "Đường bờ khái quát từ Natural Earth 1:110m, không có ranh giới hành chính. Điểm định vị tên trên bản đồ không chỉ phạm vi châu lục. Phép chiếu trụ cách đều vĩ tuyến chuẩn 0° làm biến dạng diện tích và khoảng cách; dùng lưới độ để định vị, không đo theo một tỉ lệ cố định. Dữ liệu lấy ngày 08/11/2026. Khung nhìn chỉ thể hiện phần châu Đại Dương nằm trong 105°Đ–140°T, không bao trùm mọi đảo ở Thái Bình Dương.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chỉ dùng vòng ngoài phần đất liền; cắt khung, chiếu bản đồ, giản lược đường nét và thêm nhãn tiếng Việt. Không sử dụng ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "Equirectangular / Plate carrée, standard parallel 0° (EPSG:4326 coordinates)",
+      "dataAsOf": "2026-11-08",
+      "scope": "Vị trí châu Đại Dương",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "bounds": [
+        105,
+        220,
+        -55,
+        30
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Up; latitude increases upward",
+      "scaleNote": "Graticule in degrees; no fixed distance or area scale"
+    }
+  },
+  {
+    "id": "global-antarctica-locator",
+    "file": "global-antarctica-locator.svg",
+    "src": "/assets/geoeasy/lessons/maps/global-antarctica-locator.svg",
+    "width": 1000,
+    "height": 800,
+    "title": "Vị trí châu Nam Cực",
+    "alt": "Châu Nam Cực nhìn từ cực Nam bằng phép chiếu phương vị cách đều. Vòng ngoài là vĩ tuyến 50 độ Nam, các vòng trong cách nhau 10 độ. Kinh tuyến 0 độ hướng lên trên. Hướng Bắc đi từ cực Nam ra ngoài theo từng kinh tuyến; không có một hướng Bắc duy nhất trên mặt hình. Bờ đất được khái quát, không là rìa băng biển theo mùa.",
+    "caption": "Châu Nam Cực nhìn từ cực Nam với vòng vĩ tuyến và các kinh tuyến.",
+    "observation": "Tìm cực Nam ở tâm hình và vĩ tuyến 60°N. Hướng Bắc đi ra ngoài từ tâm theo mỗi kinh tuyến.",
+    "scientificNote": "Phép chiếu phương vị cách đều cực Nam bảo toàn khoảng cách tính từ tâm cực Nam; hình dạng và diện tích biến dạng khi xa tâm. Vòng ngoài là 50°N. Đường bờ đất liền Natural Earth 1:110m không biểu thị rìa băng biển theo mùa hoặc yêu sách lãnh thổ; không có ranh giới hành chính. Dữ liệu lấy ngày 08/11/2026.",
+    "credit": {
+      "author": "GEOEASY · Natural Earth",
+      "label": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+      "license": "Public Domain; sơ đồ GEOEASY",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "changes": "Chiếu phương vị cách đều cực Nam, giản lược bờ đất, thêm lưới độ và nhãn tiếng Việt; không có ranh giới hành chính."
+    },
+    "kind": "map",
+    "reviewStatus": "in_review",
+    "mapMeta": {
+      "projection": "South polar azimuthal equidistant, center 90°S, central meridian 0°, outer parallel 50°S",
+      "dataAsOf": "2026-11-08",
+      "scope": "Châu Nam Cực; khung phía nam 50°N",
+      "adminLevel": "none",
+      "sources": [
+        {
+          "title": "Natural Earth · ne_110m_land",
+          "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+          "dataUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+          "license": "Public Domain",
+          "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "retrievedAt": "2026-11-08"
+        }
+      ],
+      "simplification": "Douglas–Peucker 0.45 pixel at 1000×800; outer land rings only",
+      "north": "Radially away from the South Pole along each meridian",
+      "scaleNote": "Graticule in degrees; distances from center are equidistant, no fixed map-wide scale bar"
+    }
+  }
+]

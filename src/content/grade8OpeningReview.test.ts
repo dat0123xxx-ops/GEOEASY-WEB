@@ -69,7 +69,8 @@ test('grade6 closing lessons keep averages, historical years and natural-zone li
 test('territory the main lesson distinguishes legal rights and keeps a dated administrative example', () => {
   const lesson = GRADE_LEARNING_CONTENT[8].lessons.find(l => l.lessonId === 'geo8-b01')!;
   const topic = lesson.topics[1];
-  assert.match(topic.readingText, /34 tỉnh, thành phố.*2025/i);
+  assert.match(topic.readingText, /SGK năm 2025.*34 đơn vị hành chính cấp tỉnh/i);
+  assert.match(topic.readingText, /06\/12\/2026.*34 đơn vị cấp tỉnh.*25 tỉnh và 9 thành phố trực thuộc trung ương/i);
   assert.match(topic.readingText, /có chủ quyền đối với nội thuỷ và lãnh hải/i);
   assert.match(topic.readingText, /quyền chủ quyền, quyền tài phán đối với vùng đặc quyền kinh tế và thềm lục địa theo quy định/i);
   assert.ok(topic.sourceIds.includes('sea-law'));

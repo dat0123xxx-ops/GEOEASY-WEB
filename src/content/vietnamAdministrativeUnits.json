@@ -1,0 +1,406 @@
+{
+  "asOf": "2026-12-06",
+  "unitCount": 34,
+  "provinceCount": 25,
+  "cityCount": 9,
+  "sources": {
+    "resolution202": {
+      "title": "Nghị quyết số 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-202-2025-qh15-ve-sap-xep-don-vi-hanh-chinh-cap-tinh-119250612174148722.htm",
+      "effectiveDate": "2025-06-12",
+      "governmentOperationDate": "2025-07-01"
+    },
+    "decision19": {
+      "title": "Quyết định số 19/2025/QĐ-TTg ban hành Bảng danh mục và mã số các đơn vị hành chính Việt Nam",
+      "url": "https://chinhphu.vn/?classid=0&docid=214409&pageid=27160",
+      "effectiveDate": "2025-07-01"
+    },
+    "officialMap": {
+      "title": "Bản đồ hành chính Việt Nam tỷ lệ 1:9.000.000",
+      "url": "https://vnsdi.mae.gov.vn/downloads/hcvn_9tr_2025.pdf"
+    }
+  },
+  "units": [
+    {
+      "code": "01",
+      "name": "Hà Nội",
+      "legalName": "Thành phố Hà Nội",
+      "type": "city",
+      "oldProvinces": [
+        "Hà Nội"
+      ]
+    },
+    {
+      "code": "04",
+      "name": "Cao Bằng",
+      "legalName": "Tỉnh Cao Bằng",
+      "type": "province",
+      "oldProvinces": [
+        "Cao Bằng"
+      ]
+    },
+    {
+      "code": "08",
+      "name": "Tuyên Quang",
+      "legalName": "Tỉnh Tuyên Quang",
+      "type": "province",
+      "oldProvinces": [
+        "Hà Giang",
+        "Tuyên Quang"
+      ]
+    },
+    {
+      "code": "11",
+      "name": "Điện Biên",
+      "legalName": "Tỉnh Điện Biên",
+      "type": "province",
+      "oldProvinces": [
+        "Điện Biên"
+      ]
+    },
+    {
+      "code": "12",
+      "name": "Lai Châu",
+      "legalName": "Tỉnh Lai Châu",
+      "type": "province",
+      "oldProvinces": [
+        "Lai Châu"
+      ]
+    },
+    {
+      "code": "14",
+      "name": "Sơn La",
+      "legalName": "Tỉnh Sơn La",
+      "type": "province",
+      "oldProvinces": [
+        "Sơn La"
+      ]
+    },
+    {
+      "code": "15",
+      "name": "Lào Cai",
+      "legalName": "Tỉnh Lào Cai",
+      "type": "province",
+      "oldProvinces": [
+        "Yên Bái",
+        "Lào Cai"
+      ]
+    },
+    {
+      "code": "19",
+      "name": "Thái Nguyên",
+      "legalName": "Tỉnh Thái Nguyên",
+      "type": "province",
+      "oldProvinces": [
+        "Bắc Kạn",
+        "Thái Nguyên"
+      ]
+    },
+    {
+      "code": "20",
+      "name": "Lạng Sơn",
+      "legalName": "Tỉnh Lạng Sơn",
+      "type": "province",
+      "oldProvinces": [
+        "Lạng Sơn"
+      ]
+    },
+    {
+      "code": "22",
+      "name": "Quảng Ninh",
+      "legalName": "Thành phố Quảng Ninh",
+      "type": "city",
+      "oldProvinces": [
+        "Quảng Ninh"
+      ],
+      "typeChange": {
+        "instrument": "36/2026/QH16",
+        "effectiveDate": "2026-09-01",
+        "preservesEntireExistingArea": true,
+        "textUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-36-2026-qh16-thanh-lap-thanh-pho-quang-ninh-tu-1-9-2026-119260903082603583.htm"
+      }
+    },
+    {
+      "code": "24",
+      "name": "Bắc Ninh",
+      "legalName": "Thành phố Bắc Ninh",
+      "type": "city",
+      "oldProvinces": [
+        "Bắc Giang",
+        "Bắc Ninh"
+      ],
+      "typeChange": {
+        "instrument": "39/2026/QH16",
+        "effectiveDate": "2026-09-20",
+        "preservesEntireExistingArea": true,
+        "textUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-39-2026-qh16-thanh-lap-thanh-pho-bac-ninh-tu-20-9-2026-11926090308214813.htm"
+      }
+    },
+    {
+      "code": "25",
+      "name": "Phú Thọ",
+      "legalName": "Tỉnh Phú Thọ",
+      "type": "province",
+      "oldProvinces": [
+        "Vĩnh Phúc",
+        "Hòa Bình",
+        "Phú Thọ"
+      ]
+    },
+    {
+      "code": "31",
+      "name": "Hải Phòng",
+      "legalName": "Thành phố Hải Phòng",
+      "type": "city",
+      "oldProvinces": [
+        "Hải Dương",
+        "Hải Phòng"
+      ]
+    },
+    {
+      "code": "33",
+      "name": "Hưng Yên",
+      "legalName": "Tỉnh Hưng Yên",
+      "type": "province",
+      "oldProvinces": [
+        "Thái Bình",
+        "Hưng Yên"
+      ]
+    },
+    {
+      "code": "37",
+      "name": "Ninh Bình",
+      "legalName": "Tỉnh Ninh Bình",
+      "type": "province",
+      "oldProvinces": [
+        "Hà Nam",
+        "Nam Định",
+        "Ninh Bình"
+      ]
+    },
+    {
+      "code": "38",
+      "name": "Thanh Hóa",
+      "legalName": "Tỉnh Thanh Hóa",
+      "type": "province",
+      "oldProvinces": [
+        "Thanh Hóa"
+      ]
+    },
+    {
+      "code": "40",
+      "name": "Nghệ An",
+      "legalName": "Tỉnh Nghệ An",
+      "type": "province",
+      "oldProvinces": [
+        "Nghệ An"
+      ]
+    },
+    {
+      "code": "42",
+      "name": "Hà Tĩnh",
+      "legalName": "Tỉnh Hà Tĩnh",
+      "type": "province",
+      "oldProvinces": [
+        "Hà Tĩnh"
+      ]
+    },
+    {
+      "code": "44",
+      "name": "Quảng Trị",
+      "legalName": "Tỉnh Quảng Trị",
+      "type": "province",
+      "oldProvinces": [
+        "Quảng Bình",
+        "Quảng Trị"
+      ]
+    },
+    {
+      "code": "46",
+      "name": "Huế",
+      "legalName": "Thành phố Huế",
+      "type": "city",
+      "oldProvinces": [
+        "Huế"
+      ]
+    },
+    {
+      "code": "48",
+      "name": "Đà Nẵng",
+      "legalName": "Thành phố Đà Nẵng",
+      "type": "city",
+      "oldProvinces": [
+        "Quảng Nam",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "code": "51",
+      "name": "Quảng Ngãi",
+      "legalName": "Tỉnh Quảng Ngãi",
+      "type": "province",
+      "oldProvinces": [
+        "Kon Tum",
+        "Quảng Ngãi"
+      ]
+    },
+    {
+      "code": "52",
+      "name": "Gia Lai",
+      "legalName": "Tỉnh Gia Lai",
+      "type": "province",
+      "oldProvinces": [
+        "Bình Định",
+        "Gia Lai"
+      ]
+    },
+    {
+      "code": "56",
+      "name": "Khánh Hòa",
+      "legalName": "Tỉnh Khánh Hòa",
+      "type": "province",
+      "oldProvinces": [
+        "Ninh Thuận",
+        "Khánh Hòa"
+      ]
+    },
+    {
+      "code": "66",
+      "name": "Đắk Lắk",
+      "legalName": "Tỉnh Đắk Lắk",
+      "type": "province",
+      "oldProvinces": [
+        "Phú Yên",
+        "Đắk Lắk"
+      ]
+    },
+    {
+      "code": "68",
+      "name": "Lâm Đồng",
+      "legalName": "Tỉnh Lâm Đồng",
+      "type": "province",
+      "oldProvinces": [
+        "Đắk Nông",
+        "Bình Thuận",
+        "Lâm Đồng"
+      ]
+    },
+    {
+      "code": "75",
+      "name": "Đồng Nai",
+      "legalName": "Thành phố Đồng Nai",
+      "type": "city",
+      "oldProvinces": [
+        "Bình Phước",
+        "Đồng Nai"
+      ],
+      "typeChange": {
+        "instrument": "30/2026/QH16",
+        "effectiveDate": "2026-04-30",
+        "preservesEntireExistingArea": true,
+        "textUrl": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-so-30-2026-qh16-thanh-lap-thanh-pho-dong-nai-119260430102336551.htm"
+      }
+    },
+    {
+      "code": "79",
+      "name": "Hồ Chí Minh",
+      "legalName": "Thành phố Hồ Chí Minh",
+      "type": "city",
+      "oldProvinces": [
+        "Bình Dương",
+        "Bà Rịa - Vũng Tàu",
+        "Hồ Chí Minh"
+      ]
+    },
+    {
+      "code": "80",
+      "name": "Tây Ninh",
+      "legalName": "Tỉnh Tây Ninh",
+      "type": "province",
+      "oldProvinces": [
+        "Long An",
+        "Tây Ninh"
+      ]
+    },
+    {
+      "code": "82",
+      "name": "Đồng Tháp",
+      "legalName": "Tỉnh Đồng Tháp",
+      "type": "province",
+      "oldProvinces": [
+        "Tiền Giang",
+        "Đồng Tháp"
+      ]
+    },
+    {
+      "code": "86",
+      "name": "Vĩnh Long",
+      "legalName": "Tỉnh Vĩnh Long",
+      "type": "province",
+      "oldProvinces": [
+        "Bến Tre",
+        "Trà Vinh",
+        "Vĩnh Long"
+      ]
+    },
+    {
+      "code": "91",
+      "name": "An Giang",
+      "legalName": "Tỉnh An Giang",
+      "type": "province",
+      "oldProvinces": [
+        "Kiên Giang",
+        "An Giang"
+      ]
+    },
+    {
+      "code": "92",
+      "name": "Cần Thơ",
+      "legalName": "Thành phố Cần Thơ",
+      "type": "city",
+      "oldProvinces": [
+        "Sóc Trăng",
+        "Hậu Giang",
+        "Cần Thơ"
+      ]
+    },
+    {
+      "code": "96",
+      "name": "Cà Mau",
+      "legalName": "Tỉnh Cà Mau",
+      "type": "province",
+      "oldProvinces": [
+        "Bạc Liêu",
+        "Cà Mau"
+      ]
+    }
+  ],
+  "specialZones": [
+    {
+      "name": "Đặc khu Hoàng Sa",
+      "parentCode": "48",
+      "parentLegalName": "Thành phố Đà Nẵng",
+      "instrument": "1659/NQ-UBTVQH15",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1659-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-da-nang-nam-2025-119250616202714604.htm"
+    },
+    {
+      "name": "Đặc khu Trường Sa",
+      "parentCode": "56",
+      "parentLegalName": "Tỉnh Khánh Hòa",
+      "instrument": "1667/NQ-UBTVQH15",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1667-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-khanh-hoa-nam-2025-119250616200424907.htm"
+    }
+  ],
+  "pendingBoundaryChanges": [
+    {
+      "instrument": "62/2026/QH16",
+      "effectiveDate": "2027-01-01",
+      "statusAsOf": "not_yet_effective",
+      "sourceCodes": [
+        "25"
+      ],
+      "destinationCode": "01",
+      "textUrl": "https://xaydungchinhsach.chinhphu.vn/dieu-chinh-dia-gioi-don-vi-hanh-chinh-cap-tinh-cap-xa-119261126224954866.htm"
+    }
+  ]
+}

@@ -16,6 +16,7 @@ import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import frozen from './fixtures/illustrationProtectedInputs.json';
 import type {IllustrationPlacement} from '../content/lessonIllustrations';
 import type {LessonIllustration} from '../types/lessonIllustration';
+import administrativeReview from './fixtures/administrativeContentReview.json';
 
 const root=path.resolve(import.meta.dirname,'../..');
 const figures=registry.figures as LessonIllustration[];
@@ -46,7 +47,7 @@ test('every photograph and original diagram is local, described, attributed and 
       assert(/^https:\/\//.test(figure.credit.url)&&/^https:\/\//.test(figure.credit.licenseUrl),figure.id);
       assert(figure.credit.changes?.trim(),figure.id);
     }else{
-      assert.equal(figure.kind,'diagram');
+      assert(['diagram','map'].includes(figure.kind),figure.id);
       const svg=bytes.toString('utf8');
       assert.match(svg,/<svg\b/);assert.match(svg,/<title[\s>]/);assert.match(svg,/<desc[\s>]/);
       assert.doesNotMatch(svg,/<script\b|<foreignObject\b|\son\w+\s*=|(?:href|src)\s*=\s*["'](?:https?:|javascript:|data:)/i);
@@ -98,6 +99,10 @@ test('figures stay unloaded and unread until the actual section unlocks, then th
   }
 });
 
-test('illustration work preserves every raw lesson, question, SGK hierarchy, academic approval and dependency input',()=>{
-  for(const [file,hash]of Object.entries(frozen))assert.equal(sha(fs.readFileSync(path.join(root,file))),hash,file);
+test('historical illustration inputs retain their hashes and only the separately reviewed bank revision is allowed',()=>{
+  for(const [file,hash]of Object.entries(frozen)){
+    const revision=Object.values(administrativeReview.banks).find(bank=>bank.file===file);
+    if(revision)assert.equal(revision.baseFileSha256,hash,file+': original illustrated input');
+    assert.equal(sha(fs.readFileSync(path.join(root,file))),revision?.currentFileSha256??hash,file);
+  }
 });
