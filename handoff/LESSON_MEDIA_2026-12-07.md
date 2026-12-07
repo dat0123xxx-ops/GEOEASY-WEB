@@ -46,3 +46,9 @@ Giọng đọc tiếp tục dùng phần đang mở; đọc hướng dẫn/câu 
 Hồ sơ tại [evidence/lesson-media-2026-12-07](evidence/lesson-media-2026-12-07). Không đưa rawHTML hoặc transcript có bản quyền vào hồ sơ công khai. Kết quả build/đóng gói, CI và phát hành được thêm khi hoàn tất. Gói tar được chuẩn hóa header để giảm dung lượng mà giữ tên và byte của mọi tệp; không giản lược lại các bản đồ đang có chỉ để thêm hình.
 
 Chưa nghiệm thu phát nhúng/âm thanh/phụ đề trên thiết bị thật hoặc toàn bộ hình–tiếng của từng tập. Giữ trạng thái giáo viên/HS/thiết bị, hiệu chuẩn địa cầu, U109/U110, V1/22of24 và Cloudflare như trước. GitHub chỉ cập nhật `dat0123xxx-ops/GEOEASY-WEB/main`; cùng Site và audience riêng hiện có.
+
+## Phát hành đã xác nhận
+
+Sites **v95**, source `5875e96002b88a7431b883517460f1effb4bc767`, deployment `appgdep_6b16dd6bfa3081919983ed72bd137271`: **succeeded**, cùng URL và quyền riêng của chủ sở hữu. GitHub CI [47865381695](https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47865381695) thành công, gồm frozen install,587tests,typecheck,build,releasecheck và kiểm giọng Việt WASM.
+
+Build sạch218file, gói220file/33.481.186byte; tất cả byte/hash trong gói khớp bản dựng. Ba ngân sách JS gzip9 gồm module thú cưng đều đạt: lớp6 134.095/135.000; Atlat179.839/200.000; địa cầu304.598/325.000byte. Kiểm này không là số đo tải/phát trên thiết bị. Biên nhận [publication.json](evidence/lesson-media-2026-12-07/publication.json) ghi riêng gzip tải lên và tar chuẩn hóa của dịch vụ.

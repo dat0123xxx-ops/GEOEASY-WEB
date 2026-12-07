@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 07/12 — đủ hình cho196bài và video tham khảo, v95
+
+Đã phát hành **Sites v95**, source`5875e96002b88a7431b883517460f1effb4bc767`, native succeeded; GitHub CI47865381695 thành công. Bổ sung52SVG/114vị trí, đủ196bài cóhình; tổng96hình/227vị trí. Tuyển13video NationalGeographic/CrashCourse/NASA/NOAA tại19vị trí/16bài, cóhướngdẫnVI,mứclớp,nguồn vàgiớihạn. Chỉtảitrìnhphátkhiclick, khôngtựphát; đóng/đổibài tháoiframe, gate/audio giữ. GeographyNow chưa bật vì chưađủcăn cứ duyệtđoạn.587tests/typecheck/build/releasecheck/3ngânsách đạt,522tệp ngoài phạmvi giữ. Gói220file/33.481.186byte, build sạch218file. Đọc `handoff/LESSON_MEDIA_2026-12-07.md`/evidence. TiếngAnh/phụđề vàphátvideo trênthiếtbịthật chưa nghiệmthu; khôngtựchốtgiáoviên/HS/V1/U109U110/22of24/hiệuchuẩn/Cloudflare.
+
 ## 06/12 — hành chính hiện hành, mạch kiến thức và bản đồ học tập
 
 Đã phát hành **Sites v94**, source `fb763764a682d63d6e8260bd796a1a253c820e55`, native succeeded; GitHub CI47661007594 thành công. Rà196bài/543đề mục/645nhánh; sửa92bài,148câu dẫn,6câu ôn,26nhiễuMCQ vàlời giải6case; giữID/đápán đúng/SGK. Tên vàloạihình hànhchính đối chiếu06/12/2026:34=25tỉnh9thànhphố, phânbiệt sốliệu2024/địagiới2025; chưaápdụngNQ62hiệulực01/01/2027. Thêm15SVG/28vịtrí/25bài, bảngđốichiếu34tên; nguồn/giấyphép/giới hạn, gate/audio vàfallback.581tests/typecheck/build/releasecheck/3ngân sách đạt;493tệp nguồn/tàinguyên ngoài phạmvi giữ. Build sạch165file, gói167file/33.436.828byte. Đọc `handoff/ADMIN_CONTENT_MAPS_2026-12-06.md` vàevidence. Giáoviên/HS/thiếtbị/hiệuchuẩn/Cloudflare/V1/U109U110/22of24 giữtrạngthái thực tế, không tựchốt.

@@ -1,5 +1,9 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 07/12 — đủ hình cho196bài và video tham khảo, v95
+
+Đã phát hành **Sites v95**, source`5875e96002b88a7431b883517460f1effb4bc767`, native succeeded; GitHub CI47865381695 thành công. Bổ sung52SVG/114vị trí, đủ196bài cóhình; tổng96hình/227vị trí. Tuyển13video NationalGeographic/CrashCourse/NASA/NOAA tại19vị trí/16bài, cóhướngdẫnVI,mứclớp,nguồn vàgiớihạn. Chỉtảitrìnhphátkhiclick, khôngtựphát; đóng/đổibài tháoiframe, gate/audio giữ. GeographyNow chưa bật vì chưađủcăn cứ duyệtđoạn.587tests/typecheck/build/releasecheck/3ngânsách đạt,522tệp ngoài phạmvi giữ. Gói220file/33.481.186byte, build sạch218file. Đọc `handoff/LESSON_MEDIA_2026-12-07.md`/evidence. TiếngAnh/phụđề vàphátvideo trênthiếtbịthật chưa nghiệmthu; khôngtựchốtgiáoviên/HS/V1/U109U110/22of24/hiệuchuẩn/Cloudflare.
+
 ## 06/12 — đợt rà nội dung và bản đồ đã phát hành v94
 
 Đã rà196bài, sửa92bài/148câu dẫn và bổsung15bản đồ cónguồn tại28vị trí; xem [báo cáo](ADMIN_CONTENT_MAPS_2026-12-06.md).581tests/typecheck/build/CI/native succeeded. Tiếp nghiệmthu nội dung/thiếtbị theo phiếu cũ; không cộng thêm mốc nghiệmthu từ kiểm tựđộng. Phải rà cậpnhật HàNội–PhúThọ khi NQ62 cóhiệulực01/01/2027, đốichiếu geometry/source trước khi đổi. GitHubchỉGEOEASY-WEB/main, Cloudflarelivechưaxácnhận.

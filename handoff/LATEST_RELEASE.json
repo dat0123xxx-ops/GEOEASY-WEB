@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-06",
-  "timezone": "Asia/Bangkok",
-  "update": "Rà hành chính sau sắp xếp, mạch kiến thức/câu hỏi và bổ sung15bản đồ học tập",
-  "siteVersion": 94,
+  "date": "2026-12-07",
+  "timezone": "Asia/Saigon",
+  "update": "Đủ hình minh họa cho196bài và bổ sung13video tham khảo có hướng dẫn tiếng Việt",
+  "siteVersion": 95,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_6511a3cd35508191864ddbb5df628a03",
-  "deploymentId": "appgdep_6b15713ddbd8819183af106417eb2f26",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8bcdc112e2f4819184b99c20327e45a8",
+  "deploymentId": "appgdep_6b16dd6bfa3081919983ed72bd137271",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "fb763764a682d63d6e8260bd796a1a253c820e55",
-  "archiveSha256": "8bff076e0a7c60be368b677ac863d53bc9140b4ba9cae5954114249ac1c51feb",
-  "siteArchiveContentHash": "sha256:13a4e7ceafd32b88a640bf99afc48569c4609eaea85fc00835960d313fd344ab",
+  "sourceCommit": "5875e96002b88a7431b883517460f1effb4bc767",
+  "archiveSha256": "1e0548b7cb088c407fcba59d61d50d26b54d05f0a0d8945fcff480469787f9e9",
+  "siteArchiveContentHash": "sha256:5d676d1b913f3b2419d3562f0c2c4e100e793feeb5607046acd8d00c51835096",
   "includes": [
+    "v95: bổ sung52SVG gốc và114vị trí, đủ196/196bài cóhình; tổng96hình/227vị trí. Thêm13video National Geographic/CrashCourse/NASA/NOAA tại19vị trí/16bài, hướng dẫnVI và mức lớp; chỉtảitrìnhphátkhiclick, khôngtựphát, gate/audio giữ. Geography Now chưa bật vì chưađủbằngchứng duyệt.587tests/typecheck/build/budgets/CI đạt;native succeeded.522tệp ngoài phạmvi giữ; chưanghiệmthuAV/phụđề/thiếtbị/giáoviên.",
     "v94: rà196bài/543đề mục/645nhánh; sửa92bài và148câu dẫn,6câu ôn/26nhiễuMCQ/lời giải6case, giữđápán đúng/ID/SGK. Địa danh hiện hành06Dec2026,34=25tỉnh9TP, phânbiệt2024/2025 và chưaápdụngNQ62hiệulực2027. Thêm15SVG/28vịtrí/25bài, bảngđốichiếu34tên, nguồn/giấyphép/gate/audio.581tests/typecheck/build/budgets/CI đạt, native succeeded.493tệp ngoài phạmvi giữ; chưanghiệmthuGV/thiếtbị/Cloudflare.",
     "v93: rà đủ9mô hình/33bài/42links; sửa Sunlight, globe tap/tween active-time, readiness/error/globalplay, camera resize0/pendingfit, visiblepicking, reusable slabgeometry, cached water/dynamicfrustum vàclock/status/a11y.574tests/typecheck/build/budgets/CI đạt; native succeeded.298tệp học liệu/assets/math/Storage giữ, không đổi GLB/hiệu chuẩn; visual/GPU/device acceptance cònchờ.",
     "v92: rà 196 bài; thêm 21 ảnh thật có giấy phép và 8 SVG gốc tại 85 vị trí trong 68 bài. Hình, chú thích/quan sát và audio sau gate, giữ đúng địa điểm và heading SGK; có alt/lazy/kích thước/fallback/xem lớn/ghi công. 544 tests/typecheck/build/budgets/CI đạt; native succeeded. Giữ mọi bank/câu hỏi/nguồn/revision/tiến độ/3D/mèo; chưa nghiệm thu giáo viên/thiết bị/Cloudflare.",
@@ -105,25 +106,25 @@
   ],
   "access": "owner_only_unchanged",
   "verification": {
-    "date": "2026-12-06",
-    "sourceCommit": "fb763764a682d63d6e8260bd796a1a253c820e55",
-    "testsPassed": 581,
+    "date": "2026-12-07",
+    "sourceCommit": "5875e96002b88a7431b883517460f1effb4bc767",
+    "testsPassed": 587,
     "testsFailed": 0,
-    "newTests": 7,
+    "newTests": 6,
     "typecheck": "passed",
     "productionBuild": "clean committed source; release.json verified",
-    "releaseManifestFilesVerified": 165,
-    "archiveFileHashesVerified": 167,
+    "releaseManifestFilesVerified": 218,
+    "archiveFileHashesVerified": 220,
     "githubCi": {
-      "runId": 47661007594,
-      "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47661007594",
+      "runId": 47865381695,
+      "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47865381695",
       "jobs": [
         {
-          "id": 146118299362,
+          "id": 146790177141,
           "name": "quality",
           "status": "completed",
           "conclusion": "success",
-          "run_id": 47661007594,
+          "run_id": 47865381695,
           "logs_url": null,
           "steps": [
             {
@@ -223,18 +224,18 @@
     "budgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 134097,
+        "gzip9Bytes": 134095,
         "budget": 135000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-Bi-D-BgS.js",
-          "assets/index-B8tNRhQu.js",
+          "assets/RoamingMascot-CrOidv7o.js",
+          "assets/index-CbGzNaHX.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/GradePage-BfFrzk1x.js",
+          "assets/GradePage-d9YLjL09.js",
           "assets/textbookCurriculumPath-efGxVllO.js",
-          "assets/lessonThreeDLinks-hdXqPZC9.js",
+          "assets/lessonThreeDLinks-DrCAu9a-.js",
           "assets/orographicNavigation--4frUIly.js",
           "assets/waterNavigation-CclNuFZm.js",
           "assets/terrainNavigation-Bw13wj85.js",
@@ -249,16 +250,16 @@
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 179841,
+        "gzip9Bytes": 179839,
         "budget": 200000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-Bi-D-BgS.js",
-          "assets/index-B8tNRhQu.js",
+          "assets/RoamingMascot-CrOidv7o.js",
+          "assets/index-CbGzNaHX.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/G01MapPage-CkuW6bH5.js",
+          "assets/G01MapPage-CooXp907.js",
           "assets/info-4Vdi1hTs.js",
           "assets/check-DxrzaMWo.js",
           "assets/search-ir_MjBkM.js",
@@ -268,22 +269,22 @@
           "assets/rotate-ccw-BrpjSOGD.js",
           "assets/mountain-DDaWZT5G.js",
           "assets/map-pin-1tcnpNaw.js",
-          "assets/LearningUpdate-DKIb9p0c.js",
+          "assets/LearningUpdate-CCxy8H37.js",
           "assets/book-open-Bc3k5g-Y.js"
         ]
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 304601,
+        "gzip9Bytes": 304598,
         "budget": 325000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-Bi-D-BgS.js",
-          "assets/index-B8tNRhQu.js",
+          "assets/RoamingMascot-CrOidv7o.js",
+          "assets/index-CbGzNaHX.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/EarthExplorePage-bEMPD9qn.js",
+          "assets/EarthExplorePage-eRDcCqz9.js",
           "assets/layers-ECRcasFo.js",
           "assets/book-open-Bc3k5g-Y.js",
           "assets/globe-BSscWORi.js",
@@ -340,8 +341,8 @@
     "inlineIllustrationPlacements": 85,
     "lessonsWithInlineIllustrations": 68
   },
-  "nextDevelopmentUpdate": "Nghiệm thu điều khiển/hiển thị 3D trên thiết bị, cùng học thuật và kết nối Cloudflare theo kế hoạch; không tự chốt nghiệm thu từ CPU tests.",
-  "notes": "Dated administrative and semantic content review across196lessons;92changed. Add15licensed/generalizedSVGmaps at28positions/25lessons. Oldstats retainyear/scope, correctanswerIDs andSGKhierarchy unchanged. Teacher/device/calibration/V1/U109U110/22of24 remain pending as recorded.",
+  "nextDevelopmentUpdate": "Nghiệm thu hình/video trên thiết bị thật và duyệt nội dung theo vai trò giáo viên; Geography Now cần căn cứ chọn đoạn trước khi bật. Giữ kế hoạch U109/U110/V1 và rà thay đổi hành chính có hiệu lực01/01/2027.",
+  "notes": "All196lessons now have an inline illustration. Reference videos are optional source-reviewed material, not publisher/teacher certification. User action loads privacy-player without autoplay; English audio/available captions depend on external platform. Rawknowledge/questions/storage/models/baseline/currentadminmaps preserved. Real AV/device/teacher acceptance remains pending.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -2319,5 +2320,241 @@
     },
     "teacherAcceptance": "in_review",
     "browserDeviceAcceptance": "pending"
+  },
+  "previousAdministrativeContentVerification": {
+    "date": "2026-12-06",
+    "sourceCommit": "fb763764a682d63d6e8260bd796a1a253c820e55",
+    "testsPassed": 581,
+    "testsFailed": 0,
+    "newTests": 7,
+    "typecheck": "passed",
+    "productionBuild": "clean committed source; release.json verified",
+    "releaseManifestFilesVerified": 165,
+    "archiveFileHashesVerified": 167,
+    "githubCi": {
+      "runId": 47661007594,
+      "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47661007594",
+      "jobs": [
+        {
+          "id": 146118299362,
+          "name": "quality",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 47661007594,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Run pnpm run typecheck",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Run pnpm run build",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Run pnpm run release:check",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "Run node scripts/validate-vietnamese-voice.cjs",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 20
+            },
+            {
+              "name": "Post Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23
+            }
+          ]
+        }
+      ]
+    },
+    "budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 134097,
+        "budget": 135000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Bi-D-BgS.js",
+          "assets/index-B8tNRhQu.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/GradePage-BfFrzk1x.js",
+          "assets/textbookCurriculumPath-efGxVllO.js",
+          "assets/lessonThreeDLinks-hdXqPZC9.js",
+          "assets/orographicNavigation--4frUIly.js",
+          "assets/waterNavigation-CclNuFZm.js",
+          "assets/terrainNavigation-Bw13wj85.js",
+          "assets/solarNavigation-DBojZYFc.js",
+          "assets/earthSystems-FP9wGNJh.js",
+          "assets/contentIndex-Du4bQUvu.js",
+          "assets/globe-BSscWORi.js",
+          "assets/GradeNoticeBanner-C5rIC51Y.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/search-ir_MjBkM.js"
+        ]
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 179841,
+        "budget": 200000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Bi-D-BgS.js",
+          "assets/index-B8tNRhQu.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/G01MapPage-CkuW6bH5.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/check-DxrzaMWo.js",
+          "assets/search-ir_MjBkM.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/mountain-DDaWZT5G.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/LearningUpdate-DKIb9p0c.js",
+          "assets/book-open-Bc3k5g-Y.js"
+        ]
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 304601,
+        "budget": 325000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Bi-D-BgS.js",
+          "assets/index-B8tNRhQu.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/EarthExplorePage-bEMPD9qn.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/book-open-Bc3k5g-Y.js",
+          "assets/globe-BSscWORi.js",
+          "assets/ModelPlaybackBar-DfH209rx.js",
+          "assets/play-Bo4apCe_.js",
+          "assets/pause-IQ7jSFfL.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/chevron-up-DuT4q4FI.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/earthSceneInteractions-D8aOlfV4.js",
+          "assets/OrbitControls-B6guj3dB.js"
+        ]
+      }
+    ],
+    "nativeDeploymentStatus": "succeeded",
+    "browserDeviceReview": "pending",
+    "cloudflareLive": "unconfirmed"
+  },
+  "lessonMedia": {
+    "date": "2026-12-07",
+    "report": "handoff/LESSON_MEDIA_2026-12-07.md",
+    "evidence": "handoff/evidence/lesson-media-2026-12-07",
+    "illustratedLessons": 196,
+    "previouslyMissingLessonsCompleted": 114,
+    "newOriginalSVG": 52,
+    "totalFigures": 96,
+    "totalFigurePlacements": 227,
+    "videos": 13,
+    "videoPlacements": 19,
+    "videoLessons": 16,
+    "publishers": [
+      "National Geographic",
+      "CrashCourse",
+      "NASA Space Place",
+      "NOAA SciJinks"
+    ],
+    "geographyNowStatus": "reviewed candidates; not active, insufficient suitability/segment evidence",
+    "videoLanguage": "English, original Vietnamese guidance",
+    "rawLessonBanksUnchanged": true,
+    "questionAndGateRevisionsUnchanged": true,
+    "prior44FiguresAnd113PlacementsUnchanged": true,
+    "mediaUpdatedLessonModels": 123,
+    "preservedOtherModelDates": 73,
+    "protectedFiles": 522,
+    "protectedCriticalInputs": 156,
+    "videoAVTeacherDeviceAcceptance": "pending",
+    "archive": {
+      "archiveSha256": "1e0548b7cb088c407fcba59d61d50d26b54d05f0a0d8945fcff480469787f9e9",
+      "sizeBytes": 33481186,
+      "fileCount": 220
+    }
   }
 }

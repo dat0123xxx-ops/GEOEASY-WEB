@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Saigon",
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "siteVersion": 95,
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_8bcdc112e2f4819184b99c20327e45a8",
+  "deploymentId": "appgdep_6b16dd6bfa3081919983ed72bd137271",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "sourceCommit": "5875e96002b88a7431b883517460f1effb4bc767",
+  "sourceOfTruth": "dat0123xxx-ops/GEOEASY-WEB/main",
+  "access": "owner_only_unchanged",
+  "nativeArchive": {
+    "contentHash": "sha256:5d676d1b913f3b2419d3562f0c2c4e100e793feeb5607046acd8d00c51835096",
+    "sizeBytes": 42885120,
+    "fileCount": 220
+  },
+  "githubCi": {
+    "runId": 47865381695,
+    "url": "https://github.com/dat0123xxx-ops/GEOEASY-WEB/actions/runs/47865381695",
+    "jobs": [
+      {
+        "id": 146790177141,
+        "name": "quality",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 47865381695,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run pnpm run typecheck",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run pnpm test",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run pnpm run build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run pnpm run release:check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run node scripts/validate-vietnamese-voice.cjs",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 22
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 23
+          }
+        ]
+      }
+    ]
+  },
+  "testsPassed": 587,
+  "typecheck": "passed",
+  "releaseCheck": "clean source passed",
+  "liveVideoPlayback": "not_verified",
+  "vietnameseCaptions": "not_verified_or_promised",
+  "teacherAcceptance": "in_review",
+  "browserDeviceAcceptance": "pending",
+  "cloudflareLive": "unconfirmed",
+  "uploadedArchive": {
+    "archiveSha256": "1e0548b7cb088c407fcba59d61d50d26b54d05f0a0d8945fcff480469787f9e9",
+    "sizeBytes": 33481186,
+    "fileCount": 220
+  },
+  "releaseManifestFilesVerified": 218,
+  "budgets": [
+    {
+      "route": "/lop/6",
+      "gzip9Bytes": 134095,
+      "budget": 135000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/RoamingMascot-CrOidv7o.js",
+        "assets/index-CbGzNaHX.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/curriculumData-ConksIC2.js",
+        "assets/GradePage-d9YLjL09.js",
+        "assets/textbookCurriculumPath-efGxVllO.js",
+        "assets/lessonThreeDLinks-DrCAu9a-.js",
+        "assets/orographicNavigation--4frUIly.js",
+        "assets/waterNavigation-CclNuFZm.js",
+        "assets/terrainNavigation-Bw13wj85.js",
+        "assets/solarNavigation-DBojZYFc.js",
+        "assets/earthSystems-FP9wGNJh.js",
+        "assets/contentIndex-Du4bQUvu.js",
+        "assets/globe-BSscWORi.js",
+        "assets/GradeNoticeBanner-C5rIC51Y.js",
+        "assets/triangle-alert-C8wlVtuu.js",
+        "assets/search-ir_MjBkM.js"
+      ]
+    },
+    {
+      "route": "/atlat/g01",
+      "gzip9Bytes": 179839,
+      "budget": 200000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/RoamingMascot-CrOidv7o.js",
+        "assets/index-CbGzNaHX.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/curriculumData-ConksIC2.js",
+        "assets/G01MapPage-CooXp907.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/check-DxrzaMWo.js",
+        "assets/search-ir_MjBkM.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/mountain-DDaWZT5G.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/LearningUpdate-CCxy8H37.js",
+        "assets/book-open-Bc3k5g-Y.js"
+      ]
+    },
+    {
+      "route": "/trai-dat-3d",
+      "gzip9Bytes": 304598,
+      "budget": 325000,
+      "withinBudget": true,
+      "jsFiles": [
+        "assets/RoamingMascot-CrOidv7o.js",
+        "assets/index-CbGzNaHX.js",
+        "assets/createLucideIcon-kETPr3HV.js",
+        "assets/jsx-runtime-DyZJNswf.js",
+        "assets/curriculumData-ConksIC2.js",
+        "assets/EarthExplorePage-eRDcCqz9.js",
+        "assets/layers-ECRcasFo.js",
+        "assets/book-open-Bc3k5g-Y.js",
+        "assets/globe-BSscWORi.js",
+        "assets/ModelPlaybackBar-DfH209rx.js",
+        "assets/play-Bo4apCe_.js",
+        "assets/pause-IQ7jSFfL.js",
+        "assets/circle-question-mark-DDGPJ3AO.js",
+        "assets/chevron-up-DuT4q4FI.js",
+        "assets/triangle-alert-C8wlVtuu.js",
+        "assets/map-pin-1tcnpNaw.js",
+        "assets/info-4Vdi1hTs.js",
+        "assets/minimize-2-B2k-1Ssm.js",
+        "assets/rotate-ccw-BrpjSOGD.js",
+        "assets/earthSceneInteractions-D8aOlfV4.js",
+        "assets/OrbitControls-B6guj3dB.js"
+      ]
+    }
+  ]
+}
