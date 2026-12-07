@@ -1,0 +1,109 @@
+{
+  "videos": [
+    {
+      "language": "en",
+      "minGrade": 6,
+      "reviewedAt": "2026-12-07",
+      "reviewStatus": "in_review",
+      "id": "nasa-greenhouse",
+      "youtubeId": "SN5-DnOHQmE",
+      "title": "What Is the Greenhouse Effect?",
+      "channelTitle": "NASA Space Place",
+      "channelUrl": "https://www.youtube.com/@NASASpacePlace",
+      "reviewScope": "Đã đọc transcript trên NASA Science, xác nhận liên kết video do NASA nhúng và đối chiếu khái niệm với bài học. Chưa nghiệm thu phát video trên thiết bị thật.",
+      "summary": [
+        "Khí nhà kính hấp thụ và phát lại bức xạ nhiệt, góp phần giữ Trái Đất ấm.",
+        "Đốt nhiên liệu hoá thạch làm tăng CO₂; sự gia tăng khí nhà kính có thể làm Trái Đất nóng lên."
+      ],
+      "observationQuestions": [
+        "Hiệu ứng nhà kính tự nhiên có vai trò gì đối với sự sống?",
+        "Vì sao đốt thêm than, dầu có thể làm thay đổi cân bằng nhiệt?"
+      ],
+      "contextNote": "So sánh nhà kính chỉ giúp hình dung giữ nhiệt. Khí quyển hấp thụ và phát lại bức xạ hồng ngoại; cơ chế này khác việc ngăn trao đổi không khí trong nhà kính.",
+      "evidence": [
+        {
+          "title": "NASA Science: video và transcript chính thức",
+          "url": "https://science.nasa.gov/kids/videos/video-what-is-the-greenhouse-effect/"
+        },
+        {
+          "title": "Video do NASA Science liên kết trực tiếp",
+          "url": "https://www.youtube.com/watch?v=SN5-DnOHQmE"
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "minGrade": 6,
+      "reviewedAt": "2026-12-07",
+      "reviewStatus": "in_review",
+      "id": "noaa-tides",
+      "youtubeId": "tcGEjzt_4is",
+      "title": "What Causes Tides?",
+      "channelTitle": "NOAA SciJinks",
+      "channelUrl": "https://www.youtube.com/@scijinks",
+      "reviewScope": "Đã đọc bài giải thích K–12 của NOAA/NESDIS, xác nhận video được trang chính thức nhúng và đối chiếu cơ chế triều với bài học. Chưa kiểm trực tiếp toàn bộ âm thanh, hình ảnh.",
+      "summary": [
+        "Chênh lệch sức hút của Mặt Trăng giữa các phần Trái Đất tạo lực sinh triều.",
+        "Mặt Trời, hình dạng bờ và đáy biển cũng ảnh hưởng đến thuỷ triều thực tế."
+      ],
+      "observationQuestions": [
+        "Vì sao mô hình vẽ nước phình ở cả phía gần và phía xa Mặt Trăng?",
+        "Vì sao không thể dùng mô hình này để biết chính xác giờ triều của một bãi biển?"
+      ],
+      "contextNote": "Hai chỗ phình là mô hình lý tưởng, không phải hình dạng mực nước thật. Không phải mọi nơi đều có hai lần nước lên và hai lần nước xuống mỗi ngày; thời gian, mực nước cần bảng triều địa phương.",
+      "evidence": [
+        {
+          "title": "NOAA/NESDIS: giải thích, giới hạn mô hình và video chính thức; Grades 5–8",
+          "url": "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides"
+        },
+        {
+          "title": "NOAA: triều và ảnh hưởng của bờ biển, đáy biển",
+          "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tides"
+        },
+        {
+          "title": "Video do NOAA/NESDIS liên kết trực tiếp",
+          "url": "https://www.youtube.com/watch?v=tcGEjzt_4is"
+        }
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "lessonId": "geo6-b17",
+      "sectionId": "geo6-b17-sgk-3",
+      "videoId": "nasa-greenhouse",
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-climate",
+        "g6-climate-evidence"
+      ]
+    },
+    {
+      "lessonId": "geo10-b09",
+      "sectionId": "geo10-b09-sgk-2",
+      "videoId": "nasa-greenhouse",
+      "sourceIds": [
+        "g10-sgk-u40",
+        "g10-weather"
+      ]
+    },
+    {
+      "lessonId": "geo6-b21",
+      "sectionId": "geo6-b21-sgk-3",
+      "videoId": "noaa-tides",
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-noaa-tides"
+      ]
+    },
+    {
+      "lessonId": "geo10-b12",
+      "sectionId": "geo10-b12-sgk-2",
+      "videoId": "noaa-tides",
+      "sourceIds": [
+        "g10-sgk-u40",
+        "g10-noaa-tides-u40"
+      ]
+    }
+  ]
+}

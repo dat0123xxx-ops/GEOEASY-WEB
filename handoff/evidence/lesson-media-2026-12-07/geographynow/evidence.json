@@ -1,0 +1,115 @@
+{
+  "asOf": "2026-12-07",
+  "scope": "Research only. No application edits, video/thumbnail/frame downloads, browser/player or full audiovisual QA.",
+  "geographyNowStudentVideosEnabled": 0,
+  "activeBackupVideos": 2,
+  "channelUrl": "https://www.youtube.com/@GeographyNow",
+  "channelIdEvidence": "UCmmPgObSUPw1HL2lq6H4ffA from indexing services; official indexed watch results identify Geography Now as verified for Brazil, South Africa and Japan.",
+  "sources": [
+    {
+      "title": "Official Brazil episode metadata",
+      "url": "https://www.youtube.com/watch?v=JFfcD-SkqIc"
+    },
+    {
+      "title": "Official South Africa episode metadata",
+      "url": "https://www.youtube.com/watch?v=tP6G2wDrUUU"
+    },
+    {
+      "title": "Official Japan episode metadata",
+      "url": "https://www.youtube.com/watch?v=j3XpfBChLyk"
+    },
+    {
+      "title": "English/Japanese subtitle mirror used to flag Japan opening (not official academic source)",
+      "url": "https://filmot.com/sidebyside/j3XpfBChLyk/en/ja/English/Japanese/Geography%2BNow%21%2BJapan"
+    },
+    {
+      "title": "Brazil AI summary explicitly identifies itself as AI-generated; not used as original transcript or timestamp proof",
+      "url": "https://videohighlight.com/v/JFfcD-SkqIc?language=en"
+    },
+    {
+      "title": "French public education resource uses correct Australia ID; not evidence of full current academic suitability",
+      "url": "https://dane.ac-nancy-metz.fr/wp-content/uploads/2020/New_horizons_HYBRIDE1.pdf"
+    },
+    {
+      "title": "NASA primary transcript and direct video link; page date2025 is not treated as YouTube upload date",
+      "url": "https://science.nasa.gov/kids/videos/video-what-is-the-greenhouse-effect/"
+    },
+    {
+      "title": "NOAA primary article and direct embed; publication date2025 is not treated as YouTube upload date",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides"
+    },
+    {
+      "title": "NOAA educational scope explicitly states middle/high school",
+      "url": "https://www.youtube.com/channel/UChP0D2wQINLxDPIXSRlLVBw"
+    }
+  ],
+  "decisions": [
+    "No country-video clip start/end values invented from AI summaries.",
+    "No Vietnamese captions availability claim.",
+    "Do not equate a publisher educational label with whole-video age/academic approval.",
+    "NASA greenhouse: full primary transcript read; greenhouse-building comparison gets a radiation/air-exchange caveat.",
+    "NOAA tides: primary article contains model limitations, timing differences and official embedded ID; full audiovisual inspection remains pending.",
+    "NOAA WhyDoesWindBlow -s7zOubwXmc researched but not added: primary page uses diffusion analogy for bulk-flow wind, requiring further correction/segment review."
+  ],
+  "networkLimit": "Executor YouTube oEmbed public requests all returned tunnel403; web tool official indexed metadata/pages worked partially. No bypass attempted.",
+  "candidates": [
+    {
+      "title": "Geography Now! Brazil",
+      "youtubeId": "JFfcD-SkqIc",
+      "publishedAt": "2015-08-15",
+      "officialUrl": "https://www.youtube.com/watch?v=JFfcD-SkqIc",
+      "officialMetadataEvidence": "YouTube indexed result lists author Geography Now, Verified, title and publication date.",
+      "suggestedLessonId": "geo11-b08",
+      "status": "pending_transcript_and_teacher_AV_review",
+      "reason": "Only accessible timed content page is an AI-generated summary, not a transcript. It makes an unsupported species-richness assertion; do not ascribe that assertion to the actual video without checking its original audio. Cultural/ethnic jokes and dated demographic data need full review. No invented start/end timestamps."
+    },
+    {
+      "title": "Geography Now! SOUTH AFRICA",
+      "youtubeId": "tP6G2wDrUUU",
+      "publishedAt": "2021-03-17",
+      "officialUrl": "https://www.youtube.com/watch?v=tP6G2wDrUUU",
+      "officialMetadataEvidence": "YouTube indexed result lists author Geography Now, Verified, title/date; description refers to fynbos.",
+      "suggestedLessonId": "geo11-b30",
+      "status": "pending_transcript_and_teacher_AV_review",
+      "reason": "Metadata supports publisher/topic, not a full content or age-suitability check. No accessible verified transcript/time-bounded physical-geography segment."
+    },
+    {
+      "title": "Geography Now! Japan",
+      "youtubeId": "j3XpfBChLyk",
+      "publishedAt": "2017-10-20",
+      "officialUrl": "https://www.youtube.com/watch?v=j3XpfBChLyk",
+      "officialMetadataEvidence": "YouTube indexed result lists verified author and date; English caption mirror inspected.",
+      "suggestedLessonId": "geo11-b23",
+      "status": "exclude_full_episode_from_student_catalogue",
+      "reason": "Caption mirror begins with stereotypes and an ambiguous adult innuendo. Physical-geography-only segment not independently verified/timed; do not embed full episode for pupils."
+    },
+    {
+      "title": "Geography Now! UNITED STATES OF AMERICA",
+      "youtubeId": "Xp_TGilL9Sk",
+      "publishedAt": "2023-07-04",
+      "officialUrl": "https://www.youtube.com/watch?v=Xp_TGilL9Sk",
+      "officialMetadataEvidence": "Official YouTube watch title resolves; publication date cross-checked through secondary programme listing.",
+      "suggestedLessonId": "geo11-b18",
+      "status": "pending_transcript_and_teacher_AV_review",
+      "reason": "Long country/culture/political episode. Full audio/visual review and a verified short physical-geography segment are unavailable. Do not treat current demographics or political framing as textbook facts."
+    },
+    {
+      "title": "Geography Now! China",
+      "youtubeId": "lzAESaVqix0",
+      "officialUrl": "https://www.youtube.com/watch?v=lzAESaVqix0",
+      "officialMetadataEvidence": "ID linked by episode-index/summary pages; official watch page inaccessible in this audit.",
+      "suggestedLessonId": "geo11-b26",
+      "status": "exclude_pending_direct_primary_and_AV_review",
+      "reason": "Political/disputed-boundary maps and outdated demographics require stronger review. No direct verified current episode metadata or original transcript."
+    },
+    {
+      "title": "Geography Now! Australia",
+      "youtubeId": "ynHIlx5RgtI",
+      "officialUrl": "https://www.youtube.com/watch?v=ynHIlx5RgtI",
+      "officialMetadataEvidence": "Correct ID cross-checked in multiple school/government educational link lists. A separate World Oregon PDF appears to mistype g as q.",
+      "suggestedLessonId": "geo11-b29",
+      "status": "pending_direct_official_metadata_and_AV_review",
+      "reason": "Do not use the unresolving typo ynHIlx5RqtI. Exact official upload date and original transcript were not verified; current statistics and political geography cannot be certified."
+    }
+  ]
+}

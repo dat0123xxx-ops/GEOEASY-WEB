@@ -176,6 +176,24 @@
   .ge-lesson-map-table-scroll { min-width: 0; max-width: 100%; overflow-x: auto; }
   .ge-lesson-map-table-scroll table { width: 100%; min-width: 420px; border-collapse: collapse; }
   .ge-lesson-map-table-scroll th, .ge-lesson-map-table-scroll td { padding: 8px; border: 1px solid var(--color-border); text-align: left; vertical-align: top; }
+  .ge-lesson-videos { display: grid; gap: 20px; min-width: 0; margin-block: 24px; }
+  .ge-lesson-video { display: grid; gap: 12px; min-width: 0; padding: 20px; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); font-size: 1rem; line-height: 1.75; overflow-wrap: anywhere; }
+  .ge-lesson-video p { margin: 0; }
+  .ge-lesson-video-title { color: var(--color-heading); font-size: 1.125rem; }
+  .ge-lesson-video-label { color: var(--color-heading); font-weight: 650; }
+  .ge-lesson-video-meta, .ge-lesson-video-context { color: var(--color-muted); font-size: max(14px, var(--ge-text-small)); }
+  .ge-lesson-video ul, .ge-lesson-video ol { margin: 0; padding-inline-start: 24px; }
+  .ge-lesson-video ul { list-style: disc; }
+  .ge-lesson-video ol { list-style: decimal; }
+  .ge-lesson-video-player { width: 100%; aspect-ratio: 16 / 9; min-width: 0; background: #1c1d1b; }
+  .ge-lesson-video-player iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .ge-lesson-video-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .ge-lesson-video-control { display: inline-flex; align-items: center; justify-content: center; min-height: var(--ge-touch-target); padding: 9px 14px; border: 1px solid var(--color-border); border-radius: var(--ge-radius-control); background: var(--color-bg); color: var(--color-heading); font-size: 1rem; font-weight: 650; text-align: center; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .ge-lesson-video-control:disabled { opacity: .6; cursor: default; }
+  .ge-lesson-video-control:focus-visible, .ge-lesson-video-sources summary:focus-visible { outline: 2px solid var(--color-action); outline-offset: 3px; }
+  .ge-lesson-video-sources summary { display: list-item; min-height: var(--ge-touch-target); padding-block: 8px; color: var(--color-heading); font-size: max(14px, var(--ge-text-small)); cursor: pointer; }
+  .ge-lesson-video-sources[open] > * + * { margin-top: 10px; }
+  .ge-lesson-video-sources a { color: var(--color-heading); text-decoration: underline; text-underline-offset: 3px; }
 
   @media (min-width: 768px) {
     .ge-lesson-illustrations[data-multiple="true"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }

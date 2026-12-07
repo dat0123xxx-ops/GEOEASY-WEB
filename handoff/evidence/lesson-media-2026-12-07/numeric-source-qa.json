@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-07",
+  "status": "pass",
+  "reviewerTask": "numeric_source_qa",
+  "newAssets": 52,
+  "curatedPlacementsValidated": 114,
+  "photoMapReuseReviewed": 14,
+  "sourceIdsAtExactNode": "pass",
+  "checks": {
+    "highAgriculturePies": {
+      "source": "grade12.json geo12-b15 Bảng15",
+      "values": [
+        [
+          675.4,
+          22.8,
+          177.8
+        ],
+        [
+          2056.4,
+          81.7,
+          624.7
+        ]
+      ],
+      "totals": [
+        876,
+        2762.8
+      ],
+      "svgRadii": [
+        100.0,
+        177.592
+      ],
+      "expectedRadius2024": 177.59170246773394,
+      "areaRatio": 3.153881278538813,
+      "sourceScopeAndGDPDistinction": "pass"
+    },
+    "highIndustryBars": {
+      "source": "grade12.json geo12-b19 Bảng19",
+      "years": [
+        2010,
+        2015,
+        2020,
+        2024
+      ],
+      "values": [
+        3045.6,
+        6817.3,
+        11880.4,
+        16929.7
+      ],
+      "axisBaseline": 0,
+      "axisMax": 18000,
+      "timeSpacingYears": [
+        5,
+        5,
+        4
+      ],
+      "svgHeightsAndPositions": "pass"
+    },
+    "mapScale": {
+      "ratio": 100000,
+      "originalMapCm": 2,
+      "realCm": 200000,
+      "realKm": 2,
+      "screenMeasurementWarning": "present"
+    },
+    "contours": {
+      "labelsMetres": [
+        100,
+        200,
+        300
+      ],
+      "verticalIntervalMetres": 100,
+      "horizontalScaleUnavailableWarning": "present"
+    },
+    "maritimeRights": {
+      "baselineDistancesNm": [
+        0,
+        12,
+        24,
+        200
+      ],
+      "eezStartsBeyondTerritorialSea": "pass",
+      "eezOuterLimitMeasuredFromBaseline": "pass",
+      "contiguousZoneOverlapsFirstPartEEZ": "pass",
+      "notLegalBoundaryMapWarning": "present"
+    },
+    "additionalExamples": {
+      "dryAirPercentages": [
+        78,
+        21,
+        1
+      ],
+      "dryAirSum": 100,
+      "populationDensityPeoplePerKm2": [
+        40,
+        80
+      ],
+      "hypotheticalPieTotals": [
+        100,
+        200
+      ],
+      "hypotheticalPieShares": [
+        [
+          50,
+          30,
+          20
+        ],
+        [
+          30,
+          40,
+          30
+        ]
+      ],
+      "totalVersusPerPerson": {
+        "A": [
+          120,
+          60,
+          2
+        ],
+        "B": [
+          90,
+          30,
+          3
+        ]
+      },
+      "tradeExample": {
+        "exports": 120,
+        "imports": 100,
+        "turnover": 220,
+        "balance": 20
+      },
+      "climateChart": "12months; temperatures18–29°C within0–30axis, rain20–250mmwithin0–300axis; syntheticlabel"
+    }
+  },
+  "protectedInputsUnchanged": 156,
+  "issues": [],
+  "limits": [
+    "Numeric/source review does not certify full audiovisual/browser/device rendering or teacher acceptance.",
+    "Allnewillustrationsretainin_review.",
+    "I validated source IDs/known numerical examples and reviewed every new photo/map reuse caption; pictorial raster QA belongs to parent agent."
+  ]
+}

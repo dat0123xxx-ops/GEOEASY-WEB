@@ -17,6 +17,7 @@ import frozen from './fixtures/illustrationProtectedInputs.json';
 import type {IllustrationPlacement} from '../content/lessonIllustrations';
 import type {LessonIllustration} from '../types/lessonIllustration';
 import administrativeReview from './fixtures/administrativeContentReview.json';
+import {expectedMediaDate} from './fixtures/mediaContract';
 
 const root=path.resolve(import.meta.dirname,'../..');
 const figures=registry.figures as LessonIllustration[];
@@ -71,7 +72,7 @@ test('curated positions resolve to their actual SGK node and never appear under 
     const section=built.sections.find(section=>section.id===item.sectionId)!;
     const images=item.subtopicIndex===undefined?section.illustrations:section.subsections![item.subtopicIndex].illustrations;
     assert(images?.some(figure=>figure.id===item.figureId),key);
-    assert.equal(built.contentUpdatedAt,'2026-12-06',key);
+    assert.equal(built.contentUpdatedAt,expectedMediaDate(item.lessonId),key);
   }
   for(const item of getAllLessons())for(const section of getLessonDetailContent(item.id)!.sections){
     assert.deepEqual(section.illustrations,getLessonIllustrations(item.id,section.id),section.id);

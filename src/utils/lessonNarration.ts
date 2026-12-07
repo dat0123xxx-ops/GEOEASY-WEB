@@ -4,6 +4,7 @@ import {readingPoints, readingGroups} from './lessonReadingContent';
 import type {ReadingGroup} from '../types/learning';
 import {resolveTextbookParts} from './textbookHierarchy';
 import type {LessonIllustration} from '../types/lessonIllustration';
+import type {LessonVideo} from '../types/lessonVideo';
 
 export interface NarrationSegment {
   text: string;
@@ -48,6 +49,9 @@ export function buildLessonNarration(
   const illustrations=(label:string,figures:LessonIllustration[]=[])=>{
     for(const figure of figures)add(label,`Hình minh họa. ${figure.title}`,figure.caption,figure.observation?`Quan sát. ${figure.observation}`:undefined,figure.scientificNote);
   };
+  const videos=(label:string,items:LessonVideo[]=[])=>{
+    for(const video of items){add(label,`Video tham khảo. ${video.title}`,...video.summary,'Câu hỏi quan sát.',...video.observationQuestions,video.contextNote);}
+  };
   const knowledge = lesson.sections.filter(section => !section.isApplication);
   const unlocked = (section: LessonSection) => !section.entryQuestion || answers[section.entryQuestion.id] === section.entryQuestion.answer;
   const allUnlocked = knowledge.every(unlocked);
@@ -69,6 +73,7 @@ export function buildLessonNarration(
     if(section.isApplication)points(label,paragraphs);
     else theory(label,paragraphs,section.detailedContent?.readingGroups);
     illustrations(label,section.illustrations);
+    videos(label,section.videos);
     if(section.reportOutline){
       add(label,'Khung báo cáo gợi ý trong sách giáo khoa.',section.reportOutline.title);
       const readItems=(items:ReportOutlineItem[])=>{for(const item of items){add(label,item.title);if(item.children)readItems(item.children);}};
@@ -84,6 +89,7 @@ export function buildLessonNarration(
         theory(label,organized.conclusion);
       }else theory(label,body,part.readingGroups);
       illustrations(label,part.illustrations);
+      videos(label,part.videos);
     }
     for(const takeaway of section.detailedContent?.keyTakeaways ?? section.keyTakeaways ?? [])add(label,takeaway);
     const table = section.summaryContent?.quickTable;

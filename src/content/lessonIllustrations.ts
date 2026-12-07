@@ -12,10 +12,16 @@ export interface IllustrationPlacement {
   caption?:string;
   observation?:string;
   scientificNote?:string;
+  updatedAt?:string;
 }
 
 const figures=registry.figures as LessonIllustration[];
 const placements=registry.placements as IllustrationPlacement[];
+
+export function getLessonIllustrationsUpdatedAt(lessonId:string):string|undefined {
+  const dates=placements.filter(item=>item.lessonId===lessonId).map(item=>item.updatedAt??LESSON_ILLUSTRATIONS_UPDATED_AT);
+  return dates.length?dates.sort().at(-1):undefined;
+}
 
 /** Curated placement is explicit: never infer a photo from a keyword or an unrelated country. */
 export function getLessonIllustrations(lessonId:string,sectionId:string,subtopicIndex?:number):LessonIllustration[]|undefined{

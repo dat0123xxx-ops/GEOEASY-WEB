@@ -20,6 +20,7 @@ import teacherFingerprints from './fixtures/teacherLessonFingerprints.json';
 import hierarchyFingerprints from './fixtures/textbookHierarchyLessonFingerprints.json';
 import illustrationFingerprints from './fixtures/illustrationLessonFingerprints.json';
 import administrativeFingerprints from './fixtures/administrativeMapLessonFingerprints.json';
+import mediaFingerprints from './fixtures/mediaLessonFingerprints.json';
 import type {GradeNumber} from '../types';
 
 test('each lazy grade bank matches the existing content and concurrent requests reuse one promise',async()=>{
@@ -47,7 +48,7 @@ test('all 196 async lesson models match the authorized illustrated hierarchy whi
   for(const [id,expected]of Object.entries(fingerprints)){
     const lesson=await loadLessonDetailContent(id);
     const updated=teacherFingerprints[id as keyof typeof teacherFingerprints]??editorialFingerprints[id as keyof typeof editorialFingerprints]??gentleEntryFingerprints[id as keyof typeof gentleEntryFingerprints]??inquiryFingerprints[id as keyof typeof inquiryFingerprints]??coreKnowledgeFingerprints[id as keyof typeof coreKnowledgeFingerprints]??u108Fingerprints[id as keyof typeof u108Fingerprints]??u100u104Fingerprints[id as keyof typeof u100u104Fingerprints]??u96Fingerprints[id as keyof typeof u96Fingerprints]??u92Fingerprints[id as keyof typeof u92Fingerprints]??u88Fingerprints[id as keyof typeof u88Fingerprints];
-    assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),administrativeFingerprints[id as keyof typeof administrativeFingerprints]??illustrationFingerprints[id as keyof typeof illustrationFingerprints]??hierarchyFingerprints[id as keyof typeof hierarchyFingerprints]??updated??expected,id);
+    assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),mediaFingerprints[id as keyof typeof mediaFingerprints]??administrativeFingerprints[id as keyof typeof administrativeFingerprints]??illustrationFingerprints[id as keyof typeof illustrationFingerprints]??hierarchyFingerprints[id as keyof typeof hierarchyFingerprints]??updated??expected,id);
   }
   assert.equal(await loadLessonDetailContent('missing-lesson'),null);
 });

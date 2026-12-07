@@ -5,8 +5,7 @@ import {renderToStaticMarkup} from 'react-dom/server';
 import {MemoryRouter} from 'react-router-dom';
 import {getAllLessons} from './curriculum';
 import {getLessonDetailContent} from '../content/lessonData';
-import illustrations from '../content/lessonIllustrations.json';
-import administrativeReview from './fixtures/administrativeContentReview.json';
+import {expectedMediaDate} from './fixtures/mediaContract';
 import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
 import {getLessonOutline,getLessonSubsections} from './lessonOutline';
 import {LessonStudyGuide} from '../features/lessons/engine/LessonStudyGuide';
@@ -25,7 +24,7 @@ test('twenty-one pilot lesson guides resolve forty-two sourced checks with colla
   assert.equal(getLessonOutline(lesson,false).some(x=>x.id==='section-self-check'),hasGuide);
   if(!lesson.studyGuide)continue;
   const guide=lesson.studyGuide;
-  assert.equal(guide.selfChecks.length,2);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,administrativeReview.lessonIds.includes(lesson.lessonId)||illustrations.placements.some(item=>item.lessonId===lesson.lessonId)?'2026-12-06':'2026-12-05');
+  assert.equal(guide.selfChecks.length,2);assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,expectedMediaDate(lesson.lessonId));
   for(const check of guide.selfChecks){ids.push(check.id);assert(check.answer.trim());assert(check.sourceIds.every(id=>GRADE_LEARNING_CONTENT[item.grade].sources.some(s=>s.id===id)));}
   const html=renderToStaticMarkup(React.createElement(MemoryRouter,null,React.createElement(LessonStudyGuide,{guide,lessonId:item.id})));
   assert.equal((html.match(/<details /g)??[]).length,2);assert(!html.includes('<details open'));

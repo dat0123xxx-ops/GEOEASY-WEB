@@ -1,0 +1,816 @@
+{
+  "figures": [
+    {
+      "id": "fill-high-development-profile",
+      "title": "Phát triển có nhiều mặt",
+      "src": "/assets/geoeasy/lessons/completion/high-development-profile.svg",
+      "alt": "Ba cặp thanh so sánh thu nhập, sức khoẻ và giáo dục của A/B giả định; A cao hơn về thu nhập nhưng thấp hơn ở hai chỉ tiêu khác.",
+      "caption": "So sánh phát triển cần nhiều chỉ tiêu kinh tế và xã hội. Một chỉ tiêu cao chưa cho biết mọi mặt còn lại đều cao.",
+      "observation": "Tìm mặt A cao hơn và hai mặt B cao hơn; giải thích vì sao chưa thể chỉ dựa vào thu nhập.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Điểm 0–100 do GEOEASY đặt để minh hoạ, không phải dữ liệu quốc gia hoặc công thức tính HDI."
+    },
+    {
+      "id": "fill-high-global-network",
+      "title": "Một sản phẩm, nhiều nơi tham gia",
+      "src": "/assets/geoeasy/lessons/completion/high-global-network.svg",
+      "alt": "Bốn công đoạn tri thức, linh kiện, lắp ráp và tiêu thụ nối bằng mũi tên; luồng thông tin và vốn hỗ trợ chuỗi, một dấu ngắt biểu thị rủi ro gián đoạn.",
+      "caption": "Phân công công đoạn giúp các cơ sở liên kết sản xuất. Liên kết tạo cơ hội nhưng cũng làm rủi ro gián đoạn có thể lan truyền.",
+      "observation": "Theo dòng sản phẩm; thử nêu điều gì có thể xảy ra khi thiếu linh kiện.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Sơ đồ khái quát, không theo tỉ lệ; vị trí các cơ sở là giả định, không phải bản đồ một quốc gia hoặc chuỗi có thật."
+    },
+    {
+      "id": "fill-high-cooperation",
+      "title": "Phối hợp để giải quyết vấn đề chung",
+      "src": "/assets/geoeasy/lessons/completion/high-cooperation.svg",
+      "alt": "Ba nhóm người quanh một bàn chung, các mũi tên hai chiều tượng trưng trao đổi; chú thích nêu nước, lương thực, tri thức và dữ liệu.",
+      "caption": "Hợp tác giúp chia sẻ thông tin, nguồn lực và giải quyết vấn đề vượt khả năng riêng của từng bên.",
+      "observation": "Tìm hoạt động cần trao đổi và thỏa thuận; nêu vì sao mỗi tổ chức vẫn cần cơ chế riêng.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Hình khái quát, không phải sơ đồ thể chế hay danh sách thành viên của UN, EU hoặc ASEAN."
+    },
+    {
+      "id": "fill-high-knowledge-economy",
+      "title": "Từ nghiên cứu đến ứng dụng",
+      "src": "/assets/geoeasy/lessons/completion/high-knowledge-economy.svg",
+      "alt": "Sách nghiên cứu nối tới vi mạch và nhà máy; đường phản hồi đưa dữ liệu, kinh nghiệm từ sản xuất trở lại nghiên cứu.",
+      "caption": "Tri thức hỗ trợ thiết kế, công nghệ và đổi mới. Kết quả còn phụ thuộc kĩ năng, vốn, tổ chức và khả năng ứng dụng.",
+      "observation": "Theo vòng phản hồi; nêu một thông tin sản xuất có thể giúp cải tiến công nghệ.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Sơ đồ khái quát, không theo tỉ lệ; mũi tên mô tả mối liên hệ, không bảo đảm mọi nghiên cứu đều tạo lợi nhuận."
+    },
+    {
+      "id": "fill-high-oil-chain",
+      "title": "Liên kết các khâu dầu khí",
+      "src": "/assets/geoeasy/lessons/completion/high-oil-chain.svg",
+      "alt": "Giàn khai thác, bể chứa, cơ sở chế biến và điểm tiêu thụ nối nhau; dòng cuối nhắc phân biệt trữ lượng, khai thác và xuất khẩu.",
+      "caption": "Khai thác, vận tải, chế biến và thị trường liên kết trong ngành dầu khí; từng chỉ tiêu mô tả một khâu hoặc một loại đại lượng.",
+      "observation": "Phân biệt khối lượng khai thác trong một năm với trữ lượng tài nguyên còn lại.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Đây là một cấu hình khái quát; dầu và khí có công nghệ, tuyến vận tải và đơn vị riêng. Không suy doanh thu, lợi nhuận từ khối lượng."
+    },
+    {
+      "id": "fill-high-two-units",
+      "title": "Đọc riêng chỉ tiêu và đơn vị",
+      "src": "/assets/geoeasy/lessons/completion/high-two-units.svg",
+      "alt": "Hai biểu đồ cột giả định: dầu mỏ dùng triệu tấn, khí tự nhiên dùng tỉ mét khối; mỗi hình có mốc0 và thang riêng.",
+      "caption": "Trước khi xử lí bảng dầu và khí, cần đọc riêng đơn vị, mốc năm và chỉ tiêu. Chiều cao thuộc hai thang khác nhau không dùng để so khối lượng trực tiếp.",
+      "observation": "Đọc đơn vị của hai trục; giải thích vì sao không cộng 12 triệu tấn với 9 tỉ mét khối.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Số liệu A/B hoàn toàn giả định để luyện phương pháp; không phải số liệu Liên bang Nga hoặc Tây Nam Á."
+    },
+    {
+      "id": "fill-high-mineral-chain",
+      "title": "Chuỗi hoạt động dựa vào khoáng sản",
+      "src": "/assets/geoeasy/lessons/completion/high-mineral-chain.svg",
+      "alt": "Khối quặng nối bằng mũi tên với xe vận tải, nhà máy và các thỏi sản phẩm; dòng nhắc nguồn lực hỗ trợ chế biến.",
+      "caption": "Khoáng sản có thể cung cấp đầu vào cho chế biến, nhưng hoạt động hiệu quả còn cần điện, nước, công nghệ, lao động và thị trường.",
+      "observation": "Tìm các khâu sau khai thác và nêu điều kiện cần để tạo thêm giá trị.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Chuỗi khái quát, không phải hình mỏ tại một quốc gia cụ thể; từng loại quặng có quy trình và công nghệ riêng."
+    },
+    {
+      "id": "fill-high-altitude-belts",
+      "title": "Thiên nhiên thay đổi theo độ cao",
+      "src": "/assets/geoeasy/lessons/completion/high-altitude-belts.svg",
+      "alt": "Sườn núi gồm ba dải màu từ chân lên đỉnh, cây thay đổi kích thước; mũi tên lên cao và các nhãn nêu quan hệ nhiệt độ, đất, sinh vật.",
+      "caption": "Nhiệt độ thường giảm khi lên cao, góp phần làm đất và sinh vật thay đổi theo đai. Giới hạn đai còn phụ thuộc miền và điều kiện địa phương.",
+      "observation": "Theo chiều chân núi–đỉnh núi; xác định dữ liệu cần thu thập để kiểm tra sự thay đổi của một thành phần tự nhiên.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Sơ đồ khái quát, không theo tỉ lệ; không phải núi nào cũng có đủ ba đai. Màu không xác lập độ cao hoặc ranh giới hành chính."
+    },
+    {
+      "id": "fill-high-agriculture-pies",
+      "title": "Hai năm: quy mô và cơ cấu",
+      "src": "/assets/geoeasy/lessons/completion/high-agriculture-pies.svg",
+      "alt": "Hai biểu đồ tròn năm2010 và2024; diện tích hình tương ứng tổng giá trị876,0 và2762,8 nghìn tỉ đồng, ba màu phân biệt nông nghiệp, lâm nghiệp và thuỷ sản.",
+      "caption": "Hai hình tròn thể hiện quy mô và cơ cấu giá trị sản xuất nông–lâm–thuỷ sản năm 2010, 2024 theo Bảng15 SGK. Diện tích, không phải bán kính, tỉ lệ với tổng giá trị.",
+      "observation": "So diện tích hai hình, rồi đọc ba ngành theo chú giải; vì sao bán kính không tăng3,15lần?",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Số liệu Bảng15 SGK, đơn vị nghìn tỉ đồng; không phải GDP. Tỉ số bán kính √(2762,8/876,0)≈1,776. Bảng chưa nêu hệ giá nên không tự kết luận tăng trưởng thực."
+    },
+    {
+      "id": "fill-high-industry-bars",
+      "title": "Giá trị sản xuất công nghiệp qua các năm",
+      "src": "/assets/geoeasy/lessons/completion/high-industry-bars.svg",
+      "alt": "Biểu đồ cột có trục đứng từ0 tới18000nghìn tỉ đồng; các năm2010,2015,2020,2024 có khoảng cách5–5–4; giá trị tăng qua bốn mốc.",
+      "caption": "Biểu đồ dùng Bảng19 SGK: giá trị sản xuất công nghiệp Việt Nam tăng qua các mốc 2010, 2015, 2020, 2024. Trục giá trị bắt đầu từ0.",
+      "observation": "Đọc tên trục, đơn vị và năm; phân biệt quy mô năm2024 với mức tăng so với năm2010.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Nguồn Bảng19 SGK, đơn vị nghìn tỉ đồng; giá trị sản xuất khác GDP. Bảng chưa nêu hệ giá, chưa đủ kết luận tăng trưởng thực hoặc tách tác động từng nhân tố."
+    },
+    {
+      "id": "fill-high-coastal-economy",
+      "title": "Phối hợp hoạt động kinh tế biển",
+      "src": "/assets/geoeasy/lessons/completion/high-coastal-economy.svg",
+      "alt": "Bờ biển giả định có khu dịch vụ, tàu vận tải, tàu cá và cây ven bờ; các mũi tên nối hoạt động, không có đường phân định biển.",
+      "caption": "Du lịch, thuỷ sản, cảng và vận tải cùng sử dụng không gian biển–ven bờ. Phối hợp hạ tầng và bảo vệ sinh cảnh giúp giảm xung đột sử dụng.",
+      "observation": "Tìm hai hoạt động có thể hỗ trợ nhau và một vấn đề môi trường cần phối hợp quản lí.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Không gian và bố trí hoàn toàn giả định, không theo tỉ lệ; không phải bản đồ địa giới, quy hoạch hoặc đường phân định biển."
+    },
+    {
+      "id": "fill-high-trade-balance",
+      "title": "Đọc xuất khẩu, nhập khẩu và cán cân",
+      "src": "/assets/geoeasy/lessons/completion/high-trade-balance.svg",
+      "alt": "Hai luồng mũi tên giả định đối chiều ghi xuất khẩu120 và nhập khẩu100tỉ USD; kết quả cán cân dương20tỉ USD.",
+      "caption": "Khi cùng phạm vi, thời kì và đơn vị, cán cân xuất, nhập khẩu được tính bằng xuất khẩu trừ nhập khẩu. Tổng kim ngạch là đại lượng khác.",
+      "observation": "Tính riêng tổng kim ngạch và cán cân của ví dụ; vì sao không dùng chung một phép tính?",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Toàn bộ giá trị120/100 là giả định, không phải số liệu Nhật Bản hay Đông Nam Á. Mũi tên không thể hiện tuyến vận tải hoặc cán cân thanh toán."
+    },
+    {
+      "id": "fill-high-farm-chain",
+      "title": "Liên kết vùng chuyên canh với thị trường",
+      "src": "/assets/geoeasy/lessons/completion/high-farm-chain.svg",
+      "alt": "Những luống cây tập trung nối tới nhà máy sơ chế–chế biến và chợ; đường hỗ trợ phía dưới biểu thị hạ tầng, bảo quản, thông tin và tiêu chuẩn.",
+      "caption": "Sản xuất chuyên canh tạo nguyên liệu tập trung; chế biến và thị trường cần liên kết với hạ tầng, bảo quản và tiêu chuẩn phù hợp.",
+      "observation": "Theo đường đi của sản phẩm; nêu điều gì có thể xảy ra khi thiếu bảo quản hoặc đầu ra.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Sơ đồ khái quát, không theo tỉ lệ; không đại diện một vùng chuyên canh hoặc loại cây cụ thể. Công nghệ, quy trình thay đổi theo sản phẩm."
+    },
+    {
+      "id": "fill-high-industry-zone",
+      "title": "Một khu công nghiệp: nhiều cơ sở liên kết",
+      "src": "/assets/geoeasy/lessons/completion/high-industry-zone.svg",
+      "alt": "Ba cơ sở sản xuất nằm trong một ranh giới giả định, có đường nội bộ và hệ thống xử lí nước thải dùng chung.",
+      "caption": "Khu công nghiệp tập trung các cơ sở sản xuất và dịch vụ hỗ trợ trong ranh giới xác định. Hạ tầng chung cần được tổ chức và quản lí môi trường.",
+      "observation": "Tìm các cơ sở và hạ tầng dùng chung; nêu vấn đề có thể xảy ra nếu hệ thống xử lí không hoạt động.",
+      "kind": "diagram",
+      "reviewStatus": "in_review",
+      "width": 1000,
+      "height": 700,
+      "credit": {
+        "author": "GEOEASY",
+        "label": "Sơ đồ do GEOEASY biên soạn",
+        "url": "",
+        "license": "Minh họa gốc GEOEASY",
+        "licenseUrl": "",
+        "changes": "Hình học và cách trình bày gốc; kiến thức đối chiếu nguồn của đề mục."
+      },
+      "scientificNote": "Bố trí giả định, không theo tỉ lệ; không phải bản đồ một khu công nghiệp có thật hoặc tiêu chuẩn thiết kế kĩ thuật."
+    }
+  ],
+  "placements": [
+    {
+      "lessonId": "geo11-b01",
+      "sectionId": "geo11-b01-sgk2-t2",
+      "figureId": "fill-high-development-profile",
+      "sourceIds": [
+        "g11-sgk-u47"
+      ],
+      "caption": "Ba chỉ tiêu giả định giúp thấy phát triển có nhiều mặt; đối chiếu riêng các chỉ tiêu và mốc năm của các nhóm nước trong bài.",
+      "observation": "Tìm trường hợp thu nhập cao hơn nhưng sức khoẻ hoặc giáo dục không cao hơn.",
+      "scientificNote": "Điểm chuẩn hoá do GEOEASY đặt, không phải dữ liệu quốc gia hay công thức HDI."
+    },
+    {
+      "lessonId": "geo11-b02",
+      "sectionId": "geo11-b02-sgk2-t1",
+      "figureId": "fill-high-global-network",
+      "sourceIds": [
+        "g11-sgk-u47"
+      ],
+      "caption": "Chuỗi công đoạn khái quát cho thấy sản xuất, thị trường, vốn và tri thức có thể liên kết qua nhiều nền kinh tế.",
+      "observation": "Theo dòng linh kiện và thông tin; nêu một cơ hội cùng một rủi ro khi các khâu phụ thuộc nhau.",
+      "subtopicIndex": 0,
+      "scientificNote": "Bố trí giả định; không phải bản đồ hoặc chuỗi của một sản phẩm có thật."
+    },
+    {
+      "lessonId": "geo11-b03",
+      "sectionId": "geo11-b03-sgk2-t1",
+      "figureId": "fill-high-global-network",
+      "sourceIds": [
+        "g11-sgk-u47"
+      ],
+      "caption": "Sơ đồ gợi một chủ đề báo cáo: cơ hội phân công công đoạn và nguy cơ lan truyền gián đoạn trong hội nhập.",
+      "observation": "Chọn một khâu và nêu bằng chứng cần tìm để kiểm tra cơ hội, thách thức.",
+      "scientificNote": "Sơ đồ là khung giả thuyết, không tự chứng minh tác động tại một quốc gia."
+    },
+    {
+      "lessonId": "geo11-b04",
+      "sectionId": "geo11-b04-sgk2-t2",
+      "figureId": "fill-high-cooperation",
+      "sourceIds": [
+        "g11-sgk-u47"
+      ],
+      "caption": "Nước, lương thực, năng lượng và an toàn thông tin có thể liên quan nhiều quốc gia, cần trao đổi và phối hợp.",
+      "observation": "Nêu một vấn đề không thể giải quyết chỉ bằng hành động đơn lẻ.",
+      "scientificNote": "Hình khái quát, không phải sơ đồ quyền hạn hoặc thành viên của một tổ chức quốc tế."
+    },
+    {
+      "lessonId": "geo11-b05",
+      "sectionId": "geo11-b05-sgk2-t1",
+      "figureId": "fill-high-knowledge-economy",
+      "sourceIds": [
+        "g11-sgk-u47"
+      ],
+      "caption": "Kinh tế tri thức gắn việc tạo ra và ứng dụng hiểu biết với đổi mới; dữ liệu thực tế có thể phản hồi cho nghiên cứu.",
+      "observation": "Tìm khâu tạo tri thức, ứng dụng và phản hồi; nêu một điều kiện cần để ý tưởng thành kết quả.",
+      "scientificNote": "Sơ đồ khái quát, không bảo đảm mọi hoạt động nghiên cứu đều sinh lợi nhuận."
+    },
+    {
+      "lessonId": "geo11-b07",
+      "sectionId": "geo11-b07-sgk2-t2",
+      "figureId": "human-mine",
+      "sourceIds": [
+        "g11-sgk-u48"
+      ],
+      "caption": "Mỏ đồng Chuquicamata ở Chi-lê là một ví dụ khai khoáng trong khu vực Mỹ La tinh.",
+      "observation": "Nhận diện các tầng khai trường và đường vận chuyển; tìm thêm tư liệu nếu muốn biết sản lượng.",
+      "subtopicIndex": 1,
+      "scientificNote": "Ảnh chỉ phản ánh một mỏ, không đại diện quy mô hoặc tác động của toàn khu vực."
+    },
+    {
+      "lessonId": "geo11-b08",
+      "sectionId": "geo11-b08-sgk2-t1",
+      "figureId": "fill-high-development-profile",
+      "sourceIds": [
+        "g11-sgk-u48"
+      ],
+      "caption": "Báo cáo Bra-xin cần xem cả biến đổi kinh tế và vấn đề xã hội. Hình A/B chỉ minh hoạ vì sao cần nhiều chỉ tiêu.",
+      "observation": "Chọn hai chỉ tiêu kinh tế–xã hội cần tìm cho báo cáo và ghi rõ năm, nguồn.",
+      "scientificNote": "Các điểm trong hình hoàn toàn giả định, không phải số liệu Bra-xin."
+    },
+    {
+      "lessonId": "geo11-b09",
+      "sectionId": "geo11-b09-sgk2-t3",
+      "figureId": "fill-high-cooperation",
+      "sourceIds": [
+        "g11-sgk-u48"
+      ],
+      "caption": "Hợp tác chuyển đổi số và phát triển bền vững của EU đòi hỏi phối hợp nguồn lực, thông tin và quy tắc.",
+      "observation": "Nêu vai trò của chia sẻ dữ liệu và thoả thuận; tìm nội dung riêng của EU trong phần kiến thức.",
+      "subtopicIndex": 2,
+      "scientificNote": "Sơ đồ khái quát; không phải thể chế EU, phạm vi euro hoặc Schengen."
+    },
+    {
+      "lessonId": "geo11-b10",
+      "sectionId": "geo11-b10-sgk2-t1",
+      "figureId": "fill-mid-production-network",
+      "sourceIds": [
+        "g11-sgk-u48"
+      ],
+      "caption": "Khi báo cáo công nghiệp Đức, cần xem các cơ sở sản xuất trong quan hệ với nguồn lực, hạ tầng và dịch vụ.",
+      "observation": "Chọn một liên kết trong hình và nêu loại tư liệu cần tìm để kiểm tra ở Đức.",
+      "scientificNote": "Mạng cơ sở là giả định, không phải sơ đồ phân bố công nghiệp Đức."
+    },
+    {
+      "lessonId": "geo11-b13",
+      "sectionId": "geo11-b13-sgk2-t2",
+      "figureId": "fill-high-cooperation",
+      "sourceIds": [
+        "g11-sgk-u49"
+      ],
+      "caption": "Hợp tác ASEAN có nhiều lĩnh vực; hình gợi quan hệ phối hợp để xử lí vấn đề chung giữa các thành viên.",
+      "observation": "Chọn một hoạt động hợp tác trong bài và nêu vai trò của trao đổi thông tin.",
+      "scientificNote": "Sơ đồ không thể hiện thể chế hoặc số thành viên ASEAN; đọc thông tin tổ chức theo mốc năm của bài."
+    },
+    {
+      "lessonId": "geo11-b14",
+      "sectionId": "geo11-b14-sgk2-t1",
+      "figureId": "fill-high-trade-balance",
+      "sourceIds": [
+        "g11-sgk-u49"
+      ],
+      "caption": "Ví dụ giúp phân biệt xuất khẩu, nhập khẩu, tổng kim ngạch và cán cân trước khi xử lí bảng Đông Nam Á.",
+      "observation": "Đọc riêng hai luồng và tính hai đại lượng khác nhau.",
+      "scientificNote": "Giá trị trong hình là giả định; số liệu Đông Nam Á giai đoạn2010–2020 đọc từ bảng SGK."
+    },
+    {
+      "lessonId": "geo11-b17",
+      "sectionId": "geo11-b17-sgk2-t1",
+      "figureId": "fill-high-oil-chain",
+      "sourceIds": [
+        "g11-sgk-u50"
+      ],
+      "caption": "Tư liệu dầu khí Tây Nam Á cần phân biệt trữ lượng, khai thác, chế biến và xuất khẩu trong chuỗi hoạt động.",
+      "observation": "Nêu vì sao trữ lượng không cùng ý nghĩa với sản lượng khai thác trong năm.",
+      "scientificNote": "Sơ đồ khái quát; không thể hiện tuyến dầu khí thực hoặc trữ lượng Tây Nam Á."
+    },
+    {
+      "lessonId": "geo11-b18",
+      "sectionId": "geo11-b18-sgk2-t3",
+      "figureId": "fill-mid-density",
+      "sourceIds": [
+        "g11-sgk-u50"
+      ],
+      "caption": "Sơ đồ cùng diện tích, khác số người giúp đọc khái niệm mật độ trước khi đối chiếu phân bố dân cư Hoa Kỳ.",
+      "observation": "Phân biệt số dân với mật độ; đối chiếu riêng những nơi tập trung dân cư trong phần học.",
+      "subtopicIndex": 2,
+      "scientificNote": "Ô và số người giả định, không phải bản đồ hoặc mật độ Hoa Kỳ."
+    },
+    {
+      "lessonId": "geo11-b19",
+      "sectionId": "geo11-b19-sgk2-t2",
+      "figureId": "fill-mid-production-network",
+      "sourceIds": [
+        "g11-sgk-u50"
+      ],
+      "caption": "Công nghiệp Hoa Kỳ được kết nối với nguyên liệu, công nghệ, lao động, thị trường và dịch vụ.",
+      "observation": "Theo một luồng đầu vào–sản xuất–dịch vụ; nêu dữ kiện cần thêm để biết quy mô một cơ sở.",
+      "subtopicIndex": 1,
+      "scientificNote": "Mạng sản xuất giả định, không phải bản đồ công nghiệp Hoa Kỳ."
+    },
+    {
+      "lessonId": "geo11-b20",
+      "sectionId": "geo11-b20-sgk2-t3",
+      "figureId": "fill-mid-density",
+      "sourceIds": [
+        "g11-sgk-u51"
+      ],
+      "caption": "Mật độ là số dân trên một đơn vị diện tích. Dùng cách đọc này để đối chiếu sự khác biệt phía tây–phía đông U-ran trong bài Nga.",
+      "observation": "Đọc mẫu số diện tích và phân biệt nơi thưa dân với nơi ít dân tuyệt đối.",
+      "subtopicIndex": 0,
+      "scientificNote": "Các ô chỉ là ví dụ giả định, không phải bản đồ dân cư Liên bang Nga."
+    },
+    {
+      "lessonId": "geo11-b21",
+      "sectionId": "geo11-b21-sgk2-t1",
+      "figureId": "fill-high-oil-chain",
+      "sourceIds": [
+        "g11-sgk-u51"
+      ],
+      "caption": "Ngành dầu khí Nga gồm các hoạt động liên kết từ khai thác tới chế biến, vận tải và thị trường.",
+      "observation": "Phân biệt vai trò từng khâu và nêu một rủi ro có thể lan truyền khi một khâu gián đoạn.",
+      "subtopicIndex": 1,
+      "scientificNote": "Sơ đồ khái quát, không xác lập tuyến đường ống hoặc số liệu khai thác của Nga."
+    },
+    {
+      "lessonId": "geo11-b22",
+      "sectionId": "geo11-b22-sgk2-t1",
+      "figureId": "fill-high-two-units",
+      "sourceIds": [
+        "g11-sgk-u51"
+      ],
+      "caption": "Trước khi vẽ số liệu dầu và khí của Nga, cần tách chỉ tiêu, đơn vị và thang đo.",
+      "observation": "Giải thích vì sao không cộng lượng dầu tính bằng tấn với khí tính bằng mét khối.",
+      "scientificNote": "Toàn bộ giá trị A/B giả định; dùng bảng SGK cho số liệu Nga2000–2020."
+    },
+    {
+      "lessonId": "geo11-b25",
+      "sectionId": "geo11-b25-sgk2-t1",
+      "figureId": "fill-high-trade-balance",
+      "sourceIds": [
+        "g11-sgk-u52"
+      ],
+      "caption": "Xuất và nhập khẩu là một phần của kinh tế đối ngoại. Hình giúp phân biệt cán cân với tổng kim ngạch trước khi tìm tư liệu Nhật Bản.",
+      "observation": "Tính tổng và hiệu của hai giá trị; phân biệt tiếp với FDI và ODA trong bài.",
+      "scientificNote": "Giá trị giả định, không phải thương mại Nhật Bản; cán cân xuất, nhập khẩu khác cán cân thanh toán."
+    },
+    {
+      "lessonId": "geo11-b26",
+      "sectionId": "geo11-b26-sgk2-t3",
+      "figureId": "fill-mid-density",
+      "sourceIds": [
+        "g11-sgk-u53"
+      ],
+      "caption": "Mật độ giúp xem xét mức tập trung dân trên diện tích; đối chiếu riêng sự khác biệt Đông–Tây ở Trung Quốc theo tư liệu trong bài.",
+      "observation": "Nêu thông tin cần có để so sánh mật độ của hai địa bàn.",
+      "subtopicIndex": 0,
+      "scientificNote": "Ô và số người là giả định, không phải bản đồ hoặc số liệu Trung Quốc."
+    },
+    {
+      "lessonId": "geo11-b27",
+      "sectionId": "geo11-b27-sgk2-t2",
+      "figureId": "fill-mid-production-network",
+      "sourceIds": [
+        "g11-sgk-u53"
+      ],
+      "caption": "Công nghiệp Trung Quốc liên kết đầu vào, cơ sở sản xuất và thị trường; hạ tầng và dịch vụ hỗ trợ mạng liên kết.",
+      "observation": "Tìm một quan hệ cần kiểm tra bằng tư liệu phân bố công nghiệp của bài.",
+      "subtopicIndex": 1,
+      "scientificNote": "Bố trí là giả định, không phải bản đồ công nghiệp Trung Quốc."
+    },
+    {
+      "lessonId": "geo11-b28",
+      "sectionId": "geo11-b28-sgk2-t2",
+      "figureId": "fill-mid-research-evidence",
+      "sourceIds": [
+        "g11-sgk-u53"
+      ],
+      "caption": "Để báo cáo duyên hải Trung Quốc, dữ liệu phải cùng phạm vi11địa phương, chỉ tiêu, đơn vị và mốc năm.",
+      "observation": "Chỉ ra thông tin nhận diện dữ liệu cần kiểm tra trước khi cộng các địa phương.",
+      "scientificNote": "Hình minh hoạ phương pháp; không tự xác lập địa giới hoặc giải thích nguyên nhân tăng GDP."
+    },
+    {
+      "lessonId": "geo11-b30",
+      "sectionId": "geo11-b30-sgk2-t3",
+      "figureId": "fill-mid-urban-network",
+      "sourceIds": [
+        "g11-sgk-u54"
+      ],
+      "caption": "Đô thị, dân cư và dịch vụ ở Nam Phi cần được xem xét cùng việc làm, nước, hạ tầng và cơ hội tiếp cận.",
+      "observation": "Tìm một dịch vụ thiết yếu và nêu vì sao chỉ tiêu bình quân chưa cho hoàn cảnh từng cộng đồng.",
+      "scientificNote": "Không gian giả định, không phải bản đồ hoặc ảnh đô thị Nam Phi."
+    },
+    {
+      "lessonId": "geo11-b31",
+      "sectionId": "geo11-b31-sgk2-t2",
+      "figureId": "fill-high-mineral-chain",
+      "sourceIds": [
+        "g11-sgk-u54"
+      ],
+      "caption": "Công nghiệp dựa vào khoáng sản ở Nam Phi cần liên kết tài nguyên với chế biến, năng lượng, hạ tầng và thị trường.",
+      "observation": "Nêu một điều kiện ngoài tài nguyên cần để phát triển chế biến.",
+      "subtopicIndex": 1,
+      "scientificNote": "Chuỗi khái quát, không phải mỏ hoặc cơ sở cụ thể ở Nam Phi."
+    },
+    {
+      "lessonId": "geo12-b03",
+      "sectionId": "geo12-b03-sgk2-t1",
+      "figureId": "fill-high-altitude-belts",
+      "sourceIds": [
+        "g12-sgk-u56"
+      ],
+      "caption": "Nhiệt độ thường giảm khi lên cao, góp phần làm đất và sinh vật thay đổi theo đai. Sơ đồ giúp đối chiếu nội dung phân hoá độ cao của Việt Nam.",
+      "observation": "Theo chiều từ chân núi lên đỉnh, nhận xét sự thay đổi của nhiệt độ và các đai thiên nhiên.",
+      "subtopicIndex": 2,
+      "scientificNote": "Sơ đồ khái quát, không theo tỉ lệ. Giới hạn đai thay đổi theo miền Bắc–Nam, hướng sườn và vị trí; không phải núi nào cũng có đủ ba đai."
+    },
+    {
+      "lessonId": "geo12-b04",
+      "sectionId": "geo12-b04-sgk2-t1",
+      "figureId": "fill-high-altitude-belts",
+      "sourceIds": [
+        "g12-sgk-u56"
+      ],
+      "caption": "Một hướng nghiên cứu trong bài thực hành là so sánh thiên nhiên theo độ cao. Sơ đồ gợi ý quan hệ cần kiểm tra bằng tư liệu của địa điểm được chọn.",
+      "observation": "Chọn một thành phần khí hậu hoặc sinh vật và nêu dữ liệu cần tìm ở hai độ cao.",
+      "scientificNote": "Đây là sơ đồ quan hệ khái quát, không thay chuỗi quan trắc khí hậu hoặc khảo sát sinh vật tại địa phương."
+    },
+    {
+      "lessonId": "geo12-b06",
+      "sectionId": "geo12-b06-sgk2-t1",
+      "figureId": "diagram-forest-structure",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57"
+      ],
+      "caption": "Ví dụ chọn đề tài tuyên truyền về bảo vệ rừng: cấu trúc và sinh cảnh cần được xem xét cùng mục đích sử dụng.",
+      "observation": "Từ hai kiểu cấu trúc rừng, chọn một thông điệp bảo vệ tài nguyên có thể giải thích được."
+    },
+    {
+      "lessonId": "geo12-b07",
+      "sectionId": "geo12-b07-sgk2-t1",
+      "figureId": "fill-mid-population-age",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57"
+      ],
+      "caption": "Minh hoạ cách đọc cơ cấu tuổi: từng nhóm là một phần của tổng dân số. Đối chiếu riêng các số liệu Việt Nam năm 2024 được trình bày trong bài.",
+      "observation": "Tìm các nhóm tuổi; phân biệt cơ cấu tuổi với lực lượng lao động.",
+      "subtopicIndex": 1,
+      "scientificNote": "Giữ nguyên nhãn giả định hoặc quy ước của hình. Số liệu Việt Nam năm 2024 lấy từ phần kiến thức và SGK, không suy ra từ sơ đồ minh hoạ."
+    },
+    {
+      "lessonId": "geo12-b08",
+      "sectionId": "geo12-b08-sgk2-t3",
+      "figureId": "fill-mid-labour",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57"
+      ],
+      "caption": "Có việc, thất nghiệp và ngoài lực lượng lao động là những trạng thái khác nhau; thiếu việc làm là vấn đề của người đã có việc theo tiêu chí thống kê.",
+      "observation": "Vì sao chưa có việc chưa đủ để kết luận một người thất nghiệp?",
+      "scientificNote": "Sơ đồ giúp đọc khái niệm, không thể hiện số người hoặc tỉ lệ việc làm Việt Nam."
+    },
+    {
+      "lessonId": "geo12-b09",
+      "sectionId": "geo12-b09-sgk2-t2",
+      "figureId": "fill-mid-urban-network",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57"
+      ],
+      "caption": "Đô thị tập trung hoạt động và dân cư nên làm tăng nhu cầu giao thông, nước, xử lí chất thải và dịch vụ.",
+      "observation": "Theo các đường kết nối, tìm nhu cầu hạ tầng phát sinh khi khu dân cư mở rộng.",
+      "scientificNote": "Không gian đô thị giả định, không theo tỉ lệ và không đại diện cho một đô thị Việt Nam cụ thể."
+    },
+    {
+      "lessonId": "geo12-b10",
+      "sectionId": "geo12-b10-sgk2-t2",
+      "figureId": "fill-mid-research-evidence",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u57"
+      ],
+      "caption": "Dữ kiện cho báo cáo cần có nguồn, năm, chỉ tiêu, nhóm dân số và phạm vi. Những thông tin này giúp kiểm tra khả năng so sánh.",
+      "observation": "Tìm thông tin nhận diện dữ liệu cần ghi khi chọn đề tài dân số, nghề mới hoặc đô thị."
+    },
+    {
+      "lessonId": "geo12-b11",
+      "sectionId": "geo12-b11-sgk2-t2",
+      "figureId": "fill-mid-production-network",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58"
+      ],
+      "caption": "Tổ chức lãnh thổ sản xuất cần liên kết nguyên liệu, sản xuất, chế biến và thị trường, cùng hạ tầng hỗ trợ.",
+      "observation": "Theo đường đi của hàng hoá và nhận xét vai trò của khâu kết nối giữa các cơ sở.",
+      "subtopicIndex": 2
+    },
+    {
+      "lessonId": "geo12-b14",
+      "sectionId": "geo12-b14-sgk2-t3",
+      "figureId": "fill-high-farm-chain",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58"
+      ],
+      "caption": "Vùng chuyên canh tạo lượng hàng hoá tập trung; liên kết chế biến và thị trường giúp sản phẩm đến nơi tiêu thụ.",
+      "observation": "Tìm khâu nguyên liệu, chế biến và tiêu thụ; nêu hậu quả có thể có khi một khâu bị gián đoạn."
+    },
+    {
+      "lessonId": "geo12-b15",
+      "sectionId": "geo12-b15-sgk2-t2",
+      "figureId": "fill-high-agriculture-pies",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u58"
+      ],
+      "caption": "Quy mô và cơ cấu giá trị sản xuất nông–lâm–thuỷ sản được thể hiện bằng hai hình tròn có diện tích tương ứng tổng giá trị năm 2010 và 2024.",
+      "observation": "So sánh diện tích hai hình, rồi đọc phần của từng ngành theo chú giải.",
+      "scientificNote": "Giá trị sản xuất theo Bảng15 SGK, đơn vị nghìn tỉ đồng; không phải GDP. Bảng chưa nêu hệ giá nên chưa kết luận tăng trưởng thực. Tỉ trọng có thể làm tròn."
+    },
+    {
+      "lessonId": "geo12-b16",
+      "sectionId": "geo12-b16-sgk2-t3",
+      "figureId": "fill-high-industry-zone",
+      "sourceIds": [
+        "g12-sgk-u59"
+      ],
+      "caption": "Các cơ sở công nghiệp và dịch vụ hỗ trợ có thể tập trung trong một ranh giới xác định, dùng chung đường và một phần hạ tầng.",
+      "observation": "Tìm các cơ sở, đường nội bộ và hệ thống xử lí; nêu một nhu cầu quản lí môi trường.",
+      "scientificNote": "Bố trí hoàn toàn giả định, không phải bản đồ hoặc hiện trạng một khu công nghiệp Việt Nam."
+    },
+    {
+      "lessonId": "geo12-b18",
+      "sectionId": "geo12-b18-sgk2-t1",
+      "figureId": "fill-high-industry-zone",
+      "sourceIds": [
+        "g12-sgk-u59"
+      ],
+      "caption": "Các cơ sở công nghiệp và dịch vụ hỗ trợ có thể tập trung trong một ranh giới xác định, dùng chung đường và một phần hạ tầng.",
+      "observation": "Tìm các cơ sở, đường nội bộ và hệ thống xử lí; nêu một nhu cầu quản lí môi trường.",
+      "scientificNote": "Bố trí hoàn toàn giả định, không phải bản đồ hoặc hiện trạng một khu công nghiệp Việt Nam."
+    },
+    {
+      "lessonId": "geo12-b19",
+      "sectionId": "geo12-b19-sgk2-t2",
+      "figureId": "fill-high-industry-bars",
+      "sourceIds": [
+        "g12-sgk-u59"
+      ],
+      "caption": "Các cột biểu diễn giá trị sản xuất công nghiệp Việt Nam theo các mốc 2010, 2015, 2020 và 2024 trong Bảng19 SGK.",
+      "observation": "Đọc tên trục, đơn vị, mốc0 và các năm trước khi so chiều cao cột.",
+      "scientificNote": "Đơn vị nghìn tỉ đồng; nguồn Bảng19 SGK. Bảng chưa nêu hệ giá nên mức tăng thể hiện chưa tự chứng minh tăng trưởng thực hoặc nguyên nhân riêng của từng nhân tố."
+    },
+    {
+      "lessonId": "geo12-b20",
+      "sectionId": "geo12-b20-sgk2-t1",
+      "figureId": "fill-mid-services",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u60"
+      ],
+      "caption": "Vận tải, trao đổi thông tin và các dịch vụ phục vụ đời sống có vai trò hỗ trợ sản xuất, đáp ứng nhu cầu xã hội.",
+      "observation": "Chọn một dịch vụ trong hình và nêu hoạt động sản xuất hoặc nhu cầu đời sống mà dịch vụ đó hỗ trợ."
+    },
+    {
+      "lessonId": "geo12-b21",
+      "sectionId": "geo12-b21-sgk2-t2",
+      "figureId": "fill-mid-digital-postal",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u60"
+      ],
+      "caption": "Bưu chính chuyển bưu gửi, còn viễn thông truyền thông tin qua hạ tầng kết nối. Hai hoạt động hỗ trợ sản xuất và đời sống.",
+      "observation": "Phân biệt thứ được vận chuyển trong bưu kiện với thông tin truyền qua mạng."
+    },
+    {
+      "lessonId": "geo12-b23",
+      "sectionId": "geo12-b23-sgk2-t1",
+      "figureId": "nature-halong-karst",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u60"
+      ],
+      "caption": "Vịnh Hạ Long là một ví dụ để lựa chọn sản phẩm du lịch địa phương: cảnh quan các-xtơ cần được giới thiệu bằng thông tin đã kiểm chứng.",
+      "observation": "Chọn một nét cảnh quan nhìn thấy trong ảnh và phân biệt với thông tin về dịch vụ cần tìm nguồn riêng."
+    },
+    {
+      "lessonId": "geo12-b26",
+      "sectionId": "geo12-b26-sgk2-t1",
+      "figureId": "fill-high-coastal-economy",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u61a"
+      ],
+      "caption": "Sơ đồ gợi các hoạt động để chọn đề tài kinh tế biển Đồng bằng sông Hồng: cảng–vận tải, du lịch hoặc thuỷ sản cùng cần phối hợp sử dụng không gian.",
+      "observation": "Chọn một hoạt động và nêu tư liệu cần tìm để kiểm tra tiềm năng, thực trạng của vùng.",
+      "scientificNote": "Không gian giả định, không phải bản đồ cảng, luồng tàu hoặc quy hoạch kinh tế biển Đồng bằng sông Hồng."
+    },
+    {
+      "lessonId": "geo12-b29",
+      "sectionId": "geo12-b29-sgk2-t1",
+      "figureId": "map-vn-region-duyen-hai-nam-trung-bo-tay-nguyen",
+      "sourceIds": [
+        "g12-sgk-u62"
+      ],
+      "caption": "Phạm vi sáu tỉnh, thành của vùng Duyên hải Nam Trung Bộ và Tây Nguyên là bối cảnh không gian cho bài thực hành.",
+      "observation": "Xác định phía cao nguyên, ven biển và nơi tiếp giáp; nêu loại tư liệu cần tìm để giải thích quan hệ kinh tế với quốc phòng, an ninh.",
+      "scientificNote": "Lược đồ hành chính không phải bản đồ bố trí quốc phòng, tuyến tác chiến hoặc bằng chứng tự thân cho quan hệ nhân quả."
+    },
+    {
+      "lessonId": "geo12-b32",
+      "sectionId": "geo12-b32-sgk2-t2",
+      "figureId": "root-mekong-delta",
+      "sourceIds": [
+        "g12-sgk-u62"
+      ],
+      "caption": "Ảnh vệ tinh đồng bằng sông Cửu Long tháng2/2025 giúp nhận diện mạng sông, kênh và các cửa sông để đặt câu hỏi nghiên cứu về nước và sinh kế.",
+      "observation": "Tìm mạng sông và cửa biển; cần thêm chuỗi quan trắc nào để đánh giá hạn, mặn hoặc ngập?",
+      "scientificNote": "Một ảnh chỉ phản ánh cảnh quan tại một thời điểm; không tự chứng minh xu hướng biến đổi khí hậu, độ mặn hoặc nguyên nhân ngập."
+    },
+    {
+      "lessonId": "geo12-b33",
+      "sectionId": "geo12-b33-sgk2-t3",
+      "figureId": "fill-high-coastal-economy",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u63"
+      ],
+      "caption": "Du lịch, thuỷ sản, cảng và vận tải cùng sử dụng không gian biển–ven bờ; khai thác tổng hợp cần phối hợp hạ tầng và bảo vệ sinh cảnh.",
+      "observation": "Tìm hai hoạt động có thể hỗ trợ nhau và một xung đột sử dụng cần quản lí.",
+      "scientificNote": "Không gian hoàn toàn giả định, không theo tỉ lệ; không phải bản đồ địa giới, quy hoạch hoặc đường phân định biển."
+    },
+    {
+      "lessonId": "geo12-b34",
+      "sectionId": "geo12-b34-sgk2-t1",
+      "figureId": "map-vn-admin34",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u63"
+      ],
+      "caption": "Lược đồ hành chính giúp định vị Việt Nam và các ô Hoàng Sa, Trường Sa trước khi tìm tư liệu lịch sử, pháp lí cho báo cáo.",
+      "observation": "Tìm tên hai đặc khu trong các ô riêng; sau đó xác định văn bản hoặc tư liệu cần dùng cho luận điểm của em.",
+      "scientificNote": "Lược đồ cấp tỉnh không xác định đường cơ sở, lãnh hải, ranh giới vùng đặc quyền kinh tế hoặc đường phân định biển. Các ô đảo không cùng tỉ lệ; bằng chứng lịch sử, pháp lí phải có nguồn riêng."
+    },
+    {
+      "lessonId": "geo12-b35",
+      "sectionId": "geo12-b35-sgk2-t1",
+      "figureId": "map-vn-admin34",
+      "sourceIds": [
+        "g12-sgk",
+        "g12-sgk-u63"
+      ],
+      "caption": "Bài thực hành cần chọn một tỉnh, thành phố với mốc địa giới rõ ràng trước khi đọc bản đồ và số liệu địa phương.",
+      "observation": "Tìm đơn vị em chọn theo mã, tên hiện hành; kiểm lại năm và phạm vi của dữ liệu sẽ sử dụng.",
+      "scientificNote": "Tên và địa giới của hình theo mốc ghi trên bản đồ. Khi dùng thống kê trước sắp xếp, phải giữ phạm vi cũ hoặc quy đổi bằng dữ liệu có căn cứ."
+    }
+  ]
+}

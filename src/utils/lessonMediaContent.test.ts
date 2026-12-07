@@ -1,0 +1,93 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {gzipSync} from 'node:zlib';
+import React from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import illustrations from '../content/lessonIllustrations.json';
+import videoRegistry from '../content/lessonVideos.json';
+import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
+import {getAllLessons} from './curriculum';
+import {getLessonDetailContent} from '../content/lessonData';
+import {getLessonVideos} from '../content/lessonVideos';
+import {buildLessonNarration} from './lessonNarration';
+import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
+import protectedInputs from './fixtures/mediaProtectedInputs.json';
+import mediaRevision from './fixtures/mediaRevision.json';
+import type {LessonVideo} from '../types/lessonVideo';
+import type {VideoPlacement} from '../content/lessonVideos';
+
+const root=path.resolve(import.meta.dirname,'../..');
+const videos=videoRegistry.videos as LessonVideo[],positions=videoRegistry.placements as VideoPlacement[];
+
+test('all 196 lessons have an inline illustration and the 114 previously empty lessons retain an exact curated placement',()=>{
+  const expected=getAllLessons().map(lesson=>lesson.id).sort();
+  assert.equal(expected.length,196);
+  assert.deepEqual([...new Set(illustrations.placements.map(item=>item.lessonId))].sort(),expected);
+  assert.equal(mediaRevision.newImageLessonIds.length,114);
+  for(const id of expected){
+    const lesson=getLessonDetailContent(id)!;
+    assert(lesson.sections.some(section=>section.illustrations?.length||section.subsections?.some(part=>part.illustrations?.length)),id);
+  }
+  for(const id of mediaRevision.newImageLessonIds)assert.equal(illustrations.placements.filter(item=>item.lessonId===id).length,1,id);
+});
+
+test('new compact SVGs are described, scoped and self-contained while every protected v94 input remains identical',()=>{
+  const figures=illustrations.figures.filter(figure=>figure.src.includes('/completion/'));assert(figures.length>=25);
+  let compressed=0;
+  for(const figure of figures){
+    assert.equal(figure.kind,'diagram');assert.equal(figure.reviewStatus,'in_review');assert(figure.scientificNote?.trim());
+    assert(figure.alt.trim()&&figure.observation?.trim()&&figure.caption.trim());
+    const svg=fs.readFileSync(path.join(root,'public',figure.src),'utf8');compressed+=gzipSync(svg,{level:9}).length;
+    assert(svg.includes(`width="${figure.width}"`)&&svg.includes(`height="${figure.height}"`),figure.id);
+    assert.match(svg,/<title[\s>]/);assert.match(svg,/<desc[\s>]/);
+    assert.doesNotMatch(svg,/<script\b|<foreignObject\b|\son\w+\s*=|(?:href|src)\s*=\s*["'](?:https?:|javascript:|data:)/i);
+  }
+  assert(compressed<70_000,'new illustration asset budget');
+  for(const [file,hash]of Object.entries(protectedInputs))assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),hash,file);
+});
+
+test('selected video references identify their publisher, language, evidence and limits at a real age-appropriate textbook node',()=>{
+  assert(videos.length>=10);assert.equal(new Set(videos.map(video=>video.id)).size,videos.length);
+  assert.deepEqual([...new Set(videos.map(video=>video.channelTitle))].sort(),['CrashCourse','NASA Space Place','NOAA SciJinks','National Geographic'].sort());
+  const rejected=new Set(['3vijLre760w','WJgpDyP9ewQ','ljjLV-5Sa98','7CPv0NSIG2M','j3XpfBChLyk']);
+  for(const video of videos){
+    assert.match(video.youtubeId,/^[A-Za-z0-9_-]{11}$/);assert(!rejected.has(video.youtubeId),video.id);
+    assert.equal(video.language,'en');assert.equal(video.reviewStatus,'in_review');assert.equal(video.reviewedAt,'2026-12-07');
+    assert(video.summary.length>=2&&video.observationQuestions.length>=2&&video.contextNote.trim()&&video.reviewScope.trim(),video.id);
+    assert(video.evidence.length>=2&&video.evidence.every(source=>source.title.trim()&&/^https:\/\//.test(source.url)),video.id);
+    if(video.startSeconds!==undefined){assert(Number.isInteger(video.startSeconds)&&video.startSeconds>=0);assert(Number.isInteger(video.endSeconds)&&video.endSeconds!>video.startSeconds);}
+    assert(positions.some(item=>item.videoId===video.id),video.id);
+  }
+  const keys=new Set<string>();
+  for(const item of positions){
+    const key=JSON.stringify(item);assert(!keys.has(key));keys.add(key);
+    const meta=getAllLessons().find(lesson=>lesson.id===item.lessonId)!;assert(meta,item.lessonId);
+    const raw=GRADE_LEARNING_CONTENT[meta.grade].lessons.find(lesson=>lesson.lessonId===item.lessonId)!;
+    const topic=raw.topics.find(topic=>topic.id===item.sectionId)!;assert(topic,item.sectionId);
+    const node=item.subtopicIndex===undefined?topic:topic.subtopics![item.subtopicIndex];
+    assert(item.sourceIds.length&&item.sourceIds.every(id=>node.sourceIds.includes(id)),key);
+    const video=videos.find(video=>video.id===item.videoId)!;assert(meta.grade>=video.minGrade,key);
+    assert(getLessonVideos(item.lessonId,item.sectionId,item.subtopicIndex)?.some(video=>video.id===item.videoId),key);
+  }
+});
+
+test('video guidance and all external resources stay outside locked sections and become readable only after a correct entry answer',()=>{
+  for(const item of positions){
+    const lesson=getLessonDetailContent(item.lessonId)!,section=lesson.sections.find(section=>section.id===item.sectionId)!;
+    const video=videos.find(video=>video.id===item.videoId)!;
+    const locked=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:false,isCompleted:false,onToggleCompleted(){}}));
+    const open=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
+    assert(!locked.includes(video.youtubeId)&&!locked.includes('ge-lesson-video'),video.id);
+    assert(open.includes(video.youtubeId),video.id);assert.doesNotMatch(open,/<iframe\b/);
+    const q=section.entryQuestion!;
+    for(const answers of [{},{[q.id]:q.options.find(option=>option.id!==q.answer)!.id}]){
+      const audio=buildLessonNarration({...lesson,sections:[section]},answers).map(item=>item.text).join(' ');
+      assert(!audio.includes(`Video tham khảo. ${video.title}`),video.id);
+    }
+    const audio=buildLessonNarration({...lesson,sections:[section]},{[q.id]:q.answer}).map(item=>item.text).join(' ');
+    assert(audio.includes(`Video tham khảo. ${video.title}`),video.id);assert(audio.includes(video.observationQuestions[0]),video.id);
+  }
+});

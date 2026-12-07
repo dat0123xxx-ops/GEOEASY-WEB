@@ -13,8 +13,7 @@ import {resolveG01Preset} from '../features/atlas/maps/G01/g01.presets';
 import {LessonStudyGuide} from '../features/lessons/engine/LessonStudyGuide';
 import {InteractionFeedback} from '../components/ui/InteractionFeedback';
 import {ThemeProvider} from '../components/layout/ThemeProvider';
-import illustrations from '../content/lessonIllustrations.json';
-import administrativeReview from './fixtures/administrativeContentReview.json';
+import {expectedMediaDate} from './fixtures/mediaContract';
 
 // SSR verifies content/links only; effects, CSS layout, Leaflet and WebGL do not execute.
 const css=registerHooks({load:(url,context,next)=>url.endsWith('.css')?{format:'module',shortCircuit:true,source:''}:next(url,context)});
@@ -28,7 +27,7 @@ test('U92 renders all seven knowledge headings and fourteen branches with either
  try{
   for(const id of LESSONS){
    const lesson=getLessonDetailContent(id)!;
-   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,administrativeReview.lessonIds.includes(id)||illustrations.placements.some(item=>item.lessonId===id)?'2026-12-06':'2026-12-05');
+   assert.equal(lesson.reviewStatus,'in_review');assert.equal(lesson.contentUpdatedAt,expectedMediaDate(id));
    assert.equal(lesson.studyGuide?.selfChecks.length,2);
    const sections=lesson.sections.filter(s=>!s.isApplication);topics+=sections.length;branches+=sections.reduce((n,s)=>n+(s.subsections?.length??0),0);
    for(mode of ['detailed','summary']){

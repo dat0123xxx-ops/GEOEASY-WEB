@@ -6,9 +6,9 @@ import {getLessonDetailContent} from './lessonData';
 import protectedStructure from '../utils/fixtures/editorialProtectedStructure.json';
 import {editorialProtectedProjection} from '../utils/fixtures/editorialContract';
 import type {InquiryQuestion} from '../types/learning';
-import illustrations from './lessonIllustrations.json';
 import {beforeAdministrativeReview} from '../utils/fixtures/administrativeContentReview';
 import administrativeReview from '../utils/fixtures/administrativeContentReview.json';
+import {expectedMediaDate} from '../utils/fixtures/mediaContract';
 
 test('authorized editorial changes preserve all 196 outlines, source IDs, stable question IDs and the complete exam bank',()=>{
   for(const [grade,bank]of Object.entries(GRADE_LEARNING_CONTENT)){
@@ -62,7 +62,7 @@ test('all 196 lessons have a question before every main heading and three to fiv
     assert.deepEqual([...covered].sort(),[...topics].sort(),`${lesson.lessonId}:review coverage`);
     const built=getLessonDetailContent(lesson.lessonId)!;
     assert.equal(built.activities.length,path.reviewQuestions.length);
-    assert.equal(built.contentUpdatedAt,administrativeReview.lessonIds.includes(lesson.lessonId)||illustrations.placements.some(item=>item.lessonId===lesson.lessonId)?'2026-12-06':'2026-12-05');
+    assert.equal(built.contentUpdatedAt,expectedMediaDate(lesson.lessonId));
     assert.equal(built.reviewStatus,'in_review');assert(built.inquiryRevision);
     for(let i=0;i<lesson.topics.length;i++){
       assert.equal(built.sections[i].title,lesson.topics[i].headingLabel??lesson.topics[i].title);

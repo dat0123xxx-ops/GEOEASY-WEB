@@ -18,6 +18,7 @@ import {LessonTheory} from './LessonTheory';
 import {LessonSubsectionContent} from './LessonSubsectionContent';
 import {LessonReportOutline} from './LessonReportOutline';
 import {LessonIllustrations} from './LessonIllustrations';
+import {LessonVideos} from './LessonVideos';
 import {readingPoints} from '../../../utils/lessonReadingContent';
 
 interface LessonSectionViewProps {
@@ -191,11 +192,13 @@ export const LessonSectionView: React.FC<LessonSectionViewProps> = ({
           )}
 
           <LessonIllustrations figures={section.illustrations}/>
+          <LessonVideos videos={section.videos} contextId={section.id}/>
           {section.reportOutline&&<LessonReportOutline outline={section.reportOutline}/>}
           {section.subsections?.map((part,index)=><section key={index} id={parts[index].id} aria-labelledby={`heading-${parts[index].id}`} className="ge-lesson-subsection">
             {part.outlineRole==='editorial'?<p id={`heading-${parts[index].id}`} className="ge-lesson-editorial-branch"><span>So sánh mở rộng</span><strong>{part.title}</strong></p>:<h3 id={`heading-${parts[index].id}`}>{part.title}</h3>}
             <LessonSubsectionContent part={part} id={parts[index].id}/>
             <LessonIllustrations figures={part.illustrations}/>
+            <LessonVideos videos={part.videos} contextId={`${section.id}:${index}`}/>
           </section>)}
 
           {/* Key Takeaways */}

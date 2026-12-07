@@ -1,0 +1,132 @@
+{
+  "reviewedAt": "2026-12-07",
+  "channel": {
+    "title": "National Geographic",
+    "url": "https://www.youtube.com/channel/UCpVm7bg6pXKo1Pr6k5kxG9A",
+    "searchReference": "turn82youtube71",
+    "observed": "Official National Geographic channel page returned by web search; individual results below explicitly attribute videos to National Geographic (Verified)."
+  },
+  "primaryVideoMetadata": [
+    {
+      "youtubeId": "libKVRa01L8",
+      "title": "Solar System 101 | National Geographic",
+      "publishedAt": "2017-08-30",
+      "url": "https://www.youtube.com/watch?v=libKVRa01L8",
+      "searchReference": "turn84youtube54",
+      "authorObserved": "National Geographic (Verified)",
+      "scope": "Description says formation, planets, moons and asteroids; no playback reviewed."
+    },
+    {
+      "youtubeId": "HCDVN7DCzYE",
+      "title": "Earth 101 | National Geographic",
+      "publishedAt": "2018-11-22",
+      "url": "https://www.youtube.com/watch?v=HCDVN7DCzYE",
+      "searchReference": "turn97youtube1",
+      "authorObserved": "National Geographic (Verified)",
+      "scope": "Description links origins of Earth and conditions for life; official Education page grades5–12 corroborates."
+    },
+    {
+      "youtubeId": "VNGUdObDoLk",
+      "title": "Volcanoes 101 | National Geographic",
+      "publishedAt": "2020-01-14",
+      "url": "https://www.youtube.com/watch?v=VNGUdObDoLk",
+      "searchReference": "turn65youtube48",
+      "authorObserved": "National Geographic (Verified)",
+      "scope": "Description covers volcano types and eruption process; historical destructive-eruption example is not a current risk forecast."
+    },
+    {
+      "youtubeId": "n4crvs-KTBw",
+      "title": "Deserts 101 | National Geographic",
+      "publishedAt": "2019-06-28",
+      "url": "https://www.youtube.com/watch?v=n4crvs-KTBw",
+      "searchReference": "turn98youtube12",
+      "authorObserved": "National Geographic (Verified)",
+      "scope": "Description explicitly uses seven-continent convention; GEOEASY guide corrects convention to SGK's America grouping."
+    },
+    {
+      "youtubeId": "ZiULxLLP32s",
+      "title": "Coral Reefs 101 | National Geographic",
+      "publishedAt": "2017-11-07",
+      "url": "https://www.youtube.com/watch?v=ZiULxLLP32s",
+      "searchReference": "turn97youtube0",
+      "authorObserved": "National Geographic (Verified)",
+      "scope": "Description covers coral polyps, tropical reefs and warming threat; NOAA cross-check used for guide and bleaching caveat."
+    }
+  ],
+  "educationSupport": [
+    {
+      "url": "https://education.nationalgeographic.org/resource/earth-101/",
+      "reference": "turn82view0",
+      "gradeRange": "5–12",
+      "role": "Official educational summary, no full transcript retrieved."
+    },
+    {
+      "url": "https://education.nationalgeographic.org/resource/deserts-101/",
+      "reference": "turn77view1",
+      "gradeRange": "5–12+",
+      "role": "Official educational summary and subject classification."
+    },
+    {
+      "url": "https://education.nationalgeographic.org/resource/deserts/",
+      "reference": "turn85view3",
+      "gradeRange": "5–8",
+      "role": "Low precipitation defines desert; hot/cold/c sandy contrast."
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/planets/",
+      "reference": "turn96view0",
+      "role": "Eight planets, Earth third, rocky inner planets."
+    },
+    {
+      "url": "https://science.nasa.gov/earth/facts/",
+      "reference": "turn96view1",
+      "role": "Earth formation and liquid-water/life context; do not copy popular-page molten-mantle simplification."
+    },
+    {
+      "url": "https://www.nps.gov/subjects/volcanoes/volcanic-eruptions.htm",
+      "reference": "turn94view4",
+      "role": "Eruption products and magma not sourced from core; differences in eruptive styles."
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/coral.html",
+      "reference": "turn94view2",
+      "role": "Corals are animals; symbiosis in many reef-building corals."
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+      "reference": "turn94view3",
+      "role": "Bleaching stresses; bleaching not always immediate death or always warming-only."
+    }
+  ],
+  "rejectedEvidence": [
+    {
+      "url": "https://education.nationalgeographic.org/resource/rainforests-101/",
+      "reference": "turn77view0",
+      "officialTranscriptExcerpt": "About 40% of the planet's breathable air.",
+      "reason": "Unqualified oxygen contribution statement; separate net/gross biological oxygen cycles."
+    },
+    {
+      "url": "https://www.nationalgeographic.com/environment/article/why-amazon-doesnt-produce-20-percent-worlds-oxygen",
+      "reference": "turn100view0",
+      "role": "NG's own scientific reporting distinguishes photosynthetic production, respiration and near-zero net ecosystem oxygen contribution."
+    },
+    {
+      "url": "https://education.nationalgeographic.org/resource/climate-101-glaciers/",
+      "reference": "turn68view4",
+      "officialTranscriptExcerpt": "The glacier may begin to move under its own weight through a process called compression melting.",
+      "reason": "Omitting internal deformation and basal motion oversimplifies mechanism."
+    },
+    {
+      "url": "https://home.nps.gov/articles/howglaciersmove.htm",
+      "reference": "turn100search1",
+      "role": "Correct glacier motion includes deformation plus motion at base."
+    }
+  ],
+  "accessLimits": {
+    "videoPlaybackVerified": false,
+    "embedVerified": false,
+    "vietnameseCaptionsVerified": false,
+    "fullAVReviewed": false,
+    "directOembedAttempt": "Proxy403 on urllib for all candidate IDs; MCP open often only footer or internal error. Do not infer removed/private video or bypass access."
+  }
+}
