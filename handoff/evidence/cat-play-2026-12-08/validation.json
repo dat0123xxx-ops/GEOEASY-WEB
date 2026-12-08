@@ -12,5 +12,9 @@
   "oldSpriteAndHistoricalGuardFixturesByteIdentical": true,
   "oldRasterRgbaUnchanged": 170,
   "currentStaticCatStatesUnclipped": 264,
-  "method": "CPU/React/synthetic scheduler and external SVG use raster checks; not browser/CSS animation/FPS/device acceptance"
+  "method": "CPU/React/synthetic scheduler and external SVG use raster checks; not browser/CSS animation/FPS/device acceptance",
+  "feedbackAfterResumeRegression": {
+    "before": "failed: reported game while cooldown rejected play",
+    "after": "passed: only successful play reports a game"
+  }
 }

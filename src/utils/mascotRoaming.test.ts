@@ -466,6 +466,10 @@ test('a toy invitation does not cancel an overpetting break or interfere with ke
   for(let i=0;i<4;i++)await act(async()=>actor().props.onClick({detail:1}));assert.equal(mode(),'avoid');
   await act(async()=>actor().props.onDoubleClick({detail:2}));assert.equal(mode(),'avoid');
   await act(async()=>actor().props.onKeyDown({key:'p',preventDefault(){},stopPropagation(){}}));assert.equal(mode(),'avoid');
+  await act(async()=>{f.doc.hidden=true;f.doc.emit('visibilitychange');});
+  await act(async()=>{f.doc.hidden=false;f.doc.emit('visibilitychange');});assert.equal(mode(),'study');
+  await act(async()=>actor().props.onKeyDown({key:'p',preventDefault(){},stopPropagation(){}}));assert.equal(mode(),'study');
+  assert.match(tree.root.findByProps({role:'status'}).children.join(''),/yên tĩnh/,'a resumed desk does not report a game that the remaining cooldown rejected');
   await act(async()=>{f.advance(8500);});assert.equal(mode(),'study','toy requests do not extend the quiet break');
   await act(async()=>actor().props.onKeyDown({key:'ArrowUp',preventDefault(){}}));const lift=f.styles.get('--may-lift');assert.equal(f.stage.dataset.carrying,'true');
   await act(async()=>actor().props.onKeyDown({key:'p',preventDefault(){},stopPropagation(){}}));assert.equal(f.stage.dataset.carrying,'true');assert.equal(f.styles.get('--may-lift'),lift);assert.notEqual(mode(),'play');

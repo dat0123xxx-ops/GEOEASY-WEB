@@ -24,7 +24,7 @@ export function RoamingMascot(){
   useEffect(()=>{if(!message)return;const timer=window.setTimeout(()=>setMessage(''),4000);return()=>window.clearTimeout(timer);},[message,wave]);
   const play=()=>{
     const pet=runtime.current;if(!pet||pet.isLifted()||pet.suppressClick())return;
-    const result=pet.action('play');setMessage(result.mode==='avoid'?'Mình cần yên tĩnh một lát. Bạn cứ học nhé.':'Lăn bóng nào! Mình chơi một lát rồi cùng học tiếp.');
+    const result=pet.action('play');setMessage(result.mode==='play'?'Lăn bóng nào! Mình chơi một lát rồi cùng học tiếp.':'Mình cần yên tĩnh một lát. Bạn cứ học nhé.');
   };
   return <div ref={stage} className="ge-may-stage" data-mode={mode} data-joy={joy} data-pose={pose} data-emotion={emotion} data-prey={prey??'none'} data-ge-no-feedback>
     <span className="ge-may-ball" aria-hidden="true"><span>✦</span></span>
