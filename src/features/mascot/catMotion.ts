@@ -1,4 +1,4 @@
-export type CatPose='idle'|'scratch'|'land'|'study'|'sleep'|'crouch'|'pounce';
+export type CatPose='idle'|'scratch'|'land'|'study'|'sleep'|'crouch'|'pounce'|'stretch'|'groom'|'roll'|'yawn';
 export type CatPhase='ground'|'held'|'scratch'|'slide'|'fall'|'land';
 export interface CatMotion {phase:CatPhase;height:number;velocity:number;ageMs:number;landed:boolean;}
 const clean=(n:number)=>Number.isFinite(n)?Math.max(0,n):0;

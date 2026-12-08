@@ -83,3 +83,53 @@ test('a low-energy nap ends after its deadline even with sparse idle decisions',
   cat=stepPet(cat,900,cat.until,100,null,.5);assert.equal(cat.mode,'rest');
   assert.equal(petAmbientPose(cat),'idle');assert.equal(cat.prey,null);
 });
+
+test('occasional stretches, grooming, rolls, yawns and shakes stay still and end after one short activity',()=>{
+ const moves=['stretch','groom','roll','yawn','shake'] as const;
+ for(const lesson of [false,true])for(let i=0;i<moves.length;i++){
+  const initial:PetState={...newPet(900,0),mode:lesson?'study':'rest',until:100,prey:{kind:'bird',x:200,height:90,age:0}};
+  const random=lesson?.2025+i*.005:.22+i*.04;
+  let cat=stepPet(initial,900,100,100,null,random,0,{lesson});
+  assert.equal(cat.mode,moves[i]);assert.equal(cat.prey,null);assert(!petIsMoving(cat));assert.equal(cat.target,cat.x);
+  assert.equal(petAmbientPose(cat),moves[i]==='shake'?'idle':moves[i]);
+  if(moves[i]==='yawn')assert.equal(cat.emotion,'sleepy');
+  if(moves[i]==='groom')assert.equal(cat.emotion,'happy');
+  if(moves[i]==='roll')assert.equal(cat.emotion,'playful');
+  const x=cat.x,deadline=cat.until;assert(deadline>=1200&&deadline<=5100);
+  cat=stepPet(cat,900,deadline-1,100,null,.99,0,{lesson});assert.equal(cat.mode,moves[i]);assert.equal(cat.x,x);
+  cat=stepPet(cat,900,deadline,100,null,.99,0,{lesson});
+  assert.equal(cat.mode,lesson?'study':'rest');assert.equal(cat.x,x);assert.equal(cat.prey,null);
+  assert(cat.until>deadline,'a quiet interval follows the activity instead of immediately restarting it');
+ }
+});
+
+test('the lesson desk remains the majority of ambient decisions and personal care is rarer while studying',()=>{
+ let home=0,lesson=0,studying=0;
+ const ambient=new Set(['stretch','groom','roll','yawn','shake']);
+ for(let i=0;i<400;i++){
+  const r=(i+.5)/400;
+  for(const inLesson of [false,true]){
+   const initial:PetState={...newPet(900,0),mode:inLesson?'study':'rest',until:100};
+   const cat=stepPet(initial,900,100,100,null,r,0,{lesson:inLesson});
+   if(ambient.has(cat.mode)){if(inLesson)lesson++;else home++;}
+   if(inLesson&&cat.mode==='study')studying++;
+  }
+ }
+ assert(home>0&&lesson>0&&home>lesson*4);assert(studying>320,'at least 80% of quiet lesson decisions stay at the desk');
+});
+
+test('toy or follow gestures cannot cancel a quiet break, and direct interaction replaces ambient care safely',()=>{
+ let cat=newPet(900,0);
+ for(let i=0;i<4;i++)cat=actOnPet(cat,'greet',900,i*300);
+ const deadline=cat.until,target=cat.target,plays=cat.plays;
+ for(const action of ['play','come','rest','greet'] as const){
+  cat=actOnPet(cat,action,900,1500);
+  assert.equal(cat.mode,'avoid');assert.equal(cat.until,deadline);assert.equal(cat.target,target);assert.equal(cat.plays,plays);
+ }
+ cat=actOnPet(cat,'play',900,deadline+1);assert.equal(cat.mode,'play');assert.equal(cat.plays,plays+1);
+ for(const mode of ['stretch','groom','roll','yawn','shake'] as const){
+  const caring:PetState={...newPet(900,0),mode,until:3000};
+  const playing=actOnPet(caring,'play',900,200,.8);assert.equal(playing.mode,'play');assert.equal(playing.prey,null);assert.equal(petAmbientPose(playing),'idle');
+  const greeted=actOnPet(caring,'greet',900,200);assert.equal(greeted.mode,'greet');assert.equal(greeted.emotion,'happy');assert.equal(greeted.target,greeted.x);
+ }
+});

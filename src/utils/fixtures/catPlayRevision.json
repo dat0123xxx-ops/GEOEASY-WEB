@@ -1,0 +1,31 @@
+{
+  "id": "cat-play-and-idle-2026-12-08",
+  "baselineSourceCommit": "9785ee497a79811735df79090cb34249ae524c39",
+  "scope": "User-requested finite idle animations and explicit toy interaction; preserve lesson, question, media, model, Storage and historical protection inputs.",
+  "files": {
+    "src/features/mascot/GeoMascot.tsx": {
+      "before": "e8580d486f1b7feacd4cbf0c96a4e807cebc345082a01ba43c35a12c3b6d89c5",
+      "after": "0fdf6991299ff61563cf9d386da1f624cff5e9470f975d2c312de7b881694788"
+    },
+    "src/features/mascot/RoamingMascot.tsx": {
+      "before": "da348124e7f18448113b1e55dedb516c5fd0f493e0477caebb7294bacbfa42a0",
+      "after": "7ee2c9be87e20efa99e897b5cda0ec03edbcccda4e44df137b2fbc993a91aca2"
+    },
+    "src/features/mascot/catMotion.ts": {
+      "before": "313e219437c19cf0e8c2930d8d135a9c92e43a5751477c16e9f1189b4b689034",
+      "after": "b8ea530112993a31c5bb68548c1a41392006578c12430b201896a7815075ca2e"
+    },
+    "src/features/mascot/mascot.css": {
+      "before": "cde8e20bfc458df8db25b5fba9c3e292e0e8d9f7cbe4b703a672e59c52c038c2",
+      "after": "3674df8d766c4ff88b57fb750a47110f5d65321cdfbb74d505df11ab77689607"
+    },
+    "src/features/mascot/mascotBrain.ts": {
+      "before": "613de832fb0b9503ca92d5e8a0a8465f4631687b9655107b5f988aad70d59268",
+      "after": "cbe7c025ca678b21dcc813c2e220812d5f4f4eaad51e8278d3e70a0992de8fce"
+    },
+    "src/features/mascot/mascotRoaming.ts": {
+      "before": "e2e132b35deb8082947bffc6bd6927b6302e47cdb256f05ad9421e567614d97b",
+      "after": "f8ef7853ec9cc8c0f967dd8544d26a04716677ae82e3bd8ea025a35e41325be9"
+    }
+  }
+}

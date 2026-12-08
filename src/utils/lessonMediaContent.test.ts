@@ -17,6 +17,7 @@ import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import protectedInputs from './fixtures/mediaProtectedInputs.json';
 import mediaRevision from './fixtures/mediaRevision.json';
 import catInteractionRevision from './fixtures/catInteractionRevision.json';
+import catPlayRevision from './fixtures/catPlayRevision.json';
 import type {LessonVideo} from '../types/lessonVideo';
 import type {VideoPlacement} from '../content/lessonVideos';
 
@@ -49,7 +50,7 @@ test('new compact SVGs are described, scoped and self-contained',()=>{
   assert(compressed<70_000,'new illustration asset budget');
 });
 
-test('media protection preserves historical hashes and allows only the exact authorized cat interaction revision',()=>{
+test('media protection preserves historical hashes and accepts only the exact authorized cat revision chain',()=>{
   const allowed=[
     'src/features/mascot/GeoMascot.tsx','src/features/mascot/RoamingMascot.tsx',
     'src/features/mascot/catMotion.ts','src/features/mascot/mascot.css',
@@ -58,14 +59,20 @@ test('media protection preserves historical hashes and allows only the exact aut
   assert.equal(catInteractionRevision.id,'cat-emotions-and-hunting-2026-12-08');
   assert.equal(catInteractionRevision.baselineSourceCommit,'5875e96002b88a7431b883517460f1effb4bc767');
   assert.deepEqual(Object.keys(catInteractionRevision.files).sort(),allowed.sort());
+  assert.equal(catPlayRevision.id,'cat-play-and-idle-2026-12-08');
+  assert.equal(catPlayRevision.baselineSourceCommit,'9785ee497a79811735df79090cb34249ae524c39');
+  assert.deepEqual(Object.keys(catPlayRevision.files).sort(),allowed.sort());
   const revisions=catInteractionRevision.files as Record<string,{before:string;after:string}>;
+  const playRevisions=catPlayRevision.files as Record<string,{before:string;after:string}>;
   for(const [file,hash]of Object.entries(protectedInputs)){
     const revision=revisions[file];
     if(revision){
       assert.equal(revision.before,hash,`${file}: historical media baseline must stay intact`);
       assert.match(revision.after,/^[a-f0-9]{64}$/,file);
+      assert.equal(playRevisions[file].before,revision.after,`${file}: v96 cat baseline must stay intact`);
+      assert.match(playRevisions[file].after,/^[a-f0-9]{64}$/,file);
     }
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),revision?.after??hash,file);
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),playRevisions[file]?.after??hash,file);
   }
 });
 

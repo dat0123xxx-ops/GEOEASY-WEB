@@ -53,6 +53,21 @@
   .ge-cat-prey-wing, .ge-cat-bird-wing { transform-box: fill-box; transform-origin: center bottom; }
   .ge-cat-prey-wing { animation: ge-cat-butterfly-wing 260ms ease-in-out infinite; }
   .ge-cat-bird-wing { animation: ge-cat-bird-wing 420ms ease-in-out infinite; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='stretch'] .ge-may-body { transform-origin: 70% 94%; animation: ge-cat-stretch 2600ms ease-in-out; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='stretch'] .ge-cat-play-paws { transform-origin: 70px 164px; animation: ge-cat-reach 2600ms ease-in-out; }
+  .ge-cat-groom-paw { transform-origin: 122px 132px; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='groom'] .ge-cat-groom-paw { animation: ge-cat-groom 760ms ease-in-out infinite; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='groom'] .ge-mascot-head { transform-origin: 91px 108px; animation: ge-cat-groom-head 850ms ease-in-out infinite; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='roll'] .ge-may-body { transform-origin: 50% 87%; animation: ge-cat-roll 3200ms ease-in-out; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='roll'] .ge-cat-play-paws { transform-origin: 100px 145px; animation: ge-cat-tummy-paws 620ms ease-in-out infinite; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='yawn'] .ge-mascot-head { transform-origin: 91px 114px; animation: ge-cat-yawn 2500ms ease-in-out; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='shake'] .ge-may-body { animation: ge-cat-shake 1100ms ease-out; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='shake'] .ge-mascot-head { animation: ge-cat-head-shake 180ms ease-in-out 5; }
+  .ge-may-ball { background: #d5bc7b; }
+  .ge-may-ball > span { width: 100%; height: 100%; border-radius: 50%; font-size: 0; background: repeating-radial-gradient(ellipse at 30% 35%, transparent 0 3px, #8c7047 3.5px 4.5px, transparent 5px 7px); }
+  .ge-may-ball::after { content: ''; position: absolute; left: 21px; bottom: 1px; width: 17px; height: 7px; border-bottom: 1.5px solid #9a7a49; border-radius: 50%; transform: rotate(-8deg); }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='play'] .ge-may-ball > span { animation: ge-cat-yarn 1000ms ease-in-out infinite; }
+  .ge-may-stage:not([data-airborne='true'])[data-mode='play'] .ge-mascot-arm { animation: ge-cat-bat 650ms ease-in-out infinite; }
   @media (max-width: 350px) { .ge-header-logo .ge-logo-word { display: none; } }
 
 }
@@ -82,3 +97,17 @@
 :root[data-ge-motion='reduced'] .ge-cat-prey-art, :root[data-ge-motion='reduced'] .ge-cat-prey-wing, :root[data-ge-motion='reduced'] .ge-cat-bird-wing, :root[data-ge-motion='reduced'] .ge-cat-sleep-mark, :root[data-ge-motion='reduced'] .ge-mascot-tail, :root[data-ge-motion='reduced'] .ge-mascot-art[data-cat-emotion='startled'] { animation: none !important; }
 :root[data-ge-motion='reduced'] .ge-may-prey { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .ge-cat-prey-art, .ge-cat-prey-wing, .ge-cat-bird-wing, .ge-cat-sleep-mark, .ge-mascot-tail, .ge-mascot-art[data-cat-emotion='startled'] { animation: none !important; } .ge-may-prey { display: none !important; } }
+
+@keyframes ge-cat-stretch { 0%, 100% { transform: none; } 42%, 64% { transform: scale(1.025, .96); } }
+@keyframes ge-cat-reach { 40%, 65% { transform: translateX(-3px) scaleX(1.025); } }
+@keyframes ge-cat-groom { 45% { transform: rotate(-9deg) translate(-2px, -2px); } }
+@keyframes ge-cat-groom-head { 50% { transform: rotate(4deg) translateY(1px); } }
+@keyframes ge-cat-roll { 0%, 100% { transform: none; } 22%, 65% { transform: rotate(-8deg) translateX(-2px); } 44%, 83% { transform: rotate(7deg) translateX(2px); } }
+@keyframes ge-cat-tummy-paws { 50% { transform: rotate(5deg) translateY(-2px); } }
+@keyframes ge-cat-yawn { 35%, 60% { transform: rotate(-5deg) scaleY(1.025); } }
+@keyframes ge-cat-shake { 0%, 100% { transform: none; } 12%, 36%, 60% { transform: translateX(-2px) rotate(-3deg); } 24%, 48%, 72% { transform: translateX(2px) rotate(3deg); } }
+@keyframes ge-cat-head-shake { 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@keyframes ge-cat-yarn { 50% { transform: rotate(85deg) translateY(-1px); } }
+@keyframes ge-cat-bat { 35% { transform: rotate(28deg); } 65% { transform: rotate(-10deg); } }
+:root[data-ge-motion='reduced'] .ge-may-stage * { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .ge-may-stage * { animation: none !important; } }

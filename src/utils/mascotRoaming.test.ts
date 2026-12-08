@@ -430,3 +430,105 @@ test('reduced-motion scroll inspection still yields controls without starting au
   f.advance(100);assert.equal(f.actor.dataset.overControl,'true');assert.equal(f.styles.get('--may-x'),x);assert.equal(f.pending(),0);
  }finally{pet.dispose();assert.equal(f.pending(),0);f.restore();}
 });
+
+test('double click and unmodified P invite a finite toy game; repeated or browser shortcut keys do not prolong or start it',async()=>{
+ const f=fixture(),random=Math.random;Math.random=()=>.5;let tree:any;
+ const element=React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:false}},React.createElement(MemoryRouter,{initialEntries:['/lop/6/geo6-b1']},React.createElement(MascotPreferenceProvider,null,React.createElement(RoamingMascot))));
+ try{
+  await act(async()=>{tree=create(element,{createNodeMock:(el:any)=>el.props.className==='ge-may-stage'?f.stage:el.props.className==='ge-may-actor'?f.actor:null});});
+  const actor=()=>tree.root.findByProps({className:'ge-may-actor'}),mode=()=>tree.root.findByProps({className:'ge-may-stage'}).props['data-mode'];
+  // Native dblclick follows two click events; preserve their real ordering.
+  await act(async()=>actor().props.onClick({detail:1}));await act(async()=>actor().props.onClick({detail:2}));
+  await act(async()=>actor().props.onDoubleClick({detail:2}));
+  assert.equal(mode(),'play');assert.equal(String(tree.root.findByProps({className:'ge-may-ball'}).props['aria-hidden']),'true');
+  assert.match(tree.root.findByProps({role:'status'}).children.join(''),/bóng|chơi/);
+  assert.equal(tree.root.findAllByType('button').length,1);assert.equal(tree.root.findAllByType('form').length,0);
+  await act(async()=>{f.advance(9000);});assert.equal(mode(),'study');
+  for(const modifier of ['ctrlKey','metaKey','altKey']){
+   let prevented=false;await act(async()=>actor().props.onKeyDown({key:'p',[modifier]:true,preventDefault(){prevented=true;},stopPropagation(){}}));
+   assert.equal(prevented,false,modifier);assert.equal(mode(),'study');
+  }
+  let prevented=false;await act(async()=>actor().props.onKeyDown({key:'P',preventDefault(){prevented=true;},stopPropagation(){}}));
+  assert(prevented);assert.equal(mode(),'play');
+  await act(async()=>{f.advance(1000);});
+  await act(async()=>actor().props.onKeyDown({key:'p',repeat:true,preventDefault(){},stopPropagation(){}}));
+  await act(async()=>{f.advance(7600);});assert.equal(mode(),'study','repeat does not extend the8.5s game');
+  await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);
+ }finally{if(tree)await act(async()=>tree.unmount());Math.random=random;f.restore();}
+});
+
+test('a toy invitation does not cancel an overpetting break or interfere with keyboard carry and drop',async()=>{
+ const f=fixture(),random=Math.random;Math.random=()=>.5;let tree:any;
+ const element=React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:false}},React.createElement(MemoryRouter,{initialEntries:['/lop/6/geo6-b1']},React.createElement(MascotPreferenceProvider,null,React.createElement(RoamingMascot))));
+ try{
+  await act(async()=>{tree=create(element,{createNodeMock:(el:any)=>el.props.className==='ge-may-stage'?f.stage:el.props.className==='ge-may-actor'?f.actor:null});});
+  const actor=()=>tree.root.findByProps({className:'ge-may-actor'}),mode=()=>tree.root.findByProps({className:'ge-may-stage'}).props['data-mode'];
+  for(let i=0;i<4;i++)await act(async()=>actor().props.onClick({detail:1}));assert.equal(mode(),'avoid');
+  await act(async()=>actor().props.onDoubleClick({detail:2}));assert.equal(mode(),'avoid');
+  await act(async()=>actor().props.onKeyDown({key:'p',preventDefault(){},stopPropagation(){}}));assert.equal(mode(),'avoid');
+  await act(async()=>{f.advance(8500);});assert.equal(mode(),'study','toy requests do not extend the quiet break');
+  await act(async()=>actor().props.onKeyDown({key:'ArrowUp',preventDefault(){}}));const lift=f.styles.get('--may-lift');assert.equal(f.stage.dataset.carrying,'true');
+  await act(async()=>actor().props.onKeyDown({key:'p',preventDefault(){},stopPropagation(){}}));assert.equal(f.stage.dataset.carrying,'true');assert.equal(f.styles.get('--may-lift'),lift);assert.notEqual(mode(),'play');
+  await act(async()=>actor().props.onDoubleClick({detail:2}));assert.equal(f.stage.dataset.carrying,'true');assert.equal(f.styles.get('--may-lift'),lift);
+  await act(async()=>actor().props.onKeyDown({key:'Escape',preventDefault(){},stopPropagation(){}}));assert.equal(f.stage.dataset.carrying,'false');
+  await act(async()=>{f.advance(2500);});assert.equal(f.styles.get('--may-lift'),'0.00px');
+  await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);
+ }finally{if(tree)await act(async()=>tree.unmount());Math.random=random;f.restore();}
+});
+
+test('a reduced-motion toy invitation stays still, ends once and its sole timer cannot survive interruption',()=>{
+ for(const reason of ['deadline','scroll','route','press','modal','hidden','typing','dispose'] as const){
+  const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,true,()=>{});
+  try{
+   pet.setLesson(true);const x=f.styles.get('--may-x');pet.action('play');assert.equal(f.stage.dataset.mode,'play');assert.equal(f.frames.size,0);assert.equal(f.timers.size,1);
+   f.advance(1000);assert.equal(f.styles.get('--may-x'),x);assert.equal(f.stage.dataset.moving,'false');
+   const stale=[...f.timers.values()][0]?.fn;
+   if(reason==='deadline'){f.advance(8000);assert.equal(f.stage.dataset.mode,'study');assert.equal(f.pending(),0);}
+   else if(reason==='scroll'){f.win.emit('scroll');f.advance(80);assert.equal(f.frames.size,0);assert.equal(f.timers.size,1,'inspection preserves the play deadline');f.advance(8000);assert.equal(f.stage.dataset.mode,'study');assert.equal(f.pending(),0);}
+   else if(reason==='route'){pet.setLesson(false);f.advance(8000);assert.notEqual(f.stage.dataset.mode,'play');assert.equal(f.pending(),0);}
+   else if(reason==='press'){f.press();assert.notEqual(f.stage.dataset.mode,'play');f.advance(180);assert(pet.isLifted());stale?.();assert(pet.isLifted(),'an old toy deadline cannot drop a held cat');f.release();assert.equal(f.captures.size,0);}
+   else if(reason==='modal')f.setModal(true);
+   else if(reason==='hidden'){f.doc.hidden=true;f.doc.emit('visibilitychange');}
+   else if(reason==='typing'){f.doc.activeElement=f.control;f.doc.emit('focusin');}
+   else pet.dispose();
+   assert.equal(f.pending(),0,reason);stale?.();assert.equal(f.pending(),0,'a stale play deadline cannot restart scheduling');assert.equal(f.styles.get('--may-x'),x);
+  }finally{pet.dispose();assert.equal(f.pending(),0);f.restore();}
+ }
+});
+
+
+test('new ambient gestures remain stationary with one deadline timer and return to their current lesson context',()=>{
+ const random=Math.random;
+ try{for(const lesson of [false,true])for(const [i,mode]of ['stretch','groom','roll','yawn','shake'].entries()){
+  const f=fixture(),poses:string[]=[];Math.random=()=>lesson?.2025+i*.005:.22+i*.04;
+  const pet=attachRoamingPet(f.stage,f.actor,false,()=>{},pose=>poses.push(pose));
+  try{
+   if(lesson)pet.setLesson(true);
+   waitFor(f,()=>f.stage.dataset.mode===mode);assert.equal(f.stage.dataset.pose,mode==='shake'?'idle':mode);
+   assert.equal(f.frames.size,0);assert.equal(f.timers.size,1);assert.equal(f.intervals.size,0);
+   const x=f.styles.get('--may-x');f.advance(700);assert.equal(f.styles.get('--may-x'),x);assert.equal(f.frames.size,0);
+   waitFor(f,()=>f.stage.dataset.mode===(lesson?'study':'rest'),5000);
+   assert.equal(f.styles.get('--may-x'),x);assert.equal(f.frames.size,0);assert(f.timers.size<=1);assert(poses.includes(mode==='shake'?'idle':mode));
+   if(lesson)assertIdleDesk(f);
+  }finally{pet.dispose();assert.equal(f.pending(),0);f.restore();}
+ }}finally{Math.random=random;}
+});
+
+test('new gesture deadlines are canceled by blocked states and cannot replay after resume or dispose',()=>{
+ const random=Math.random;
+ try{for(const [i,mode]of ['stretch','groom','roll','yawn','shake'].entries())for(const reason of ['modal','hidden','typing','dispose']){
+  const f=fixture();Math.random=()=>.2025+i*.005;const pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+  try{
+   pet.setLesson(true);waitFor(f,()=>f.stage.dataset.mode===mode);const stale=[...f.timers.values()][0]?.fn;
+   if(reason==='modal')f.setModal(true);
+   else if(reason==='hidden'){f.doc.hidden=true;f.doc.emit('visibilitychange');}
+   else if(reason==='typing'){f.doc.activeElement=f.control;f.doc.emit('focusin');}
+   else pet.dispose();
+   assert.equal(f.pending(),0);stale?.();assert.equal(f.pending(),0,'late ambient deadline is inert');
+   if(reason==='modal')f.setModal(false);
+   else if(reason==='hidden'){f.doc.hidden=false;f.doc.emit('visibilitychange');}
+   else if(reason==='typing'){f.doc.activeElement=null;f.doc.emit('focusout');}
+   if(reason!=='dispose')assertIdleDesk(f);
+  }finally{pet.dispose();assert.equal(f.pending(),0);f.restore();}
+ }}finally{Math.random=random;}
+});
