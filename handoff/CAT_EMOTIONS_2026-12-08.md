@@ -26,8 +26,8 @@ Các phần chính: `mascotBrain.ts` quản lí hành vi/cảm xúc, `mascotRoam
 - Hình học tĩnh chuyển sang một SVG cùng nguồn10.627byte (2.392bytegzip9), giữ đầu/mắt/đuôi/tay và cánh trong các nhóm DOM có thể chuyển động. Đủ56tổ hợp tư thế/cảm xúc giữ RGBA giống bản vẽ trước tối ưu; đây là kiểm raster, không phải trình duyệt.
 - Typecheck đạt;607kiểm thử toàn dự án đạt, gồm49kiểm thử mục tiêu về mèo, tham chiếu SVG và bảo vệ học liệu. Kiểm589tệp ngoài phạm vi khớp nguồn v95; giữ fixture lịch sử bảo vệ học liệu và chỉ thêm ngoại lệ hash chính xác cho6tệp mèo.
 - Bản dựng đo toàn bộ closure JS tĩnh và companion tự tải: `/lop/6`134.414/135.000, `/atlat/g01`180.153/200.000, `/trai-dat-3d`304.915/325.000bytegzip9; không tăng ngưỡng.
-- Bổ sung kiểm cuộn trang/panel để nhường nút bên dưới, con trỏ cũ hết hiệu lực sau6giây và nhấc mèo xóa hướng nhìn cũ. Biên nhận archive/release/CI được ghi sau bản dựng từ commit sạch.
-- **Đang chờ biên nhận:** commit nguồn, GitHub Actions, phiên bản Sites, deployment và URL. GitHub chính thức tiếp tục là `dat0123xxx-ops/GEOEASY-WEB/main`; giữ Site và quyền truy cập hiện hành.
+- Bổ sung kiểm cuộn trang/panel để nhường nút bên dưới, con trỏ cũ hết hiệu lực sau6giây và nhấc mèo xóa hướng nhìn cũ. Bản dựng từ commit sạch và biên nhận archive/release/CI được đối chiếu ở dưới.
+- Đã phát hành **Sites v96**, source `9785ee497a79811735df79090cb34249ae524c39`; native `succeeded`. GitHub CI47969359495 đạt đủ frozen install/typecheck/607tests/build/release check/WASM giọng Việt. Gói221member/33.484.788byte, SHA256 `821e0cc73abd1121c2d7ab0595c4499ee1359544511dfbb6c957b473594ed331`; bản dựng sạch219file. HTTP14đường dẫn/tài nguyên (manifest, SPA, JS/CSS, companion vàSVG) khớp hash. Biên nhận trong `evidence/cat-life-2026-12-08/`. GitHub chính thức vẫn `GEOEASY-WEB/main`, audience Site giữ owner-only.
 - **Chưa có nghiệm thu trình duyệt/thiết bị thật:** kiểm thử CPU/React hoặc raster SVG không chứng minh FPS, GPU, cảm ứng, Tab hay trình đọc màn hình thực tế.
 
 Không tăng tiến độ U109/U110, V1 hoặc22/24; giữ196bài `in_review`, hiệu chuẩn địa cầu `unverified` và trạng thái Cloudflare chưa xác nhận theo hồ sơ hiện hành.

@@ -1,5 +1,9 @@
 # Mở GEOEASY trong Codex
 
+## 08/12 — cảm xúc và hành vi mèo mướp, v96
+
+Đã phát hành **Sites v96**, source `9785ee497a79811735df79090cb34249ae524c39`, native succeeded; GitHub CI47969359495 đạt. Mèo có8biểu cảm, tránh đi khi bị nựng nhiều hoặc con trỏ sát lâu, đôi lúc đuổi con trỏ, ngủ nằm và rình–đuổi–vồ bướm/chim. Giữ kéo/cào/tiếp đất4chân, phím, nút ẩn/hiện và joy2–8phút. Ngồi bàn mặc định, timer quyết định thưa, dừng khi nhập văn bản/hidden/modal/fullscreen; cuộn trang vẫn nhường control.607tests/typecheck/build/releasecheck và ba ngân sách đạt;589tệp ngoài phạmvi giữ nguyên. Gói221file/33.484.788byte; bản dựng sạch219file. HTTPmanifest/entry/companion/SVG đúng hash; chưa nghiệmthu browser/animation/thiếtbị thật. Đọc `handoff/CAT_EMOTIONS_2026-12-08.md` và evidence. Không thay học liệu/câu hỏi/Storage hoặc các mốc nghiệmthu V1/U109U110/22of24/hiệuchuẩn/Cloudflare.
+
 ## 07/12 — đủ hình cho196bài và video tham khảo, v95
 
 Đã phát hành **Sites v95**, source`5875e96002b88a7431b883517460f1effb4bc767`, native succeeded; GitHub CI47865381695 thành công. Bổ sung52SVG/114vị trí, đủ196bài cóhình; tổng96hình/227vị trí. Tuyển13video NationalGeographic/CrashCourse/NASA/NOAA tại19vị trí/16bài, cóhướngdẫnVI,mứclớp,nguồn vàgiớihạn. Chỉtảitrìnhphátkhiclick, khôngtựphát; đóng/đổibài tháoiframe, gate/audio giữ. GeographyNow chưa bật vì chưađủcăn cứ duyệtđoạn.587tests/typecheck/build/releasecheck/3ngânsách đạt,522tệp ngoài phạmvi giữ. Gói220file/33.481.186byte, build sạch218file. Đọc `handoff/LESSON_MEDIA_2026-12-07.md`/evidence. TiếngAnh/phụđề vàphátvideo trênthiếtbịthật chưa nghiệmthu; khôngtựchốtgiáoviên/HS/V1/U109U110/22of24/hiệuchuẩn/Cloudflare.
