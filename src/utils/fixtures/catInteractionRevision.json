@@ -1,0 +1,31 @@
+{
+  "id": "cat-emotions-and-hunting-2026-12-08",
+  "baselineSourceCommit": "5875e96002b88a7431b883517460f1effb4bc767",
+  "scope": "User-requested tabby-cat emotions, occasional cursor/prey chasing, retreat after excessive petting and sleep; no lesson, model, Storage or media change.",
+  "files": {
+    "src/features/mascot/GeoMascot.tsx": {
+      "before": "4e50f47121f81b6f28f2f140cbc77ec2b4afacd45ea64a2024ff4c544ae6d0da",
+      "after": "e8580d486f1b7feacd4cbf0c96a4e807cebc345082a01ba43c35a12c3b6d89c5"
+    },
+    "src/features/mascot/RoamingMascot.tsx": {
+      "before": "3501dc6c170ee953a629c78ea0239338badf9e9ad49a6d78448553faf79391d1",
+      "after": "da348124e7f18448113b1e55dedb516c5fd0f493e0477caebb7294bacbfa42a0"
+    },
+    "src/features/mascot/catMotion.ts": {
+      "before": "f1d7a592a608e9d44ca13a0bbb19214c9ec46845a2b1d90079de2ffbe308342f",
+      "after": "313e219437c19cf0e8c2930d8d135a9c92e43a5751477c16e9f1189b4b689034"
+    },
+    "src/features/mascot/mascot.css": {
+      "before": "58b91ed785818f4f38b4a20c02eaf7fcd068058a4856f4c2c36bfa99a084cc40",
+      "after": "cde8e20bfc458df8db25b5fba9c3e292e0e8d9f7cbe4b703a672e59c52c038c2"
+    },
+    "src/features/mascot/mascotBrain.ts": {
+      "before": "39430dbfd38aaf308bd93ea348356b714bc73b53bfc441db10907911f35fb570",
+      "after": "613de832fb0b9503ca92d5e8a0a8465f4631687b9655107b5f988aad70d59268"
+    },
+    "src/features/mascot/mascotRoaming.ts": {
+      "before": "e97b245a921466d9e40ed4a7032059a9be547922969145974e702057446e4574",
+      "after": "e2e132b35deb8082947bffc6bd6927b6302e47cdb256f05ad9421e567614d97b"
+    }
+  }
+}

@@ -55,7 +55,7 @@ function fixture(){
  const actor=Object.assign(new Node(),{...events(),offsetHeight:116,setPointerCapture(id:number){if(captureBlocked)throw Error('unavailable');captures.add(id);captureOps.push('capture:'+id);},hasPointerCapture:(id:number)=>captures.has(id),releasePointerCapture(id:number){captures.delete(id);captureOps.push('release:'+id);},inStage:true,dataset:{} as Record<string,string>,style:{setProperty:(k:string,v:string)=>styles.set(k,v),removeProperty:(k:string)=>styles.delete(k)},focus(){doc.activeElement=actor;},blur(){doc.activeElement=null;},matches:()=>doc.activeElement===actor});
  const stage=Object.assign(new Node(),{dataset:{} as Record<string,string>,style:{setProperty:(k:string,v:string)=>styles.set(k,v)},contains:(node:any)=>!!node?.inStage,getBoundingClientRect:()=>({left:12,top:690,bottom:800,width,height:110,right:12+width})});
  const control=new Node();control.editable=true;
- const win={...events(),innerHeight:800,visualViewport:{...events(),height:800,offsetTop:0},localStorage:{getItem:(key:string)=>{if(storageBlocked)throw Error('blocked');return stored.get(key)??null;},setItem:(key:string,value:string)=>{if(storageBlocked)throw Error('blocked');stored.set(key,value);}},setInterval:(fn:()=>void,ms:number)=>{intervals.set(++counter,{at:clock+ms,ms,fn});return counter;},clearInterval:(id:number)=>intervals.delete(id),requestAnimationFrame:(fn:FrameRequestCallback)=>{frames.set(++counter,fn);return counter;},cancelAnimationFrame:(id:number)=>frames.delete(id),setTimeout:(fn:()=>void,ms:number)=>{timers.set(++counter,{at:clock+ms,fn});return counter;},clearTimeout:(id:number)=>timers.delete(id)};
+ const win={...events(),innerWidth:1024,innerHeight:800,visualViewport:{...events(),height:800,offsetTop:0},localStorage:{getItem:(key:string)=>{if(storageBlocked)throw Error('blocked');return stored.get(key)??null;},setItem:(key:string,value:string)=>{if(storageBlocked)throw Error('blocked');stored.set(key,value);}},setInterval:(fn:()=>void,ms:number)=>{intervals.set(++counter,{at:clock+ms,ms,fn});return counter;},clearInterval:(id:number)=>intervals.delete(id),requestAnimationFrame:(fn:FrameRequestCallback)=>{frames.set(++counter,fn);return counter;},cancelAnimationFrame:(id:number)=>frames.delete(id),setTimeout:(fn:()=>void,ms:number)=>{timers.set(++counter,{at:clock+ms,fn});return counter;},clearTimeout:(id:number)=>timers.delete(id)};
  const doc={...events(),body:{},hidden:false,fullscreenElement:null as any,activeElement:null as any,hasFocus:()=>focus,querySelector:()=>modal?{}:null,elementsFromPoint:()=>obstruction?[actor,control]:[actor]};
  class Observer {disconnected=false;constructor(readonly fn:()=>void){observers.push(this);}observe(){}disconnect(){this.disconnected=true;}}
  const values={window:win,document:doc,performance:{now:()=>clock,measure(){},clearMeasures(){}},MutationObserver:Observer,Element:Node};
@@ -66,8 +66,20 @@ function fixture(){
   setWidth:(n:number)=>{width=n;win.emit('resize');},setFocus:(v:boolean)=>{focus=v;win.emit(v?'focus':'blur');},setModal:(v:boolean)=>{modal=v;observers.forEach(o=>o.fn());},setObstruction:(v:boolean)=>{obstruction=v;},
   move:(x=200,y=780,pointerType='mouse',pointerId=1)=>win.emit('pointermove',{clientX:x,clientY:y,pointerType,pointerId,preventDefault(){throw Error('must not intercept');}}),
   advance(ms:number){for(let end=clock+ms;clock<end;){clock=Math.min(end,clock+16);const fs=[...frames];frames.clear();fs.forEach(([,fn])=>fn(clock));for(const[id,t]of [...timers])if(t.at<=clock){timers.delete(id);t.fn();}for(const t of intervals.values())if(t.at<=clock){t.at+=t.ms;t.fn();}}},
-  pending:()=>frames.size+timers.size+intervals.size,restore(){for(const[k,v]of originals)if(v)Object.defineProperty(globalThis,k,v);else Reflect.deleteProperty(globalThis,k);}
+  now:()=>clock,pending:()=>frames.size+timers.size+intervals.size,restore(){for(const[k,v]of originals)if(v)Object.defineProperty(globalThis,k,v);else Reflect.deleteProperty(globalThis,k);}
  };
+}
+
+function assertIdleDesk(f:ReturnType<typeof fixture>){
+ assert.equal(f.stage.dataset.pose,'study');
+ assert.equal(f.frames.size,0,'a quiet lesson desk must not keep a RAF loop');
+ assert(f.timers.size<=1,'at most one ambient decision timer may remain');
+ assert.equal(f.intervals.size,0,'autonomy must not add a separate interval');
+}
+
+function waitFor(f:ReturnType<typeof fixture>,predicate:()=>boolean,maxMs=60000){
+ for(let elapsed=0;elapsed<maxMs&&!predicate();elapsed+=80)f.advance(80);
+ assert(predicate(),'expected a bounded autonomous phase transition');
 }
 
 test('roaming runtime auto walks, batches pointer bursts, sleeps while engaged and never accumulates frames',()=>{
@@ -224,16 +236,17 @@ test('desk routing identifies actual lesson pages, keeping grade lists, review, 
  for(const path of ['/','/lop/6','/on-tap','/atlat/g01','/mo-hinh-3d/trai-dat','/lop/14/x','/lop/7/x/extra'])assert(!isPetLessonRoute(path),path);
 });
 test('real pointer runtime exposes claw/slide/four-paw landing poses then returns to its current lesson desk',()=>{
- const f=fixture(),poses:string[]=[],pet=attachRoamingPet(f.stage,f.actor,false,()=>{},pose=>poses.push(pose));
+ const f=fixture(),poses:string[]=[],random=Math.random;Math.random=()=>.5;
+ const pet=attachRoamingPet(f.stage,f.actor,false,()=>{},pose=>poses.push(pose));
  try{
-  pet.setLesson(true);assert.equal(f.stage.dataset.pose,'study');assert.equal(f.pending(),0);const start=f.styles.get('--may-x');f.advance(5000);assert.equal(f.styles.get('--may-x'),start);
+  pet.setLesson(true);assertIdleDesk(f);const start=f.styles.get('--may-x');f.advance(5000);assert.equal(f.styles.get('--may-x'),start);assertIdleDesk(f);
   f.press();f.move(180,100);f.advance(80);f.release();assert.equal(f.stage.dataset.descent,'scratch');assert.equal(f.stage.dataset.pose,'scratch');
   const initial=parseFloat(f.styles.get('--may-lift')!);f.advance(800);assert(initial-parseFloat(f.styles.get('--may-lift')!)<8,'claws briefly hold position');
   const phases=new Set([f.stage.dataset.descent]);for(let i=0;i<300;i++){f.advance(16);phases.add(f.stage.dataset.descent);}
-  assert(phases.has('slide')&&phases.has('fall')&&phases.has('land'));assert.equal(f.stage.dataset.pose,'study');assert.equal(f.styles.get('--may-lift'),'0.00px');assert.equal(f.pending(),0);assert(poses.includes('land'));
-  pet.action('greet');f.advance(1000);assert.equal(f.stage.dataset.pose,'study');assert.equal(f.pending(),0);
-  const atDesk=f.styles.get('--may-x');pet.setLesson(false);f.advance(800);assert.notEqual(f.styles.get('--may-x'),atDesk);
- }finally{pet.dispose();f.restore();}
+  assert(phases.has('slide')&&phases.has('fall')&&phases.has('land'));assertIdleDesk(f);assert.equal(f.styles.get('--may-lift'),'0.00px');assert(poses.includes('land'));
+  pet.action('greet');f.advance(1000);assertIdleDesk(f);
+  const atDesk=f.styles.get('--may-x');pet.setLesson(false);f.advance(3200);assert.notEqual(f.styles.get('--may-x'),atDesk,'a direct greeting finishes before autonomous walking resumes');
+ }finally{pet.dispose();Math.random=random;f.restore();}
 });
 test('clawing interrupted by modal, blur or disposal never leaves stale frames or a floating cat on return',()=>{
  for(const reason of ['modal','blur','dispose']){
@@ -243,7 +256,7 @@ test('clawing interrupted by modal, blur or disposal never leaves stale frames o
    if(reason==='modal')f.setModal(true);else if(reason==='blur')f.setFocus(false);else pet.dispose();
    assert.equal(f.pending(),0);late?.(100000);assert.equal(f.pending(),0);
    if(reason==='modal')f.setModal(false);else if(reason==='blur')f.setFocus(true);
-   if(reason!=='dispose'){assert.equal(f.stage.dataset.pose,'study');assert.equal(f.styles.get('--may-lift'),'0.00px');assert.equal(f.pending(),0);}
+   if(reason!=='dispose'){assertIdleDesk(f);assert.equal(f.styles.get('--may-lift'),'0.00px');}
   }finally{pet.dispose();f.restore();}
  }
 });
@@ -260,7 +273,7 @@ test('lesson navigation updates the real SVG desk automatically and removes the 
  }finally{if(tree)await act(async()=>tree.unmount());f.restore();}
 });
 
-test('text entry hides the companion on compact screens and soft-keyboard resize, then restores it without changing the preference',()=>{
+test('text entry suspends the companion on desktop and compact screens; blur restores it without changing the preference',()=>{
  const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
  try{
   Object.assign(f.win,{innerWidth:375});f.doc.activeElement=f.control;f.doc.emit('focusin');
@@ -268,7 +281,152 @@ test('text entry hides the companion on compact screens and soft-keyboard resize
   f.control.type='radio';f.doc.emit('focusin');assert.equal(f.stage.dataset.suspended,'false');
   f.control.type='text';Object.assign(f.win,{innerWidth:1024});f.win.visualViewport.height=500;f.win.visualViewport.emit('resize');
   assert.equal(f.stage.dataset.suspended,'true');assert.equal(f.frames.size,0);
-  f.win.visualViewport.height=800;f.win.visualViewport.emit('resize');assert.equal(f.stage.dataset.suspended,'false');
+  f.win.visualViewport.height=800;f.win.visualViewport.emit('resize');assert.equal(f.stage.dataset.suspended,'true');assert.equal(f.pending(),0);
   f.doc.activeElement=null;f.doc.emit('focusout');assert.equal(f.stage.dataset.suspended,'false');
  }finally{pet.dispose();f.restore();}
+});
+
+test('a nearby pointer first annoys the cat, then it retreats; pointer bursts share one scheduler',()=>{
+ const f=fixture(),emotions:string[]=[],pet=attachRoamingPet(f.stage,f.actor,false,()=>{},()=>{},emotion=>emotions.push(emotion));
+ try{
+  for(let i=0;i<200;i++)f.move(80,742);
+  assert.equal(f.frames.size,1);assert.equal(f.timers.size,0);
+  f.advance(1400);
+  assert(emotions.includes('annoyed'),'proximity has visible feedback before the retreat');
+  assert.equal(f.stage.dataset.mode,'avoid');assert.equal(f.stage.dataset.emotion,'annoyed');
+  assert(parseFloat(f.styles.get('--may-x')!)>24,'the cat moves away rather than trapping the pointer');
+  assert(f.frames.size<=1&&f.timers.size<=1);
+  f.move(1000,100);f.advance(8500);assert.notEqual(f.stage.dataset.mode,'avoid','the break is finite');
+ }finally{pet.dispose();assert.equal(f.pending(),0);f.restore();}
+});
+
+test('four quick pettings cause a finite retreat and further pettings do not extend its deadline',()=>{
+ const f=fixture(),random=Math.random;Math.random=()=>.5;
+ const pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+ try{
+  for(let i=0;i<3;i++){assert.equal(pet.action('greet').mode,'greet');f.advance(100);}
+  const retreat=pet.action('greet');assert.equal(retreat.mode,'avoid');assert.equal(retreat.emotion,'annoyed');
+  f.advance(600);assert.notEqual(f.styles.get('--may-x'),'24.00px');
+  const extra=pet.action('greet');assert.equal(extra.mode,'avoid');assert.equal(extra.until,retreat.until);assert.equal(extra.avoidUntil,retreat.avoidUntil);
+  f.advance(8500);assert.notEqual(f.stage.dataset.mode,'avoid');
+ }finally{pet.dispose();Math.random=random;f.restore();}
+});
+
+test('butterfly and bird hunts progress through crouch, chase and pounce then return to a quiet lesson desk',()=>{
+ const random=Math.random;
+ try{for(const [value,kind]of [[.96,'butterfly'],[.99,'bird']]as const){
+  const f=fixture(),poses:string[]=[],emotions:string[]=[],preys:(string|null)[]=[];
+  Math.random=()=>value;
+  const pet=attachRoamingPet(f.stage,f.actor,false,()=>{},pose=>poses.push(pose),emotion=>emotions.push(emotion),prey=>preys.push(prey));
+  try{
+   pet.setLesson(true);assertIdleDesk(f);
+   waitFor(f,()=>f.stage.dataset.mode==='stalk');
+   assert.equal(f.stage.dataset.pose,'crouch');assert.equal(f.stage.dataset.prey,kind);
+   const x=parseFloat(f.styles.get('--may-prey-x')!);assert(Number.isFinite(x)&&x>=0&&x<=351-36);
+   assert(Number.isFinite(parseFloat(f.styles.get('--may-prey-lift')!)));
+   const start=f.now();waitFor(f,()=>f.stage.dataset.mode==='pounce',6000);assert(f.now()-start<6000);
+   assert.equal(f.stage.dataset.pose,'pounce');assert(poses.includes('crouch'));
+   waitFor(f,()=>f.stage.dataset.mode==='study',2000);
+   assert.equal(f.stage.dataset.prey,'none');assertIdleDesk(f);
+   assert(preys.includes(kind));assert.equal(preys[preys.length-1],null);
+   assert(preys.length<=4&&emotions.length<12,'React callbacks report transitions, not every animation frame');
+  }finally{pet.dispose();assert.equal(f.pending(),0);f.restore();}
+ }}finally{Math.random=random;}
+});
+
+test('sleep lies still without idle RAF, wakes on proximity and returns to its lesson context',()=>{
+ const f=fixture(),random=Math.random;Math.random=()=>0;
+ const pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+ try{
+  pet.setLesson(true);waitFor(f,()=>f.stage.dataset.mode==='sleep');
+  assert.equal(f.stage.dataset.pose,'sleep');assert.equal(f.stage.dataset.emotion,'sleepy');assert.equal(f.frames.size,0);assert(f.timers.size<=1);
+  const x=f.styles.get('--may-x');f.advance(1200);assert.equal(f.styles.get('--may-x'),x);assert.equal(f.frames.size,0);
+  f.move(12+parseFloat(x!)+44,742);f.advance(160);assert.equal(f.stage.dataset.mode,'watch');assert.equal(f.stage.dataset.emotion,'startled');
+  f.move(1000,100);f.advance(1800);assertIdleDesk(f);
+ }finally{pet.dispose();Math.random=random;f.restore();}
+});
+
+test('prey clears on narrow resize and interruptions cancel its callbacks without replay on resume',()=>{
+ const random=Math.random;Math.random=()=>.99;
+ try{for(const reason of ['narrow','typing','modal','hidden','fullscreen','dispose']as const){
+  const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+  try{
+   pet.setLesson(true);waitFor(f,()=>f.stage.dataset.mode==='stalk');const late=[...f.frames.values()][0];
+   if(reason==='narrow')f.setWidth(110);
+   else if(reason==='typing'){f.doc.activeElement=f.control;f.doc.emit('focusin');}
+   else if(reason==='modal')f.setModal(true);
+   else if(reason==='hidden'){f.doc.hidden=true;f.doc.emit('visibilitychange');}
+   else if(reason==='fullscreen'){f.doc.fullscreenElement={};f.doc.emit('fullscreenchange');}
+   else pet.dispose();
+   if(reason==='narrow')f.advance(160);
+   if(reason!=='dispose')assert.equal(f.stage.dataset.prey,'none',reason);
+   if(reason!=='narrow'){
+    assert.equal(f.pending(),0,reason);late?.(1000000);assert.equal(f.pending(),0,'a stale hunting frame cannot restart the scheduler');
+   }
+   if(reason==='modal')f.setModal(false);
+   else if(reason==='hidden'){f.doc.hidden=false;f.doc.emit('visibilitychange');}
+   else if(reason==='fullscreen'){f.doc.fullscreenElement=null;f.doc.emit('fullscreenchange');}
+   else if(reason==='typing'){f.doc.activeElement=null;f.doc.emit('focusout');}
+   if(!['dispose','narrow'].includes(reason)){assert.equal(f.stage.dataset.prey,'none');assertIdleDesk(f);}
+  }finally{pet.dispose();f.restore();}
+ }}finally{Math.random=random;}
+});
+
+test('reduced motion keeps autonomous prey, sleeping travel and proximity timers inactive',()=>{
+ const f=fixture(),random=Math.random;Math.random=()=>.99;
+ const pet=attachRoamingPet(f.stage,f.actor,true,()=>{});
+ try{
+  pet.setLesson(true);f.move(80,742);f.advance(120000);assertIdleDesk(f);assert.equal(f.pending(),0);assert.equal(f.stage.dataset.prey,'none');
+  for(let i=0;i<4;i++)pet.action('greet');assert.equal(f.pending(),0);assert.equal(f.stage.dataset.moving,'false');
+  pet.dispose();f.move(80,742);assert.equal(f.pending(),0);
+ }finally{pet.dispose();Math.random=random;f.restore();}
+});
+
+test('the rendered prey stays decorative, ambient moods stay silent and overpetting uses a gentle direct reply',async()=>{
+ const f=fixture(),random=Math.random;Math.random=()=>.99;let tree:any;
+ const element=React.createElement(FeedbackContext.Provider,{value:{notify(){},reducedMotion:false}},React.createElement(MemoryRouter,{initialEntries:['/lop/6/geo6-b1']},React.createElement(MascotPreferenceProvider,null,React.createElement(RoamingMascot))));
+ try{
+  await act(async()=>{tree=create(element,{createNodeMock:(el:any)=>el.props.className==='ge-may-stage'?f.stage:el.props.className==='ge-may-actor'?f.actor:null});});
+  await act(async()=>{waitFor(f,()=>f.stage.dataset.mode==='stalk');});
+  const prey=tree.root.findByProps({className:'ge-may-prey'});assert.equal(String(prey.props['aria-hidden']),'true');
+  assert.equal(tree.root.findAllByType('button').length,1,'prey does not become a focus target');
+  assert.equal(tree.root.findByProps({role:'status'}).children.join(''),'','ambient movement does not announce every transition');
+  const joy=tree.root.findByProps({className:'ge-may-stage'}).props['data-joy'];
+  for(let i=0;i<4;i++)await act(async()=>tree.root.findByProps({className:'ge-may-actor'}).props.onClick({detail:0}));
+  assert.equal(tree.root.findByProps({className:'ge-may-stage'}).props['data-mode'],'avoid');
+  assert.equal(tree.root.findByProps({'data-mascot-species':'tabby-cat'}).props['data-cat-emotion'],'annoyed');
+  assert.equal(tree.root.findAllByProps({className:'ge-may-prey'}).length,0);
+  assert.match(tree.root.findByProps({role:'status'}).children.join(''),/yên tĩnh/);
+  assert.equal(tree.root.findByProps({className:'ge-may-stage'}).props['data-joy'],joy,'a retreat does not punish study progress');
+  assert(!JSON.stringify(tree.toJSON()).includes('Mây'));
+  await act(async()=>tree.unmount());tree=null;assert.equal(f.pending(),0);
+ }finally{if(tree)await act(async()=>tree.unmount());Math.random=random;f.restore();}
+});
+
+test('scrolling beneath a quiet desk refreshes control hit-testing in one batched frame',()=>{
+ const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+ try{
+  pet.setLesson(true);assertIdleDesk(f);assert.equal(f.actor.dataset.overControl,'false');
+  f.setObstruction(true);for(let i=0;i<100;i++)f.win.emit('scroll');
+  assert.equal(f.frames.size,1);assert.equal(f.timers.size,0);
+  f.advance(80);assert.equal(f.actor.dataset.overControl,'true');assertIdleDesk(f);
+  f.setObstruction(false);f.win.emit('scroll');f.advance(80);assert.equal(f.actor.dataset.overControl,'false');assertIdleDesk(f);
+ }finally{pet.dispose();assert.equal(f.pending(),0);assert.equal(f.win.listeners.get('scroll')?.size,0);f.restore();}
+});
+
+test('old cursor positions do not start a later chase and pickup clears the previous gaze',()=>{
+ const f=fixture(),original=Math.random;Math.random=()=>.7;const pet=attachRoamingPet(f.stage,f.actor,false,()=>{});
+ try{
+  f.move(330,742);f.advance(17000);assert.notEqual(f.stage.dataset.mode,'chase');
+  f.move(330,100);f.advance(80);assert(f.styles.has('--mascot-eye-x'));
+  f.press();assert.equal(f.styles.has('--mascot-eye-x'),false);f.release();
+ }finally{pet.dispose();Math.random=original;assert.equal(f.pending(),0);f.restore();}
+});
+
+test('reduced-motion scroll inspection still yields controls without starting autonomous motion',()=>{
+ const f=fixture(),pet=attachRoamingPet(f.stage,f.actor,true,()=>{});
+ try{
+  const x=f.styles.get('--may-x');f.setObstruction(true);f.win.emit('scroll');assert.equal(f.frames.size,1);
+  f.advance(100);assert.equal(f.actor.dataset.overControl,'true');assert.equal(f.styles.get('--may-x'),x);assert.equal(f.pending(),0);
+ }finally{pet.dispose();assert.equal(f.pending(),0);f.restore();}
 });

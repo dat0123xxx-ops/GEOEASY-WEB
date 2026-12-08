@@ -37,6 +37,22 @@
   .ge-may-stage[data-descent='land'] .ge-may-body { transform-origin: center bottom; animation: ge-cat-land 500ms ease-out; }
   .ge-cat-pencil { transform-origin: 116px 126px; animation: ge-cat-write 2800ms ease-in-out infinite; }
   .ge-cat-book-page { transform-origin: 91px 138px; animation: ge-cat-read 6000ms ease-in-out infinite; }
+  .ge-may-stage[data-pose='sleep'] .ge-may-body { animation: ge-cat-sleep 3400ms ease-in-out infinite; transform: none; }
+  .ge-may-stage[data-pose='sleep'] .ge-mascot-head, .ge-may-stage[data-pose='sleep'] .ge-mascot-eyes { transform: none; }
+  .ge-may-stage[data-pose='crouch'] .ge-may-body, .ge-may-stage[data-pose='pounce'] .ge-may-body { animation: none; transform: none; }
+  .ge-may-stage[data-mode='stalk'][data-moving='true'] .ge-may-body { animation: ge-cat-prowl 1100ms ease-in-out infinite; }
+  .ge-may-stage[data-mode='chase'][data-moving='true'] .ge-may-body { animation-duration: 340ms; }
+  .ge-mascot-art[data-cat-emotion='annoyed'] .ge-mascot-tail { animation: ge-cat-tail-flick 620ms ease-in-out infinite; }
+  .ge-mascot-art[data-cat-emotion='happy'] .ge-mascot-tail, .ge-mascot-art[data-cat-emotion='playful'] .ge-mascot-tail { animation: ge-may-tail 1300ms ease-in-out infinite; }
+  .ge-mascot-art[data-cat-emotion='startled'] { transform-origin: center bottom; animation: ge-cat-flinch 220ms ease-out; }
+  .ge-cat-sleep-mark { animation: ge-cat-sleep-mark 3400ms ease-in-out infinite; }
+  .ge-may-prey { display: none; position: absolute; left: 0; bottom: 0; width: 36px; height: 36px; pointer-events: none; transform: translate3d(var(--may-prey-x, 120px), calc(-1 * var(--may-prey-lift, 54px)), 0); }
+  .ge-may-stage[data-prey='butterfly'] .ge-may-prey, .ge-may-stage[data-prey='bird'] .ge-may-prey { display: block; }
+  .ge-may-stage[data-airborne='true']:not([data-mode='pounce']) .ge-may-prey { display: none; }
+  .ge-cat-prey-art { display: block; width: 100%; height: 100%; overflow: visible; animation: ge-cat-prey-hover 1500ms ease-in-out infinite; }
+  .ge-cat-prey-wing, .ge-cat-bird-wing { transform-box: fill-box; transform-origin: center bottom; }
+  .ge-cat-prey-wing { animation: ge-cat-butterfly-wing 260ms ease-in-out infinite; }
+  .ge-cat-bird-wing { animation: ge-cat-bird-wing 420ms ease-in-out infinite; }
   @media (max-width: 350px) { .ge-header-logo .ge-logo-word { display: none; } }
 
 }
@@ -53,5 +69,16 @@
 @keyframes ge-cat-land { 0% { transform: scale(1.04, .86); } 70% { transform: scale(.99, 1.01); } 100% { transform: scale(1); } }
 @keyframes ge-cat-write { 15%, 35% { transform: rotate(-5deg); } 25%, 45% { transform: rotate(3deg); } 60%, 100% { transform: rotate(0); } }
 @keyframes ge-cat-read { 45%, 55% { transform: rotate(-1deg); } }
+@keyframes ge-cat-sleep { 50% { transform: scale(1.018, .975); } }
+@keyframes ge-cat-prowl { 50% { transform: translateY(-1px); } }
+@keyframes ge-cat-tail-flick { 15%, 55% { transform: rotate(-13deg); } 30%, 70% { transform: rotate(8deg); } }
+@keyframes ge-cat-flinch { 45% { transform: scale(.97, 1.04); } }
+@keyframes ge-cat-sleep-mark { 50% { opacity: .55; transform: translateY(-3px); } }
+@keyframes ge-cat-prey-hover { 50% { transform: translateY(-3px); } }
+@keyframes ge-cat-butterfly-wing { 50% { transform: scaleX(.3); } }
+@keyframes ge-cat-bird-wing { 50% { transform: scaleY(.25) rotate(-10deg); } }
 :root[data-ge-motion='reduced'] .ge-cat-scratch-left, :root[data-ge-motion='reduced'] .ge-cat-scratch-right, :root[data-ge-motion='reduced'] .ge-cat-claw-lines, :root[data-ge-motion='reduced'] .ge-cat-pencil, :root[data-ge-motion='reduced'] .ge-cat-book-page { animation: none !important; }
 @media (prefers-reduced-motion: reduce) { .ge-cat-scratch-left, .ge-cat-scratch-right, .ge-cat-claw-lines, .ge-cat-pencil, .ge-cat-book-page { animation: none !important; } }
+:root[data-ge-motion='reduced'] .ge-cat-prey-art, :root[data-ge-motion='reduced'] .ge-cat-prey-wing, :root[data-ge-motion='reduced'] .ge-cat-bird-wing, :root[data-ge-motion='reduced'] .ge-cat-sleep-mark, :root[data-ge-motion='reduced'] .ge-mascot-tail, :root[data-ge-motion='reduced'] .ge-mascot-art[data-cat-emotion='startled'] { animation: none !important; }
+:root[data-ge-motion='reduced'] .ge-may-prey { display: none !important; }
+@media (prefers-reduced-motion: reduce) { .ge-cat-prey-art, .ge-cat-prey-wing, .ge-cat-bird-wing, .ge-cat-sleep-mark, .ge-mascot-tail, .ge-mascot-art[data-cat-emotion='startled'] { animation: none !important; } .ge-may-prey { display: none !important; } }

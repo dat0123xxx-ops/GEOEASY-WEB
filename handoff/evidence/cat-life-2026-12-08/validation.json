@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "checks": {
+    "fullSuite": {
+      "passed": 607,
+      "failed": 0
+    },
+    "targetedCatRuntimeBrainArtworkAndMediaTotal": 49,
+    "typecheck": "passed",
+    "staticSvgPoseMoodRgbaPreserved": 56,
+    "protectedSourceFiles": 589
+  },
+  "method": "CPU/React/synthetic scheduler and SVG raster checks, not browser/device/FPS verification",
+  "fixesFromReview": [
+    "Sparse idle sleep cannot force repeated naps",
+    "Scroll capture refreshes underlying control hit-testing in one batched frame",
+    "Old pointer positions expire and pickup clears previous gaze"
+  ],
+  "acceptanceUnchanged": true
+}

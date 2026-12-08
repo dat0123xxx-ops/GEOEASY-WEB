@@ -16,6 +16,7 @@ import {buildLessonNarration} from './lessonNarration';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import protectedInputs from './fixtures/mediaProtectedInputs.json';
 import mediaRevision from './fixtures/mediaRevision.json';
+import catInteractionRevision from './fixtures/catInteractionRevision.json';
 import type {LessonVideo} from '../types/lessonVideo';
 import type {VideoPlacement} from '../content/lessonVideos';
 
@@ -34,7 +35,7 @@ test('all 196 lessons have an inline illustration and the 114 previously empty l
   for(const id of mediaRevision.newImageLessonIds)assert.equal(illustrations.placements.filter(item=>item.lessonId===id).length,1,id);
 });
 
-test('new compact SVGs are described, scoped and self-contained while every protected v94 input remains identical',()=>{
+test('new compact SVGs are described, scoped and self-contained',()=>{
   const figures=illustrations.figures.filter(figure=>figure.src.includes('/completion/'));assert(figures.length>=25);
   let compressed=0;
   for(const figure of figures){
@@ -46,7 +47,26 @@ test('new compact SVGs are described, scoped and self-contained while every prot
     assert.doesNotMatch(svg,/<script\b|<foreignObject\b|\son\w+\s*=|(?:href|src)\s*=\s*["'](?:https?:|javascript:|data:)/i);
   }
   assert(compressed<70_000,'new illustration asset budget');
-  for(const [file,hash]of Object.entries(protectedInputs))assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),hash,file);
+});
+
+test('media protection preserves historical hashes and allows only the exact authorized cat interaction revision',()=>{
+  const allowed=[
+    'src/features/mascot/GeoMascot.tsx','src/features/mascot/RoamingMascot.tsx',
+    'src/features/mascot/catMotion.ts','src/features/mascot/mascot.css',
+    'src/features/mascot/mascotBrain.ts','src/features/mascot/mascotRoaming.ts',
+  ];
+  assert.equal(catInteractionRevision.id,'cat-emotions-and-hunting-2026-12-08');
+  assert.equal(catInteractionRevision.baselineSourceCommit,'5875e96002b88a7431b883517460f1effb4bc767');
+  assert.deepEqual(Object.keys(catInteractionRevision.files).sort(),allowed.sort());
+  const revisions=catInteractionRevision.files as Record<string,{before:string;after:string}>;
+  for(const [file,hash]of Object.entries(protectedInputs)){
+    const revision=revisions[file];
+    if(revision){
+      assert.equal(revision.before,hash,`${file}: historical media baseline must stay intact`);
+      assert.match(revision.after,/^[a-f0-9]{64}$/,file);
+    }
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),revision?.after??hash,file);
+  }
 });
 
 test('selected video references identify their publisher, language, evidence and limits at a real age-appropriate textbook node',()=>{
