@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## 08/12 — động tác nghỉ và chơi bóng của mèo, v98
+
+Đã phát hành **Sites v98**, source `e399c4e9e6992132b18b66e91c983323b5836d5f`, native succeeded; GitHub CI48048756830 đạt. Thêm vươn vai, chải mặt, lăn chơi, ngáp và rũ lông. Nhấp đúp hoặc P khi mèo có tiêu điểm để chơi bóng len tối đa8,5s; giữ kéo/cào/4chân/phím/joy/toggle và khoảng nghỉ khi mèo khó chịu. Bản cuối sửa lời đáp sauresume để chỉ báo chơi khi game thực sự bắt đầu.615tests/typecheck/build/releasecheck và3ngânsách đạt;591tệp ngoài phạmvi giữ.170ảnh cũ RGBAkhớp,264ảnh tư thế hiện tại khôngclip; đây là kiểm raster. Gói222file/33.487.354byte, bản dựng sạch220file; HTTP15đường dẫn/tài nguyên đúnghash. Đọc `handoff/CAT_PLAY_2026-12-08.md` và evidence. Chưa thửCSSanimation/browser/thiếtbịthật; giữ V1/U109U110/22of24/196in_review/hiệuchuẩn/Cloudflare.
+
 ## 08/12 — cảm xúc và hành vi mèo mướp, v96
 
 Đã phát hành **Sites v96**, source `9785ee497a79811735df79090cb34249ae524c39`, native succeeded; GitHub CI47969359495 đạt. Mèo có8biểu cảm, tránh đi khi bị nựng nhiều hoặc con trỏ sát lâu, đôi lúc đuổi con trỏ, ngủ nằm và rình–đuổi–vồ bướm/chim. Giữ kéo/cào/tiếp đất4chân, phím, nút ẩn/hiện và joy2–8phút. Ngồi bàn mặc định, timer quyết định thưa, dừng khi nhập văn bản/hidden/modal/fullscreen; cuộn trang vẫn nhường control.607tests/typecheck/build/releasecheck và ba ngân sách đạt;589tệp ngoài phạmvi giữ nguyên. Gói221file/33.484.788byte; bản dựng sạch219file. HTTPmanifest/entry/companion/SVG đúng hash; chưa nghiệmthu browser/animation/thiếtbị thật. Đọc `handoff/CAT_EMOTIONS_2026-12-08.md` và evidence. Không thay học liệu/câu hỏi/Storage hoặc các mốc nghiệmthu V1/U109U110/22of24/hiệuchuẩn/Cloudflare.

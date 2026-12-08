@@ -1,17 +1,18 @@
 {
   "date": "2026-12-08",
-  "timezone": "Asia/Bangkok",
-  "update": "Mèo mướp:8biểu cảm, nghỉ/ngủ, tránh nựng nhiều và rình đuổi con trỏ/bướm/chim",
-  "siteVersion": 96,
+  "timezone": "Asia/Saigon",
+  "update": "Mèo mướp: thêm5động tác nghỉ và chơi bóng len bằng nhấp đúp/phímP",
+  "siteVersion": 98,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_556d9cb57e7c81919486e2d27f836d9d",
-  "deploymentId": "appgdep_6b176895c46081918389bcdc1abf43fb",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_4c59fffb5c388191b81bd8de544a6401",
+  "deploymentId": "appgdep_6b17e82ffe3c8191954a83655c4fbcff",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "9785ee497a79811735df79090cb34249ae524c39",
-  "archiveSha256": "821e0cc73abd1121c2d7ab0595c4499ee1359544511dfbb6c957b473594ed331",
-  "siteArchiveContentHash": "sha256:371b07e4498b9e7e330750c1523ba6c498063f3d6518fda5b2cd9df79dd1502b",
+  "sourceCommit": "e399c4e9e6992132b18b66e91c983323b5836d5f",
+  "archiveSha256": "27f132de9aa4c152f631480340efbeddc91a02f5c0772e44c792899cf4d3d479",
+  "siteArchiveContentHash": "sha256:0f03399ae9f8fc4f370fd2a2fede75694ad9f0586e9625edc38b14d93bed4db4",
   "includes": [
+    "v97–v98: thêm vươn vai, chải mặt, lăn chơi, ngáp, rũ lông; nhấp đúp/P chơi bóng len tối đa8,5s, không hủy khoảng nghỉ. Bản cuối sửa lời đáp sauresume dựa trên game thực sự bắt đầu. Duy trì0idleRAF, deadlinefinite/reducedstatictoy, kéo thả/4chân/phím/joy/toggle.615tests/typecheck/build/releasecheck/CI và3ngânsách đạt;591tệp ngoài phạmvi giữ.170ảnh cũ RGBAkhớp,264stateảnhkhôngclip;nativev98succeeded vàHTTP15paths đúnghash. Chưa browser/animation/device acceptance.",
     "v96: mèo8biểu cảm; nựng nhiều tránh8s, con trỏ gần900ms khó chịu, đôi lúc đuổi con trỏ/ngủ14s hoặc rình–đuổi–vồ bướm/chim rồi trở về bàn. Giữ kéo/cào/tiếp đất4chân, phím/toggle/joy2–8phút. Một scheduler, dừng khi nhập/hidden/modal/fullscreen, reduced-motion, nhường control khi cuộn và con trỏ cũ hết hạn. SVG dùng chung giữ56pose×mood;607tests/typecheck/build/budgets/CI đạt;589tệp khác giữ. Nativev96succeeded, HTTPmanifest/entry/companion/SVGhashkhớp; chưa nghiệmthu thiếtbị/animationthật.",
     "v95: bổ sung52SVG gốc và114vị trí, đủ196/196bài cóhình; tổng96hình/227vị trí. Thêm13video National Geographic/CrashCourse/NASA/NOAA tại19vị trí/16bài, hướng dẫnVI và mức lớp; chỉtảitrìnhphátkhiclick, khôngtựphát, gate/audio giữ. Geography Now chưa bật vì chưađủbằngchứng duyệt.587tests/typecheck/build/budgets/CI đạt;native succeeded.522tệp ngoài phạmvi giữ; chưanghiệmthuAV/phụđề/thiếtbị/giáoviên.",
     "v94: rà196bài/543đề mục/645nhánh; sửa92bài và148câu dẫn,6câu ôn/26nhiễuMCQ/lời giải6case, giữđápán đúng/ID/SGK. Địa danh hiện hành06Dec2026,34=25tỉnh9TP, phânbiệt2024/2025 và chưaápdụngNQ62hiệulực2027. Thêm15SVG/28vịtrí/25bài, bảngđốichiếu34tên, nguồn/giấyphép/gate/audio.581tests/typecheck/build/budgets/CI đạt, native succeeded.493tệp ngoài phạmvi giữ; chưanghiệmthuGV/thiếtbị/Cloudflare.",
@@ -108,37 +109,37 @@
   "access": "owner_only_unchanged",
   "verification": {
     "tests": {
-      "passed": 607,
+      "passed": 615,
       "failed": 0
     },
-    "targetedTests": 49,
+    "targetedTests": 57,
     "typecheck": "passed",
     "build": "passed",
     "releaseCheck": {
-      "files": 219,
+      "files": 220,
       "dirty": false
     },
     "github": {
       "repository": "dat0123xxx-ops/GEOEASY-WEB",
-      "runId": 47969359495,
+      "runId": 48048756830,
       "qualityJob": "success",
       "frozenInstallTypecheckTestsBuildReleaseAndVietnameseWasm": "success"
     },
     "staticJsGzip9Budgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 134414,
+        "gzip9Bytes": 134573,
         "budget": 135000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-BYq2oB9l.js",
-          "assets/index-oeUCSAhw.js",
+          "assets/RoamingMascot-CvLAUf6K.js",
+          "assets/index-CRp0FqNB.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/GradePage-BoNyRFZt.js",
+          "assets/GradePage-xly9i9eg.js",
           "assets/textbookCurriculumPath-efGxVllO.js",
-          "assets/lessonThreeDLinks-GvdzVz2m.js",
+          "assets/lessonThreeDLinks-4Uv3wU16.js",
           "assets/orographicNavigation--4frUIly.js",
           "assets/waterNavigation-CclNuFZm.js",
           "assets/terrainNavigation-Bw13wj85.js",
@@ -153,16 +154,16 @@
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 180153,
+        "gzip9Bytes": 180315,
         "budget": 200000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-BYq2oB9l.js",
-          "assets/index-oeUCSAhw.js",
+          "assets/RoamingMascot-CvLAUf6K.js",
+          "assets/index-CRp0FqNB.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/G01MapPage-BuAqTwVb.js",
+          "assets/G01MapPage-CAWuqlSr.js",
           "assets/info-4Vdi1hTs.js",
           "assets/check-DxrzaMWo.js",
           "assets/search-ir_MjBkM.js",
@@ -172,22 +173,22 @@
           "assets/rotate-ccw-BrpjSOGD.js",
           "assets/mountain-DDaWZT5G.js",
           "assets/map-pin-1tcnpNaw.js",
-          "assets/LearningUpdate-CUNM9k0a.js",
+          "assets/LearningUpdate-C-PDppqz.js",
           "assets/book-open-Bc3k5g-Y.js"
         ]
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 304915,
+        "gzip9Bytes": 305073,
         "budget": 325000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-BYq2oB9l.js",
-          "assets/index-oeUCSAhw.js",
+          "assets/RoamingMascot-CvLAUf6K.js",
+          "assets/index-CRp0FqNB.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/EarthExplorePage-UtP23Lat.js",
+          "assets/EarthExplorePage--EOytEeG.js",
           "assets/layers-ECRcasFo.js",
           "assets/book-open-Bc3k5g-Y.js",
           "assets/globe-BSscWORi.js",
@@ -206,19 +207,20 @@
         ]
       }
     ],
-    "protectedSourceFiles": 589,
+    "protectedSourceFiles": 591,
     "archive": {
-      "gzipBytes": 33484788,
-      "members": 221,
-      "verifiedMemberHashes": 221
+      "gzipBytes": 33487354,
+      "members": 222,
+      "verifiedMemberHashes": 222
     },
     "nativeStatus": "succeeded",
     "http": {
       "manifestMatchesLocal": true,
-      "checkedPaths": 14,
+      "checkedPaths": 15,
       "method": "owner-authenticated HTTP hashes, not browser/device test"
     },
-    "browserDeviceReview": false
+    "browserDeviceReview": false,
+    "feedbackAfterResumeRegression": "passed"
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -255,7 +257,7 @@
     "lessonsWithInlineIllustrations": 68
   },
   "nextDevelopmentUpdate": "Nghiệm thu hình/video trên thiết bị thật và duyệt nội dung theo vai trò giáo viên; Geography Now cần căn cứ chọn đoạn trước khi bật. Giữ kế hoạch U109/U110/V1 và rà thay đổi hành chính có hiệu lực01/01/2027.",
-  "notes": "v96 đã native succeeded và HTTPđối chiếu đúng nguồn9785ee4. Giữ nguyên học liệu/câu hỏi/ảnh/bảnđồ/3D/Storage và audience; không đổi tiến độ học thuật/V1/U109U110/22of24/hiệuchuẩn. Chưa nghiệmthu animation bằng trình duyệt/thiếtbị thật; Cloudflare connection/live chưa xácnhận.",
+  "notes": "v98 là bản hoàn chỉnh của đợt animation và chơi bóng, source e399c4e; native succeeded, HTTPđối chiếu đúngmanifest vàhaiSVG. Mèo chỉ nhận lời chơi khi game thực sự bắt đầu, kể cả sauresume. Giữ học liệu/câu hỏi/ảnh/bảnđồ/3D/Storage/audience và mọi mốc nghiệmthu; chưa có browser/FPS/device acceptance hoặc xácnhận kết nốiCloudflare.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -331,7 +333,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "cat-companion-refinement",
+  "releaseType": "cat-animation-and-play-refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -2700,5 +2702,149 @@
     "newApiOrStorage": false,
     "handoff": "handoff/CAT_EMOTIONS_2026-12-08.md",
     "evidence": "handoff/evidence/cat-life-2026-12-08/"
+  },
+  "previousCatEmotionsVerification": {
+    "tests": {
+      "passed": 607,
+      "failed": 0
+    },
+    "targetedTests": 49,
+    "typecheck": "passed",
+    "build": "passed",
+    "releaseCheck": {
+      "files": 219,
+      "dirty": false
+    },
+    "github": {
+      "repository": "dat0123xxx-ops/GEOEASY-WEB",
+      "runId": 47969359495,
+      "qualityJob": "success",
+      "frozenInstallTypecheckTestsBuildReleaseAndVietnameseWasm": "success"
+    },
+    "staticJsGzip9Budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 134414,
+        "budget": 135000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-BYq2oB9l.js",
+          "assets/index-oeUCSAhw.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/GradePage-BoNyRFZt.js",
+          "assets/textbookCurriculumPath-efGxVllO.js",
+          "assets/lessonThreeDLinks-GvdzVz2m.js",
+          "assets/orographicNavigation--4frUIly.js",
+          "assets/waterNavigation-CclNuFZm.js",
+          "assets/terrainNavigation-Bw13wj85.js",
+          "assets/solarNavigation-DBojZYFc.js",
+          "assets/earthSystems-FP9wGNJh.js",
+          "assets/contentIndex-Du4bQUvu.js",
+          "assets/globe-BSscWORi.js",
+          "assets/GradeNoticeBanner-C5rIC51Y.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/search-ir_MjBkM.js"
+        ]
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 180153,
+        "budget": 200000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-BYq2oB9l.js",
+          "assets/index-oeUCSAhw.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/G01MapPage-BuAqTwVb.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/check-DxrzaMWo.js",
+          "assets/search-ir_MjBkM.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/mountain-DDaWZT5G.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/LearningUpdate-CUNM9k0a.js",
+          "assets/book-open-Bc3k5g-Y.js"
+        ]
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 304915,
+        "budget": 325000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-BYq2oB9l.js",
+          "assets/index-oeUCSAhw.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/EarthExplorePage-UtP23Lat.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/book-open-Bc3k5g-Y.js",
+          "assets/globe-BSscWORi.js",
+          "assets/ModelPlaybackBar-DfH209rx.js",
+          "assets/play-Bo4apCe_.js",
+          "assets/pause-IQ7jSFfL.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/chevron-up-DuT4q4FI.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/earthSceneInteractions-D8aOlfV4.js",
+          "assets/OrbitControls-B6guj3dB.js"
+        ]
+      }
+    ],
+    "protectedSourceFiles": 589,
+    "archive": {
+      "gzipBytes": 33484788,
+      "members": 221,
+      "verifiedMemberHashes": 221
+    },
+    "nativeStatus": "succeeded",
+    "http": {
+      "manifestMatchesLocal": true,
+      "checkedPaths": 14,
+      "method": "owner-authenticated HTTP hashes, not browser/device test"
+    },
+    "browserDeviceReview": false
+  },
+  "catPlayUpdate": {
+    "date": "2026-12-08",
+    "initialSiteVersion": 97,
+    "completedSiteVersion": 98,
+    "ambientMovesMs": {
+      "stretch": 2600,
+      "groom": 4200,
+      "roll": 3200,
+      "yawn": 2500,
+      "shake": 1100
+    },
+    "toy": {
+      "gesture": "double-click or focused unmodified P",
+      "durationMs": 8500,
+      "respectsAvoidCooldown": true,
+      "reducedMotion": "static ball, one finite deadline"
+    },
+    "oldRasterRgbaUnchanged": 170,
+    "currentStaticCatStatesUnclipped": 264,
+    "newSprite": {
+      "path": "/assets/geoeasy/cat/tabby-play.svg",
+      "rawBytes": 10876,
+      "gzip9Bytes": 1351,
+      "parts": 36
+    },
+    "oldSpriteAndHistoricalGuardFixturesUnchanged": true,
+    "newApiOrStorage": false,
+    "handoff": "handoff/CAT_PLAY_2026-12-08.md",
+    "evidence": "handoff/evidence/cat-play-2026-12-08/"
   }
 }

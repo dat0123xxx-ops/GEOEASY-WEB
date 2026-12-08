@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Saigon",
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "siteVersion": 97,
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_eb6ce2595b308191b4be3a6484cf681e",
+  "deploymentId": "appgdep_6b17e6dbcdc48191bcee9ab2fcf6a8f8",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "sourceCommit": "86c442c52456cf7ab938c958e295c3c81b75041c",
+  "archive": {
+    "localSha256": "138635d9a69273bf051facb88b7990346f60de159dd62fabad46f7f4de6c3c92",
+    "localGzipBytes": 33487327,
+    "verifiedMembers": 222,
+    "native": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000f34c82069b67561fe4b5b24b",
+      "content_hash": "sha256:da7bf6115ca0c8b9cf300e8a128e237a6909ba5edefd97584814ae63759fd8ef",
+      "size_bytes": 42915840,
+      "file_count": 222
+    }
+  },
+  "access": {
+    "mode": "custom",
+    "owners": 1,
+    "externalVisitors": 0,
+    "groups": 0
+  },
+  "github": {
+    "repository": "dat0123xxx-ops/GEOEASY-WEB",
+    "branch": "main",
+    "runId": 48047736061,
+    "jobs": {
+      "jobs": [
+        {
+          "id": 147413160949,
+          "name": "quality",
+          "status": "completed",
+          "conclusion": "success",
+          "run_id": 48047736061,
+          "logs_url": null,
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1
+            },
+            {
+              "name": "Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2
+            },
+            {
+              "name": "Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3
+            },
+            {
+              "name": "Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4
+            },
+            {
+              "name": "Run pnpm install --frozen-lockfile",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5
+            },
+            {
+              "name": "Run pnpm run typecheck",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6
+            },
+            {
+              "name": "Run pnpm test",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7
+            },
+            {
+              "name": "Run pnpm run build",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 8
+            },
+            {
+              "name": "Run pnpm run release:check",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 9
+            },
+            {
+              "name": "Run node scripts/validate-vietnamese-voice.cjs",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 10
+            },
+            {
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 11
+            },
+            {
+              "name": "Post Run actions/setup-node@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 20
+            },
+            {
+              "name": "Post Run pnpm/action-setup@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 21
+            },
+            {
+              "name": "Post Run actions/checkout@v4",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 22
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 23
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "checks": {
+    "tests": 615,
+    "typecheck": "passed",
+    "releaseCheck": {
+      "dirty": false,
+      "files": 220
+    },
+    "sourceProtectedFiles": 591
+  },
+  "browserDeviceReview": false
+}
