@@ -6,13 +6,15 @@ import {getLessonDetailContent} from './lessonData';
 import protectedStructure from '../utils/fixtures/editorialProtectedStructure.json';
 import {editorialProtectedProjection} from '../utils/fixtures/editorialContract';
 import type {InquiryQuestion} from '../types/learning';
+import {beforeProseReview} from '../utils/fixtures/lessonProseReview20261209';
 import {beforeAdministrativeReview} from '../utils/fixtures/administrativeContentReview';
 import administrativeReview from '../utils/fixtures/administrativeContentReview.json';
+import proseReview from '../utils/fixtures/lessonProseReview20261209.json';
 import {expectedMediaDate} from '../utils/fixtures/mediaContract';
 
 test('authorized editorial changes preserve all 196 outlines, source IDs, stable question IDs and the complete exam bank',()=>{
   for(const [grade,bank]of Object.entries(GRADE_LEARNING_CONTENT)){
-    const actual=createHash('sha256').update(JSON.stringify(editorialProtectedProjection(beforeAdministrativeReview(bank)))).digest('hex');
+    const actual=createHash('sha256').update(JSON.stringify(editorialProtectedProjection(beforeAdministrativeReview(beforeProseReview(bank))))).digest('hex');
     assert.equal(actual,protectedStructure[grade as keyof typeof protectedStructure],grade);
   }
 });
@@ -35,7 +37,7 @@ test('all 543 opening questions give a short self-contained situation and two di
 test('all 196 lessons have a question before every main heading and three to five sourced review questions covering the lesson',()=>{
   const ids=new Set<string>();let lessons=0,gates=0,review=0,examples=0;
   for(const bank of Object.values(GRADE_LEARNING_CONTENT))for(const lesson of bank.lessons){
-    lessons++;const path=lesson.inquiryPath;assert(path,lesson.lessonId);assert.equal(path.updatedAt,administrativeReview.lessonIds.includes(lesson.lessonId)?'2026-12-06':'2026-12-05');
+    lessons++;const path=lesson.inquiryPath;assert(path,lesson.lessonId);assert.equal(path.updatedAt,proseReview.updatedLessonIds.includes(lesson.lessonId)?proseReview.date:administrativeReview.lessonIds.includes(lesson.lessonId)?'2026-12-06':'2026-12-05');
     const sourceIds=new Set(bank.sources.map(s=>s.id));
     const prompts=new Set<string>();
     const check=(question:InquiryQuestion,opening=false)=>{

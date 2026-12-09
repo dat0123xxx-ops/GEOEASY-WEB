@@ -61,8 +61,8 @@ test('the main lessons retain indigenous presence, economic causes, both urban r
   const causes = voyages.topics[0].readingText;
   assert.match(causes, /nhu cầu.*nguyên liệu.*vàng bạc.*thị trường/i);
   assert.match(causes, /bản đồ.*la bàn.*tàu.*bảo trợ/i);
-  assert.match(causes, /nhu cầu.*(?:lí do|vì sao).*muốn.*đi/i);
-  assert.match(causes, /(?:tri thức|điều kiện).*phương tiện.*tổ chức.*có thể thực hiện/i);
+  assert.match(causes, /(?:nhu cầu.*(?:lí do|vì sao).*muốn.*đi|nhu cầu.*nguyên nhân thúc đẩy.*chuyến đi)/i);
+  assert.match(causes, /(?:tri thức|điều kiện).*phương tiện.*tổ chức.*(?:có thể thực hiện|thực hiện được)/i);
   assert.match(voyages.topics[1].subtopics![0].readingText, /1492.*Ca-ri-bê.*đã có cư dân bản địa.*(?:không phải|thay vì đến) Ấn Độ.*nhiều chuyến/i);
   assert.match(voyages.topics[1].subtopics![1].readingText, /1521.*Ê-ca-nô.*Ấn Độ Dương.*1522.*Ma-gien-lăng không tự đi hết vòng/i);
   assert.match(voyages.topics[2].readingText, /xâm chiếm.*cưỡng bức.*dịch bệnh.*lợi ích và thiệt hại khác nhau/i);

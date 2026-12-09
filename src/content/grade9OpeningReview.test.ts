@@ -34,6 +34,6 @@ test('income practice separates difference, ratio, per-person mean and purchasin
   assert.match(q.options[q.answer], /2 triệu.*1,5 lần.*chưa biết thu nhập từng người/);
   assert.match(q.explanation, /sức mua.*giá/);
   assert.equal(q.notebook!.fields.length, 4);
-  assert.match(bank.lessons.find(l => l.lessonId === 'geo9-b04')!.topics[1].readingText, /2024 theo địa giới.*không tự ghép.*địa giới mới/);
+  assert.match(bank.lessons.find(l => l.lessonId === 'geo9-b04')!.topics[1].readingText, /2024.*(?:theo địa giới|sử dụng địa giới).*không tự ghép.*địa giới mới/);
   assert.equal(getLessonDetailContent('geo9-b04')!.sections[2].subsections!.length, 2);
 });

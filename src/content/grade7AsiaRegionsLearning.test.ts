@@ -74,5 +74,5 @@ test('GDP case converts billions per million correctly while separating total si
   assert.match(example.statements[3].explanation, /không phải thu nhập từng người thực nhận/i);
   const sources = authored('geo7-b08').topics[0].subtopics![1];
   assert.match(sources.readingText, /số liệu.*chỉ tiêu.*năm.*phạm vi.*đơn vị.*cơ sở giá/i);
-  assert.match(sources.readingText, /(?:không ghép GDP theo tỉ giá.*PPP|GDP theo tỉ giá.*GDP theo PPP.*phân biệt)/i);
+  assert.match(sources.readingText, /(?:không ghép GDP theo tỉ giá.*PPP|GDP theo tỉ giá.*GDP theo PPP.*phân biệt|phân biệt GDP theo tỉ giá.*GDP theo sức mua tương đương \(PPP\))/i);
 });

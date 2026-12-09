@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {GRADE_LEARNING_CONTENT} from './learningContent';
 import units from './vietnamAdministrativeUnits.json';
+import {beforeProseReview} from '../utils/fixtures/lessonProseReview20261209';
 import {beforeAdministrativeReview} from '../utils/fixtures/administrativeContentReview';
 
 test('current provincial names use effective dates and distinguish the future Hanoi boundary change',()=>{
@@ -32,7 +33,7 @@ test('the reviewed revision preserves every textbook heading, stable question ID
     reviews:lesson.inquiryPath!.reviewQuestions.map(question=>({id:question.id,answer:question.answer,sectionIds:question.sectionIds})),
   }));
   for(const bank of Object.values(GRADE_LEARNING_CONTENT)){
-    const before=beforeAdministrativeReview(bank);assert.deepEqual(outline(bank),outline(before));
+    const before=beforeAdministrativeReview(beforeProseReview(bank));assert.deepEqual(outline(bank),outline(before));
     assert.deepEqual(bank.mcq.map(q=>[q.id,q.lessonIds,q.answer]),before.mcq.map(q=>[q.id,q.lessonIds,q.answer]));
     assert.deepEqual(bank.caseStudies.map(q=>[q.id,q.lessonIds,q.statements.map(s=>[s.id,s.answer])]),before.caseStudies.map(q=>[q.id,q.lessonIds,q.statements.map(s=>[s.id,s.answer])]));
     assert.deepEqual(bank.examScopes.map(scope=>scope.lessonIds),before.examScopes.map(scope=>scope.lessonIds));

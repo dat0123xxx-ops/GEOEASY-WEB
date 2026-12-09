@@ -14,6 +14,7 @@ import {getLessonDetailContent} from '../content/lessonData';
 import {getLessonVideos} from '../content/lessonVideos';
 import {buildLessonNarration} from './lessonNarration';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
+import proseReview from './fixtures/lessonProseReview20261209.json';
 import protectedInputs from './fixtures/mediaProtectedInputs.json';
 import mediaRevision from './fixtures/mediaRevision.json';
 import catInteractionRevision from './fixtures/catInteractionRevision.json';
@@ -50,7 +51,7 @@ test('new compact SVGs are described, scoped and self-contained',()=>{
   assert(compressed<70_000,'new illustration asset budget');
 });
 
-test('media protection preserves historical hashes and accepts only the exact authorized cat revision chain',()=>{
+test('media protection preserves historical hashes through exact cat and prose revision chains',()=>{
   const allowed=[
     'src/features/mascot/GeoMascot.tsx','src/features/mascot/RoamingMascot.tsx',
     'src/features/mascot/catMotion.ts','src/features/mascot/mascot.css',
@@ -64,6 +65,7 @@ test('media protection preserves historical hashes and accepts only the exact au
   assert.deepEqual(Object.keys(catPlayRevision.files).sort(),allowed.sort());
   const revisions=catInteractionRevision.files as Record<string,{before:string;after:string}>;
   const playRevisions=catPlayRevision.files as Record<string,{before:string;after:string}>;
+  const proseRevisions=proseReview.files as Record<string,{before:string;after:string}>;
   for(const [file,hash]of Object.entries(protectedInputs)){
     const revision=revisions[file];
     if(revision){
@@ -72,7 +74,9 @@ test('media protection preserves historical hashes and accepts only the exact au
       assert.equal(playRevisions[file].before,revision.after,`${file}: v96 cat baseline must stay intact`);
       assert.match(playRevisions[file].after,/^[a-f0-9]{64}$/,file);
     }
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),playRevisions[file]?.after??hash,file);
+    const previous=playRevisions[file]?.after??hash,prose=proseRevisions[file];
+    if(prose)assert.equal(prose.before,previous,file+': historical media input');
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),prose?.after??previous,file);
   }
 });
 

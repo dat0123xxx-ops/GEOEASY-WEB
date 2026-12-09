@@ -84,7 +84,7 @@ test('the main lesson preserves the year and Russian Federation exclusions inste
   assert.match(density.readingText, /năm 2020.*150 người\/km²/i);
   assert.match(density.readingText, /(?:không tính cả dân số và diện tích Liên bang Nga|cả dân số và diện tích.*không tính Liên bang Nga)/i);
   assert.match(density.readingText, /không ghép.*44,4 triệu km²/i);
-  assert.match(density.readingText, /cùng phạm vi, năm, định nghĩa/i);
+  assert.match(density.readingText, /cùng phạm vi, năm(?:,| và) (?:định nghĩa|cách thống kê)/i);
   assert.match(authored('geo7-b05').topics[1].subtopics![2].readingText, /mưa còn.*(?:tuỳ|phụ thuộc).*đường đi của gió.*địa hình/i);
   assert.match(authored('geo7-b05').topics[1].subtopics![2].readingText, /khối khí đủ ẩm.*nâng.*sườn đón gió.*mưa có thể/i);
   assert.match(lesson.topics[0].subtopics![1].readingText, /đa dạng.*trong mỗi nước.*cộng đồng và cá nhân/i);

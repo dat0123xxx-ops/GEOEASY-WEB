@@ -37,7 +37,7 @@ test('marine and monsoon explanations retain their distinct regimes and physical
   assert.match(marine,/thềm lục địa vượt 200 hải lí phải đáp ứng điều kiện pháp lí riêng/);
   assert.match(marine,/350 hải lí hoặc 100 hải lí từ đường đẳng sâu 2500 m.*điều kiện pháp lí tương ứng/);
   assert.match(marine,/quyền chủ quyền và quyền tài phán.*quốc gia khác vẫn có các quyền hợp pháp/);
-  assert.match(text(2),/Phía nam Bạch Mã, gió đông bắc mùa đông chủ yếu là Tín phong/);
+  assert.match(text(2),/Phía nam Bạch Mã, gió đông bắc (?:vào )?mùa đông chủ yếu là Tín phong/);
   assert.match(text(2),/miền Bắc chịu từng đợt khí lạnh từ áp cao Xi-bia/);
   assert.match(text(3),/600–700 m.*900–1000 m/);
   assert.match(text(3),/Giới hạn đai thay đổi theo vị trí, hướng sườn và điều kiện cụ thể.*không phải núi nào cũng có đủ ba đai/);
