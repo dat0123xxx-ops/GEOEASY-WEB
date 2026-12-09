@@ -32,7 +32,7 @@ Giữ 543 đề mục chính, 645 nhánh, tên và thứ tự SGK. Không thêm 
 
 Thân bài, keyIdeas và readingGroups đồng bộ; giao diện và giọng đọc dùng cùng nội dung. Giữ phần học chính thống nhất, không đưa lại chế độ học nhanh. Mốc 09/12 chỉ áp dụng cho 188 bài thực sự được sửa.
 
-Giữ nguyên toàn bộ 543 câu gợi mở, 757 câu ôn bài, 340 MCQ và 56 cụm đúng–sai của ngân hàng; các đáp án, gợi ý, lời giải, dữ kiện và nguồn của câu hỏi không đổi. Các dãy số trong từng trường văn bản được đối chiếu trước/sau. Giữ địa giới và các mốc thống kê, không biến dữ liệu SGK cũ thành dữ liệu địa giới mới.
+Giữ nguyên toàn bộ 543 câu gợi mở, 757 câu ôn bài, 340 MCQ và 56 cụm đúng–sai của ngân hàng; các đáp án, gợi ý, lời giải, dữ kiện và nguồn của các bộ câu hỏi này không đổi. Các dãy số trong từng trường văn bản được đối chiếu trước/sau. Giữ địa giới và các mốc thống kê, không biến dữ liệu SGK cũ thành dữ liệu địa giới mới.
 
 Các fixture lịch sử vẫn giữ nguyên. `lessonProseReview20261209.json` ghi chính xác delta được phép và hash trước/sau; helper kiểm và đảo riêng delta này trước khi áp dụng các guard học thuật cũ. Chỉ có văn xuôi và mốc cập nhật được phép thay; guard mới từ chối thay đổi câu hỏi, đề mục, nguồn hoặc số liệu.
 
@@ -40,6 +40,6 @@ Các fixture lịch sử vẫn giữ nguyên. `lessonProseReview20261209.json` g
 
 617 kiểm thử toàn dự án, typecheck và build đạt. 30 kiểm thử hợp đồng và 27 kiểm thử hồi quy nội dung đã đạt; các kiểm tra cũ được cập nhật để nhận cách diễn đạt tương đương mà vẫn giữ điều kiện khoa học. Có 582 tệp nguồn/tài nguyên ngoài phạm vi được đối chiếu byte; toàn bộ ảnh, bản đồ, mô hình 3D, mèo, Storage và baseline duyệt giữ nguyên.
 
-Bản dựng JavaScript, archive từ commit sạch và biên nhận triển khai sẽ được bổ sung sau phát hành. Giữ GitHub `dat0123xxx-ops/GEOEASY-WEB/main` làm nguồn duy nhất và cùng Site/quyền truy cập.
+Đã phát hành **Sites v99**, source `8b7867e390c6a05569a3bae04879f8284522e6d9`; native `succeeded`. GitHub CI48232067521 đạt đủ frozen install/typecheck/617tests/build/release check/WASM giọng Việt. JS gzip9 vẫn trong ba ngân sách: lớp6 134.563/135.000, G01 180.305/200.000, Trái Đất3D 305.065/325.000 byte. Gói222member/33.490.866byte, SHA256 `2a7ea56ffcccd43d895ca62aef73820bdb93b9a0ac10ed3e8504333f2e312442`; bản dựng sạch220file. HTTP22đường dẫn/tài nguyên, gồm cả7gradechunks, khớp manifest vàhash. Biên nhận nằm trong `evidence/prose-review-2026-12-09/`. Giữ GitHub `dat0123xxx-ops/GEOEASY-WEB/main` làm nguồn duy nhất và cùng Site/quyền truy cập.
 
 Không tự nâng trạng thái 196 bài `in_review`, V1, U109/U110, 22/24, hiệu chuẩn địa cầu hoặc xác nhận kết nối Cloudflare. Kiểm CPU/React và so sánh dữ liệu không thay thế việc giáo viên đọc nghiệm thu và thử trên thiết bị thật.

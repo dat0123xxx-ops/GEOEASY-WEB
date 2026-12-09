@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-08",
-  "timezone": "Asia/Saigon",
-  "update": "Mèo mướp: thêm5động tác nghỉ và chơi bóng len bằng nhấp đúp/phímP",
-  "siteVersion": 98,
+  "date": "2026-12-09",
+  "timezone": "Asia/Bangkok",
+  "update": "Rà văn phong196bài, biên tập188bài và đồng bộ phần đọc chính",
+  "siteVersion": 99,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_4c59fffb5c388191b81bd8de544a6401",
-  "deploymentId": "appgdep_6b17e82ffe3c8191954a83655c4fbcff",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_1fa657c0fe288191b8aa7d672481d1b1",
+  "deploymentId": "appgdep_6b18dfaf6844819188994d0edcaf8944",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "e399c4e9e6992132b18b66e91c983323b5836d5f",
-  "archiveSha256": "27f132de9aa4c152f631480340efbeddc91a02f5c0772e44c792899cf4d3d479",
-  "siteArchiveContentHash": "sha256:0f03399ae9f8fc4f370fd2a2fede75694ad9f0586e9625edc38b14d93bed4db4",
+  "sourceCommit": "8b7867e390c6a05569a3bae04879f8284522e6d9",
+  "archiveSha256": "2a7ea56ffcccd43d895ca62aef73820bdb93b9a0ac10ed3e8504333f2e312442",
+  "siteArchiveContentHash": "sha256:dd6e9ea79b49e81afd78fb371a56ced7ae4c9d812a47510a1d82d5ca327932d7",
   "includes": [
+    "v99: rà196bài, sửa188bài/340ý trong299phần lýthuyết và các mục tiêu/trọngtâm/vídụ/vậndụng.1201trườngprose gồm các bản đồng bộ; giữ543đề mục/645nhánh/4308ý, max44từ. Ràchéo125sửa, làmrõphép tỉnhlược/quan hệ/điềukiện. Câu hỏi, đápántrắcnghiệm, sốliệu, nguồn và địa giới giữ; refresh12signaturecùngchỉsố/headingSGK.617tests/typecheck/build/CI/budgets đạt;582tệp ngoài phạmvi giữ. Nativev99succeeded,HTTP22paths gồm7bankJS đúnghash; chưa nghiệmthuGV/HS/thiếtbị.",
     "v97–v98: thêm vươn vai, chải mặt, lăn chơi, ngáp, rũ lông; nhấp đúp/P chơi bóng len tối đa8,5s, không hủy khoảng nghỉ. Bản cuối sửa lời đáp sauresume dựa trên game thực sự bắt đầu. Duy trì0idleRAF, deadlinefinite/reducedstatictoy, kéo thả/4chân/phím/joy/toggle.615tests/typecheck/build/releasecheck/CI và3ngânsách đạt;591tệp ngoài phạmvi giữ.170ảnh cũ RGBAkhớp,264stateảnhkhôngclip;nativev98succeeded vàHTTP15paths đúnghash. Chưa browser/animation/device acceptance.",
     "v96: mèo8biểu cảm; nựng nhiều tránh8s, con trỏ gần900ms khó chịu, đôi lúc đuổi con trỏ/ngủ14s hoặc rình–đuổi–vồ bướm/chim rồi trở về bàn. Giữ kéo/cào/tiếp đất4chân, phím/toggle/joy2–8phút. Một scheduler, dừng khi nhập/hidden/modal/fullscreen, reduced-motion, nhường control khi cuộn và con trỏ cũ hết hạn. SVG dùng chung giữ56pose×mood;607tests/typecheck/build/budgets/CI đạt;589tệp khác giữ. Nativev96succeeded, HTTPmanifest/entry/companion/SVGhashkhớp; chưa nghiệmthu thiếtbị/animationthật.",
     "v95: bổ sung52SVG gốc và114vị trí, đủ196/196bài cóhình; tổng96hình/227vị trí. Thêm13video National Geographic/CrashCourse/NASA/NOAA tại19vị trí/16bài, hướng dẫnVI và mức lớp; chỉtảitrìnhphátkhiclick, khôngtựphát, gate/audio giữ. Geography Now chưa bật vì chưađủbằngchứng duyệt.587tests/typecheck/build/budgets/CI đạt;native succeeded.522tệp ngoài phạmvi giữ; chưanghiệmthuAV/phụđề/thiếtbị/giáoviên.",
@@ -109,10 +110,11 @@
   "access": "owner_only_unchanged",
   "verification": {
     "tests": {
-      "passed": 615,
+      "passed": 617,
       "failed": 0
     },
-    "targetedTests": 57,
+    "targetedContractTests": 30,
+    "contentRegressionTests": 27,
     "typecheck": "passed",
     "build": "passed",
     "releaseCheck": {
@@ -121,25 +123,25 @@
     },
     "github": {
       "repository": "dat0123xxx-ops/GEOEASY-WEB",
-      "runId": 48048756830,
+      "runId": 48232067521,
       "qualityJob": "success",
       "frozenInstallTypecheckTestsBuildReleaseAndVietnameseWasm": "success"
     },
     "staticJsGzip9Budgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 134573,
+        "gzip9Bytes": 134563,
         "budget": 135000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-CvLAUf6K.js",
-          "assets/index-CRp0FqNB.js",
+          "assets/RoamingMascot-DxyOFO8d.js",
+          "assets/index-CpXFgBVL.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/GradePage-xly9i9eg.js",
+          "assets/GradePage-CqD7CuNj.js",
           "assets/textbookCurriculumPath-efGxVllO.js",
-          "assets/lessonThreeDLinks-4Uv3wU16.js",
+          "assets/lessonThreeDLinks-DTB-2n_G.js",
           "assets/orographicNavigation--4frUIly.js",
           "assets/waterNavigation-CclNuFZm.js",
           "assets/terrainNavigation-Bw13wj85.js",
@@ -154,16 +156,16 @@
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 180315,
+        "gzip9Bytes": 180305,
         "budget": 200000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-CvLAUf6K.js",
-          "assets/index-CRp0FqNB.js",
+          "assets/RoamingMascot-DxyOFO8d.js",
+          "assets/index-CpXFgBVL.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/G01MapPage-CAWuqlSr.js",
+          "assets/G01MapPage-D8M3Sdh1.js",
           "assets/info-4Vdi1hTs.js",
           "assets/check-DxrzaMWo.js",
           "assets/search-ir_MjBkM.js",
@@ -173,22 +175,22 @@
           "assets/rotate-ccw-BrpjSOGD.js",
           "assets/mountain-DDaWZT5G.js",
           "assets/map-pin-1tcnpNaw.js",
-          "assets/LearningUpdate-C-PDppqz.js",
+          "assets/LearningUpdate-BlizuPuc.js",
           "assets/book-open-Bc3k5g-Y.js"
         ]
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 305073,
+        "gzip9Bytes": 305065,
         "budget": 325000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-CvLAUf6K.js",
-          "assets/index-CRp0FqNB.js",
+          "assets/RoamingMascot-DxyOFO8d.js",
+          "assets/index-CpXFgBVL.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/EarthExplorePage--EOytEeG.js",
+          "assets/EarthExplorePage-D9ww0rrW.js",
           "assets/layers-ECRcasFo.js",
           "assets/book-open-Bc3k5g-Y.js",
           "assets/globe-BSscWORi.js",
@@ -207,20 +209,20 @@
         ]
       }
     ],
-    "protectedSourceFiles": 591,
+    "protectedSourceFiles": 582,
     "archive": {
-      "gzipBytes": 33487354,
+      "gzipBytes": 33490866,
       "members": 222,
       "verifiedMemberHashes": 222
     },
     "nativeStatus": "succeeded",
     "http": {
       "manifestMatchesLocal": true,
-      "checkedPaths": 15,
+      "checkedPaths": 22,
+      "gradeChunksVerified": 7,
       "method": "owner-authenticated HTTP hashes, not browser/device test"
     },
-    "browserDeviceReview": false,
-    "feedbackAfterResumeRegression": "passed"
+    "teacherAndDeviceAcceptance": false
   },
   "contentTotals": {
     "catalogItems": 196,
@@ -257,7 +259,7 @@
     "lessonsWithInlineIllustrations": 68
   },
   "nextDevelopmentUpdate": "Nghiệm thu hình/video trên thiết bị thật và duyệt nội dung theo vai trò giáo viên; Geography Now cần căn cứ chọn đoạn trước khi bật. Giữ kế hoạch U109/U110/V1 và rà thay đổi hành chính có hiệu lực01/01/2027.",
-  "notes": "v98 là bản hoàn chỉnh của đợt animation và chơi bóng, source e399c4e; native succeeded, HTTPđối chiếu đúngmanifest vàhaiSVG. Mèo chỉ nhận lời chơi khi game thực sự bắt đầu, kể cả sauresume. Giữ học liệu/câu hỏi/ảnh/bảnđồ/3D/Storage/audience và mọi mốc nghiệmthu; chưa có browser/FPS/device acceptance hoặc xácnhận kết nốiCloudflare.",
+  "notes": "v99 native succeeded và HTTPđối chiếu22paths/7gradechunks đúngsource8b7867e. Biên tậpvănphong khônglànghiệmthuGV/HS; giữ196in_review và cácmốcV1/U109U110/22of24/hiệuchuẩn/Cloudflare. Khôngđổi câu hỏi, đápántrắcnghiệm, nguồn/sốliệu/địagiới, ảnh/bảnđồ/3D/mèo/Storage; không thay audience hoặc GitHubcanonical.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -333,7 +335,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "cat-animation-and-play-refinement",
+  "releaseType": "lesson-prose-refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -2846,5 +2848,216 @@
     "newApiOrStorage": false,
     "handoff": "handoff/CAT_PLAY_2026-12-08.md",
     "evidence": "handoff/evidence/cat-play-2026-12-08/"
+  },
+  "previousCatPlayVerification": {
+    "tests": {
+      "passed": 615,
+      "failed": 0
+    },
+    "targetedTests": 57,
+    "typecheck": "passed",
+    "build": "passed",
+    "releaseCheck": {
+      "files": 220,
+      "dirty": false
+    },
+    "github": {
+      "repository": "dat0123xxx-ops/GEOEASY-WEB",
+      "runId": 48048756830,
+      "qualityJob": "success",
+      "frozenInstallTypecheckTestsBuildReleaseAndVietnameseWasm": "success"
+    },
+    "staticJsGzip9Budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 134573,
+        "budget": 135000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-CvLAUf6K.js",
+          "assets/index-CRp0FqNB.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/GradePage-xly9i9eg.js",
+          "assets/textbookCurriculumPath-efGxVllO.js",
+          "assets/lessonThreeDLinks-4Uv3wU16.js",
+          "assets/orographicNavigation--4frUIly.js",
+          "assets/waterNavigation-CclNuFZm.js",
+          "assets/terrainNavigation-Bw13wj85.js",
+          "assets/solarNavigation-DBojZYFc.js",
+          "assets/earthSystems-FP9wGNJh.js",
+          "assets/contentIndex-Du4bQUvu.js",
+          "assets/globe-BSscWORi.js",
+          "assets/GradeNoticeBanner-C5rIC51Y.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/search-ir_MjBkM.js"
+        ]
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 180315,
+        "budget": 200000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-CvLAUf6K.js",
+          "assets/index-CRp0FqNB.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/G01MapPage-CAWuqlSr.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/check-DxrzaMWo.js",
+          "assets/search-ir_MjBkM.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/mountain-DDaWZT5G.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/LearningUpdate-C-PDppqz.js",
+          "assets/book-open-Bc3k5g-Y.js"
+        ]
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 305073,
+        "budget": 325000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-CvLAUf6K.js",
+          "assets/index-CRp0FqNB.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/EarthExplorePage--EOytEeG.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/book-open-Bc3k5g-Y.js",
+          "assets/globe-BSscWORi.js",
+          "assets/ModelPlaybackBar-DfH209rx.js",
+          "assets/play-Bo4apCe_.js",
+          "assets/pause-IQ7jSFfL.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/chevron-up-DuT4q4FI.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/earthSceneInteractions-D8aOlfV4.js",
+          "assets/OrbitControls-B6guj3dB.js"
+        ]
+      }
+    ],
+    "protectedSourceFiles": 591,
+    "archive": {
+      "gzipBytes": 33487354,
+      "members": 222,
+      "verifiedMemberHashes": 222
+    },
+    "nativeStatus": "succeeded",
+    "http": {
+      "manifestMatchesLocal": true,
+      "checkedPaths": 15,
+      "method": "owner-authenticated HTTP hashes, not browser/device test"
+    },
+    "browserDeviceReview": false,
+    "feedbackAfterResumeRegression": "passed"
+  },
+  "lessonProseReview": {
+    "date": "2026-12-09",
+    "auditedLessons": 196,
+    "changedLessons": 188,
+    "changedTheoryParts": 299,
+    "changedTheoryIdeas": 340,
+    "changedProseLeafFieldsIncludingSyncedCopies": 1201,
+    "mainHeadings": 543,
+    "subheadings": 645,
+    "theoryIdeas": 4308,
+    "maxTheoryIdeaWhitespaceWords": 44,
+    "peerReviewSampleFields": 125,
+    "hierarchySignaturesRefreshed": 12,
+    "questionsAndAnswersUnchanged": true,
+    "datedFiguresMapsAndAdministrativeScopeUnchanged": true,
+    "oldFixturesUnchanged": true,
+    "updatedAtOnlyForChangedLessons": true,
+    "grades": [
+      {
+        "grade": 6,
+        "audited": 31,
+        "changed": 26,
+        "theoryParts": 128,
+        "changedTheoryParts": 19,
+        "changedTheoryIdeas": 19,
+        "unchangedLessonIds": [
+          "geo6-b01",
+          "geo6-b02",
+          "geo6-b13",
+          "geo6-b27",
+          "geo6-b29"
+        ]
+      },
+      {
+        "grade": 7,
+        "audited": 21,
+        "changed": 21,
+        "theoryParts": 119,
+        "changedTheoryParts": 25,
+        "changedTheoryIdeas": 27,
+        "unchangedLessonIds": []
+      },
+      {
+        "grade": 8,
+        "audited": 14,
+        "changed": 14,
+        "theoryParts": 77,
+        "changedTheoryParts": 14,
+        "changedTheoryIdeas": 17,
+        "unchangedLessonIds": []
+      },
+      {
+        "grade": 9,
+        "audited": 24,
+        "changed": 23,
+        "theoryParts": 190,
+        "changedTheoryParts": 51,
+        "changedTheoryIdeas": 54,
+        "unchangedLessonIds": [
+          "geo9-chude-88"
+        ]
+      },
+      {
+        "grade": 10,
+        "audited": 40,
+        "changed": 38,
+        "theoryParts": 216,
+        "changedTheoryParts": 30,
+        "changedTheoryIdeas": 35,
+        "unchangedLessonIds": [
+          "geo10-b13",
+          "geo10-b27"
+        ]
+      },
+      {
+        "grade": 11,
+        "audited": 31,
+        "changed": 31,
+        "theoryParts": 220,
+        "changedTheoryParts": 74,
+        "changedTheoryIdeas": 81,
+        "unchangedLessonIds": []
+      },
+      {
+        "grade": 12,
+        "audited": 35,
+        "changed": 35,
+        "theoryParts": 238,
+        "changedTheoryParts": 86,
+        "changedTheoryIdeas": 107,
+        "unchangedLessonIds": []
+      }
+    ],
+    "handoff": "handoff/PROSE_REVIEW_2026-12-09.md",
+    "evidence": "handoff/evidence/prose-review-2026-12-09/"
   }
 }

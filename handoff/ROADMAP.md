@@ -1,5 +1,9 @@
 # Lộ trình tiếp tục GEOEASY
 
+## 09/12 — rà văn phong bài học, v99
+
+Đã phát hành **Sites v99**, source `8b7867e390c6a05569a3bae04879f8284522e6d9`, native succeeded; GitHub CI48232067521 đạt. Rà đủ196bài, sửa188bài;340ý trong299phần lýthuyết được viết lại, đồng bộbody/keyIdeas/groups vàaudio. Giữ543đềmục/645nhánh/4308ý, max44từ; refresh12signaturephâncấp giữchỉsố/heading/source. Giữnguyênmọicâu hỏi/đápántrắcnghiệm/sốliệu/nguồn/địagiới, khôngđưa lại họcnhanh.617tests/typecheck/build/releasecheck và3ngânsách đạt;582tệp ngoài phạmvi giữ. Gói222file/33.490.866byte, build sạch220file; HTTP22paths gồm7bankJS khớphash. Đọc `handoff/PROSE_REVIEW_2026-12-09.md` và evidence. Chưa nghiệmthuGV/HS/thiếtbị; giữV1/U109U110/22of24/196in_review/hiệuchuẩn/Cloudflare.
+
 ## 08/12 — động tác nghỉ và chơi bóng của mèo, v98
 
 Đã phát hành **Sites v98**, source `e399c4e9e6992132b18b66e91c983323b5836d5f`, native succeeded; GitHub CI48048756830 đạt. Thêm vươn vai, chải mặt, lăn chơi, ngáp và rũ lông. Nhấp đúp hoặc P khi mèo có tiêu điểm để chơi bóng len tối đa8,5s; giữ kéo/cào/4chân/phím/joy/toggle và khoảng nghỉ khi mèo khó chịu. Bản cuối sửa lời đáp sauresume để chỉ báo chơi khi game thực sự bắt đầu.615tests/typecheck/build/releasecheck và3ngânsách đạt;591tệp ngoài phạmvi giữ.170ảnh cũ RGBAkhớp,264ảnh tư thế hiện tại khôngclip; đây là kiểm raster. Gói222file/33.487.354byte, bản dựng sạch220file; HTTP15đường dẫn/tài nguyên đúnghash. Đọc `handoff/CAT_PLAY_2026-12-08.md` và evidence. Chưa thửCSSanimation/browser/thiếtbịthật; giữ V1/U109U110/22of24/196in_review/hiệuchuẩn/Cloudflare.
