@@ -1,17 +1,18 @@
 {
   "date": "2026-12-09",
   "timezone": "Asia/Bangkok",
-  "update": "Rà văn phong196bài, biên tập188bài và đồng bộ phần đọc chính",
-  "siteVersion": 99,
+  "update": "Tổ chức lý thuyết ôn tập: chia ý và nhóm logic, làm rõ định nghĩa có nguồn",
+  "siteVersion": 100,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_1fa657c0fe288191b8aa7d672481d1b1",
-  "deploymentId": "appgdep_6b18dfaf6844819188994d0edcaf8944",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_871b4cff02248191b038daba1276622e",
+  "deploymentId": "appgdep_6b1a88bb62c48191b2e1d1c41667b511",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "8b7867e390c6a05569a3bae04879f8284522e6d9",
-  "archiveSha256": "2a7ea56ffcccd43d895ca62aef73820bdb93b9a0ac10ed3e8504333f2e312442",
-  "siteArchiveContentHash": "sha256:dd6e9ea79b49e81afd78fb371a56ced7ae4c9d812a47510a1d82d5ca327932d7",
+  "sourceCommit": "4778528ce71b8057368ebef41844fdbb80bebf97",
+  "archiveSha256": "6db374b3a75faa8da1eaee76a200e779036b92875280a713a5e79a68cde46630",
+  "siteArchiveContentHash": "sha256:a70cc90c7e86454b2153d6e256606794ff0502eb3f5866a531cf73e2f061846f",
   "includes": [
+    "v100: rà196bài, chỉnh/tổchức114bài;144phần lýthuyết và129nút nhómđọc,4308→4465ý,max42từ. Giữ543đềmục/645nhánh,7signaturerefreshgiữindices/heading. Đốichiếu20mẫunguồn/SGK; làmrõkhíápchuẩn,cung–cầu,trữlượngcóthểkhaitrác,FDI;4nguồnprimarymới+1noteOECDchỉnhcódelta. Mọi câu hỏi/đápántrắcnghiệm/sốliệu/địa giới giữ.620tests/typecheck/build/CI/budgetsđạt;588tệp ngoài phạmvi giữ. Nativev100succeeded/HTTP22paths7gradechunks đúnghash; chưa teacher/device acceptance.",
     "v99: rà196bài, sửa188bài/340ý trong299phần lýthuyết và các mục tiêu/trọngtâm/vídụ/vậndụng.1201trườngprose gồm các bản đồng bộ; giữ543đề mục/645nhánh/4308ý, max44từ. Ràchéo125sửa, làmrõphép tỉnhlược/quan hệ/điềukiện. Câu hỏi, đápántrắcnghiệm, sốliệu, nguồn và địa giới giữ; refresh12signaturecùngchỉsố/headingSGK.617tests/typecheck/build/CI/budgets đạt;582tệp ngoài phạmvi giữ. Nativev99succeeded,HTTP22paths gồm7bankJS đúnghash; chưa nghiệmthuGV/HS/thiếtbị.",
     "v97–v98: thêm vươn vai, chải mặt, lăn chơi, ngáp, rũ lông; nhấp đúp/P chơi bóng len tối đa8,5s, không hủy khoảng nghỉ. Bản cuối sửa lời đáp sauresume dựa trên game thực sự bắt đầu. Duy trì0idleRAF, deadlinefinite/reducedstatictoy, kéo thả/4chân/phím/joy/toggle.615tests/typecheck/build/releasecheck/CI và3ngânsách đạt;591tệp ngoài phạmvi giữ.170ảnh cũ RGBAkhớp,264stateảnhkhôngclip;nativev98succeeded vàHTTP15paths đúnghash. Chưa browser/animation/device acceptance.",
     "v96: mèo8biểu cảm; nựng nhiều tránh8s, con trỏ gần900ms khó chịu, đôi lúc đuổi con trỏ/ngủ14s hoặc rình–đuổi–vồ bướm/chim rồi trở về bàn. Giữ kéo/cào/tiếp đất4chân, phím/toggle/joy2–8phút. Một scheduler, dừng khi nhập/hidden/modal/fullscreen, reduced-motion, nhường control khi cuộn và con trỏ cũ hết hạn. SVG dùng chung giữ56pose×mood;607tests/typecheck/build/budgets/CI đạt;589tệp khác giữ. Nativev96succeeded, HTTPmanifest/entry/companion/SVGhashkhớp; chưa nghiệmthu thiếtbị/animationthật.",
@@ -110,11 +111,11 @@
   "access": "owner_only_unchanged",
   "verification": {
     "tests": {
-      "passed": 617,
+      "passed": 620,
       "failed": 0
     },
-    "targetedContractTests": 30,
-    "contentRegressionTests": 27,
+    "targetedContractTests": 33,
+    "contentRegressionTests": 9,
     "typecheck": "passed",
     "build": "passed",
     "releaseCheck": {
@@ -123,25 +124,36 @@
     },
     "github": {
       "repository": "dat0123xxx-ops/GEOEASY-WEB",
-      "runId": 48232067521,
-      "qualityJob": "success",
-      "frozenInstallTypecheckTestsBuildReleaseAndVietnameseWasm": "success"
+      "branch": "main",
+      "runId": 48532310630,
+      "qualityJobId": 149102566922,
+      "status": "completed",
+      "conclusion": "success",
+      "checks": [
+        "frozen install",
+        "typecheck",
+        "620 tests",
+        "build",
+        "release check",
+        "Vietnamese WASM voice"
+      ],
+      "verifiedVia": "GitHub connector workflow jobs"
     },
     "staticJsGzip9Budgets": [
       {
         "route": "/lop/6",
-        "gzip9Bytes": 134563,
+        "gzip9Bytes": 134560,
         "budget": 135000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-DxyOFO8d.js",
-          "assets/index-CpXFgBVL.js",
+          "assets/RoamingMascot-Bxcdzay-.js",
+          "assets/index-Cd1hN0ab.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/GradePage-CqD7CuNj.js",
+          "assets/GradePage-DIidF40a.js",
           "assets/textbookCurriculumPath-efGxVllO.js",
-          "assets/lessonThreeDLinks-DTB-2n_G.js",
+          "assets/lessonThreeDLinks-tnXD-B1S.js",
           "assets/orographicNavigation--4frUIly.js",
           "assets/waterNavigation-CclNuFZm.js",
           "assets/terrainNavigation-Bw13wj85.js",
@@ -156,16 +168,16 @@
       },
       {
         "route": "/atlat/g01",
-        "gzip9Bytes": 180305,
+        "gzip9Bytes": 180303,
         "budget": 200000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-DxyOFO8d.js",
-          "assets/index-CpXFgBVL.js",
+          "assets/RoamingMascot-Bxcdzay-.js",
+          "assets/index-Cd1hN0ab.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/G01MapPage-D8M3Sdh1.js",
+          "assets/G01MapPage-DegN-1QH.js",
           "assets/info-4Vdi1hTs.js",
           "assets/check-DxrzaMWo.js",
           "assets/search-ir_MjBkM.js",
@@ -175,22 +187,22 @@
           "assets/rotate-ccw-BrpjSOGD.js",
           "assets/mountain-DDaWZT5G.js",
           "assets/map-pin-1tcnpNaw.js",
-          "assets/LearningUpdate-BlizuPuc.js",
+          "assets/LearningUpdate-CiLjh9ge.js",
           "assets/book-open-Bc3k5g-Y.js"
         ]
       },
       {
         "route": "/trai-dat-3d",
-        "gzip9Bytes": 305065,
+        "gzip9Bytes": 305064,
         "budget": 325000,
         "withinBudget": true,
         "jsFiles": [
-          "assets/RoamingMascot-DxyOFO8d.js",
-          "assets/index-CpXFgBVL.js",
+          "assets/RoamingMascot-Bxcdzay-.js",
+          "assets/index-Cd1hN0ab.js",
           "assets/createLucideIcon-kETPr3HV.js",
           "assets/jsx-runtime-DyZJNswf.js",
           "assets/curriculumData-ConksIC2.js",
-          "assets/EarthExplorePage-D9ww0rrW.js",
+          "assets/EarthExplorePage-BtztCaMJ.js",
           "assets/layers-ECRcasFo.js",
           "assets/book-open-Bc3k5g-Y.js",
           "assets/globe-BSscWORi.js",
@@ -209,9 +221,9 @@
         ]
       }
     ],
-    "protectedSourceFiles": 582,
+    "protectedSourceFiles": 588,
     "archive": {
-      "gzipBytes": 33490866,
+      "gzipBytes": 33496251,
       "members": 222,
       "verifiedMemberHashes": 222
     },
@@ -259,7 +271,7 @@
     "lessonsWithInlineIllustrations": 68
   },
   "nextDevelopmentUpdate": "Nghiệm thu hình/video trên thiết bị thật và duyệt nội dung theo vai trò giáo viên; Geography Now cần căn cứ chọn đoạn trước khi bật. Giữ kế hoạch U109/U110/V1 và rà thay đổi hành chính có hiệu lực01/01/2027.",
-  "notes": "v99 native succeeded và HTTPđối chiếu22paths/7gradechunks đúngsource8b7867e. Biên tậpvănphong khônglànghiệmthuGV/HS; giữ196in_review và cácmốcV1/U109U110/22of24/hiệuchuẩn/Cloudflare. Khôngđổi câu hỏi, đápántrắcnghiệm, nguồn/sốliệu/địagiới, ảnh/bảnđồ/3D/mèo/Storage; không thay audience hoặc GitHubcanonical.",
+  "notes": "v100 native succeeded/source4778528 và HTTP22paths gồm7gradechunks đúnghash. Các ý được chia và nhóm theo nội dung ôn tập; các định nghĩa bổ sung có nguồn đọc trực tiếp. Source audit20mẫu không phải xác minh mới toàn bộ196bài; giữ196in_review và các mốcV1/U109U110/22of24/calibration/Cloudflare. Mọi câu hỏi, đápántrắcnghiệm và dữliệu cũ giữ; không đổi ảnh/bảnđồ/3D/mèo/Storage/audience/GitHubcanonical.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -335,7 +347,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "lesson-prose-refinement",
+  "releaseType": "revision-theory-and-source-refinement",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -3059,5 +3071,181 @@
     ],
     "handoff": "handoff/PROSE_REVIEW_2026-12-09.md",
     "evidence": "handoff/evidence/prose-review-2026-12-09/"
+  },
+  "previousProseReviewVerification": {
+    "tests": {
+      "passed": 617,
+      "failed": 0
+    },
+    "targetedContractTests": 30,
+    "contentRegressionTests": 27,
+    "typecheck": "passed",
+    "build": "passed",
+    "releaseCheck": {
+      "files": 220,
+      "dirty": false
+    },
+    "github": {
+      "repository": "dat0123xxx-ops/GEOEASY-WEB",
+      "runId": 48232067521,
+      "qualityJob": "success",
+      "frozenInstallTypecheckTestsBuildReleaseAndVietnameseWasm": "success"
+    },
+    "staticJsGzip9Budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 134563,
+        "budget": 135000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-DxyOFO8d.js",
+          "assets/index-CpXFgBVL.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/GradePage-CqD7CuNj.js",
+          "assets/textbookCurriculumPath-efGxVllO.js",
+          "assets/lessonThreeDLinks-DTB-2n_G.js",
+          "assets/orographicNavigation--4frUIly.js",
+          "assets/waterNavigation-CclNuFZm.js",
+          "assets/terrainNavigation-Bw13wj85.js",
+          "assets/solarNavigation-DBojZYFc.js",
+          "assets/earthSystems-FP9wGNJh.js",
+          "assets/contentIndex-Du4bQUvu.js",
+          "assets/globe-BSscWORi.js",
+          "assets/GradeNoticeBanner-C5rIC51Y.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/search-ir_MjBkM.js"
+        ]
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 180305,
+        "budget": 200000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-DxyOFO8d.js",
+          "assets/index-CpXFgBVL.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/G01MapPage-D8M3Sdh1.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/check-DxrzaMWo.js",
+          "assets/search-ir_MjBkM.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/mountain-DDaWZT5G.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/LearningUpdate-BlizuPuc.js",
+          "assets/book-open-Bc3k5g-Y.js"
+        ]
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 305065,
+        "budget": 325000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-DxyOFO8d.js",
+          "assets/index-CpXFgBVL.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/EarthExplorePage-D9ww0rrW.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/book-open-Bc3k5g-Y.js",
+          "assets/globe-BSscWORi.js",
+          "assets/ModelPlaybackBar-DfH209rx.js",
+          "assets/play-Bo4apCe_.js",
+          "assets/pause-IQ7jSFfL.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/chevron-up-DuT4q4FI.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/earthSceneInteractions-D8aOlfV4.js",
+          "assets/OrbitControls-B6guj3dB.js"
+        ]
+      }
+    ],
+    "protectedSourceFiles": 582,
+    "archive": {
+      "gzipBytes": 33490866,
+      "members": 222,
+      "verifiedMemberHashes": 222
+    },
+    "nativeStatus": "succeeded",
+    "http": {
+      "manifestMatchesLocal": true,
+      "checkedPaths": 22,
+      "gradeChunksVerified": 7,
+      "method": "owner-authenticated HTTP hashes, not browser/device test"
+    },
+    "teacherAndDeviceAcceptance": false
+  },
+  "lessonTheoryReview": {
+    "date": "2026-12-09",
+    "auditedLessons": 196,
+    "changedLessons": 114,
+    "changedTheoryParts": 144,
+    "reorganizedGroupingNodes": 129,
+    "beforeIdeas": 4308,
+    "afterIdeas": 4465,
+    "maxTheoryIdeaWhitespaceWords": 42,
+    "corePointMax": 6,
+    "mainHeadings": 543,
+    "subheadings": 645,
+    "hierarchySignaturesRefreshed": 7,
+    "sourceAuditSampleClaimUnits": 20,
+    "all196ScientificallyVerifiedAnew": false,
+    "newPrimaryReferences": 4,
+    "sourceNotesClarified": 1,
+    "questionsAndAnswersUnchanged": true,
+    "datedAdministrativeScopeUnchanged": true,
+    "oldFixturesUnchanged": true,
+    "grades": [
+      {
+        "grade": 6,
+        "auditedLessons": 31,
+        "changedLessons": 13
+      },
+      {
+        "grade": 7,
+        "auditedLessons": 21,
+        "changedLessons": 15
+      },
+      {
+        "grade": 8,
+        "auditedLessons": 14,
+        "changedLessons": 9
+      },
+      {
+        "grade": 9,
+        "auditedLessons": 24,
+        "changedLessons": 17
+      },
+      {
+        "grade": 10,
+        "auditedLessons": 40,
+        "changedLessons": 17
+      },
+      {
+        "grade": 11,
+        "auditedLessons": 31,
+        "changedLessons": 20
+      },
+      {
+        "grade": 12,
+        "auditedLessons": 35,
+        "changedLessons": 23
+      }
+    ],
+    "handoff": "handoff/THEORY_REVIEW_2026-12-09.md",
+    "evidence": "handoff/evidence/theory-review-2026-12-09/"
   }
 }

@@ -1,5 +1,9 @@
 # Trạng thái GEOEASY ngày 26/11/2026
 
+## Lý thuyết ôn tập có cấu trúc, v100
+
+Đã phát hành **Sites v100**, source `4778528ce71b8057368ebef41844fdbb80bebf97`, native succeeded; GitHub CI48532310630 đạt. Rà196bài, chỉnh/tổchức114bài;144phần thân bài và129nút nhóm đọc.4308→4465ý,max42từ; giữ543đềmục/645nhánh vàcácnhánhSGKsâu,refresh7signaturecùngindices. Làmrõkhíápchuẩn,cung–cầu,trữlượngcóthểkhaitrácvàFDItheonguồn; thêm4nguồnprimary vàchỉnh1noteOECD. Đốichiếu20mẫu nguồn cóscope, khôngcoilà nghiệmthu toànbộ.620tests/typecheck/build/releasecheck/CI/3ngânsáchđạt;588tệpngoàiphạmvi giữ. Gói222file/33.496.251byte, build sạch220file;HTTP22paths/7gradechunkskhớphash. Đọc `handoff/THEORY_REVIEW_2026-12-09.md` vàevidence. Giữcâu hỏi/đápántrắcnghiệm/sốliệu/nguồncũtrừdeltađượcgiao, địagiới/ảnh/3D/mèo/Storage; khôngtựchốtV1/U109U110/22of24/196in_review/calibration/Cloudflare/teacherDeviceQA.
+
 ## 09/12 — rà văn phong bài học, v99
 
 Đã phát hành **Sites v99**, source `8b7867e390c6a05569a3bae04879f8284522e6d9`, native succeeded; GitHub CI48232067521 đạt. Rà đủ196bài, sửa188bài;340ý trong299phần lýthuyết được viết lại, đồng bộbody/keyIdeas/groups vàaudio. Giữ543đềmục/645nhánh/4308ý, max44từ; refresh12signaturephâncấp giữchỉsố/heading/source. Giữnguyênmọicâu hỏi/đápántrắcnghiệm/sốliệu/nguồn/địagiới, khôngđưa lại họcnhanh.617tests/typecheck/build/releasecheck và3ngânsách đạt;582tệp ngoài phạmvi giữ. Gói222file/33.490.866byte, build sạch220file; HTTP22paths gồm7bankJS khớphash. Đọc `handoff/PROSE_REVIEW_2026-12-09.md` và evidence. Chưa nghiệmthuGV/HS/thiếtbị; giữV1/U109U110/22of24/196in_review/hiệuchuẩn/Cloudflare.

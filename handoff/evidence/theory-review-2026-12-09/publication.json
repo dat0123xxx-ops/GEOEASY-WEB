@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Bangkok",
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "siteVersion": 100,
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_871b4cff02248191b038daba1276622e",
+  "deploymentId": "appgdep_6b1a88bb62c48191b2e1d1c41667b511",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "sourceCommit": "4778528ce71b8057368ebef41844fdbb80bebf97",
+  "archive": {
+    "localSha256": "6db374b3a75faa8da1eaee76a200e779036b92875280a713a5e79a68cde46630",
+    "localGzipBytes": 33496251,
+    "verifiedMembers": 222,
+    "native": {
+      "archive_format": "tar",
+      "content_hash": "sha256:a70cc90c7e86454b2153d6e256606794ff0502eb3f5866a531cf73e2f061846f",
+      "size_bytes": 42997760,
+      "file_count": 222
+    }
+  },
+  "access": {
+    "mode": "custom",
+    "owners": 1,
+    "externalVisitors": 0,
+    "groups": 0
+  },
+  "github": {
+    "repository": "dat0123xxx-ops/GEOEASY-WEB",
+    "branch": "main",
+    "runId": 48532310630,
+    "qualityJobId": 149102566922,
+    "status": "completed",
+    "conclusion": "success",
+    "checks": [
+      "frozen install",
+      "typecheck",
+      "620 tests",
+      "build",
+      "release check",
+      "Vietnamese WASM voice"
+    ],
+    "verifiedVia": "GitHub connector workflow jobs"
+  },
+  "checks": {
+    "tests": 620,
+    "typecheck": "passed",
+    "releaseCheck": {
+      "dirty": false,
+      "files": 220
+    },
+    "sourceProtectedFiles": 588
+  },
+  "teacherDeviceAcceptance": false
+}
