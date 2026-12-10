@@ -1,0 +1,2071 @@
+{
+  "audit": "GEOEASY theory source audit, risk-targeted baseline sample",
+  "created_utc": "2026-12-09T11:35:11.205325+00:00",
+  "scope": "20 selected claim units in baseline grade6..12 snapshots plus exhaustive requested phrase scan in theory body fields. Read-only source audit; no repo files, sourceIds, questions, boundaries or administrative as-of dates edited.",
+  "method": "HTTP retrieval via Python urllib; HTML text extraction without browser/JS; selected official scientific/standard/SGK excerpts read manually. PDF extraction uses pypdf. Match verdict applies only to the cited claim excerpt and evidence scope, not whole lessons or all196 lessons.",
+  "input_files": [
+    {
+      "path": "/workspace/work/theory-review-20261209/grade6-theory.json",
+      "sha256": "90f4438aa840f90692ed56cbe8624045521ed853dc2378724c3104694f950e3e"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade6-sources.json",
+      "sha256": "19a16dc74e1486f76d6bf77f1dacbc6f318a0b920fa74bc9581d49436ae48275"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade7-theory.json",
+      "sha256": "5b4a3228d72795af5ed23d1710a9cdb1258f62e193c6f2a91ede9344eea41b2a"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade7-sources.json",
+      "sha256": "ca35e19b49392d497ed0f924da99403e2fd2c04708085329a824ee8e03686f3f"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade8-theory.json",
+      "sha256": "3b82ff46968a6efd3ffe6aeb1ab29877d84a12e4334fef899084b00ceeafe8b8"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade8-sources.json",
+      "sha256": "602bbfa244b747c901a84df69abe2a4a93ce647d8d5fbab194bcdcc67d446c23"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade9-theory.json",
+      "sha256": "c9c6b1faf33a9c8f5383d4f132f5e7fe841a911f3ccc97807f324f184846695b"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade9-sources.json",
+      "sha256": "4808915bbafc84524076be5d7960ccd5a31be94eae650119db8d45770f4296ea"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade10-theory.json",
+      "sha256": "4fba8cb850f6dafa820fa4ac95caaac7e1f04f59f0c06c17482b74c03e1b1139"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade10-sources.json",
+      "sha256": "c53cd25cda24cee15e2660351455a216eebf19711c0252270eb3da388999aae4"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade11-theory.json",
+      "sha256": "098f51fdb486e8024a89bcf3b22367dd617469328f1c5a8cdd6ecbb3f5e2653c"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade11-sources.json",
+      "sha256": "86e36cd7aed90a882bfcb414000d24cf162f1c6c1e8a43807d26ec87f7fc1eef"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade12-theory.json",
+      "sha256": "26b0f946496592313c6094ea770b88cc10e512effececb7c7397fcb87f576571"
+    },
+    {
+      "path": "/workspace/work/theory-review-20261209/grade12-sources.json",
+      "sha256": "f466f8a9e7437513004aef09526475be3ca1c5449a7ee9f64e4468a962342267"
+    }
+  ],
+  "summary": {
+    "claim_units": 20,
+    "verdict_counts": {
+      "matches": 17,
+      "needs_qualification": 1,
+      "needs_correction": 2
+    },
+    "absolute_phrase_hits": 13,
+    "all_196_verified": false
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "grade": 6,
+      "lessonId": "geo6-b08",
+      "topicId": "geo6-b08-sgk-2",
+      "node": "topics/1/subtopics/0",
+      "title": "a) Mùa trên Trái Đất",
+      "baseline_claim_excerpt": "Các mùa đối ngược chủ yếu do trục nghiêng và hướng trục. Sự đối ngược này không do cả Trái Đất gần hoặc xa Mặt Trời.",
+      "claim_sha256": "0a85b886f8bebc52eaa36a3579022749e4bb565be3c5e5ec53f98f19c1f12471",
+      "attached_source_ids": [
+        "g6-reader-h26",
+        "g6-seasons",
+        "g6-nasa-seasons"
+      ],
+      "verdict": "matches",
+      "assessment": "Mùa đối nhau gắn với trục nghiêng và hướng trục trong chuyển động quanh Mặt Trời; khoảng cách không giải thích sự đối ngược giữa hai bán cầu.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "nasa-seasons",
+          "url": "https://spaceplace.nasa.gov/seasons/en/",
+          "requested_url": "https://spaceplace.nasa.gov/seasons/en/",
+          "status": 200,
+          "title": "What Causes the Seasons? | NASA Space Place – NASA Science for Kids",
+          "raw_sha256": "b18331830e978e033c31cd60996fb80fac9402b812ebf4978654293f90162ed7",
+          "text_sha256": "3b96d12b721a357b7a78abbd9a7129352f375aabb2502b82da376100c333cd3e",
+          "retrieved_utc": "2026-12-09T11:23:44.938457+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Earth's tilted axis causes the seasons. Throughout the year, different parts of Earth receive the Sun's most direct rays. So, when the North Pole tilts toward the Sun, it's summer in the Northern Hemisphere. And when the South Pole tilts toward the Sun, it's winter in the Northern Hemisphere.\nEarth’s tilted axis creates seasons. When the North Pole is pointing toward the sun, there is",
+          "excerpt_sha256": "3662eb2e1a4fb7b624f062659e5989e93c0b972e5e95872a92aeb1772e9c9381",
+          "text_start_offset": 193,
+          "text_end_offset": 580
+        },
+        {
+          "retrieval_id": "nasa-seasons",
+          "url": "https://spaceplace.nasa.gov/seasons/en/",
+          "requested_url": "https://spaceplace.nasa.gov/seasons/en/",
+          "status": 200,
+          "title": "What Causes the Seasons? | NASA Space Place – NASA Science for Kids",
+          "raw_sha256": "b18331830e978e033c31cd60996fb80fac9402b812ebf4978654293f90162ed7",
+          "text_sha256": "3b96d12b721a357b7a78abbd9a7129352f375aabb2502b82da376100c333cd3e",
+          "retrieved_utc": "2026-12-09T11:23:44.938457+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "As Earth orbits the Sun, its tilted axis always points in the same direction. So, throughout the year, different parts of Earth get the Sun’s direct rays.\nSometimes it is the North Pole tilting toward the Sun (around June) and sometimes it is the South Pole tilting toward the Sun (around December).\nIt is summer in",
+          "excerpt_sha256": "1d6bea15ba109ffb2098b465fa47d1f3847cb767300535041d11068e876e1096",
+          "text_start_offset": 2321,
+          "text_end_offset": 2636
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "grade": 6,
+      "lessonId": "geo6-b17",
+      "topicId": "geo6-b17-sgk-1",
+      "node": "topics/0",
+      "title": "Khái niệm về thời tiết và khí hậu",
+      "baseline_claim_excerpt": "Thời tiết là trạng thái khí quyển tại một nơi trong thời gian ngắn, thể hiện qua nhiệt độ, mưa, gió, độ ẩm và mây.\n\nKhí hậu là đặc điểm và sự biến thiên lâu dài của thời tiết tại một khu vực.\n\nChuỗi nhiều thập kỉ được dùng để mô tả khí hậu; thời kì 30 năm thường được dùng làm chuẩn.",
+      "claim_sha256": "b039a6f2c2f656b2b24fdd57f837c2adf555d7a30a3c6bc826c33e88452665ab",
+      "attached_source_ids": [
+        "g6-reader-h26",
+        "g6-climate"
+      ],
+      "verdict": "matches",
+      "assessment": "Phân biệt thời tiết ngắn hạn với đặc điểm dài hạn; 30 năm là thời kì chuẩn thường dùng, không phải mọi nghiên cứu khí hậu bắt buộc dùng đúng 30 năm.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "noaa-climate",
+          "url": "https://www.ncei.noaa.gov/news/weather-vs-climate",
+          "requested_url": "https://www.ncei.noaa.gov/news/weather-vs-climate",
+          "status": 200,
+          "title": "What’s the Difference Between Weather and Climate? | News | National Centers for Environmental Information (NCEI)",
+          "raw_sha256": "47b35bf97d93929c4020069f59daf3a5578cf1d2b5cbdb365d6d8d98dbbdde69",
+          "text_sha256": "255bcd7363f4e7815908106b883988a5a78924bf7819110a9995daf225d53d30",
+          "retrieved_utc": "2026-12-09T11:23:44.943423+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Whereas weather refers to short-term changes in the atmosphere, climate describes what the weather is like over a long period of time in a specific area. Different regions can have different climates. To describe the climate of a place, we might say what the temperatures are like during different seasons, how windy it usually is, or how much rain or snow typically falls.\nWhen scientists talk about climate, they're often looking at averages of precipitation, temperature, humidity, sunshine, wind, and other measures of weather that occur over a long period in a particular place. In some instances, they might look at these averages over 30 years. And, we refer to these three-decade averages of weather",
+          "excerpt_sha256": "5d1c93f8c50f249940378e909d03de46cd1f39dff5c432a43fb15b92db506348",
+          "text_start_offset": 2576,
+          "text_end_offset": 3283
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "grade": 6,
+      "lessonId": "geo6-b17",
+      "topicId": "geo6-b17-sgk-3",
+      "node": "topics/2/subtopics/0",
+      "title": "a) Biểu hiện của biến đổi khí hậu",
+      "baseline_claim_excerpt": "Sự nóng lên hiện nay chủ yếu do hoạt động con người làm tăng khí nhà kính, khiến hệ thống khí hậu giữ thêm nhiệt.",
+      "claim_sha256": "68f9d722f0084cb20bca1c209d12680d0e0fd3d8392be7685529b760c63c689a",
+      "attached_source_ids": [
+        "g6-reader-h26",
+        "g6-climate-evidence"
+      ],
+      "verdict": "matches",
+      "assessment": "NASA xác nhận hoạt động con người tạo khí nhà kính giữ thêm năng lượng, gây nóng lên hiện nay. Đối chiếu nguyên nhân nóng lên toàn cầu; không quy mọi sự kiện địa phương cho khí hậu.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "nasa-evidence",
+          "url": "https://science.nasa.gov/climate-change/evidence/",
+          "requested_url": "https://science.nasa.gov/climate-change/evidence/",
+          "status": 200,
+          "title": "Evidence - NASA Science",
+          "raw_sha256": "1de3e20480a0f8f4c5f0cffa392898e1734cee6cf9e1b69326cae62c7f0b45a8",
+          "text_sha256": "2aa62cec851f62dc4ecfb1d04883a1c522056acb5065ad4ee3e3922c690769a8",
+          "retrieved_utc": "2026-12-09T11:23:44.946986+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "It is undeniable that human activities have produced the atmospheric gases that have trapped more of the Sun’s energy in the Earth system. This extra energy has warmed the atmosphere, ocean, and land, and widespread and rapid changes in the atmosphere, ocean, cryosphere, and biosphere have occurred.\nDo scientists agree on climate change?\nEarth-orbiting satellites and new technologies have helped",
+          "excerpt_sha256": "c7308c0dca35377dcdd96968027c05758b6330613cf5cb97f466641d9e195d80",
+          "text_start_offset": 8330,
+          "text_end_offset": 8728
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "grade": 6,
+      "lessonId": "geo6-b24",
+      "topicId": "geo6-b24-sgk-2",
+      "node": "topics/1",
+      "title": "Bảo vệ rừng nhiệt đới",
+      "baseline_claim_excerpt": "Tán lá, thảm mục và rễ giúp giảm tác động của mưa, giữ đất, hạn chế bùn cát vào sông. Rừng không ngăn được mọi trận lũ.",
+      "claim_sha256": "0fea94476f03f604081ec1867e8d5295f3c8e3d02e5fdaa107a406c124708648",
+      "attached_source_ids": [
+        "g6-reader-h26",
+        "g6-fao-forest-water",
+        "g6-land"
+      ],
+      "verdict": "matches",
+      "assessment": "Vai trò giữ đất, hạn chế bùn cát phù hợp FAO. Ngoại lệ về lũ đã được giữ đúng; không suy rừng làm tăng lượng nước hạ du trong mọi điều kiện.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "fao-forest-water",
+          "url": "https://www.fao.org/4/a1598e/a1598e02.htm",
+          "requested_url": "https://www.fao.org/4/a1598e/a1598e02.htm",
+          "status": 200,
+          "title": "Forests and water",
+          "raw_sha256": "a54074f3cf52800e2d22e9eff81ee7e5191211c6e0f6099e08bf0eb3037bcfc6",
+          "text_sha256": "5c2d0f8933a78cfb3029525c77ad2037d6d88851047c610efc8b35687e188e2f",
+          "retrieved_utc": "2026-12-09T11:23:45.165612+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Moreover, solid evidence has shown that in tropical ecosystems the protective role of upstream forest cover against seasonal downstream floods has often been overestimated. This is especially true in connection with major events affecting large-scale watersheds or river basins (FAO and CIFOR, 2005).\nThe International Year of Freshwater 2003 and the third",
+          "excerpt_sha256": "d4f25dae7dd9e76f29d8fce058029fffcb107c09487808799f5653fe3228f6fe",
+          "text_start_offset": 3029,
+          "text_end_offset": 3385
+        },
+        {
+          "retrieval_id": "fao-forest-water",
+          "url": "https://www.fao.org/4/a1598e/a1598e02.htm",
+          "requested_url": "https://www.fao.org/4/a1598e/a1598e02.htm",
+          "status": 200,
+          "title": "Forests and water",
+          "raw_sha256": "a54074f3cf52800e2d22e9eff81ee7e5191211c6e0f6099e08bf0eb3037bcfc6",
+          "text_sha256": "5c2d0f8933a78cfb3029525c77ad2037d6d88851047c610efc8b35687e188e2f",
+          "retrieved_utc": "2026-12-09T11:23:45.165612+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "erosion control, improved water quality, carbon fixation, recreation and aesthetic appeal, timber, fuelwood, other forest products and biodiversity.",
+          "excerpt_sha256": "5645e2ebd0cf262caf87d0f14f1c26e26140abff67cd4ef988c0fbe00dba2bc3",
+          "text_start_offset": 6733,
+          "text_end_offset": 6881
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "grade": 6,
+      "lessonId": "geo6-b15",
+      "topicId": "geo6-b15-sgk-4",
+      "node": "topics/3",
+      "title": "Khí áp. Các đai khí áp trên Trái Đất",
+      "baseline_claim_excerpt": "Khí áp kế dùng để đo khí áp; 1 mb = 1 hPa. Theo SGK, áp suất trung bình khái quát ở mực nước biển khoảng 1 013 mb.",
+      "claim_sha256": "d0c7ea25c15373b2b34165ec852b001b1493e51ad6e858856393c25aebc0cbfe",
+      "attached_source_ids": [
+        "g6-reader-h26",
+        "g6-noaa-pressure-u23",
+        "g6-noaa-circulation-u23"
+      ],
+      "verdict": "needs_qualification",
+      "assessment": "1 mb = 1 hPa đúng. NOAA gọi 1013,25 mb là khí áp tiêu chuẩn ở mực nước biển; nguồn này không chứng minh đây là trung bình mọi quan trắc tại biển.",
+      "recommendation": "Có thể dùng \"mốc khí áp khái quát ở mực nước biển khoảng 1 013 mb\"; tránh diễn giải là áp suất cố định hay trung bình của mọi nơi.",
+      "evidence": [
+        {
+          "retrieval_id": "noaa-pressure",
+          "url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+          "requested_url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+          "status": 200,
+          "title": "Air Pressure | National Oceanic and Atmospheric AdministrationLockBack to top",
+          "raw_sha256": "1df67e78e6c5c34de42489ff3404f02568249b28c9b31a5c3cefbf48d5da5a2a",
+          "text_sha256": "48f35f0a6e0b39abe820888a4223bf61515608dcd052cad55692d863616d8037",
+          "retrieved_utc": "2026-12-09T11:23:44.954982+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Therefore, 1 hectopascal (hPa) equals 100 Pa, which equals 1 millibar. 100,000 Pa equals 1000 hPa which equals 1000 millibars.\nAlthough the units use to in meteorology may be different, their",
+          "excerpt_sha256": "a08d44b04113e7217ed8ded2d521e1b3addc927cfc5311ebdcb336836f3bedf5",
+          "text_start_offset": 3941,
+          "text_end_offset": 4132
+        },
+        {
+          "retrieval_id": "noaa-pressure",
+          "url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+          "requested_url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+          "status": 200,
+          "title": "Air Pressure | National Oceanic and Atmospheric AdministrationLockBack to top",
+          "raw_sha256": "1df67e78e6c5c34de42489ff3404f02568249b28c9b31a5c3cefbf48d5da5a2a",
+          "text_sha256": "48f35f0a6e0b39abe820888a4223bf61515608dcd052cad55692d863616d8037",
+          "retrieved_utc": "2026-12-09T11:23:44.954982+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "The standard pressure at sea-level is 1013.25 in both millibars (mb) and hectopascal (hPa).\nThe",
+          "excerpt_sha256": "2658256aaef7e3d82df5d572a24caca4066eaf09548463c1b96cc8f324a47329",
+          "text_start_offset": 4167,
+          "text_end_offset": 4262
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "grade": 6,
+      "lessonId": "geo6-b15",
+      "topicId": "geo6-b15-sgk-5",
+      "node": "topics/4",
+      "title": "Gió. Các loại gió thổi thường xuyên trên Trái Đất",
+      "baseline_claim_excerpt": "Gió là chuyển động của không khí. Chênh lệch khí áp tạo xu hướng chuyển động ngang từ nơi áp cao về nơi áp thấp.\n\nSự tự quay của Trái Đất và ma sát làm đổi hướng gió. Theo chiều chuyển động, gió lệch phải ở Bắc bán cầu và lệch trái ở Nam bán cầu.",
+      "claim_sha256": "82d2968f0f59e36cdd8a96034114e8c7a91c7e5fae40d300ae1e23bc88c91233",
+      "attached_source_ids": [
+        "g6-reader-h26",
+        "g6-wind",
+        "g6-noaa-circulation-u23"
+      ],
+      "verdict": "matches",
+      "assessment": "Lực khí áp hướng cao đến thấp; Coriolis làm lệch phải ở Bắc bán cầu, lệch trái ở Nam bán cầu; ma sát cũng làm biến đổi gió. Khi diễn giải nên gắn chiều lệch với sự tự quay.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "noaa-wind",
+          "url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+          "requested_url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+          "status": 200,
+          "title": "Origin of Wind | National Oceanic and Atmospheric AdministrationLockBack to top",
+          "raw_sha256": "2c06fc77a357a3d4dc62f14ca5b2bbba44ca3141deb9c931a2b068477d983180",
+          "text_sha256": "e1c45689f0c783501a9f16bb3e0ed7a351acde45f46ef571d3bd021337d689a8",
+          "retrieved_utc": "2026-12-09T11:23:44.955664+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Thus, air would flow from high to low pressure if the pressure gradient force was the only force acting on it.\nHow the Coriolis force works on a rotating disk.\nDownload Image\nHow the Corilois force works on the earth.\nDownload Image\nHowever, because of the earth's rotation, there is second force, the Coriolis force that affects the direction of wind flow. Named after Gustav-Gaspard Coriolis, the French scientist who described it mathematically in 1835, this force is what causes objects in the northern hemisphere to turn to the right and objects in the southern hemisphere to turn to the left.\nOne way to see this force in action is to see what happens when a straight line",
+          "excerpt_sha256": "9cea3c37f272801f49310679640241e85ac82ab07ba7b70e1de86895beb2b097",
+          "text_start_offset": 6868,
+          "text_end_offset": 7546
+        },
+        {
+          "retrieval_id": "noaa-wind",
+          "url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+          "requested_url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+          "status": 200,
+          "title": "Origin of Wind | National Oceanic and Atmospheric AdministrationLockBack to top",
+          "raw_sha256": "2c06fc77a357a3d4dc62f14ca5b2bbba44ca3141deb9c931a2b068477d983180",
+          "text_sha256": "e1c45689f0c783501a9f16bb3e0ed7a351acde45f46ef571d3bd021337d689a8",
+          "retrieved_utc": "2026-12-09T11:23:44.955664+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "There is one other force, called friction, which is the final component to determining the flow of wind. The surface of the earth is rough and it not only slows the wind down but it also causes the diverging winds from highs and converging winds near lows.\nWhat happens to the converging winds near",
+          "excerpt_sha256": "86218098296e1b0ae31e8ae98f5d67cd1948ada7ac4aa3af621d4c10fc3f615a",
+          "text_start_offset": 8282,
+          "text_end_offset": 8580
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "grade": 6,
+      "lessonId": "geo6-b15",
+      "topicId": "geo6-b15-sgk-4",
+      "node": "topics/3",
+      "title": "Khí áp. Các đai khí áp trên Trái Đất",
+      "baseline_claim_excerpt": "Từ Xích đạo tới mỗi cực, các đai khí áp khái quát lần lượt là áp thấp 0°, áp cao khoảng 30°, áp thấp khoảng 60° và áp cao gần 90°.\n\nTrong thực tế, các đai khí áp có thể bị chia cắt và dịch chuyển theo mùa, lục địa, đại dương.",
+      "claim_sha256": "32aa41a1de399e77cbbaace824d259a360b706db00f9f302385b21367a101434",
+      "attached_source_ids": [
+        "g6-reader-h26",
+        "g6-noaa-pressure-u23",
+        "g6-noaa-circulation-u23"
+      ],
+      "verdict": "matches",
+      "assessment": "Đai áp cao khoảng 30 độ/cực và áp thấp Xích đạo/khoảng 60 độ là mô hình khái quát, được nguồn NOAA mô tả cùng giới hạn do lục địa/đại dương.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "noaa-circulation",
+          "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+          "requested_url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+          "status": 200,
+          "title": "Global Atmospheric Circulations | National Oceanic and Atmospheric AdministrationLockBack to top",
+          "raw_sha256": "e0704a4f8ecdafd347258a3ab24c887027616411382c52b4d6c131c55cccdf01",
+          "text_sha256": "dadfe3547dac4c8d60d904c9eb99d787dadcdce6543884161f263eea69112b42",
+          "retrieved_utc": "2026-12-09T11:23:44.963229+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Between each of these circulation cells are surface-level bands of high and low pressure. The high pressure band is located at about 30° N/S latitude and at each pole. Low pressure bands are found at the equator and 50°-60° N/S.\nUsually, fair and dry/hot weather is associated with high pressure, while rainy and stormy weather is",
+          "excerpt_sha256": "93e2d0b6ae3d7e30fc7ea7310fd1766d7699ae7dc96211b6d1bff8e9ed4b4e4a",
+          "text_start_offset": 6690,
+          "text_end_offset": 7020
+        },
+        {
+          "retrieval_id": "noaa-circulation",
+          "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+          "requested_url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+          "status": 200,
+          "title": "Global Atmospheric Circulations | National Oceanic and Atmospheric AdministrationLockBack to top",
+          "raw_sha256": "e0704a4f8ecdafd347258a3ab24c887027616411382c52b4d6c131c55cccdf01",
+          "text_sha256": "dadfe3547dac4c8d60d904c9eb99d787dadcdce6543884161f263eea69112b42",
+          "retrieved_utc": "2026-12-09T11:23:44.963229+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "The uneven distribution of water and land around the globe further breaks up the uniformity of air movement, with larger amounts of land in the Northern Hemisphere creating semi-permanent highs and lows. As a result, the actual global pattern of atmospheric circulation is much more complicated than a direct flow between the equator and poles.\nInstead of one large circulation in each hemisphere, there are three",
+          "excerpt_sha256": "a049e9cc48591b9d2a9ef8f5cd1f6004ae49f94c4e008cff9e237ebea88a20b6",
+          "text_start_offset": 4919,
+          "text_end_offset": 5332
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "grade": 12,
+      "lessonId": "geo12-b02",
+      "topicId": "geo12-b02-sgk2-t1",
+      "node": "topics/0/subtopics/0",
+      "title": "1. Khí hậu",
+      "baseline_claim_excerpt": "Gió mùa đông hoạt động khoảng tháng 11–4 năm sau; miền Bắc chịu từng đợt khí lạnh từ áp cao Xi-bia, thường theo hướng đông bắc.",
+      "claim_sha256": "3cd3e1a2377bd37a0360b072ff507e3ae43170f39b51aeb0abbef16558e94478",
+      "attached_source_ids": [
+        "g12-sgk-u56"
+      ],
+      "verdict": "matches",
+      "assessment": "Đã đọc đúng đoạn Bài 2 lớp 12 về gió mùa đông tháng 11–4 và nguồn khí lạnh Xi-bia, hướng đông bắc. Không mở rộng kết quả này sang toàn sách hay mọi chi tiết gió mùa.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "sgk12",
+          "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859",
+          "requested_url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859",
+          "status": 200,
+          "title": "SGK - Địa lí 12 - Thư viện sốSGK - Địa lí 12 - Thư viện số",
+          "raw_sha256": "c90b01fe71a3d706964eb3cb00451a11936efec8501f3879a55ec3eb3de62349",
+          "text_sha256": "f531ceb54d85bd54343aa7999b8c887a9f22ba9eba9725760b858154bba5539e",
+          "retrieved_utc": "2026-12-09T11:23:45.907102+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": "Bài 2, I.1 Khí hậu; HTML text, chưa xác nhận trang ảnh",
+          "excerpt": "Gió mùa đông (từ tháng 11 đến tháng 4 năm sau)\nMiền Bắc nước ta chịu tác động của khối khí lạnh từ áp cao Xi-bia di chuyển theo hướng đông bắc nên thường gọi là gió mùa Đông",
+          "excerpt_sha256": "c256d072819eeda8eb0a3576f1b56e7d95995fb6239145ccdc8dbffe305da30b",
+          "text_start_offset": 13176,
+          "text_end_offset": 13349
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "grade": 10,
+      "lessonId": "geo10-b22",
+      "topicId": "geo10-b22-sgk-2",
+      "node": "topics/1",
+      "title": "Tổng sản phẩm trong nước và tổng thu nhập quốc gia",
+      "baseline_claim_excerpt": "Tổng sản phẩm trong nước, viết tắt GDP, là giá trị hàng hoá và dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.\n\nHàng hoá, dịch vụ cuối cùng được tính để tránh cộng lặp giá trị nguyên liệu hoặc sản phẩm trung gian đã nằm trong sản phẩm hoàn thành.",
+      "claim_sha256": "b857f456a48f54e37e824b19add831ecf95a55cfcb9d62cf56347cba7891393e",
+      "attached_source_ids": [
+        "g10-sgk-u42",
+        "g10-gdp",
+        "g10-oecd-gni-u42"
+      ],
+      "verdict": "matches",
+      "assessment": "Định nghĩa GDP theo sản phẩm cuối cùng trong lãnh thổ kinh tế và nguyên tắc tránh tính trùng phù hợp phương pháp NSO.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "nso-gdp",
+          "url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-tong-san-pham-trong-nuoc-gdp/",
+          "requested_url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-tong-san-pham-trong-nuoc-gdp/",
+          "status": 200,
+          "title": "HTCTTKQG – Tổng sản phẩm trong nước (GDP) – General Statistics Office of Vietnam",
+          "raw_sha256": "40bf91e98517d0da3502a7ad0cd2d65f0a213489c1512a122abdf99b5a98103a",
+          "text_sha256": "a77c7dfe5e624e0583fc30dad06fa09d6b530593bef6bb1bfdad8695690ce2c5",
+          "retrieved_utc": "2026-12-09T11:23:45.747869+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Tổng sản phẩm trong nước là giá trị sản phẩm vật chất và dịch vụ cuối cùng được tạo ra của nền kinh tế trong một khoảng thời gian nhất định. Điều này có nghĩa trong GDP không tính các giá trị sản phẩm vật chất và dịch vụ đã sử dụng ở các khâu trung gian trong quá trình sản xuất tạo ra sản phẩm. GDP biểu thị kết quả sản xuất do các đơn vị thường trú tạo ra trong lãnh thổ kinh tế của một quốc gia.\nNội dung tổng quát của GDP được xét dưới các góc độ khác nhau:\n– Xét dưới góc độ sử dụng (chi tiêu): GDP là tổng cầu của nền kinh tế gồm tiêu dùng cuối cùng của hộ dân cư, tiêu",
+          "excerpt_sha256": "86798c29e8b5e2fa727cf6842d0b1f50610a1cbca707a4774c84fa4e0dbefa84",
+          "text_start_offset": 1466,
+          "text_end_offset": 2046
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "grade": 10,
+      "lessonId": "geo10-b22",
+      "topicId": "geo10-b22-sgk-2",
+      "node": "topics/1",
+      "title": "Tổng sản phẩm trong nước và tổng thu nhập quốc gia",
+      "baseline_claim_excerpt": "Tổng thu nhập quốc gia, viết tắt GNI, được tính từ GDP bằng cách cộng thu nhập sơ cấp nhận từ ngoài và trừ thu nhập sơ cấp trả ra ngoài.\n\nThu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất; GNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.\n\nĐơn vị thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch; mọi khoản chuyển tiền từ ngoài không tự động được tính là thu nhập sơ cấp.",
+      "claim_sha256": "9edaad316bd5ec1dbad922577442d80d34bcb79664bf41f42dd3173f44f45498",
+      "attached_source_ids": [
+        "g10-sgk-u42",
+        "g10-gdp",
+        "g10-oecd-gni-u42"
+      ],
+      "verdict": "matches",
+      "assessment": "GNI = GDP cộng thu nhập sơ cấp ròng từ ngoài, dựa vào thường trú/trung tâm lợi ích kinh tế. Chuyển tiền không tự động đồng nhất với thu nhập sơ cấp.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "oecd-gni",
+          "url": "https://www.oecd.org/en/data/indicators/gross-national-income.html",
+          "requested_url": "https://www.oecd.org/en/data/indicators/gross-national-income.html",
+          "status": 200,
+          "title": "Gross national income | OECD",
+          "raw_sha256": "4be3d469bc120738636f120cf8f9f6767e57c32c3b507c33d9de1689a4811203",
+          "text_sha256": "14852cb09e67cc9dba6bf2410701acd2b7ddcb18c12b0539e9102a26866bbfc0",
+          "retrieved_utc": "2026-12-09T11:23:45.441365+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "GNI is the gross domestic product, plus net receipts from abroad of compensation of employees, property income and net taxes less subsidies on production.\nCompensation of employees receivable from abroad are those that are earned by residents who essentially live inside the economic territory but work abroad (this happens in border areas on a regular basis), or for people who live and work abroad for short periods (seasonal workers) and whose centre of economic interest remains in their home country. Property income receivable from/payable to abroad includes interest, dividends, and all (or part of) retained earnings of foreign enterprises owned fully (or in part) by resident enterprises (and vice versa).\nThe indicator is less suited for comparisons over time, as developments are not only caused by real growth, but also by changes in prices and PPPs.\nThis indicator is measured in US dollars and US dollars per capita at current prices, both in converted PPPs.\nTags\nEconomy\nEconomic Outlook\nEconomic surveillance\nStatistics and Data",
+          "excerpt_sha256": "10a8e64815a4900bd4d1d871c48ce1d51da208d2204576a6cb26438334ee02a3",
+          "text_start_offset": 36832,
+          "text_end_offset": 37876
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "grade": 7,
+      "lessonId": "geo7-b08",
+      "topicId": "geo7-b08-sgk-1",
+      "node": "topics/0/subtopics/2",
+      "title": "c) Chọn lọc, xử lí thông tin",
+      "baseline_claim_excerpt": "Giá so sánh dùng giá của một năm gốc để loại ảnh hưởng của biến động giá. Tính tăng trưởng thực cần chuỗi giá so sánh nhất quán; số liệu theo giá hiện hành còn chịu ảnh hưởng của biến động giá.",
+      "claim_sha256": "f51d77bc8844dc99d347e263e4887f7e4b692299c03d0bda58dc876a2836e4bb",
+      "attached_source_ids": [
+        "g7-reader-h26",
+        "g7-gdp",
+        "g7-gdp-growth",
+        "g7-gdp-basics"
+      ],
+      "verdict": "matches",
+      "assessment": "Giá so sánh loại ảnh hưởng biến động giá để đánh giá tăng trưởng thực; giá hiện hành còn chịu biến động giá. Đây là giải thích giáo khoa khái quát, không tuyên bố mọi hệ tài khoản chỉ dùng một gốc cố định mãi mãi.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "worldbank-growth",
+          "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.KD.ZG",
+          "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.KD.ZG",
+          "status": 200,
+          "title": "Glossary | DataBank",
+          "raw_sha256": "464bdf92af195bd7ebd1ea3995d240a7b611e7ebcf4e1f5717745b8d2114b5e5",
+          "text_sha256": "b2b1f7d234b5d9bafb32c3063a5c606d3b43bd733b4d0f819350c5519a2f63de",
+          "retrieved_utc": "2026-12-09T11:25:12.503373+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "This indicator denotes the percentage change over each previous year of the constant price (base year 2015) series in United States dollars.\nSourceCountry official statistics,",
+          "excerpt_sha256": "2f84c9c37e89932eae2055cc15f1c025caeab861a1807690dff33a6b37430a23",
+          "text_start_offset": 1227,
+          "text_end_offset": 1402
+        },
+        {
+          "retrieval_id": "worldbank-gdp",
+          "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.CD/~/home",
+          "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.CD/~/home",
+          "status": 200,
+          "title": "Glossary | DataBank",
+          "raw_sha256": "a1c1f956c62d9d3f8cad9e0eca58e766cf7ec256c61dd1c1b9fa0af8b938afae",
+          "text_sha256": "8ecf3425a57eba59c5d928a7dc8be009ea62cd3608b4047d95c267eec50a34d9",
+          "retrieved_utc": "2026-12-09T11:23:45.406345+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United",
+          "excerpt_sha256": "b57b0ec22c198a6a1e11efae2f7a1c6ded859c80043018c3918342f275c04458",
+          "text_start_offset": 1220,
+          "text_end_offset": 1380
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "grade": 7,
+      "lessonId": "geo7-b08",
+      "topicId": "geo7-b08-sgk-1",
+      "node": "topics/0/subtopics/1",
+      "title": "b) Sưu tầm thông tin, dữ liệu về nội dung đã lựa chọn",
+      "baseline_claim_excerpt": "Mỗi số liệu cần nêu chỉ tiêu, năm, phạm vi, đơn vị và cơ sở giá. Cần phân biệt GDP theo tỉ giá với GDP theo sức mua tương đương (PPP), cách quy đổi có tính đến chênh lệch mức giá giữa các nước.",
+      "claim_sha256": "f8b998d1bcc3a89a71fbbc82b920aa2d5f165599133d2b7ea1723f7bbdc79497",
+      "attached_source_ids": [
+        "g7-reader-h26",
+        "g7-gdp",
+        "g7-gdp-basics"
+      ],
+      "verdict": "matches",
+      "assessment": "PPP là cách quy đổi có tính đến chênh lệch mức giá, cần tách khỏi quy đổi theo tỉ giá thị trường.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "worldbank-ppp",
+          "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/PA.NUS.PPP",
+          "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/PA.NUS.PPP",
+          "status": 200,
+          "title": "Glossary | DataBank",
+          "raw_sha256": "718182bb843e4acad5c8b57342af34746a6056de0f1b53cadfd9aa83e70b5625",
+          "text_sha256": "5e9bde38f549f0004cf2da2165a873a7c57bfdf18b3054ef1179581b1e681e1e",
+          "retrieved_utc": "2026-12-09T11:25:12.507003+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "The purchasing power parity (PPP) conversion factor is a currency conversion factor and a spatial price deflator. PPPs convert different currencies to a common currency and, in the process of conversion, equalize their purchasing power by eliminating the differences in price levels between countries, thereby allowing volume or output comparisons of gross domestic product (GDP) and its expenditure components. This conversion factor is for the level of GDP and the base currency is the US dollar.\nSourceInternational Comparison Program (ICP), ",
+          "excerpt_sha256": "2647d37471b4156cdb74623d29baf103d4688e012a7d69d12fcd6706fc25c1d5",
+          "text_start_offset": 970,
+          "text_end_offset": 1515
+        },
+        {
+          "retrieval_id": "imf-gdp-basics",
+          "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP",
+          "requested_url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP",
+          "status": 200,
+          "title": "Gross Domestic Product: An Economy’s All",
+          "raw_sha256": "6d3da1f6a3c0bc144cd74d3cebb7abc0746814258cbb01044b55db30a149b654",
+          "text_sha256": "f3eaf98ce14ac82c74d1a334f388f44b18746fb239592133b945ef4e78a337fa",
+          "retrieved_utc": "2026-12-09T11:25:12.502202+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Purchasing power parity (PPP) exchange rates: the rate at which one currency would have to be converted to purchase the same basket of goods and services in each country.\nObservations:\nFor most",
+          "excerpt_sha256": "d188f4cc80988e027332b7fd061e61ad38ed53c753ee7cd94a7b647a590a8b3e",
+          "text_start_offset": 3100,
+          "text_end_offset": 3293
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "grade": 11,
+      "lessonId": "geo11-b01",
+      "topicId": "geo11-b01-sgk2-t1",
+      "node": "topics/0",
+      "title": "Các nhóm nước",
+      "baseline_claim_excerpt": "Ngân hàng Thế giới chia bốn nhóm thu nhập: thấp, trung bình thấp, trung bình cao và cao. Ngưỡng thu nhập theo phương pháp Atlas được cập nhật hằng năm.",
+      "claim_sha256": "268b6c7af04e6759215c3acf1dfec85105152c9d65d3a1e51e7e76697fb9f880",
+      "attached_source_ids": [
+        "g11-sgk-u47",
+        "g11-income",
+        "g11-hdi"
+      ],
+      "verdict": "matches",
+      "assessment": "Bốn nhóm dựa vào GNI/người theo Atlas và được ấn định lại hằng năm. Không kiểm ngưỡng tiền hiện hành, danh sách nước hay đồng nhất với phát triển/đang phát triển.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "worldbank-income",
+          "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries",
+          "requested_url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries",
+          "status": 200,
+          "title": "How does the World Bank classify countries? – World Bank Data Help Desk",
+          "raw_sha256": "359b35f9f11700fc9555390f3f5c8b5ec4eef730ceafbfc008d2502b0d70eef9",
+          "text_sha256": "b74093fcbacc4bbe2dcc55a647601bc9d630ef7864c2e4dba46021076cf1d1e9",
+          "retrieved_utc": "2026-12-09T11:23:45.473883+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Economies are currently divided into four income groupings:\nlow, lower-middle, upper-middle, and high. Income is measured using gross\nnational income (GNI) per capita, in U.S. dollars, converted from local\ncurrency using the World Bank\nAtlas method.\nEstimates of GNI are obtained from economists in World Bank country units; and\nthe size of the\npopulation is estimated by World Bank",
+          "excerpt_sha256": "c51fb89c8e3ade9dc26155815957f2188af81372eaa58a88ee7e0879f913813f",
+          "text_start_offset": 6294,
+          "text_end_offset": 6676
+        },
+        {
+          "retrieval_id": "worldbank-income",
+          "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries",
+          "requested_url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries",
+          "status": 200,
+          "title": "How does the World Bank classify countries? – World Bank Data Help Desk",
+          "raw_sha256": "359b35f9f11700fc9555390f3f5c8b5ec4eef730ceafbfc008d2502b0d70eef9",
+          "text_sha256": "b74093fcbacc4bbe2dcc55a647601bc9d630ef7864c2e4dba46021076cf1d1e9",
+          "retrieved_utc": "2026-12-09T11:23:45.473883+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "Countries are immediately assigned on July 1 of each year,\nbased on their estimate of Atlas GNI per capita for the previous calendar year.\nFor example, the",
+          "excerpt_sha256": "cea14888081b78189923011f1a24df75e0b296af6049faefb4b6d4974f5ea6f5",
+          "text_start_offset": 6773,
+          "text_end_offset": 6928
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "grade": 11,
+      "lessonId": "geo11-b01",
+      "topicId": "geo11-b01-sgk2-t1",
+      "node": "topics/0",
+      "title": "Các nhóm nước",
+      "baseline_claim_excerpt": "HDI tổng hợp ba mặt sức khoẻ, học vấn và mức sống. Các chỉ tiêu khác đơn vị phải được chuẩn hoá trước khi tổng hợp.\n\nHDI được chia thành bốn mức: rất cao từ 0,800; cao từ 0,700 đến dưới 0,800; trung bình từ 0,550 đến dưới 0,700; thấp dưới 0,550.",
+      "claim_sha256": "19d2f9f0003080c1c9b22a262a9e3efc89aaa3adc2507ff7e64315ac0c73b979",
+      "attached_source_ids": [
+        "g11-sgk-u47",
+        "g11-income",
+        "g11-hdi"
+      ],
+      "verdict": "matches",
+      "assessment": "Ba chiều chuẩn hoá phù hợp UNDP; bốn ngưỡng 0,800 / 0,700 / 0,550 khớp Technical Notes 2025. Không kiểm thứ hạng hiện hành.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "undp-hdi",
+          "url": "https://hdr.undp.org/data-center/human-development-index",
+          "requested_url": "https://hdr.undp.org/data-center/human-development-index",
+          "status": 200,
+          "title": "Human Development Index | Human Development Reports",
+          "raw_sha256": "a16ab30b3e151882de630d755363685ab55300463d961e08ec7de0f8a7e1bf82",
+          "text_sha256": "fcb0d524616a374f805dfcc8872ee3317e207cd4a5a7eacfa42e61ddd92a199f",
+          "retrieved_utc": "2026-12-09T11:23:45.488569+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": null,
+          "excerpt": "The Human Development Index (HDI) is a summary measure of average achievement in key dimensions of human development: a long and healthy life, being knowledgeable and having a decent standard of living. The HDI is the geometric mean of normalized indices for each of the three dimensions.\nThe health dimension is assessed by life ",
+          "excerpt_sha256": "7510b95f48074bb6ff0e60b871adf6cc460b07e9da0ac904dd16b77527ca49ca",
+          "text_start_offset": 884,
+          "text_end_offset": 1214
+        },
+        {
+          "retrieval_id": "undp-technical-pdf",
+          "url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+          "requested_url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+          "status": 200,
+          "title": null,
+          "raw_sha256": "2a6bb5d222eab4fd9cf4ff6063b351dcd222122c775e3150f515695758a01116",
+          "text_sha256": "6f77e206a31c9916b7de7219027ffed0d4be1171185b0ba14a59fc137b49ea9f",
+          "retrieved_utc": "2026-12-09T11:25:12.501435+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "PDF p.5, Technical note 1",
+          "excerpt": "This Report keeps the same cutoff points on the \nHDI for grouping countries that were introduced in \nthe 2014 Report:\nVery high human development 0.800 and above\nHigh human development 0.700–0.799\nMedium human development 0.550–0.699\nLow human development Below 0.550\nHuman Development Index aggregates\nAggregate HDI values for country groups (by human \ndevelopment category, region and",
+          "excerpt_sha256": "34bd724f4c16f1b4b79d0da4d7d83b3a752f706c6eee914cab3dc76851bbcb57",
+          "text_start_offset": 9916,
+          "text_end_offset": 10302
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "grade": 12,
+      "lessonId": "geo12-b01",
+      "topicId": "geo12-b01-sgk2-t1",
+      "node": "topics/0/subtopics/1",
+      "title": "2. Phạm vi lãnh thổ",
+      "baseline_claim_excerpt": "Lãnh hải rộng 12 hải lí từ đường cơ sở; chủ quyền bao gồm vùng nước, vùng trời, đáy biển và lòng đất dưới đáy biển.\n\nVùng đặc quyền kinh tế nằm ngoài, tiếp liền lãnh hải; giới hạn ngoài tối đa 200 hải lí tính từ đường cơ sở.\n\nTrong vùng đặc quyền kinh tế, Việt Nam có quyền chủ quyền và quyền tài phán theo quy định; quốc gia khác vẫn có các quyền hợp pháp.",
+      "claim_sha256": "7da7f4f39c834d474eb6db7b28a1f0ec7ff866e707ed49199dec9a5d55fb73ed",
+      "attached_source_ids": [
+        "g12-sgk-u56",
+        "g12-sea-law-u56",
+        "g12-admin25",
+        "g12-admin26-75",
+        "g12-admin26-22",
+        "g12-admin26-24"
+      ],
+      "verdict": "matches",
+      "assessment": "UNCLOS phân biệt chủ quyền lãnh hải với quyền chủ quyền/tài phán EEZ và quyền hợp pháp của nước khác; 200 hải lí tính từ đường cơ sở, không cộng thêm 12. Quy định chiều rộng 12 của Việt Nam được đọc ở SGK; UNCLOS cho tối đa 12.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 2; PDF p.6",
+          "excerpt": "The sovereignty of a coastal State extends, beyond its land\nterritory and internal waters and, in the case of an archipelagie State, its\narchipelagic waters, to an adjacent belt of sea, described as the territorial\nsea.\n2. This sovereignty extends to the air space over the territorial sea\nas well as to its bed and subsoil.\n3. The sovereignty over the territorial sea is exercised subject to\nthis Convention",
+          "excerpt_sha256": "1b779d6322a4374490d5fa2fbefec02295e4164950df5b167e51b3bbc3a83b8d",
+          "text_start_offset": 5356,
+          "text_end_offset": 5764
+        },
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 3; PDF p.6",
+          "excerpt": "Every State has the right to establish the breadth of its territorial\nsea up to a liait not exceeding 12 nautical miles, measured from baselines\ndetermined in accordance with this",
+          "excerpt_sha256": "6a25d145abe1244fb4708c458bb8de78ab6103bb1f0074394a604e380f6175eb",
+          "text_start_offset": 5888,
+          "text_end_offset": 6067
+        },
+        {
+          "retrieval_id": "sgk12",
+          "url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859",
+          "requested_url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859",
+          "status": 200,
+          "title": "SGK - Địa lí 12 - Thư viện sốSGK - Địa lí 12 - Thư viện số",
+          "raw_sha256": "c90b01fe71a3d706964eb3cb00451a11936efec8501f3879a55ec3eb3de62349",
+          "text_sha256": "f531ceb54d85bd54343aa7999b8c887a9f22ba9eba9725760b858154bba5539e",
+          "retrieved_utc": "2026-12-09T11:23:45.907102+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": "Bài 1, I.2; HTML text, chưa xác nhận trang ảnh",
+          "excerpt": "Lãnh hải là vùng biển có chiều rộng 12 hải lí tính từ đường cơ sở ra phía ",
+          "excerpt_sha256": "3fc597346c640a7c8a0c1940d90c9cfcc3f4142c54a32f8f1f021cc19f48b8e1",
+          "text_start_offset": 5523,
+          "text_end_offset": 5597
+        },
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 57; PDF p.27",
+          "excerpt": "The exclusive economic soné shall not extend beyond 200 nautical miles\nfrom the baselines from which the breadth of the territorial sea is",
+          "excerpt_sha256": "484f30e74c2d59515a275ec3195c2997def044a5ca37575c0fd1764fde73c6b6",
+          "text_start_offset": 47776,
+          "text_end_offset": 47914
+        },
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 56; PDF p.26",
+          "excerpt": "In the exclusive economic zone, the coastal State hast\n(a) sovereign rights for the purpose of exploring and exploiting»\nconserving and managing the natural resources» whether living or\nnon-living» of the waters superjacent to the sea-bed and of the\nsea-bed and its subsoil» and with regard to other activities for the\neconomic exploitation and exploration of the «one» such as the\nproduction of energy from the water» currents and winds i\n(b) jurisdiction as provided for in the relevant provisions of this\nConvention with regard tot\n(i) the establishment and use of artificial islands» installations\nand structures»\n(ii) marine scientific researchf\n(iii) the protection and preservation of the marine environment!\n(c) other rights and duties provided for in ",
+          "excerpt_sha256": "f11999e2898ed41525db0b8c2e9752b0ba3dc307ce25f179f38cbf5e3e41838b",
+          "text_start_offset": 46539,
+          "text_end_offset": 47299
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "grade": 12,
+      "lessonId": "geo12-b01",
+      "topicId": "geo12-b01-sgk2-t1",
+      "node": "topics/0/subtopics/1",
+      "title": "2. Phạm vi lãnh thổ",
+      "baseline_claim_excerpt": "Thềm lục địa gồm đáy biển và lòng đất dưới đáy biển ngoài lãnh hải, không gồm khối nước phía trên.\n\nGiới hạn thềm lục địa vượt 200 hải lí phải đáp ứng điều kiện pháp lí riêng; vùng chồng lấn cần phân định theo quy định.\n\nTrong trường hợp thềm lục địa mở rộng, giới hạn 350 hải lí hoặc 100 hải lí từ đường đẳng sâu 2500 m áp dụng theo điều kiện pháp lí tương ứng.",
+      "claim_sha256": "d7ddcaad2bfa11b26e9317197b499c73e9db74b8bf1d64707a7f37fa92f8611d",
+      "attached_source_ids": [
+        "g12-sgk-u56",
+        "g12-sea-law-u56",
+        "g12-admin25",
+        "g12-admin26-75",
+        "g12-admin26-22",
+        "g12-admin26-24"
+      ],
+      "verdict": "matches",
+      "assessment": "Đáy/lòng đất thềm lục địa tách khỏi khối nước; mở rộng ngoài 200 hải lí có điều kiện. Mốc 350 hoặc 100 từ đường đẳng sâu 2500 m không phải lựa chọn tuỳ ý; đoạn hiện có đã gắn điều kiện pháp lí.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 76(1); PDF p.37",
+          "excerpt": "The continental shelf of a coastal State comprises the sea-bed and\nsubsoil of the submarine areas that extend beyond its territorial sea\nthroughout the natural prolongation of its ",
+          "excerpt_sha256": "6c465c8019ea35f1d1a7b507cdac902740b4ed864df0e43b7b18620a637f1c88",
+          "text_start_offset": 74412,
+          "text_end_offset": 74592
+        },
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 78; PDF p.39",
+          "excerpt": "The rights of the coastal State over the continental shelf do not\ndepend on occupation, effective or notional, or on any express proclamation.\n4. The natural resources referred to in this Part consist of",
+          "excerpt_sha256": "ceff4588fa9055d89016630834599096a892c0d210a92875048d20c11f8dd30e",
+          "text_start_offset": 78716,
+          "text_end_offset": 78919
+        },
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 76(5); PDF p.37",
+          "excerpt": "either shall not exceed 350 nautical miles from the baselines from\nwhich the breadth of the territorial sea is measured or shall not exceed 100\nnautical miles from the 2,500 metre isobath, which is a line connecting the\ndepth of 2,500 metres.\n\nPDF PAGE 38\n- 34 -\n6. Notwithstanding the provisions of paragraph ",
+          "excerpt_sha256": "3229300ff5ce732e4a2b80bf4608b058de3a3753335c04323fcf849e7ac762fb",
+          "text_start_offset": 76224,
+          "text_end_offset": 76534
+        },
+        {
+          "retrieval_id": "unclos-pdf",
+          "url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+          "status": 200,
+          "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+          "raw_sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+          "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+          "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+          "locator": "Article 76(6); PDF p.38",
+          "excerpt": "Notwithstanding the provisions of paragraph 5, on submarine ridgea,\nthe outer limit of the continental shelf shall not exceed 350 nautical Biles\nfrom the baselines from which the breadth of the territorial sea is measured*\nThis paragraph does not apply to submarine elevations that are-natural\ncomponents of",
+          "excerpt_sha256": "94cb0e9c01061ec51b8f99a3a6ea0005ac51dd6f511a73fd6955dff1a709276d",
+          "text_start_offset": 76490,
+          "text_end_offset": 76797
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "grade": 8,
+      "lessonId": "geo8-b10",
+      "topicId": "geo8-b10-sgk-1",
+      "node": "topics/0",
+      "title": "Sự đa dạng của sinh vật ở Việt Nam",
+      "baseline_claim_excerpt": "Đa dạng sinh học gồm đa dạng nguồn gen, loài và hệ sinh thái.",
+      "claim_sha256": "efad626dae1c3a79f45c82a01181dd1369a729ec1a721da8a4d9baf5cb1e850d",
+      "attached_source_ids": [
+        "g8-sgk-student",
+        "g8-cbd-terms-u27"
+      ],
+      "verdict": "matches",
+      "assessment": "CBD Article 2 xác định đa dạng trong loài, giữa loài và hệ sinh thái. Có thể giải thích nguồn gen là khác biệt di truyền trong cùng loài; hệ sinh thái gồm sinh vật và môi trường không sống tương tác.",
+      "recommendation": null,
+      "evidence": [
+        {
+          "retrieval_id": "cbd-definitions",
+          "url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "requested_url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "status": 200,
+          "title": "Convention Text",
+          "raw_sha256": "e80827484b4a1e6fcd1f98adba103e12824a62407664bfbafadc053082060732",
+          "text_sha256": "892a011ce2e940c652238bb8c4352cc38299221eb3ddc77a35e78a9c8dc196d3",
+          "retrieved_utc": "2026-12-09T11:26:23.319144+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": "Article 2",
+          "excerpt": "this includes diversity within species, between species and of ecosystems.\n\"Biological",
+          "excerpt_sha256": "58a63e42b6f72ecfc546ee857aca637b0af9620522e92d5ec83b9fa3bf72591f",
+          "text_start_offset": 2284,
+          "text_end_offset": 2370
+        },
+        {
+          "retrieval_id": "cbd-definitions",
+          "url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "requested_url": "https://www.cbd.int/convention/articles?a=cbd-02",
+          "status": 200,
+          "title": "Convention Text",
+          "raw_sha256": "e80827484b4a1e6fcd1f98adba103e12824a62407664bfbafadc053082060732",
+          "text_sha256": "892a011ce2e940c652238bb8c4352cc38299221eb3ddc77a35e78a9c8dc196d3",
+          "retrieved_utc": "2026-12-09T11:26:23.319144+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": "Article 2",
+          "excerpt": "\"Ecosystem\" means a dynamic complex of plant, animal and micro-organism communities and their non-living environment interacting as a functional unit.\n\"Ex-situ conservation\" means the",
+          "excerpt_sha256": "d76d809bd327c97fc73b843266c164dc33d132805db3fb255fdeeb50a9700a56",
+          "text_start_offset": 3249,
+          "text_end_offset": 3432
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "grade": 9,
+      "lessonId": "geo9-b17",
+      "topicId": "geo9-b17-sgk-4",
+      "node": "topics/3",
+      "title": "Sự phát triển và phân bố các ngành kinh tế",
+      "baseline_claim_excerpt": "Tỉ trọng khác giá trị, diện tích và tốc độ tăng. GRDP cũng khác chỉ tiêu bán lẻ và doanh thu dịch vụ tiêu dùng.",
+      "claim_sha256": "cc5a8cb014dcf9c357ec1bd1f5eb74af62c84da04fe3f5b912379eaef6dc3d71",
+      "attached_source_ids": [
+        "g9-kntt"
+      ],
+      "verdict": "matches",
+      "assessment": "GRDP khác doanh thu bán lẻ/dịch vụ; nguồn NSO xác định GDP tính cho cả nước, GRDP cho địa bàn tỉnh/thành phố. Khi dùng GRDP vùng cần xác định tổng hợp các địa phương thuộc vùng; không đổi phạm vi địa giới.",
+      "recommendation": "Giải thích ngắn: \"GRDP là tổng sản phẩm trên địa bàn; GDP tính cho cả nước.\" Chỉ dùng khái niệm của bài NSO, không lấy cập nhật hành chính/số liệu.",
+      "evidence": [
+        {
+          "retrieval_id": "nso-grdp-definition-api",
+          "url": "https://www.nso.gov.vn/wp-json/wp/v2/posts/59135",
+          "requested_url": "https://www.nso.gov.vn/wp-json/wp/v2/posts/59135",
+          "status": 200,
+          "title": "Hiểu hơn về GDP, GRDP",
+          "raw_sha256": "cc53cba4fe19774e7ba95b04b37c42c792f6620b97e76ac1b2cbab48e3f93f1d",
+          "text_sha256": "ffffe876fefd40ba03d958c61066b6b6c0b3b82695ca97b34287f9b34d5bf5da",
+          "retrieved_utc": "2026-12-09T11:27:30.211851+00:00",
+          "retrieval_scope": "HTTP GET NSO public WordPress API for post 59135; JSON content.rendered parsed as text; article permalink request failed at tunnel; no browser",
+          "locator": null,
+          "excerpt": "Về khái niệm, GDP và GRDP là giá trị thị trường của tất cả sản phẩm vật chất và dịch vụ cuối cùng được sản xuất ra trong một thời kỳ nhất định (thường là một năm hoặc một quý); trong đó GDP tính cho phạm vi cả nước, còn GRDP tính cho phạm vi một tỉnh, thành phố.\nNguyên tắc quan trọng nhất của chỉ tiêu này là không tính trùng. Do đó, giá trị của các yếu ",
+          "excerpt_sha256": "8d7e7375d451b873cc4b9404529f6605b4c54cf8c3c33338e05155cbf182937e",
+          "text_start_offset": 1196,
+          "text_end_offset": 1551
+        },
+        {
+          "retrieval_id": "nso-grdp-definition-api",
+          "url": "https://www.nso.gov.vn/wp-json/wp/v2/posts/59135",
+          "requested_url": "https://www.nso.gov.vn/wp-json/wp/v2/posts/59135",
+          "status": 200,
+          "title": "Hiểu hơn về GDP, GRDP",
+          "raw_sha256": "cc53cba4fe19774e7ba95b04b37c42c792f6620b97e76ac1b2cbab48e3f93f1d",
+          "text_sha256": "ffffe876fefd40ba03d958c61066b6b6c0b3b82695ca97b34287f9b34d5bf5da",
+          "retrieved_utc": "2026-12-09T11:27:30.211851+00:00",
+          "retrieval_scope": "HTTP GET NSO public WordPress API for post 59135; JSON content.rendered parsed as text; article permalink request failed at tunnel; no browser",
+          "locator": null,
+          "excerpt": "GDP và GRDP là tổng giá trị tăng thêm theo ngành kinh tế, tức là đo lường kết quả sản xuất cuối cùng sau khi đã trừ đi chi phí trung gian, chứ không phải doanh thu hay tổng giá trị sản xuất. Việc không nắm vững bản chất chỉ tiêu dễ dẫn đến những",
+          "excerpt_sha256": "3fceb107dfd30d5ec281a768330a8f0b5b8bc80fafb3c3da0fc628b10071b7dd",
+          "text_start_offset": 422,
+          "text_end_offset": 667
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "grade": 10,
+      "lessonId": "geo10-b29",
+      "topicId": "geo10-b29-sgk-1",
+      "node": "topics/0",
+      "title": "Công nghiệp khai thác than, dầu khí, quặng kim loại",
+      "baseline_claim_excerpt": "Trữ lượng là lượng tài nguyên còn trong mỏ, khác sản lượng khai thác trong một kì; khối lượng quặng cũng khác khối lượng kim loại tinh luyện.",
+      "claim_sha256": "5e776c76f3d9f775edc4a908fb1009768c713a0d53d9cb2c6ea801c80ec385fa",
+      "attached_source_ids": [
+        "g10-sgk-u44"
+      ],
+      "verdict": "needs_correction",
+      "assessment": "Định nghĩa hiện tại đồng nhất trữ lượng với toàn bộ tài nguyên còn trong mỏ, thiếu điều kiện đánh giá/khả năng khai thác kinh tế. JORC hỗ trợ khoáng sản rắn; EIA hỗ trợ riêng trữ lượng đã chứng minh của dầu khí, không ghép hai hệ phân loại thành một.",
+      "recommendation": "Nêu trữ lượng là phần tài nguyên đã được đánh giá có thể khai thác theo điều kiện kinh tế, kĩ thuật tại thời điểm xác định; tách khỏi sản lượng khai thác trong một kì. Không thêm phân hạng hay số liệu.",
+      "evidence": [
+        {
+          "retrieval_id": "jorc2012-pdf",
+          "url": "https://www.jorc.org/docs/JORC_code_2012.pdf",
+          "requested_url": "https://www.jorc.org/docs/JORC_code_2012.pdf",
+          "status": 200,
+          "title": "Australasian Code for Reporting of Exploration Results, Mineral Resources and Ore Reserves",
+          "raw_sha256": "48b4a257b4f997f1b9db1b493d5a7f7b2f08decd547b85e03761a6618b1187d6",
+          "text_sha256": "2d107aea7a2e0f463a004bde1ab485418995fa30bfe16226d4d5703fb6e1da96",
+          "retrieved_utc": "2026-12-09T11:30:17.691342+00:00",
+          "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection",
+          "locator": "JORC2012 clause29; PDF p.16",
+          "excerpt": "An ‘O re Reserve’ is the economically mineable part of a Measured and/or Indicated Mineral \nResource. It includes diluting materials and allowances for losses, which may occur when the \nmaterial is mined or extracted and is defined by studies at Pre-Feasibility or Feasibility level as \nappropriate that include application of Modifying Factors. Such studies demonstrate that, at the \ntime of reporting, extraction could reasonably be justified.",
+          "excerpt_sha256": "21467fb7df956135a14c869d8c3ac504d85570d353b22c8814fe24d54528d258",
+          "text_start_offset": 56834,
+          "text_end_offset": 57279
+        },
+        {
+          "retrieval_id": "eia-reserves-report",
+          "url": "https://www.eia.gov/naturalgas/crudeoilreserves/",
+          "requested_url": "https://www.eia.gov/naturalgas/crudeoilreserves/",
+          "status": 200,
+          "title": "Proved Reserves of Crude Oil and Natural Gas in the United States, Year-End 2024U.S. Energy Information Administration - EIA - Independent Statistics and AnalysisU.S. Energy Information Administration (EIA)",
+          "raw_sha256": "51f46a46c0ff7f3f53cb3b6e440a06169bd0891bd971ed8dfbf7b6c81c9f62fc",
+          "text_sha256": "adc08093594d79d93bb8f581a45016fb82d4cdcd66689fa18523d742884ffe01",
+          "retrieved_utc": "2026-12-09T11:31:03.473448+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": "Definition paragraph; only proved reserves of oil and natural gas",
+          "excerpt": "Proved reserves are estimated volumes of hydrocarbon resources that analysis of geologic and engineering data demonstrates with reasonable certainty are recoverable under existing economic and operating conditions. Reserves estimates change from year to year because",
+          "excerpt_sha256": "443f863eedf492dab615a61141fd6ba51085c2e2e8799eae325d6cb508998d80",
+          "text_start_offset": 3347,
+          "text_end_offset": 3613
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "grade": 10,
+      "lessonId": "geo10-b37",
+      "topicId": "geo10-b37-sgk-1",
+      "node": "topics/0",
+      "title": "Thương mại",
+      "baseline_claim_excerpt": "Cung là lượng hàng người bán cung cấp, còn cầu là nhu cầu người mua. Cung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.",
+      "claim_sha256": "ab0b3f212294022e65f37652ba8bf3700de168003c3094c3d251af0740671e3b",
+      "attached_source_ids": [
+        "g10-sgk-u46"
+      ],
+      "verdict": "needs_correction",
+      "assessment": "Cầu kinh tế cần cả sẵn sàng mua và khả năng mua, xét mức giá và thời kì; \"nhu cầu người mua\" riêng lẻ chưa đủ. Nguồn Federal Reserve có transcript trực tiếp.",
+      "recommendation": "Cầu thể hiện lượng hàng người mua sẵn sàng và có khả năng mua ứng với các mức giá trong một thời kì. Cung thể hiện lượng hàng người bán sẵn sàng và có khả năng bán ứng với các mức giá trong một thời kì.",
+      "evidence": [
+        {
+          "retrieval_id": "fed-demand",
+          "url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/demand-video",
+          "requested_url": "https://www.stlouisfed.org/education/economic-lowdown-video-series/episode-2-demand",
+          "status": 200,
+          "title": "Demand | Video Assignment | Federal Reserve Education",
+          "raw_sha256": "21accf4853ddd793c785baffa888105a3c0cfdcd7fca1b504bb557cef53904c6",
+          "text_sha256": "cbc42d676b63e0da690f97de20c090d185faa0530d52ad261ba5c92eedc7ea72",
+          "retrieved_utc": "2026-12-09T11:28:51.736097+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": "View Transcript, Scott Wolla",
+          "excerpt": "Economists define demand as the quantity of a good or service that buyers are willing and able to buy at all possible prices during a certain time period.\nNotice that there are two components to demand: willingness to purchase and ability to pay.\nI might be willing to buy a new Corvette, but",
+          "excerpt_sha256": "494e798ae52316579f39b0ed7558f83d44896b2639803949a8cbfa9f65a72f7f",
+          "text_start_offset": 1306,
+          "text_end_offset": 1598
+        },
+        {
+          "retrieval_id": "fed-supply",
+          "url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/supply-video",
+          "requested_url": "https://www.stlouisfed.org/education/economic-lowdown-video-series/episode-1-supply",
+          "status": 200,
+          "title": "Supply | Video Assignment | Federal Reserve Education",
+          "raw_sha256": "19bd0e8e33eed0886b9e4aed61f2a37486c7faec0710d0c81da8e42dbfa4b26e",
+          "text_sha256": "370af985c0c5dbcebe7f9865a8c5c3e9d8230bdfcfb6e0ee32b9563e9fce1b71",
+          "retrieved_utc": "2026-12-09T11:31:03.472142+00:00",
+          "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+          "locator": "View Transcript",
+          "excerpt": "Economists define supply as the quantity of a good or service that producers are willing and able to offer for sale at each possible price during a given time period.\nFor example,",
+          "excerpt_sha256": "34a1ba9a00f84ebafec4582ddd5734ac330f08a315a027ad85af4e7144be39cc",
+          "text_start_offset": 1371,
+          "text_end_offset": 1550
+        }
+      ]
+    }
+  ],
+  "absolute_phrase_scan": [
+    {
+      "grade": 6,
+      "lessonId": "geo6-b01",
+      "node": "topics/1",
+      "title": "Kinh độ, vĩ độ và toạ độ địa lí",
+      "paragraph": "Ở hai cực, các kinh tuyến gặp nhau nên kinh độ không xác định duy nhất. Khi nhập toạ độ vào công cụ, em cần đọc đúng nhãn và thứ tự.",
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-noaa-lat",
+        "g6-noaa-lon"
+      ],
+      "classification": "valid_negation",
+      "assessment": "Kinh độ không xác định duy nhất ở cực; câu phủ định đúng, không phải khẳng định độc nhất."
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b02",
+      "node": "topics/2",
+      "title": "Phương hướng trên bản đồ",
+      "paragraph": "Phương hướng luôn được xác định từ điểm xuất phát đến điểm đích. Em dùng lưới kinh tuyến, vĩ tuyến hoặc mũi tên Bắc làm chuẩn.",
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-usgs-map-reading-u21"
+      ],
+      "classification": "context_bounded_positive",
+      "assessment": "\"Luôn\" nằm trong hướng từ điểm xuất phát tới đích khi đọc bản đồ. Có thể bỏ từ này cho nhẹ lời; chưa thấy mâu thuẫn học thuật trong ngữ cảnh."
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b10",
+      "node": "topics/1",
+      "title": "Các địa mảng (mảng kiến tạo)",
+      "paragraph": "Một mảng có thể mang lục địa, đáy đại dương hoặc cả hai. Vì vậy, ranh giới mảng không trùng hoàn toàn với bờ biển hay biên giới.",
+      "sourceIds": [
+        "g6-reader-h26",
+        "g6-nps-inner-earth"
+      ],
+      "classification": "valid_negation",
+      "assessment": "Phủ định ranh giới mảng trùng hoàn toàn bờ biển/biên giới; không cần sửa vì từ tuyệt đối."
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b25",
+      "node": "topics/1",
+      "title": "Đới ôn hoà",
+      "paragraph": "Biển, gió và địa hình tạo khác biệt trong đới. Ranh giới đới có sự chuyển tiếp, không luôn trùng chí tuyến hay vòng cực.",
+      "sourceIds": [
+        "g6-reader-h26"
+      ],
+      "classification": "valid_negation",
+      "assessment": "Không luôn trùng chí tuyến/vòng cực là giới hạn hợp lí."
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b07",
+      "node": "topics/2",
+      "title": "Sử dụng tổng hợp tài nguyên nước ở lưu vực sông",
+      "paragraph": "Nước xả qua thuỷ điện có thể tiếp tục chảy xuống hạ lưu để sử dụng tiếp; lượng nước này khác với nước bị lấy đi hoàn toàn.",
+      "sourceIds": [
+        "g8-sgk-student"
+      ],
+      "classification": "distinction_not_universal_claim",
+      "assessment": "\"Lấy đi hoàn toàn\" mô tả nhóm nước để phân biệt dòng qua thuỷ điện; không khẳng định thuỷ điện không tiêu hao nước."
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b05",
+      "node": "topics/0/subtopics/0",
+      "title": "a) Sự luân phiên ngày đêm",
+      "paragraph": "Trái Đất có dạng gần cầu nên tại một thời điểm luôn có phần được Mặt Trời chiếu sáng và phần ở trong tối.",
+      "sourceIds": [
+        "g10-sgk-u39"
+      ],
+      "classification": "model_bounded_positive",
+      "assessment": "Mô hình địa lí ngày đêm có phần sáng/phần tối ở mỗi thời điểm; câu đã dùng \"có phần\", không khẳng định mọi điểm luân phiên mỗi ngày."
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b09",
+      "node": "topics/1/subtopics/0",
+      "title": "a) Nhiệt độ phân bố theo vĩ độ",
+      "paragraph": "Ranh giới vòng đai dựa vào đường đẳng nhiệt, tức đường nối các nơi có cùng nhiệt độ, nên không trùng hoàn toàn với vĩ tuyến.",
+      "sourceIds": [
+        "g10-sgk-u40"
+      ],
+      "classification": "valid_negation",
+      "assessment": "Phủ định ranh giới vòng đai nhiệt trùng hoàn toàn vĩ tuyến."
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b18",
+      "node": "topics/0",
+      "title": "Quy luật địa đới",
+      "paragraph": "Các vòng đai nhiệt, đai khí áp và gió, đới khí hậu, đất và thực vật thể hiện quy luật địa đới; ranh giới của chúng không hoàn toàn theo vĩ tuyến.",
+      "sourceIds": [
+        "g10-sgk-u41"
+      ],
+      "classification": "valid_negation",
+      "assessment": "Phủ định ranh giới địa đới hoàn toàn theo vĩ tuyến."
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b24",
+      "node": "topics/1/subtopics/2",
+      "title": "c) Sự phân bố một số vật nuôi chính",
+      "paragraph": "Gia cầm phân bố rộng; yêu cầu của bò thịt, bò sữa và từng giống vật nuôi khác nhau nên không thể giải thích bằng một điều kiện duy nhất.",
+      "sourceIds": [
+        "g10-sgk-u43"
+      ],
+      "classification": "valid_negation",
+      "assessment": "Phủ định giải thích phân bố bằng một điều kiện duy nhất."
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b34",
+      "node": "topics/2/subtopics/2",
+      "title": "c) Đường hàng không",
+      "paragraph": "Số lượt hành khách khác số người duy nhất vì một người có thể thực hiện nhiều lượt bay.",
+      "sourceIds": [
+        "g10-sgk-u45"
+      ],
+      "classification": "technical_counting_term",
+      "assessment": "\"Số người duy nhất\" là số người không đếm lặp, dùng phân biệt số lượt."
+    },
+    {
+      "grade": 10,
+      "lessonId": "geo10-b36",
+      "node": "topics/2",
+      "title": "Tình hình phát triển và phân bố",
+      "paragraph": "Số lượt khách khác số người duy nhất; doanh thu là khoản thu từ hoạt động, khác lợi nhuận sau chi phí và khác phần đóng góp vào GDP.",
+      "sourceIds": [
+        "g10-sgk-u45"
+      ],
+      "classification": "technical_counting_term",
+      "assessment": "\"Số người duy nhất\" là phân biệt lượt/người, không phải độc quyền nguyên nhân."
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b19",
+      "node": "topics/0/subtopics/1",
+      "title": "2. Nguyên nhân",
+      "paragraph": "Nghiên cứu, đổi mới và tổ chức kinh tế cùng tạo kết quả, không do một nguồn lực duy nhất.",
+      "sourceIds": [
+        "g11-sgk-u50"
+      ],
+      "classification": "valid_negation",
+      "assessment": "Phủ định kết quả chỉ do một nguồn lực duy nhất."
+    },
+    {
+      "grade": 11,
+      "lessonId": "geo11-b30",
+      "node": "topics/0",
+      "title": "Vị trí địa lí",
+      "paragraph": "Phần đất liền trải khoảng 22°N–35°N và 17°Đ–33°Đ; Lê-xô-thô nằm hoàn toàn trong lãnh thổ bao quanh của Nam Phi.",
+      "sourceIds": [
+        "g11-sgk-u54",
+        "g11-sa-relief"
+      ],
+      "classification": "bounded_geographic_fact",
+      "assessment": "Lê-xô-thô là quốc gia nằm hoàn toàn trong lãnh thổ bao quanh Nam Phi; không phát hiện tuyệt đối hoá quan hệ nhân quả. Không kiểm địa giới hiện hành trong audit này."
+    }
+  ],
+  "retrievals": [
+    {
+      "id": "nasa-seasons",
+      "requested_url": "https://spaceplace.nasa.gov/seasons/en/",
+      "attached_source_ids": [
+        "g6-nasa-seasons",
+        "g10-nasa-seasons-u39"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:44.938457+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://spaceplace.nasa.gov/seasons/en/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "b18331830e978e033c31cd60996fb80fac9402b812ebf4978654293f90162ed7",
+      "bytes": 21164,
+      "title": "What Causes the Seasons? | NASA Space Place – NASA Science for Kids",
+      "visible_text_chars": 4296,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/nasa-seasons.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/nasa-seasons.raw",
+      "text_sha256": "3b96d12b721a357b7a78abbd9a7129352f375aabb2502b82da376100c333cd3e"
+    },
+    {
+      "id": "noaa-seasons",
+      "requested_url": "https://www.nesdis.noaa.gov/our-environment/solar-phenomena/changing-of-the-seasons",
+      "attached_source_ids": [
+        "g6-seasons"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:44.940972+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.nesdis.noaa.gov/our-environment/solar-phenomena/changing-of-the-seasons",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "00f79473d1d49971a6ba37ae2cfcf3f7a2da2f33aaa578d3aff074bcd3dc05c0",
+      "bytes": 71941,
+      "title": "Changing of the Seasons | NESDIS | National Environmental Satellite, Data, and Information ServiceLock",
+      "visible_text_chars": 4786,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-seasons.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-seasons.raw",
+      "text_sha256": "e91a4206995b68d2eb768c6b31fffb8b644a2060e8b1f744368abe3ee0b3ce39"
+    },
+    {
+      "id": "noaa-climate",
+      "requested_url": "https://www.ncei.noaa.gov/news/weather-vs-climate",
+      "attached_source_ids": [
+        "g6-climate"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:44.943423+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.ncei.noaa.gov/news/weather-vs-climate",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "47b35bf97d93929c4020069f59daf3a5578cf1d2b5cbdb365d6d8d98dbbdde69",
+      "bytes": 44562,
+      "title": "What’s the Difference Between Weather and Climate? | News | National Centers for Environmental Information (NCEI)",
+      "visible_text_chars": 7588,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-climate.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-climate.raw",
+      "text_sha256": "255bcd7363f4e7815908106b883988a5a78924bf7819110a9995daf225d53d30"
+    },
+    {
+      "id": "nasa-evidence",
+      "requested_url": "https://science.nasa.gov/climate-change/evidence/",
+      "attached_source_ids": [
+        "g6-climate-evidence"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:44.946986+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://science.nasa.gov/climate-change/evidence/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "1de3e20480a0f8f4c5f0cffa392898e1734cee6cf9e1b69326cae62c7f0b45a8",
+      "bytes": 318879,
+      "title": "Evidence - NASA Science",
+      "visible_text_chars": 20754,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/nasa-evidence.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/nasa-evidence.raw",
+      "text_sha256": "2aa62cec851f62dc4ecfb1d04883a1c522056acb5065ad4ee3e3922c690769a8"
+    },
+    {
+      "id": "nasa-causes",
+      "requested_url": "https://science.nasa.gov/climate-change/causes/",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:23:44.950960+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://science.nasa.gov/climate-change/causes/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "e37e10fde94cc6230780f96c8e79abf498961ad0cddd5166467e10f3bec145c3",
+      "bytes": 308798,
+      "title": "Causes - NASA Science",
+      "visible_text_chars": 15298,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/nasa-causes.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/nasa-causes.raw",
+      "text_sha256": "3e419935d325d255d102df4793e18e14cc2eb89b7320544e49c89fe726bcafc2"
+    },
+    {
+      "id": "noaa-pressure",
+      "requested_url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+      "attached_source_ids": [
+        "g6-noaa-pressure-u23"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:44.954982+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "1df67e78e6c5c34de42489ff3404f02568249b28c9b31a5c3cefbf48d5da5a2a",
+      "bytes": 123328,
+      "title": "Air Pressure | National Oceanic and Atmospheric AdministrationLockBack to top",
+      "visible_text_chars": 14156,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-pressure.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-pressure.raw",
+      "text_sha256": "48f35f0a6e0b39abe820888a4223bf61515608dcd052cad55692d863616d8037"
+    },
+    {
+      "id": "noaa-wind",
+      "requested_url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+      "attached_source_ids": [
+        "g6-wind"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:44.955664+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "2c06fc77a357a3d4dc62f14ca5b2bbba44ca3141deb9c931a2b068477d983180",
+      "bytes": 114368,
+      "title": "Origin of Wind | National Oceanic and Atmospheric AdministrationLockBack to top",
+      "visible_text_chars": 10328,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-wind.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-wind.raw",
+      "text_sha256": "e1c45689f0c783501a9f16bb3e0ed7a351acde45f46ef571d3bd021337d689a8"
+    },
+    {
+      "id": "noaa-circulation",
+      "requested_url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+      "attached_source_ids": [
+        "g6-noaa-circulation-u23"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:44.963229+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "e0704a4f8ecdafd347258a3ab24c887027616411382c52b4d6c131c55cccdf01",
+      "bytes": 104869,
+      "title": "Global Atmospheric Circulations | National Oceanic and Atmospheric AdministrationLockBack to top",
+      "visible_text_chars": 8482,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-circulation.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/noaa-circulation.raw",
+      "text_sha256": "dadfe3547dac4c8d60d904c9eb99d787dadcdce6543884161f263eea69112b42"
+    },
+    {
+      "id": "usgs-streamflow",
+      "requested_url": "https://www.usgs.gov/water-science-school/science/streamflow-and-water-cycle",
+      "attached_source_ids": [
+        "g6-usgs-streamflow",
+        "g10-stream"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.163407+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 405: 'Method Not Allowed'>",
+      "status": 405
+    },
+    {
+      "id": "fao-forest-water",
+      "requested_url": "https://www.fao.org/4/a1598e/a1598e02.htm",
+      "attached_source_ids": [
+        "g6-fao-forest-water"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.165612+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.fao.org/4/a1598e/a1598e02.htm",
+      "content_type": "text/html",
+      "sha256": "a54074f3cf52800e2d22e9eff81ee7e5191211c6e0f6099e08bf0eb3037bcfc6",
+      "bytes": 39431,
+      "title": "Forests and water",
+      "visible_text_chars": 30703,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/fao-forest-water.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/fao-forest-water.raw",
+      "text_sha256": "5c2d0f8933a78cfb3029525c77ad2037d6d88851047c610efc8b35687e188e2f"
+    },
+    {
+      "id": "worldbank-gdp",
+      "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.CD/~/home",
+      "attached_source_ids": [
+        "g10-gdp"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.406345+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.CD/~/home",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a1c1f956c62d9d3f8cad9e0eca58e766cf7ec256c61dd1c1b9fa0af8b938afae",
+      "bytes": 65821,
+      "title": "Glossary | DataBank",
+      "visible_text_chars": 6551,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-gdp.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-gdp.raw",
+      "text_sha256": "8ecf3425a57eba59c5d928a7dc8be009ea62cd3608b4047d95c267eec50a34d9"
+    },
+    {
+      "id": "oecd-gni",
+      "requested_url": "https://www.oecd.org/en/data/indicators/gross-national-income.html",
+      "attached_source_ids": [
+        "g10-oecd-gni-u42"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.441365+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.oecd.org/en/data/indicators/gross-national-income.html",
+      "content_type": "text/html;charset=utf-8",
+      "sha256": "4be3d469bc120738636f120cf8f9f6767e57c32c3b507c33d9de1689a4811203",
+      "bytes": 1468172,
+      "title": "Gross national income | OECD",
+      "visible_text_chars": 39503,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/oecd-gni.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/oecd-gni.raw",
+      "text_sha256": "14852cb09e67cc9dba6bf2410701acd2b7ddcb18c12b0539e9102a26866bbfc0"
+    },
+    {
+      "id": "worldbank-income",
+      "requested_url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries",
+      "attached_source_ids": [
+        "g11-income"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.473883+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378834-how-does-the-world-bank-classify-countries",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "359b35f9f11700fc9555390f3f5c8b5ec4eef730ceafbfc008d2502b0d70eef9",
+      "bytes": 225896,
+      "title": "How does the World Bank classify countries? – World Bank Data Help Desk",
+      "visible_text_chars": 10304,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-income.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-income.raw",
+      "text_sha256": "b74093fcbacc4bbe2dcc55a647601bc9d630ef7864c2e4dba46021076cf1d1e9"
+    },
+    {
+      "id": "undp-hdi",
+      "requested_url": "https://hdr.undp.org/data-center/human-development-index",
+      "attached_source_ids": [
+        "g11-hdi"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.488569+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://hdr.undp.org/data-center/human-development-index",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "a16ab30b3e151882de630d755363685ab55300463d961e08ec7de0f8a7e1bf82",
+      "bytes": 34129,
+      "title": "Human Development Index | Human Development Reports",
+      "visible_text_chars": 3518,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/undp-hdi.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/undp-hdi.raw",
+      "text_sha256": "fcb0d524616a374f805dfcc8872ee3317e207cd4a5a7eacfa42e61ddd92a199f"
+    },
+    {
+      "id": "unc-los2",
+      "requested_url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part2.htm",
+      "attached_source_ids": [
+        "g12-unclos2"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.519024+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "unc-los5",
+      "requested_url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm",
+      "attached_source_ids": [
+        "g12-unclos5"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.531399+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "unc-los6",
+      "requested_url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part6.htm",
+      "attached_source_ids": [
+        "g12-unclos6"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.733351+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "noaa-monsoon",
+      "requested_url": "https://www.noaa.gov/jetstream/tropical/monsoons",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:23:45.741958+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "nso-gdp",
+      "requested_url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-tong-san-pham-trong-nuoc-gdp/",
+      "attached_source_ids": [
+        "g12-gdp-method-u58"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.747869+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-tong-san-pham-trong-nuoc-gdp/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "40bf91e98517d0da3502a7ad0cd2d65f0a213489c1512a122abdf99b5a98103a",
+      "bytes": 98934,
+      "title": "HTCTTKQG – Tổng sản phẩm trong nước (GDP) – General Statistics Office of Vietnam",
+      "visible_text_chars": 9317,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/nso-gdp.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/nso-gdp.raw",
+      "text_sha256": "a77c7dfe5e624e0583fc30dad06fa09d6b530593bef6bb1bfdad8695690ce2c5"
+    },
+    {
+      "id": "sgk6",
+      "requested_url": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/lich-su-va-dia-li-6-10771",
+      "attached_source_ids": [
+        "g6-sgk"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.749657+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://hanhtrangso.nxbgd.vn/sach-dien-tu/lich-su-va-dia-li-6-10771",
+      "content_type": "text/html",
+      "sha256": "0c50f78afa88ecbe68b1b7863a127fc5de1efdbe55b3a8de6ca398b16672398b",
+      "bytes": 13521,
+      "title": "Hành trang số",
+      "visible_text_chars": 15,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/sgk6.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/sgk6.raw",
+      "text_sha256": "38d55ffc7e1ff342685cff72cf57d2cb937d26dca92e144d4d4b3a704d32bfab"
+    },
+    {
+      "id": "sgk10",
+      "requested_url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802",
+      "attached_source_ids": [
+        "g10-sgk-u42"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.877364+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://beta.olm.vn/thu-vien-so/doc-sach/shs-dia-li-10.4496050802",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "a3df28daac98910743c230b6910bd7ac7df6d6f549cb77491c098a7307920a3b",
+      "bytes": 700005,
+      "title": "SGK - Địa lí 10 - Thư viện số",
+      "visible_text_chars": 169969,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/sgk10.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/sgk10.raw",
+      "text_sha256": "14515573926a9506d90d16430cb514f2a9ded2dfb4bdc0a88413a39c34fe3c25"
+    },
+    {
+      "id": "sgk12",
+      "requested_url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859",
+      "attached_source_ids": [
+        "g12-sgk",
+        "g12-sgk-u56"
+      ],
+      "retrieved_utc": "2026-12-09T11:23:45.907102+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-dia-li-12.4492904859",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "c90b01fe71a3d706964eb3cb00451a11936efec8501f3879a55ec3eb3de62349",
+      "bytes": 883888,
+      "title": "SGK - Địa lí 12 - Thư viện sốSGK - Địa lí 12 - Thư viện số",
+      "visible_text_chars": 284028,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/sgk12.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/sgk12.raw",
+      "text_sha256": "f531ceb54d85bd54343aa7999b8c887a9f22ba9eba9725760b858154bba5539e"
+    },
+    {
+      "id": "unclos-pdf",
+      "requested_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+      "attached_source_ids": [
+        "g12-unclos-text-u63"
+      ],
+      "retrieved_utc": "2026-12-09T11:25:12.500011+00:00",
+      "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+      "status": 200,
+      "final_url": "https://legal.un.org/avl/pdf/ls/Treves_UN-convention.pdf",
+      "content_type": "application/pdf",
+      "sha256": "3bfc8e2840f4d8463cb5c634806979f7d3eabe714d5ec809e65aeec2eeb5bd8b",
+      "bytes": 10942167,
+      "title": "United Nations Convention on the Law of the Sea, Montego Bay, 10 December 1982",
+      "visible_text_chars": 451602,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/unclos-pdf.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/unclos-pdf.raw",
+      "text_sha256": "591e21463994645dd9531a54745b9a09bc7e480ffcaea57456e020a18d10a148",
+      "pdf_pages": 202
+    },
+    {
+      "id": "vietnam-sealaw-pdf",
+      "requested_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/59-vbhn-vpqh.pdf",
+      "attached_source_ids": [
+        "g12-sea-law-u56"
+      ],
+      "retrieved_utc": "2026-12-09T11:25:12.500814+00:00",
+      "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+      "status": 200,
+      "final_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/59-vbhn-vpqh.pdf",
+      "content_type": "application/pdf",
+      "sha256": "bb3f345bfbbd532d9f8a294cbf61833b350334a79e7e238417ed04603c6f2ec4",
+      "bytes": 9087252,
+      "title": null,
+      "visible_text_chars": 283,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/vietnam-sealaw-pdf.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/vietnam-sealaw-pdf.raw",
+      "text_sha256": "ddda081910d9deba6ae56415ee70d7491f084b8e759a7860d2296c2672c85439",
+      "pdf_pages": 21
+    },
+    {
+      "id": "undp-technical-pdf",
+      "requested_url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:25:12.501435+00:00",
+      "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection or OCR",
+      "status": 200,
+      "final_url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+      "content_type": "application/pdf",
+      "sha256": "2a6bb5d222eab4fd9cf4ff6063b351dcd222122c775e3150f515695758a01116",
+      "bytes": 393826,
+      "title": null,
+      "visible_text_chars": 53644,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/undp-technical-pdf.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/undp-technical-pdf.raw",
+      "text_sha256": "6f77e206a31c9916b7de7219027ffed0d4be1171185b0ba14a59fc137b49ea9f",
+      "pdf_pages": 16
+    },
+    {
+      "id": "imf-gdp-basics",
+      "requested_url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP",
+      "attached_source_ids": [
+        "g7-gdp-basics"
+      ],
+      "retrieved_utc": "2026-12-09T11:25:12.502202+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "6d3da1f6a3c0bc144cd74d3cebb7abc0746814258cbb01044b55db30a149b654",
+      "bytes": 10714,
+      "title": "Gross Domestic Product: An Economy’s All",
+      "visible_text_chars": 4863,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/imf-gdp-basics.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/imf-gdp-basics.raw",
+      "text_sha256": "f3eaf98ce14ac82c74d1a334f388f44b18746fb239592133b945ef4e78a337fa"
+    },
+    {
+      "id": "worldbank-growth",
+      "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.KD.ZG",
+      "attached_source_ids": [
+        "g7-gdp-growth"
+      ],
+      "retrieved_utc": "2026-12-09T11:25:12.503373+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.KD.ZG",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "464bdf92af195bd7ebd1ea3995d240a7b611e7ebcf4e1f5717745b8d2114b5e5",
+      "bytes": 72522,
+      "title": "Glossary | DataBank",
+      "visible_text_chars": 8523,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-growth.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-growth.raw",
+      "text_sha256": "b2b1f7d234b5d9bafb32c3063a5c606d3b43bd733b4d0f819350c5519a2f63de"
+    },
+    {
+      "id": "worldbank-ppp",
+      "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/PA.NUS.PPP",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:25:12.507003+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/PA.NUS.PPP",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "718182bb843e4acad5c8b57342af34746a6056de0f1b53cadfd9aa83e70b5625",
+      "bytes": 70102,
+      "title": "Glossary | DataBank",
+      "visible_text_chars": 7836,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-ppp.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/worldbank-ppp.raw",
+      "text_sha256": "5e9bde38f549f0004cf2da2165a873a7c57bfdf18b3054ef1179581b1e681e1e"
+    },
+    {
+      "id": "usgs-watercycle",
+      "requested_url": "https://pubs.usgs.gov/publication/gip235",
+      "attached_source_ids": [
+        "g10-water"
+      ],
+      "retrieved_utc": "2026-12-09T11:25:12.512485+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "sgk6-olm",
+      "requested_url": "https://sgk.olm.vn/thu-vien-so/doc-sach/shs-lich-su-va-dia-li-6.4494839568",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:25:12.513100+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "cbd-definitions",
+      "requested_url": "https://www.cbd.int/convention/articles?a=cbd-02",
+      "attached_source_ids": [
+        "g8-cbd-terms-u27"
+      ],
+      "retrieved_utc": "2026-12-09T11:26:23.319144+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.cbd.int/convention/articles?a=cbd-02",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e80827484b4a1e6fcd1f98adba103e12824a62407664bfbafadc053082060732",
+      "bytes": 58462,
+      "title": "Convention Text",
+      "visible_text_chars": 5782,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/cbd-definitions.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/cbd-definitions.raw",
+      "text_sha256": "892a011ce2e940c652238bb8c4352cc38299221eb3ddc77a35e78a9c8dc196d3"
+    },
+    {
+      "id": "nso-grdp",
+      "requested_url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/htcttkqg-tong-san-pham-tren-dia-ban-grdp/",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:26:23.319818+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "nso-grdp-alt",
+      "requested_url": "https://www.nso.gov.vn/du-lieu-dac-ta/2019/12/tong-san-pham-tren-dia-ban-grdp/",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:26:23.321354+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "nso-grdp-search",
+      "requested_url": "https://www.nso.gov.vn/wp-json/wp/v2/search?search=GRDP&per_page=10",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:26:23.321888+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.nso.gov.vn/wp-json/wp/v2/search?search=GRDP&per_page=10",
+      "content_type": "application/json; charset=UTF-8",
+      "sha256": "5368894dbd2c46d38ce36ed4f0595ee7eb692b24bef8b69815d935189085b07c",
+      "bytes": 6875,
+      "title": "",
+      "visible_text_chars": 6875,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/nso-grdp-search.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/nso-grdp-search.raw",
+      "text_sha256": "5368894dbd2c46d38ce36ed4f0595ee7eb692b24bef8b69815d935189085b07c"
+    },
+    {
+      "id": "nso-grdp-definition",
+      "requested_url": "https://www.nso.gov.vn/default/2025/11/hieu-hon-ve-gdp-grdp/",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:26:53.233390+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "URLError(OSError('Tunnel connection failed: 403 Forbidden'))",
+      "status": null
+    },
+    {
+      "id": "nso-grdp-definition-api",
+      "requested_url": "https://www.nso.gov.vn/wp-json/wp/v2/posts/59135",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:27:30.211851+00:00",
+      "retrieval_scope": "HTTP GET NSO public WordPress API for post 59135; JSON content.rendered parsed as text; article permalink request failed at tunnel; no browser",
+      "status": 200,
+      "final_url": "https://www.nso.gov.vn/wp-json/wp/v2/posts/59135",
+      "content_type": "application/json; charset=UTF-8",
+      "sha256": "cc53cba4fe19774e7ba95b04b37c42c792f6620b97e76ac1b2cbab48e3f93f1d",
+      "bytes": 43303,
+      "title": "Hiểu hơn về GDP, GRDP",
+      "visible_text_chars": 14620,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/nso-grdp-definition-api.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/nso-grdp-definition-api.raw",
+      "text_sha256": "ffffe876fefd40ba03d958c61066b6b6c0b3b82695ca97b34287f9b34d5bf5da"
+    },
+    {
+      "id": "usgs-reserves-pdf",
+      "requested_url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-appendixes.pdf",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:28:51.734412+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "fed-demand-5",
+      "requested_url": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-5-demand",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:28:51.735078+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "fed-demand-7",
+      "requested_url": "https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-7-demand",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:28:51.735566+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "fed-demand",
+      "requested_url": "https://www.stlouisfed.org/education/economic-lowdown-video-series/episode-2-demand",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:28:51.736097+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/demand-video",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "21accf4853ddd793c785baffa888105a3c0cfdcd7fca1b504bb557cef53904c6",
+      "bytes": 90600,
+      "title": "Demand | Video Assignment | Federal Reserve Education",
+      "visible_text_chars": 9723,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/fed-demand.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/fed-demand.raw",
+      "text_sha256": "cbc42d676b63e0da690f97de20c090d185faa0530d52ad261ba5c92eedc7ea72"
+    },
+    {
+      "id": "usgs-reserves2024-pdf",
+      "requested_url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-appendixes.pdf",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:29:25.607012+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "usgs-reserves2023-pdf",
+      "requested_url": "https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-appendixes.pdf",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:29:25.608022+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "usgs-reserves-page",
+      "requested_url": "https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:29:25.608687+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 405: 'Method Not Allowed'>",
+      "status": 405
+    },
+    {
+      "id": "usgs-mcs2025-full",
+      "requested_url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:29:56.048978+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "usgs-mcs2022-pdf",
+      "requested_url": "https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-appendixes.pdf",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:29:56.050959+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 403: 'Forbidden'>",
+      "status": 403
+    },
+    {
+      "id": "bgs-reserves",
+      "requested_url": "https://www2.bgs.ac.uk/mineralsuk/statistics/availability.html",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:29:56.059059+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "bgs-where",
+      "requested_url": "https://www2.bgs.ac.uk/mineralsuk/mineralsYou/whereDo.html",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:29:56.059787+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "ga-classification",
+      "requested_url": "https://www.ga.gov.au/scientific-topics/minerals/mineral-resources-and-advice/aimr/resource-classification",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:30:17.690263+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "jorc2012-pdf",
+      "requested_url": "https://www.jorc.org/docs/JORC_code_2012.pdf",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:30:17.691342+00:00",
+      "retrieval_scope": "HTTP GET PDF; raw bytes saved; pypdf text extracted page by page; no visual inspection",
+      "status": 200,
+      "final_url": "https://www.jorc.org/docs/JORC_code_2012.pdf",
+      "content_type": "application/pdf",
+      "sha256": "48b4a257b4f997f1b9db1b493d5a7f7b2f08decd547b85e03761a6618b1187d6",
+      "bytes": 1548341,
+      "title": "Australasian Code for Reporting of Exploration Results, Mineral Resources and Ore Reserves",
+      "visible_text_chars": 142155,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/jorc2012-pdf.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/jorc2012-pdf.raw",
+      "text_sha256": "2d107aea7a2e0f463a004bde1ab485418995fa30bfe16226d4d5703fb6e1da96",
+      "pdf_pages": 44
+    },
+    {
+      "id": "bgs-availability",
+      "requested_url": "https://www.bgs.ac.uk/mineralsuk/statistics/mineral-resource-availability/",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:30:17.692461+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "error": "<HTTPError 404: 'Not Found'>",
+      "status": 404
+    },
+    {
+      "id": "fed-supply",
+      "requested_url": "https://www.stlouisfed.org/education/economic-lowdown-video-series/episode-1-supply",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:31:03.472142+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/supply-video",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "19bd0e8e33eed0886b9e4aed61f2a37486c7faec0710d0c81da8e42dbfa4b26e",
+      "bytes": 88134,
+      "title": "Supply | Video Assignment | Federal Reserve Education",
+      "visible_text_chars": 7506,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/fed-supply.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/fed-supply.raw",
+      "text_sha256": "370af985c0c5dbcebe7f9865a8c5c3e9d8230bdfcfb6e0ee32b9563e9fce1b71"
+    },
+    {
+      "id": "eia-proved-reserves",
+      "requested_url": "https://www.eia.gov/tools/glossary/index.php?id=Proved%20reserves",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:31:03.472882+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.eia.gov/tools/glossary/index.php?id=Proved%20reserves",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "7bd64a0dde77a762e54be2f7e3c4f9549fc7e7f4ed4cf1d2d66e6fadd93f168f",
+      "bytes": 46656,
+      "title": "Glossary - U.S. Energy Information Administration (EIA)",
+      "visible_text_chars": 4348,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/eia-proved-reserves.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/eia-proved-reserves.raw",
+      "text_sha256": "9645c3a02200b52783f8aee9b57c1464e43d1198c1def9bf4a462c48c33705b3"
+    },
+    {
+      "id": "eia-reserves-report",
+      "requested_url": "https://www.eia.gov/naturalgas/crudeoilreserves/",
+      "attached_source_ids": [],
+      "retrieved_utc": "2026-12-09T11:31:03.473448+00:00",
+      "retrieval_scope": "HTTP GET; raw response saved; HTML text nodes parsed excluding script/style/noscript; no rendered-visibility check, browser, JavaScript execution, or linked-page traversal",
+      "status": 200,
+      "final_url": "https://www.eia.gov/naturalgas/crudeoilreserves/",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "51f46a46c0ff7f3f53cb3b6e440a06169bd0891bd971ed8dfbf7b6c81c9f62fc",
+      "bytes": 67218,
+      "title": "Proved Reserves of Crude Oil and Natural Gas in the United States, Year-End 2024U.S. Energy Information Administration - EIA - Independent Statistics and AnalysisU.S. Energy Information Administration (EIA)",
+      "visible_text_chars": 9932,
+      "text_file": "/workspace/work/theory-review-20261209/source-audit/cache/eia-reserves-report.txt",
+      "raw_file": "/workspace/work/theory-review-20261209/source-audit/cache/eia-reserves-report.raw",
+      "text_sha256": "adc08093594d79d93bb8f581a45016fb82d4cdcd66689fa18523d742884ffe01"
+    }
+  ],
+  "limitations": [
+    "Grade6 HanhTrangSo HTTP200 contains only a 15-character HTML text shell; no lesson pages verified there. No loigiaihay content used.",
+    "OLM grade10 and12 returned actual book text in HTTP HTML; only identified short excerpts in this report were checked. No whole-book verification, image-page inspection, pagination guarantee or editorial approval inferred.",
+    "UNCLOS part2/5/6 HTML returned403; successful UN legal-library PDF supports Articles2,3,56–58,76–78. Extracted PDF includes OCR/typesetting artifacts; short excerpts retain extracted wording.",
+    "Vietnam Sea Law PDF downloaded200 but extracted only283 text characters across21 pages; substantive law text not read and not relied upon.",
+    "USGS WaterScienceSchool request405 and publication403; USGS MCS2022–25 PDFs403. Not labelled read or verified. JORC used only for solid minerals; EIA definitions, if available, limited to oil/gas proved reserves.",
+    "NSO GRDP article permalink failed at network tunnel403; official public API post59135 returned200 with article content read. Search results alone were not treated as evidence.",
+    "No administrative boundaries, post2025 reorganisations, political claims, real-time ranks/statistics, full SGK alignment or teacher acceptance were audited."
+  ],
+  "cache_policy": "Raw pages/PDFs and complete extracted SGK texts remain only in this outside-Git cache. A Git evidence copy should include this metadata/short excerpts and summary only, never cache/."
+}

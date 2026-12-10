@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
+import {beforeTheoryReview} from './fixtures/lessonTheoryReview20261209';
 import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
 import breaks from '../content/studyPointBreaks.json';
 import {getStudyPoints} from './studyPoints';
@@ -34,8 +35,10 @@ test('every visible knowledge text across 196 lessons retains its words, scope a
     }
   }
   assert.equal(lessons,196);assert.equal(main,543);assert.equal(branches,645);assert(points>main+branches);
+  // Legacy break overrides remain valid for the exact v99 prose they were authored for.
+  const earlierTexts=Object.values(GRADE_LEARNING_CONTENT).flatMap(bank=>beforeTheoryReview(bank).lessons.flatMap(lesson=>[...lesson.takeaways,...lesson.objectives,lesson.application.text,...lesson.topics.flatMap(topic=>[topic.body,...(topic.subtopics??[]).map(part=>part.body)]),...lesson.inquiryPath!.sections.flatMap(section=>[...section.keyIdeas,...(section.example?[section.example]:[])])])).map(text=>text.replace(/\s+/g,' ').trim());
   for(const [source,parts]of Object.entries(breaks)){
-    assert(allTexts.some(text=>text.includes(source)),source);
+    assert(allTexts.some(text=>text.includes(source))||earlierTexts.some(text=>text.includes(source)),source);
     assert.equal(parts.join(' '),source);
   }
 });

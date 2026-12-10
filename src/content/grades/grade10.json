@@ -512,6 +512,38 @@
       "url": "https://sdgs.un.org/goals",
       "kind": "official_standard",
       "note": "Đã đọc mụcHistory và danh sách 17 mục tiêu ngày 17/11/2026; Chươngtrình 2030 thôngqua 2015 là mục tiêu và lộ trình, không phải xácnhận đã hoànthành."
+    },
+    {
+      "id": "g10-theory-fed-supply-20261209",
+      "title": "Supply: định nghĩa cung",
+      "publisher": "Federal Reserve Education",
+      "url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/supply-video",
+      "kind": "official_standard",
+      "note": "Đối chiếu transcript ngày 09/12/2026: lượng hàng người sản xuất sẵn sàng và có khả năng bán ở các mức giá trong một thời kì. Không dùng số liệu hoặc ví dụ làm dữ liệu thực tế."
+    },
+    {
+      "id": "g10-theory-fed-demand-20261209",
+      "title": "Demand: định nghĩa cầu",
+      "publisher": "Federal Reserve Education",
+      "url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/demand-video",
+      "kind": "official_standard",
+      "note": "Đối chiếu transcript ngày 09/12/2026: sẵn sàng và có khả năng mua, các mức giá và thời kì; không đồng nhất cầu với mọi mong muốn."
+    },
+    {
+      "id": "g10-theory-jorc-reserves-20261209",
+      "title": "JORC Code 2012, điều 29: Ore Reserves",
+      "publisher": "Joint Ore Reserves Committee",
+      "url": "https://www.jorc.org/docs/JORC_code_2012.pdf",
+      "kind": "official_standard",
+      "note": "Đã đọc điều 29 ngày 09/12/2026: phần tài nguyên khoáng sản rắn có thể khai thác kinh tế theo đánh giá tại thời điểm báo cáo. Có than; không áp hệ phân loại JORC cho dầu khí."
+    },
+    {
+      "id": "g10-theory-eia-reserves-20261209",
+      "title": "About reserves: trữ lượng dầu thô và khí tự nhiên",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/naturalgas/crudeoilreserves/",
+      "kind": "official_standard",
+      "note": "Đã đọc About reserves ngày 09/12/2026: khả năng thu hồi theo các điều kiện kinh tế và vận hành hiện có. Chỉ dùng khái niệm dầu khí, không cập nhật các trị số lịch sử trong SGK."
     }
   ],
   "lessons": [
@@ -1392,8 +1424,8 @@
         },
         {
           "title": "Đặc điểm của vỏ Trái Đất",
-          "body": "Trái Đất gồm vỏ, manti và nhân; vỏ là lớp rắn ngoài cùng.\n\nTheo khái quát của bài, vỏ Trái Đất dày khoảng 5–70 km; bề dày này thay đổi giữa các nơi.\n\nVỏ lục địa nhìn chung dày, giàu thành phần kiểu granit; vỏ đại dương mỏng hơn, chủ yếu có thành phần kiểu badan.\n\nMặt Mô-hô là ranh giới giữa vỏ và manti; thạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti.",
-          "summary": "Trái Đất gồm vỏ, manti và nhân; vỏ là lớp rắn ngoài cùng.\n\nTheo khái quát của bài, vỏ Trái Đất dày khoảng 5–70 km; bề dày này thay đổi giữa các nơi.\n\nVỏ lục địa nhìn chung dày, giàu thành phần kiểu granit; vỏ đại dương mỏng hơn, chủ yếu có thành phần kiểu badan.\n\nMặt Mô-hô là ranh giới giữa vỏ và manti; thạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti.",
+          "body": "Trái Đất gồm vỏ, manti và nhân; vỏ là lớp rắn ngoài cùng.\n\nTheo khái quát của bài, vỏ Trái Đất dày khoảng 5–70 km; bề dày này thay đổi giữa các nơi.\n\nVỏ lục địa nhìn chung dày, giàu thành phần kiểu granit; vỏ đại dương mỏng hơn, chủ yếu có thành phần kiểu badan.\n\nMặt Mô-hô là ranh giới giữa vỏ và manti.\n\nThạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti.",
+          "summary": "Trái Đất gồm vỏ, manti và nhân; vỏ là lớp rắn ngoài cùng.\n\nTheo khái quát của bài, vỏ Trái Đất dày khoảng 5–70 km; bề dày này thay đổi giữa các nơi.\n\nVỏ lục địa nhìn chung dày, giàu thành phần kiểu granit; vỏ đại dương mỏng hơn, chủ yếu có thành phần kiểu badan.\n\nMặt Mô-hô là ranh giới giữa vỏ và manti.\n\nThạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti.",
           "sourceIds": [
             "g10-sgk-u38",
             "g10-earth"
@@ -1412,7 +1444,8 @@
               "title": "Thành phần và ranh giới",
               "points": [
                 "Vỏ lục địa nhìn chung dày, giàu thành phần kiểu granit; vỏ đại dương mỏng hơn, chủ yếu có thành phần kiểu badan.",
-                "Mặt Mô-hô là ranh giới giữa vỏ và manti; thạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti."
+                "Mặt Mô-hô là ranh giới giữa vỏ và manti.",
+                "Thạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti."
               ]
             }
           ]
@@ -1503,7 +1536,7 @@
               "Khi hành tinh nóng lên, vật chất nặng có xu hướng xuống sâu, còn vật chất nhẹ hơn ở ngoài, hình thành cấu trúc nhiều lớp.",
               "Các giả thuyết lịch sử về sự hình thành Trái Đất được xây dựng trên những bằng chứng có mức độ khác nhau."
             ],
-            "example": "Ví dụ: khi đối chiếu giả thuyết khí bụi trong SGK với NASA, em giữ ý về quá trình bồi tụ và ghi rõ giả thuyết nào được sách giới thiệu."
+            "example": "Ví dụ về bồi tụ: vật chất quanh Mặt Trời hút nhau và va chạm, tích góp thành các khối ngày càng lớn, dần hình thành hành tinh."
           },
           {
             "sectionId": "geo10-b04-sgk-2",
@@ -1533,7 +1566,8 @@
               "Trái Đất gồm vỏ, manti và nhân; vỏ là lớp rắn ngoài cùng.",
               "Theo khái quát của bài, vỏ Trái Đất dày khoảng 5–70 km; bề dày này thay đổi giữa các nơi.",
               "Vỏ lục địa nhìn chung dày, giàu thành phần kiểu granit; vỏ đại dương mỏng hơn, chủ yếu có thành phần kiểu badan.",
-              "Mặt Mô-hô là ranh giới giữa vỏ và manti; thạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti."
+              "Mặt Mô-hô là ranh giới giữa vỏ và manti.",
+              "Thạch quyển gồm vỏ cùng phần trên cùng rắn cứng của manti."
             ]
           },
           {
@@ -2305,8 +2339,8 @@
             },
             {
               "title": "b) Tác động",
-              "body": "Vận động thẳng đứng làm vùng đất rộng lớn nâng lên hoặc hạ xuống, thay đổi tương quan giữa đất liền và biển.\n\nKhi mực biển không đổi, đất nâng làm biển thoái tương đối, còn đất hạ làm biển tiến tương đối; biến đổi mực nước biển cũng ảnh hưởng hai hiện tượng này.\n\nVận động nằm ngang gây nén ép hoặc kéo giãn, làm các lớp đá biến dạng.\n\nUốn nếp làm lớp đá cong; đứt gãy làm đá vỡ và dịch chuyển, có thể tạo địa luỹ là khối nâng và địa hào là khối hạ tương đối.",
-              "summary": "Vận động thẳng đứng làm vùng đất rộng lớn nâng lên hoặc hạ xuống, thay đổi tương quan giữa đất liền và biển.\n\nKhi mực biển không đổi, đất nâng làm biển thoái tương đối, còn đất hạ làm biển tiến tương đối; biến đổi mực nước biển cũng ảnh hưởng hai hiện tượng này.\n\nVận động nằm ngang gây nén ép hoặc kéo giãn, làm các lớp đá biến dạng.\n\nUốn nếp làm lớp đá cong; đứt gãy làm đá vỡ và dịch chuyển, có thể tạo địa luỹ là khối nâng và địa hào là khối hạ tương đối.",
+              "body": "Vận động thẳng đứng làm vùng đất rộng lớn nâng lên hoặc hạ xuống, thay đổi tương quan giữa đất liền và biển.\n\nKhi mực biển không đổi, đất nâng làm biển thoái tương đối, còn đất hạ làm biển tiến tương đối; biến đổi mực nước biển cũng ảnh hưởng hai hiện tượng này.\n\nVận động nằm ngang gây nén ép hoặc kéo giãn, làm các lớp đá biến dạng.\n\nUốn nếp làm các lớp đá bị cong nhưng vẫn giữ tính liên tục.\n\nĐứt gãy làm đá vỡ và dịch chuyển, có thể tạo địa luỹ là khối nâng và địa hào là khối hạ tương đối.",
+              "summary": "Vận động thẳng đứng làm vùng đất rộng lớn nâng lên hoặc hạ xuống, thay đổi tương quan giữa đất liền và biển.\n\nKhi mực biển không đổi, đất nâng làm biển thoái tương đối, còn đất hạ làm biển tiến tương đối; biến đổi mực nước biển cũng ảnh hưởng hai hiện tượng này.\n\nVận động nằm ngang gây nén ép hoặc kéo giãn, làm các lớp đá biến dạng.\n\nUốn nếp làm các lớp đá bị cong nhưng vẫn giữ tính liên tục.\n\nĐứt gãy làm đá vỡ và dịch chuyển, có thể tạo địa luỹ là khối nâng và địa hào là khối hạ tương đối.",
               "sourceIds": [
                 "g10-sgk-u39"
               ],
@@ -2322,7 +2356,8 @@
                   "title": "Vận động nằm ngang",
                   "points": [
                     "Vận động nằm ngang gây nén ép hoặc kéo giãn, làm các lớp đá biến dạng.",
-                    "Uốn nếp làm lớp đá cong; đứt gãy làm đá vỡ và dịch chuyển, có thể tạo địa luỹ là khối nâng và địa hào là khối hạ tương đối."
+                    "Uốn nếp làm các lớp đá bị cong nhưng vẫn giữ tính liên tục.",
+                    "Đứt gãy làm đá vỡ và dịch chuyển, có thể tạo địa luỹ là khối nâng và địa hào là khối hạ tương đối."
                   ]
                 }
               ]
@@ -2350,24 +2385,33 @@
             },
             {
               "title": "b) Tác động",
-              "body": "Phong hoá là quá trình phá huỷ và biến đổi đá tại chỗ bằng tác động vật lí, hoá học hoặc sinh học.\n\nBóc mòn lấy vật liệu khỏi vị trí ban đầu, gồm xâm thực do nước, thổi mòn do gió và mài mòn.\n\nVận chuyển đưa vật liệu từ nơi này sang nơi khác; bồi tụ tích luỹ vật liệu, thường khi khả năng vận chuyển giảm.\n\nCác quá trình ngoại lực liên hệ chặt chẽ; trong cùng một hệ thống, vật liệu có thể bị xói mòn ở nơi này rồi bồi tụ ở nơi khác.",
-              "summary": "Phong hoá là quá trình phá huỷ và biến đổi đá tại chỗ bằng tác động vật lí, hoá học hoặc sinh học.\n\nBóc mòn lấy vật liệu khỏi vị trí ban đầu, gồm xâm thực do nước, thổi mòn do gió và mài mòn.\n\nVận chuyển đưa vật liệu từ nơi này sang nơi khác; bồi tụ tích luỹ vật liệu, thường khi khả năng vận chuyển giảm.\n\nCác quá trình ngoại lực liên hệ chặt chẽ; trong cùng một hệ thống, vật liệu có thể bị xói mòn ở nơi này rồi bồi tụ ở nơi khác.",
+              "body": "Phong hoá là quá trình phá huỷ và biến đổi đá tại chỗ bằng tác động vật lí, hoá học hoặc sinh học.\n\nPhong hoá vật lí làm thay đổi kích thước đá nhưng không đổi thành phần hoá học; nhiệt độ thay đổi hoặc nước đóng băng có thể gây ra quá trình này.\n\nPhong hoá hoá học làm biến đổi thành phần và tính chất hoá học của đá, khoáng vật dưới tác động của nước và các chất khí hoà tan.\n\nPhong hoá sinh học làm thay đổi kích thước và thành phần hoá học của đá dưới tác động của sinh vật.\n\nBóc mòn lấy vật liệu khỏi vị trí ban đầu, gồm xâm thực do nước, thổi mòn do gió và mài mòn.\n\nVận chuyển đưa vật liệu từ nơi này sang nơi khác.\n\nBồi tụ là sự tích luỹ vật liệu, thường xảy ra khi khả năng vận chuyển giảm.\n\nCác quá trình ngoại lực liên hệ chặt chẽ; trong cùng một hệ thống, vật liệu có thể bị xói mòn ở nơi này rồi bồi tụ ở nơi khác.",
+              "summary": "Phong hoá là quá trình phá huỷ và biến đổi đá tại chỗ bằng tác động vật lí, hoá học hoặc sinh học.\n\nPhong hoá vật lí làm thay đổi kích thước đá nhưng không đổi thành phần hoá học; nhiệt độ thay đổi hoặc nước đóng băng có thể gây ra quá trình này.\n\nPhong hoá hoá học làm biến đổi thành phần và tính chất hoá học của đá, khoáng vật dưới tác động của nước và các chất khí hoà tan.\n\nPhong hoá sinh học làm thay đổi kích thước và thành phần hoá học của đá dưới tác động của sinh vật.\n\nBóc mòn lấy vật liệu khỏi vị trí ban đầu, gồm xâm thực do nước, thổi mòn do gió và mài mòn.\n\nVận chuyển đưa vật liệu từ nơi này sang nơi khác.\n\nBồi tụ là sự tích luỹ vật liệu, thường xảy ra khi khả năng vận chuyển giảm.\n\nCác quá trình ngoại lực liên hệ chặt chẽ; trong cùng một hệ thống, vật liệu có thể bị xói mòn ở nơi này rồi bồi tụ ở nơi khác.",
               "sourceIds": [
                 "g10-sgk-u39",
                 "g10-erosion"
               ],
               "readingGroups": [
                 {
-                  "title": "Đá bị phá huỷ",
+                  "title": "Phong hoá tại chỗ",
                   "points": [
                     "Phong hoá là quá trình phá huỷ và biến đổi đá tại chỗ bằng tác động vật lí, hoá học hoặc sinh học.",
+                    "Phong hoá vật lí làm thay đổi kích thước đá nhưng không đổi thành phần hoá học; nhiệt độ thay đổi hoặc nước đóng băng có thể gây ra quá trình này.",
+                    "Phong hoá hoá học làm biến đổi thành phần và tính chất hoá học của đá, khoáng vật dưới tác động của nước và các chất khí hoà tan.",
+                    "Phong hoá sinh học làm thay đổi kích thước và thành phần hoá học của đá dưới tác động của sinh vật."
+                  ]
+                },
+                {
+                  "title": "Bóc mòn vật liệu",
+                  "points": [
                     "Bóc mòn lấy vật liệu khỏi vị trí ban đầu, gồm xâm thực do nước, thổi mòn do gió và mài mòn."
                   ]
                 },
                 {
-                  "title": "Vật liệu được di chuyển",
+                  "title": "Vận chuyển, bồi tụ và mối liên hệ",
                   "points": [
-                    "Vận chuyển đưa vật liệu từ nơi này sang nơi khác; bồi tụ tích luỹ vật liệu, thường khi khả năng vận chuyển giảm.",
+                    "Vận chuyển đưa vật liệu từ nơi này sang nơi khác.",
+                    "Bồi tụ là sự tích luỹ vật liệu, thường xảy ra khi khả năng vận chuyển giảm.",
                     "Các quá trình ngoại lực liên hệ chặt chẽ; trong cùng một hệ thống, vật liệu có thể bị xói mòn ở nơi này rồi bồi tụ ở nơi khác."
                   ]
                 }
@@ -2840,8 +2884,8 @@
       "topics": [
         {
           "title": "Khái niệm khí quyển",
-          "body": "Khí quyển là lớp không khí bao quanh Trái Đất.\n\nKhông khí khô có khoảng 78,1% ni-tơ và 20,9% ô-xy; hàm lượng hơi nước biến đổi theo nơi và thời gian.\n\nTừ dưới lên, khí quyển gồm tầng đối lưu, bình lưu, tầng giữa, tầng nhiệt và tầng khuếch tán.\n\nPhần lớn hiện tượng thời tiết gần mặt đất xảy ra ở tầng đối lưu.\n\nKhối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất; frông là mặt tiếp xúc giữa các khối khí khác biệt.",
-          "summary": "Khí quyển là lớp không khí bao quanh Trái Đất.\n\nKhông khí khô có khoảng 78,1% ni-tơ và 20,9% ô-xy; hàm lượng hơi nước biến đổi theo nơi và thời gian.\n\nTừ dưới lên, khí quyển gồm tầng đối lưu, bình lưu, tầng giữa, tầng nhiệt và tầng khuếch tán.\n\nPhần lớn hiện tượng thời tiết gần mặt đất xảy ra ở tầng đối lưu.\n\nKhối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất; frông là mặt tiếp xúc giữa các khối khí khác biệt.",
+          "body": "Khí quyển là lớp không khí bao quanh Trái Đất.\n\nKhông khí khô có khoảng 78,1% ni-tơ và 20,9% ô-xy; hàm lượng hơi nước biến đổi theo nơi và thời gian.\n\nTừ dưới lên, khí quyển gồm tầng đối lưu, bình lưu, tầng giữa, tầng nhiệt và tầng khuếch tán.\n\nPhần lớn hiện tượng thời tiết gần mặt đất xảy ra ở tầng đối lưu.\n\nKhối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất.\n\nFrông là mặt tiếp xúc giữa các khối khí khác biệt.",
+          "summary": "Khí quyển là lớp không khí bao quanh Trái Đất.\n\nKhông khí khô có khoảng 78,1% ni-tơ và 20,9% ô-xy; hàm lượng hơi nước biến đổi theo nơi và thời gian.\n\nTừ dưới lên, khí quyển gồm tầng đối lưu, bình lưu, tầng giữa, tầng nhiệt và tầng khuếch tán.\n\nPhần lớn hiện tượng thời tiết gần mặt đất xảy ra ở tầng đối lưu.\n\nKhối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất.\n\nFrông là mặt tiếp xúc giữa các khối khí khác biệt.",
           "sourceIds": [
             "g10-sgk-u40",
             "g10-weather"
@@ -2857,11 +2901,17 @@
               ]
             },
             {
-              "title": "Cấu trúc và thời tiết",
+              "title": "Các tầng khí quyển và thời tiết",
               "points": [
                 "Từ dưới lên, khí quyển gồm tầng đối lưu, bình lưu, tầng giữa, tầng nhiệt và tầng khuếch tán.",
-                "Phần lớn hiện tượng thời tiết gần mặt đất xảy ra ở tầng đối lưu.",
-                "Khối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất; frông là mặt tiếp xúc giữa các khối khí khác biệt."
+                "Phần lớn hiện tượng thời tiết gần mặt đất xảy ra ở tầng đối lưu."
+              ]
+            },
+            {
+              "title": "Khối khí và frông",
+              "points": [
+                "Khối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất.",
+                "Frông là mặt tiếp xúc giữa các khối khí khác biệt."
               ]
             }
           ]
@@ -2972,14 +3022,14 @@
             },
             {
               "title": "b) Gió",
-              "body": "Gió là chuyển động của không khí do chênh lệch khí áp; hướng gió còn chịu ảnh hưởng của sự tự quay Trái Đất.\n\nTín phong thổi từ áp cao chí tuyến về áp thấp xích đạo, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió Tây ôn đới thổi từ áp cao chí tuyến về áp thấp ôn đới, có hướng tây nam ở bán cầu Bắc và tây bắc ở bán cầu Nam.\n\nGió Đông cực thổi từ áp cao cực về áp thấp ôn đới, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió mùa đổi hướng rõ theo mùa; độ ẩm của gió phụ thuộc đường đi qua biển, đất liền và địa hình.\n\nGió biển thường thổi vào đất liền ban ngày, còn gió đất thường thổi ra biển ban đêm vì đất nóng lên và nguội đi nhanh hơn nước.\n\nGió phơn là gió khô, nóng ở sườn khuất gió; không khí vượt núi lên cao lạnh đi, có thể gây mưa, rồi hạ xuống, bị nén và nóng lên, giảm độ ẩm tương đối.",
-              "summary": "Gió là chuyển động của không khí do chênh lệch khí áp; hướng gió còn chịu ảnh hưởng của sự tự quay Trái Đất.\n\nTín phong thổi từ áp cao chí tuyến về áp thấp xích đạo, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió Tây ôn đới thổi từ áp cao chí tuyến về áp thấp ôn đới, có hướng tây nam ở bán cầu Bắc và tây bắc ở bán cầu Nam.\n\nGió Đông cực thổi từ áp cao cực về áp thấp ôn đới, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió mùa đổi hướng rõ theo mùa; độ ẩm của gió phụ thuộc đường đi qua biển, đất liền và địa hình.\n\nGió biển thường thổi vào đất liền ban ngày, còn gió đất thường thổi ra biển ban đêm vì đất nóng lên và nguội đi nhanh hơn nước.\n\nGió phơn là gió khô, nóng ở sườn khuất gió; không khí vượt núi lên cao lạnh đi, có thể gây mưa, rồi hạ xuống, bị nén và nóng lên, giảm độ ẩm tương đối.",
+              "body": "Gió là chuyển động của không khí do chênh lệch khí áp; hướng gió còn chịu ảnh hưởng của sự tự quay Trái Đất.\n\nTín phong thổi từ áp cao chí tuyến về áp thấp xích đạo, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió Tây ôn đới thổi từ áp cao chí tuyến về áp thấp ôn đới, có hướng tây nam ở bán cầu Bắc và tây bắc ở bán cầu Nam.\n\nGió Đông cực thổi từ áp cao cực về áp thấp ôn đới, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió mùa đổi hướng rõ theo mùa; độ ẩm của gió phụ thuộc đường đi qua biển, đất liền và địa hình.\n\nGió biển thường thổi vào đất liền ban ngày, còn gió đất thường thổi ra biển ban đêm vì đất nóng lên và nguội đi nhanh hơn nước.\n\nGió phơn là gió khô, nóng ở sườn khuất gió.\n\nKhông khí vượt núi lên cao lạnh đi, có thể gây mưa; khi hạ xuống sườn khuất gió, nó bị nén, nóng lên và giảm độ ẩm tương đối.",
+              "summary": "Gió là chuyển động của không khí do chênh lệch khí áp; hướng gió còn chịu ảnh hưởng của sự tự quay Trái Đất.\n\nTín phong thổi từ áp cao chí tuyến về áp thấp xích đạo, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió Tây ôn đới thổi từ áp cao chí tuyến về áp thấp ôn đới, có hướng tây nam ở bán cầu Bắc và tây bắc ở bán cầu Nam.\n\nGió Đông cực thổi từ áp cao cực về áp thấp ôn đới, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.\n\nGió mùa đổi hướng rõ theo mùa; độ ẩm của gió phụ thuộc đường đi qua biển, đất liền và địa hình.\n\nGió biển thường thổi vào đất liền ban ngày, còn gió đất thường thổi ra biển ban đêm vì đất nóng lên và nguội đi nhanh hơn nước.\n\nGió phơn là gió khô, nóng ở sườn khuất gió.\n\nKhông khí vượt núi lên cao lạnh đi, có thể gây mưa; khi hạ xuống sườn khuất gió, nó bị nén, nóng lên và giảm độ ẩm tương đối.",
               "sourceIds": [
                 "g10-sgk-u40"
               ],
               "readingGroups": [
                 {
-                  "title": "Gió thổi thường xuyên",
+                  "title": "Gió và các loại gió thường xuyên",
                   "points": [
                     "Gió là chuyển động của không khí do chênh lệch khí áp; hướng gió còn chịu ảnh hưởng của sự tự quay Trái Đất.",
                     "Tín phong thổi từ áp cao chí tuyến về áp thấp xích đạo, có hướng đông bắc ở bán cầu Bắc và đông nam ở bán cầu Nam.",
@@ -2988,11 +3038,17 @@
                   ]
                 },
                 {
-                  "title": "Gió theo mùa và địa phương",
+                  "title": "Gió mùa",
                   "points": [
-                    "Gió mùa đổi hướng rõ theo mùa; độ ẩm của gió phụ thuộc đường đi qua biển, đất liền và địa hình.",
+                    "Gió mùa đổi hướng rõ theo mùa; độ ẩm của gió phụ thuộc đường đi qua biển, đất liền và địa hình."
+                  ]
+                },
+                {
+                  "title": "Gió biển, gió đất và gió phơn",
+                  "points": [
                     "Gió biển thường thổi vào đất liền ban ngày, còn gió đất thường thổi ra biển ban đêm vì đất nóng lên và nguội đi nhanh hơn nước.",
-                    "Gió phơn là gió khô, nóng ở sườn khuất gió; không khí vượt núi lên cao lạnh đi, có thể gây mưa, rồi hạ xuống, bị nén và nóng lên, giảm độ ẩm tương đối."
+                    "Gió phơn là gió khô, nóng ở sườn khuất gió.",
+                    "Không khí vượt núi lên cao lạnh đi, có thể gây mưa; khi hạ xuống sườn khuất gió, nó bị nén, nóng lên và giảm độ ẩm tương đối."
                   ]
                 }
               ]
@@ -3012,17 +3068,18 @@
           "subtopics": [
             {
               "title": "a) Các nhân tố ảnh hưởng đến lượng mưa",
-              "body": "Không khí ẩm đi lên và lạnh đi có thể ngưng tụ hơi nước thành mây; các hạt trong mây cần lớn lên đủ mức để gây mưa.\n\nÁp thấp, frông và dải hội tụ thường thuận lợi cho không khí đi lên khi có đủ ẩm; dải hội tụ là vùng các luồng gió gặp nhau.\n\nGió từ biển có thể cung cấp hơi ẩm; dòng biển nóng hoặc lạnh làm điều kiện hình thành mưa ven bờ khác nhau.\n\nSườn đón gió ẩm thường mưa nhiều hơn sườn khuất gió.\n\nLượng mưa không tăng vô hạn theo độ cao vì nguồn ẩm có thể giảm.",
-              "summary": "Không khí ẩm đi lên và lạnh đi có thể ngưng tụ hơi nước thành mây; các hạt trong mây cần lớn lên đủ mức để gây mưa.\n\nÁp thấp, frông và dải hội tụ thường thuận lợi cho không khí đi lên khi có đủ ẩm; dải hội tụ là vùng các luồng gió gặp nhau.\n\nGió từ biển có thể cung cấp hơi ẩm; dòng biển nóng hoặc lạnh làm điều kiện hình thành mưa ven bờ khác nhau.\n\nSườn đón gió ẩm thường mưa nhiều hơn sườn khuất gió.\n\nLượng mưa không tăng vô hạn theo độ cao vì nguồn ẩm có thể giảm.",
+              "body": "Không khí ẩm đi lên và lạnh đi có thể ngưng tụ hơi nước thành mây; các hạt trong mây cần lớn lên đủ mức để gây mưa.\n\nDải hội tụ là vùng các luồng gió gặp nhau.\n\nKhi có đủ ẩm, áp thấp, frông và dải hội tụ thường tạo điều kiện thuận lợi cho không khí đi lên và hình thành mưa.\n\nGió từ biển có thể cung cấp hơi ẩm; dòng biển nóng hoặc lạnh làm điều kiện hình thành mưa ven bờ khác nhau.\n\nSườn đón gió ẩm thường mưa nhiều hơn sườn khuất gió.\n\nLượng mưa không tăng vô hạn theo độ cao vì nguồn ẩm có thể giảm.",
+              "summary": "Không khí ẩm đi lên và lạnh đi có thể ngưng tụ hơi nước thành mây; các hạt trong mây cần lớn lên đủ mức để gây mưa.\n\nDải hội tụ là vùng các luồng gió gặp nhau.\n\nKhi có đủ ẩm, áp thấp, frông và dải hội tụ thường tạo điều kiện thuận lợi cho không khí đi lên và hình thành mưa.\n\nGió từ biển có thể cung cấp hơi ẩm; dòng biển nóng hoặc lạnh làm điều kiện hình thành mưa ven bờ khác nhau.\n\nSườn đón gió ẩm thường mưa nhiều hơn sườn khuất gió.\n\nLượng mưa không tăng vô hạn theo độ cao vì nguồn ẩm có thể giảm.",
               "sourceIds": [
                 "g10-sgk-u40"
               ],
               "readingGroups": [
                 {
-                  "title": "Điều kiện hình thành mưa",
+                  "title": "Hơi ẩm và chuyển động đi lên",
                   "points": [
                     "Không khí ẩm đi lên và lạnh đi có thể ngưng tụ hơi nước thành mây; các hạt trong mây cần lớn lên đủ mức để gây mưa.",
-                    "Áp thấp, frông và dải hội tụ thường thuận lợi cho không khí đi lên khi có đủ ẩm; dải hội tụ là vùng các luồng gió gặp nhau."
+                    "Dải hội tụ là vùng các luồng gió gặp nhau.",
+                    "Khi có đủ ẩm, áp thấp, frông và dải hội tụ thường tạo điều kiện thuận lợi cho không khí đi lên và hình thành mưa."
                   ]
                 },
                 {
@@ -3130,7 +3187,8 @@
               "Không khí khô có khoảng 78,1% ni-tơ và 20,9% ô-xy; hàm lượng hơi nước biến đổi theo nơi và thời gian.",
               "Từ dưới lên, khí quyển gồm tầng đối lưu, bình lưu, tầng giữa, tầng nhiệt và tầng khuếch tán.",
               "Phần lớn hiện tượng thời tiết gần mặt đất xảy ra ở tầng đối lưu.",
-              "Khối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất; frông là mặt tiếp xúc giữa các khối khí khác biệt."
+              "Khối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất.",
+              "Frông là mặt tiếp xúc giữa các khối khí khác biệt."
             ],
             "example": "Ví dụ giả định: một bảng không tính hơi nước, còn bảng khác tính cả hơi nước. Trước khi so sánh tỉ lệ phần trăm các khí, em cần thống nhất cơ sở tính của hai bảng."
           },
@@ -3659,25 +3717,32 @@
           "subtopics": [
             {
               "title": "a) Các nhân tố ảnh hưởng đến chế độ nước sông",
-              "body": "Lưu lượng là thể tích nước qua một mặt cắt trong một đơn vị thời gian, thường tính bằng m³/s.\n\nChế độ nước sông là nhịp thay đổi lưu lượng trong năm; nguồn cấp gồm mưa, băng tuyết tan và nước ngầm quyết định nhịp mùa lũ, mùa cạn.\n\nĐịa hình dốc thường làm nước tập trung nhanh; hồ và thảm thực vật giữ nước, làm chậm dòng chảy.\n\nPhụ lưu đổ nước vào sông chính; nhiều phụ lưu tập trung trên đoạn ngắn có thể gây lũ chồng lũ. Chi lưu tách khỏi sông chính và đưa nước đi, góp phần phân tán dòng nước.\n\nHồ chứa, việc khai thác nước và thay đổi sử dụng đất cũng làm dòng chảy biến đổi.",
-              "summary": "Lưu lượng là thể tích nước qua một mặt cắt trong một đơn vị thời gian, thường tính bằng m³/s.\n\nChế độ nước sông là nhịp thay đổi lưu lượng trong năm; nguồn cấp gồm mưa, băng tuyết tan và nước ngầm quyết định nhịp mùa lũ, mùa cạn.\n\nĐịa hình dốc thường làm nước tập trung nhanh; hồ và thảm thực vật giữ nước, làm chậm dòng chảy.\n\nPhụ lưu đổ nước vào sông chính; nhiều phụ lưu tập trung trên đoạn ngắn có thể gây lũ chồng lũ. Chi lưu tách khỏi sông chính và đưa nước đi, góp phần phân tán dòng nước.\n\nHồ chứa, việc khai thác nước và thay đổi sử dụng đất cũng làm dòng chảy biến đổi.",
+              "body": "Lưu lượng là thể tích nước qua một mặt cắt trong một đơn vị thời gian, thường tính bằng m³/s.\n\nChế độ nước sông là nhịp thay đổi lưu lượng trong năm.\n\nNguồn cấp gồm mưa, băng tuyết tan và nước ngầm quyết định nhịp mùa lũ, mùa cạn.\n\nĐịa hình dốc thường làm nước tập trung nhanh; hồ và thảm thực vật giữ nước, làm chậm dòng chảy.\n\nPhụ lưu đổ nước vào sông chính; nhiều phụ lưu tập trung trên đoạn ngắn có thể gây lũ chồng lũ.\n\nChi lưu tách khỏi sông chính và đưa nước đi, góp phần phân tán dòng nước.\n\nHồ chứa, việc khai thác nước và thay đổi sử dụng đất cũng làm dòng chảy biến đổi.",
+              "summary": "Lưu lượng là thể tích nước qua một mặt cắt trong một đơn vị thời gian, thường tính bằng m³/s.\n\nChế độ nước sông là nhịp thay đổi lưu lượng trong năm.\n\nNguồn cấp gồm mưa, băng tuyết tan và nước ngầm quyết định nhịp mùa lũ, mùa cạn.\n\nĐịa hình dốc thường làm nước tập trung nhanh; hồ và thảm thực vật giữ nước, làm chậm dòng chảy.\n\nPhụ lưu đổ nước vào sông chính; nhiều phụ lưu tập trung trên đoạn ngắn có thể gây lũ chồng lũ.\n\nChi lưu tách khỏi sông chính và đưa nước đi, góp phần phân tán dòng nước.\n\nHồ chứa, việc khai thác nước và thay đổi sử dụng đất cũng làm dòng chảy biến đổi.",
               "sourceIds": [
                 "g10-sgk-u40",
                 "g10-stream"
               ],
               "readingGroups": [
                 {
-                  "title": "Nguồn cấp và chế độ",
+                  "title": "Lưu lượng và chế độ nước",
                   "points": [
                     "Lưu lượng là thể tích nước qua một mặt cắt trong một đơn vị thời gian, thường tính bằng m³/s.",
-                    "Chế độ nước sông là nhịp thay đổi lưu lượng trong năm; nguồn cấp gồm mưa, băng tuyết tan và nước ngầm quyết định nhịp mùa lũ, mùa cạn."
+                    "Chế độ nước sông là nhịp thay đổi lưu lượng trong năm."
                   ]
                 },
                 {
-                  "title": "Đặc điểm của lưu vực",
+                  "title": "Nguồn cấp và đặc điểm lưu vực",
                   "points": [
+                    "Nguồn cấp gồm mưa, băng tuyết tan và nước ngầm quyết định nhịp mùa lũ, mùa cạn.",
                     "Địa hình dốc thường làm nước tập trung nhanh; hồ và thảm thực vật giữ nước, làm chậm dòng chảy.",
-                    "Phụ lưu đổ nước vào sông chính; nhiều phụ lưu tập trung trên đoạn ngắn có thể gây lũ chồng lũ. Chi lưu tách khỏi sông chính và đưa nước đi, góp phần phân tán dòng nước.",
+                    "Phụ lưu đổ nước vào sông chính; nhiều phụ lưu tập trung trên đoạn ngắn có thể gây lũ chồng lũ.",
+                    "Chi lưu tách khỏi sông chính và đưa nước đi, góp phần phân tán dòng nước."
+                  ]
+                },
+                {
+                  "title": "Tác động của con người",
+                  "points": [
                     "Hồ chứa, việc khai thác nước và thay đổi sử dụng đất cũng làm dòng chảy biến đổi."
                   ]
                 }
@@ -4077,8 +4142,8 @@
         },
         {
           "title": "Sóng, thuỷ triều và dòng biển",
-          "body": "Sóng biển là dao động truyền năng lượng trong nước; thuỷ triều là nhịp dâng lên và hạ xuống của mực nước biển.\n\nDòng biển là sự vận chuyển nước từ nơi này sang nơi khác.\n\nBa dạng chuyển động có thể cùng xuất hiện ở một vùng bờ, nhưng mỗi dạng có nguyên nhân và đặc điểm riêng.",
-          "summary": "Sóng biển là dao động truyền năng lượng trong nước; thuỷ triều là nhịp dâng lên và hạ xuống của mực nước biển.\n\nDòng biển là sự vận chuyển nước từ nơi này sang nơi khác.\n\nBa dạng chuyển động có thể cùng xuất hiện ở một vùng bờ, nhưng mỗi dạng có nguyên nhân và đặc điểm riêng.",
+          "body": "Sóng biển là dao động truyền năng lượng trong nước.\n\nThuỷ triều là nhịp dâng lên và hạ xuống của mực nước biển.\n\nDòng biển là sự vận chuyển nước từ nơi này sang nơi khác.\n\nBa dạng chuyển động có thể cùng xuất hiện ở một vùng bờ, nhưng mỗi dạng có nguyên nhân và đặc điểm riêng.",
+          "summary": "Sóng biển là dao động truyền năng lượng trong nước.\n\nThuỷ triều là nhịp dâng lên và hạ xuống của mực nước biển.\n\nDòng biển là sự vận chuyển nước từ nơi này sang nơi khác.\n\nBa dạng chuyển động có thể cùng xuất hiện ở một vùng bờ, nhưng mỗi dạng có nguyên nhân và đặc điểm riêng.",
           "sourceIds": [
             "g10-sgk-u40",
             "g10-currents",
@@ -4136,8 +4201,8 @@
             },
             {
               "title": "c) Dòng biển",
-              "body": "Dòng biển là sự vận chuyển nước biển từ nơi này sang nơi khác.\n\nGió, chênh lệch mật độ do nhiệt độ và độ muối, cùng thuỷ triều có thể tạo dòng; bờ biển, đáy biển và sự tự quay ảnh hưởng đường đi.\n\nDòng nóng hoặc dòng lạnh được gọi theo nhiệt độ của dòng so với vùng nước xung quanh.\n\nNhiều dòng nóng chuyển nhiệt về vĩ độ cao, còn nhiều dòng lạnh chảy theo chiều ngược lại; một số dòng đổi hướng theo mùa.\n\nDòng biển phân phối nhiệt, ảnh hưởng khí hậu ven bờ và điều kiện sống của sinh vật.",
-              "summary": "Dòng biển là sự vận chuyển nước biển từ nơi này sang nơi khác.\n\nGió, chênh lệch mật độ do nhiệt độ và độ muối, cùng thuỷ triều có thể tạo dòng; bờ biển, đáy biển và sự tự quay ảnh hưởng đường đi.\n\nDòng nóng hoặc dòng lạnh được gọi theo nhiệt độ của dòng so với vùng nước xung quanh.\n\nNhiều dòng nóng chuyển nhiệt về vĩ độ cao, còn nhiều dòng lạnh chảy theo chiều ngược lại; một số dòng đổi hướng theo mùa.\n\nDòng biển phân phối nhiệt, ảnh hưởng khí hậu ven bờ và điều kiện sống của sinh vật.",
+              "body": "Dòng biển là sự vận chuyển nước biển từ nơi này sang nơi khác.\n\nGió, chênh lệch mật độ do nhiệt độ và độ muối, cùng thuỷ triều có thể tạo dòng biển.\n\nBờ biển, đáy biển và sự tự quay của Trái Đất ảnh hưởng đường đi của dòng biển.\n\nDòng nóng hoặc dòng lạnh được gọi theo nhiệt độ của dòng so với vùng nước xung quanh.\n\nNhiều dòng nóng chuyển nhiệt về vĩ độ cao, còn nhiều dòng lạnh chảy theo chiều ngược lại; một số dòng đổi hướng theo mùa.\n\nDòng biển phân phối nhiệt, ảnh hưởng khí hậu ven bờ và điều kiện sống của sinh vật.",
+              "summary": "Dòng biển là sự vận chuyển nước biển từ nơi này sang nơi khác.\n\nGió, chênh lệch mật độ do nhiệt độ và độ muối, cùng thuỷ triều có thể tạo dòng biển.\n\nBờ biển, đáy biển và sự tự quay của Trái Đất ảnh hưởng đường đi của dòng biển.\n\nDòng nóng hoặc dòng lạnh được gọi theo nhiệt độ của dòng so với vùng nước xung quanh.\n\nNhiều dòng nóng chuyển nhiệt về vĩ độ cao, còn nhiều dòng lạnh chảy theo chiều ngược lại; một số dòng đổi hướng theo mùa.\n\nDòng biển phân phối nhiệt, ảnh hưởng khí hậu ven bờ và điều kiện sống của sinh vật.",
               "sourceIds": [
                 "g10-sgk-u40",
                 "g10-currents"
@@ -4147,7 +4212,8 @@
                   "title": "Nguyên nhân và đường đi",
                   "points": [
                     "Dòng biển là sự vận chuyển nước biển từ nơi này sang nơi khác.",
-                    "Gió, chênh lệch mật độ do nhiệt độ và độ muối, cùng thuỷ triều có thể tạo dòng; bờ biển, đáy biển và sự tự quay ảnh hưởng đường đi."
+                    "Gió, chênh lệch mật độ do nhiệt độ và độ muối, cùng thuỷ triều có thể tạo dòng biển.",
+                    "Bờ biển, đáy biển và sự tự quay của Trái Đất ảnh hưởng đường đi của dòng biển."
                   ]
                 },
                 {
@@ -4254,7 +4320,8 @@
               "hint": "Các đợt sóng có làm mặt nước lên xuống không?"
             },
             "keyIdeas": [
-              "Sóng biển là dao động truyền năng lượng trong nước; thuỷ triều là nhịp dâng lên và hạ xuống của mực nước biển.",
+              "Sóng biển là dao động truyền năng lượng trong nước.",
+              "Thuỷ triều là nhịp dâng lên và hạ xuống của mực nước biển.",
               "Dòng biển là sự vận chuyển nước từ nơi này sang nơi khác.",
               "Ba dạng chuyển động có thể cùng xuất hiện ở một vùng bờ, nhưng mỗi dạng có nguyên nhân và đặc điểm riêng."
             ]
@@ -4677,8 +4744,8 @@
       "topics": [
         {
           "title": "Khái niệm đất và vỏ phong hoá",
-          "body": "Đất gồm phần khoáng, chất hữu cơ, nước và không khí; đặc trưng cơ bản của đất là độ phì.\n\nĐộ phì là khả năng cung cấp nước, dinh dưỡng và những điều kiện cần thiết cho cây sinh trưởng.\n\nVỏ phong hoá gồm vật liệu đá bị phá huỷ và biến đổi; chỉ một phần của vỏ phong hoá phát triển thành đất.\n\nĐất phát triển ở phần trên vỏ phong hoá, với vai trò lớn của sinh vật và sự tích luỹ chất hữu cơ.",
-          "summary": "Đất gồm phần khoáng, chất hữu cơ, nước và không khí; đặc trưng cơ bản của đất là độ phì.\n\nĐộ phì là khả năng cung cấp nước, dinh dưỡng và những điều kiện cần thiết cho cây sinh trưởng.\n\nVỏ phong hoá gồm vật liệu đá bị phá huỷ và biến đổi; chỉ một phần của vỏ phong hoá phát triển thành đất.\n\nĐất phát triển ở phần trên vỏ phong hoá, với vai trò lớn của sinh vật và sự tích luỹ chất hữu cơ.",
+          "body": "Đất là lớp vật chất mỏng bao phủ bề mặt lục địa và đảo.\n\nĐất gồm phần khoáng, chất hữu cơ, nước và không khí; đặc trưng cơ bản của đất là độ phì.\n\nĐộ phì là khả năng cung cấp nước, dinh dưỡng và những điều kiện cần thiết cho cây sinh trưởng.\n\nVỏ phong hoá gồm vật liệu đá bị phá huỷ và biến đổi; chỉ một phần của vỏ phong hoá phát triển thành đất.\n\nĐất phát triển ở phần trên vỏ phong hoá, với vai trò lớn của sinh vật và sự tích luỹ chất hữu cơ.",
+          "summary": "Đất là lớp vật chất mỏng bao phủ bề mặt lục địa và đảo.\n\nĐất gồm phần khoáng, chất hữu cơ, nước và không khí; đặc trưng cơ bản của đất là độ phì.\n\nĐộ phì là khả năng cung cấp nước, dinh dưỡng và những điều kiện cần thiết cho cây sinh trưởng.\n\nVỏ phong hoá gồm vật liệu đá bị phá huỷ và biến đổi; chỉ một phần của vỏ phong hoá phát triển thành đất.\n\nĐất phát triển ở phần trên vỏ phong hoá, với vai trò lớn của sinh vật và sự tích luỹ chất hữu cơ.",
           "sourceIds": [
             "g10-sgk-u41",
             "g10-soil"
@@ -4687,8 +4754,9 @@
           "headingLabel": "1. Khái niệm đất và vỏ phong hoá",
           "readingGroups": [
             {
-              "title": "Thành phần và độ phì",
+              "title": "Khái niệm, thành phần và độ phì",
               "points": [
+                "Đất là lớp vật chất mỏng bao phủ bề mặt lục địa và đảo.",
                 "Đất gồm phần khoáng, chất hữu cơ, nước và không khí; đặc trưng cơ bản của đất là độ phì.",
                 "Độ phì là khả năng cung cấp nước, dinh dưỡng và những điều kiện cần thiết cho cây sinh trưởng."
               ]
@@ -4704,8 +4772,8 @@
         },
         {
           "title": "Các nhân tố hình thành đất",
-          "body": "Đá mẹ cung cấp phần lớn vật chất khoáng; khí hậu chi phối nhiệt, nước, phong hoá và rửa trôi.\n\nĐịa hình điều chỉnh nhiệt độ, độ ẩm và sự di chuyển vật liệu; đất trên sườn dốc dễ bị xói mòn.\n\nSinh vật cung cấp và phân giải chất hữu cơ, trộn đất; lớp phủ thực vật góp phần giữ đất.\n\nQua thời gian, các quá trình tạo nên phẫu diện đất, tức hệ thống tầng đất từ trên xuống; đất lâu đời chưa chắc phì hơn đất trẻ.\n\nCon người có thể cải tạo đất hoặc làm đất suy thoái thông qua cách canh tác và sử dụng.",
-          "summary": "Đá mẹ cung cấp phần lớn vật chất khoáng; khí hậu chi phối nhiệt, nước, phong hoá và rửa trôi.\n\nĐịa hình điều chỉnh nhiệt độ, độ ẩm và sự di chuyển vật liệu; đất trên sườn dốc dễ bị xói mòn.\n\nSinh vật cung cấp và phân giải chất hữu cơ, trộn đất; lớp phủ thực vật góp phần giữ đất.\n\nQua thời gian, các quá trình tạo nên phẫu diện đất, tức hệ thống tầng đất từ trên xuống; đất lâu đời chưa chắc phì hơn đất trẻ.\n\nCon người có thể cải tạo đất hoặc làm đất suy thoái thông qua cách canh tác và sử dụng.",
+          "body": "Đá mẹ cung cấp phần lớn vật chất khoáng để hình thành đất.\n\nKhí hậu chi phối nhiệt, nước, quá trình phong hoá và rửa trôi.\n\nĐịa hình điều chỉnh nhiệt độ, độ ẩm và sự di chuyển vật liệu; đất trên sườn dốc dễ bị xói mòn.\n\nSinh vật cung cấp và phân giải chất hữu cơ, trộn đất; lớp phủ thực vật góp phần giữ đất.\n\nQua thời gian, các quá trình tạo nên phẫu diện đất, tức hệ thống tầng đất từ trên xuống; đất lâu đời chưa chắc phì hơn đất trẻ.\n\nCon người có thể cải tạo đất hoặc làm đất suy thoái thông qua cách canh tác và sử dụng.",
+          "summary": "Đá mẹ cung cấp phần lớn vật chất khoáng để hình thành đất.\n\nKhí hậu chi phối nhiệt, nước, quá trình phong hoá và rửa trôi.\n\nĐịa hình điều chỉnh nhiệt độ, độ ẩm và sự di chuyển vật liệu; đất trên sườn dốc dễ bị xói mòn.\n\nSinh vật cung cấp và phân giải chất hữu cơ, trộn đất; lớp phủ thực vật góp phần giữ đất.\n\nQua thời gian, các quá trình tạo nên phẫu diện đất, tức hệ thống tầng đất từ trên xuống; đất lâu đời chưa chắc phì hơn đất trẻ.\n\nCon người có thể cải tạo đất hoặc làm đất suy thoái thông qua cách canh tác và sử dụng.",
           "sourceIds": [
             "g10-sgk-u41",
             "g10-soil",
@@ -4717,7 +4785,8 @@
             {
               "title": "Đá mẹ, khí hậu và địa hình",
               "points": [
-                "Đá mẹ cung cấp phần lớn vật chất khoáng; khí hậu chi phối nhiệt, nước, phong hoá và rửa trôi.",
+                "Đá mẹ cung cấp phần lớn vật chất khoáng để hình thành đất.",
+                "Khí hậu chi phối nhiệt, nước, quá trình phong hoá và rửa trôi.",
                 "Địa hình điều chỉnh nhiệt độ, độ ẩm và sự di chuyển vật liệu; đất trên sườn dốc dễ bị xói mòn."
               ]
             },
@@ -4780,6 +4849,7 @@
               "hint": "Hãy chú ý sự khác nhau giữa lớp trên và lớp dưới."
             },
             "keyIdeas": [
+              "Đất là lớp vật chất mỏng bao phủ bề mặt lục địa và đảo.",
               "Đất gồm phần khoáng, chất hữu cơ, nước và không khí; đặc trưng cơ bản của đất là độ phì.",
               "Độ phì là khả năng cung cấp nước, dinh dưỡng và những điều kiện cần thiết cho cây sinh trưởng.",
               "Vỏ phong hoá gồm vật liệu đá bị phá huỷ và biến đổi; chỉ một phần của vỏ phong hoá phát triển thành đất.",
@@ -4813,7 +4883,8 @@
               "hint": "Đã có cả đá bị biến đổi và vật chất từ sinh vật."
             },
             "keyIdeas": [
-              "Đá mẹ cung cấp phần lớn vật chất khoáng; khí hậu chi phối nhiệt, nước, phong hoá và rửa trôi.",
+              "Đá mẹ cung cấp phần lớn vật chất khoáng để hình thành đất.",
+              "Khí hậu chi phối nhiệt, nước, quá trình phong hoá và rửa trôi.",
               "Địa hình điều chỉnh nhiệt độ, độ ẩm và sự di chuyển vật liệu; đất trên sườn dốc dễ bị xói mòn.",
               "Sinh vật cung cấp và phân giải chất hữu cơ, trộn đất; lớp phủ thực vật góp phần giữ đất.",
               "Qua thời gian, các quá trình tạo nên phẫu diện đất, tức hệ thống tầng đất từ trên xuống; đất lâu đời chưa chắc phì hơn đất trẻ.",
@@ -6148,16 +6219,16 @@
         },
         {
           "title": "Cơ cấu dân số",
-          "body": "Cơ cấu dân số cho biết các nhóm người chiếm tỉ trọng bao nhiêu; cơ cấu sinh học phân theo giới và tuổi, còn cơ cấu xã hội phân theo học vấn, lao động.\n\nMỗi tiêu chí có mẫu số riêng nên em không cộng các nhóm thuộc hai tiêu chí khác nhau thành 100%.\n\nCơ cấu dân số giúp nhận biết nhu cầu học tập, việc làm, chăm sóc sức khoẻ và các dịch vụ.",
-          "summary": "Cơ cấu dân số cho biết các nhóm người chiếm tỉ trọng bao nhiêu; cơ cấu sinh học phân theo giới và tuổi, còn cơ cấu xã hội phân theo học vấn, lao động.\n\nMỗi tiêu chí có mẫu số riêng nên em không cộng các nhóm thuộc hai tiêu chí khác nhau thành 100%.\n\nCơ cấu dân số giúp nhận biết nhu cầu học tập, việc làm, chăm sóc sức khoẻ và các dịch vụ.",
+          "body": "Cơ cấu dân số cho biết các nhóm người chiếm tỉ trọng bao nhiêu trong dân số.\n\nCơ cấu sinh học phân theo giới và tuổi; cơ cấu xã hội phân theo học vấn và lao động.\n\nMỗi tiêu chí có mẫu số riêng nên em không cộng các nhóm thuộc hai tiêu chí khác nhau thành 100%.\n\nCơ cấu dân số giúp nhận biết nhu cầu học tập, việc làm, chăm sóc sức khoẻ và các dịch vụ.",
+          "summary": "Cơ cấu dân số cho biết các nhóm người chiếm tỉ trọng bao nhiêu trong dân số.\n\nCơ cấu sinh học phân theo giới và tuổi; cơ cấu xã hội phân theo học vấn và lao động.\n\nMỗi tiêu chí có mẫu số riêng nên em không cộng các nhóm thuộc hai tiêu chí khác nhau thành 100%.\n\nCơ cấu dân số giúp nhận biết nhu cầu học tập, việc làm, chăm sóc sức khoẻ và các dịch vụ.",
           "sourceIds": [
             "g10-sgk-u42"
           ],
           "subtopics": [
             {
               "title": "a) Cơ cấu sinh học",
-              "body": "Cơ cấu giới cho biết tỉ lệ nam, nữ trong tổng dân số; tỉ số giới tính cho biết số nam trên 100 nữ.\n\nCơ cấu tuổi thường chia thành nhóm 0–14 tuổi, 15–64 tuổi và từ 65 tuổi; tháp dân số thể hiện đồng thời tuổi và giới.\n\nTheo quy ước bài học, dân số trẻ khi nhóm dưới 15 tuổi chiếm ≥35% và nhóm từ 65 tuổi chiếm <7%.\n\nGià hoá bắt đầu khi nhóm từ 65 tuổi chiếm ≥7%; dân số già khi nhóm này chiếm ≥14%; cơ cấu vàng có nhóm 15–64 tuổi chiếm từ 2/3 tổng dân.\n\nNhóm tuổi thống kê khác tuổi lao động pháp lí; cơ cấu dân số vàng tạo cơ hội về lao động nhưng không bảo đảm mọi người đều có việc làm.",
-              "summary": "Cơ cấu giới cho biết tỉ lệ nam, nữ trong tổng dân số; tỉ số giới tính cho biết số nam trên 100 nữ.\n\nCơ cấu tuổi thường chia thành nhóm 0–14 tuổi, 15–64 tuổi và từ 65 tuổi; tháp dân số thể hiện đồng thời tuổi và giới.\n\nTheo quy ước bài học, dân số trẻ khi nhóm dưới 15 tuổi chiếm ≥35% và nhóm từ 65 tuổi chiếm <7%.\n\nGià hoá bắt đầu khi nhóm từ 65 tuổi chiếm ≥7%; dân số già khi nhóm này chiếm ≥14%; cơ cấu vàng có nhóm 15–64 tuổi chiếm từ 2/3 tổng dân.\n\nNhóm tuổi thống kê khác tuổi lao động pháp lí; cơ cấu dân số vàng tạo cơ hội về lao động nhưng không bảo đảm mọi người đều có việc làm.",
+              "body": "Cơ cấu giới cho biết tỉ lệ nam, nữ trong tổng dân số; tỉ số giới tính cho biết số nam trên 100 nữ.\n\nCơ cấu tuổi thường chia thành nhóm 0–14 tuổi, 15–64 tuổi và từ 65 tuổi; tháp dân số thể hiện đồng thời tuổi và giới.\n\nTheo quy ước bài học, dân số trẻ khi nhóm dưới 15 tuổi chiếm ≥35% và nhóm từ 65 tuổi chiếm <7%.\n\nGià hoá bắt đầu khi nhóm từ 65 tuổi chiếm ≥7% dân số.\n\nDân số già khi nhóm tuổi này chiếm ≥14% dân số.\n\nCơ cấu dân số vàng có nhóm 15–64 tuổi chiếm từ 2/3 tổng dân.\n\nNhóm tuổi thống kê khác tuổi lao động pháp lí; cơ cấu dân số vàng tạo cơ hội về lao động nhưng không bảo đảm mọi người đều có việc làm.",
+              "summary": "Cơ cấu giới cho biết tỉ lệ nam, nữ trong tổng dân số; tỉ số giới tính cho biết số nam trên 100 nữ.\n\nCơ cấu tuổi thường chia thành nhóm 0–14 tuổi, 15–64 tuổi và từ 65 tuổi; tháp dân số thể hiện đồng thời tuổi và giới.\n\nTheo quy ước bài học, dân số trẻ khi nhóm dưới 15 tuổi chiếm ≥35% và nhóm từ 65 tuổi chiếm <7%.\n\nGià hoá bắt đầu khi nhóm từ 65 tuổi chiếm ≥7% dân số.\n\nDân số già khi nhóm tuổi này chiếm ≥14% dân số.\n\nCơ cấu dân số vàng có nhóm 15–64 tuổi chiếm từ 2/3 tổng dân.\n\nNhóm tuổi thống kê khác tuổi lao động pháp lí; cơ cấu dân số vàng tạo cơ hội về lao động nhưng không bảo đảm mọi người đều có việc làm.",
               "sourceIds": [
                 "g10-sgk-u42"
               ],
@@ -6170,10 +6241,17 @@
                   ]
                 },
                 {
-                  "title": "Các dạng cơ cấu tuổi",
+                  "title": "Nhận biết các dạng cơ cấu tuổi",
                   "points": [
                     "Theo quy ước bài học, dân số trẻ khi nhóm dưới 15 tuổi chiếm ≥35% và nhóm từ 65 tuổi chiếm <7%.",
-                    "Già hoá bắt đầu khi nhóm từ 65 tuổi chiếm ≥7%; dân số già khi nhóm này chiếm ≥14%; cơ cấu vàng có nhóm 15–64 tuổi chiếm từ 2/3 tổng dân.",
+                    "Già hoá bắt đầu khi nhóm từ 65 tuổi chiếm ≥7% dân số.",
+                    "Dân số già khi nhóm tuổi này chiếm ≥14% dân số.",
+                    "Cơ cấu dân số vàng có nhóm 15–64 tuổi chiếm từ 2/3 tổng dân."
+                  ]
+                },
+                {
+                  "title": "Giới hạn khi vận dụng",
+                  "points": [
                     "Nhóm tuổi thống kê khác tuổi lao động pháp lí; cơ cấu dân số vàng tạo cơ hội về lao động nhưng không bảo đảm mọi người đều có việc làm."
                   ]
                 }
@@ -6181,8 +6259,8 @@
             },
             {
               "title": "b) Cơ cấu xã hội",
-              "body": "Cơ cấu xã hội gồm cơ cấu theo trình độ văn hoá và theo lao động.\n\nTrong bài, tỉ lệ biết chữ được tính với dân từ 15 tuổi, còn số năm học trung bình được tính với người từ 25 tuổi.\n\nCơ cấu lao động phân theo mức tham gia kinh tế hoặc theo ngành: nông nghiệp, lâm nghiệp và thuỷ sản; công nghiệp và xây dựng; dịch vụ.\n\nTỉ trọng lao động khác tỉ trọng GDP (tổng sản phẩm trong nước) vì năng suất các ngành khác nhau; GDP tính giá trị hàng hoá, dịch vụ cuối cùng trong lãnh thổ kinh tế.",
-              "summary": "Cơ cấu xã hội gồm cơ cấu theo trình độ văn hoá và theo lao động.\n\nTrong bài, tỉ lệ biết chữ được tính với dân từ 15 tuổi, còn số năm học trung bình được tính với người từ 25 tuổi.\n\nCơ cấu lao động phân theo mức tham gia kinh tế hoặc theo ngành: nông nghiệp, lâm nghiệp và thuỷ sản; công nghiệp và xây dựng; dịch vụ.\n\nTỉ trọng lao động khác tỉ trọng GDP (tổng sản phẩm trong nước) vì năng suất các ngành khác nhau; GDP tính giá trị hàng hoá, dịch vụ cuối cùng trong lãnh thổ kinh tế.",
+              "body": "Cơ cấu xã hội gồm cơ cấu theo trình độ văn hoá và theo lao động.\n\nTrong bài, tỉ lệ biết chữ được tính với dân từ 15 tuổi, còn số năm học trung bình được tính với người từ 25 tuổi.\n\nCơ cấu lao động phân theo mức tham gia kinh tế hoặc theo ngành: nông nghiệp, lâm nghiệp và thuỷ sản; công nghiệp và xây dựng; dịch vụ.\n\nGDP (tổng sản phẩm trong nước) tính giá trị hàng hoá, dịch vụ cuối cùng trong lãnh thổ kinh tế.\n\nTỉ trọng lao động khác tỉ trọng GDP vì năng suất các ngành khác nhau.",
+              "summary": "Cơ cấu xã hội gồm cơ cấu theo trình độ văn hoá và theo lao động.\n\nTrong bài, tỉ lệ biết chữ được tính với dân từ 15 tuổi, còn số năm học trung bình được tính với người từ 25 tuổi.\n\nCơ cấu lao động phân theo mức tham gia kinh tế hoặc theo ngành: nông nghiệp, lâm nghiệp và thuỷ sản; công nghiệp và xây dựng; dịch vụ.\n\nGDP (tổng sản phẩm trong nước) tính giá trị hàng hoá, dịch vụ cuối cùng trong lãnh thổ kinh tế.\n\nTỉ trọng lao động khác tỉ trọng GDP vì năng suất các ngành khác nhau.",
               "sourceIds": [
                 "g10-sgk-u42"
               ],
@@ -6195,10 +6273,11 @@
                   ]
                 },
                 {
-                  "title": "Lao động trong nền kinh tế",
+                  "title": "Lao động và giá trị sản phẩm",
                   "points": [
                     "Cơ cấu lao động phân theo mức tham gia kinh tế hoặc theo ngành: nông nghiệp, lâm nghiệp và thuỷ sản; công nghiệp và xây dựng; dịch vụ.",
-                    "Tỉ trọng lao động khác tỉ trọng GDP (tổng sản phẩm trong nước) vì năng suất các ngành khác nhau; GDP tính giá trị hàng hoá, dịch vụ cuối cùng trong lãnh thổ kinh tế."
+                    "GDP (tổng sản phẩm trong nước) tính giá trị hàng hoá, dịch vụ cuối cùng trong lãnh thổ kinh tế.",
+                    "Tỉ trọng lao động khác tỉ trọng GDP vì năng suất các ngành khác nhau."
                   ]
                 }
               ]
@@ -6316,7 +6395,8 @@
               "hint": "Hãy liên hệ nhóm người tăng lên với nhu cầu của họ."
             },
             "keyIdeas": [
-              "Cơ cấu dân số cho biết các nhóm người chiếm tỉ trọng bao nhiêu; cơ cấu sinh học phân theo giới và tuổi, còn cơ cấu xã hội phân theo học vấn, lao động.",
+              "Cơ cấu dân số cho biết các nhóm người chiếm tỉ trọng bao nhiêu trong dân số.",
+              "Cơ cấu sinh học phân theo giới và tuổi; cơ cấu xã hội phân theo học vấn và lao động.",
               "Mỗi tiêu chí có mẫu số riêng nên em không cộng các nhóm thuộc hai tiêu chí khác nhau thành 100%.",
               "Cơ cấu dân số giúp nhận biết nhu cầu học tập, việc làm, chăm sóc sức khoẻ và các dịch vụ."
             ]
@@ -7059,8 +7139,8 @@
         },
         {
           "title": "Tổng sản phẩm trong nước và tổng thu nhập quốc gia",
-          "body": "Tổng sản phẩm trong nước, viết tắt GDP, là giá trị hàng hoá và dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.\n\nHàng hoá, dịch vụ cuối cùng được tính để tránh cộng lặp giá trị nguyên liệu hoặc sản phẩm trung gian đã nằm trong sản phẩm hoàn thành.\n\nTổng thu nhập quốc gia, viết tắt GNI, được tính từ GDP bằng cách cộng thu nhập sơ cấp nhận từ ngoài và trừ thu nhập sơ cấp trả ra ngoài.\n\nThu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất; GNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.\n\nĐơn vị thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch; mọi khoản chuyển tiền từ ngoài không tự động được tính là thu nhập sơ cấp.\n\nGDP hoặc GNI bình quân = tổng tương ứng ÷ dân số phù hợp; chỉ tiêu bình quân chưa phản ánh cách phân phối thu nhập.\n\nKhi so sánh, em cần dùng cùng kì, tiền tệ và cơ sở giá; tăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá.",
-          "summary": "Tổng sản phẩm trong nước, viết tắt GDP, là giá trị hàng hoá và dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.\n\nHàng hoá, dịch vụ cuối cùng được tính để tránh cộng lặp giá trị nguyên liệu hoặc sản phẩm trung gian đã nằm trong sản phẩm hoàn thành.\n\nTổng thu nhập quốc gia, viết tắt GNI, được tính từ GDP bằng cách cộng thu nhập sơ cấp nhận từ ngoài và trừ thu nhập sơ cấp trả ra ngoài.\n\nThu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất; GNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.\n\nĐơn vị thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch; mọi khoản chuyển tiền từ ngoài không tự động được tính là thu nhập sơ cấp.\n\nGDP hoặc GNI bình quân = tổng tương ứng ÷ dân số phù hợp; chỉ tiêu bình quân chưa phản ánh cách phân phối thu nhập.\n\nKhi so sánh, em cần dùng cùng kì, tiền tệ và cơ sở giá; tăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá.",
+          "body": "Tổng sản phẩm trong nước, viết tắt GDP, là giá trị hàng hoá và dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.\n\nHàng hoá, dịch vụ cuối cùng được tính để tránh cộng lặp giá trị nguyên liệu hoặc sản phẩm trung gian đã nằm trong sản phẩm hoàn thành.\n\nTổng thu nhập quốc gia, viết tắt GNI, được tính từ GDP bằng cách cộng thu nhập sơ cấp nhận từ ngoài và trừ thu nhập sơ cấp trả ra ngoài.\n\nThu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất.\n\nGNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.\n\nĐơn vị thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch; mọi khoản chuyển tiền từ ngoài không tự động được tính là thu nhập sơ cấp.\n\nGDP hoặc GNI bình quân = tổng tương ứng ÷ dân số phù hợp; chỉ tiêu bình quân chưa phản ánh cách phân phối thu nhập.\n\nKhi so sánh GDP hoặc GNI, em cần dùng cùng kì, tiền tệ và cơ sở giá.\n\nTăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá.",
+          "summary": "Tổng sản phẩm trong nước, viết tắt GDP, là giá trị hàng hoá và dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.\n\nHàng hoá, dịch vụ cuối cùng được tính để tránh cộng lặp giá trị nguyên liệu hoặc sản phẩm trung gian đã nằm trong sản phẩm hoàn thành.\n\nTổng thu nhập quốc gia, viết tắt GNI, được tính từ GDP bằng cách cộng thu nhập sơ cấp nhận từ ngoài và trừ thu nhập sơ cấp trả ra ngoài.\n\nThu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất.\n\nGNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.\n\nĐơn vị thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch; mọi khoản chuyển tiền từ ngoài không tự động được tính là thu nhập sơ cấp.\n\nGDP hoặc GNI bình quân = tổng tương ứng ÷ dân số phù hợp; chỉ tiêu bình quân chưa phản ánh cách phân phối thu nhập.\n\nKhi so sánh GDP hoặc GNI, em cần dùng cùng kì, tiền tệ và cơ sở giá.\n\nTăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá.",
           "sourceIds": [
             "g10-sgk-u42",
             "g10-gdp",
@@ -7080,7 +7160,8 @@
               "title": "Thu nhập của đơn vị thường trú",
               "points": [
                 "Tổng thu nhập quốc gia, viết tắt GNI, được tính từ GDP bằng cách cộng thu nhập sơ cấp nhận từ ngoài và trừ thu nhập sơ cấp trả ra ngoài.",
-                "Thu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất; GNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.",
+                "Thu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất.",
+                "GNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.",
                 "Đơn vị thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch; mọi khoản chuyển tiền từ ngoài không tự động được tính là thu nhập sơ cấp."
               ]
             },
@@ -7088,7 +7169,8 @@
               "title": "Bình quân và so sánh giá",
               "points": [
                 "GDP hoặc GNI bình quân = tổng tương ứng ÷ dân số phù hợp; chỉ tiêu bình quân chưa phản ánh cách phân phối thu nhập.",
-                "Khi so sánh, em cần dùng cùng kì, tiền tệ và cơ sở giá; tăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá."
+                "Khi so sánh GDP hoặc GNI, em cần dùng cùng kì, tiền tệ và cơ sở giá.",
+                "Tăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá."
               ]
             }
           ]
@@ -7177,10 +7259,12 @@
               "Tổng sản phẩm trong nước, viết tắt GDP, là giá trị hàng hoá và dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.",
               "Hàng hoá, dịch vụ cuối cùng được tính để tránh cộng lặp giá trị nguyên liệu hoặc sản phẩm trung gian đã nằm trong sản phẩm hoàn thành.",
               "Tổng thu nhập quốc gia, viết tắt GNI, được tính từ GDP bằng cách cộng thu nhập sơ cấp nhận từ ngoài và trừ thu nhập sơ cấp trả ra ngoài.",
-              "Thu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất; GNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.",
+              "Thu nhập sơ cấp là thu nhập từ lao động, vốn và các yếu tố sản xuất.",
+              "GNI dựa vào đơn vị thường trú, có trung tâm lợi ích kinh tế trong lãnh thổ.",
               "Đơn vị thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch; mọi khoản chuyển tiền từ ngoài không tự động được tính là thu nhập sơ cấp.",
               "GDP hoặc GNI bình quân = tổng tương ứng ÷ dân số phù hợp; chỉ tiêu bình quân chưa phản ánh cách phân phối thu nhập.",
-              "Khi so sánh, em cần dùng cùng kì, tiền tệ và cơ sở giá; tăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá."
+              "Khi so sánh GDP hoặc GNI, em cần dùng cùng kì, tiền tệ và cơ sở giá.",
+              "Tăng theo giá hiện hành, còn gọi là tăng danh nghĩa, có thể gồm cả tăng giá."
             ]
           }
         ],
@@ -7303,8 +7387,8 @@
         },
         {
           "title": "Đặc điểm",
-          "body": "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất; cây, con là những đối tượng sống được nuôi trồng.\n\nSinh vật có quy luật sinh trưởng nên sản xuất mang tính mùa vụ và phân bố trên không gian rộng.\n\nThời gian lao động trực tiếp có thể chỉ gồm gieo, chăm sóc và thu hoạch, khác với toàn bộ thời gian sinh trưởng của cây, con.\n\nCông nghệ giúp điều chỉnh thời vụ, giảm rủi ro nhưng không xoá bỏ nhu cầu sinh thái của cây trồng, vật nuôi.",
-          "summary": "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất; cây, con là những đối tượng sống được nuôi trồng.\n\nSinh vật có quy luật sinh trưởng nên sản xuất mang tính mùa vụ và phân bố trên không gian rộng.\n\nThời gian lao động trực tiếp có thể chỉ gồm gieo, chăm sóc và thu hoạch, khác với toàn bộ thời gian sinh trưởng của cây, con.\n\nCông nghệ giúp điều chỉnh thời vụ, giảm rủi ro nhưng không xoá bỏ nhu cầu sinh thái của cây trồng, vật nuôi.",
+          "body": "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất.\n\nCây, con là những đối tượng sống được nuôi trồng.\n\nSinh vật có quy luật sinh trưởng nên sản xuất mang tính mùa vụ và phân bố trên không gian rộng.\n\nThời gian lao động trực tiếp có thể chỉ gồm gieo, chăm sóc và thu hoạch, khác với toàn bộ thời gian sinh trưởng của cây, con.\n\nCông nghệ giúp điều chỉnh thời vụ, giảm rủi ro nhưng không xoá bỏ nhu cầu sinh thái của cây trồng, vật nuôi.",
+          "summary": "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất.\n\nCây, con là những đối tượng sống được nuôi trồng.\n\nSinh vật có quy luật sinh trưởng nên sản xuất mang tính mùa vụ và phân bố trên không gian rộng.\n\nThời gian lao động trực tiếp có thể chỉ gồm gieo, chăm sóc và thu hoạch, khác với toàn bộ thời gian sinh trưởng của cây, con.\n\nCông nghệ giúp điều chỉnh thời vụ, giảm rủi ro nhưng không xoá bỏ nhu cầu sinh thái của cây trồng, vật nuôi.",
           "sourceIds": [
             "g10-sgk-u42"
           ],
@@ -7312,9 +7396,10 @@
           "headingLabel": "2. Đặc điểm",
           "readingGroups": [
             {
-              "title": "Đối tượng và điều kiện sản xuất",
+              "title": "Tư liệu và đối tượng sản xuất",
               "points": [
-                "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất; cây, con là những đối tượng sống được nuôi trồng.",
+                "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất.",
+                "Cây, con là những đối tượng sống được nuôi trồng.",
                 "Sinh vật có quy luật sinh trưởng nên sản xuất mang tính mùa vụ và phân bố trên không gian rộng."
               ]
             },
@@ -7415,7 +7500,8 @@
               "hint": "Trao đổi cách chăm sóc là một hình thức hợp tác."
             },
             "keyIdeas": [
-              "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất; cây, con là những đối tượng sống được nuôi trồng.",
+              "Đất trồng và mặt nước là tư liệu sản xuất chủ yếu, tức điều kiện vật chất trực tiếp để sản xuất.",
+              "Cây, con là những đối tượng sống được nuôi trồng.",
               "Sinh vật có quy luật sinh trưởng nên sản xuất mang tính mùa vụ và phân bố trên không gian rộng.",
               "Thời gian lao động trực tiếp có thể chỉ gồm gieo, chăm sóc và thu hoạch, khác với toàn bộ thời gian sinh trưởng của cây, con.",
               "Công nghệ giúp điều chỉnh thời vụ, giảm rủi ro nhưng không xoá bỏ nhu cầu sinh thái của cây trồng, vật nuôi."
@@ -7572,8 +7658,8 @@
             },
             {
               "title": "b) Đặc điểm",
-              "body": "Cây trồng có nhu cầu đất, nhiệt độ và nước khác nhau nên phân bố, mùa vụ cũng khác nhau.\n\nSau thu hoạch, nông sản cần được bảo quản và chế biến phù hợp với đặc điểm sản phẩm.\n\nNăng suất cho biết sản lượng trên một đơn vị diện tích; sản lượng (tấn) = diện tích thu hoạch (ha) × năng suất (tấn/ha).\n\nDiện tích giảm vẫn có thể đi cùng sản lượng tăng nếu năng suất tăng đủ lớn.",
-              "summary": "Cây trồng có nhu cầu đất, nhiệt độ và nước khác nhau nên phân bố, mùa vụ cũng khác nhau.\n\nSau thu hoạch, nông sản cần được bảo quản và chế biến phù hợp với đặc điểm sản phẩm.\n\nNăng suất cho biết sản lượng trên một đơn vị diện tích; sản lượng (tấn) = diện tích thu hoạch (ha) × năng suất (tấn/ha).\n\nDiện tích giảm vẫn có thể đi cùng sản lượng tăng nếu năng suất tăng đủ lớn.",
+              "body": "Cây trồng có nhu cầu đất, nhiệt độ và nước khác nhau nên phân bố, mùa vụ cũng khác nhau.\n\nSau thu hoạch, nông sản cần được bảo quản và chế biến phù hợp với đặc điểm sản phẩm.\n\nNăng suất cho biết sản lượng trên một đơn vị diện tích.\n\nSản lượng (tấn) = diện tích thu hoạch (ha) × năng suất (tấn/ha).\n\nDiện tích giảm vẫn có thể đi cùng sản lượng tăng nếu năng suất tăng đủ lớn.",
+              "summary": "Cây trồng có nhu cầu đất, nhiệt độ và nước khác nhau nên phân bố, mùa vụ cũng khác nhau.\n\nSau thu hoạch, nông sản cần được bảo quản và chế biến phù hợp với đặc điểm sản phẩm.\n\nNăng suất cho biết sản lượng trên một đơn vị diện tích.\n\nSản lượng (tấn) = diện tích thu hoạch (ha) × năng suất (tấn/ha).\n\nDiện tích giảm vẫn có thể đi cùng sản lượng tăng nếu năng suất tăng đủ lớn.",
               "sourceIds": [
                 "g10-sgk-u43"
               ],
@@ -7588,7 +7674,8 @@
                 {
                   "title": "Diện tích, năng suất, sản lượng",
                   "points": [
-                    "Năng suất cho biết sản lượng trên một đơn vị diện tích; sản lượng (tấn) = diện tích thu hoạch (ha) × năng suất (tấn/ha).",
+                    "Năng suất cho biết sản lượng trên một đơn vị diện tích.",
+                    "Sản lượng (tấn) = diện tích thu hoạch (ha) × năng suất (tấn/ha).",
                     "Diện tích giảm vẫn có thể đi cùng sản lượng tăng nếu năng suất tăng đủ lớn."
                   ]
                 }
@@ -8909,10 +8996,12 @@
       "topics": [
         {
           "title": "Công nghiệp khai thác than, dầu khí, quặng kim loại",
-          "body": "Các ngành khai thác than, dầu khí và quặng kim loại cung cấp nhiên liệu, nguyên liệu cho sản xuất và đời sống.\n\nPhân bố khai thác bị ràng buộc bởi nơi có mỏ; khả năng khai thác còn phụ thuộc công nghệ, vốn, giá và chi phí.\n\nTrữ lượng là lượng tài nguyên còn trong mỏ, khác sản lượng khai thác trong một kì; khối lượng quặng cũng khác khối lượng kim loại tinh luyện.",
-          "summary": "Các ngành khai thác than, dầu khí và quặng kim loại cung cấp nhiên liệu, nguyên liệu cho sản xuất và đời sống.\n\nPhân bố khai thác bị ràng buộc bởi nơi có mỏ; khả năng khai thác còn phụ thuộc công nghệ, vốn, giá và chi phí.\n\nTrữ lượng là lượng tài nguyên còn trong mỏ, khác sản lượng khai thác trong một kì; khối lượng quặng cũng khác khối lượng kim loại tinh luyện.",
+          "body": "Các ngành khai thác than, dầu khí và quặng kim loại cung cấp nhiên liệu, nguyên liệu cho sản xuất và đời sống.\n\nPhân bố khai thác bị ràng buộc bởi nơi có mỏ; khả năng khai thác còn phụ thuộc công nghệ, vốn, giá và chi phí.\n\nTrữ lượng có thể khai thác là phần tài nguyên được xác định có thể thu hồi trong các điều kiện kinh tế và kĩ thuật nhất định.\n\nSản lượng khai thác là lượng thực tế khai thác trong một kì, khác với trữ lượng.\n\nKhối lượng quặng khác khối lượng kim loại tinh luyện.",
+          "summary": "Các ngành khai thác than, dầu khí và quặng kim loại cung cấp nhiên liệu, nguyên liệu cho sản xuất và đời sống.\n\nPhân bố khai thác bị ràng buộc bởi nơi có mỏ; khả năng khai thác còn phụ thuộc công nghệ, vốn, giá và chi phí.\n\nTrữ lượng có thể khai thác là phần tài nguyên được xác định có thể thu hồi trong các điều kiện kinh tế và kĩ thuật nhất định.\n\nSản lượng khai thác là lượng thực tế khai thác trong một kì, khác với trữ lượng.\n\nKhối lượng quặng khác khối lượng kim loại tinh luyện.",
           "sourceIds": [
-            "g10-sgk-u44"
+            "g10-sgk-u44",
+            "g10-theory-jorc-reserves-20261209",
+            "g10-theory-eia-reserves-20261209"
           ],
           "subtopics": [
             {
@@ -8991,12 +9080,29 @@
             }
           ],
           "id": "geo10-b29-sgk-1",
-          "headingLabel": "1. Công nghiệp khai thác than, dầu khí, quặng kim loại"
+          "headingLabel": "1. Công nghiệp khai thác than, dầu khí, quặng kim loại",
+          "readingGroups": [
+            {
+              "title": "Vai trò và điều kiện khai thác",
+              "points": [
+                "Các ngành khai thác than, dầu khí và quặng kim loại cung cấp nhiên liệu, nguyên liệu cho sản xuất và đời sống.",
+                "Phân bố khai thác bị ràng buộc bởi nơi có mỏ; khả năng khai thác còn phụ thuộc công nghệ, vốn, giá và chi phí."
+              ]
+            },
+            {
+              "title": "Phân biệt các chỉ tiêu",
+              "points": [
+                "Trữ lượng có thể khai thác là phần tài nguyên được xác định có thể thu hồi trong các điều kiện kinh tế và kĩ thuật nhất định.",
+                "Sản lượng khai thác là lượng thực tế khai thác trong một kì, khác với trữ lượng.",
+                "Khối lượng quặng khác khối lượng kim loại tinh luyện."
+              ]
+            }
+          ]
         },
         {
           "title": "Công nghiệp điện lực",
-          "body": "Điện lực gồm phát điện, truyền tải và phân phối; hệ thống cần cân đối lượng điện cung cấp với nhu cầu sử dụng.\n\nNguồn phát gồm nhiệt điện, thuỷ điện, điện hạt nhân và các nguồn tái tạo khác, được lựa chọn theo điều kiện từng nơi.\n\nCông suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW; điện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.\n\nVới nguồn phát có công suất ổn định, điện năng = công suất × thời gian; ví dụ giả định: 3 MW × 6 giờ = 18 MWh.\n\nPin và hệ thống tích năng có thể lưu năng lượng, nhưng đều có chi phí, giới hạn lưu trữ và tổn thất.",
-          "summary": "Điện lực gồm phát điện, truyền tải và phân phối; hệ thống cần cân đối lượng điện cung cấp với nhu cầu sử dụng.\n\nNguồn phát gồm nhiệt điện, thuỷ điện, điện hạt nhân và các nguồn tái tạo khác, được lựa chọn theo điều kiện từng nơi.\n\nCông suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW; điện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.\n\nVới nguồn phát có công suất ổn định, điện năng = công suất × thời gian; ví dụ giả định: 3 MW × 6 giờ = 18 MWh.\n\nPin và hệ thống tích năng có thể lưu năng lượng, nhưng đều có chi phí, giới hạn lưu trữ và tổn thất.",
+          "body": "Điện lực gồm phát điện, truyền tải và phân phối; hệ thống cần cân đối lượng điện cung cấp với nhu cầu sử dụng.\n\nNguồn phát gồm nhiệt điện, thuỷ điện, điện hạt nhân và các nguồn tái tạo khác, được lựa chọn theo điều kiện từng nơi.\n\nCông suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW.\n\nĐiện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.\n\nVới nguồn phát có công suất ổn định, điện năng = công suất × thời gian; ví dụ giả định: 3 MW × 6 giờ = 18 MWh.\n\nPin và hệ thống tích năng có thể lưu năng lượng, nhưng đều có chi phí, giới hạn lưu trữ và tổn thất.",
+          "summary": "Điện lực gồm phát điện, truyền tải và phân phối; hệ thống cần cân đối lượng điện cung cấp với nhu cầu sử dụng.\n\nNguồn phát gồm nhiệt điện, thuỷ điện, điện hạt nhân và các nguồn tái tạo khác, được lựa chọn theo điều kiện từng nơi.\n\nCông suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW.\n\nĐiện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.\n\nVới nguồn phát có công suất ổn định, điện năng = công suất × thời gian; ví dụ giả định: 3 MW × 6 giờ = 18 MWh.\n\nPin và hệ thống tích năng có thể lưu năng lượng, nhưng đều có chi phí, giới hạn lưu trữ và tổn thất.",
           "sourceIds": [
             "g10-sgk-u44",
             "g10-eia-storage-u44"
@@ -9012,9 +9118,10 @@
               ]
             },
             {
-              "title": "Đo và lưu trữ điện",
+              "title": "Công suất, điện năng và lưu trữ",
               "points": [
-                "Công suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW; điện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.",
+                "Công suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW.",
+                "Điện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.",
                 "Với nguồn phát có công suất ổn định, điện năng = công suất × thời gian; ví dụ giả định: 3 MW × 6 giờ = 18 MWh.",
                 "Pin và hệ thống tích năng có thể lưu năng lượng, nhưng đều có chi phí, giới hạn lưu trữ và tổn thất."
               ]
@@ -9133,7 +9240,9 @@
             "keyIdeas": [
               "Các ngành khai thác than, dầu khí và quặng kim loại cung cấp nhiên liệu, nguyên liệu cho sản xuất và đời sống.",
               "Phân bố khai thác bị ràng buộc bởi nơi có mỏ; khả năng khai thác còn phụ thuộc công nghệ, vốn, giá và chi phí.",
-              "Trữ lượng là lượng tài nguyên còn trong mỏ, khác sản lượng khai thác trong một kì; khối lượng quặng cũng khác khối lượng kim loại tinh luyện."
+              "Trữ lượng có thể khai thác là phần tài nguyên được xác định có thể thu hồi trong các điều kiện kinh tế và kĩ thuật nhất định.",
+              "Sản lượng khai thác là lượng thực tế khai thác trong một kì, khác với trữ lượng.",
+              "Khối lượng quặng khác khối lượng kim loại tinh luyện."
             ],
             "example": "Ví dụ giả định: trữ lượng mỏ 50 triệu tấn không có nghĩa mỗi năm lấy 50 triệu tấn; sản lượng năm N có thể là 2 triệu tấn."
           },
@@ -9164,7 +9273,8 @@
             "keyIdeas": [
               "Điện lực gồm phát điện, truyền tải và phân phối; hệ thống cần cân đối lượng điện cung cấp với nhu cầu sử dụng.",
               "Nguồn phát gồm nhiệt điện, thuỷ điện, điện hạt nhân và các nguồn tái tạo khác, được lựa chọn theo điều kiện từng nơi.",
-              "Công suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW; điện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.",
+              "Công suất thể hiện khả năng phát điện tại một thời điểm, dùng kW hoặc MW.",
+              "Điện năng thể hiện lượng điện trong một khoảng thời gian, dùng kWh hoặc MWh.",
               "Với nguồn phát có công suất ổn định, điện năng = công suất × thời gian; ví dụ giả định: 3 MW × 6 giờ = 18 MWh.",
               "Pin và hệ thống tích năng có thể lưu năng lượng, nhưng đều có chi phí, giới hạn lưu trữ và tổn thất."
             ]
@@ -9645,14 +9755,30 @@
         },
         {
           "title": "Phát triển năng lượng tái tạo",
-          "body": "Năng lượng tái tạo lấy từ nguồn được bổ sung tự nhiên như nước, gió, Mặt Trời, địa nhiệt và sinh khối, tức vật chất có nguồn gốc sinh vật.\n\nPhát triển nguồn tái tạo phù hợp giúp đa dạng hoá nguồn cung và giảm áp lực sử dụng nhiên liệu hoá thạch.\n\nSản lượng điện gió và điện Mặt Trời biến đổi nên cần giải pháp cho toàn hệ thống điện; đồng thời phải đánh giá tác động tới đất, nước, vật liệu và nơi sống của sinh vật.",
-          "summary": "Năng lượng tái tạo lấy từ nguồn được bổ sung tự nhiên như nước, gió, Mặt Trời, địa nhiệt và sinh khối, tức vật chất có nguồn gốc sinh vật.\n\nPhát triển nguồn tái tạo phù hợp giúp đa dạng hoá nguồn cung và giảm áp lực sử dụng nhiên liệu hoá thạch.\n\nSản lượng điện gió và điện Mặt Trời biến đổi nên cần giải pháp cho toàn hệ thống điện; đồng thời phải đánh giá tác động tới đất, nước, vật liệu và nơi sống của sinh vật.",
+          "body": "Năng lượng tái tạo lấy từ nguồn được bổ sung tự nhiên như nước, gió, Mặt Trời, địa nhiệt và sinh khối, tức vật chất có nguồn gốc sinh vật.\n\nPhát triển nguồn tái tạo phù hợp giúp đa dạng hoá nguồn cung và giảm áp lực sử dụng nhiên liệu hoá thạch.\n\nSản lượng điện gió và điện Mặt Trời biến đổi nên cần giải pháp cho toàn hệ thống điện.\n\nPhát triển nguồn tái tạo còn cần đánh giá tác động tới đất, nước, vật liệu và nơi sống của sinh vật.",
+          "summary": "Năng lượng tái tạo lấy từ nguồn được bổ sung tự nhiên như nước, gió, Mặt Trời, địa nhiệt và sinh khối, tức vật chất có nguồn gốc sinh vật.\n\nPhát triển nguồn tái tạo phù hợp giúp đa dạng hoá nguồn cung và giảm áp lực sử dụng nhiên liệu hoá thạch.\n\nSản lượng điện gió và điện Mặt Trời biến đổi nên cần giải pháp cho toàn hệ thống điện.\n\nPhát triển nguồn tái tạo còn cần đánh giá tác động tới đất, nước, vật liệu và nơi sống của sinh vật.",
           "sourceIds": [
             "g10-sgk-u44",
             "g10-eia-storage-u44"
           ],
           "id": "geo10-b31-sgk-2",
-          "headingLabel": "2. Phát triển năng lượng tái tạo"
+          "headingLabel": "2. Phát triển năng lượng tái tạo",
+          "readingGroups": [
+            {
+              "title": "Nguồn năng lượng và lợi ích",
+              "points": [
+                "Năng lượng tái tạo lấy từ nguồn được bổ sung tự nhiên như nước, gió, Mặt Trời, địa nhiệt và sinh khối, tức vật chất có nguồn gốc sinh vật.",
+                "Phát triển nguồn tái tạo phù hợp giúp đa dạng hoá nguồn cung và giảm áp lực sử dụng nhiên liệu hoá thạch."
+              ]
+            },
+            {
+              "title": "Yêu cầu khi phát triển",
+              "points": [
+                "Sản lượng điện gió và điện Mặt Trời biến đổi nên cần giải pháp cho toàn hệ thống điện.",
+                "Phát triển nguồn tái tạo còn cần đánh giá tác động tới đất, nước, vật liệu và nơi sống của sinh vật."
+              ]
+            }
+          ]
         },
         {
           "title": "Định hướng phát triển công nghiệp trong tương lai",
@@ -9745,7 +9871,8 @@
             "keyIdeas": [
               "Năng lượng tái tạo lấy từ nguồn được bổ sung tự nhiên như nước, gió, Mặt Trời, địa nhiệt và sinh khối, tức vật chất có nguồn gốc sinh vật.",
               "Phát triển nguồn tái tạo phù hợp giúp đa dạng hoá nguồn cung và giảm áp lực sử dụng nhiên liệu hoá thạch.",
-              "Sản lượng điện gió và điện Mặt Trời biến đổi nên cần giải pháp cho toàn hệ thống điện; đồng thời phải đánh giá tác động tới đất, nước, vật liệu và nơi sống của sinh vật."
+              "Sản lượng điện gió và điện Mặt Trời biến đổi nên cần giải pháp cho toàn hệ thống điện.",
+              "Phát triển nguồn tái tạo còn cần đánh giá tác động tới đất, nước, vật liệu và nơi sống của sinh vật."
             ]
           },
           {
@@ -10155,8 +10282,8 @@
         },
         {
           "title": "Đặc điểm",
-          "body": "Sản phẩm dịch vụ phần lớn phi vật chất, tức không mang dạng vật thể hữu hình; nhiều hoạt động được cung ứng đồng thời với sử dụng.\n\nNhiều dịch vụ khó tích trữ, trong khi một số nội dung số vẫn có thể lưu lại.\n\nChất lượng dịch vụ thể hiện qua độ tin cậy, kết quả và trải nghiệm; công nghệ mở thêm khả năng cung cấp dịch vụ từ xa.",
-          "summary": "Sản phẩm dịch vụ phần lớn phi vật chất, tức không mang dạng vật thể hữu hình; nhiều hoạt động được cung ứng đồng thời với sử dụng.\n\nNhiều dịch vụ khó tích trữ, trong khi một số nội dung số vẫn có thể lưu lại.\n\nChất lượng dịch vụ thể hiện qua độ tin cậy, kết quả và trải nghiệm; công nghệ mở thêm khả năng cung cấp dịch vụ từ xa.",
+          "body": "Sản phẩm dịch vụ phần lớn phi vật chất, tức không mang dạng vật thể hữu hình.\n\nNhiều hoạt động dịch vụ được cung ứng đồng thời với sử dụng.\n\nNhiều dịch vụ khó tích trữ, trong khi một số nội dung số vẫn có thể lưu lại.\n\nChất lượng dịch vụ thể hiện qua độ tin cậy, kết quả và trải nghiệm; công nghệ mở thêm khả năng cung cấp dịch vụ từ xa.",
+          "summary": "Sản phẩm dịch vụ phần lớn phi vật chất, tức không mang dạng vật thể hữu hình.\n\nNhiều hoạt động dịch vụ được cung ứng đồng thời với sử dụng.\n\nNhiều dịch vụ khó tích trữ, trong khi một số nội dung số vẫn có thể lưu lại.\n\nChất lượng dịch vụ thể hiện qua độ tin cậy, kết quả và trải nghiệm; công nghệ mở thêm khả năng cung cấp dịch vụ từ xa.",
           "sourceIds": [
             "g10-sgk-u45"
           ],
@@ -10280,7 +10407,8 @@
               "hint": "Khách nhận dịch vụ lúc người thợ đang làm hay sau khi cất vào kho?"
             },
             "keyIdeas": [
-              "Sản phẩm dịch vụ phần lớn phi vật chất, tức không mang dạng vật thể hữu hình; nhiều hoạt động được cung ứng đồng thời với sử dụng.",
+              "Sản phẩm dịch vụ phần lớn phi vật chất, tức không mang dạng vật thể hữu hình.",
+              "Nhiều hoạt động dịch vụ được cung ứng đồng thời với sử dụng.",
               "Nhiều dịch vụ khó tích trữ, trong khi một số nội dung số vẫn có thể lưu lại.",
               "Chất lượng dịch vụ thể hiện qua độ tin cậy, kết quả và trải nghiệm; công nghệ mở thêm khả năng cung cấp dịch vụ từ xa."
             ]
@@ -10776,8 +10904,8 @@
       "topics": [
         {
           "title": "Vai trò, đặc điểm",
-          "body": "Bưu chính chuyển thư, bưu phẩm, bưu kiện; viễn thông truyền, nhận, xử lí thông tin.\n\nBưu chính và viễn thông hỗ trợ sản xuất, quản lí, giao lưu, tiếp cận tri thức và tạo giá trị kinh tế.",
-          "summary": "Bưu chính chuyển thư, bưu phẩm, bưu kiện; viễn thông truyền, nhận, xử lí thông tin.\n\nBưu chính và viễn thông hỗ trợ sản xuất, quản lí, giao lưu, tiếp cận tri thức và tạo giá trị kinh tế.",
+          "body": "Bưu chính chuyển thư, bưu phẩm, bưu kiện.\n\nViễn thông truyền, nhận, xử lí thông tin.\n\nBưu chính và viễn thông hỗ trợ sản xuất, quản lí, giao lưu, tiếp cận tri thức và tạo giá trị kinh tế.",
+          "summary": "Bưu chính chuyển thư, bưu phẩm, bưu kiện.\n\nViễn thông truyền, nhận, xử lí thông tin.\n\nBưu chính và viễn thông hỗ trợ sản xuất, quản lí, giao lưu, tiếp cận tri thức và tạo giá trị kinh tế.",
           "sourceIds": [
             "g10-sgk-u45"
           ],
@@ -10792,8 +10920,8 @@
             },
             {
               "title": "b) Đặc điểm",
-              "body": "Bưu chính chuyển thư, bưu phẩm, bưu kiện; viễn thông truyền, nhận và xử lí thông tin.\n\nCông nghệ ảnh hưởng mạnh tới năng lực, tốc độ và chất lượng cung ứng.\n\nSố bưu gửi, thời gian đàm thoại, lượng dữ liệu là những chỉ tiêu khác nhau.",
-              "summary": "Bưu chính chuyển thư, bưu phẩm, bưu kiện; viễn thông truyền, nhận và xử lí thông tin.\n\nCông nghệ ảnh hưởng mạnh tới năng lực, tốc độ và chất lượng cung ứng.\n\nSố bưu gửi, thời gian đàm thoại, lượng dữ liệu là những chỉ tiêu khác nhau.",
+              "body": "Bưu chính chuyển thư, bưu phẩm, bưu kiện.\n\nViễn thông truyền, nhận và xử lí thông tin.\n\nCông nghệ ảnh hưởng mạnh tới năng lực, tốc độ và chất lượng cung ứng.\n\nSố bưu gửi, thời gian đàm thoại, lượng dữ liệu là những chỉ tiêu khác nhau.",
+              "summary": "Bưu chính chuyển thư, bưu phẩm, bưu kiện.\n\nViễn thông truyền, nhận và xử lí thông tin.\n\nCông nghệ ảnh hưởng mạnh tới năng lực, tốc độ và chất lượng cung ứng.\n\nSố bưu gửi, thời gian đàm thoại, lượng dữ liệu là những chỉ tiêu khác nhau.",
               "sourceIds": [
                 "g10-sgk-u45"
               ]
@@ -10887,7 +11015,8 @@
               "hint": "Phân biệt thứ được gửi qua bưu điện với thông tin trong cuộc gọi."
             },
             "keyIdeas": [
-              "Bưu chính chuyển thư, bưu phẩm, bưu kiện; viễn thông truyền, nhận, xử lí thông tin.",
+              "Bưu chính chuyển thư, bưu phẩm, bưu kiện.",
+              "Viễn thông truyền, nhận, xử lí thông tin.",
               "Bưu chính và viễn thông hỗ trợ sản xuất, quản lí, giao lưu, tiếp cận tri thức và tạo giá trị kinh tế."
             ],
             "example": "Ví dụ giả định: giao bưu kiện đúng hẹn phản ánh một mặt chất lượng bưu chính; cuộc gọi ít gián đoạn phản ánh một mặt chất lượng viễn thông. Hai kết quả thuộc các chỉ tiêu khác nhau nên không cộng chung."
@@ -11097,8 +11226,8 @@
         },
         {
           "title": "Tình hình phát triển và phân bố",
-          "body": "Theo bản đồ SGK năm 2019, nhiều thị trường du lịch lớn tập trung ở châu Âu, Bắc Mĩ và Đông Á.\n\nSố lượt khách khác số người duy nhất; doanh thu là khoản thu từ hoạt động, khác lợi nhuận sau chi phí và khác phần đóng góp vào GDP.\n\nLượng khách tăng có thể gây áp lực lên nguồn nước, rác thải và hạ tầng; điểm đến cần quản lí khả năng tiếp nhận cùng cách phân phối lợi ích.",
-          "summary": "Theo bản đồ SGK năm 2019, nhiều thị trường du lịch lớn tập trung ở châu Âu, Bắc Mĩ và Đông Á.\n\nSố lượt khách khác số người duy nhất; doanh thu là khoản thu từ hoạt động, khác lợi nhuận sau chi phí và khác phần đóng góp vào GDP.\n\nLượng khách tăng có thể gây áp lực lên nguồn nước, rác thải và hạ tầng; điểm đến cần quản lí khả năng tiếp nhận cùng cách phân phối lợi ích.",
+          "body": "Theo bản đồ SGK năm 2019, nhiều thị trường du lịch lớn tập trung ở châu Âu, Bắc Mĩ và Đông Á.\n\nSố lượt khách khác số người duy nhất.\n\nDoanh thu là khoản thu từ hoạt động, khác lợi nhuận sau chi phí và khác phần đóng góp vào GDP.\n\nLượng khách tăng có thể gây áp lực lên nguồn nước, rác thải và hạ tầng; điểm đến cần quản lí khả năng tiếp nhận cùng cách phân phối lợi ích.",
+          "summary": "Theo bản đồ SGK năm 2019, nhiều thị trường du lịch lớn tập trung ở châu Âu, Bắc Mĩ và Đông Á.\n\nSố lượt khách khác số người duy nhất.\n\nDoanh thu là khoản thu từ hoạt động, khác lợi nhuận sau chi phí và khác phần đóng góp vào GDP.\n\nLượng khách tăng có thể gây áp lực lên nguồn nước, rác thải và hạ tầng; điểm đến cần quản lí khả năng tiếp nhận cùng cách phân phối lợi ích.",
           "sourceIds": [
             "g10-sgk-u45"
           ],
@@ -11213,7 +11342,8 @@
             },
             "keyIdeas": [
               "Theo bản đồ SGK năm 2019, nhiều thị trường du lịch lớn tập trung ở châu Âu, Bắc Mĩ và Đông Á.",
-              "Số lượt khách khác số người duy nhất; doanh thu là khoản thu từ hoạt động, khác lợi nhuận sau chi phí và khác phần đóng góp vào GDP.",
+              "Số lượt khách khác số người duy nhất.",
+              "Doanh thu là khoản thu từ hoạt động, khác lợi nhuận sau chi phí và khác phần đóng góp vào GDP.",
               "Lượng khách tăng có thể gây áp lực lên nguồn nước, rác thải và hạ tầng; điểm đến cần quản lí khả năng tiếp nhận cùng cách phân phối lợi ích."
             ]
           }
@@ -11323,10 +11453,12 @@
       "topics": [
         {
           "title": "Thương mại",
-          "body": "Thương mại là hoạt động trao đổi hàng hoá, dịch vụ, kết nối sản xuất với tiêu dùng; ngành gồm nội thương và ngoại thương.\n\nCung là lượng hàng người bán cung cấp, còn cầu là nhu cầu người mua. Cung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.\n\nThương mại cần liên kết với vận tải, thông tin và tài chính để hoàn tất giao dịch.",
-          "summary": "Thương mại là hoạt động trao đổi hàng hoá, dịch vụ, kết nối sản xuất với tiêu dùng; ngành gồm nội thương và ngoại thương.\n\nCung là lượng hàng người bán cung cấp, còn cầu là nhu cầu người mua. Cung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.\n\nThương mại cần liên kết với vận tải, thông tin và tài chính để hoàn tất giao dịch.",
+          "body": "Thương mại là hoạt động trao đổi hàng hoá, dịch vụ, kết nối sản xuất với tiêu dùng.\n\nNgành thương mại gồm nội thương và ngoại thương.\n\nCung là lượng hàng hoá, dịch vụ người bán sẵn sàng và có khả năng cung ứng ở các mức giá trong một thời kì.\n\nCầu là lượng hàng hoá, dịch vụ người mua sẵn sàng và có khả năng mua ở các mức giá trong một thời kì.\n\nCung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.\n\nThương mại cần liên kết với vận tải, thông tin và tài chính để hoàn tất giao dịch.",
+          "summary": "Thương mại là hoạt động trao đổi hàng hoá, dịch vụ, kết nối sản xuất với tiêu dùng.\n\nNgành thương mại gồm nội thương và ngoại thương.\n\nCung là lượng hàng hoá, dịch vụ người bán sẵn sàng và có khả năng cung ứng ở các mức giá trong một thời kì.\n\nCầu là lượng hàng hoá, dịch vụ người mua sẵn sàng và có khả năng mua ở các mức giá trong một thời kì.\n\nCung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.\n\nThương mại cần liên kết với vận tải, thông tin và tài chính để hoàn tất giao dịch.",
           "sourceIds": [
-            "g10-sgk-u46"
+            "g10-sgk-u46",
+            "g10-theory-fed-supply-20261209",
+            "g10-theory-fed-demand-20261209"
           ],
           "subtopics": [
             {
@@ -11355,20 +11487,38 @@
             }
           ],
           "headingLabel": "I. Thương mại",
-          "id": "geo10-b37-sgk-1"
+          "id": "geo10-b37-sgk-1",
+          "readingGroups": [
+            {
+              "title": "Hoạt động và phạm vi trao đổi",
+              "points": [
+                "Thương mại là hoạt động trao đổi hàng hoá, dịch vụ, kết nối sản xuất với tiêu dùng.",
+                "Ngành thương mại gồm nội thương và ngoại thương."
+              ]
+            },
+            {
+              "title": "Cung, cầu và điều kiện giao dịch",
+              "points": [
+                "Cung là lượng hàng hoá, dịch vụ người bán sẵn sàng và có khả năng cung ứng ở các mức giá trong một thời kì.",
+                "Cầu là lượng hàng hoá, dịch vụ người mua sẵn sàng và có khả năng mua ở các mức giá trong một thời kì.",
+                "Cung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.",
+                "Thương mại cần liên kết với vận tải, thông tin và tài chính để hoàn tất giao dịch."
+              ]
+            }
+          ]
         },
         {
           "title": "Tài chính ngân hàng",
-          "body": "Tài chính, ngân hàng cung cấp dịch vụ về vốn, thanh toán và quản lí rủi ro cho sản xuất, đời sống.\n\nTiết kiệm giúp tích luỹ tiền; tín dụng là quan hệ vay và hoàn trả; thanh toán thực hiện chi trả; bảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nSự phát triển kinh tế, dân cư, khả năng tài chính và công nghệ ảnh hưởng quy mô, phân bố cùng khả năng tiếp cận dịch vụ.",
-          "summary": "Tài chính, ngân hàng cung cấp dịch vụ về vốn, thanh toán và quản lí rủi ro cho sản xuất, đời sống.\n\nTiết kiệm giúp tích luỹ tiền; tín dụng là quan hệ vay và hoàn trả; thanh toán thực hiện chi trả; bảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nSự phát triển kinh tế, dân cư, khả năng tài chính và công nghệ ảnh hưởng quy mô, phân bố cùng khả năng tiếp cận dịch vụ.",
+          "body": "Tài chính, ngân hàng cung cấp dịch vụ về vốn, thanh toán và quản lí rủi ro cho sản xuất, đời sống.\n\nTiết kiệm giúp tích luỹ tiền.\n\nTín dụng là quan hệ vay và hoàn trả.\n\nThanh toán thực hiện chi trả.\n\nBảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nSự phát triển kinh tế, dân cư, khả năng tài chính và công nghệ ảnh hưởng quy mô, phân bố cùng khả năng tiếp cận dịch vụ.",
+          "summary": "Tài chính, ngân hàng cung cấp dịch vụ về vốn, thanh toán và quản lí rủi ro cho sản xuất, đời sống.\n\nTiết kiệm giúp tích luỹ tiền.\n\nTín dụng là quan hệ vay và hoàn trả.\n\nThanh toán thực hiện chi trả.\n\nBảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nSự phát triển kinh tế, dân cư, khả năng tài chính và công nghệ ảnh hưởng quy mô, phân bố cùng khả năng tiếp cận dịch vụ.",
           "sourceIds": [
             "g10-sgk-u46"
           ],
           "subtopics": [
             {
               "title": "1. Vai trò, đặc điểm",
-              "body": "Tài chính, ngân hàng hỗ trợ vốn, thanh toán, đầu tư và quản lí rủi ro cho các hoạt động kinh tế, đời sống.\n\nTiết kiệm giúp tích luỹ tiền; tín dụng cung cấp khoản vay có nghĩa vụ hoàn trả; thanh toán thực hiện việc chi trả; bảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nRủi ro có thể lan truyền trong hệ thống tài chính, ngân hàng nên các tổ chức cần quản lí rủi ro và người dùng cần sử dụng dịch vụ an toàn.",
-              "summary": "Tài chính, ngân hàng hỗ trợ vốn, thanh toán, đầu tư và quản lí rủi ro cho các hoạt động kinh tế, đời sống.\n\nTiết kiệm giúp tích luỹ tiền; tín dụng cung cấp khoản vay có nghĩa vụ hoàn trả; thanh toán thực hiện việc chi trả; bảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nRủi ro có thể lan truyền trong hệ thống tài chính, ngân hàng nên các tổ chức cần quản lí rủi ro và người dùng cần sử dụng dịch vụ an toàn.",
+              "body": "Tài chính, ngân hàng hỗ trợ vốn, thanh toán, đầu tư và quản lí rủi ro cho các hoạt động kinh tế, đời sống.\n\nTiết kiệm giúp tích luỹ tiền; tín dụng cung cấp khoản vay có nghĩa vụ hoàn trả; thanh toán thực hiện việc chi trả; bảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nRủi ro có thể lan truyền trong hệ thống nên tổ chức cần quản lí rủi ro, người dùng cần sử dụng dịch vụ an toàn. Khách hàng cân nhắc sự thuận tiện, an toàn, lãi suất và phí dịch vụ.",
+              "summary": "Tài chính, ngân hàng hỗ trợ vốn, thanh toán, đầu tư và quản lí rủi ro cho các hoạt động kinh tế, đời sống.\n\nTiết kiệm giúp tích luỹ tiền; tín dụng cung cấp khoản vay có nghĩa vụ hoàn trả; thanh toán thực hiện việc chi trả; bảo hiểm chia sẻ rủi ro theo hợp đồng.\n\nRủi ro có thể lan truyền trong hệ thống nên tổ chức cần quản lí rủi ro, người dùng cần sử dụng dịch vụ an toàn. Khách hàng cân nhắc sự thuận tiện, an toàn, lãi suất và phí dịch vụ.",
               "sourceIds": [
                 "g10-sgk-u46",
                 "g10-finance"
@@ -11392,7 +11542,30 @@
             }
           ],
           "headingLabel": "II. Tài chính ngân hàng",
-          "id": "geo10-b37-sgk-2"
+          "id": "geo10-b37-sgk-2",
+          "readingGroups": [
+            {
+              "title": "Vai trò chung",
+              "points": [
+                "Tài chính, ngân hàng cung cấp dịch vụ về vốn, thanh toán và quản lí rủi ro cho sản xuất, đời sống."
+              ]
+            },
+            {
+              "title": "Các dịch vụ tiêu biểu",
+              "points": [
+                "Tiết kiệm giúp tích luỹ tiền.",
+                "Tín dụng là quan hệ vay và hoàn trả.",
+                "Thanh toán thực hiện chi trả.",
+                "Bảo hiểm chia sẻ rủi ro theo hợp đồng."
+              ]
+            },
+            {
+              "title": "Điều kiện phát triển",
+              "points": [
+                "Sự phát triển kinh tế, dân cư, khả năng tài chính và công nghệ ảnh hưởng quy mô, phân bố cùng khả năng tiếp cận dịch vụ."
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
@@ -11443,8 +11616,11 @@
               "hint": "Hai bạn đang nhận thêm loại đồ dùng mình muốn."
             },
             "keyIdeas": [
-              "Thương mại là hoạt động trao đổi hàng hoá, dịch vụ, kết nối sản xuất với tiêu dùng; ngành gồm nội thương và ngoại thương.",
-              "Cung là lượng hàng người bán cung cấp, còn cầu là nhu cầu người mua. Cung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.",
+              "Thương mại là hoạt động trao đổi hàng hoá, dịch vụ, kết nối sản xuất với tiêu dùng.",
+              "Ngành thương mại gồm nội thương và ngoại thương.",
+              "Cung là lượng hàng hoá, dịch vụ người bán sẵn sàng và có khả năng cung ứng ở các mức giá trong một thời kì.",
+              "Cầu là lượng hàng hoá, dịch vụ người mua sẵn sàng và có khả năng mua ở các mức giá trong một thời kì.",
+              "Cung, cầu, dân cư, mức sống, vị trí, công nghệ và hội nhập cùng ảnh hưởng đến hoạt động trao đổi.",
               "Thương mại cần liên kết với vận tải, thông tin và tài chính để hoàn tất giao dịch."
             ],
             "example": "Ví dụ giả định: xuất khẩu 180, nhập khẩu 140 tỉ USD thì tổng trị giá là 320, xuất siêu 40; tỉ lệ xuất/nhập khoảng 128,6%, khác với hai chỉ tiêu trên."
@@ -11474,7 +11650,10 @@
             },
             "keyIdeas": [
               "Tài chính, ngân hàng cung cấp dịch vụ về vốn, thanh toán và quản lí rủi ro cho sản xuất, đời sống.",
-              "Tiết kiệm giúp tích luỹ tiền; tín dụng là quan hệ vay và hoàn trả; thanh toán thực hiện chi trả; bảo hiểm chia sẻ rủi ro theo hợp đồng.",
+              "Tiết kiệm giúp tích luỹ tiền.",
+              "Tín dụng là quan hệ vay và hoàn trả.",
+              "Thanh toán thực hiện chi trả.",
+              "Bảo hiểm chia sẻ rủi ro theo hợp đồng.",
               "Sự phát triển kinh tế, dân cư, khả năng tài chính và công nghệ ảnh hưởng quy mô, phân bố cùng khả năng tiếp cận dịch vụ."
             ]
           }
@@ -11894,8 +12073,8 @@
         },
         {
           "title": "Tài nguyên thiên nhiên",
-          "body": "Tài nguyên thiên nhiên là các yếu tố, giá trị tự nhiên có thể khai thác, sử dụng; chúng phân bố không đều và cung cấp điều kiện, vật liệu cho phát triển.\n\nKhả năng phục hồi khác nhau giữa các nhóm tài nguyên, từ khó bổ sung trong thời gian đời người tới có thể tái tạo khi còn điều kiện phù hợp.\n\nHiệu quả sử dụng phụ thuộc công nghệ, chi phí và quản lí; tái chế vật liệu khác với quá trình mỏ khoáng sản tự tái tạo.",
-          "summary": "Tài nguyên thiên nhiên là các yếu tố, giá trị tự nhiên có thể khai thác, sử dụng; chúng phân bố không đều và cung cấp điều kiện, vật liệu cho phát triển.\n\nKhả năng phục hồi khác nhau giữa các nhóm tài nguyên, từ khó bổ sung trong thời gian đời người tới có thể tái tạo khi còn điều kiện phù hợp.\n\nHiệu quả sử dụng phụ thuộc công nghệ, chi phí và quản lí; tái chế vật liệu khác với quá trình mỏ khoáng sản tự tái tạo.",
+          "body": "Tài nguyên thiên nhiên là các yếu tố, giá trị tự nhiên có thể khai thác, sử dụng.\n\nTài nguyên thiên nhiên phân bố không đều và cung cấp điều kiện, vật liệu cho phát triển.\n\nKhả năng phục hồi khác nhau giữa các nhóm tài nguyên, từ khó bổ sung trong thời gian đời người tới có thể tái tạo khi còn điều kiện phù hợp.\n\nHiệu quả sử dụng phụ thuộc công nghệ, chi phí và quản lí; tái chế vật liệu khác với quá trình mỏ khoáng sản tự tái tạo.",
+          "summary": "Tài nguyên thiên nhiên là các yếu tố, giá trị tự nhiên có thể khai thác, sử dụng.\n\nTài nguyên thiên nhiên phân bố không đều và cung cấp điều kiện, vật liệu cho phát triển.\n\nKhả năng phục hồi khác nhau giữa các nhóm tài nguyên, từ khó bổ sung trong thời gian đời người tới có thể tái tạo khi còn điều kiện phù hợp.\n\nHiệu quả sử dụng phụ thuộc công nghệ, chi phí và quản lí; tái chế vật liệu khác với quá trình mỏ khoáng sản tự tái tạo.",
           "sourceIds": [
             "g10-sgk-u46"
           ],
@@ -11918,7 +12097,23 @@
             }
           ],
           "id": "geo10-b39-sgk-2",
-          "headingLabel": "2. Tài nguyên thiên nhiên"
+          "headingLabel": "2. Tài nguyên thiên nhiên",
+          "readingGroups": [
+            {
+              "title": "Khái niệm, phân bố và vai trò",
+              "points": [
+                "Tài nguyên thiên nhiên là các yếu tố, giá trị tự nhiên có thể khai thác, sử dụng.",
+                "Tài nguyên thiên nhiên phân bố không đều và cung cấp điều kiện, vật liệu cho phát triển."
+              ]
+            },
+            {
+              "title": "Phục hồi và sử dụng",
+              "points": [
+                "Khả năng phục hồi khác nhau giữa các nhóm tài nguyên, từ khó bổ sung trong thời gian đời người tới có thể tái tạo khi còn điều kiện phù hợp.",
+                "Hiệu quả sử dụng phụ thuộc công nghệ, chi phí và quản lí; tái chế vật liệu khác với quá trình mỏ khoáng sản tự tái tạo."
+              ]
+            }
+          ]
         }
       ],
       "takeaways": [
@@ -11998,7 +12193,8 @@
               "hint": "Một phần giấy vẫn còn sử dụng được."
             },
             "keyIdeas": [
-              "Tài nguyên thiên nhiên là các yếu tố, giá trị tự nhiên có thể khai thác, sử dụng; chúng phân bố không đều và cung cấp điều kiện, vật liệu cho phát triển.",
+              "Tài nguyên thiên nhiên là các yếu tố, giá trị tự nhiên có thể khai thác, sử dụng.",
+              "Tài nguyên thiên nhiên phân bố không đều và cung cấp điều kiện, vật liệu cho phát triển.",
               "Khả năng phục hồi khác nhau giữa các nhóm tài nguyên, từ khó bổ sung trong thời gian đời người tới có thể tái tạo khi còn điều kiện phù hợp.",
               "Hiệu quả sử dụng phụ thuộc công nghệ, chi phí và quản lí; tái chế vật liệu khác với quá trình mỏ khoáng sản tự tái tạo."
             ]

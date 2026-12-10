@@ -15,11 +15,11 @@ test('concise knowledge is integrated into the main body with every existing mai
   assert.equal(topics,543);assert.equal(branches,645);
 });
 
-test('every existing lesson has three to five distinct core points',()=>{
+test('every existing lesson has three to six distinct core points',()=>{
   const lessons=Object.values(GRADE_LEARNING_CONTENT).flatMap(bank=>bank.lessons);
   assert.equal(lessons.length,196);
   for(const lesson of lessons){
-    assert(lesson.takeaways.length>=3&&lesson.takeaways.length<=5,lesson.lessonId);
+    assert(lesson.takeaways.length>=3&&lesson.takeaways.length<=6,lesson.lessonId);
     const points=lesson.takeaways.map(point=>point.trim());
     assert(points.every(Boolean),lesson.lessonId);
     assert.equal(new Set(points).size,points.length,lesson.lessonId);

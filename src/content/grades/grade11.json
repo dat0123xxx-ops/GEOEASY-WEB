@@ -519,7 +519,7 @@
       "publisher": "OECD",
       "url": "https://www.oecd.org/en/data/indicators/fdi-flows.html",
       "kind": "official_standard",
-      "note": "Đã đọc Definition ngày 17/11/2026: FDI là lợi ích lâu dài và ảnh hưởng đáng kể ở doanh nghiệp cư trú tại nền kinh tế khác; flows là giao dịch trong một khoảng thời gian, khác stock. Dùng phân biệt khái niệm, không tự gán thước đo còn thiếu cho bảng 25.1 SGK."
+      "note": "Đã đọc Definition ngày 17/11/2026: FDI là đầu tư nhằm thiết lập quan hệ lâu dài và có ảnh hưởng đáng kể tới doanh nghiệp cư trú tại nền kinh tế khác; flows là giao dịch trong một khoảng thời gian, khác stock. Dùng phân biệt khái niệm, không tự gán thước đo còn thiếu cho bảng 25.1 SGK."
     },
     {
       "id": "g11-sgk-u53",
@@ -577,11 +577,16 @@
           "id": "geo11-b01-sgk2-t1",
           "readingGroups": [
             {
-              "title": "Phân nhóm và chỉ tiêu thu nhập",
+              "title": "Tiêu chí và chỉ tiêu kinh tế",
               "points": [
                 "Các nước được phân thành nhóm phát triển và đang phát triển dựa vào thu nhập quốc gia bình quân đầu người (GNI/người), cơ cấu kinh tế và chỉ số phát triển con người (HDI).",
                 "GNI/người được tính bằng tổng thu nhập quốc gia chia cho số dân trong cùng thời kì và phạm vi.",
-                "Tổng sản phẩm trong nước (GDP) là giá trị hàng hoá, dịch vụ cuối cùng được sản xuất trong lãnh thổ một quốc gia trong một thời kì nhất định.",
+                "Tổng sản phẩm trong nước (GDP) là giá trị hàng hoá, dịch vụ cuối cùng được sản xuất trong lãnh thổ một quốc gia trong một thời kì nhất định."
+              ]
+            },
+            {
+              "title": "Bốn nhóm thu nhập của Ngân hàng Thế giới",
+              "points": [
                 "Ngân hàng Thế giới chia bốn nhóm thu nhập: thấp, trung bình thấp, trung bình cao và cao. Ngưỡng thu nhập theo phương pháp Atlas được cập nhật hằng năm.",
                 "Vì sử dụng cách phân loại khác nhau, bốn nhóm thu nhập không trùng với hai nhóm nước phát triển và đang phát triển."
               ]
@@ -605,8 +610,8 @@
           "subtopics": [
             {
               "title": "1. Về kinh tế",
-              "body": "Nhóm nước phát triển thường công nghiệp hoá sớm, có dịch vụ và công nghệ phát triển, năng suất lao động và thu nhập bình quân cao.\n\nCác nước đang phát triển có đặc điểm đa dạng; nhiều nước đang tăng vai trò của công nghiệp, dịch vụ và tiếp nhận công nghệ.\n\nĐể tiếp nhận công nghệ có hiệu quả, các nước cần kĩ năng lao động, hạ tầng và năng lực doanh nghiệp phù hợp.\n\nTổng GDP còn phụ thuộc quy mô dân số; tốc độ tăng một năm chưa đủ xác định mức phát triển đã đạt.",
-              "summary": "Nhóm nước phát triển thường công nghiệp hoá sớm, có dịch vụ và công nghệ phát triển, năng suất lao động và thu nhập bình quân cao.\n\nCác nước đang phát triển có đặc điểm đa dạng; nhiều nước đang tăng vai trò của công nghiệp, dịch vụ và tiếp nhận công nghệ.\n\nĐể tiếp nhận công nghệ có hiệu quả, các nước cần kĩ năng lao động, hạ tầng và năng lực doanh nghiệp phù hợp.\n\nTổng GDP còn phụ thuộc quy mô dân số; tốc độ tăng một năm chưa đủ xác định mức phát triển đã đạt.",
+              "body": "Nhóm nước phát triển thường công nghiệp hoá sớm, có dịch vụ và công nghệ phát triển, năng suất lao động và thu nhập bình quân cao.\n\nCác nước đang phát triển có đặc điểm đa dạng; nhiều nước đang tăng vai trò của công nghiệp, dịch vụ và tiếp nhận công nghệ.\n\nĐể tiếp nhận công nghệ có hiệu quả, các nước cần kĩ năng lao động, hạ tầng và năng lực doanh nghiệp phù hợp.\n\nTổng GDP còn phụ thuộc quy mô dân số.\n\nTốc độ tăng một năm chưa đủ xác định mức phát triển đã đạt.",
+              "summary": "Nhóm nước phát triển thường công nghiệp hoá sớm, có dịch vụ và công nghệ phát triển, năng suất lao động và thu nhập bình quân cao.\n\nCác nước đang phát triển có đặc điểm đa dạng; nhiều nước đang tăng vai trò của công nghiệp, dịch vụ và tiếp nhận công nghệ.\n\nĐể tiếp nhận công nghệ có hiệu quả, các nước cần kĩ năng lao động, hạ tầng và năng lực doanh nghiệp phù hợp.\n\nTổng GDP còn phụ thuộc quy mô dân số.\n\nTốc độ tăng một năm chưa đủ xác định mức phát triển đã đạt.",
               "sourceIds": [
                 "g11-sgk-u47"
               ],
@@ -619,20 +624,44 @@
                   ]
                 },
                 {
-                  "title": "Điều kiện và cách so sánh",
+                  "title": "Điều kiện tiếp nhận và cách so sánh",
                   "points": [
                     "Để tiếp nhận công nghệ có hiệu quả, các nước cần kĩ năng lao động, hạ tầng và năng lực doanh nghiệp phù hợp.",
-                    "Tổng GDP còn phụ thuộc quy mô dân số; tốc độ tăng một năm chưa đủ xác định mức phát triển đã đạt."
+                    "Tổng GDP còn phụ thuộc quy mô dân số.",
+                    "Tốc độ tăng một năm chưa đủ xác định mức phát triển đã đạt."
                   ]
                 }
               ]
             },
             {
               "title": "2. Về xã hội",
-              "body": "Nhóm nước phát triển thường có tỉ lệ gia tăng tự nhiên thấp, dân số già hoá, tỉ lệ dân thành thị cao; y tế và giáo dục phát triển.\n\nỞ nhóm nước đang phát triển, tỉ lệ gia tăng tự nhiên giảm dần, đời sống được cải thiện nhưng khả năng tiếp cận dịch vụ còn chênh lệch.\n\nGià hoá làm tăng nhu cầu chăm sóc, an sinh và có thể gây thiếu lao động.\n\nCơ cấu tuổi, đô thị hoá và cơ hội phát triển vẫn khác nhau giữa các nước cùng nhóm.",
-              "summary": "Nhóm nước phát triển thường có tỉ lệ gia tăng tự nhiên thấp, dân số già hoá, tỉ lệ dân thành thị cao; y tế và giáo dục phát triển.\n\nỞ nhóm nước đang phát triển, tỉ lệ gia tăng tự nhiên giảm dần, đời sống được cải thiện nhưng khả năng tiếp cận dịch vụ còn chênh lệch.\n\nGià hoá làm tăng nhu cầu chăm sóc, an sinh và có thể gây thiếu lao động.\n\nCơ cấu tuổi, đô thị hoá và cơ hội phát triển vẫn khác nhau giữa các nước cùng nhóm.",
+              "body": "Nhóm nước phát triển thường có tỉ lệ gia tăng tự nhiên thấp, dân số già hoá và tỉ lệ dân thành thị cao.\n\nỞ nhóm nước đang phát triển, tỉ lệ gia tăng tự nhiên giảm dần.\n\nY tế và giáo dục phát triển ở nhóm nước phát triển.\n\nỞ nhóm nước đang phát triển, đời sống được cải thiện nhưng khả năng tiếp cận dịch vụ còn chênh lệch.\n\nGià hoá làm tăng nhu cầu chăm sóc, an sinh và có thể gây thiếu lao động.\n\nCơ cấu tuổi, đô thị hoá và cơ hội phát triển vẫn khác nhau giữa các nước cùng nhóm.",
+              "summary": "Nhóm nước phát triển thường có tỉ lệ gia tăng tự nhiên thấp, dân số già hoá và tỉ lệ dân thành thị cao.\n\nỞ nhóm nước đang phát triển, tỉ lệ gia tăng tự nhiên giảm dần.\n\nY tế và giáo dục phát triển ở nhóm nước phát triển.\n\nỞ nhóm nước đang phát triển, đời sống được cải thiện nhưng khả năng tiếp cận dịch vụ còn chênh lệch.\n\nGià hoá làm tăng nhu cầu chăm sóc, an sinh và có thể gây thiếu lao động.\n\nCơ cấu tuổi, đô thị hoá và cơ hội phát triển vẫn khác nhau giữa các nước cùng nhóm.",
               "sourceIds": [
                 "g11-sgk-u47"
+              ],
+              "readingGroups": [
+                {
+                  "title": "Dân số và đô thị hoá",
+                  "points": [
+                    "Nhóm nước phát triển thường có tỉ lệ gia tăng tự nhiên thấp, dân số già hoá và tỉ lệ dân thành thị cao.",
+                    "Ở nhóm nước đang phát triển, tỉ lệ gia tăng tự nhiên giảm dần."
+                  ]
+                },
+                {
+                  "title": "Đời sống và dịch vụ xã hội",
+                  "points": [
+                    "Y tế và giáo dục phát triển ở nhóm nước phát triển.",
+                    "Ở nhóm nước đang phát triển, đời sống được cải thiện nhưng khả năng tiếp cận dịch vụ còn chênh lệch."
+                  ]
+                },
+                {
+                  "title": "Già hoá và khác biệt trong mỗi nhóm",
+                  "points": [
+                    "Già hoá làm tăng nhu cầu chăm sóc, an sinh và có thể gây thiếu lao động.",
+                    "Cơ cấu tuổi, đô thị hoá và cơ hội phát triển vẫn khác nhau giữa các nước cùng nhóm."
+                  ]
+                }
               ]
             }
           ],
@@ -909,24 +938,25 @@
           "subtopics": [
             {
               "title": "1. Biểu hiện của toàn cầu hoá kinh tế",
-              "body": "Hàng hoá, dịch vụ, vốn, lao động và tri thức lưu chuyển qua biên giới, làm các nền kinh tế liên hệ chặt chẽ hơn.\n\nThương mại, đầu tư, tài chính quốc tế phát triển; công ty đa quốc gia bố trí các công đoạn sản xuất tại nhiều nước.\n\nTổ chức Thương mại Thế giới (WTO), Quỹ Tiền tệ Quốc tế (IMF), Ngân hàng Thế giới (WB) tham gia phối hợp; tiêu chuẩn chất lượng và môi trường được sử dụng rộng hơn.\n\nTrong bảng SGK, thương mại tăng giữa 2000 và 2020 nhưng năm 2020 thấp hơn 2019; xu hướng dài hạn không có nghĩa tăng đều từng năm.",
-              "summary": "Hàng hoá, dịch vụ, vốn, lao động và tri thức lưu chuyển qua biên giới, làm các nền kinh tế liên hệ chặt chẽ hơn.\n\nThương mại, đầu tư, tài chính quốc tế phát triển; công ty đa quốc gia bố trí các công đoạn sản xuất tại nhiều nước.\n\nTổ chức Thương mại Thế giới (WTO), Quỹ Tiền tệ Quốc tế (IMF), Ngân hàng Thế giới (WB) tham gia phối hợp; tiêu chuẩn chất lượng và môi trường được sử dụng rộng hơn.\n\nTrong bảng SGK, thương mại tăng giữa 2000 và 2020 nhưng năm 2020 thấp hơn 2019; xu hướng dài hạn không có nghĩa tăng đều từng năm.",
+              "body": "Hàng hoá, dịch vụ, vốn, lao động và tri thức lưu chuyển qua biên giới, làm các nền kinh tế liên hệ chặt chẽ hơn.\n\nThương mại, đầu tư, tài chính quốc tế phát triển; công ty đa quốc gia bố trí các công đoạn sản xuất tại nhiều nước.\n\nTổ chức Thương mại Thế giới (WTO), Quỹ Tiền tệ Quốc tế (IMF) và Ngân hàng Thế giới (WB) tham gia phối hợp theo chức năng của từng tổ chức.\n\nCác tiêu chuẩn chất lượng và môi trường được sử dụng rộng hơn.\n\nTrong bảng SGK, thương mại tăng giữa 2000 và 2020 nhưng năm 2020 thấp hơn 2019; xu hướng dài hạn không có nghĩa tăng đều từng năm.",
+              "summary": "Hàng hoá, dịch vụ, vốn, lao động và tri thức lưu chuyển qua biên giới, làm các nền kinh tế liên hệ chặt chẽ hơn.\n\nThương mại, đầu tư, tài chính quốc tế phát triển; công ty đa quốc gia bố trí các công đoạn sản xuất tại nhiều nước.\n\nTổ chức Thương mại Thế giới (WTO), Quỹ Tiền tệ Quốc tế (IMF) và Ngân hàng Thế giới (WB) tham gia phối hợp theo chức năng của từng tổ chức.\n\nCác tiêu chuẩn chất lượng và môi trường được sử dụng rộng hơn.\n\nTrong bảng SGK, thương mại tăng giữa 2000 và 2020 nhưng năm 2020 thấp hơn 2019; xu hướng dài hạn không có nghĩa tăng đều từng năm.",
               "sourceIds": [
                 "g11-sgk-u47",
                 "g11-gvc"
               ],
               "readingGroups": [
                 {
-                  "title": "Các dòng trao đổi quốc tế",
+                  "title": "Trao đổi và tổ chức sản xuất quốc tế",
                   "points": [
                     "Hàng hoá, dịch vụ, vốn, lao động và tri thức lưu chuyển qua biên giới, làm các nền kinh tế liên hệ chặt chẽ hơn.",
                     "Thương mại, đầu tư, tài chính quốc tế phát triển; công ty đa quốc gia bố trí các công đoạn sản xuất tại nhiều nước."
                   ]
                 },
                 {
-                  "title": "Tổ chức và xu hướng thương mại",
+                  "title": "Phối hợp, tiêu chuẩn và xu hướng thương mại",
                   "points": [
-                    "Tổ chức Thương mại Thế giới (WTO), Quỹ Tiền tệ Quốc tế (IMF), Ngân hàng Thế giới (WB) tham gia phối hợp; tiêu chuẩn chất lượng và môi trường được sử dụng rộng hơn.",
+                    "Tổ chức Thương mại Thế giới (WTO), Quỹ Tiền tệ Quốc tế (IMF) và Ngân hàng Thế giới (WB) tham gia phối hợp theo chức năng của từng tổ chức.",
+                    "Các tiêu chuẩn chất lượng và môi trường được sử dụng rộng hơn.",
                     "Trong bảng SGK, thương mại tăng giữa 2000 và 2020 nhưng năm 2020 thấp hơn 2019; xu hướng dài hạn không có nghĩa tăng đều từng năm."
                   ]
                 }
@@ -1579,8 +1609,8 @@
       "topics": [
         {
           "title": "Một số tổ chức quốc tế và khu vực",
-          "body": "Các tổ chức quốc tế và khu vực giúp thành viên phối hợp giải quyết vấn đề chung, nhưng có chức năng và cơ chế hoạt động khác nhau.\n\nLiên hợp quốc (UN) gắn với hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) xây dựng khuôn khổ thương mại.\n\nQuỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương.\n\nSố thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK.",
-          "summary": "Các tổ chức quốc tế và khu vực giúp thành viên phối hợp giải quyết vấn đề chung, nhưng có chức năng và cơ chế hoạt động khác nhau.\n\nLiên hợp quốc (UN) gắn với hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) xây dựng khuôn khổ thương mại.\n\nQuỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương.\n\nSố thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK.",
+          "body": "Các tổ chức quốc tế và khu vực giúp thành viên phối hợp giải quyết vấn đề chung, nhưng có chức năng và cơ chế hoạt động khác nhau.\n\nSố thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK.\n\nLiên hợp quốc (UN) gắn với hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) xây dựng khuôn khổ thương mại.\n\nQuỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương.",
+          "summary": "Các tổ chức quốc tế và khu vực giúp thành viên phối hợp giải quyết vấn đề chung, nhưng có chức năng và cơ chế hoạt động khác nhau.\n\nSố thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK.\n\nLiên hợp quốc (UN) gắn với hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) xây dựng khuôn khổ thương mại.\n\nQuỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương.",
           "sourceIds": [
             "g11-sgk-u47",
             "g11-wto",
@@ -1627,17 +1657,17 @@
           "id": "geo11-b04-sgk2-t1",
           "readingGroups": [
             {
-              "title": "Vai trò của các tổ chức",
+              "title": "Vai trò chung và mốc tư liệu",
               "points": [
                 "Các tổ chức quốc tế và khu vực giúp thành viên phối hợp giải quyết vấn đề chung, nhưng có chức năng và cơ chế hoạt động khác nhau.",
-                "Liên hợp quốc (UN) gắn với hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) xây dựng khuôn khổ thương mại."
+                "Số thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK."
               ]
             },
             {
-              "title": "Chức năng và mốc tư liệu",
+              "title": "Phân biệt chức năng các tổ chức",
               "points": [
-                "Quỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương.",
-                "Số thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK."
+                "Liên hợp quốc (UN) gắn với hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) xây dựng khuôn khổ thương mại.",
+                "Quỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương."
               ]
             }
           ]
@@ -1653,7 +1683,7 @@
           "subtopics": [
             {
               "title": "1. Một số vấn đề an ninh toàn cầu",
-              "body": "An ninh truyền thống chủ yếu gắn với chính trị, quân sự, chiến tranh và xung đột.\n\nAn ninh lương thực đòi hỏi có đủ thực phẩm an toàn và người dân có khả năng tiếp cận.\n\nAn ninh năng lượng cần nguồn cung đủ và ổn định.\n\nAn ninh nguồn nước đòi hỏi có đủ nước đạt chất lượng và người dân được tiếp cận công bằng.\n\nAn ninh mạng là bảo vệ hệ thống và dữ liệu trước những nguy cơ gây gián đoạn hoặc thiệt hại.\n\nCác rủi ro tác động lẫn nhau, nên cần phối hợp sản xuất bền vững, quản lí tài nguyên, kĩ năng số và hợp tác quốc tế.",
+              "body": "An ninh truyền thống chủ yếu gắn với chính trị, quân sự, chiến tranh và xung đột; lương thực, năng lượng, nguồn nước và mạng thuộc an ninh phi truyền thống.\n\nAn ninh lương thực đòi hỏi có đủ thực phẩm an toàn và người dân có khả năng tiếp cận.\n\nAn ninh năng lượng cần nguồn cung đủ và ổn định.\n\nAn ninh nguồn nước đòi hỏi có đủ nước đạt chất lượng và người dân được tiếp cận công bằng.\n\nAn ninh mạng là bảo vệ hệ thống và dữ liệu trước những nguy cơ gây gián đoạn hoặc thiệt hại.\n\nCác rủi ro tác động lẫn nhau, nên cần phối hợp sản xuất bền vững, quản lí tài nguyên, kĩ năng số và hợp tác quốc tế.",
               "summary": "An ninh truyền thống chủ yếu gắn với chính trị, quân sự, chiến tranh và xung đột.\n\nAn ninh lương thực đòi hỏi có đủ thực phẩm an toàn và người dân có khả năng tiếp cận.\n\nAn ninh năng lượng cần nguồn cung đủ, ổn định; an ninh nước đòi hỏi có đủ nước đạt chất lượng và người dân được tiếp cận công bằng.\n\nAn ninh mạng là bảo vệ hệ thống và dữ liệu trước những nguy cơ gây gián đoạn hoặc thiệt hại.\n\nCác rủi ro tác động lẫn nhau, nên cần phối hợp sản xuất bền vững, quản lí tài nguyên, kĩ năng số và hợp tác quốc tế.",
               "sourceIds": [
                 "g11-sgk-u47",
@@ -1726,9 +1756,9 @@
             },
             "keyIdeas": [
               "Các tổ chức quốc tế và khu vực giúp thành viên phối hợp giải quyết vấn đề chung, nhưng có chức năng và cơ chế hoạt động khác nhau.",
+              "Số thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK.",
               "Liên hợp quốc (UN) gắn với hoà bình, phát triển; Tổ chức Thương mại Thế giới (WTO) xây dựng khuôn khổ thương mại.",
-              "Quỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương.",
-              "Số thành viên trình bày trong bài được ghi theo mốc tư liệu năm 2021 của SGK."
+              "Quỹ Tiền tệ Quốc tế (IMF) hỗ trợ tiền tệ, tài chính; APEC là Diễn đàn Hợp tác Kinh tế châu Á–Thái Bình Dương."
             ]
           },
           {
@@ -2264,8 +2294,8 @@
       "topics": [
         {
           "title": "Vị trí địa lí",
-          "body": "Theo phạm vi SGK, Mỹ La tinh gồm Mê-hi-cô, Trung Mỹ, các đảo Ca-ri-bê và Nam Mỹ, với diện tích khoảng 20 triệu km².\n\nĐất liền kéo dài khoảng 33°B–54°N, chủ yếu thuộc vùng nhiệt đới và có phần thuộc ôn đới ở phía nam.\n\nKhu vực nằm ở bán cầu Tây, giáp Đại Tây Dương, Thái Bình Dương và gần thị trường Bắc Mỹ nên thuận lợi giao lưu.\n\nKênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng; vị trí ven biển còn thuận lợi cho du lịch.",
-          "summary": "Theo phạm vi SGK, Mỹ La tinh gồm Mê-hi-cô, Trung Mỹ, các đảo Ca-ri-bê và Nam Mỹ, với diện tích khoảng 20 triệu km².\n\nĐất liền kéo dài khoảng 33°B–54°N, chủ yếu thuộc vùng nhiệt đới và có phần thuộc ôn đới ở phía nam.\n\nKhu vực nằm ở bán cầu Tây, giáp Đại Tây Dương, Thái Bình Dương và gần thị trường Bắc Mỹ nên thuận lợi giao lưu.\n\nKênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng; vị trí ven biển còn thuận lợi cho du lịch.",
+          "body": "Theo phạm vi SGK, Mỹ La tinh gồm Mê-hi-cô, Trung Mỹ, các đảo Ca-ri-bê và Nam Mỹ, với diện tích khoảng 20 triệu km².\n\nĐất liền kéo dài khoảng 33°B–54°N, chủ yếu thuộc vùng nhiệt đới và có phần thuộc ôn đới ở phía nam.\n\nKhu vực nằm ở bán cầu Tây, giáp Đại Tây Dương, Thái Bình Dương và gần thị trường Bắc Mỹ nên thuận lợi giao lưu.\n\nKênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng.\n\nVị trí ven biển còn thuận lợi cho du lịch.",
+          "summary": "Theo phạm vi SGK, Mỹ La tinh gồm Mê-hi-cô, Trung Mỹ, các đảo Ca-ri-bê và Nam Mỹ, với diện tích khoảng 20 triệu km².\n\nĐất liền kéo dài khoảng 33°B–54°N, chủ yếu thuộc vùng nhiệt đới và có phần thuộc ôn đới ở phía nam.\n\nKhu vực nằm ở bán cầu Tây, giáp Đại Tây Dương, Thái Bình Dương và gần thị trường Bắc Mỹ nên thuận lợi giao lưu.\n\nKênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng.\n\nVị trí ven biển còn thuận lợi cho du lịch.",
           "sourceIds": [
             "g11-sgk-u48"
           ],
@@ -2283,7 +2313,8 @@
               "title": "Vị trí với giao lưu kinh tế",
               "points": [
                 "Khu vực nằm ở bán cầu Tây, giáp Đại Tây Dương, Thái Bình Dương và gần thị trường Bắc Mỹ nên thuận lợi giao lưu.",
-                "Kênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng; vị trí ven biển còn thuận lợi cho du lịch."
+                "Kênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng.",
+                "Vị trí ven biển còn thuận lợi cho du lịch."
               ]
             }
           ]
@@ -2469,7 +2500,8 @@
               "Theo phạm vi SGK, Mỹ La tinh gồm Mê-hi-cô, Trung Mỹ, các đảo Ca-ri-bê và Nam Mỹ, với diện tích khoảng 20 triệu km².",
               "Đất liền kéo dài khoảng 33°B–54°N, chủ yếu thuộc vùng nhiệt đới và có phần thuộc ôn đới ở phía nam.",
               "Khu vực nằm ở bán cầu Tây, giáp Đại Tây Dương, Thái Bình Dương và gần thị trường Bắc Mỹ nên thuận lợi giao lưu.",
-              "Kênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng; vị trí ven biển còn thuận lợi cho du lịch."
+              "Kênh Pa-na-ma nối Đại Tây Dương với Thái Bình Dương, tạo đầu mối vận tải quan trọng.",
+              "Vị trí ven biển còn thuận lợi cho du lịch."
             ]
           },
           {
@@ -3103,8 +3135,8 @@
         },
         {
           "title": "Thông tin tham khảo",
-          "body": "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020; tốc độ tăng riêng năm 2020 là −3,9%.\n\nNăm 2020, cơ cấu GDP gồm nông–lâm–thuỷ sản 5,9%, công nghiệp–xây dựng 17,7%, dịch vụ 62,8% và thuế sản phẩm trừ trợ cấp 13,6%.\n\nBốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất. Cơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.\n\nCùng với phát triển kinh tế, Bra-xin cần thu hẹp chênh lệch thu nhập và chênh lệch giữa các vùng, tạo việc làm và cải thiện hạ tầng đô thị.",
-          "summary": "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020; tốc độ tăng riêng năm 2020 là −3,9%.\n\nNăm 2020, cơ cấu GDP gồm nông–lâm–thuỷ sản 5,9%, công nghiệp–xây dựng 17,7%, dịch vụ 62,8% và thuế sản phẩm trừ trợ cấp 13,6%.\n\nBốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất. Cơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.\n\nCùng với phát triển kinh tế, Bra-xin cần thu hẹp chênh lệch thu nhập và chênh lệch giữa các vùng, tạo việc làm và cải thiện hạ tầng đô thị.",
+          "body": "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020.\n\nTốc độ tăng riêng năm 2020 là −3,9%.\n\nNăm 2020, cơ cấu GDP gồm nông–lâm–thuỷ sản 5,9%, công nghiệp–xây dựng 17,7%, dịch vụ 62,8% và thuế sản phẩm trừ trợ cấp 13,6%.\n\nBốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất.\n\nCơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.\n\nCùng với phát triển kinh tế, Bra-xin cần thu hẹp chênh lệch thu nhập và chênh lệch giữa các vùng, tạo việc làm và cải thiện hạ tầng đô thị.",
+          "summary": "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020.\n\nTốc độ tăng riêng năm 2020 là −3,9%.\n\nNăm 2020, cơ cấu GDP gồm nông–lâm–thuỷ sản 5,9%, công nghiệp–xây dựng 17,7%, dịch vụ 62,8% và thuế sản phẩm trừ trợ cấp 13,6%.\n\nBốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất.\n\nCơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.\n\nCùng với phát triển kinh tế, Bra-xin cần thu hẹp chênh lệch thu nhập và chênh lệch giữa các vùng, tạo việc làm và cải thiện hạ tầng đô thị.",
           "sourceIds": [
             "g11-sgk-u48"
           ],
@@ -3112,16 +3144,23 @@
           "id": "geo11-b08-sgk2-t4",
           "readingGroups": [
             {
-              "title": "Một số số liệu kinh tế",
+              "title": "Quy mô và tăng trưởng",
               "points": [
-                "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020; tốc độ tăng riêng năm 2020 là −3,9%.",
-                "Năm 2020, cơ cấu GDP gồm nông–lâm–thuỷ sản 5,9%, công nghiệp–xây dựng 17,7%, dịch vụ 62,8% và thuế sản phẩm trừ trợ cấp 13,6%."
+                "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020.",
+                "Tốc độ tăng riêng năm 2020 là −3,9%."
               ]
             },
             {
-              "title": "Ý nghĩa và vấn đề xã hội",
+              "title": "Cơ cấu GDP",
               "points": [
-                "Bốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất. Cơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.",
+                "Năm 2020, cơ cấu GDP gồm nông–lâm–thuỷ sản 5,9%, công nghiệp–xây dựng 17,7%, dịch vụ 62,8% và thuế sản phẩm trừ trợ cấp 13,6%.",
+                "Bốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất."
+              ]
+            },
+            {
+              "title": "Giới hạn chỉ tiêu và vấn đề xã hội",
+              "points": [
+                "Cơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.",
                 "Cùng với phát triển kinh tế, Bra-xin cần thu hẹp chênh lệch thu nhập và chênh lệch giữa các vùng, tạo việc làm và cải thiện hạ tầng đô thị."
               ]
             }
@@ -3264,9 +3303,11 @@
               "hint": "Chữ ghi ở đầu cột cho biết con số đang đo gì."
             },
             "keyIdeas": [
-              "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020; tốc độ tăng riêng năm 2020 là −3,9%.",
+              "GDP Bra-xin theo giá hiện hành tăng từ 655,5 tỉ USD năm 2000 lên 1 448,6 tỉ USD năm 2020.",
+              "Tốc độ tăng riêng năm 2020 là −3,9%.",
               "Năm 2020, cơ cấu GDP gồm nông–lâm–thuỷ sản 5,9%, công nghiệp–xây dựng 17,7%, dịch vụ 62,8% và thuế sản phẩm trừ trợ cấp 13,6%.",
-              "Bốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất. Cơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.",
+              "Bốn thành phần cộng đủ 100%; dịch vụ chiếm tỉ trọng lớn nhất.",
+              "Cơ cấu GDP phản ánh đóng góp tương đối, chưa cho biết thu nhập của từng cư dân.",
               "Cùng với phát triển kinh tế, Bra-xin cần thu hẹp chênh lệch thu nhập và chênh lệch giữa các vùng, tạo việc làm và cải thiện hạ tầng đô thị."
             ],
             "example": "GDP Bra-xin hiện hành tăng giữa 2000 và 2020, nhưng tăng trưởng riêng năm 2020 là −3,9%. Hai nhận xét khác khoảng thời gian và thước đo."
@@ -3484,24 +3525,24 @@
             },
             {
               "title": "2. Hình thành một liên minh kinh tế và tiền tệ với đồng tiền chung Ơ-rô",
-              "body": "Euro là đồng tiền chung của các nước tham gia liên minh tiền tệ.\n\nSử dụng chung tiền giúp minh bạch giá, giảm chi phí đổi tiền và thuận lợi giao dịch.\n\nCác nước cần phối hợp chính sách kinh tế–tiền tệ.\n\nSGK ghi 19 nước dùng euro năm 2021, khác tổng số thành viên EU và danh sách hiện nay.",
-              "summary": "Euro là đồng tiền chung của các nước tham gia liên minh tiền tệ.\n\nSử dụng chung tiền giúp minh bạch giá, giảm chi phí đổi tiền và thuận lợi giao dịch.\n\nCác nước cần phối hợp chính sách kinh tế–tiền tệ.\n\nSGK ghi 19 nước dùng euro năm 2021, khác tổng số thành viên EU và danh sách hiện nay.",
+              "body": "Euro là đồng tiền chung của các nước tham gia liên minh tiền tệ.\n\nSGK ghi 19 nước dùng euro năm 2021, khác tổng số thành viên EU và danh sách hiện nay.\n\nSử dụng chung tiền giúp minh bạch giá, giảm chi phí đổi tiền và thuận lợi giao dịch.\n\nCác nước cần phối hợp chính sách kinh tế–tiền tệ.",
+              "summary": "Euro là đồng tiền chung của các nước tham gia liên minh tiền tệ.\n\nSGK ghi 19 nước dùng euro năm 2021, khác tổng số thành viên EU và danh sách hiện nay.\n\nSử dụng chung tiền giúp minh bạch giá, giảm chi phí đổi tiền và thuận lợi giao dịch.\n\nCác nước cần phối hợp chính sách kinh tế–tiền tệ.",
               "sourceIds": [
                 "g11-sgk-u48"
               ],
               "readingGroups": [
                 {
-                  "title": "Đồng tiền chung và lợi ích",
+                  "title": "Khái niệm và phạm vi sử dụng",
                   "points": [
                     "Euro là đồng tiền chung của các nước tham gia liên minh tiền tệ.",
-                    "Sử dụng chung tiền giúp minh bạch giá, giảm chi phí đổi tiền và thuận lợi giao dịch."
+                    "SGK ghi 19 nước dùng euro năm 2021, khác tổng số thành viên EU và danh sách hiện nay."
                   ]
                 },
                 {
-                  "title": "Phối hợp và phạm vi sử dụng",
+                  "title": "Lợi ích và phối hợp chính sách",
                   "points": [
-                    "Các nước cần phối hợp chính sách kinh tế–tiền tệ.",
-                    "SGK ghi 19 nước dùng euro năm 2021, khác tổng số thành viên EU và danh sách hiện nay."
+                    "Sử dụng chung tiền giúp minh bạch giá, giảm chi phí đổi tiền và thuận lợi giao dịch.",
+                    "Các nước cần phối hợp chính sách kinh tế–tiền tệ."
                   ]
                 }
               ]
@@ -3846,8 +3887,8 @@
         },
         {
           "title": "Thông tin tham khảo",
-          "body": "Giá trị sản xuất công nghiệp Đức tăng từ 539,8 tỉ USD năm 2000 lên 1 123,8 tỉ USD năm 2021, tăng 584,0 tỉ USD.\n\nTrong cùng thời kì, tỉ trọng của Đức trong công nghiệp EU giảm từ 29,3% xuống 28,6%, tức giảm 0,7 điểm phần trăm.\n\nHai diễn biến có thể cùng xảy ra vì tỉ trọng còn phụ thuộc sự thay đổi của tổng giá trị sản xuất công nghiệp EU.\n\nCông nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất; lao động lành nghề, nghiên cứu, công nghệ hỗ trợ các ngành này.",
-          "summary": "Giá trị sản xuất công nghiệp Đức tăng từ 539,8 tỉ USD năm 2000 lên 1 123,8 tỉ USD năm 2021, tăng 584,0 tỉ USD.\n\nTrong cùng thời kì, tỉ trọng của Đức trong công nghiệp EU giảm từ 29,3% xuống 28,6%, tức giảm 0,7 điểm phần trăm.\n\nHai diễn biến có thể cùng xảy ra vì tỉ trọng còn phụ thuộc sự thay đổi của tổng giá trị sản xuất công nghiệp EU.\n\nCông nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất; lao động lành nghề, nghiên cứu, công nghệ hỗ trợ các ngành này.",
+          "body": "Giá trị sản xuất công nghiệp Đức tăng từ 539,8 tỉ USD năm 2000 lên 1 123,8 tỉ USD năm 2021, tăng 584,0 tỉ USD.\n\nTrong cùng thời kì, tỉ trọng của Đức trong công nghiệp EU giảm từ 29,3% xuống 28,6%, tức giảm 0,7 điểm phần trăm.\n\nHai diễn biến có thể cùng xảy ra vì tỉ trọng còn phụ thuộc sự thay đổi của tổng giá trị sản xuất công nghiệp EU.\n\nCông nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất.\n\nLao động lành nghề, nghiên cứu và công nghệ hỗ trợ các ngành công nghiệp này.",
+          "summary": "Giá trị sản xuất công nghiệp Đức tăng từ 539,8 tỉ USD năm 2000 lên 1 123,8 tỉ USD năm 2021, tăng 584,0 tỉ USD.\n\nTrong cùng thời kì, tỉ trọng của Đức trong công nghiệp EU giảm từ 29,3% xuống 28,6%, tức giảm 0,7 điểm phần trăm.\n\nHai diễn biến có thể cùng xảy ra vì tỉ trọng còn phụ thuộc sự thay đổi của tổng giá trị sản xuất công nghiệp EU.\n\nCông nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất.\n\nLao động lành nghề, nghiên cứu và công nghệ hỗ trợ các ngành công nghiệp này.",
           "sourceIds": [
             "g11-sgk-u48",
             "g11-germany-industry"
@@ -3856,17 +3897,18 @@
           "id": "geo11-b10-sgk2-t4",
           "readingGroups": [
             {
-              "title": "Thay đổi quy mô và tỉ trọng",
+              "title": "Quy mô, tỉ trọng và cách giải thích",
               "points": [
                 "Giá trị sản xuất công nghiệp Đức tăng từ 539,8 tỉ USD năm 2000 lên 1 123,8 tỉ USD năm 2021, tăng 584,0 tỉ USD.",
-                "Trong cùng thời kì, tỉ trọng của Đức trong công nghiệp EU giảm từ 29,3% xuống 28,6%, tức giảm 0,7 điểm phần trăm."
+                "Trong cùng thời kì, tỉ trọng của Đức trong công nghiệp EU giảm từ 29,3% xuống 28,6%, tức giảm 0,7 điểm phần trăm.",
+                "Hai diễn biến có thể cùng xảy ra vì tỉ trọng còn phụ thuộc sự thay đổi của tổng giá trị sản xuất công nghiệp EU."
               ]
             },
             {
-              "title": "Cách giải thích và ngành nổi bật",
+              "title": "Ngành nổi bật và điều kiện phát triển",
               "points": [
-                "Hai diễn biến có thể cùng xảy ra vì tỉ trọng còn phụ thuộc sự thay đổi của tổng giá trị sản xuất công nghiệp EU.",
-                "Công nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất; lao động lành nghề, nghiên cứu, công nghệ hỗ trợ các ngành này."
+                "Công nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất.",
+                "Lao động lành nghề, nghiên cứu và công nghệ hỗ trợ các ngành công nghiệp này."
               ]
             }
           ]
@@ -4014,7 +4056,8 @@
               "Giá trị sản xuất công nghiệp Đức tăng từ 539,8 tỉ USD năm 2000 lên 1 123,8 tỉ USD năm 2021, tăng 584,0 tỉ USD.",
               "Trong cùng thời kì, tỉ trọng của Đức trong công nghiệp EU giảm từ 29,3% xuống 28,6%, tức giảm 0,7 điểm phần trăm.",
               "Hai diễn biến có thể cùng xảy ra vì tỉ trọng còn phụ thuộc sự thay đổi của tổng giá trị sản xuất công nghiệp EU.",
-              "Công nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất; lao động lành nghề, nghiên cứu, công nghệ hỗ trợ các ngành này."
+              "Công nghiệp Đức nổi bật ở ô tô, chế tạo máy, điện tử–tin học và hoá chất.",
+              "Lao động lành nghề, nghiên cứu và công nghệ hỗ trợ các ngành công nghiệp này."
             ],
             "example": "Giá trị sản xuất công nghiệp Đức tăng giữa 2000 và 2021, trong khi tỉ trọng của Đức trong EU giảm. Tổng giá trị sản xuất công nghiệp của khối thay đổi nên hai diễn biến có thể cùng xảy ra."
           }
@@ -4588,7 +4631,7 @@
             },
             {
               "title": "3. Dịch vụ",
-              "body": "Thương mại, vận tải, tài chính–ngân hàng và du lịch kết nối sản xuất với thị trường.\n\nCảng, sân bay và hành lang vận tải cần đường nối vùng sản xuất trong nội địa.\n\nBảng 12.3 đo hàng hoá và dịch vụ bằng tỉ USD.\n\nLượt khách, doanh thu, đóng góp GDP và lợi nhuận là các chỉ tiêu khác nhau.\n\nTài chính ngân hàng của khu vực phát triển và hội nhập với thế giới, góp phần thúc đẩy kinh tế.",
+              "body": "Thương mại, vận tải, tài chính–ngân hàng và du lịch kết nối sản xuất với thị trường.\n\nCảng, sân bay và hành lang vận tải cần đường nối vùng sản xuất trong nội địa.\n\nThương mại gồm trao đổi hàng hoá và dịch vụ; bảng 12.3 ghi trị giá bằng tỉ USD.\n\nKhi đánh giá du lịch, cần phân biệt lượt khách, doanh thu, đóng góp GDP và lợi nhuận vì các chỉ tiêu phản ánh những mặt khác nhau.\n\nTài chính ngân hàng của khu vực phát triển và hội nhập với thế giới, góp phần thúc đẩy kinh tế.",
               "summary": "Thương mại, vận tải, tài chính–ngân hàng và du lịch kết nối sản xuất với thị trường.\n\nCảng, sân bay và hành lang vận tải cần đường nối vùng sản xuất trong nội địa.\n\nBảng 12.3 đo hàng hoá và dịch vụ bằng tỉ USD.\n\nLượt khách, doanh thu, đóng góp GDP và lợi nhuận là các chỉ tiêu khác nhau.",
               "sourceIds": [
                 "g11-sgk-u49"
@@ -4818,8 +4861,8 @@
       "topics": [
         {
           "title": "Mục tiêu và cơ chế hoạt động của ASEAN",
-          "body": "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc với năm nước ban đầu; SGK ghi nhận 10 thành viên vào năm 2021.\n\nHiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên.\n\nCộng đồng ASEAN hình thành năm 2015 với ba trụ cột chính trị–an ninh, kinh tế và văn hoá–xã hội.\n\nCác thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận.\n\nSGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau.",
-          "summary": "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc với năm nước ban đầu; SGK ghi nhận 10 thành viên vào năm 2021.\n\nHiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên.\n\nCộng đồng ASEAN hình thành năm 2015 với ba trụ cột chính trị–an ninh, kinh tế và văn hoá–xã hội.\n\nCác thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận.\n\nSGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau.",
+          "body": "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc với năm nước ban đầu; SGK ghi nhận 10 thành viên vào năm 2021.\n\nCộng đồng ASEAN hình thành năm 2015 với ba trụ cột chính trị–an ninh, kinh tế và văn hoá–xã hội.\n\nSGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau.\n\nHiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên.\n\nCác thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận.",
+          "summary": "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc với năm nước ban đầu; SGK ghi nhận 10 thành viên vào năm 2021.\n\nCộng đồng ASEAN hình thành năm 2015 với ba trụ cột chính trị–an ninh, kinh tế và văn hoá–xã hội.\n\nSGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau.\n\nHiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên.\n\nCác thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận.",
           "sourceIds": [
             "g11-sgk-u49",
             "g11-timorleste-admission-u49"
@@ -4846,18 +4889,18 @@
           "id": "geo11-b13-sgk2-t1",
           "readingGroups": [
             {
-              "title": "Quá trình hình thành và mục tiêu",
+              "title": "Quá trình hình thành và mốc thành viên",
               "points": [
                 "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc với năm nước ban đầu; SGK ghi nhận 10 thành viên vào năm 2021.",
-                "Hiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên."
+                "Cộng đồng ASEAN hình thành năm 2015 với ba trụ cột chính trị–an ninh, kinh tế và văn hoá–xã hội.",
+                "SGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau."
               ]
             },
             {
-              "title": "Cơ chế và mốc thành viên",
+              "title": "Mục tiêu và nguyên tắc hợp tác",
               "points": [
-                "Cộng đồng ASEAN hình thành năm 2015 với ba trụ cột chính trị–an ninh, kinh tế và văn hoá–xã hội.",
-                "Các thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận.",
-                "SGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau."
+                "Hiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên.",
+                "Các thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận."
               ]
             }
           ]
@@ -4980,10 +5023,10 @@
             },
             "keyIdeas": [
               "ASEAN thành lập ngày 8/8/1967 tại Băng Cốc với năm nước ban đầu; SGK ghi nhận 10 thành viên vào năm 2021.",
-              "Hiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên.",
               "Cộng đồng ASEAN hình thành năm 2015 với ba trụ cột chính trị–an ninh, kinh tế và văn hoá–xã hội.",
-              "Các thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận.",
-              "SGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau."
+              "SGK nêu mốc 2021 và việc đồng ý về nguyên tắc năm 2022; Timor-Leste gia nhập đầy đủ ngày 26/10/2025. Đây là các mốc khác nhau.",
+              "Hiệp hội hướng tới hoà bình, ổn định, phát triển và thu hẹp khoảng cách giữa các thành viên.",
+              "Các thành viên hợp tác trên cơ sở tôn trọng chủ quyền, tham vấn và đồng thuận."
             ]
           },
           {
@@ -5658,10 +5701,26 @@
           "subtopics": [
             {
               "title": "1. Dân cư",
-              "body": "Theo SGK, dân số tăng từ 270,6 lên 402,5 triệu người giữa 2000 và 2020; tỉ trọng nhóm 15–64 tuổi tăng từ 59,1% lên 65,6%.\n\nNăm 2020, mật độ bình quân là 58 người/km² và tỉ lệ dân thành thị là 72%.\n\nDân tập trung nơi có nước, ven biển, đô thị, việc làm; vì phân bố không đều nên mật độ bình quân không đại diện mọi địa phương.",
-              "summary": "Theo SGK, dân số tăng từ 270,6 lên 402,5 triệu người giữa 2000 và 2020; tỉ trọng nhóm 15–64 tuổi tăng từ 59,1% lên 65,6%.\n\nNăm 2020, mật độ bình quân là 58 người/km² và tỉ lệ dân thành thị là 72%.\n\nDân tập trung nơi có nước, ven biển, đô thị, việc làm; vì phân bố không đều nên mật độ bình quân không đại diện mọi địa phương.",
+              "body": "Theo SGK, dân số tăng từ 270,6 lên 402,5 triệu người giữa 2000 và 2020.\n\nCùng thời kì, tỉ trọng nhóm 15–64 tuổi tăng từ 59,1% lên 65,6%.\n\nNăm 2020, mật độ bình quân là 58 người/km² và tỉ lệ dân thành thị là 72%.\n\nDân tập trung nơi có nước, ven biển, đô thị, việc làm; vì phân bố không đều nên mật độ bình quân không đại diện mọi địa phương.",
+              "summary": "Theo SGK, dân số tăng từ 270,6 lên 402,5 triệu người giữa 2000 và 2020.\n\nCùng thời kì, tỉ trọng nhóm 15–64 tuổi tăng từ 59,1% lên 65,6%.\n\nNăm 2020, mật độ bình quân là 58 người/km² và tỉ lệ dân thành thị là 72%.\n\nDân tập trung nơi có nước, ven biển, đô thị, việc làm; vì phân bố không đều nên mật độ bình quân không đại diện mọi địa phương.",
               "sourceIds": [
                 "g11-sgk-u50"
+              ],
+              "readingGroups": [
+                {
+                  "title": "Quy mô và cơ cấu tuổi",
+                  "points": [
+                    "Theo SGK, dân số tăng từ 270,6 lên 402,5 triệu người giữa 2000 và 2020.",
+                    "Cùng thời kì, tỉ trọng nhóm 15–64 tuổi tăng từ 59,1% lên 65,6%."
+                  ]
+                },
+                {
+                  "title": "Đô thị và phân bố dân cư",
+                  "points": [
+                    "Năm 2020, mật độ bình quân là 58 người/km² và tỉ lệ dân thành thị là 72%.",
+                    "Dân tập trung nơi có nước, ven biển, đô thị, việc làm; vì phân bố không đều nên mật độ bình quân không đại diện mọi địa phương."
+                  ]
+                }
               ]
             },
             {
@@ -5990,8 +6049,8 @@
             },
             {
               "title": "2. Nguyên nhân",
-              "body": "Tài nguyên, nước, chính sách, vốn, công nghệ, lao động và thị trường cùng tạo khác biệt kinh tế.\n\nPhụ thuộc dầu mỏ và bất ổn có thể gây biến động.\n\nĐa dạng hoá cần đầu tư hạ tầng, nhân lực và quản lí môi trường.",
-              "summary": "Tài nguyên, nước, chính sách, vốn, công nghệ, lao động và thị trường cùng tạo khác biệt kinh tế.\n\nPhụ thuộc dầu mỏ và bất ổn có thể gây biến động.\n\nĐa dạng hoá cần đầu tư hạ tầng, nhân lực và quản lí môi trường.",
+              "body": "Khác biệt về tài nguyên, nước, chính sách, vốn, công nghệ, lao động và thị trường góp phần làm quy mô, cơ cấu và trình độ kinh tế khác nhau.\n\nPhụ thuộc dầu mỏ khiến kinh tế dễ chịu tác động của biến động thị trường; bất ổn có thể làm gián đoạn sản xuất.\n\nĐa dạng hoá kinh tế nhằm giảm phụ thuộc dầu mỏ; việc thực hiện cần đầu tư hạ tầng, nhân lực và quản lí môi trường.",
+              "summary": "Khác biệt về tài nguyên, nước, chính sách, vốn, công nghệ, lao động và thị trường góp phần làm quy mô, cơ cấu và trình độ kinh tế khác nhau.\n\nPhụ thuộc dầu mỏ khiến kinh tế dễ chịu tác động của biến động thị trường; bất ổn có thể làm gián đoạn sản xuất.\n\nĐa dạng hoá kinh tế nhằm giảm phụ thuộc dầu mỏ; việc thực hiện cần đầu tư hạ tầng, nhân lực và quản lí môi trường.",
               "sourceIds": [
                 "g11-sgk-u50"
               ]
@@ -6289,8 +6348,8 @@
         },
         {
           "title": "Thông tin tham khảo",
-          "body": "Năm 2020, dầu mỏ có trữ lượng 113,2 tỉ tấn, sản lượng khai thác 1 297,3 triệu tấn và xuất khẩu 874,9 triệu tấn theo SGK.\n\nCùng năm, khí tự nhiên có trữ lượng 75,8 nghìn tỉ m³, khai thác 686,6 tỉ m³ và xuất khẩu 134,6 tỉ m³.\n\nTỉ số xuất khẩu/khai thác năm 2020 là khoảng 67,4% với dầu và 19,6% với khí; tỉ số về lượng chưa cho biết doanh thu hoặc lợi nhuận.\n\nTổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu; Hội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.\n\nCa-ta gia nhập OPEC năm 1961 và rời tổ chức tháng 1/2019; hai sự kiện cần được phân biệt khi đọc tài liệu lịch sử.\n\nKhai thác, vận tải dầu khí có thể gây tràn dầu, ô nhiễm hoặc gặp gián đoạn tại tuyến biển hẹp, nên cần quản lí rủi ro.",
-          "summary": "Năm 2020, dầu mỏ có trữ lượng 113,2 tỉ tấn, sản lượng khai thác 1 297,3 triệu tấn và xuất khẩu 874,9 triệu tấn theo SGK.\n\nCùng năm, khí tự nhiên có trữ lượng 75,8 nghìn tỉ m³, khai thác 686,6 tỉ m³ và xuất khẩu 134,6 tỉ m³.\n\nTỉ số xuất khẩu/khai thác năm 2020 là khoảng 67,4% với dầu và 19,6% với khí; tỉ số về lượng chưa cho biết doanh thu hoặc lợi nhuận.\n\nTổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu; Hội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.\n\nCa-ta gia nhập OPEC năm 1961 và rời tổ chức tháng 1/2019; hai sự kiện cần được phân biệt khi đọc tài liệu lịch sử.\n\nKhai thác, vận tải dầu khí có thể gây tràn dầu, ô nhiễm hoặc gặp gián đoạn tại tuyến biển hẹp, nên cần quản lí rủi ro.",
+          "body": "Năm 2020, dầu mỏ có trữ lượng 113,2 tỉ tấn, sản lượng khai thác 1 297,3 triệu tấn và xuất khẩu 874,9 triệu tấn theo SGK.\n\nCùng năm, khí tự nhiên có trữ lượng 75,8 nghìn tỉ m³, khai thác 686,6 tỉ m³ và xuất khẩu 134,6 tỉ m³.\n\nTỉ số xuất khẩu/khai thác năm 2020 là khoảng 67,4% với dầu và 19,6% với khí; tỉ số về lượng chưa cho biết doanh thu hoặc lợi nhuận.\n\nTổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu.\n\nHội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.\n\nCa-ta gia nhập OPEC năm 1961 và rời tổ chức tháng 1/2019; hai sự kiện cần được phân biệt khi đọc tài liệu lịch sử.\n\nKhai thác, vận tải dầu khí có thể gây tràn dầu, ô nhiễm hoặc gặp gián đoạn tại tuyến biển hẹp, nên cần quản lí rủi ro.",
+          "summary": "Năm 2020, dầu mỏ có trữ lượng 113,2 tỉ tấn, sản lượng khai thác 1 297,3 triệu tấn và xuất khẩu 874,9 triệu tấn theo SGK.\n\nCùng năm, khí tự nhiên có trữ lượng 75,8 nghìn tỉ m³, khai thác 686,6 tỉ m³ và xuất khẩu 134,6 tỉ m³.\n\nTỉ số xuất khẩu/khai thác năm 2020 là khoảng 67,4% với dầu và 19,6% với khí; tỉ số về lượng chưa cho biết doanh thu hoặc lợi nhuận.\n\nTổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu.\n\nHội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.\n\nCa-ta gia nhập OPEC năm 1961 và rời tổ chức tháng 1/2019; hai sự kiện cần được phân biệt khi đọc tài liệu lịch sử.\n\nKhai thác, vận tải dầu khí có thể gây tràn dầu, ô nhiễm hoặc gặp gián đoạn tại tuyến biển hẹp, nên cần quản lí rủi ro.",
           "sourceIds": [
             "g11-sgk-u50",
             "g11-eia-hormuz-u50",
@@ -6300,7 +6359,7 @@
           "id": "geo11-b17-sgk2-t4",
           "readingGroups": [
             {
-              "title": "Tài nguyên và các dòng sản lượng",
+              "title": "Trữ lượng, khai thác và xuất khẩu",
               "points": [
                 "Năm 2020, dầu mỏ có trữ lượng 113,2 tỉ tấn, sản lượng khai thác 1 297,3 triệu tấn và xuất khẩu 874,9 triệu tấn theo SGK.",
                 "Cùng năm, khí tự nhiên có trữ lượng 75,8 nghìn tỉ m³, khai thác 686,6 tỉ m³ và xuất khẩu 134,6 tỉ m³.",
@@ -6308,10 +6367,16 @@
               ]
             },
             {
-              "title": "Hợp tác và rủi ro dầu khí",
+              "title": "Tổ chức và các mốc lịch sử",
               "points": [
-                "Tổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu; Hội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.",
-                "Ca-ta gia nhập OPEC năm 1961 và rời tổ chức tháng 1/2019; hai sự kiện cần được phân biệt khi đọc tài liệu lịch sử.",
+                "Tổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu.",
+                "Hội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.",
+                "Ca-ta gia nhập OPEC năm 1961 và rời tổ chức tháng 1/2019; hai sự kiện cần được phân biệt khi đọc tài liệu lịch sử."
+              ]
+            },
+            {
+              "title": "Rủi ro khai thác và vận tải",
+              "points": [
                 "Khai thác, vận tải dầu khí có thể gây tràn dầu, ô nhiễm hoặc gặp gián đoạn tại tuyến biển hẹp, nên cần quản lí rủi ro."
               ]
             }
@@ -6462,7 +6527,8 @@
               "Năm 2020, dầu mỏ có trữ lượng 113,2 tỉ tấn, sản lượng khai thác 1 297,3 triệu tấn và xuất khẩu 874,9 triệu tấn theo SGK.",
               "Cùng năm, khí tự nhiên có trữ lượng 75,8 nghìn tỉ m³, khai thác 686,6 tỉ m³ và xuất khẩu 134,6 tỉ m³.",
               "Tỉ số xuất khẩu/khai thác năm 2020 là khoảng 67,4% với dầu và 19,6% với khí; tỉ số về lượng chưa cho biết doanh thu hoặc lợi nhuận.",
-              "Tổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu; Hội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.",
+              "Tổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) thành lập năm 1960, phối hợp chính sách dầu.",
+              "Hội đồng Hợp tác Vùng Vịnh (GCC) thành lập năm 1981 là cơ chế khác.",
               "Ca-ta gia nhập OPEC năm 1961 và rời tổ chức tháng 1/2019; hai sự kiện cần được phân biệt khi đọc tài liệu lịch sử.",
               "Khai thác, vận tải dầu khí có thể gây tràn dầu, ô nhiễm hoặc gặp gián đoạn tại tuyến biển hẹp, nên cần quản lí rủi ro."
             ],
@@ -7094,10 +7160,15 @@
               ]
             },
             {
-              "title": "Phía Tây và lãnh thổ tách biệt",
+              "title": "Vùng Phía Tây",
               "points": [
                 "Phía Tây có nông nghiệp, lâm–thuỷ sản, công nghệ và du lịch, với nhiều hoạt động ven Thái Bình Dương.",
-                "Các trung tâm tiêu biểu là Lốt An-giơ-lét, Xan Phran-xi-xcô và Xít-tơn.",
+                "Các trung tâm tiêu biểu là Lốt An-giơ-lét, Xan Phran-xi-xcô và Xít-tơn."
+              ]
+            },
+            {
+              "title": "Lãnh thổ tách biệt và liên kết vùng",
+              "points": [
                 "Theo SGK, A-la-xca nổi bật dầu khí, thuỷ sản, lâm nghiệp; Ha-oai có thế mạnh du lịch.",
                 "Mỗi vùng có nhiều ngành, đồng thời trao đổi lao động, hàng hoá và dịch vụ với nơi khác qua mạng lưới vận tải, thị trường."
               ]
@@ -8182,8 +8253,8 @@
         },
         {
           "title": "Thông tin tham khảo",
-          "body": "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn, còn khí đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.\n\nCả hai tăng giữa 2000 và 2020 nhưng không tăng liên tục: dầu cao nhất ở mốc 2015, khí ở mốc 2010.\n\nMức tăng tuyệt đối bằng giá trị cuối trừ đầu; tỉ lệ tăng bằng (cuối − đầu)/đầu × 100%.\n\nTrong giai đoạn 2000–2020, dầu tăng 197,7 triệu tấn, khoảng 60,5%; khí tăng 20,5 tỉ m³, khoảng 3,8%.\n\nXuất khẩu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn dầu và 209,3; 209,8; 197,7; 239,5 tỉ m³ khí.\n\nNăm 2020, tỉ số xuất khẩu/khai thác đạt khoảng 45,5% với dầu, 43,0% với khí; số lượng chưa cho biết doanh thu hoặc lợi nhuận.",
-          "summary": "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn, còn khí đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.\n\nCả hai tăng giữa 2000 và 2020 nhưng không tăng liên tục: dầu cao nhất ở mốc 2015, khí ở mốc 2010.\n\nMức tăng tuyệt đối bằng giá trị cuối trừ đầu; tỉ lệ tăng bằng (cuối − đầu)/đầu × 100%.\n\nTrong giai đoạn 2000–2020, dầu tăng 197,7 triệu tấn, khoảng 60,5%; khí tăng 20,5 tỉ m³, khoảng 3,8%.\n\nXuất khẩu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn dầu và 209,3; 209,8; 197,7; 239,5 tỉ m³ khí.\n\nNăm 2020, tỉ số xuất khẩu/khai thác đạt khoảng 45,5% với dầu, 43,0% với khí; số lượng chưa cho biết doanh thu hoặc lợi nhuận.",
+          "body": "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn.\n\nCùng các năm trên, khí khai thác lần lượt đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.\n\nCả hai tăng giữa 2000 và 2020 nhưng không tăng liên tục: dầu cao nhất ở mốc 2015, khí ở mốc 2010.\n\nMức tăng tuyệt đối bằng giá trị cuối trừ đầu; tỉ lệ tăng bằng (cuối − đầu)/đầu × 100%.\n\nTrong giai đoạn 2000–2020, dầu tăng 197,7 triệu tấn, khoảng 60,5%; khí tăng 20,5 tỉ m³, khoảng 3,8%.\n\nXuất khẩu dầu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn.\n\nCùng các năm trên, xuất khẩu khí lần lượt là 209,3; 209,8; 197,7; 239,5 tỉ m³.\n\nNăm 2020, tỉ số xuất khẩu/khai thác đạt khoảng 45,5% với dầu, 43,0% với khí; số lượng chưa cho biết doanh thu hoặc lợi nhuận.",
+          "summary": "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn.\n\nCùng các năm trên, khí khai thác lần lượt đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.\n\nCả hai tăng giữa 2000 và 2020 nhưng không tăng liên tục: dầu cao nhất ở mốc 2015, khí ở mốc 2010.\n\nMức tăng tuyệt đối bằng giá trị cuối trừ đầu; tỉ lệ tăng bằng (cuối − đầu)/đầu × 100%.\n\nTrong giai đoạn 2000–2020, dầu tăng 197,7 triệu tấn, khoảng 60,5%; khí tăng 20,5 tỉ m³, khoảng 3,8%.\n\nXuất khẩu dầu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn.\n\nCùng các năm trên, xuất khẩu khí lần lượt là 209,3; 209,8; 197,7; 239,5 tỉ m³.\n\nNăm 2020, tỉ số xuất khẩu/khai thác đạt khoảng 45,5% với dầu, 43,0% với khí; số lượng chưa cho biết doanh thu hoặc lợi nhuận.",
           "sourceIds": [
             "g11-sgk-u51"
           ],
@@ -8193,21 +8264,23 @@
             {
               "title": "Sản lượng khai thác qua các mốc",
               "points": [
-                "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn, còn khí đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.",
+                "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn.",
+                "Cùng các năm trên, khí khai thác lần lượt đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.",
                 "Cả hai tăng giữa 2000 và 2020 nhưng không tăng liên tục: dầu cao nhất ở mốc 2015, khí ở mốc 2010."
               ]
             },
             {
-              "title": "Tính mức tăng và tỉ lệ",
+              "title": "Cách tính và mức tăng",
               "points": [
                 "Mức tăng tuyệt đối bằng giá trị cuối trừ đầu; tỉ lệ tăng bằng (cuối − đầu)/đầu × 100%.",
                 "Trong giai đoạn 2000–2020, dầu tăng 197,7 triệu tấn, khoảng 60,5%; khí tăng 20,5 tỉ m³, khoảng 3,8%."
               ]
             },
             {
-              "title": "Xuất khẩu và giới hạn nhận xét",
+              "title": "Xuất khẩu và tỉ số xuất khẩu/khai thác",
               "points": [
-                "Xuất khẩu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn dầu và 209,3; 209,8; 197,7; 239,5 tỉ m³ khí.",
+                "Xuất khẩu dầu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn.",
+                "Cùng các năm trên, xuất khẩu khí lần lượt là 209,3; 209,8; 197,7; 239,5 tỉ m³.",
                 "Năm 2020, tỉ số xuất khẩu/khai thác đạt khoảng 45,5% với dầu, 43,0% với khí; số lượng chưa cho biết doanh thu hoặc lợi nhuận."
               ]
             }
@@ -8322,11 +8395,13 @@
               "hint": "Một con số chỉ có ý nghĩa khi biết nó chỉ điều gì."
             },
             "keyIdeas": [
-              "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn, còn khí đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.",
+              "Ở các năm 2000, 2010, 2015, 2020, dầu khai thác lần lượt đạt 326,7; 512,3; 544,6; 524,4 triệu tấn.",
+              "Cùng các năm trên, khí khai thác lần lượt đạt 537,1; 610,0; 608,9; 557,6 tỉ m³.",
               "Cả hai tăng giữa 2000 và 2020 nhưng không tăng liên tục: dầu cao nhất ở mốc 2015, khí ở mốc 2010.",
               "Mức tăng tuyệt đối bằng giá trị cuối trừ đầu; tỉ lệ tăng bằng (cuối − đầu)/đầu × 100%.",
               "Trong giai đoạn 2000–2020, dầu tăng 197,7 triệu tấn, khoảng 60,5%; khí tăng 20,5 tỉ m³, khoảng 3,8%.",
-              "Xuất khẩu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn dầu và 209,3; 209,8; 197,7; 239,5 tỉ m³ khí.",
+              "Xuất khẩu dầu ở các năm 2000, 2010, 2015, 2020 lần lượt là 229,7; 235,0; 234,6; 238,6 triệu tấn.",
+              "Cùng các năm trên, xuất khẩu khí lần lượt là 209,3; 209,8; 197,7; 239,5 tỉ m³.",
               "Năm 2020, tỉ số xuất khẩu/khai thác đạt khoảng 45,5% với dầu, 43,0% với khí; số lượng chưa cho biết doanh thu hoặc lợi nhuận."
             ]
           }
@@ -8484,10 +8559,15 @@
               ]
             },
             {
-              "title": "Hướng biển và điều kiện kiến tạo",
+              "title": "Tiếp giáp biển và giao lưu",
               "points": [
                 "Phía đông, nam hướng ra Thái Bình Dương; phía tây giáp biển Nhật Bản và phía bắc giáp biển Ô-khốt.",
-                "Nhiều vũng vịnh thuận lợi cho xây dựng cảng, phát triển kinh tế biển; vận tải kết nối các đảo và đưa nguyên liệu, sản phẩm giữa nơi sản xuất với thị trường.",
+                "Nhiều vũng vịnh thuận lợi cho xây dựng cảng, phát triển kinh tế biển; vận tải kết nối các đảo và đưa nguyên liệu, sản phẩm giữa nơi sản xuất với thị trường."
+              ]
+            },
+            {
+              "title": "Vị trí kiến tạo và thiên tai",
+              "points": [
                 "Các mảng kiến tạo tương tác, hút chìm làm Nhật Bản có nguy cơ động đất, núi lửa. Một số động đất dưới biển có thể gây sóng thần."
               ]
             }
@@ -8891,16 +8971,21 @@
           "id": "geo11-b24-sgk2-t1",
           "readingGroups": [
             {
-              "title": "Các giai đoạn chuyển biến kinh tế",
+              "title": "Chuyển biến qua các giai đoạn",
               "points": [
                 "Giai đoạn 1955–1972, Nhật Bản tăng trưởng nhanh nhờ tái thiết và ứng dụng kĩ thuật; tốc độ tăng GDP bình quân khoảng 10%/năm theo SGK.",
                 "Từ 1973, cú sốc năng lượng gây khó khăn; bong bóng kinh tế đổ vỡ khoảng 1991 dẫn tới thời kì tăng trưởng chậm, biến động."
               ]
             },
             {
-              "title": "Quy mô và yêu cầu thích ứng",
+              "title": "Quy mô kinh tế theo mốc SGK",
               "points": [
-                "Năm 2020, GDP theo giá hiện hành đạt 5 040,1 tỉ USD, đứng thứ ba thế giới theo SGK; tốc độ tăng GDP là −4,5%.",
+                "Năm 2020, GDP theo giá hiện hành đạt 5 040,1 tỉ USD, đứng thứ ba thế giới theo SGK; tốc độ tăng GDP là −4,5%."
+              ]
+            },
+            {
+              "title": "Thách thức và hướng thích ứng",
+              "points": [
                 "Công nghệ cao hỗ trợ phát triển, nhưng già hoá, nợ công, thiếu nguyên nhiên liệu và thiên tai đặt ra nhiều thách thức.",
                 "Chuyển đổi số, rô-bốt, trí tuệ nhân tạo giúp thích ứng khi đi cùng kĩ năng, vốn và quản lí phù hợp."
               ]
@@ -9296,8 +9381,8 @@
       "topics": [
         {
           "title": "Nội dung",
-          "body": "Bài thực hành yêu cầu em báo cáo kinh tế đối ngoại Nhật Bản qua thương mại, FDI, ODA và chuyển giao công nghệ.\n\nXuất, nhập khẩu là trao đổi hàng hoá, dịch vụ với ngoài nước.\n\nĐầu tư trực tiếp nước ngoài (FDI) tạo lợi ích lâu dài và ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.\n\nHỗ trợ phát triển chính thức (ODA) hướng tới phát triển, phúc lợi của nước nhận đủ điều kiện, gồm viện trợ và khoản vay ưu đãi đáp ứng tiêu chuẩn.\n\nChuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn.\n\nEm chọn thời kì nghiên cứu rõ ràng; các bảng SGK 2000–2021 được sử dụng như tư liệu lịch sử.",
-          "summary": "Bài thực hành yêu cầu em báo cáo kinh tế đối ngoại Nhật Bản qua thương mại, FDI, ODA và chuyển giao công nghệ.\n\nXuất, nhập khẩu là trao đổi hàng hoá, dịch vụ với ngoài nước.\n\nĐầu tư trực tiếp nước ngoài (FDI) tạo lợi ích lâu dài và ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.\n\nHỗ trợ phát triển chính thức (ODA) hướng tới phát triển, phúc lợi của nước nhận đủ điều kiện, gồm viện trợ và khoản vay ưu đãi đáp ứng tiêu chuẩn.\n\nChuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn.\n\nEm chọn thời kì nghiên cứu rõ ràng; các bảng SGK 2000–2021 được sử dụng như tư liệu lịch sử.",
+          "body": "Bài thực hành yêu cầu em báo cáo kinh tế đối ngoại Nhật Bản qua thương mại, FDI, ODA và chuyển giao công nghệ.\n\nEm chọn thời kì nghiên cứu rõ ràng; các bảng SGK 2000–2021 được sử dụng như tư liệu lịch sử.\n\nXuất, nhập khẩu là trao đổi hàng hoá, dịch vụ với ngoài nước.\n\nĐầu tư trực tiếp nước ngoài (FDI) là đầu tư nhằm thiết lập quan hệ lâu dài và có ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.\n\nHỗ trợ phát triển chính thức (ODA) hướng tới phát triển, phúc lợi của nước nhận đủ điều kiện, gồm viện trợ và khoản vay ưu đãi đáp ứng tiêu chuẩn.\n\nChuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn.",
+          "summary": "Bài thực hành yêu cầu em báo cáo kinh tế đối ngoại Nhật Bản qua thương mại, FDI, ODA và chuyển giao công nghệ.\n\nEm chọn thời kì nghiên cứu rõ ràng; các bảng SGK 2000–2021 được sử dụng như tư liệu lịch sử.\n\nXuất, nhập khẩu là trao đổi hàng hoá, dịch vụ với ngoài nước.\n\nĐầu tư trực tiếp nước ngoài (FDI) là đầu tư nhằm thiết lập quan hệ lâu dài và có ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.\n\nHỗ trợ phát triển chính thức (ODA) hướng tới phát triển, phúc lợi của nước nhận đủ điều kiện, gồm viện trợ và khoản vay ưu đãi đáp ứng tiêu chuẩn.\n\nChuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn.",
           "sourceIds": [
             "g11-sgk-u52",
             "g11-oecd-fdi-u52",
@@ -9307,24 +9392,19 @@
           "id": "geo11-b25-sgk2-t1",
           "readingGroups": [
             {
-              "title": "Nhiệm vụ và trao đổi thương mại",
+              "title": "Phạm vi và thời kì báo cáo",
               "points": [
                 "Bài thực hành yêu cầu em báo cáo kinh tế đối ngoại Nhật Bản qua thương mại, FDI, ODA và chuyển giao công nghệ.",
-                "Xuất, nhập khẩu là trao đổi hàng hoá, dịch vụ với ngoài nước."
-              ]
-            },
-            {
-              "title": "Đầu tư và hỗ trợ phát triển",
-              "points": [
-                "Đầu tư trực tiếp nước ngoài (FDI) tạo lợi ích lâu dài và ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.",
-                "Hỗ trợ phát triển chính thức (ODA) hướng tới phát triển, phúc lợi của nước nhận đủ điều kiện, gồm viện trợ và khoản vay ưu đãi đáp ứng tiêu chuẩn."
-              ]
-            },
-            {
-              "title": "Công nghệ và thời kì nghiên cứu",
-              "points": [
-                "Chuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn.",
                 "Em chọn thời kì nghiên cứu rõ ràng; các bảng SGK 2000–2021 được sử dụng như tư liệu lịch sử."
+              ]
+            },
+            {
+              "title": "Các hình thức kinh tế đối ngoại",
+              "points": [
+                "Xuất, nhập khẩu là trao đổi hàng hoá, dịch vụ với ngoài nước.",
+                "Đầu tư trực tiếp nước ngoài (FDI) là đầu tư nhằm thiết lập quan hệ lâu dài và có ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.",
+                "Hỗ trợ phát triển chính thức (ODA) hướng tới phát triển, phúc lợi của nước nhận đủ điều kiện, gồm viện trợ và khoản vay ưu đãi đáp ứng tiêu chuẩn.",
+                "Chuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn."
               ]
             }
           ]
@@ -9388,8 +9468,8 @@
         },
         {
           "title": "Thông tin tham khảo",
-          "body": "Theo bảng SGK, FDI Nhật Bản tăng từ 45,3 lên 146,1 tỉ USD giữa 2000 và 2020.\n\nỞ các mốc 2000, 2005, 2010, 2015, 2020, ODA lần lượt đạt 13,5; 13,1; 11,1; 9,2; 13,7 tỉ USD, tức giảm rồi tăng.\n\nBảng chưa thuyết minh đầy đủ thước đo FDI, ODA, nên chỉ có thể mô tả số liệu được ghi; người đọc chưa thể xác định đó là dòng vốn hay vốn tích luỹ.\n\nNăm 2021, mười đối tác nhận FDI có tổng 112,5 tỉ USD; Hoa Kỳ nhận 49,3, Anh 15,5, Xin-ga-po 12,9 và Việt Nam 3,1 tỉ USD.\n\nTổng mười đối tác khác tổng thế giới; vốn của riêng một năm khác tích luỹ nhiều năm, nên cần giữ đúng phạm vi khi so sánh.\n\nĐến 20/4/2021, tại Việt Nam có 4 690 dự án Nhật Bản còn hiệu lực với tổng vốn đăng kí 62,9 tỉ USD; đây không phải vốn đã thực hiện.",
-          "summary": "Theo bảng SGK, FDI Nhật Bản tăng từ 45,3 lên 146,1 tỉ USD giữa 2000 và 2020.\n\nỞ các mốc 2000, 2005, 2010, 2015, 2020, ODA lần lượt đạt 13,5; 13,1; 11,1; 9,2; 13,7 tỉ USD, tức giảm rồi tăng.\n\nBảng chưa thuyết minh đầy đủ thước đo FDI, ODA, nên chỉ có thể mô tả số liệu được ghi; người đọc chưa thể xác định đó là dòng vốn hay vốn tích luỹ.\n\nNăm 2021, mười đối tác nhận FDI có tổng 112,5 tỉ USD; Hoa Kỳ nhận 49,3, Anh 15,5, Xin-ga-po 12,9 và Việt Nam 3,1 tỉ USD.\n\nTổng mười đối tác khác tổng thế giới; vốn của riêng một năm khác tích luỹ nhiều năm, nên cần giữ đúng phạm vi khi so sánh.\n\nĐến 20/4/2021, tại Việt Nam có 4 690 dự án Nhật Bản còn hiệu lực với tổng vốn đăng kí 62,9 tỉ USD; đây không phải vốn đã thực hiện.",
+          "body": "Theo bảng SGK, FDI Nhật Bản tăng từ 45,3 lên 146,1 tỉ USD giữa 2000 và 2020.\n\nỞ các mốc 2000, 2005, 2010, 2015, 2020, ODA lần lượt đạt 13,5; 13,1; 11,1; 9,2; 13,7 tỉ USD, tức giảm rồi tăng.\n\nBảng chưa thuyết minh đầy đủ thước đo: chưa đủ căn cứ xác định FDI là dòng vốn hay vốn tích luỹ, hoặc cách đo ODA; vì vậy chỉ mô tả số liệu được ghi.\n\nNăm 2021, mười đối tác nhận FDI có tổng 112,5 tỉ USD; Hoa Kỳ nhận 49,3, Anh 15,5, Xin-ga-po 12,9 và Việt Nam 3,1 tỉ USD.\n\nTổng mười đối tác khác tổng thế giới; vốn của riêng một năm khác tích luỹ nhiều năm, nên cần giữ đúng phạm vi khi so sánh.\n\nĐến 20/4/2021, tại Việt Nam có 4 690 dự án Nhật Bản còn hiệu lực với tổng vốn đăng kí 62,9 tỉ USD; đây không phải vốn đã thực hiện.",
+          "summary": "Theo bảng SGK, FDI Nhật Bản tăng từ 45,3 lên 146,1 tỉ USD giữa 2000 và 2020.\n\nỞ các mốc 2000, 2005, 2010, 2015, 2020, ODA lần lượt đạt 13,5; 13,1; 11,1; 9,2; 13,7 tỉ USD, tức giảm rồi tăng.\n\nBảng chưa thuyết minh đầy đủ thước đo: chưa đủ căn cứ xác định FDI là dòng vốn hay vốn tích luỹ, hoặc cách đo ODA; vì vậy chỉ mô tả số liệu được ghi.\n\nNăm 2021, mười đối tác nhận FDI có tổng 112,5 tỉ USD; Hoa Kỳ nhận 49,3, Anh 15,5, Xin-ga-po 12,9 và Việt Nam 3,1 tỉ USD.\n\nTổng mười đối tác khác tổng thế giới; vốn của riêng một năm khác tích luỹ nhiều năm, nên cần giữ đúng phạm vi khi so sánh.\n\nĐến 20/4/2021, tại Việt Nam có 4 690 dự án Nhật Bản còn hiệu lực với tổng vốn đăng kí 62,9 tỉ USD; đây không phải vốn đã thực hiện.",
           "sourceIds": [
             "g11-sgk-u52"
           ],
@@ -9401,7 +9481,7 @@
               "points": [
                 "Theo bảng SGK, FDI Nhật Bản tăng từ 45,3 lên 146,1 tỉ USD giữa 2000 và 2020.",
                 "Ở các mốc 2000, 2005, 2010, 2015, 2020, ODA lần lượt đạt 13,5; 13,1; 11,1; 9,2; 13,7 tỉ USD, tức giảm rồi tăng.",
-                "Bảng chưa thuyết minh đầy đủ thước đo FDI, ODA, nên chỉ có thể mô tả số liệu được ghi; người đọc chưa thể xác định đó là dòng vốn hay vốn tích luỹ."
+                "Bảng chưa thuyết minh đầy đủ thước đo: chưa đủ căn cứ xác định FDI là dòng vốn hay vốn tích luỹ, hoặc cách đo ODA; vì vậy chỉ mô tả số liệu được ghi."
               ]
             },
             {
@@ -9470,11 +9550,11 @@
             },
             "keyIdeas": [
               "Bài thực hành yêu cầu em báo cáo kinh tế đối ngoại Nhật Bản qua thương mại, FDI, ODA và chuyển giao công nghệ.",
+              "Em chọn thời kì nghiên cứu rõ ràng; các bảng SGK 2000–2021 được sử dụng như tư liệu lịch sử.",
               "Xuất, nhập khẩu là trao đổi hàng hoá, dịch vụ với ngoài nước.",
-              "Đầu tư trực tiếp nước ngoài (FDI) tạo lợi ích lâu dài và ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.",
+              "Đầu tư trực tiếp nước ngoài (FDI) là đầu tư nhằm thiết lập quan hệ lâu dài và có ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; cần phân biệt chiều đầu tư vào và ra.",
               "Hỗ trợ phát triển chính thức (ODA) hướng tới phát triển, phúc lợi của nước nhận đủ điều kiện, gồm viện trợ và khoản vay ưu đãi đáp ứng tiêu chuẩn.",
-              "Chuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn.",
-              "Em chọn thời kì nghiên cứu rõ ràng; các bảng SGK 2000–2021 được sử dụng như tư liệu lịch sử."
+              "Chuyển giao công nghệ là chuyển giao tri thức, quy trình, kĩ thuật hoặc kĩ năng; có thể gắn với đầu tư nhưng không đồng nhất với số vốn."
             ]
           },
           {
@@ -9569,7 +9649,7 @@
             "keyIdeas": [
               "Theo bảng SGK, FDI Nhật Bản tăng từ 45,3 lên 146,1 tỉ USD giữa 2000 và 2020.",
               "Ở các mốc 2000, 2005, 2010, 2015, 2020, ODA lần lượt đạt 13,5; 13,1; 11,1; 9,2; 13,7 tỉ USD, tức giảm rồi tăng.",
-              "Bảng chưa thuyết minh đầy đủ thước đo FDI, ODA, nên chỉ có thể mô tả số liệu được ghi; người đọc chưa thể xác định đó là dòng vốn hay vốn tích luỹ.",
+              "Bảng chưa thuyết minh đầy đủ thước đo: chưa đủ căn cứ xác định FDI là dòng vốn hay vốn tích luỹ, hoặc cách đo ODA; vì vậy chỉ mô tả số liệu được ghi.",
               "Năm 2021, mười đối tác nhận FDI có tổng 112,5 tỉ USD; Hoa Kỳ nhận 49,3, Anh 15,5, Xin-ga-po 12,9 và Việt Nam 3,1 tỉ USD.",
               "Tổng mười đối tác khác tổng thế giới; vốn của riêng một năm khác tích luỹ nhiều năm, nên cần giữ đúng phạm vi khi so sánh.",
               "Đến 20/4/2021, tại Việt Nam có 4 690 dự án Nhật Bản còn hiệu lực với tổng vốn đăng kí 62,9 tỉ USD; đây không phải vốn đã thực hiện."
@@ -10578,8 +10658,8 @@
         },
         {
           "title": "Gợi ý cấu trúc báo cáo",
-          "body": "Báo cáo đi từ phạm vi đến thay đổi GDP toàn vùng, từng địa phương, sau đó làm rõ vai trò trong cả nước và kết luận kèm nguồn.\n\nChênh lệch = cuối − đầu; số lần = cuối/đầu; tỉ lệ tăng = (cuối − đầu)/đầu × 100%. Mỗi phép tính trả lời một câu hỏi khác nhau.\n\nBiểu đồ tự vẽ cần cùng trục giá trị, đủ địa phương, năm, chú giải và đơn vị để so sánh hợp lí.\n\nGDP theo giá hiện hành thể hiện quy mô bằng tiền; chỉ tiêu này khác tăng trưởng thực hoặc thu nhập của từng người.",
-          "summary": "Báo cáo đi từ phạm vi đến thay đổi GDP toàn vùng, từng địa phương, sau đó làm rõ vai trò trong cả nước và kết luận kèm nguồn.\n\nChênh lệch = cuối − đầu; số lần = cuối/đầu; tỉ lệ tăng = (cuối − đầu)/đầu × 100%. Mỗi phép tính trả lời một câu hỏi khác nhau.\n\nBiểu đồ tự vẽ cần cùng trục giá trị, đủ địa phương, năm, chú giải và đơn vị để so sánh hợp lí.\n\nGDP theo giá hiện hành thể hiện quy mô bằng tiền; chỉ tiêu này khác tăng trưởng thực hoặc thu nhập của từng người.",
+          "body": "Báo cáo đi từ phạm vi đến thay đổi GDP toàn vùng, từng địa phương, sau đó làm rõ vai trò trong cả nước và kết luận kèm nguồn.\n\nChênh lệch = cuối − đầu, cho biết mức tăng hoặc giảm tuyệt đối.\n\nSố lần = cuối/đầu, cho biết giá trị cuối gấp bao nhiêu lần giá trị đầu.\n\nTỉ lệ tăng = (cuối − đầu)/đầu × 100%, cho biết phần tăng thêm so với giá trị đầu.\n\nBiểu đồ tự vẽ cần cùng trục giá trị, đủ địa phương, năm, chú giải và đơn vị để so sánh hợp lí.\n\nGDP theo giá hiện hành thể hiện quy mô bằng tiền; chỉ tiêu này khác tăng trưởng thực hoặc thu nhập của từng người.",
+          "summary": "Báo cáo đi từ phạm vi đến thay đổi GDP toàn vùng, từng địa phương, sau đó làm rõ vai trò trong cả nước và kết luận kèm nguồn.\n\nChênh lệch = cuối − đầu, cho biết mức tăng hoặc giảm tuyệt đối.\n\nSố lần = cuối/đầu, cho biết giá trị cuối gấp bao nhiêu lần giá trị đầu.\n\nTỉ lệ tăng = (cuối − đầu)/đầu × 100%, cho biết phần tăng thêm so với giá trị đầu.\n\nBiểu đồ tự vẽ cần cùng trục giá trị, đủ địa phương, năm, chú giải và đơn vị để so sánh hợp lí.\n\nGDP theo giá hiện hành thể hiện quy mô bằng tiền; chỉ tiêu này khác tăng trưởng thực hoặc thu nhập của từng người.",
           "sourceIds": [
             "g11-sgk-u53"
           ],
@@ -10587,10 +10667,17 @@
           "id": "geo11-b28-sgk2-t3",
           "readingGroups": [
             {
-              "title": "Bố cục và phép tính cần dùng",
+              "title": "Bố cục báo cáo",
               "points": [
-                "Báo cáo đi từ phạm vi đến thay đổi GDP toàn vùng, từng địa phương, sau đó làm rõ vai trò trong cả nước và kết luận kèm nguồn.",
-                "Chênh lệch = cuối − đầu; số lần = cuối/đầu; tỉ lệ tăng = (cuối − đầu)/đầu × 100%. Mỗi phép tính trả lời một câu hỏi khác nhau."
+                "Báo cáo đi từ phạm vi đến thay đổi GDP toàn vùng, từng địa phương, sau đó làm rõ vai trò trong cả nước và kết luận kèm nguồn."
+              ]
+            },
+            {
+              "title": "Ba cách đo thay đổi",
+              "points": [
+                "Chênh lệch = cuối − đầu, cho biết mức tăng hoặc giảm tuyệt đối.",
+                "Số lần = cuối/đầu, cho biết giá trị cuối gấp bao nhiêu lần giá trị đầu.",
+                "Tỉ lệ tăng = (cuối − đầu)/đầu × 100%, cho biết phần tăng thêm so với giá trị đầu."
               ]
             },
             {
@@ -10749,7 +10836,9 @@
             },
             "keyIdeas": [
               "Báo cáo đi từ phạm vi đến thay đổi GDP toàn vùng, từng địa phương, sau đó làm rõ vai trò trong cả nước và kết luận kèm nguồn.",
-              "Chênh lệch = cuối − đầu; số lần = cuối/đầu; tỉ lệ tăng = (cuối − đầu)/đầu × 100%. Mỗi phép tính trả lời một câu hỏi khác nhau.",
+              "Chênh lệch = cuối − đầu, cho biết mức tăng hoặc giảm tuyệt đối.",
+              "Số lần = cuối/đầu, cho biết giá trị cuối gấp bao nhiêu lần giá trị đầu.",
+              "Tỉ lệ tăng = (cuối − đầu)/đầu × 100%, cho biết phần tăng thêm so với giá trị đầu.",
               "Biểu đồ tự vẽ cần cùng trục giá trị, đủ địa phương, năm, chú giải và đơn vị để so sánh hợp lí.",
               "GDP theo giá hiện hành thể hiện quy mô bằng tiền; chỉ tiêu này khác tăng trưởng thực hoặc thu nhập của từng người."
             ],
@@ -11019,16 +11108,21 @@
           "id": "geo11-b29-sgk2-t4",
           "readingGroups": [
             {
-              "title": "GDP và tốc độ tăng riêng",
+              "title": "Quy mô và tăng trưởng",
               "points": [
                 "GDP hiện hành năm 2000, 2005, 2010, 2015, 2019, 2020 lần lượt là 415,6; 695,1; 1 147,0; 1 350,0; 1 392,0; 1 327,8 tỉ USD.",
                 "GDP năm 2020 cao hơn 2000 nhưng thấp hơn 2019; tốc độ tăng in riêng trong SGK năm 2020 là 0,0%, theo cách tính và làm tròn của nguồn."
               ]
             },
             {
-              "title": "Cơ cấu và phân bố kinh tế",
+              "title": "Cơ cấu ngành",
               "points": [
-                "Cơ cấu GDP năm 2020 gồm nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3% và thuế sản phẩm trừ trợ cấp 6,2%.",
+                "Cơ cấu GDP năm 2020 gồm nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3% và thuế sản phẩm trừ trợ cấp 6,2%."
+              ]
+            },
+            {
+              "title": "Phân bố trên bản đồ lịch sử",
+              "points": [
                 "Bản đồ năm 2020 cho thấy lúa mì ở tây nam, đông nam, sắt nổi bật phía tây, than phía đông và nhiều đầu mối ven biển.",
                 "Kí hiệu ô tô thuộc bản đồ lịch sử; để nói về lắp ráp ô tô hiện nay, cần thêm nguồn chuyên ngành phù hợp."
               ]
@@ -11491,8 +11585,8 @@
           "subtopics": [
             {
               "title": "1. Dân cư",
-              "body": "Theo SGK, dân số tăng từ 44,9 lên 59,3 triệu người giữa 2000 và 2020.\n\nCùng thời kì, tỉ trọng dưới 15 tuổi giảm từ 35,2% xuống 28,7%; nhóm 15–64 tuổi tăng từ 60,6% lên 65,3%, nhóm từ 65 tuổi tăng từ 4,2% lên 6,0%.\n\nNăm 2020, dân thành thị chiếm 67,4%, mật độ bình quân khoảng 49 người/km²; dân tập trung đông bắc, ven biển đông và nam.\n\nDân số tạo nguồn lao động, thị trường và nhu cầu hạ tầng; tỉ trọng một nhóm tuổi giảm chưa có nghĩa số người của nhóm giảm.",
-              "summary": "Theo SGK, dân số tăng từ 44,9 lên 59,3 triệu người giữa 2000 và 2020.\n\nCùng thời kì, tỉ trọng dưới 15 tuổi giảm từ 35,2% xuống 28,7%; nhóm 15–64 tuổi tăng từ 60,6% lên 65,3%, nhóm từ 65 tuổi tăng từ 4,2% lên 6,0%.\n\nNăm 2020, dân thành thị chiếm 67,4%, mật độ bình quân khoảng 49 người/km²; dân tập trung đông bắc, ven biển đông và nam.\n\nDân số tạo nguồn lao động, thị trường và nhu cầu hạ tầng; tỉ trọng một nhóm tuổi giảm chưa có nghĩa số người của nhóm giảm.",
+              "body": "Theo SGK, dân số tăng từ 44,9 lên 59,3 triệu người giữa 2000 và 2020.\n\nCùng thời kì, tỉ trọng dưới 15 tuổi giảm từ 35,2% xuống 28,7%.\n\nTỉ trọng nhóm 15–64 tuổi tăng từ 60,6% lên 65,3%.\n\nTỉ trọng nhóm từ 65 tuổi tăng từ 4,2% lên 6,0%.\n\nNăm 2020, dân thành thị chiếm 67,4%, mật độ bình quân khoảng 49 người/km²; dân tập trung đông bắc, ven biển đông và nam.\n\nDân số tạo nguồn lao động, thị trường và nhu cầu hạ tầng; tỉ trọng một nhóm tuổi giảm chưa có nghĩa số người của nhóm giảm.",
+              "summary": "Theo SGK, dân số tăng từ 44,9 lên 59,3 triệu người giữa 2000 và 2020.\n\nCùng thời kì, tỉ trọng dưới 15 tuổi giảm từ 35,2% xuống 28,7%.\n\nTỉ trọng nhóm 15–64 tuổi tăng từ 60,6% lên 65,3%.\n\nTỉ trọng nhóm từ 65 tuổi tăng từ 4,2% lên 6,0%.\n\nNăm 2020, dân thành thị chiếm 67,4%, mật độ bình quân khoảng 49 người/km²; dân tập trung đông bắc, ven biển đông và nam.\n\nDân số tạo nguồn lao động, thị trường và nhu cầu hạ tầng; tỉ trọng một nhóm tuổi giảm chưa có nghĩa số người của nhóm giảm.",
               "sourceIds": [
                 "g11-sgk-u54"
               ],
@@ -11501,11 +11595,13 @@
                   "title": "Quy mô và cơ cấu tuổi",
                   "points": [
                     "Theo SGK, dân số tăng từ 44,9 lên 59,3 triệu người giữa 2000 và 2020.",
-                    "Cùng thời kì, tỉ trọng dưới 15 tuổi giảm từ 35,2% xuống 28,7%; nhóm 15–64 tuổi tăng từ 60,6% lên 65,3%, nhóm từ 65 tuổi tăng từ 4,2% lên 6,0%."
+                    "Cùng thời kì, tỉ trọng dưới 15 tuổi giảm từ 35,2% xuống 28,7%.",
+                    "Tỉ trọng nhóm 15–64 tuổi tăng từ 60,6% lên 65,3%.",
+                    "Tỉ trọng nhóm từ 65 tuổi tăng từ 4,2% lên 6,0%."
                   ]
                 },
                 {
-                  "title": "Phân bố và ý nghĩa số liệu",
+                  "title": "Đô thị, phân bố và cách đọc số liệu",
                   "points": [
                     "Năm 2020, dân thành thị chiếm 67,4%, mật độ bình quân khoảng 49 người/km²; dân tập trung đông bắc, ven biển đông và nam.",
                     "Dân số tạo nguồn lao động, thị trường và nhu cầu hạ tầng; tỉ trọng một nhóm tuổi giảm chưa có nghĩa số người của nhóm giảm."
