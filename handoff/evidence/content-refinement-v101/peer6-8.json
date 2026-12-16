@@ -1,0 +1,928 @@
+{
+  "review": "Read-only peer review of changed takeaways/examples, Grades 6–8",
+  "base_commit": "4778528ce71b8057368ebef41844fdbb80bebf97",
+  "captured_utc": "2026-12-16T02:32:15.444848+00:00",
+  "writer_freeze_confirmed_by_root": true,
+  "version_boundary": "Content frozen after writer polish B14+B17 grade7. Pre-updatedAt full-file hashes were observed immediately after freeze. Report capture occurred after root added updatedAt 2026-12-16; reversing only those dates reproduces the observed pre-date hashes exactly. Both hashes are recorded.",
+  "scope": "Read every changed takeaway array/example against the complete theory of its lesson and the v100 baseline. Review only concrete factual, scope and logic problems; cosmetic preferences excluded. No external sources reopened.",
+  "result": "No concrete factual, scope or logic problem found in reviewed changes.",
+  "counts": {
+    "changed_lessons_reviewed": 42,
+    "changed_takeaway_arrays": 34,
+    "changed_examples": 29,
+    "findings": 0
+  },
+  "findings": [],
+  "grades": [
+    {
+      "grade": 6,
+      "path": "/workspace/sites/geoeasy/src/content/grades/grade6.json",
+      "captured_utc": "2026-12-16T02:32:15.444848+00:00",
+      "sha256": "a896f4d373cbe0a39120b6471e50ec98fc6c792d10dfdb374ac6674bea072ba7",
+      "observed_pre_updatedAt_sha256": "e3d2dcef315745a10eca7d4083d625b2f7c53edf22411153286f39ab5834319e",
+      "restore_only_updatedAt_reproduces_observed_frozen_sha256": true,
+      "root_updatedAt_changes": [
+        {
+          "lessonId": "geo6-mo-dau",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b01",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b02",
+          "before": "2026-12-05",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b03",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b10",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b15",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b16",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b17",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b21",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b23",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b26",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo6-b30",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        }
+      ],
+      "baseline_sha256": "515b1fd93fff80ef15a2b1cd56fe8c737d83e9cf2f6e8c3d6723bd3a7aee508c",
+      "changed_lessons": 12,
+      "changed_takeaway_arrays": 4,
+      "changed_examples": 8,
+      "restore_changed_takeaways_examples_and_updatedAt_equals_baseline": true
+    },
+    {
+      "grade": 7,
+      "path": "/workspace/sites/geoeasy/src/content/grades/grade7.json",
+      "captured_utc": "2026-12-16T02:32:15.444848+00:00",
+      "sha256": "bcc0c5c398ddbd4aa4a833d7fdebf7f8caae52915e09c4911f55d587d1a31722",
+      "observed_pre_updatedAt_sha256": "f2d2a1e362b1f31397b8d5dc1fa45f10429e0a99703d3a41b8b708f8e47161b2",
+      "restore_only_updatedAt_reproduces_observed_frozen_sha256": true,
+      "root_updatedAt_changes": [
+        {
+          "lessonId": "geo7-b01",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b02",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b04",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b05",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b06",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b07",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b08",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b09",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b10",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b11",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b12",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b14",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b15",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b16",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b17",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b18",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-b19",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-chude-51",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo7-chude-do-thi",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        }
+      ],
+      "baseline_sha256": "aaedcfb25a88929e2c45d62ad462a385b5a6429f92b637d0b9aba269ca0324b8",
+      "changed_lessons": 19,
+      "changed_takeaway_arrays": 19,
+      "changed_examples": 16,
+      "restore_changed_takeaways_examples_and_updatedAt_equals_baseline": true
+    },
+    {
+      "grade": 8,
+      "path": "/workspace/sites/geoeasy/src/content/grades/grade8.json",
+      "captured_utc": "2026-12-16T02:32:15.444848+00:00",
+      "sha256": "1146bcd3b65c14acfd46ea538c1d64d79ddf8efd1f2127705ad41468227ec0fb",
+      "observed_pre_updatedAt_sha256": "d0499e4a091d267651c4d0dab9c72c42fdaa9c36cfa846e9186a1efbbb10d5d1",
+      "restore_only_updatedAt_reproduces_observed_frozen_sha256": true,
+      "root_updatedAt_changes": [
+        {
+          "lessonId": "geo8-b01",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b02",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b04",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b06",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b07",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b08",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b09",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b11",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-b12",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-chude-64",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "lessonId": "geo8-chude-65",
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        }
+      ],
+      "baseline_sha256": "8cf90119da89a697193a6a76aa350430f0d112eb4f6bf3ed4f9ecaf8628e83f8",
+      "changed_lessons": 11,
+      "changed_takeaway_arrays": 11,
+      "changed_examples": 5,
+      "restore_changed_takeaways_examples_and_updatedAt_equals_baseline": true
+    }
+  ],
+  "lesson_reviews": [
+    {
+      "grade": 6,
+      "lessonId": "geo6-mo-dau",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "0680c1c92a3c589cc49a88b8cc51a41b1b6df13bcfdc4ecbec78cde0a23a2309",
+      "takeaway_count": 4,
+      "review_note": "Khớp đủ ba phần mở đầu; phân biệt quan sát/giải thích và ghi metadata của tư liệu, ứng dụng lấy từ thân bài.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b01",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "4adce0a65bb40a1b23548eac502cfdf8c765dd82eb795e0f1c155fc12ecdd9a1",
+      "takeaway_count": 4,
+      "review_note": "Nửa đường tròn kinh tuyến đúng với thân bài; giữ khoảng kinh/vĩ độ và quy ước thứ tự.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b02",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b02-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "9735413177ecd65a2fd77245fa4380cdb467a59dd5c323f8fe544a9f6d681fe5",
+      "takeaway_count": 4,
+      "review_note": "Ví dụ bản đồ phẳng dùng tìm đường phù hợp khái niệm, không tuyên bố bản đồ không biến dạng.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b03",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b03-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "cd224bf179cbc149182e341f1251771948392eaa7e681f04fcf5043afcff50f8",
+      "takeaway_count": 4,
+      "review_note": "Giữ tỉ lệ và đổi 50 000 cm = 500 m đúng; kết quả chỉ đoạn đã đo.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b10",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b10-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "a416538cc75f8c920b2a2fa8823d11465cd15079f40b45320bc401f9ab59fd95",
+      "takeaway_count": 4,
+      "review_note": "Ví dụ phân biệt man-ti chủ yếu rắn với nhân ngoài lỏng đúng thân bài.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b15",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "dde299038ac854f5d9adc04b632d00fb682122360fdca9f0332586d106e3a884",
+      "takeaway_count": 5,
+      "review_note": "Bổ sung định nghĩa khí áp có trong đề mục4; không đổi thành phần không khí/hướng gió.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b16",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b16-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "8c46a37d0399d7f4d7406867f9571443f53f4c7cb0a9390ef547ee217664a696",
+      "takeaway_count": 4,
+      "review_note": "(22+25+28)/3 = 25°C; diễn giải giới hạn bộ số đo, không suy cả năm.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b17",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "318fa5ea4342e2dd8f2456d0dfc2758305a2505b36a28ceb4487620f3be8fcac",
+      "takeaway_count": 5,
+      "review_note": "Nguyên nhân nóng lên do con người tăng khí nhà kính đã có trong nhánh biểu hiện; giữ định nghĩa giảm nhẹ/thích ứng.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b21",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b21-sgk-3].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "9f1354c176139a2364769540374930da5ebb55cea7b558d5bf6aa0895ea2ef8d",
+      "takeaway_count": 4,
+      "review_note": "Sóng và thuỷ triều có thể cùng xuất hiện; ví dụ không đồng nhất hai dạng vận động.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b23",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b23-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "1a6342bf791e165949aa1d8cd971122635115c5e7c1972ded1afb6776f97f6f9",
+      "takeaway_count": 4,
+      "review_note": "Thiếu ánh sáng hạn chế quang hợp bằng ánh sáng Mặt Trời, không đồng nhất thiếu ánh sáng với thiếu sự sống.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b26",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b26-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "657f3d7f3afddd23ecb271a03ba000ef6c989cfae990463814ee6dec92a22681",
+      "takeaway_count": 4,
+      "review_note": "Giả định về hai sân trường ghi rõ quan sát khác giải thích nguyên nhân; không tạo kết quả khảo sát thật.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 6,
+      "lessonId": "geo6-b30",
+      "changed_fields": [
+        "inquiryPath.sections[geo6-b30-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "0e587e47d94685b2397e0b607c4472773084623e85be7be0ea62160bc1b8532e",
+      "takeaway_count": 4,
+      "review_note": "Giả định trước/sau giữ cùng diện tích/thời lượng và không suy một nguyên nhân duy nhất khi mưa/người dùng thay đổi.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b01",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b01-sgk-1].example",
+        "inquiryPath.sections[geo7-b01-sgk-2].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "e2cc07e840399a2f2458ebe21d59b43f171540b2820b20e7885898d9d3b23436",
+      "takeaway_count": 6,
+      "review_note": "Bổ sung địa hình/sông/đới thiên nhiên từ đúng các nhánh; ví dụ khí hậu phía tây so nội địa đúng điều kiện trong thân bài.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b02",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b02-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "7bc793da7cee387c0dab61678a56f0a640c2f0c81ed0f30c0bf995f091552231",
+      "takeaway_count": 4,
+      "review_note": "19,1−12,6 = 6,5 điểm phần trăm; số người vẫn cần tổng dân số từng năm. Tác động già hoá/nhập cư phù hợp thân bài.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b04",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b04-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "ee6e6fc8f1db4fa7d3154798e18ebae5979533c57202a2174fc0c3d88f591dc3",
+      "takeaway_count": 6,
+      "review_note": "Phân biệt châu Âu/EU/khu vực euro và GDP/GDP-người đúng phạm vi khái niệm trong lý thuyết.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b05",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b05-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "e0649ac0ebb7fc55a0a6ee00783a02a394eed23a2cb03772476d9e9fa12e3f8f",
+      "takeaway_count": 6,
+      "review_note": "Nội dung địa hình/khoáng sản/gió mùa/sông/đới thiên nhiên lấy từ các nhánh; ví dụ đảo vượt Xích đạo giữ từ chủ yếu.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b06",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "dfb205b4833c595c12e81bee4ac6a53ff4923b3dcdfb08cee1d816e808823335",
+      "takeaway_count": 5,
+      "review_note": "Bổ sung tôn giáo và mật độ từ các đề mục; giữ thống nhất phạm vi/năm/cách thống kê, không ghép số dân với diện tích khác phạm vi.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b07",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b07-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "732109fd0819ccc1196458bd8f77e7898bf598c8118648231e8151a81fe33d60",
+      "takeaway_count": 5,
+      "review_note": "Giữ cách phân nhóm SGK (kể cả I-ran ở Nam Á); đặc điểm sáu khu vực được khái quát có điều kiện.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b08",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b08-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "a4d4f38c602781b3d4e80e4ae9c2a4a8491584da42a822e732a13da8b4f6650e",
+      "takeaway_count": 5,
+      "review_note": "Giữ phân biệt giá hiện hành/giá so sánh/PPP; 100→120 = 20% cả khoảng, không phải từng năm.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b09",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b09-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "30863a8170e2b0c5543f6b00646fc138bfa22ff99b11a7ff83387403b1b74bbf",
+      "takeaway_count": 6,
+      "review_note": "Địa hình/mạng sông/đối xứng môi trường và hoang mạc hoá khớp nhánh; Xuy-ê nối Địa Trung Hải với Biển Đỏ.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b10",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b10-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "35d4bcac5cc8978c8c29cdd5fe32a2c5ac41d9daa8495015d305ce1882320298",
+      "takeaway_count": 6,
+      "review_note": "32‰−10‰ = 22‰ = 2,2%, chưa tính di cư; thiếu ăn xét cả khả năng tiếp cận. Không gán vấn đề cho toàn châu Phi.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b11",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "6aaa613c0bd8c7f268fb59cc8cc4c4a0b95e383047ed36c2734d078acc4bb048",
+      "takeaway_count": 5,
+      "review_note": "Biện pháp bảo vệ đất/nước/sinh cảnh tổng hợp đúng bốn môi trường và điều kiện phục hồi tài nguyên.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b12",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "4981529c6347369f223779088d8f680ef500c5001412aeea8e82ac913ac119a9",
+      "takeaway_count": 5,
+      "review_note": "Phân biệt thành lập cộng hoà, chấm dứt A-pác-thai, bầu cử và nhậm chức; không nhập các sự kiện thành một.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b14",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b14-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "46af8081fae01760ed602aeec0e6a3d52a8a59e959af1a201ef4a606082207b5",
+      "takeaway_count": 6,
+      "review_note": "Đã đọc bản polish sau freeze: ba miền địa hình xác định đúng tây/giữa/đông; đồng bằng mở bắc–nam phù hợp thân bài.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b15",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b15-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "c28a2c1aa15fd2de2e1255d562908d00a19a29b6e6c20ad70f2a55e9da147609",
+      "takeaway_count": 6,
+      "review_note": "1×80%=0,8 và 2×80%=1,6 triệu đúng; không đồng nhất tỉ lệ với quy mô. Các biện pháp bền vững có căn cứ ở nhánh.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b16",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b16-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "7ea726169e7cf08ec06a1b83b0cb14fafe2df3660d645aac00c09f8bbc8d4a50",
+      "takeaway_count": 5,
+      "review_note": "Khái quát đông–tây và A-ma-dôn/A-ta-ca-ma khớp lý thuyết; không suy mưa chỉ từ vị trí ven biển.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b17",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b17-sgk-1].example",
+        "inquiryPath.sections[geo7-b17-sgk-2].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "f1dab8fe0536488c1b174f81eb6c0f63f11f586a6a6ccaad702f0bbdab489ddd",
+      "takeaway_count": 6,
+      "review_note": "Đã đọc bản polish sau freeze: ví dụ phân mảnh sinh cảnh không suy độ nối liền từ tổng diện tích; văn hoá không đồng nhất mọi cộng đồng.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b18",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-b18-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "5bd9860e91e90ff9473f2f769c8a60f187208aee3e870f4c74c7e0f8e6fa39a1",
+      "takeaway_count": 6,
+      "review_note": "Phân biệt diện tích lục địa với toàn châu Đại Dương; giới hạn tổng nước khi diện tích tưới tăng đúng lý thuyết.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-b19",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "d590d83fab2d74d9641738de96db01cf2bb3d807740550539d7433a7aa68f132",
+      "takeaway_count": 6,
+      "review_note": "Giữ nguồn/ngữ cảnh Nam Cực, quy định khoáng sản, phân biệt băng lục địa và băng biển nổi; không đổi kịch bản thành dự báo chắc chắn.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-chude-51",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "347cb29d3fd958a5b81357a2c5d53d9ddb2e56cc32d8d70a01c2d1cb80879376",
+      "takeaway_count": 5,
+      "review_note": "Phân biệt nguyên nhân/điều kiện và đoàn Ma-gien-lăng/người Ma-gien-lăng; giữ tác động cả giao thương lẫn tổn thất cộng đồng.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 7,
+      "lessonId": "geo7-chude-do-thi",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo7-chude-do-thi-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "6d3a9be86bde8f7d1db0bb5a07f9643d68543f36413cbd70f59061407f29b3f9",
+      "takeaway_count": 5,
+      "review_note": "Liên hệ điều kiện nước với sản xuất/tổ chức xã hội, không giải thích đô thị bằng tự nhiên đơn độc; vai trò thương nhân khớp nhánh.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b01",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo8-b01-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "4c435dde696bb12baa96751ebbb214c6e9707494e36d49396ec28aafc9fb0dfd",
+      "takeaway_count": 5,
+      "review_note": "Tách nguồn nhiệt/nguồn ẩm và bổ sung luồng sinh vật/giao lưu từ thân bài; giữ các chế độ pháp lí vùng biển.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b02",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "54d194c8bd1382e3f013c37f84ec13d1dda13c1f93a9a1c0b10ef6e01df6c13e",
+      "takeaway_count": 5,
+      "review_note": "Ba nhóm khu vực/bốn vùng núi không nhập thành danh sách cùng cấp; thế mạnh và bảo vệ môi trường vẫn đủ.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b04",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo8-b04-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "f119a2a199dee234f1f0dc30ea7079e3dcf81af053ec4a8c7464c9aadaff9458",
+      "takeaway_count": 6,
+      "review_note": "Tách số liệu khí hậu giữ mốc/đơn vị/giới hạn khái quát; ví dụ phân biệt gió mùa Đông Bắc và Tín phong theo khối khí.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b06",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "4020abcc54776721f893c0abdb7a61f46bd0e0df23af8cd25295ad783032028f",
+      "takeaway_count": 6,
+      "review_note": "Tách trữ lượng tại thời điểm/dòng vào theo kì; cân bằng nước giữ toàn bộ nước ra và mất đi như thân bài.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b07",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "b0e43cc3b7b6df1f8cf2df4e03e95bdf0c375cfe13c8c87d77d3a0b60d93ddc2",
+      "takeaway_count": 3,
+      "review_note": "Giữ khí hậu khác dự báo ngày đi và sử dụng nước toàn lưu vực; không cộng trùng lượng dùng nối tiếp.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b08",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo8-b08-sgk-1].example",
+        "inquiryPath.sections[geo8-b08-sgk-3].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "916b6378eb481e27497c44da367fecefbf0abb7078501a6836aaca46d94aa6d0",
+      "takeaway_count": 3,
+      "review_note": "Trung bình giai đoạn dài ngắn cần trọng số thời gian; tưới tiết kiệm là thích ứng, tác dụng giảm nhẹ cần dữ liệu riêng.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b09",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "f9d7dfca774a004da9d6eed54be61ba3e404415a3e805be458b8b193af073d21",
+      "takeaway_count": 4,
+      "review_note": "Phong hoá/rửa trôi/tích luỹ tương đối sắt nhôm phù hợp nhánh hình thành feralit; không nhận loại đất chỉ qua màu.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b11",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "2b4f294f6b1f2eaed7bb1749e3600132356d78352fb7283ec5c5d8fd1de752cf",
+      "takeaway_count": 6,
+      "review_note": "Mốc tính vùng tiếp giáp là ranh giới ngoài lãnh hải; giữ 12/200 hải lí và giới hạn phân định.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-b12",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "39e3dd112de4f8f917988fbc1a876c32bd4b1288e422f02ac0751589775d9322",
+      "takeaway_count": 3,
+      "review_note": "Bảo vệ biển giữ nguồn thải/sinh cảnh/phối hợp; không suy rác phát sinh giảm từ riêng rác thu gom giảm.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-chude-64",
+      "changed_fields": [
+        "takeaways"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "2cbeb490e9df9b0478d65a7b8c6940c15d4d12e44e1fd2365c1de09f34042e10",
+      "takeaway_count": 4,
+      "review_note": "Giữ mùa lũ/cạn SGK, tác dụng đê và hồ Tôn-lê Sáp có giới hạn; không gán chung cho mọi năm/vị trí.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    },
+    {
+      "grade": 8,
+      "lessonId": "geo8-chude-65",
+      "changed_fields": [
+        "takeaways",
+        "inquiryPath.sections[geo8-chude-65-sgk-1].example"
+      ],
+      "reviewed_against": "All main topic and immediate subtopic theory bodies in this lesson, plus exact v100 baseline fields",
+      "theory_unchanged": true,
+      "theory_sha256": "d10df152d32d7b12d243c4cc27e1b369766b19e31f5691bbfc399d1b5399045c",
+      "takeaway_count": 6,
+      "review_note": "Phân biệt đường cơ sở/đường phân định, lịch sử/pháp lí/hiện trạng; giữ ngày hiệp định và quyền, lợi ích hợp pháp.",
+      "finding_count": 0,
+      "verdict": "no_concrete_factual_scope_or_logic_issue_found"
+    }
+  ],
+  "arithmetic_and_logic_checks": [
+    {
+      "lessonId": "geo6-b03",
+      "check": "1 cm × 50 000 = 50 000 cm = 500 m",
+      "result": "correct; existing hypothetical values"
+    },
+    {
+      "lessonId": "geo6-b16",
+      "check": "(22+25+28)/3 = 25°C",
+      "result": "correct; limited to specified measurements"
+    },
+    {
+      "lessonId": "geo7-b02",
+      "check": "19.1−12.6 = 6.5 percentage points",
+      "result": "correct; population totals still needed for persons"
+    },
+    {
+      "lessonId": "geo7-b08",
+      "check": "(120−100)/100×100 = 20%",
+      "result": "correct for whole interval; no annual rate asserted"
+    },
+    {
+      "lessonId": "geo7-b10",
+      "check": "32‰−10‰ = 22‰ = 2.2%",
+      "result": "correct; migration excluded"
+    },
+    {
+      "lessonId": "geo7-b15",
+      "check": "1 million×80%=0.8 million; 2 million×80%=1.6 million",
+      "result": "correct; equal shares differ in absolute populations"
+    },
+    {
+      "lessonId": "geo8-b08",
+      "check": "Mean of unequal-duration periods requires weighting by duration for whole-period mean",
+      "result": "correct; no new numbers introduced"
+    }
+  ],
+  "integrity": "For all three banks, reversing only root updatedAt changes reproduces observed pre-date frozen hashes exactly. Replacing modified takeaways/examples and updatedAt with baseline values restores whole JSON exactly. Theory, source catalog/IDs, questions, options, keys, explanations, case studies and remaining fields match baseline.",
+  "limitations": [
+    "Peer editorial review does not independently reverify every underlying textbook fact or data series.",
+    "Pre-existing factual claims outside changed fields were not expanded into a new audit.",
+    "No teacher/student/device acceptance is implied."
+  ],
+  "writes_by_reviewer": "Only scratch evidence/projection files; no app/bank edits, commits or deployments."
+}

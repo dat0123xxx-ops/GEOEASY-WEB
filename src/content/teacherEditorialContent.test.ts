@@ -6,13 +6,14 @@ import {teacherProtectedProjection} from '../utils/fixtures/teacherEditorialCont
 import frozen from '../utils/fixtures/teacherProtectedBanks.json';
 import {readingGroups} from '../utils/lessonReadingContent';
 import {getLessonDetailContent} from './lessonData';
+import {beforeContentRefinementV101} from '../utils/fixtures/contentRefinementV101';
 import {beforeTheoryReview} from '../utils/fixtures/lessonTheoryReview20261209';
 import {beforeProseReview} from '../utils/fixtures/lessonProseReview20261209';
 import {beforeAdministrativeReview} from '../utils/fixtures/administrativeContentReview';
 
 test('teacher editing preserves all questions, SGK anchors, source evidence, exam scopes and pilot prompts from v89',()=>{
   for(const [grade,bank]of Object.entries(GRADE_LEARNING_CONTENT)){
-    const hash=createHash('sha256').update(JSON.stringify(teacherProtectedProjection(beforeAdministrativeReview(beforeProseReview(beforeTheoryReview(bank)))))).digest('hex');
+    const hash=createHash('sha256').update(JSON.stringify(teacherProtectedProjection(beforeAdministrativeReview(beforeProseReview(beforeTheoryReview(beforeContentRefinementV101(bank))))))).digest('hex');
     assert.equal(hash,frozen[grade as keyof typeof frozen],grade);
   }
 });

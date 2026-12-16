@@ -1,0 +1,4060 @@
+{
+  "id": "content-refinement-v101",
+  "baseSourceCommit": "4778528ce71b8057368ebef41844fdbb80bebf97",
+  "baseNativeVersion": 100,
+  "date": "2026-12-16",
+  "updatedLessonIds": [
+    "geo6-mo-dau",
+    "geo6-b01",
+    "geo6-b02",
+    "geo6-b03",
+    "geo6-b10",
+    "geo6-b15",
+    "geo6-b16",
+    "geo6-b17",
+    "geo6-b21",
+    "geo6-b23",
+    "geo6-b26",
+    "geo6-b30",
+    "geo7-b01",
+    "geo7-b02",
+    "geo7-b04",
+    "geo7-b05",
+    "geo7-b06",
+    "geo7-b07",
+    "geo7-b08",
+    "geo7-b09",
+    "geo7-b10",
+    "geo7-b11",
+    "geo7-b12",
+    "geo7-b14",
+    "geo7-b15",
+    "geo7-b16",
+    "geo7-b17",
+    "geo7-b18",
+    "geo7-b19",
+    "geo7-chude-51",
+    "geo7-chude-do-thi",
+    "geo8-b01",
+    "geo8-b02",
+    "geo8-b04",
+    "geo8-b06",
+    "geo8-b07",
+    "geo8-b08",
+    "geo8-b09",
+    "geo8-b11",
+    "geo8-b12",
+    "geo8-chude-64",
+    "geo8-chude-65",
+    "geo9-b03",
+    "geo9-b05",
+    "geo9-b08",
+    "geo9-b09",
+    "geo9-b10",
+    "geo9-b11",
+    "geo9-b12",
+    "geo9-b13",
+    "geo9-b14",
+    "geo9-b17",
+    "geo9-b19",
+    "geo9-b20",
+    "geo9-b21",
+    "geo9-chude-87",
+    "geo10-b02",
+    "geo10-b03",
+    "geo10-b04",
+    "geo10-b07",
+    "geo10-b08",
+    "geo10-b09",
+    "geo10-b10",
+    "geo10-b13",
+    "geo10-b14",
+    "geo10-b15",
+    "geo10-b16",
+    "geo10-b19",
+    "geo10-b21",
+    "geo10-b22",
+    "geo10-b23",
+    "geo10-b25",
+    "geo10-b26",
+    "geo10-b28",
+    "geo10-b29",
+    "geo10-b30",
+    "geo10-b33",
+    "geo10-b35",
+    "geo10-b36",
+    "geo10-b37",
+    "geo11-b02",
+    "geo11-b04",
+    "geo11-b09",
+    "geo11-b13",
+    "geo11-b16",
+    "geo11-b18",
+    "geo11-b20",
+    "geo11-b25",
+    "geo11-b27",
+    "geo11-b29",
+    "geo11-b30",
+    "geo11-b31",
+    "geo12-b03",
+    "geo12-b04",
+    "geo12-b05",
+    "geo12-b06",
+    "geo12-b08",
+    "geo12-b14",
+    "geo12-b17",
+    "geo12-b19",
+    "geo12-b23",
+    "geo12-b25",
+    "geo12-b27",
+    "geo12-b29",
+    "geo12-b33",
+    "geo12-b34"
+  ],
+  "banks": {
+    "6": {
+      "file": "src/content/grades/grade6.json",
+      "baseCanonicalSha256": "7a2cd33e8d32f6af3565b38f53e3d0eff6b3e5ea6870d05024006af220f835a6",
+      "currentCanonicalSha256": "3e569d4f700d468fe7e39d0c94690f952ac6b21d332037a1cf22daddea84fe17",
+      "changes": [
+        {
+          "path": [
+            "lessons",
+            0,
+            "takeaways",
+            1
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Em học Địa lí bằng cách hỏi đối tượng ở đâu, có đặc điểm gì, vì sao và có quan hệ với nơi khác như thế nào.",
+          "after": "Em bắt đầu tìm hiểu bằng các câu hỏi: ở đâu, có đặc điểm gì, vì sao; phân biệt điều quan sát được với cách giải thích."
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "takeaways",
+            2
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Bản đồ, hình ảnh, số liệu và quan sát cung cấp bằng chứng để mô tả, so sánh và giải thích.",
+          "after": "Bản đồ, ảnh, bảng số liệu và biểu đồ cung cấp bằng chứng; khi đọc, em xác định đối tượng, nơi, thời gian, nguồn và đơn vị."
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "takeaways",
+            3
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Em vận dụng kiến thức để định hướng, sử dụng tài nguyên hợp lí và ứng phó với thiên tai.",
+          "after": "Kiến thức địa lí giúp tìm đường, chọn trang phục theo mùa, bố trí sản xuất và sử dụng tài nguyên hợp lí."
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "takeaways",
+            0
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Kinh tuyến nối hai cực; vĩ tuyến là các vòng tròn song song với Xích đạo, nhỏ dần về cực.",
+          "after": "Kinh tuyến là nửa đường tròn nối hai cực; vĩ tuyến là các vòng tròn song song với Xích đạo, nhỏ dần về cực."
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-05",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: cùng mô tả thế giới, quả Địa Cầu giữ dạng cầu, còn tờ bản đồ thể hiện trên mặt phẳng.",
+          "after": "Em dùng tờ bản đồ một khu vực để tìm đường. Bản đồ thể hiện bề mặt lên mặt phẳng bằng các kí hiệu nên thuận tiện xem vị trí và tuyến đường; quả Địa Cầu lại giữ dạng cầu của Trái Đất."
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: ở tỉ lệ 1:50 000, 1 cm trên bản đồ tương ứng 50 000 cm, tức 500 m ngoài thực tế.",
+          "after": "Ví dụ giả định: ở tỉ lệ 1:50 000, 1 cm trên bản đồ tương ứng 50 000 cm, tức 500 m ngoài thực tế. Hai độ dài trước khi đổi đều dùng cm; 500 m là độ dài thực tế tương ứng với đoạn đã đo."
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: trong lát cắt từ ngoài vào trong, em gặp vỏ, man-ti, nhân ngoài lỏng rồi nhân trong rắn.",
+          "after": "Trên sơ đồ lát cắt, từ ngoài vào trong là vỏ, man-ti, nhân ngoài lỏng rồi nhân trong rắn. Man-ti chủ yếu là đá rắn; màu nóng trên sơ đồ không có nghĩa toàn bộ phần trong Trái Đất đều lỏng."
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Không khí khô gần mặt đất gồm khoảng 78% ni-tơ, 21% ô-xy, 1% khí khác; hơi nước thay đổi theo nơi và lúc.",
+            "Tầng đối lưu có phần lớn hiện tượng thời tiết; tầng bình lưu chứa lớp ô-dôn hấp thụ phần lớn tia tử ngoại có hại.",
+            "Khối khí được nhận biết theo nhiệt độ và bề mặt hình thành. Một khối khí có thể nóng hoặc lạnh, đồng thời mang tính chất đại dương hoặc lục địa.",
+            "Gió thổi từ áp cao về áp thấp, bị đổi hướng bởi tự quay và ma sát; gió thường xuyên gồm Tín phong, Tây ôn đới, Đông cực."
+          ],
+          "after": [
+            "Không khí khô gần mặt đất gồm khoảng 78% ni-tơ, 21% ô-xy, 1% khí khác; hơi nước thay đổi theo nơi và lúc.",
+            "Tầng đối lưu có phần lớn hiện tượng thời tiết; tầng bình lưu chứa lớp ô-dôn hấp thụ phần lớn tia tử ngoại có hại.",
+            "Khối khí được nhận biết theo nhiệt độ và bề mặt hình thành. Một khối khí có thể nóng hoặc lạnh, đồng thời mang tính chất đại dương hoặc lục địa.",
+            "Khí áp là sức ép của cột không khí lên một đơn vị diện tích; thay đổi theo độ cao và điều kiện khí quyển.",
+            "Gió thổi từ áp cao về áp thấp, bị đổi hướng bởi tự quay và ma sát; gió thường xuyên gồm Tín phong, Tây ôn đới, Đông cực."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: ba lần đo đúng quy định là 22, 25, 28°C thì trung bình ba lần là (22 + 25 + 28)/3 = 25°C.",
+          "after": "Ví dụ giả định: ba lần đo đúng quy định là 22, 25, 28°C thì trung bình ba lần là (22 + 25 + 28)/3 = 25°C. Kết quả mô tả các lần đo đã cho, chưa đại diện cho nhiệt độ của cả năm."
+        },
+        {
+          "path": [
+            "lessons",
+            17,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Thời tiết là trạng thái khí quyển trong thời gian ngắn; khí hậu là đặc điểm và biến thiên lâu dài, thường tổng hợp qua nhiều thập kỉ.",
+            "Theo SGK: một đới nóng giữa hai chí tuyến, hai đới ôn hoà và hai đới lạnh ở hai bán cầu.",
+            "Biến đổi khí hậu là biến đổi lâu dài; một ngày nóng hoặc lạnh chưa chứng minh xu hướng khí hậu.",
+            "Giảm nhẹ là giảm phát thải hoặc tăng hấp thụ khí nhà kính; thích ứng là điều chỉnh để giảm rủi ro trước tác động."
+          ],
+          "after": [
+            "Thời tiết là trạng thái khí quyển trong thời gian ngắn; khí hậu là đặc điểm và biến thiên lâu dài, thường tổng hợp qua nhiều thập kỉ.",
+            "Theo SGK: một đới nóng giữa hai chí tuyến, hai đới ôn hoà và hai đới lạnh ở hai bán cầu.",
+            "Biến đổi khí hậu là biến đổi lâu dài; một ngày nóng hoặc lạnh chưa chứng minh xu hướng khí hậu.",
+            "Sự nóng lên hiện nay chủ yếu do hoạt động con người làm tăng khí nhà kính, khiến hệ thống khí hậu giữ thêm nhiệt.",
+            "Giảm nhẹ là giảm phát thải hoặc tăng hấp thụ khí nhà kính; thích ứng là điều chỉnh để giảm rủi ro trước tác động."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            17,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            21,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            21,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ở một bến biển, mặt nước có thể vừa nhấp nhô từng đợt sóng, vừa dâng hoặc hạ theo chu kì triều. Sóng là dao động mặt nước, còn triều là thay đổi mực biển có quy luật; hai dạng vận động có thể cùng xuất hiện."
+        },
+        {
+          "path": [
+            "lessons",
+            23,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            23,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Khi so vùng biển mặt đủ sáng với biển sâu tối, em có thể xét điều kiện quang hợp. Biển sâu thiếu ánh sáng vẫn có sự sống.",
+          "after": "Ở tầng nước đủ sáng, sinh vật quang hợp có thể dùng ánh sáng Mặt Trời để tạo chất hữu cơ. Ở biển sâu tối, cách quang hợp ấy không diễn ra; các sinh vật thích nghi khác vẫn sống được, nên thiếu ánh sáng không đồng nghĩa không có sự sống."
+        },
+        {
+          "path": [
+            "lessons",
+            26,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            26,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: nhóm hỏi “cây ở hai sân trường khác nhau thế nào”, ghi vị trí và lớp phủ, rồi tìm thêm ánh sáng, đất, cách chăm sóc trước khi giải thích.",
+          "after": "Ví dụ giả định: nhóm thấy cây ở hai sân trường khác nhau về độ cao và độ rậm. Quan sát này mô tả sự khác biệt; muốn giải thích, nhóm cần thêm thông tin về ánh sáng, đất và cách chăm sóc, không chỉ vị trí hay lớp phủ."
+        },
+        {
+          "path": [
+            "lessons",
+            30,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            30,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: muốn đánh giá dọn rác sân trường, nhóm dùng cùng diện tích và thời lượng quan sát trước–sau, đồng thời ghi số người sử dụng và điều kiện mưa.",
+          "after": "Ví dụ giả định: sau khi dọn, sân trường ít rác hơn trong lượt quan sát cùng diện tích và thời lượng. Kết quả mô tả rác lúc quan sát; số người sử dụng và điều kiện mưa khác nhau cũng có thể làm lượng rác thay đổi."
+        }
+      ],
+      "baseKeyOrders": [
+        {
+          "path": [
+            "lessons",
+            21,
+            "inquiryPath",
+            "sections",
+            2
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "file": "src/content/grades/grade7.json",
+      "baseCanonicalSha256": "b818b4e2f43fd1ead9181236d3143ac510e5eae000211131961c1faee105192a",
+      "currentCanonicalSha256": "067fff48c2cff11ef8c3e228307fa7d8c9345d081f47b7099ccd56bce7a0f036",
+      "changes": [
+        {
+          "path": [
+            "lessons",
+            0,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Châu Âu nằm ở phía tây lục địa Á–Âu; dãy U-ran là một mốc phân chia với châu Á.",
+            "Thiên nhiên châu Âu phân hoá theo chiều bắc–nam, từ ven biển vào nội địa và theo độ cao.",
+            "Phần lớn lãnh thổ châu Âu nằm trong khoảng 36°B–71°B, chủ yếu thuộc đới ôn hoà của bán cầu Bắc."
+          ],
+          "after": [
+            "Châu Âu nằm ở phía tây lục địa Á–Âu; dãy U-ran là một mốc phân chia với châu Á.",
+            "Thiên nhiên châu Âu phân hoá theo chiều bắc–nam, từ ven biển vào nội địa và theo độ cao.",
+            "Phần lớn lãnh thổ châu Âu nằm trong khoảng 36°B–71°B, chủ yếu thuộc đới ôn hoà của bán cầu Bắc.",
+            "Địa hình có đồng bằng rộng, núi già ở phía bắc, trung tâm, phía đông và núi trẻ chủ yếu ở phía nam.",
+            "Vĩ độ, Đại Tây Dương, gió Tây, dòng biển và địa hình cùng làm khí hậu, sông ngòi và sinh vật khác nhau giữa các vùng.",
+            "Sông nhận nước từ mưa, tuyết và băng tan; thảm thực vật thay đổi theo nhiệt, ẩm từ đới lạnh tới đới ôn hoà."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Trên bản đồ, tìm Đại Tây Dương ở phía tây rồi lần theo các biển, vịnh ăn sâu vào châu Âu để nhận ra bờ biển chia cắt.",
+          "after": "Trên bản đồ, nhiều biển và vịnh từ phía Đại Tây Dương ăn sâu vào đất liền châu Âu, xen với các bán đảo. Hình dạng bờ như vậy thể hiện bờ biển chia cắt mạnh, thay vì một đường bờ ít uốn lượn."
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ở phía tây châu Âu, Đại Tây Dương, gió Tây và dòng biển nóng góp phần làm mùa đông tương đối ấm, mưa quanh năm. Vào sâu nội địa, ảnh hưởng biển giảm, mùa đông lạnh và khô hơn; vĩ độ riêng lẻ chưa giải thích hết khác biệt khí hậu."
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Châu Âu có cơ cấu dân số già: tỉ lệ trẻ em thấp, còn tỉ lệ người cao tuổi cao và có xu hướng tăng.",
+            "Đô thị hoá là quá trình tăng tỉ lệ dân đô thị và phổ biến lối sống đô thị. Ở châu Âu, công nghiệp hoá sớm tạo nhiều việc làm, thu hút dân cư và thúc đẩy hình thành đô thị lớn.",
+            "Châu Âu tiếp nhận người nhập cư từ ngoài châu lục, đồng thời có các dòng di cư giữa những nước trong châu lục."
+          ],
+          "after": [
+            "Châu Âu có cơ cấu dân số già: tỉ lệ trẻ em thấp, còn tỉ lệ người cao tuổi cao và có xu hướng tăng.",
+            "Già hoá có thể gây thiếu lao động và tăng nhu cầu y tế, chăm sóc người cao tuổi, bảo đảm an sinh.",
+            "Đô thị hoá là quá trình tăng tỉ lệ dân đô thị và phổ biến lối sống đô thị; công nghiệp hoá sớm góp phần thúc đẩy đô thị châu Âu.",
+            "Châu Âu có di cư giữa các nước và tiếp nhận người từ ngoài châu lục; người nhập cư bổ sung lao động, đồng thời cần nhà ở, dịch vụ và hỗ trợ hoà nhập."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Tỉ lệ người từ 65 tuổi của châu Âu tăng từ 12,6% năm 1990 lên 19,1% năm 2020: chênh 6,5 điểm phần trăm.",
+          "after": "Tỉ lệ người từ 65 tuổi của châu Âu tăng từ 12,6% năm 1990 lên 19,1% năm 2020: chênh 19,1 − 12,6 = 6,5 điểm phần trăm. Điều đó cho thấy nhóm cao tuổi chiếm phần lớn hơn trong cơ cấu; muốn tính số người tăng thêm còn cần tổng dân số từng năm."
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Hiệp ước Rô-ma được kí năm 1957 và có hiệu lực năm 1958, đánh dấu một bước trong quá trình liên kết châu Âu.",
+            "EU là một trung tâm kinh tế lớn của thế giới, với công nghiệp hiện đại và các ngành dịch vụ, thương mại, tài chính phát triển.",
+            "Liên minh châu Âu (EU) chính thức ra đời ngày 1/11/1993; nhiều cơ quan của EU đặt trụ sở tại Brúc-xen, Bỉ."
+          ],
+          "after": [
+            "Hiệp ước Rô-ma được kí năm 1957 và có hiệu lực năm 1958, đánh dấu một bước trong quá trình liên kết châu Âu.",
+            "EU là một trung tâm kinh tế lớn của thế giới, với công nghiệp hiện đại và các ngành dịch vụ, thương mại, tài chính phát triển.",
+            "Liên minh châu Âu (EU) chính thức ra đời ngày 1/11/1993; nhiều cơ quan của EU đặt trụ sở tại Brúc-xen, Bỉ.",
+            "Thị trường chung tạo thuận lợi lưu thông hàng hoá, dịch vụ, con người và vốn theo quy định chung.",
+            "EU gồm một số quốc gia châu Âu; khu vực euro chỉ gồm các thành viên EU sử dụng đồng euro.",
+            "GDP phản ánh quy mô kinh tế; GDP/người là mức bình quân, không phải thu nhập thực nhận của từng người."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "EU không trùng toàn châu Âu; khu vực dùng euro cũng không gồm mọi thành viên EU. Đối chiếu hai bản đồ cùng năm để nhận ra phạm vi.",
+          "after": "Trên hai bản đồ cùng năm, phạm vi EU chỉ gồm một số quốc gia châu Âu, còn khu vực euro chỉ gồm những thành viên EU dùng đồng euro. Vì tiêu chí khác nhau, màu thể hiện thành viên EU chưa đủ để kết luận nước ấy dùng euro."
+        },
+        {
+          "path": [
+            "lessons",
+            4,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Châu Á thuộc lục địa Á–Âu, tiếp giáp châu Âu, châu Phi và ba đại dương: Bắc Băng Dương, Thái Bình Dương, Ấn Độ Dương.",
+            "Thiên nhiên châu Á đa dạng do lãnh thổ rộng, trải nhiều vĩ độ, địa hình phức tạp và ảnh hưởng biển khác nhau.",
+            "Phần lớn lãnh thổ châu Á nằm ở bán cầu Bắc; một số đảo phía nam vượt qua Xích đạo."
+          ],
+          "after": [
+            "Châu Á thuộc lục địa Á–Âu, tiếp giáp châu Âu, châu Phi và ba đại dương: Bắc Băng Dương, Thái Bình Dương, Ấn Độ Dương.",
+            "Thiên nhiên châu Á đa dạng do lãnh thổ rộng, trải nhiều vĩ độ, địa hình phức tạp và ảnh hưởng biển khác nhau.",
+            "Phần lớn lãnh thổ châu Á nằm ở bán cầu Bắc; một số đảo phía nam vượt qua Xích đạo.",
+            "Vùng trung tâm có nhiều núi, sơn nguyên cao; khoáng sản đa dạng nhưng phân bố không đều và có giới hạn.",
+            "Nhiều miền nội địa có khí hậu lục địa khô; gió mùa nổi bật ở Đông Á, Nam Á và Đông Nam Á, với tác động mưa tuỳ đường đi và địa hình.",
+            "Nguồn cấp nước chi phối chế độ sông; nhiệt, ẩm tạo các đới thiên nhiên. Khai thác tài nguyên cần bảo vệ đất, nước, rừng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            4,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            4,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Một số đảo phía nam châu Á vượt Xích đạo, dù phần lớn châu lục nằm ở bán cầu Bắc.",
+          "after": "Châu Á có một số đảo phía nam vượt Xích đạo, trong khi phần lớn lãnh thổ nằm ở bán cầu Bắc. Vì vậy, có thể nói châu Á chủ yếu ở bán cầu Bắc, còn nói toàn bộ châu lục ở bán cầu Bắc thì bỏ sót phần đảo này."
+        },
+        {
+          "path": [
+            "lessons",
+            5,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Châu Á đông dân nhất trong các châu lục, có lịch sử cư trú lâu đời và đời sống văn hoá đa dạng.",
+            "Dân cư châu Á tập trung đông ở đồng bằng, ven biển và lưu vực sông thuộc Nam Á, Đông Nam Á và phía đông Đông Á.",
+            "Quy mô dân số lớn tạo nguồn lao động, thị trường, đồng thời làm tăng nhu cầu việc làm và dịch vụ."
+          ],
+          "after": [
+            "Châu Á đông dân nhất trong các châu lục, có lịch sử cư trú lâu đời và đời sống văn hoá đa dạng.",
+            "Dân cư châu Á tập trung đông ở đồng bằng, ven biển và lưu vực sông thuộc Nam Á, Đông Nam Á và phía đông Đông Á.",
+            "Quy mô dân số lớn tạo nguồn lao động, thị trường, đồng thời làm tăng nhu cầu việc làm và dịch vụ.",
+            "Châu Á là nơi khởi nguồn của Ấn Độ giáo, Phật giáo, Ki-tô giáo và Hồi giáo; tín ngưỡng, tập quán đa dạng cần được tôn trọng.",
+            "Mật độ dân số bằng số dân chia diện tích, đơn vị người/km²; các số liệu phải cùng phạm vi, năm và cách thống kê."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            5,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Bản đồ chính trị thể hiện quốc gia, vùng lãnh thổ, biên giới và một số đô thị; người đọc dùng chú giải để phân biệt các kí hiệu.",
+            "Các khu vực châu Á khác nhau rõ về vị trí, địa hình, khí hậu, sông ngòi, sinh vật và khoáng sản.",
+            "Theo cách phân nhóm của SGK, châu Á gồm sáu khu vực: Bắc Á, Trung Á, Tây Á, Nam Á, Đông Á và Đông Nam Á."
+          ],
+          "after": [
+            "Bản đồ chính trị thể hiện quốc gia, vùng lãnh thổ, biên giới và một số đô thị; người đọc dùng chú giải để phân biệt các kí hiệu.",
+            "Theo cách phân nhóm của SGK, châu Á gồm sáu khu vực: Bắc Á, Trung Á, Tây Á, Nam Á, Đông Á và Đông Nam Á.",
+            "Bắc Á có mùa đông dài, lạnh; Trung Á nằm sâu trong lục địa và phần lớn Tây Á khô hạn, nên quản lí nguồn nước rất quan trọng.",
+            "Nam Á và phía đông Đông Á nổi bật với khí hậu gió mùa; núi cao, khoảng cách tới biển và hướng sườn tạo khác biệt nhiệt, mưa.",
+            "Đông Nam Á gồm đất liền và hải đảo, nhìn chung nóng ẩm; sử dụng tài nguyên cần gắn với bảo vệ nước, rừng và đa dạng sinh học."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Việt Nam thuộc Đông Nam Á, Nhật Bản thuộc Đông Á; I-ran được xếp ở Nam Á trong bảng phân nhóm của bài học.",
+          "after": "Theo bảng phân nhóm của bài học, Việt Nam thuộc Đông Nam Á, Nhật Bản thuộc Đông Á, còn I-ran thuộc Nam Á. Khi đọc bản đồ chính trị, tên nước cho biết quốc gia; khu vực của nước đó cần đối chiếu đúng cách chia trong SGK."
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Em chọn một nền kinh tế châu Á theo gợi ý SGK: Trung Quốc, Nhật Bản, Hàn Quốc hoặc Xin-ga-po.",
+            "Ở phần mở đầu, em nêu tên nền kinh tế, vị trí, câu hỏi và thời gian tìm hiểu.",
+            "Em trình bày theo đề cương và chọn bản đồ, ảnh, bảng giúp làm rõ ý chính."
+          ],
+          "after": [
+            "Em chọn một nền kinh tế châu Á theo gợi ý SGK: Trung Quốc, Nhật Bản, Hàn Quốc hoặc Xin-ga-po; xác định câu hỏi, năm hoặc giai đoạn tìm hiểu.",
+            "Số liệu cần ghi chỉ tiêu, năm, phạm vi, đơn vị và cơ sở giá; phân biệt GDP theo tỉ giá với GDP theo sức mua tương đương (PPP).",
+            "Tính tăng trưởng thực cần chuỗi giá so sánh nhất quán; GDP/người là mức bình quân, chưa cho biết phân phối thu nhập hay mọi mặt của chất lượng sống.",
+            "Báo cáo có mở đầu, nội dung chính, kết luận và nguồn; mỗi bảng, biểu đồ cần đi kèm nhận xét trả lời câu hỏi tìm hiểu.",
+            "Khi trình bày, em giới thiệu dữ liệu, giải thích phép tính và tách điều số liệu cho thấy khỏi nguyên nhân còn cần bằng chứng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Giả định GDP theo cùng giá so sánh từ 100 lên 120: mức tăng cả khoảng = (120 − 100) ÷ 100 × 100 = 20%.",
+          "after": "Giả định GDP theo cùng giá so sánh từ 100 lên 120: mức tăng cả khoảng = (120 − 100) ÷ 100 × 100 = 20%. Kết quả so với mức đầu, cho biết tăng trong toàn khoảng đã chọn; chưa cho biết tốc độ tăng của từng năm."
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Châu Phi rộng khoảng 30,3 triệu km², đứng thứ ba sau châu Á và châu Mĩ theo cách chia châu lục của SGK.",
+            "Châu Phi có thiên nhiên nóng, với lượng mưa và cảnh quan thay đổi theo vị trí, gió, dòng biển và địa hình.",
+            "Khai thác rừng quá mức, săn bắt và buôn bán động vật trái phép làm suy giảm nơi sống và đa dạng sinh học."
+          ],
+          "after": [
+            "Châu Phi rộng khoảng 30,3 triệu km², đứng thứ ba sau châu Á và châu Mĩ theo cách chia châu lục của SGK.",
+            "Châu Phi có thiên nhiên nóng, với lượng mưa và cảnh quan thay đổi theo vị trí, gió, dòng biển và địa hình.",
+            "Khai thác rừng quá mức, săn bắt và buôn bán động vật trái phép làm suy giảm sinh cảnh, đa dạng sinh học; cần kiểm soát khai thác và phục hồi lớp phủ.",
+            "Địa hình chủ yếu là cao nguyên, sơn nguyên xen bồn địa; mưa phân bố không đều làm mạng sông khác nhau giữa miền ẩm và hoang mạc.",
+            "Các môi trường tự nhiên phân bố gần đối xứng qua Xích đạo, nhưng biển, dòng biển và địa hình vẫn tạo khác biệt.",
+            "Hoang mạc hoá là thoái hoá đất ở vùng đất khô do biến động khí hậu và con người, khác với hoang mạc tự nhiên."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Kênh Xuy-ê nối Địa Trung Hải với Biển Đỏ, tạo tuyến đường thuỷ giữa hai vùng biển.",
+          "after": "Kênh Xuy-ê nối Địa Trung Hải với Biển Đỏ, tạo tuyến đường thuỷ giữa hai vùng biển. Trên bản đồ, đó là lối nối qua phần đất hẹp ở đông bắc châu Phi, giúp nhận biết quan hệ giữa các biển quanh châu lục."
+        },
+        {
+          "path": [
+            "lessons",
+            9,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Một số nơi ở châu Phi gặp sức ép từ dân số tăng nhanh, thiếu lương thực và xung đột.",
+            "Châu Phi có lịch sử lâu đời và nhiều nền văn minh, di sản đa dạng.",
+            "Mức độ và nguyên nhân của các vấn đề khác nhau giữa quốc gia, giai đoạn; điều kiện tự nhiên kết hợp với các yếu tố kinh tế, lịch sử và chính trị."
+          ],
+          "after": [
+            "Một số nơi ở châu Phi gặp sức ép từ dân số tăng nhanh, thiếu lương thực và xung đột.",
+            "Châu Phi có lịch sử lâu đời và nhiều nền văn minh, di sản đa dạng.",
+            "Mức độ và nguyên nhân của các vấn đề khác nhau giữa quốc gia, giai đoạn; điều kiện tự nhiên kết hợp với các yếu tố kinh tế, lịch sử và chính trị.",
+            "Gia tăng tự nhiên là chênh lệch giữa số sinh và số chết, chưa tính di cư; dân số trẻ tạo nguồn lực nhưng tăng nhu cầu học tập, y tế và việc làm.",
+            "Thiếu lương thực liên quan cả sản xuất và khả năng tiếp cận; hạn hán, nghèo đói, giá cao hoặc xung đột có thể làm thiếu ăn trầm trọng hơn.",
+            "Di sản Ai Cập cổ đại và các vùng khác cần được bảo tồn cùng hiện vật, di tích, bối cảnh văn hoá và sự tham gia của cộng đồng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            9,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            9,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định cùng năm, cùng dân số tham chiếu: sinh 32‰, tử 10‰ thì tăng tự nhiên 22‰ = 2,2%; chưa cộng ảnh hưởng di cư.",
+          "after": "Ví dụ giả định cùng năm, cùng dân số tham chiếu: sinh 32‰, tử 10‰ thì tăng tự nhiên 32 − 10 = 22‰ = 2,2%. Phần tăng này chỉ do sinh và tử; dân số thực tế còn có thể đổi vì di cư."
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Môi trường xích đạo nóng ẩm tạo thuận lợi cho cây trồng phát triển quanh năm; gối vụ hoặc xen canh cần phù hợp với đất và lịch canh tác.",
+            "Mùa mưa và mùa khô chi phối sản xuất trong môi trường nhiệt đới; cây trồng, vật nuôi thay đổi theo độ ẩm từng nơi.",
+            "Nguồn nước quyết định nơi có thể sản xuất và quy mô sản xuất trong môi trường hoang mạc.",
+            "Những nơi cận nhiệt có điều kiện phù hợp trồng nho, cam, chanh, ô liu, lúa mì, ngô và chăn nuôi cừu."
+          ],
+          "after": [
+            "Môi trường xích đạo nóng ẩm tạo thuận lợi cho cây trồng phát triển quanh năm; gối vụ hoặc xen canh cần phù hợp với đất và lịch canh tác.",
+            "Mùa mưa và mùa khô chi phối sản xuất trong môi trường nhiệt đới; cây trồng, vật nuôi thay đổi theo độ ẩm từng nơi.",
+            "Nguồn nước quyết định nơi có thể sản xuất và quy mô sản xuất trong môi trường hoang mạc.",
+            "Những nơi cận nhiệt có điều kiện phù hợp trồng nho, cam, chanh, ô liu, lúa mì, ngô và chăn nuôi cừu.",
+            "Khai thác ở mỗi môi trường cần bảo vệ đất, lớp phủ và sinh cảnh; lượng nước sử dụng, quy mô đàn vật nuôi phải phù hợp khả năng phục hồi tài nguyên."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            11,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Em chọn một nội dung tìm hiểu: sự thành lập Cộng hoà Nam Phi, chế độ A-pác-thai hoặc tổng thống da màu đầu tiên.",
+            "Ở phần mở đầu, em nêu nội dung, câu hỏi và khoảng thời gian tìm hiểu.",
+            "Em trình bày theo đề cương và dòng thời gian để người nghe theo dõi được diễn biến."
+          ],
+          "after": [
+            "Em chọn sự thành lập Cộng hoà Nam Phi, chế độ A-pác-thai hoặc tổng thống da màu đầu tiên; xác định rõ câu hỏi và khoảng thời gian.",
+            "Tư liệu cần ghi tác giả, ngày sự kiện, ngày viết và nguồn; ảnh phải có chú thích, sự khác nhau giữa nguồn cần được đối chiếu.",
+            "Thành lập nước cộng hoà chưa đồng nghĩa chấm dứt A-pác-thai; bầu cử dân chủ và lễ nhậm chức tổng thống là các sự kiện riêng.",
+            "Báo cáo trình bày bối cảnh, diễn biến, nhân vật, ý nghĩa và nguồn theo dòng thời gian; phân biệt sự kiện với nhận xét.",
+            "Bước chuyển dân chủ mở rộng quyền chính trị nhưng không xoá bỏ ngay mọi bất bình đẳng kinh tế, xã hội."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            11,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Từ tây sang đông, Bắc Mỹ có hệ Coóc-đi-e, miền đồng bằng ở giữa, rồi đến sơn nguyên La-bra-đô và núi già A-pa-lát.",
+            "Từ bắc xuống nam, Bắc Mỹ có khí hậu cực, cận cực, ôn đới, cận nhiệt và nhiệt đới ở phần phía nam.",
+            "Các sông lớn của Bắc Mỹ có Mi-xu-ri–Mi-xi-xi-pi, Mác-ken-di và Cô-lô-ra-đô.",
+            "Theo cách khái quát của SGK, Bắc Mỹ có hai đới thiên nhiên chính là đới lạnh và đới ôn hoà."
+          ],
+          "after": [
+            "Từ tây sang đông, Bắc Mỹ có hệ Coóc-đi-e, miền đồng bằng ở giữa, rồi đến sơn nguyên La-bra-đô và núi già A-pa-lát.",
+            "Từ bắc xuống nam, Bắc Mỹ có khí hậu cực, cận cực, ôn đới, cận nhiệt và nhiệt đới ở phần phía nam.",
+            "Các sông lớn của Bắc Mỹ có Mi-xu-ri–Mi-xi-xi-pi, Mác-ken-di và Cô-lô-ra-đô.",
+            "Theo cách khái quát của SGK, Bắc Mỹ có hai đới thiên nhiên chính là đới lạnh và đới ôn hoà.",
+            "Biển, hướng gió và địa hình cùng chi phối khí hậu; sườn đón luồng khí đủ ẩm có thể mưa nhiều hơn sườn khuất gió.",
+            "Sông nhận nước từ mưa, tuyết và băng tan; bảo vệ sông, hồ cần xét cả lượng nước và chất lượng nước."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Lát cắt Bắc Mỹ từ tây sang đông lần lượt đi qua hệ Coóc-đi-e, miền đồng bằng ở giữa, rồi sơn nguyên La-bra-đô và núi A-pa-lát.",
+          "after": "Bắc Mỹ có hệ Coóc-đi-e ở phía tây, đồng bằng ở giữa và sơn nguyên La-bra-đô, núi A-pa-lát ở phía đông. Miền đồng bằng mở theo hướng bắc–nam nên các khối khí có thể di chuyển dọc miền giữa."
+        },
+        {
+          "path": [
+            "lessons",
+            14,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Bắc Mỹ có các cộng đồng bản địa sinh sống lâu đời và dân cư thuộc nhiều nguồn gốc.",
+            "Bản đồ kinh tế SGK năm 2020 thể hiện Niu Oóc ở phía Đại Tây Dương, Lốt An-giơ-lét ở phía Thái Bình Dương và Tô-rôn-tô gần Ngũ Hồ.",
+            "Khai thác bền vững đáp ứng nhu cầu sản xuất, sinh kế, đồng thời duy trì tài nguyên và chất lượng môi trường lâu dài."
+          ],
+          "after": [
+            "Bắc Mỹ có các cộng đồng bản địa sinh sống lâu đời và dân cư thuộc nhiều nguồn gốc.",
+            "Bản đồ kinh tế SGK năm 2020 thể hiện Niu Oóc ở phía Đại Tây Dương, Lốt An-giơ-lét ở phía Thái Bình Dương và Tô-rôn-tô gần Ngũ Hồ.",
+            "Khai thác bền vững đáp ứng nhu cầu sản xuất, sinh kế, đồng thời duy trì tài nguyên và chất lượng môi trường lâu dài.",
+            "Công nghiệp, dịch vụ và giao thông thúc đẩy đô thị hoá; tỉ lệ dân đô thị giống nhau vẫn có thể ứng với số dân đô thị khác nhau.",
+            "Giữ lớp phủ, luân canh và giảm xáo trộn giúp bảo vệ đất; sử dụng nước cần giảm ô nhiễm, cân đối nhu cầu kinh tế với hệ sinh thái.",
+            "Khai thác rừng phải gắn khả năng phục hồi, sinh cảnh; dùng vật liệu hiệu quả, tái sử dụng và tái chế giúp giảm nhu cầu khoáng sản mới."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            14,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            14,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Giả định cùng năm: P có 1 triệu dân, Q có 2 triệu dân; cùng 80% đô thị thì dân đô thị lần lượt là 0,8 và 1,6 triệu.",
+          "after": "Giả định cùng năm: P có 1 triệu dân, Q có 2 triệu dân; cùng 80% đô thị thì dân đô thị lần lượt là 0,8 và 1,6 triệu. Tỉ lệ bằng nhau nhưng số người khác nhau vì tổng dân số Q lớn hơn P."
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Trung Mỹ, Ca-ri-bê và Nam Mỹ trải nhiều vĩ độ nên thiên nhiên phân hoá theo chiều bắc–nam.",
+            "Trung Mỹ nhìn chung có phía đông đón ẩm, nhiều nơi có rừng mưa; phía tây khô hơn, có rừng thưa và xa van.",
+            "Lên cao, nhiệt độ nhìn chung giảm; độ ẩm và hướng sườn góp phần tạo các đai thực vật."
+          ],
+          "after": [
+            "Trung Mỹ, Ca-ri-bê và Nam Mỹ trải nhiều vĩ độ nên thiên nhiên phân hoá theo chiều bắc–nam.",
+            "Trung Mỹ nhìn chung có phía đông đón ẩm, nhiều nơi có rừng mưa; phía tây khô hơn, có rừng thưa và xa van.",
+            "Lên cao, nhiệt độ nhìn chung giảm; độ ẩm và hướng sườn góp phần tạo các đai thực vật.",
+            "Ở Nam Mỹ, từ đông sang tây là các sơn nguyên Guy-a-na, Bra-xin, miền đồng bằng và hệ An-đét; địa hình góp phần phân hoá mưa và cảnh quan.",
+            "A-ma-dôn nóng ẩm có rừng mưa; A-ta-ca-ma rất khô do núi cản ẩm kết hợp dòng biển lạnh. Cảnh quan còn phụ thuộc độ ẩm trong từng đới."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "A-ma-dôn có rừng mưa, còn A-ta-ca-ma ven Thái Bình Dương rất khô. Chỉ dựa vào vị trí ven biển chưa đủ để giải thích lượng mưa.",
+          "after": "A-ma-dôn nóng ẩm có rừng mưa, còn A-ta-ca-ma ven Thái Bình Dương rất khô do dãy An-đét cản ẩm kết hợp dòng biển lạnh Pê-ru/Chi-lê. Lượng ẩm khác nhau tạo cảnh quan khác nhau, nên chỉ biết một nơi gần biển chưa đủ giải thích mưa."
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Dân cư, đô thị và văn hoá Trung, Nam Mỹ hình thành qua lịch sử bản địa lâu dài cùng nhiều cuộc di chuyển, giao lưu.",
+            "Rừng A-ma-dôn gắn với sông, vùng ngập nước và các cộng đồng sinh sống trong vùng.",
+            "Các cộng đồng và thành phố có đặc điểm riêng; cùng khu vực không có nghĩa cùng nguồn gốc hay điều kiện sống."
+          ],
+          "after": [
+            "Dân cư, đô thị và văn hoá Trung, Nam Mỹ hình thành qua lịch sử bản địa lâu dài cùng nhiều cuộc di chuyển, giao lưu.",
+            "Văn hoá Mỹ La-tinh có đóng góp bản địa, châu Âu và gốc Phi; các cộng đồng giữ nhiều bản sắc riêng.",
+            "Tỉ lệ dân đô thị cao ở một thời điểm chưa cho biết tốc độ đô thị hoá; phát triển hạ tầng cần theo kịp nhu cầu nhà ở, nước, giao thông và xử lí thải.",
+            "Rừng A-ma-dôn gắn với sông, vùng ngập nước và cộng đồng; cây lưu giữ các-bon, rễ bảo vệ đất, thoát hơi nước tham gia tuần hoàn ẩm.",
+            "Chuyển đổi đất, khai thác, mở đường và cháy có thể làm mất, chia cắt hoặc suy thoái rừng.",
+            "Bảo vệ rừng cần kiểm soát khai thác, cháy, giữ và kết nối sinh cảnh; đánh giá cả diện tích, chất lượng rừng và sinh kế cộng đồng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Samba de Roda ở Bahia, Bra-xin kết hợp âm nhạc, múa, thơ, truyền thống gốc Phi và ảnh hưởng Bồ Đào Nha.",
+          "after": "Samba de Roda ở Bahia, Bra-xin kết hợp âm nhạc, múa, thơ, truyền thống gốc Phi và ảnh hưởng Bồ Đào Nha. Ví dụ này cho thấy các dòng văn hoá cùng đóng góp vào một di sản Mỹ La-tinh, không có nghĩa mọi cộng đồng trong khu vực đều có cùng truyền thống."
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Khi một dải rừng A-ma-dôn bị chuyển thành đường hoặc đất sản xuất, nơi sống của sinh vật có thể bị chia cắt. Tổng diện tích chưa cho thấy sinh cảnh còn nối liền hay không; bảo vệ rừng cần xét cả chất lượng nơi sống và sinh kế cộng đồng."
+        },
+        {
+          "path": [
+            "lessons",
+            17,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Theo cách chia của SGK, châu Đại Dương gồm lục địa Ô-xtrây-li-a và vùng đảo Thái Bình Dương.",
+            "Thiên nhiên Ô-xtrây-li-a phân hoá theo vĩ độ, từ đông sang tây và theo địa hình.",
+            "Dân cư Ô-xtrây-li-a phân bố không đều, tập trung nhiều ở duyên hải và đô thị.",
+            "Ở những nơi phù hợp, người dân chăn thả, nhất là nuôi cừu, trồng cây chịu hạn, trồng trọt có thuỷ lợi và chế biến nông sản."
+          ],
+          "after": [
+            "Theo cách chia của SGK, châu Đại Dương gồm lục địa Ô-xtrây-li-a và vùng đảo Thái Bình Dương.",
+            "Thiên nhiên Ô-xtrây-li-a phân hoá theo vĩ độ, từ đông sang tây và theo địa hình.",
+            "Dân cư Ô-xtrây-li-a phân bố không đều, tập trung nhiều ở duyên hải và đô thị.",
+            "Ở những nơi phù hợp, người dân chăn thả, nhất là nuôi cừu, trồng cây chịu hạn, trồng trọt có thuỷ lợi và chế biến nông sản.",
+            "Sinh vật bản địa đặc sắc gắn với thời gian dài tách biệt; bảo vệ cần giữ sinh cảnh, hạn chế tác hại của loài ngoại lai và cháy.",
+            "Khai thác cần cân đối đất, nước với nhu cầu sinh hoạt và hệ sinh thái; tiết kiệm trên một ruộng chưa bảo đảm tổng lượng nước lấy giảm khi diện tích tưới tăng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            17,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            17,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Diện tích gần 7,7 triệu km² trong bài chỉ lục địa Ô-xtrây-li-a; toàn châu Đại Dương còn có vùng đảo.",
+          "after": "Diện tích gần 7,7 triệu km² trong bài chỉ lục địa Ô-xtrây-li-a, còn toàn châu Đại Dương gồm cả vùng đảo Thái Bình Dương. Khi so diện tích, cần giữ đúng phạm vi này; số đo của lục địa không đại diện cho toàn châu lục."
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Đoàn A-mun-sen của Na Uy tới cực Nam ngày 14/12/1911.",
+            "Châu Nam Cực gồm lục địa và các đảo ven lục địa, diện tích hơn 14 triệu km² theo SGK.",
+            "Nam Cực có khí hậu rất lạnh, khô và lớp băng lục địa dày; biển, ven bờ có sinh vật thích nghi điều kiện cực.",
+            "Kịch bản mô tả khả năng thay đổi theo những điều kiện và thời hạn nhất định; các vùng ở Nam Cực có thể biến đổi khác nhau."
+          ],
+          "after": [
+            "Đoàn A-mun-sen của Na Uy tới cực Nam ngày 14/12/1911.",
+            "Châu Nam Cực gồm lục địa và các đảo ven lục địa, diện tích hơn 14 triệu km² theo SGK.",
+            "Nam Cực có khí hậu rất lạnh, khô và lớp băng lục địa dày; biển, ven bờ có sinh vật thích nghi điều kiện cực.",
+            "Kịch bản mô tả khả năng thay đổi theo những điều kiện và thời hạn nhất định; các vùng ở Nam Cực có thể biến đổi khác nhau.",
+            "Nghiên cứu Nam Cực gắn với hợp tác khoa học, hoà bình và các quy định bảo vệ môi trường; tiềm năng khoáng sản không đồng nghĩa được khai thác thương mại.",
+            "Băng lục địa mất đi bổ sung nước cho đại dương; băng biển đã nổi nên khi tan có tác động trực tiếp lên mực nước nhỏ hơn nhiều."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            19,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Từ thế kỉ XV, nhu cầu nguyên liệu, vàng bạc, thị trường và hàng hoá phương Đông thúc đẩy người châu Âu tìm đường biển mới.",
+            "Bồ Đào Nha và Tây Ban Nha là những nước đi đầu trong các hành trình được giới thiệu ở bài học.",
+            "Các tuyến hàng hải mới mở rộng giao thương, thị trường, trao đổi hàng hoá, tri thức và hiểu biết địa lí.",
+            "Các hành trình cũng gắn với xâm chiếm thuộc địa, cưỡng bức lao động, buôn bán người và tổn thất của nhiều cộng đồng bản địa."
+          ],
+          "after": [
+            "Từ thế kỉ XV, nhu cầu nguyên liệu, vàng bạc, thị trường và hàng hoá phương Đông thúc đẩy người châu Âu tìm đường biển mới.",
+            "Bồ Đào Nha và Tây Ban Nha đi đầu trong các hành trình của bài học; đoàn Ma-gien-lăng hoàn thành chuyến vòng quanh Trái Đất, còn Ma-gien-lăng không tự đi hết vòng.",
+            "Bản đồ, la bàn, tàu, hiểu biết hàng hải và sự bảo trợ giúp thực hiện hành trình; đây là điều kiện, khác với nhu cầu thúc đẩy chuyến đi.",
+            "Các tuyến hàng hải mới mở rộng giao thương, thị trường, trao đổi hàng hoá, tri thức và hiểu biết địa lí.",
+            "Các hành trình cũng gắn với xâm chiếm thuộc địa, cưỡng bức lao động, buôn bán người và tổn thất của nhiều cộng đồng bản địa."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            19,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Đô thị cổ đại tập trung dân cư, sản xuất, trao đổi, quản lí và văn hoá.",
+            "Từ thế kỉ XI theo phạm vi SGK, phát triển sản xuất và trao đổi góp phần hình thành, mở rộng nhiều đô thị châu Âu.",
+            "Điều kiện địa lí kết hợp với sản xuất, phân công lao động và tổ chức xã hội góp phần hình thành đô thị."
+          ],
+          "after": [
+            "Đô thị cổ đại tập trung dân cư, sản xuất, trao đổi, quản lí và văn hoá.",
+            "Từ thế kỉ XI theo phạm vi SGK, phát triển sản xuất và trao đổi góp phần hình thành, mở rộng nhiều đô thị châu Âu.",
+            "Điều kiện địa lí kết hợp với sản xuất, phân công lao động và tổ chức xã hội góp phần hình thành đô thị.",
+            "Nông nghiệp dư thừa, thủ công, thuỷ lợi và giao thương góp phần tập trung dân cư; mạng cảng, đường sông, đường biển nối đô thị với các vùng cung cấp và thị trường.",
+            "Thương nhân tổ chức tuyến buôn bán, thương hội và hội chợ; giao thương thúc đẩy kinh tế hàng hoá, giảm tính đóng kín của lãnh địa và trao đổi tri thức."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "U-rúc, U-rơ ở châu thổ Ti-grơ–Ơ-phrát cho thấy đô thị gắn với thuỷ lợi, kho tàng và hoạt động quản lí.",
+          "after": "Ở U-rúc, U-rơ thuộc châu thổ Ti-grơ–Ơ-phrát, dấu tích thuỷ lợi, kho tàng và quản lí cho thấy đô thị gắn với sản xuất, dự trữ và tổ chức phân phối. Nguồn nước thuận lợi kết hợp với hoạt động kinh tế, xã hội để tập trung dân cư."
+        }
+      ],
+      "baseKeyOrders": [
+        {
+          "path": [
+            "lessons",
+            0,
+            "inquiryPath",
+            "sections",
+            1
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "sections",
+            1
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "file": "src/content/grades/grade8.json",
+      "baseCanonicalSha256": "e3923c8de391cdfed7e422fa23dba551487ea5a9302c4735d05874c479695dd0",
+      "currentCanonicalSha256": "ab69428caf1fdb3e47eb26b128fc9632fadcdc893b466559656f045a05d10174",
+      "changes": [
+        {
+          "path": [
+            "lessons",
+            0,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Việt Nam ở phía đông bán đảo Đông Dương, thuộc đới nóng bán cầu Bắc và khu vực gió mùa châu Á.",
+            "Lãnh thổ gồm vùng đất, vùng biển và vùng trời; phần đất liền kéo dài bắc–nam, hẹp ngang.",
+            "Việt Nam có chủ quyền đối với nội thuỷ, lãnh hải; có quyền chủ quyền và quyền tài phán đối với vùng đặc quyền kinh tế, thềm lục địa theo quy định.",
+            "Vị trí, gió mùa và Biển Đông tạo nguồn nhiệt, ẩm; lãnh thổ kéo dài, địa hình và biển góp phần làm thiên nhiên phân hoá, sinh vật phong phú."
+          ],
+          "after": [
+            "Việt Nam ở phía đông bán đảo Đông Dương, thuộc đới nóng bán cầu Bắc và khu vực gió mùa châu Á.",
+            "Lãnh thổ gồm vùng đất, vùng biển và vùng trời; phần đất liền kéo dài bắc–nam, hẹp ngang.",
+            "Việt Nam có chủ quyền đối với nội thuỷ, lãnh hải; có quyền chủ quyền và quyền tài phán đối với vùng đặc quyền kinh tế, thềm lục địa theo quy định.",
+            "Vị trí trong đới nóng tạo nền nhiệt cao; gió mùa và Biển Đông cung cấp ẩm. Lãnh thổ kéo dài, địa hình và biển làm thiên nhiên phân hoá.",
+            "Nơi giao lưu các luồng sinh vật có thành phần loài phong phú; vị trí gần các tuyến hàng hải, hàng không thuận lợi cho giao lưu, trao đổi."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            0,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Tìm Việt Nam trên bản đồ khu vực, đối chiếu đất liền phía tây với Biển Đông phía đông để thấy hai nguồn tác động lục địa–đại dương.",
+          "after": "Việt Nam vừa tiếp giáp các nước trên đất liền, vừa hướng ra Biển Đông và gần các tuyến hàng hải. Vị trí này tạo điều kiện kết nối với khu vực qua đất liền và biển, là một thuận lợi cho giao lưu, trao đổi."
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Đồi núi chiếm khoảng 3/4 diện tích đất liền nhưng chủ yếu là đồi núi thấp. Địa hình có hai hướng chính là tây bắc–đông nam và vòng cung, đồng thời phân bậc rõ.",
+            "Ba nhóm khu vực: đồi núi, đồng bằng, bờ biển và thềm lục địa; bốn vùng núi: Đông Bắc, Tây Bắc, Trường Sơn Bắc, Trường Sơn Nam.",
+            "Khí hậu nóng ẩm, dòng chảy và con người làm biến đổi địa hình; độ cao, hướng núi kết hợp với mùa và hướng gió làm thiên nhiên phân hoá.",
+            "Đồi núi thuận lợi cho lâm nghiệp, cây lâu năm, thuỷ điện; đồng bằng thuận lợi cho nông nghiệp, cư trú; biển thuận lợi cho thuỷ sản, cảng, du lịch. Khai thác cần gắn với bảo vệ môi trường, phòng chống thiên tai."
+          ],
+          "after": [
+            "Đồi núi chiếm khoảng 3/4 diện tích đất liền nhưng chủ yếu là đồi núi thấp. Địa hình có hai hướng chính là tây bắc–đông nam và vòng cung, đồng thời phân bậc rõ.",
+            "Ba nhóm khu vực là đồi núi; đồng bằng; bờ biển và thềm lục địa. Bốn vùng núi gồm Đông Bắc, Tây Bắc, Trường Sơn Bắc, Trường Sơn Nam.",
+            "Khí hậu nóng ẩm, dòng chảy và con người làm biến đổi địa hình; độ cao, hướng núi kết hợp với mùa và hướng gió làm thiên nhiên phân hoá.",
+            "Đồi núi thuận lợi cho lâm nghiệp, cây lâu năm, thuỷ điện; đồng bằng thuận lợi cho nông nghiệp, cư trú; biển thuận lợi cho thuỷ sản, cảng và du lịch.",
+            "Khai thác cần gắn với bảo vệ môi trường, phòng chống thiên tai và điều kiện cụ thể của từng khu vực địa hình."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Khí hậu nhiệt đới ẩm gió mùa: nhiệt độ trung bình năm thường trên 20°C trừ núi cao; mưa SGK khái quát 1 500–2 000 mm/năm, độ ẩm tương đối trung bình trên 80%, khác theo nơi, năm.",
+            "Gió mùa Đông Bắc hoạt động từng đợt ở miền Bắc; phía nam Bạch Mã chịu ảnh hưởng nổi bật của Tín phong đông bắc, có khối khí và tác động khác gió mùa Đông Bắc.",
+            "Mùa hạ có gió chủ yếu hướng tây nam, gây mưa ở Nam Bộ, Tây Nguyên; gió xuống sườn khuất có thể gây phơn. Ven biển Trung Bộ thường mưa vào thu–đông.",
+            "Khí hậu phân hoá bắc–nam, đông–tây, độ cao; đón hay khuất gió phụ thuộc mùa, hướng gió, nguồn ẩm.",
+            "Biên độ nhiệt năm = nhiệt độ trung bình tháng cao nhất − thấp nhất (°C); tổng mưa cộng đủ 12 tháng (mm)."
+          ],
+          "after": [
+            "Khí hậu Việt Nam mang tính nhiệt đới ẩm gió mùa; nhiệt độ trung bình năm thường trên 20°C, trừ núi cao.",
+            "Theo khái quát SGK, lượng mưa khoảng 1 500–2 000 mm/năm, độ ẩm tương đối trung bình trên 80%; mức thực tế khác nhau theo nơi và năm.",
+            "Gió mùa Đông Bắc hoạt động từng đợt ở miền Bắc; phía nam Bạch Mã chịu ảnh hưởng nổi bật của Tín phong đông bắc, có khối khí và tác động khác gió mùa Đông Bắc.",
+            "Mùa hạ có gió chủ yếu hướng tây nam, gây mưa ở Nam Bộ, Tây Nguyên; gió xuống sườn khuất có thể gây phơn. Ven biển Trung Bộ thường mưa vào thu–đông.",
+            "Khí hậu phân hoá bắc–nam, đông–tây, độ cao; đón hay khuất gió phụ thuộc mùa, hướng gió, nguồn ẩm.",
+            "Biên độ nhiệt năm = nhiệt độ trung bình tháng cao nhất − thấp nhất (°C); tổng mưa cộng đủ 12 tháng (mm)."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Cùng hướng đông bắc, gió mùa lạnh ở miền Bắc và Tín phong phía nam Bạch Mã có thể gây tác động khác; cần xét nguồn gốc luồng khí, không chỉ tên hướng.",
+          "after": "Cùng thổi từ hướng đông bắc, gió mùa lạnh ở miền Bắc và Tín phong phía nam Bạch Mã có nguồn gốc khối khí khác nhau nên tác động khác nhau. Hướng xuất phát giống nhau chưa đủ để coi chúng là cùng loại gió."
+        },
+        {
+          "path": [
+            "lessons",
+            5,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Hệ thống sông gồm dòng chính, phụ lưu và chi lưu; lưu vực là diện tích cung cấp nước cho hệ thống sông, khác với lòng sông và không nhất thiết trùng phạm vi một tỉnh.",
+            "Sông khá dày, nhiều sông nhỏ; hướng nổi bật tây bắc–đông nam, vòng cung; mưa và điều kiện lưu vực làm dòng chảy phân mùa.",
+            "Mùa lũ SGK thường: Hồng tháng 6–10, Thu Bồn 9–12, Mê Công 7–11; thời gian thực đổi theo năm, nơi, điều tiết.",
+            "Vai trò của hồ, đầm tuỳ chất lượng nước, thiết kế và vận hành; lượng nước trữ cuối kì = lượng trữ đầu kì + nước vào − nước ra, khác lượng nước tới hồ.",
+            "Nước ngầm cấp nước sinh hoạt, sản xuất; cần kiểm tra chất lượng, tiết kiệm, chống ô nhiễm và quản lí cùng nước mặt."
+          ],
+          "after": [
+            "Hệ thống sông gồm dòng chính, phụ lưu và chi lưu; lưu vực là diện tích cung cấp nước cho hệ thống sông, khác với lòng sông và không nhất thiết trùng phạm vi một tỉnh.",
+            "Sông khá dày, nhiều sông nhỏ; hướng nổi bật tây bắc–đông nam, vòng cung; mưa và điều kiện lưu vực làm dòng chảy phân mùa.",
+            "Mùa lũ SGK thường: Hồng tháng 6–10, Thu Bồn 9–12, Mê Công 7–11; thời gian thực đổi theo năm, nơi, điều tiết.",
+            "Vai trò của hồ, đầm tuỳ chất lượng nước, thiết kế và vận hành; lượng nước trữ tại một thời điểm khác với nước vào hồ trong một kì.",
+            "Lượng nước trữ cuối kì = lượng trữ đầu kì + nước vào − toàn bộ nước ra và mất đi.",
+            "Nước ngầm cấp nước sinh hoạt, sản xuất; cần kiểm tra chất lượng, tiết kiệm, chống ô nhiễm và quản lí cùng nước mặt."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            5,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "takeaways",
+            1
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Khí hậu ảnh hưởng địa điểm, loại hình, mùa du lịch; ngày đi cần dự báo, cảnh báo hiện hành.",
+          "after": "Khí hậu ảnh hưởng địa điểm, loại hình và mùa du lịch; khi chọn ngày đi, em cần xem dự báo và cảnh báo hiện hành."
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "takeaways",
+            2
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Dùng tổng hợp nước là phối hợp ngành, địa phương, hệ sinh thái trong toàn lưu vực theo mùa; thượng lưu ảnh hưởng hạ lưu, tránh cộng trùng nước dùng nối tiếp.",
+          "after": "Sử dụng tổng hợp nước là phối hợp ngành, địa phương và hệ sinh thái trong toàn lưu vực theo mùa; thượng lưu ảnh hưởng hạ lưu, tránh cộng trùng nước dùng nối tiếp."
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "takeaways",
+            0
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Biến đổi khí hậu là thay đổi dài hạn; ví dụ SGK Việt Nam 1958–2018 là dữ liệu lịch sử, xu thế có dao động.",
+          "after": "Biến đổi khí hậu là thay đổi dài hạn; dữ liệu SGK về Việt Nam giai đoạn 1958–2018 cho thấy xu thế nhiều năm, từng năm vẫn có dao động."
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "takeaways",
+            1
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Nhiệt, mưa, bốc hơi, mực biển đổi tác động liên kết tới nước, đất, sinh vật; mức độ phụ thuộc địa phương.",
+          "after": "Thay đổi nhiệt độ, mưa, bốc hơi và mực nước biển tác động liên kết tới nước, đất, sinh vật; mức độ còn phụ thuộc điều kiện từng địa phương."
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Hai giai đoạn giả định dài khác nhau có trung bình nhiệt riêng: không lấy hai trung bình cộng rồi chia 2 để đại diện toàn thời gian; phải biết số năm và cách tính nhất quán.",
+          "after": "Hai giai đoạn giả định dài khác nhau có nhiệt độ trung bình riêng. Nếu cộng hai trung bình rồi chia 2, mỗi giai đoạn được tính trọng số như nhau; trung bình toàn thời gian cần tính theo số năm, với dữ liệu cùng cách đo."
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Tưới tiết kiệm giúp cây trồng thích ứng khi thiếu nước. Muốn xác định biện pháp này còn giúp giảm nhẹ biến đổi khí hậu hay không, cần thêm dữ liệu về giảm phát thải hoặc tăng hấp thụ khí nhà kính."
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "takeaways",
+            0
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Nóng ẩm thúc đẩy phong hoá; mưa rửa trôi chất dễ tan, tích luỹ tương đối sắt, nhôm góp tạo feralit đỏ vàng.",
+          "after": "Khí hậu nóng ẩm thúc đẩy phong hoá; mưa rửa trôi chất dễ tan, khiến sắt, nhôm tích luỹ tương đối và góp phần tạo màu đỏ vàng của đất feralit."
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Biển Đông là biển nửa kín thuộc Thái Bình Dương; vùng biển Việt Nam có phạm vi, chế độ pháp lí riêng.",
+            "Lãnh hải rộng 12 hải lí từ đường cơ sở; tiếp giáp rộng 12 hải lí ngoài lãnh hải.\n\nVùng đặc quyền kinh tế cùng lãnh hải rộng không quá 200 hải lí từ đường cơ sở, việc phân định nơi chồng lấn theo quy định.",
+            "Việt Nam có chủ quyền tại nội thuỷ, lãnh hải; có quyền chủ quyền, quyền tài phán tại vùng đặc quyền kinh tế, thềm lục địa theo quy định. Sơ đồ không xác lập đường phân định.",
+            "Vùng biển đảo có địa hình đa dạng, khí hậu nhiệt đới gió mùa và hải văn thay đổi theo mùa, địa điểm; thềm lục địa về địa hình khác thềm lục địa pháp lí.",
+            "SGK nêu độ muối 32–33‰; kí hiệu ‰ chỉ phần nghìn. Đọc dòng biển theo đầu mũi tên: mùa đông, nhiều dòng chảy theo hướng đông bắc–tây nam; mùa hạ, nhiều đoạn chảy ngược lại."
+          ],
+          "after": [
+            "Biển Đông là biển nửa kín thuộc Thái Bình Dương; vùng biển Việt Nam có phạm vi, chế độ pháp lí riêng.",
+            "Lãnh hải rộng 12 hải lí từ đường cơ sở; vùng tiếp giáp lãnh hải rộng 12 hải lí tính từ ranh giới ngoài lãnh hải.",
+            "Vùng đặc quyền kinh tế cùng lãnh hải rộng không quá 200 hải lí từ đường cơ sở; việc phân định nơi chồng lấn theo quy định.",
+            "Việt Nam có chủ quyền tại nội thuỷ, lãnh hải; có quyền chủ quyền, quyền tài phán tại vùng đặc quyền kinh tế, thềm lục địa theo quy định. Sơ đồ không xác lập đường phân định.",
+            "Vùng biển đảo có địa hình đa dạng, khí hậu nhiệt đới gió mùa và hải văn thay đổi theo mùa, địa điểm; thềm lục địa về địa hình khác thềm lục địa pháp lí.",
+            "SGK nêu độ muối 32–33‰; kí hiệu ‰ chỉ phần nghìn. Đọc dòng biển theo đầu mũi tên: mùa đông, nhiều dòng chảy theo hướng đông bắc–tây nam; mùa hạ, nhiều đoạn chảy ngược lại."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            11,
+            "takeaways",
+            2
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Giảm thải tại nguồn, thu gom–xử lí, giữ sinh cảnh, phối hợp quản lí; rác thu gom ít hơn chưa chứng minh rác phát sinh giảm.",
+          "after": "Bảo vệ biển cần giảm thải tại nguồn, thu gom, xử lí chất thải, giữ sinh cảnh và phối hợp quản lí; rác thu gom ít hơn chưa chứng minh rác phát sinh giảm."
+        },
+        {
+          "path": [
+            "lessons",
+            11,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "takeaways",
+            1
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Hồng có mạng nan quạt, lũ SGK thường tháng 6–10, cạn 11–5; đê bảo vệ dân, ruộng nhưng giảm bồi trực tiếp trong đê.",
+          "after": "Sông Hồng có mạng nan quạt, mùa lũ SGK thường tháng 6–10, mùa cạn tháng 11–5; đê bảo vệ dân, ruộng nhưng giảm bồi phù sa trực tiếp trong đê."
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "takeaways",
+            2
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Cửu Long lũ thường tháng 7–11, cạn 12–6; lưu vực và Tôn-lê Sáp giúp lũ lên–rút thường chậm hơn Hồng, hạ lưu chịu triều, mặn.",
+          "after": "Sông Cửu Long có mùa lũ thường tháng 7–11, mùa cạn tháng 12–6; lưu vực và Tôn-lê Sáp giúp lũ lên, rút thường chậm hơn sông Hồng; hạ lưu chịu triều, mặn."
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Nội thuỷ, lãnh hải thuộc chủ quyền; vùng đặc quyền kinh tế, thềm lục địa có quyền chủ quyền và quyền tài phán theo quy định. Đường cơ sở khác đường phân định.",
+            "Tài nguyên, vũng vịnh, vị trí hàng hải thuận lợi cho phát triển kinh tế; bão, xói lở, ô nhiễm và hạ tầng chưa đồng bộ gây khó khăn. Các ngành cần phối hợp khai thác, bảo vệ biển.",
+            "Cư dân gắn biển từ sớm; thế kỉ X–XV, biển nối Đại Việt với khu vực, Vân Đồn quan trọng thời Lý–Trần.",
+            "SGK nêu Hoàng Sa–Bắc Hải thời chúa Nguyễn, tư liệu Tây Sơn 1786, khảo sát, đo vẽ thời Nguyễn 1802–1884.",
+            "Đọc đúng nguồn, chủ thể, thời điểm; phân biệt lịch sử, hiện trạng kiểm soát, pháp lí; giải quyết bất đồng hoà bình theo luật quốc tế."
+          ],
+          "after": [
+            "Nội thuỷ, lãnh hải thuộc chủ quyền; vùng đặc quyền kinh tế, thềm lục địa có quyền chủ quyền và quyền tài phán theo quy định. Đường cơ sở khác đường phân định.",
+            "Tài nguyên, vũng vịnh và vị trí hàng hải thuận lợi cho phát triển kinh tế biển; bão, xói lở, ô nhiễm và hạ tầng chưa đồng bộ gây khó khăn.",
+            "Các ngành cần phối hợp sử dụng không gian, bảo vệ môi trường biển và các quyền, lợi ích hợp pháp theo pháp luật.",
+            "Cư dân gắn biển từ sớm; thế kỉ X–XV, biển nối Đại Việt với khu vực, Vân Đồn quan trọng thời Lý–Trần.",
+            "SGK nêu Hoàng Sa–Bắc Hải thời chúa Nguyễn, tư liệu Tây Sơn 1786, khảo sát, đo vẽ thời Nguyễn 1802–1884.",
+            "Đọc đúng nguồn, chủ thể, thời điểm; phân biệt lịch sử, hiện trạng kiểm soát, pháp lí; giải quyết bất đồng hoà bình theo luật quốc tế."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Đường cơ sở và đường phân định vịnh Bắc Bộ trong SGK phục vụ hai việc khác nhau; đường phân định gắn Hiệp định Việt Nam–Trung Quốc kí 25/12/2000, không tự vẽ từ một vòng cự li.",
+          "after": "Đường cơ sở trong sơ đồ dùng để tính chiều rộng lãnh hải; đường phân định vịnh Bắc Bộ gắn với Hiệp định Việt Nam–Trung Quốc kí 25/12/2000 để xác định ranh giới giữa hai nước. Vì mục đích khác nhau, không thể lấy một vòng cự li thay cho đường phân định."
+        }
+      ],
+      "baseKeyOrders": [
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "sections",
+            2
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "file": "src/content/grades/grade9.json",
+      "baseCanonicalSha256": "678bb3cc8a451473ae96cab93769d80fa0fb6c9f4ba5ad9d8c9abca1d11f7c0a",
+      "currentCanonicalSha256": "954e3ec78c4e2577f1a0fa60d5a9d9a286f9688dacf1711de4a82344461267f9",
+      "changes": [
+        {
+          "path": [
+            "lessons",
+            2,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Việt Nam có lao động đông, giàu kinh nghiệm, trình độ được cải thiện; lợi thế này cần kĩ năng và việc làm phù hợp để phát huy.",
+            "Cơ cấu lao động theo ngành khác cơ cấu theo thành phần kinh tế; tỉ trọng ngành giảm vẫn có thể đi cùng số lao động tăng.",
+            "Người thất nghiệp không có việc, đang tìm và sẵn sàng làm; người thiếu việc làm có việc nhưng làm ít giờ theo tiêu chí, muốn và sẵn sàng làm thêm.",
+            "Tỉ lệ thất nghiệp dùng lực lượng lao động làm mẫu số. Giải quyết việc làm cần phối hợp tạo chỗ làm, đào tạo, tư vấn và cung cấp thông tin thị trường."
+          ],
+          "after": [
+            "Việt Nam có lao động đông, giàu kinh nghiệm, trình độ được cải thiện; lợi thế này cần kĩ năng và việc làm phù hợp để phát huy.",
+            "Cơ cấu lao động theo ngành khác cơ cấu theo thành phần kinh tế; tỉ trọng ngành giảm vẫn có thể đi cùng số lao động tăng.",
+            "Người thất nghiệp không có việc, đang tìm và sẵn sàng làm việc.",
+            "Người thiếu việc làm có việc nhưng làm ít giờ theo tiêu chí, muốn và sẵn sàng làm thêm.",
+            "Tỉ lệ thất nghiệp dùng lực lượng lao động làm mẫu số.",
+            "Giải quyết việc làm cần phối hợp tạo chỗ làm, đào tạo, tư vấn và cung cấp thông tin thị trường."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ví dụ giả định: một người đang có việc nhưng làm ít giờ theo tiêu chí, muốn và sẵn sàng làm thêm. Người này thuộc nhóm thiếu việc làm; không xếp vào thất nghiệp vì vẫn có việc."
+        },
+        {
+          "path": [
+            "lessons",
+            4,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Đất, địa hình, khí hậu, nước và giống tạo khả năng sản xuất; lao động, kĩ thuật, hạ tầng, chính sách và thị trường giúp phát huy khả năng đó.",
+            "Theo SGK đến 2024, nông nghiệp hướng tới sản xuất hàng hoá, ứng dụng công nghệ và liên kết chuỗi giá trị; chăn nuôi, dịch vụ tăng vai trò.",
+            "Theo SGK, lúa tập trung ở hai đồng bằng lớn; chè ở miền núi phía Bắc; nhiều cây lâu năm ở Duyên hải Nam Trung Bộ và Tây Nguyên, Đông Nam Bộ.",
+            "Chăn nuôi cần thức ăn, giống, thú y và đầu ra. Đánh giá hiệu quả nông nghiệp cần sản lượng cùng với giá, chi phí và tác động môi trường."
+          ],
+          "after": [
+            "Đất, địa hình, khí hậu, nước và giống tạo khả năng sản xuất; lao động, kĩ thuật, hạ tầng, chính sách và thị trường giúp phát huy khả năng đó.",
+            "Theo SGK đến 2024, nông nghiệp hướng tới sản xuất hàng hoá, ứng dụng công nghệ và liên kết chuỗi giá trị; chăn nuôi, dịch vụ tăng vai trò.",
+            "Theo SGK, lúa tập trung ở hai đồng bằng lớn; chè ở miền núi phía Bắc; nhiều cây lâu năm ở Duyên hải Nam Trung Bộ và Tây Nguyên, Đông Nam Bộ.",
+            "Chăn nuôi cần thức ăn, giống, thú y và đầu ra.",
+            "Đánh giá hiệu quả nông nghiệp cần xét sản lượng, giá, chi phí và tác động môi trường."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            4,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Phân bố công nghiệp phụ thuộc nhu cầu từng ngành, kết hợp tài nguyên, lao động, vốn, công nghệ, hạ tầng và thị trường.",
+            "Theo SGK 2024, khai khoáng gắn với mỏ; sản xuất điện cần nhiên liệu, dòng chảy, nắng, gió cùng công nghệ và hạ tầng.",
+            "Chế biến thực phẩm cần nguyên liệu, bảo quản; điện tử cần công nghệ, kĩ năng, chuỗi cung ứng; dệt và giày dép cần thiết kế, thị trường tiêu thụ.",
+            "Công nghiệp xanh sử dụng tài nguyên hiệu quả, phòng ngừa ô nhiễm. Tiêu hao mỗi sản phẩm khác tổng tiêu hao; công suất khác điện năng."
+          ],
+          "after": [
+            "Phân bố công nghiệp phụ thuộc nhu cầu từng ngành, kết hợp tài nguyên, lao động, vốn, công nghệ, hạ tầng và thị trường.",
+            "Theo SGK 2024, khai khoáng gắn với mỏ; sản xuất điện cần nhiên liệu, dòng chảy, nắng, gió cùng công nghệ và hạ tầng.",
+            "Chế biến thực phẩm cần nguyên liệu, bảo quản; điện tử cần công nghệ, kĩ năng, chuỗi cung ứng; dệt và giày dép cần thiết kế, thị trường tiêu thụ.",
+            "Công nghiệp xanh sử dụng tài nguyên hiệu quả, phòng ngừa ô nhiễm.",
+            "Tiêu hao mỗi sản phẩm khác tổng tiêu hao; công suất khác điện năng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ví dụ giả định: một nhà máy điện tử đặt xa mỏ nhưng gần lao động có kĩ năng, giao thông và mạng cung ứng. Các điều kiện này phù hợp nhu cầu của ngành; riêng khoảng cách tới mỏ chưa đủ đánh giá địa điểm."
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ theo SGK: đọc kí hiệu Hoà Lạc, ghi khu công nghệ cao Hoà Lạc và đối chiếu địa phương Hà Nội trên bản đồ đang dùng.",
+          "after": "Theo SGK, kí hiệu Hoà Lạc được đối chiếu với chú giải khu công nghệ cao và địa phương Hà Nội. Vì vậy, hàng trong bảng ghi: khu công nghệ cao – Hoà Lạc – Hà Nội, kèm mốc bản đồ; đây chỉ là một khu được thể hiện."
+        },
+        {
+          "path": [
+            "lessons",
+            9,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Dịch vụ phụ thuộc sự phát triển kinh tế, dân cư, lao động, vốn, công nghệ, hạ tầng, chính sách, vị trí và điều kiện tự nhiên.",
+            "Năm loại vận tải gồm đường bộ, đường sắt, đường biển, đường thuỷ nội địa và hàng không; việc lựa chọn phụ thuộc hàng, cự li, chi phí, thời gian, kết nối.",
+            "Khối lượng vận chuyển tính bằng tấn, lượng luân chuyển bằng tấn.km. Công trình quy hoạch, đang xây dựng và đang hoạt động có tình trạng khác nhau.",
+            "Bưu chính chuyển phát thư, bưu kiện; viễn thông truyền thông tin. Giao dịch số vẫn cần dịch vụ hậu cần để giao hàng hoá vật chất; số thuê bao khác số người dùng."
+          ],
+          "after": [
+            "Dịch vụ phụ thuộc sự phát triển kinh tế, dân cư, lao động, vốn, công nghệ, hạ tầng, chính sách, vị trí và điều kiện tự nhiên.",
+            "Năm loại vận tải gồm đường bộ, đường sắt, đường biển, đường thuỷ nội địa và hàng không; việc lựa chọn phụ thuộc hàng, cự li, chi phí, thời gian, kết nối.",
+            "Khối lượng vận chuyển tính bằng tấn, lượng luân chuyển bằng tấn.km.",
+            "Công trình quy hoạch, đang xây dựng và đang hoạt động có tình trạng khác nhau.",
+            "Bưu chính chuyển phát thư, bưu kiện; viễn thông truyền thông tin.",
+            "Giao dịch số vẫn cần dịch vụ hậu cần để giao hàng hoá vật chất; số thuê bao khác số người dùng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            9,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            10,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ theo SGK: làng nghề cho khách trải nghiệm và bán sản phẩm trên mạng thể hiện cả đa dạng sản phẩm du lịch lẫn thương mại điện tử; hiệu quả cần dữ liệu.",
+          "after": "Ví dụ giả định: một làng nghề cho khách trải nghiệm làm sản phẩm và bán hàng trên mạng. Trải nghiệm bổ sung sản phẩm du lịch, còn bán trên mạng thể hiện thương mại điện tử; muốn đánh giá hiệu quả vẫn cần dữ liệu về chi phí, doanh thu và lợi ích cư dân."
+        },
+        {
+          "path": [
+            "lessons",
+            11,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            11,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ theo SGK: hệ thống sông Đà có tiềm năng thuỷ điện; khí hậu và đất phù hợp hỗ trợ chè ở Thái Nguyên.",
+          "after": "Theo ví dụ SGK, hệ thống sông Đà có tiềm năng thuỷ điện nhờ sông dốc và nguồn nước; khí hậu, đất phù hợp hỗ trợ chè ở Thái Nguyên. Đây là các thế mạnh khác nhau, muốn phát huy còn cần vốn, kĩ thuật, hạ tầng và thị trường."
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ theo SGK: Hải Phòng, Quảng Ninh phát triển cảng và hậu cần; Hạ Long–Cát Bà có thế mạnh du lịch. Các hoạt động này đều cần bảo vệ môi trường biển.",
+          "after": "Theo SGK, vũng vịnh, cửa sông hỗ trợ cảng và hậu cần ở Hải Phòng, Quảng Ninh; cảnh quan Hạ Long–Cát Bà thuận lợi cho du lịch. Các ngành cùng dùng không gian biển nên cần phối hợp bố trí và xử lí chất thải để hạn chế xung đột."
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ theo SGK: Tam Giang–Cầu Hai có điều kiện thuỷ sản, du lịch; rừng ở phía tây góp phần giữ đất và bảo vệ đầu nguồn.",
+          "after": "Theo ví dụ SGK, Tam Giang–Cầu Hai có điều kiện phát triển thuỷ sản và du lịch. Hai hoạt động cùng dùng nước, không gian đầm phá nên cần phối hợp và giữ chất lượng môi trường; có tài nguyên thuận lợi chưa đủ kết luận sản lượng hay lợi nhuận cao."
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Theo phạm vi SGK, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, thành phố Đồng Nai và tỉnh Tây Ninh; tên hành chính đối chiếu ngày 06/12/2026. Vùng kết nối các vùng, Cam-pu-chia với biển.",
+            "Đất, khí hậu, nước và biển tạo điều kiện phát triển cây lâu năm, cây ăn quả, công nghiệp, cảng, năng lượng, thuỷ sản và du lịch.",
+            "Theo SGK 2024, vùng đông dân, có nhập cư và đô thị hoá gắn với công nghiệp; phát triển cần kĩ năng, nhà ở, giao thông, dịch vụ phù hợp.",
+            "Công nghiệp, dịch vụ liên kết với vùng nguyên liệu; Thành phố Hồ Chí Minh lan toả vốn, thị trường, công nghệ. Lợi ích lan toả cần sự phối hợp giữa các vùng."
+          ],
+          "after": [
+            "Theo phạm vi SGK, Đông Nam Bộ gồm Thành phố Hồ Chí Minh, thành phố Đồng Nai và tỉnh Tây Ninh; tên hành chính đối chiếu ngày 06/12/2026.",
+            "Vùng kết nối các vùng, Cam-pu-chia với biển; lợi thế vị trí cần hạ tầng, dịch vụ và sự phối hợp để phát huy.",
+            "Đất, khí hậu, nước và biển tạo điều kiện phát triển cây lâu năm, cây ăn quả, công nghiệp, cảng, năng lượng, thuỷ sản và du lịch.",
+            "Theo SGK 2024, vùng đông dân, có nhập cư và đô thị hoá gắn với công nghiệp; phát triển cần kĩ năng, nhà ở, giao thông, dịch vụ phù hợp.",
+            "Công nghiệp, dịch vụ liên kết với vùng nguyên liệu; Thành phố Hồ Chí Minh lan toả vốn, thị trường, công nghệ. Lợi ích lan toả cần sự phối hợp giữa các vùng."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "sections",
+            3,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ SGK: diện tích điều vùng từ 225,7 nghìn ha năm 2010 xuống 183,2 năm 2024 nhưng tỉ trọng cả nước từ 59,5% lên 61,9%; không suy năng suất từ tỉ trọng.",
+          "after": "Theo bảng SGK, diện tích điều của vùng từ 225,7 nghìn ha năm 2010 xuống 183,2 năm 2024, nhưng tỉ trọng cả nước từ 59,5% lên 61,9%. Hai chỉ tiêu có thể đổi khác chiều vì tổng diện tích cả nước cũng thay đổi; chưa thể suy ra năng suất từ tỉ trọng."
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ SGK: đất phù sa dọc sông Tiền, sông Hậu và đất mặn ven biển có điều kiện khác nhau, cần cách dùng đất, nước phù hợp.",
+          "after": "Theo SGK, đất phù sa dọc sông Tiền, sông Hậu khác đất mặn ven biển. Vì điều kiện đất, nước khác nhau, lựa chọn giống và mùa vụ cần dựa vào quan trắc tại nơi sản xuất; một cách dùng đất không áp chung cho cả vùng."
+        },
+        {
+          "path": [
+            "lessons",
+            19,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            19,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: một nơi cần trữ nước ngọt mùa khô, nơi khác cần cải thiện thoát nước; lựa chọn phải dựa vào quan trắc, không phải khuyến nghị chung cho cả vùng.",
+          "after": "Ví dụ giả định: quan trắc cho thấy một nơi thiếu nước ngọt mùa khô, nơi khác khó thoát nước. Trữ nước ngọt đáp ứng vấn đề ở nơi đầu, cải thiện thoát nước đáp ứng nơi sau; đây là lựa chọn thích ứng theo điều kiện, cần đánh giá cụ thể trước khi áp dụng."
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ví dụ giả định: cảng, khu du lịch và nơi nuôi hải sản cùng dùng một vùng biển. Nếu chỉ tăng vận tải mà bỏ qua chất lượng nước, các hoạt động còn lại có thể chịu tác động; phát triển tổng hợp cần phối hợp không gian và kiểm soát chất thải."
+        },
+        {
+          "path": [
+            "lessons",
+            22,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            22,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ theo SGK: Văn Miếu–Quốc Tử Giám là di sản vật thể; quan họ và Đờn ca tài tử thuộc các thực hành văn hoá phi vật thể.",
+          "after": "Theo SGK, Văn Miếu–Quốc Tử Giám là công trình nên thuộc di sản vật thể; quan họ và Đờn ca tài tử là các thực hành nghệ thuật được truyền dạy nên thuộc di sản phi vật thể. Cách phân biệt dựa vào dạng di sản, không phải vùng có di sản đó."
+        }
+      ],
+      "baseKeyOrders": [
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "sections",
+            1
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "sections",
+            0
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "inquiryPath",
+            "sections",
+            1
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "file": "src/content/grades/grade10.json",
+      "baseCanonicalSha256": "87e9249110af65c9099052afa0fe3a10df90791db746283f96ef9e84bda661f7",
+      "currentCanonicalSha256": "9117f8cb61e8b7b0983f104a9d93b471d53dc4895278e991bf78b43e3d4a3aa2",
+      "changes": [
+        {
+          "path": [
+            "lessons",
+            1,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Phương pháp kí hiệu thể hiện đối tượng tại vị trí xác định; kí hiệu đường chuyển động thể hiện sự di chuyển và hướng theo chú giải.",
+            "Phương pháp bản đồ – biểu đồ thể hiện tổng số hoặc cơ cấu của từng lãnh thổ.",
+            "Phương pháp chấm điểm thể hiện số lượng và phân bố; số lượng theo quy ước = số chấm × giá trị mỗi chấm.",
+            "Phương pháp khoanh vùng thể hiện phạm vi phân bố; người đọc cần xem riêng chú giải khi bản đồ phối hợp nhiều phương pháp."
+          ],
+          "after": [
+            "Phương pháp kí hiệu thể hiện đối tượng tại vị trí xác định; hình dạng, màu sắc và kích thước được đọc theo chú giải.",
+            "Phương pháp kí hiệu đường chuyển động thể hiện sự di chuyển; đầu mũi tên cho biết hướng.",
+            "Phương pháp bản đồ – biểu đồ thể hiện tổng số hoặc cơ cấu của từng lãnh thổ.",
+            "Phương pháp chấm điểm thể hiện số lượng và phân bố; số lượng theo quy ước = số chấm × giá trị mỗi chấm.",
+            "Phương pháp khoanh vùng thể hiện phạm vi phân bố; người đọc cần xem riêng chú giải khi bản đồ phối hợp nhiều phương pháp."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: hai kí hiệu nhà máy cùng loại nhưng khác cỡ có thể chỉ hai nhóm công suất; muốn biết số MW phải đọc chú giải.",
+          "after": "Ví dụ giả định: hai kí hiệu nhà máy cùng loại có kích thước khác nhau; chú giải quy định kí hiệu lớn ứng với nhóm công suất cao hơn. Vì vậy, có thể so nhóm công suất, nhưng chưa biết số MW nếu chú giải không ghi trị số."
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: tuyến dài 6 cm trên bản đồ gốc 1:50 000 tương ứng 3 km, còn đoạn thẳng 4 cm chỉ tương ứng 2 km.",
+          "after": "Ví dụ giả định: tuyến dài 6 cm trên bản đồ gốc 1:50 000 tương ứng 3 km, còn đoạn thẳng 4 cm chỉ tương ứng 2 km. Vì quãng đường cần theo tuyến thực đi, dùng đoạn thẳng sẽ cho kết quả ngắn hơn trong trường hợp này."
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ví dụ giả định: máy thu vẫn tính được vị trí nhưng bản đồ thiếu một con đường. Đường bị thiếu thuộc lỗi dữ liệu bản đồ, chưa chứng minh GPS định vị sai; cần kiểm tra riêng vị trí và dữ liệu tuyến đường."
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Trái Đất hình thành khoảng 4,5 tỉ năm trước qua bồi tụ và phân hoá thành các lớp.",
+            "Vỏ lục địa thường dày hơn vỏ đại dương; thạch quyển gồm vỏ và phần manti trên rắn cứng.",
+            "Khoáng vật cấu thành đá; đá macma, trầm tích, biến chất khác nhau về nguồn gốc."
+          ],
+          "after": [
+            "Trái Đất hình thành khoảng 4,5 tỉ năm trước qua bồi tụ và phân hoá thành các lớp.",
+            "Vỏ lục địa thường dày hơn vỏ đại dương; thạch quyển gồm vỏ và phần manti trên rắn cứng.",
+            "Khoáng vật có thành phần, đặc tính xác định; đá gồm một hoặc nhiều khoáng vật và vật chất khoáng.",
+            "Đá macma hình thành khi vật chất nóng chảy nguội và đông rắn.",
+            "Đá trầm tích hình thành do vật liệu tích tụ, gắn kết, kết tủa hoặc có nguồn gốc sinh vật.",
+            "Đá biến chất hình thành từ đá có trước dưới tác động của nhiệt, áp suất, có thể có chất lưu, chủ yếu vẫn ở thể rắn."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ví dụ giả định: một mẫu đá hình thành do vật chất nóng chảy nguội và đông rắn, mẫu khác do đá có trước chịu nhiệt, áp suất nhưng chủ yếu còn rắn. Theo quá trình hình thành, mẫu đầu là đá macma, mẫu sau là đá biến chất; màu sắc riêng lẻ chưa đủ phân nhóm."
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Nội lực từ bên trong gây nâng – hạ, uốn nếp, đứt gãy và tạo các dạng địa hình lớn.",
+            "Ngoại lực tác động trên bề mặt Trái Đất, chủ yếu sử dụng năng lượng Mặt Trời và có trọng lực tham gia.",
+            "Phong hoá biến đổi đá tại chỗ; bóc mòn lấy vật liệu đi; vận chuyển đưa vật liệu sang nơi khác; bồi tụ tích luỹ vật liệu. Các quá trình này cùng nội lực làm biến đổi địa hình."
+          ],
+          "after": [
+            "Nội lực từ bên trong gây nâng – hạ, uốn nếp, đứt gãy và tạo các dạng địa hình lớn.",
+            "Ngoại lực tác động trên bề mặt Trái Đất, chủ yếu sử dụng năng lượng Mặt Trời và có trọng lực tham gia.",
+            "Phong hoá biến đổi đá tại chỗ; bóc mòn lấy vật liệu đi.",
+            "Vận chuyển đưa vật liệu sang nơi khác; bồi tụ tích luỹ vật liệu.",
+            "Địa hình biến đổi do tác động đồng thời của nội lực và ngoại lực."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            6,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: lớp đá cong còn liên tục là nếp uốn; lớp bị cắt và hai khối lệch nhau là đứt gãy.",
+          "after": "Ví dụ giả định: ở một mặt cắt, lớp đá cong nhưng còn liên tục; ở mặt cắt khác, lớp đá bị cắt và hai khối lệch nhau. Lớp đá cong còn liên tục thể hiện nếp uốn, còn mặt cắt có dịch chuyển qua chỗ đứt cho thấy đứt gãy; đây là cách đọc hai mặt cắt đã cho."
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: em đối chiếu hình 8 với hình 6.2 ở cùng khu vực quanh Thái Bình Dương để nhận ra mối liên hệ giữa các dải hiện tượng và ranh giới mảng.",
+          "after": "Khi đối chiếu hình 8 với hình 6.2 quanh Thái Bình Dương, nhiều dải động đất, núi lửa nằm gần ranh giới mảng. Sự tương ứng về vị trí gợi mối liên hệ với chuyển động mảng; bản đồ này chưa cho biết ngày xảy ra một sự kiện."
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: một bảng không tính hơi nước, còn bảng khác tính cả hơi nước. Trước khi so sánh tỉ lệ phần trăm các khí, em cần thống nhất cơ sở tính của hai bảng.",
+          "after": "Ví dụ giả định: một bảng tính tỉ lệ khí trong không khí khô, bảng khác tính cả hơi nước. Vì hơi nước làm thay đổi tổng dùng làm mẫu số, hai tỉ lệ chưa so trực tiếp được; cần thống nhất cơ sở tính trước khi kết luận thành phần khí thay đổi."
+        },
+        {
+          "path": [
+            "lessons",
+            9,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            9,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: trong đới ôn đới, U-pha thuộc kiểu lục địa còn Va-len-ti-a thuộc kiểu hải dương theo biểu đồ SGK.",
+          "after": "Theo biểu đồ SGK, U-pha và Va-len-ti-a cùng thuộc đới ôn đới nhưng lần lượt có kiểu lục địa và hải dương. Một đới có thể phân hoá thành nhiều kiểu nên chỉ biết tên đới chưa đủ mô tả khí hậu của từng trạm."
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-06",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Theo bảng 13, các tháng 6–10 có lưu lượng cao hơn ngưỡng khoảng 3 263,6 m³/s nên được xếp vào mùa lũ theo tiêu chí bài tập. Các tháng còn lại thuộc mùa cạn; cách phân mùa này mô tả bảng SGK, không xác định thời điểm lũ hiện tại."
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Đất gồm phần khoáng, chất hữu cơ, nước và không khí; độ phì là khả năng cung cấp nước, dinh dưỡng và điều kiện cần thiết cho cây sinh trưởng.",
+            "Đá mẹ, khí hậu, địa hình, sinh vật, thời gian phối hợp hình thành đất.",
+            "Con người cải tạo hoặc làm đất thoái hoá qua cách canh tác, tưới, bón và che phủ."
+          ],
+          "after": [
+            "Đất phát triển ở phần trên vỏ phong hoá; chỉ một phần vật liệu phong hoá phát triển thành đất, với vai trò lớn của sinh vật và chất hữu cơ.",
+            "Đất gồm phần khoáng, chất hữu cơ, nước và không khí; độ phì là khả năng cung cấp nước, dinh dưỡng và điều kiện cần thiết cho cây sinh trưởng.",
+            "Đá mẹ, khí hậu, địa hình, sinh vật, thời gian phối hợp hình thành đất.",
+            "Con người cải tạo hoặc làm đất thoái hoá qua cách canh tác, tưới, bón và che phủ."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            14,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            14,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ví dụ giả định: một khu vực tăng số cây trồng nhưng chỉ trồng thêm cùng một giống. Số cây tăng chưa cho biết số loài và quan hệ giữa các loài thay đổi ra sao; vì vậy, chưa đủ kết luận đa dạng sinh học tăng."
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: đối chiếu dải đất pốt dôn trên hình 16.1 với rừng lá kim ở miền bắc Á–Âu và Bắc Mĩ trên hình 16.2, theo cùng vị trí.",
+          "after": "Đối chiếu hình 16.1 và 16.2 tại miền bắc Á–Âu và Bắc Mĩ cho thấy nhiều nơi có đất pốt dôn tương ứng với rừng lá kim. Nhiệt độ, độ ẩm và sinh vật cùng ảnh hưởng hình thành đất; bản đồ khái quát chưa mô tả chi tiết từng địa điểm."
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: hai nơi cùng 1 triệu người vẫn có thể khác tốc độ tăng, diện tích và cơ cấu tuổi.",
+          "after": "Ví dụ giả định: hai nơi cùng 1 triệu người nhưng có diện tích và cơ cấu tuổi khác nhau. Quy mô chỉ cho biết tổng số người tại một thời điểm; muốn nhận xét mật độ, nhu cầu việc làm hay chăm sóc sức khoẻ cần thêm dữ liệu tương ứng."
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Nguồn lực gồm điều kiện, tài sản, con người và khả năng huy động cho phát triển lãnh thổ.",
+            "Theo nguồn gốc, nguồn lực gồm vị trí địa lí, nguồn lực tự nhiên và nguồn lực kinh tế, xã hội; theo phạm vi, nguồn lực gồm bên trong và bên ngoài lãnh thổ.",
+            "Nguồn lực bên trong giữ vai trò quyết định, bên ngoài có vai trò bổ sung; tiềm năng cần được kết hợp với vốn, lao động, công nghệ, tổ chức và thị trường."
+          ],
+          "after": [
+            "Nguồn lực gồm điều kiện, tài sản, con người và khả năng huy động cho phát triển lãnh thổ.",
+            "Theo nguồn gốc, nguồn lực gồm vị trí địa lí, nguồn lực tự nhiên và nguồn lực kinh tế, xã hội.",
+            "Theo phạm vi, nguồn lực gồm bên trong và bên ngoài; cần xác định lãnh thổ đang xét trước khi phân loại.",
+            "Nguồn lực bên trong giữ vai trò quyết định, bên ngoài có vai trò bổ sung; tiềm năng cần được kết hợp với vốn, lao động, công nghệ, tổ chức và thị trường."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            20,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: vùng cây ăn quả có đất trồng tốt nhưng thiếu điều kiện bảo quản và vận tải thì chưa chắc đạt hiệu quả kinh tế.",
+          "after": "Ví dụ giả định: một vùng cây ăn quả có đất tốt nhưng thiếu bảo quản và vận tải. Đất tạo tiềm năng, còn các khâu sau thu hoạch giúp đưa sản phẩm tới thị trường; riêng điều kiện đất chưa đủ kết luận vùng đạt hiệu quả kinh tế."
+        },
+        {
+          "path": [
+            "lessons",
+            21,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Cơ cấu kinh tế thể hiện các bộ phận, tỉ trọng và quan hệ, được xem xét theo ngành, thành phần kinh tế hoặc lãnh thổ.",
+            "GDP đo giá trị sản phẩm cuối cùng trong lãnh thổ kinh tế; GNI = GDP + thu nhập sơ cấp nhận từ ngoài − thu nhập sơ cấp trả ra ngoài của đơn vị thường trú.",
+            "Chỉ tiêu bình quân = tổng tương ứng ÷ dân số phù hợp, chưa phản ánh thu nhập từng người; dữ liệu so sánh cần thống nhất đơn vị, kì và cơ sở giá."
+          ],
+          "after": [
+            "Cơ cấu kinh tế thể hiện các bộ phận, tỉ trọng và quan hệ, được xem xét theo ngành, thành phần kinh tế hoặc lãnh thổ.",
+            "GDP đo giá trị hàng hoá, dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.",
+            "GNI = GDP + thu nhập sơ cấp nhận từ ngoài − thu nhập sơ cấp trả ra ngoài của đơn vị thường trú; thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch.",
+            "Chỉ tiêu bình quân = tổng tương ứng ÷ dân số phù hợp, chưa phản ánh thu nhập từng người; dữ liệu so sánh cần thống nhất đơn vị, kì và cơ sở giá."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            21,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            21,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: nhà máy thực phẩm thuộc công nghiệp theo ngành, khu vực có vốn nước ngoài theo thành phần và vùng X theo lãnh thổ.",
+          "after": "Ví dụ giả định: một nhà máy thực phẩm có vốn nước ngoài đặt tại vùng X. Theo ngành, nhà máy thuộc công nghiệp; theo thành phần, thuộc khu vực có vốn nước ngoài; theo lãnh thổ, thuộc vùng X. Ba kết quả dùng ba tiêu chí nên không loại trừ nhau."
+        },
+        {
+          "path": [
+            "lessons",
+            22,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            22,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: vùng lúa cung cấp gạo cho tiêu dùng và nguyên liệu xay xát, đồng thời cần máy, vật tư và vận tải.",
+          "after": "Ví dụ giả định: một vùng lúa cung cấp gạo và nguyên liệu xay xát, đồng thời mua máy, vật tư, dịch vụ vận tải. Vùng vừa cung cấp sản phẩm vừa tạo thị trường cho công nghiệp, dịch vụ; đó là quan hệ hai chiều, chưa cho biết hiệu quả kinh tế hay môi trường."
+        },
+        {
+          "path": [
+            "lessons",
+            24,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            24,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: trồng thêm 100 ha một loài chưa bù được đầy đủ sinh cảnh khi mất 100 ha rừng tự nhiên nhiều loài.",
+          "after": "Ví dụ giả định: mất 100 ha rừng tự nhiên nhiều loài rồi trồng thêm 100 ha một loài chỉ bù cùng diện tích. Thành phần loài và nơi sống khác nhau nên chưa bù đầy đủ giá trị sinh cảnh; cần xét chất lượng và chức năng rừng."
+        },
+        {
+          "path": [
+            "lessons",
+            25,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Tổ chức lãnh thổ nông nghiệp là bố trí và phối hợp hoạt động giữa các ngành, gắn với điều kiện từng vùng và thị trường để sử dụng hợp lí nguồn lực.",
+            "Trang trại hướng vào sản xuất hàng hoá; thể tổng hợp nông nghiệp liên kết các chủ thể từ nguyên liệu đến chế biến, tiêu thụ; vùng nông nghiệp có không gian rộng và hướng chuyên môn hoá riêng.",
+            "Nông nghiệp hiện đại tăng liên kết, ứng dụng công nghệ, thích ứng biến đổi khí hậu và hướng tới phát triển xanh; hiệu quả cần được đánh giá bằng nhiều chỉ tiêu."
+          ],
+          "after": [
+            "Tổ chức lãnh thổ nông nghiệp là bố trí và phối hợp hoạt động giữa các ngành, gắn với điều kiện từng vùng và thị trường để sử dụng hợp lí nguồn lực.",
+            "Trang trại là đơn vị hướng vào sản xuất hàng hoá, có tổ chức quản lí và sử dụng kĩ thuật.",
+            "Thể tổng hợp nông nghiệp liên kết các chủ thể từ vùng nguyên liệu đến chế biến, tiêu thụ.",
+            "Vùng nông nghiệp có không gian rộng, điều kiện tương đối giống nhau và hướng chuyên môn hoá riêng.",
+            "Nông nghiệp hiện đại tăng liên kết, ứng dụng công nghệ, thích ứng biến đổi khí hậu và hướng tới phát triển xanh; hiệu quả cần được đánh giá bằng nhiều chỉ tiêu."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            25,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            27,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Công nghiệp cung cấp tư liệu sản xuất, hàng tiêu dùng, tạo việc làm, thúc đẩy tăng năng suất và chuyển dịch cơ cấu kinh tế.",
+            "Sản xuất công nghiệp gắn với máy móc, công nghệ, chuyên môn hoá và hợp tác. Theo tính chất tác động vào đối tượng lao động, công nghiệp gồm khai thác và chế biến.",
+            "Nguồn lực trong và ngoài lãnh thổ ảnh hưởng đến phát triển công nghiệp; vai trò của từng nhân tố thay đổi theo ngành và giai đoạn."
+          ],
+          "after": [
+            "Công nghiệp cung cấp tư liệu sản xuất, hàng tiêu dùng, tạo việc làm, thúc đẩy tăng năng suất và chuyển dịch cơ cấu kinh tế.",
+            "Sản xuất công nghiệp gắn với máy móc, công nghệ, chuyên môn hoá và hợp tác.",
+            "Theo tính chất tác động vào đối tượng lao động, công nghiệp gồm khai thác và chế biến.",
+            "Nguồn lực trong và ngoài lãnh thổ ảnh hưởng đến phát triển công nghiệp; vai trò của từng nhân tố thay đổi theo ngành và giai đoạn."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            27,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            27,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: lấy quặng từ mỏ là khai thác; dùng kim loại chế tạo máy là chế biến, dù cả hai đều sử dụng máy móc.",
+          "after": "Ví dụ giả định: lấy quặng từ mỏ là khai thác, còn dùng kim loại chế tạo máy là chế biến. Cách chia dựa vào tính chất tác động lên đối tượng lao động: lấy tài nguyên và biến đổi vật liệu; việc cả hai dùng máy móc không làm chúng thành cùng nhóm."
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Khai thác mỏ gắn với tài nguyên, kĩ thuật, chi phí và hạ tầng; trữ lượng trong mỏ khác với sản lượng khai thác trong một kì.",
+            "Điện lực cần nguồn phát, lưới điện và sự cân đối giữa cung với cầu; công suất tính bằng MW khác điện năng tính bằng MWh.",
+            "Công nghiệp điện tử cần nhân lực, nghiên cứu và liên kết chuỗi cung ứng; công nghiệp hàng tiêu dùng, thực phẩm gắn với nguyên liệu, thị trường và bảo quản."
+          ],
+          "after": [
+            "Khai thác mỏ gắn với nơi có tài nguyên, kĩ thuật, chi phí và hạ tầng.",
+            "Trữ lượng có thể khai thác là phần tài nguyên thu hồi được trong điều kiện kinh tế, kĩ thuật nhất định; khác lượng thực tế khai thác trong một kì.",
+            "Điện lực cần nguồn phát, lưới điện và sự cân đối giữa cung với cầu; công suất tính bằng MW khác điện năng tính bằng MWh.",
+            "Công nghiệp điện tử cần nhân lực, nghiên cứu và liên kết chuỗi cung ứng.",
+            "Công nghiệp hàng tiêu dùng, thực phẩm gắn với nguyên liệu và thị trường; thực phẩm còn cần bảo quản và an toàn trong toàn chuỗi."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            29,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            29,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: ba nhà máy cạnh nhau nhưng thiếu đường và xử lí nước thải chung chưa chắc hiệu quả hơn một cụm có liên kết tốt.",
+          "after": "Ví dụ giả định: ba nhà máy đặt cạnh nhau nhưng thiếu đường kết nối và xử lí nước thải chung. Khoảng cách gần chưa đủ bảo đảm các khâu vận tải, cung ứng và xử lí chất thải phối hợp tốt; cần xem các quan hệ này trước khi đánh giá hiệu quả tổ chức lãnh thổ."
+        },
+        {
+          "path": [
+            "lessons",
+            32,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Theo mục đích phục vụ, dịch vụ thường được chia thành dịch vụ kinh doanh, dịch vụ tiêu dùng và dịch vụ công, đáp ứng nhu cầu sản xuất và đời sống.",
+            "Sản phẩm dịch vụ phần lớn phi vật chất; nhiều dịch vụ được cung ứng đồng thời với sử dụng. Công nghệ mở rộng khả năng cung cấp dịch vụ số.",
+            "Các nhân tố kinh tế – xã hội có vai trò quan trọng nhất đối với nhu cầu, mạng lưới và chất lượng dịch vụ; vị trí, tự nhiên ảnh hưởng khác nhau theo ngành."
+          ],
+          "after": [
+            "Theo mục đích phục vụ, dịch vụ thường được chia thành dịch vụ kinh doanh, dịch vụ tiêu dùng và dịch vụ công, đáp ứng nhu cầu sản xuất và đời sống.",
+            "Dịch vụ nối sản xuất với thị trường, tạo thu nhập; giáo dục, y tế và văn hoá góp phần nâng cao chất lượng sống.",
+            "Sản phẩm dịch vụ phần lớn phi vật chất; nhiều dịch vụ được cung ứng đồng thời với sử dụng. Công nghệ mở rộng khả năng cung cấp dịch vụ số.",
+            "Các nhân tố kinh tế – xã hội có vai trò quan trọng nhất đối với nhu cầu, mạng lưới và chất lượng dịch vụ; vị trí, tự nhiên ảnh hưởng khác nhau theo ngành."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            32,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            34,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Bưu chính chuyển bưu gửi; viễn thông gửi, truyền, nhận, xử lí thông tin.",
+            "Kinh tế, mức sống, dân cư, sản xuất và công nghệ định hình nhu cầu, mạng lưới và chất lượng dịch vụ bưu chính, viễn thông.",
+            "Số thuê bao khác số người dùng; World Wide Web ra đời năm 1989 tại CERN và là một dịch vụ trên Internet."
+          ],
+          "after": [
+            "Bưu chính chuyển bưu gửi; viễn thông gửi, truyền, nhận, xử lí thông tin.",
+            "Kinh tế, mức sống, dân cư, sản xuất và công nghệ định hình nhu cầu, mạng lưới và chất lượng dịch vụ bưu chính, viễn thông.",
+            "Số thuê bao khác số người dùng.",
+            "World Wide Web ra đời năm 1989 tại CERN và là một dịch vụ trên Internet."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            34,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            35,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Du lịch kết hợp tài nguyên với nhiều dịch vụ, gắn kinh tế với văn hoá, xã hội và thường có tính mùa vụ.",
+            "Tài nguyên tạo sức hấp dẫn; thị trường, hạ tầng, nhân lực và quản lí tạo khả năng phục vụ khách.",
+            "Số lượt khách khác số người; doanh thu khác lợi nhuận và GDP; lượng khách tăng cần đi cùng bảo vệ môi trường, lợi ích cộng đồng và quản lí sức tiếp nhận."
+          ],
+          "after": [
+            "Du lịch kết hợp tài nguyên với nhiều dịch vụ, gắn kinh tế với văn hoá, xã hội và thường có tính mùa vụ.",
+            "Tài nguyên tạo sức hấp dẫn; thị trường, hạ tầng, nhân lực và quản lí tạo khả năng phục vụ khách.",
+            "Số lượt khách khác số người; doanh thu khác lợi nhuận và GDP.",
+            "Lượng khách tăng cần đi cùng bảo vệ môi trường, lợi ích cộng đồng và quản lí sức tiếp nhận."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            35,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            35,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: doanh thu tăng không đủ kết luận bền vững nếu rác và suy thoái cảnh quan cùng tăng.",
+          "after": "Ví dụ giả định: một điểm du lịch tăng doanh thu nhưng rác và suy thoái cảnh quan cũng tăng. Doanh thu phản ánh khoản thu, còn cảnh quan là tài nguyên phục vụ du lịch; kết quả này cần được xét cùng môi trường và lợi ích cư dân trước khi kết luận bền vững."
+        },
+        {
+          "path": [
+            "lessons",
+            36,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Thương mại nối sản xuất với tiêu dùng; nội thương diễn ra trong nước, còn ngoại thương diễn ra giữa các nước.",
+            "Cùng kì, đơn vị và phạm vi, tổng xuất nhập khẩu = xuất khẩu + nhập khẩu; cán cân = xuất khẩu − nhập khẩu; xuất khẩu ÷ nhập khẩu × 100% là tỉ lệ riêng.",
+            "Tài chính, ngân hàng cung cấp dịch vụ vốn, thanh toán, tiết kiệm, tín dụng và bảo hiểm; hoạt động cần được quản lí rủi ro.",
+            "Kinh tế, dân cư, mức sống và công nghệ định hình mạng lưới; tiếp cận dịch vụ số còn cần kĩ năng cùng điều kiện an toàn."
+          ],
+          "after": [
+            "Thương mại nối sản xuất với tiêu dùng; nội thương diễn ra trong nước, còn ngoại thương diễn ra giữa các nước.",
+            "Cung là lượng hàng hoá, dịch vụ người bán sẵn sàng và có khả năng bán ở các mức giá trong một thời kì.",
+            "Cầu là lượng hàng hoá, dịch vụ người mua sẵn sàng và có khả năng mua ở các mức giá trong một thời kì.",
+            "Cùng kì, đơn vị và phạm vi, tổng xuất nhập khẩu = xuất khẩu + nhập khẩu; cán cân = xuất khẩu − nhập khẩu; xuất khẩu ÷ nhập khẩu × 100% là tỉ lệ riêng.",
+            "Tài chính, ngân hàng cung cấp dịch vụ vốn, thanh toán, tiết kiệm, tín dụng và bảo hiểm; hoạt động cần được quản lí rủi ro.",
+            "Kinh tế, dân cư, mức sống và công nghệ định hình mạng lưới; tiếp cận dịch vụ số còn cần kĩ năng cùng điều kiện an toàn."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            36,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        }
+      ],
+      "baseKeyOrders": [
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "sections",
+            1
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "sections",
+            2
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "sections",
+            1
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            14,
+            "inquiryPath",
+            "sections",
+            2
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "file": "src/content/grades/grade11.json",
+      "baseCanonicalSha256": "50b8a19909e62a03ac6b099e68829269ee64b6ca7d68789b8a3512cde377ff57",
+      "currentCanonicalSha256": "ba23bb4c77803b3c83dbbc14553f518b438b608681870288a097308b8f498c9a",
+      "changes": [
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            1,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: một máy được thiết kế ở M, dùng linh kiện từ N và được lắp ráp tại P. Thiếu linh kiện ở N có thể làm P chậm giao hàng.",
+          "after": "Ví dụ giả định: một máy được thiết kế ở M, dùng linh kiện từ N và được lắp ráp tại P. Nếu N ngừng giao linh kiện, P có thể chậm giao máy vì công đoạn lắp ráp phụ thuộc đầu vào; gián đoạn có thể lan giữa các nước."
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: nước thải thượng lưu ảnh hưởng hạ lưu. Hai nước cùng lưu vực cần chia sẻ dữ liệu và phối hợp kiểm soát nguồn thải.",
+          "after": "Ví dụ giả định: nước thải thượng lưu ảnh hưởng nguồn nước ở hạ lưu thuộc nước khác. Ô nhiễm vượt biên giới nên hai nước cùng lưu vực cần chia sẻ dữ liệu và phối hợp kiểm soát nguồn thải; hành động riêng ở hạ lưu chưa xử lí được nguồn gây ô nhiễm."
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            8,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: dùng chung tiền giúp giảm chi phí đổi tiền, nhưng sản phẩm vẫn phải đáp ứng tiêu chuẩn thị trường.",
+          "after": "Ví dụ giả định: hai doanh nghiệp ở hai nước dùng euro thanh toán cho nhau bằng đồng tiền chung. Giao dịch giảm khâu đổi tiền nên có thể giảm chi phí; hàng hoá vẫn cần đáp ứng tiêu chuẩn thị trường, và ví dụ chỉ xét các nước dùng euro."
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            12,
+            "inquiryPath",
+            "sections",
+            3,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Việt Nam làm Chủ tịch ASEAN năm 2020 là dẫn chứng về vai trò điều phối trong đúng nhiệm kì đó.",
+          "after": "Việt Nam làm Chủ tịch ASEAN năm 2020 là dẫn chứng về vai trò điều phối hoạt động chung trong nhiệm kì đó. Do ASEAN quyết định qua tham vấn, đồng thuận, vai trò điều phối không đồng nghĩa tự quyết định thay các thành viên."
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            15,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: nhà kính tiết kiệm nước nhưng vẫn cần điện, vốn và kĩ năng. Công nghệ phải phù hợp điều kiện địa phương.",
+          "after": "Ví dụ giả định: nhà kính giảm nước tưới nhưng tiền điện và vốn đầu tư tăng. Tiết kiệm nước phản ánh một lợi ích; muốn chọn công nghệ phù hợp còn cần xét chi phí, kĩ năng và khả năng cấp nước tại chỗ."
+        },
+        {
+          "path": [
+            "lessons",
+            17,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            17,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: phần liền kề Hoa Kỳ, A-la-xca và Ha-oai có khí hậu khác nhau. Đặc điểm một phần lãnh thổ không đại diện toàn quốc.",
+          "after": "Ví dụ: A-la-xca lạnh, Ha-oai nhiệt đới, còn phần liền kề Hoa Kỳ chủ yếu có khí hậu ôn đới, cận nhiệt. Các phần lãnh thổ có vị trí khác nhau nên khí hậu một phần không đại diện cho toàn quốc."
+        },
+        {
+          "path": [
+            "lessons",
+            19,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Nga trải trên châu Âu và Bắc Á; lãnh thổ rộng, tài nguyên phong phú nhưng khoảng cách xa và nhiều miền lạnh gây khó kết nối.",
+            "Sông I-ê-nít-xây là mốc phân chia phía tây nhiều đồng bằng với phía đông nhiều núi, cao nguyên; U-ran là mốc châu Âu–châu Á.",
+            "Khí hậu chủ yếu ôn đới, lạnh hơn về bắc và sâu nội địa; băng giá hạn chế thời vụ, vận tải và khai thác.",
+            "Rừng tai-ga, dầu khí Tây Xi-bia, sông lớn và biển tạo thế mạnh lâm nghiệp, năng lượng, thuỷ sản; trữ lượng khác sản lượng hằng năm.",
+            "Dữ liệu 2020: dân già, đô thị hoá cao, khoảng 75% dân ở tây U-ran; học vấn, khoa học và văn hoá là nguồn lực phát triển."
+          ],
+          "after": [
+            "Nga trải trên châu Âu và Bắc Á; lãnh thổ rộng, tài nguyên phong phú nhưng khoảng cách xa và nhiều miền lạnh gây khó kết nối.",
+            "Sông I-ê-nít-xây là mốc phân chia phía tây nhiều đồng bằng với phía đông nhiều núi, cao nguyên; U-ran là mốc châu Âu–châu Á.",
+            "Khí hậu chủ yếu ôn đới, lạnh hơn về bắc và sâu nội địa; băng giá hạn chế thời vụ, vận tải và khai thác.",
+            "Rừng tai-ga, dầu khí Tây Xi-bia, sông lớn và biển tạo thế mạnh lâm nghiệp, năng lượng, thuỷ sản; trữ lượng khác sản lượng hằng năm.",
+            "Dân cư theo SGK năm 2020: dân già, đô thị hoá cao, khoảng 75% dân ở tây U-ran; học vấn, khoa học và văn hoá là nguồn lực phát triển.",
+            "Nhãn năm của bảng xã hội chưa thống nhất; chỉ nhận xét định tính, chưa dùng cặp năm đó để tính tốc độ thay đổi."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            19,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            24,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Báo cáo kinh tế đối ngoại Nhật Bản có khái quát và ba nhánh: thương mại; FDI và ODA; chuyển giao công nghệ.",
+            "FDI gắn đầu tư và ảnh hưởng lâu dài trong doanh nghiệp ngoài nước; ODA là hỗ trợ chính thức cho phát triển, có thể gồm viện trợ và vay ưu đãi.",
+            "Thương mại phản ánh trao đổi; công nghệ là tri thức, quy trình, kĩ năng được chuyển giao; các hình thức có liên hệ nhưng không cộng thành một chỉ tiêu.",
+            "Khi so sánh bảng, cần thống nhất năm, tiền tệ, phạm vi hàng hoá/dịch vụ, hướng vốn và dòng vốn/tích luỹ; bảng 25.1 chưa đủ thuyết minh thước đo FDI/ODA.",
+            "Mỗi nhánh có dữ kiện, giải thích, ý nghĩa và nguồn; dùng tư liệu 2000–2021 như lịch sử, không suy hiệu quả từ riêng quy mô vốn."
+          ],
+          "after": [
+            "Báo cáo kinh tế đối ngoại Nhật Bản có khái quát và ba nhánh: thương mại; FDI và ODA; chuyển giao công nghệ.",
+            "FDI nhằm thiết lập quan hệ lâu dài và ảnh hưởng đáng kể tới doanh nghiệp ở nền kinh tế khác; ODA hỗ trợ phát triển, phúc lợi, gồm viện trợ và vay ưu đãi đáp ứng tiêu chuẩn.",
+            "Thương mại phản ánh trao đổi; công nghệ là tri thức, quy trình, kĩ năng được chuyển giao; các hình thức có liên hệ nhưng không cộng thành một chỉ tiêu.",
+            "Khi so sánh bảng, cần thống nhất năm, tiền tệ, phạm vi hàng hoá/dịch vụ và hướng vốn; riêng FDI cần phân biệt dòng vốn với vốn tích luỹ.",
+            "Bảng 25.1 chưa đủ thuyết minh thước đo FDI/ODA; chỉ nhận xét số liệu được ghi, không tự gán cách đo vốn.",
+            "Mỗi nhánh có dữ kiện, giải thích, ý nghĩa và nguồn; dùng tư liệu 2000–2021 như lịch sử, không suy hiệu quả từ riêng quy mô vốn."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            24,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            26,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            26,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: giá trị ngành tăng 20 → 30, GDP tăng 100 → 200. Tỉ trọng giảm 20% → 15% dù giá trị ngành tăng.",
+          "after": "Ví dụ giả định, cùng đơn vị và hệ giá: giá trị ngành tăng 20 → 30, GDP tăng 100 → 200. Tỉ trọng giảm 20% → 15% vì tổng GDP tăng nhanh hơn ngành; không thể kết luận ngành thu hẹp từ riêng tỉ trọng."
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "topics",
+            3,
+            "body"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "GDP hiện hành năm 2000, 2005, 2010, 2015, 2019, 2020 lần lượt là 415,6; 695,1; 1 147,0; 1 350,0; 1 392,0; 1 327,8 tỉ USD.\n\nGDP năm 2020 cao hơn 2000 nhưng thấp hơn 2019; tốc độ tăng in riêng trong SGK năm 2020 là 0,0%, theo cách tính và làm tròn của nguồn.\n\nCơ cấu GDP năm 2020 gồm nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3% và thuế sản phẩm trừ trợ cấp 6,2%.\n\nBản đồ năm 2020 cho thấy lúa mì ở tây nam, đông nam, sắt nổi bật phía tây, than phía đông và nhiều đầu mối ven biển.\n\nKí hiệu ô tô thuộc bản đồ lịch sử; để nói về lắp ráp ô tô hiện nay, cần thêm nguồn chuyên ngành phù hợp.",
+          "after": "GDP hiện hành năm 2000, 2005, 2010, 2015, 2019, 2020 lần lượt là 415,6; 695,1; 1 147,0; 1 350,0; 1 392,0; 1 327,8 tỉ USD.\n\nGDP hiện hành năm 2020 cao hơn 2000 nhưng thấp hơn 2019; SGK ghi riêng tốc độ tăng năm 2020 là 0,0%. Bảng chưa đủ thuyết minh để đối chiếu hai thước đo.\n\nCơ cấu GDP năm 2020 gồm nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3% và thuế sản phẩm trừ trợ cấp 6,2%.\n\nBản đồ năm 2020 cho thấy lúa mì ở tây nam, đông nam, sắt nổi bật phía tây, than phía đông và nhiều đầu mối ven biển.\n\nKí hiệu ô tô thuộc bản đồ lịch sử; để nói về lắp ráp ô tô hiện nay, cần thêm nguồn chuyên ngành phù hợp."
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "topics",
+            3,
+            "summary"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "GDP hiện hành năm 2000, 2005, 2010, 2015, 2019, 2020 lần lượt là 415,6; 695,1; 1 147,0; 1 350,0; 1 392,0; 1 327,8 tỉ USD.\n\nGDP năm 2020 cao hơn 2000 nhưng thấp hơn 2019; tốc độ tăng in riêng trong SGK năm 2020 là 0,0%, theo cách tính và làm tròn của nguồn.\n\nCơ cấu GDP năm 2020 gồm nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3% và thuế sản phẩm trừ trợ cấp 6,2%.\n\nBản đồ năm 2020 cho thấy lúa mì ở tây nam, đông nam, sắt nổi bật phía tây, than phía đông và nhiều đầu mối ven biển.\n\nKí hiệu ô tô thuộc bản đồ lịch sử; để nói về lắp ráp ô tô hiện nay, cần thêm nguồn chuyên ngành phù hợp.",
+          "after": "GDP hiện hành năm 2000, 2005, 2010, 2015, 2019, 2020 lần lượt là 415,6; 695,1; 1 147,0; 1 350,0; 1 392,0; 1 327,8 tỉ USD.\n\nGDP hiện hành năm 2020 cao hơn 2000 nhưng thấp hơn 2019; SGK ghi riêng tốc độ tăng năm 2020 là 0,0%. Bảng chưa đủ thuyết minh để đối chiếu hai thước đo.\n\nCơ cấu GDP năm 2020 gồm nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3% và thuế sản phẩm trừ trợ cấp 6,2%.\n\nBản đồ năm 2020 cho thấy lúa mì ở tây nam, đông nam, sắt nổi bật phía tây, than phía đông và nhiều đầu mối ven biển.\n\nKí hiệu ô tô thuộc bản đồ lịch sử; để nói về lắp ráp ô tô hiện nay, cần thêm nguồn chuyên ngành phù hợp."
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "topics",
+            3,
+            "readingGroups",
+            0,
+            "points",
+            1
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "GDP năm 2020 cao hơn 2000 nhưng thấp hơn 2019; tốc độ tăng in riêng trong SGK năm 2020 là 0,0%, theo cách tính và làm tròn của nguồn.",
+          "after": "GDP hiện hành năm 2020 cao hơn 2000 nhưng thấp hơn 2019; SGK ghi riêng tốc độ tăng năm 2020 là 0,0%. Bảng chưa đủ thuyết minh để đối chiếu hai thước đo."
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Đọc phân bố kinh tế trên bản đồ 29.1 năm 2020 và hoàn thành báo cáo kinh tế Ô-xtrây-li-a theo quy mô, tốc độ, cơ cấu, ngành và phân bố.",
+            "SGK: GDP hiện hành 415,6→1 327,8 tỉ USD (2000–2020); tốc độ tăng riêng năm 2020 là 0,0%, khác tỉ lệ thay đổi giữa hai trị giá USD.",
+            "Cơ cấu GDP 2020: nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3%, thuế ròng sản phẩm 6,2%; giữ đủ bốn phần.",
+            "Lúa mì ở tây nam, đông nam; chăn nuôi theo điều kiện đất–nước; sắt nổi bật phía tây, than phía đông; nhiều đô thị, công nghiệp, dịch vụ ở đông và đông nam.",
+            "Ghi kí hiệu, năm và nguồn cho nhận xét; mỏ cần vận tải, cảng, nông sản cần chế biến; khoáng sản là hàng xuất khẩu quan trọng trong khi dịch vụ vẫn có thể chiếm tỉ trọng lớn nhất trong GDP."
+          ],
+          "after": [
+            "Đọc phân bố kinh tế trên bản đồ 29.1 năm 2020 và hoàn thành báo cáo kinh tế Ô-xtrây-li-a theo quy mô, tốc độ, cơ cấu, ngành và phân bố.",
+            "SGK ghi GDP hiện hành 415,6→1 327,8 tỉ USD (2000–2020), riêng tốc độ tăng năm 2020 in 0,0%; bảng chưa đủ thuyết minh để đối chiếu hai thước đo này.",
+            "Cơ cấu GDP 2020: nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3%, thuế ròng sản phẩm 6,2%; giữ đủ bốn phần.",
+            "Lúa mì ở tây nam, đông nam; chăn nuôi theo điều kiện đất–nước; sắt nổi bật phía tây, than phía đông; nhiều đô thị, công nghiệp, dịch vụ ở đông và đông nam.",
+            "Ghi kí hiệu, năm và nguồn cho nhận xét; mỏ cần vận tải, cảng, nông sản cần chế biến.",
+            "Khoáng sản là hàng xuất khẩu quan trọng; dịch vụ vẫn có thể chiếm tỉ trọng lớn nhất trong GDP vì cơ cấu xuất khẩu và cơ cấu GDP đo các phạm vi khác nhau."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "inquiryPath",
+            "sections",
+            3,
+            "keyIdeas",
+            1
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "GDP năm 2020 cao hơn 2000 nhưng thấp hơn 2019; tốc độ tăng in riêng trong SGK năm 2020 là 0,0%, theo cách tính và làm tròn của nguồn.",
+          "after": "GDP hiện hành năm 2020 cao hơn 2000 nhưng thấp hơn 2019; SGK ghi riêng tốc độ tăng năm 2020 là 0,0%. Bảng chưa đủ thuyết minh để đối chiếu hai thước đo."
+        },
+        {
+          "path": [
+            "lessons",
+            29,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            29,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: dân tăng 10 → 20 triệu, trẻ em giảm tỉ trọng 30% → 20%. Số trẻ vẫn tăng 3 → 4 triệu.",
+          "after": "Ví dụ giả định: dân tăng 10 → 20 triệu, trẻ em giảm tỉ trọng 30% → 20%. Số trẻ vẫn tăng 3 → 4 triệu vì bằng tổng dân số nhân tỉ trọng; tỉ trọng giảm chưa đủ kết luận số trẻ giảm."
+        },
+        {
+          "path": [
+            "lessons",
+            30,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            30,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: mỏ có nguyên liệu, đường tới cảng nhưng thiếu điện ổn định. Chế biến cần khắc phục cả khâu điện, nước, kĩ năng và thị trường.",
+          "after": "Ví dụ giả định: mỏ có nguyên liệu, đường tới cảng nhưng thiếu điện ổn định, khiến chế biến bị gián đoạn. Có mỏ và đường chưa đủ bảo đảm hiệu quả; cần xét thêm điện, nước, kĩ năng, chi phí và thị trường."
+        }
+      ],
+      "baseKeyOrders": []
+    },
+    "12": {
+      "file": "src/content/grades/grade12.json",
+      "baseCanonicalSha256": "1e5ede7f8190fbe4917cdb58795cd62822494798ff8ef4558ce4e4804288b0d3",
+      "currentCanonicalSha256": "77aa908fa205f5989f44f40f3b14d31570c3c8b4bf9506c01a028749c2344841",
+      "changes": [
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            2,
+            "inquiryPath",
+            "sections",
+            0,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: Trường Sơn góp phần làm mùa mưa Tây Nguyên khác ven biển Trung Bộ do hai sườn đón các luồng gió và mùa mưa khác nhau.",
+          "after": "Ví dụ: khi gió ẩm bị Trường Sơn chắn, sườn đón gió dễ có mưa, sườn khuất có thể khô nóng. Các luồng gió thay đổi theo mùa nên mùa mưa Tây Nguyên và ven biển Trung Bộ lệch nhau; cần xét cả mùa và hướng sườn."
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            3,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: so nhiệt độ hai trạm bằng trung bình 1991–2020 cùng chỉ tiêu, ghi vị trí và độ cao; không ghép với nhiệt độ một ngày ở trạm kia.",
+          "after": "Ví dụ giả định: trạm A có nhiệt độ trung bình 1991–2020, trạm B chỉ có nhiệt độ một ngày. Hai kì tham chiếu khác nhau nên chưa đủ căn cứ so sánh khí hậu; cần dữ liệu nhiều năm tương thích, kèm vị trí và độ cao của hai trạm."
+        },
+        {
+          "path": [
+            "lessons",
+            4,
+            "takeaways",
+            0
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Đất suy thoái do mất lớp phủ, canh tác, hoá chất và thiên tai; bảo vệ bằng che phủ, canh tác hợp địa hình, quản lí nước và cải tạo đất.",
+          "after": "Mất lớp phủ, canh tác không phù hợp, lạm dụng hoá chất và thiên tai có thể làm đất suy thoái; bảo vệ bằng che phủ, canh tác hợp địa hình, quản lí nước và cải tạo đất."
+        },
+        {
+          "path": [
+            "lessons",
+            4,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            5,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            5,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: khi thấy vòi nước rò ở trường, học sinh báo người phụ trách để sửa; theo dõi số vòi được sửa giúp biết hành động có diễn ra.",
+          "after": "Ví dụ giả định: thấy vòi nước rò ở trường, học sinh báo người phụ trách để sửa rồi theo dõi số vòi được sửa. Kết quả này cho biết hành động đã diễn ra; muốn kết luận lượng nước tiết kiệm còn cần đo thêm."
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Lực lượng lao động gồm người có việc và người thất nghiệp theo tiêu chuẩn; năm 2024 theo SGK là 52,9 triệu, bằng 52,2% tổng dân số.",
+            "Lao động có kinh nghiệm, chất lượng tăng nhưng chuyên môn cao còn hạn chế; tỉ lệ đào tạo từ sơ cấp trở lên năm 2024 là 28,4%, phân bố còn chênh lệch.",
+            "Giai đoạn 2010–2024, tỉ trọng lao động có việc làm giảm ở nông–lâm–thuỷ sản, tăng ở công nghiệp–xây dựng và dịch vụ; khu vực ngoài Nhà nước vẫn sử dụng phần lớn lao động.",
+            "Thất nghiệp khác thiếu việc làm và có mẫu số khác nhau; giải quyết cần tạo việc năng suất cao, đào tạo theo nhu cầu, thông tin thị trường và an sinh."
+          ],
+          "after": [
+            "Lực lượng lao động từ 15 tuổi trở lên gồm người có việc và người thất nghiệp theo tiêu chuẩn; năm 2024 theo SGK là 52,9 triệu, bằng 52,2% tổng dân số.",
+            "Lao động có kinh nghiệm, chất lượng tăng nhưng chuyên môn cao còn hạn chế; tỉ lệ đào tạo từ sơ cấp trở lên năm 2024 là 28,4%, phân bố còn chênh lệch.",
+            "Giai đoạn 2010–2024, tỉ trọng lao động có việc làm giảm ở nông–lâm–thuỷ sản, tăng ở công nghiệp–xây dựng và dịch vụ; khu vực ngoài Nhà nước vẫn sử dụng phần lớn lao động.",
+            "Người thất nghiệp chưa có việc, đang tìm và sẵn sàng làm việc; người thiếu việc làm có việc dưới 35 giờ/tuần, muốn và sẵn sàng làm thêm.",
+            "Hai tỉ lệ có mẫu số khác nhau; giải quyết việc làm cần tạo việc năng suất cao, đào tạo theo nhu cầu, thông tin thị trường và an sinh."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            7,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            13,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: vùng chuyên canh chè ở Trung du và miền núi phía Bắc có thể gồm nhiều trang trại và cơ sở hỗ trợ, liên kết sản xuất với chế biến và tiêu thụ.",
+          "after": "Ví dụ: vùng chuyên canh chè ở Trung du và miền núi phía Bắc có thể gồm nhiều trang trại, cùng gắn với chế biến và tiêu thụ. Sản phẩm tập trung và liên kết là đặc điểm của vùng; từng trang trại vẫn có chủ tổ chức riêng."
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "sections",
+            3,
+            "example"
+          ],
+          "hasBefore": false,
+          "hasAfter": true,
+          "after": "Ví dụ giả định: vùng quả thu hoạch rộ nhưng vận tải chậm làm nguyên liệu dễ hỏng trước khi tới nhà máy. Vì nguyên liệu có tính mùa vụ, bảo quản cần nối với vận tải và chế biến; chỉ tăng công suất nhà máy chưa giải quyết khâu giao nguyên liệu."
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "takeaways",
+            2
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Chế biến–chế tạo chiếm tỉ trọng lớn nhất, tăng 5,5 điểm phần trăm giữa 2010–2024; tỉ trọng khai khoáng giảm 7,0 điểm phần trăm. Xu hướng chuyển dịch đảo chiều nhẹ trong 2020–2024.",
+          "after": "Giai đoạn 2010–2024, chế biến–chế tạo tăng 5,5 điểm phần trăm, vẫn chiếm tỉ trọng lớn nhất; khai khoáng giảm 7,0 điểm phần trăm. Riêng chế biến–chế tạo giảm tỉ trọng trong 2020–2024."
+        },
+        {
+          "path": [
+            "lessons",
+            18,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            22,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            22,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: giới thiệu một chợ địa phương bằng tên, vị trí, mặt hàng đặc sắc, đường đến và đề xuất phân loại rác; chỉ nêu doanh thu tăng khi có dữ liệu tương ứng.",
+          "after": "Ví dụ giả định: một chợ có nông sản đặc trưng, đường đến thuận tiện nhưng chưa có số liệu doanh thu. Nét riêng và đường đến là căn cứ giới thiệu; đề xuất phân loại rác là hướng cải thiện, chưa phải kết quả đã đạt hay bằng chứng doanh thu tăng."
+        },
+        {
+          "path": [
+            "lessons",
+            24,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            24,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ: doanh nghiệp điện tử ở Bắc Ninh kết nối nhà cung ứng, cơ sở đào tạo và logistics để tăng năng lực sản xuất; đây là liên kết công nghiệp–dịch vụ, không chỉ mở diện tích nhà máy.",
+          "after": "Ví dụ giả định: doanh nghiệp điện tử ở Bắc Ninh thiếu lao động có kĩ năng nên phối hợp với cơ sở đào tạo, đồng thời kết nối nhà cung ứng và logistics. Các dịch vụ bổ sung nhân lực, đầu vào và vận tải, giúp nâng năng lực sản xuất bên cạnh đầu tư nhà xưởng."
+        },
+        {
+          "path": [
+            "lessons",
+            26,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            26,
+            "inquiryPath",
+            "sections",
+            1,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ SGK năm 2024: Bắc Trung Bộ có 2.203,0 nghìn ha rừng tự nhiên và 966,3 nghìn ha rừng trồng, tổng 3.169,3 nghìn ha; tổng tăng không chứng minh mọi loại rừng tăng.",
+          "after": "Ví dụ SGK năm 2024: Bắc Trung Bộ có 2.203,0 nghìn ha rừng tự nhiên và 966,3 nghìn ha rừng trồng, tổng 3.169,3 nghìn ha. Tổng là phép cộng hai loại rừng; một mốc năm chưa cho biết từng loại tăng hay giảm."
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            28,
+            "inquiryPath",
+            "sections",
+            2,
+            "example"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Ví dụ giả định: tuyến đường phù hợp quy hoạch giúp hàng hoá tới thị trường và hỗ trợ cứu hộ khi có thiên tai; lợi ích còn phụ thuộc vận hành, môi trường và quyền lợi cư dân.",
+          "after": "Ví dụ giả định: tuyến đường phù hợp quy hoạch giúp hàng tới thị trường và hỗ trợ cứu hộ khi có thiên tai. Ở chiều ngược lại, an toàn, ổn định giúp duy trì vận tải và sản xuất; lợi ích cần vận hành tốt, bảo vệ môi trường và quyền lợi cư dân."
+        },
+        {
+          "path": [
+            "lessons",
+            32,
+            "takeaways",
+            1
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "Nội thuỷ và lãnh hải có chủ quyền; lãnh hải rộng 12 hải lí.",
+          "after": "Nội thuỷ và lãnh hải có chủ quyền; lãnh hải rộng 12 hải lí từ đường cơ sở."
+        },
+        {
+          "path": [
+            "lessons",
+            32,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        },
+        {
+          "path": [
+            "lessons",
+            33,
+            "takeaways"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": [
+            "Chọn báo cáo tuyên truyền về chủ quyền Việt Nam ở Hoàng Sa, Trường Sa hoặc về Luật Biển Việt Nam năm 2012.",
+            "Luật Biển số 18/2012/QH13 thông qua 21/06/2012, hiệu lực 01/01/2013; khi giải thích quy định cần đọc cả văn bản hợp nhất 59/VBHN-VPQH năm 2025.",
+            "Nội thuỷ và lãnh hải có chủ quyền; vùng đặc quyền kinh tế và thềm lục địa có quyền chủ quyền, quyền tài phán theo luật; vùng đặc quyền kinh tế tối đa 200 hải lí từ đường cơ sở, khác 200 cộng thêm 12.",
+            "Em chọn nội dung, sưu tầm và tổng hợp tư liệu có xuất xứ, rồi viết và trình bày báo cáo; liên kết luận điểm với dẫn chứng, ý nghĩa và trách nhiệm của học sinh."
+          ],
+          "after": [
+            "Chọn báo cáo tuyên truyền về chủ quyền Việt Nam ở Hoàng Sa, Trường Sa hoặc về Luật Biển Việt Nam năm 2012.",
+            "Luật Biển số 18/2012/QH13 thông qua 21/06/2012, hiệu lực 01/01/2013; khi giải thích quy định cần đọc cả văn bản hợp nhất 59/VBHN-VPQH năm 2025.",
+            "Nội thuỷ và lãnh hải có chủ quyền; vùng đặc quyền kinh tế và thềm lục địa có quyền chủ quyền, quyền tài phán theo luật.",
+            "Vùng đặc quyền kinh tế tối đa 200 hải lí từ đường cơ sở, khác 200 cộng thêm 12.",
+            "Em chọn nội dung, sưu tầm và tổng hợp tư liệu có xuất xứ, rồi viết và trình bày báo cáo; liên kết luận điểm với dẫn chứng, ý nghĩa và trách nhiệm của học sinh."
+          ]
+        },
+        {
+          "path": [
+            "lessons",
+            33,
+            "inquiryPath",
+            "updatedAt"
+          ],
+          "hasBefore": true,
+          "hasAfter": true,
+          "before": "2026-12-09",
+          "after": "2026-12-16"
+        }
+      ],
+      "baseKeyOrders": [
+        {
+          "path": [
+            "lessons",
+            16,
+            "inquiryPath",
+            "sections",
+            3
+          ],
+          "keys": [
+            "sectionId",
+            "question",
+            "keyIdeas"
+          ]
+        }
+      ]
+    }
+  },
+  "files": {
+    "src/content/grades/grade6.json": {
+      "before": "515b1fd93fff80ef15a2b1cd56fe8c737d83e9cf2f6e8c3d6723bd3a7aee508c",
+      "after": "a896f4d373cbe0a39120b6471e50ec98fc6c792d10dfdb374ac6674bea072ba7"
+    },
+    "src/content/grades/grade7.json": {
+      "before": "aaedcfb25a88929e2c45d62ad462a385b5a6429f92b637d0b9aba269ca0324b8",
+      "after": "bcc0c5c398ddbd4aa4a833d7fdebf7f8caae52915e09c4911f55d587d1a31722"
+    },
+    "src/content/grades/grade8.json": {
+      "before": "8cf90119da89a697193a6a76aa350430f0d112eb4f6bf3ed4f9ecaf8628e83f8",
+      "after": "1146bcd3b65c14acfd46ea538c1d64d79ddf8efd1f2127705ad41468227ec0fb"
+    },
+    "src/content/grades/grade9.json": {
+      "before": "ac4fc87ccc9528752ddac3531d4a50fa4c6d021cd86822e5184fd3c653f7998a",
+      "after": "3940d1af0152ea7e886eaa1a794883a2db269f368ce6627a0063631d0f4d58a8"
+    },
+    "src/content/grades/grade10.json": {
+      "before": "c84b5566b07cbbcc38bb95252f76b5a641d887b558c5b04d3f073e8e27211db4",
+      "after": "ce7340433b240569f6c7fb2f0eeaa26b60ed211410feae7e9161b673292d173a"
+    },
+    "src/content/grades/grade11.json": {
+      "before": "f50b2e81a6e5462f5c0243a08a72c055cc4dfb5a853da58a68036d15ed3a5544",
+      "after": "45535e26b0f3abb11158bc2abf6015f89bfabee03d04260d6b54f576eb3ad458"
+    },
+    "src/content/grades/grade12.json": {
+      "before": "2139f64ecceecb82e276a146c9115473b94c3be140c61990079f38e5f4fa8b0f",
+      "after": "fd7ee50272519c1bcf527100955384bfe2fbe87ed25d77fddd306dd6addbe9be"
+    }
+  }
+}

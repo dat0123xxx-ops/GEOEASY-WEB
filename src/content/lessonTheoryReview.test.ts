@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {GRADE_LEARNING_CONTENT} from './learningContent';
 import hierarchy from './textbookHierarchy.json';
 import review from '../utils/fixtures/lessonTheoryReview20261209.json';
+import {beforeContentRefinementV101} from '../utils/fixtures/contentRefinementV101';
 import {beforeTheoryReview} from '../utils/fixtures/lessonTheoryReview20261209';
 import type {GradeLearningContent} from '../types/learning';
 
@@ -98,7 +99,8 @@ test('the theory review changes only declared prose, four targeted references an
   assert.deepEqual(review.sourceNoteCorrections,[expectedNoteCorrection]);
   assert.deepEqual(digits(expectedNoteCorrection.after),digits(expectedNoteCorrection.before));
   const changed=new Set<string>();
-  for(const bank of Object.values(GRADE_LEARNING_CONTENT)){
+  for(const current of Object.values(GRADE_LEARNING_CONTENT)){
+    const bank=beforeContentRefinementV101(current);
     const original=beforeTheoryReview(bank),record=review.banks[String(bank.grade) as keyof typeof review.banks];
     const expectedSources=structuredClone(original.sources);
     if(bank.grade===expectedNoteCorrection.grade){
@@ -128,7 +130,8 @@ test('the theory review changes only declared prose, four targeted references an
 });
 
 test('reorganized theory preserves numeric facts and hierarchy anchors while groups and key ideas follow the body',()=>{
-  for(const bank of Object.values(GRADE_LEARNING_CONTENT)){
+  for(const current of Object.values(GRADE_LEARNING_CONTENT)){
+    const bank=beforeContentRefinementV101(current);
     const original=beforeTheoryReview(bank);
     for(const [lessonIndex,lesson]of bank.lessons.entries()){
       const before=original.lessons[lessonIndex];

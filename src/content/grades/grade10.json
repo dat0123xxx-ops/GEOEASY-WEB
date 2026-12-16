@@ -834,7 +834,8 @@
         }
       ],
       "takeaways": [
-        "Phương pháp kí hiệu thể hiện đối tượng tại vị trí xác định; kí hiệu đường chuyển động thể hiện sự di chuyển và hướng theo chú giải.",
+        "Phương pháp kí hiệu thể hiện đối tượng tại vị trí xác định; hình dạng, màu sắc và kích thước được đọc theo chú giải.",
+        "Phương pháp kí hiệu đường chuyển động thể hiện sự di chuyển; đầu mũi tên cho biết hướng.",
         "Phương pháp bản đồ – biểu đồ thể hiện tổng số hoặc cơ cấu của từng lãnh thổ.",
         "Phương pháp chấm điểm thể hiện số lượng và phân bố; số lượng theo quy ước = số chấm × giá trị mỗi chấm.",
         "Phương pháp khoanh vùng thể hiện phạm vi phân bố; người đọc cần xem riêng chú giải khi bản đồ phối hợp nhiều phương pháp."
@@ -855,7 +856,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b02-sgk-1",
@@ -885,7 +886,7 @@
               "Kí hiệu được đặt tại vị trí của đối tượng; hình dạng, màu sắc và kích thước cho biết loại, số lượng hoặc cơ cấu theo chú giải.",
               "Kích thước kí hiệu là quy ước biểu hiện, không phải diện tích đối tượng chiếm ngoài thực tế."
             ],
-            "example": "Ví dụ giả định: hai kí hiệu nhà máy cùng loại nhưng khác cỡ có thể chỉ hai nhóm công suất; muốn biết số MW phải đọc chú giải."
+            "example": "Ví dụ giả định: hai kí hiệu nhà máy cùng loại có kích thước khác nhau; chú giải quy định kí hiệu lớn ứng với nhóm công suất cao hơn. Vì vậy, có thể so nhóm công suất, nhưng chưa biết số MW nếu chú giải không ghi trị số."
           },
           {
             "sectionId": "geo10-b02-sgk-2",
@@ -1238,7 +1239,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b03-sgk-1",
@@ -1269,7 +1270,7 @@
               "Từ đó, em tìm vị trí, nhận xét phân bố và kết hợp các lớp bản đồ để giải thích mối liên hệ.",
               "Khi tính quãng đường, em đo dọc tuyến, dùng cùng đơn vị và tỉ lệ phù hợp với ảnh hoặc mức phóng hiện tại."
             ],
-            "example": "Ví dụ giả định: tuyến dài 6 cm trên bản đồ gốc 1:50 000 tương ứng 3 km, còn đoạn thẳng 4 cm chỉ tương ứng 2 km."
+            "example": "Ví dụ giả định: tuyến dài 6 cm trên bản đồ gốc 1:50 000 tương ứng 3 km, còn đoạn thẳng 4 cm chỉ tương ứng 2 km. Vì quãng đường cần theo tuyến thực đi, dùng đoạn thẳng sẽ cho kết quả ngắn hơn trong trường hợp này."
           },
           {
             "sectionId": "geo10-b03-sgk-2",
@@ -1300,7 +1301,8 @@
               "GPS dùng tín hiệu vệ tinh để ước tính vị trí; bản đồ số tổ chức, xử lí và hiển thị thông tin không gian.",
               "Hai công cụ có thể kết hợp trong tìm đường, khảo sát và quản lí giao thông.",
               "Sai số định vị khác với lỗi dữ liệu bản đồ; dịch vụ theo dõi còn cần thiết bị và kết nối phù hợp."
-            ]
+            ],
+            "example": "Ví dụ giả định: máy thu vẫn tính được vị trí nhưng bản đồ thiếu một con đường. Đường bị thiếu thuộc lỗi dữ liệu bản đồ, chưa chứng minh GPS định vị sai; cần kiểm tra riêng vị trí và dữ liệu tuyến đường."
           }
         ],
         "reviewQuestions": [
@@ -1485,7 +1487,10 @@
       "takeaways": [
         "Trái Đất hình thành khoảng 4,5 tỉ năm trước qua bồi tụ và phân hoá thành các lớp.",
         "Vỏ lục địa thường dày hơn vỏ đại dương; thạch quyển gồm vỏ và phần manti trên rắn cứng.",
-        "Khoáng vật cấu thành đá; đá macma, trầm tích, biến chất khác nhau về nguồn gốc."
+        "Khoáng vật có thành phần, đặc tính xác định; đá gồm một hoặc nhiều khoáng vật và vật chất khoáng.",
+        "Đá macma hình thành khi vật chất nóng chảy nguội và đông rắn.",
+        "Đá trầm tích hình thành do vật liệu tích tụ, gắn kết, kết tủa hoặc có nguồn gốc sinh vật.",
+        "Đá biến chất hình thành từ đá có trước dưới tác động của nhiệt, áp suất, có thể có chất lưu, chủ yếu vẫn ở thể rắn."
       ],
       "application": {
         "title": "Từ quá trình đến mẫu đá",
@@ -1504,7 +1509,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b04-sgk-1",
@@ -1603,7 +1608,8 @@
               "Đá macma hình thành khi vật chất nóng chảy nguội và đông rắn; granit và badan thuộc nhóm này.",
               "Đá trầm tích hình thành do vật liệu tích tụ, gắn kết, kết tủa hoặc có nguồn gốc sinh vật; sa thạch và đá vôi là ví dụ.",
               "Đá biến chất hình thành từ đá có trước dưới tác động của nhiệt, áp suất, có thể có chất lưu, chủ yếu vẫn ở thể rắn; đá hoa là ví dụ."
-            ]
+            ],
+            "example": "Ví dụ giả định: một mẫu đá hình thành do vật chất nóng chảy nguội và đông rắn, mẫu khác do đá có trước chịu nhiệt, áp suất nhưng chủ yếu còn rắn. Theo quá trình hình thành, mẫu đầu là đá macma, mẫu sau là đá biến chất; màu sắc riêng lẻ chưa đủ phân nhóm."
           }
         ],
         "reviewQuestions": [
@@ -2425,7 +2431,9 @@
       "takeaways": [
         "Nội lực từ bên trong gây nâng – hạ, uốn nếp, đứt gãy và tạo các dạng địa hình lớn.",
         "Ngoại lực tác động trên bề mặt Trái Đất, chủ yếu sử dụng năng lượng Mặt Trời và có trọng lực tham gia.",
-        "Phong hoá biến đổi đá tại chỗ; bóc mòn lấy vật liệu đi; vận chuyển đưa vật liệu sang nơi khác; bồi tụ tích luỹ vật liệu. Các quá trình này cùng nội lực làm biến đổi địa hình."
+        "Phong hoá biến đổi đá tại chỗ; bóc mòn lấy vật liệu đi.",
+        "Vận chuyển đưa vật liệu sang nơi khác; bồi tụ tích luỹ vật liệu.",
+        "Địa hình biến đổi do tác động đồng thời của nội lực và ngoại lực."
       ],
       "application": {
         "title": "Em thử vận dụng",
@@ -2444,7 +2452,7 @@
         "note": "U39 đã xem trực tiếp SGK tr.24–26. Giữ hai mục chính và bốn nhánh a/b, hoàn chỉnh tên mục theo ảnh; nhánh ngoại lực b có tên Tác động. Bốn quá trình và ba nhóm phong hoá nằm trong nội dung nhánh b, không thêm mục chính. Đối chiếu đề mục không thay giáo viên duyệt nội dung."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b07-sgk-1",
@@ -2474,7 +2482,7 @@
               "Vận động theo phương thẳng đứng làm đất nâng lên hoặc hạ xuống; vận động theo phương nằm ngang gây nén ép hoặc kéo giãn.",
               "Nội lực tạo nhiều dạng địa hình lớn, có thể làm tăng chênh cao hoặc hạ thấp từng khu vực."
             ],
-            "example": "Ví dụ giả định: lớp đá cong còn liên tục là nếp uốn; lớp bị cắt và hai khối lệch nhau là đứt gãy."
+            "example": "Ví dụ giả định: ở một mặt cắt, lớp đá cong nhưng còn liên tục; ở mặt cắt khác, lớp đá bị cắt và hai khối lệch nhau. Lớp đá cong còn liên tục thể hiện nếp uốn, còn mặt cắt có dịch chuyển qua chỗ đứt cho thấy đứt gãy; đây là cách đọc hai mặt cắt đã cho."
           },
           {
             "sectionId": "geo10-b07-sgk-2",
@@ -2706,7 +2714,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b08-sgk-1",
@@ -2737,7 +2745,7 @@
               "Vành đai quanh Thái Bình Dương nổi bật; ngoài ra còn có dải Địa Trung Hải–nam châu Á.",
               "Bản đồ khái quát thể hiện phân bố của các hiện tượng, không dự báo ngày xảy ra từng sự kiện."
             ],
-            "example": "Ví dụ: em đối chiếu hình 8 với hình 6.2 ở cùng khu vực quanh Thái Bình Dương để nhận ra mối liên hệ giữa các dải hiện tượng và ranh giới mảng."
+            "example": "Khi đối chiếu hình 8 với hình 6.2 quanh Thái Bình Dương, nhiều dải động đất, núi lửa nằm gần ranh giới mảng. Sự tương ứng về vị trí gợi mối liên hệ với chuyển động mảng; bản đồ này chưa cho biết ngày xảy ra một sự kiện."
           },
           {
             "sectionId": "geo10-b08-sgk-2",
@@ -3156,7 +3164,7 @@
         ]
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b09-sgk-1",
@@ -3190,7 +3198,7 @@
               "Khối khí là khối không khí có đặc trưng nhiệt độ và độ ẩm tương đối đồng nhất.",
               "Frông là mặt tiếp xúc giữa các khối khí khác biệt."
             ],
-            "example": "Ví dụ giả định: một bảng không tính hơi nước, còn bảng khác tính cả hơi nước. Trước khi so sánh tỉ lệ phần trăm các khí, em cần thống nhất cơ sở tính của hai bảng."
+            "example": "Ví dụ giả định: một bảng tính tỉ lệ khí trong không khí khô, bảng khác tính cả hơi nước. Vì hơi nước làm thay đổi tổng dùng làm mẫu số, hai tỉ lệ chưa so trực tiếp được; cần thống nhất cơ sở tính trước khi kết luận thành phần khí thay đổi."
           },
           {
             "sectionId": "geo10-b09-sgk-2",
@@ -3527,7 +3535,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b10-sgk-1",
@@ -3558,7 +3566,7 @@
               "Một đới có thể gồm nhiều kiểu khí hậu; ranh giới các đới uốn theo ảnh hưởng của lục địa, biển và địa hình.",
               "Bản đồ thế giới chỉ khái quát phạm vi các đới và kiểu khí hậu, không thể hiện hết đặc điểm từng địa phương hoặc vùng núi cao."
             ],
-            "example": "Ví dụ: trong đới ôn đới, U-pha thuộc kiểu lục địa còn Va-len-ti-a thuộc kiểu hải dương theo biểu đồ SGK."
+            "example": "Theo biểu đồ SGK, U-pha và Va-len-ti-a cùng thuộc đới ôn đới nhưng lần lượt có kiểu lục địa và hải dương. Một đới có thể phân hoá thành nhiều kiểu nên chỉ biết tên đới chưa đủ mô tả khí hậu của từng trạm."
           },
           {
             "sectionId": "geo10-b10-sgk-2",
@@ -4569,7 +4577,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-06",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b13-sgk-1",
@@ -4632,7 +4640,8 @@
               "Với bảng 13, ngưỡng = 39 163 ÷ 12 ≈ 3 263,6 m³/s; kết quả là lưu lượng trung bình theo quy ước, không phải thể tích nước năm.",
               "Các tháng 6–10 cao hơn ngưỡng nên thuộc mùa lũ theo tiêu chí bài tập; mùa cạn kéo dài từ tháng 11 sang tháng 5 năm sau.",
               "Em so số gốc với ngưỡng trước khi làm tròn; kết quả mô tả bảng SGK, không dùng làm cảnh báo lũ hoặc dự báo hiện tại."
-            ]
+            ],
+            "example": "Theo bảng 13, các tháng 6–10 có lưu lượng cao hơn ngưỡng khoảng 3 263,6 m³/s nên được xếp vào mùa lũ theo tiêu chí bài tập. Các tháng còn lại thuộc mùa cạn; cách phân mùa này mô tả bảng SGK, không xác định thời điểm lũ hiện tại."
           }
         ],
         "reviewQuestions": [
@@ -4802,6 +4811,7 @@
         }
       ],
       "takeaways": [
+        "Đất phát triển ở phần trên vỏ phong hoá; chỉ một phần vật liệu phong hoá phát triển thành đất, với vai trò lớn của sinh vật và chất hữu cơ.",
         "Đất gồm phần khoáng, chất hữu cơ, nước và không khí; độ phì là khả năng cung cấp nước, dinh dưỡng và điều kiện cần thiết cho cây sinh trưởng.",
         "Đá mẹ, khí hậu, địa hình, sinh vật, thời gian phối hợp hình thành đất.",
         "Con người cải tạo hoặc làm đất thoái hoá qua cách canh tác, tưới, bón và che phủ."
@@ -4822,7 +4832,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b14-sgk-1",
@@ -5074,7 +5084,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b15-sgk-1",
@@ -5168,7 +5178,8 @@
               "Đất và địa hình làm điều kiện sống thay đổi theo nơi, độ cao và hướng sườn.",
               "Các sinh vật liên hệ với nhau qua quan hệ thức ăn, cạnh tranh hoặc hỗ trợ.",
               "Con người có thể bảo vệ, phục hồi hoặc phá huỷ nơi sống của sinh vật; tăng một giống cây chưa chắc làm tăng đa dạng sinh học."
-            ]
+            ],
+            "example": "Ví dụ giả định: một khu vực tăng số cây trồng nhưng chỉ trồng thêm cùng một giống. Số cây tăng chưa cho biết số loài và quan hệ giữa các loài thay đổi ra sao; vì vậy, chưa đủ kết luận đa dạng sinh học tăng."
           }
         ],
         "reviewQuestions": [
@@ -5365,7 +5376,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b16-sgk-1",
@@ -5397,7 +5408,7 @@
               "Sự phân bố đất gắn với nhiệt độ, độ ẩm và sinh vật; bản đồ chỉ thể hiện đặc điểm khái quát của từng vùng.",
               "Băng tuyết quanh năm là lớp phủ bề mặt, không phải nhóm đất có độ phì."
             ],
-            "example": "Ví dụ: đối chiếu dải đất pốt dôn trên hình 16.1 với rừng lá kim ở miền bắc Á–Âu và Bắc Mĩ trên hình 16.2, theo cùng vị trí."
+            "example": "Đối chiếu hình 16.1 và 16.2 tại miền bắc Á–Âu và Bắc Mĩ cho thấy nhiều nơi có đất pốt dôn tương ứng với rừng lá kim. Nhiệt độ, độ ẩm và sinh vật cùng ảnh hưởng hình thành đất; bản đồ khái quát chưa mô tả chi tiết từng địa điểm."
           },
           {
             "sectionId": "geo10-b16-sgk-2",
@@ -6309,7 +6320,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b19-sgk-1",
@@ -6339,7 +6350,7 @@
               "Khi so sánh quy mô, em cần dùng cùng đơn vị, phạm vi và mốc thời gian; đông dân khác với tăng dân số nhanh.",
               "Bảng SGK ghi dân số thế giới năm 2020 khoảng 7,8 tỉ người; mức 9,7 tỉ người năm 2050 là dự báo trong bảng."
             ],
-            "example": "Ví dụ giả định: hai nơi cùng 1 triệu người vẫn có thể khác tốc độ tăng, diện tích và cơ cấu tuổi."
+            "example": "Ví dụ giả định: hai nơi cùng 1 triệu người nhưng có diện tích và cơ cấu tuổi khác nhau. Quy mô chỉ cho biết tổng số người tại một thời điểm; muốn nhận xét mật độ, nhu cầu việc làm hay chăm sóc sức khoẻ cần thêm dữ liệu tương ứng."
           },
           {
             "sectionId": "geo10-b19-sgk-2",
@@ -6896,7 +6907,8 @@
       ],
       "takeaways": [
         "Nguồn lực gồm điều kiện, tài sản, con người và khả năng huy động cho phát triển lãnh thổ.",
-        "Theo nguồn gốc, nguồn lực gồm vị trí địa lí, nguồn lực tự nhiên và nguồn lực kinh tế, xã hội; theo phạm vi, nguồn lực gồm bên trong và bên ngoài lãnh thổ.",
+        "Theo nguồn gốc, nguồn lực gồm vị trí địa lí, nguồn lực tự nhiên và nguồn lực kinh tế, xã hội.",
+        "Theo phạm vi, nguồn lực gồm bên trong và bên ngoài; cần xác định lãnh thổ đang xét trước khi phân loại.",
         "Nguồn lực bên trong giữ vai trò quyết định, bên ngoài có vai trò bổ sung; tiềm năng cần được kết hợp với vốn, lao động, công nghệ, tổ chức và thị trường."
       ],
       "application": {
@@ -6915,7 +6927,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b21-sgk-1",
@@ -6945,7 +6957,7 @@
               "Nguồn lực gồm những gì hiện có, tiềm năng trong tương lai và khả năng thu hút từ bên ngoài.",
               "Tiềm năng chỉ tạo ra kết quả khi được kết hợp với lao động, vốn, công nghệ, tổ chức và thị trường phù hợp."
             ],
-            "example": "Ví dụ giả định: vùng cây ăn quả có đất trồng tốt nhưng thiếu điều kiện bảo quản và vận tải thì chưa chắc đạt hiệu quả kinh tế."
+            "example": "Ví dụ giả định: một vùng cây ăn quả có đất tốt nhưng thiếu bảo quản và vận tải. Đất tạo tiềm năng, còn các khâu sau thu hoạch giúp đưa sản phẩm tới thị trường; riêng điều kiện đất chưa đủ kết luận vùng đạt hiệu quả kinh tế."
           },
           {
             "sectionId": "geo10-b21-sgk-2",
@@ -7178,7 +7190,8 @@
       ],
       "takeaways": [
         "Cơ cấu kinh tế thể hiện các bộ phận, tỉ trọng và quan hệ, được xem xét theo ngành, thành phần kinh tế hoặc lãnh thổ.",
-        "GDP đo giá trị sản phẩm cuối cùng trong lãnh thổ kinh tế; GNI = GDP + thu nhập sơ cấp nhận từ ngoài − thu nhập sơ cấp trả ra ngoài của đơn vị thường trú.",
+        "GDP đo giá trị hàng hoá, dịch vụ cuối cùng được tạo ra trong lãnh thổ kinh tế trong một kì.",
+        "GNI = GDP + thu nhập sơ cấp nhận từ ngoài − thu nhập sơ cấp trả ra ngoài của đơn vị thường trú; thường trú được xác định theo quan hệ kinh tế, không theo quốc tịch.",
         "Chỉ tiêu bình quân = tổng tương ứng ÷ dân số phù hợp, chưa phản ánh thu nhập từng người; dữ liệu so sánh cần thống nhất đơn vị, kì và cơ sở giá."
       ],
       "application": {
@@ -7198,7 +7211,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b22-sgk-1",
@@ -7228,7 +7241,7 @@
               "Cơ cấu được xem xét theo ngành, thành phần kinh tế và lãnh thổ; mỗi cách có tiêu chí riêng.",
               "Chuyển dịch cơ cấu gắn với thay đổi quy mô, vai trò và liên kết giữa các bộ phận, không chỉ thay đổi một tỉ lệ."
             ],
-            "example": "Ví dụ giả định: nhà máy thực phẩm thuộc công nghiệp theo ngành, khu vực có vốn nước ngoài theo thành phần và vùng X theo lãnh thổ."
+            "example": "Ví dụ giả định: một nhà máy thực phẩm có vốn nước ngoài đặt tại vùng X. Theo ngành, nhà máy thuộc công nghiệp; theo thành phần, thuộc khu vực có vốn nước ngoài; theo lãnh thổ, thuộc vùng X. Ba kết quả dùng ba tiêu chí nên không loại trừ nhau."
           },
           {
             "sectionId": "geo10-b22-sgk-2",
@@ -7444,7 +7457,7 @@
         "checkedAt": "2026-11-16"
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b23-sgk-1",
@@ -7474,7 +7487,7 @@
               "Các ngành này tạo thị trường cho công nghiệp, dịch vụ và liên kết với nhiều khâu sản xuất.",
               "Nông nghiệp, lâm nghiệp và thuỷ sản góp phần bảo vệ đất, nước và hệ sinh thái khi được tổ chức hợp lí, kiểm soát hoạt động khai thác và chất thải."
             ],
-            "example": "Ví dụ giả định: vùng lúa cung cấp gạo cho tiêu dùng và nguyên liệu xay xát, đồng thời cần máy, vật tư và vận tải."
+            "example": "Ví dụ giả định: một vùng lúa cung cấp gạo và nguyên liệu xay xát, đồng thời mua máy, vật tư, dịch vụ vận tải. Vùng vừa cung cấp sản phẩm vừa tạo thị trường cho công nghiệp, dịch vụ; đó là quan hệ hai chiều, chưa cho biết hiệu quả kinh tế hay môi trường."
           },
           {
             "sectionId": "geo10-b23-sgk-2",
@@ -8040,7 +8053,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.73–75, xác nhận tên, thứ tự và yêu cầu các mục.  Diễn giải do GEOEASY biên soạn; xác nhận đề mục không thay giáo viên duyệt nội dung."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b25-sgk-1",
@@ -8069,7 +8082,7 @@
               "Lâm nghiệp gồm các hoạt động trồng, chăm sóc, bảo vệ, khai thác rừng và chế biến lâm sản.",
               "Các hoạt động cần phối hợp theo chu kì dài để duy trì tài nguyên rừng và những chức năng sinh thái của rừng."
             ],
-            "example": "Ví dụ giả định: trồng thêm 100 ha một loài chưa bù được đầy đủ sinh cảnh khi mất 100 ha rừng tự nhiên nhiều loài."
+            "example": "Ví dụ giả định: mất 100 ha rừng tự nhiên nhiều loài rồi trồng thêm 100 ha một loài chỉ bù cùng diện tích. Thành phần loài và nơi sống khác nhau nên chưa bù đầy đủ giá trị sinh cảnh; cần xét chất lượng và chức năng rừng."
           },
           {
             "sectionId": "geo10-b25-sgk-2",
@@ -8294,7 +8307,9 @@
       ],
       "takeaways": [
         "Tổ chức lãnh thổ nông nghiệp là bố trí và phối hợp hoạt động giữa các ngành, gắn với điều kiện từng vùng và thị trường để sử dụng hợp lí nguồn lực.",
-        "Trang trại hướng vào sản xuất hàng hoá; thể tổng hợp nông nghiệp liên kết các chủ thể từ nguyên liệu đến chế biến, tiêu thụ; vùng nông nghiệp có không gian rộng và hướng chuyên môn hoá riêng.",
+        "Trang trại là đơn vị hướng vào sản xuất hàng hoá, có tổ chức quản lí và sử dụng kĩ thuật.",
+        "Thể tổng hợp nông nghiệp liên kết các chủ thể từ vùng nguyên liệu đến chế biến, tiêu thụ.",
+        "Vùng nông nghiệp có không gian rộng, điều kiện tương đối giống nhau và hướng chuyên môn hoá riêng.",
         "Nông nghiệp hiện đại tăng liên kết, ứng dụng công nghệ, thích ứng biến đổi khí hậu và hướng tới phát triển xanh; hiệu quả cần được đánh giá bằng nhiều chỉ tiêu."
       ],
       "application": {
@@ -8313,7 +8328,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.76–78, xác nhận tên, thứ tự và yêu cầu các mục.  Diễn giải do GEOEASY biên soạn; xác nhận đề mục không thay giáo viên duyệt nội dung."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b26-sgk-1",
@@ -8809,7 +8824,8 @@
       ],
       "takeaways": [
         "Công nghiệp cung cấp tư liệu sản xuất, hàng tiêu dùng, tạo việc làm, thúc đẩy tăng năng suất và chuyển dịch cơ cấu kinh tế.",
-        "Sản xuất công nghiệp gắn với máy móc, công nghệ, chuyên môn hoá và hợp tác. Theo tính chất tác động vào đối tượng lao động, công nghiệp gồm khai thác và chế biến.",
+        "Sản xuất công nghiệp gắn với máy móc, công nghệ, chuyên môn hoá và hợp tác.",
+        "Theo tính chất tác động vào đối tượng lao động, công nghiệp gồm khai thác và chế biến.",
         "Nguồn lực trong và ngoài lãnh thổ ảnh hưởng đến phát triển công nghiệp; vai trò của từng nhân tố thay đổi theo ngành và giai đoạn."
       ],
       "application": {
@@ -8828,7 +8844,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.79–80, xác nhận tên, thứ tự và yêu cầu các mục.  Diễn giải do GEOEASY biên soạn; xác nhận đề mục không thay giáo viên duyệt nội dung."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b28-sgk-1",
@@ -8858,7 +8874,7 @@
               "Sản xuất công nghiệp gắn với công nghệ, chuyên môn hoá từng khâu và hợp tác giữa các cơ sở.",
               "Theo tính chất tác động vào đối tượng lao động, công nghiệp được chia thành khai thác và chế biến."
             ],
-            "example": "Ví dụ giả định: lấy quặng từ mỏ là khai thác; dùng kim loại chế tạo máy là chế biến, dù cả hai đều sử dụng máy móc."
+            "example": "Ví dụ giả định: lấy quặng từ mỏ là khai thác, còn dùng kim loại chế tạo máy là chế biến. Cách chia dựa vào tính chất tác động lên đối tượng lao động: lấy tài nguyên và biến đổi vật liệu; việc cả hai dùng máy móc không làm chúng thành cùng nhóm."
           },
           {
             "sectionId": "geo10-b28-sgk-2",
@@ -9192,9 +9208,11 @@
         }
       ],
       "takeaways": [
-        "Khai thác mỏ gắn với tài nguyên, kĩ thuật, chi phí và hạ tầng; trữ lượng trong mỏ khác với sản lượng khai thác trong một kì.",
+        "Khai thác mỏ gắn với nơi có tài nguyên, kĩ thuật, chi phí và hạ tầng.",
+        "Trữ lượng có thể khai thác là phần tài nguyên thu hồi được trong điều kiện kinh tế, kĩ thuật nhất định; khác lượng thực tế khai thác trong một kì.",
         "Điện lực cần nguồn phát, lưới điện và sự cân đối giữa cung với cầu; công suất tính bằng MW khác điện năng tính bằng MWh.",
-        "Công nghiệp điện tử cần nhân lực, nghiên cứu và liên kết chuỗi cung ứng; công nghiệp hàng tiêu dùng, thực phẩm gắn với nguyên liệu, thị trường và bảo quản."
+        "Công nghiệp điện tử cần nhân lực, nghiên cứu và liên kết chuỗi cung ứng.",
+        "Công nghiệp hàng tiêu dùng, thực phẩm gắn với nguyên liệu và thị trường; thực phẩm còn cần bảo quản và an toàn trong toàn chuỗi."
       ],
       "application": {
         "title": "Em thử vận dụng",
@@ -9212,7 +9230,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.81–85, xác nhận tên, thứ tự và yêu cầu các mục.  Diễn giải do GEOEASY biên soạn; xác nhận đề mục không thay giáo viên duyệt nội dung."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b29-sgk-1",
@@ -9576,7 +9594,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.86–87, xác nhận tên, thứ tự và yêu cầu các mục. Ba nhánh hiện có tương ứng ba hàng trong bảng 30, là cách tổ chức nội dung của web, không phải ba nhãn a/b/c in riêng trong sách. Diễn giải do GEOEASY biên soạn; xác nhận đề mục không thay giáo viên duyệt nội dung."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b30-sgk-1",
@@ -9606,7 +9624,7 @@
               "Mục tiêu là sử dụng hợp lí nguồn lực, tạo sức mạnh tổng hợp và thu hút nguồn lực từ bên ngoài.",
               "Người tổ chức cần xem xét quan hệ giữa nhà máy, lao động, vận tải, cung ứng và xử lí chất thải."
             ],
-            "example": "Ví dụ giả định: ba nhà máy cạnh nhau nhưng thiếu đường và xử lí nước thải chung chưa chắc hiệu quả hơn một cụm có liên kết tốt."
+            "example": "Ví dụ giả định: ba nhà máy đặt cạnh nhau nhưng thiếu đường kết nối và xử lí nước thải chung. Khoảng cách gần chưa đủ bảo đảm các khâu vận tải, cung ứng và xử lí chất thải phối hợp tốt; cần xem các quan hệ này trước khi đánh giá hiệu quả tổ chức lãnh thổ."
           },
           {
             "sectionId": "geo10-b30-sgk-2",
@@ -10303,6 +10321,7 @@
       ],
       "takeaways": [
         "Theo mục đích phục vụ, dịch vụ thường được chia thành dịch vụ kinh doanh, dịch vụ tiêu dùng và dịch vụ công, đáp ứng nhu cầu sản xuất và đời sống.",
+        "Dịch vụ nối sản xuất với thị trường, tạo thu nhập; giáo dục, y tế và văn hoá góp phần nâng cao chất lượng sống.",
         "Sản phẩm dịch vụ phần lớn phi vật chất; nhiều dịch vụ được cung ứng đồng thời với sử dụng. Công nghệ mở rộng khả năng cung cấp dịch vụ số.",
         "Các nhân tố kinh tế – xã hội có vai trò quan trọng nhất đối với nhu cầu, mạng lưới và chất lượng dịch vụ; vị trí, tự nhiên ảnh hưởng khác nhau theo ngành."
       ],
@@ -10322,7 +10341,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.91–92; giữ ID/thứ tự/số mục và nhánh. Nội dung trong sơ đồ hoặc gạch đầu dòng được diễn giải trong cùng cấp hiện có; Xác nhận cấu trúc nguồn không thay giáo viên duyệt kiến thức."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b33-sgk-1",
@@ -10971,7 +10990,8 @@
       "takeaways": [
         "Bưu chính chuyển bưu gửi; viễn thông gửi, truyền, nhận, xử lí thông tin.",
         "Kinh tế, mức sống, dân cư, sản xuất và công nghệ định hình nhu cầu, mạng lưới và chất lượng dịch vụ bưu chính, viễn thông.",
-        "Số thuê bao khác số người dùng; World Wide Web ra đời năm 1989 tại CERN và là một dịch vụ trên Internet."
+        "Số thuê bao khác số người dùng.",
+        "World Wide Web ra đời năm 1989 tại CERN và là một dịch vụ trên Internet."
       ],
       "application": {
         "title": "Em thử vận dụng",
@@ -10989,7 +11009,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.98–100; giữ ID/thứ tự/số mục và nhánh. Nội dung trong sơ đồ hoặc gạch đầu dòng được diễn giải trong cùng cấp hiện có; Xác nhận cấu trúc nguồn không thay giáo viên duyệt kiến thức."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b35-sgk-1",
@@ -11238,7 +11258,8 @@
       "takeaways": [
         "Du lịch kết hợp tài nguyên với nhiều dịch vụ, gắn kinh tế với văn hoá, xã hội và thường có tính mùa vụ.",
         "Tài nguyên tạo sức hấp dẫn; thị trường, hạ tầng, nhân lực và quản lí tạo khả năng phục vụ khách.",
-        "Số lượt khách khác số người; doanh thu khác lợi nhuận và GDP; lượng khách tăng cần đi cùng bảo vệ môi trường, lợi ích cộng đồng và quản lí sức tiếp nhận."
+        "Số lượt khách khác số người; doanh thu khác lợi nhuận và GDP.",
+        "Lượng khách tăng cần đi cùng bảo vệ môi trường, lợi ích cộng đồng và quản lí sức tiếp nhận."
       ],
       "application": {
         "title": "Em thử vận dụng",
@@ -11256,7 +11277,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.101–102; giữ ID/thứ tự/số mục và nhánh. Nội dung trong sơ đồ hoặc gạch đầu dòng được diễn giải trong cùng cấp hiện có; Xác nhận cấu trúc nguồn không thay giáo viên duyệt kiến thức."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b36-sgk-1",
@@ -11286,7 +11307,7 @@
               "Sản phẩm du lịch kết hợp nhiều ngành, như vận tải, lưu trú và ăn uống, gắn hoạt động kinh tế với văn hoá, xã hội.",
               "Thời tiết, lịch nghỉ, sự kiện và thị trường tạo tính mùa vụ; dịch bệnh hoặc bất ổn có thể làm hoạt động du lịch gián đoạn."
             ],
-            "example": "Ví dụ giả định: doanh thu tăng không đủ kết luận bền vững nếu rác và suy thoái cảnh quan cùng tăng."
+            "example": "Ví dụ giả định: một điểm du lịch tăng doanh thu nhưng rác và suy thoái cảnh quan cũng tăng. Doanh thu phản ánh khoản thu, còn cảnh quan là tài nguyên phục vụ du lịch; kết quả này cần được xét cùng môi trường và lợi ích cư dân trước khi kết luận bền vững."
           },
           {
             "sectionId": "geo10-b36-sgk-2",
@@ -11570,6 +11591,8 @@
       ],
       "takeaways": [
         "Thương mại nối sản xuất với tiêu dùng; nội thương diễn ra trong nước, còn ngoại thương diễn ra giữa các nước.",
+        "Cung là lượng hàng hoá, dịch vụ người bán sẵn sàng và có khả năng bán ở các mức giá trong một thời kì.",
+        "Cầu là lượng hàng hoá, dịch vụ người mua sẵn sàng và có khả năng mua ở các mức giá trong một thời kì.",
         "Cùng kì, đơn vị và phạm vi, tổng xuất nhập khẩu = xuất khẩu + nhập khẩu; cán cân = xuất khẩu − nhập khẩu; xuất khẩu ÷ nhập khẩu × 100% là tỉ lệ riêng.",
         "Tài chính, ngân hàng cung cấp dịch vụ vốn, thanh toán, tiết kiệm, tín dụng và bảo hiểm; hoạt động cần được quản lí rủi ro.",
         "Kinh tế, dân cư, mức sống và công nghệ định hình mạng lưới; tiếp cận dịch vụ số còn cần kĩ năng cùng điều kiện an toàn."
@@ -11590,7 +11613,7 @@
         "note": "Đã xem trực tiếp ảnh SGK tr.103–106; giữ ID/thứ tự/số mục và nhánh. Nội dung trong sơ đồ hoặc gạch đầu dòng được diễn giải trong cùng cấp hiện có; nhánh sâu của Bài 37 được trình bày trong đoạn vai trò/đặc điểm, không tạo đề mục in giả. Xác nhận cấu trúc nguồn không thay giáo viên duyệt kiến thức."
       },
       "inquiryPath": {
-        "updatedAt": "2026-12-09",
+        "updatedAt": "2026-12-16",
         "sections": [
           {
             "sectionId": "geo10-b37-sgk-1",

@@ -14,6 +14,7 @@ import {getLessonDetailContent} from '../content/lessonData';
 import {getLessonVideos} from '../content/lessonVideos';
 import {buildLessonNarration} from './lessonNarration';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
+import refinementReview from './fixtures/contentRefinementV101.json';
 import theoryReview from './fixtures/lessonTheoryReview20261209.json';
 import proseReview from './fixtures/lessonProseReview20261209.json';
 import protectedInputs from './fixtures/mediaProtectedInputs.json';
@@ -66,6 +67,7 @@ test('media protection preserves historical hashes through exact cat and prose r
   assert.deepEqual(Object.keys(catPlayRevision.files).sort(),allowed.sort());
   const revisions=catInteractionRevision.files as Record<string,{before:string;after:string}>;
   const playRevisions=catPlayRevision.files as Record<string,{before:string;after:string}>;
+  const refinementRevisions=refinementReview.files as Record<string,{before:string;after:string}>;
   const theoryRevisions=theoryReview.files as Record<string,{before:string;after:string}>;
   const proseRevisions=proseReview.files as Record<string,{before:string;after:string}>;
   for(const [file,hash]of Object.entries(protectedInputs)){
@@ -80,7 +82,9 @@ test('media protection preserves historical hashes through exact cat and prose r
     if(prose)assert.equal(prose.before,previous,file+': historical media input');
     const current=prose?.after??previous,theory=theoryRevisions[file];
     if(theory)assert.equal(theory.before,current,file+': v99 media baseline');
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),theory?.after??current,file);
+    const v100=theory?.after??current,refinement=refinementRevisions[file];
+    if(refinement)assert.equal(refinement.before,v100,file+': v100 media baseline');
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),refinement?.after??v100,file);
   }
 });
 

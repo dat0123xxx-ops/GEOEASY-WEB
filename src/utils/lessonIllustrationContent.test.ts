@@ -16,6 +16,7 @@ import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import frozen from './fixtures/illustrationProtectedInputs.json';
 import type {IllustrationPlacement} from '../content/lessonIllustrations';
 import type {LessonIllustration} from '../types/lessonIllustration';
+import refinementReview from './fixtures/contentRefinementV101.json';
 import theoryReview from './fixtures/lessonTheoryReview20261209.json';
 import proseReview from './fixtures/lessonProseReview20261209.json';
 import administrativeReview from './fixtures/administrativeContentReview.json';
@@ -103,6 +104,7 @@ test('figures stay unloaded and unread until the actual section unlocks, then th
 });
 
 test('historical illustration inputs retain their hashes and only the separately reviewed bank revision is allowed',()=>{
+  const refinementRevisions=refinementReview.files as Record<string,{before:string;after:string}>;
   const theoryRevisions=theoryReview.files as Record<string,{before:string;after:string}>;
   const proseRevisions=proseReview.files as Record<string,{before:string;after:string}>;
   for(const [file,hash]of Object.entries(frozen)){
@@ -112,6 +114,8 @@ test('historical illustration inputs retain their hashes and only the separately
     if(prose)assert.equal(prose.before,previous,file+': original v98 illustrated input');
     const current=prose?.after??previous,theory=theoryRevisions[file];
     if(theory)assert.equal(theory.before,current,file+': v99 illustration baseline');
-    assert.equal(sha(fs.readFileSync(path.join(root,file))),theory?.after??current,file);
+    const v100=theory?.after??current,refinement=refinementRevisions[file];
+    if(refinement)assert.equal(refinement.before,v100,file+': v100 illustration baseline');
+    assert.equal(sha(fs.readFileSync(path.join(root,file))),refinement?.after??v100,file);
   }
 });

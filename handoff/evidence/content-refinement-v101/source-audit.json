@@ -1,0 +1,476 @@
+{
+  "audit": "Read-only audit of exactly three existing Grade 11 SGK source flags",
+  "base_commit": "4778528ce71b8057368ebef41844fdbb80bebf97",
+  "generated_utc": "2026-12-16T02:26:32.246051+00:00",
+  "original_flags_file": "/workspace/work/theory-review-20261209/grade11/source-flags.json",
+  "original_flags_sha256": "74c840261e6021b84c93e93bbfaf8d82c409572a6841ae886e048a2736d67bb0",
+  "scope": "Three flagged passages only. Read scoped HTML/metadata and five textbook-page images; not an all-196-lesson scientific review, teacher acceptance, or verification of full datasets.",
+  "result_counts": {
+    "flags_reviewed": 3,
+    "flags_fully_resolved": 0,
+    "flags_remaining_open": 3,
+    "specific_prose_clarifications_recommended": 1
+  },
+  "application_mutations_by_this_agent": 0,
+  "no_country_statistics_requested_or_imported": true,
+  "source_date_caution": "Live retrieval occurred 2026-12-16 UTC. Historical review-folder names and v100 date 2026-12-09 are not substituted for actual HTTP retrieval time.",
+  "findings": [
+    {
+      "lessonId": "geo11-b20",
+      "nodeId": "geo11-b20-sgk2-t3/subtopics/1",
+      "sourceId": "g11-sgk-u51",
+      "resolution": "unresolved_preserve_source_limit",
+      "current_wording_assessment": "appropriate",
+      "finding": "Tên Bảng 20.3 ghi 2000/2020, cột ghi 2010/2020 trong cả HTML và ảnh trang 104 hiện truy cập. Không có căn cứ chọn năm nào là năm đầu đúng.",
+      "action": "Giữ hướng dẫn chỉ nhận xét định tính và chưa tính tốc độ. Không đổi dữ liệu hoặc mốc năm.",
+      "evidence_ids": [
+        "sgk11-reader",
+        "sgk11-page-104"
+      ]
+    },
+    {
+      "lessonId": "geo11-b25",
+      "nodeId": "geo11-b25-sgk2-t4",
+      "sourceId": "g11-sgk-u52",
+      "resolution": "unresolved_preserve_measure_limit",
+      "current_wording_assessment": "appropriate_limit_already_separates_FDI_and_ODA",
+      "finding": "Bảng 25.1/25.2 thiếu mã chỉ tiêu, thuyết minh và vintage. OECD/WB hiện hành giải thích khái niệm, không truy ra thước đo của bảng SGK năm nguồn 2022.",
+      "action": "Giữ số bảng và giới hạn hiện có. Không tự gán FDI là flow/stock hay ODA là cam kết/giải ngân/net/gross/grant-equivalent. Không cần thêm thống kê mới.",
+      "evidence_ids": [
+        "sgk11-reader",
+        "sgk11-page-129",
+        "sgk11-page-130",
+        "oecd-fdi",
+        "oecd-oda",
+        "worldbank-fdi-outflows",
+        "worldbank-oda-donor"
+      ]
+    },
+    {
+      "lessonId": "geo11-b29",
+      "nodeId": "geo11-b29-sgk2-t4",
+      "sourceId": "g11-sgk-u53",
+      "resolution": "unresolved_preserve_book_values_and_historical_map",
+      "current_wording_assessment": "specific_minor_clarification_needed",
+      "finding": "SGK in 0,0% riêng ở cột 2020 và có kí hiệu ô tô trên bản đồ ghi năm 2020. Chưa xác định được mã chuỗi, vintage hoặc nguyên nhân 0,0. Dữ liệu GDP hiện hành USD không tự xác định tăng trưởng theo giá cố định.",
+      "action": "Giữ 0,0 và bài tập/đáp án; giữ chú thích bản đồ lịch sử. Bỏ lời giải thích chưa chứng minh “theo cách tính và làm tròn của nguồn”. Chỉ nói tốc độ được SGK ghi riêng, chưa đủ thuyết minh để đối chiếu trực tiếp với chuỗi GDP hiện hành USD.",
+      "evidence_ids": [
+        "sgk11-reader",
+        "sgk11-page-150",
+        "sgk11-page-151",
+        "worldbank-gdp-current",
+        "worldbank-gdp-growth"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sgk11-reader",
+      "requested_url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998",
+      "final_url": "https://school.olm.vn/index.php/thu-vien-so/doc-sach/sach.4495883998.4495883998",
+      "status": 200,
+      "title": "SGK - Địa lí 11 - Thư viện sốSGK - Địa lí 11 - Thư viện số",
+      "retrieved_utc": "2026-12-16T02:23:18.213575+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "http_last_modified": null,
+      "http_date": "Wed, 16 Dec 2026 02:23:19 GMT",
+      "sha256": "7b5b6f064c82ca13902a89c1d93a61de7f45cd902d25ad0baece32586f3f854d",
+      "bytes": 821813,
+      "text_sha256": "59b0e32ee09191b0bb5cc05d038f3f6215abd50f5c6c07ddf038fd1c6a17712b",
+      "excerpt_validation": "All bounded excerpts matched parsed response text or decoded API JSON exactly",
+      "read_status": "read_scoped_HTML_text_and_verified_page_images",
+      "date_basis": "HTTP retrieval date is 2026-12-16; not the date of the v100 review. Tables print source years 2022. Publication date of the book was not newly established.",
+      "excerpts": [
+        "BẢNG 20.3. TUỔI THỌ TRUNG BÌNH VÀ SỐ NĂM ĐI HỌC TRUNG BÌNH CỦA NGƯỜI TỪ 25 TUỔI TRỞ LÊN CỦA LIÊN BANG NGA NĂM 2000 VÀ NĂM 2020\nNăm / Chỉ tiêu, 2010, 2020",
+        "BẢNG 25.1. GIÁ TRỊ FDI VÀ ODA CỦA NHẬT BẢN VÀ THẾ GIỚI GIAI ĐOẠN 2000 – 2020\n(Đơn vị: tỉ USD)",
+        "BẢNG 29. QUY MÔ GDP THEO GIÁ HIỆN HÀNH VÀ TỐC ĐỘ TĂNG GDP CỦA Ô-XTRÂY-LI-A GIAI ĐOẠN 2000 – 2020",
+        "Tốc độ tăng GDP (%), 3,9, 3,2, 2,2, 2,2, 2,2, 0,0"
+      ],
+      "interpretation": "The reader returns substantive HTML textbook text as well as a reader shell. Only the three flagged passages were read for this audit; the presence of all-book text is not an audit of all lessons. The exact table passages agree with the five page images."
+    },
+    {
+      "id": "sgk11-page-104",
+      "requested_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-104-1777343740076.png",
+      "final_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-104-1777343740076.png",
+      "status": 200,
+      "title": "SGK Địa lí 11 Kết nối tri thức, trang 104 (visual page label; PNG has no HTML title)",
+      "retrieved_utc": "2026-12-16T02:23:18.217783+00:00",
+      "content_type": "image/png",
+      "http_last_modified": "Tue, 28 Apr 2026 02:35:40 GMT",
+      "http_date": "Wed, 16 Dec 2026 02:23:18 GMT",
+      "sha256": "101ac7a2fe76f890256661a277cb89ded27c4c23021af248221d8690afa6ea99",
+      "bytes": 601459,
+      "text_sha256": null,
+      "title_basis": "Visual book/page identification; PNG has no HTML title",
+      "excerpt_validation": "Manual visual transcription, not exact string extraction from PNG",
+      "read_status": "read_visual_page",
+      "date_basis": "Table prints Liên hợp quốc, 2022. HTTP Last-Modified is an asset header, not publication or statistical-vintage proof.",
+      "excerpts": [
+        "Tên Bảng 20.3: năm 2000 và năm 2020. Cột bảng: 2010; 2020. (Nguồn: Liên hợp quốc, 2022)"
+      ],
+      "excerpt_basis": "Bounded manual transcription of visible labels; no full table reproduced.",
+      "interpretation": "The year conflict remains visible in the current page. The page does not establish which first year is correct. The current restriction on calculating rates is justified."
+    },
+    {
+      "id": "sgk11-page-129",
+      "requested_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-129-1777343748788.png",
+      "final_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-129-1777343748788.png",
+      "status": 200,
+      "title": "SGK Địa lí 11 Kết nối tri thức, trang 129 (visual page label; PNG has no HTML title)",
+      "retrieved_utc": "2026-12-16T02:23:18.465917+00:00",
+      "content_type": "image/png",
+      "http_last_modified": "Tue, 28 Apr 2026 02:35:48 GMT",
+      "http_date": "Wed, 16 Dec 2026 02:23:18 GMT",
+      "sha256": "3370e3bb809d02b69714e942b0c942a1c0ea425e5585273ff4317d55dd1a3958",
+      "bytes": 314506,
+      "text_sha256": null,
+      "title_basis": "Visual book/page identification; PNG has no HTML title",
+      "excerpt_validation": "Manual visual transcription, not exact string extraction from PNG",
+      "read_status": "read_visual_page_via_identical_previous_RGBA_pixels",
+      "date_basis": "Table prints Ngân hàng Thế giới, 2022; not a series code, release date, or archived dataset identifier.",
+      "excerpts": [
+        "BẢNG 25.1. GIÁ TRỊ FDI VÀ ODA CỦA NHẬT BẢN VÀ THẾ GIỚI GIAI ĐOẠN 2000–2020. (Đơn vị: tỉ USD). (Nguồn: Ngân hàng Thế giới, 2022)"
+      ],
+      "excerpt_basis": "Bounded manual transcription of visible table title, unit and citation.",
+      "interpretation": "The table has FDI and ODA rows, years and USD units, but no flow/stock or ODA commitment/disbursement/net/gross/grant-equivalent metadata. Its citation does not identify the exact WDI series or 2022 vintage."
+    },
+    {
+      "id": "sgk11-page-130",
+      "requested_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-130-1777343749100.png",
+      "final_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-130-1777343749100.png",
+      "status": 200,
+      "title": "SGK Địa lí 11 Kết nối tri thức, trang 130 (visual page label; PNG has no HTML title)",
+      "retrieved_utc": "2026-12-16T02:23:18.479023+00:00",
+      "content_type": "image/png",
+      "http_last_modified": "Tue, 28 Apr 2026 02:35:49 GMT",
+      "http_date": "Wed, 16 Dec 2026 02:23:19 GMT",
+      "sha256": "e71ae77df5493052a9f90324008f128f0ebb108b073a2273d242440fa5664ad7",
+      "bytes": 359139,
+      "text_sha256": null,
+      "title_basis": "Visual book/page identification; PNG has no HTML title",
+      "excerpt_validation": "Manual visual transcription, not exact string extraction from PNG",
+      "read_status": "read_visual_page_via_identical_previous_RGBA_pixels",
+      "date_basis": "Table 25.2 labels year 2021 and cites World Bank, 2022.",
+      "excerpts": [
+        "BẢNG 25.2. MƯỜI QUỐC GIA VÀ VÙNG LÃNH THỔ NHẬN ĐẦU TƯ FDI NHIỀU NHẤT CỦA NHẬT BẢN NĂM 2021. Giá trị FDI."
+      ],
+      "excerpt_basis": "Bounded manual transcription of visible table title and column label.",
+      "interpretation": "Recipient direction and year are visible; table title alone does not resolve flow/stock or identify a WDI series/vintage. The separate Vietnam project/registered-capital paragraph is not metadata for all table values."
+    },
+    {
+      "id": "sgk11-page-150",
+      "requested_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-150-1777343754896.png",
+      "final_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-150-1777343754896.png",
+      "status": 200,
+      "title": "SGK Địa lí 11 Kết nối tri thức, trang 150 (visual page label; PNG has no HTML title)",
+      "retrieved_utc": "2026-12-16T02:23:18.737656+00:00",
+      "content_type": "image/png",
+      "http_last_modified": "Tue, 28 Apr 2026 02:35:54 GMT",
+      "http_date": "Wed, 16 Dec 2026 02:23:19 GMT",
+      "sha256": "a9ca79a889ead35902de11d12dc971702d705e5e69133b405858ae604a3e47d4",
+      "bytes": 310926,
+      "text_sha256": null,
+      "title_basis": "Visual book/page identification; PNG has no HTML title",
+      "excerpt_validation": "Manual visual transcription, not exact string extraction from PNG",
+      "read_status": "read_visual_page_via_identical_previous_RGBA_pixels",
+      "date_basis": "Table labels 2000–2020 and cites Ngân hàng Thế giới, 2022.",
+      "excerpts": [
+        "BẢNG 29. QUY MÔ GDP THEO GIÁ HIỆN HÀNH VÀ TỐC ĐỘ TĂNG GDP CỦA Ô-XTRÂY-LI-A GIAI ĐOẠN 2000–2020. Tốc độ tăng GDP (%): cột 2020 = 0,0."
+      ],
+      "excerpt_basis": "Bounded manual transcription of visible table title, row and final column.",
+      "interpretation": "0,0 is printed as a separate growth-rate value. This page supplies no series code, calculation, rounding rule, calendar/fiscal-year method, archived 2022 extract, or revision history. It supports quoting the book, not explaining why the value is 0,0 or changing it."
+    },
+    {
+      "id": "sgk11-page-151",
+      "requested_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-151-1777343755152.png",
+      "final_url": "https://cdn3.olm.vn/upload/thuvienso/sgk/2026/0428/4495883998-page-151-1777343755152.png",
+      "status": 200,
+      "title": "SGK Địa lí 11 Kết nối tri thức, trang 151 (visual page label; PNG has no HTML title)",
+      "retrieved_utc": "2026-12-16T02:23:18.936102+00:00",
+      "content_type": "image/png",
+      "http_last_modified": "Tue, 28 Apr 2026 02:35:55 GMT",
+      "http_date": "Wed, 16 Dec 2026 02:23:19 GMT",
+      "sha256": "7f19eeb466d738453c3f7d6c6b7715c49357269cd122e78ebf6f1a29af11259d",
+      "bytes": 426883,
+      "text_sha256": null,
+      "title_basis": "Visual book/page identification; PNG has no HTML title",
+      "excerpt_validation": "Manual visual transcription, not exact string extraction from PNG",
+      "read_status": "read_visual_page",
+      "date_basis": "Map caption explicitly says 2020. The adjacent GDP figure cites World Bank, 2022; do not silently assign that figure citation to every map symbol.",
+      "excerpts": [
+        "Hình 29.1. Bản đồ kinh tế Ô-xtrây-li-a năm 2020. Chú giải: Sản xuất ô tô."
+      ],
+      "excerpt_basis": "Bounded manual transcription of visible map caption and legend.",
+      "interpretation": "Car symbols are present on the historical map. They do not establish present-day assembly operations. The existing historical-map qualification is appropriate; no current automotive-industry claim was newly verified."
+    },
+    {
+      "id": "oecd-fdi",
+      "requested_url": "https://www.oecd.org/en/data/indicators/fdi-flows.html",
+      "final_url": "https://www.oecd.org/en/data/indicators/fdi-flows.html",
+      "status": 200,
+      "title": "FDI flows | OECD",
+      "retrieved_utc": "2026-12-16T02:23:18.214358+00:00",
+      "content_type": "text/html;charset=utf-8",
+      "http_last_modified": null,
+      "http_date": "Wed, 16 Dec 2026 02:23:20 GMT",
+      "sha256": "95af07d68def97593ad29aa8dfc103045602ba551f6466e195f4eedef4a1aa53",
+      "bytes": 1464450,
+      "text_sha256": "a3b29077301bd6c3389e31297f1435c678aef3be96025bf7235de9bf694077d4",
+      "excerpt_validation": "All bounded excerpts matched parsed response text or decoded API JSON exactly",
+      "read_status": "read_scoped_definition_HTML",
+      "date_basis": "No publication date for the definition established; current page retrieved on 2026-12-16.",
+      "excerpts": [
+        "Foreign direct investment (FDI) flows is the value of cross-border transactions related to direct investment over time.",
+        "FDI is when an investor resident in one economy establishes a lasting interest in and a significant degree of influence over an enterprise resident in another economy."
+      ],
+      "interpretation": "Supports the existing conceptual distinction and FDI definition. A general flows definition does not demonstrate that an incompletely labelled SGK table uses this measure."
+    },
+    {
+      "id": "oecd-oda",
+      "requested_url": "https://www.oecd.org/en/topics/official-development-assistance-oda.html",
+      "final_url": "https://www.oecd.org/en/topics/official-development-assistance-oda.html",
+      "status": 200,
+      "title": "Official development assistance (ODA) | OECD",
+      "retrieved_utc": "2026-12-16T02:23:18.214873+00:00",
+      "content_type": "text/html;charset=utf-8",
+      "http_last_modified": null,
+      "http_date": "Wed, 16 Dec 2026 02:23:18 GMT",
+      "sha256": "5d41cfdd1141bbc2ca7f7d171eae15ad7bd785a0af23fbf58341e79136694e1c",
+      "bytes": 1544525,
+      "text_sha256": "041338f376890188ff2e50fdd8747c3359eec21018f6d0bff6a5302b03fb0fc7",
+      "excerpt_validation": "All bounded excerpts matched parsed response text or decoded API JSON exactly",
+      "read_status": "read_scoped_definition_and_key_message_HTML",
+      "date_basis": "No publication date for the definition established; current page retrieved on 2026-12-16. Current news/statistical values were excluded from the audit.",
+      "excerpts": [
+        "Official development assistance (ODA) is government aid that promotes and specifically targets the economic development and welfare of developing countries.",
+        "It mainly consists of either grants or “soft” loans"
+      ],
+      "interpretation": "Supports the ODA concept in the lesson. It does not identify the measure, exact series or 2022 release used in Table 25.1. Do not apply the FDI flow/stock distinction indiscriminately to ODA."
+    },
+    {
+      "id": "worldbank-gdp-current",
+      "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.CD/~/home",
+      "final_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.CD/~/home",
+      "status": 200,
+      "title": "Glossary | DataBank",
+      "retrieved_utc": "2026-12-16T02:23:18.215298+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_last_modified": null,
+      "http_date": "Wed, 16 Dec 2026 02:23:19 GMT",
+      "sha256": "2bfdb9c65b40c3fb84a17986125c4dd0526af88468e5a4923da9602e0d91fa33",
+      "bytes": 65821,
+      "text_sha256": "925eca0cdb0768879948acb326432c576b8aeba1ad281e6a9fe65f06e36a5a8b",
+      "excerpt_validation": "All bounded excerpts matched parsed response text or decoded API JSON exactly",
+      "read_status": "read_scoped_metadata_HTML",
+      "date_basis": "Page states WDI updated November 11, 2026; a current metadata page, not the textbook 2022 snapshot.",
+      "excerpts": [
+        "Indicator NameGDP (current US$)",
+        "This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars."
+      ],
+      "interpretation": "Explains the current-price USD measure. The percent change between current-USD values should not be substituted for an independently printed real-growth series."
+    },
+    {
+      "id": "worldbank-gdp-growth",
+      "requested_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.KD.ZG",
+      "final_url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.MKTP.KD.ZG",
+      "status": 200,
+      "title": "Glossary | DataBank",
+      "retrieved_utc": "2026-12-16T02:23:18.215842+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "http_last_modified": null,
+      "http_date": "Wed, 16 Dec 2026 02:23:19 GMT",
+      "sha256": "60af4d2704e3b16ab45903a9026f20c37e32280c45d3a08d92d570cb98ca3826",
+      "bytes": 72522,
+      "text_sha256": "1ea2ddf646f0bd62bb814f90136020fba7bf4ade85177dd3e2fcca42598775eb",
+      "excerpt_validation": "All bounded excerpts matched parsed response text or decoded API JSON exactly",
+      "read_status": "read_scoped_metadata_HTML",
+      "date_basis": "Page states WDI updated November 11, 2026. This is current metadata, not a 2022 archived Australian observation.",
+      "excerpts": [
+        "Indicator NameGDP (annual % growth)",
+        "This indicator denotes the percentage change over each previous year of the constant price (base year 2015) series in United States dollars.",
+        "Rebasing of national accounts can alter the measured growth rate of an economy and lead to breaks in series that affect the consistency of data over time."
+      ],
+      "interpretation": "Shows why the standard World Bank growth measure differs from current-USD change and why vintage matters. It does not prove which series/vintage supplied the 0,0 value, nor prove rounding was its cause."
+    },
+    {
+      "id": "worldbank-fdi-outflows",
+      "requested_url": "https://api.worldbank.org/v2/indicator/BM.KLT.DINV.CD.WD?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/BM.KLT.DINV.CD.WD?format=json",
+      "status": 200,
+      "title": "Foreign direct investment, net outflows (BoP, current US$)",
+      "retrieved_utc": "2026-12-16T02:23:18.216538+00:00",
+      "content_type": "application/json;charset=utf-8",
+      "http_last_modified": "Tue, 15 Dec 2026 20:51:54 GMT",
+      "http_date": "Wed, 16 Dec 2026 02:23:18 GMT",
+      "sha256": "2eeda40e9a0c209a5e68fada64a9fad0c9401b833dcd0b8564089a97d5d99731",
+      "bytes": 1340,
+      "text_sha256": "2eeda40e9a0c209a5e68fada64a9fad0c9401b833dcd0b8564089a97d5d99731",
+      "title_basis": "API indicator name field; no HTML title",
+      "excerpt_validation": "All bounded excerpts matched parsed response text or decoded API JSON exactly",
+      "read_status": "read_indicator_metadata_JSON_only",
+      "date_basis": "Current API indicator metadata; no country observation requested and no textbook-2022 vintage established.",
+      "excerpts": [
+        "Foreign direct investment, net outflows (BoP, current US$)",
+        "This series shows net outflows of investment from the reporting economy to the rest of the world. Data are in current U.S. dollars."
+      ],
+      "interpretation": "Illustrates an explicit World Bank FDI definition with direction and measure. Table 25.1 does not print BM.KLT.DINV.CD.WD, so this is a candidate definition, not an attribution of that code to the table."
+    },
+    {
+      "id": "worldbank-oda-donor",
+      "requested_url": "https://api.worldbank.org/v2/indicator/DC.ODA.TOTL.CD?format=json",
+      "final_url": "https://api.worldbank.org/v2/indicator/DC.ODA.TOTL.CD?format=json",
+      "status": 200,
+      "title": "Net ODA provided, total (current US$)",
+      "retrieved_utc": "2026-12-16T02:23:18.217198+00:00",
+      "content_type": "application/json;charset=utf-8",
+      "http_last_modified": "Wed, 16 Dec 2026 01:02:58 GMT",
+      "http_date": "Wed, 16 Dec 2026 02:23:18 GMT",
+      "sha256": "666575df3378550bcab32399b66f064407bb177c8e9cf404a98cea1f3f15015b",
+      "bytes": 1208,
+      "text_sha256": "666575df3378550bcab32399b66f064407bb177c8e9cf404a98cea1f3f15015b",
+      "title_basis": "API indicator name field; no HTML title",
+      "excerpt_validation": "All bounded excerpts matched parsed response text or decoded API JSON exactly",
+      "read_status": "read_indicator_metadata_JSON_only",
+      "date_basis": "Current API indicator metadata; no country observation requested and no textbook-2022 vintage established.",
+      "excerpts": [
+        "Net ODA provided, total (current US$)",
+        "Net Official development assistance (ODA) comprises grants or loans to developing countries and territories on the OECD/DAC list of aid recipients that are undertaken by the official sector with promotion of economic development and welfare as the main objective and at concessional financial terms."
+      ],
+      "interpretation": "Illustrates an explicitly named net donor-ODA series. The textbook does not print DC.ODA.TOTL.CD or enough metadata to assign it. No ODA values or modern statistics were imported."
+    }
+  ],
+  "baseline_passages": [
+    {
+      "lessonId": "geo11-b20",
+      "flagged_body": "Văn hoá đa dạng, học vấn cao và nền tảng khoa học hỗ trợ giáo dục, du lịch, công nghệ, sản xuất.\n\nChất lượng sống cần được cải thiện và chênh lệch giữa các vùng cần được thu hẹp.\n\nBảng 20.3 có nhãn năm chưa thống nhất: chỉ nhận xét định tính, chưa tính tốc độ từ cặp năm đó.",
+      "takeaways": [
+        "Nga trải trên châu Âu và Bắc Á; lãnh thổ rộng, tài nguyên phong phú nhưng khoảng cách xa và nhiều miền lạnh gây khó kết nối.",
+        "Sông I-ê-nít-xây là mốc phân chia phía tây nhiều đồng bằng với phía đông nhiều núi, cao nguyên; U-ran là mốc châu Âu–châu Á.",
+        "Khí hậu chủ yếu ôn đới, lạnh hơn về bắc và sâu nội địa; băng giá hạn chế thời vụ, vận tải và khai thác.",
+        "Rừng tai-ga, dầu khí Tây Xi-bia, sông lớn và biển tạo thế mạnh lâm nghiệp, năng lượng, thuỷ sản; trữ lượng khác sản lượng hằng năm.",
+        "Dữ liệu 2020: dân già, đô thị hoá cao, khoảng 75% dân ở tây U-ran; học vấn, khoa học và văn hoá là nguồn lực phát triển."
+      ]
+    },
+    {
+      "lessonId": "geo11-b25",
+      "flagged_body": "Theo bảng SGK, FDI Nhật Bản tăng từ 45,3 lên 146,1 tỉ USD giữa 2000 và 2020.\n\nỞ các mốc 2000, 2005, 2010, 2015, 2020, ODA lần lượt đạt 13,5; 13,1; 11,1; 9,2; 13,7 tỉ USD, tức giảm rồi tăng.\n\nBảng chưa thuyết minh đầy đủ thước đo: chưa đủ căn cứ xác định FDI là dòng vốn hay vốn tích luỹ, hoặc cách đo ODA; vì vậy chỉ mô tả số liệu được ghi.\n\nNăm 2021, mười đối tác nhận FDI có tổng 112,5 tỉ USD; Hoa Kỳ nhận 49,3, Anh 15,5, Xin-ga-po 12,9 và Việt Nam 3,1 tỉ USD.\n\nTổng mười đối tác khác tổng thế giới; vốn của riêng một năm khác tích luỹ nhiều năm, nên cần giữ đúng phạm vi khi so sánh.\n\nĐến 20/4/2021, tại Việt Nam có 4 690 dự án Nhật Bản còn hiệu lực với tổng vốn đăng kí 62,9 tỉ USD; đây không phải vốn đã thực hiện.",
+      "takeaways": [
+        "Báo cáo kinh tế đối ngoại Nhật Bản có khái quát và ba nhánh: thương mại; FDI và ODA; chuyển giao công nghệ.",
+        "FDI gắn đầu tư và ảnh hưởng lâu dài trong doanh nghiệp ngoài nước; ODA là hỗ trợ chính thức cho phát triển, có thể gồm viện trợ và vay ưu đãi.",
+        "Thương mại phản ánh trao đổi; công nghệ là tri thức, quy trình, kĩ năng được chuyển giao; các hình thức có liên hệ nhưng không cộng thành một chỉ tiêu.",
+        "Khi so sánh bảng, cần thống nhất năm, tiền tệ, phạm vi hàng hoá/dịch vụ, hướng vốn và dòng vốn/tích luỹ; bảng 25.1 chưa đủ thuyết minh thước đo FDI/ODA.",
+        "Mỗi nhánh có dữ kiện, giải thích, ý nghĩa và nguồn; dùng tư liệu 2000–2021 như lịch sử, không suy hiệu quả từ riêng quy mô vốn."
+      ]
+    },
+    {
+      "lessonId": "geo11-b29",
+      "flagged_body": "GDP hiện hành năm 2000, 2005, 2010, 2015, 2019, 2020 lần lượt là 415,6; 695,1; 1 147,0; 1 350,0; 1 392,0; 1 327,8 tỉ USD.\n\nGDP năm 2020 cao hơn 2000 nhưng thấp hơn 2019; tốc độ tăng in riêng trong SGK năm 2020 là 0,0%, theo cách tính và làm tròn của nguồn.\n\nCơ cấu GDP năm 2020 gồm nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3% và thuế sản phẩm trừ trợ cấp 6,2%.\n\nBản đồ năm 2020 cho thấy lúa mì ở tây nam, đông nam, sắt nổi bật phía tây, than phía đông và nhiều đầu mối ven biển.\n\nKí hiệu ô tô thuộc bản đồ lịch sử; để nói về lắp ráp ô tô hiện nay, cần thêm nguồn chuyên ngành phù hợp.",
+      "takeaways": [
+        "Đọc phân bố kinh tế trên bản đồ 29.1 năm 2020 và hoàn thành báo cáo kinh tế Ô-xtrây-li-a theo quy mô, tốc độ, cơ cấu, ngành và phân bố.",
+        "SGK: GDP hiện hành 415,6→1 327,8 tỉ USD (2000–2020); tốc độ tăng riêng năm 2020 là 0,0%, khác tỉ lệ thay đổi giữa hai trị giá USD.",
+        "Cơ cấu GDP 2020: nông–lâm–thuỷ sản 2,0%, công nghiệp–xây dựng 25,5%, dịch vụ 66,3%, thuế ròng sản phẩm 6,2%; giữ đủ bốn phần.",
+        "Lúa mì ở tây nam, đông nam; chăn nuôi theo điều kiện đất–nước; sắt nổi bật phía tây, than phía đông; nhiều đô thị, công nghiệp, dịch vụ ở đông và đông nam.",
+        "Ghi kí hiệu, năm và nguồn cho nhận xét; mỏ cần vận tải, cảng, nông sản cần chế biến; khoáng sản là hàng xuất khẩu quan trọng trong khi dịch vụ vẫn có thể chiếm tỉ trọng lớn nhất trong GDP."
+      ]
+    }
+  ],
+  "page_cache_comparison": [
+    {
+      "page": 104,
+      "old_mode": "RGB",
+      "new_mode": "RGBA",
+      "old_size": [
+        1094,
+        1536
+      ],
+      "new_size": [
+        1094,
+        1536
+      ],
+      "rgba_equal": true,
+      "previous_rgba_sha256": "7a3fe9e208c1559f8bb656876ac6f5b5141199134ed3fa3eaafe8b27dc09b1b8",
+      "current_rgba_sha256": "7a3fe9e208c1559f8bb656876ac6f5b5141199134ed3fa3eaafe8b27dc09b1b8",
+      "old_sha256": "fc26511b32af91f3f3bc231a75c82a504429c48a3d4fe25f929aa88aabc93c62",
+      "current_sha256": "101ac7a2fe76f890256661a277cb89ded27c4c23021af248221d8690afa6ea99"
+    },
+    {
+      "page": 129,
+      "old_mode": "RGBA",
+      "new_mode": "RGBA",
+      "old_size": [
+        1094,
+        1536
+      ],
+      "new_size": [
+        1094,
+        1536
+      ],
+      "rgba_equal": true,
+      "previous_rgba_sha256": "b0cdcab928526f7c144313fc1ffbaa667a6d036a94b80b39d734fcbb0a4bc119",
+      "current_rgba_sha256": "b0cdcab928526f7c144313fc1ffbaa667a6d036a94b80b39d734fcbb0a4bc119",
+      "old_sha256": "3370e3bb809d02b69714e942b0c942a1c0ea425e5585273ff4317d55dd1a3958",
+      "current_sha256": "3370e3bb809d02b69714e942b0c942a1c0ea425e5585273ff4317d55dd1a3958"
+    },
+    {
+      "page": 130,
+      "old_mode": "RGBA",
+      "new_mode": "RGBA",
+      "old_size": [
+        1094,
+        1536
+      ],
+      "new_size": [
+        1094,
+        1536
+      ],
+      "rgba_equal": true,
+      "previous_rgba_sha256": "ebefe13ffc5c51dc1d070e5e2533c2aef053ac127ca3b31b2a2cc7ad8768d2d1",
+      "current_rgba_sha256": "ebefe13ffc5c51dc1d070e5e2533c2aef053ac127ca3b31b2a2cc7ad8768d2d1",
+      "old_sha256": "e71ae77df5493052a9f90324008f128f0ebb108b073a2273d242440fa5664ad7",
+      "current_sha256": "e71ae77df5493052a9f90324008f128f0ebb108b073a2273d242440fa5664ad7"
+    },
+    {
+      "page": 150,
+      "old_mode": "RGBA",
+      "new_mode": "RGBA",
+      "old_size": [
+        1094,
+        1536
+      ],
+      "new_size": [
+        1094,
+        1536
+      ],
+      "rgba_equal": true,
+      "previous_rgba_sha256": "23244f22b5a792de6c2148fd47774b557e8949f82981bf38f58c90fc4e5c8bf3",
+      "current_rgba_sha256": "23244f22b5a792de6c2148fd47774b557e8949f82981bf38f58c90fc4e5c8bf3",
+      "old_sha256": "a9ca79a889ead35902de11d12dc971702d705e5e69133b405858ae604a3e47d4",
+      "current_sha256": "a9ca79a889ead35902de11d12dc971702d705e5e69133b405858ae604a3e47d4"
+    },
+    {
+      "page": 151,
+      "old_mode": "RGB",
+      "new_mode": "RGBA",
+      "old_size": [
+        1094,
+        1536
+      ],
+      "new_size": [
+        1094,
+        1536
+      ],
+      "rgba_equal": true,
+      "previous_rgba_sha256": "dbb32bdee2366bd726c84eb6d2a83201185aca74f58c5d5f9773dc0ce4ce2bff",
+      "current_rgba_sha256": "dbb32bdee2366bd726c84eb6d2a83201185aca74f58c5d5f9773dc0ce4ce2bff",
+      "old_sha256": "13861e2fd257a61821b8832ee2e8cccb92111d34de65467aabad0d7c1da728b3",
+      "current_sha256": "7f19eeb466d738453c3f7d6c6b7715c49357269cd122e78ebf6f1a29af11259d"
+    }
+  ],
+  "limitations": [
+    "No exact 2022 World Bank series/version was identified for Tables 25.1, 25.2 or 29.",
+    "No publisher erratum resolving Table 20.3 was obtained.",
+    "No present-day Australian automotive-production assertion was investigated or added.",
+    "Primary metadata explains concepts; it does not establish provenance of every textbook value.",
+    "No app files, exercise values, question keys, sources in the bank, approval state, commit or deployment were changed by this agent."
+  ]
+}

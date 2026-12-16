@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {GRADE_LEARNING_CONTENT} from './learningContent';
 import review from '../utils/fixtures/lessonProseReview20261209.json';
+import {beforeContentRefinementV101} from '../utils/fixtures/contentRefinementV101';
 import {beforeTheoryReview} from '../utils/fixtures/lessonTheoryReview20261209';
 import {beforeProseReview} from '../utils/fixtures/lessonProseReview20261209';
 import {teacherProtectedProjection} from '../utils/fixtures/teacherEditorialContract';
@@ -24,7 +25,7 @@ test('the prose revision is limited to readable text and preserves the complete 
   assert.equal(review.baseSourceCommit,'7630413d73d6500cc1d691f4d71b90759b8bf96a');
   const changed=new Set<string>();
   for(const current of Object.values(GRADE_LEARNING_CONTENT)){
-    const bank=beforeTheoryReview(current);
+    const bank=beforeTheoryReview(beforeContentRefinementV101(current));
     const original=beforeProseReview(bank),record=review.banks[String(bank.grade) as keyof typeof review.banks];
     assert.deepEqual(teacherProtectedProjection(bank),teacherProtectedProjection(original),String(bank.grade));
     for(const edit of record.changes){

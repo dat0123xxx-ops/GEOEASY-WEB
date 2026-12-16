@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-16",
+  "scope": "Every changed numeric token sequence in takeaways/examples; exact protected numbers in all other fields handled by regression guards.",
+  "newRealWorldStatistics": 0,
+  "newHypotheticalNumericDatasets": 0,
+  "cases": [
+    {
+      "lessonId": "geo6-b03",
+      "field": "example",
+      "sectionId": "geo6-b03-sgk-1",
+      "decision": "accepted",
+      "basis": "Nhắc lại500m đã có trong ví dụ, giữ 1:50000,1cm=50000cm=500m; không thêm số liệu."
+    },
+    {
+      "lessonId": "geo7-b02",
+      "field": "example",
+      "sectionId": "geo7-b02-sgk-1",
+      "decision": "accepted",
+      "basis": "Nhắc lại hai tỉ lệ để trình bày phép trừ19,1−12,6=6,5 điểm phần trăm, giữ năm1990/2020 và nhóm65tuổi."
+    },
+    {
+      "lessonId": "geo7-b10",
+      "field": "example",
+      "sectionId": "geo7-b10-sgk-1",
+      "decision": "accepted",
+      "basis": "Nhắc lại sinh32‰−tử10‰=22‰=2,2%; vẫn có nhãn giả định và giới hạn không tính di cư."
+    },
+    {
+      "lessonId": "geo10-b13",
+      "field": "example",
+      "sectionId": "geo10-b13-sgk-2",
+      "decision": "accepted",
+      "basis": "Ví dụ mới tái sử dụng đúng tháng6–10/ngưỡng3263,6m³/s từ topics[1].body, không là dự báo hiện tại."
+    },
+    {
+      "lessonId": "geo12-b08",
+      "field": "takeaways",
+      "sectionId": null,
+      "decision": "accepted",
+      "basis": "Bổ sung điều kiện15tuổi/35giờ từ lý thuyết hiện có; giữ quy mô và tỉ lệ2024 nguyên vẹn."
+    },
+    {
+      "lessonId": "geo12-b19",
+      "field": "takeaways",
+      "sectionId": null,
+      "decision": "accepted",
+      "basis": "Chỉ đưa mốc2010–2024 lên đầu nhận xét; giữ5,5 và7,0điểm phần trăm, giới hạn đảo chiều vào riêng chế biến–chế tạo."
+    }
+  ],
+  "arithmeticChecksPassed": 3,
+  "allExistingNumericInputsAndDatesRetained": true
+}

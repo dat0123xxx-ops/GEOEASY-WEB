@@ -1,0 +1,529 @@
+{
+  "status": "COMPLETE_NO_OPEN_FINDINGS",
+  "task": "Read-only peer review of all grade9–10 writer takeaways/example changes",
+  "evidence": "grade9-10/audit-and-deltas.json",
+  "baseline": "baseline/grade9.json + baseline/grade10.json (v100)",
+  "reviewedChangeCount": 49,
+  "reviewedChangedLessonCount": 38,
+  "reviewedChanges": [
+    {
+      "index": 0,
+      "grade": 9,
+      "lessonId": "geo9-b03",
+      "path": "/lessons/2/takeaways",
+      "theorySectionIds": [
+        "geo9-b03-sgk-1",
+        "geo9-b03-sgk-2"
+      ]
+    },
+    {
+      "index": 1,
+      "grade": 9,
+      "lessonId": "geo9-b03",
+      "path": "/lessons/2/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo9-b03-sgk-2"
+      ]
+    },
+    {
+      "index": 2,
+      "grade": 9,
+      "lessonId": "geo9-b05",
+      "path": "/lessons/4/takeaways",
+      "theorySectionIds": [
+        "geo9-b05-sgk-1",
+        "geo9-b05-sgk-2"
+      ]
+    },
+    {
+      "index": 3,
+      "grade": 9,
+      "lessonId": "geo9-b08",
+      "path": "/lessons/7/takeaways",
+      "theorySectionIds": [
+        "geo9-b08-sgk-1",
+        "geo9-b08-sgk-2",
+        "geo9-b08-sgk-3"
+      ]
+    },
+    {
+      "index": 4,
+      "grade": 9,
+      "lessonId": "geo9-b08",
+      "path": "/lessons/7/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo9-b08-sgk-1"
+      ]
+    },
+    {
+      "index": 5,
+      "grade": 9,
+      "lessonId": "geo9-b09",
+      "path": "/lessons/8/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo9-b09-sgk-2"
+      ]
+    },
+    {
+      "index": 6,
+      "grade": 9,
+      "lessonId": "geo9-b10",
+      "path": "/lessons/9/takeaways",
+      "theorySectionIds": [
+        "geo9-b10-sgk-1",
+        "geo9-b10-sgk-2"
+      ]
+    },
+    {
+      "index": 7,
+      "grade": 9,
+      "lessonId": "geo9-b11",
+      "path": "/lessons/10/inquiryPath/sections/2/example",
+      "theorySectionIds": [
+        "geo9-b11-sgk-3"
+      ]
+    },
+    {
+      "index": 8,
+      "grade": 9,
+      "lessonId": "geo9-b12",
+      "path": "/lessons/11/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo9-b12-sgk-2"
+      ]
+    },
+    {
+      "index": 9,
+      "grade": 9,
+      "lessonId": "geo9-b13",
+      "path": "/lessons/12/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo9-b13-sgk-2"
+      ]
+    },
+    {
+      "index": 10,
+      "grade": 9,
+      "lessonId": "geo9-b14",
+      "path": "/lessons/13/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo9-b14-sgk-2"
+      ]
+    },
+    {
+      "index": 11,
+      "grade": 9,
+      "lessonId": "geo9-b17",
+      "path": "/lessons/16/takeaways",
+      "theorySectionIds": [
+        "geo9-b17-sgk-1",
+        "geo9-b17-sgk-2",
+        "geo9-b17-sgk-3",
+        "geo9-b17-sgk-4",
+        "geo9-b17-sgk-5"
+      ]
+    },
+    {
+      "index": 12,
+      "grade": 9,
+      "lessonId": "geo9-b17",
+      "path": "/lessons/16/inquiryPath/sections/3/example",
+      "theorySectionIds": [
+        "geo9-b17-sgk-4"
+      ]
+    },
+    {
+      "index": 13,
+      "grade": 9,
+      "lessonId": "geo9-b19",
+      "path": "/lessons/18/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo9-b19-sgk-2"
+      ]
+    },
+    {
+      "index": 14,
+      "grade": 9,
+      "lessonId": "geo9-b20",
+      "path": "/lessons/19/inquiryPath/sections/2/example",
+      "theorySectionIds": [
+        "geo9-b20-sgk-3"
+      ]
+    },
+    {
+      "index": 15,
+      "grade": 9,
+      "lessonId": "geo9-b21",
+      "path": "/lessons/20/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo9-b21-sgk-2"
+      ]
+    },
+    {
+      "index": 16,
+      "grade": 9,
+      "lessonId": "geo9-chude-87",
+      "path": "/lessons/22/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo9-chude-87-sgk-1"
+      ]
+    },
+    {
+      "index": 17,
+      "grade": 10,
+      "lessonId": "geo10-b02",
+      "path": "/lessons/1/takeaways",
+      "theorySectionIds": [
+        "geo10-b02-sgk-1",
+        "geo10-b02-sgk-2",
+        "geo10-b02-sgk-3",
+        "geo10-b02-sgk-4",
+        "geo10-b02-sgk-5"
+      ]
+    },
+    {
+      "index": 18,
+      "grade": 10,
+      "lessonId": "geo10-b02",
+      "path": "/lessons/1/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b02-sgk-1"
+      ]
+    },
+    {
+      "index": 19,
+      "grade": 10,
+      "lessonId": "geo10-b03",
+      "path": "/lessons/2/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b03-sgk-1"
+      ]
+    },
+    {
+      "index": 20,
+      "grade": 10,
+      "lessonId": "geo10-b03",
+      "path": "/lessons/2/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo10-b03-sgk-2"
+      ]
+    },
+    {
+      "index": 21,
+      "grade": 10,
+      "lessonId": "geo10-b04",
+      "path": "/lessons/3/takeaways",
+      "theorySectionIds": [
+        "geo10-b04-sgk-1",
+        "geo10-b04-sgk-2",
+        "geo10-b04-sgk-3"
+      ]
+    },
+    {
+      "index": 22,
+      "grade": 10,
+      "lessonId": "geo10-b04",
+      "path": "/lessons/3/inquiryPath/sections/2/example",
+      "theorySectionIds": [
+        "geo10-b04-sgk-3"
+      ]
+    },
+    {
+      "index": 23,
+      "grade": 10,
+      "lessonId": "geo10-b07",
+      "path": "/lessons/6/takeaways",
+      "theorySectionIds": [
+        "geo10-b07-sgk-1",
+        "geo10-b07-sgk-2"
+      ]
+    },
+    {
+      "index": 24,
+      "grade": 10,
+      "lessonId": "geo10-b07",
+      "path": "/lessons/6/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b07-sgk-1"
+      ]
+    },
+    {
+      "index": 25,
+      "grade": 10,
+      "lessonId": "geo10-b08",
+      "path": "/lessons/7/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b08-sgk-1"
+      ]
+    },
+    {
+      "index": 26,
+      "grade": 10,
+      "lessonId": "geo10-b09",
+      "path": "/lessons/8/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b09-sgk-1"
+      ]
+    },
+    {
+      "index": 27,
+      "grade": 10,
+      "lessonId": "geo10-b10",
+      "path": "/lessons/9/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b10-sgk-1"
+      ]
+    },
+    {
+      "index": 28,
+      "grade": 10,
+      "lessonId": "geo10-b13",
+      "path": "/lessons/12/inquiryPath/sections/1/example",
+      "theorySectionIds": [
+        "geo10-b13-sgk-2"
+      ]
+    },
+    {
+      "index": 29,
+      "grade": 10,
+      "lessonId": "geo10-b14",
+      "path": "/lessons/13/takeaways",
+      "theorySectionIds": [
+        "geo10-b14-sgk-1",
+        "geo10-b14-sgk-2"
+      ]
+    },
+    {
+      "index": 30,
+      "grade": 10,
+      "lessonId": "geo10-b15",
+      "path": "/lessons/14/inquiryPath/sections/2/example",
+      "theorySectionIds": [
+        "geo10-b15-sgk-3"
+      ]
+    },
+    {
+      "index": 31,
+      "grade": 10,
+      "lessonId": "geo10-b16",
+      "path": "/lessons/15/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b16-sgk-1"
+      ]
+    },
+    {
+      "index": 32,
+      "grade": 10,
+      "lessonId": "geo10-b19",
+      "path": "/lessons/18/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b19-sgk-1"
+      ]
+    },
+    {
+      "index": 33,
+      "grade": 10,
+      "lessonId": "geo10-b21",
+      "path": "/lessons/20/takeaways",
+      "theorySectionIds": [
+        "geo10-b21-sgk-1",
+        "geo10-b21-sgk-2",
+        "geo10-b21-sgk-3"
+      ]
+    },
+    {
+      "index": 34,
+      "grade": 10,
+      "lessonId": "geo10-b21",
+      "path": "/lessons/20/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b21-sgk-1"
+      ]
+    },
+    {
+      "index": 35,
+      "grade": 10,
+      "lessonId": "geo10-b22",
+      "path": "/lessons/21/takeaways",
+      "theorySectionIds": [
+        "geo10-b22-sgk-1",
+        "geo10-b22-sgk-2"
+      ]
+    },
+    {
+      "index": 36,
+      "grade": 10,
+      "lessonId": "geo10-b22",
+      "path": "/lessons/21/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b22-sgk-1"
+      ]
+    },
+    {
+      "index": 37,
+      "grade": 10,
+      "lessonId": "geo10-b23",
+      "path": "/lessons/22/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b23-sgk-1"
+      ]
+    },
+    {
+      "index": 38,
+      "grade": 10,
+      "lessonId": "geo10-b25",
+      "path": "/lessons/24/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b25-sgk-1"
+      ]
+    },
+    {
+      "index": 39,
+      "grade": 10,
+      "lessonId": "geo10-b26",
+      "path": "/lessons/25/takeaways",
+      "theorySectionIds": [
+        "geo10-b26-sgk-1",
+        "geo10-b26-sgk-2"
+      ]
+    },
+    {
+      "index": 40,
+      "grade": 10,
+      "lessonId": "geo10-b28",
+      "path": "/lessons/27/takeaways",
+      "theorySectionIds": [
+        "geo10-b28-sgk-1",
+        "geo10-b28-sgk-2"
+      ]
+    },
+    {
+      "index": 41,
+      "grade": 10,
+      "lessonId": "geo10-b28",
+      "path": "/lessons/27/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b28-sgk-1"
+      ]
+    },
+    {
+      "index": 42,
+      "grade": 10,
+      "lessonId": "geo10-b29",
+      "path": "/lessons/28/takeaways",
+      "theorySectionIds": [
+        "geo10-b29-sgk-1",
+        "geo10-b29-sgk-2",
+        "geo10-b29-sgk-3",
+        "geo10-b29-sgk-4",
+        "geo10-b29-sgk-5"
+      ]
+    },
+    {
+      "index": 43,
+      "grade": 10,
+      "lessonId": "geo10-b30",
+      "path": "/lessons/29/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b30-sgk-1"
+      ]
+    },
+    {
+      "index": 44,
+      "grade": 10,
+      "lessonId": "geo10-b33",
+      "path": "/lessons/32/takeaways",
+      "theorySectionIds": [
+        "geo10-b33-sgk-1",
+        "geo10-b33-sgk-2",
+        "geo10-b33-sgk-3",
+        "geo10-b33-sgk-4"
+      ]
+    },
+    {
+      "index": 45,
+      "grade": 10,
+      "lessonId": "geo10-b35",
+      "path": "/lessons/34/takeaways",
+      "theorySectionIds": [
+        "geo10-b35-sgk-1",
+        "geo10-b35-sgk-2",
+        "geo10-b35-sgk-3"
+      ]
+    },
+    {
+      "index": 46,
+      "grade": 10,
+      "lessonId": "geo10-b36",
+      "path": "/lessons/35/takeaways",
+      "theorySectionIds": [
+        "geo10-b36-sgk-1",
+        "geo10-b36-sgk-2",
+        "geo10-b36-sgk-3"
+      ]
+    },
+    {
+      "index": 47,
+      "grade": 10,
+      "lessonId": "geo10-b36",
+      "path": "/lessons/35/inquiryPath/sections/0/example",
+      "theorySectionIds": [
+        "geo10-b36-sgk-1"
+      ]
+    },
+    {
+      "index": 48,
+      "grade": 10,
+      "lessonId": "geo10-b37",
+      "path": "/lessons/36/takeaways",
+      "theorySectionIds": [
+        "geo10-b37-sgk-1",
+        "geo10-b37-sgk-2"
+      ]
+    }
+  ],
+  "method": "Read all 49 before/after changes and their full theoryBasis including branches; checked final examples after root corrections. No fresh verification of external primary-source contents claimed.",
+  "findings": [
+    {
+      "id": "peer9-10-01",
+      "lessonId": "geo10-b07",
+      "path": "/lessons/6/inquiryPath/sections/0/example",
+      "origin": "Root identified; peer independently confirmed against theory and scenario.",
+      "category": "logic / insufficient criterion",
+      "problem": "Dấu hiệu liên tục cho thấy nếp uốn dùng tính liên tục làm đủ điều kiện phân loại; lớp đá thẳng cũng có thể liên tục. Tình huống đã cho cả cong và liên tục, nhưng bước suy luận bỏ điều kiện cong.",
+      "basis": "geo10-b07-sgk-1/b) Tác động: Uốn nếp làm các lớp đá bị cong nhưng vẫn giữ tính liên tục.",
+      "requiredCorrection": "Lớp đá cong còn liên tục thể hiện nếp uốn",
+      "status": "resolved_by_root",
+      "finalVerifiedExample": "Ví dụ giả định: ở một mặt cắt, lớp đá cong nhưng còn liên tục; ở mặt cắt khác, lớp đá bị cắt và hai khối lệch nhau. Lớp đá cong còn liên tục thể hiện nếp uốn, còn mặt cắt có dịch chuyển qua chỗ đứt cho thấy đứt gãy; đây là cách đọc hai mặt cắt đã cho."
+    },
+    {
+      "id": "peer9-10-02",
+      "lessonId": "geo10-b30",
+      "path": "/lessons/29/inquiryPath/sections/0/example",
+      "origin": "Peer identified.",
+      "category": "logic / conclusion exceeds data",
+      "problem": "Từ thiếu đường kết nối và xử lí nước thải chung, câu Khoảng cách gần chưa tạo được liên kết vận tải, cung ứng hay quản lí chất thải suy ra các liên kết chưa tồn tại. Dữ kiện chưa chứng minh không có quan hệ cung ứng hoặc quản lí chất thải riêng; chỉ đủ nêu gần nhau chưa bảo đảm phối hợp tốt.",
+      "basis": "geo10-b30-sgk-1 yêu cầu xét quan hệ nhà máy, lao động, vận tải, cung ứng và xử lí chất thải để đánh giá tổ chức lãnh thổ.",
+      "requiredCorrection": "Khoảng cách gần chưa đủ bảo đảm các khâu vận tải, cung ứng và xử lí chất thải phối hợp tốt; cần xem các quan hệ này trước khi đánh giá hiệu quả tổ chức lãnh thổ.",
+      "status": "resolved_by_root",
+      "finalVerifiedExample": "Ví dụ giả định: ba nhà máy đặt cạnh nhau nhưng thiếu đường kết nối và xử lí nước thải chung. Khoảng cách gần chưa đủ bảo đảm các khâu vận tải, cung ứng và xử lí chất thải phối hợp tốt; cần xem các quan hệ này trước khi đánh giá hiệu quả tổ chức lãnh thổ."
+    }
+  ],
+  "openFindings": [],
+  "additionalFactualLogicScopeProblemsFound": false,
+  "finalVerification": [
+    {
+      "grade": 9,
+      "finalSha256": "3940d1af0152ea7e886eaa1a794883a2db269f368ce6627a0063631d0f4d58a8",
+      "frozenProjectionEqualAfterExcludingRootDateRefresh": true,
+      "allTakeawayCounts3to6": true
+    },
+    {
+      "grade": 10,
+      "finalSha256": "ce7340433b240569f6c7fb2f0eeaa26b60ed211410feae7e9161b673292d173a",
+      "frozenProjectionEqualAfterExcludingRootDateRefresh": true,
+      "allTakeawayCounts3to6": true
+    }
+  ],
+  "scopeNote": "Source/body/summary/groups/questions/answers/headings/IDs remain equal to v100 in frozen projections. Only takeaways/examples and root-managed inquiryPath.updatedAt refreshes differ. Peer did not edit app files, grades, source metadata, or release files."
+}
