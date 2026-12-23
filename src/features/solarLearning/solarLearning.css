@@ -21,6 +21,7 @@
  .ge-solar-presets { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
  .ge-solar-presets button { padding:8px; border:1px solid var(--color-control-border); font-size:14px; }
  .ge-solar-canvas { width:100%; height:clamp(300px,45vh,440px); }
+ .ge-solar-canvas { background:radial-gradient(ellipse at 48% 42%,#263d56 0%,#101f32 50%,#070e1a 100%); border:1px solid #3e5269; border-radius:12px; overflow:hidden; }
  .ge-solar-canvas canvas { display:block; width:100%; height:100%; }
  .ge-solar-diagram { width:100%; height:auto; min-height:260px; }
  .ge-solar-page .ge-solar-note { font-size:14px; line-height:1.7; color:var(--color-muted); }

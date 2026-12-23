@@ -1,6 +1,7 @@
 import React,{useEffect,useRef} from 'react';
 import * as THREE from 'three';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
+import {cinematicRenderer,EARTH_ATLAS_URL,applyEarthAtlas,prepareEarthAtlas} from '../modelMotion/cinematicMaterials';
 import {createSolarObjects} from './solarSceneObjects';
 import type {SolarConfig} from './solarGeometry';
 
@@ -12,6 +13,7 @@ export function SolarScene({config,onError,onInteract,onToggle,onReady}:{config:
  useEffect(()=>{
   const target=host.current!;
   let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,resize:ResizeObserver|undefined,closed=false,focusEarth=false,ready=false,lastWidth=0,lastHeight=0;
+  let atlas:THREE.Texture|undefined;
   const objects=createSolarObjects(),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,80);
   camera.position.set(1.4,6.4,10.5);scene.add(objects.group);
   const render=()=>{if(!closed)renderer?.render(scene,camera);};
@@ -40,7 +42,8 @@ export function SolarScene({config,onError,onInteract,onToggle,onReady}:{config:
    controls?.update();render();
   };
   try{
-   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});cinematicRenderer(renderer);
+   if(typeof Image!=='undefined')atlas=new THREE.TextureLoader().load(EARTH_ATLAS_URL,texture=>{if(closed)return;applyEarthAtlas(objects.group,prepareEarthAtlas(texture));render();},undefined,()=>{});
    renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label','Mô hình Trái Đất và Mặt Trời. Phím mũi tên đổi góc nhìn, cộng trừ thu phóng, Home đặt lại. Có sơ đồ 2D thay thế.');
    target.append(renderer.domElement);controls=new OrbitControls(camera,renderer.domElement);
    controls.enablePan=false;controls.enableDamping=false;controls.minDistance=4;controls.maxDistance=24;
@@ -61,7 +64,7 @@ export function SolarScene({config,onError,onInteract,onToggle,onReady}:{config:
   }catch{error.current();}
   function lost(event:Event){event.preventDefault();error.current();}
   function interact(){motion.current.onInteract?.();}
-  return()=>{closed=true;update.current=()=>{};viewpoint.current=()=>{};resize?.disconnect();window.removeEventListener('resize',fit);controls?.removeEventListener('change',render);controls?.removeEventListener('start',interact);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();renderer?.dispose();renderer?.domElement.remove();};
+  return()=>{closed=true;update.current=()=>{};viewpoint.current=()=>{};resize?.disconnect();window.removeEventListener('resize',fit);controls?.removeEventListener('change',render);controls?.removeEventListener('start',interact);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();atlas?.dispose();renderer?.dispose();renderer?.domElement.remove();};
  },[]);
  useEffect(()=>update.current(config),[config]);
  return <><div ref={host} className="ge-solar-canvas"/><div className="ge-solar-actions" role="group" aria-label="Góc nhìn không gian"><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('whole')}>Toàn quỹ đạo</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('earth')}>Xem Trái Đất</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('in')}>Phóng to</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('out')}>Thu nhỏ</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('left')}>Xoay trái</button><button type="button" className="ge-button ge-button-quiet" onClick={()=>viewpoint.current('right')}>Xoay phải</button></div></>;

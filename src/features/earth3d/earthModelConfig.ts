@@ -23,12 +23,12 @@ export const EARTH_MODEL_CONFIG = {
   // Lighting - gentle ambient + key directional light to preserve authentic textures
   lighting: {
     ambientColor: 0xffffff,
-    ambientIntensity: 0.85,
+    ambientIntensity: 0.52,
     directionalColor: 0xffffff,
-    directionalIntensity: 1.25,
+    directionalIntensity: 2.1,
     directionalPosition: { x: 8, y: 10, z: 12 },
     fillLightColor: 0x90b8f0,
-    fillLightIntensity: 0.35,
+    fillLightIntensity: 0.72,
     fillLightPosition: { x: -8, y: -4, z: -8 }
   },
 

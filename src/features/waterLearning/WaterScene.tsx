@@ -1,5 +1,6 @@
 import React,{useEffect,useMemo,useRef} from 'react';
 import * as THREE from 'three';
+import {naturalMaterial} from '../modelMotion/cinematicMaterials';
 import {TerrainScene,type SceneFrame} from '../terrainLearning/TerrainScene';
 import {createTerrainObjects} from '../terrainLearning/terrainSceneObjects';
 import {terrainBounds,terrainHeight,terrainProfile,type TerrainData,type ContourSegment,type TerrainRoute} from '../terrainLearning/terrainGeometry';
@@ -18,11 +19,21 @@ export function createWaterObjects(data:TerrainData,basin:BasinId,raining:boolea
  }
  objects.group.add(new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(arrows,3)),new THREE.LineBasicMaterial({color:0x083f73})));
  const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({length:13},(_,i)=>point(300,i*50,8))),new THREE.LineDashedMaterial({color:0x191d19,dashSize:.12,gapSize:.08}));line.computeLineDistances();objects.group.add(line);
+ // A narrow illustrative ribbon follows the same piecewise-planar surface and channel centreline.
+ for(const x of [150,450]){
+  const positions:number[]=[];
+  for(let y=0;y<600;y+=15){
+   const a=point(x-5,y,3),b=point(x+5,y,3),c=point(x-5,y+15,3),d=point(x+5,y+15,3);
+   positions.push(...a.toArray(),...b.toArray(),...c.toArray(),...b.toArray(),...d.toArray(),...c.toArray());
+  }
+  const geometry=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.computeVertexNormals();
+  const ribbon=new THREE.Mesh(geometry,naturalMaterial(0x2279ad,'water',{side:THREE.DoubleSide}));ribbon.name='illustrative-channel';objects.group.add(ribbon);
+ }
  for(const x of [150,450])objects.group.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({length:13},(_,i)=>point(x,i*50,6))),new THREE.LineBasicMaterial({color:0x083f73})));
  const rainPositions=new THREE.Float32BufferAttribute(new Float32Array(cells.length*6),3),flowPositions=new THREE.Float32BufferAttribute(new Float32Array(cells.length*3),3);
  rainPositions.setUsage(THREE.DynamicDrawUsage);flowPositions.setUsage(THREE.DynamicDrawUsage);
- const rain=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',rainPositions),new THREE.LineBasicMaterial({color:0x2476a3,transparent:true,opacity:.75}));rain.name='symbolic-rain';
- const flow=new THREE.Points(new THREE.BufferGeometry().setAttribute('position',flowPositions),new THREE.PointsMaterial({color:0x0a5688,size:.1,sizeAttenuation:true}));flow.name='symbolic-downhill-flow';objects.group.add(rain,flow);
+ const rain=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',rainPositions),new THREE.LineBasicMaterial({color:0x64b9e9,transparent:true,opacity:.88}));rain.name='symbolic-rain';
+ const flow=new THREE.Points(new THREE.BufferGeometry().setAttribute('position',flowPositions),new THREE.PointsMaterial({color:0x187aab,size:.12,sizeAttenuation:true}));flow.name='symbolic-downhill-flow';objects.group.add(rain,flow);
  // These tiny moving buffers cannot reuse the bounding sphere from their first frame.
  rain.frustumCulled=false;flow.frustumCulled=false;
  // Cache the exact planar breaks once; each frame only interpolates the same surface.

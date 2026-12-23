@@ -8,6 +8,7 @@ import {globeArc,globePoint} from '../../utils/earthSystems';
 import {createGlobeGeometry,createSectionCap,makeLandTexture} from './geometry';
 import {buildTectonicScene} from './tectonicScenes';
 import {buildWeatherScene} from './weatherScenes';
+import {naturalMaterial,atmosphereRim,cloudPuffs} from '../modelMotion/cinematicMaterials';
 
 export type {EarthSceneState} from '../../types/earthSystems';
 export interface SceneLabel {
@@ -41,17 +42,22 @@ function buildStructure(state:EarthSceneState,data:EarthGeoData,software:boolean
     if(index<state.peel)return;
     const group=mark(new THREE.Group(),layer.id),outer=radii[index],inner=radii[index+1];
     const curvedMaterial=material(layer.color);if(index===0&&texture){curvedMaterial.map=texture;curvedMaterial.color.set('#ffffff');}
-    group.add(new THREE.Mesh(createGlobeGeometry(outer,state.cutaway?50:-180,state.cutaway?310:180,software?36:96,software?18:48),curvedMaterial));
-    if(state.cutaway){const capMaterial=material(layer.color);capMaterial.side=THREE.DoubleSide;group.add(new THREE.Mesh(createSectionCap(inner,outer,50,software?32:64),capMaterial),new THREE.Mesh(createSectionCap(inner,outer,310,software?32:64),capMaterial));}
+    const shell=new THREE.Mesh(createGlobeGeometry(outer,state.cutaway?50:-180,state.cutaway?310:180,software?36:96,software?18:48),
+      index===0||software?curvedMaterial:naturalMaterial(layer.color,index===1?'rock':'metal'));
+    if(shell.material!==curvedMaterial)curvedMaterial.dispose();
+    if(index===0&&!software){shell.userData.earthAtlasSurface=true;}
+    group.add(shell);
+    if(state.cutaway){const capMaterial=software?material(layer.color):naturalMaterial(layer.color,index<2?'rock':'metal');capMaterial.side=THREE.DoubleSide;group.add(new THREE.Mesh(createSectionCap(inner,outer,50,software?32:64),capMaterial),new THREE.Mesh(createSectionCap(inner,outer,310,software?32:64),capMaterial));}
     root.add(group);
     if(state.cutaway||index===state.peel){const latitude=[39,12,-25,-8][index],radius=state.cutaway?(index===0?1.96:(outer+inner)/2):outer+.03,point=new THREE.Vector3(...globePoint(state.cutaway?50:0,latitude,radius));labels.push({id:layer.id,name:layer.name,number:index+1,point,normal:state.cutaway?new THREE.Vector3(-Math.cos(50*Math.PI/180),0,Math.sin(50*Math.PI/180)):point.clone().normalize()});}
   });
   if(state.peel>0)texture?.dispose();
   if(software&&state.peel===0)root.add(coastlines(data,state.cutaway));
+  if(!software&&!state.cutaway&&state.peel===0)root.add(atmosphereRim(2));
   emphasize(root,state.selected);return {root,labels,wideLines:[]};
 }
 
-function cloud(x:number,y:number,z:number,software:boolean){const root=new THREE.Group();for(const [dx,dy,dz,r] of [[-.32,0,0,.23],[0,.09,0,.32],[.28,0,.05,.22],[.04,-.06,.18,.24]]){const mesh=new THREE.Mesh(new THREE.SphereGeometry(r,software?8:16,software?6:12),material('#dfedf4'));mesh.scale.y=.65;mesh.position.set(x+dx,y+dy,z+dz);root.add(mesh);}return root;}
+function cloud(x:number,y:number,z:number,software:boolean){const root=cloudPuffs(software,.58);root.position.set(x,y,z);return root;}
 function arrow(root:THREE.Group,from:THREE.Vector3,to:THREE.Vector3,color:string){const direction=to.clone().sub(from),length=direction.length();root.add(new THREE.ArrowHelper(direction.normalize(),from,length,color,.17,.09));}
 function buildSpheres(state:EarthSceneState,software:boolean):BuiltScene{
   const root=new THREE.Group(),labels:SceneLabel[]=[];
@@ -71,6 +77,19 @@ function buildSpheres(state:EarthSceneState,software:boolean):BuiltScene{
     const tree=new THREE.Group();tree.add(box(.055,.35,.055,'#785a3c',0,.23));const canopy=new THREE.Mesh(new THREE.ConeGeometry(.21,.55,10),material('#68a87c'));canopy.position.y=.65;tree.add(canopy);tree.scale.setScalar(scale);tree.position.set(x,.07,z);life.add(tree);
   }
   for(const [x,y,z] of [[.7,-.08,.65],[1.15,-.1,-.4]]){const fish=new THREE.Mesh(new THREE.SphereGeometry(.09,12,8),material('#a8cf7e'));fish.scale.set(1.8,.7,.65);fish.position.set(x,y,z);life.add(fish);const tail=new THREE.Mesh(new THREE.ConeGeometry(.08,.13,3),material('#a8cf7e'));tail.rotation.z=-Math.PI/2;tail.position.set(x-.19,y,z);life.add(tail);}
+  if(!software){
+    for(const [part,style] of [[rock,'rock'],[soil,'soil'],[water,'water']] as const){
+      part.traverse(o=>{const mesh=o as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>;if(!mesh.isMesh) return;
+        const old=mesh.material;mesh.material=naturalMaterial(old.color,style,{transparent:old.transparent,opacity:old.opacity});old.dispose();});
+    }
+    // Layered crowns, not new biological distributions; each stays in its original tree group.
+    for(const tree of life.children.filter(o=>o instanceof THREE.Group)){
+      const trunk=tree.children[0] as THREE.Mesh;const old=trunk.material as THREE.Material;trunk.material=naturalMaterial('#785a3c','rock');old.dispose();
+      const crown=tree.children[1] as THREE.Mesh;const oldG=crown.geometry,oldM=crown.material as THREE.Material;
+      crown.geometry=new THREE.IcosahedronGeometry(.24,2);crown.material=naturalMaterial('#4d8657','cloud');crown.scale.set(1,1.35,1);oldG.dispose();oldM.dispose();
+      for(const [x,y,z,r] of [[-.14,.51,.06,.13],[.13,.56,-.05,.15],[0,.8,.02,.15]]){const leaf=new THREE.Mesh(new THREE.IcosahedronGeometry(r,1),naturalMaterial('#6b9c58','cloud'));leaf.position.set(x,y,z);tree.add(leaf);}
+    }
+  }
   const points:Record<SphereId,[number,number,number]>={lithosphere:[-.5,-.48,1.06],soil:[-.45,-.05,1.06],hydrosphere:[1.1,.08,.7],atmosphere:[-.8,1.7,-.25],biosphere:[-1.25,.92,.45]};
   NATURAL_SPHERES.forEach((part,i)=>{if(state.spheres.includes(part.id))labels.push({id:part.id,name:part.name,number:i+1,point:new THREE.Vector3(...points[part.id])});});
   const connections:Record<string,[[number,number,number],[number,number,number]]>={rain:[[-.5,1.2,.2],[-.5,.14,.2]],infiltration:[[-.3,.45,.8],[-.3,-.12,.8]],roots:[[-1.25,-.06,.45],[-1.25,.48,.45]],evaporation:[[1,.15,.25],[1,1.1,.25]]};
@@ -89,7 +108,7 @@ function coastlines(data:EarthGeoData,cutaway=false){
 }
 function buildPlates(state:EarthSceneState,data:EarthGeoData,software:boolean):BuiltScene{
   if(state.plateView==='contact')return buildTectonicScene(state,software);
-  const root=new THREE.Group(),wideLines:LineMaterial[]=[],labels:SceneLabel[]=[],texture=software?null:makeLandTexture(data.land),surface=material(software?'#173c56':'#ffffff');surface.map=texture;const globe=new THREE.Mesh(createGlobeGeometry(2,-180,180,software?48:96,software?24:48),surface);globe.userData.occluder=true;root.add(globe);if(software)root.add(coastlines(data));
+  const root=new THREE.Group(),wideLines:LineMaterial[]=[],labels:SceneLabel[]=[],texture=software?null:makeLandTexture(data.land),surface=material(software?'#173c56':'#ffffff');surface.map=texture;const globe=new THREE.Mesh(createGlobeGeometry(2,-180,180,software?48:96,software?24:48),surface);globe.userData.occluder=true;root.add(globe);if(software)root.add(coastlines(data));else {globe.userData.earthAtlasSurface=true;globe.userData.atlasTint=0xa8afbc;root.add(atmosphereRim(2,0x65baff,.38));}
   const selected=PLATE_LABELS.find(plate=>plate.id===state.selected),grouped=new Map<string,number[]>();
   for(const boundary of data.boundaries){
     if(state.boundary!=='all'&&boundary.kind!==state.boundary)continue;

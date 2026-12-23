@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Hình nền sống động theo từng bài học',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Nâng cấp hình ảnh toàn bộ 9 mô hình 3D',
+    changes:[
+      'Nâng cấp bề mặt, vật liệu, ánh sáng và chiều sâu của Trái Đất, Mặt Trời, các lớp và các quyển Trái Đất, mảng kiến tạo, khí áp và gió mùa.',
+      'Khối địa hình kín, chất liệu đất đá, rãnh thoát nước, mây và hạt mưa trực quan hơn ở mô hình địa hình, lưu vực và gió vượt núi.',
+      'Giữ nguyên số liệu, công thức, các nút tương tác, sơ đồ thay thế 2D và liên kết bài học. Hiệu ứng chất liệu và ánh sáng chỉ để minh họa.',
+    ],
+  },
+  {
+    version:106,date:'2026-12-23',title:'Hình nền sống động theo từng bài học',
     changes:[
       'Thêm hình nền theo chủ đề cho 196 thẻ bài học từ lớp 6 đến lớp 12, sử dụng các hình minh họa sẵn có trong từng bài.',
       'Hình nền làm mờ, tự thích ứng với giao diện sáng và tối; giữ bố cục, nội dung và nút mở mô hình 3D.',

@@ -5,6 +5,7 @@ import { itczLatitude, pressureBelts, pressureSpiral, thermalColumns, weatherPro
 import { globeArc, globePoint } from '../../utils/earthSystems';
 import { createGlobeGeometry, makeLandTexture } from './geometry';
 import type { BuiltScene, SceneLabel } from './sceneBuilders';
+import {naturalMaterial,atmosphereRim} from '../modelMotion/cinematicMaterials';
 
 const material = (value: string) => new THREE.MeshStandardMaterial({ color: value, roughness: .8, flatShading: true });
 const vector = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
@@ -15,11 +16,11 @@ function selectable<T extends THREE.Object3D>(object: T, id: string) {
 }
 
 function marker(radius: number, value: string, software: boolean) {
-  return new THREE.Mesh(new THREE.SphereGeometry(radius, software ? 6 : 12, software ? 4 : 8), material(value));
+  return new THREE.Mesh(new THREE.SphereGeometry(radius, software ? 6 : 20, software ? 4 : 12), material(value));
 }
 
 function tile(width: number, height: number, depth: number, value: string, x = 0, y = 0, z = 0) {
-  const mesh = new THREE.Mesh(new THREE.BoxGeometry(width, height, depth), material(value));
+  const mesh = new THREE.Mesh(new THREE.BoxGeometry(width, height, depth), naturalMaterial(value,'soil'));
   mesh.position.set(x, y, z);
   return mesh;
 }
@@ -50,7 +51,7 @@ function highlight(root: THREE.Object3D, id: string) {
 type Motion = { mesh: THREE.Mesh; curve: THREE.Curve<THREE.Vector3>; offset: number };
 
 function windPath(root: THREE.Group, curve: THREE.Curve<THREE.Vector3>, value: string, id: string, motions: Motion[], software: boolean, opacity = 1) {
-  const mat = material(value);
+  const mat = material(value);mat.emissive.set(value);mat.emissiveIntensity=.32;
   mat.transparent = opacity < 1;
   mat.opacity = opacity;
   const tube = new THREE.TubeGeometry(curve, software ? 22 : 48, .018, software ? 4 : 6, false);
@@ -178,6 +179,7 @@ function addGlobe(root: THREE.Group, data: EarthGeoData, software: boolean) {
   const ball = new THREE.Mesh(createGlobeGeometry(2, -180, 180, software ? 40 : 96, software ? 20 : 48), surface);
   ball.userData.occluder = true;
   root.add(ball);
+  if(!software){ball.userData.earthAtlasSurface=true;ball.userData.atlasTint=0xa6b3c2;root.add(atmosphereRim(2,0x66baff,.32));}
   const positions: number[] = [];
   for (const ring of data.land) {
     for (let i = 1; i < ring.length; i++) {

@@ -1,5 +1,6 @@
 import React,{useEffect,useRef} from 'react';
 import * as THREE from 'three';
+import {addStudioLights,cinematicRenderer} from '../modelMotion/cinematicMaterials';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createTerrainObjects} from './terrainSceneObjects';
 import {terrainBounds,type TerrainData,type ContourSegment,type TerrainRoute} from './terrainGeometry';
@@ -21,7 +22,7 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
   // OrbitControls emits change synchronously when update moves the camera.
   const update=()=>{if(closed||failed||!measurable)return;try{if(!controls?.update())render();}catch{fail();}};
   const pause=()=>motion.current.onPause?.();
-  const light=new THREE.DirectionalLight(0xfff4df,2.5);light.position.set(-3,9,5);scene.add(objects.group,light,new THREE.HemisphereLight(0xd4e8fa,0x6c705c,1.4));
+  scene.add(objects.group);addStudioLights(scene);
   const frameDistance=()=>{const height=bounds.max/100*objects.group.scale.y;return Math.hypot(bounds.width/200,height/2,bounds.depth/200)/Math.tan(21*Math.PI/180)/Math.min(camera.aspect,1)*1.1;};
   const reset=(top=false)=>{if(!controls)return;const height=bounds.max/100*objects.group.scale.y;controls.target.set(0,height/2,0);const distance=frameDistance();camera.position.copy(controls.target).add((top?new THREE.Vector3(0,1,.0001):new THREE.Vector3(.9,.9,1.2)).normalize().multiplyScalar(distance));update();};
   const zoom=(factor:number)=>{
@@ -52,7 +53,7 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
   };
   const lost=(event:Event)=>{event.preventDefault();fail();};
   try{
-   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label',canvasLabel);target.append(renderer.domElement);
+   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});cinematicRenderer(renderer,1.1);renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label',canvasLabel);target.append(renderer.domElement);
    controls=new OrbitControls(camera,renderer.domElement);controls.enablePan=false;controls.enableDamping=false;controls.minDistance=2;controls.maxDistance=150;controls.minPolarAngle=.02;controls.maxPolarAngle=Math.PI/2-.03;controls.addEventListener('change',render);
    renderer.domElement.addEventListener('keydown',key);renderer.domElement.addEventListener('webglcontextlost',lost);
    if(typeof Image!=='undefined'){

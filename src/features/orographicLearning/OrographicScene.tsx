@@ -1,5 +1,6 @@
 import React,{useEffect,useMemo,useRef} from 'react';
 import * as THREE from 'three';
+import {cloudPuffs,naturalMaterial} from '../modelMotion/cinematicMaterials';
 import {TerrainScene,type SceneFrame} from '../terrainLearning/TerrainScene';
 import {createTerrainObjects} from '../terrainLearning/terrainSceneObjects';
 import type {TerrainData,ContourSegment,TerrainRoute} from '../terrainLearning/terrainGeometry';
@@ -9,10 +10,8 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
  const objects=createTerrainObjects(data,contours,routes),point=(x:number,h:number)=>new THREE.Vector3((x-2000)/100,h/100,0);
  const positions=new THREE.Float32BufferAttribute(new Float32Array(27),3),heads=new THREE.Float32BufferAttribute(new Float32Array(8*12),3),lineMat=new THREE.LineBasicMaterial({color:0x245d87});
  objects.group.add(new THREE.Line(new THREE.BufferGeometry().setAttribute('position',positions),lineMat),new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',heads),lineMat));
- const air=new THREE.Mesh(new THREE.SphereGeometry(.65,16,12),new THREE.MeshStandardMaterial({color:0x39799f,roughness:.35}));air.name='air-parcel';objects.group.add(air);
- const cloud=new THREE.Group();cloud.name='condensation-symbol';
- const cloudGeometry=new THREE.SphereGeometry(.85,12,8),cloudMaterial=new THREE.MeshStandardMaterial({color:0xf1ecdd,roughness:1});
- for(const [dx,dy,scale]of [[-1,0,.8],[-.25,.25,1],[.65,.08,.85],[1.2,-.1,.55]]){const lobe=new THREE.Mesh(cloudGeometry,cloudMaterial);lobe.position.set(dx,dy,0);lobe.scale.set(scale,scale*.8,scale);cloud.add(lobe);}objects.group.add(cloud);
+ const air=new THREE.Mesh(new THREE.SphereGeometry(.65,32,24),naturalMaterial(0x39799f,'water',{emissive:0x123654,emissiveIntensity:.28}));air.name='air-parcel';objects.group.add(air);
+ const cloud=cloudPuffs(false,1.45);cloud.name='condensation-symbol';objects.group.add(cloud);
  const drops=new THREE.Float32BufferAttribute(new Float32Array(18),3);drops.setUsage(THREE.DynamicDrawUsage);
  const rain=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',drops),lineMat);rain.name='precipitation-symbol';
  // The six vertices follow the parcel; a sphere cached at an earlier phase would cull valid rain.

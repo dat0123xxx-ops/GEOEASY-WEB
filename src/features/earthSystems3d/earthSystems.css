@@ -28,7 +28,7 @@
   .ge-earth-notice { border-left:3px solid var(--ge-teal); background:var(--ge-tint); padding:11px 14px; font-size:11px; line-height:1.9; border-radius:0 10px 10px 0; margin-bottom:21px; }
   .ge-earth-workspace { display:grid; grid-template-columns:minmax(0,1.9fr) minmax(255px,1fr); gap:23px; align-items:start; }
   .ge-earth-view-column { min-width:0; }
-  .ge-earth-view-frame { position:relative; border-radius:19px; overflow:hidden; border:1px solid #355567; background:radial-gradient(ellipse at 45% 40%,#204c61 0%,#0b2539 68%,#091c2a 100%); }
+  .ge-earth-view-frame { position:relative; border-radius:19px; overflow:hidden; border:1px solid #355567; background:radial-gradient(ellipse at 44% 30%,#34586d 0%,#1a3549 44%,#0b1d2e 76%,#07121f 100%); }
   .ge-earth-model-tag { position:absolute; z-index:2; top:18px; left:19px; color:#b6d3da; font-size:9px; letter-spacing:.12em; pointer-events:none; }
   .ge-earth-scene { position:relative; height:520px; width:100%; isolation:isolate; }
   .is-compact .ge-earth-scene { height:410px; }

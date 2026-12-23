@@ -1,0 +1,55 @@
+{
+  "id": "cinematic-3d-2026-12-23",
+  "baselineSourceCommit": "fd6d6d6fa62e8e7cb9c1f8c85210bf96d13738bb",
+  "scope": "Visual rendering only; source geometry, educational values, navigation and original media unchanged.",
+  "files": {
+    "src/features/earth3d/EarthRuntime.ts": {
+      "before": "ac8bacd6a8167829c3a69da7be2336f0b49270d8279cb6a22ae21cd2b97d26a9",
+      "after": "0f9bcc67a1be6bc4a1717c7dc5b471223bb272afc4a640a3f6fd1e42876ef19d"
+    },
+    "src/features/earth3d/EarthViewer.tsx": {
+      "before": "5c6f9bd0fe8a37409566beaf1f8dfd8f8f43b1496918076bc96544c1adac7269",
+      "after": "2cd532539c3348131ff0adf5a3a0bbef94e0e9c4d37238d0a857de289f221afe"
+    },
+    "src/features/earth3d/earthModelConfig.ts": {
+      "before": "99064592de30b6ec62e97f0e91c2b02263b31f1459f6a8b81c76a27f0b9d7859",
+      "after": "344caaaeff2d28b2c885d1668a37be75273ce3614eb792feca71bfb135c99321"
+    },
+    "src/features/orographicLearning/OrographicScene.tsx": {
+      "before": "4ddef0870da83978ee68bf56bba457f8dedd2c4a6724aa15f0b7e0d552f91ecf",
+      "after": "8bebab70b0e5a02e07f9bb85e07d36c6684f85078240687ac522a0dd7faa04d4"
+    },
+    "src/features/solarLearning/SolarLearningPage.tsx": {
+      "before": "f92c786111e4d5827bdc49604abba4348f241540edfedab16347d54290d25033",
+      "after": "49591c6eb0aa7d515a027d0158cc62bc9c98325e6300295a18a0e5b78fa17b5b"
+    },
+    "src/features/solarLearning/SolarScene.tsx": {
+      "before": "8ab2f1cc398df3d56556fbeeda3205ccdb1cac0c8df5eb4bcb198673f45eb1f9",
+      "after": "b07dd6ff178754c0a6950c776811349f05c935e222ee964f5163ea8c40319e6b"
+    },
+    "src/features/solarLearning/solarLearning.css": {
+      "before": "0e2555f8c98fc979d28ae8b887c94515105892621f7f4b25cc36d5e732c1147e",
+      "after": "a3fc0b4cf32012cdb4bd0c83c44f8ceae53b5c1d1a9c7710b16b224162f4aeb7"
+    },
+    "src/features/solarLearning/solarSceneObjects.ts": {
+      "before": "80c8cba41fae8ac688ecd55d036b4ceb38b6858c31158d5be1f74807c1c7b12e",
+      "after": "e5a95db134b3a8dea36c3262309bb771f20838c6377ca7beefc7a3e95f2642ec"
+    },
+    "src/features/terrainLearning/TerrainScene.tsx": {
+      "before": "782a7943ff2861c7c39ccb4b6da7a1b340fb682b7a3e0c47141ed57064efe796",
+      "after": "6b4e3753ae1bdba3ecc5b037ad2fedb42c2f2f6190916f1016840c0a3bead98b"
+    },
+    "src/features/terrainLearning/terrainLearning.css": {
+      "before": "0fb6279577687ed684c331fd3977676527326be09464dfdd401b66143382769c",
+      "after": "801f7a7d5cd27a13f471a807664b74905c8be7ffac8fcddce4f5e446c116c65a"
+    },
+    "src/features/terrainLearning/terrainSceneObjects.ts": {
+      "before": "66881bbef1c81a54bb36d3ac01f36bffe9d54a51db8ab7d13d8bf0417b0c0025",
+      "after": "7f1a8ae6aa5d7e834df79769c15edddd255013f1836601431ed0dbaa03252de6"
+    },
+    "src/features/waterLearning/WaterScene.tsx": {
+      "before": "373c658d5cbd31f8bd52a42127fcfbab66254fafdbfa653a1cfd2d44374aad88",
+      "after": "03635cc43722ff3287fab2e5e4462940bfe76953676bf87e5fa574c1905adf3e"
+    }
+  }
+}

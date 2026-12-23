@@ -228,3 +228,7 @@
 }
 :root[data-ge-motion='reduced'] .ge-mono-display > span > span { animation: none; }
 :root[data-ge-motion='reduced'] .ge-mono-toolkit a > span, :root[data-ge-motion='reduced'] .ge-mono-poster-frame { transform: none; }
+
+/* Optical stage for the existing globe; controls retain their light/dark theme. */
+.ge-cinematic-globe { background:radial-gradient(ellipse at 46% 36%,#f5fafc 0%,#dbeaf1 50%,#b9cbd7 100%); }
+.dark .ge-cinematic-globe { background:radial-gradient(ellipse at 46% 36%,#28425d 0%,#101f32 55%,#07101d 100%); }

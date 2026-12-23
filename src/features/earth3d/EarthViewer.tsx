@@ -75,7 +75,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
     <>{!loading&&!errorMessage&&<ModelPlaybackBar playing={isAutoRotating} running={runtimeActive&&isAutoRotating&&!showCalibration&&!reducedMotion} onToggle={handleToggleAutoRotate} reducedMotion={reducedMotion} label="Địa cầu · Xoay chậm để quan sát"/>}<div
       ref={containerRef}
       aria-busy={loading}
-      className={`relative w-full rounded-[28px] overflow-hidden bg-gradient-to-b from-[#F2F7F9] to-[#E5EFF4] dark:from-[#081524] dark:to-[#0D2236] border border-[#DDE6EA] dark:border-[#315066] shadow-[0_12px_40px_rgba(59,83,116,0.08)] select-none ${className}`}
+      className={`relative w-full rounded-[28px] overflow-hidden ge-cinematic-globe border border-[#DDE6EA] dark:border-[#315066] shadow-[0_12px_40px_rgba(59,83,116,0.08)] select-none ${className}`}
       style={{ minHeight: '440px', height: 'clamp(480px, 65vh, 640px)' }}
     >
       {/* 3D Canvas Host Container */}

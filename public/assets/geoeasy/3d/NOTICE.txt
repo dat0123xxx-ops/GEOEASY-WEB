@@ -1,0 +1,9 @@
+Earth surface texture (earth-surface.webp)
+Derived from the diffuse image embedded in GEOEASY's existing Earth GLB model.
+Original model: Earth — Akshat (shooter24994)
+https://sketchfab.com/3d-models/earth-41fc80d85dfd480281f21b74b2de2faa
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes: extracted diffuse image, vertically flipped to north-up equirectangular convention, resized to 2048 × 1024 and compressed as WebP. No coastline repositioning or added geographic data.
+Used as an illustrative surface (clouds are baked in, not live weather; not a calibrated map).
+Procedural material grain, stage lighting, atmospheric rim and teaching geometry are original GEOEASY visualization effects; no new measured geological or meteorological data.

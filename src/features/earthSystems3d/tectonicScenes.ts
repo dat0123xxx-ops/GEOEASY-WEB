@@ -3,8 +3,9 @@ import {EarthSceneState} from '../../types/earthSystems';
 import {getTectonicScenario} from '../../content/tectonicProcesses';
 import {collisionSection,tectonicFrame} from '../../utils/tectonicProcesses';
 import type {BuiltScene,SceneLabel} from './sceneBuilders';
+import {withSurfaceDetail} from '../modelMotion/cinematicMaterials';
 
-const mat=(color:string)=>new THREE.MeshStandardMaterial({color,roughness:.85,flatShading:true});
+const mat=(color:string)=>withSurfaceDetail(new THREE.MeshStandardMaterial({color,roughness:color==='#e99558'?.62:.92,metalness:0,flatShading:true}),color==='#e99558'?'metal':'rock');
 function block(w:number,h:number,d:number,color:string,x=0,y=0,z=0){const mesh=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat(color));mesh.position.set(x,y,z);return mesh;}
 function feature<T extends THREE.Object3D>(object:T,id:string,name=id):T{object.userData.selection=id;object.name=name;return object;}
 function arrow(root:THREE.Group,from:[number,number,number],to:[number,number,number],color:string){const start=new THREE.Vector3(...from),delta=new THREE.Vector3(...to).sub(start);root.add(new THREE.ArrowHelper(delta.clone().normalize(),start,delta.length(),color,.15,.08));}
@@ -83,7 +84,7 @@ function subduction(state:EarthSceneState,software:boolean):BuiltScene{
   if(f.volcano>0){
     const magma=new THREE.Mesh(new THREE.SphereGeometry(.16,software?10:18,8),mat('#e99558'));magma.scale.set(.7,1.05,1);magma.position.set(.75,-.34,1.035);magma.name='local-melt-above-slab';root.add(magma);
     const conduit=block(.055,.68, .055,'#e99558',.75,-.03,1.04);root.add(conduit);
-    for(const z of [-.68,0,.68]){const h=.08+f.volcano*.66,volcano=feature(new THREE.Group(),'volcanic-arc','volcanic-mountain');const cone=new THREE.Mesh(new THREE.CylinderGeometry(.045,.31,h,software?10:22),mat('#a9a282'));cone.position.set(.75,.305+h/2,z);volcano.add(cone);const crater=new THREE.Mesh(new THREE.TorusGeometry(.045,.012,5,16),mat('#e99558'));crater.rotation.x=Math.PI/2;crater.position.set(.75,.31+h,z);volcano.add(crater);root.add(volcano);}
+    for(const z of [-.68,0,.68]){const h=.08+f.volcano*.66,volcano=feature(new THREE.Group(),'volcanic-arc','volcanic-mountain');const geometry=new THREE.CylinderGeometry(.045,.31,h,software?10:48,software?1:4);if(!software){const p=geometry.getAttribute('position');for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),r=Math.hypot(x,z),theta=Math.atan2(z,x);if(r<.001&&y>0)p.setY(i,h*.42);else if(r>.06){const scale=1+.08*Math.sin(theta*5)+.035*Math.cos(theta*9);p.setX(i,x*scale);p.setZ(i,z*scale);}}geometry.computeVertexNormals();}const cone=new THREE.Mesh(geometry,mat('#8f8977'));cone.position.set(.75,.305+h/2,z);volcano.add(cone);const crater=new THREE.Mesh(new THREE.TorusGeometry(.045,.012,5,16),mat('#e99558'));crater.rotation.x=Math.PI/2;crater.position.set(.75,.31+h,z);volcano.add(crater);root.add(volcano);}
   }
   const trench=feature(block(.095,.06,2.07,'#35596a',-.04,.08),'trench','ocean-trench');root.add(trench);
   arrow(root,[-1.9,.65,0],[-.8,.65,0],'#b7e1dc');arrow(root,[1.95,1.18,0],[1.25,1.18,0],'#dce9b6');

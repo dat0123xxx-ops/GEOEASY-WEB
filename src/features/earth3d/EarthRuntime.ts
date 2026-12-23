@@ -7,6 +7,7 @@ import { EarthMarkers, type MarkerMeshUserData } from './EarthMarkers';
 import { earthWorldToLocal,latLonToLocalPosition,localPositionToLatLon,type CalibrationConfig,type LandmarkPoint } from './geoCoordinates';
 import { createGlobeFrameScheduler,globeFitDistance,globeKeyboardRotation,globeNavigationQuaternion,globePixelRatio,globeZoomDistance } from './earthViewerMath';
 import {createSceneTapGesture} from '../../utils/earthSceneInteractions';
+import {atmosphereRim,cinematicRenderer} from '../modelMotion/cinematicMaterials';
 
 export interface EarthRuntimeOptions {
   calibration:CalibrationConfig;showGrid:boolean;showMarkers:boolean;showPolarAxis:boolean;
@@ -23,6 +24,7 @@ export class EarthRuntime {
   private controls:OrbitControls;
   private root:THREE.Group|null=null;
   private surface:THREE.Mesh|null=null;
+  private rim:ReturnType<typeof atmosphereRim>|null=null;
   private grid:EarthGrid|null=null;
   private markers:EarthMarkers|null=null;
   private fit=1;
@@ -43,8 +45,7 @@ export class EarthRuntime {
     this.camera=new THREE.PerspectiveCamera(config.camera.fov,1,config.camera.near,config.camera.far);
     this.camera.position.set(config.camera.initialPosition.x,config.camera.initialPosition.y,config.camera.initialPosition.z);
     this.renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'default'});
-    this.renderer.outputColorSpace=THREE.SRGBColorSpace;
-    this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=1.05;
+    cinematicRenderer(this.renderer,1.08);
     host.appendChild(this.renderer.domElement);
     this.renderer.domElement.tabIndex=0;
     this.renderer.domElement.setAttribute('role','img');
@@ -83,6 +84,7 @@ export class EarthRuntime {
     this.root=data.rootGroup;
     this.root.traverse(object=>{if(!this.surface&&(object as THREE.Mesh).isMesh)this.surface=object as THREE.Mesh;});
     this.scene.add(this.root);
+    this.rim=atmosphereRim(EARTH_MODEL_CONFIG.canonicalRadius,0x70baff,.48);this.scene.add(this.rim);
     this.grid=new EarthGrid(this.options.calibration,{showPolarAxis:this.options.showPolarAxis});this.root.add(this.grid.group);
     this.markers=new EarthMarkers(this.options.calibration);this.root.add(this.markers.group);
     this.grid.setVisible(this.options.showGrid);this.markers.setVisible(this.options.showMarkers);
@@ -207,7 +209,7 @@ export class EarthRuntime {
     this.controls.removeEventListener('change',this.invalidate);this.controls.removeEventListener('start',this.onControlStart);this.controls.removeEventListener('end',this.onControlEnd);this.controls.dispose();
     this.renderer.domElement.removeEventListener('keydown',this.onKeyDown);
     this.renderer.domElement.removeEventListener('pointerdown',this.onPointerDown);this.renderer.domElement.removeEventListener('pointermove',this.onPointerMove);this.renderer.domElement.removeEventListener('pointerup',this.onPointerUp);this.renderer.domElement.removeEventListener('pointercancel',this.onPointerCancel);this.renderer.domElement.removeEventListener('lostpointercapture',this.onPointerCancel);this.renderer.domElement.removeEventListener('webglcontextlost',this.onContextLost);
-    this.grid?.dispose();this.markers?.dispose();this.scene.clear();
+    this.grid?.dispose();this.markers?.dispose();this.rim?.geometry.dispose();this.rim?.material.dispose();this.rim=null;this.scene.clear();
     this.renderer.dispose();this.renderer.forceContextLoss();this.renderer.domElement.remove();
     this.root=null;this.surface=null;this.navigation=null;
   }
