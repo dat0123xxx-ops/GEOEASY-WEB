@@ -34,21 +34,49 @@
     "status": "succeeded",
     "siteVersion": 105,
     "sourceCommit": "974098a049e046a48d168b7d28bc1a53dc557581",
-    "deploymentId": "appgdep_6b2bc2149fd08191a3d41200a6159a54",
-    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_254cc24037ac8191b60fa8854c65aa04",
-    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
+    "deploymentId": "[private hosting metadata omitted]",
+    "versionId": "[private hosting metadata omitted]",
+    "url": "[private hosting metadata omitted]"
   },
   "github": {
     "repository": "dat0123xxx-ops/GEOEASY-WEB",
     "branch": "main",
     "previousHead": "0affa5f6630e487ef9264d4320cdfbd9d206b0d8",
     "explicitUserAuthorization": "đồng bộ với bản website đã công khai trên github",
-    "status": "authorized_pending_sync"
+    "status": "synchronized",
+    "applicationCommit": "ea89fc02adc51dcf9d718120c499f2b4cca647a8",
+    "sourceTreeParity": "exact",
+    "ci": {
+      "runId": 51336738974,
+      "jobId": 158597455849,
+      "conclusion": "success",
+      "checks": [
+        "frozen install",
+        "TypeScript",
+        "621 tests",
+        "build",
+        "releasecheck",
+        "artifact upload"
+      ]
+    }
   },
   "cloudflareLive": {
-    "status": "unconfirmed",
     "url": "https://geoeasy-v01.dat0123xxx.workers.dev/",
-    "observation": "HTTP 403 while retrieving /release.json before GitHub sync; no claim of live source"
+    "browser": "Chrome cloud",
+    "status": "unconfirmed",
+    "observations": [
+      {
+        "route": "/cap-nhat",
+        "httpStatus": 404,
+        "visibleText": "There is nothing here yet"
+      },
+      {
+        "route": "/",
+        "httpStatus": 404,
+        "visibleText": "There is nothing here yet"
+      }
+    ],
+    "cloudflareDeploymentCheck": "No Cloudflare deployment check observed on the synchronized commit; only quality check. No Cloudflare hosting configuration changed."
   },
   "teacherAndDeviceAcceptance": false,
   "releaseCheck": {
@@ -65,6 +93,12 @@
   "publicSourcePrivacy": {
     "automaticReview": "blocked initial fixture upload because it copied private Library identifiers",
     "resolution": "source appendix fixtures now restore an unchanged prefix from the hash-validated current bank; no private Library identifiers duplicated in new fixtures; new evidence omits private archive object IDs",
-    "contentAndCanonicalGuardsUnchanged": true
+    "contentAndCanonicalGuardsUnchanged": true,
+    "status": "resolved_with_safer_fixture_representation"
+  },
+  "postPrivacyTests": {
+    "passed": 621,
+    "failed": 0,
+    "skipped": 0
   }
 }

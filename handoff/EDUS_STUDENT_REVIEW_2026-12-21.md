@@ -55,4 +55,4 @@ GitHub công khai `dat0123xxx-ops/GEOEASY-WEB` chưa được đồng bộ: lầ
 
 ## Biên nhận phát hành
 
-Đã phát hành Sites v103, source `29d19a563a89a73f7108344ee738027b97564391`, deployment `appgdep_6b291723ddcc8191a5fa13ce9fb43a66`, native `succeeded`. Build sạch, releasecheck 206 tệp đạt; 208 tệp trong gói được kiểm hash. Biên nhận ở `evidence/edus-student-review-2026-12-21/deployment.json` và `verification.json`. Quyền riêng chỉ chủ sở hữu giữ nguyên.
+Đã phát hành Sites v103, source `29d19a563a89a73f7108344ee738027b97564391`, deployment `[private hosting metadata omitted]`, native `succeeded`. Build sạch, releasecheck 206 tệp đạt; 208 tệp trong gói được kiểm hash. Biên nhận ở `evidence/edus-student-review-2026-12-21/deployment.json` và `verification.json`. Quyền riêng chỉ chủ sở hữu giữ nguyên.

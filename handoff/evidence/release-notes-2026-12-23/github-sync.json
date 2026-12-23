@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Saigon",
+  "repository": "dat0123xxx-ops/GEOEASY-WEB",
+  "branch": "main",
+  "previousHead": "0affa5f6630e487ef9264d4320cdfbd9d206b0d8",
+  "applicationCommit": "ea89fc02adc51dcf9d718120c499f2b4cca647a8",
+  "applicationTree": "72f2a02b885ec9bda6ddedccd12ac52f35c31742",
+  "checkedLocalCommit": "5c8374c8fdfc889d0cb39eeea9e9ba4c60ae8ee9",
+  "sourceTreeParity": "exact",
+  "method": "GitHub connector Git tree/commit/ref; existing public history retained",
+  "privateSiteVersion": 105,
+  "privateSiteApplicationCommit": "974098a049e046a48d168b7d28bc1a53dc557581",
+  "runtimeFilesMatchPrivateSite": true,
+  "ci": {
+    "runId": 51336738974,
+    "jobId": 158597455849,
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 158597455849,
+        "name": "quality",
+        "status": "completed",
+        "conclusion": "success",
+        "run_id": 51336738974,
+        "logs_url": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run pnpm install --frozen-lockfile",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run pnpm run typecheck",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run pnpm test",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run pnpm run build",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run pnpm run release:check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 18
+          },
+          {
+            "name": "Post Run pnpm/action-setup@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21
+          }
+        ]
+      }
+    ]
+  },
+  "publicHosting": {
+    "url": "https://geoeasy-v01.dat0123xxx.workers.dev/",
+    "browser": "Chrome cloud",
+    "status": "unconfirmed",
+    "observations": [
+      {
+        "route": "/cap-nhat",
+        "httpStatus": 404,
+        "visibleText": "There is nothing here yet"
+      },
+      {
+        "route": "/",
+        "httpStatus": 404,
+        "visibleText": "There is nothing here yet"
+      }
+    ],
+    "cloudflareDeploymentCheck": "No Cloudflare deployment check observed on the synchronized commit; only quality check. No Cloudflare hosting configuration changed."
+  },
+  "privacy": {
+    "fixtureSourcePrefixes": "Restored from hash-validated current banks instead of duplicating private Library identifiers",
+    "newPrivateArchiveObjectIds": "omitted",
+    "retested": 621
+  },
+  "finalReceiptChange": "Documentation only; application CI above remains the verification for unchanged application source."
+}

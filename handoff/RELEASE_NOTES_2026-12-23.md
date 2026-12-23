@@ -28,3 +28,11 @@ Giữ repository, quyền công khai GitHub, Worker `geoeasy-v01`, Site ID và q
 Sites v105 đã xuất bản thành công, source `974098a049e046a48d168b7d28bc1a53dc557581`. Build sạch 208 tệp; cả 210 tệp trong gói khớp byte/hash. Biên nhận native tại `evidence/release-notes-2026-12-23/deployment.json`.
 
 Xét duyệt tự động chặn fixture mới có bản sao mã Library riêng tư. Hai fixture đợt 19/21 tháng12 được biểu diễn phần nguồn cũ bằng độ dài prefix từ dữ liệu đã xác thực; hash toàn bộ trước/sau và từng thay đổi vẫn kiểm nguyên vẹn, không bỏ guard hoặc sửa kiến thức/đáp án. Không sao chép các mã đó vào fixture mới, lược mã đối tượng lưu trữ riêng khỏi biên nhận công khai. Thay đổi này chỉ thuộc kiểm thử/hồ sơ; tài nguyên runtime v105 giữ nguyên.
+
+## Kết quả đồng bộ GitHub
+
+Đã cập nhật `GEOEASY-WEB/main` qua GitHub connector tới `ea89fc02adc51dcf9d718120c499f2b4cca647a8`, giữ lịch sử nhánh công khai. Cây tệp `72f2a02b885ec9bda6ddedccd12ac52f35c31742` khớp hoàn toàn nguồn đã kiểm `5c8374c8fdfc889d0cb39eeea9e9ba4c60ae8ee9`. SHA commit Sites và GitHub khác do lịch sử riêng; runtime v105 giống nhau.
+
+GitHub Actions run51336738974/job158597455849 đạt: frozen install, TypeScript, 621 tests, build, releasecheck và upload artifact. Phần biên nhận theo sau chỉ cập nhật tài liệu, không đổi ứng dụng. Xem `evidence/release-notes-2026-12-23/github-sync.json`.
+
+Website Cloudflare cũ trả404 ở cả `/` và `/cap-nhat` trên Chrome cloud, với thông báo “There is nothing here yet”. Không có bằng chứng deploy Cloudflare từ commit vừa đồng bộ; không ghi đã cập nhật website đó. Sites v105 riêng vẫn được native xác nhận thành công; trình duyệt cần đăng nhập chủ sở hữu. Không đổi cấu hình hosting/quyền truy cập.

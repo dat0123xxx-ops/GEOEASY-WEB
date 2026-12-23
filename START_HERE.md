@@ -2,6 +2,8 @@
 
 ## 23/12 — ghi chú phiên bản và đồng bộ GitHub
 
+Sites v105 đã phát hành. GitHub main đã nhận đầy đủ mã; CI51336738974 đạt621tests/typecheck/build/releasecheck. Website Cloudflare cũ hiện404, chưa xác nhận đã triển khai; xem `handoff/evidence/release-notes-2026-12-23/github-sync.json`.
+
 Thêm trang `/cap-nhat` cùng liên kết ghi chú ở chân trang; giữ bố cục các trang học. Người dùng đã giao đồng bộ nguồn hiện có lên `GEOEASY-WEB/main`, bao gồm các cập nhật v101–v105. Xem `handoff/RELEASE_NOTES_2026-12-23.md`, evidence và `handoff/LATEST_RELEASE.json` để phân biệt kết quả xuất bản Sites, push/CI GitHub và trạng thái website Cloudflare thực tế.
 
 ## 23/12 — câu hỏi và phản hồi học tập
@@ -277,6 +279,6 @@ Mã nguồn và các kết nối cần được cung cấp cho môi trường Cl
 
 ## Website hiện có
 
-Website đang dùng Site phiên bản 10, với quyền truy cập dành riêng cho chủ sở hữu. Khi mở đường dẫn, chọn Continue with ChatGPT và dùng tài khoản của bạn. [Mở GEOEASY](https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site/)
+Website đang dùng Site phiên bản 10, với quyền truy cập dành riêng cho chủ sở hữu. Khi mở đường dẫn, chọn Continue with ChatGPT và dùng tài khoản của bạn. [Mở GEOEASY]([private hosting metadata omitted])
 
 Tiến độ học, lịch sử ôn tập và thiết lập giao diện được lưu theo trình duyệt và địa chỉ website. Bản chạy tại localhost có vùng lưu riêng.

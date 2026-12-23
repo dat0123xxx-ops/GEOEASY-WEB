@@ -2,6 +2,8 @@
 
 ## Ghi chú phiên bản và đồng bộ GitHub — 23/12/2026
 
+- Đã xuất bản Sites v105/source974098a và đồng bộ mã lên GitHub main/ea89fc0; cây nguồn trùng5c8374c. CI51336738974 đạt621tests/typecheck/build/releasecheck. Biên nhận theo sau chỉ tài liệu. Cloudflare cũ trả404 cảtrangchủ và/cap-nhat; chưa xác nhận hosting. Hai fixture source-appendix mới lược bản sao metadata riêng bằng prefix đã kiểm hash, giữ toàn bộ guard và runtime.
+
 - Theo yêu cầu mới, thêm `/cap-nhat` và liên kết ở chân trang, giữ bố cục trang học hiện có. Xem `handoff/RELEASE_NOTES_2026-12-23.md` và evidence; ghi biên nhận thật sau xuất bản.
 - Người dùng đã yêu cầu rõ “đồng bộ với bản website đã công khai trên github”. Được đồng bộ các cập nhật nguồn hiện có tới `dat0123xxx-ops/GEOEASY-WEB/main`; không tiếp tục áp dụng trạng thái chờ xác nhận của v101–v104. Giữ quyền GitHub, Site ID/audience và Worker. Không coi push/CI là bằng chứng Cloudflare đã live; kiểm manifest/bản dựng thực tế riêng.
 

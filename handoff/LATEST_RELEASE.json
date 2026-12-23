@@ -3,11 +3,11 @@
   "timezone": "Asia/Saigon",
   "update": "Ghi chú phiên bản và đồng bộ nguồn GitHub được người dùng yêu cầu",
   "siteVersion": 105,
-  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_254cc24037ac8191b60fa8854c65aa04",
-  "deploymentId": "appgdep_6b2bc2149fd08191a3d41200a6159a54",
+  "projectId": "[private hosting metadata omitted]",
+  "versionId": "[private hosting metadata omitted]",
+  "deploymentId": "[private hosting metadata omitted]",
   "status": "succeeded",
-  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "url": "[private hosting metadata omitted]",
   "sourceCommit": "974098a049e046a48d168b7d28bc1a53dc557581",
   "archiveSha256": "bd21a1c69553201d156df142f6751fddf2c5ec98d9a521d142cfcaf09f6d5575",
   "siteArchiveContentHash": "sha256:b8bf80923b177e5546f36a3d03d80b1d64e2e5b3b37df2745db7597684a4f9e8",
@@ -138,8 +138,20 @@
       "heading focus",
       "light and dark theme"
     ],
-    "github": "authorized_sync_in_progress",
-    "cloudflareLive": "HTTP 403 from existing URL; live build not verified",
+    "github": {
+      "date": "2026-12-23",
+      "status": "synchronized",
+      "repository": "dat0123xxx-ops/GEOEASY-WEB",
+      "branch": "main",
+      "applicationCommit": "ea89fc02adc51dcf9d718120c499f2b4cca647a8",
+      "applicationTree": "72f2a02b885ec9bda6ddedccd12ac52f35c31742",
+      "checkedLocalCommit": "5c8374c8fdfc889d0cb39eeea9e9ba4c60ae8ee9",
+      "ciRunId": 51336738974,
+      "ciConclusion": "success",
+      "evidence": "handoff/evidence/release-notes-2026-12-23/github-sync.json",
+      "receiptFollowup": "documentation only"
+    },
+    "cloudflareLive": "Chrome cloud: 404 at / and /cap-nhat; hosting deployment not confirmed",
     "teacherAndDeviceAcceptance": false
   },
   "contentTotals": {
@@ -3287,7 +3299,7 @@
     "status": "published_private_site",
     "handoff": "handoff/VOICE_REMOVAL_2026-12-19.md",
     "evidence": "handoff/evidence/voice-removal-2026-12-19/verification.json",
-    "githubSync": "awaiting_explicit_user_approval"
+    "githubSync": "included_in_authorized_sync_2026-12-23"
   },
   "previousVoiceRemovalVerification": {
     "typecheck": "passed",
@@ -3464,8 +3476,8 @@
   "previousQuestionFeedbackRelease": {
     "date": "2026-12-23",
     "siteVersion": 104,
-    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_9ab3bc929aa88191b16f8263cb2d3eaf",
-    "deploymentId": "appgdep_6b2ab915d8a481919b0f8dd241663a67",
+    "versionId": "[private hosting metadata omitted]",
+    "deploymentId": "[private hosting metadata omitted]",
     "sourceCommit": "b2bfb50bbec7b333495e9bd51a8c7e22d3611186",
     "archiveSha256": "7634c1a8fcf4743a37814da4640ce69699347892a884c4410c05c084dce758ad",
     "siteArchiveContentHash": "sha256:0605ddd2b64c9ce97a6c63475a9b87cfa5da98b3a9dfc6b4b6c6539ee8847f82",
@@ -3499,5 +3511,18 @@
     "route": "/cap-nhat",
     "handoff": "handoff/RELEASE_NOTES_2026-12-23.md",
     "evidence": "handoff/evidence/release-notes-2026-12-23/verification.json"
+  },
+  "githubSync": {
+    "date": "2026-12-23",
+    "status": "synchronized",
+    "repository": "dat0123xxx-ops/GEOEASY-WEB",
+    "branch": "main",
+    "applicationCommit": "ea89fc02adc51dcf9d718120c499f2b4cca647a8",
+    "applicationTree": "72f2a02b885ec9bda6ddedccd12ac52f35c31742",
+    "checkedLocalCommit": "5c8374c8fdfc889d0cb39eeea9e9ba4c60ae8ee9",
+    "ciRunId": 51336738974,
+    "ciConclusion": "success",
+    "evidence": "handoff/evidence/release-notes-2026-12-23/github-sync.json",
+    "receiptFollowup": "documentation only"
   }
 }
