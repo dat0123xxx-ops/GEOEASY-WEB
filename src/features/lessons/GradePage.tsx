@@ -26,6 +26,7 @@ import { ContentType } from '../../types';
 import { isLessonAuthored, getGradeContentStats, getLessonOutlineStatus } from '../../content/contentIndex';
 import { hasVisualLesson } from '../../content/visualLearningIndex';
 import { getLessonThreeDLinks } from '../../content/lessonThreeDLinks';
+import { getLessonCardBackground, LESSON_CARD_CREDITS_URL } from '../../content/lessonCardBackgrounds';
 import { getTextbookCurriculumPath } from '../../utils/textbookCurriculumPath';
 
 function getContentTypeBadge(type: ContentType, lessonNum: number | null, title?: string) {
@@ -334,14 +335,27 @@ export const GradePage: React.FC = () => {
                       ? { label: 'Bài bổ trợ', bg: 'ge-grade-badge' }
                       : getContentTypeBadge(lesson.contentType, lesson.lessonNumber, lesson.title);
                     const models = getLessonThreeDLinks(lesson.id);
+                    const background = getLessonCardBackground(lesson.id);
 
                     return (
                       <div
                         key={lesson.id}
                         className="ge-grade-lesson-card group" data-has-model={models.length>0 || undefined}
                       >
+                        {background && (
+                          <div className="ge-grade-card-art" data-kind={background.kind} aria-hidden="true">
+                            <img
+                              src={background.src}
+                              alt=""
+                              loading="lazy"
+                              decoding="async"
+                              draggable={false}
+                              onError={(event) => { event.currentTarget.hidden = true; }}
+                            />
+                          </div>
+                        )}
                         <div className="space-y-3">
-                          
+
                           {/* Top Badges */}
                           <div className="flex items-center justify-between gap-2 flex-wrap">
                             <span className={`px-2.5 py-0.5 rounded-[var(--ge-radius-control)] text-xs font-bold ${badge.bg}`}>
@@ -369,7 +383,7 @@ export const GradePage: React.FC = () => {
 
                           {/* Lesson Source Footnote */}
                           {hasVisualLesson(lesson.id)&&<span className="inline-flex rounded-[var(--ge-radius-control)] bg-[var(--color-mist)] px-2 py-1 text-[10px] font-semibold text-[var(--color-heading)] dark:bg-[var(--color-primary-subtle)] dark:text-[var(--color-heading)]">Minh họa tương tác</span>}
-                          <div className="text-[11px] text-[var(--color-muted)]/80 dark:text-[var(--color-muted)]/70">
+                          <div className="text-[11px] text-[var(--color-muted)]">
                             {lesson.sourceUrl ? 'Sách giáo khoa · Kết nối tri thức với cuộc sống' : 'Bài đọc GEOEASY · xem nguồn trong bài'}
                           </div>
 
@@ -412,6 +426,10 @@ export const GradePage: React.FC = () => {
           })}
 
         </div>
+
+        <a className="ge-grade-art-credits text-xs text-[var(--color-muted)] underline underline-offset-4" href={LESSON_CARD_CREDITS_URL} target="_blank" rel="noopener noreferrer">
+          Nguồn hình nền bài học
+        </a>
 
         {/* Switch to sibling grades */}
         <div className="mt-14 pt-8 border-t border-[var(--color-border)]">

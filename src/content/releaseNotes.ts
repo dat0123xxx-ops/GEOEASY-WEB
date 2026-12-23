@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Theo dõi những thay đổi của GEOEASY',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Hình nền sống động theo từng bài học',
+    changes:[
+      'Thêm hình nền theo chủ đề cho 196 thẻ bài học từ lớp 6 đến lớp 12, sử dụng các hình minh họa sẵn có trong từng bài.',
+      'Hình nền làm mờ, tự thích ứng với giao diện sáng và tối; giữ bố cục, nội dung và nút mở mô hình 3D.',
+      'Hình chỉ tải khi cần; có hiệu ứng phóng nhẹ khi rê chuột và hỗ trợ chế độ giảm chuyển động.',
+    ],
+  },
+  {
+    version:105,date:'2026-12-23',title:'Theo dõi những thay đổi của GEOEASY',
     changes:[
       'Thêm trang ghi chú phiên bản với ngày cập nhật và các thay đổi gần đây.',
       'Mở ghi chú từ liên kết ở chân trang trên toàn bộ website.',
