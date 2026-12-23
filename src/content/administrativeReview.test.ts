@@ -1,3 +1,4 @@
+import {beforeQuestionFeedback} from '../utils/fixtures/questionFeedbackRevision20261223';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {GRADE_LEARNING_CONTENT} from './learningContent';
@@ -34,7 +35,8 @@ test('the reviewed revision preserves every textbook heading, stable question ID
     entries:lesson.inquiryPath!.sections.map(section=>({sectionId:section.sectionId,id:section.question.id,answer:section.question.answer})),
     reviews:lesson.inquiryPath!.reviewQuestions.map(question=>({id:question.id,answer:question.answer,sectionIds:question.sectionIds})),
   }));
-  for(const bank of Object.values(GRADE_LEARNING_CONTENT)){
+  for(const current of Object.values(GRADE_LEARNING_CONTENT)){
+    const bank=beforeQuestionFeedback(current);
     const before=beforeAdministrativeReview(beforeProseReview(beforeTheoryReview(beforeContentRefinementV101(bank))));assert.deepEqual(outline(bank),outline(before));
     assert.deepEqual(bank.mcq.map(q=>[q.id,q.lessonIds,q.answer]),before.mcq.map(q=>[q.id,q.lessonIds,q.answer]));
     assert.deepEqual(bank.caseStudies.map(q=>[q.id,q.lessonIds,q.statements.map(s=>[s.id,s.answer])]),before.caseStudies.map(q=>[q.id,q.lessonIds,q.statements.map(s=>[s.id,s.answer])]));

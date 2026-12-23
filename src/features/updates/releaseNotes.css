@@ -1,0 +1,13 @@
+@layer components {
+  .ge-release-page { padding-block: clamp(2rem, 5vw, 4rem); }
+  .ge-release-heading { max-width: 48rem; margin-bottom: 2rem; }
+  .ge-release-heading h1 { margin-block: .75rem; color: var(--color-heading); font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; font-weight: 700; }
+  .ge-release-heading > p:not(.ge-eyebrow) { margin-bottom: 1.25rem; color: var(--color-muted); font-size: 1rem; line-height: 1.8; }
+  .ge-release-history { display: grid; gap: 1.25rem; max-width: 52rem; padding: 0; list-style: none; }
+  .ge-release-history > li { min-width: 0; scroll-margin-top: 7rem; }
+  .ge-release-entry { padding: clamp(1.125rem, 3vw, 1.75rem); border: 1px solid var(--color-border); background: var(--color-surface); overflow-wrap: anywhere; }
+  .ge-release-meta { display: flex; flex-wrap: wrap; gap: .5rem 1rem; justify-content: space-between; align-items: center; margin-bottom: .75rem; color: var(--color-muted); font-size: .875rem; line-height: 1.6; }
+  .ge-release-meta > span { color: var(--color-heading); font-weight: 600; }
+  .ge-release-entry h2 { margin-bottom: .75rem; color: var(--color-heading); font-size: 1.25rem; line-height: 1.5; font-weight: 600; }
+  .ge-release-entry ul { display: grid; gap: .5rem; padding-inline-start: 1.25rem; list-style: disc; color: var(--color-text); font-size: 1rem; line-height: 1.8; }
+}

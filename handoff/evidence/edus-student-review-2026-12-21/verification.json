@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-21",
+  "baseCommit": "0506642bd2368ba6bf8d2f288693b3b94c464b6a",
+  "lessonsReviewed": 196,
+  "updatedLessons": 191,
+  "matchedEdusLessons": 190,
+  "comparisonOnlyEdusReferences": 1,
+  "rewrittenNodes": 146,
+  "memoryCues": 168,
+  "mainHeadings": 543,
+  "subheadings": 645,
+  "deepHierarchyNodes": 34,
+  "refreshedHierarchySignatures": [
+    {
+      "index": 28,
+      "lessonId": "geo12-b28",
+      "before": "a47b77d7",
+      "after": "41ac81f9"
+    }
+  ],
+  "renderedLessons": 196,
+  "renderedNodes": 1188,
+  "renderedParagraphs": 4516,
+  "tests": {
+    "total": 611,
+    "passed": 611,
+    "failed": 0,
+    "skipped": 0
+  },
+  "typecheck": "passed",
+  "protectedSourceFiles": 406,
+  "assessmentData": "unchanged",
+  "reviewStatus": "in_review",
+  "browserPreview": {
+    "browser": "Chrome Cloud",
+    "lessons": [
+      "geo10-b01",
+      "geo12-b28",
+      "geo8-b09"
+    ],
+    "checks": [
+      "wrong answer stays locked and shows a hint",
+      "correct answers unlock main sections",
+      "student wording and memory cues visible",
+      "Edus source matches lesson",
+      "grade12 deep SGK h4 branches preserved",
+      "dated 2024 examples preserved",
+      "grade8 Edus and FAO references visible",
+      "one reviewed answer marked correct"
+    ],
+    "deviceAcceptance": false
+  },
+  "publication": {
+    "siteVersion": 103,
+    "sourceCommit": "29d19a563a89a73f7108344ee738027b97564391",
+    "deploymentId": "appgdep_6b291723ddcc8191a5fa13ce9fb43a66",
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_105829fa104c8191b4d43ffd53a0fe15",
+    "status": "succeeded",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+    "audience": "owner_only_unchanged",
+    "updatedAt": "2026-12-21T12:10:25.109918+00:00"
+  },
+  "githubSync": "awaiting_explicit_user_approval",
+  "build": {
+    "status": "passed",
+    "cleanSource": true,
+    "releaseFiles": 206
+  },
+  "archive": {
+    "gzipSha256": "27f3ff47dcbc5afeb5600b2798cc3485a885f2d27280cfa98e91eb879f5ba43e",
+    "localTarSha256": "03640037493f1ed81ca468603e983f060476cd39b35e43aa3a658afcda28b269",
+    "nativeStorageContentHash": "sha256:604de53acdd008d342afef2ca16ec8e5d2bfc975e47dae5c983a209eed19686a",
+    "gzipBytes": 26090888,
+    "verifiedArchiveFiles": 208,
+    "manifestNormalization": "Static manifest injected by helper matches root manifest; provider storage hash recorded separately."
+  }
+}

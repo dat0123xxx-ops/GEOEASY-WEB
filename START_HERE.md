@@ -1,5 +1,17 @@
 # Mở GEOEASY trong Codex
 
+## 23/12 — ghi chú phiên bản và đồng bộ GitHub
+
+Thêm trang `/cap-nhat` cùng liên kết ghi chú ở chân trang; giữ bố cục các trang học. Người dùng đã giao đồng bộ nguồn hiện có lên `GEOEASY-WEB/main`, bao gồm các cập nhật v101–v105. Xem `handoff/RELEASE_NOTES_2026-12-23.md`, evidence và `handoff/LATEST_RELEASE.json` để phân biệt kết quả xuất bản Sites, push/CI GitHub và trạng thái website Cloudflare thực tế.
+
+## 23/12 — câu hỏi và phản hồi học tập
+
+Đã triển khai bước 2–3 theo yêu cầu, giữ bố cục trang. Biên tập 43 câu tại bảy bài mẫu lớp 6–12, thêm bảy cụm dữ kiện/28 nhận định; gợi ý theo lựa chọn, mở/ẩn lời giải, luyện lại câu sai và giữ kín đáp án khi thi. Đọc `handoff/QUESTION_FEEDBACK_2026-12-23.md` và `handoff/LATEST_RELEASE.json` để xem kiểm tra và biên nhận phát hành thực tế.
+
+## 21/12 — Lý thuyết Edus cho lớp 6–12
+
+Đã rà 196 mục, cập nhật 191 mục và gắn 190 nguồn Edus tương ứng; biên soạn/bổ sung 146 nút, thêm 168 câu Cách nhớ cho học sinh. Giữ cấu trúc SGK, câu hỏi/đáp án và học liệu. 611 kiểm thử và TypeScript đạt; đã thử tương tác trên Chrome preview. Đọc `handoff/EDUS_STUDENT_REVIEW_2026-12-21.md` và `handoff/LATEST_RELEASE.json` để xem phạm vi, giới hạn và biên nhận phát hành. CD3 lớp9 vẫn phân biệt với học liệu bổ trợ; nội dung chưa thay phê duyệt giáo viên.
+
 ## Lý thuyết ôn tập có cấu trúc, v100
 
 Đã phát hành **Sites v100**, source `4778528ce71b8057368ebef41844fdbb80bebf97`, native succeeded; GitHub CI48532310630 đạt. Rà196bài, chỉnh/tổchức114bài;144phần thân bài và129nút nhóm đọc.4308→4465ý,max42từ; giữ543đềmục/645nhánh vàcácnhánhSGKsâu,refresh7signaturecùngindices. Làmrõkhíápchuẩn,cung–cầu,trữlượngcóthểkhaitrácvàFDItheonguồn; thêm4nguồnprimary vàchỉnh1noteOECD. Đốichiếu20mẫu nguồn cóscope, khôngcoilà nghiệmthu toànbộ.620tests/typecheck/build/releasecheck/CI/3ngânsáchđạt;588tệpngoàiphạmvi giữ. Gói222file/33.496.251byte, build sạch220file;HTTP22paths/7gradechunkskhớphash. Đọc `handoff/THEORY_REVIEW_2026-12-09.md` vàevidence. Giữcâu hỏi/đápántrắcnghiệm/sốliệu/nguồncũtrừdeltađượcgiao, địagiới/ảnh/3D/mèo/Storage; khôngtựchốtV1/U109U110/22of24/196in_review/calibration/Cloudflare/teacherDeviceQA.

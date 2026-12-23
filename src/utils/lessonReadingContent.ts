@@ -1,6 +1,6 @@
 import type {ReadingGroup} from '../types/learning';
 
-/** Share the same readable fallback between the lesson and its voice reader. */
+/** Keep the existing core points readable when an older lesson has an empty body. */
 export function readingPoints(...candidates: (string[] | undefined)[]): string[] {
   return candidates.find(points => points?.some(point => point.trim())) ?? [];
 }

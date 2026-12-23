@@ -1,5 +1,10 @@
 # WEBSITE GEOEASY
 
+## Ghi chú phiên bản và đồng bộ GitHub — 23/12/2026
+
+- Theo yêu cầu mới, thêm `/cap-nhat` và liên kết ở chân trang, giữ bố cục trang học hiện có. Xem `handoff/RELEASE_NOTES_2026-12-23.md` và evidence; ghi biên nhận thật sau xuất bản.
+- Người dùng đã yêu cầu rõ “đồng bộ với bản website đã công khai trên github”. Được đồng bộ các cập nhật nguồn hiện có tới `dat0123xxx-ops/GEOEASY-WEB/main`; không tiếp tục áp dụng trạng thái chờ xác nhận của v101–v104. Giữ quyền GitHub, Site ID/audience và Worker. Không coi push/CI là bằng chứng Cloudflare đã live; kiểm manifest/bản dựng thực tế riêng.
+
 Làm việc bằng tiếng Việt. GEOEASY là website học Địa lí trực quan cho học sinh lớp 6–12, theo bộ Kết nối tri thức với cuộc sống. Lớp 6–9 dùng phần Địa lí của môn Lịch sử và Địa lí.
 
 ## Nguồn GitHub duy nhất — quyết định ngày 03/12/2026
@@ -454,3 +459,40 @@ Mốc bàn giao ngày 13/11/2026 là mã nguồn Site phiên bản 10, commit `f
 - Bổsung đúng4primaryrefs ởgrade10 B29/B37(Fed supply/demand,JORCsolid,EIAoilgas); giữnguồncũ, sửa đúngnoteOECDg11-oecd-fdi-u52 vềFDIquan hệlâudài, khôngbảođảmlợi ích. Khíáp1013mb làmốcchuẩnxấpxỉ, khôngphảigiátrịmọinơi. Scopeđọcthực20mẫuSGK/primarysourcecómetadata/excerpt/hash; cachetoànvănngoàiGit, khônggánall196scientificallyverified.
 - `lessonTheoryReview20261209` ghi exactdelta/sourceAppendix/sourceNoteCorrections/baseKeyOrders. Helper đảo riêngdelta vềv99 trướcguardprose/admincũ; cácfixturelịchsửgiữ. `theoryLessonFingerprints20261209` ưu tiên đúng114models. Cho phépđổisốý/nhóm ngoài protectednodes; trườngnhóm/keyIdeas sốđượckiểmtrênwholebody,mảng, khôngtheoindexkhiđãtách. Legacy studyPointBreaks giữ cho v99text, không xoákhôngcầnthiết.
 -620tests/typecheck/build/releasecheck/budgets/CIđạt;588tệpngoàiphạmvi giữ. Nativev100succeeded/source4778528,HTTPmanifest/entry/7gradechunks/tài nguyên22paths đúnghash. GiữGEOEASY-WEB/main,audienceSite,ảnh/bảnđồ/3D/mèo/Storage/approvalbaseline. KhôngtựchốtV1/U109U110/22of24/196in_review/calibration/Cloudflare/teacherDeviceQA.
+
+## Gỡ tính năng giọng nói — 19/12/2026
+
+- Người dùng yêu cầu loại bỏ tính năng giọng nói. Gỡ bảng Nghe bài và các điều khiển, bộ dựng narration, Web Speech/TTS, Worker/WASM/model và nguồn sanoTTS tương ứng. Những chỉ dẫn về giọng đọc ở các mốc trước là lịch sử; chỉ bổ sung lại khi người dùng yêu cầu.
+- Giữ nội dung học, câu hỏi mở khóa, ôn tập, ảnh/video, Atlat, mô hình 3D, mèo và các khóa tiến độ hiện có. Giữ nhãn trợ năng và hỗ trợ trình đọc màn hình. Tính năng video tham khảo có âm thanh của video vẫn thuộc học liệu hiện có.
+- CI bỏ phép thử bộ giọng đã gỡ; release tiếp tục kiểm manifest/hash/SPA/entry assets. Fixture media lịch sử giữ nguyên, ngoại lệ xóa đúng14tài nguyên giọng nằm trong `voiceRemoval20261219.json`; các hash học liệu khác vẫn được kiểm. Đọc `handoff/VOICE_REMOVAL_2026-12-19.md` để xem phạm vi và kết quả thực tế.
+
+- Đợt gỡ giọng nói đã phát hành riêng thành Sites v101/source`39beea28adb8351fc301c2a7b7c1884d60e8ed1c`, native succeeded;603tests/typecheck/build/releasecheck đạt và preview mở khóa/ôn bài đã thử. GitHub main còn ở0affa5f do automatic approval review chặn gửi mã lên kho công khai; cần xác nhận người dùng trước bước đồng bộ. Biên nhận ở `handoff/evidence/voice-removal-2026-12-19/verification.json`.
+
+## Nội dung lớp 6 theo nguồn người dùng — 19/12/2026
+
+- Đọc `handoff/GRADE6_REFERENCE_UPDATE_2026-12-19.md` và evidence. Đã đọc đủ 31 trang VietJack, viết lại cho học sinh, giữ 75 đề mục chính/53 nhánh cùng thứ tự, tên và ID. Không đổi các khối khác, câu hỏi/đáp án, scope thi, học liệu, Storage hoặc baseline phê duyệt; giữ `in_review`.
+- 128 nút có thân bài và summary đồng bộ, keyIdeas theo lời mới, mỗi đoạn tối đa 45 từ. Bỏ readingGroups cũ không còn khớp; giữ một chế độ đọc. Thêm 31 nguồn riêng từng bài với kind/type `learning_reference`, không gán nguồn tóm tắt thành SGK chính thức.
+- Không chép lỗi mốc bình lưu 80 km, trung bình Tích-xi mâu thuẫn, hoặc số liệu mất rừng thiếu thời kì. Giữ khí khô/hơi nước, nguồn cấp sông, mẫu số nước ngọt, dữ liệu thiếu và năm 2018. Giữ cách ứng phó động đất và các giới hạn khoa học đã có.
+- Fixture `grade6ReferenceReview20261219` đảo đúng delta về trước cập nhật để tiếp nối các guard lịch sử; fingerprint mới ưu tiên đúng 31 bài. Không sửa fixture gốc, nới hash chung hoặc tự duyệt học thuật. 607 tests/TypeScript đạt; SSR đủ 31 bài, Chrome preview B15/B18/B27 và danh mục đã thử. Chỉ ghi triển khai thành công khi native trả kết quả.
+- Nguồn riêng Sites tiếp tục được dùng cho bản web này. Không gửi lại GitHub công khai cho tới khi người dùng xác nhận rõ việc đồng bộ; không làm mất phần gỡ giọng nói.
+
+## Tóm lược Edus cho cả bảy khối — 21/12/2026
+
+- Đọc `handoff/EDUS_STUDENT_REVIEW_2026-12-21.md` và evidence. Đã rà đủ 196 mục lớp 6–12, cập nhật 191 mục, gắn 190 nguồn Edus tương ứng, biên soạn/bổ sung 146 nút và 168 câu Cách nhớ. Giữ các đoạn đã tốt; hướng người đọc là học sinh. Nguồn `learning_reference` không thay SGK/chuyên môn; phân biệt truy xuất trang, indexed và partial trong hồ sơ.
+- Giữ 543 đề mục/645 nhánh, 34 cấu trúc sâu, mọi câu hỏi/đáp án/gợi ý, mục tiêu, vận dụng, studyGuide, ngân hàng thi và Storage. Chỉ B28 lớp12 đổi một bodySignature, không đổi heading/pointIndices. 406 tệp ngoài phạm vi giữ nguyên hash, hình/3D/Atlat/mèo và phần gỡ giọng nói được giữ.
+- `geo9-chude-88` vẫn là supplement, không tự nhận đã khớp CD3 SGK. Nguồn Edus khác dàn ý được lưu reference-only, không gán vào ba nút bổ trợ Luật Biển. Năm mục mở đầu/thực hành lớp6 thiếu link LT Edus riêng giữ bản v102; nguồn partial được ghi rõ. Giữ 196 in_review và calibration unverified.
+- Fixture `edusStudentReview20261221` lưu delta trước và hash sau để đảo đúng về source0506642 trước các guard lịch sử; không sửa fixture cũ hoặc bỏ guard. Fingerprint mới chỉ ưu tiên 191 bài thay đổi. Kiểm 611 tests và TypeScript đạt; SSR toàn196bài/1188nút, Chrome preview B1lớp10/B28lớp12/B9lớp8 đã thử. Phân biệt kiểm tự động/preview với nghiệm thu giáo viên và thiết bị.
+- GitHub công khai vẫn chờ xác nhận rõ trước đồng bộ do automatic approval review lần trước. Chỉ phát hành vào nguồn riêng Sites, giữ project_id/audience. Biên nhận native được ghi sau xuất bản; không tự coi đã cập nhật Worker công khai.
+
+- Đợt Edus đã phát hành Sites v103, source `29d19a563a89a73f7108344ee738027b97564391`, native succeeded. 611 kiểm thử, TypeScript, build và releasecheck 206 tệp đạt; 208 tệp trong gói đúng hash. Hồ sơ ở `handoff/evidence/edus-student-review-2026-12-21/verification.json`. GitHub công khai vẫn chưa đồng bộ.
+
+
+## Câu hỏi và phản hồi — 23/12/2026
+
+- Người dùng chỉ giao bước2(câu hỏi), bước3(phản hồi); hạn chế đổi bố cục khi chưa có demo. Không tự triển khai bố cục mới, hai chế độ đọc hoặc bỏ gate đúng-mới-mở. Chỉ cập nhật nội dung/điều khiển trong vùng câu hỏi/kết quả hiện có.
+- Đọc `handoff/QUESTION_FEEDBACK_2026-12-23.md` và evidence. Bảy bài6B20/7B14/8B9/9B12/10B11/11B9/12B1:29review+14MCQ được biên tập, giữIDs/answers; thêm7case/28ý giả định. Shared feedback cho tất cả lớp; câu cũ không có feedback riêng dùng hướng dẫn chung, không tự nhận đã rà sâu toàn bộ1097câu.
+- Sai nhận hint/lí do theo lựa chọn, có retry và nút mở/ẩn solution giữfocus; đúng hiện explanation. Exam không hints/marks trước submit. Trộn MCQ phải remap optionExplanations theo originaloptionid; TFhint đi cùngstatement. Retry tạo practice riêng từ các câu sai/chưa làm, giữ history và score của lượt đã nộp, cảcase được luyện lại bốný.
+- Giữkeys/schemaStorage, tăngREVIEW_BANK_VERSION vì câu mới; không tự chấm lại pendingoldbank. Giữ543entry/body/SGK/sources/examScopes; sevenlessonrevision đổi, 196in_review/calibrationunverified. Delta/fingerprint mới chỉ phạmvi7bài; historicalfixtures giữnguyên vàguard đảo đúngdelta.621tests/typecheck đạt;17targettests sau sửa dấu câu; Chrome preview practice/exam6B20 vàlesson8B9 đã thử, khôngdevice/teacheracceptance.
+- GiữCSS/layout/shell/Atlat/3D/mèo/media/voice-removal. Chỉ đồng bộ nguồn riêng Sites và giữaudience; GitHub công khai vẫn chờxácnhận từ lần trước. Ghi biên nhận native thực sau phát hành.
+
+- Đợt câu hỏi/phản hồi đã phát hành Sites v104, source `b2bfb50bbec7b333495e9bd51a8c7e22d3611186`, native succeeded. Hồ sơ tại `handoff/evidence/question-feedback-2026-12-23/verification.json`; build/releasecheck206tệp sạch và gói208tệp được kiểm. Giữ nguồn riêng Sites, chưa đồng bộ GitHub công khai.

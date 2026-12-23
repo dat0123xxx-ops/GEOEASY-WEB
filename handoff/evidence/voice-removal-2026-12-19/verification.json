@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Bangkok",
+  "update": "Remove lesson voice feature",
+  "sourceCommit": "39beea28adb8351fc301c2a7b7c1884d60e8ed1c",
+  "siteVersion": 101,
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_13a5412e4520819185955f0003e84323",
+  "deploymentId": "appgdep_6b266c1b2bac81918ecbd45ce1667d1f",
+  "status": "succeeded",
+  "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+  "archive": {
+    "archive_format": "tar",
+    "content_hash": "sha256:51b8d9d015af8c46f3eb6bfce37a717b3d42bf8a25b221e3a61016bbe4800589",
+    "size_bytes": 32942080,
+    "file_count": 208
+  },
+  "verification": {
+    "typecheck": "passed",
+    "tests": {
+      "passed": 603,
+      "failed": 0,
+      "skipped": 0
+    },
+    "build": "passed",
+    "releaseCheck": {
+      "files": 206,
+      "dirty": false
+    },
+    "removedVoiceAssets": 14,
+    "removedVoiceAssetBytes": 10049867,
+    "remainingVoiceAssetsInBuild": 0,
+    "remainingSpeechCodeInBuild": 0,
+    "unchangedProtectedFiles": 262,
+    "runtime": "Node.js v24.24.0 on Linux",
+    "browserPreview": {
+      "browser": "Chrome cloud",
+      "lesson": "/lop/6/geo6-b02",
+      "voiceControlsBeforeAndAfterUnlock": 0,
+      "correctEntryAnswers": 3,
+      "lessonQuestionFeedback": "correct answer D and explanation shown",
+      "reviewRoute": "/on-tap",
+      "reviewSetup": "rendered",
+      "scope": "desktop preview, not full device acceptance"
+    },
+    "publishedBrowser": {
+      "state": "ChatGPT sign-in gate",
+      "applicationInteraction": "not repeated on private production"
+    }
+  },
+  "github": {
+    "repository": "dat0123xxx-ops/GEOEASY-WEB",
+    "mainCommit": "0affa5f6630e487ef9264d4320cdfbd9d206b0d8",
+    "status": "blocked_by_automatic_approval_review",
+    "reason": "Explicit approval needed to send modified source to this public GitHub repository",
+    "featureBranch": "fix/remove-lesson-voice-20261219",
+    "featureBranchCommit": "0affa5f6630e487ef9264d4320cdfbd9d206b0d8"
+  }
+}

@@ -18,5 +18,5 @@ test('published content index matches lesson outlines and question coverage in e
       assert.deepEqual(getLessonContentStats(lesson.lessonId),{grade:bank.grade,topics:lesson.topics.length,mcq:bank.mcq.filter(q=>q.lessonIds.includes(lesson.lessonId)).length,alignment:lesson.textbookAlignment?.status??'unverified_outline'},lesson.lessonId);
     }
   }
-  assert.deepEqual(getAllContentStats(),{lessons:196,mcq:340,cases:56,statements:224});
+  assert.deepEqual(getAllContentStats(),{lessons:196,mcq:340,cases:63,statements:252});
 });

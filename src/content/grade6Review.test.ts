@@ -61,7 +61,7 @@ test('the integrated main lesson retains scientific reference angles, season sco
   assert.match(text(rotation.topics[1].subtopics![2]), /theo chiều vật đang chuyển động/i);
   const seasons = authored('geo6-b08').topics[1].subtopics!;
   assert.match(text(seasons[0]), /Bốn mùa rõ nhất ở ôn đới/i);
-  assert.match(text(seasons[0]), /không do cả Trái Đất gần hoặc xa Mặt Trời/i);
+  assert.match(text(seasons[0]), /không (?:phải )?do cả Trái Đất gần hoặc xa Mặt Trời/i);
   assert.match(text(seasons[1]), /Xích đạo.*gần 12 giờ/i);
   assert.match(text(seasons[1]), /[Vv]ùng cực/i);
   assert.match(text(authored('geo6-b09').topics[0].subtopics![0]), /Bắc từ.*lệch.*Bắc địa lí/i);

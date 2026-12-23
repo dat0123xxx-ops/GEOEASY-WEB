@@ -173,7 +173,7 @@ test('reorganized theory preserves numeric facts and hierarchy anchors while gro
 test('scientific definitions retain pressure, market, reserves and FDI conditions',()=>{
   const lesson=(grade:keyof typeof GRADE_LEARNING_CONTENT,id:string)=>GRADE_LEARNING_CONTENT[grade].lessons.find(lesson=>lesson.lessonId===id)!;
   const pressure=paragraphs(lesson(6,'geo6-b15').topics[3].body).find(point=>point.includes('1 013'))!;
-  assert.match(pressure,/khí áp chuẩn.*mực nước biển/);
+  assert.match(pressure,/khí áp chuẩn.*mực nước biển/i);
   assert.doesNotMatch(pressure,/trung bình/);
   const market=paragraphs(lesson(10,'geo10-b37').topics[0].body);
   for(const [term,actor,action]of [['Cung','người bán','cung ứng'],['Cầu','người mua','mua']]){

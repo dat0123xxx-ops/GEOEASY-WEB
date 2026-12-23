@@ -1,17 +1,22 @@
 {
-  "date": "2026-12-09",
-  "timezone": "Asia/Bangkok",
-  "update": "Tổ chức lý thuyết ôn tập: chia ý và nhóm logic, làm rõ định nghĩa có nguồn",
-  "siteVersion": 100,
+  "date": "2026-12-23",
+  "timezone": "Asia/Saigon",
+  "update": "Ghi chú phiên bản và đồng bộ nguồn GitHub được người dùng yêu cầu",
+  "siteVersion": 105,
   "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
-  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_871b4cff02248191b038daba1276622e",
-  "deploymentId": "appgdep_6b1a88bb62c48191b2e1d1c41667b511",
+  "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_254cc24037ac8191b60fa8854c65aa04",
+  "deploymentId": "appgdep_6b2bc2149fd08191a3d41200a6159a54",
   "status": "succeeded",
   "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
-  "sourceCommit": "4778528ce71b8057368ebef41844fdbb80bebf97",
-  "archiveSha256": "6db374b3a75faa8da1eaee76a200e779036b92875280a713a5e79a68cde46630",
-  "siteArchiveContentHash": "sha256:a70cc90c7e86454b2153d6e256606794ff0502eb3f5866a531cf73e2f061846f",
+  "sourceCommit": "974098a049e046a48d168b7d28bc1a53dc557581",
+  "archiveSha256": "bd21a1c69553201d156df142f6751fddf2c5ec98d9a521d142cfcaf09f6d5575",
+  "siteArchiveContentHash": "sha256:b8bf80923b177e5546f36a3d03d80b1d64e2e5b3b37df2745db7597684a4f9e8",
   "includes": [
+    "v105: thêm trang /cap-nhat, liên kết Ghi chú cập nhật ở chân trang và sáu bản ghi v100–v105. Giữ bố cục trang học, nội dung, câu hỏi/phản hồi, Storage và học liệu. TypeScript, 621 tests, build sạch208file/releasecheck và gói210file đúng hash; native private succeeded. Người dùng đã giao đồng bộ GitHub; kết quả GitHub/CI và website công khai ghi riêng trong evidence.",
+    "v104: thực hiện bước 2–3, giữ bố cục/CSS. Biên tập 43 câu (29 ôn bài, 14 MCQ) tại 7 bài lớp 6–12; thêm 7 cụm dữ kiện giả định/28 nhận định. Phản hồi theo lựa chọn, gợi ý/thử lại, mở–ẩn lời giải giữ focus, ôn đúng mục và luyện riêng câu sai/chưa làm. Exam chỉ hiện lời giải sau nộp; remap feedback theo lựa chọn đã trộn. 621 tests/TypeScript đạt, 17 target checks sau sửa dấu câu; Chrome preview lớp6B20 practice/exam20phút và lớp8B9 đã thử. Build sạch206file, gói208file; native private succeeded. Chưa duyệt giáo viên/thiết bị; GitHub công khai chưa đồng bộ.",
+    "v103: rà 196 mục lớp 6–12, cập nhật 191 mục, gắn 190 nguồn Edus tương ứng và lưu riêng một nguồn đối chiếu CD3. Biên soạn hoặc bổ sung 146 nút, thêm 168 câu Cách nhớ. Giữ 543 đề mục chính, 645 nhánh và 34 cấu trúc sâu; chỉ cập nhật một chữ ký B28 lớp 12. Câu hỏi, đáp án, học liệu và Storage giữ nguyên. 611 kiểm thử, TypeScript, build và releasecheck đạt; SSR đủ 196 bài và Chrome preview ba bài mẫu đã thử. Native private succeeded; nội dung vẫn in_review, GitHub chờ xác nhận.",
+    "v102: cập nhật Bài mở đầu và Bài 1–30 lớp 6 theo nguồn VietJack; giữ 75 đề mục chính, 53 nhánh và toàn bộ câu hỏi/đáp án. Viết lại 128 nút cho học sinh, gọn hơn 10,1%; thêm 31 liên kết nguồn từng bài, xử lí các mâu thuẫn đã đối chiếu. 607 tests/TypeScript/build/releasecheck đạt; SSR đủ 31 bài; Chrome preview B15/B18/B27 đã thử; Sites riêng succeeded.",
+    "v101: gỡ bảng Nghe bài, điều khiển, narration và bộ TTS/Worker/WASM/model cùng14tài nguyên giọng.603tests/typecheck/build/releasecheck đạt. Đã thử mở khóa3đề mục và câu ôn tập trên Chrome preview. Sites riêng succeeded; GitHub main chưa đồng bộ vì xét duyệt tự động yêu cầu xác nhận cho kho công khai.",
     "v100: rà196bài, chỉnh/tổchức114bài;144phần lýthuyết và129nút nhómđọc,4308→4465ý,max42từ. Giữ543đềmục/645nhánh,7signaturerefreshgiữindices/heading. Đốichiếu20mẫunguồn/SGK; làmrõkhíápchuẩn,cung–cầu,trữlượngcóthểkhaitrác,FDI;4nguồnprimarymới+1noteOECDchỉnhcódelta. Mọi câu hỏi/đápántrắcnghiệm/sốliệu/địa giới giữ.620tests/typecheck/build/CI/budgetsđạt;588tệp ngoài phạmvi giữ. Nativev100succeeded/HTTP22paths7gradechunks đúnghash; chưa teacher/device acceptance.",
     "v99: rà196bài, sửa188bài/340ý trong299phần lýthuyết và các mục tiêu/trọngtâm/vídụ/vậndụng.1201trườngprose gồm các bản đồng bộ; giữ543đề mục/645nhánh/4308ý, max44từ. Ràchéo125sửa, làmrõphép tỉnhlược/quan hệ/điềukiện. Câu hỏi, đápántrắcnghiệm, sốliệu, nguồn và địa giới giữ; refresh12signaturecùngchỉsố/headingSGK.617tests/typecheck/build/CI/budgets đạt;582tệp ngoài phạmvi giữ. Nativev99succeeded,HTTP22paths gồm7bankJS đúnghash; chưa nghiệmthuGV/HS/thiếtbị.",
     "v97–v98: thêm vươn vai, chải mặt, lăn chơi, ngáp, rũ lông; nhấp đúp/P chơi bóng len tối đa8,5s, không hủy khoảng nghỉ. Bản cuối sửa lời đáp sauresume dựa trên game thực sự bắt đầu. Duy trì0idleRAF, deadlinefinite/reducedstatictoy, kéo thả/4chân/phím/joy/toggle.615tests/typecheck/build/releasecheck/CI và3ngânsách đạt;591tệp ngoài phạmvi giữ.170ảnh cũ RGBAkhớp,264stateảnhkhôngclip;nativev98succeeded vàHTTP15paths đúnghash. Chưa browser/animation/device acceptance.",
@@ -110,136 +115,37 @@
   ],
   "access": "owner_only_unchanged",
   "verification": {
-    "tests": {
-      "passed": 620,
-      "failed": 0
-    },
-    "targetedContractTests": 33,
-    "contentRegressionTests": 9,
     "typecheck": "passed",
-    "build": "passed",
+    "tests": {
+      "passed": 621,
+      "failed": 0,
+      "skipped": 0
+    },
+    "build": "passed_clean_source",
     "releaseCheck": {
-      "files": 220,
+      "files": 208,
       "dirty": false
     },
-    "github": {
-      "repository": "dat0123xxx-ops/GEOEASY-WEB",
-      "branch": "main",
-      "runId": 48532310630,
-      "qualityJobId": 149102566922,
-      "status": "completed",
-      "conclusion": "success",
-      "checks": [
-        "frozen install",
-        "typecheck",
-        "620 tests",
-        "build",
-        "release check",
-        "Vietnamese WASM voice"
-      ],
-      "verifiedVia": "GitHub connector workflow jobs"
-    },
-    "staticJsGzip9Budgets": [
-      {
-        "route": "/lop/6",
-        "gzip9Bytes": 134560,
-        "budget": 135000,
-        "withinBudget": true,
-        "jsFiles": [
-          "assets/RoamingMascot-Bxcdzay-.js",
-          "assets/index-Cd1hN0ab.js",
-          "assets/createLucideIcon-kETPr3HV.js",
-          "assets/jsx-runtime-DyZJNswf.js",
-          "assets/curriculumData-ConksIC2.js",
-          "assets/GradePage-DIidF40a.js",
-          "assets/textbookCurriculumPath-efGxVllO.js",
-          "assets/lessonThreeDLinks-tnXD-B1S.js",
-          "assets/orographicNavigation--4frUIly.js",
-          "assets/waterNavigation-CclNuFZm.js",
-          "assets/terrainNavigation-Bw13wj85.js",
-          "assets/solarNavigation-DBojZYFc.js",
-          "assets/earthSystems-FP9wGNJh.js",
-          "assets/contentIndex-Du4bQUvu.js",
-          "assets/globe-BSscWORi.js",
-          "assets/GradeNoticeBanner-C5rIC51Y.js",
-          "assets/triangle-alert-C8wlVtuu.js",
-          "assets/search-ir_MjBkM.js"
-        ]
-      },
-      {
-        "route": "/atlat/g01",
-        "gzip9Bytes": 180303,
-        "budget": 200000,
-        "withinBudget": true,
-        "jsFiles": [
-          "assets/RoamingMascot-Bxcdzay-.js",
-          "assets/index-Cd1hN0ab.js",
-          "assets/createLucideIcon-kETPr3HV.js",
-          "assets/jsx-runtime-DyZJNswf.js",
-          "assets/curriculumData-ConksIC2.js",
-          "assets/G01MapPage-DegN-1QH.js",
-          "assets/info-4Vdi1hTs.js",
-          "assets/check-DxrzaMWo.js",
-          "assets/search-ir_MjBkM.js",
-          "assets/minimize-2-B2k-1Ssm.js",
-          "assets/circle-question-mark-DDGPJ3AO.js",
-          "assets/layers-ECRcasFo.js",
-          "assets/rotate-ccw-BrpjSOGD.js",
-          "assets/mountain-DDaWZT5G.js",
-          "assets/map-pin-1tcnpNaw.js",
-          "assets/LearningUpdate-CiLjh9ge.js",
-          "assets/book-open-Bc3k5g-Y.js"
-        ]
-      },
-      {
-        "route": "/trai-dat-3d",
-        "gzip9Bytes": 305064,
-        "budget": 325000,
-        "withinBudget": true,
-        "jsFiles": [
-          "assets/RoamingMascot-Bxcdzay-.js",
-          "assets/index-Cd1hN0ab.js",
-          "assets/createLucideIcon-kETPr3HV.js",
-          "assets/jsx-runtime-DyZJNswf.js",
-          "assets/curriculumData-ConksIC2.js",
-          "assets/EarthExplorePage-BtztCaMJ.js",
-          "assets/layers-ECRcasFo.js",
-          "assets/book-open-Bc3k5g-Y.js",
-          "assets/globe-BSscWORi.js",
-          "assets/ModelPlaybackBar-DfH209rx.js",
-          "assets/play-Bo4apCe_.js",
-          "assets/pause-IQ7jSFfL.js",
-          "assets/circle-question-mark-DDGPJ3AO.js",
-          "assets/chevron-up-DuT4q4FI.js",
-          "assets/triangle-alert-C8wlVtuu.js",
-          "assets/map-pin-1tcnpNaw.js",
-          "assets/info-4Vdi1hTs.js",
-          "assets/minimize-2-B2k-1Ssm.js",
-          "assets/rotate-ccw-BrpjSOGD.js",
-          "assets/earthSceneInteractions-D8aOlfV4.js",
-          "assets/OrbitControls-B6guj3dB.js"
-        ]
-      }
-    ],
-    "protectedSourceFiles": 588,
     "archive": {
-      "gzipBytes": 33496251,
-      "members": 222,
-      "verifiedMemberHashes": 222
+      "members": 210,
+      "verifiedMemberHashes": 210,
+      "gzipBytes": 26110172
     },
-    "nativeStatus": "succeeded",
-    "http": {
-      "manifestMatchesLocal": true,
-      "checkedPaths": 22,
-      "gradeChunksVerified": 7,
-      "method": "owner-authenticated HTTP hashes, not browser/device test"
-    },
+    "nativeDeploymentStatus": "succeeded",
+    "browserPreview": [
+      "footer navigation",
+      "six descending versions with dates",
+      "heading focus",
+      "light and dark theme"
+    ],
+    "github": "authorized_sync_in_progress",
+    "cloudflareLive": "HTTP 403 from existing URL; live build not verified",
     "teacherAndDeviceAcceptance": false
   },
   "contentTotals": {
     "catalogItems": 196,
     "mcq": 340,
-    "caseStudies": 56,
+    "caseStudies": 63,
     "visualLessons": 196,
     "provisionalLessons": 0,
     "inReviewLessons": 196,
@@ -268,10 +174,11 @@
     "inlinePhotographs": 21,
     "inlineOriginalDiagrams": 8,
     "inlineIllustrationPlacements": 85,
-    "lessonsWithInlineIllustrations": 68
+    "lessonsWithInlineIllustrations": 68,
+    "caseStatements": 252
   },
-  "nextDevelopmentUpdate": "Nghiệm thu hình/video trên thiết bị thật và duyệt nội dung theo vai trò giáo viên; Geography Now cần căn cứ chọn đoạn trước khi bật. Giữ kế hoạch U109/U110/V1 và rà thay đổi hành chính có hiệu lực01/01/2027.",
-  "notes": "v100 native succeeded/source4778528 và HTTP22paths gồm7gradechunks đúnghash. Các ý được chia và nhóm theo nội dung ôn tập; các định nghĩa bổ sung có nguồn đọc trực tiếp. Source audit20mẫu không phải xác minh mới toàn bộ196bài; giữ196in_review và các mốcV1/U109U110/22of24/calibration/Cloudflare. Mọi câu hỏi, đápántrắcnghiệm và dữliệu cũ giữ; không đổi ảnh/bảnđồ/3D/mèo/Storage/audience/GitHubcanonical.",
+  "nextDevelopmentUpdate": "Rà tiếp phương án nhiễu và gợi ý riêng cho các câu còn lại; giữ bố cục hiện tại, đề xuất bố cục cần demo.",
+  "notes": "Sites v103 đã triển khai riêng thành công, giữ chủ sở hữu và project_id. Nội dung Edus được đối chiếu, tóm lược cho học sinh và gắn đúng từng bài; các điều kiện khoa học, năm và nguồn được giữ. Mục bổ trợ biển đảo lớp9 chưa thay CD3 SGK; năm mục lớp6 thiếu nguồn lý thuyết riêng giữ v102. Giữ196in_review và các mốc nghiệm thu/hệ3D đang chờ. GitHub công khai chưa được đồng bộ vì lần xét duyệt trước yêu cầu xác nhận rõ; không đổi Worker khác.",
   "developmentProgress": {
     "basis": "Original69-update sequence completed; U69 accepted by owner24Nov2026 onv53. V1 stabilization/handoff and academic approval tracked separately.",
     "publishedUpdates": 69,
@@ -347,7 +254,7 @@
     "U69Complete": true
   },
   "completedUpdates": [],
-  "releaseType": "revision-theory-and-source-refinement",
+  "releaseType": "edus-student-content-review",
   "lastPlannedUpdate": "U69",
   "publishedCandidateUpdates": [],
   "lastCandidateUpdate": null,
@@ -864,7 +771,7 @@
       }
     }
   },
-  "publicationStage": null,
+  "publicationStage": "ready",
   "editorial": {
     "statistics": {
       "lessons": 196,
@@ -3247,5 +3154,350 @@
     ],
     "handoff": "handoff/THEORY_REVIEW_2026-12-09.md",
     "evidence": "handoff/evidence/theory-review-2026-12-09/"
+  },
+  "previousTheoryReviewVerification": {
+    "tests": {
+      "passed": 620,
+      "failed": 0
+    },
+    "targetedContractTests": 33,
+    "contentRegressionTests": 9,
+    "typecheck": "passed",
+    "build": "passed",
+    "releaseCheck": {
+      "files": 220,
+      "dirty": false
+    },
+    "github": {
+      "repository": "dat0123xxx-ops/GEOEASY-WEB",
+      "branch": "main",
+      "runId": 48532310630,
+      "qualityJobId": 149102566922,
+      "status": "completed",
+      "conclusion": "success",
+      "checks": [
+        "frozen install",
+        "typecheck",
+        "620 tests",
+        "build",
+        "release check",
+        "Vietnamese WASM voice"
+      ],
+      "verifiedVia": "GitHub connector workflow jobs"
+    },
+    "staticJsGzip9Budgets": [
+      {
+        "route": "/lop/6",
+        "gzip9Bytes": 134560,
+        "budget": 135000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Bxcdzay-.js",
+          "assets/index-Cd1hN0ab.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/GradePage-DIidF40a.js",
+          "assets/textbookCurriculumPath-efGxVllO.js",
+          "assets/lessonThreeDLinks-tnXD-B1S.js",
+          "assets/orographicNavigation--4frUIly.js",
+          "assets/waterNavigation-CclNuFZm.js",
+          "assets/terrainNavigation-Bw13wj85.js",
+          "assets/solarNavigation-DBojZYFc.js",
+          "assets/earthSystems-FP9wGNJh.js",
+          "assets/contentIndex-Du4bQUvu.js",
+          "assets/globe-BSscWORi.js",
+          "assets/GradeNoticeBanner-C5rIC51Y.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/search-ir_MjBkM.js"
+        ]
+      },
+      {
+        "route": "/atlat/g01",
+        "gzip9Bytes": 180303,
+        "budget": 200000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Bxcdzay-.js",
+          "assets/index-Cd1hN0ab.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/G01MapPage-DegN-1QH.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/check-DxrzaMWo.js",
+          "assets/search-ir_MjBkM.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/mountain-DDaWZT5G.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/LearningUpdate-CiLjh9ge.js",
+          "assets/book-open-Bc3k5g-Y.js"
+        ]
+      },
+      {
+        "route": "/trai-dat-3d",
+        "gzip9Bytes": 305064,
+        "budget": 325000,
+        "withinBudget": true,
+        "jsFiles": [
+          "assets/RoamingMascot-Bxcdzay-.js",
+          "assets/index-Cd1hN0ab.js",
+          "assets/createLucideIcon-kETPr3HV.js",
+          "assets/jsx-runtime-DyZJNswf.js",
+          "assets/curriculumData-ConksIC2.js",
+          "assets/EarthExplorePage-BtztCaMJ.js",
+          "assets/layers-ECRcasFo.js",
+          "assets/book-open-Bc3k5g-Y.js",
+          "assets/globe-BSscWORi.js",
+          "assets/ModelPlaybackBar-DfH209rx.js",
+          "assets/play-Bo4apCe_.js",
+          "assets/pause-IQ7jSFfL.js",
+          "assets/circle-question-mark-DDGPJ3AO.js",
+          "assets/chevron-up-DuT4q4FI.js",
+          "assets/triangle-alert-C8wlVtuu.js",
+          "assets/map-pin-1tcnpNaw.js",
+          "assets/info-4Vdi1hTs.js",
+          "assets/minimize-2-B2k-1Ssm.js",
+          "assets/rotate-ccw-BrpjSOGD.js",
+          "assets/earthSceneInteractions-D8aOlfV4.js",
+          "assets/OrbitControls-B6guj3dB.js"
+        ]
+      }
+    ],
+    "protectedSourceFiles": 588,
+    "archive": {
+      "gzipBytes": 33496251,
+      "members": 222,
+      "verifiedMemberHashes": 222
+    },
+    "nativeStatus": "succeeded",
+    "http": {
+      "manifestMatchesLocal": true,
+      "checkedPaths": 22,
+      "gradeChunksVerified": 7,
+      "method": "owner-authenticated HTTP hashes, not browser/device test"
+    },
+    "teacherAndDeviceAcceptance": false
+  },
+  "voiceRemoval": {
+    "date": "2026-12-19",
+    "status": "published_private_site",
+    "handoff": "handoff/VOICE_REMOVAL_2026-12-19.md",
+    "evidence": "handoff/evidence/voice-removal-2026-12-19/verification.json",
+    "githubSync": "awaiting_explicit_user_approval"
+  },
+  "previousVoiceRemovalVerification": {
+    "typecheck": "passed",
+    "tests": {
+      "passed": 603,
+      "failed": 0,
+      "skipped": 0
+    },
+    "build": "passed",
+    "releaseCheck": {
+      "files": 206,
+      "dirty": false
+    },
+    "removedVoiceAssets": 14,
+    "removedVoiceAssetBytes": 10049867,
+    "remainingVoiceAssetsInBuild": 0,
+    "remainingSpeechCodeInBuild": 0,
+    "unchangedProtectedFiles": 262,
+    "runtime": "Node.js v24.24.0 on Linux",
+    "browserPreview": {
+      "browser": "Chrome cloud",
+      "lesson": "/lop/6/geo6-b02",
+      "voiceControlsBeforeAndAfterUnlock": 0,
+      "correctEntryAnswers": 3,
+      "lessonQuestionFeedback": "correct answer D and explanation shown",
+      "reviewRoute": "/on-tap",
+      "reviewSetup": "rendered",
+      "scope": "desktop preview, not full device acceptance"
+    },
+    "publishedBrowser": {
+      "state": "ChatGPT sign-in gate",
+      "applicationInteraction": "not repeated on private production"
+    },
+    "github": {
+      "repository": "dat0123xxx-ops/GEOEASY-WEB",
+      "mainCommit": "0affa5f6630e487ef9264d4320cdfbd9d206b0d8",
+      "status": "blocked_by_automatic_approval_review",
+      "reason": "Explicit approval needed to send modified source to this public GitHub repository",
+      "featureBranch": "fix/remove-lesson-voice-20261219",
+      "featureBranchCommit": "0affa5f6630e487ef9264d4320cdfbd9d206b0d8"
+    },
+    "nativeDeploymentStatus": "succeeded",
+    "cloudflareLive": "unconfirmed"
+  },
+  "grade6ReferenceReview": {
+    "date": "2026-12-19",
+    "status": "published_private_site",
+    "handoff": "handoff/GRADE6_REFERENCE_UPDATE_2026-12-19.md",
+    "evidence": "handoff/evidence/grade6-reference-2026-12-19/verification.json",
+    "lessons": 31,
+    "mainHeadings": 75,
+    "subheadings": 53,
+    "nodes": 128,
+    "studentAudience": true,
+    "reviewStatus": "in_review",
+    "sourceCommit": "9013692ce4e4c49fa899fc747e0b33f194fa9939",
+    "siteVersion": 102
+  },
+  "previousGrade6ReferenceVerification": {
+    "typecheck": "passed",
+    "tests": {
+      "total": 607,
+      "passed": 607,
+      "failed": 0,
+      "skipped": 0
+    },
+    "build": "passed_clean_source",
+    "releaseCheck": {
+      "files": 206,
+      "dirty": false
+    },
+    "unchangedProtectedFiles": 301,
+    "renderedLessons": 31,
+    "renderedNodes": 128,
+    "renderedParagraphs": 386,
+    "referenceLinks": 31,
+    "browserPreview": [
+      "geo6-b15",
+      "geo6-b18",
+      "geo6-b27",
+      "grade6_catalogue"
+    ],
+    "publishedBrowser": "ChatGPT sign-in required; production UI not claimed",
+    "nativeDeploymentStatus": "succeeded",
+    "remainingVoiceControlsAndCode": 0,
+    "github": "awaiting_explicit_user_approval",
+    "teacherAndDeviceAcceptance": false,
+    "cloudflareLive": "no_change_to_other_deployment"
+  },
+  "edusStudentReview": {
+    "date": "2026-12-21",
+    "status": "published_private_site",
+    "handoff": "handoff/EDUS_STUDENT_REVIEW_2026-12-21.md",
+    "evidence": "handoff/evidence/edus-student-review-2026-12-21/verification.json",
+    "lessonsReviewed": 196,
+    "updatedLessons": 191,
+    "matchedEdusLessons": 190,
+    "rewrittenNodes": 146,
+    "memoryCues": 168,
+    "sourceCommit": "29d19a563a89a73f7108344ee738027b97564391",
+    "siteVersion": 103,
+    "unresolvedOutline": "geo9-chude-88 remains supplement; not substituted for textbook common topic3"
+  },
+  "previousEdusStudentVerification": {
+    "typecheck": "passed",
+    "tests": {
+      "total": 611,
+      "passed": 611,
+      "failed": 0,
+      "skipped": 0
+    },
+    "build": "passed_clean_source",
+    "releaseCheck": {
+      "files": 206,
+      "dirty": false
+    },
+    "protectedSourceFiles": 406,
+    "reviewedHierarchySignatures": 1,
+    "renderedLessons": 196,
+    "renderedNodes": 1188,
+    "renderedParagraphs": 4516,
+    "matchedEdusLessons": 190,
+    "comparisonOnlyEdusReferences": 1,
+    "memoryCues": 168,
+    "browserPreview": {
+      "browser": "Chrome Cloud",
+      "lessons": [
+        "geo10-b01",
+        "geo12-b28",
+        "geo8-b09"
+      ],
+      "checks": [
+        "wrong answer stays locked and shows a hint",
+        "correct answers unlock main sections",
+        "student wording and memory cues visible",
+        "Edus source matches lesson",
+        "grade12 deep SGK h4 branches preserved",
+        "dated 2024 examples preserved",
+        "grade8 Edus and FAO references visible",
+        "one reviewed answer marked correct"
+      ],
+      "deviceAcceptance": false
+    },
+    "nativeDeploymentStatus": "succeeded",
+    "publishedBrowser": "Private Site entry; interaction verified on preview, not production/device acceptance.",
+    "github": "awaiting_explicit_user_approval",
+    "teacherAndDeviceAcceptance": false,
+    "cloudflareLive": "no_change_to_other_deployment"
+  },
+  "questionFeedback": {
+    "date": "2026-12-23",
+    "status": "published_private_site",
+    "handoff": "handoff/QUESTION_FEEDBACK_2026-12-23.md",
+    "evidence": "handoff/evidence/question-feedback-2026-12-23/verification.json",
+    "updatedLessonIds": [
+      "geo6-b20",
+      "geo7-b14",
+      "geo8-b09",
+      "geo9-b12",
+      "geo10-b11",
+      "geo11-b09",
+      "geo12-b01"
+    ],
+    "reviewQuestions": 29,
+    "mcq": 14,
+    "newCases": 7,
+    "newStatements": 28,
+    "sharedFeedbackAllGrades": true,
+    "layoutRedesign": false,
+    "sourceCommit": "b2bfb50bbec7b333495e9bd51a8c7e22d3611186",
+    "siteVersion": 104,
+    "bankVersion": "2026.12-question-feedback-1"
+  },
+  "previousQuestionFeedbackRelease": {
+    "date": "2026-12-23",
+    "siteVersion": 104,
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_9ab3bc929aa88191b16f8263cb2d3eaf",
+    "deploymentId": "appgdep_6b2ab915d8a481919b0f8dd241663a67",
+    "sourceCommit": "b2bfb50bbec7b333495e9bd51a8c7e22d3611186",
+    "archiveSha256": "7634c1a8fcf4743a37814da4640ce69699347892a884c4410c05c084dce758ad",
+    "siteArchiveContentHash": "sha256:0605ddd2b64c9ce97a6c63475a9b87cfa5da98b3a9dfc6b4b6c6539ee8847f82",
+    "verification": {
+      "typecheck": "passed",
+      "fullTests": 621,
+      "failedTests": 0,
+      "finalTargetTests": 17,
+      "build": "passed",
+      "releaseCheck": {
+        "files": 206,
+        "dirty": false
+      },
+      "archiveFiles": 208,
+      "byteIdenticalBuildFiles": 207,
+      "injectedHostingManifest": "matches_source",
+      "nativeDeployment": "succeeded",
+      "browserPreview": "Chrome grade6B20 practice/exam, grade8B9 lesson feedback/persistence",
+      "deviceAcceptance": false,
+      "teacherAcceptance": false,
+      "unchangedSourceAssets": 567,
+      "unchangedCSSFiles": 27,
+      "details": "handoff/evidence/question-feedback-2026-12-23/verification.json"
+    }
+  },
+  "releaseNotes": {
+    "date": "2026-12-23",
+    "status": "published_private_site",
+    "sourceCommit": "974098a049e046a48d168b7d28bc1a53dc557581",
+    "siteVersion": 105,
+    "route": "/cap-nhat",
+    "handoff": "handoff/RELEASE_NOTES_2026-12-23.md",
+    "evidence": "handoff/evidence/release-notes-2026-12-23/verification.json"
   }
 }

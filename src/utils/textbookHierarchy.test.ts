@@ -6,10 +6,10 @@ import {textbookBodySignature,resolveTextbookParts} from './textbookHierarchy';
 import {getAllLessons,getGradeCurriculum} from './curriculum';
 import {getLessonDetailContent} from '../content/lessonData';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
-import {buildLessonNarration} from './lessonNarration';
 import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
 import registry from '../content/textbookHierarchy.json';
 import {getLessonOutline,getLessonReadingTargets,getActiveReadingSection,getOutlineSectionId} from './lessonOutline';
+import {hasLessonText} from './fixtures/lessonVisibleText';
 
 test('all 196 lessons retain their curriculum chapter, lesson number, official main labels and branch order',()=>{
   for(const item of getAllLessons()){
@@ -41,7 +41,7 @@ test('paragraph indexing rejects stale, overlapping, empty or invalid partitions
   ])assert.equal(resolveTextbookParts(points,invalid),undefined);
 });
 
-test('restored source-backed branches cover each authored idea once and share reading order in UI and narration',()=>{
+test('restored source-backed branches cover each authored idea once and preserve reading order in the lesson',()=>{
   assert(registry.length>0,'the restored outline must contain real source-backed branches');
   const keys=new Set<string>();
   let restored=0;
@@ -60,16 +60,14 @@ test('restored source-backed branches cover each authored idea once and share re
     assert(organized,key);
     assert.deepEqual([...organized.introduction,...organized.parts.flatMap(detail=>detail.points),...organized.conclusion].sort(),[...part.paragraphs].sort(),key);
     const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
-    const question=section.entryQuestion!;
-    const audio=buildLessonNarration({...lesson,sections:[section]}, {[question.id]:question.answer}).map(segment=>segment.text).join(' ');
-    let htmlIndex=-1,audioIndex=-1;
+    let htmlIndex=-1;
     for(const detail of organized.parts){
-      const nextHtml=html.indexOf(`>${detail.title}</h4>`),nextAudio=audio.indexOf(detail.title);
-      assert(nextHtml>htmlIndex&&nextAudio>audioIndex,key+': '+detail.title);
-      htmlIndex=nextHtml;audioIndex=nextAudio;restored++;
+      const nextHtml=html.indexOf(`>${detail.title}</h4>`);
+      assert(nextHtml>htmlIndex,key+': '+detail.title);
+      htmlIndex=nextHtml;restored++;
     }
-    const lockedAudio=buildLessonNarration({...lesson,sections:[section]},{}).map(segment=>segment.text).join(' ');
-    for(const detail of organized.parts)assert(!lockedAudio.includes(detail.title),key+': locked narration');
+    const lockedHtml=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:false,isCompleted:false,onToggleCompleted(){}}));
+    for(const detail of organized.parts)for(const point of detail.points)assert(!hasLessonText(lockedHtml,point),key+': locked theory');
   }
   assert(restored>=40,'check the substantial restored SGK hierarchy, not a token fixture');
 });
@@ -83,8 +81,6 @@ test('parent introductions and closing explanations keep their place around the 
   const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
   const closing='Các hoạt động này cần quản lí nguồn lợi';
   assert(html.indexOf(closing)>html.indexOf('c) Thuỷ sản'));
-  const audio=buildLessonNarration({...lesson,sections:[section]},{[section.entryQuestion!.id]:section.entryQuestion!.answer}).map(segment=>segment.text).join(' ');
-  assert(audio.indexOf(closing)>audio.indexOf('c) Thuỷ sản'));
   assert.equal(resolveTextbookParts(['Ý a','KHÔNG RÕ VỊ TRÍ','Ý b'],{...hierarchy,bodySignature:textbookBodySignature(['Ý a','KHÔNG RÕ VỊ TRÍ','Ý b']),parts:[{title:'a',pointIndices:[0]},{title:'b',pointIndices:[2]}]}),undefined);
 });
 
@@ -107,8 +103,7 @@ test('the Japan practice report retains its numbered and lettered SGK template i
   assert.equal(template.items[1].children!.length,3);
   for(const unlocked of [false,true]){
     const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:unlocked,isCompleted:false,onToggleCompleted(){}}));
-    const audio=buildLessonNarration({...lesson,sections:[section]},unlocked?{[section.entryQuestion!.id]:section.entryQuestion!.answer}:{}).map(segment=>segment.text).join(' ');
     assert.equal(html.includes('Khung báo cáo gợi ý trong SGK'),unlocked);
-    for(const item of template.items[1].children!){assert.equal(html.includes(item.title),unlocked);assert.equal(audio.includes(item.title),unlocked);}
+    for(const item of template.items[1].children!)assert.equal(html.includes(item.title),unlocked);
   }
 });

@@ -29,6 +29,7 @@ const EarthExplorePage = lazy(() => import('./features/earth3d/EarthExplorePage'
 import { NotFoundPage } from './features/home/NotFoundPage';
 
 const ReviewPage = lazy(() => import('./features/review/ReviewPage').then(module => ({ default: module.ReviewPage })));
+const ReleaseNotesPage = lazy(() => import('./features/updates/ReleaseNotesPage').then(module => ({default:module.ReleaseNotesPage})));
 
 function LegacyEarthRedirect() {
   const location=useLocation();
@@ -83,6 +84,7 @@ export default function App() {
             <Route path="atlat/lo-trinh" element={<AtlasPlaceholder />} />
 
             <Route path="on-tap" element={<ReviewPage />} />
+            <Route path="cap-nhat" element={<ReleaseNotesPage />} />
 
             {/* 404 Không tìm thấy */}
             <Route path="404" element={<NotFoundPage />} />

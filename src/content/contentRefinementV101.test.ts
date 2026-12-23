@@ -5,6 +5,8 @@ import review from '../utils/fixtures/contentRefinementV101.json';
 import theoryReview from '../utils/fixtures/lessonTheoryReview20261209.json';
 import {beforeContentRefinementV101} from '../utils/fixtures/contentRefinementV101';
 import type {GradeLearningContent} from '../types/learning';
+import {beforeGrade6ReferenceReview} from '../utils/fixtures/grade6ReferenceReview20261219';
+import {beforeEdusStudentReview} from '../utils/fixtures/edusStudentReview20261221';
 
 type Path=(string|number)[];
 const oldSentence='GDP năm 2020 cao hơn 2000 nhưng thấp hơn 2019; tốc độ tăng in riêng trong SGK năm 2020 là 0,0%, theo cách tính và làm tròn của nguồn.';
@@ -58,7 +60,8 @@ test('v101 refines only takeaways and examples, with one exact synchronized GDP 
   assert.equal(review.date,'2026-12-16');
   const changed=new Set<string>();
   let clarifications=0;
-  for(const bank of Object.values(GRADE_LEARNING_CONTENT)){
+  for(const current of Object.values(GRADE_LEARNING_CONTENT)){
+    const bank=beforeGrade6ReferenceReview(beforeEdusStudentReview(current));
     const original=beforeContentRefinementV101(bank);
     const key=String(bank.grade) as keyof typeof review.banks;
     const record=review.banks[key];
@@ -95,7 +98,8 @@ test('v101 refines only takeaways and examples, with one exact synchronized GDP 
 });
 
 test('v101 preserves all theory numbers and reading groups, including the independently printed 0,0% in the SGK GDP example',()=>{
-  for(const bank of Object.values(GRADE_LEARNING_CONTENT)){
+  for(const current of Object.values(GRADE_LEARNING_CONTENT)){
+    const bank=beforeGrade6ReferenceReview(beforeEdusStudentReview(current));
     const original=beforeContentRefinementV101(bank);
     for(const [lessonIndex,lesson]of bank.lessons.entries()){
       const before=original.lessons[lessonIndex];

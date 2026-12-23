@@ -1,0 +1,55 @@
+import {CURRENT_WEB_VERSION,CURRENT_WEB_RELEASE_DATE} from './versionInfo';
+
+export interface ReleaseNote {
+  version:number;
+  date:string;
+  title:string;
+  changes:string[];
+}
+
+/** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
+export const RELEASE_NOTES:readonly ReleaseNote[]=[
+  {
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Theo dõi những thay đổi của GEOEASY',
+    changes:[
+      'Thêm trang ghi chú phiên bản với ngày cập nhật và các thay đổi gần đây.',
+      'Mở ghi chú từ liên kết ở chân trang trên toàn bộ website.',
+    ],
+  },
+  {
+    version:104,date:'2026-12-23',title:'Câu hỏi rõ hơn, sửa sai từng bước',
+    changes:[
+      'Cải thiện 43 câu hỏi tại 7 bài mẫu thuộc lớp 6–12; bổ sung 7 cụm dữ kiện với 28 nhận định đúng – sai.',
+      'Khi luyện tập, em có thể xem gợi ý, thử lại và chủ động mở hoặc ẩn lời giải. Các câu mẫu có phản hồi riêng theo lựa chọn.',
+      'Thêm cách lọc câu cần ôn, trở lại kiến thức liên quan và luyện riêng câu sai hoặc chưa làm.',
+      'Trong chế độ kiểm tra, đáp án và lời giải chỉ xuất hiện sau khi nộp bài.',
+    ],
+  },
+  {
+    version:103,date:'2026-12-21',title:'Lý thuyết dễ nhớ cho lớp 6–12',
+    changes:[
+      'Rà soát 196 mục, cập nhật 191 mục và bổ sung nguồn Edus phù hợp cho 190 mục.',
+      'Giữ cấu trúc đề mục bài học; biên tập phần kiến thức theo cách học sinh dễ hiểu và thêm 168 gợi ý Cách nhớ.',
+    ],
+  },
+  {
+    version:102,date:'2026-12-19',title:'Cập nhật nội dung lớp 6',
+    changes:[
+      'Cập nhật Bài mở đầu và Bài 1–30 lớp 6 theo nguồn tham khảo được cung cấp.',
+      'Viết kiến thức thành các ý ngắn, giữ đề mục SGK, điều kiện giải thích, năm và đơn vị của số liệu.',
+    ],
+  },
+  {
+    version:101,date:'2026-12-19',title:'Gỡ tính năng giọng nói',
+    changes:['Gỡ tính năng đọc bài bằng giọng nói và các điều khiển nghe bài.'],
+  },
+  {
+    version:100,date:'2026-12-09',title:'Sắp xếp kiến thức theo từng ý',
+    changes:[
+      'Tổ chức lại nội dung ở 114 bài theo khái niệm, điều kiện, quá trình và tác động.',
+      'Làm rõ các mối liên hệ trong kiến thức, giữ cấu trúc SGK và các thông tin cần thiết khi ôn tập.',
+    ],
+  },
+];
+
+export const formatReleaseDate=(date:string)=>date.split('-').reverse().join('/');

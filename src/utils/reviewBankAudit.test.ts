@@ -8,7 +8,7 @@ test('all grades retain scoped coverage, distinct valid answers and complete cas
   const report=auditReviewBanks(Object.values(GRADE_LEARNING_CONTENT),getAllLessons());
   assert.deepEqual(report.issues.filter(i=>i.severity==='error'),[]);
   assert.equal(report.totals.lessons,196);assert.equal(report.totals.mcq,340);
-  assert.equal(report.totals.cases,56);assert.equal(report.totals.statements,224);
+  assert.equal(report.totals.cases,63);assert.equal(report.totals.statements,252);
   assert.equal(report.grades.flatMap(g=>g.scopes).length,28);
 });
 

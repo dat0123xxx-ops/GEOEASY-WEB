@@ -39,7 +39,7 @@ test('thermometer averages, three-day rainfall and the negative-temperature exam
   assert.equal(correct, 35);
 
   const lesson = authored('geo6-b18');
-  const worked = lesson.topics[0].body.match(/(\d+)−\(−(\d+)\)=(\d+)°\s*C/)!;
+  const worked = lesson.topics[0].body.match(/(\d+)\s*−\s*\(−(\d+)\)\s*=\s*(\d+)°\s*C/)!;
   assert(worked,'Keep the worked example with a negative minimum');
   const highest=Number(worked[1]),lowest=-Number(worked[2]);
   assert.equal(highest-lowest,Number(worked[3]));

@@ -8,12 +8,11 @@ import {createRelease, validateRelease, checkRelease, checkDeployment} from '../
 const commit = 'a'.repeat(40);
 async function fixture() {
   const root = await mkdtemp(path.join(tmpdir(), 'geoeasy-release-'));
-  await mkdir(path.join(root, 'dist/assets/geoeasy/voice/vi-v1'), {recursive: true});
+  await mkdir(path.join(root, 'dist/assets'), {recursive: true});
   await mkdir(path.join(root, '.openai'));
   await writeFile(path.join(root, '.openai/hosting.json'), JSON.stringify({project_id: 'fixture'}));
   await writeFile(path.join(root, 'dist/index.html'), '<html lang="vi"><script src="/assets/main.js"></script></html>');
   await writeFile(path.join(root, 'dist/assets/main.js'), 'console.log("GEOEASY");');
-  for (const name of ['snt_voice.wasm', 'snt_g2p.wasm', 'snt_g2p.data', 'front_f32.bin', 'dec_f32.bin', 'reader-worker.js']) await writeFile(path.join(root, 'dist/assets/geoeasy/voice/vi-v1', name), 'voice');
   const release = await createRelease(root, {commit, dirty: false});
   const fetcher = async (url: URL, options: any = {}) => {
     const name = url.pathname.startsWith('/assets/') || url.pathname === '/release.json' ? url.pathname.slice(1) : 'index.html';
@@ -27,7 +26,7 @@ async function fixture() {
 test('release hashes identify the exact source and reject changed, missing, dirty, duplicate or unsafe artifacts', async () => {
   const f = await fixture();
   try {
-    assert.equal((await checkRelease(f.root, {expectedCommit: commit})).files, 8);
+    assert.equal((await checkRelease(f.root, {expectedCommit: commit})).files, 2);
     assert.throws(() => validateRelease({...f.release, dirty: true}), /uncommitted/);
     assert.throws(() => validateRelease(f.release, {expectedCommit: 'b'.repeat(40)}), /commit/);
     assert.throws(() => validateRelease({...f.release, files: [...f.release.files, f.release.files[0]]}), /duplicate/);
@@ -37,14 +36,14 @@ test('release hashes identify the exact source and reject changed, missing, dirt
   } finally { await f.close(); }
 });
 
-test('deployment checks prove SPA paths and voice MIME sizes, rejecting stale commits and HTML asset fallbacks', async () => {
+test('deployment checks prove SPA paths and entry assets without requiring a removed optional feature', async () => {
   const f = await fixture();
   try {
     const result = await checkDeployment('https://fixture.test/', {expectedCommit: commit, fetcher: f.fetcher});
-    assert.equal(result.routes.length, 5); assert.equal(result.voiceAssets, 6);
+    assert.equal(result.routes.length, 5);
     await assert.rejects(checkDeployment('https://fixture.test/', {expectedCommit: 'b'.repeat(40), fetcher: f.fetcher}), /commit/);
-    const wrongAsset = async (url: URL, options: any) => url.pathname.endsWith('snt_voice.wasm') ? new Response(null, {headers: {'content-type': 'text/html'}}) : f.fetcher(url, options);
-    await assert.rejects(checkDeployment('https://fixture.test/', {fetcher: wrongAsset}), /MIME/);
+    const wrongAsset = async (url: URL, options: any) => url.pathname.endsWith('main.js') ? new Response('<html>SPA fallback</html>', {headers: {'content-type': 'text/html'}}) : f.fetcher(url, options);
+    await assert.rejects(checkDeployment('https://fixture.test/', {fetcher: wrongAsset}), /entry asset/);
     const noManifest = async () => new Response('<html>SPA fallback</html>', {headers: {'content-type': 'text/html'}});
     await assert.rejects(checkDeployment('https://fixture.test/', {fetcher: noManifest}), /release.json/);
     await assert.rejects(checkDeployment('https://fixture.test/lop/6', {fetcher: f.fetcher}), /origin/);

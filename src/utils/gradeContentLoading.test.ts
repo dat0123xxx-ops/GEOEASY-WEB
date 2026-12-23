@@ -28,6 +28,12 @@ import proseFingerprints from './fixtures/proseLessonFingerprints20261209.json';
 import proseReview from './fixtures/lessonProseReview20261209.json';
 import mediaFingerprints from './fixtures/mediaLessonFingerprints.json';
 import type {GradeNumber} from '../types';
+import grade6Fingerprints from './fixtures/grade6ReferenceLessonFingerprints20261219.json';
+import grade6Review from './fixtures/grade6ReferenceReview20261219.json';
+import edusReview from './fixtures/edusStudentRevision20261221.json';
+import edusFingerprints from './fixtures/edusStudentLessonFingerprints20261221.json';
+import questionFingerprints from './fixtures/questionFeedbackLessonFingerprints20261223.json';
+import questionRevision from './fixtures/questionFeedbackRevision20261223.json';
 
 test('each lazy grade bank matches the existing content and concurrent requests reuse one promise',async()=>{
   for(const grade of [6,7,8,9,10,11,12] as GradeNumber[]){
@@ -52,12 +58,15 @@ test('all 196 async lesson models match the authorized illustrated hierarchy whi
   assert.deepEqual(Object.keys(hierarchyFingerprints).sort(),Object.keys(fingerprints).sort());
   assert(Object.keys(illustrationFingerprints).length>=50&&Object.keys(illustrationFingerprints).length<196);
   assert.deepEqual(Object.keys(refinementFingerprints).sort(),[...refinementReview.updatedLessonIds].sort());
+  assert.deepEqual(Object.keys(grade6Fingerprints).sort(),[...grade6Review.updatedLessonIds].sort());
   assert.deepEqual(Object.keys(theoryFingerprints).sort(),[...theoryReview.updatedLessonIds].sort());
+  assert.deepEqual(Object.keys(edusFingerprints).sort(),[...edusReview.updatedLessonIds].sort());
   assert.deepEqual(Object.keys(proseFingerprints).sort(),[...proseReview.updatedLessonIds].sort());
+  assert.deepEqual(Object.keys(questionFingerprints).sort(),[...questionRevision.updatedLessonIds].sort());
   for(const [id,expected]of Object.entries(fingerprints)){
     const lesson=await loadLessonDetailContent(id);
     const updated=teacherFingerprints[id as keyof typeof teacherFingerprints]??editorialFingerprints[id as keyof typeof editorialFingerprints]??gentleEntryFingerprints[id as keyof typeof gentleEntryFingerprints]??inquiryFingerprints[id as keyof typeof inquiryFingerprints]??coreKnowledgeFingerprints[id as keyof typeof coreKnowledgeFingerprints]??u108Fingerprints[id as keyof typeof u108Fingerprints]??u100u104Fingerprints[id as keyof typeof u100u104Fingerprints]??u96Fingerprints[id as keyof typeof u96Fingerprints]??u92Fingerprints[id as keyof typeof u92Fingerprints]??u88Fingerprints[id as keyof typeof u88Fingerprints];
-    assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),refinementFingerprints[id as keyof typeof refinementFingerprints]??theoryFingerprints[id as keyof typeof theoryFingerprints]??proseFingerprints[id as keyof typeof proseFingerprints]??mediaFingerprints[id as keyof typeof mediaFingerprints]??administrativeFingerprints[id as keyof typeof administrativeFingerprints]??illustrationFingerprints[id as keyof typeof illustrationFingerprints]??hierarchyFingerprints[id as keyof typeof hierarchyFingerprints]??updated??expected,id);
+    assert.equal(createHash('sha256').update(JSON.stringify(lesson)).digest('hex'),questionFingerprints[id as keyof typeof questionFingerprints]??edusFingerprints[id as keyof typeof edusFingerprints]??grade6Fingerprints[id as keyof typeof grade6Fingerprints]??refinementFingerprints[id as keyof typeof refinementFingerprints]??theoryFingerprints[id as keyof typeof theoryFingerprints]??proseFingerprints[id as keyof typeof proseFingerprints]??mediaFingerprints[id as keyof typeof mediaFingerprints]??administrativeFingerprints[id as keyof typeof administrativeFingerprints]??illustrationFingerprints[id as keyof typeof illustrationFingerprints]??hierarchyFingerprints[id as keyof typeof hierarchyFingerprints]??updated??expected,id);
   }
   assert.equal(await loadLessonDetailContent('missing-lesson'),null);
 });

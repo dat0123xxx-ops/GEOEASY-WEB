@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import review from './contentRefinementV101.json';
 import type {GradeLearningContent} from '../../types/learning';
+import {beforeGrade6ReferenceReview} from './grade6ReferenceReview20261219';
+import {beforeEdusStudentReview} from './edusStudentReview20261221';
 
 type Path=(string|number)[];
 interface BankRefinement {
@@ -14,6 +16,8 @@ interface BankRefinement {
 
 /** Restore the exact v100 bank before applying the historical theory, prose and administrative guards. */
 export function beforeContentRefinementV101(bank:GradeLearningContent):GradeLearningContent {
+  bank=beforeEdusStudentReview(bank);
+  bank=beforeGrade6ReferenceReview(bank);
   const record=(review.banks as Record<string,BankRefinement>)[String(bank.grade)];
   const hash=(value:unknown)=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
   assert.equal(hash(bank),record.currentCanonicalSha256,record.file+': unreviewed content refinement');

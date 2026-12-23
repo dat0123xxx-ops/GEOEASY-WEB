@@ -10,7 +10,7 @@ Worker Cloudflare giữ tên geoeasy-v01. Bản sao GitHub geoeasy-v01 không ti
 3. Chạy `pnpm run build`, rồi `pnpm run release:check`. Lệnh kiểm từ chối dirty build, file bị thay đổi/mất/thừa, hash sai hoặc đường dẫn không hợp lệ.
 4. dist/release.json chứa full commit, thời gian UTC và hash từng tài nguyên. Chỉ dùng `--allow-dirty` khi rà bản cục bộ; không dùng để chốt phát hành.
 
-Workflow `GEOEASY quality and build` chạy khi push/pull request vào main: pnpm11.25/Node24, frozen install, typecheck, tests, build, kiểm manifest và WASM. Artifact dist+hosting manifest giữ7ngày. Workflow không có token Cloudflare và không tự đổi kết nối Git hay audience.
+Workflow `GEOEASY quality and build` chạy khi push/pull request vào main: pnpm11.25/Node24, frozen install, typecheck, tests, build và kiểm manifest. Artifact dist+hosting manifest giữ7ngày. Workflow không có token Cloudflare và không tự đổi kết nối Git hay audience.
 
 ## Cloudflare — kết nối tài khoản còn chờ xác minh
 
@@ -30,9 +30,9 @@ Dùng origin công khai của Cloudflare, có dấu / cuối, không dùng URL b
 GEOEASY_EXPECT_COMMIT=<full-commit> node scripts/release.mjs live https://<domain>/
 ```
 
-Hoặc chạy Actions → Check published GEOEASY → Run workflow, điền site_url và full commit. Công cụ kiểm release.json,5đường dẫn SPA, hash các tài nguyên đầu trang và6tài nguyên giọng đọc. Nó bắt cả trường hợp thiếu asset nhưng SPA trả HTML200 và MIME WASM sai. Endpoint riêng tư/đăng nhập không được xem là đã đạt nếu lệnh trả401/HTML.
+Hoặc chạy Actions → Check published GEOEASY → Run workflow, điền site_url và full commit. Công cụ kiểm release.json,5đường dẫn SPA và hash các tài nguyên đầu trang. Nó bắt cả trường hợp thiếu asset nhưng SPA trả HTML200. Tính năng giọng nói đã được gỡ theo yêu cầu ngày19/12/2026, không còn yêu cầu các tệp giọng đọc trong bản phát hành. Endpoint riêng tư/đăng nhập không được xem là đã đạt nếu lệnh trả401/HTML.
 
-Tiếp tục thử trên browser thật: nghe VI/pause/next/stop, bài khóa, Atlat,3D,menu và ô nhập. Ghi kết quả/thiết bị/commit vào phiếu; không biến kiểmCPU thành bằng chứng thiết bị.
+Tiếp tục thử trên browser thật: bài học không còn bảng Nghe bài, mở khóa kiến thức, Atlat,3D,menu và ô nhập. Ghi kết quả/thiết bị/commit vào phiếu; không biến kiểmCPU thành bằng chứng thiết bị.
 
 ## Quay lại bản ổn định
 

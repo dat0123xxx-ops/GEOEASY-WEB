@@ -71,7 +71,8 @@ export function buildLessonDetailContent(lessonId: string | undefined, gradeBank
     })),
       {id:`${id}-application-sgk2`,order:lesson.topics.length+1,title:lesson.application.title,contentType:'text',reviewStatus,isApplication:true,
         detailedContent:{paragraphs:paragraphs(lesson.application.text)},summaryContent:{summaryPoints:[lesson.application.text]}}],
-    activities:activityQuestions.map(question=>({id:question.id,type:'multiple_choice',question:question.question,options:question.options.map(option=>({...option,label:option.id})),correctAnswer:question.answer,explanation:question.explanation,reviewStatus:'in_review',verificationSource:bank.sources.filter(source=>question.sourceIds.includes(source.id)).map(source=>source.publisher).join(' · ')})),
+    activities:activityQuestions.map(question=>({id:question.id,type:'multiple_choice',question:question.question,options:question.options.map(option=>({...option,label:option.id})),correctAnswer:question.answer,explanation:question.explanation,reviewStatus:'in_review',verificationSource:bank.sources.filter(source=>question.sourceIds.includes(source.id)).map(source=>source.publisher).join(' · '),
+      ...question.feedback?{feedback:question.feedback}: {},...question.feedback&&question.sectionIds?{sectionIds:question.sectionIds}: {}})),
   };
   if(lesson.studyGuide && lesson.studyGuide.updatedAt>(result.contentUpdatedAt??''))result.contentUpdatedAt=lesson.studyGuide.updatedAt;
   if(inquiry && inquiry.updatedAt>(result.contentUpdatedAt??''))result.contentUpdatedAt=inquiry.updatedAt;

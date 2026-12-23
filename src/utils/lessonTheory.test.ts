@@ -4,7 +4,6 @@ import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import {getLessonDetailContent} from '../content/lessonData';
-import {buildLessonNarration} from './lessonNarration';
 import {readingGroups} from './lessonReadingContent';
 import {LessonObjectives} from '../features/lessons/engine/LessonObjectives';
 
@@ -28,28 +27,24 @@ test('editorial groups stay labelled but do not impersonate SGK headings, and pr
   assert.equal((html.match(/LUẬN ĐIỂM MỘT/g)??[]).length,1);
 });
 
-test('group labels and their theory remain hidden until the gate is correct, in both rendering and speech',()=>{
-  const {lesson,section}=fixture();
+test('group labels and their theory remain hidden until the gate is correct',()=>{
+  const {section}=fixture();
   const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:false,isCompleted:false,onToggleCompleted(){}}));
   assert.doesNotMatch(html,/Giải thích cơ chế|Ý nghĩa của kết quả|LUẬN ĐIỂM/);
-  const locked=buildLessonNarration(lesson,{}).map(segment=>segment.text).join(' ');
-  assert.doesNotMatch(locked,/Giải thích cơ chế|Ý nghĩa của kết quả|LUẬN ĐIỂM/);
-  const q=section.entryQuestion!;
-  const opened=buildLessonNarration(lesson,{[q.id]:q.answer}).map(segment=>segment.text).join(' ');
+  const opened=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
   assert.match(opened,/Giải thích cơ chế.*LUẬN ĐIỂM MỘT.*LUẬN ĐIỂM HAI.*Ý nghĩa của kết quả.*LUẬN ĐIỂM NHÁNH MỘT/);
   assert.equal((opened.match(/LUẬN ĐIỂM MỘT/g)??[]).length,1);
 });
 
 test('stale, empty or reordered groups fall back to the current prose without dropping a word or reading stale content',()=>{
-  const {lesson,section}=fixture();
+  const {section}=fixture();
   const paragraphs=section.detailedContent.paragraphs;
   for(const groups of [[],[{title:'',points:paragraphs}],[{title:'Nội dung lỗi',points:[...paragraphs].reverse()}],[{title:'Nội dung cũ',points:['LÝ THUYẾT CŨ SAI.']}]]){
     assert.equal(readingGroups(paragraphs,groups),undefined);
     const changed={...section,entryQuestion:undefined,detailedContent:{paragraphs,readingGroups:groups}};
     const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section:changed,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
-    const audio=buildLessonNarration({...lesson,sections:[changed]},{}).map(segment=>segment.text).join(' ');
-    assert.match(html,/LUẬN ĐIỂM MỘT/);assert.match(audio,/LUẬN ĐIỂM MỘT/);
-    assert.doesNotMatch(html+audio,/LÝ THUYẾT CŨ SAI|Nội dung lỗi|Nội dung cũ/);
+    assert.match(html,/LUẬN ĐIỂM MỘT/);
+    assert.doesNotMatch(html,/LÝ THUYẾT CŨ SAI|Nội dung lỗi|Nội dung cũ/);
   }
 });
 

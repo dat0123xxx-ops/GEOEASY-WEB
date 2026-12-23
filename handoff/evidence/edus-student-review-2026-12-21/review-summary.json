@@ -1,0 +1,692 @@
+[
+  {
+    "grade": 6,
+    "lessonsReviewed": 31,
+    "updatedLessonIds": [
+      "geo6-b01",
+      "geo6-b02",
+      "geo6-b03",
+      "geo6-b04",
+      "geo6-b05",
+      "geo6-b06",
+      "geo6-b07",
+      "geo6-b08",
+      "geo6-b09",
+      "geo6-b10",
+      "geo6-b11",
+      "geo6-b12",
+      "geo6-b13",
+      "geo6-b15",
+      "geo6-b16",
+      "geo6-b17",
+      "geo6-b19",
+      "geo6-b20",
+      "geo6-b21",
+      "geo6-b22",
+      "geo6-b23",
+      "geo6-b24",
+      "geo6-b25",
+      "geo6-b27",
+      "geo6-b28",
+      "geo6-b29"
+    ],
+    "sourceLessons": 26,
+    "rewrittenNodes": 21,
+    "bodyWordsBefore": 9899,
+    "bodyWordsAfter": 10139,
+    "issues": [
+      {
+        "lessonId": "geo6-b10",
+        "type": "partial_extraction",
+        "note": "Có bản trích phần cấu tạo và chuyển động mảng; không có marker cuối nguồn. Không khai đã đọc toàn trang; kiến thức đầy đủ tiếp tục dựa SGK/USGS cũ."
+      },
+      {
+        "lessonId": "geo6-b12",
+        "type": "scientific_correction",
+        "note": "Không đưa các biểu hiện nước giếng/động vật thành cách dự báo động đất; đã mở USGS FAQ."
+      },
+      {
+        "lessonId": "geo6-b15",
+        "type": "scientific_condition",
+        "note": "78/21/1 dùng cho khí khô; giữ hơi nước biến đổi và khí áp chuẩn tham chiếu, không chép thành số cố định ở mọi nơi."
+      },
+      {
+        "lessonId": "geo6-b24",
+        "type": "undated_statistic",
+        "note": "Không gán con số 130 nghìn km² rừng/năm thiếu thời kì thành số liệu hiện hành."
+      },
+      {
+        "lessonId": "geo6-b27",
+        "type": "historical_data",
+        "note": "Bổ sung đủ 10 thành phố trong bảng 2018, ghi rõ năm; không dùng như xếp hạng hiện nay."
+      }
+    ]
+  },
+  {
+    "grade": 7,
+    "lessonsReviewed": 21,
+    "updatedLessonIds": [
+      "geo7-b01",
+      "geo7-b02",
+      "geo7-b03",
+      "geo7-b04",
+      "geo7-b05",
+      "geo7-b06",
+      "geo7-b07",
+      "geo7-b08",
+      "geo7-b09",
+      "geo7-b10",
+      "geo7-b11",
+      "geo7-b12",
+      "geo7-b13",
+      "geo7-b14",
+      "geo7-b15",
+      "geo7-b16",
+      "geo7-b17",
+      "geo7-b18",
+      "geo7-b19",
+      "geo7-chude-51",
+      "geo7-chude-do-thi"
+    ],
+    "sourceLessons": 21,
+    "rewrittenNodes": 28,
+    "bodyWordsBefore": 10968,
+    "bodyWordsAfter": 11619,
+    "issues": [
+      {
+        "lessonIds": [
+          "geo7-b08",
+          "geo7-b12"
+        ],
+        "status": "practice_page_not_separate_theory",
+        "note": "Nguồn đọc đủ là trang giải thực hành; không nhận là hai trang lý thuyết riêng. Chỉ đối chiếu quy trình, giữ dữ liệu giả định và phương pháp đã có."
+      },
+      {
+        "lessonIds": [
+          "geo7-b02"
+        ],
+        "status": "excluded_stock_flow_confusion",
+        "note": "82 triệu người di cư quốc tế năm 2019 là số đang cư trú tại châu Âu trong thống kê UN, không phải dòng nhập cư mới trong một năm."
+      },
+      {
+        "lessonIds": [
+          "geo7-b13",
+          "geo7-chude-51"
+        ],
+        "status": "preserved_historical_correction",
+        "note": "Giữ cư dân bản địa trước 1492, dấu tích Bắc Âu, Ma-gien-lăng mất năm 1521 và Ê-ca-nô hoàn tất năm 1522; không chép các khẳng định sai của Edus."
+      },
+      {
+        "lessonIds": [
+          "geo7-b18"
+        ],
+        "status": "preserved_geographic_correction",
+        "note": "Giữ Can-bê-ra ở nội địa đông nam, lịch sử bản địa lâu đời, tiếng Anh dùng rộng rãi và thú mỏ vịt khác thú có túi."
+      },
+      {
+        "lessonIds": [
+          "geo7-b19"
+        ],
+        "status": "preserved_scientific_correction",
+        "note": "Không dùng cực trị −94,5°C/năm 1967 hoặc phát biểu mọi nơi mọi lúc dưới 0°C. Không nhập số mưa, độ dày băng hoặc kịch bản thiếu phạm vi; giữ căn cứ Australian Antarctic Program/WMO đã đọc trong cache."
+      },
+      {
+        "lessonIds": [
+          "geo7-b03"
+        ],
+        "status": "primary_definition_completed",
+        "note": "CBD Điều 2 được truy xuất live trong hồ sơ lớp 8 xác nhận ba cấp nguồn gen, loài và hệ sinh thái; đề xuất nối nguồn bổ sung đúng topic bảo tồn."
+      },
+      {
+        "lessonIds": [
+          "geo7-b04",
+          "geo7-b06",
+          "geo7-b10",
+          "geo7-b15",
+          "geo7-b17",
+          "geo7-b18"
+        ],
+        "status": "dated_data_preserved",
+        "note": "Các bảng dân số, đô thị, GDP và rừng tiếp tục giữ năm/phạm vi SGK; không biến ví dụ lịch sử thành hiện trạng 2026 hoặc trộn các định nghĩa thống kê."
+      },
+      {
+        "lessonIds": [
+          "geo7-b01",
+          "geo7-b05",
+          "geo7-b07",
+          "geo7-b09",
+          "geo7-b14",
+          "geo7-b16",
+          "geo7-b18"
+        ],
+        "status": "scientific_conditions_preserved",
+        "note": "Mọi mô tả phân hoá vẫn giữ điều kiện vĩ độ, nguồn ẩm, hướng gió, sườn núi, dòng biển và độ cao; số liệu vật lí bổ sung được gắn mức khái quát SGK."
+      }
+    ]
+  },
+  {
+    "grade": 8,
+    "lessonsReviewed": 14,
+    "updatedLessonIds": [
+      "geo8-b01",
+      "geo8-b02",
+      "geo8-b03",
+      "geo8-b04",
+      "geo8-b05",
+      "geo8-b06",
+      "geo8-b07",
+      "geo8-b08",
+      "geo8-b09",
+      "geo8-b10",
+      "geo8-b11",
+      "geo8-b12",
+      "geo8-chude-64",
+      "geo8-chude-65"
+    ],
+    "sourceLessons": 14,
+    "rewrittenNodes": 20,
+    "bodyWordsBefore": 6194,
+    "bodyWordsAfter": 6580,
+    "issues": [
+      {
+        "lessonIds": [
+          "geo8-b05"
+        ],
+        "status": "coverage_limit",
+        "note": "Danh mục chỉ có trang giải thực hành Bài 5. Đã đọc trang đó trực tiếp; không có căn cứ gọi là trang lý thuyết riêng hoặc xác nhận thời kì quan trắc của các trị số trả lời."
+      },
+      {
+        "lessonIds": [
+          "geo8-b01"
+        ],
+        "status": "preserved_existing_dated_content",
+        "note": "Phân loại tỉnh/thành phố của Edus thuộc năm 2025. Giữ nguyên bảng SGK và mốc hành chính 06/12/2026 trong bank; không thay các nguồn chính thống đã có bằng số liệu tham khảo khác thời điểm."
+      },
+      {
+        "lessonIds": [
+          "geo8-b06",
+          "geo8-b09",
+          "geo8-b10",
+          "geo8-b12"
+        ],
+        "status": "excluded_unqualified_statistics",
+        "note": "Không thêm các tổng nước, phù sa, diện tích đất thoái hoá, số loài hay nhận xét chất lượng nước thiếu thời kì, phương pháp hoặc phạm vi trong trang tham khảo."
+      },
+      {
+        "lessonIds": [
+          "geo8-b08"
+        ],
+        "status": "primary_check_completed",
+        "note": "NASA phân biệt giảm phát thải/tăng hấp thụ với điều chỉnh giảm rủi ro. Giữ câu yêu cầu thêm bằng chứng trước khi gán tiết kiệm nước là giảm nhẹ."
+      },
+      {
+        "lessonIds": [
+          "geo8-b10"
+        ],
+        "status": "primary_check_completed",
+        "note": "CBD Điều 2 xác nhận các cấp độ trong loài, giữa loài và hệ sinh thái; không chép quan hệ giản lược rằng cá thể nhiều tự chứng minh gen đa dạng."
+      },
+      {
+        "lessonIds": [
+          "geo8-b11",
+          "geo8-chude-65"
+        ],
+        "status": "preserved_legal_limits",
+        "note": "Tái đọc trang Luật Biển và văn bản UNCLOS được lập chỉ mục. Giữ phạm vi các quyền, điều kiện chồng lấn và đường cơ sở/đường phân định; không biến sơ đồ khoảng cách hoặc hình thái đáy thành đường pháp lí."
+      },
+      {
+        "lessonIds": [
+          "geo8-chude-64"
+        ],
+        "status": "preserved_textbook_date",
+        "note": "Nguồn có bảng gán thời Lý vào thế kỉ XI trong khi cùng trang nêu năm 1108. Bản đề xuất giữ mốc 1108 đã có và không đưa nhãn thế kỉ mâu thuẫn vào bài."
+      },
+      {
+        "lessonIds": [
+          "geo8-b02",
+          "geo8-b04",
+          "geo8-b11"
+        ],
+        "status": "preserved_scientific_conditions",
+        "note": "Giữ các từ chỉ mức khái quát, điều kiện địa phương/mùa/hướng gió và phân biệt đất thấp với núi cao; không phủ một hướng gió hay một giá trị nhiệt lên mọi nơi."
+      }
+    ]
+  },
+  {
+    "grade": 9,
+    "lessonsReviewed": 24,
+    "updatedLessonIds": [
+      "geo9-b01",
+      "geo9-b02",
+      "geo9-b03",
+      "geo9-b04",
+      "geo9-b05",
+      "geo9-b06",
+      "geo9-b07",
+      "geo9-b08",
+      "geo9-b09",
+      "geo9-b10",
+      "geo9-b11",
+      "geo9-b12",
+      "geo9-b13",
+      "geo9-b14",
+      "geo9-b15",
+      "geo9-b16",
+      "geo9-b17",
+      "geo9-b18",
+      "geo9-b19",
+      "geo9-b20",
+      "geo9-b21",
+      "geo9-chude-do-thi",
+      "geo9-chude-87",
+      "geo9-chude-88"
+    ],
+    "sourceLessons": 23,
+    "rewrittenNodes": 16,
+    "bodyWordsBefore": 20588,
+    "bodyWordsAfter": 21180,
+    "issues": [
+      {
+        "lessonId": "geo9-b02",
+        "type": "source_title_typo",
+        "note": "Tên đầu trang ghi bài 1 nhưng URL, thân trang và nội dung là bài 2; giữ lessonId và dàn ý bank."
+      },
+      {
+        "lessonId": "geo9-b03",
+        "type": "percentage_point_correction",
+        "note": "Không nhập 13,8% như mức chênh hai tỉ lệ; giữ điểm phần trăm và yêu cầu mẫu số khi nói tăng tương đối."
+      },
+      {
+        "lessonId": "geo9-b04",
+        "type": "sample_report_and_statistical_scope",
+        "note": "Mẫu Hà Nội và bảng giá hiện hành không thay khảo sát, không chứng minh sức mua hoặc nguyên nhân; giữ cảnh báo địa giới/phân vùng của bank."
+      },
+      {
+        "lessonId": "geo9-b07",
+        "type": "unsupported_model_guarantees",
+        "note": "Không nhập năng suất gấp 2–3, tiết kiệm nước 70–90%, không dư lượng hoặc mặc nhiên hữu cơ; giữ cách đánh giá thực tế và đủ chi phí."
+      },
+      {
+        "lessonId": "geo9-b09",
+        "type": "industrial_form_misclassification",
+        "note": "Bảng mẫu gọi Vũng Áng, Dung Quất là khu công nghiệp; không đưa hai ví dụ ấy vào nhóm KCN. Không nhập các loại khu khác như đồng nhất KCNC."
+      },
+      {
+        "lessonIds": [
+          "geo9-b10",
+          "geo9-b17",
+          "geo9-b18"
+        ],
+        "type": "infrastructure_status",
+        "note": "Danh sách cảng, sân bay trong bài mẫu không chứng minh tình trạng vận hành ở mốc bản đồ hoặc hiện tại; giữ bank và yêu cầu kiểm nguồn cập nhật."
+      },
+      {
+        "lessonId": "geo9-b11",
+        "type": "unverified_fta_list",
+        "note": "Không nhập danh sách FTA có Hoa Kỳ; chỉ thêm MICE như một loại sản phẩm trong mẫu, không dùng quảng bá làm bằng chứng kết quả."
+      },
+      {
+        "lessonId": "geo9-b12",
+        "type": "dated_plant_capacity",
+        "note": "Không nhập công suất Hoà Bình 2 400 MW như dữ kiện năm 2024 khi chưa kiểm thời điểm vận hành; giữ ví dụ, đơn vị và mốc đã có."
+      },
+      {
+        "lessonIds": [
+          "geo9-b12",
+          "geo9-b13",
+          "geo9-b14",
+          "geo9-b16",
+          "geo9-b17",
+          "geo9-b19"
+        ],
+        "type": "administrative_names_and_historical_data",
+        "note": "Giữ phạm vi vùng và tên hành chính đã kiểm trong bank; số liệu 2024 không chuyển thành hiện nay. B16 nguồn mới và bank cùng dùng vùng gộp."
+      },
+      {
+        "lessonId": "geo9-b19",
+        "type": "source_month_count",
+        "note": "Mẫu ghi mùa khô khoảng 5 tháng nhưng khoảng tháng 11–4 có sáu tháng; không nhập mâu thuẫn hoặc suy điều kiện đồng nhất toàn vùng."
+      },
+      {
+        "lessonIds": [
+          "geo9-b15",
+          "geo9-b20",
+          "geo9-chude-87"
+        ],
+        "type": "climate_attribution_and_response",
+        "note": "Giữ chuỗi nhiều năm, nhiều nhân tố và phân biệt giảm nhẹ/thích ứng. Không nhập tần suất bão, mức biển dâng thiếu thời kì, hay chuyển đổi sản xuất như giải pháp bảo đảm mọi nơi."
+      },
+      {
+        "lessonId": "geo9-b21",
+        "type": "legal_qualification",
+        "note": "Giữ đường cơ sở, giới hạn ngoài EEZ không quá 200 hải lí, chồng lấn cần phân định và thềm lục địa gồm đáy/lòng đất; không giản lược thành năm dải nước nối tiếp."
+      },
+      {
+        "lessonId": "geo9-chude-88",
+        "type": "supplement_vs_missing_common_topic",
+        "note": "Bank gắn supplement, ba mục và câu hỏi bổ trợ không phải CD3. Edus có CD3 lịch sử–pháp lí/vai trò chiến lược, dẫn SGK từ trang 230; cần chủ dự án xác minh SGK 230 để xử lí riêng, không tự đổi dàn ý hoặc câu hỏi ở proposal này.",
+        "sourceCachePath": "/workspace/scratch/3e6bdaf7dc3f/edus-reference-review-20261221/grade9/cache/chude-88.json"
+      }
+    ]
+  },
+  {
+    "grade": 10,
+    "lessonsReviewed": 40,
+    "updatedLessonIds": [
+      "geo10-b01",
+      "geo10-b02",
+      "geo10-b03",
+      "geo10-b04",
+      "geo10-b05",
+      "geo10-b06",
+      "geo10-b07",
+      "geo10-b08",
+      "geo10-b09",
+      "geo10-b10",
+      "geo10-b11",
+      "geo10-b12",
+      "geo10-b13",
+      "geo10-b14",
+      "geo10-b15",
+      "geo10-b16",
+      "geo10-b17",
+      "geo10-b18",
+      "geo10-b19",
+      "geo10-b20",
+      "geo10-b21",
+      "geo10-b22",
+      "geo10-b23",
+      "geo10-b24",
+      "geo10-b25",
+      "geo10-b26",
+      "geo10-b27",
+      "geo10-b28",
+      "geo10-b29",
+      "geo10-b30",
+      "geo10-b31",
+      "geo10-b32",
+      "geo10-b33",
+      "geo10-b34",
+      "geo10-b35",
+      "geo10-b36",
+      "geo10-b37",
+      "geo10-b38",
+      "geo10-b39",
+      "geo10-b40"
+    ],
+    "sourceLessons": 40,
+    "rewrittenNodes": 58,
+    "bodyWordsBefore": 16051,
+    "bodyWordsAfter": 18076,
+    "issues": [
+      {
+        "lessonIds": [
+          "geo10-b04",
+          "geo10-b06",
+          "geo10-b07",
+          "geo10-b09",
+          "geo10-b11",
+          "geo10-b12",
+          "geo10-b14",
+          "geo10-b15",
+          "geo10-b16"
+        ],
+        "kind": "scientific_qualification",
+        "resolution": "Giữ mô tả đã kiểm trong bank cho các khái quát hoặc phát biểu quá tuyệt đối của Edus; chi tiết nằm ở knowledgeNotes từng bài."
+      },
+      {
+        "lessonIds": [
+          "geo10-b08"
+        ],
+        "kind": "volcano_status",
+        "resolution": "Không nhập khẳng định mọi núi lửa Việt Nam đã tắt; application Hòn Tro 1923 giữ nguyên."
+      },
+      {
+        "lessonIds": [
+          "geo10-b10"
+        ],
+        "kind": "approximate_chart_reading",
+        "resolution": "Giữ dữ liệu, đơn vị và kì thống kê của bank; không nhập bảng ước đọc khác từ Edus."
+      },
+      {
+        "lessonIds": [
+          "geo10-b13"
+        ],
+        "kind": "terminology_and_chart_choice",
+        "resolution": "Không gọi tổng các trị số lưu lượng là thể tích nước năm; biểu đồ đường hiện có được giữ."
+      },
+      {
+        "lessonIds": [
+          "geo10-b22"
+        ],
+        "kind": "incorrect_gni_definition",
+        "resolution": "Giữ đơn vị thường trú và thu nhập sơ cấp, không nhập định nghĩa theo quốc tịch."
+      },
+      {
+        "lessonIds": [
+          "geo10-b25"
+        ],
+        "kind": "unverified_historical_number",
+        "resolution": "Không nhập diện tích rừng trồng 17,8 triệu ha năm 1980; chỉ thêm số gỗ tròn có phạm vi rõ."
+      },
+      {
+        "lessonIds": [
+          "geo10-b27"
+        ],
+        "kind": "inconsistent_source_table",
+        "resolution": "Tổng bốn thành phần Edus năm 2000 không bằng tổng ghi trong bảng; giữ bộ số bank đã kiểm, không thay câu hỏi hoặc đáp án."
+      },
+      {
+        "lessonIds": [
+          "geo10-b29"
+        ],
+        "kind": "electricity_storage_and_environment",
+        "resolution": "Giữ khả năng tích trữ năng lượng có giới hạn và tác động vòng đời của điện tử."
+      },
+      {
+        "lessonIds": [
+          "geo10-b32",
+          "geo10-b38"
+        ],
+        "kind": "sample_report_not_current_data_evidence",
+        "resolution": "Đọc và ghi nhận cả hai mẫu; không nhập số hoặc chính sách 2024–2026 chưa gắn nguồn cụ thể từng chỉ tiêu."
+      },
+      {
+        "lessonIds": [
+          "geo10-b35"
+        ],
+        "kind": "internet_web_confusion",
+        "resolution": "Giữ Web tại CERN năm 1989; không gán mốc ấy cho sự ra đời Internet."
+      },
+      {
+        "lessonIds": [
+          "geo10-b36"
+        ],
+        "kind": "receipts_not_gdp",
+        "resolution": "Không nhập quan hệ doanh thu = 7% GDP; giữ phân biệt doanh thu, lợi nhuận và phần đóng góp GDP."
+      },
+      {
+        "lessonIds": [
+          "geo10-b37"
+        ],
+        "kind": "protected_deep_hierarchy",
+        "resolution": "Không đổi các node [0,0], [1,0], số đoạn hoặc pointIndices của textbookHierarchy.json."
+      }
+    ]
+  },
+  {
+    "grade": 11,
+    "lessonsReviewed": 31,
+    "updatedLessonIds": [
+      "geo11-b01",
+      "geo11-b02",
+      "geo11-b03",
+      "geo11-b04",
+      "geo11-b05",
+      "geo11-b06",
+      "geo11-b07",
+      "geo11-b08",
+      "geo11-b09",
+      "geo11-b10",
+      "geo11-b11",
+      "geo11-b12",
+      "geo11-b13",
+      "geo11-b14",
+      "geo11-b15",
+      "geo11-b16",
+      "geo11-b17",
+      "geo11-b18",
+      "geo11-b19",
+      "geo11-b20",
+      "geo11-b21",
+      "geo11-b22",
+      "geo11-b23",
+      "geo11-b24",
+      "geo11-b25",
+      "geo11-b26",
+      "geo11-b27",
+      "geo11-b28",
+      "geo11-b29",
+      "geo11-b30",
+      "geo11-b31"
+    ],
+    "sourceLessons": 31,
+    "rewrittenNodes": 1,
+    "bodyWordsBefore": 16503,
+    "bodyWordsAfter": 16503,
+    "issues": [
+      {
+        "lessonId": "geo11-b03",
+        "type": "unsupported_example",
+        "note": "Không chép ví dụ Việt Nam xuất khẩu dừa lớn nhất hoặc FDI 2021 thiếu cách đo; báo cáo học sinh vẫn cần dữ kiện có xuất xứ."
+      },
+      {
+        "lessonId": "geo11-b06",
+        "type": "content_error",
+        "note": "Nguồn nêu Đô-mi-ni-ca-na chỉ vài chục nghìn dân; không nhập ví dụ này vào bank."
+      },
+      {
+        "lessonId": "geo11-b08",
+        "type": "indicator_error",
+        "note": "Nguồn gọi phần phân phối thu nhập nhóm giàu/nghèo là tỉ lệ GDP; giữ phân biệt chỉ tiêu trong bank."
+      },
+      {
+        "lessonId": "geo11-b09",
+        "type": "institutional_error",
+        "note": "Nguồn có nhận định hiến pháp EU và mô tả quyền lực quá khái quát; giữ cơ chế thiết chế và giai đoạn lịch sử theo nguồn đã có."
+      },
+      {
+        "lessonId": "geo11-b13",
+        "type": "historical_membership",
+        "note": "Nguồn dùng 10 thành viên ASEAN năm 2021, không hỗ trợ mốc gia nhập Đông Ti-mo năm 2025; giữ tham chiếu cũ cho mốc mới."
+      },
+      {
+        "lessonId": "geo11-b15",
+        "type": "geographic_correction",
+        "note": "Không chép kênh Xuy-ê nối trực tiếp Địa Trung Hải–Ấn Độ Dương; giữ Địa Trung Hải–Biển Đỏ."
+      },
+      {
+        "lessonId": "geo11-b20",
+        "type": "inconsistent_year_labels",
+        "note": "Bảng xã hội có tiêu đề 2000/2020 nhưng nhãn cột 2010/2020; chưa dùng để tính biến động theo thời gian."
+      },
+      {
+        "lessonId": "geo11-b25",
+        "type": "statistical_definition",
+        "note": "Giữ FDI quan hệ lâu dài và ảnh hưởng đáng kể; bảng chưa rõ dòng vốn/vốn tích luỹ. ODA giảm rồi tăng, không gọi ổn định từ hai đầu mút."
+      },
+      {
+        "lessonId": "geo11-b29",
+        "type": "incomplete_measure_explanation",
+        "note": "Giữ ghi chú SGK in tốc độ tăng 2020 là 0,0%; nguồn chưa đủ thuyết minh so với GDP hiện hành, không tự sửa số."
+      }
+    ]
+  },
+  {
+    "grade": 12,
+    "lessonsReviewed": 35,
+    "updatedLessonIds": [
+      "geo12-b01",
+      "geo12-b02",
+      "geo12-b03",
+      "geo12-b04",
+      "geo12-b05",
+      "geo12-b06",
+      "geo12-b07",
+      "geo12-b08",
+      "geo12-b09",
+      "geo12-b10",
+      "geo12-b11",
+      "geo12-b12",
+      "geo12-b13",
+      "geo12-b14",
+      "geo12-b15",
+      "geo12-b16",
+      "geo12-b17",
+      "geo12-b18",
+      "geo12-b19",
+      "geo12-b20",
+      "geo12-b21",
+      "geo12-b22",
+      "geo12-b23",
+      "geo12-b24",
+      "geo12-b25",
+      "geo12-b26",
+      "geo12-b27",
+      "geo12-b28",
+      "geo12-b29",
+      "geo12-b30",
+      "geo12-b31",
+      "geo12-b32",
+      "geo12-b33",
+      "geo12-b34",
+      "geo12-b35"
+    ],
+    "sourceLessons": 35,
+    "rewrittenNodes": 2,
+    "bodyWordsBefore": 16204,
+    "bodyWordsAfter": 16199,
+    "issues": [
+      {
+        "lessonId": "geo12-b01",
+        "type": "legal_precision",
+        "note": "Giữ phân biệt chủ quyền, quyền chủ quyền, quyền tài phán và 200 hải lí tính từ đường cơ sở theo nguồn pháp lí cũ."
+      },
+      {
+        "lessonId": "geo12-b10",
+        "type": "dated_example",
+        "note": "Mẫu đô thị thông minh có địa danh và chỉ tiêu thiếu thời kì thống nhất; chỉ dùng khung, không lấy mọi ví dụ như hiện trạng."
+      },
+      {
+        "lessonId": "geo12-b15",
+        "type": "statistical_unit",
+        "note": "Nguồn dùng % cho chênh tỉ trọng; dùng điểm phần trăm trong bank. Tỉ số bán kính khoảng1,776, không lấy tỉ số tổng làm tỉ số bán kính."
+      },
+      {
+        "lessonId": "geo12-b28",
+        "type": "catalogue_confirmation",
+        "note": "Trang thực tế và danh mục khớp SGK2026: B28 Duyên hải Nam Trung Bộ và Tây Nguyên, B29 thực hành quốc phòng–an ninh, B32 thực hành biến đổi khí hậu; nhận định bộ cũ được rút."
+      },
+      {
+        "lessonId": "geo12-b30",
+        "type": "unverified_current_claim",
+        "note": "Không nhập trạng thái Long Thành đã khai thác từ riêng trang Edus; giữ cách diễn đạt và nguồn đã kiểm của bank."
+      },
+      {
+        "lessonId": "geo12-b32",
+        "type": "scenario_condition",
+        "note": "Không nhập số ngập, mặn thiếu thời kì/kịch bản hoặc câu đất mặn không thể canh tác; nguồn cũng có giải pháp lúa chịu mặn, lúa–tôm, nên phải giữ điều kiện sinh thái."
+      },
+      {
+        "lessonId": "geo12-b34",
+        "type": "historical_and_legal_error",
+        "note": "Không chép người Pháp dựng cột mốc Hoàng Sa năm1816 hoặc dùng UNCLOS như căn cứ tự xác lập chủ quyền đảo; giữ yêu cầu kiểm chứng tư liệu lịch sử, pháp lí."
+      },
+      {
+        "lessonId": "geo12-b35",
+        "type": "administrative_scope",
+        "note": "Mẫu TP.HCM dùng phạm vi địa phương không nhất quán và nhiều nhận định không năm; không đưa số/đặc điểm tỉnh cũ sang địa giới mới."
+      }
+    ]
+  }
+]

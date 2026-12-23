@@ -32,7 +32,7 @@ for (const grade of [6,7,8,9,10,11,12] as GradeNumber[]) {
     }
     const questionIds=new Set(bank.mcq.map(q=>q.id));assert.equal(questionIds.size,bank.mcq.length);
     for(const q of bank.mcq){assert.equal(q.options.length,4);assert.deepEqual(new Set(q.options.map(o=>o.id)),new Set(['A','B','C','D']));assert.equal(new Set(q.options.map(o=>o.text.trim().toLowerCase())).size,4,q.id);assert.equal(q.options.filter(o=>o.id===q.answer).length,1);assert.ok(q.explanation.length>=20,q.id);assert.ok(q.lessonIds.length>0);assert.ok(q.lessonIds.every(id=>catalog.some(l=>l.id===id)));assert.ok(q.sourceIds.length>0&&q.sourceIds.every(id=>sourceIds.has(id)));}
-    assert.equal(bank.caseStudies.length,8);
+    assert.equal(bank.caseStudies.length,9);
     for(const q of bank.caseStudies){assert.equal(q.statements.length,4);assert.equal(new Set(q.statements.map(s=>s.id)).size,4);assert.equal(new Set(q.statements.map(s=>s.text)).size,4);assert.ok(q.passage.length>80);assert.ok(q.sourceIds.length>0&&q.sourceIds.every(id=>sourceIds.has(id)));assert.ok(q.lessonIds.every(id=>catalog.some(l=>l.id===id)));if(q.simulated)assert.match(q.passage,/giả định|giả lập|mô phỏng/i,q.id);for(const s of q.statements){assert.equal(typeof s.answer,'boolean');assert.ok(s.explanation.length>10);}if(q.table){assert.ok(q.table.columns.length>=2);for(const row of q.table.rows)assert.equal(row.length,q.table.columns.length,q.id);}}
     assert.deepEqual(new Set(bank.examScopes.map(s=>s.period)),new Set(['mid1','final1','mid2','final2']));
     for(const scope of bank.examScopes){assert.ok(scope.lessonIds.length>0);assert.ok(scope.note.length>30);assert.ok(scope.lessonIds.every(id=>catalog.some(l=>l.id===id)));}

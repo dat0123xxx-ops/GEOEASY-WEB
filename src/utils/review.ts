@@ -1,5 +1,5 @@
 import { CaseStudy, ChoiceId, ExamPeriod, GradeLearningContent, ReviewAttempt, ReviewHistoryEntry, ReviewMCQ, ReviewScore, ReviewSettings } from '../types/learning';
-export const REVIEW_BANK_VERSION = '2026.11-sgk-student-2';
+export const REVIEW_BANK_VERSION = '2026.12-question-feedback-1';
 export const REVIEW_PERIODS: {id: ExamPeriod; label: string; short: string}[] = [
   {id:'mid1',label:'Giữa học kỳ I',short:'Giữa kỳ I'}, {id:'final1',label:'Cuối học kỳ I',short:'Cuối kỳ I'},
   {id:'mid2',label:'Giữa học kỳ II',short:'Giữa kỳ II'}, {id:'final2',label:'Cuối học kỳ II',short:'Cuối kỳ II'},
@@ -39,7 +39,8 @@ export function getAttemptQuestions(bank: GradeLearningContent, attempt: ReviewA
     // Remap only answer phrases, preserving places/scenarios named A or B.
     const explanation=q.explanation.replace(/(^|[\s,;.!?])((?:[Cc]họn|[Đđ]áp án)\s+)([ABCD])(?=[.:](?:\s|$))/g,
       (_,boundary,phrase,label)=>`${boundary}${phrase}${'ABCD'[choices.findIndex(option=>option.id===label)]}`);
-    return {...q,answer,explanation,options:choices.map((option,index)=>({...option,id:'ABCD'[index] as ChoiceId}))};
+    return {...q,answer,explanation,options:choices.map((option,index)=>({...option,id:'ABCD'[index] as ChoiceId})),
+      ...q.feedback?{feedback:{...q.feedback,optionExplanations:Object.fromEntries(choices.map((option,index)=>['ABCD'[index],q.feedback!.optionExplanations[option.id]]).filter(([,text])=>text))}}:{}};
   });
   const cases=attempt.caseIds.map(id=>casesById.get(id)).filter((q):q is CaseStudy=>!!q).map(q=>({...q,statements:seededShuffle(q.statements,attempt.seed^hashId(q.id)).map((statement,index)=>({...statement,id:'abcd'[index]}))}));
   return {mcq,cases};
@@ -64,6 +65,16 @@ export function clearQuestionAnswers(attempt:ReviewAttempt,question:ReviewMCQ|Ca
   const answers={...attempt.answers};
   if('statements' in question)question.statements.forEach(s=>delete answers[caseAnswerKey(question.id,s.id)]);else delete answers[question.id];
   return {...attempt,answers,checkedIds:attempt.checkedIds.filter(id=>id!==question.id)};
+}
+/** Start a separate practice attempt; the completed score and history remain unchanged. */
+export function createMistakeReviewAttempt(bank:GradeLearningContent,previous:ReviewAttempt,now=Date.now()):ReviewAttempt{
+  if(previous.submittedAt===null)throw new Error('Em nộp lượt làm trước khi luyện lại câu cần ôn.');
+  const paper=getAttemptQuestions(bank,previous);
+  const mcqIds=paper.mcq.filter(q=>previous.answers[q.id]!==q.answer).map(q=>q.id);
+  const caseIds=paper.cases.filter(q=>q.statements.some(s=>previous.answers[caseAnswerKey(q.id,s.id)]!==s.answer)).map(q=>q.id);
+  if(!mcqIds.length&&!caseIds.length)throw new Error('Lượt làm này không có câu cần ôn lại.');
+  const next=createReviewAttempt(bank,{...previous.settings,mode:'practice',durationMinutes:0,mcqCount:mcqIds.length,caseCount:caseIds.length},(previous.seed+0x9e3779b9)>>>0,now);
+  return {...next,mcqIds,caseIds};
 }
 export function restoreReviewAttempt(raw:unknown,banks:Record<number,GradeLearningContent>):ReviewAttempt|null {
   if(!raw||typeof raw!=='object'||Array.isArray(raw))return null;const a=raw as ReviewAttempt;

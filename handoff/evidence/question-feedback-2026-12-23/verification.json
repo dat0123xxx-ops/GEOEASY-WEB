@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Saigon",
+  "baseSourceCommit": "0f32781b44be2fb2f417c64baba38e93ce51f3bd",
+  "projectId": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+  "status": "published_private_site",
+  "scope": {
+    "layoutRedesign": false,
+    "sharedFeedbackAllGrades": true,
+    "updatedLessonIds": [
+      "geo6-b20",
+      "geo7-b14",
+      "geo8-b09",
+      "geo9-b12",
+      "geo10-b11",
+      "geo11-b09",
+      "geo12-b01"
+    ],
+    "reviewQuestions": 29,
+    "mcq": 14,
+    "newCases": 7,
+    "newStatements": 28,
+    "totals": {
+      "lessons": 196,
+      "openingQuestions": 543,
+      "lessonReviewQuestions": 757,
+      "bankMCQ": 340,
+      "cases": 63,
+      "statements": 252
+    }
+  },
+  "validation": {
+    "typecheck": "passed",
+    "fullTests": {
+      "passed": 621,
+      "failed": 0
+    },
+    "finalTargetTests": {
+      "passed": 17,
+      "failed": 0
+    },
+    "gitDiffCheck": "passed",
+    "protectedFiles": 567
+  },
+  "browserPreview": {
+    "browser": "Chrome cdp",
+    "url": "http://127.0.0.1:4173",
+    "tested": [
+      "grade6-b20 practice wrong/hint/solution-toggle/reset/TF",
+      "grade6-b20 20-minute exam no-solution-before-submit/filter/retry",
+      "grade8-b09 correct-only gate/review feedback/retry-wrong-keeps-correct/reload persistence"
+    ],
+    "deviceAcceptance": false,
+    "teacherAcceptance": false
+  },
+  "storage": {
+    "keysAndSchema": "unchanged",
+    "bankVersion": "2026.12-question-feedback-1",
+    "previousSubmittedHistory": "retained",
+    "oldUnsubmittedAttempt": "not resumed against revised bank"
+  },
+  "publication": {
+    "deployment": {
+      "id": "appgdep_6b2ab915d8a481919b0f8dd241663a67",
+      "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+      "title": "GEOEASY – Học Địa lí trực quan",
+      "version_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_9ab3bc929aa88191b16f8263cb2d3eaf",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site",
+      "has_mcp": false,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6aeec6a1ed588191b4da481f7385b56e",
+      "failure_message": null,
+      "env_set_revision": 0,
+      "updated_at": "2026-12-22T17:53:38.043224+00:00"
+    },
+    "version": {
+      "id": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_9ab3bc929aa88191b16f8263cb2d3eaf",
+      "project_id": "appgprj_6aeec6a1ed588191b4da481f7385b56e",
+      "version_number": 104,
+      "source": {
+        "commit_sha": "b2bfb50bbec7b333495e9bd51a8c7e22d3611186"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "content_hash": "sha256:0605ddd2b64c9ce97a6c63475a9b87cfa5da98b3a9dfc6b4b6c6539ee8847f82",
+        "size_bytes": 33198080,
+        "file_count": 208
+      },
+      "screenshot_url": null,
+      "deployment_id": "appgdep_6b2ab915d8a481919b0f8dd241663a67"
+    }
+  },
+  "build": {
+    "commit": "b2bfb50bbec7b333495e9bd51a8c7e22d3611186",
+    "dirty": false,
+    "releaseFiles": 206,
+    "archiveFiles": 208,
+    "byteIdenticalBuildFiles": 207,
+    "helperInjectedMetadata": [
+      {
+        "file": "dist/.openai/hosting.json",
+        "sha256": "21bb3e7d1b028988d14ad25256de31c9cbe10c683ab619a9747df48ba9ae52d9",
+        "matchesSourceManifest": true
+      }
+    ],
+    "archiveBytes": 26107588,
+    "archiveSha256": "7634c1a8fcf4743a37814da4640ce69699347892a884c4410c05c084dce758ad"
+  }
+}

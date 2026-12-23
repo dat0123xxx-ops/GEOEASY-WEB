@@ -1,5 +1,5 @@
 import { GradeNumber } from './index';
-import { TextbookAlignment, StudyGuide, InquiryQuestion, ReadingGroup } from './learning';
+import { TextbookAlignment, StudyGuide, InquiryQuestion, ReadingGroup, QuestionFeedback } from './learning';
 import { VisualLessonSpec } from './visualLearning';
 import type {LessonIllustration} from './lessonIllustration';
 import type {LessonVideo} from './lessonVideo';
@@ -101,13 +101,15 @@ export interface LearningActivity {
   reviewStatus: ContentReviewStatus;
   verificationSource?: string;
   hint?: string;
+  feedback?: QuestionFeedback;
+  sectionIds?: string[];
   unverifiedWarning?: string;
 }
 
 export interface LessonReference {
   title: string;
   authorOrPublisher: string;
-  type: 'textbook' | 'curriculum_doc' | 'atlas' | 'official_standard';
+  type: 'textbook' | 'curriculum_doc' | 'atlas' | 'official_standard' | 'learning_reference';
   year?: string;
   note?: string;
   url?: string;

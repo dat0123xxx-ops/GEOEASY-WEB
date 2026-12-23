@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import {buildLessonNarration} from './lessonNarration';
 import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
 import {hasLessonText} from './fixtures/lessonVisibleText';
 import { LearningTable } from '../components/learning/LearningTable';
@@ -80,15 +79,14 @@ test('reference disclosure is a heading and external link names announce the new
 });
 
 
-test('an empty old body falls back to its existing core points in both the main lesson and narration without bypassing gates',()=>{
+test('an empty old body falls back to its existing core points in the main lesson without bypassing gates',()=>{
   const lesson=getLessonDetailContent('geo6-b03')!;
   const section={...lesson.sections[0],entryQuestion:undefined,detailedContent:{paragraphs:[]},summaryContent:{summaryPoints:['Ý chính còn đầy đủ.']},subsections:[{title:'Nhánh học',paragraphs:[],summaryPoints:['Ý của nhánh còn đầy đủ.']}]};
   const html=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
   assert.match(html,/Ý chính còn đầy đủ/);assert.match(html,/Ý của nhánh còn đầy đủ/);
-  const text=buildLessonNarration({...lesson,sections:[section]},{}).map(s=>s.text).join(' ');
-  assert.match(text,/Ý chính còn đầy đủ/);assert.match(text,/Ý của nhánh còn đầy đủ/);
   const locked={...section,entryQuestion:lesson.sections[0].entryQuestion!};
-  assert.doesNotMatch(buildLessonNarration({...lesson,sections:[locked]},{}).map(s=>s.text).join(' '),/còn đầy đủ/);
+  const lockedHtml=renderToStaticMarkup(React.createElement(LessonSectionView,{section:locked,isUnlocked:false,isCompleted:false,onToggleCompleted(){}}));
+  assert.doesNotMatch(lockedHtml,/còn đầy đủ/);
 });
 
 

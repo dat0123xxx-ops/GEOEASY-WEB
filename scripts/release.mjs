@@ -89,16 +89,7 @@ export async function checkDeployment(base, {expectedCommit, fetcher = fetch} = 
     const type = asset.headers.get('content-type') ?? '';
     if (type.includes('text/html') || hash(new Uint8Array(await asset.arrayBuffer())) !== expected.sha256) throw Error(`Wrong entry asset: ${name}`);
   }
-  const voice = '/assets/geoeasy/voice/vi-v1/';
-  for (const name of ['snt_voice.wasm', 'snt_g2p.wasm', 'snt_g2p.data', 'front_f32.bin', 'dec_f32.bin', 'reader-worker.js']) {
-    const asset = await get(voice + name, 'HEAD');
-    const type = asset.headers.get('content-type') ?? '';
-    if (type.includes('text/html') || (name.endsWith('.wasm') && !type.includes('application/wasm')) || (name.endsWith('.js') && !/(?:javascript|ecmascript)/.test(type))) throw Error(`Wrong voice asset MIME: ${name}`);
-    const expected = release.files.find(file => file.path === (voice + name).slice(1));
-    const length = asset.headers.get('content-length');
-    if (!expected || (length && !asset.headers.get('content-encoding') && Number(length) !== expected.bytes)) throw Error(`Wrong voice asset size: ${name}`);
-  }
-  return {commit: release.commit, routes, voiceAssets: 6};
+  return {commit: release.commit, routes};
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

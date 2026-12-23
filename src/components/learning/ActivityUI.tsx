@@ -8,13 +8,14 @@ export interface ActivityChoice {
 }
 
 /** Native radios keep arrow-key navigation and single-choice semantics. */
-export function ActivityChoices({ question, options, value, onChange, locked = false, correct, inputRef, legendHidden = false }: {
+export function ActivityChoices({ question, options, value, onChange, locked = false, correct, incorrect = false, inputRef, legendHidden = false }: {
   question: string;
   options: readonly ActivityChoice[];
   value?: string;
   onChange: (value: string) => void;
   locked?: boolean;
   correct?: string | null;
+  incorrect?: boolean;
   inputRef?: Ref<HTMLFieldSetElement>;
   legendHidden?: boolean;
 }) {
@@ -24,7 +25,7 @@ export function ActivityChoices({ question, options, value, onChange, locked = f
     {options.map((option, index) => {
       const selected = value === option.id;
       const right = correct != null && correct === option.id;
-      const wrong = correct != null && selected && !right;
+      const wrong = selected && !right && (incorrect || correct != null);
       return <label key={option.id} className="ge-activity-choice"
         data-selected={selected || undefined} data-result={right ? 'correct' : wrong ? 'incorrect' : undefined}>
         <input type="radio" className="sr-only" name={name} value={option.id} checked={selected}
@@ -41,9 +42,9 @@ export function ActivityChoices({ question, options, value, onChange, locked = f
   </fieldset>;
 }
 
-export function ActivityStatus({ answered, total = 1, checked = false }: { answered: number; total?: number; checked?: boolean }) {
+export function ActivityStatus({ answered, total = 1, checked = false, solutionShown = true }: { answered: number; total?: number; checked?: boolean; solutionShown?:boolean }) {
   return <p className="ge-activity-status" data-checked={checked || undefined}>
-    <span aria-hidden="true"/>{checked ? 'Đã kiểm tra · đọc lời giải bên dưới'
+    <span aria-hidden="true"/>{checked ? solutionShown?'Đã kiểm tra · đọc lời giải bên dưới':'Đã kiểm tra · xem gợi ý để thử lại'
       : answered === 0 ? 'Chọn đáp án để kiểm tra'
       : total === 1 ? 'Đã chọn · có thể đổi trước khi kiểm tra'
       : `Đã chọn ${answered}/${total} ý${answered === total ? ' · sẵn sàng kiểm tra' : ''}`}

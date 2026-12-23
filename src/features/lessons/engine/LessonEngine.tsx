@@ -28,7 +28,6 @@ import { LessonEarthModules } from '../../earthSystems3d/LessonEarthModules';
 import { getEarthModulesForLesson } from '../../../content/earthSystems';
 import { LessonStudyGuide } from './LessonStudyGuide';
 import {getInquiryAnswers,saveInquiryAnswer,hasUnsavedInquiryProgress} from '../../../utils/lessonInquiry';
-import {LessonAudioReader} from './LessonAudioReader';
 
 function getOverallStatusBadge(status: LessonReviewStatus) {
   switch (status) {
@@ -161,7 +160,6 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
       {lesson.inquiryRevision&&<div className="ge-lesson-mode-bar">
         <div><span className="ge-lesson-mode-label">Học theo từng đề mục</span><p>Đã mở {entryQuestions.filter(q=>inquiryAnswers[q.id]===q.answer).length}/{entryQuestions.length} đề mục. Đọc tình huống rồi trả lời câu gợi mở để bắt đầu.</p></div>
       </div>}
-      <LessonAudioReader key={inquiryIdentity} lesson={lesson} answers={inquiryAnswers}/>
       {storageFailed && <p role="status" className="my-4 border border-[var(--color-control-border)] bg-[var(--color-primary-subtle)] p-4 text-base leading-relaxed text-[var(--color-text)]">
         Tiến độ mới đang được giữ tạm trong trang này vì trình duyệt chưa lưu được. Bạn vẫn có thể học tiếp; tải lại hoặc đóng trang có thể làm mất phần mới.
       </p>}

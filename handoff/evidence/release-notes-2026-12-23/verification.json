@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Saigon",
+  "feature": "release-notes",
+  "expectedSiteVersion": 105,
+  "route": "/cap-nhat",
+  "releaseNotes": [
+    105,
+    104,
+    103,
+    102,
+    101,
+    100
+  ],
+  "typecheck": "passed",
+  "tests": {
+    "passed": 621,
+    "failed": 0,
+    "skipped": 0
+  },
+  "diffCheck": "passed",
+  "browserPreview": {
+    "browser": "Chrome cloud",
+    "checks": [
+      "footer link opens release notes",
+      "six descending versions with dates",
+      "heading receives focus",
+      "light and dark theme"
+    ],
+    "deviceAcceptance": false
+  },
+  "build": "passed_clean_source",
+  "nativePublication": {
+    "status": "succeeded",
+    "siteVersion": 105,
+    "sourceCommit": "974098a049e046a48d168b7d28bc1a53dc557581",
+    "deploymentId": "appgdep_6b2bc2149fd08191a3d41200a6159a54",
+    "versionId": "appgprj_6aeec6a1ed588191b4da481f7385b56e~appgver_254cc24037ac8191b60fa8854c65aa04",
+    "url": "https://geoeasy-hoc-dia-li-7f31.botanicalchest.chatgpt.site"
+  },
+  "github": {
+    "repository": "dat0123xxx-ops/GEOEASY-WEB",
+    "branch": "main",
+    "previousHead": "0affa5f6630e487ef9264d4320cdfbd9d206b0d8",
+    "explicitUserAuthorization": "đồng bộ với bản website đã công khai trên github",
+    "status": "authorized_pending_sync"
+  },
+  "cloudflareLive": {
+    "status": "unconfirmed",
+    "url": "https://geoeasy-v01.dat0123xxx.workers.dev/",
+    "observation": "HTTP 403 while retrieving /release.json before GitHub sync; no claim of live source"
+  },
+  "teacherAndDeviceAcceptance": false,
+  "releaseCheck": {
+    "commit": "974098a049e046a48d168b7d28bc1a53dc557581",
+    "files": 208,
+    "dirty": false
+  },
+  "archive": {
+    "members": 210,
+    "verifiedMemberHashes": 210,
+    "gzipBytes": 26110172,
+    "sha256": "bd21a1c69553201d156df142f6751fddf2c5ec98d9a521d142cfcaf09f6d5575"
+  },
+  "publicSourcePrivacy": {
+    "automaticReview": "blocked initial fixture upload because it copied private Library identifiers",
+    "resolution": "source appendix fixtures now restore an unchanged prefix from the hash-validated current bank; no private Library identifiers duplicated in new fixtures; new evidence omits private archive object IDs",
+    "contentAndCanonicalGuardsUnchanged": true
+  }
+}

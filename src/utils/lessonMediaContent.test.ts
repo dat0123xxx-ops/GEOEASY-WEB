@@ -12,7 +12,6 @@ import {GRADE_LEARNING_CONTENT} from '../content/learningContent';
 import {getAllLessons} from './curriculum';
 import {getLessonDetailContent} from '../content/lessonData';
 import {getLessonVideos} from '../content/lessonVideos';
-import {buildLessonNarration} from './lessonNarration';
 import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import refinementReview from './fixtures/contentRefinementV101.json';
 import theoryReview from './fixtures/lessonTheoryReview20261209.json';
@@ -21,6 +20,10 @@ import protectedInputs from './fixtures/mediaProtectedInputs.json';
 import mediaRevision from './fixtures/mediaRevision.json';
 import catInteractionRevision from './fixtures/catInteractionRevision.json';
 import catPlayRevision from './fixtures/catPlayRevision.json';
+import voiceRemoval from './fixtures/voiceRemoval20261219.json';
+import grade6Review from './fixtures/grade6ReferenceReview20261219.json';
+import edusReview from './fixtures/edusStudentRevision20261221.json';
+import questionRevision from './fixtures/questionFeedbackRevision20261223.json';
 import type {LessonVideo} from '../types/lessonVideo';
 import type {VideoPlacement} from '../content/lessonVideos';
 
@@ -53,7 +56,7 @@ test('new compact SVGs are described, scoped and self-contained',()=>{
   assert(compressed<70_000,'new illustration asset budget');
 });
 
-test('media protection preserves historical hashes through exact cat and prose revision chains',()=>{
+test('media protection preserves historical hashes through exact revisions and the scoped voice removal',()=>{
   const allowed=[
     'src/features/mascot/GeoMascot.tsx','src/features/mascot/RoamingMascot.tsx',
     'src/features/mascot/catMotion.ts','src/features/mascot/mascot.css',
@@ -70,7 +73,17 @@ test('media protection preserves historical hashes through exact cat and prose r
   const refinementRevisions=refinementReview.files as Record<string,{before:string;after:string}>;
   const theoryRevisions=theoryReview.files as Record<string,{before:string;after:string}>;
   const proseRevisions=proseReview.files as Record<string,{before:string;after:string}>;
+  const removedAssets=voiceRemoval.removedAssets as Record<string,string>;
+  const grade6Revisions=grade6Review.files as Record<string,{before:string;after:string}>;
+  const edusRevisions=edusReview.files as Record<string,{before:string;after:string}>;
+  assert.equal(voiceRemoval.id,'remove-lesson-voice-2026-12-19');
+  assert.deepEqual(Object.keys(removedAssets).sort(),Object.keys(protectedInputs).filter(file=>file.startsWith('public/assets/geoeasy/voice/vi-v1/')).sort());
   for(const [file,hash]of Object.entries(protectedInputs)){
+    if(removedAssets[file]){
+      assert.equal(removedAssets[file],hash,file+': historical voice asset');
+      assert.equal(fs.existsSync(path.join(root,file)),false,file+': removed voice asset');
+      continue;
+    }
     const revision=revisions[file];
     if(revision){
       assert.equal(revision.before,hash,`${file}: historical media baseline must stay intact`);
@@ -84,7 +97,13 @@ test('media protection preserves historical hashes through exact cat and prose r
     if(theory)assert.equal(theory.before,current,file+': v99 media baseline');
     const v100=theory?.after??current,refinement=refinementRevisions[file];
     if(refinement)assert.equal(refinement.before,v100,file+': v100 media baseline');
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),refinement?.after??v100,file);
+    const previousGrade6=refinement?.after??v100,grade6=grade6Revisions[file];
+    if(grade6)assert.equal(grade6.before,previousGrade6,file+': before grade6 reference review');
+    const beforeEdus=grade6?.after??previousGrade6,edus=edusRevisions[file];
+    if(edus)assert.equal(edus.before,beforeEdus,file+': before Edus student review');
+    const question=(questionRevision.files as Record<string,{before:string;after:string}>)[file];
+    if(question)assert.equal(question.before,edus?.after??beforeEdus,file+': before question feedback revision');
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),question?.after??edus?.after??beforeEdus,file);
   }
 });
 
@@ -121,12 +140,5 @@ test('video guidance and all external resources stay outside locked sections and
     const open=renderToStaticMarkup(React.createElement(LessonSectionView,{section,isUnlocked:true,isCompleted:false,onToggleCompleted(){}}));
     assert(!locked.includes(video.youtubeId)&&!locked.includes('ge-lesson-video'),video.id);
     assert(open.includes(video.youtubeId),video.id);assert.doesNotMatch(open,/<iframe\b/);
-    const q=section.entryQuestion!;
-    for(const answers of [{},{[q.id]:q.options.find(option=>option.id!==q.answer)!.id}]){
-      const audio=buildLessonNarration({...lesson,sections:[section]},answers).map(item=>item.text).join(' ');
-      assert(!audio.includes(`Video tham khảo. ${video.title}`),video.id);
-    }
-    const audio=buildLessonNarration({...lesson,sections:[section]},{[q.id]:q.answer}).map(item=>item.text).join(' ');
-    assert(audio.includes(`Video tham khảo. ${video.title}`),video.id);assert(audio.includes(video.observationQuestions[0]),video.id);
   }
 });

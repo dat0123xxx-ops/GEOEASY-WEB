@@ -60,7 +60,7 @@ test('exam MCQ never exposes answer or explanation before reveal and has no prac
   assert.doesNotMatch(html, /data-result=|ge-activity-feedback|<button/);
   assert.match(html, /Đã chọn/);
   const revealed = renderToStaticMarkup(createElement(MCQCard, { ...props, question: mcq, canCheck: false, reveal: true }));
-  assert.match(revealed, /Bạn chưa chọn đáp án/);
+  assert.match(revealed, /Em chưa trả lời câu này/);
   assert.match(revealed, /data-result="correct"/);
   assert.ok(revealed.includes(escape(mcq.explanation)));
   assert.doesNotMatch(revealed, /<button/);

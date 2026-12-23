@@ -37,6 +37,7 @@ test('wrong attempts stay locked with one main reading view; correct answers unl
  const check=async(i:number)=>{await act(async()=>article(i).findAllByType('button').find((n:any)=>textOf(n)==='Kiểm tra và mở nội dung').props.onClick());};
  try{
   await mount(makeLesson());
+  assert.doesNotMatch(textOf(tree.root),/Nghe bài|Tắt giọng đọc|Tiếp tục đọc/);
   assert.doesNotMatch(textOf(tree.root),/Ý CHÍNH BÍ MẬT|CHI TIẾT BÍ MẬT|VÍ DỤ BÍ MẬT|GHI NHỚ ĐƯỢC KHÓA|Ôn tập mới/);
   await choose(0,'A');await check(0);
   assert.match(textOf(article(0)),/Hãy giữ cùng điều kiện/);assert.doesNotMatch(textOf(article(0)),/Lời giải q0|BÍ MẬT/);
@@ -48,6 +49,7 @@ test('wrong attempts stay locked with one main reading view; correct answers unl
   assert.doesNotMatch(textOf(article(1)),/BÍ MẬT/);assert.doesNotMatch(textOf(tree.root),/Ôn tập mới/);
   assert.match(textOf(article(0)),/NHÁNH BÍ MẬT 0/);assert.doesNotMatch(textOf(article(0)),/Ý CHÍNH BÍ MẬT|TÓM TẮT NHÁNH/);
   await choose(1,'B');await check(1);assert.match(textOf(tree.root),/Ôn tập mới 0/);assert.match(textOf(tree.root),/GHI NHỚ ĐƯỢC KHÓA/);
+  assert.equal(tree.root.findAllByProps({className:'ge-lesson-audio'}).length,0);
   const review=tree.root.findByProps({'aria-label':'Câu 1'});
   await act(async()=>review.findAllByType('input').find((n:any)=>n.props.value==='B').props.onChange());
   const saved=JSON.parse(store.get('geoeasy_learning_progress_v1')!);
