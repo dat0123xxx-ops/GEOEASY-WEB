@@ -24,6 +24,11 @@
  .ge-terrain-canvas { width:100%; height:clamp(320px,48vh,460px); }
  .ge-terrain-canvas { background:radial-gradient(ellipse at 48% 25%,#e2edf0 0%,#b0c6d0 55%,#8a9ca6 100%); border:1px solid var(--color-border); border-radius:12px; overflow:hidden; }
  .dark .ge-terrain-canvas { background:radial-gradient(ellipse at 48% 25%,#425d68 0%,#243b47 55%,#182c36 100%); }
+ .ge-terrain-canvas.ge-orographic-canvas { background:radial-gradient(ellipse at 50% 10%,#486d87,#1c3c52 55%,#0e2333); height:clamp(350px,53vh,520px); }
+ .dark .ge-terrain-canvas.ge-orographic-canvas { background:radial-gradient(ellipse at 50% 10%,#365a73,#17364b 55%,#0a1c2b); }
+ .ge-orographic-diagram { border-radius:12px; }
+ .ge-oro-legend { gap:8px 20px; }
+ .ge-oro-legend i { border-radius:3px; height:5px; width:23px; border:0; }
  .ge-terrain-canvas canvas { display:block; width:100%; height:100%; }
  .ge-terrain-page table { border-collapse:collapse; width:100%; font-size:15px; font-variant-numeric:tabular-nums; }
  .ge-terrain-page th,.ge-terrain-page td { padding:12px 10px; border-bottom:1px solid var(--color-border); text-align:left; white-space:nowrap; }

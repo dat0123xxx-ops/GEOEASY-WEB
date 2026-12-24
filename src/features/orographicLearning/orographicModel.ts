@@ -2,9 +2,25 @@ import type {TerrainData} from '../terrainLearning/terrainGeometry';
 export interface OrographicConfig {wind:'west-east'|'east-west';moisture:'limited'|'rich';height:500|1500|2500;precipitation:boolean;}
 export const DEFAULT_OROGRAPHIC:Readonly<OrographicConfig>=Object.freeze({wind:'west-east',moisture:'rich',height:1500,precipitation:true});
 export const normalizeOrographic=(c:OrographicConfig):OrographicConfig=>({wind:c.wind==='east-west'?'east-west':'west-east',moisture:c.moisture==='limited'?'limited':'rich',height:[500,1500,2500].includes(c.height)?c.height:1500,precipitation:c.precipitation===true});
+export const ORO_WIDTH=4000,ORO_DEPTH=1500,ORO_CENTER=750,ORO_SPACING=50;
+/** Interpolate the original nine heights with rounded feet and crest; the table stays unchanged. */
+export function ridgeProfile(x:number){
+ const v=Math.max(0,Math.min(4,(1-Math.abs(x-2000)/2000)*4)),i=Math.min(3,Math.floor(v)),t=v-i;
+ const m0=i===0?0:1,m1=i===3?0:1;
+ return (i+(-2*t*t*t+3*t*t)+(t*t*t-2*t*t+t)*m0+(t*t*t-t*t)*m1)/4;
+}
+/** Fictional mountain range, not a DEM: centerline exactly matches the original sample heights. */
+export function orographicElevation(x:number,y:number,height:number){
+ const z=(y-ORO_CENTER)/ORO_CENTER,edge=Math.max(0,1-z*z),profile=ridgeProfile(x);
+ // Small ridges/gullies along the transverse direction, zero on the measured reference section.
+ const folds=Math.sin(Math.PI*z)*Math.sin(4*Math.PI*(x/ORO_WIDTH)+2*z)
+  +.45*Math.sin(2*Math.PI*z)*Math.cos(9*Math.PI*(x/ORO_WIDTH)-3*z);
+ return height*profile*Math.pow(edge,.75)*(1-.12*z*z+.055*folds*z*z);
+}
 export function orographicTerrain(config:OrographicConfig):TerrainData{
- const c=normalizeOrographic(config),profile=[0,.25,.5,.75,1,.75,.5,.25,0].map(n=>n*c.height);
- return{id:`mountain-${c.height}`,name:'Dải núi giả định',description:'Mặt cắt tây–đông 4.000 m; dải núi đồng nhất theo chiều bắc–nam.',spacing:500,heights:Array.from({length:4},()=>profile)};
+ const c=normalizeOrographic(config);
+ return{id:`mountain-${c.height}`,name:'Dãy núi minh họa',description:'Địa hình giả định 4.000 × 1.500 m; mặt cắt giữa giữ nguyên 9 mốc cao độ.',spacing:ORO_SPACING,
+  heights:Array.from({length:ORO_DEPTH/ORO_SPACING+1},(_,r)=>Array.from({length:ORO_WIDTH/ORO_SPACING+1},(_,col)=>orographicElevation(col*ORO_SPACING,r*ORO_SPACING,c.height)))};
 }
 export function orographicRun(config:OrographicConfig){
  const c=normalizeOrographic(config),threshold=c.moisture==='rich'?800:4000,windward=c.wind==='west-east'?'tây':'đông',leeward=windward==='tây'?'đông':'tây';

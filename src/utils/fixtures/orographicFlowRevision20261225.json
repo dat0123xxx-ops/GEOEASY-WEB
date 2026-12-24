@@ -1,0 +1,31 @@
+{
+  "id": "orographic-flow-2026-12-25",
+  "baselineSourceCommit": "37b9bafc92da3a59e721883ee31fc3105a72fe50",
+  "scope": "Replace single sphere with continuous flow ribbons and realistic fictional terrain. Preserve the nine reference samples and weather conditions. Adapt framing and 2D for the new scene.",
+  "files": {
+    "src/features/orographicLearning/OrographicDiagram.tsx": {
+      "before": "48f1841a74cba29faaabf4582f89050ead40166a18dd6ce17bcbcec32ef7f6c2",
+      "after": "003c1292844ebb62f765c6c2df9772480e96276dc96dd39b523ae914856741b8"
+    },
+    "src/features/orographicLearning/OrographicLearningPage.tsx": {
+      "before": "fc89a13e70f737b6c95a5141a39be52ba7adf0e4f63f9a2e85566b4e21818dfb",
+      "after": "7f4213ed54116bda98673f206175e5f786c36a4341852b0715fdb2639f5e4377"
+    },
+    "src/features/orographicLearning/OrographicScene.tsx": {
+      "before": "8bebab70b0e5a02e07f9bb85e07d36c6684f85078240687ac522a0dd7faa04d4",
+      "after": "4b7ad9725ea7919b17e5fd1ddc3bcb2d3e38ff38d1964d40586dd9f80311978f"
+    },
+    "src/features/orographicLearning/orographicModel.ts": {
+      "before": "ae318751c27877a92e5475a382839ab97c2755a1ee210373d9271038f7c24c1e",
+      "after": "9171b36191091d8932bb33a8d8852b9fcdc0835d3768b284ea21bdad8472e2aa"
+    },
+    "src/features/terrainLearning/TerrainScene.tsx": {
+      "before": "6b4e3753ae1bdba3ecc5b037ad2fedb42c2f2f6190916f1016840c0a3bead98b",
+      "after": "bab8b116a0871fdbc2d962e474e2763259e1c106541e03c26e4be5b7b9bedf4b"
+    },
+    "src/features/terrainLearning/terrainLearning.css": {
+      "before": "801f7a7d5cd27a13f471a807664b74905c8be7ffac8fcddce4f5e446c116c65a",
+      "after": "d14ed0b31a198b96bbd7d6846a2265cf41a5c962b1085672053ae6dd673b24f0"
+    }
+  }
+}

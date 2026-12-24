@@ -5,9 +5,9 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createTerrainObjects} from './terrainSceneObjects';
 import {terrainBounds,type TerrainData,type ContourSegment,type TerrainRoute} from './terrainGeometry';
 
-export type TerrainObjects=ReturnType<typeof createTerrainObjects>&{advance?:(seconds:number)=>void};
+export type TerrainObjects=ReturnType<typeof createTerrainObjects>&{advance?:(seconds:number)=>void;frameHeight?:number;initialDirection?:readonly [number,number,number]};
 export type SceneFrame=React.MutableRefObject<(seconds:number)=>void>;
-export function TerrainScene({data,contours,routes,exaggeration,showContours,onError,onReady,createObjects=createTerrainObjects,canvasLabel='Địa hình 3D. Mũi tên đổi góc nhìn, cộng trừ thu phóng, Home đặt lại. Space phát/tạm dừng. Có bản đồ và bảng 2D thay thế.',frameRef,onPause,onToggle,orbit=false}:{data:TerrainData;contours:ContourSegment[];routes:TerrainRoute[];exaggeration:number;showContours:boolean;onError:()=>void;onReady?:(ready:boolean)=>void;createObjects?:(data:TerrainData,contours:ContourSegment[],routes:TerrainRoute[])=>TerrainObjects;canvasLabel?:string;frameRef?:SceneFrame;onPause?:()=>void;onToggle?:()=>void;orbit?:boolean}){
+export function TerrainScene({data,contours,routes,exaggeration,showContours,onError,onReady,createObjects=createTerrainObjects,canvasLabel='Địa hình 3D. Mũi tên đổi góc nhìn, cộng trừ thu phóng, Home đặt lại. Space phát/tạm dừng. Có bản đồ và bảng 2D thay thế.',frameRef,onPause,onToggle,orbit=false,canvasClassName=''}:{data:TerrainData;contours:ContourSegment[];routes:TerrainRoute[];exaggeration:number;showContours:boolean;onError:()=>void;onReady?:(ready:boolean)=>void;createObjects?:(data:TerrainData,contours:ContourSegment[],routes:TerrainRoute[])=>TerrainObjects;canvasLabel?:string;canvasClassName?:string;frameRef?:SceneFrame;onPause?:()=>void;onToggle?:()=>void;orbit?:boolean}){
  const host=useRef<HTMLDivElement>(null),error=useRef(onError),readiness=useRef(onReady),latest=useRef({exaggeration,showContours});
  const transform=useRef<(height:number,lines:boolean)=>void>(()=>{}),viewpoint=useRef<(v:'reset'|'top'|'left'|'right'|'in'|'out')=>void>(()=>{});
  const motion=useRef({onPause,onToggle,orbit});motion.current={onPause,onToggle,orbit};
@@ -23,8 +23,8 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
   const update=()=>{if(closed||failed||!measurable)return;try{if(!controls?.update())render();}catch{fail();}};
   const pause=()=>motion.current.onPause?.();
   scene.add(objects.group);addStudioLights(scene);
-  const frameDistance=()=>{const height=bounds.max/100*objects.group.scale.y;return Math.hypot(bounds.width/200,height/2,bounds.depth/200)/Math.tan(21*Math.PI/180)/Math.min(camera.aspect,1)*1.1;};
-  const reset=(top=false)=>{if(!controls)return;const height=bounds.max/100*objects.group.scale.y;controls.target.set(0,height/2,0);const distance=frameDistance();camera.position.copy(controls.target).add((top?new THREE.Vector3(0,1,.0001):new THREE.Vector3(.9,.9,1.2)).normalize().multiplyScalar(distance));update();};
+  const frameDistance=()=>{const height=(objects.frameHeight??bounds.max/100)*objects.group.scale.y;return Math.hypot(bounds.width/200,height/2,bounds.depth/200)/Math.tan(21*Math.PI/180)/Math.min(camera.aspect,1)*1.1;};
+  const reset=(top=false)=>{if(!controls)return;const height=(objects.frameHeight??bounds.max/100)*objects.group.scale.y;controls.target.set(0,height/2,0);const distance=frameDistance();camera.position.copy(controls.target).add((top?new THREE.Vector3(0,1,.0001):new THREE.Vector3(...(objects.initialDirection??[.9,.9,1.2]))).normalize().multiplyScalar(distance));update();};
   const zoom=(factor:number)=>{
    if(!controls)return;
    const offset=camera.position.clone().sub(controls.target).multiplyScalar(factor).clampLength(controls.minDistance,controls.maxDistance);
@@ -69,5 +69,5 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
   return()=>{closed=true;readiness.current?.(false);if(frameRef)frameRef.current=()=>{};transform.current=()=>{};viewpoint.current=()=>{};observer?.disconnect();window.removeEventListener('resize',resize);controls?.removeEventListener('change',render);controls?.removeEventListener('start',pause);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();detailTexture?.dispose();renderer?.dispose();renderer?.domElement.remove();};
  },[data,contours,routes,createObjects,canvasLabel,frameRef]);
  useEffect(()=>transform.current(exaggeration,showContours),[exaggeration,showContours]);
- return <><div className="ge-terrain-canvas" ref={host}/><div className="ge-terrain-actions" role="group" aria-label="Góc nhìn địa hình">{([['top','Nhìn từ trên'],['reset','Góc nghiêng'],['left','Xoay trái'],['right','Xoay phải'],['in','Phóng to'],['out','Thu nhỏ']] as const).map(([v,label])=><button type="button" className="ge-button ge-button-quiet" key={v} onClick={()=>viewpoint.current(v)}>{label}</button>)}</div></>;
+ return <><div className={`ge-terrain-canvas ${canvasClassName}`} ref={host}/><div className="ge-terrain-actions" role="group" aria-label="Góc nhìn địa hình">{([['top','Nhìn từ trên'],['reset','Góc nghiêng'],['left','Xoay trái'],['right','Xoay phải'],['in','Phóng to'],['out','Thu nhỏ']] as const).map(([v,label])=><button type="button" className="ge-button ge-button-quiet" key={v} onClick={()=>viewpoint.current(v)}>{label}</button>)}</div></>;
 }
