@@ -25,6 +25,7 @@ import grade6Review from './fixtures/grade6ReferenceReview20261219.json';
 import edusReview from './fixtures/edusStudentRevision20261221.json';
 import questionRevision from './fixtures/questionFeedbackRevision20261223.json';
 import cinematicRevision from './fixtures/cinematic3DRevision20261223.json';
+import orographicRevision from './fixtures/orographicWindRevision20261224.json';
 import type {LessonVideo} from '../types/lessonVideo';
 import type {VideoPlacement} from '../content/lessonVideos';
 
@@ -69,6 +70,12 @@ test('media protection preserves historical hashes through exact revisions and t
   assert.equal(catPlayRevision.id,'cat-play-and-idle-2026-12-08');
   assert.equal(catPlayRevision.baselineSourceCommit,'9785ee497a79811735df79090cb34249ae524c39');
   assert.deepEqual(Object.keys(catPlayRevision.files).sort(),allowed.sort());
+  assert.equal(orographicRevision.id,'orographic-wind-2026-12-24');
+  assert.deepEqual(Object.keys(orographicRevision.files).sort(),[
+    'src/features/orographicLearning/OrographicDiagram.tsx',
+    'src/features/orographicLearning/OrographicLearningPage.tsx',
+    'src/features/orographicLearning/OrographicScene.tsx',
+  ]);
   const revisions=catInteractionRevision.files as Record<string,{before:string;after:string}>;
   const playRevisions=catPlayRevision.files as Record<string,{before:string;after:string}>;
   const refinementRevisions=refinementReview.files as Record<string,{before:string;after:string}>;
@@ -106,7 +113,9 @@ test('media protection preserves historical hashes through exact revisions and t
     if(question)assert.equal(question.before,edus?.after??beforeEdus,file+': before question feedback revision');
     const beforeCinematic=question?.after??edus?.after??beforeEdus,cinematic=(cinematicRevision.files as Record<string,{before:string;after:string}>)[file];
     if(cinematic)assert.equal(cinematic.before,beforeCinematic,file+': before cinematic 3D visual revision');
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),cinematic?.after??beforeCinematic,file);
+    const beforeOrographic=cinematic?.after??beforeCinematic,orographic=(orographicRevision.files as Record<string,{before:string;after:string}>)[file];
+    if(orographic)assert.equal(orographic.before,beforeOrographic,file+': before wind visualization revision');
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),orographic?.after??beforeOrographic,file);
   }
 });
 
