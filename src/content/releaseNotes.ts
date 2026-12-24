@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Làm lại mô hình gió vượt núi',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Thêm mô hình lực Coriolis',
+    changes:[
+      'Mô hình Trái Đất tự quay và mặt phẳng địa phương 3D, so đường chuyển động với đường thẳng tham chiếu; điều chỉnh vĩ độ, hướng và vận tốc.',
+      'Có chế độ 2D tương đương, phát/tạm dừng, tua thời gian, so sánh Bắc – Nam – Xích đạo và ba câu trắc nghiệm phản hồi tức thì.',
+      'Liên kết tám bài học lớp 6, 8, 10, 12; công thức ngang có nguồn NOAA và Purdue, không dùng để dự báo thời tiết.',
+    ],
+  },
+  {
+    version:108,date:'2026-12-25',title:'Làm lại mô hình gió vượt núi',
     changes:[
       'Bỏ quả cầu biểu diễn gió; thay bằng nhiều luồng khí chuyển động liên tục, phân biệt xu hướng lạnh đi khi nâng và ấm lên khi hạ.',
       'Dãy núi có địa hình cong, sườn và sống núi; cụm mây và hạt mưa nằm tại vùng đón gió đủ điều kiện. Đảo hướng gió làm đổi vùng đón gió.',

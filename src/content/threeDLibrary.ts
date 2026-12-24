@@ -6,6 +6,7 @@ import {SOLAR_LESSONS,SOLAR_ROUTE,solarLessonHref} from '../features/solarLearni
 import {TERRAIN_LESSONS,TERRAIN_ROUTE,terrainLessonHref} from '../features/terrainLearning/terrainNavigation';
 import {WATER_LESSONS,WATER_ROUTE,waterLessonHref} from '../features/waterLearning/waterNavigation';
 import {OROGRAPHIC_LESSONS,OROGRAPHIC_ROUTE,orographicLessonHref} from '../features/orographicLearning/orographicNavigation';
+import {CORIOLIS_LESSONS,CORIOLIS_ROUTE,coriolisLessonHref} from '../features/coriolisLearning/coriolisNavigation';
 import type {ThreeDItemId} from './lessonThreeDLinks';
 export type {ThreeDItemId} from './lessonThreeDLinks';
 export {getLessonThreeDLinks} from './lessonThreeDLinks';
@@ -30,6 +31,8 @@ const presentation: Record<EarthModuleId, { group: Exclude<ThreeDGroup, 'all'>; 
   atmosphere: { group: 'processes', question: 'Vì sao khí chuyển động, gió mùa đổi hướng?' },
 };
 export const THREE_D_LIBRARY: ThreeDLibraryItem[] = [
+  {id:'coriolis',group:'processes',title:'Lực Coriolis',description:'Quan sát Trái Đất tự quay và đường chuyển động ở hai bán cầu; thử đổi vĩ độ, hướng và vận tốc.',question:'Vì sao chuyển động ngang lệch phải ở bán cầu Bắc và lệch trái ở bán cầu Nam?',notice:'Mặt phẳng địa phương, vĩ độ cố định; chỉ xét gia tốc Coriolis ngang. Có 2D và tự kiểm tra, không dự báo gió hoặc dòng biển.',href:CORIOLIS_ROUTE,
+   lessons:CORIOLIS_LESSONS.map(id=>{const lesson=getLessonById(id)!;return{id,grade:lesson.grade,title:lesson.title,href:coriolisLessonHref(id)!,task:'Đổi vĩ độ và hướng chuyển động; so đường lệch với đường không tự quay.'};})},
   {id:'orographic',group:'processes',title:'Gió vượt núi',description:'Đổi hướng gió, nguồn ẩm và độ cao; phân biệt khí, mây và điều kiện tạo mưa.',question:'Sườn đón gió có luôn mưa?',notice:'Mô hình định tính và ngưỡng giả định; không áp một suất giảm nhiệt cho mọi khối khí. Có mặt cắt2D/bảng; không dự báo thời tiết.',href:OROGRAPHIC_ROUTE,
    lessons:OROGRAPHIC_LESSONS.map(id=>{const lesson=getLessonById(id)!;return{id,grade:lesson.grade,title:lesson.title,href:orographicLessonHref(id)!,task:'Thử một biến, dẫn bằng chứng và kiểm phạm vi lời giải thích.'};})},
   {id:'watershed',group:'processes',title:'Lưu vực và cân bằng nước',description:'Đọc đường phân thủy, thử mặt phủ và độ ẩm, cân nhắc ba phương án giữ nước.',question:'Cùng lượng mưa, vì sao lượng nước ra có thể khác?',notice:'Địa hình, mưa và hệ số giả định; thể tích m³ khác tốc độ m³/s. Có bản2D và bảng; không dự báo lũ.',href:WATER_ROUTE,
