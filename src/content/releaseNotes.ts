@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Nâng cấp hình ảnh toàn bộ 9 mô hình 3D',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Dòng khí vượt núi trực quan hơn',
+    changes:[
+      'Thay quả cầu chuyển động bằng nhiều đường dòng cong và mũi tên nhỏ thể hiện hướng khí vượt núi.',
+      'Tách vùng mây, mưa phía đón gió khỏi điểm quan sát chuyển động; giữ bảng, các điều kiện giả định, điều khiển và mặt cắt 2D.',
+      'Dòng khí là minh họa định tính, không phải mô phỏng dự báo khí tượng; nhánh hạ vẫn chưa đánh giá mây và mưa.',
+    ],
+  },
+  {
+    version:107,date:'2026-12-23',title:'Nâng cấp hình ảnh toàn bộ 9 mô hình 3D',
     changes:[
       'Nâng cấp bề mặt, vật liệu, ánh sáng và chiều sâu của Trái Đất, Mặt Trời, các lớp và các quyển Trái Đất, mảng kiến tạo, khí áp và gió mùa.',
       'Khối địa hình kín, chất liệu đất đá, rãnh thoát nước, mây và hạt mưa trực quan hơn ở mô hình địa hình, lưu vực và gió vượt núi.',
