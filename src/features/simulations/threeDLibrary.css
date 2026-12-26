@@ -79,3 +79,12 @@
   @media (prefers-reduced-motion:reduce) { .ge-3d-groups button { transition:none; } }
   :root[data-ge-motion='reduced'] .ge-3d-groups button { transition:none; }
 }
+
+@keyframes ge-preview-flow { to { stroke-dashoffset:-25; } }
+@keyframes ge-preview-fall { to { stroke-dashoffset:-8; } }
+@keyframes ge-preview-glow { 50% { fill:#fff4b7; } }
+@media (prefers-reduced-motion:no-preference) {
+  :root:not([data-ge-motion="reduced"]) .ge-3d-card:is(:hover,:focus-within) .ge-preview-trail { animation:ge-preview-flow 1.4s linear infinite; }
+  :root:not([data-ge-motion="reduced"]) .ge-3d-card:is(:hover,:focus-within) .ge-preview-rain { animation:ge-preview-fall .42s linear infinite; }
+  :root:not([data-ge-motion="reduced"]) .ge-3d-card:is(:hover,:focus-within) .ge-preview-focus { animation:ge-preview-glow 2.5s ease-in-out infinite; }
+}

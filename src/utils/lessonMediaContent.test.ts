@@ -25,6 +25,7 @@ import grade6Review from './fixtures/grade6ReferenceReview20261219.json';
 import edusReview from './fixtures/edusStudentRevision20261221.json';
 import questionRevision from './fixtures/questionFeedbackRevision20261223.json';
 import cinematicRevision from './fixtures/cinematic3DRevision20261223.json';
+import animatedFlowRevision from './fixtures/animatedFlowRevision20261226.json';
 import orographicFlowRevision from './fixtures/orographicFlowRevision20261225.json';
 import type {LessonVideo} from '../types/lessonVideo';
 import type {VideoPlacement} from '../content/lessonVideos';
@@ -109,7 +110,9 @@ test('media protection preserves historical hashes through exact revisions and t
     if(cinematic)assert.equal(cinematic.before,beforeCinematic,file+': before cinematic 3D visual revision');
     const beforeOrographic=cinematic?.after??beforeCinematic,flow=(orographicFlowRevision.files as Record<string,{before:string;after:string}>)[file];
     if(flow)assert.equal(flow.before,beforeOrographic,file+': before orographic flow revision');
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),flow?.after??beforeOrographic,file);
+    const beforeMotion=flow?.after??beforeOrographic,motion=(animatedFlowRevision.files as Record<string,{before:string;after:string}>)[file];
+    if(motion)assert.equal(motion.before,beforeMotion,file+': before model animation revision');
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),motion?.after??beforeMotion,file);
   }
 });
 

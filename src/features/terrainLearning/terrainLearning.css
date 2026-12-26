@@ -44,3 +44,13 @@
  .ge-terrain-reflection ul { list-style:disc; padding-left:22px; line-height:1.8; }
  @media(max-width:850px) { .ge-terrain-layout { grid-template-columns:minmax(0,1fr); } }
 }
+
+@keyframes ge-flow-forward { to { stroke-dashoffset:-25; } }
+@keyframes ge-flow-drop { to { stroke-dashoffset:-8; } }
+@keyframes ge-route-forward { to { stroke-dashoffset:-100; } }
+@media (prefers-reduced-motion:no-preference) {
+  [data-flow] .ge-flow-trace { animation:ge-flow-forward 1.8s linear infinite paused; }
+  [data-flow] .ge-route-trace { animation:ge-route-forward 6s linear infinite paused; }
+  [data-flow] .ge-flow-rain { animation:ge-flow-drop .35s linear infinite paused; }
+  [data-flow="play"] :is(.ge-flow-trace,.ge-flow-rain) { animation-play-state:running; }
+}

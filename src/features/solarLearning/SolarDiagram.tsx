@@ -16,6 +16,7 @@ export function SolarDiagram({config}:{config:SolarConfig}){
   <circle cx="345" cy="130" r="22" fill="#d4b86c" stroke="currentColor"/>
   <text x="345" y="178" textAnchor="middle" fill="currentColor">Mặt Trời</text>
   {[100,130,160].map(v=><path key={v} d={`M310 ${v}H265m7 -4l-7 4 7 4`} stroke="#a48b45" fill="none"/>) }
+  {[100,130,160].map((v,i)=><path key={'ray'+v} d={`M314 ${v}H263`} pathLength="100" stroke="#f4b53b" strokeLinecap="round" strokeDasharray="21 29" strokeDashoffset={-config.solarHour/12*100-i*13} strokeWidth="2.8" fill="none"/>)}
   <circle cx={x} cy={y} r="6" fill="#6bc7bd" stroke="#172b28" strokeWidth="2"/>
   <path d={`M${x} ${y}L49 47`} fill="none" stroke="#77a591"/>
   <rect x="32" y="28" width="34" height="32" fill="var(--color-surface)" stroke="currentColor"/>

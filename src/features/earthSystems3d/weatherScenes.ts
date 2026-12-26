@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {directionalFlow} from '../modelMotion/directionalFlow';
 import { EarthGeoData, EarthSceneState } from '../../types/earthSystems';
 import { getMonsoonRegion, WEATHER_COLORS as color } from '../../content/atmosphere';
 import { itczLatitude, pressureBelts, pressureSpiral, thermalColumns, weatherProgress } from '../../utils/atmosphere';
@@ -48,34 +49,39 @@ function highlight(root: THREE.Object3D, id: string) {
   });
 }
 
-type Motion = { mesh: THREE.Mesh; curve: THREE.Curve<THREE.Vector3>; offset: number };
+type Motion = ReturnType<typeof directionalFlow>;
 
-function windPath(root: THREE.Group, curve: THREE.Curve<THREE.Vector3>, value: string, id: string, motions: Motion[], software: boolean, opacity = 1) {
-  const mat = material(value);mat.emissive.set(value);mat.emissiveIntensity=.32;
-  mat.transparent = opacity < 1;
-  mat.opacity = opacity;
-  const tube = new THREE.TubeGeometry(curve, software ? 22 : 48, .018, software ? 4 : 6, false);
-  root.add(selectable(new THREE.Mesh(tube, mat), id));
-  for (const point of [.48, .83]) {
-    const head = selectable(new THREE.Mesh(new THREE.ConeGeometry(.062, .16, 7), mat), id);
-    head.position.copy(curve.getPoint(point));
-    head.quaternion.setFromUnitVectors(vector(0, 1, 0), curve.getTangent(point).normalize());
-    root.add(head);
-  }
-  for (const offset of [.08, .58]) {
-    const parcel = selectable(marker(.038, '#f4f1d8', software), id);
-    parcel.name = 'air-parcel';
-    parcel.material.transparent = opacity < 1;
-    parcel.material.opacity = opacity;
-    root.add(parcel);
-    motions.push({ mesh: parcel, curve, offset });
-  }
+function windPath(root:THREE.Group,curve:THREE.Curve<THREE.Vector3>,value:string,id:string,motions:Motion[],software:boolean,opacity=1){
+  const large=id==='monsoon-wind',selectedRoute=large||curve instanceof SpiralCurve;
+  const main=new THREE.MeshBasicMaterial({color:value,transparent:true,opacity:opacity*.48,depthWrite:false,toneMapped:false});
+  const spine=new THREE.TubeGeometry(curve,software?28:56,large?.016:.012,software?3:5,false);
+  root.add(selectable(new THREE.Mesh(spine,main),id));
+  // Retain an arrow for a paused picture. Ribbons alongside it follow the same tangent.
+  const tip=large?.74:.70,head=selectable(new THREE.Mesh(new THREE.ConeGeometry(large?.065:.051,large?.16:.13,7),
+    new THREE.MeshBasicMaterial({color:value,transparent:true,opacity,depthWrite:false,toneMapped:false})),id);
+  head.position.copy(curve.getPointAt(tip));
+  head.quaternion.setFromUnitVectors(vector(0,1,0),curve.getTangentAt(tip));
+  root.add(head);
+  const start=motions.length*.087;
+  const lanes=(selectedRoute?[0,-1,1]:[0]).map((side,i)=>({
+    at:(t:number)=>{
+      const p=curve.getPointAt(t);
+      if(side===0)return p;
+      const normal=large?p.clone().normalize():vector(0,1,0);
+      const lateral=normal.cross(curve.getTangentAt(t)).normalize();
+      p.addScaledVector(lateral,side*(large?.064:.052)*(.6+.4*Math.sin(Math.PI*t)));
+      return large?p.normalize().multiplyScalar(2.13):p;
+    },
+    radius:side===0?(large?.036:.028):(large?.017:.013),offset:start+i*.127+.08,
+  }));
+  const trail=directionalFlow(lanes,{name:'air-parcel',color:value,radius:.027,tail:selectedRoute?.145:.235,
+    count:selectedRoute?3:2,opacity,software,selectable:true,followHead:true});
+  root.add(selectable(trail.mesh,id));
+  motions.push(trail);
 }
 
-function move(motions: Motion[], value: number) {
-  for (const motion of motions) {
-    motion.mesh.position.copy(motion.curve.getPoint((weatherProgress(value) + motion.offset) % 1));
-  }
+function move(motions: Motion[], value:number){
+  for(const motion of motions)motion.setPhase(weatherProgress(value));
 }
 
 function label(id: string, name: string, point: THREE.Vector3, caption: string, value: string, extra: Partial<SceneLabel> = {}): SceneLabel {
@@ -170,13 +176,14 @@ function buildCirculation(state: EarthSceneState, software: boolean): BuiltScene
     label('compass-e', 'Đông', vector(2.15, .04, 0), 'Đông', color.air, { interactive: false }),
   ];
   highlight(root, weather.feature);
+  move(motions,state.progress);
   return { root, labels, wideLines: [], advance: next => move(motions, next.progress) };
 }
 
 function addGlobe(root: THREE.Group, data: EarthGeoData, software: boolean) {
   const surface = material(software ? '#173c56' : '#ffffff');
   if (!software && typeof document !== 'undefined') surface.map = makeLandTexture(data.land);
-  const ball = new THREE.Mesh(createGlobeGeometry(2, -180, 180, software ? 40 : 96, software ? 20 : 48), surface);
+  const ball = new THREE.Mesh(createGlobeGeometry(2, -180, 180, software ? 32 : 96, software ? 16 : 48), surface);
   ball.userData.occluder = true;
   root.add(ball);
   if(!software){ball.userData.earthAtlasSurface=true;ball.userData.atlasTint=0xa6b3c2;root.add(atmosphereRim(2,0x66baff,.32));}
@@ -201,7 +208,8 @@ function buildBelts(state: EarthSceneState, data: EarthGeoData, software: boolea
   addGlobe(root, data, software);
   for (const [index, belt] of pressureBelts(state.weather.season).entries()) {
     const value = color[belt.kind];
-    const points = Array.from({ length: 97 }, (_, i) => new THREE.Vector3(...globePoint(i / 96 * 360 - 180, belt.latitude, 2.038)));
+    // Unit parallel: moving to another latitude only changes its height and radius.
+    const points = Array.from({ length: 97 }, (_, i) => new THREE.Vector3(...globePoint(i / 96 * 360 - 180, 0, 1)));
     const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(points), new THREE.LineBasicMaterial({ color: value, linewidth: 2 }));
     rings.push(selectable(line, belt.id));
     root.add(line);
@@ -210,15 +218,13 @@ function buildBelts(state: EarthSceneState, data: EarthGeoData, software: boolea
   }
   const advance = (next: EarthSceneState) => {
     for (const [index, belt] of pressureBelts(next.weather.season).entries()) {
-      const positions = rings[index].geometry.getAttribute('position') as THREE.BufferAttribute;
-      for (let i = 0; i < positions.count; i++) {
-        positions.setXYZ(i, ...globePoint(i / (positions.count - 1) * 360 - 180, belt.latitude, 2.038));
-      }
-      positions.needsUpdate = true;
-      rings[index].geometry.computeBoundingSphere();
+      const phi=THREE.MathUtils.degToRad(belt.latitude);
+      rings[index].scale.setScalar(2.038*Math.cos(phi));
+      rings[index].position.y=2.038*Math.sin(phi);
       labels[index].point.set(...globePoint(15, belt.latitude, 2.09));
     }
   };
+  advance(state);
   return { root, labels, wideLines: [], advance };
 }
 
@@ -229,44 +235,75 @@ class GlobeRoute extends THREE.Curve<THREE.Vector3> {
     this.curve = new THREE.CatmullRomCurve3(points.map(([lon, lat]) => new THREE.Vector3(...globePoint(lon, lat, 2.13))));
   }
   getPoint(progress: number, target = new THREE.Vector3()) {
-    return target.copy(this.curve.getPoint(progress)).normalize().multiplyScalar(2.13);
+    return this.curve.getPoint(progress,target).normalize().multiplyScalar(2.13);
   }
 }
 
 function buildMonsoon(state: EarthSceneState, data: EarthGeoData, software: boolean): BuiltScene {
   const root = new THREE.Group();
   const labels: SceneLabel[] = [];
-  const motions: Motion[] = [];
   const region = getMonsoonRegion(state.weather.region)!;
-  const season = weatherProgress(state.weather.season);
   addGlobe(root, data, software);
-  const patterns = [[region.january, 1 - season, color.january, '1'], [region.july, season, color.july, '7']] as const;
-  for (const [pattern, weight, value, month] of patterns) {
-    if (weight < .08) continue;
-    windPath(root, new GlobeRoute(pattern.route), value, 'monsoon-wind', motions, software, Math.max(.22, weight));
-    for (const [kind, coordinates] of [['high', pattern.high], ['low', pattern.low]] as const) {
-      const name = kind === 'high' ? 'Áp cao' : 'Áp thấp';
-      const caption = (kind === 'high' ? 'H' : 'L') + month;
-      const selectionId = 'seasonal-' + kind;
-      const at = new THREE.Vector3(...globePoint(...coordinates, 2.08));
-      const symbol = selectable(marker(.085, color[kind], software), selectionId);
-      symbol.position.copy(at);
-      root.add(symbol);
-      labels.push(label(month + '-' + kind, name + ' · tháng ' + month, at, caption, color[kind], { onGlobe: true, selectionId }));
+  // Keep all static geography, wind geometry and selectable markers across month changes.
+  const seasons = ([[region.january, color.january, '1'], [region.july, color.july, '7']] as const)
+    .map(([pattern, value, month]) => {
+      const group = new THREE.Group();
+      group.name = 'monsoon-' + month;
+      root.add(group);
+      const motions: Motion[] = [];
+      windPath(group, new GlobeRoute(pattern.route), value, 'monsoon-wind', motions, software);
+      const fade: { mat: THREE.Material; opacity: number }[] = [];
+      group.traverse(object => {
+        if (object instanceof THREE.Mesh) fade.push({mat:object.material, opacity:object.material.opacity});
+      });
+      const pressure = ([['high', pattern.high], ['low', pattern.low]] as const).map(([kind, coordinates]) => {
+        const name = kind === 'high' ? 'Áp cao' : 'Áp thấp';
+        const caption = (kind === 'high' ? 'H' : 'L') + month;
+        const selectionId = 'seasonal-' + kind;
+        const at = new THREE.Vector3(...globePoint(...coordinates, 2.08));
+        const symbol = selectable(marker(.085, color[kind], software), selectionId);
+        symbol.position.copy(at);
+        group.add(symbol);
+        return label(month + '-' + kind, name + ' · tháng ' + month, at, caption, color[kind], { onGlobe: true, selectionId });
+      });
+      labels.push(...pressure);
+      return { group, fade, pressure, motions };
+    });
+  const positions = new THREE.BufferAttribute(new Float32Array(145 * 3),3).setUsage(THREE.DynamicDrawUsage);
+  const convergence = new THREE.BufferGeometry().setAttribute('position', positions);
+  root.add(selectable(new THREE.Line(convergence, new THREE.LineBasicMaterial({ color: color.itcz, linewidth: 2 })), 'itcz'));
+  const wind = label('wind-label', 'Hướng gió mùa', new THREE.Vector3(), 'Gió', color.air, { onGlobe: true, selectionId: 'monsoon-wind' });
+  const itcz = label('itcz', 'Dải hội tụ nhiệt đới', new THREE.Vector3(), 'ITCZ', color.itcz, { onGlobe: true });
+  labels.push(wind, itcz);
+  let lastSeason = NaN;
+  function advance(next: EarthSceneState) {
+    const season = weatherProgress(next.weather.season);
+    if (season !== lastSeason) {
+      lastSeason = season;
+      seasons.forEach(({ group, pressure, fade }, index) => {
+        const weight = index === 0 ? 1 - season : season;
+        group.visible = weight >= .08;
+        for (const tag of pressure) tag.visible = group.visible;
+        for (const {mat, opacity} of fade) mat.opacity = Math.max(.22, weight) * opacity;
+      });
+      for (let i = 0; i < positions.count; i++) {
+        const lon = -180 + i * 360 / (positions.count - 1);
+        positions.setXYZ(i, ...globePoint(lon, itczLatitude(lon, season), 2.045));
+      }
+      positions.needsUpdate = true;
+      convergence.computeBoundingSphere();
+      const route = (season < .5 ? region.january : region.july).route;
+      const mid = route[Math.floor(route.length / 2)];
+      wind.point.set(...globePoint(...mid, 2.17));
+      wind.offsetX = (season < .5) !== (region.id === 'australia') ? 38 : -38;
+      const lon = region.focus[0] + 35;
+      itcz.point.set(...globePoint(lon, itczLatitude(lon, season), 2.085));
     }
+    for (const {group, motions} of seasons) if (group.visible) move(motions, next.progress);
   }
-  const itcz = Array.from({ length: 145 }, (_, i) => {
-    const lon = -180 + i / 144 * 360;
-    return new THREE.Vector3(...globePoint(lon, itczLatitude(lon, season), 2.045));
-  });
-  root.add(selectable(new THREE.Line(new THREE.BufferGeometry().setFromPoints(itcz), new THREE.LineBasicMaterial({ color: color.itcz, linewidth: 2 })), 'itcz'));
-  const dominant = season < .5 ? region.january : region.july;
-  const mid = dominant.route[Math.floor(dominant.route.length / 2)];
-  labels.push(label('wind-label', 'Hướng gió mùa', new THREE.Vector3(...globePoint(...mid, 2.17)), 'Gió', color.air, { onGlobe: true, selectionId: 'monsoon-wind' }));
-  const longitude = region.focus[0] + 10;
-  labels.push(label('itcz', 'Dải hội tụ nhiệt đới', new THREE.Vector3(...globePoint(longitude, itczLatitude(longitude, season), 2.085)), 'ITCZ', color.itcz, { onGlobe: true }));
   highlight(root, state.weather.feature);
-  return { root, labels, wideLines: [], advance: next => move(motions, next.progress) };
+  advance(state);
+  return { root, labels, wideLines: [], advance };
 }
 
 export function buildWeatherScene(state: EarthSceneState, data: EarthGeoData, software: boolean): BuiltScene {

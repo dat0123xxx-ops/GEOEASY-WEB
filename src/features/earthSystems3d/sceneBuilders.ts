@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {directionalFlow,straightLane,type FlowLane} from '../modelMotion/directionalFlow';
 import {LineSegments2} from 'three/examples/jsm/lines/LineSegments2.js';
 import {LineSegmentsGeometry} from 'three/examples/jsm/lines/LineSegmentsGeometry.js';
 import {LineMaterial} from 'three/examples/jsm/lines/LineMaterial.js';
@@ -22,12 +23,16 @@ export interface SceneLabel {
   color?: string;
   interactive?: boolean;
   selectionId?: string;
+  visible?: boolean;
+  offsetX?: number;
 }
 export interface BuiltScene {
   root: THREE.Group;
   labels: SceneLabel[];
   wideLines: LineMaterial[];
   advance?: (state: EarthSceneState) => void;
+  animate?: (seconds:number)=>void;
+  holdView?:boolean;
 }
 const material=(color:string)=>new THREE.MeshStandardMaterial({color,roughness:.72,metalness:.03});
 function box(width:number,height:number,depth:number,color:string,x=0,y=0,z=0){const mesh=new THREE.Mesh(new THREE.BoxGeometry(width,height,depth,6,2,6),material(color));mesh.position.set(x,y,z);return mesh;}
@@ -54,7 +59,19 @@ function buildStructure(state:EarthSceneState,data:EarthGeoData,software:boolean
   if(state.peel>0)texture?.dispose();
   if(software&&state.peel===0)root.add(coastlines(data,state.cutaway));
   if(!software&&!state.cutaway&&state.peel===0)root.add(atmosphereRim(2));
-  emphasize(root,state.selected);return {root,labels,wideLines:[]};
+  emphasize(root,state.selected);
+  // Only the selected material breathes. No displacement or fictional flow through solid rock.
+  const selected:THREE.MeshStandardMaterial[]=[];
+  root.children.find(group=>group.userData.selection===state.selected)?.traverse(object=>{
+    const m=(object as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>).material;
+    if(m?.emissive&&!selected.includes(m))selected.push(m);
+  });
+  let time=0;
+  return {root,labels,wideLines:[],animate:seconds=>{
+    time=(time+seconds)%3.5;
+    const glow=.22+.64*Math.sin(Math.PI*time/3.5)**2;
+    for(const m of selected)m.emissiveIntensity=glow;
+  }};
 }
 
 function cloud(x:number,y:number,z:number,software:boolean){const root=cloudPuffs(software,.58);root.position.set(x,y,z);return root;}
@@ -92,10 +109,54 @@ function buildSpheres(state:EarthSceneState,software:boolean):BuiltScene{
   }
   const points:Record<SphereId,[number,number,number]>={lithosphere:[-.5,-.48,1.06],soil:[-.45,-.05,1.06],hydrosphere:[1.1,.08,.7],atmosphere:[-.8,1.7,-.25],biosphere:[-1.25,.92,.45]};
   NATURAL_SPHERES.forEach((part,i)=>{if(state.spheres.includes(part.id))labels.push({id:part.id,name:part.name,number:i+1,point:new THREE.Vector3(...points[part.id])});});
-  const connections:Record<string,[[number,number,number],[number,number,number]]>={rain:[[-.5,1.2,.2],[-.5,.14,.2]],infiltration:[[-.3,.45,.8],[-.3,-.12,.8]],roots:[[-1.25,-.06,.45],[-1.25,.48,.45]],evaporation:[[1,.15,.25],[1,1.1,.25]]};
-  const connection=connections[state.interaction];if(connection)arrow(root,new THREE.Vector3(...connection[0]),new THREE.Vector3(...connection[1]),'#f4d48b');
+  const interaction=state.interaction;
+  const lanes:FlowLane[]=[];
+  const rain=interaction==='rain',evap=interaction==='evaporation';
+  const throughSoil=interaction==='infiltration'||interaction==='roots';
+  const tint=interaction==='roots'?0xb2f080:evap?0xe0fbff:0x5edfff;
+  if(rain){
+    // Rain descends from the cloud banks, with staggered starts over land and sea.
+    for(let i=0;i<18;i++){
+      const west=i<10,x=(west?-.65:.8)+.40*Math.cos(i*2.4),z=(west?-.25:-.7)+.23*Math.sin(i*2.4);
+      lanes.push(straightLane(new THREE.Vector3(x,west?1.43:1.12,z),new THREE.Vector3(x,.07,z),i*.381));
+    }
+  }else if(evap){
+    for(let i=0;i<5;i++)lanes.push({offset:i*.381,at:t=>new THREE.Vector3(.46+i*.21+.066*Math.sin(7*t+i),.06+1.08*t,-.14-.52*t+.1*Math.cos(i))});
+  }else if(interaction==='roots'){
+    for(const dx of [-.18,0,.18])lanes.push({offset:.28+dx,at:t=>new THREE.Vector3(-1.25+dx*(1-t)**4,-.115+.63*t,.48)});
+  }else if(interaction==='infiltration'){
+    for(let i=0;i<6;i++){
+      const x=-1.46+i*.259;
+      lanes.push(straightLane(new THREE.Vector3(x,.17,1.04),new THREE.Vector3(x,-.137,1.04),i*.37));
+    }
+  }
+  const flow=lanes.length?directionalFlow(lanes,{name:'sphere-'+interaction,color:tint,software,
+    radius:rain?.015:.023,count:throughSoil?1:2,tail:rain?.12:throughSoil?.48:.29,samples:24}):null;
+  if(flow){
+    if(interaction==='roots'){flow.mesh.material.depthTest=false;flow.mesh.renderOrder=8;}
+    root.add(flow.mesh);
+    const guide=lanes[Math.floor(lanes.length/2)];
+    const a=guide.at(0),b=guide.at(1);
+    const shift=new THREE.Vector3(throughSoil?.19:.24,0,.04);
+    arrow(root,a.add(shift),b.add(shift),'#ffe2a0');
+  }
+  const ripples=water.children.slice(1) as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>[];
+  ripples.forEach(r=>{r.material.transparent=true;r.material.depthWrite=false;if(rain)r.position.set(.8,.056,-.69);});
   if(software)for(const [group,order] of [[rock,-20],[soil,-10],[water,0],[life,2],[air,3]] as [THREE.Group,number][])group.traverse(object=>{object.renderOrder=order;});
-  emphasize(root,state.selected);return {root,labels,wideLines:[]};
+  emphasize(root,state.selected);
+  let time=0;
+  function animate(seconds:number){
+    time=(time+seconds)%120;
+    flow?.setPhase(time*(rain?.75:evap?.25:.5));
+    for(let i=0;i<ripples.length;i++){
+      const r=ripples[i],phase=(i/4+time*(rain?.75:.25))%1;
+      const radius=(rain?.065:.085)+(rain?.23:.32)*phase;
+      r.scale.setScalar(radius/(.11+i*.065));
+      r.material.opacity=.12+.76*Math.sin(Math.PI*phase);
+    }
+  }
+  animate(0);
+  return {root,labels,wideLines:[],animate,holdView:!!flow};
 }
 
 function coastlines(data:EarthGeoData,cutaway=false){

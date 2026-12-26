@@ -8,7 +8,7 @@ import {ORO_WIDTH,orographicTerrain,type OrographicConfig} from './orographicMod
 import {airPoint,displayColor,flowProgress,FLOW_STREAKS_PER_LANE,ORO_LANES,REFERENCE_LANE,weatherZone,orographicGround,type AirLane} from './orographicFlow';
 const contours:ContourSegment[]=[],routes:TerrainRoute[]=[];
 const STREAK_SEGMENTS=10,RAIN_COUNT=90;
-const vertex=(a:Float32Array,index:number,x:number,y:number,z:number)=>{a[index*3]=x;a[index*3+1]=y;a[index*3+2]=z;};
+
 
 export function createOrographicObjects(data:TerrainData,config:OrographicConfig,stepIndex:number){
  const objects=createTerrainObjects(data,contours,routes);
@@ -38,17 +38,41 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
  const streaks=new THREE.Mesh(ribbonGeometry(STREAK_SEGMENTS,ORO_LANES.length*FLOW_STREAKS_PER_LANE),new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide,transparent:true,opacity:.96,depthWrite:false,toneMapped:false}));streaks.name='wind-streaks';streaks.frustumCulled=false;
  const reference=new THREE.Mesh(ribbonGeometry(12,1),new THREE.MeshBasicMaterial({color:0xffffff,side:THREE.DoubleSide,depthWrite:false,toneMapped:false}));reference.name='reference-observation';reference.frustumCulled=false;
  objects.group.add(tracks,streaks,reference);
- function ribbon(mesh:THREE.Mesh,offset:number,lane:AirLane,c:OrographicConfig,start:number,end:number,segments:number,width:number,taper:boolean){
+ // Cache the ridge profile, normal and colour at 4 subdivisions per terrain cell.
+ // No repeated terrain lookups, array creation, or trigonometry in the frame loop.
+ const N=320;
+ function prepare(lane:AirLane,c:OrographicConfig){
+  const points=Array.from({length:N+1},(_,j)=>airPoint(data,c,j/N,lane));
+  return points.map((p,i)=>{
+   const a=points[Math.max(0,i-1)],b=points[Math.min(N,i+1)],dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy)||1;
+   return {x:p.x,y:p.y,z:p.z,nx:-dy/len,ny:dx/len,rgb:displayColor(i/N)};
+  });
+ }
+ type Lane=ReturnType<typeof prepare>;
+ const taper=Array.from({length:STREAK_SEGMENTS+1},(_,j)=>j===STREAK_SEGMENTS?0:(j===STREAK_SEGMENTS-2?1.34:Math.pow(j/STREAK_SEGMENTS,.72)));
+ // Each joint is shared by both adjacent triangles. The lateral component keeps
+ // each streak visible from above as well as from the cross-section.
+ const strip=new Float32Array(81*9);
+ function ribbon(mesh:THREE.Mesh,offset:number,path:Lane,start:number,end:number,segments:number,width:number,moving:boolean){
   const p=mesh.geometry.getAttribute('position') as THREE.BufferAttribute,colors=mesh.geometry.getAttribute('color') as THREE.BufferAttribute;
-  const sample=(t:number,w:number)=>{const a=airPoint(data,c,t,lane),b=airPoint(data,c,Math.max(0,t-.001),lane),d=airPoint(data,c,Math.min(1,t+.001),lane);
-   const dx=d.x-b.x,dy=d.y-b.y,len=Math.hypot(dx,dy)||1;return{a:[a.x-dy/len*w,a.y+dx/len*w,a.z],b:[a.x+dy/len*w,a.y-dx/len*w,a.z]};};
-  for(let i=0;i<segments;i++){
-   const t0=start+(end-start)*i/segments,t1=start+(end-start)*(i+1)/segments;
-   const w=(j:number)=>!taper?width:width*(j===segments?0:j===segments-2?1.45:.15+.85*Math.sin(Math.PI*.8*j/segments));
-   const a=sample(t0,w(i)),b=sample(t1,w(i+1)),values=[a.a,a.b,b.a,a.b,b.b,b.a],color=displayColor((t0+t1)/2);
-   for(let j=0;j<6;j++){const idx=offset+i*6+j;vertex(p.array as Float32Array,idx,values[j][0],values[j][1],values[j][2]);vertex(colors.array as Float32Array,idx,...color);}
+  const fade=moving?Math.min(1,(1-end)/.028,end/.028):1;
+  for(let i=0;i<=segments;i++){
+   const t=(start+(end-start)*i/segments)*N,n=Math.min(N-1,Math.floor(t)),u=t-n,a=path[n],b=path[n+1];
+   const w=width*fade*(moving?taper[i]:1),x=a.x+u*(b.x-a.x),y=a.y+u*(b.y-a.y),dx=w*(a.nx+u*(b.nx-a.nx)),dy=w*(a.ny+u*(b.ny-a.ny));
+   const k=i*9;
+   strip[k]=x+dx;strip[k+1]=y+dy;strip[k+2]=a.z+w*.83;
+   strip[k+3]=x-dx;strip[k+4]=y-dy;strip[k+5]=a.z-w*.83;
+   const light=moving?.55+.65*i/segments:1;
+   for(let j=0;j<3;j++)strip[k+6+j]=(a.rgb[j]+u*(b.rgb[j]-a.rgb[j]))*light;
+  }
+  for(let i=0;i<segments;i++)for(let j=0;j<6;j++){
+   const k=(i+(j===2||j>=4?1:0))*9,side=j===1||j===3||j===4?3:0,idx=offset+i*6+j;
+   p.setXYZ(idx,strip[k+side],strip[k+side+1],strip[k+side+2]);
+   if(mesh!==reference)colors.setXYZ(idx,strip[k+6],strip[k+7],strip[k+8]);
   }
  }
+ let lanes:Lane[]=[],referencePath:Lane=[],lastPhase=-1;
+ const rainPaths=new Float32Array(RAIN_COUNT*4);
  const cloud=new THREE.Group();cloud.name='condensation-symbol';objects.group.add(cloud);
  // Multiple cloud banks stay over the windward slope while the wind moves through them.
  const banks=Array.from({length:4},(_,i)=>{const puff=cloudPuffs(false,1);puff.scale.set(2.15+i*.12,.95,2.15);cloud.add(puff);return puff;});
@@ -58,29 +82,39 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
  const updateMotion=(next:OrographicConfig,phase:number,seconds:number)=>{
   elapsed=(elapsed+Math.max(0,seconds))%240;
   const nextKey=`${next.wind}/${next.height}/${next.moisture}/${next.precipitation}`;
-  if(lastKey!==nextKey){
+  const changed=lastKey!==nextKey;
+  if(changed){
    lastKey=nextKey;zone=weatherZone(next);
-   ORO_LANES.forEach((lane,i)=>ribbon(tracks,i*80*6,lane,next,0,1,80,.025,false));
+   lanes=ORO_LANES.map(lane=>prepare(lane,next));referencePath=prepare(REFERENCE_LANE,next);
+   lanes.forEach((lane,i)=>ribbon(tracks,i*80*6,lane,0,1,80,.034,false));
    tracks.geometry.getAttribute('position').needsUpdate=true;tracks.geometry.getAttribute('color').needsUpdate=true;
    cloud.visible=zone!==null;rain.visible=!!zone?.rain;
+   if(zone?.rain)for(let i=0;i<RAIN_COUNT;i++){
+    const u=(i*.61803398875)%1,v=(i*.41421356)%1,t=zone.start+(zone.end-zone.start)*(.10+.76*u),cross=260+v*980;
+    const a=airPoint(data,next,t,{cross,clearance:290,lift:1});
+    rainPaths.set([a.x,a.y,a.z,orographicGround(data,a.x*100+ORO_WIDTH/2,cross)/100],4*i);
+   }
    if(zone){banks.forEach((p,i)=>{
     const t=zone!.start+(zone!.end-zone!.start)*(.15+.66*(i%2)),cross=475+550*Math.floor(i/2),a=airPoint(data,next,t,{cross,clearance:320,lift:1});
     p.position.set(a.x,a.y+1.25,a.z);p.rotation.y=(i%2)*.42;});}
   }
   // The selected reference point only highlights a short line segment; never changes the steady field.
   const t=Math.max(0,Math.min(1,phase/8));
-  ribbon(reference,0,REFERENCE_LANE,next,Math.max(0,t-.017),Math.min(1,t+.017),12,.095,false);
-  reference.geometry.getAttribute('position').needsUpdate=true;
-  ORO_LANES.forEach((lane,i)=>{for(let j=0;j<FLOW_STREAKS_PER_LANE;j++){
-   const head=flowProgress(elapsed*.15+j/FLOW_STREAKS_PER_LANE+i*.073);
-   ribbon(streaks,(i*FLOW_STREAKS_PER_LANE+j)*STREAK_SEGMENTS*6,lane,next,Math.max(0,head-.105),head,STREAK_SEGMENTS,.115,true);
-  }});
+  if(changed||lastPhase!==t){
+   lastPhase=t;
+   ribbon(reference,0,referencePath,Math.max(0,t-.017),Math.min(1,t+.017),12,.1,false);
+   reference.geometry.getAttribute('position').needsUpdate=true;
+  }
+  if(!changed&&seconds<=0)return;
+  for(let i=0;i<lanes.length;i++)for(let j=0;j<FLOW_STREAKS_PER_LANE;j++){
+   const head=flowProgress(elapsed*(.15+Math.floor(i/5)/120)+j/FLOW_STREAKS_PER_LANE+i*.073);
+   ribbon(streaks,(i*FLOW_STREAKS_PER_LANE+j)*STREAK_SEGMENTS*6,lanes[i],Math.max(0,head-.115),head,STREAK_SEGMENTS,.145,true);
+  }
   streaks.geometry.getAttribute('position').needsUpdate=true;streaks.geometry.getAttribute('color').needsUpdate=true;
   if(zone?.rain){for(let i=0;i<RAIN_COUNT;i++){
-   const u=(i*.61803398875)%1,v=(i*.41421356)%1,t=zone.start+(zone.end-zone.start)*(.10+.76*u),cross=260+v*980;
-   const a=airPoint(data,next,t,{cross,clearance:290,lift:1}),ground=orographicGround(data,a.x*100+ORO_WIDTH/2,cross)/100;
-   const fall=(elapsed*1.1+i*.131)%1,top=ground+(a.y-ground)*(1-fall),bottom=Math.max(ground+.08,top-.36);
-   drops.setXYZ(i*2,a.x,top+.08,a.z);drops.setXYZ(i*2+1,a.x,bottom,a.z);
+   const k=i*4,ground=rainPaths[k+3],fall=(elapsed*1.1+i*.131)%1;
+   const top=ground+(rainPaths[k+1]-ground)*(1-fall),bottom=Math.max(ground+.08,top-.36);
+   drops.setXYZ(i*2,rainPaths[k],top+.08,rainPaths[k+2]);drops.setXYZ(i*2+1,rainPaths[k],bottom,rainPaths[k+2]);
   }drops.needsUpdate=true;}
  };
  updateMotion(config,stepIndex,0);

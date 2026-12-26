@@ -55,17 +55,24 @@ async function fixture(kind:Kind){
 }
 
 for(const kind of ['terrain','water','orographic'] as const){
- test(`${kind} autoplay waits for renderer readiness and resumes after a 2D visit without advancing while unavailable`,async()=>{
+ test(`${kind} has independent 2D playback and waits for 3D readiness without catching up unavailable time`,async()=>{
   const f=await fixture(kind);
   try{
    assert.equal(f.owner.instances.length,1);assert.equal(f.playback().props.disabled,true);assert.equal(f.queue.size,0);
    await f.advance(5000);assert.equal(f.latest().frames.length,0);if(stepId[kind])assert.equal(f.step(),0);
    await f.ready();assert.equal(f.playback().props.disabled,false);if(stepId[kind])assert.equal(f.step(),0);
    await f.advance(3000);assert(f.latest().frames.length>0);if(stepId[kind])assert(f.step()>0);
-   const prior=f.latest(),step=f.step(),frames=prior.frames.length;
+   const prior=f.latest(),beforeMap=f.step(),frames=prior.frames.length;
    await f.click(kind==='orographic'?'Mặt cắt 2D':'Bản đồ 2D');
-   assert.equal(f.playback().props.disabled,true);assert.equal(f.queue.size,0);await f.advance(5000);
-   assert.equal(prior.frames.length,frames);assert.equal(f.step(),step);
+   assert.equal(f.playback().props.disabled,false);assert.equal(f.playback().props['aria-pressed'],true);
+   assert.equal(f.queue.size,kind==='terrain'?0:1,'a CSS-only route requires no animation frame');
+   await f.advance(3000);
+   assert.equal(prior.closed,true);assert.equal(prior.frames.length,frames);
+   const step=f.step();
+   if(stepId[kind])assert(step>beforeMap,'2D step advances independently');
+   await f.click('Tạm dừng');assert.equal(f.queue.size,0);await f.advance(5000);
+   assert.equal(f.step(),step);
+   await f.click('Phát tiếp');
    await f.click('Không gian 3D');assert.equal(f.owner.instances.length,2);
    assert.equal(f.playback().props.disabled,true);assert.equal(f.queue.size,0);await f.advance(5000);assert.equal(f.step(),step);
    await f.ready();assert.equal(f.step(),step);assert.equal(f.playback().props.disabled,false);
@@ -83,7 +90,9 @@ for(const kind of ['water','orographic'] as const){
    const control=kind==='water'?'water-rain':'oro-moisture',value=kind==='water'?'80':'limited';
    await f.change(control,value);await f.change(stepId[kind],'4');assert.equal(f.step(),4);
    await f.ready();assert.equal(f.queue.size,0);await f.advance(3000);assert.equal(f.step(),4);assert.equal(f.latest().frames.length,0);
-   await act(async()=>f.latest().props.onError());assert.equal(f.playback().props.disabled,true);assert.equal(f.step(),4);
+   await act(async()=>f.latest().props.onError());assert.equal(f.playback().props.disabled,false);
+   assert.equal(f.playback().props['aria-pressed'],false);assert.equal(f.queue.size,0);
+   await f.advance(3000);assert.equal(f.step(),4);
    assert.equal(f.tree.root.findByProps({id:control}).props.value,kind==='water'?80:value);
    await f.click('Không gian 3D');assert.equal(f.playback().props.disabled,true);assert.equal(f.queue.size,0);
    await f.ready();assert.equal(f.playback().props.disabled,false);assert.equal(f.playback().props['aria-pressed'],false);

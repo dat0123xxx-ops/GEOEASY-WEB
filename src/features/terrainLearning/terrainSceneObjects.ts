@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {directionalFlow} from '../modelMotion/directionalFlow';
 import {naturalMaterial,withSurfaceDetail} from '../modelMotion/cinematicMaterials';
 import {terrainBounds,terrainColor,terrainTriangles,terrainHeight,type TerrainData,type ContourSegment,type TerrainRoute} from './terrainGeometry';
 
@@ -30,6 +31,28 @@ export function createTerrainObjects(data:TerrainData,contours:ContourSegment[],
   const material=i===0?new THREE.LineBasicMaterial({color:0x151a17}):new THREE.LineDashedMaterial({color:0x7b3b18,dashSize:.12,gapSize:.06});
   const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(route.samples.map(p=>point(p.x,p.y,p.height+3))),material);line.computeLineDistances();group.add(line);
  }
+ // Follow the supplied planar legs in horizontal-distance order. Each trail
+ // takes one loop to reach B, so it does not imply a walking speed.
+ const highlights=routes.filter(route=>route.horizontalLength>0).map(route=>{
+  const samples=route.samples;
+  const at=(t:number)=>{
+   const d=t*route.horizontalLength;
+   let i=1;
+   while(i<samples.length-1&&samples[i].distance<d)i++;
+   const a=samples[i-1],b=samples[i],u=(d-a.distance)/(b.distance-a.distance);
+   return point(a.x+(b.x-a.x)*u,a.y+(b.y-a.y)*u,a.height+(b.height-a.height)*u+7);
+  };
+  // Grid endpoints are integral. The rim route runs along grid axes.
+  const count=route.id==='rim'?Math.round(route.horizontalLength/data.spacing)*12:240;
+  const trace=directionalFlow([{at,offset:.14}],{name:'terrain-'+route.id,color:route.id==='direct'?0x17dcec:0xff952e,
+    radius:.052,tail:.17,samples:count});
+  group.add(trace.mesh);return trace;
+ });
+ let elapsed=0;
+ function advance(seconds:number){
+  elapsed=(elapsed+seconds)%6;
+  for(const trace of highlights)trace.setPhase(elapsed/6);
+ }
  const first=routes[0]?.samples[0],last=routes[0]?.samples.at(-1);
  for(const [i,p]of [first,last].entries())if(p){
   const marker=new THREE.Mesh(new THREE.SphereGeometry(.075,12,8),new THREE.MeshBasicMaterial({color:i===0?0x151a17:0x7b3b18}));marker.position.copy(point(p.x,p.y,p.height+7));group.add(marker);
@@ -41,5 +64,5 @@ export function createTerrainObjects(data:TerrainData,contours:ContourSegment[],
   group.traverse(o=>{const m=o as THREE.Mesh;if(m.geometry)geometries.add(m.geometry);if(m.material)for(const v of Array.isArray(m.material)?m.material:[m.material])materials.add(v);});
   geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());
  }
- return{group,surface,contourLines,dispose};
+ return{group,surface,contourLines,dispose,advance};
 }

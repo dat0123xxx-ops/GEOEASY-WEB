@@ -15,7 +15,7 @@ import {clearSceneMomentum,createSceneTapGesture} from '../../utils/earthSceneIn
 import {visibleSceneTarget} from './sceneSelection';
 import {addStudioLights,cinematicRenderer,EARTH_ATLAS_URL,prepareEarthAtlas,applyEarthAtlas} from '../modelMotion/cinematicMaterials';
 
-export interface EarthSceneHandle {zoom:(inward:boolean)=>void;rotate:(horizontal:number,vertical?:number)=>void;reset:()=>void;}
+export interface EarthSceneHandle {previewWind?:(progress:number)=>void;zoom:(inward:boolean)=>void;rotate:(horizontal:number,vertical?:number)=>void;reset:()=>void;}
 interface Props {state:EarthSceneState;autoRotate:boolean;reducedMotion:boolean;onSelect:(id:string)=>void;onBoundary:(id:string)=>void;onPause:()=>void;onTogglePlayback?:()=>void;onAvailabilityChange?:(value:boolean)=>void;onRunningChange?:(value:boolean)=>void;}
 interface Runtime {atlas?:THREE.Texture;scene:THREE.Scene;camera:THREE.PerspectiveCamera;renderer:THREE.WebGLRenderer|SVGRenderer;software:boolean;controls:OrbitControls;built:BuiltScene|null;stateKey?:string;available:boolean;failed:boolean;setAvailable:(value:boolean)=>void;syncActivity:()=>void;requestDraw:()=>void;reset:()=>void;}
 
@@ -25,6 +25,12 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
   const labelNodes=useRef<Record<string,HTMLElement|null>>({}),[labels,setLabels]=useState<SceneLabel[]>([]),[error,setError]=useState(''),[attempt,setAttempt]=useState(0),[ready,setReady]=useState(false);
   const [backend,setBackend]=useState<'webgl'|'vector'>('webgl');
   useImperativeHandle(ref,()=>({
+    previewWind(progress){
+      const r=runtime.current;
+      if(!r?.available||r.failed||r.software||current.current.reducedMotion)return;
+      r.built?.advance?.({...current.current.state,progress});
+      r.requestDraw();
+    },
     zoom(inward){const r=runtime.current;if(!r)return;onPause();r.controls.autoRotate=false;clearSceneMomentum(r.controls);r.camera.position.setLength(THREE.MathUtils.clamp(r.camera.position.length()*(inward?.85:1.18),r.controls.minDistance,r.controls.maxDistance));r.controls.update();r.requestDraw();},
     rotate(horizontal,vertical=0){const r=runtime.current;if(!r)return;onPause();r.controls.autoRotate=false;clearSceneMomentum(r.controls);const position=new THREE.Spherical().setFromVector3(r.camera.position);position.theta+=horizontal*Math.PI/12;position.phi=THREE.MathUtils.clamp(position.phi+vertical*Math.PI/12,.12,Math.PI-.12);r.camera.position.setFromSpherical(position);r.controls.update();r.requestDraw();},
     reset(){onPause();const r=runtime.current;if(!r)return;r.controls.autoRotate=false;r.reset();},
@@ -43,13 +49,33 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
     let frame:number|null=null,disposed=false,visible=true,available=false,sized=false,lastDraw=0,lastMotion:number|null=null;
     const syncActivity=()=>{if(!disposed)current.current.onRunningChange?.(available&&controls.autoRotate&&!current.current.reducedMotion&&visible&&!document.hidden);};
     const setAvailable=(value:boolean)=>{value=value&&sized;available=value;if(runtime.current)runtime.current.available=value;controls.autoRotate=value&&current.current.autoRotate&&!current.current.reducedMotion;if(!value){if(frame!==null)cancelAnimationFrame(frame);frame=null;lastMotion=null;}current.current.onAvailabilityChange?.(value);syncActivity();if(value)requestDraw();};
-    const positionLabels=()=>{
-      const built=runtime.current?.built;if(!built)return;
-      for(const label of built.labels){const node=labelNodes.current[label.id];if(!node)continue;const world=label.point.clone().applyMatrix4(built.root.matrixWorld),point=world.clone().project(camera),facing=(!label.onGlobe||world.clone().normalize().dot(camera.position.clone().normalize())>.17)&&(!label.normal||label.normal.dot(camera.position.clone().sub(world).normalize())>.04);
-        node.style.visibility=facing&&point.z>-1&&point.z<1&&Math.abs(point.x)<.94&&Math.abs(point.y)<.9?'visible':'hidden';node.style.left=`${(point.x+1)/2*100}%`;node.style.top=`${(1-point.y)/2*100}%`;
+    const world = new THREE.Vector3(), point = new THREE.Vector3(), direction = new THREE.Vector3(), eye = new THREE.Vector3();
+    const positionLabels = () => {
+      const built = runtime.current?.built;
+      if (!built) return;
+      eye.copy(camera.position).normalize();
+      for (const label of built.labels) {
+        const node = labelNodes.current[label.id];
+        if (!node) continue;
+        world.copy(label.point).applyMatrix4(built.root.matrixWorld);
+        point.copy(world).project(camera);
+        const shown = label.visible !== false && point.z > -1 && point.z < 1 && Math.abs(point.x) < .94 && Math.abs(point.y) < .9
+          && (!label.onGlobe || direction.copy(world).normalize().dot(eye) > .17)
+          && (!label.normal || label.normal.dot(direction.subVectors(camera.position,world).normalize()) > .04);
+        const visibility = shown ? 'visible' : 'hidden';
+        if (node.style.visibility !== visibility) node.style.visibility = visibility;
+        if (!shown) continue;
+        const left = ((point.x+1)*50).toFixed(3) + '%', top = ((1-point.y)*50).toFixed(3) + '%';
+        const offset = Math.abs(point.x) > .65 ? -Math.sign(point.x) * Math.abs(label.offsetX ?? 0) : (label.offsetX ?? 0);
+        if (node.dataset.x !== left) { node.style.left = left; node.dataset.x = left; }
+        if (node.dataset.y !== top) { node.style.top = top; node.dataset.y = top; }
+        if (node.style.marginLeft !== offset + 'px') node.style.marginLeft = offset + 'px';
       }
     };
-    const draw=(now:number)=>{frame=null;if(disposed||!available||!visible||document.hidden){lastMotion=null;return;}if(controls.autoRotate&&now-lastDraw<(software?60:1000/30)){requestDraw();return;}lastDraw=now;const delta=lastMotion===null?0:Math.min((now-lastMotion)/1000,.1);lastMotion=now;controls.update(delta);renderer.render(scene,camera);positionLabels();if(controls.autoRotate)requestDraw();};
+    const draw=(now:number)=>{frame=null;if(disposed||!available||!visible||document.hidden){lastMotion=null;return;}if(controls.autoRotate&&now-lastDraw<(software?60:1000/30-.5)){requestDraw();return;}lastDraw=now;const delta=lastMotion===null?0:Math.min((now-lastMotion)/1000,.1);lastMotion=controls.autoRotate?now:null;
+      const built=runtime.current?.built;
+      if(controls.autoRotate&&delta>0)built?.animate?.(delta);
+      controls.update(built?.holdView?0:delta);renderer.render(scene,camera);positionLabels();if(controls.autoRotate)requestDraw();};
     const requestDraw=()=>{if(frame===null&&!disposed&&available&&visible&&!document.hidden)frame=requestAnimationFrame(draw);};
     const reset=()=>{
       clearSceneMomentum(controls);
@@ -109,7 +135,7 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
       if(state.module==='plates'&&state.plateView==='contact'){const f=tectonicFrame(state.tectonicScenario,state.progress);key=JSON.stringify({...state,progress:0,release:f.release,volcanoActive:f.volcano>0});}
       if(state.module==='atmosphere'&&state.weather.view==='formation'){const c=thermalColumns(state.progress);key=JSON.stringify({...state,progress:0,upper:state.progress>=.5,arrows:state.progress>=.25,developed:c.developed,returnFlow:c.returnFlow});}
       if (state.module === 'atmosphere' && state.weather.view !== 'formation') {
-        const weather = state.weather.view === 'belts' ? { ...state.weather, season: 0 } : state.weather;
+        const weather = ['belts','monsoon'].includes(state.weather.view) ? { ...state.weather, season: 0 } : state.weather;
         key = JSON.stringify({ ...state, progress: 0, weather });
       }
       if (key && r.built && r.stateKey === key) {
@@ -138,7 +164,7 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
     }
   }, [state, ready, attempt]);
   useEffect(()=>{const r=runtime.current;if(!r)return;r.controls.enableDamping=!reducedMotion;r.controls.autoRotate=r.available&&autoRotate&&!reducedMotion;r.syncActivity();r.requestDraw();},[autoRotate,reducedMotion,ready,attempt]);
-  useEffect(()=>{runtime.current?.reset();},[state.module,state.plateView,state.weather.view,state.weather.region,ready]);
+  useEffect(()=>{runtime.current?.reset();},[state.module,state.plateView,state.weather.view,state.weather.region,state.interaction,ready]);
   useEffect(()=>{const r=runtime.current;if(!r||state.module!=='plates'||state.plateView!=='globe')return;const plate=PLATE_LABELS.find(p=>p.id===state.selected);if(plate){clearSceneMomentum(r.controls);r.camera.position.set(...globePoint(plate.longitude,plate.latitude,r.camera.position.length()));r.controls.update();r.requestDraw();}},[state.selected,state.module,state.plateView,ready]);
   useEffect(()=>{runtime.current?.requestDraw();},[labels]);
   return <div className="ge-earth-scene" data-render-status={error?'error':ready?'ready':'loading'} data-renderer={backend}>
@@ -164,7 +190,6 @@ export const EarthScene=forwardRef<EarthSceneHandle,Props>(function EarthScene({
     })}</div>}
     {!ready&&!error&&<p className="ge-earth-scene-loading" role="status">Đang dựng mô hình 3D…</p>}
     {error&&<div className="ge-earth-render-error" role="status"><strong>Mô hình 3D chưa sẵn sàng</strong><p>{error}</p><button type="button" onClick={()=>setAttempt(value=>value+1)}>Thử mở lại 3D</button></div>}
-    <div className="ge-earth-drag-hint" aria-hidden="true">Kéo để xoay · Chụm để thu phóng</div>
     {backend==='vector'&&!error&&<span className="ge-earth-vector-label">3D vector · chi tiết rút gọn</span>}
   </div>;
 });

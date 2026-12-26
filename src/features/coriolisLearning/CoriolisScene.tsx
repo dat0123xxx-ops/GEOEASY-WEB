@@ -1,5 +1,6 @@
 import React,{useEffect,useRef} from 'react';
 import * as THREE from 'three';
+import {directionalFlow} from '../modelMotion/directionalFlow';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createGlobeGeometry,disposeObject} from '../earthSystems3d/geometry';
 import {globePoint} from '../../utils/earthSystems';
@@ -15,6 +16,12 @@ function tube(points:THREE.Vector3[],radius:number,color:number,opacity=1){
 }
 function polyline(points:THREE.Vector3[],color:number,opacity=1){
  return new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineBasicMaterial({color,transparent:opacity<1,opacity,depthWrite:false}));
+}
+function batchLines(parent:THREE.Group,lines:THREE.Vector3[][],color:number,opacity:number){
+ const positions:number[]=[];
+ for(const points of lines)for(let i=1;i<points.length;i++)positions.push(...points[i-1].toArray(),...points[i].toArray());
+ const geometry=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+ parent.add(new THREE.LineSegments(geometry,new THREE.LineBasicMaterial({color,transparent:true,opacity,depthWrite:false})));
 }
 function ring(latitude:number,radius:number,color:number,opacity=1){
  return polyline(Array.from({length:145},(_,i)=>new THREE.Vector3(...globePoint(i*2.5-180,latitude,radius))),color,opacity);
@@ -36,8 +43,10 @@ function marker(color:number,radius=.052){
 export function createCoriolisObjects(config:CoriolisConfig){
  const root=new THREE.Group(),earth=new THREE.Group(),earthSurface=new THREE.Mesh(createGlobeGeometry(R,-180,180,80,40),new THREE.MeshStandardMaterial({color:0x356880,roughness:.87,metalness:0}));
  earth.position.copy(globeCenter);earth.add(earthSurface,atmosphereRim(R,0x66baff,.36));root.add(earth);
- for(const lat of [-60,-30,0,30,60])earth.add(ring(lat,R+.012,lat===0?0xf1f0db:0xb4dae6,lat===0?.85:.28));
- for(let lon=-180;lon<180;lon+=30)earth.add(polyline(Array.from({length:61},(_,i)=>new THREE.Vector3(...globePoint(lon,-90+i*3,R+.012))),0xa3c3ce,.23));
+ earth.add(ring(0,R+.012,0xf1f0db,.85));
+ const graticule=[-60,-30,30,60].map(lat=>Array.from({length:97},(_,i)=>new THREE.Vector3(...globePoint(i*3.75-180,lat,R+.012))));
+ for(let lon=-180;lon<180;lon+=30)graticule.push(Array.from({length:61},(_,i)=>new THREE.Vector3(...globePoint(lon,-90+i*3,R+.012))));
+ batchLines(earth,graticule,0xb4dae6,.25);
  const selectedColor=config.latitude>0?0x71e5ff:config.latitude<0?0xffbc82:WHITE;
  if(Math.abs(config.latitude)<89.9)earth.add(ring(config.latitude,R+.026,selectedColor,.95));
  const selectedMarker=new THREE.Mesh(new THREE.SphereGeometry(.058,16,10),new THREE.MeshBasicMaterial({color:selectedColor,toneMapped:false}));
@@ -48,18 +57,31 @@ export function createCoriolisObjects(config:CoriolisConfig){
  const topBase=new THREE.Mesh(new THREE.BoxGeometry(BOARD_W,.13,BOARD_W),new THREE.MeshStandardMaterial({color:0x142f43,roughness:.85,metalness:.13}));
  topBase.position.set(CX,-.08,0);root.add(topBase);
  const border=new THREE.LineSegments(new THREE.EdgesGeometry(topBase.geometry),new THREE.LineBasicMaterial({color:0x7692a2,transparent:true,opacity:.6}));border.position.copy(topBase.position);root.add(border);
+ const grid:THREE.Vector3[][]=[],axes:THREE.Vector3[][]=[];
  for(let d=-120;d<=120;d+=30){
-  const gridColor=d===0?0x65899d:0x38596c;
-  root.add(polyline([new THREE.Vector3(CX+d*S,0,-BOARD_W/2),new THREE.Vector3(CX+d*S,0,BOARD_W/2)],gridColor,.75));
-  root.add(polyline([new THREE.Vector3(CX-BOARD_W/2,0,d*S),new THREE.Vector3(CX+BOARD_W/2,0,d*S)],gridColor,.75));
+  const dest=d===0?axes:grid;
+  dest.push([new THREE.Vector3(CX+d*S,0,-BOARD_W/2),new THREE.Vector3(CX+d*S,0,BOARD_W/2)],
+    [new THREE.Vector3(CX-BOARD_W/2,0,d*S),new THREE.Vector3(CX+BOARD_W/2,0,d*S)]);
  }
+ batchLines(root,grid,0x38596c,.75);batchLines(root,axes,0x65899d,.75);
  const origin=plotOrigin(config),point=(x:number,y:number,h=GROUND)=>new THREE.Vector3(CX+(x+origin.x)*S,h,-(y+origin.y)*S);
  placeLabel(root,'Bắc',new THREE.Vector3(CX,.13,-BOARD_W/2-.12),'#dceef8',.19);
  placeLabel(root,'Nam',new THREE.Vector3(CX,.13,BOARD_W/2+.12),'#dceef8',.19);
  placeLabel(root,'Tây',new THREE.Vector3(CX-BOARD_W/2-.18,.13,0),'#dceef8',.19);
  placeLabel(root,'Đông',new THREE.Vector3(CX+BOARD_W/2+.18,.13,0),'#dceef8',.19);
  const samples=coriolisTrace(config),refStart=point(0,0,.065),end=samples.at(-1)!,refEnd=point(end.straightX,end.straightY,.065);
- for(let i=0;i<18;i++)root.add(tube([refStart.clone().lerp(refEnd,i/18),refStart.clone().lerp(refEnd,(i+.56)/18)],.012,WHITE,.8));
+ // One flat batch preserves the visible stroke width even on mobile WebGL.
+ const dash:number[]=[],side=refEnd.clone().sub(refStart).cross(new THREE.Vector3(0,1,0)).setLength(.012);
+ for(let i=0;i<18;i++){
+  const a=refStart.clone().lerp(refEnd,i/18),b=refStart.clone().lerp(refEnd,(i+.56)/18);
+  for(const [pt,sign] of [[a,-1],[a,1],[b,-1],[b,-1],[a,1],[b,1]] as const)dash.push(...pt.clone().addScaledVector(side,sign).toArray());
+ }
+ const reference=new THREE.Mesh(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(dash,3)),
+   new THREE.MeshBasicMaterial({color:WHITE,transparent:true,opacity:.8,side:THREE.DoubleSide,depthWrite:false,toneMapped:false}));
+ reference.name='straight-comparison';root.add(reference);
+ const wake=directionalFlow([{at:t=>{const s=coriolisSample(config,t*CORIOLIS_MAX_MINUTES);return point(s.x,s.y,.12);}}],
+   {name:'coriolis-wake',radius:.049,tail:.22,color:BLUE,once:true,samples:samples.length-1});
+ root.add(wake.mesh);
  const points=samples.map(s=>point(s.x,s.y,.098));
  const predicted=tube(points,.014,BLUE,.29),path=tube(points,.028,BLUE);
  const indices=path.geometry.index!.count;root.add(predicted,path);
@@ -70,7 +92,9 @@ export function createCoriolisObjects(config:CoriolisConfig){
  const force=new THREE.ArrowHelper(new THREE.Vector3(1,0,0),point(0,0,.155),.4,PINK,.09,.075);root.add(force);
  const setMinutes=(minutes:number)=>{
   const s=coriolisSample(config,minutes),progress=s.minutes/CORIOLIS_MAX_MINUTES;
-  path.geometry.setDrawRange(0,Math.min(indices,Math.floor(progress*72)*6*6));
+  const slices=samples.length-1;
+  path.geometry.setDrawRange(0,Math.floor(progress*slices)*(indices/slices));
+  wake.mesh.visible=progress>0;wake.setPhase(progress);
   cursor.position.copy(point(s.x,s.y,.108));ref.position.copy(point(s.straightX,s.straightY,.075));
   arrow.position.copy(point(s.x,s.y,.16));arrow.setDirection(new THREE.Vector3(s.u,0,-s.v).normalize());
   const forceLength=Math.max(.09,.48*s.acceleration/(2*EARTH_OMEGA*30));force.visible=s.acceleration>1e-12;

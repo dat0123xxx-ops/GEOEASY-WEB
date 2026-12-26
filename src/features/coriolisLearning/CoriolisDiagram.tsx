@@ -1,10 +1,11 @@
 import React,{useId,useMemo} from 'react';
-import {coriolisSample,coriolisTrace,coriolisSide,latitudeLabel,plotOrigin,PLOT_HALF_KM,EARTH_OMEGA,type CoriolisConfig} from './coriolisModel';
+import {CORIOLIS_MAX_MINUTES,coriolisSample,coriolisTrace,coriolisSide,latitudeLabel,plotOrigin,PLOT_HALF_KM,EARTH_OMEGA,type CoriolisConfig} from './coriolisModel';
 export const CORIOLIS_COLORS={path:'#36d9e9',reference:'#e6edf5',velocity:'#f8b66b',force:'#ed9cf0',north:'#71e5ff',south:'#ffbc82'};
 const SIZE=340,LEFT=51,TOP=39,S=SIZE/(2*PLOT_HALF_KM);
 export function CoriolisDiagram({config,minutes}:{config:CoriolisConfig;minutes:number}){
  const id=useId().replace(/:/g,''),origin=plotOrigin(config),s=coriolisSample(config,minutes);
- const all=useMemo(()=>coriolisTrace(config),[config]),end=all.at(-1)!,partial=coriolisTrace(config,minutes,45);
+ const all=useMemo(()=>coriolisTrace(config),[config]),end=all.at(-1)!,partial=all.slice(0,Math.ceil(s.minutes/CORIOLIS_MAX_MINUTES*(all.length-1)));
+ partial.push(s);
  const X=(x:number)=>LEFT+SIZE/2+(x+origin.x)*S,Y=(y:number)=>TOP+SIZE/2-(y+origin.y)*S;
  const line=(samples:typeof all)=>samples.map((p,i)=>(i?'L':'M')+`${X(p.x).toFixed(2)} ${Y(p.y).toFixed(2)}`).join(' ');
  const heading=Math.atan2(s.v,s.u),arrowLen=22,ax=X(s.x)+Math.cos(heading)*arrowLen,ay=Y(s.y)-Math.sin(heading)*arrowLen;
@@ -23,6 +24,7 @@ export function CoriolisDiagram({config,minutes}:{config:CoriolisConfig;minutes:
  <path d={`M${X(0)} ${Y(0)}L${X(end.straightX)} ${Y(end.straightY)}`} stroke={CORIOLIS_COLORS.reference} strokeDasharray="6 6" strokeWidth="2.4" fill="none" strokeLinecap="round"/>
  <path d={line(all)} stroke={CORIOLIS_COLORS.path} strokeWidth="2.4" opacity=".27" fill="none" strokeLinecap="round"/>
  <path d={line(partial)} stroke={CORIOLIS_COLORS.path} strokeWidth="4.4" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
+ {minutes>0&&<path d={line(partial)} pathLength={100} stroke="#aeffff" strokeWidth="2" fill="none" strokeDasharray={`0 ${Math.max(0,100-22*CORIOLIS_MAX_MINUTES/minutes)} 100 0`} strokeLinecap="round"/>}
  {minutes>0&&Math.abs(s.sideKm)>.02&&<line x1={X(s.straightX)} y1={Y(s.straightY)} x2={X(s.x)} y2={Y(s.y)} stroke="#90a6b5" strokeWidth="1.2" strokeDasharray="3 5"/>}
  <circle cx={X(0)} cy={Y(0)} r="5" fill="#0b2537" stroke="#fff" strokeWidth="2"/>
  <circle cx={X(s.straightX)} cy={Y(s.straightY)} r="5" fill="#0b2537" stroke={CORIOLIS_COLORS.reference} strokeWidth="2"/>

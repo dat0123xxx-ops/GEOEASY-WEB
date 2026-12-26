@@ -95,6 +95,7 @@ export class EarthRuntime {
 
   setOptions(next:EarthRuntimeOptions) {
     const old=this.options;this.options=next;
+    if(next.autoRotate!==old.autoRotate||next.reducedMotion!==old.reducedMotion)this.lastFrame=null;
     this.controls.enableDamping=!next.reducedMotion;
     if(old.calibration!==next.calibration)this.navigation=null;
     if(old.calibration!==next.calibration||old.showPolarAxis!==next.showPolarAxis)this.grid?.updateCalibration(next.calibration,{showPolarAxis:next.showPolarAxis});
@@ -172,16 +173,18 @@ export class EarthRuntime {
   private draw(time:number) {
     if(this.disposed||!this.root)return false;
     const delta=this.lastFrame===null?0:Math.min(0.1,(time-this.lastFrame)/1000);this.lastFrame=time;
+    const spinning=this.options.autoRotate&&!this.options.reducedMotion&&!this.interacting&&!this.options.calibrating;
+    this.grid?.showRotation(spinning&&!this.navigation&&this.options.calibration.longitudeDirection===1,delta);
     if(this.navigation){
       // Advance only on active frames: returning to the viewport must not skip the flight.
       this.navigation.elapsed+=delta*1000;
       const t=this.navigation.duration?Math.min(1,this.navigation.elapsed/this.navigation.duration):1;
       this.root.quaternion.slerpQuaternions(this.navigation.from,this.navigation.to,1-Math.pow(1-t,3));if(t===1)this.navigation=null;
-    } else if(this.options.autoRotate&&!this.options.reducedMotion&&!this.interacting&&!this.options.calibrating) {
+    } else if(spinning) {
       this.root.rotateY(delta*0.048);
     }
     const moved=this.controls.update();this.renderer.render(this.scene,this.camera);
-    return !!this.navigation||moved||this.options.autoRotate&&!this.options.reducedMotion&&!this.interacting&&!this.options.calibrating;
+    return !!this.navigation||moved||spinning;
   }
   private onPointerDown=(event:PointerEvent)=>{this.tap.pointerDown(event);this.downTime=event.button===0?performance.now():null;};
   private onPointerMove=(event:PointerEvent)=>{this.tap.pointerMove(event);};

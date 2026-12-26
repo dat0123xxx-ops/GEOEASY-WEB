@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {directionalFlow,straightLane} from '../modelMotion/directionalFlow';
 import {solarState,type SolarConfig} from './solarGeometry';
 
 import {createGlobeGeometry,disposeObject} from '../earthSystems3d/geometry';
@@ -23,12 +24,23 @@ export function createSolarObjects(){
  const axis=line([new THREE.Vector3(0,-1.03,0),new THREE.Vector3(0,1.03,0)],0xa6eadb);earth.add(axis);
  const observer=new THREE.Mesh(new THREE.SphereGeometry(.045,12,8),new THREE.MeshBasicMaterial({color:0x9effef}));surface.add(observer);
  group.add(line(Array.from({length:128},(_,i)=>{const a=i/128*Math.PI*2;return new THREE.Vector3(-4*Math.cos(a),0,4*Math.sin(a));}),0x829eb6,true));
+ // Parallel rays stop just before the illuminated hemisphere. The group
+ // follows the orbital angle, separately from the tilt and the daily rotation.
+ const rays=new THREE.Group();group.add(rays);
+ const sunlight=directionalFlow([[0,0],[.32,0],[-.32,0],[0,.32],[0,-.32]].map(([y,z],i)=>{
+  const start=Math.sqrt(.62**2-y*y-z*z),stop=4-Math.sqrt(.7**2-y*y-z*z)-.026;
+  const from=new THREE.Vector3(-start,y,z),to=new THREE.Vector3(-stop,y,z);
+  return straightLane(from,to,i*.137+.13);
+ }),{name:'parallel-sunlight',color:0xffb338,radius:.021,tail:.29,count:2,samples:4,opacity:.89});
+ rays.add(sunlight.mesh);
  const light=new THREE.DirectionalLight(0xfff5d8,2.6);
  // Three's default directional-light position is (0, 1, 0); the teaching Sun is at the origin.
  light.position.copy(sun.position);light.target=earth;group.add(light,new THREE.AmbientLight(0x9ebbdc,.19));
  function update(config:SolarConfig){
   const state=solarState(config),a=state.config.orbitDeg*Math.PI/180;
   earth.position.set(-4*Math.cos(a),0,4*Math.sin(a));
+  rays.rotation.y=a;
+  sunlight.setPhase(state.config.solarHour/12);
   earth.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),new THREE.Vector3(...state.axis));
   const localSun=new THREE.Vector3(...state.sunDirection).applyQuaternion(earth.quaternion.clone().invert());
   surface.rotation.y=Math.atan2(-localSun.z,localSun.x)+(state.config.solarHour-12)*Math.PI/12;

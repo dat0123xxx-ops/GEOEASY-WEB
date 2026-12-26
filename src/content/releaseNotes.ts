@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Thêm mô hình lực Coriolis',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Theo dõi chuyển động trong 10 mô hình 3D',
+    changes:[
+      'Vệt sáng chỉ chiều gió, dòng nước và ánh nắng. Hãy thử đảo hướng gió hoặc đổi bán cầu rồi quan sát đường đi.',
+      'Theo dõi hai tuyến A–B, hướng dịch chuyển của mảng và đoạn quỹ đạo Coriolis vừa đi qua. Tốc độ phát chỉ để minh họa.',
+      'Gió vượt núi, lưu vực và địa hình có chuyển động cả trên sơ đồ 2D. Em có thể tạm dừng để đọc số liệu.',
+    ],
+  },
+  {
+    version:109,date:'2026-12-25',title:'Thêm mô hình lực Coriolis',
     changes:[
       'Mô hình Trái Đất tự quay và mặt phẳng địa phương 3D, so đường chuyển động với đường thẳng tham chiếu; điều chỉnh vĩ độ, hướng và vận tốc.',
       'Có chế độ 2D tương đương, phát/tạm dừng, tua thời gian, so sánh Bắc – Nam – Xích đạo và ba câu trắc nghiệm phản hồi tức thì.',

@@ -17,6 +17,7 @@
  */
 
 import * as THREE from 'three';
+import {directionalFlow} from '../modelMotion/directionalFlow';
 import { CalibrationConfig, latLonToLocalPosition } from './geoCoordinates';
 
 export interface GridOptions {
@@ -30,6 +31,17 @@ export class EarthGrid {
   public group: THREE.Group;
   private calibration: CalibrationConfig;
   private options: GridOptions;
+  private rotationCue:ReturnType<typeof directionalFlow>|null=null;
+  private rotationTime=0;
+
+  public showRotation(active:boolean,delta:number){
+    if(!this.rotationCue)return;
+    this.rotationCue.mesh.visible=active;
+    if(!active||!this.group.visible)return;
+    this.rotationTime=(this.rotationTime+delta)%24;
+    this.rotationCue.setPhase(this.rotationTime/24);
+  }
+
   private disposables: (THREE.BufferGeometry | THREE.Material)[] = [];
 
   constructor(calibration: CalibrationConfig, options: GridOptions = {}) {
@@ -68,6 +80,7 @@ export class EarthGrid {
   public dispose() {
     this.disposables.forEach((d) => d.dispose());
     this.disposables = [];
+    this.rotationCue=null;
     while (this.group.children.length > 0) {
       this.group.remove(this.group.children[0]);
     }
@@ -134,13 +147,18 @@ export class EarthGrid {
     });
     this.disposables.push(polarCircleMaterial);
 
+    // Batch ordinary graticule segments by material, leaving the named
+    // parallels and meridians independent for their distinct line styles.
+    const segments:number[]=[];
+    const addSegments=(points:THREE.Vector3[])=>{
+      for(let i=1;i<points.length;i++)segments.push(...points[i-1].toArray(),...points[i].toArray());
+    };
     // 1. Build Parallels (Vĩ tuyến: constant latitude)
     // From -90 to +90 by step
     for (let lat = -90 + step; lat < 90; lat += step) {
       const isEquator = lat === 0;
-      const mat = isEquator ? equatorMaterial : standardLineMaterial;
-      const loop = this.createParallelLoop(lat, r, mat);
-      this.group.add(loop);
+      if(isEquator)this.group.add(this.createParallelLoop(lat,r,equatorMaterial));
+      else addSegments(Array.from({length:181},(_,i)=>latLonToLocalPosition(lat,i*2-180,r,this.calibration)));
     }
 
     // 2. Special Parallels: Tropics and Polar Circles
@@ -162,10 +180,20 @@ export class EarthGrid {
     // From -180 to 180 by step
     for (let lon = -180; lon < 180; lon += step) {
       const isPrime = lon === 0;
-      const mat = isPrime ? primeMeridianMaterial : standardLineMaterial;
-      const line = this.createMeridianLine(lon, r, mat);
-      this.group.add(line);
+      if(isPrime)this.group.add(this.createMeridianLine(lon,r,primeMeridianMaterial));
+      else addSegments(Array.from({length:91},(_,i)=>latLonToLocalPosition(i*2-90,lon,r,this.calibration)));
     }
+
+    const geometry=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(segments,3));
+    const lines=new THREE.LineSegments(geometry,standardLineMaterial);
+    lines.name='geographic-grid';lines.renderOrder=10;
+    this.disposables.push(geometry);this.group.add(lines);
+    // Short eastward sweeps follow the equator only during automatic rotation.
+    this.rotationCue=directionalFlow([{at:t=>latLonToLocalPosition(0,t*360-180,r*1.009,this.calibration),offset:.07}],
+      {name:'equatorial-rotation',radius:.021,color:0x26f3b7,tail:.047,count:6,samples:180});
+    const cue=this.rotationCue.mesh;
+    cue.visible=false;cue.renderOrder=11;
+    this.disposables.push(cue.geometry,cue.material);this.group.add(cue);
 
     // 4. Polar Axis (Optional visual aid in developer calibration mode)
     if (this.options.showPolarAxis) {

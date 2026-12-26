@@ -13,14 +13,29 @@ export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
       <path d="M157 136L247 136L258 40L168 40Z" fill="#173449" stroke="#7199b0"/>
       <path d="M185 121L199 49" stroke="#e1e8ed" strokeDasharray="5 5" strokeWidth="2" fill="none"/>
       <path d="M185 121Q190 75 237 54M225 52L237 54L230 66" stroke="#36d9e9" strokeWidth="4" strokeLinecap="round" fill="none"/>
+      <path className="ge-preview-trail" d="M185 121Q190 75 237 54" stroke="#ccfaff" strokeDasharray="9 16" pathLength="100" strokeWidth="2" fill="none"/>
     </g>}
-    {kind==='orographic'&&<g><path d="M35 135L140 42L245 135Z" fill="#a5b99d" stroke="currentColor"/><path d="M25 103Q66 96 99 62T150 32Q193 52 251 105M238 92L252 105L236 109" stroke="#245d87" strokeWidth="3" fill="none"/><ellipse cx="112" cy="51" rx="28" ry="13" fill="#f1ecdd" stroke="currentColor"/><path d="M95 66v18M110 66v18M125 66v18" stroke="#245d87" strokeWidth="2"/></g>}
-    {kind==='watershed'&&<g><path d="M30 118L75 68L105 100L140 38L175 100L210 68L250 118L140 151Z" fill="#a5b99d" stroke="currentColor"/><path d="M140 38V145" stroke="#20271f" strokeWidth="2" strokeDasharray="5 4"/><path d="M76 83L90 121L115 140M210 83L191 121L166 140" fill="none" stroke="#245d87" strokeWidth="4"/><path d="M69 30V52M99 27V49M181 27V49M211 30V52" stroke="#245d87" strokeWidth="2"/></g>}
-    {kind==='terrain'&&<g><path d="M36 125L102 56L142 83L184 45L246 125L140 151Z" fill="#91a78c" stroke="currentColor"/><path d="M63 124L106 80L143 105L183 72L220 124M83 126L110 103L144 124L184 99L202 125M100 132L145 140L188 126" fill="none" stroke="#354c3a" strokeWidth="2"/><path d="M43 127L137 114L234 126" fill="none" stroke="#f4f0d9" strokeWidth="3"/><circle cx="44" cy="127" r="4" fill="currentColor"/><circle cx="234" cy="126" r="4" fill="currentColor"/></g>}
-    {kind==='sun-earth'&&<g><ellipse cx="140" cy="86" rx="103" ry="44" fill="none" stroke="currentColor" strokeDasharray="4 5"/><circle cx="140" cy="86" r="24" fill="#d4b86c"/><circle cx="231" cy="65" r="21" fill="#91ada2" stroke="currentColor"/><path d="M222 94L241 35M225 59L237 71" fill="none" stroke="#385f51" strokeWidth="2"/><path d="M175 80L202 70" stroke="#a48b45" strokeWidth="2"/></g>}
+    {kind==='orographic'&&<g>
+      <path d="M17 133C73 112 88 64 124 72S162 97 183 96S244 124 266 130V139H17Z" fill="#446368"/>
+      <path d="M17 139C74 139 88 66 140 66S206 139 263 139Z" fill="#638b73"/>
+      <path d="M140 66C192 66 206 139 263 139H148C155 120 128 107 145 92Q156 81 140 66Z" fill="#aa8258"/>
+      <path d="M17 139C96 139 106 77 140 66Q129 111 106 139Z" fill="#35594b"/>
+      <path d="M147 76Q161 77 167 102L194 134Q161 119 147 76Z" fill="#d4ab74"/>
+      {[0,1,2].map(i=><g key={i} transform={`translate(0 ${i*11})`} fill="none" strokeWidth="2" strokeLinecap="round">
+        <path d="M16 91C61 91 78 26 140 26" stroke="#57d3f2"/>
+        <path d="M140 26C202 26 219 91 264 91" stroke="#ffb25a"/>
+        <path className="ge-preview-trail" d="M16 91C61 91 78 26 140 26S219 91 264 91" pathLength="100" strokeDasharray="7 18" stroke="#fff" style={{animationDelay:(-.3*i)+'s'}}/>
+      </g>)}
+      <path d="M53 72l11-7-1 12M216 98l12 10-14 1" fill="none" stroke="#f1f9fc" strokeWidth="2.5" strokeLinejoin="round"/>
+      <path d="M46 74C27 67 45 54 53 59C55 39 82 41 84 55C106 50 109 75 88 75Z" fill="#e1edf2"/>
+      <path className="ge-preview-rain" d="M54 79v32M64 80v32M74 77v26M84 78v19" strokeDasharray="4 4" stroke="#82e3ff" strokeWidth="2"/>
+    </g>}
+    {kind==='watershed'&&<g><path d="M30 118L75 68L105 100L140 38L175 100L210 68L250 118L140 151Z" fill="#a5b99d" stroke="currentColor"/><path d="M140 38V145" stroke="#20271f" strokeWidth="2" strokeDasharray="5 4"/><path d="M76 83L90 121L115 140M210 83L191 121L166 140" fill="none" stroke="#245d87" strokeWidth="4"/><path className="ge-preview-trail" d="M76 83L90 121L115 140M210 83L191 121L166 140" pathLength="100" stroke="#79e6ff" strokeDasharray="7 18" fill="none" strokeWidth="2.5"/><path className="ge-preview-rain" strokeDasharray="4 4" d="M69 30V52M99 27V49M181 27V49M211 30V52" stroke="#7fdcff" strokeWidth="2"/></g>}
+    {kind==='terrain'&&<g><path d="M36 125L102 56L142 83L184 45L246 125L140 151Z" fill="#91a78c" stroke="currentColor"/><path d="M63 124L106 80L143 105L183 72L220 124M83 126L110 103L144 124L184 99L202 125M100 132L145 140L188 126" fill="none" stroke="#354c3a" strokeWidth="2"/><path d="M43 127L137 114L234 126" fill="none" stroke="#f4f0d9" strokeWidth="3"/><path className="ge-preview-trail" d="M43 127L137 114L234 126" fill="none" pathLength="100" strokeDasharray="9 16" stroke="#0d8e9d" strokeWidth="3"/><circle cx="44" cy="127" r="4" fill="currentColor"/><circle cx="234" cy="126" r="4" fill="currentColor"/></g>}
+    {kind==='sun-earth'&&<g><ellipse cx="140" cy="86" rx="103" ry="44" fill="none" stroke="currentColor" strokeDasharray="4 5"/><circle cx="140" cy="86" r="24" fill="#d4b86c"/><circle cx="231" cy="65" r="21" fill="#91ada2" stroke="currentColor"/><path d="M222 94L241 35M225 59L237 71" fill="none" stroke="#385f51" strokeWidth="2"/><path className="ge-preview-trail" d="M169 81L204 73M169 91L208 82M165 71L203 62" pathLength="100" strokeDasharray="13 12" stroke="#ffcf72" strokeWidth="2.5"/></g>}
     {kind === 'structure' && <g>
       <circle cx="140" cy="82" r="61" fill="#508f87"/><circle cx="140" cy="82" r="50" fill="#c28554"/>
-      <circle cx="140" cy="82" r="34" fill="#b9564c"/><circle cx="140" cy="82" r="18" fill="#efcd7c"/>
+      <circle cx="140" cy="82" r="34" fill="#b9564c"/><circle className="ge-preview-focus" cx="140" cy="82" r="18" fill="#efcd7c"/>
       <path d="M140 21A61 61 0 0 0 79 82H140Z" fill="#407e78" stroke="#b5e3d6" strokeWidth="2"/>
       <path d="M80 82H140V21M187 59L223 43M166 100L218 114" fill="none" stroke="#d9e5d9" strokeWidth="1.5"/>
       <circle cx="225" cy="42" r="3" fill="#d9e5d9"/><circle cx="220" cy="115" r="3" fill="#d9e5d9"/>
@@ -31,12 +46,13 @@ export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
       <path d="M43 119Q104 107 147 124T237 120V137H43Z" fill="#68a9c4"/>
       <path d="M143 119V81M125 99L143 76L161 99M129 90L143 67L156 90" stroke="#b1d09d" strokeWidth="6" fill="none" strokeLinejoin="round"/>
       <path d="M168 47C168 33 188 29 193 41C205 34 219 43 214 55H173C167 55 164 50 168 47Z" fill="#c2dce5"/>
-      <path d="M193 64V87M184 79L193 88L201 79" fill="none" stroke="#9bd3e0" strokeWidth="2"/>
+      <path className="ge-preview-rain" d="M173 60v20M210 61v29M219 66v24" strokeDasharray="4 4" strokeWidth="2" stroke="#6ecfec"/><path d="M193 64V87M184 79L193 88L201 79" fill="none" stroke="#9bd3e0" strokeWidth="2"/>
     </g>}
     {kind === 'plates' && <g>
       <path d="M36 111L104 111L129 76L145 101L156 84L178 111H244V130H36Z" fill="#ad9578"/>
       <path d="M36 130H244V143H36Z" fill="#a56e52"/>
       <path d="M52 91H96M85 82L97 91L85 100M228 91H186M197 82L185 91L197 100" stroke="#d9d1a0" strokeWidth="3" fill="none" strokeLinejoin="round"/>
+      <path className="ge-preview-trail" d="M52 91H96M228 91H186" pathLength="100" stroke="#fffdea" strokeDasharray="9 16" strokeWidth="3.5"/>
       <path d="M112 116Q132 107 143 115T176 119M108 126Q133 117 146 125T177 129" stroke="#e3bea0" fill="none" strokeWidth="2"/>
       <path d="M131 77L140 89L145 84" stroke="#e7d3ba" fill="none" strokeWidth="2"/>
     </g>}
@@ -44,12 +60,14 @@ export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
       <ellipse cx="140" cy="93" rx="72" ry="47" fill="#487d89" stroke="#a5d2d5" strokeWidth="1.5"/>
       <path d="M75 78Q140 104 205 78M75 110Q140 85 205 110M140 47Q106 93 140 140M140 47Q175 93 140 140" stroke="#9ac5cb" opacity=".6"/>
       <path d="M51 58C56 29 117 20 149 34M137 25L150 34L137 39M225 121C212 151 159 153 129 142M141 139L128 142L136 153" stroke="#e0d5a1" strokeWidth="3"/>
+      <path className="ge-preview-trail" d="M51 58C56 29 117 20 149 34M225 121C212 151 159 153 129 142" pathLength="100" stroke="#fff" strokeDasharray="9 16" strokeWidth="2.6"/>
       <path d="M96 75Q135 59 179 77M168 66L180 77L166 81" stroke="#b4e4d6" strokeWidth="2"/>
     </g>}
     {kind === 'globe' && <g fill="none" stroke="#b6d9d3" strokeWidth="1.4">
       <circle cx="140" cy="79" r="57" fill="#386774"/><ellipse cx="140" cy="79" rx="26" ry="57"/>
       <ellipse cx="140" cy="79" rx="47" ry="57"/><ellipse cx="140" cy="79" rx="57" ry="19"/>
       <path d="M89 54Q140 35 191 54M89 105Q140 124 191 105M83 79H197M140 22V136"/>
+      <path className="ge-preview-trail" d="M83 79H197" pathLength="100" strokeDasharray="10 15" strokeWidth="3" stroke="#52edbf"/>
       <circle cx="163" cy="71" r="5" fill="#e6d590" stroke="none"/><path d="M163 71L220 45" strokeDasharray="3 4"/>
     </g>}
   </svg>;

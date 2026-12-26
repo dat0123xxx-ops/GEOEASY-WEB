@@ -204,7 +204,7 @@ export const EarthViewer:React.FC<EarthViewerProps>=({className='',navigateToCoo
             <div className="flex items-center gap-2">
               <span className="w-3.5 h-0.5 bg-[#10b981] rounded" />
               <span>
-                <strong>Đường Xích đạo:</strong> Vĩ tuyến 0° (Xanh lá lục bảo)
+                <strong>Đường Xích đạo:</strong> Vĩ tuyến 0° (xanh lục). Khi tự quay, vệt sáng chỉ chiều quay, tốc độ minh họa.
               </span>
             </div>
             <div className="flex items-center gap-2">

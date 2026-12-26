@@ -68,3 +68,18 @@ test('water SSR validates all five returns, rejects foreign contexts, and expose
  const html=renderToStaticMarkup(React.createElement(React.Fragment,null,React.createElement(WaterMap,{basin:'west'}),React.createElement(WaterMap,{basin:'east'}),React.createElement(WaterBudget,{step:simulateWater(DEFAULT_WATER).final})));
  const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);assert.equal((html.match(/role="img"/g)??[]).length,3);assert(html.includes('Đường phân thủy'));assert(html.includes('180.000'));
 });
+
+test('rain can fall without visible runoff when all incoming water infiltrates',async()=>{
+ const f=await fixture();
+ try{
+  for(const rain of ['5','120']){
+   await f.change('water-rain',rain);
+   await f.change('water-step','1');
+   assert.equal(f.scene.props.raining,true);
+   assert.equal(f.scene.props.flowing,rain==='120');
+  }
+  await f.change('water-step','0');
+  assert.equal(f.scene.props.raining,false);
+  assert.equal(f.scene.props.flowing,false);
+ }finally{await f.close();}
+});

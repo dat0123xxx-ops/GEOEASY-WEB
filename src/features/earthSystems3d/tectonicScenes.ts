@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {directionalFlow,straightLane,type FlowLane} from '../modelMotion/directionalFlow';
 import {EarthSceneState} from '../../types/earthSystems';
 import {getTectonicScenario} from '../../content/tectonicProcesses';
 import {collisionSection,tectonicFrame} from '../../utils/tectonicProcesses';
@@ -54,6 +55,13 @@ function updateSlabGeometry(geometry:THREE.BufferGeometry,reach:number,depth:num
 function collision(state:EarthSceneState,software:boolean):BuiltScene{
   const root=new THREE.Group(),labels:SceneLabel[]=[],f=tectonicFrame('collision',state.progress),colors=['#778e83','#b29a78','#d1b58a','#9aa67b','#b7c693'];
   const layers:THREE.BufferGeometry[]=[];
+  const nx=software?36:64,nz=software?5:12,stride=nx+1;
+  const floor=new Float64Array(stride*(nz+1)),thickness=new Float64Array(floor.length);
+  const bandHeight=(portion:number)=>(u:number,z:number)=>{
+    const index=Math.round((z/2.05+.5)*nz)*stride+Math.round((u+1)*.5*nx);
+    return floor[index]+thickness[index]*portion;
+  };
+  const heights=Array.from({length:colors.length+1},(_,i)=>bandHeight(i/colors.length));
   const mantle=new THREE.Mesh(layeredVolume(f.halfWidth*2,2.05,(u,z)=>collisionSection(u,z,f.p).bottom-.01,()=>-1.65,software?36:64,software?5:12),mat('#536974'));mantle.name='solid-mantle-context';root.add(mantle);layers.push(mantle.geometry);
   for(let band=0;band<colors.length;band++){
     const surface=(portion:number)=>(u:number,z:number)=>{const section=collisionSection(u,z,f.p);return section.bottom+(section.top-section.bottom)*portion;};
@@ -65,8 +73,13 @@ function collision(state:EarthSceneState,software:boolean):BuiltScene{
     {id:'folded-range',name:'Nếp uốn và dãy núi',number:2,point:new THREE.Vector3(0,collisionSection(0,.1,f.p).top+.05,.1)},
     {id:'crustal-root',name:'Phần vỏ dày lên',number:3,point:new THREE.Vector3(0,collisionSection(0,1,f.p).bottom+.12,1.055)});
   highlight(root,state.tectonicFeature);return {root,labels,wideLines:[],advance:next=>{
-   const f=tectonicFrame('collision',next.progress);updateLayered(layers[0],f.halfWidth*2,2.05,(u,z)=>collisionSection(u,z,f.p).bottom-.01,()=>-1.65);
-   for(let band=0;band<colors.length;band++){const surface=(portion:number)=>(u:number,z:number)=>{const section=collisionSection(u,z,f.p);return section.bottom+(section.top-section.bottom)*portion;};updateLayered(layers[band+1],f.halfWidth*2,2.05,surface((band+1)/colors.length),surface(band/colors.length));}
+   const f=tectonicFrame('collision',next.progress);
+   for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){
+     const index=j*stride+i,section=collisionSection(i/nx*2-1,(j/nz-.5)*2.05,f.p);
+     floor[index]=section.bottom;thickness[index]=section.top-section.bottom;
+   }
+   updateLayered(layers[0],f.halfWidth*2,2.05,(u,z)=>heights[0](u,z)-.01,()=>-1.65);
+   for(let band=0;band<colors.length;band++)updateLayered(layers[band+1],f.halfWidth*2,2.05,heights[band+1],heights[band]);
    labels[0].point.x=-f.halfWidth*.77;labels[1].point.y=collisionSection(0,.1,f.p).top+.05;labels[2].point.y=collisionSection(0,1,f.p).bottom+.12;
   }};
 }
@@ -128,8 +141,32 @@ function transform(state:EarthSceneState):BuiltScene{
 }
 export function buildTectonicScene(state:EarthSceneState,software:boolean):BuiltScene{
   const id=getTectonicScenario(state.tectonicScenario)?.id??'collision';
-  if(id==='subduction')return subduction(state,software);
-  if(id==='divergent')return divergent(state,software);
-  if(id==='transform')return transform(state);
-  return collision(state,software);
+  const scene=id==='subduction'?subduction(state,software):id==='divergent'?divergent(state,software):
+    id==='transform'?transform(state):collision(state,software);
+  // Read the authoritative arrows once. This also includes divergent upwelling.
+  const lanes:FlowLane[]=[];
+  scene.root.traverse(object=>{
+    if(!(object instanceof THREE.ArrowHelper))return;
+    const from=object.position,to=object.cone.position.clone().applyQuaternion(object.quaternion).add(from);
+    lanes.push({...straightLane(from,to,.27),color:(object.cone.material as THREE.MeshBasicMaterial).color});
+  });
+  const motion=directionalFlow(lanes,{name:'tectonic-directions',color:0xc2efea,radius:.044,tail:.32,count:2,software,samples:4});
+  scene.root.add(motion.mesh);
+  const rings=scene.root.getObjectByName('energy-release-symbol')?.children;
+  const advance=scene.advance!;
+  function cues(p:number){
+    // At a transform fault the blocks only slip in the release stage.
+    const slip=THREE.MathUtils.clamp((p-.5)/.18,0,1);
+    motion.setPhase(id==='transform'?slip:p*2);
+    motion.mesh.visible=id!=='transform'||(slip>0&&slip<1);
+    rings?.forEach((ring,i)=>{
+      const u=THREE.MathUtils.clamp((p-.5-i*.045)/.4,0,1);
+      ring.scale.setScalar(.22+1.7*u);
+      const m=(ring as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>).material;
+      m.transparent=true;m.depthWrite=false;m.opacity=.12+.88*Math.sin(Math.PI*u);
+    });
+  }
+  cues(state.progress);
+  scene.advance=next=>{advance(next);cues(next.progress);};
+  return scene;
 }

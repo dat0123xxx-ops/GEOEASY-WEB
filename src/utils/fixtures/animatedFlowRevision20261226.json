@@ -1,0 +1,71 @@
+{
+  "id": "animated-flows-2026-12-26",
+  "baselineSourceCommit": "0028f6cfa2b78b3d36b43e4a7e0c9a53397ca620",
+  "scope": "Directional trails, visual clocks and previews of the ten 3D models. Retain learning content, geometry sources, controls and routes.",
+  "files": {
+    "src/features/earth3d/EarthGrid.ts": {
+      "before": "ebd92ecce5ab3039292154146bea10bcab6b95291cd36ca1f825d73a53a1477d",
+      "after": "16ffba1f555ab3c289ac78fbd1068328c6654fbe2f380411d5705ac780459a26"
+    },
+    "src/features/earth3d/EarthRuntime.ts": {
+      "before": "0f9bcc67a1be6bc4a1717c7dc5b471223bb272afc4a640a3f6fd1e42876ef19d",
+      "after": "1a14c6cb987e9e58187afc41f5cbfae0f38e1073e12caed5e5f66813639fa308"
+    },
+    "src/features/earth3d/EarthViewer.tsx": {
+      "before": "2cd532539c3348131ff0adf5a3a0bbef94e0e9c4d37238d0a857de289f221afe",
+      "after": "a66774be1595ed6b1d2da14e225e2f5aab51a39559f773d2439fc8c3bb984e36"
+    },
+    "src/features/orographicLearning/OrographicDiagram.tsx": {
+      "before": "003c1292844ebb62f765c6c2df9772480e96276dc96dd39b523ae914856741b8",
+      "after": "659acc9bd6046877bbac612377c56b683ad0f133f6feb10db3dedc159da3189c"
+    },
+    "src/features/orographicLearning/OrographicLearningPage.tsx": {
+      "before": "7f4213ed54116bda98673f206175e5f786c36a4341852b0715fdb2639f5e4377",
+      "after": "961ec8a24ed78640632f7216a930130c93e8dcdd752888dd7aac12220bb45156"
+    },
+    "src/features/orographicLearning/OrographicScene.tsx": {
+      "before": "4b7ad9725ea7919b17e5fd1ddc3bcb2d3e38ff38d1964d40586dd9f80311978f",
+      "after": "7ee637bbbfa40cfbc9586d884ad140f5156278a6102c96c01ddc2306a9add759"
+    },
+    "src/features/solarLearning/SolarDiagram.tsx": {
+      "before": "1446ee30266b22a1f96efa6984831e7cd8448fa72ed4be084e27146da2d2a97e",
+      "after": "9f46292afc513b278e3f308171737d1d3eade26ad19251ac65fcf6e3141fdd86"
+    },
+    "src/features/solarLearning/SolarLearningPage.tsx": {
+      "before": "49591c6eb0aa7d515a027d0158cc62bc9c98325e6300295a18a0e5b78fa17b5b",
+      "after": "a3100e74d98fc9b3d7c517306f16108455867e3b97d52895483cac31eeba4d06"
+    },
+    "src/features/solarLearning/solarSceneObjects.ts": {
+      "before": "e5a95db134b3a8dea36c3262309bb771f20838c6377ca7beefc7a3e95f2642ec",
+      "after": "e19c4c9ec033a7cc3968d50a87be64f4f892bb759785c434f4cff9ecc1b01efa"
+    },
+    "src/features/terrainLearning/TerrainDiagrams.tsx": {
+      "before": "461c556da76b4bc3e27018394efee826a0f98157bda33197881fd0464960dd5d",
+      "after": "800c60390013287ce2b3aef619221d7c9b75eb1da159b233763d1be761df67e5"
+    },
+    "src/features/terrainLearning/TerrainLearningPage.tsx": {
+      "before": "ec4ac6a7893cdf18d259a91d35238957b170bd3f58571ce59e4a8c5bdcb95c73",
+      "after": "6eb54c97858c7f92273f0cd3e3f5ba3bf911ec18c7ddb07326a6882289eb2e0f"
+    },
+    "src/features/terrainLearning/terrainLearning.css": {
+      "before": "d14ed0b31a198b96bbd7d6846a2265cf41a5c962b1085672053ae6dd673b24f0",
+      "after": "a62feffedc0589b4d3ac70bcfc23d43dc95321f79b57b3e885e70ce1a88bcdc2"
+    },
+    "src/features/terrainLearning/terrainSceneObjects.ts": {
+      "before": "7f1a8ae6aa5d7e834df79769c15edddd255013f1836601431ed0dbaa03252de6",
+      "after": "4bc15de289d64f0c086210058ce8ce3f5b5708d7f5402131a28852949edce112"
+    },
+    "src/features/waterLearning/WaterDiagrams.tsx": {
+      "before": "4ee01b648972677cc257b430ae20f98f5574ef7d4555c6b148e4c3230efee139",
+      "after": "301e22a8062d3313a4fc49c02cb77e11e077fb8953338941bc31862da4725778"
+    },
+    "src/features/waterLearning/WaterLearningPage.tsx": {
+      "before": "4472f3330048681234a63009b4a460800e7cbf777c0f49563a7ac8c10bb6a74d",
+      "after": "6771dab2e43fca2e4d68d5e18fcb5f55bfe90b784945058a1b96f08d702555ab"
+    },
+    "src/features/waterLearning/WaterScene.tsx": {
+      "before": "03635cc43722ff3287fab2e5e4462940bfe76953676bf87e5fa574c1905adf3e",
+      "after": "3a1969f53f5715d26d2606aaeb5f0c0ded736693e6785db33f1690fa358946d3"
+    }
+  }
+}

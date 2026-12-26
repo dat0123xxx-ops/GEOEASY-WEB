@@ -48,12 +48,12 @@ export function WeatherControls({ state, onChange }: { state: EarthSceneState; o
 const PLAY_NAMES: Record<WeatherView, string> = { formation: 'Phát quá trình', circulation: 'Chạy dòng gió', belts: 'Phát chuyển mùa', monsoon: 'Chạy dòng gió' };
 const PLAY_NOTES: Record<WeatherView, string> = {
   formation: 'Thời gian và các chấm khí được rút gọn để giải thích sự phân bố lại không khí.',
-  circulation: 'Thử dịch tâm trên mặt phẳng. Các chấm sáng cho thấy dòng khí vẫn đi quanh tâm.',
+  circulation: 'Theo vệt sáng để xem gió đi vào tâm áp thấp hay tỏa ra từ tâm áp cao. Thử đổi bán cầu.',
   belts: 'Các vòng dịch chuyển với mức quy ước. Chọn tháng 1 và tháng 7 để đối chiếu.',
-  monsoon: 'Các chấm sáng di chuyển theo gió trong sơ đồ đang chọn. Dùng thanh mùa để so sánh hai trạng thái.',
+  monsoon: 'Vệt sáng đi theo chiều gió. Kéo thanh mùa để so sánh tháng 1 với tháng 7. Tốc độ chỉ để minh họa.',
 };
 
-export function WeatherPlayback({ state, onChange, reducedMotion,playing:controlled,onPlayingChange,viewport,enabled=true,onRunningChange }: { state: EarthSceneState; onChange: Change; reducedMotion: boolean;playing?:boolean;onPlayingChange?:(value:boolean)=>void;viewport?:React.RefObject<HTMLElement|null>;enabled?:boolean;onRunningChange?:(value:boolean)=>void }) {
+export function WeatherPlayback({ previewWind, state, onChange, reducedMotion,playing:controlled,onPlayingChange,viewport,enabled=true,onRunningChange }: { previewWind?:(p:number)=>void;state: EarthSceneState; onChange: Change; reducedMotion: boolean;playing?:boolean;onPlayingChange?:(value:boolean)=>void;viewport?:React.RefObject<HTMLElement|null>;enabled?:boolean;onRunningChange?:(value:boolean)=>void }) {
   const weather = state.weather;
   const [localPlaying,setLocalPlaying]=useState(()=>!reducedMotion),playing=controlled??localPlaying,setPlaying=onPlayingChange??setLocalPlaying,elapsed=useRef(0);
   const settings=JSON.stringify([weather.view,weather.pressure,weather.hemisphere,weather.region,weather.thermal]),previousSettings=useRef(settings);
@@ -70,7 +70,22 @@ export function WeatherPlayback({ state, onChange, reducedMotion,playing:control
   useEffect(()=>{if(previousSettings.current!==settings){setPlaying(false);previousSettings.current=settings;}},[settings]);
   useEffect(()=>{if(reducedMotion)setPlaying(false);},[reducedMotion]);
   useEffect(()=>{if(phase<1)resumeAtEnd.current=false;else if(!loop){if(resumeAtEnd.current&&playing&&!reducedMotion)onChange(previous=>weather.view==='belts'?{...previous,weather:{...previous.weather,season:0}}:{...previous,progress:0});else setPlaying(false);}},[loop,phase]);
-  const {running}=useAnimationClock({playing,reducedMotion,enabled,target:viewport??root,onFrame:seconds=>{elapsed.current+=seconds;if(elapsed.current<.1)return;const delta=elapsed.current;elapsed.current=0;onChange(previous=>{if(previous.weather.view==='belts')return {...previous,weather:{...previous.weather,season:Math.min(1,previous.weather.season+delta*.1)}};const next=previous.progress+delta*(loop?.13:.1);return {...previous,progress:loop?next%1:Math.min(1,next)};});}});
+  // Interpolate the wind without re-rendering the whole lesson at display frequency.
+  // The vector renderer and session store only receive the regular checkpoints.
+  const {running}=useAnimationClock({playing,reducedMotion,enabled,target:viewport??root,onFrame:seconds=>{
+    elapsed.current+=seconds;
+    if(elapsed.current<.1){
+      if(loop)previewWind?.((state.progress+elapsed.current*.13)%1);
+      return;
+    }
+    const delta=elapsed.current;elapsed.current=0;
+    onChange(previous=>{
+      if(previous.weather.view==='belts')return {...previous,weather:{...previous.weather,season:Math.min(1,previous.weather.season+delta*.1)}};
+      const next=previous.progress+delta*(loop?.13:.1);
+      return {...previous,progress:loop?next%1:Math.min(1,next)};
+    });
+  }});
+  useEffect(()=>{elapsed.current=0;},[settings,phase]);
   useEffect(()=>{onRunningChange?.(running);},[running,onRunningChange]);
 
   const play = () => {
