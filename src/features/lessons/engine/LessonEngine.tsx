@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpen, Calendar, CheckCircle2, ChevronDown, Clock, FileCheck2, Globe, Layers, ListOrdered, Map } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Droplets, Calendar, CheckCircle2, ChevronDown, Clock, FileCheck2, Globe, Layers, ListOrdered, Map } from 'lucide-react';
 import { Breadcrumb } from '../../../components/ui/Breadcrumb';
 import { GradeNoticeBanner } from '../../../components/ui/GradeNoticeBanner';
 import type { LessonDetailContent, LessonReviewStatus } from '../../../types/lessonEngine';
@@ -17,6 +17,7 @@ import { markLessonOpened, getCompletedSectionsForLesson, toggleSectionCompleted
 import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
 import {WATER_LESSONS,waterModelHref} from '../../waterLearning/waterNavigation';
+import {isCycleLesson,cycleModelHref} from '../../waterCycle/cycleNavigation';
 import {isCoriolisLesson,coriolisModelHref} from '../../coriolisLearning/coriolisNavigation';
 import {isOrographicLesson,orographicModelHref} from '../../orographicLearning/orographicNavigation';
 import {isReasoningLesson,reasoningHref} from '../../reasoningLearning/reasoningNavigation';
@@ -148,10 +149,11 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           {lesson.contentUpdatedAt && <span><Calendar size={14} aria-hidden="true"/>Cập nhật: {new Date(`${lesson.contentUpdatedAt}T00:00:00`).toLocaleDateString('vi-VN')}</span>}
         </div>
         <LessonTextbookNote lesson={lesson}/>
-        {(hasSimulation || lessonLink || atlasPreset || hasWaterModel || isCoriolisLesson(lesson.lessonId) || isOrographicLesson(lesson.lessonId) || isReasoningLesson(lesson.lessonId)) && <nav className="ge-lesson-tools" aria-label="Công cụ liên quan đến bài">
+        {(hasSimulation || lessonLink || atlasPreset || hasWaterModel || isCycleLesson(lesson.lessonId) || isCoriolisLesson(lesson.lessonId) || isOrographicLesson(lesson.lessonId) || isReasoningLesson(lesson.lessonId)) && <nav className="ge-lesson-tools" aria-label="Công cụ liên quan đến bài">
           <span>Khám phá cùng bài:</span>
           {(lessonLink || atlasPreset) && <Link to={`/atlat?lessonId=${lesson.lessonId}&from=${lesson.lessonId}`}><Map size={16} aria-hidden="true"/>{lessonLink?.buttonLabelVi ?? 'Mở bản đồ tự nhiên thế giới'}<ArrowRight size={14} aria-hidden="true"/></Link>}
           {hasSimulation && <Link to={`/trai-dat-3d?from=${lesson.lessonId}`}><Globe size={16} aria-hidden="true"/>Mở quả địa cầu 3D<ArrowRight size={14} aria-hidden="true"/></Link>}
+          {isCycleLesson(lesson.lessonId) && <Link to={cycleModelHref(lesson.lessonId)}><Droplets size={16} aria-hidden="true"/>Vòng tuần hoàn của nước</Link>}
           {hasWaterModel && <Link to={waterModelHref(lesson.lessonId)}><Globe size={16} aria-hidden="true"/>Lưu vực và cân bằng nước<ArrowRight size={14} aria-hidden="true"/></Link>}
           {isCoriolisLesson(lesson.lessonId) && <Link to={coriolisModelHref(lesson.lessonId)}><Globe size={16} aria-hidden="true"/>Lực Coriolis<ArrowRight size={14} aria-hidden="true"/></Link>}
           {isOrographicLesson(lesson.lessonId) && <Link to={orographicModelHref(lesson.lessonId)}>Gió vượt núi<ArrowRight size={14} aria-hidden="true"/></Link>}

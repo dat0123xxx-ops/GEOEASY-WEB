@@ -1,0 +1,103 @@
+@layer components {
+  .wc-page { max-width:1350px; margin:auto; padding:24px clamp(16px,3vw,46px) 70px; color:var(--color-text); }
+  .wc-page p { line-height:1.65; }
+  .wc-page h1,.wc-page h2,.wc-page h3 { color:var(--color-heading); font-weight:750; line-height:1.22; }
+  .wc-page h1 { font-size:clamp(2rem,3.9vw,3.45rem); letter-spacing:-.048em; }
+  .wc-page h2 { font-size:clamp(1.35rem,2vw,1.65rem); letter-spacing:-.035em; }
+  .wc-page h3 { font-size:1.125rem; }
+  .wc-heading,.wc-bar,.wc-section-title { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; }
+  .wc-heading { padding:20px 0 26px; }
+  .wc-heading p { margin-top:10px; color:var(--color-muted); font-size:1.0625rem; }
+  .wc-studio,.wc-quiz,.wc-related { border:1px solid var(--color-border); background:var(--color-surface); min-width:0; }
+  .wc-bar { border-bottom:1px solid var(--color-border); padding:14px 18px; }
+  .wc-pair,.wc-tools,.wc-toolbar { display:flex; align-items:center; gap:4px; }
+  .wc-page button { font-size:.875rem; min-height:44px; display:flex; align-items:center; justify-content:center; gap:8px; font-weight:650; line-height:1.45; min-width:44px; border-radius:3px; padding:8px 12px; transition:color .16s,background-color .16s; }
+  .wc-page button svg { flex:none; }
+  .wc-page button:disabled { opacity:.5; cursor:default; }
+  .wc-page button:not(:disabled):hover { background:var(--color-surface-hover); }
+  .wc-page button:not(:disabled):active { scale:.985; }
+  .wc-pair { padding:3px; border-radius:4px; background:var(--color-primary-subtle); }
+  .wc-page :is(.wc-pair,.wc-paths) button[aria-pressed="true"],.wc-page .wc-play { background:var(--color-action); color:var(--color-on-action); }
+  .wc-page :is(.wc-pair,.wc-paths) button[aria-pressed="true"]:hover,.wc-page .wc-play:not(:disabled):hover,.wc-quiz .ge-button-primary:not(:disabled):hover { background:var(--color-action-hover); color:var(--color-on-action); }
+  .wc-layout { display:grid; grid-template-columns:minmax(0,1fr) clamp(300px,26vw,346px); }
+  .wc-stage { min-width:0; align-self:start; }
+  .wc-landscape { container-type:inline-size; position:relative; isolation:isolate; width:100%; aspect-ratio:1.55; min-height:290px; overflow:hidden; background:#397e9f; }
+  .wc-landscape canvas { position:absolute; inset:0; display:block; width:100%; height:100%; outline-offset:-5px; }
+  .wc-landscape canvas:focus-visible { outline:3px solid #ffefb4; }
+  .wc-landscape:not(.is-flat) canvas[role="img"] { cursor:grab; touch-action:none; }
+  .wc-landscape:not(.is-flat) canvas[role="img"]:active { cursor:grabbing; }
+  .wc-page button.wc-pin { position:absolute; transform:translate(-50%,-50%); z-index:1; gap:6px; font-size:.8125rem; padding:0 10px 0 5px; min-height:32px; color:#fff; background:#072b43eb; border:1px solid #e2f6ff66; border-radius:22px; box-shadow:0 2px 8px #002a4340; white-space:nowrap; }
+  .wc-page button.wc-pin::after { content:''; position:absolute; inset:-6px -5px; }
+  .wc-page .wc-pin b { font-weight:600; }
+  .wc-page .wc-pin span { background:var(--wc-tint); color:#092e42; font-size:.8125rem; font-weight:800; line-height:21px; min-width:21px; border-radius:50%; }
+  .wc-page .wc-pin:not(:disabled):hover,.wc-page .wc-pin[aria-pressed="true"] { background:#fff; color:#062936; border-color:#fff; box-shadow:0 0 0 3px #15516970,0 3px 16px #0031474d; }
+  .wc-page .wc-pin:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  .wc-toolbar { padding:12px 16px 6px; gap:10px; flex-wrap:wrap; }
+  .wc-page .wc-play { min-width:116px; }
+  .wc-speed button { padding-inline:9px; }
+  .wc-tools { margin-left:auto; flex-wrap:wrap; }
+  .wc-tools button { border:1px solid var(--color-border); padding-inline:9px; }
+  .wc-keys { color:var(--color-muted); font-size:.875rem; padding:4px 18px 16px; }
+  .wc-guide { min-width:0; border-left:1px solid var(--color-border); padding:20px 16px; }
+  .wc-guide>h2 { margin:0 6px 14px; }
+  .wc-paths { display:grid; gap:4px; }
+  .wc-paths button { justify-content:flex-start; text-align:left; gap:10px; padding:7px 8px; }
+  .wc-paths button span { display:grid; place-items:center; border-radius:50%; min-width:24px; height:24px; font-size:.8125rem; background:var(--color-primary-subtle); color:var(--color-heading); }
+  .wc-tick { margin-left:auto; }
+  .wc-explain { margin:16px 5px 0; border-top:1px solid var(--color-border); padding-top:16px; }
+  .wc-explain p { margin-top:9px; }
+  .wc-tip { font-size:.875rem; color:var(--color-muted); }
+  .wc-guide .wc-all { text-decoration:underline; padding-inline:5px; text-underline-offset:3px; }
+  .wc-note,.wc-sources { font-size:.875rem; line-height:1.75; color:var(--color-muted); margin:15px 0 25px; }
+  .wc-lower { display:grid; grid-template-columns:minmax(0,1.54fr) minmax(0,1fr); gap:20px; align-items:start; }
+  .wc-quiz,.wc-related,.wc-fallback { padding:clamp(18px,2vw,30px); }
+  .wc-section-title span,.wc-related small { font-size:.875rem; color:var(--color-muted); font-weight:550; }
+  .wc-quiz h3 { margin:24px 0 16px; line-height:1.6; }
+  .wc-answers { display:grid; gap:9px; }
+  .wc-answers button { justify-content:flex-start; padding:12px; font-size:1rem; font-weight:450; text-align:left; border:1px solid var(--color-border); gap:15px; }
+  .wc-answers button b { padding:2px 5px; }
+  .wc-quiz p { padding:14px; margin:15px 0 0; border:1px solid; }
+  .wc-quiz .is-correct,.wc-quiz button.is-correct:not(:disabled):hover { color:var(--color-success); background:var(--color-success-subtle); border-color:currentColor; }
+  .wc-quiz .is-retry,.wc-quiz button.is-retry:not(:disabled):hover { color:var(--color-warning); background:var(--color-warning-subtle); border-color:currentColor; }
+  .wc-quiz .ge-button,.wc-related .ge-button,.wc-fallback button { margin-top:16px; }
+  .wc-related h2 { margin-bottom:13px; }
+  .wc-related a:not(.ge-button) { display:grid; gap:4px; padding-block:12px; line-height:1.5; border-bottom:1px solid var(--color-border); font-weight:600; }
+  .wc-related a:hover,.wc-sources a { text-decoration:underline; text-underline-offset:4px; }
+  @container (max-width:680px) {
+    .wc-page .wc-landscape button.wc-pin { min-width:32px; height:32px; padding:0; border-radius:50%; border:0; }
+    .wc-page .wc-landscape button.wc-pin::after { inset:-6px; }
+    .wc-page .wc-landscape button.wc-pin b { display:none; }
+    .wc-page .wc-landscape button.wc-pin span { background:transparent; color:var(--wc-tint); font-size:1rem; }
+    .wc-page .wc-landscape button.wc-pin:is(:hover,[aria-pressed="true"]) span { color:#102c40; }
+  }
+  @media(max-width:1020px) {
+    .wc-layout { grid-template-columns:minmax(0,1fr); }
+    .wc-guide { border-left:0; border-top:1px solid var(--color-border); }
+    .wc-paths { grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); }
+    .wc-guide:has(.wc-all) { display:flex; flex-direction:column; }
+    .wc-guide:has(.wc-all) .wc-explain { order:-1; border-top:0; border-bottom:1px solid var(--color-border); margin:0 5px 18px; padding:0 0 16px; }
+    .wc-guide .wc-all { align-self:start; }
+    .wc-tools { margin-left:0; }
+    .wc-toolbar { justify-content:space-between; }
+  }
+  @media(max-width:760px) {
+    .wc-page { padding-top:14px; }
+    .wc-heading { padding:12px 0 18px; }
+    .wc-heading p { font-size:1rem; }
+    .wc-bar { gap:7px; padding:9px; }
+    .wc-bar .wc-pair { width:100%; }
+    .wc-bar button { flex:1; padding:7px 4px; }
+    .wc-lower { grid-template-columns:minmax(0,1fr); }
+    .wc-tools { width:100%; justify-content:center; }
+    .wc-speed button,.wc-tools button { padding-inline:6px; }
+    .wc-toolbar { gap:8px; padding:9px 8px 4px; justify-content:center; }
+    .wc-keys { padding:5px 12px 13px; }
+    .wc-guide { padding:16px 12px; }
+    .wc-guide>h2 { margin-bottom:10px; }
+    .wc-paths { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .wc-paths button { padding-inline:5px; gap:6px; font-size:.875rem; }
+    .wc-paths svg { display:none; }
+    .wc-page .wc-play { min-width:103px; padding-inline:7px; }
+  }
+  @media(prefers-reduced-motion:reduce) { .wc-page button { transition:none; } }
+}

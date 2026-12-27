@@ -6,6 +6,7 @@ import {SOLAR_LESSONS,SOLAR_ROUTE,solarLessonHref} from '../features/solarLearni
 import {TERRAIN_LESSONS,TERRAIN_ROUTE,terrainLessonHref} from '../features/terrainLearning/terrainNavigation';
 import {WATER_LESSONS,WATER_ROUTE,waterLessonHref} from '../features/waterLearning/waterNavigation';
 import {OROGRAPHIC_LESSONS,OROGRAPHIC_ROUTE,orographicLessonHref} from '../features/orographicLearning/orographicNavigation';
+import {CYCLE_LESSONS,CYCLE_ROUTE,cycleLessonHref} from '../features/waterCycle/cycleNavigation';
 import {CORIOLIS_LESSONS,CORIOLIS_ROUTE,coriolisLessonHref} from '../features/coriolisLearning/coriolisNavigation';
 import type {ThreeDItemId} from './lessonThreeDLinks';
 export type {ThreeDItemId} from './lessonThreeDLinks';
@@ -14,7 +15,7 @@ export {getLessonThreeDLinks} from './lessonThreeDLinks';
 export const THREE_D_GROUPS = [
   { id: 'all', label: 'Tất cả', description: 'Chọn một góc quan sát để bắt đầu.' },
   { id: 'foundations', label: 'Cấu tạo & các quyển', description: 'Từ bên trong Trái Đất đến các thành phần gần bề mặt.' },
-  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Quan sát chuyển động mảng, khí áp và gió mùa.' },
+  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Khám phá vòng tuần hoàn nước, chuyển động mảng, khí áp và gió mùa.' },
   { id: 'landforms', label: 'Địa hình & bản đồ', description: 'Đọc bề mặt, đường đồng mức và lát cắt từ cùng dữ liệu.' },
   { id: 'coordinates', label: 'Địa cầu & tọa độ', description: 'Luyện đọc kinh tuyến, vĩ tuyến và vị trí địa lí.' },
 ] as const;
@@ -31,6 +32,16 @@ const presentation: Record<EarthModuleId, { group: Exclude<ThreeDGroup, 'all'>; 
   atmosphere: { group: 'processes', question: 'Vì sao khí chuyển động, gió mùa đổi hướng?' },
 };
 export const THREE_D_LIBRARY: ThreeDLibraryItem[] = [
+  {
+    id:'water-cycle',group:'processes',title:'Vòng tuần hoàn của nước',href:CYCLE_ROUTE,
+    question:'Từ biển lên mây, nước trở về biển bằng những đường nào?',
+    description:'So sánh vòng lớn và vòng nhỏ. Xoay mặt cắt để tìm dòng chảy mặt, nước ngầm và hơi nước từ cây.',
+    notice:'Địa hình và tốc độ được minh họa theo quy ước. Em có thể chuyển sang sơ đồ 2D.',
+    lessons:CYCLE_LESSONS.map(([id,task])=>{
+      const lesson=getLessonById(id)!;
+      return {id,grade:lesson.grade,title:lesson.title,href:cycleLessonHref(id)!,task};
+    }),
+  },
   {id:'coriolis',group:'processes',title:'Lực Coriolis',description:'Quan sát Trái Đất tự quay và đường chuyển động ở hai bán cầu; thử đổi vĩ độ, hướng và vận tốc.',question:'Vì sao chuyển động ngang lệch phải ở bán cầu Bắc và lệch trái ở bán cầu Nam?',notice:'Mặt phẳng địa phương, vĩ độ cố định; chỉ xét gia tốc Coriolis ngang. Có 2D và tự kiểm tra, không dự báo gió hoặc dòng biển.',href:CORIOLIS_ROUTE,
    lessons:CORIOLIS_LESSONS.map(id=>{const lesson=getLessonById(id)!;return{id,grade:lesson.grade,title:lesson.title,href:coriolisLessonHref(id)!,task:'Đổi vĩ độ và hướng chuyển động; so đường lệch với đường không tự quay.'};})},
   {id:'orographic',group:'processes',title:'Gió vượt núi',description:'Đổi hướng gió, nguồn ẩm và độ cao; phân biệt khí, mây và điều kiện tạo mưa.',question:'Sườn đón gió có luôn mưa?',notice:'Mô hình định tính và ngưỡng giả định; không áp một suất giảm nhiệt cho mọi khối khí. Có mặt cắt2D/bảng; không dự báo thời tiết.',href:OROGRAPHIC_ROUTE,

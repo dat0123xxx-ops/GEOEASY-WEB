@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Theo dõi chuyển động trong 10 mô hình 3D',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Thêm mô hình vòng tuần hoàn của nước',
+    changes:[
+      'Xoay cảnh núi, rừng và biển hoặc chuyển sang sơ đồ 2D để so sánh vòng tuần hoàn lớn và nhỏ.',
+      'Chọn từng quá trình để xem nước đi đâu sau khi mưa rơi. Em có thể tạm dừng hoặc thay đổi tốc độ.',
+      'Mở mô hình từ sáu bài học lớp 6, 8 và 10. Ba câu tự kiểm tra có giải thích sau khi trả lời.',
+    ],
+  },
+  {
+    version:110,date:'2026-12-26',title:'Theo dõi chuyển động trong 10 mô hình 3D',
     changes:[
       'Vệt sáng chỉ chiều gió, dòng nước và ánh nắng. Hãy thử đảo hướng gió hoặc đổi bán cầu rồi quan sát đường đi.',
       'Theo dõi hai tuyến A–B, hướng dịch chuyển của mảng và đoạn quỹ đạo Coriolis vừa đi qua. Tốc độ phát chỉ để minh họa.',

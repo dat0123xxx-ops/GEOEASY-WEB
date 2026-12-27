@@ -5,6 +5,24 @@ import type { ThreeDItemId } from '../../content/threeDLibrary';
 export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
   return <svg viewBox="0 0 280 170" aria-hidden="true" focusable="false" className={`ge-3d-preview is-${kind}`}>
     <g fill="none" stroke="currentColor" strokeWidth="1" opacity=".18"><ellipse cx="140" cy="137" rx="101" ry="15"/><path d="M20 145H260M40 153H240"/></g>
+    {kind==='water-cycle'&&<g>
+      <circle cx="51" cy="37" r="23" fill="#ffd889" opacity=".14"/>
+      <circle cx="51" cy="37" r="14" fill="#ffe6a4" className="ge-preview-focus"/>
+      <path d="M19 112L105 95L256 103L201 138L60 138Z" fill="#2294ad"/>
+      <path d="M19 112L60 138L201 138L256 103V114L201 149H60L19 123Z" fill="#166183"/>
+      <path d="M99 113L135 92L155 61L173 79L201 48L243 99L260 109L201 138L147 126Z" fill="#629873"/>
+      <path d="M147 126L201 48L221 107L256 110L201 138Z" fill="#366964"/>
+      <path d="M179 79L201 48L226 78L204 69L201 77L194 70Z" fill="#ebfaff"/>
+      <path d="M188 94Q205 103 169 109T142 121L108 128" stroke="#82eaff" strokeWidth="5" fill="none"/>
+      <g fill="#def3ff"><path d="M70 65C57 65 55 46 71 46C84 24 104 42 103 49C122 48 123 65 110 65Z"/><path d="M143 35C131 35 126 20 143 19C153 2 170 8 174 18C195 13 201 35 186 35Z"/></g>
+      <g fill="none" strokeWidth="2.5" strokeLinecap="round">
+        <path d="M60 113Q44 84 78 70M70 70L78 70L76 78" stroke="#ffe4a8"/>
+        <path d="M106 37Q118 20 132 25M127 18L132 25L123 27" stroke="#c5f7ec"/>
+        <path className="ge-preview-trail" d="M195 98Q194 111 107 128" stroke="#ddffff" strokeDasharray="10 15" pathLength="100"/>
+        {[139,149,159,169,179].map(x=><path key={x} className="ge-preview-rain" d={'M'+x+' 41l-10 38'} stroke="#70dffe" strokeDasharray="4 4"/>)}
+        <path d="M30 114L49 114M61 127L82 127M86 104L102 104" stroke="#ace9f3"/>
+      </g>
+    </g>}
     {kind==='coriolis'&&<g>
       <circle cx="93" cy="82" r="53" fill="#285f77" stroke="#82c9df" strokeWidth="1.5"/>
       <ellipse cx="93" cy="82" rx="25" ry="53" fill="none" stroke="#8cbacb" opacity=".6"/>
