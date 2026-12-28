@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Từ vách đá đến bãi bồi',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Đất đỏ vàng và hang động đá vôi',
+    changes:[
+      'Xoay phẫu diện đất để quan sát quá trình feralit hóa. So sánh hai lượng nước thấm qua đất và tìm chất bị rửa trôi.',
+      'Theo nước từ phễu hút xuống hang karst. Nhìn gần để phân biệt thạch nhũ, măng đá và cột đá.',
+      'Hai mô hình có thanh thời gian, bốn câu tự kiểm tra mỗi mô hình và đường quay lại đúng mục trong bài.',
+    ],
+  },
+  {
+    version:112,date:'2026-12-28',title:'Từ vách đá đến bãi bồi',
     changes:[
       'Theo dõi một hạt cát qua phong hóa, bóc mòn, vận chuyển và bồi tụ. Em có thể xoay địa hình hoặc dừng ở từng quá trình.',
       'Đổi cỡ hạt hoặc độ mạnh của dòng chảy để so sánh vị trí cát lắng xuống.',

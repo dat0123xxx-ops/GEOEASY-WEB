@@ -9,6 +9,7 @@ import {OROGRAPHIC_LESSONS,OROGRAPHIC_ROUTE,orographicLessonHref} from '../featu
 import {EROSION_LESSONS,EROSION_ROUTE,EROSION_TITLE,erosionLessonHref} from '../features/erosion/navigation';
 import {CYCLE_LESSONS,CYCLE_ROUTE,cycleLessonHref} from '../features/waterCycle/cycleNavigation';
 import {CORIOLIS_LESSONS,CORIOLIS_ROUTE,coriolisLessonHref} from '../features/coriolisLearning/coriolisNavigation';
+import {sections,lessonUrl,routes,titles,type Geology} from '../features/geology/navigation';
 import type {ThreeDItemId} from './lessonThreeDLinks';
 export type {ThreeDItemId} from './lessonThreeDLinks';
 export {getLessonThreeDLinks} from './lessonThreeDLinks';
@@ -16,8 +17,8 @@ export {getLessonThreeDLinks} from './lessonThreeDLinks';
 export const THREE_D_GROUPS = [
   { id: 'all', label: 'Tất cả', description: 'Chọn một góc quan sát để bắt đầu.' },
   { id: 'foundations', label: 'Cấu tạo & các quyển', description: 'Từ bên trong Trái Đất đến các thành phần gần bề mặt.' },
-  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Khám phá tác động của ngoại lực, vòng tuần hoàn nước, chuyển động mảng, khí áp và gió mùa.' },
-  { id: 'landforms', label: 'Địa hình & bản đồ', description: 'Đọc bề mặt, đường đồng mức và lát cắt từ cùng dữ liệu.' },
+  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Khám phá quá trình hình thành đất, tác động của ngoại lực, vòng tuần hoàn nước, chuyển động mảng, khí áp và gió mùa.' },
+  { id: 'landforms', label: 'Địa hình & bản đồ', description: 'Khám phá hang động đá vôi, đọc đường đồng mức và quan sát lát cắt địa hình.' },
   { id: 'coordinates', label: 'Địa cầu & tọa độ', description: 'Luyện đọc kinh tuyến, vĩ tuyến và vị trí địa lí.' },
 ] as const;
 export type ThreeDGroup = typeof THREE_D_GROUPS[number]['id'];
@@ -32,7 +33,39 @@ const presentation: Record<EarthModuleId, { group: Exclude<ThreeDGroup, 'all'>; 
   plates: { group: 'processes', question: 'Điều gì xảy ra khi các mảng tiếp xúc và chuyển động?' },
   atmosphere: { group: 'processes', question: 'Vì sao khí chuyển động, gió mùa đổi hướng?' },
 };
+function geologyLessons<K extends Geology>(kind:K,tasks:Record<keyof typeof sections[K],string>):LibraryLesson[] {
+  return Object.keys(sections[kind]).map(id=>{
+    const {grade,title}=getLessonById(id)!;
+    return {id,grade,title,href:lessonUrl(kind,id)!,task:tasks[id as keyof typeof tasks]};
+  });
+}
 export const THREE_D_LIBRARY: ThreeDLibraryItem[] = [
+  {
+    id:'feralit',group:'processes',title:titles.feralit,href:routes.feralit,
+    question:'Vì sao đất ở nhiều vùng đồi nóng ẩm có màu đỏ vàng?',
+    description:'Nhìn vào phẫu diện đất. Theo dõi nước thấm qua các tầng và so sánh những chất bị rửa trôi với những chất còn lại.',
+    notice:'Hai tình huống dùng cùng đá mẹ và thời gian giả định. Màu đất không cho biết chính xác độ phì.',
+    lessons:geologyLessons('feralit',{
+      'geo6-b22':'Tìm tầng đất đỏ vàng trong phẫu diện.',
+      'geo8-b09':'Giải thích mối liên hệ giữa khí hậu nóng ẩm, rửa trôi và tính chua của đất.',
+      'geo10-b14':'So sánh ảnh hưởng của nước thấm qua đất khi giữ nguyên đá mẹ.',
+      'geo10-b16':'Liên hệ quá trình feralit hóa với sự phân bố đất đỏ vàng nhiệt đới.',
+      'geo12-b02':'Phân biệt nguyên nhân làm đất chua với nguyên nhân tạo màu đỏ vàng.',
+    }),
+  },
+  {
+    id:'karst',group:'landforms',title:titles.karst,href:routes.karst,
+    question:'Vì sao nước có thể vừa khoét rộng hang vừa tạo cột đá?',
+    description:'Theo nước qua phễu hút và khe nứt. Vào trong hang để xem thạch nhũ từ trần và măng đá từ nền dần gặp nhau.',
+    notice:'Mô hình hang trong đá vôi. Hình dạng và thời gian được giản lược, chỉ một số cặp nhũ và măng đá nối thành cột.',
+    lessons:geologyLessons('karst',{
+      'geo6-b11':'Tìm dấu vết của ngoại sinh trên khối đá vôi.',
+      'geo8-b02':'Quan sát địa hình các-xtơ trên mặt đất và trong lòng núi.',
+      'geo9-b12':'Giải thích sự hình thành hang ở vùng núi đá vôi phía Bắc.',
+      'geo10-b07':'Phân biệt sự hòa tan đá vôi và sự kết tủa khoáng vật trong hang.',
+      'geo12-b02':'Liên hệ tác động của nước với địa hình các-xtơ ở nước ta.',
+    }),
+  },
   {
     id:'erosion',group:'processes',title:EROSION_TITLE,href:EROSION_ROUTE,
     question:'Hạt cát từ vách đá có thể đi xa đến đâu?',

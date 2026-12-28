@@ -5,6 +5,43 @@ import type { ThreeDItemId } from '../../content/threeDLibrary';
 export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
   return <svg viewBox="0 0 280 170" aria-hidden="true" focusable="false" className={`ge-3d-preview is-${kind}`}>
     <g fill="none" stroke="currentColor" strokeWidth="1" opacity=".18"><ellipse cx="140" cy="137" rx="101" ry="15"/><path d="M20 145H260M40 153H240"/></g>
+    {kind==='feralit'&&<g>
+      <circle cx="209" cy="28" r="16" fill="#ffe5af"/>
+      <path d="M32 59L77 34H239L202 59Z" fill="#80ab59"/>
+      <path d="M32 59H202V149H32Z" fill="#a79985"/>
+      <path d="M202 59L239 34V125L202 149Z" fill="#6a6155"/>
+      <path d="M32 59H202V120Q167 133 125 124T32 127Z" fill="#f0ad57"/>
+      <path d="M202 59L239 34V97L202 120Z" fill="#9c693d"/>
+      <path d="M32 59H202V102Q161 114 121 106T32 104Z" fill="#d35d2e"/>
+      <path d="M202 59L239 34V77L202 102Z" fill="#8e4223"/>
+      <path d="M32 59H202V72Q139 67 106 72T32 70Z" fill="#73432c"/>
+      <path d="M202 59L239 34V44L202 72Z" fill="#523821"/>
+      <path d="M32 58H202L239 33" fill="none" stroke="#b2d46d" strokeWidth="4"/>
+      {[55,117,186].map((x,i)=><g key={x} transform={'translate('+x+' '+(i===1?42:51)+')'}>
+        <path d="M0 2V-19" strokeWidth="4" stroke="#65402b"/>
+        <path d="M-13-10Q-23-17-12-23Q-14-35-2-35Q8-38 10-26Q24-21 15-10Z" fill="#468560"/>
+        <path d="M-12-18Q-19-28-10-30Q-4-43 6-32Q10-28 4-22Z" fill="#91c85c"/>
+      </g>)}
+      {[66,110,156,190].map(x=><path key={x} d={'M'+x+' 64q-6 10 0 23t0 22t0 26'} fill="none" className="ge-preview-trail" pathLength="100" stroke="#c1f7ff" strokeWidth="2.7" strokeDasharray="7 5.5"/>)}
+      {[46,88,130,171].map((x,i)=><g key={x}>
+        <path d={'M'+x+' 86l5-6 5 6-5 6Z'} fill="#ffd54a"/>
+        <circle cx={x+12} cy={114+5*(i%2)} r="3.8" fill="#8c6348"/>
+        <path d={'M'+x+' 129l9 7-3 7 8 6'} stroke="#504543" strokeWidth="2" fill="none"/>
+      </g>)}
+    </g>}
+    {kind==='karst'&&<g>
+      <path d="M26 80L45 73L52 34L71 19L87 22L100 63L124 72L142 59L154 27L169 21L192 36L197 61L220 48L248 60L248 137L26 149Z" fill="#528574"/>
+      <path d="M50 61L66 25L81 22L68 60L84 62L87 32L100 63L124 72L140 61L153 33L160 65L170 30L180 41L184 66L197 61L220 48L248 60L219 78L26 80Z" fill="#94ad8b"/>
+      <path d="M26 80L70 74L97 76L114 84L143 71L211 78V148H26Z" fill="#7e918b"/>
+      <path d="M211 78L248 60V128L211 148Z" fill="#40575c"/>
+      <path d="M34 101L77 96L125 103L185 95L206 99M217 100L240 88M217 112L240 100M26 138L115 134L211 140" fill="none" stroke="#b4c8b1" strokeWidth="2"/>
+      <path d="M43 122Q41 94 75 94T123 95Q155 83 180 97Q199 104 192 129L168 135L68 136Q41 138 43 122Z" fill="#0b2e41"/>
+      <path d="M53 131Q78 123 126 129T184 131Q169 138 76 136Z" fill="#41beca"/>
+      <path d="M62 94L70 107L74 94M79 93L88 115L96 93M103 95L114 111L114 117L102 132L129 132L119 116V111L129 94M139 92L149 106L157 91M159 91L165 102L170 91M77 132L87 121L96 131M140 132L150 116L160 133Z" fill="#ffe1a6"/>
+      <path d="M113 74L118 87L117 97M87 115V122M149 106V116" fill="none" stroke="#8be8ff" className="ge-preview-rain" strokeWidth="2.6" strokeDasharray="5 3"/>
+      <path d="M94 24Q96 10 108 17Q122 5 133 17Q149 15 144 26L94 26Z" fill="#f5f8f2"/>
+      {[106,115,124,133].map(x=><path key={x} d={'M'+x+' 30l-9 34'} stroke="#8dedff" strokeDasharray="4 4" className="ge-preview-rain" strokeWidth="2.3"/>)}
+    </g>}
     {kind==='erosion'&&<g>
       <circle cx="218" cy="38" r="23" fill="#f6c98e" opacity=".15"/>
       <circle cx="218" cy="38" r="15" fill="#ffdf9d"/>
