@@ -1,0 +1,43 @@
+{
+  "id": "landscape-graphics-2026-12-29",
+  "baselineSourceCommit": "37617e601e39357759232076ba7dcc982e52ba8d",
+  "scope": "3D presentation, scene notes, camera-independent lighting and CPU display fallback. Preserve source observations and numeric models.",
+  "files": {
+    "src/features/earth3d/EarthControls.tsx": {
+      "before": "103bfd1f35cd20675c1a80924542b7ee3374d395f828bd23a514b54330c9fa36",
+      "after": "2187f0feb28d1bd1c8acec0af358341113bd43daed617fd25637e507a5495c88"
+    },
+    "src/features/earth3d/EarthRuntime.ts": {
+      "before": "1a14c6cb987e9e58187afc41f5cbfae0f38e1073e12caed5e5f66813639fa308",
+      "after": "cfe05d87e6bcfa9e6bfe3ac1c080e0480e2209f890c11edf978d6567e76a61f3"
+    },
+    "src/features/orographicLearning/OrographicScene.tsx": {
+      "before": "7ee637bbbfa40cfbc9586d884ad140f5156278a6102c96c01ddc2306a9add759",
+      "after": "6869a9e5092c4ec295b69180a3dbf7856718b25b5e65f672806aa23bd1dfb011"
+    },
+    "src/features/solarLearning/SolarScene.tsx": {
+      "before": "b07dd6ff178754c0a6950c776811349f05c935e222ee964f5163ea8c40319e6b",
+      "after": "9026d7a716c8569b8f5b4b1a55d253316f6504dab13a0c4c4548e98ef3b73a4f"
+    },
+    "src/features/solarLearning/solarSceneObjects.ts": {
+      "before": "e19c4c9ec033a7cc3968d50a87be64f4f892bb759785c434f4cff9ecc1b01efa",
+      "after": "d72ed79b16aa8aa07adcc2119349ea88bfb8825e1ea6efce5f3841f623abaef2"
+    },
+    "src/features/terrainLearning/TerrainScene.tsx": {
+      "before": "bab8b116a0871fdbc2d962e474e2763259e1c106541e03c26e4be5b7b9bedf4b",
+      "after": "f137c955a2f66ec30b668bfd0fc9dcee395652f166dd6d505780751afbe274b2"
+    },
+    "src/features/terrainLearning/terrainGeometry.ts": {
+      "before": "598d2be11dabce79dd3d007aaba61a039894f0a2dfccfcd946f60c5bfc1ffa2d",
+      "after": "5f1c1b2abffa5e194793cc85f71e71724efbd4516bce1ebdfa12a746b12f0709"
+    },
+    "src/features/terrainLearning/terrainSceneObjects.ts": {
+      "before": "4bc15de289d64f0c086210058ce8ce3f5b5708d7f5402131a28852949edce112",
+      "after": "d99ce5cb53686280885b91fe22d758cb2f8b26a5bfcfec9b61fb30a981fa34c4"
+    },
+    "src/features/waterLearning/WaterScene.tsx": {
+      "before": "3a1969f53f5715d26d2606aaeb5f0c0ded736693e6785db33f1690fa358946d3",
+      "after": "f3419bcb6d6e469e6f4679211c35e4f532535341ab6aec063a30d45ba975e16b"
+    }
+  }
+}

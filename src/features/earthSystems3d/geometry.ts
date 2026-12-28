@@ -16,13 +16,26 @@ export function createGlobeGeometry(radius:number,start=-180,end=180,columns=96,
 }
 export function createSectionCap(inner:number,outer:number,longitude:number,steps=64){
   if(inner<0||outer<=inner)throw new Error('Bán kính mặt cắt không hợp lệ.');
-  const positions:number[]=[],indices:number[]=[];
+  const positions:number[]=[],indices:number[]=[],colors:number[]=[];
+  const rings=outer-inner<.15?3:14;
   for(let i=0;i<=steps;i++){
     const latitude=-90+i/steps*180;
-    const point=globePoint(longitude,latitude,outer);positions.push(...point.map(v=>v*inner/outer),...point);
-    if(i<steps){const a=i*2;indices.push(a,a+1,a+2,a+1,a+3,a+2);}
+    for(let j=0;j<=rings;j++){
+      const t=j/rings,r=inner+(outer-inner)*t;
+      if(r===0)positions.push(0,0,0);else positions.push(...globePoint(longitude,latitude,r));
+      const band=.98+.12*Math.sin(t*17+Math.sin(latitude*.06)*.6)+.045*Math.cos(i*2+j);
+      const light=inner===0?1.9-.9*t:j===0?1.42:j===rings?.72:band;
+      colors.push(light,light*(1-.18*t),light*(1-.36*t));
+      if(i<steps&&j<rings){
+        const a=i*(rings+1)+j,b=a+rings+1;
+        indices.push(a,a+1,b,a+1,b+1,b);
+      }
+    }
   }
-  const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.setIndex(indices);geometry.computeVertexNormals();return geometry;
+  const geometry=new THREE.BufferGeometry();
+  geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+  geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));
+  geometry.setIndex(indices);geometry.computeVertexNormals();return geometry;
 }
 export function makeLandTexture(rings:number[][][]){
   const canvas=document.createElement('canvas');canvas.width=2048;canvas.height=1024;

@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Đất đỏ vàng và hang động đá vôi',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Quan sát rõ hơn trong Thư viện 3D',
+    changes:[
+      'Các mô hình địa hình, đất đá và nước có thêm lớp màu, bóng đổ và chi tiết bề mặt. Cảnh thiên văn có nền sao và quầng sáng.',
+      'Ở mô hình gió vượt núi, lưu vực, địa hình và Trái Đất – Mặt Trời, em có thể ẩn hoặc hiện nhãn khi xoay cảnh.',
+      'Khi trình duyệt thiếu WebGL 2, máy có thể dùng Canvas để tiếp tục quan sát mô hình 3D.',
+    ],
+  },
+  {
+    version:113,date:'2026-12-28',title:'Đất đỏ vàng và hang động đá vôi',
     changes:[
       'Xoay phẫu diện đất để quan sát quá trình feralit hóa. So sánh hai lượng nước thấm qua đất và tìm chất bị rửa trôi.',
       'Theo nước từ phễu hút xuống hang karst. Nhìn gần để phân biệt thạch nhũ, măng đá và cột đá.',

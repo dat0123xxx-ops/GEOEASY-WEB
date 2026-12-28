@@ -1,3 +1,4 @@
+import {annotate} from '../modelMotion/sceneGuides';
 import React,{useEffect,useMemo,useRef} from 'react';
 import * as THREE from 'three';
 import {directionalFlow} from '../modelMotion/directionalFlow';
@@ -11,6 +12,17 @@ const contours:ContourSegment[]=[],routes:TerrainRoute[]=[];
 export function createWaterObjects(data:TerrainData,basin:BasinId,raining:boolean,flowing=raining){
  const objects=createTerrainObjects(data,contours,routes),b=terrainBounds(data),cells=FLOW_CELLS.filter(c=>c.outlet===OUTLETS[basin==='west'?0:1]);
  const point=(x:number,y:number,lift=5)=>new THREE.Vector3((x-b.width/2)/100,(terrainHeight(data,{x,y})+lift)/100,-(y-b.depth/2)/100);
+ annotate(objects.group,point(300,455,9),'Đường phân thủy',true);
+ annotate(objects.group,point(basin==='west'?150:450,0,7),'Cửa ra',false,true);
+ // Separate the active basin without covering the downhill vectors or moving any vertex.
+ const ground=objects.surface.geometry.getAttribute('position'),tints=objects.surface.geometry.getAttribute('color');
+ for(let i=0;i<ground.count;i++){
+  const x=ground.getX(i),z=ground.getZ(i),selected=basin==='west'?x<0:x>0;
+  const shade=new THREE.Color().fromBufferAttribute(tints,i);
+  if(selected)shade.lerp(new THREE.Color(0x389e76),.37);
+  shade.multiplyScalar(.97+.04*Math.cos(z*4.2+x*3.5));
+  tints.setXYZ(i,shade.r,shade.g,shade.b);
+ }
  const arrows:number[]=[];
  for(const cell of cells){
   const next=cell.next===null?{x:cell.x,y:0}:FLOW_CELLS[cell.next],dx=next.x-cell.x,dy=next.y-cell.y,length=Math.hypot(dx,dy),head=18;
@@ -18,19 +30,19 @@ export function createWaterObjects(data:TerrainData,basin:BasinId,raining:boolea
   for(const side of [-1,1])arrows.push(...end.toArray(),...point(tip.x-dx/length*head+side*dy/length*head*.45,tip.y-dy/length*head-side*dx/length*head*.45).toArray());
   arrows.push(...start.toArray(),...end.toArray());
  }
- objects.group.add(new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(arrows,3)),new THREE.LineBasicMaterial({color:0x083f73})));
+ objects.group.add(new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(arrows,3)),new THREE.LineBasicMaterial({color:0x073d61,linewidth:1.5})));
  const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({length:13},(_,i)=>point(300,i*50,8))),new THREE.LineDashedMaterial({color:0x191d19,dashSize:.12,gapSize:.08}));line.computeLineDistances();objects.group.add(line);
  // A narrow illustrative ribbon follows the same piecewise-planar surface and channel centreline.
  for(const x of [150,450]){
   const positions:number[]=[];
   for(let y=0;y<600;y+=15){
-   const a=point(x-5,y,3),b=point(x+5,y,3),c=point(x-5,y+15,3),d=point(x+5,y+15,3);
+   const a=point(x-8,y,3),b=point(x+8,y,3),c=point(x-8,y+15,3),d=point(x+8,y+15,3);
    positions.push(...a.toArray(),...b.toArray(),...c.toArray(),...b.toArray(),...d.toArray(),...c.toArray());
   }
   const geometry=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.computeVertexNormals();
-  const ribbon=new THREE.Mesh(geometry,naturalMaterial(0x2279ad,'water',{side:THREE.DoubleSide}));ribbon.name='illustrative-channel';objects.group.add(ribbon);
+  const ribbon=new THREE.Mesh(geometry,naturalMaterial(x===(basin==='west'?150:450)?0x0088bc:0x376a87,'water',{side:THREE.DoubleSide}));ribbon.name='illustrative-channel';objects.group.add(ribbon);
  }
- for(const x of [150,450])objects.group.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({length:13},(_,i)=>point(x,i*50,6))),new THREE.LineBasicMaterial({color:0x083f73})));
+ for(const x of [150,450])objects.group.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(Array.from({length:13},(_,i)=>point(x,i*50,6))),new THREE.LineBasicMaterial({color:0x073d61,linewidth:1.5})));
  const rainPositions=new THREE.Float32BufferAttribute(new Float32Array(cells.length*6),3),flowPositions=new THREE.Float32BufferAttribute(new Float32Array(cells.length*3),3);
  rainPositions.setUsage(THREE.DynamicDrawUsage);flowPositions.setUsage(THREE.DynamicDrawUsage);
  const rain=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',rainPositions),new THREE.LineBasicMaterial({color:0x64b9e9,transparent:true,opacity:.88}));rain.name='symbolic-rain';
@@ -50,7 +62,7 @@ export function createWaterObjects(data:TerrainData,basin:BasinId,raining:boolea
  }),{name:'downhill-tails',radius:.034,color:0x049fdf,tail:.38,samples:8});
  const channelX=basin==='west'?150:450;
  const current=directionalFlow([{at:t=>point(channelX,600*(1-t),9),offset:.08}],
-   {name:'channel-current',radius:.042,color:0x47d7ff,count:5,tail:.105,samples:24});
+   {name:'channel-current',radius:.05,color:0x47d7ff,count:5,tail:.105,samples:24});
  objects.group.add(feeders.mesh,current.mesh);
  let elapsed=0;
  const updateMotion=(isRaining:boolean,isFlowing:boolean,seconds:number)=>{
@@ -70,7 +82,7 @@ export function createWaterObjects(data:TerrainData,basin:BasinId,raining:boolea
   if(isRaining)rainPositions.needsUpdate=true;if(isFlowing)flowPositions.needsUpdate=true;
  };
  updateMotion(raining,flowing,0);
- return {...objects,updateMotion};
+ return {...objects,updateMotion,initialDirection:[.09,1.44,1.25] as const};
 }
 export function WaterScene({basin,raining,flowing=raining,exaggeration,onError,onReady,frameRef,onPause,onToggle}:{basin:BasinId;raining:boolean;flowing?:boolean;exaggeration:number;onError:()=>void;onReady?:(ready:boolean)=>void;frameRef?:SceneFrame;onPause?:()=>void;onToggle?:()=>void}){
  const current=useRef({raining,flowing}),objects=useRef<ReturnType<typeof createWaterObjects>|null>(null);current.current={raining,flowing};

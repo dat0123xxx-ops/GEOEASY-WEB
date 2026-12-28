@@ -7,6 +7,7 @@
 @import "./styles/monoInterface.css";
 @import "./features/mascot/mascot.css";
 @import "./styles/interfaceFoundation.css";
+@import "./features/modelMotion/scenery.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 

@@ -99,4 +99,4 @@ export function routeFacts(routes:readonly TerrainRoute[]){
  ] as const).map(([metric,label,unit])=>({id:`${route.id}:${metric}`,route:route.id,label:`${route.label} · ${label}: ${formatTerrainNumber(route[metric])} ${unit}`})));
 }
 export const formatTerrainNumber=(n:number)=>n.toLocaleString('vi-VN',{maximumFractionDigits:1});
-export function terrainColor(height:number){const t=Math.max(0,Math.min(1,(height-100)/500));return `rgb(${Math.round(183-79*t)},${Math.round(199-55*t)},${Math.round(168-67*t)})`;}
+export function terrainColor(height:number){const t=Math.max(0,Math.min(1,(height-100)/500));return `rgb(${Math.round(134+103*t)},${Math.round(189-35*t)},${Math.round(120-35*t)})`;}

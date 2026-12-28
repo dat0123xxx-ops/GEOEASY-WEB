@@ -1,16 +1,20 @@
+import {annotate} from '../modelMotion/sceneGuides';
 import * as THREE from 'three';
 import {directionalFlow,straightLane} from '../modelMotion/directionalFlow';
 import {solarState,type SolarConfig} from './solarGeometry';
 
 import {createGlobeGeometry,disposeObject} from '../earthSystems3d/geometry';
-import {atmosphereRim,withSurfaceDetail} from '../modelMotion/cinematicMaterials';
+import {halo,atmosphereRim,withSurfaceDetail} from '../modelMotion/cinematicMaterials';
 
 /** Teaching geometry; surface imagery is illustrative, not a geographic calibration. */
 export function createSolarObjects(){
  const group=new THREE.Group(),earth=new THREE.Group(),surface=new THREE.Group();
  const planet=new THREE.Mesh(createGlobeGeometry(.7,-180,180,64,32),new THREE.MeshStandardMaterial({color:0x88b4cd,roughness:.92}));
  const sun=new THREE.Mesh(new THREE.SphereGeometry(.62,64,40),withSurfaceDetail(new THREE.MeshBasicMaterial({color:0xffb44d,toneMapped:false}),'sun'));
+ annotate(sun,new THREE.Vector3(0,.56,0),'Mặt Trời',true);
+ annotate(earth,new THREE.Vector3(0,.72,0),'Trái Đất');
  planet.userData.earthAtlasSurface=true;group.add(sun,earth);earth.add(surface);surface.add(planet,atmosphereRim(.7,0x65baff,.23));sun.add(atmosphereRim(.62,0xffa040,.4));
+ halo(sun,.62,true);halo(earth,.7);
  const line=(points:THREE.Vector3[],color:number,closed=false)=>new THREE.Line(
   new THREE.BufferGeometry().setFromPoints(closed?[...points,points[0]]:points),new THREE.LineBasicMaterial({color,transparent:true,opacity:.75}));
  for(const latitude of [-60,-30,0,30,60]){

@@ -1,3 +1,4 @@
+import {createSceneRenderer,type CanvasScene} from '../modelMotion/CanvasScene';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { EARTH_MODEL_CONFIG } from './earthModelConfig';
@@ -7,7 +8,7 @@ import { EarthMarkers, type MarkerMeshUserData } from './EarthMarkers';
 import { earthWorldToLocal,latLonToLocalPosition,localPositionToLatLon,type CalibrationConfig,type LandmarkPoint } from './geoCoordinates';
 import { createGlobeFrameScheduler,globeFitDistance,globeKeyboardRotation,globeNavigationQuaternion,globePixelRatio,globeZoomDistance } from './earthViewerMath';
 import {createSceneTapGesture} from '../../utils/earthSceneInteractions';
-import {atmosphereRim,cinematicRenderer} from '../modelMotion/cinematicMaterials';
+import {atmosphereRim,halo} from '../modelMotion/cinematicMaterials';
 
 export interface EarthRuntimeOptions {
   calibration:CalibrationConfig;showGrid:boolean;showMarkers:boolean;showPolarAxis:boolean;
@@ -20,10 +21,11 @@ export class EarthRuntime {
   private disposed=false;
   private scene=new THREE.Scene();
   private camera:THREE.PerspectiveCamera;
-  private renderer:THREE.WebGLRenderer;
+  private renderer:THREE.WebGLRenderer|CanvasScene;
   private controls:OrbitControls;
   private root:THREE.Group|null=null;
   private surface:THREE.Mesh|null=null;
+  private glow:ReturnType<typeof halo>;
   private rim:ReturnType<typeof atmosphereRim>|null=null;
   private grid:EarthGrid|null=null;
   private markers:EarthMarkers|null=null;
@@ -44,8 +46,7 @@ export class EarthRuntime {
     const config=EARTH_MODEL_CONFIG;
     this.camera=new THREE.PerspectiveCamera(config.camera.fov,1,config.camera.near,config.camera.far);
     this.camera.position.set(config.camera.initialPosition.x,config.camera.initialPosition.y,config.camera.initialPosition.z);
-    this.renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'default'});
-    cinematicRenderer(this.renderer,1.08);
+    this.renderer=createSceneRenderer({antialias:true,alpha:true,powerPreference:'default'},1.08);
     host.appendChild(this.renderer.domElement);
     this.renderer.domElement.tabIndex=0;
     this.renderer.domElement.setAttribute('role','img');
@@ -84,6 +85,7 @@ export class EarthRuntime {
     this.root=data.rootGroup;
     this.root.traverse(object=>{if(!this.surface&&(object as THREE.Mesh).isMesh)this.surface=object as THREE.Mesh;});
     this.scene.add(this.root);
+    this.glow=halo(this.scene,EARTH_MODEL_CONFIG.canonicalRadius);
     this.rim=atmosphereRim(EARTH_MODEL_CONFIG.canonicalRadius,0x70baff,.48);this.scene.add(this.rim);
     this.grid=new EarthGrid(this.options.calibration,{showPolarAxis:this.options.showPolarAxis});this.root.add(this.grid.group);
     this.markers=new EarthMarkers(this.options.calibration);this.root.add(this.markers.group);
@@ -212,6 +214,7 @@ export class EarthRuntime {
     this.controls.removeEventListener('change',this.invalidate);this.controls.removeEventListener('start',this.onControlStart);this.controls.removeEventListener('end',this.onControlEnd);this.controls.dispose();
     this.renderer.domElement.removeEventListener('keydown',this.onKeyDown);
     this.renderer.domElement.removeEventListener('pointerdown',this.onPointerDown);this.renderer.domElement.removeEventListener('pointermove',this.onPointerMove);this.renderer.domElement.removeEventListener('pointerup',this.onPointerUp);this.renderer.domElement.removeEventListener('pointercancel',this.onPointerCancel);this.renderer.domElement.removeEventListener('lostpointercapture',this.onPointerCancel);this.renderer.domElement.removeEventListener('webglcontextlost',this.onContextLost);
+    this.glow?.material.map?.dispose();this.glow?.material.dispose();this.glow=undefined;
     this.grid?.dispose();this.markers?.dispose();this.rim?.geometry.dispose();this.rim?.material.dispose();this.rim=null;this.scene.clear();
     this.renderer.dispose();this.renderer.forceContextLoss();this.renderer.domElement.remove();
     this.root=null;this.surface=null;this.navigation=null;

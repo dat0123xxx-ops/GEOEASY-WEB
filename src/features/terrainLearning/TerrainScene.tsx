@@ -1,6 +1,8 @@
+import {sceneGuides} from '../modelMotion/sceneGuides';
+import {createSceneRenderer,type CanvasScene} from '../modelMotion/CanvasScene';
 import React,{useEffect,useRef} from 'react';
 import * as THREE from 'three';
-import {addStudioLights,cinematicRenderer} from '../modelMotion/cinematicMaterials';
+import {addStudioLights} from '../modelMotion/cinematicMaterials';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createTerrainObjects} from './terrainSceneObjects';
 import {terrainBounds,type TerrainData,type ContourSegment,type TerrainRoute} from './terrainGeometry';
@@ -16,14 +18,15 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
   const target=host.current!;let objects:TerrainObjects;
   try{objects=createObjects(data,contours,routes);}catch{readiness.current?.(false);error.current();return;}
   const bounds=terrainBounds(data),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(42,1,.1,200);
-  let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,observer:ResizeObserver|undefined,detailTexture:THREE.Texture|undefined,closed=false,failed=false,ready=false,measurable=false,pendingFit=false,viewportWidth=0,viewportHeight=0,pixelRatio=0;
+  let guides:ReturnType<typeof sceneGuides>;
+  let renderer:THREE.WebGLRenderer|CanvasScene|undefined,controls:OrbitControls|undefined,observer:ResizeObserver|undefined,detailTexture:THREE.Texture|undefined,closed=false,failed=false,ready=false,measurable=false,pendingFit=false,viewportWidth=0,viewportHeight=0,pixelRatio=0;
   const fail=()=>{if(closed||failed)return;failed=true;ready=false;readiness.current?.(false);error.current();};
-  const render=()=>{if(closed||failed||!measurable||!renderer)return;try{renderer.render(scene,camera);if(!ready){ready=true;readiness.current?.(true);}}catch{fail();}};
+  const render=()=>{if(closed||failed||!measurable||!renderer)return;try{renderer.render(scene,camera);guides?.draw(camera,viewportWidth,viewportHeight);if(!ready){ready=true;readiness.current?.(true);}}catch{fail();}};
   // OrbitControls emits change synchronously when update moves the camera.
   const update=()=>{if(closed||failed||!measurable)return;try{if(!controls?.update())render();}catch{fail();}};
   const pause=()=>motion.current.onPause?.();
   scene.add(objects.group);addStudioLights(scene);
-  const frameDistance=()=>{const height=(objects.frameHeight??bounds.max/100)*objects.group.scale.y;return Math.hypot(bounds.width/200,height/2,bounds.depth/200)/Math.tan(21*Math.PI/180)/Math.min(camera.aspect,1)*1.1;};
+  const frameDistance=()=>{const height=(objects.frameHeight??bounds.max/100)*objects.group.scale.y;return Math.hypot(bounds.width/200,height/2,bounds.depth/200)/Math.tan(21*Math.PI/180)/Math.min(camera.aspect,1)*(objects.initialDirection?1.018:1.105);};
   const reset=(top=false)=>{if(!controls)return;const height=(objects.frameHeight??bounds.max/100)*objects.group.scale.y;controls.target.set(0,height/2,0);const distance=frameDistance();camera.position.copy(controls.target).add((top?new THREE.Vector3(0,1,.0001):new THREE.Vector3(...(objects.initialDirection??[.9,.9,1.2]))).normalize().multiplyScalar(distance));update();};
   const zoom=(factor:number)=>{
    if(!controls)return;
@@ -53,10 +56,10 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
   };
   const lost=(event:Event)=>{event.preventDefault();fail();};
   try{
-   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});cinematicRenderer(renderer,1.1);renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label',canvasLabel);target.append(renderer.domElement);
+   renderer=createSceneRenderer({antialias:true,alpha:true,powerPreference:'low-power'},1.1);renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label',canvasLabel);target.append(renderer.domElement);guides=sceneGuides(target,objects.group);
    controls=new OrbitControls(camera,renderer.domElement);controls.enablePan=false;controls.enableDamping=false;controls.minDistance=2;controls.maxDistance=150;controls.minPolarAngle=.02;controls.maxPolarAngle=Math.PI/2-.03;controls.addEventListener('change',render);
    renderer.domElement.addEventListener('keydown',key);renderer.domElement.addEventListener('webglcontextlost',lost);
-   if(typeof Image!=='undefined'){
+   if(typeof Image!=='undefined'&&renderer instanceof THREE.WebGLRenderer){
     detailTexture=new THREE.TextureLoader().load('/assets/geoeasy/terrain-detail-normal.png',texture=>{if(closed||failed)return;objects.surface.material.normalMap=texture;objects.surface.material.normalScale.set(.12,.12);objects.surface.material.needsUpdate=true;render();},undefined,()=>{});detailTexture.wrapS=detailTexture.wrapT=THREE.RepeatWrapping;detailTexture.colorSpace=THREE.NoColorSpace;
    }
    controls.addEventListener('start',pause);
@@ -66,7 +69,7 @@ export function TerrainScene({data,contours,routes,exaggeration,showContours,onE
    viewpoint.current=v=>{motion.current.onPause?.();if(v==='reset'||v==='top')reset(v==='top');else if(v==='in'||v==='out')zoom(v==='in'?.8:1.25);else rotate(v==='left'?-.3:.3);};
    if(typeof ResizeObserver!=='undefined'){observer=new ResizeObserver(resize);observer.observe(target);}window.addEventListener('resize',resize);resize();
   }catch{fail();}
-  return()=>{closed=true;readiness.current?.(false);if(frameRef)frameRef.current=()=>{};transform.current=()=>{};viewpoint.current=()=>{};observer?.disconnect();window.removeEventListener('resize',resize);controls?.removeEventListener('change',render);controls?.removeEventListener('start',pause);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);objects.dispose();detailTexture?.dispose();renderer?.dispose();renderer?.domElement.remove();};
+  return()=>{closed=true;readiness.current?.(false);if(frameRef)frameRef.current=()=>{};transform.current=()=>{};viewpoint.current=()=>{};observer?.disconnect();window.removeEventListener('resize',resize);controls?.removeEventListener('change',render);controls?.removeEventListener('start',pause);controls?.dispose();renderer?.domElement.removeEventListener('keydown',key);renderer?.domElement.removeEventListener('webglcontextlost',lost);guides?.dispose();objects.dispose();detailTexture?.dispose();renderer?.dispose();renderer?.domElement.remove();};
  },[data,contours,routes,createObjects,canvasLabel,frameRef]);
  useEffect(()=>transform.current(exaggeration,showContours),[exaggeration,showContours]);
  return <><div className={`ge-terrain-canvas ${canvasClassName}`} ref={host}/><div className="ge-terrain-actions" role="group" aria-label="Góc nhìn địa hình">{([['top','Nhìn từ trên'],['reset','Góc nghiêng'],['left','Xoay trái'],['right','Xoay phải'],['in','Phóng to'],['out','Thu nhỏ']] as const).map(([v,label])=><button type="button" className="ge-button ge-button-quiet" key={v} onClick={()=>viewpoint.current(v)}>{label}</button>)}</div></>;

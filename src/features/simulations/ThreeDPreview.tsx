@@ -3,8 +3,31 @@ import type { ThreeDItemId } from '../../content/threeDLibrary';
 
 /** Decorative, self-authored diagrams; no 3D renderer is loaded for a library preview. */
 export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
+  const uid=React.useId().replace(/[^a-zA-Z0-9]/g,'');
+  const ref=(key:string)=>'url(#'+uid+key+')';
+  const planet=(x:number,y:number,r:number)=><g transform={'translate('+x+' '+y+') scale('+r/60+')'} stroke="none">
+    <circle r="73" fill={ref('halo')}/>
+    <circle r="60" fill="#27658c"/>
+    <image href="/assets/geoeasy/3d/earth-surface.webp" x="-135" y="-60" width="240" height="120" clipPath={ref('clip')} preserveAspectRatio="none"/>
+    <circle r="60" fill={ref('light')} stroke="#92e4ff" strokeWidth="1.3"/>
+  </g>;
+  const grove=(x:number,y:number,size:number)=><g transform={'translate('+x+' '+y+') scale('+size+')'}>
+    <path d="M0 0V-20" stroke="#754130" strokeWidth="3.5"/>
+    <path d="M-12-10Q-18-19-11-23Q-14-35-1-35Q8-37 11-26Q20-20 12-10Q0-5-12-10" fill="#205c42"/>
+    <path d="M-13-16Q-20-25-10-29Q-5-39 4-34L9-22Q3-25 0-20Z" fill="#69a640"/>
+    <path d="M-13-23Q-13-32 0-35L-5-26Z" fill="#c3dc67"/>
+  </g>;
   return <svg viewBox="0 0 280 170" aria-hidden="true" focusable="false" className={`ge-3d-preview is-${kind}`}>
-    <g fill="none" stroke="currentColor" strokeWidth="1" opacity=".18"><ellipse cx="140" cy="137" rx="101" ry="15"/><path d="M20 145H260M40 153H240"/></g>
+    <defs>
+      <clipPath id={uid+'clip'}><circle r="60"/></clipPath>
+      <radialGradient id={uid+'light'} cx="31%" cy="25%" r="76%">
+        <stop stopColor="#dbf9ff" stopOpacity=".35"/><stop offset=".55" stopColor="#27669c" stopOpacity="0"/><stop offset=".9" stopColor="#011333" stopOpacity=".62"/><stop offset="1" stopColor="#061a2d" stopOpacity=".86"/>
+      </radialGradient>
+      <radialGradient id={uid+'halo'}><stop offset=".74" stopColor="#4dc9ff"/><stop offset="1" stopColor="#72d6ff" stopOpacity="0"/></radialGradient>
+      <radialGradient id={uid+'sun'}><stop stopColor="#fffcc8"/><stop offset=".42" stopColor="#ffad44"/><stop offset=".44" stopColor="#ff9b35" stopOpacity=".6"/><stop offset="1" stopColor="#f07441" stopOpacity="0"/></radialGradient>
+      <linearGradient id={uid+'soil'} x2="0%" y2="100%"><stop stopColor="#e1a161"/><stop offset="1" stopColor="#743b31"/></linearGradient>
+      <linearGradient id={uid+'hill'} x2="24%" y2="100%"><stop stopColor="#e5c680"/><stop offset=".66" stopColor="#85ae54"/><stop offset="1" stopColor="#4b8f47"/></linearGradient>
+    </defs>
     {kind==='feralit'&&<g>
       <circle cx="209" cy="28" r="16" fill="#ffe5af"/>
       <path d="M32 59L77 34H239L202 59Z" fill="#80ab59"/>
@@ -79,7 +102,7 @@ export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
       </g>
     </g>}
     {kind==='coriolis'&&<g>
-      <circle cx="93" cy="82" r="53" fill="#285f77" stroke="#82c9df" strokeWidth="1.5"/>
+      {planet(93,82,53)}
       <ellipse cx="93" cy="82" rx="25" ry="53" fill="none" stroke="#8cbacb" opacity=".6"/>
       <path d="M40 82H146M48 53Q93 68 138 53M48 111Q93 96 138 111" fill="none" stroke="#a9d6e0" opacity=".75"/>
       <path d="M93 22V142M143 43Q159 50 151 66M147 56L151 66L159 58" fill="none" stroke="#e7e6cc" strokeWidth="2"/>
@@ -89,6 +112,8 @@ export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
       <path className="ge-preview-trail" d="M185 121Q190 75 237 54" stroke="#ccfaff" strokeDasharray="9 16" pathLength="100" strokeWidth="2" fill="none"/>
     </g>}
     {kind==='orographic'&&<g>
+      <path d="M17 135H263V148H17Z" fill={ref('soil')}/>
+      <path d="M17 144Q57 139 95 144T184 144T263 143" stroke="#e5b576" strokeWidth="2" fill="none"/>
       <path d="M17 133C73 112 88 64 124 72S162 97 183 96S244 124 266 130V139H17Z" fill="#446368"/>
       <path d="M17 139C74 139 88 66 140 66S206 139 263 139Z" fill="#638b73"/>
       <path d="M140 66C192 66 206 139 263 139H148C155 120 128 107 145 92Q156 81 140 66Z" fill="#aa8258"/>
@@ -103,41 +128,77 @@ export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
       <path d="M46 74C27 67 45 54 53 59C55 39 82 41 84 55C106 50 109 75 88 75Z" fill="#e1edf2"/>
       <path className="ge-preview-rain" d="M54 79v32M64 80v32M74 77v26M84 78v19" strokeDasharray="4 4" stroke="#82e3ff" strokeWidth="2"/>
     </g>}
-    {kind==='watershed'&&<g><path d="M30 118L75 68L105 100L140 38L175 100L210 68L250 118L140 151Z" fill="#a5b99d" stroke="currentColor"/><path d="M140 38V145" stroke="#20271f" strokeWidth="2" strokeDasharray="5 4"/><path d="M76 83L90 121L115 140M210 83L191 121L166 140" fill="none" stroke="#245d87" strokeWidth="4"/><path className="ge-preview-trail" d="M76 83L90 121L115 140M210 83L191 121L166 140" pathLength="100" stroke="#79e6ff" strokeDasharray="7 18" fill="none" strokeWidth="2.5"/><path className="ge-preview-rain" strokeDasharray="4 4" d="M69 30V52M99 27V49M181 27V49M211 30V52" stroke="#7fdcff" strokeWidth="2"/></g>}
-    {kind==='terrain'&&<g><path d="M36 125L102 56L142 83L184 45L246 125L140 151Z" fill="#91a78c" stroke="currentColor"/><path d="M63 124L106 80L143 105L183 72L220 124M83 126L110 103L144 124L184 99L202 125M100 132L145 140L188 126" fill="none" stroke="#354c3a" strokeWidth="2"/><path d="M43 127L137 114L234 126" fill="none" stroke="#f4f0d9" strokeWidth="3"/><path className="ge-preview-trail" d="M43 127L137 114L234 126" fill="none" pathLength="100" strokeDasharray="9 16" stroke="#0d8e9d" strokeWidth="3"/><circle cx="44" cy="127" r="4" fill="currentColor"/><circle cx="234" cy="126" r="4" fill="currentColor"/></g>}
-    {kind==='sun-earth'&&<g><ellipse cx="140" cy="86" rx="103" ry="44" fill="none" stroke="currentColor" strokeDasharray="4 5"/><circle cx="140" cy="86" r="24" fill="#d4b86c"/><circle cx="231" cy="65" r="21" fill="#91ada2" stroke="currentColor"/><path d="M222 94L241 35M225 59L237 71" fill="none" stroke="#385f51" strokeWidth="2"/><path className="ge-preview-trail" d="M169 81L204 73M169 91L208 82M165 71L203 62" pathLength="100" strokeDasharray="13 12" stroke="#ffcf72" strokeWidth="2.5"/></g>}
-    {kind === 'structure' && <g>
-      <circle cx="140" cy="82" r="61" fill="#508f87"/><circle cx="140" cy="82" r="50" fill="#c28554"/>
-      <circle cx="140" cy="82" r="34" fill="#b9564c"/><circle className="ge-preview-focus" cx="140" cy="82" r="18" fill="#efcd7c"/>
-      <path d="M140 21A61 61 0 0 0 79 82H140Z" fill="#407e78" stroke="#b5e3d6" strokeWidth="2"/>
-      <path d="M80 82H140V21M187 59L223 43M166 100L218 114" fill="none" stroke="#d9e5d9" strokeWidth="1.5"/>
-      <circle cx="225" cy="42" r="3" fill="#d9e5d9"/><circle cx="220" cy="115" r="3" fill="#d9e5d9"/>
+    {(kind==='watershed'||kind==='terrain')&&<g>
+      <path d="M29 96L177 122L250 87V110L177 149L29 120Z" fill={ref('soil')}/>
+      <path d="M29 102L177 129L250 94M29 112L177 139L250 102" fill="none" stroke="#f4c485" strokeWidth="3"/>
+      <path d="M177 122L250 87V110L177 149Z" fill="#2c191b" opacity=".4"/>
+      {kind==='watershed'?<g>
+        <path d="M29 96L80 44L111 67L155 23L186 73L217 50L250 87L177 122Z" fill={ref('hill')}/>
+        <path d="M29 96L80 44L75 78L111 67L68 103ZM72 103L155 23L124 76L108 110ZM108 110L186 73L143 116ZM174 121L217 50L250 87Z" fill="#23614a" opacity=".8"/>
+        <path d="M102 63Q109 83 86 85T68 103M186 69C194 89 151 94 147 116" stroke="#189ecf" fill="none" strokeWidth="7"/>
+        <path d="M102 63Q109 83 86 85T68 103M186 69C194 89 151 94 147 116" stroke="#dcffff" className="ge-preview-trail" strokeDasharray="7 10" fill="none" strokeWidth="2.8"/>
+        <path d="M155 23L124 76L108 110" stroke="#fff0a5" strokeDasharray="4 2" strokeWidth="2" fill="none"/>
+        {grove(56,87,.54)}{grove(201,94,.72)}{grove(212,89,.5)}
+      </g>:<g>
+        <path d="M29 96L101 64L132 27L165 34L204 72L250 87L177 122Z" fill={ref('hill')}/>
+        <path d="M132 27L141 66L120 99L177 122L250 87L204 72L165 34Z" fill="#174d42" opacity=".53"/>
+        {[0,1,2,3,4].map(i=><ellipse key={i} cx="141" cy={38+i*14} rx={17+16*i} ry={5+i*2.2} fill="none" stroke="#293f2f" strokeWidth="1.35"/>)}
+        <path d="M46 93L132 27L225 93" fill="none" stroke="#f7eaca" strokeWidth="2.5"/>
+        <path d="M46 93L132 27L225 93" fill="none" stroke="#ff8c41" className="ge-preview-trail" strokeWidth="3.5" strokeDasharray="9 13"/>
+        {[46,225].map(x=><circle key={x} cx={x} cy="93" r="5" fill="#112b35" stroke="#fbe9c3" strokeWidth="2"/>)}
+      </g>}
     </g>}
-    {kind === 'spheres' && <g>
-      <path d="M43 118L99 66L148 114L179 83L237 118V137H43Z" fill="#688d76"/>
-      <path d="M99 66L83 84L98 80L112 86Z" fill="#d4dfd4"/>
-      <path d="M43 119Q104 107 147 124T237 120V137H43Z" fill="#68a9c4"/>
-      <path d="M143 119V81M125 99L143 76L161 99M129 90L143 67L156 90" stroke="#b1d09d" strokeWidth="6" fill="none" strokeLinejoin="round"/>
-      <path d="M168 47C168 33 188 29 193 41C205 34 219 43 214 55H173C167 55 164 50 168 47Z" fill="#c2dce5"/>
-      <path className="ge-preview-rain" d="M173 60v20M210 61v29M219 66v24" strokeDasharray="4 4" strokeWidth="2" stroke="#6ecfec"/><path d="M193 64V87M184 79L193 88L201 79" fill="none" stroke="#9bd3e0" strokeWidth="2"/>
+    {kind==='sun-earth'&&<g>
+      <ellipse cx="140" cy="85" rx="109" ry="48" fill="none" stroke="#aadbf5" strokeDasharray="4 5" opacity=".7"/>
+      <circle cx="140" cy="85" r="72" fill={ref('sun')}/>
+      <g transform="rotate(-20 45 107)">
+        {planet(45,107,32)}
+        <path d="M45 64V150M13 107H77" stroke="#b9faff" strokeWidth="1.4" fill="none"/>
+      </g>
+      <path className="ge-preview-trail" d="M111 85L71 94M114 97L75 106M119 108L80 117" stroke="#ffe892" strokeWidth="2.6" strokeDasharray="10 5" fill="none"/>
     </g>}
-    {kind === 'plates' && <g>
-      <path d="M36 111L104 111L129 76L145 101L156 84L178 111H244V130H36Z" fill="#ad9578"/>
-      <path d="M36 130H244V143H36Z" fill="#a56e52"/>
-      <path d="M52 91H96M85 82L97 91L85 100M228 91H186M197 82L185 91L197 100" stroke="#d9d1a0" strokeWidth="3" fill="none" strokeLinejoin="round"/>
-      <path className="ge-preview-trail" d="M52 91H96M228 91H186" pathLength="100" stroke="#fffdea" strokeDasharray="9 16" strokeWidth="3.5"/>
-      <path d="M112 116Q132 107 143 115T176 119M108 126Q133 117 146 125T177 129" stroke="#e3bea0" fill="none" strokeWidth="2"/>
-      <path d="M131 77L140 89L145 84" stroke="#e7d3ba" fill="none" strokeWidth="2"/>
+    {kind==='structure'&&<g>
+      {planet(138,82,66)}
+      <path d="M138 16A56 66 0 0 0 138 148A28 66 0 0 0 138 16Z" fill="#f5b562" stroke="#ffe1a4"/>
+      <path d="M138 20A52 62 0 0 0 138 144A25 62 0 0 0 138 20Z" fill="#ce6638"/>
+      <path d="M138 20A25 62 0 0 1 138 144Z" fill="#f29d47"/>
+      <path d="M138 46A31 36 0 0 0 138 118A17 36 0 0 0 138 46Z" fill="#a53021" stroke="#ffb556"/>
+      <path d="M138 46A17 36 0 0 1 138 118Z" fill="#e95231"/>
+      <circle className="ge-preview-focus" cx="136" cy="82" r="13" fill="#ffe497" stroke="#fff2ce" strokeWidth="2"/>
+      <path d="M136 82L91 59H55M115 112L96 128H55M176 52L210 31H240" fill="none" stroke="#fff3c4"/>
+      {[[136,82],[115,112],[176,52]].map(([x,y])=><circle key={x} cx={x} cy={y} r="3" fill="#fff9e3"/>)}
     </g>}
-    {kind === 'atmosphere' && <g fill="none" strokeLinecap="round">
-      <ellipse cx="140" cy="93" rx="72" ry="47" fill="#487d89" stroke="#a5d2d5" strokeWidth="1.5"/>
-      <path d="M75 78Q140 104 205 78M75 110Q140 85 205 110M140 47Q106 93 140 140M140 47Q175 93 140 140" stroke="#9ac5cb" opacity=".6"/>
-      <path d="M51 58C56 29 117 20 149 34M137 25L150 34L137 39M225 121C212 151 159 153 129 142M141 139L128 142L136 153" stroke="#e0d5a1" strokeWidth="3"/>
-      <path className="ge-preview-trail" d="M51 58C56 29 117 20 149 34M225 121C212 151 159 153 129 142" pathLength="100" stroke="#fff" strokeDasharray="9 16" strokeWidth="2.6"/>
-      <path d="M96 75Q135 59 179 77M168 66L180 77L166 81" stroke="#b4e4d6" strokeWidth="2"/>
+    {kind==='spheres'&&<g>
+      <path d="M34 92L101 63L247 83L183 117Z" fill="#46b6bc"/>
+      <path d="M34 92L183 117L247 83V119L183 150L34 126Z" fill={ref('soil')}/>
+      <path d="M34 108L183 134L247 100M34 116L183 142L247 110" stroke="#e9bd84" strokeWidth="3" fill="none"/>
+      <path d="M34 92L101 63L170 72L111 105Z" fill="#89b954"/>
+      <path d="M111 105L183 117L247 83V101L183 133L111 122Z" fill="#168aaf"/>
+      <path d="M183 117L247 83V119L183 150Z" fill="#1e253a" opacity=".35"/>
+      <path d="M111 105L183 117L247 83M147 96L167 99M174 88L202 92M181 106L193 102" stroke="#b6faff" strokeWidth="2" fill="none"/>
+      {grove(110,77,1.4)}{grove(67,89,1.13)}{grove(100,93,.81)}{grove(136,78,.68)}
+      <path d="M141 43Q130 30 145 25Q154 2 176 20Q196 12 200 29Q220 27 216 43Z" fill="#edf7fc"/>
+      {[146,158,170,182,194].map(x=><path key={x} className="ge-preview-rain" d={'M'+x+' 46l-8 30'} strokeDasharray="5 4" strokeWidth="2" stroke="#b5f3ff"/>)}
+    </g>}
+    {kind==='plates'&&<g>
+      <path d="M24 97L71 81L93 83L112 60L124 66L146 26L184 73L215 82L256 87L230 104L158 92L117 101Z" fill="#70a856"/>
+      <path d="M123 63L146 26L140 72L173 94L202 86L182 71L146 26L162 66L124 92Z" fill="#4a6851"/>
+      <path d="M24 97L83 97L113 61L129 78L148 54L187 98L230 103V140H24Z" fill="#bb744e"/>
+      <path d="M24 105H83L113 75L129 89L148 67L187 108L230 111M24 119H83L113 94L129 105L148 90L187 121L230 123M24 132H83L113 115L129 126L148 112L187 134L230 135" fill="none" stroke="#ffd18b" strokeWidth="6"/>
+      <path d="M230 103L256 87V124L230 140Z" fill="#744c3f"/>
+      <path d="M25 62H79M69 53L80 62L69 71M254 62H201M212 53L201 62L212 71" stroke="#153449" strokeWidth="5" fill="none" strokeLinejoin="round"/>
+      <path className="ge-preview-trail" d="M25 62H79M254 62H201" stroke="#fffdea" strokeDasharray="9 16" strokeWidth="2" fill="none"/>
+    </g>}
+    {kind==='atmosphere'&&<g fill="none" strokeLinecap="round">
+      {planet(140,84,60)}
+      {['M56 54C89 14 199 30 223 61','M235 120C195 150 84 142 49 108','M63 99Q120 63 212 80'].map((path,i)=><g key={i}>
+        <path d={path} stroke={i===1?'#69d8fa':'#ffbb5e'} strokeWidth="3.5"/>
+        <path className="ge-preview-trail" d={path} pathLength="100" stroke="#fff" strokeWidth="2" strokeDasharray="10 15"/>
+      </g>)}
+      <path d="M211 59L224 62L222 50M61 106L48 108L51 120M201 72L213 80L202 87" stroke="#fdf4d3" strokeWidth="3"/>
     </g>}
     {kind === 'globe' && <g fill="none" stroke="#b6d9d3" strokeWidth="1.4">
-      <circle cx="140" cy="79" r="57" fill="#386774"/><ellipse cx="140" cy="79" rx="26" ry="57"/>
+      {planet(140,79,57)}<ellipse cx="140" cy="79" rx="26" ry="57"/>
       <ellipse cx="140" cy="79" rx="47" ry="57"/><ellipse cx="140" cy="79" rx="57" ry="19"/>
       <path d="M89 54Q140 35 191 54M89 105Q140 124 191 105M83 79H197M140 22V136"/>
       <path className="ge-preview-trail" d="M83 79H197" pathLength="100" strokeDasharray="10 15" strokeWidth="3" stroke="#52edbf"/>

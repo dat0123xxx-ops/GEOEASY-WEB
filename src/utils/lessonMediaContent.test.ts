@@ -16,6 +16,7 @@ import {LessonSectionView} from '../features/lessons/engine/LessonSectionView';
 import refinementReview from './fixtures/contentRefinementV101.json';
 import theoryReview from './fixtures/lessonTheoryReview20261209.json';
 import proseReview from './fixtures/lessonProseReview20261209.json';
+import graphicsRevision from './fixtures/landscapeGraphics20261229.json';
 import protectedInputs from './fixtures/mediaProtectedInputs.json';
 import mediaRevision from './fixtures/mediaRevision.json';
 import catInteractionRevision from './fixtures/catInteractionRevision.json';
@@ -112,7 +113,9 @@ test('media protection preserves historical hashes through exact revisions and t
     if(flow)assert.equal(flow.before,beforeOrographic,file+': before orographic flow revision');
     const beforeMotion=flow?.after??beforeOrographic,motion=(animatedFlowRevision.files as Record<string,{before:string;after:string}>)[file];
     if(motion)assert.equal(motion.before,beforeMotion,file+': before model animation revision');
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),motion?.after??beforeMotion,file);
+    const beforeGraphics=motion?.after??beforeMotion,graphics=(graphicsRevision.files as Record<string,{before:string;after:string}>)[file];
+    if(graphics)assert.equal(graphics.before,beforeGraphics,file+': before landscape graphics revision');
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),graphics?.after??beforeGraphics,file);
   }
 });
 

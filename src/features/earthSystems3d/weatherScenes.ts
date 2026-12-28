@@ -6,7 +6,7 @@ import { itczLatitude, pressureBelts, pressureSpiral, thermalColumns, weatherPro
 import { globeArc, globePoint } from '../../utils/earthSystems';
 import { createGlobeGeometry, makeLandTexture } from './geometry';
 import type { BuiltScene, SceneLabel } from './sceneBuilders';
-import {naturalMaterial,atmosphereRim} from '../modelMotion/cinematicMaterials';
+import {halo,naturalMaterial,atmosphereRim} from '../modelMotion/cinematicMaterials';
 
 const material = (value: string) => new THREE.MeshStandardMaterial({ color: value, roughness: .8, flatShading: true });
 const vector = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
@@ -21,7 +21,15 @@ function marker(radius: number, value: string, software: boolean) {
 }
 
 function tile(width: number, height: number, depth: number, value: string, x = 0, y = 0, z = 0) {
-  const mesh = new THREE.Mesh(new THREE.BoxGeometry(width, height, depth), naturalMaterial(value,'soil'));
+  const geometry=new THREE.BoxGeometry(width,height,depth,12,3,9),paint=naturalMaterial(value,'soil',{vertexColors:true});
+  const positions=geometry.getAttribute('position'),normals=geometry.getAttribute('normal'),tint:number[]=[];
+  for(let i=0;i<positions.count;i++){
+    const u=positions.getX(i),v=positions.getZ(i);
+    const shade=normals.getY(i)>.5?.92+.22*Math.cos(u)*Math.cos(v):.78+.42*positions.getY(i)/height;
+    tint.push(shade,shade,shade);
+  }
+  geometry.setAttribute('color',new THREE.Float32BufferAttribute(tint,3));
+  const mesh = new THREE.Mesh(geometry,paint);
   mesh.position.set(x, y, z);
   return mesh;
 }
@@ -74,7 +82,7 @@ function windPath(root:THREE.Group,curve:THREE.Curve<THREE.Vector3>,value:string
     },
     radius:side===0?(large?.036:.028):(large?.017:.013),offset:start+i*.127+.08,
   }));
-  const trail=directionalFlow(lanes,{name:'air-parcel',color:value,radius:.027,tail:selectedRoute?.145:.235,
+  const trail=directionalFlow(lanes,{name:'air-parcel',color:value,radius:.032,tail:selectedRoute?.145:.235,
     count:selectedRoute?3:2,opacity,software,selectable:true,followHead:true});
   root.add(selectable(trail.mesh,id));
   motions.push(trail);
@@ -105,9 +113,15 @@ function buildFormation(state: EarthSceneState, software: boolean): BuiltScene {
     const group = selectable(new THREE.Group(), side.id);
     const box = new THREE.BoxGeometry(.78, side.height, .8);
     const outline = new THREE.LineSegments(new THREE.EdgesGeometry(box), new THREE.LineBasicMaterial({ color: side.color, transparent: true, opacity: .55 }));
-    box.dispose();
+    const volume=new THREE.Mesh(box,new THREE.MeshBasicMaterial({color:side.color,transparent:true,
+      opacity:.12,depthWrite:false,side:THREE.BackSide,toneMapped:false}));
+    volume.raycast=()=>{};outline.add(volume);
     outline.position.set(side.x, -.34 + side.height / 2, 0);
     group.add(outline);
+    // A soft footprint separates the two columns, including when viewed from above.
+    const foot=new THREE.Mesh(new THREE.CircleGeometry(.42,40),new THREE.MeshBasicMaterial({
+      color:side.color,opacity:.32,transparent:true,depthWrite:false,side:THREE.DoubleSide}));
+    foot.rotation.x=-Math.PI/2;foot.position.set(side.x,-.385,0);group.add(foot);
     const rows = Math.ceil(side.count / 4);
     const parcels:THREE.Mesh[]=[],parcelMaterial=material(side.color);
     for (let i = 0; i < 20; i++) {
@@ -166,6 +180,9 @@ function buildCirculation(state: EarthSceneState, software: boolean): BuiltScene
     });
     const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints(points), new THREE.LineBasicMaterial({ color: value, transparent: true, opacity: .55 }));
     root.add(selectable(line, 'pressure-center'));
+    const band=new THREE.Mesh(new THREE.RingGeometry(radius-.032,radius+.032,72),
+      new THREE.MeshBasicMaterial({color:value,transparent:true,opacity:.17,depthWrite:false,side:THREE.DoubleSide}));
+    band.rotation.x=-Math.PI/2;band.position.set(centerX,.004,0);band.raycast=()=>{};root.add(band);
   }
   root.add(selectable(tile(.15, .025, .15, value, centerX, .02), 'pressure-center'));
   for (let arm = 0; arm < 4; arm++) windPath(root, new SpiralCurve(weather, arm), color.july, 'surface-flow', motions, software);
@@ -183,10 +200,10 @@ function buildCirculation(state: EarthSceneState, software: boolean): BuiltScene
 function addGlobe(root: THREE.Group, data: EarthGeoData, software: boolean) {
   const surface = material(software ? '#173c56' : '#ffffff');
   if (!software && typeof document !== 'undefined') surface.map = makeLandTexture(data.land);
-  const ball = new THREE.Mesh(createGlobeGeometry(2, -180, 180, software ? 32 : 96, software ? 16 : 48), surface);
+  const ball = new THREE.Mesh(createGlobeGeometry(2, -180, 180, software ? 64 : 96, software ? 32 : 48), surface);
   ball.userData.occluder = true;
   root.add(ball);
-  if(!software){ball.userData.earthAtlasSurface=true;ball.userData.atlasTint=0xa6b3c2;root.add(atmosphereRim(2,0x66baff,.32));}
+  halo(root,2);ball.userData.earthAtlasSurface=true;ball.userData.atlasTint=0xc0d1dc;if(!software){root.add(atmosphereRim(2,0x66baff,.32));}
   const positions: number[] = [];
   for (const ring of data.land) {
     for (let i = 1; i < ring.length; i++) {
@@ -196,7 +213,7 @@ function addGlobe(root: THREE.Group, data: EarthGeoData, software: boolean) {
   }
   const coast = new THREE.BufferGeometry();
   coast.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-  root.add(new THREE.LineSegments(coast, new THREE.LineBasicMaterial({ color: '#91bdaf', transparent: true, opacity: software ? .9 : .35 })));
+  const guide=new THREE.LineSegments(coast,new THREE.LineBasicMaterial({color:'#91bdaf',transparent:true,opacity:.83}));guide.name='atlas-coast-guide';root.add(guide);
   const equator = Array.from({ length: 121 }, (_, index) => new THREE.Vector3(...globePoint(-180 + index * 3, 0, 2.012)));
   root.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(equator), new THREE.LineBasicMaterial({ color: '#d8e4e5', transparent: true, opacity: .4 })));
 }

@@ -1,3 +1,4 @@
+import {tree,sunTrail} from '../modelMotion/landscapeDetail';
 import {altitude, bed, HALF_DEPTH as D, head, mouth, noise, riverLevel, riverZ, streamWidth, type Camera, type Point, type XY} from './cycleGeometry';
 
 type Ctx = CanvasRenderingContext2D;
@@ -138,19 +139,7 @@ function land(c:Ctx,cam:Camera){
   trees.sort((a,b)=>a.z-b.z-(a.x-b.x)*Math.tan(cam.yaw));
   for(const {x,z,size,index:i} of trees){
     const [tx,ty]=project([x,altitude(x,z),z]),u=s*size;
-    ellipse(c,tx+.12*u,ty,.38*u,.081*u,'#092a2745');
-    c.fillStyle='#624631';c.fillRect(tx-.042*u,ty-.43*u,.084*u,.44*u);
-    if(i%4===0){
-      ellipse(c,tx,ty-.63*u,u*.37,u*.41,'#164c40');
-      ellipse(c,tx-.04*u,ty-.73*u,u*.334,u*.327,'#367952');
-      ellipse(c,tx-.14*u,ty-.84*u,u*.185,u*.195,'#80ad57');
-    }else{
-      for(let k=0;k<2;k++){
-        const y=ty-(.15+.27*k)*u,r=(.31-.085*k)*u;
-        polygon(c,[[tx-r,y],[tx,y-.651*u],[tx+r,y]],i%3?'#1b5845':'#214e42');
-        polygon(c,[[tx-r,y],[tx,y-.651*u],[tx-r*.1,y]],i%3?'#438750':'#4f9169');
-      }
-    }
+    tree(c,tx,ty,u,i,i%4===0);
   }
   const bank=(t:number,k:number)=>{
     const x=head-(head-mouth)*t;
@@ -175,6 +164,8 @@ export function drawLandscape(c:Ctx,cam:Camera){
   const sea:Point[]=[[-5.1,0,-D],[mouth,0,-D],[mouth,0,D],[-5.1,0,D]];
   polygon(c,sea.map(project),gradient(c,horizon-s,horizon+s,'#2087ab','#23bfc9','#0384ae'),.65);
   if(!flat){
+    c.save();line(c,sea.map(project));c.clip();
+    const [x,y]=project([-3.68,0,.3]);sunTrail(c,x,y,.94*s,.84*s);c.restore();
     for(let i=0;i<125;i++){
       const [x,y]=project([-4.94+noise(i)*3.82,.012,(noise(i+731)-.5)*D*1.94]);
       ellipse(c,x,y,s*(.025+.085*noise(900+i)),s*.007,i%2?'#baf5ee88':'#076e973d');

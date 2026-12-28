@@ -1,10 +1,11 @@
+import {createSceneRenderer,type CanvasScene} from '../modelMotion/CanvasScene';
 import React,{useEffect,useRef} from 'react';
 import * as THREE from 'three';
 import {directionalFlow} from '../modelMotion/directionalFlow';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {createGlobeGeometry,disposeObject} from '../earthSystems3d/geometry';
 import {globePoint} from '../../utils/earthSystems';
-import {addStudioLights,atmosphereRim,cinematicRenderer,EARTH_ATLAS_URL,prepareEarthAtlas} from '../modelMotion/cinematicMaterials';
+import {halo,addStudioLights,atmosphereRim,EARTH_ATLAS_URL,prepareEarthAtlas} from '../modelMotion/cinematicMaterials';
 import {coriolisSample,coriolisTrace,EARTH_OMEGA,plotOrigin,PLOT_HALF_KM,CORIOLIS_MAX_MINUTES,type CoriolisConfig} from './coriolisModel';
 const R=1.23,BOARD_W=3.7,S=BOARD_W/(PLOT_HALF_KM*2),CX=1.62,GROUND=.045;
 const BLUE=0x36d9e9,WHITE=0xd9e4ec,AMBER=0xf8b66b,PINK=0xed9cf0;
@@ -42,7 +43,7 @@ function marker(color:number,radius=.052){
 /** All 3D paths use the same samples as the 2D diagram. The globe locates latitude only. */
 export function createCoriolisObjects(config:CoriolisConfig){
  const root=new THREE.Group(),earth=new THREE.Group(),earthSurface=new THREE.Mesh(createGlobeGeometry(R,-180,180,80,40),new THREE.MeshStandardMaterial({color:0x356880,roughness:.87,metalness:0}));
- earth.position.copy(globeCenter);earth.add(earthSurface,atmosphereRim(R,0x66baff,.36));root.add(earth);
+ halo(earth,R);earth.position.copy(globeCenter);earth.add(earthSurface,atmosphereRim(R,0x66baff,.36));root.add(earth);
  earth.add(ring(0,R+.012,0xf1f0db,.85));
  const graticule=[-60,-30,30,60].map(lat=>Array.from({length:97},(_,i)=>new THREE.Vector3(...globePoint(i*3.75-180,lat,R+.012))));
  for(let lon=-180;lon<180;lon+=30)graticule.push(Array.from({length:61},(_,i)=>new THREE.Vector3(...globePoint(lon,-90+i*3,R+.012))));
@@ -54,7 +55,7 @@ export function createCoriolisObjects(config:CoriolisConfig){
  const axis=new THREE.Mesh(new THREE.CylinderGeometry(.015,.015,2*R+.48,12),new THREE.MeshBasicMaterial({color:0x92a6b4,transparent:true,opacity:.72}));axis.position.copy(globeCenter);root.add(axis);
  placeLabel(root,'Bắc',globeCenter.clone().add(new THREE.Vector3(0,R+.38,0)),'#d6e8f2',.21);
  placeLabel(root,'Nam',globeCenter.clone().add(new THREE.Vector3(0,-R-.23,0)),'#d6e8f2',.21);
- const topBase=new THREE.Mesh(new THREE.BoxGeometry(BOARD_W,.13,BOARD_W),new THREE.MeshStandardMaterial({color:0x142f43,roughness:.85,metalness:.13}));
+ const topBase=new THREE.Mesh(new THREE.BoxGeometry(BOARD_W,.13,BOARD_W),new THREE.MeshStandardMaterial({color:0x123953,roughness:.85,metalness:.13}));
  topBase.position.set(CX,-.08,0);root.add(topBase);
  const border=new THREE.LineSegments(new THREE.EdgesGeometry(topBase.geometry),new THREE.LineBasicMaterial({color:0x7692a2,transparent:true,opacity:.6}));border.position.copy(topBase.position);root.add(border);
  const grid:THREE.Vector3[][]=[],axes:THREE.Vector3[][]=[];
@@ -63,7 +64,9 @@ export function createCoriolisObjects(config:CoriolisConfig){
   dest.push([new THREE.Vector3(CX+d*S,0,-BOARD_W/2),new THREE.Vector3(CX+d*S,0,BOARD_W/2)],
     [new THREE.Vector3(CX-BOARD_W/2,0,d*S),new THREE.Vector3(CX+BOARD_W/2,0,d*S)]);
  }
- batchLines(root,grid,0x38596c,.75);batchLines(root,axes,0x65899d,.75);
+ batchLines(root,grid,0x6b99ad,.64);batchLines(root,axes,0x9dbfcf,.85);
+ const bezel=new THREE.Mesh(new THREE.BoxGeometry(BOARD_W+.02,.026,BOARD_W+.02),new THREE.MeshBasicMaterial({color:0x5296a8}));
+ bezel.position.set(CX,-.059,0);root.add(bezel);
  const origin=plotOrigin(config),point=(x:number,y:number,h=GROUND)=>new THREE.Vector3(CX+(x+origin.x)*S,h,-(y+origin.y)*S);
  placeLabel(root,'Bắc',new THREE.Vector3(CX,.13,-BOARD_W/2-.12),'#dceef8',.19);
  placeLabel(root,'Nam',new THREE.Vector3(CX,.13,BOARD_W/2+.12),'#dceef8',.19);
@@ -85,6 +88,10 @@ export function createCoriolisObjects(config:CoriolisConfig){
  const points=samples.map(s=>point(s.x,s.y,.098));
  const predicted=tube(points,.014,BLUE,.29),path=tube(points,.028,BLUE);
  const indices=path.geometry.index!.count;root.add(predicted,path);
+ const separation=new THREE.BufferAttribute(new Float32Array(6),3);
+ const gap=new THREE.Line(new THREE.BufferGeometry().setAttribute('position',separation),
+   new THREE.LineBasicMaterial({color:0xffda85,transparent:true,opacity:.85,depthWrite:false}));
+ gap.frustumCulled=false;gap.name='lateral-separation';root.add(gap);
  const initial=marker(WHITE,.045);initial.position.copy(point(0,0,.07));root.add(initial);
  const ref=marker(WHITE,.045);root.add(ref);
  const cursor=marker(BLUE,.066);root.add(cursor);
@@ -96,6 +103,8 @@ export function createCoriolisObjects(config:CoriolisConfig){
   path.geometry.setDrawRange(0,Math.floor(progress*slices)*(indices/slices));
   wake.mesh.visible=progress>0;wake.setPhase(progress);
   cursor.position.copy(point(s.x,s.y,.108));ref.position.copy(point(s.straightX,s.straightY,.075));
+  gap.visible=ref.position.distanceToSquared(cursor.position)>.016;
+  separation.setXYZ(0,ref.position.x,.089,ref.position.z);separation.setXYZ(1,cursor.position.x,.089,cursor.position.z);separation.needsUpdate=true;
   arrow.position.copy(point(s.x,s.y,.16));arrow.setDirection(new THREE.Vector3(s.u,0,-s.v).normalize());
   const forceLength=Math.max(.09,.48*s.acceleration/(2*EARTH_OMEGA*30));force.visible=s.acceleration>1e-12;
   if(force.visible){force.position.copy(point(s.x,s.y,.16));force.setDirection(new THREE.Vector3(s.accelEast,0,-s.accelNorth).normalize());force.setLength(forceLength,Math.min(.09,forceLength*.35),Math.min(.075,forceLength*.28));}
@@ -110,7 +119,7 @@ export function CoriolisScene({config,minutes,onError,onReady,onToggle}:{config:
  const commands=useRef<{rebuild:()=>void;update:()=>void;view:(v:View)=>void;zoom:(d:number)=>void}>({rebuild(){},update(){},view(){},zoom(){}});
  useEffect(()=>{
   const el=host.current!;const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,90);
-  let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,observer:ResizeObserver|undefined,objects:ReturnType<typeof createCoriolisObjects>|undefined,texture:THREE.Texture|undefined;
+  let renderer:THREE.WebGLRenderer|CanvasScene|undefined,controls:OrbitControls|undefined,observer:ResizeObserver|undefined,objects:ReturnType<typeof createCoriolisObjects>|undefined,texture:THREE.Texture|undefined;
   let disposed=false,failed=false,ready=false,w=0,h=0;
   const fail=()=>{if(!disposed&&!failed){failed=true;latest.current.onReady(false);latest.current.onError();}};
   const render=()=>{if(disposed||failed||!renderer||!w||!h)return;try{renderer.render(scene,camera);if(!ready){ready=true;latest.current.onReady(true);}}catch{fail();}};
@@ -130,7 +139,7 @@ export function CoriolisScene({config,minutes,onError,onReady,onToggle}:{config:
   const key=(e:KeyboardEvent)=>{if(e.altKey||e.metaKey||e.ctrlKey)return;if(e.code==='Space'||e.key===' '){e.preventDefault();if(!e.repeat)latest.current.onToggle();}else if(e.key==='Home'){e.preventDefault();reset();}else if(e.key==='+'||e.key==='-'){e.preventDefault();zoom(e.key==='+'?.82:1.22);}else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)&&controls){e.preventDefault();const s=new THREE.Spherical().setFromVector3(camera.position.clone().sub(controls.target));s.theta+=e.key==='ArrowLeft'?-.15:e.key==='ArrowRight'?.15:0;s.phi=THREE.MathUtils.clamp(s.phi+(e.key==='ArrowUp'?-.12:e.key==='ArrowDown'?.12:0),.01,1.49);camera.position.copy(controls.target).add(new THREE.Vector3().setFromSpherical(s));controls.update();render();}};
   const lost=(e:Event)=>{e.preventDefault();fail();};
   try{
-   renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});cinematicRenderer(renderer,1.02);renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label','Trái Đất và mặt phẳng Coriolis 3D. Kéo để xoay; phím mũi tên, cộng trừ, Home; Space phát hoặc dừng.');el.append(renderer.domElement);
+   renderer=createSceneRenderer({antialias:true,alpha:true,powerPreference:'low-power'},1.02);renderer.domElement.tabIndex=0;renderer.domElement.setAttribute('aria-label','Trái Đất và mặt phẳng Coriolis 3D. Kéo để xoay; phím mũi tên, cộng trừ, Home; Space phát hoặc dừng.');el.append(renderer.domElement);
    addStudioLights(scene);controls=new OrbitControls(camera,renderer.domElement);controls.enablePan=false;controls.minDistance=4;controls.maxDistance=40;controls.minPolarAngle=.01;controls.maxPolarAngle=1.49;controls.addEventListener('change',render);
    renderer.domElement.addEventListener('keydown',key);renderer.domElement.addEventListener('webglcontextlost',lost);commands.current={rebuild,update,view:reset,zoom};
    rebuild();observer=typeof ResizeObserver==='undefined'?undefined:new ResizeObserver(resize);observer?.observe(el);window.addEventListener('resize',resize);resize();

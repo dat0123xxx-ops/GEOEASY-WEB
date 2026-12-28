@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ZoomIn,
   ZoomOut,
@@ -54,7 +54,15 @@ export const EarthControls: React.FC<EarthControlsProps> = ({
   onOpenInfo,
   className = '',
 }) => {
-  const [isMinimized, setIsMinimized] = useState(false);
+  const [isMinimized, setIsMinimized] = useState(()=>typeof window!=='undefined'&&!!window.matchMedia?.('(max-width: 580px)').matches);
+
+  useEffect(()=>{
+    if(typeof window==='undefined')return;
+    const screen=window.matchMedia?.('(min-width: 640px)');
+    const expand=()=>{if(screen?.matches)setIsMinimized(false);};
+    screen?.addEventListener?.('change',expand);
+    return ()=>screen?.removeEventListener?.('change',expand);
+  },[]);
 
   return (
     <div className={`flex flex-col items-end gap-2 pointer-events-auto ${className}`}>

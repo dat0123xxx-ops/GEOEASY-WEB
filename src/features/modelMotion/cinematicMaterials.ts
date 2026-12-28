@@ -13,6 +13,15 @@ const styles:Record<SurfaceDetail,{frequency:number;amount:number;direction:[num
 /** Local coordinates keep texture attached during motion and do not require UVs on cut faces. */
 export function withSurfaceDetail<T extends THREE.MeshStandardMaterial|THREE.MeshBasicMaterial>(material:T,style:SurfaceDetail):T{
  const {frequency,amount,direction}=styles[style];
+ // Distinct scales for bedding, weathered soil, water caustics and the photosphere.
+ const finish:Record<SurfaceDetail,string>={
+  rock:'float band=sin(geP.y*1.15+geGrain*2.8+sin(geP.x*.23)*.82); diffuseColor.rgb *= 1.0+.12*band+.11*smoothstep(.91,.99,band);',
+  soil:'float geSoilPatch=geNoise(geP*.15); diffuseColor.rgb *= mix(vec3(.84,.91,.89),vec3(1.16,1.1,.93),geSoilPatch);',
+  water:'float wave=sin(geP.z+geGrain*7.0+geP.x*.52); diffuseColor.rgb += vec3(.096,.25,.26)*smoothstep(.88,1.0,wave);',
+  sun:'diffuseColor.rgb += vec3(.42,.32,.2)*smoothstep(.22,.8,geGrain);',
+  cloud:'diffuseColor.rgb *= mix(vec3(.82,.91,1.),vec3(1.07,1.06,1.02),smoothstep(-.8,.5,geLocal.y));',
+  metal:'diffuseColor.rgb *= .95+.16*geNoise(geP*.35);'
+ };
  material.onBeforeCompile=shader=>{
   shader.vertexShader=shader.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 geLocal;').replace('#include <begin_vertex>','#include <begin_vertex>\ngeLocal = position;');
   shader.fragmentShader=shader.fragmentShader.replace('#include <common>',`#include <common>
@@ -25,9 +34,10 @@ float geNoise(vec3 p){
 }`).replace('#include <color_fragment>',`#include <color_fragment>
 vec3 geP=geLocal*vec3(${direction.map(n=>n.toFixed(2)).join(',')})*${frequency.toFixed(2)};
 float geGrain=geNoise(geP)*.65+geNoise(geP*2.7)*.35;
-diffuseColor.rgb *= 1.0+${amount.toFixed(3)}*(geGrain-.5)*2.0;`);
+diffuseColor.rgb *= 1.0+${amount.toFixed(3)}*(geGrain-.5)*2.0;
+${finish[style]}`);
  };
- material.customProgramCacheKey=()=> 'ge-cinematic-v1:'+style;
+ material.customProgramCacheKey=()=> 'ge-cinematic-v2:'+style;
  material.userData.surfaceDetail=style;
  return material;
 }
@@ -65,6 +75,7 @@ export function prepareEarthAtlas(texture:THREE.Texture){
 /** Rebuilt scene owns a clone; the runtime retains the source until it is closed. */
 export function applyEarthAtlas(root:THREE.Object3D,source:THREE.Texture){
  root.traverse(o=>{
+  if(o.name==='atlas-coast-guide')o.visible=false;
   const mesh=o as THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>;
   if(!mesh.userData.earthAtlasSurface||!mesh.isMesh||!mesh.material.isMeshStandardMaterial)return;
   const mat=mesh.material;if(mat.map?.userData.earthAtlasClone)return;
@@ -79,4 +90,20 @@ export function cloudPuffs(software=false,scale=1){
   const mesh=new THREE.Mesh(geometry,mat);mesh.position.set(x*scale,y*scale,z*scale);mesh.scale.set(r*scale,r*h*scale,r*scale);root.add(mesh);
  }
  return root;
+}
+
+/** Soft optical halo. The inner disk stays clear of the teaching surface and its markers. */
+export function halo(parent:THREE.Object3D,radius:number,warm=false){
+ if(typeof document==='undefined'||!document.createElement)return;
+ const canvas=document.createElement('canvas');canvas.width=canvas.height=256;
+ const ctx=canvas.getContext?.('2d');if(!ctx?.createRadialGradient)return;
+ const stops=ctx.createRadialGradient(128,128,0,128,128,128);
+ const rgb=warm?'255,164,46':'74,185,255';
+ for(const [at,alpha]of [[0,0],[.46,0],[.50,warm?.95:.54],[.55,warm?.62:.23],[.68,warm?.26:.062],[1,0]])
+  stops.addColorStop(at,'rgba('+rgb+','+alpha+')');
+ ctx.fillStyle=stops;ctx.fillRect(0,0,256,256);
+ const map=new THREE.CanvasTexture(canvas);map.colorSpace=THREE.SRGBColorSpace;
+ const sprite=new THREE.Sprite(new THREE.SpriteMaterial({map,blending:THREE.AdditiveBlending,transparent:true,depthWrite:false,toneMapped:false}));
+ sprite.name='optical-halo';sprite.scale.setScalar(radius*4);sprite.raycast=()=>{};parent.add(sprite);
+ return sprite;
 }

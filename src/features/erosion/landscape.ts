@@ -1,3 +1,4 @@
+import {tree,sunTrail} from '../modelMotion/landscapeDetail';
 import {bank,centre,D,edge,bed,face,join,level,mouth,noise,river,width,type Camera,type Point,type XY} from './geometry';
 import {clamp,mix} from './model';
 
@@ -138,21 +139,7 @@ function woods(c:Pen,cam:Camera){
   for(const pt of plants){
     const [x,y]=project(pt),i=pt[0]*23+pt[2]*11,a=noise(i);
     const r=(.095+.32*a)*s;
-    const dark=a>.45?'#184f43':'#336744',light=a>.45?'#458553':'#84a84b';
-    dot(c,x-.16*r,y+.02*r,.5*r,.119*r,'#102d284b');
-    if(map||noise(i+7)>.61){
-      const b=map?y:y-.31*r;
-      dot(c,x,b,.37*r,.36*r,dark);
-      dot(c,x+.033*r,b-.09*r,.33*r,.32*r,light);
-      dot(c,x+.11*r,b-.16*r,.198*r,.196*r,a>.45?'#6a9c50':'#b3c065');
-    }else{
-      c.fillStyle='#553728';c.fillRect(x-.036*r,y-.62*r,.072*r,.62*r);
-      for(let k=0;k<3;k++){
-        const v=y-(.14+.18*k)*r,u=(.335-.065*k)*r;
-        poly(c,[[x-u,v],[x,v-.54*r],[x+u,v]],dark);
-        poly(c,[[x+.006*r,v],[x,v-.54*r],[x+u,v]],light);
-      }
-    }
+    tree(c,x,y,r,i,noise(i+7)>.61,map);
   }
 }
 function escarpment(c:Pen,cam:Camera){
@@ -219,6 +206,10 @@ export function drawTerrain(c:Pen,cam:Camera){
   for(let i=0;i<126;i++){
     const [x,y]=p([mouth+.14+1.75*noise(3*i),0,(noise(3*i+1)-.5)*4.41]);
     dot(c,x,y,(.016+.086*noise(i+9))*s,.008*s,i%4?'#edffe870':'#03678a8c');
+  }
+  if(!map){
+    c.save();path(c,sea.map(p));c.clip();
+    const [x,y]=p([mouth+1.18,0,-.38]);sunTrail(c,x,y,.58*s,.65*s);c.restore();
   }
   const sorted=terrain.map(f=>({f,d:cam.depth(f.center)})).sort((a,b)=>a.d-b.d);
   for(const {f} of sorted)poly(c,f.v.map(p),f.ink,.76);

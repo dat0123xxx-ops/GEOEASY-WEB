@@ -1,5 +1,7 @@
+import {annotate} from '../modelMotion/sceneGuides';
 import React,{useEffect,useMemo,useRef} from 'react';
 import * as THREE from 'three';
+import {ridgeBlock} from './ridgeBlock';
 import {cloudPuffs} from '../modelMotion/cinematicMaterials';
 import {TerrainScene,type SceneFrame} from '../terrainLearning/TerrainScene';
 import {createTerrainObjects} from '../terrainLearning/terrainSceneObjects';
@@ -12,18 +14,23 @@ const STREAK_SEGMENTS=10,RAIN_COUNT=90;
 
 export function createOrographicObjects(data:TerrainData,config:OrographicConfig,stepIndex:number){
  const objects=createTerrainObjects(data,contours,routes);
+ ridgeBlock(objects.group);
  // Soften the lighting without displacing any source vertex. The mountain is a fictional 3D ridge,
  // not a rectangular extrusion of its reference cross-section.
  const surface=objects.surface.geometry,pos=surface.getAttribute('position'),normal=surface.getAttribute('normal'),colors=surface.getAttribute('color'),sums=new Map<string,THREE.Vector3>();
  const key=(i:number)=>`${pos.getX(i)},${pos.getZ(i)}`;
- const low=new THREE.Color('#315a42'),mid=new THREE.Color('#638260'),high=new THREE.Color('#92887a');
+ const low=new THREE.Color('#225e50'),mid=new THREE.Color('#7daf5c'),high=new THREE.Color('#be9f80');
  for(let i=0;i<pos.count;i++){const k=key(i),n=sums.get(k)??new THREE.Vector3();n.add(new THREE.Vector3().fromBufferAttribute(normal,i));sums.set(k,n);}
  for(let i=0;i<pos.count;i++){
   const n=sums.get(key(i))!.clone().normalize();normal.setXYZ(i,n.x,n.y,n.z);
   const h=pos.getY(i)/(config.height/100),f=Math.max(0,Math.min(1,h)),rock=Math.max(0,Math.min(1,(f-.62)/.38+(1-n.y)*.3));
-  const color=low.clone().lerp(mid,Math.min(1,f*1.6)).lerp(high,rock*.8);
+  const color=low.clone().lerp(mid,Math.min(1,f*1.6)).lerp(high,rock*.93);
   // Deterministic color variation only; no unverified vegetation or snowline is implied.
-  color.multiplyScalar(.92+.08*Math.sin(pos.getX(i)*1.41+pos.getZ(i)*.8)*Math.cos(pos.getZ(i)*1.7));
+  const x=pos.getX(i),z=pos.getZ(i);
+  const flutes=Math.sin(x*2.25+z*1.1+Math.sin(z*1.25)*.4)*Math.cos(z*.91-x*.42);
+  const crags=Math.max(0,Math.sin(3*x+z*1.7)+.75*Math.sin(x*1.8+z*.54)-.6);
+  color.lerp(high,Math.min(.72,crags*f*.75));
+  color.multiplyScalar(.96+.17*flutes+.06*Math.cos(x*5-z*.7)-.13*crags);
   colors.setXYZ(i,color.r,color.g,color.b);
  }
  normal.needsUpdate=true;colors.needsUpdate=true;
@@ -34,7 +41,7 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
   p.setUsage(THREE.DynamicDrawUsage);c.setUsage(THREE.DynamicDrawUsage);
   return new THREE.BufferGeometry().setAttribute('position',p).setAttribute('color',c);
  };
- const tracks=new THREE.Mesh(ribbonGeometry(80,ORO_LANES.length),new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide,transparent:true,opacity:.28,depthWrite:false,toneMapped:false}));tracks.name='wind-streamlines';tracks.frustumCulled=false;
+ const tracks=new THREE.Mesh(ribbonGeometry(80,ORO_LANES.length),new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide,transparent:true,opacity:.34,depthWrite:false,toneMapped:false}));tracks.name='wind-streamlines';tracks.frustumCulled=false;
  const streaks=new THREE.Mesh(ribbonGeometry(STREAK_SEGMENTS,ORO_LANES.length*FLOW_STREAKS_PER_LANE),new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide,transparent:true,opacity:.96,depthWrite:false,toneMapped:false}));streaks.name='wind-streaks';streaks.frustumCulled=false;
  const reference=new THREE.Mesh(ribbonGeometry(12,1),new THREE.MeshBasicMaterial({color:0xffffff,side:THREE.DoubleSide,depthWrite:false,toneMapped:false}));reference.name='reference-observation';reference.frustumCulled=false;
  objects.group.add(tracks,streaks,reference);
@@ -62,8 +69,8 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
    const k=i*9;
    strip[k]=x+dx;strip[k+1]=y+dy;strip[k+2]=a.z+w*.83;
    strip[k+3]=x-dx;strip[k+4]=y-dy;strip[k+5]=a.z-w*.83;
-   const light=moving?.55+.65*i/segments:1;
-   for(let j=0;j<3;j++)strip[k+6+j]=(a.rgb[j]+u*(b.rgb[j]-a.rgb[j]))*light;
+   const light=moving?.62+.68*i/segments:1;
+   for(let j=0;j<3;j++)strip[k+6+j]=(a.rgb[j]+u*(b.rgb[j]-a.rgb[j]))*light+(moving?.46*(i/segments)**6:0);
   }
   for(let i=0;i<segments;i++)for(let j=0;j<6;j++){
    const k=(i+(j===2||j>=4?1:0))*9,side=j===1||j===3||j===4?3:0,idx=offset+i*6+j;
@@ -75,9 +82,12 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
  const rainPaths=new Float32Array(RAIN_COUNT*4);
  const cloud=new THREE.Group();cloud.name='condensation-symbol';objects.group.add(cloud);
  // Multiple cloud banks stay over the windward slope while the wind moves through them.
- const banks=Array.from({length:4},(_,i)=>{const puff=cloudPuffs(false,1);puff.scale.set(2.15+i*.12,.95,2.15);cloud.add(puff);return puff;});
+ const banks=Array.from({length:4},(_,i)=>{const puff=cloudPuffs(false,1);puff.scale.set(2.15+i*.12,1.36,2.15);cloud.add(puff);return puff;});
  const drops=new THREE.Float32BufferAttribute(new Float32Array(RAIN_COUNT*6),3);drops.setUsage(THREE.DynamicDrawUsage);
  const rain=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',drops),new THREE.LineBasicMaterial({color:0x8bdcff,transparent:true,opacity:.9,depthWrite:false,toneMapped:false}));rain.name='precipitation-symbol';rain.frustumCulled=false;objects.group.add(rain);
+ const windward=new THREE.Vector3(),leeward=new THREE.Vector3();
+ annotate(objects.group,windward,'Đón gió');
+ annotate(objects.group,leeward,'Khuất gió',true);
  let lastKey='',elapsed=0,zone=weatherZone(config);
  const updateMotion=(next:OrographicConfig,phase:number,seconds:number)=>{
   elapsed=(elapsed+Math.max(0,seconds))%240;
@@ -86,6 +96,10 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
   if(changed){
    lastKey=nextKey;zone=weatherZone(next);
    lanes=ORO_LANES.map(lane=>prepare(lane,next));referencePath=prepare(REFERENCE_LANE,next);
+   for(const [anchor,t] of [[windward,.23],[leeward,.77]] as const){
+    const p=referencePath[Math.round(t*N)];
+    anchor.set(p.x,p.y,p.z);
+   }
    lanes.forEach((lane,i)=>ribbon(tracks,i*80*6,lane,0,1,80,.034,false));
    tracks.geometry.getAttribute('position').needsUpdate=true;tracks.geometry.getAttribute('color').needsUpdate=true;
    cloud.visible=zone!==null;rain.visible=!!zone?.rain;
@@ -119,7 +133,7 @@ export function createOrographicObjects(data:TerrainData,config:OrographicConfig
  };
  updateMotion(config,stepIndex,0);
  // The scene must frame the airflow and cloud above the crest, not just the solid terrain.
- return {...objects,updateMotion,frameHeight:config.height/100+9,initialDirection:[.22,.52,1.5] as const};
+ return {...objects,updateMotion,frameHeight:config.height/100+9,initialDirection:[.24,.61,1.5] as const};
 }
 export function OrographicScene({config,step,onError,onReady,phaseRef,frameRef,onPause,onToggle}:{config:OrographicConfig;step:number;onError:()=>void;onReady?:(ready:boolean)=>void;phaseRef?:React.MutableRefObject<number>;frameRef?:SceneFrame;onPause?:()=>void;onToggle?:()=>void}){
  const data=useMemo(()=>orographicTerrain(config),[config.height]),current=useRef({config,step}),objects=useRef<ReturnType<typeof createOrographicObjects>|null>(null);current.current={config,step};
