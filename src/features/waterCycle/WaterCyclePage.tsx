@@ -1,3 +1,4 @@
+import {ModelPractice} from '../modelMotion/ModelPractice';
 import React,{useCallback,useEffect,useState} from 'react';
 import {Link,useSearchParams} from 'react-router-dom';
 import {BookOpen,Box,Check,CloudRain,Droplets,Eye,EyeOff,Layers,Pause,Play,RotateCcw,RotateCw,Sun,TreePine,Waves,Wind} from 'lucide-react';
@@ -15,26 +16,6 @@ const symbols={
   evaporation:Sun,wind:Wind,condensation:Droplets,rain:CloudRain,seaRain:CloudRain,
   runoff:Waves,aquifer:Layers,plants:TreePine,
 };
-function Practice(){
-  const [index,setIndex]=useState(0),[answer,setAnswer]=useState<number|null>(null);
-  const item=questions[index],correct=answer===item.answer;
-  return <section className="wc-quiz" aria-labelledby="wc-quiz-title">
-    <div className="wc-section-title"><h2 id="wc-quiz-title">Tự kiểm tra</h2><span>Câu {index+1} / {questions.length}</span></div>
-    <h3>{item.prompt}</h3>
-    <div className="wc-answers" role="group" aria-label="Chọn một đáp án">
-      {item.choices.map((choice,i)=><button type="button" key={choice} aria-pressed={answer===i}
-        className={answer===i?(correct?'is-correct':'is-retry'):''} onClick={()=>setAnswer(i)}>
-        <b>{'ABCD'[i]}</b>{choice}
-      </button>)}
-    </div>
-    {answer!==null&&<p role="status" className={correct?'is-correct':'is-retry'}>
-      <strong>{correct?'Chính xác! ':'Thử lại nhé. '}</strong>{correct?item.why:item.hint}
-    </p>}
-    {correct&&<button type="button" className="ge-button ge-button-primary" onClick={()=>{setIndex((index+1)%questions.length);setAnswer(null);}}>
-      {index===questions.length-1?'Luyện lại':'Câu tiếp theo'}
-    </button>}
-  </section>;
-}
 export default function WaterCyclePage(){
   const {reducedMotion}=useFeedback();
   const [params]=useSearchParams(),back=cycleLessonHref(params.get('from')??'');
@@ -121,7 +102,7 @@ export default function WaterCyclePage(){
     </section>
     <p className="wc-note">Các số dùng để đối chiếu nhãn. Nước tuần hoàn liên tục và có thể đi theo nhiều đường. Địa hình, màu vệt và tốc độ chỉ để minh họa. Hơi nước trong thực tế không nhìn thấy được.</p>
     <div className="wc-lower">
-      <Practice/>
+      <ModelPractice questions={questions}/>
       <section className="wc-related" aria-labelledby="wc-more">
         <h2 id="wc-more">Bài học liên quan</h2>
         {CYCLE_LESSONS.map(([id])=>{

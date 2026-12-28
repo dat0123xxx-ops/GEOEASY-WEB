@@ -5,6 +5,7 @@ import {SOLAR_LESSONS,solarModelHref} from '../../solarLearning/solarGeometry';
 import {getLessonLink} from '../../atlas/maps/G01/g01.lessonLink';
 import {TERRAIN_LESSONS,terrainModelHref} from '../../terrainLearning/terrainNavigation';
 import {WATER_LESSONS,waterModelHref} from '../../waterLearning/waterNavigation';
+import {erosionLesson,erosionModelHref,EROSION_TITLE} from '../../erosion/navigation';
 import {isCycleLesson,cycleModelHref} from '../../waterCycle/cycleNavigation';
 import {isCoriolisLesson,coriolisModelHref} from '../../coriolisLearning/coriolisNavigation';
 import {isOrographicLesson,orographicModelHref} from '../../orographicLearning/orographicNavigation';
@@ -31,6 +32,7 @@ export function LessonStudyGuide({guide,lessonId}:{guide:StudyGuide;lessonId:str
    :isReasoningLesson(lessonId)?<Link className="ge-button ge-button-primary" to={reasoningHref(lessonId)}>{isTransfer?'Tự làm và chuyển giao':'Thực hành dữ liệu và lập luận'} ↗</Link>
    :atlas?<Link className="ge-button ge-button-primary" to={`/atlat?lessonId=${lessonId}&from=${lessonId}`}>{atlas.buttonLabelVi} ↗</Link>
    :<a className="ge-button ge-button-primary" href="#section-visual-learning">Xem minh họa và dữ kiện của bài ↑</a>}
+   {erosionLesson(lessonId)&&<Link className="ge-button ge-button-quiet" to={erosionModelHref(lessonId)}>{EROSION_TITLE}</Link>}
    {isCycleLesson(lessonId)&&<Link className="ge-button ge-button-quiet" to={cycleModelHref(lessonId)}>Khám phá vòng tuần hoàn của nước</Link>}
    {isCoriolisLesson(lessonId)&&<Link className="ge-button ge-button-quiet" to={coriolisModelHref(lessonId)}>Thử với lực Coriolis</Link>}
    {isTransfer&&isWater&&<Link className="ge-button ge-button-quiet" to={reasoningHref(lessonId)}>Tự làm và chuyển giao ↗</Link>}

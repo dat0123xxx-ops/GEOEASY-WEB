@@ -6,19 +6,21 @@ import {TERRAIN_LESSONS,terrainModelHref} from '../features/terrainLearning/terr
 import {WATER_LESSONS,waterModelHref} from '../features/waterLearning/waterNavigation';
 import {isOrographicLesson,orographicModelHref} from '../features/orographicLearning/orographicNavigation';
 
+import {erosionLesson,erosionModelHref,EROSION_TITLE} from '../features/erosion/navigation';
 import {isCycleLesson,cycleModelHref} from '../features/waterCycle/cycleNavigation';
 import {isCoriolisLesson,coriolisModelHref} from '../features/coriolisLearning/coriolisNavigation';
 
-export type ThreeDItemId=EarthModuleId|'globe'|'sun-earth'|'terrain'|'watershed'|'orographic'|'coriolis'|'water-cycle';
+export type ThreeDItemId=EarthModuleId|'globe'|'sun-earth'|'terrain'|'watershed'|'orographic'|'coriolis'|'water-cycle'|'erosion';
 const lessonTagLabels:Record<ThreeDItemId,string>={
  globe:'Địa cầu 3D',structure:'Cấu tạo Trái Đất 3D',spheres:'Các quyển 3D',plates:'Mảng kiến tạo 3D',
  atmosphere:'Khí áp và gió mùa 3D','sun-earth':'Ngày đêm và mùa 3D',terrain:'Địa hình 3D',
- 'water-cycle':'Tuần hoàn nước 3D',watershed:'Lưu vực 3D',orographic:'Gió vượt núi 3D',coriolis:'Lực Coriolis 3D',
+ erosion:'Ngoại lực 3D','water-cycle':'Tuần hoàn nước 3D',watershed:'Lưu vực 3D',orographic:'Gió vượt núi 3D',coriolis:'Lực Coriolis 3D',
 };
 // Read the same lesson registries as the library without loading its presentation copy or solar maths.
 export function getLessonThreeDLinks(lessonId:string){
  const links:{id:ThreeDItemId;title:string;tagLabel:string;href:string}[]=[];
  const add=(id:ThreeDItemId,title:string,href:string)=>links.push({id,title,tagLabel:lessonTagLabels[id],href});
+ if(erosionLesson(lessonId))add('erosion',EROSION_TITLE,erosionModelHref(lessonId));
  if(isCycleLesson(lessonId))add('water-cycle','Vòng tuần hoàn của nước',cycleModelHref(lessonId));
  if(isCoriolisLesson(lessonId))add('coriolis','Lực Coriolis',coriolisModelHref(lessonId));
  if(isOrographicLesson(lessonId))add('orographic','Gió vượt núi',orographicModelHref(lessonId));

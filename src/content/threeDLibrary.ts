@@ -6,6 +6,7 @@ import {SOLAR_LESSONS,SOLAR_ROUTE,solarLessonHref} from '../features/solarLearni
 import {TERRAIN_LESSONS,TERRAIN_ROUTE,terrainLessonHref} from '../features/terrainLearning/terrainNavigation';
 import {WATER_LESSONS,WATER_ROUTE,waterLessonHref} from '../features/waterLearning/waterNavigation';
 import {OROGRAPHIC_LESSONS,OROGRAPHIC_ROUTE,orographicLessonHref} from '../features/orographicLearning/orographicNavigation';
+import {EROSION_LESSONS,EROSION_ROUTE,EROSION_TITLE,erosionLessonHref} from '../features/erosion/navigation';
 import {CYCLE_LESSONS,CYCLE_ROUTE,cycleLessonHref} from '../features/waterCycle/cycleNavigation';
 import {CORIOLIS_LESSONS,CORIOLIS_ROUTE,coriolisLessonHref} from '../features/coriolisLearning/coriolisNavigation';
 import type {ThreeDItemId} from './lessonThreeDLinks';
@@ -15,7 +16,7 @@ export {getLessonThreeDLinks} from './lessonThreeDLinks';
 export const THREE_D_GROUPS = [
   { id: 'all', label: 'Tất cả', description: 'Chọn một góc quan sát để bắt đầu.' },
   { id: 'foundations', label: 'Cấu tạo & các quyển', description: 'Từ bên trong Trái Đất đến các thành phần gần bề mặt.' },
-  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Khám phá vòng tuần hoàn nước, chuyển động mảng, khí áp và gió mùa.' },
+  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Khám phá tác động của ngoại lực, vòng tuần hoàn nước, chuyển động mảng, khí áp và gió mùa.' },
   { id: 'landforms', label: 'Địa hình & bản đồ', description: 'Đọc bề mặt, đường đồng mức và lát cắt từ cùng dữ liệu.' },
   { id: 'coordinates', label: 'Địa cầu & tọa độ', description: 'Luyện đọc kinh tuyến, vĩ tuyến và vị trí địa lí.' },
 ] as const;
@@ -32,6 +33,16 @@ const presentation: Record<EarthModuleId, { group: Exclude<ThreeDGroup, 'all'>; 
   atmosphere: { group: 'processes', question: 'Vì sao khí chuyển động, gió mùa đổi hướng?' },
 };
 export const THREE_D_LIBRARY: ThreeDLibraryItem[] = [
+  {
+    id:'erosion',group:'processes',title:EROSION_TITLE,href:EROSION_ROUTE,
+    question:'Hạt cát từ vách đá có thể đi xa đến đâu?',
+    description:'Theo chân một hạt cát từ sườn núi đến bãi bồi. Thử đổi cỡ hạt và sức nước để so sánh vị trí lắng đọng.',
+    notice:'Địa hình và chuyển động được giản lược. Em có thể dừng ở từng quá trình hoặc kéo thanh thời gian.',
+    lessons:EROSION_LESSONS.map(([id,,task])=>{
+      const lesson=getLessonById(id)!;
+      return {id,grade:lesson.grade,title:lesson.title,href:erosionLessonHref(id)!,task};
+    }),
+  },
   {
     id:'water-cycle',group:'processes',title:'Vòng tuần hoàn của nước',href:CYCLE_ROUTE,
     question:'Từ biển lên mây, nước trở về biển bằng những đường nào?',

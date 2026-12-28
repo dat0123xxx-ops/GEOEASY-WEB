@@ -21,6 +21,7 @@ const EarthSystemsPage = lazy(() => import('./features/earthSystems3d/EarthSyste
 const SolarLearningPage = lazy(() => import('./features/solarLearning/SolarLearningPage').then(module => ({default:module.SolarLearningPage})));
 const TerrainLearningPage = lazy(() => import('./features/terrainLearning/TerrainLearningPage').then(module => ({default:module.TerrainLearningPage})));
 const WaterLearningPage = lazy(() => import('./features/waterLearning/WaterLearningPage').then(module => ({default:module.WaterLearningPage})));
+const ErosionPage = lazy(() => import('./features/erosion/ErosionPage'));
 const WaterCyclePage = lazy(() => import('./features/waterCycle/WaterCyclePage'));
 const CoriolisLearningPage = lazy(() => import('./features/coriolisLearning/CoriolisLearningPage').then(module => ({default:module.CoriolisLearningPage})));
 const OrographicLearningPage = lazy(() => import('./features/orographicLearning/OrographicLearningPage').then(module => ({default:module.OrographicLearningPage})));
@@ -77,6 +78,7 @@ export default function App() {
             <Route path="mo-hinh-3d/trai-dat-mat-troi" element={<ThreeDRouteBoundary kind="model"><SolarLearningPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/dia-hinh" element={<ThreeDRouteBoundary kind="model"><TerrainLearningPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/luu-vuc" element={<ThreeDRouteBoundary kind="model"><WaterLearningPage /></ThreeDRouteBoundary>} />
+            <Route path="mo-hinh-3d/phong-hoa-boc-mon-boi-tu" element={<ThreeDRouteBoundary kind="model"><ErosionPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/vong-tuan-hoan-cua-nuoc" element={<ThreeDRouteBoundary kind="model"><WaterCyclePage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/luc-coriolis" element={<ThreeDRouteBoundary kind="model"><CoriolisLearningPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/gio-vuot-nui" element={<ThreeDRouteBoundary kind="model"><OrographicLearningPage /></ThreeDRouteBoundary>} />

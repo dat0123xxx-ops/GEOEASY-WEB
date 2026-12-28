@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Thêm mô hình vòng tuần hoàn của nước',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Từ vách đá đến bãi bồi',
+    changes:[
+      'Theo dõi một hạt cát qua phong hóa, bóc mòn, vận chuyển và bồi tụ. Em có thể xoay địa hình hoặc dừng ở từng quá trình.',
+      'Đổi cỡ hạt hoặc độ mạnh của dòng chảy để so sánh vị trí cát lắng xuống.',
+      'Mở mô hình từ chín bài và chủ đề lớp 6, 8, 10 và 12. Có ba ví dụ về phong hóa và bốn câu tự kiểm tra.',
+    ],
+  },
+  {
+    version:111,date:'2026-12-27',title:'Thêm mô hình vòng tuần hoàn của nước',
     changes:[
       'Xoay cảnh núi, rừng và biển hoặc chuyển sang sơ đồ 2D để so sánh vòng tuần hoàn lớn và nhỏ.',
       'Chọn từng quá trình để xem nước đi đâu sau khi mưa rơi. Em có thể tạm dừng hoặc thay đổi tốc độ.',

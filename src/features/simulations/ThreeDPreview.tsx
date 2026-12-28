@@ -5,6 +5,24 @@ import type { ThreeDItemId } from '../../content/threeDLibrary';
 export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
   return <svg viewBox="0 0 280 170" aria-hidden="true" focusable="false" className={`ge-3d-preview is-${kind}`}>
     <g fill="none" stroke="currentColor" strokeWidth="1" opacity=".18"><ellipse cx="140" cy="137" rx="101" ry="15"/><path d="M20 145H260M40 153H240"/></g>
+    {kind==='erosion'&&<g>
+      <circle cx="218" cy="38" r="23" fill="#f6c98e" opacity=".15"/>
+      <circle cx="218" cy="38" r="15" fill="#ffdf9d"/>
+      <path d="M13 96L85 56L266 98L228 136L36 136Z" fill="#2fa9ba"/>
+      <path d="M13 96L36 135H228L266 98V109L228 148H36L13 108Z" fill="#1b7395"/>
+      <path d="M13 96L61 29L92 51L113 38L143 69L185 85L206 103L178 119L163 136H36Z" fill="#76a46c"/>
+      <path d="M13 96L61 29L50 86L91 58L114 38L94 84L137 76L186 106L120 119L36 136Z" fill="#3f7663"/>
+      <path d="M36 118L46 58L74 47L104 57L101 76L87 95L99 107L68 121Z" fill="#b96e4d"/>
+      <path d="M46 58L74 47L104 57L76 68Z" fill="#fac78d"/>
+      <path d="M76 68L104 57L101 76L87 95L68 121Z" fill="#914834"/>
+      <path d="M61 53L58 66L65 76L60 89L76 94M65 76L83 68L86 60" stroke="#502d2a" strokeWidth="3" fill="none"/>
+      <path d="M30 110Q84 118 132 123T172 133V148H36Z" fill="#996149"/>
+      <path d="M34 129L170 140M34 135L168 145" stroke="#f7c880" fill="none" strokeWidth="3"/>
+      <path d="M176 98Q211 100 232 124Q197 137 172 132L148 119Z" fill="#f5bf6b"/>
+      <path d="M98 85C182 85 87 116 160 112S178 121 212 124" stroke="#60dfef" strokeWidth="10" fill="none"/>
+      <path d="M98 85C182 85 87 116 160 112S178 121 212 124" className="ge-preview-trail" pathLength="100" stroke="#fff6bd" strokeDasharray="4 8.5" strokeWidth="3" strokeLinecap="round" fill="none"/>
+      <g fill="#ffcc77">{[[85,77],[89,83],[95,82],[189,103],[209,110],[221,119],[208,131]].map(([x,y])=><circle key={x} cx={x} cy={y} r="3" stroke="#985e28"/>)}</g>
+    </g>}
     {kind==='water-cycle'&&<g>
       <circle cx="51" cy="37" r="23" fill="#ffd889" opacity=".14"/>
       <circle cx="51" cy="37" r="14" fill="#ffe6a4" className="ge-preview-focus"/>
