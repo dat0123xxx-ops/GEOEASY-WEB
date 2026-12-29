@@ -12,8 +12,11 @@ import {isCoriolisLesson,coriolisModelHref} from '../features/coriolisLearning/c
 
 import {geologyLinks,type Geology} from '../features/geology/navigation';
 
-export type ThreeDItemId=Geology|EarthModuleId|'globe'|'sun-earth'|'terrain'|'watershed'|'orographic'|'coriolis'|'water-cycle'|'erosion';
+import {natureLinks,type Lab} from '../features/natureLab/navigation';
+
+export type ThreeDItemId=Lab|Geology|EarthModuleId|'globe'|'sun-earth'|'terrain'|'watershed'|'orographic'|'coriolis'|'water-cycle'|'erosion';
 const lessonTagLabels:Record<ThreeDItemId,string>={
+ zonality:'Địa đới và phi địa đới 3D',lakes:'Hình thành hồ 3D',dryland:'Hoang mạc hóa 3D',
  globe:'Địa cầu 3D',structure:'Cấu tạo Trái Đất 3D',spheres:'Các quyển 3D',plates:'Mảng kiến tạo 3D',
  atmosphere:'Khí áp và gió mùa 3D','sun-earth':'Ngày đêm và mùa 3D',terrain:'Địa hình 3D',
  feralit:'Feralit 3D',karst:'Karst 3D',erosion:'Ngoại lực 3D','water-cycle':'Tuần hoàn nước 3D',watershed:'Lưu vực 3D',orographic:'Gió vượt núi 3D',coriolis:'Lực Coriolis 3D',
@@ -22,6 +25,7 @@ const lessonTagLabels:Record<ThreeDItemId,string>={
 export function getLessonThreeDLinks(lessonId:string){
  const links:{id:ThreeDItemId;title:string;tagLabel:string;href:string}[]=[];
  const add=(id:ThreeDItemId,title:string,href:string)=>links.push({id,title,tagLabel:lessonTagLabels[id],href});
+ for(const model of natureLinks(lessonId))add(model.id,model.title,model.href);
  for(const model of geologyLinks(lessonId))add(model.id,model.title,model.href);
  if(erosionLesson(lessonId))add('erosion',EROSION_TITLE,erosionModelHref(lessonId));
  if(isCycleLesson(lessonId))add('water-cycle','Vòng tuần hoàn của nước',cycleModelHref(lessonId));

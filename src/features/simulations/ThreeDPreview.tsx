@@ -28,6 +28,40 @@ export function ThreeDPreview({ kind }: { kind: ThreeDItemId }) {
       <linearGradient id={uid+'soil'} x2="0%" y2="100%"><stop stopColor="#e1a161"/><stop offset="1" stopColor="#743b31"/></linearGradient>
       <linearGradient id={uid+'hill'} x2="24%" y2="100%"><stop stopColor="#e5c680"/><stop offset=".66" stopColor="#85ae54"/><stop offset="1" stopColor="#4b8f47"/></linearGradient>
     </defs>
+    {kind==='zonality'&&<g>
+      {planet(114,80,58)}
+      <g fill="none" strokeWidth="2">
+        <path d="M71 42 Q113 56 157 42 M71 118Q113 132 157 118" stroke="#96edfc"/>
+        <path d="M60 60Q113 77 168 60 M60 100Q113 117 168 100" stroke="#ffb884"/>
+        <path d="M56 80Q115 95 172 80" stroke="#ffe378" strokeWidth="4"/>
+      </g>
+      <path d="M129 120L179 53L195 69L208 46L260 120Z" fill="#82929a"/>
+      <path d="M208 46L260 120L218 96L203 68Z" fill="#555f72"/>
+      <path d="M128 120L161 76L177 87L194 71L218 85L232 80L260 120Z" fill="#80a949"/>
+      <path d="M128 120L143 100Q186 115 243 96L260 120Z" fill="#2d7347"/>
+      <path d="M193 70L208 46L224 69L209 63L204 72L199 65L190 77L176 67L165 73L179 53Z" fill="#f1fcff"/>
+      {grove(168,120,.7)}{grove(189,121,.54)}{grove(227,120,.76)}
+      <path className="ge-preview-trail" d="M152 119Q224 98 208 48" fill="none" pathLength="100" stroke="#ffe995" strokeDasharray="9 8" strokeWidth="3"/>
+    </g>}
+    {kind==='lakes'&&<g>
+      <path d="M21 112L78 39H257L224 124L224 140L21 128Z" fill={ref('soil')}/>
+      <path d="M224 124L257 39V56L224 140Z" fill="#67453d"/>
+      <path d="M21 112L78 39H257L224 124Z" fill={ref('hill')}/>
+      <path d="M34 95Q64 80 117 99T235 96M120 82C70 65 151 43 186 60Q221 77 151 85" fill="none" stroke="#ebe5a4" strokeWidth="19"/>
+      <path d="M34 95Q64 80 117 99T235 96M120 82C70 65 151 43 186 60Q221 77 151 85" fill="none" stroke="#128fb3" strokeWidth="13"/>
+      <path className="ge-preview-trail" d="M34 95Q64 80 117 99T235 96" stroke="#bbffff" fill="none" strokeWidth="2.6" strokeDasharray="12 8"/>
+      {grove(81,62,1)}{grove(63,73,.7)}{grove(102,54,.51)}{grove(231,65,.92)}{grove(211,77,.7)}
+    </g>}
+    {kind==='dryland'&&<g>
+      <path d="M18 98L63 48H260L222 119V140L18 120Z" fill={ref('soil')}/>
+      <path d="M222 119L260 48V68L222 140Z" fill="#614336"/>
+      <path d="M18 98L63 48H160L120 108Z" fill="#ecb16b"/>
+      <path d="M120 108L160 48H260L222 119Z" fill={ref('hill')}/>
+      <path d="M36 79L68 84L84 75L96 81L133 74M68 84L72 98M84 75L76 61L105 55M97 82L112 99" stroke="#ad6341" fill="none" strokeWidth="2.5"/>
+      <path className="ge-preview-trail" d="M17 45Q71 59 124 39M30 55Q88 71 141 50" fill="none" stroke="#fff3b0" strokeWidth="3" strokeDasharray="16 6"/>
+      {grove(183,69,.94)}{grove(225,72,1.12)}{grove(204,79,.7)}{grove(155,98,.8)}{grove(186,105,.6)}{grove(220,100,.51)}
+      <path d="M70 68V35L57 29M69 48L83 34M69 56L56 46" stroke="#6e4425" strokeWidth="4" fill="none" strokeLinecap="round"/>
+    </g>}
     {kind==='feralit'&&<g>
       <circle cx="209" cy="28" r="16" fill="#ffe5af"/>
       <path d="M32 59L77 34H239L202 59Z" fill="#80ab59"/>

@@ -17,6 +17,7 @@ import { markLessonOpened, getCompletedSectionsForLesson, toggleSectionCompleted
 import { getPresetByLessonId } from '../../atlas/maps/G01/g01.presets';
 import { getLessonLink } from '../../atlas/maps/G01/g01.lessonLink';
 import {WATER_LESSONS,waterModelHref} from '../../waterLearning/waterNavigation';
+import {natureLinks} from '../../natureLab/navigation';
 import {geologyLinks} from '../../geology/navigation';
 import {erosionLesson,erosionModelHref,EROSION_TITLE} from '../../erosion/navigation';
 import {isCycleLesson,cycleModelHref} from '../../waterCycle/cycleNavigation';
@@ -119,7 +120,7 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
   const nextLesson = currentIndex >= 0 && currentIndex < gradeLessons.length - 1 ? gradeLessons[currentIndex + 1] : null;
   const atlasPreset = getPresetByLessonId(lesson.lessonId);
   const lessonLink = getLessonLink(lesson.lessonId);
-  const geology=geologyLinks(lesson.lessonId);
+  const landscapeLinks=[...natureLinks(lesson.lessonId),...geologyLinks(lesson.lessonId)];
   const hasWaterModel = WATER_LESSONS.includes(lesson.lessonId as typeof WATER_LESSONS[number]);
   const tocProps = { entries: outline, completedSectionIds, activeSectionId, onNavigateTo: handleNavigateTo };
 
@@ -152,11 +153,11 @@ export const LessonEngine: React.FC<{ lesson: LessonDetailContent }> = ({ lesson
           {lesson.contentUpdatedAt && <span><Calendar size={14} aria-hidden="true"/>Cập nhật: {new Date(`${lesson.contentUpdatedAt}T00:00:00`).toLocaleDateString('vi-VN')}</span>}
         </div>
         <LessonTextbookNote lesson={lesson}/>
-        {(hasSimulation || lessonLink || atlasPreset || hasWaterModel || geology.length>0 || erosionLesson(lesson.lessonId) || isCycleLesson(lesson.lessonId) || isCoriolisLesson(lesson.lessonId) || isOrographicLesson(lesson.lessonId) || isReasoningLesson(lesson.lessonId)) && <nav className="ge-lesson-tools" aria-label="Công cụ liên quan đến bài">
+        {(hasSimulation || lessonLink || atlasPreset || hasWaterModel || landscapeLinks.length>0 || erosionLesson(lesson.lessonId) || isCycleLesson(lesson.lessonId) || isCoriolisLesson(lesson.lessonId) || isOrographicLesson(lesson.lessonId) || isReasoningLesson(lesson.lessonId)) && <nav className="ge-lesson-tools" aria-label="Công cụ liên quan đến bài">
           <span>Khám phá cùng bài:</span>
           {(lessonLink || atlasPreset) && <Link to={`/atlat?lessonId=${lesson.lessonId}&from=${lesson.lessonId}`}><Map size={16} aria-hidden="true"/>{lessonLink?.buttonLabelVi ?? 'Mở bản đồ tự nhiên thế giới'}<ArrowRight size={14} aria-hidden="true"/></Link>}
           {hasSimulation && <Link to={`/trai-dat-3d?from=${lesson.lessonId}`}><Globe size={16} aria-hidden="true"/>Mở quả địa cầu 3D<ArrowRight size={14} aria-hidden="true"/></Link>}
-          {geology.map(m=><Link key={m.id} to={m.href}><Layers size={16} aria-hidden="true"/>{m.title}</Link>)}
+          {landscapeLinks.map(m=><Link key={m.id} to={m.href}><Layers size={16} aria-hidden="true"/>{m.title}</Link>)}
           {erosionLesson(lesson.lessonId) && <Link to={erosionModelHref(lesson.lessonId)}><Layers size={16} aria-hidden="true"/>{EROSION_TITLE}</Link>}
           {isCycleLesson(lesson.lessonId) && <Link to={cycleModelHref(lesson.lessonId)}><Droplets size={16} aria-hidden="true"/>Vòng tuần hoàn của nước</Link>}
           {hasWaterModel && <Link to={waterModelHref(lesson.lessonId)}><Globe size={16} aria-hidden="true"/>Lưu vực và cân bằng nước<ArrowRight size={14} aria-hidden="true"/></Link>}

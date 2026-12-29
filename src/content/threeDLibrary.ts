@@ -10,15 +10,16 @@ import {EROSION_LESSONS,EROSION_ROUTE,EROSION_TITLE,erosionLessonHref} from '../
 import {CYCLE_LESSONS,CYCLE_ROUTE,cycleLessonHref} from '../features/waterCycle/cycleNavigation';
 import {CORIOLIS_LESSONS,CORIOLIS_ROUTE,coriolisLessonHref} from '../features/coriolisLearning/coriolisNavigation';
 import {sections,lessonUrl,routes,titles,type Geology} from '../features/geology/navigation';
+import {labs,targets,routes as labRoutes,titles as labTitles,returnUrl,type Lab} from '../features/natureLab/navigation';
 import type {ThreeDItemId} from './lessonThreeDLinks';
 export type {ThreeDItemId} from './lessonThreeDLinks';
 export {getLessonThreeDLinks} from './lessonThreeDLinks';
 
 export const THREE_D_GROUPS = [
   { id: 'all', label: 'Tất cả', description: 'Chọn một góc quan sát để bắt đầu.' },
-  { id: 'foundations', label: 'Cấu tạo & các quyển', description: 'Từ bên trong Trái Đất đến các thành phần gần bề mặt.' },
-  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Khám phá quá trình hình thành đất, tác động của ngoại lực, vòng tuần hoàn nước, chuyển động mảng, khí áp và gió mùa.' },
-  { id: 'landforms', label: 'Địa hình & bản đồ', description: 'Khám phá hang động đá vôi, đọc đường đồng mức và quan sát lát cắt địa hình.' },
+  { id: 'foundations', label: 'Cấu tạo & các quyển', description: 'Từ cấu tạo Trái Đất đến các quyển và quy luật phân hóa thiên nhiên.' },
+  { id: 'processes', label: 'Quá trình tự nhiên', description: 'Khám phá hoang mạc hóa, sự hình thành đất, tác động của ngoại lực, vòng tuần hoàn nước, chuyển động mảng, khí áp và gió mùa.' },
+  { id: 'landforms', label: 'Địa hình & bản đồ', description: 'Tìm hiểu nguồn gốc hồ, khám phá hang động đá vôi, đọc đường đồng mức và quan sát lát cắt địa hình.' },
   { id: 'coordinates', label: 'Địa cầu & tọa độ', description: 'Luyện đọc kinh tuyến, vĩ tuyến và vị trí địa lí.' },
 ] as const;
 export type ThreeDGroup = typeof THREE_D_GROUPS[number]['id'];
@@ -39,7 +40,31 @@ function geologyLessons<K extends Geology>(kind:K,tasks:Record<keyof typeof sect
     return {id,grade,title,href:lessonUrl(kind,id)!,task:tasks[id as keyof typeof tasks]};
   });
 }
+const labCards:Record<Lab,Pick<ThreeDLibraryItem,'question'|'notice'|'description'|'group'>>={
+  zonality:{
+    group:'foundations',question:'Cùng vĩ độ, vì sao cảnh quan vẫn khác nhau?',
+    description:'Đi từ Xích đạo về cực, từ bờ biển vào nội địa rồi lên núi. Phân biệt địa đới, địa ô và đai cao.',
+    notice:'Ba tuyến minh họa. Địa ô và đai cao là hai biểu hiện của quy luật phi địa đới.',
+  },
+  lakes:{
+    group:'landforms',question:'Một khúc sông có thể trở thành hồ như thế nào?',
+    description:'Theo dõi sông đổi dòng và so sánh hồ móng ngựa với hồ kiến tạo, núi lửa, băng hà và nhân tạo.',
+    notice:'Chọn một trong năm nguồn gốc. Đổi góc nhìn để tìm dấu vết hình thành lòng hồ.',
+  },
+  dryland:{
+    group:'processes',question:'Cùng gặp hạn, vì sao hai khoảnh đất biến đổi khác nhau?',
+    description:'So sánh chăn thả quá mức và bảo vệ lớp phủ. Quan sát cây cỏ, đất mặt và hạt đất bị gió cuốn đi.',
+    notice:'Tình huống giả định ở vùng đất khô. Một mùa hạn riêng lẻ chưa đủ để kết luận có hoang mạc hóa.',
+  },
+};
 export const THREE_D_LIBRARY: ThreeDLibraryItem[] = [
+  ...labs.map(kind=>({
+    id:kind,title:labTitles[kind],href:labRoutes[kind],...labCards[kind],
+    lessons:targets[kind].map(([id,,task,scene])=>{
+      const {grade,title}=getLessonById(id)!;
+      return {id,grade,title,href:returnUrl(kind,id,scene)!,task};
+    }),
+  })),
   {
     id:'feralit',group:'processes',title:titles.feralit,href:routes.feralit,
     question:'Vì sao đất ở nhiều vùng đồi nóng ẩm có màu đỏ vàng?',

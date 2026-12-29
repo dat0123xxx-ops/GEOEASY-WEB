@@ -14,7 +14,7 @@ const {create,act}=createRequire(import.meta.url)('react-test-renderer');
 const textOf=(n:any):string=>typeof n==='string'?n:(n.children??[]).map(textOf).join('');
 const hasClass=(n:any,c:string)=>typeof n.type==='string'&&n.props.className?.split(/\s+/).includes(c);
 // Rendered React elements verify card/link ownership; this is not a browser layout/touch result.
-test('all 196 grade cards show related decorative artwork and exactly the 75 related 3D tags/actions, preserving separate detail links and multiple model choices',async()=>{
+test('all 196 grade cards show related decorative artwork and exactly the 90 related 3D tags/actions, preserving separate detail links and multiple model choices',async()=>{
  let cards=0,tagged=0,tags=0,actions=0;
  for(const grade of [6,7,8,9,10,11,12]){let tree:any;
   try{
@@ -38,5 +38,5 @@ test('all 196 grade cards show related decorative artwork and exactly the 75 rel
    }
   }finally{if(tree)await act(async()=>tree.unmount());}
  }
- assert.deepEqual({cards,tagged,tags,actions},{cards:196,tagged:39,tags:75,actions:75});
+ assert.deepEqual({cards,tagged,tags,actions},{cards:196,tagged:45,tags:90,actions:90});
 });

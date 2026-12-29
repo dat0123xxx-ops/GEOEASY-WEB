@@ -1,0 +1,37 @@
+@layer components {
+  .nl-page .wc-heading p {max-width:76ch}
+  .nl-page .wc-bar {gap:10px 16px}
+  .nl-options,.nl-types {display:flex;flex-wrap:wrap;align-items:center;gap:8px 15px}
+  .nl-options>span,.nl-types span {display:block;font-size:.9375rem;font-weight:600}
+  .nl-options .wc-pair {flex-wrap:wrap}
+  .nl-types span {margin:0 0 5px;text-align:center}
+  .nl-types button,.nl-options button {flex:auto}
+  .nl-camera,.nl-condition {margin-left:auto;flex-wrap:wrap}
+  .nl-condition+.nl-camera {margin-left:0}
+  .nl-page .nl-scene {width:100%;min-width:0;aspect-ratio:1.54;min-height:285px;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(#19445b1c,#123b4e60),url('../modelMotion/foothills.svg') center/cover,#85b6c5}
+  .nl-page .nl-latitude {background:url('../modelMotion/night.svg') center/cover,radial-gradient(ellipse at 14% 45%,#584032,#132f4c 39%,#07132a 80%)}
+  .nl-page :is(.nl-compare,.nl-bare,.nl-protect) {background:linear-gradient(#d5993e55,#90452761),url('../modelMotion/foothills.svg') center/cover,#ba9769}
+  .nl-page .nl-glacier {background:linear-gradient(#4e86ab15,#31536a88),url('../modelMotion/foothills.svg') center/cover,#6494ae}
+  .nl-holder,.nl-scene canvas {position:absolute;inset:0;display:block;width:100%;height:100%}
+  .nl-holder {filter:drop-shadow(0 12px 12px #102b3f4d)}
+  .nl-scene canvas[role=img] {touch-action:none;cursor:grab}
+  .nl-scene canvas[role=img]:active {cursor:grabbing}
+  .nl-scene canvas[role=img]:focus-visible {outline:3px solid #fff4a0;outline-offset:-4px}
+  .nl-result {display:flex;gap:7px 16px;align-items:baseline;flex-wrap:wrap;background:var(--color-primary-subtle);font-size:.9375rem;padding:13px 17px}
+  .nl-result strong {color:var(--color-heading)}
+  .nl-page .wc-answers button {text-align:left}
+  @media(max-width:760px){
+    .nl-types,.nl-options,.nl-options .wc-pair,.nl-condition,.nl-camera {width:100%;margin:0}
+    .nl-types {display:grid;grid-template-columns:1fr 1.52fr;gap:5px}
+    .nl-types span,.nl-options>span {font-size:.875rem}
+    .nl-page .nl-types button,.nl-page .nl-options button {padding-inline:6px}
+    .nl-options>span {display:none}
+    .nl-condition button,.nl-camera button {flex:1;padding-inline:5px}
+    .nl-page .wc-bar {padding:10px 8px;gap:6px}
+    .nl-page .nl-scene {height:clamp(256px,65vw,490px);min-height:0;aspect-ratio:auto}
+    .nl-page .wc-tools {margin:auto}
+    .nl-scene canvas[role=img] {touch-action:pan-y pinch-zoom}
+    .nl-page .wc-heading h1 {font-size:1.85rem}
+    .nl-result {padding:12px}
+  }
+}

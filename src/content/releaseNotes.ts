@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Quan sát rõ hơn trong Thư viện 3D',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Ba mô hình mới về cảnh quan, hồ và đất vùng khô',
+    changes:[
+      'So sánh quy luật địa đới với hai biểu hiện của quy luật phi địa đới là địa ô và đai cao.',
+      'Theo dõi khúc uốn tách khỏi sông và khám phá bốn cách hình thành hồ khác.',
+      'Thử thay đổi điều kiện khô hạn và cách sử dụng đất để tìm biện pháp hạn chế hoang mạc hóa.',
+    ],
+  },
+  {
+    version:114,date:'2026-12-29',title:'Quan sát rõ hơn trong Thư viện 3D',
     changes:[
       'Các mô hình địa hình, đất đá và nước có thêm lớp màu, bóng đổ và chi tiết bề mặt. Cảnh thiên văn có nền sao và quầng sáng.',
       'Ở mô hình gió vượt núi, lưu vực, địa hình và Trái Đất – Mặt Trời, em có thể ẩn hoặc hiện nhãn khi xoay cảnh.',

@@ -21,6 +21,7 @@ const EarthSystemsPage = lazy(() => import('./features/earthSystems3d/EarthSyste
 const SolarLearningPage = lazy(() => import('./features/solarLearning/SolarLearningPage').then(module => ({default:module.SolarLearningPage})));
 const TerrainLearningPage = lazy(() => import('./features/terrainLearning/TerrainLearningPage').then(module => ({default:module.TerrainLearningPage})));
 const WaterLearningPage = lazy(() => import('./features/waterLearning/WaterLearningPage').then(module => ({default:module.WaterLearningPage})));
+const NaturePage = lazy(() => import('./features/natureLab/NaturePage'));
 const GeologyPage = lazy(() => import('./features/geology/GeologyPage'));
 const ErosionPage = lazy(() => import('./features/erosion/ErosionPage'));
 const WaterCyclePage = lazy(() => import('./features/waterCycle/WaterCyclePage'));
@@ -79,6 +80,9 @@ export default function App() {
             <Route path="mo-hinh-3d/trai-dat-mat-troi" element={<ThreeDRouteBoundary kind="model"><SolarLearningPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/dia-hinh" element={<ThreeDRouteBoundary kind="model"><TerrainLearningPage /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/luu-vuc" element={<ThreeDRouteBoundary kind="model"><WaterLearningPage /></ThreeDRouteBoundary>} />
+            <Route path="mo-hinh-3d/dia-doi-va-phi-dia-doi" element={<ThreeDRouteBoundary kind="model"><NaturePage key="zonality" kind="zonality" /></ThreeDRouteBoundary>} />
+            <Route path="mo-hinh-3d/hinh-thanh-ho" element={<ThreeDRouteBoundary kind="model"><NaturePage key="lakes" kind="lakes" /></ThreeDRouteBoundary>} />
+            <Route path="mo-hinh-3d/hoang-mac-hoa" element={<ThreeDRouteBoundary kind="model"><NaturePage key="dryland" kind="dryland" /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/feralit-hoa" element={<ThreeDRouteBoundary kind="model"><GeologyPage key="feralit" kind="feralit" /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/dia-hinh-karst" element={<ThreeDRouteBoundary kind="model"><GeologyPage key="karst" kind="karst" /></ThreeDRouteBoundary>} />
             <Route path="mo-hinh-3d/phong-hoa-boc-mon-boi-tu" element={<ThreeDRouteBoundary kind="model"><ErosionPage /></ThreeDRouteBoundary>} />
