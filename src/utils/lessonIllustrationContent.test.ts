@@ -1,3 +1,4 @@
+import classroomRevision from './fixtures/classroomRevision20261230.json';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -119,6 +120,9 @@ test('historical illustration inputs retain their hashes and only the separately
     if(edus)assert.equal(edus.before,beforeEdus,file+': before Edus student review');
     const question=(questionRevision.files as Record<string,{before:string;after:string}>)[file];
     if(question)assert.equal(question.before,edus?.after??beforeEdus,file+': before question feedback revision');
-    assert.equal(sha(fs.readFileSync(path.join(root,file))),question?.after??edus?.after??beforeEdus,file);
+    const priorClassroom=question?.after??edus?.after??beforeEdus;
+    const classroom=(classroomRevision.files as Record<string,{before:string;after:string}>)[file];
+    if(classroom)assert.equal(classroom.before,priorClassroom,file+': before private study storage revision');
+    assert.equal(sha(fs.readFileSync(path.join(root,file))),classroom?.after??priorClassroom,file);
   }
 });

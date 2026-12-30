@@ -10,7 +10,24 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Ba mô hình mới về cảnh quan, hồ và đất vùng khô',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Giao đề và chấm bài theo lớp · Dùng thử',
+    changes:[
+      'Lớp mẫu lưu dữ liệu riêng trên từng trình duyệt. Hãy dùng tên, mật khẩu và bài làm giả để thử hai vai.',
+      'Giáo viên lọc lớp theo khối và năm học, chọn nhiều lớp cùng khối, xem lại danh sách nhận và điểm trước khi giao.',
+      'Nhập nhanh đáp án khi dùng đề PDF hoặc ảnh. Chấm liên tiếp các bài đang chờ và xem riêng từng lượt nộp.',
+      'Học sinh mở lại bản nháp ngay từ đầu danh sách, kiểm tra các câu còn thiếu và quay lại từng câu trước khi nộp.',
+    ],
+  },
+  {
+    version:116,date:'2026-12-30',title:'Lớp của em · Tài khoản mẫu',
+    changes:[
+      'Thử vào lớp bằng mã, nhận bài, đọc đề cương và xem lại từng lần nộp bằng hồ sơ giả định.',
+      'Giáo viên có thể ghi sổ dạy, giao đề, nhập đáp án, chấm bài và xuất báo cáo Excel.',
+      'Khi làm kiểm tra, em có thể lưu nháp và tiếp tục trước giờ đóng đề chung của lớp.',
+    ],
+  },
+  {
+    version:115,date:'2026-12-29',title:'Ba mô hình mới về cảnh quan, hồ và đất vùng khô',
     changes:[
       'So sánh quy luật địa đới với hai biểu hiện của quy luật phi địa đới là địa ô và đai cao.',
       'Theo dõi khúc uốn tách khỏi sông và khám phá bốn cách hình thành hồ khác.',

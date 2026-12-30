@@ -1,3 +1,4 @@
+import {studyStorage} from './studyStorage';
 import { StoredLearningProgress } from '../types/lessonEngine';
 
 const STORAGE_KEY = 'geoeasy_learning_progress_v1';
@@ -57,10 +58,10 @@ function normalizeProgress(value: unknown): StoredLearningProgress {
   return {version:CURRENT_VERSION,openedLessons,completedSections,quizResults};
 }
 
-function getStorageSafe(): Storage | null {
+function getStorageSafe(): Pick<Storage,"getItem"|"setItem"> | null {
   try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      return window.localStorage;
+    if (typeof window !== 'undefined' && studyStorage()) {
+      return studyStorage();
     }
   } catch {
     // LocalStorage restricted or unavailable

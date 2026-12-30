@@ -1,0 +1,23 @@
+{
+  "id": "github-classroom-demo-2026-12-30",
+  "baselineSourceCommit": "c1495589132d7a14a12554a898db1b21b496342f",
+  "scope": "Public sample classroom with browser-local storage. No changes to lessons or media.",
+  "files": {
+    "package.json": {
+      "before": "ff2eef80e75b6296f8168783ac6dedcb6274ae618da9e4862fa959ef18df2b19",
+      "after": "c1138b5343ce29abbf23f68463a065d467311c3bcc0158ba89d182044cdf4875"
+    },
+    "pnpm-lock.yaml": {
+      "before": "f3ec708e1d6e954007d2616be5821ecb6a99c17c050eb38030047ea80b47078f",
+      "after": "2aafe3e47b111ac81a47606d7c927602819485c23c20ac8f146eeb3fc49d6cce"
+    },
+    "src/utils/learningProgress.ts": {
+      "before": "4906707527b51bf970dae445f5a00df6d84c2df478c3e213a7d21a1f4e2b2d29",
+      "after": "0afa872ed35b2eb55f8343fc8a90184a9942bf6194f82958be6b67711698ad42"
+    },
+    "src/utils/lessonInquiry.ts": {
+      "before": "dd6680f762bd25a5cfe534809eb25a0affbdc6cd60f9827376084b30ccd2a637",
+      "after": "bfadd0a415bfccc799df8f8ff15d46b5029709f5f53b1a88316586444aaa4a32"
+    }
+  }
+}

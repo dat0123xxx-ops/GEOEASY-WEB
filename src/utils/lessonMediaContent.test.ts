@@ -1,3 +1,4 @@
+import classroomRevision from './fixtures/classroomRevision20261230.json';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -115,7 +116,10 @@ test('media protection preserves historical hashes through exact revisions and t
     if(motion)assert.equal(motion.before,beforeMotion,file+': before model animation revision');
     const beforeGraphics=motion?.after??beforeMotion,graphics=(graphicsRevision.files as Record<string,{before:string;after:string}>)[file];
     if(graphics)assert.equal(graphics.before,beforeGraphics,file+': before landscape graphics revision');
-    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),graphics?.after??beforeGraphics,file);
+    const priorClassroom=graphics?.after??beforeGraphics;
+    const classroom=(classroomRevision.files as Record<string,{before:string;after:string}>)[file];
+    if(classroom)assert.equal(classroom.before,priorClassroom,file+': before private study storage revision');
+    assert.equal(createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex'),classroom?.after??priorClassroom,file);
   }
 });
 

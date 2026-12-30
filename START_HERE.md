@@ -1,5 +1,11 @@
 # Mở GEOEASY trong Codex
 
+## 30/12/2026 · v117 · Đồng bộ giao diện lớp học
+
+Xem README để thử hai vai trên `/lop-cua-em`. Bản công khai tiếp tục dùng cấu hình web tĩnh. Lớp mẫu dùng `classroom/browser.mjs`, `classroom/local.mjs` và quy tắc lớp học dùng chung. Mọi dữ liệu mẫu ở trong trình duyệt. Giữ tách biệt dữ liệu và cấu hình máy chủ riêng khi đồng bộ các phiên bản sau.
+
+Đã kiểm tra cục bộ 703 bài kiểm thử, kiểu dữ liệu và bản dựng. Đã thử tạo 9 lớp, đổi vai, xem đề PDF, lưu câu trả lời qua lần tải lại trang và mở danh sách chấm liên tiếp. Đối chiếu phiên bản thực tế bằng mã commit trong `/release.json` và lượt chạy GitHub Actions tương ứng.
+
 ## 23/12 — ghi chú phiên bản và đồng bộ GitHub
 
 Sites v105 đã phát hành. GitHub main đã nhận đầy đủ mã; CI51336738974 đạt621tests/typecheck/build/releasecheck. Website Cloudflare cũ hiện404, chưa xác nhận đã triển khai; xem `handoff/evidence/release-notes-2026-12-23/github-sync.json`.

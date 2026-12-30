@@ -1,5 +1,13 @@
 # GEOEASY
 
+## 30/12/2026 · v117 · Lớp của em
+
+Mở **Lớp của em** trên website, chọn **Tạo 9 lớp mẫu** để thử với 150 học sinh giả định. Từ trang giáo viên, bạn có thể chọn nhiều lớp cùng khối, giao đề PDF hoặc ảnh, kiểm tra người nhận và chấm liên tiếp. Chọn **Xem vai học sinh** để thử làm bài, lưu nháp và nộp. Chọn **Về trang giáo viên** để xem kết quả.
+
+**Chỉ dùng dữ liệu giả.** Lớp mẫu, tệp đính kèm, mật khẩu thử và bài làm nằm trong dữ liệu trang web của trình duyệt hiện tại. Người cùng dùng hồ sơ trình duyệt có thể xem và đổi vai. Mã lớp chỉ có tác dụng với dữ liệu mẫu trong hồ sơ đó. Bản công khai chưa đồng bộ giữa thiết bị và chưa gửi thông báo đẩy.
+
+Bản dựng tĩnh tải mô-đun lớp học khi cần, dùng SQLite trong trình duyệt và lưu riêng trong IndexedDB. Bản này dùng chung quy tắc giao và chấm bài với phiên bản có máy chủ. Cấu hình triển khai công khai chỉ phục vụ thư mục `dist`. Khi phát triển, dùng `pnpm install --frozen-lockfile` rồi `pnpm dev`.
+
 ## 19/12 — gỡ tính năng giọng nói
 
 Theo yêu cầu người dùng, bài học không còn bảng Nghe bài, điều khiển giọng đọc hoặc bộ TTS tiếng Việt. Mã đọc, Worker/WASM, model và nguồn tương ứng đã được gỡ; quy trình CI/phát hành kiểm bản web không phụ thuộc tài nguyên giọng nói. Đọc `handoff/VOICE_REMOVAL_2026-12-19.md`. Các ghi chú giọng đọc bên dưới là lịch sử.

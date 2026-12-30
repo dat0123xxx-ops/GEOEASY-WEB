@@ -23,8 +23,9 @@ export const Header: React.FC = () => {
     { label: 'Ôn tập', to: '/on-tap', group: 'review' },
     { label: 'Atlat', to: '/atlat', group: 'atlas' },
     { label: 'Thư viện 3D', to: '/thu-vien-3d', group: 'models' },
+    { label: 'Lớp của em', to: '/lop-cua-em', group: 'classroom' },
   ] as const;
-  const activeGroup = getStudyNavigationGroup(location.pathname);
+  const activeGroup = location.pathname === "/lop-cua-em" ? "classroom" : getStudyNavigationGroup(location.pathname);
   const activeGrade = getGradeFromStudyPath(location.pathname);
   const mobileMenuOpen = openMenu === 'mobile';
   const closeMenus = () => setOpenMenu(null);

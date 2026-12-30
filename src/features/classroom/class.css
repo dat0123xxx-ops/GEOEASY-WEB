@@ -1,0 +1,672 @@
+@layer components {
+  .ge-mono-site .gc {
+    --jade: #126359;
+    --warm: #a4511a;
+    --edge: var(--color-border);
+    --card: var(--color-surface);
+    --fade: color-mix(in srgb, var(--jade) 8%, var(--card));
+    --quiet: var(--color-muted);
+    width: min(1232px, 93%);
+    margin: 0 auto;
+    padding: 20px 0 84px;
+    color: var(--color-text);
+    font-size: 14px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  .dark .ge-mono-site .gc {
+    --jade: #85deca;
+    --warm: #f6b27e;
+  }
+  .gc * {
+    min-width: 0;
+  }
+  .gc :is(h1, h2, h3, legend) {
+    color: var(--color-heading);
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -0.028em;
+  }
+  .gc h1 {
+    font-size: clamp(29px, 3.4vw, 43px);
+    letter-spacing: -0.05em;
+  }
+  .gc h2 {
+    font-size: clamp(21px, 2.5vw, 26px);
+  }
+  .gc h3 {
+    font-size: 18px;
+  }
+  .gc p,
+  .gc small {
+    color: var(--quiet);
+  }
+  .gc small {
+    display: block;
+    font-size: 12px;
+    line-height: 1.7;
+    font-weight: 450;
+    letter-spacing: 0;
+  }
+  .gc h2 small {
+    display: inline;
+    font-size: 16px;
+  }
+  .gc .gc-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .gc .gc-hub {
+    gap: 22px;
+  }
+  .gc .gc-line,
+  .gc .gc-inline,
+  .gc .gc-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .gc .gc-line.spread,
+  .gc .gc-row {
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .gc .gc-grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(auto-fit, minmax(min(214px, 100%), 1fr));
+    align-items: start;
+  }
+  .gc .gc-split,
+  .gc .gc-dual {
+    display: grid;
+    align-items: start;
+    gap: 18px;
+    grid-template-columns: minmax(0, 2fr) minmax(270px, 1fr);
+  }
+  .gc .gc-dual {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  .gc .gc-panel {
+    padding: clamp(16px, 2.3vw, 30px);
+    background: var(--card);
+    border: 1px solid var(--edge);
+    border-radius: 12px;
+    box-shadow: 0 6px 16px -13px #171c2180;
+  }
+  .gc .gc-hint,
+  .gc .gc-alert {
+    padding: 15px;
+    background: var(--fade);
+    border-radius: 8px;
+  }
+  .gc .gc-alert {
+    border-left: 4px solid var(--warm);
+  }
+  .gc .gc-private {
+    color: var(--quiet);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .gc .gc-private > span,
+  .gc .gc-line > b,
+  .gc h3 {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .gc .gc-private > span svg {
+    color: var(--jade);
+  }
+  .gc .gc-good {
+    color: var(--jade);
+  }
+  .gc .gc-warn {
+    color: var(--warm);
+  }
+  .gc svg {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .gc :is(button, .btn),
+  .gc a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    font-size: 13px;
+    font-weight: 620;
+    line-height: 1.5;
+    color: var(--jade);
+    cursor: pointer;
+    transition:
+      background 0.15s,
+      border-color 0.15s,
+      transform 0.15s;
+  }
+  .gc :is(button, .btn) {
+    min-height: 40px;
+    width: fit-content;
+    max-width: 100%;
+    border: 1px solid var(--edge);
+    border-radius: 7px;
+    padding: 8px 14px;
+    background: var(--card);
+    color: var(--color-heading);
+  }
+  .gc :is(button, .btn):hover:not(:disabled) {
+    background: var(--fade);
+    color: var(--jade);
+    border-color: var(--jade);
+  }
+  .gc :is(button, .btn):active:not(:disabled) {
+    transform: scale(0.98);
+  }
+  .gc button:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+  .gc button.bare {
+    border: none;
+    background: none;
+    padding: 5px;
+    min-height: 34px;
+  }
+  .gc button.prime,
+  .gc .btn.prime {
+    background: #115e54;
+    color: #fff;
+    border-color: transparent;
+  }
+  .gc button.prime:hover:not(:disabled) {
+    background: #194942;
+    color: white;
+  }
+  .gc label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 600;
+    font-size: 13px;
+  }
+  .gc label.gc-inline {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    cursor: pointer;
+  }
+  .gc .grow,
+  .gc label.gc-inline input:not([type='radio'], [type='checkbox']) {
+    flex: 1;
+  }
+  .gc :is(input, textarea, select) {
+    display: block;
+    border: 1px solid color-mix(in srgb, var(--color-text) 33%, transparent);
+    border-radius: 6px;
+    background: var(--color-bg);
+    color: var(--color-heading);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 450;
+    padding: 9px 11px;
+    max-width: 100%;
+    width: 100%;
+    min-height: 43px;
+  }
+  .gc textarea {
+    resize: vertical;
+    min-height: 74px;
+  }
+  .gc input::file-selector-button {
+    cursor: pointer;
+    color: var(--jade);
+    font-weight: 650;
+    margin-right: 10px;
+  }
+  .gc :is(input[type='checkbox'], input[type='radio']) {
+    width: 17px;
+    height: 17px;
+    padding: 0;
+    min-height: 0;
+    flex-shrink: 0;
+    accent-color: #126359;
+  }
+  .gc .compact {
+    width: auto;
+    max-width: 100%;
+  }
+  .gc input.compact {
+    width: 200px;
+  }
+  .gc .gc-scroll {
+    max-height: 340px;
+    overflow: auto;
+    padding: 0 6px;
+  }
+  .gc :is(button, a, input, textarea, select, summary):focus-visible {
+    outline: 3px solid var(--jade);
+    outline-offset: 2px;
+  }
+  .gc .gc-toolbar {
+    border-bottom: 1px solid var(--edge);
+    padding-bottom: 14px;
+  }
+  .gc .gc-toolbar nav {
+    gap: 6px;
+  }
+  .gc .gc-toolbar button {
+    background: transparent;
+    border-color: transparent;
+  }
+  .gc .gc-toolbar button[aria-current='page'] {
+    background: var(--color-action);
+    color: var(--color-on-action);
+  }
+  .gc .gc-stats {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .gc .gc-stats button {
+    display: grid;
+    width: 100%;
+    min-height: 110px;
+    padding: 17px 21px;
+    grid-template-columns: 1fr auto;
+    gap: 6px 10px;
+    justify-items: start;
+    text-align: left;
+    border-top: 3px solid var(--jade);
+    border-radius: 9px;
+  }
+  .gc .gc-stats svg {
+    grid-area: 1 / 2 / 3 / 3;
+    width: 29px;
+    height: 29px;
+    stroke-width: 1.6;
+    color: var(--jade);
+  }
+  .gc .gc-stats button:is(:nth-child(2), :nth-child(4)) {
+    border-top-color: var(--warm);
+  }
+  .gc .gc-stats button:is(:nth-child(2), :nth-child(4)) svg {
+    color: var(--warm);
+  }
+  .gc .gc-stats b {
+    font-size: 34px;
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+  }
+  .gc .gc-stats span {
+    color: var(--quiet);
+    font-weight: 550;
+  }
+  .gc .gc-roomline {
+    display: grid;
+    grid-template-columns: 100px 1fr 11% 11% 11% 40px;
+    gap: 10px;
+    align-items: center;
+    padding: 10px 0;
+    border-top: 1px solid var(--edge);
+    text-align: center;
+  }
+  .gc .gc-roomline.caption {
+    border: none;
+    margin-top: 15px;
+    color: var(--quiet);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .gc .gc-roomline.caption span:nth-child(-n + 2) {
+    text-align: left;
+    padding-left: 5px;
+  }
+  .gc .gc-roomline button {
+    flex-direction: column;
+    gap: 3px;
+    justify-self: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .gc .gc-roomline button:is(.gc-position, .gc-room-name) {
+    align-items: flex-start;
+    justify-self: start;
+    text-align: left;
+  }
+  .gc .gc-roomline button.gc-position b {
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .gc .gc-roomline button.gc-room-name {
+    font-size: 17px;
+    letter-spacing: -0.02em;
+  }
+  .gc .gc-count {
+    min-width: 35px;
+  }
+  .gc .gc-count.has {
+    background: var(--fade);
+    color: var(--jade);
+  }
+  .gc .gc-count small {
+    display: none;
+  }
+  .gc .gc-code {
+    align-items: center;
+    text-align: center;
+  }
+  .gc .gc-code strong {
+    font-size: 21px;
+    letter-spacing: 0.095em;
+  }
+  .gc .gc-login,
+  .gc .gc-welcome {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr 1fr;
+    padding: clamp(22px, 5vw, 68px);
+    align-items: center;
+    max-width: 1000px;
+    margin: 28px auto;
+  }
+  .gc .gc-login {
+    max-width: 860px;
+  }
+  .gc .gc-login h2,
+  .gc .gc-welcome h2 {
+    font-size: clamp(26px, 3vw, 36px);
+  }
+  .gc .gc-login svg:first-child:not(button svg) {
+    width: 46px;
+    height: 46px;
+    color: var(--jade);
+  }
+  .gc .gc-scenery {
+    border-radius: 10px;
+    min-height: 330px;
+    background:
+      linear-gradient(180deg, #102d2d0a, #07201e88),
+      url(/assets/geoeasy/lessons/photos/nature-vietnam-terraces.webp) center/cover;
+    position: relative;
+    overflow: hidden;
+  }
+  .gc .gc-scenery span {
+    position: absolute;
+    left: 15%;
+    top: 22%;
+    padding: 5px 11px;
+    border-radius: 6px;
+    background: #fff;
+    color: #16392a;
+    font-weight: 700;
+    box-shadow: 0 4px 10px #1114;
+  }
+  .gc .gc-scenery span:nth-child(2) {
+    left: 59%;
+    top: 43%;
+  }
+  .gc .gc-scenery span:last-child {
+    left: 31%;
+    top: 70%;
+  }
+  .gc .gc-scenery span::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 44%;
+    border: 7px solid transparent;
+    border-top-color: white;
+  }
+  .gc .gc-item,
+  .gc .gc-row,
+  .gc .gc-detail {
+    padding: 14px 0;
+    border-top: 1px solid var(--edge);
+  }
+  .gc .gc-item:last-child {
+    padding-bottom: 2px;
+  }
+  .gc .gc-detail:first-child {
+    border-top: none;
+  }
+  .gc .gc-detail summary {
+    list-style: none;
+  }
+  .gc summary {
+    cursor: pointer;
+    padding: 6px 0;
+    font-weight: 600;
+  }
+  .gc .gc-detail[open] summary svg {
+    transform: rotate(90deg);
+  }
+  .gc .gc-task {
+    display: grid;
+    width: 100%;
+    text-align: left;
+    grid-template-columns: 36px 1fr auto;
+    gap: 12px;
+    padding: 16px;
+  }
+  .gc .gc-letters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .gc .gc-letters .pick {
+    padding: 10px 4px;
+    justify-content: center;
+    gap: 6px;
+  }
+  .gc .gc-task b {
+    font-size: 16px;
+  }
+  .gc .gc-task > svg {
+    height: 26px;
+    width: 26px;
+    color: var(--jade);
+  }
+  .gc .gc-task span:last-child {
+    font-size: 15px;
+    color: var(--jade);
+  }
+  .gc .pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .gc .pick {
+    background: var(--color-bg);
+    border: 1px solid var(--edge);
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 480;
+  }
+  .gc .pick:has(:checked) {
+    border-color: var(--jade);
+    background: var(--fade);
+    color: var(--jade);
+  }
+  .gc .gc-message {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 80;
+    background: #144b43;
+    color: #fff;
+    box-shadow: 0 5px 20px #1114;
+    padding: 15px 23px;
+    max-width: min(94vw, 530px);
+    width: max-content;
+  }
+  .gc .gc-message.problem {
+    background: #99371a;
+  }
+  .gc .gc-paper {
+    position: sticky;
+    top: 88px;
+    padding: 14px;
+    max-height: calc(100dvh - 102px);
+  }
+  .gc .gc-sheet {
+    overflow: auto;
+    min-height: 80px;
+  }
+  .gc .gc-sheet :is(img, canvas) {
+    display: block;
+    width: var(--sheet);
+    max-width: none;
+    height: auto;
+  }
+  .gc .gc-sheet > .gc-line {
+    position: sticky;
+    top: 0;
+    left: 0;
+    background: var(--card);
+    padding-bottom: 5px;
+  }
+  @media (min-width: 1024px) and (max-width: 1200px) {
+    .ge-mono-nav .ge-nav-link {
+      padding-inline: 7px;
+      font-size: 11px;
+    }
+  }
+  @media (max-width: 850px) {
+    .gc .gc-split,
+    .gc .gc-login,
+    .gc .gc-welcome,
+    .gc .gc-dual {
+      grid-template-columns: 1fr;
+    }
+    .gc .gc-paper {
+      top: 70px;
+      z-index: 5;
+      max-height: 44dvh;
+    }
+    .gc .gc-split > aside {
+      order: -1;
+    }
+    .gc .gc-stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .gc .gc-roomline {
+      grid-template-columns: 72px minmax(0, 1fr) 78px 78px 78px 28px;
+      gap: 5px;
+    }
+    .gc .gc-scenery {
+      min-height: 180px;
+      order: -1;
+    }
+    .gc .gc-toolbar button {
+      padding: 8px 10px;
+    }
+  }
+  @media (max-width: 675px) {
+    .ge-mono-site .gc {
+      padding-top: 10px;
+    }
+    .gc .gc-private {
+      font-size: 11px;
+    }
+    .gc .gc-private .bare {
+      font-size: 12px;
+    }
+    .gc .gc-stats button {
+      padding: 12px;
+      min-height: 84px;
+      gap: 3px;
+    }
+    .gc .gc-stats svg {
+      width: 20px;
+      height: 20px;
+    }
+    .gc .gc-stats b {
+      font-size: 26px;
+    }
+    .gc .gc-roomline.caption {
+      display: none;
+    }
+    .gc .gc-roomline {
+      grid-template-columns: 60px 1fr 28px;
+      gap: 8px;
+      padding-block: 14px;
+    }
+    .gc .gc-roomline:nth-child(3) {
+      margin-top: 12px;
+    }
+    .gc .gc-roomline .gc-count {
+      grid-row: 2;
+      flex-direction: row;
+      gap: 5px;
+      min-width: 0;
+    }
+    .gc .gc-count small {
+      display: block;
+      font-size: 10px;
+    }
+    .gc .gc-roomline {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+    .gc .gc-room-name {
+      grid-column: span 1;
+    }
+    .gc .gc-position {
+      grid-column: span 4;
+    }
+    .gc .gc-count {
+      grid-column: span 2;
+    }
+    .gc .gc-next {
+      grid-area: 1/6;
+    }
+    .gc .gc-roomline button.gc-position b {
+      font-size: 13px;
+    }
+    .gc .gc-toolbar nav {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      width: 100%;
+    }
+    .gc .gc-toolbar button {
+      font-size: 11px;
+      line-height: 1.2;
+      padding: 6px;
+      width: 100%;
+    }
+    .gc .gc-toolbar svg {
+      display: none;
+    }
+    .gc .gc-split > aside {
+      order: initial;
+    }
+    .gc .gc-split,
+    .gc .gc-hub {
+      gap: 14px;
+    }
+    .gc :is(input, select, textarea) {
+      font-size: 16px;
+    }
+    .gc .gc-task {
+      grid-template-columns: 22px 1fr auto;
+      padding: 11px;
+    }
+    .gc .gc-task > svg {
+      width: 20px;
+    }
+    .gc .gc-task b {
+      font-size: 14px;
+    }
+    .gc .gc-task span:last-child {
+      font-size: 13px;
+    }
+  }
+}

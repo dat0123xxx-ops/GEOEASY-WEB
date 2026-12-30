@@ -12,6 +12,7 @@ import { ScrollToTop } from './components/layout/ScrollToTop';
 import { InteractionFeedback } from './components/ui/InteractionFeedback';
 import { ThreeDRouteBoundary } from './features/simulations/ThreeDRouteBoundary';
 
+const Classroom = lazy(() => import('./features/classroom/Page'));
 const HomePage = lazy(() => import('./features/home/HomePage').then(module => ({ default: module.HomePage })));
 const LevelPage = lazy(() => import('./features/curriculum/LevelPage').then(module => ({ default: module.LevelPage })));
 const GradePage = lazy(() => import('./features/lessons/GradePage').then(module => ({ default: module.GradePage })));
@@ -51,6 +52,7 @@ export default function App() {
           <Route path="/" element={<Layout />}>
             {/* Trang chủ Geoeasy */}
             <Route index element={<HomePage />} />
+            <Route path="lop-cua-em" element={<Classroom />} />
 
             {/* Cấp học: THCS (Lớp 6, 7, 8, 9) */}
             <Route path="cap-hoc/thcs" element={<LevelPage levelProp="thcs" />} />

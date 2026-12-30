@@ -1,3 +1,4 @@
+import {studyStorage} from './studyStorage';
 import type {InquiryQuestion} from '../types/learning';
 
 export const INQUIRY_STORAGE_KEY='geoeasy_inquiry_progress_v1';
@@ -9,7 +10,7 @@ const record=(value:unknown):value is Record<string,unknown>=>!!value&&typeof va
 function read():Snapshot{
   if(pending)return memory;
   try{
-    const raw=globalThis.localStorage?.getItem(INQUIRY_STORAGE_KEY);
+    const raw=studyStorage()?.getItem(INQUIRY_STORAGE_KEY);
     const value:unknown=raw?JSON.parse(raw):null;
     memory=record(value)&&value.version===1&&record(value.lessons)?value as Snapshot:{version:1,lessons:{}};
   }catch{/* Retain the last readable snapshot when Storage becomes unavailable. */}
@@ -31,7 +32,7 @@ export function saveInquiryAnswer(lessonId:string,revision:string,question:Inqui
   const previous=record(row)&&row.revision===revision&&record(row.answers)?row.answers:{};
   memory={version:1,lessons:{...snapshot.lessons,[lessonId]:{revision,answers:{...previous,[question.id]:answer}}}};
   pending=true;
-  try{globalThis.localStorage.setItem(INQUIRY_STORAGE_KEY,JSON.stringify(memory));pending=false;}catch{}
+  try{studyStorage().setItem(INQUIRY_STORAGE_KEY,JSON.stringify(memory));pending=false;}catch{}
   return true;
 }
 
