@@ -1,5 +1,9 @@
 # Mở GEOEASY trong Codex
 
+## 01/01/2027 · v118 · Khởi tạo 9 lớp trống
+
+Xem README và `classroom/seed.mjs` để biết danh sách. Bản công khai kiểm tra dữ liệu cũ qua `classroom/upgrade.mjs`. Bộ hồ sơ và đề v117 chỉ còn trong dữ liệu kiểm thử. Giữ nguyên lớp đã tạo ở các lần mở tiếp theo. Không dùng lại tài khoản hay dữ liệu của máy chủ riêng.
+
 ## 30/12/2026 · v117 · Đồng bộ giao diện lớp học
 
 Xem README để thử hai vai trên `/lop-cua-em`. Bản công khai tiếp tục dùng cấu hình web tĩnh. Lớp mẫu dùng `classroom/browser.mjs`, `classroom/local.mjs` và quy tắc lớp học dùng chung. Mọi dữ liệu mẫu ở trong trình duyệt. Giữ tách biệt dữ liệu và cấu hình máy chủ riêng khi đồng bộ các phiên bản sau.

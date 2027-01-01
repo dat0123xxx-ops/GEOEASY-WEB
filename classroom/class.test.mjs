@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { localEnv } from './dev.mjs';
-import { endpoint } from './api.mjs';
+import { context, endpoint } from './api.mjs';
+import { sample } from './legacy.fixture.mjs';
 import { evaluate, taskContent } from './rules.mjs';
 import { classWork } from '../src/features/classroom/api.ts';
 import { rowState, selectMark, studySlots } from '../src/features/classroom/types.ts';
@@ -43,7 +44,7 @@ function setup() {
     };
     return request;
   };
-  return { env, clock, client, teacher: client(true) };
+  return { env, clock, client, teacher: client(true), legacy: () => sample(context(env, () => {}, clock.now)) };
 }
 const register = { username: 'test6789', name: 'Học sinh giả định', pass: 'not-a-real-secret-123' };
 const short = {
@@ -251,9 +252,9 @@ test('Mixed marks, T/F scaling, numeric equivalents, attempts and per-task resub
   await s('start', { task }, 400);
 });
 test('Nine sample classes, journal, late/missing report and Excel for class 10A1', async () => {
-  const { teacher: g } = setup();
-  await g('sample', {});
-  await g('sample', {});
+  const { teacher: g, legacy } = setup();
+  await legacy();
+  await legacy();
   const db = await g('state');
   assert.equal(db.rooms.length, 9);
   assert.equal(db.people.length, 152);
@@ -265,8 +266,8 @@ test('Nine sample classes, journal, late/missing report and Excel for class 10A1
   assert.equal(db.logs.length, 9);
 });
 test('PDF sample and manual question marks stay hidden until close', async () => {
-  const { teacher: g, client } = setup();
-  await g('sample', {});
+  const { teacher: g, client, legacy } = setup();
+  await legacy();
   const pupil = client(true);
   await pupil('viewAs', { pupil: 'hs1' });
   const task = 'paper';
@@ -391,8 +392,8 @@ test('Full manual marks preserve the section total when the point value repeats'
   assert.equal(teacherTotal(mix, { subtotal: 0 }, ['', '1.33', '1.33', '1.33']), 4);
 });
 test('Overview and marking queue agree across classes, exclude drafts and remove each graded attempt', async () => {
-  const { teacher, client } = setup();
-  await teacher('sample', {});
+  const { teacher, client, legacy } = setup();
+  await legacy();
   const student = client(true);
   await student('viewAs', { pupil: 'hs1' });
   await student('start', { task: 'paper' });
@@ -432,8 +433,8 @@ test('Overview and marking queue agree across classes, exclude drafts and remove
   assert.equal(next[0].a.marks, null);
 });
 test('A shared assignment covers both 10A classes and filters one recipient in each without duplicates', async () => {
-  const { teacher } = setup();
-  await teacher('sample', {});
+  const { teacher, legacy } = setup();
+  await legacy();
   const before = await teacher('state');
   const classes = before.rooms.filter((r) => r.grade === 10);
   const rooms = classes.map((r) => r.id);
@@ -458,8 +459,8 @@ test('A shared assignment covers both 10A classes and filters one recipient in e
   assert.equal(classes.flatMap((r) => recipientsFor(updated, r)).length, 33);
 });
 test('A resumable draft outranks an earlier deadline and is excluded from actionable work after closing', async () => {
-  const { teacher, client } = setup();
-  await teacher('sample', {});
+  const { teacher, client, legacy } = setup();
+  await legacy();
   const student = client(true);
   await student('viewAs', { pupil: 'hs1' });
   const { id } = await student('start', { task: 'paper' });

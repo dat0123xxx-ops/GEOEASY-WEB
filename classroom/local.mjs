@@ -48,7 +48,7 @@ export function localDatabase(db) {
   };
 }
 
-export async function localCall({ db, files, session = '', samplePdf }, path, body) {
+export async function localCall({ db, files, session = '' }, path, body) {
   // An in-memory request fixture, never sent to the network. Each tab has its own demo role.
   const origin = 'https://classroom.invalid';
   const file = body instanceof Blob;
@@ -60,7 +60,6 @@ export async function localCall({ db, files, session = '', samplePdf }, path, bo
     },
     DB: localDatabase(db),
     BUCKET: files,
-    DEMO_PDF: samplePdf,
     TEACHER_EMAIL: 'sample@demo.invalid',
   };
   const req = {

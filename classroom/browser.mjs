@@ -2,7 +2,7 @@
 import initSQL from 'sql.js';
 import wasm from 'sql.js/dist/sql-wasm-browser.wasm?url';
 import schema from '../drizzle/0000_classroom.sql?raw';
-import pdf from './demo/De-mau-10.pdf?url';
+import { inspectExample, newWorkspace } from './upgrade.mjs';
 import { localCall } from './local.mjs';
 import { demoRoleKey } from '../src/features/classroom/localSession.ts';
 
@@ -26,7 +26,7 @@ function read(connection, name) {
     request.onerror = () => reject(request.error);
   });
 }
-function save(connection, bytes, changes, revision) {
+function save(connection, bytes, changes, revision, reset, upgraded) {
   return new Promise((resolve, reject) => {
     const tx = connection.transaction('local', 'readwrite');
     const table = tx.objectStore('local');
@@ -40,6 +40,9 @@ function save(connection, bytes, changes, revision) {
     const current = table.get('revision');
     current.onsuccess = () => {
       if (current.result !== revision) return tx.abort();
+      // Old files and the old database disappear in the same IndexedDB commit.
+      if (reset) table.clear();
+      if (upgraded) table.put('2026-27', 'classes');
       table.put((revision || 0) + 1, 'revision');
       table.put(bytes, 'database');
       for (const [key, data] of changes) {
@@ -56,17 +59,24 @@ async function request(path, body, signal) {
   const revision = await read(connection, 'revision');
   const bytes = await read(connection, 'database');
   const staged = new Map();
-  let samplePdf;
-  if (path === 'sample') {
-    const res = await fetch(pdf, { signal, credentials: 'omit' });
-    if (!res.ok) throw Error('Chưa tải được đề PDF mẫu.');
-    samplePdf = new Uint8Array(await res.arrayBuffer());
-    if (new TextDecoder().decode(samplePdf.subarray(0, 5)) !== '%PDF-')
-      throw Error('Đề PDF mẫu chưa sẵn sàng.');
-  }
-  const db = new SQL.Database(bytes);
+  const upgraded = (await read(connection, 'classes')) === '2026-27';
+  let db = bytes ? new SQL.Database(bytes) : undefined;
   try {
-    if (!bytes) db.run(schema);
+    let session = sessionStorage.getItem(demoRoleKey) || '';
+    const old = upgraded ? null : db ? inspectExample(db) : 'new';
+    const confirm = path === 'replaceLocalClasses';
+    if (
+      confirm &&
+      (session || old !== 'custom' || body?.revision !== (revision || 0) || body?.confirmed !== true)
+    )
+      return Response.json({ error: 'Dữ liệu đã thay đổi. Hãy mở lại trang và kiểm tra.' }, { status: 409 });
+    const reset = !db || old === 'new' || old === 'sample' || confirm;
+    if (reset) {
+      const nextDb = newWorkspace(SQL, schema);
+      db?.close();
+      db = nextDb;
+      session = '';
+    }
     const files = {
       get: async (key) => {
         const data = staged.has(key) ? staged.get(key) : await read(connection, key);
@@ -79,19 +89,33 @@ async function request(path, body, signal) {
         staged.set(key, null);
       },
     };
-    const session = sessionStorage.getItem(demoRoleKey) || '';
-    const { response, next } = await localCall({ db, files, session, samplePdf }, path, body);
+    const { response, next } = await localCall(
+      { db, files, session },
+      confirm ? 'state' : path,
+      confirm ? undefined : body,
+    );
     signal?.throwIfAborted();
-    if (db.exec('SELECT total_changes()')[0].values[0][0] || staged.size) {
-      await save(connection, db.export(), staged, revision);
+    const changed = reset || db.exec('SELECT total_changes()')[0].values[0][0] || staged.size > 0;
+    if (changed) {
+      await save(connection, db.export(), staged, revision, reset, old !== 'custom' || confirm);
+    }
+    if (reset) {
+      sessionStorage.removeItem(demoRoleKey);
+      for (const key of Object.keys(sessionStorage))
+        if (key.startsWith('ge_pending_')) sessionStorage.removeItem(key);
     }
     if (next != null) {
       if (next.endsWith('=')) sessionStorage.removeItem(demoRoleKey);
       else sessionStorage.setItem(demoRoleKey, next);
     }
+    if (old === 'custom' && path === 'state' && !session && response.ok) {
+      const state = await response.json();
+      if (state.role === 'teacher') state.previousClassRevision = (revision || 0) + Number(changed);
+      return Response.json(state);
+    }
     return response;
   } finally {
-    db.close();
+    db?.close();
   }
 }
 

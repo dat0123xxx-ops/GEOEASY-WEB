@@ -115,6 +115,7 @@ export interface Snapshot {
   attempts: Attempt[];
   notices: Notice[];
   vapid?: string;
+  previousClassRevision?: number;
 }
 export const kinds: Record<Mode, string> = {
   practice: 'Luyện tập',

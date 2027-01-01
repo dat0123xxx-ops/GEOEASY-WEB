@@ -1,6 +1,6 @@
 import { auth, identity, resetCode } from './identity.mjs';
 import { Invalid, check, str, num, ids, taskContent, evaluate, studentTask } from './rules.mjs';
-import { sample } from './seed.mjs';
+import { createClasses } from './seed.mjs';
 import { notify, remind, subscriptionData } from './alerts.mjs';
 import { download, upload } from './storage.mjs';
 import { closed, studySlots } from '../src/features/classroom/types.ts';
@@ -41,7 +41,12 @@ async function snapshot(ctx) {
   if (role === 'guest') return result;
   await remind(ctx);
   if (teacher) {
-    result.rooms = await all('SELECT * FROM classrooms ORDER BY archived,year DESC,grade DESC,title');
+    const listRooms = () => all('SELECT * FROM classrooms ORDER BY archived,year DESC,grade,title');
+    result.rooms = await listRooms();
+    if (!result.rooms.length) {
+      await createClasses(ctx);
+      result.rooms = await listRooms();
+    }
     result.people = await all('SELECT id,name,username,disabled,demo FROM pupils ORDER BY name');
     result.logs = await all('SELECT * FROM journal ORDER BY day DESC,updated DESC');
   } else {
@@ -103,8 +108,9 @@ async function teacherAction(ctx, action, b) {
     return c;
   };
   switch (action) {
-    case 'sample':
-      await sample(ctx);
+    case 'sample': // Older open tabs can only create the new, empty classes.
+    case 'createClasses':
+      await createClasses(ctx);
       break;
     case 'createRoom': {
       const title = str(b.title, 42, 1),

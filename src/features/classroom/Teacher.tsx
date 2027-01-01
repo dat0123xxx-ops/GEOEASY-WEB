@@ -54,7 +54,7 @@ function Create({
       <div className="gc-grid">
         <label>
           Tên lớp
-          <input name="title" placeholder="Ví dụ, 10A1" required maxLength={42} />
+          <input name="title" placeholder="Ví dụ, 10B" required maxLength={42} />
         </label>
         <label>
           Khối
@@ -104,7 +104,10 @@ function RoomCode({ room, act }: Panel) {
       <h3>Mã vào lớp {room.title}</h3>
       {qr && <img src={qr} width="174" height="174" alt={'Mã QR lớp ' + room.title} />}
       <strong>{room.code}</strong>
-      <p>Mã mẫu chỉ dùng trong trình duyệt này. Chọn Thử đăng nhập học sinh rồi nhập mã để xin vào lớp. Quét QR trên máy khác sẽ mở một bản mẫu riêng.</p>
+      <p>
+        Mã mẫu chỉ dùng trong trình duyệt này. Chọn Thử đăng nhập học sinh rồi nhập mã để xin vào lớp. Quét QR
+        trên máy khác sẽ mở một bản mẫu riêng.
+      </p>
       <div className="gc-line">
         {qr && (
           <a className="btn" href={qr} download={'QR-' + room.title + '.png'}>
@@ -211,7 +214,7 @@ function Members(props: Panel & { show: (id: string) => void; report: (id: strin
               <button onClick={() => setKey('')}>Ẩn mã</button>
             </div>
           )}
-          {!people.length && <p>Chưa có học sinh được duyệt.</p>}
+          {!people.length && <p>Chưa có học sinh được duyệt vào lớp {room.title}.</p>}
           {people
             .filter((p) => match(p.name + ' ' + p.username, filter))
             .map((p) => (
@@ -419,8 +422,7 @@ export default function Teacher(c: Controls) {
   const active = inYear.filter((r) => !r.archived);
   const grades = [...new Set(active.map((r) => r.grade))].sort((a, b) => a - b);
   const rooms = active.filter((r) => !grade || grade === r.grade);
-  const room =
-    inYear.find((r) => r.id === chosen) || rooms.find((r) => r.id === 'room0') || rooms[0] || inYear[0];
+  const room = inYear.find((r) => r.id === chosen) || rooms[0] || inYear[0];
   const overview = useMemo(() => rooms.map((r) => roomSummary(db, r)), [db, current, grade]);
   const totals = overview.reduce(
     (a, x) => [a[0] + x.people.length, a[1] + x.pending, a[2] + x.ungraded, a[3] + x.missing],
@@ -434,7 +436,7 @@ export default function Teacher(c: Controls) {
   ] as const;
   const selection = rooms.filter((r) => checked.includes(r.id));
   const recipients = selection.reduce((n, r) => n + recipientsFor(db, r).length, 0);
-  const sample = db.people.find((p) => p.id === 'hs1' && p.demo && !p.disabled);
+  const sample = db.people.find((p) => p.demo && !p.disabled);
   const visible = overview.filter(
     ({ r, pending, people, log }) =>
       (scope === 'pending' ? pending : scope === 'people' ? people.length : true) &&
@@ -527,6 +529,34 @@ export default function Teacher(c: Controls) {
           )}
         </div>
       </div>
+      {tab === 0 && db.previousClassRevision != null && (
+        <aside className="gc-panel gc-stack">
+          <h2>Trình duyệt này có dữ liệu lớp học riêng</h2>
+          <p>
+            Bạn có thể tiếp tục dùng danh sách hiện tại hoặc thay bằng 9 lớp trống năm học 2026–2027 gồm 6A1,
+            6A2, 7A1, 7A2, 8A1, 8A2, 9A1, 9A2 và 10B.
+          </p>
+          <div className="gc-line">
+            <button
+              disabled={busy}
+              onClick={() => {
+                if (
+                  !confirm(
+                    'Xóa toàn bộ lớp, tài khoản dùng thử, bài tập, tệp, điểm và sổ dạy trong trình duyệt này để tạo 9 lớp trống? Không thể hoàn tác. Tiến độ tự học ngoài lớp vẫn được giữ.',
+                  )
+                )
+                  return;
+                c.run(async () => {
+                  await call('replaceLocalClasses', { revision: db.previousClassRevision, confirmed: true });
+                  location.reload();
+                });
+              }}
+            >
+              Thay bằng 9 lớp trống
+            </button>
+          </div>
+        </aside>
+      )}
       {create && (
         <Create
           {...c}
@@ -541,24 +571,21 @@ export default function Teacher(c: Controls) {
       {!db.rooms.length ? (
         <div className="gc-panel gc-welcome">
           <div className="gc-stack">
-            <h2>Bắt đầu với lớp học mẫu</h2>
-            <p>
-              Khám phá 9 lớp, 150 hồ sơ giả định và 2 yêu cầu chờ duyệt. Thử làm đề PDF Địa lí 10 bằng vai học
-              sinh rồi trở lại chấm bài.
-            </p>
+            <h2>Lớp học năm 2026–2027</h2>
+            <p>6A1, 6A2, 7A1, 7A2, 8A1, 8A2, 9A1, 9A2 và 10B. Mỗi lớp có một mã riêng.</p>
             <button
               className="prime"
               disabled={busy}
-              onClick={() => act('sample', {}, 'Đã tạo 9 lớp và 2 yêu cầu chờ duyệt.')}
+              onClick={() => act('createClasses', {}, 'Đã tạo danh sách lớp.')}
             >
               <School />
-              Tạo 9 lớp mẫu
+              Tạo 9 lớp trống
             </button>
           </div>
           <div className="gc-scenery" aria-hidden="true">
-            <span>10A1</span>
-            <span>10A2</span>
             <span>6A1</span>
+            <span>9A2</span>
+            <span>10B</span>
           </div>
         </div>
       ) : (
@@ -720,7 +747,9 @@ export default function Teacher(c: Controls) {
                   </div>
                 ) : (
                   <p className="gc-helper">
-                    Chọn ô cạnh tên lớp để giao bài chung. Nhấn số liệu để mở danh sách tương ứng.
+                    {totals[0] === 0 && totals[1] === 0
+                      ? 'Chọn tên lớp để xem mã vào lớp và mã QR. Khi có học sinh xin vào, bạn có thể duyệt tại mục Thành viên.'
+                      : 'Chọn ô cạnh tên lớp để giao bài chung. Nhấn số liệu để mở danh sách tương ứng.'}
                   </p>
                 )}
                 <div className="gc-roomline caption">
@@ -782,13 +811,23 @@ export default function Teacher(c: Controls) {
                       );
                     })}
                     <div className="gc-line gc-next">
-                      <button
-                        aria-label={'Giao bài lớp ' + r.title}
-                        title="Giao bài"
-                        onClick={() => compose([r])}
-                      >
-                        <Send />
-                      </button>
+                      {people.length ? (
+                        <button
+                          aria-label={'Giao bài lớp ' + r.title}
+                          title="Giao bài"
+                          onClick={() => compose([r])}
+                        >
+                          <Send />
+                        </button>
+                      ) : (
+                        <button
+                          aria-label={'Mã vào lớp ' + r.title}
+                          title="Xem mã lớp và duyệt học sinh"
+                          onClick={() => go(1, r.id)}
+                        >
+                          <UserPlus />
+                        </button>
+                      )}
                       <button aria-label={'Báo cáo ' + r.title} title="Báo cáo" onClick={() => go(4, r.id)}>
                         <ChartNoAxesColumn />
                       </button>

@@ -1,8 +1,10 @@
 # GEOEASY
 
-## 30/12/2026 · v117 · Lớp của em
+## 01/01/2027 · v118 · Lớp của em
 
-Mở **Lớp của em** trên website, chọn **Tạo 9 lớp mẫu** để thử với 150 học sinh giả định. Từ trang giáo viên, bạn có thể chọn nhiều lớp cùng khối, giao đề PDF hoặc ảnh, kiểm tra người nhận và chấm liên tiếp. Chọn **Xem vai học sinh** để thử làm bài, lưu nháp và nộp. Chọn **Về trang giáo viên** để xem kết quả.
+Mở **Lớp của em** để xem chín lớp trống năm học 2026–2027 gồm 6A1, 6A2, 7A1, 7A2, 8A1, 8A2, 9A1, 9A2 và 10B. Chọn tên lớp để xem mã vào lớp và mã QR. Muốn thử đăng ký, ghi lại mã, chọn **Thử đăng nhập học sinh** và tạo hồ sơ giả. Quay lại vai giáo viên để duyệt.
+
+Trình duyệt mới và bộ mẫu v117 nguyên trạng tự chuyển sang danh sách này. Nếu đã có dữ liệu riêng, bạn có thể tiếp tục dùng hoặc chọn **Thay bằng 9 lớp trống** sau khi kiểm tra kỹ. Thao tác đó xóa lớp, hồ sơ, tệp, bài làm và sổ dạy tại trình duyệt này. Tiến độ tự học bên ngoài lớp giữ nguyên.
 
 **Chỉ dùng dữ liệu giả.** Lớp mẫu, tệp đính kèm, mật khẩu thử và bài làm nằm trong dữ liệu trang web của trình duyệt hiện tại. Người cùng dùng hồ sơ trình duyệt có thể xem và đổi vai. Mã lớp chỉ có tác dụng với dữ liệu mẫu trong hồ sơ đó. Bản công khai chưa đồng bộ giữa thiết bị và chưa gửi thông báo đẩy.
 

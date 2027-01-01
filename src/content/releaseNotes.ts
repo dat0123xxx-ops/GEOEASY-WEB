@@ -10,7 +10,15 @@ export interface ReleaseNote {
 /** Public summaries only. Internal handoff, credentials and development logs stay out of the website. */
 export const RELEASE_NOTES:readonly ReleaseNote[]=[
   {
-    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Giao đề và chấm bài theo lớp · Dùng thử',
+    version:CURRENT_WEB_VERSION,date:CURRENT_WEB_RELEASE_DATE,title:'Danh sách lớp năm học 2026–2027',
+    changes:[
+      'Mở Lớp của em để quản lý 6A1, 6A2, 7A1, 7A2, 8A1, 8A2, 9A1, 9A2 và 10B.',
+      'Mỗi lớp có mã vào lớp mới và sổ dạy trống. Chọn tên lớp để xem mã, mã QR và yêu cầu tham gia.',
+      'Bộ học sinh, bài tập và điểm mẫu cũ đã được gỡ khỏi danh sách mặc định. Tiến độ tự học trên thiết bị được giữ nguyên.',
+    ],
+  },
+  {
+    version:117,date:'2026-12-30',title:'Giao đề và chấm bài theo lớp · Dùng thử',
     changes:[
       'Lớp mẫu lưu dữ liệu riêng trên từng trình duyệt. Hãy dùng tên, mật khẩu và bài làm giả để thử hai vai.',
       'Giáo viên lọc lớp theo khối và năm học, chọn nhiều lớp cùng khối, xem lại danh sách nhận và điểm trước khi giao.',
